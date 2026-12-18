@@ -1,0 +1,116 @@
+{
+  "id": "estrella-galicia",
+  "name": "エストレージャ・ガリシア",
+  "nameEn": "Estrella Galicia",
+  "kana": "えすとれーじゃがりしあ えすとれりゃがりしあ いほすでりべら",
+  "type": "beer",
+  "country": "es",
+  "area": "ガリシア州ア・コルーニャ",
+  "maker": "Hijos de Rivera",
+  "founded": {
+    "year": 1906,
+    "what": "ホセ・マリア・リベラ・コラルによる醸造所兼製氷工場「ラ・エストレージャ・デ・ガリシア」の開業"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "Estrella Galicia Premium Lager"
+  },
+  "summary": "スペイン北西部ア・コルーニャで、リベラ家のイホス・デ・リベラ社が造るビール。",
+  "history": "公式サイトによれば、米大陸から戻ったホセ・マリア・リベラ・コラルが、1906年に醸造所兼製氷工場を開き、ベラクルスでの自分の店「ラ・エストレージャ・デ・オロ」にちなんで名づけた。1972年にはア・コルーニャの新しい醸造所へ移り、1979年に同社初の缶ビールを発売した。",
+  "production": "メーカーはプレミアムラガーについて、ア・コルーニャの水、ナゲットとハラタウ・ペルレのホップ、ピルスナー麦芽とロースト麦芽、自社の酵母株を使い、約1か月の醸造期間の半分を低温熟成に充てると説明している。",
+  "taste": "メーカーはプレミアムラガーを、明るい黄金色で、口当たりはニュートラルで軽く、ホップの調子がはっきりしていると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ジャーマン・ピルス",
+      "product": "Estrella Galicia Premium Lager"
+    },
+    {
+      "key": "hops",
+      "value": "ナゲット、ハラタウ・ペルレ",
+      "product": "Estrella Galicia Premium Lager"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー麦芽、ロースト麦芽",
+      "product": "Estrella Galicia Premium Lager"
+    },
+    {
+      "key": "water",
+      "value": "ア・コルーニャの水",
+      "product": "Estrella Galicia Premium Lager"
+    },
+    {
+      "key": "yeast",
+      "value": "イホス・デ・リベラの自社酵母株",
+      "product": "Estrella Galicia Premium Lager"
+    },
+    {
+      "key": "style",
+      "value": "ヘレス・ボック",
+      "product": "1906 La Milnueve"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウ・ペルレ",
+      "product": "1906 La Milnueve"
+    }
+  ],
+  "products": [
+    {
+      "name": "Estrella Galicia Premium Lager",
+      "abv": "4.7%",
+      "note": "ジャーマン・ピルス。約1か月かけて造り、その半分が低温熟成"
+    },
+    {
+      "name": "1906 La Milnueve",
+      "abv": "6.5%",
+      "note": "ヘレス・ボック。濃い琥珀色で、ピルスナー麦芽とロースト麦芽、ハラタウ・ペルレを使う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Story",
+      "publisher": "Estrella Galicia",
+      "url": "https://estrellagalicia.com/ie/story",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Estrella Galicia Premium Lager",
+      "publisher": "Estrella Galicia",
+      "url": "https://estrellagalicia.com/ie/estrella-galicia-world-lager/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt",
+        "spec.water",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "1906 La Milnueve",
+      "publisher": "Estrella Galicia",
+      "url": "https://estrellagalicia.com/ie/1906-reserva-especial/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "アイルランド向け公式ページ（/ie/）。ページには年齢確認の表示があるが答えておらず、WebFetchで本文が読めた。度数は市場により違う可能性あり。corporacionhijosderivera.com/en/historia/ は404。",
+  "updated": "2026-12-17"
+}

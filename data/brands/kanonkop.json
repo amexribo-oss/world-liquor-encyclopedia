@@ -1,0 +1,119 @@
+{
+  "id": "kanonkop",
+  "name": "カノンコップ",
+  "nameEn": "Kanonkop",
+  "kana": "かのんこっぷ",
+  "type": "wine",
+  "country": "za",
+  "area": "ステレンボッシュ（シモンズバーグ山麓）",
+  "maker": "Kanonkop Wine Estate",
+  "founded": {
+    "year": 1903,
+    "what": "ザウアー家による農場の購入"
+  },
+  "abv": {
+    "value": "14%",
+    "product": "Kanonkop Pinotage 2023"
+  },
+  "summary": "南アフリカ・ステレンボッシュで、ピノタージュやボルドー型のブレンドなどを造る家族経営のワイナリー。",
+  "history": "1903年、ザウアー家がシモンズバーグ山の下部斜面にある農場を購入し、今も子孫のクリゲ家が営んでいる。名前は、貿易船のテーブル湾到着を知らせる大砲（kanon）が17〜18世紀に撃たれた小さな丘（kopje）に由来するとされる。",
+  "production": "メーカーによれば、1942年の醸造所建設以来の10トンの開放式コンクリート槽で発酵させ、エステート・レンジでは2時間ごとに手作業で果帽を沈める。熟成には225Lのフレンチオーク樽を使う。",
+  "taste": "メーカーはピノタージュ2023を、プラムやブラックベリー、桑の実の香りにバニラやスモーキーさが加わり、豊かでクリーミーなタンニンと生き生きした酸があると紹介している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "10トンの開放式コンクリート槽"
+    },
+    {
+      "key": "cask",
+      "value": "225Lフレンチ・ヌヴェールオーク（新樽80%、2回目の樽20%）",
+      "product": "Kanonkop Pinotage 2023"
+    },
+    {
+      "key": "age",
+      "value": "18か月",
+      "product": "Kanonkop Pinotage 2023"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、カベルネ・フラン",
+      "product": "Kanonkop Paul Sauer 2023"
+    },
+    {
+      "key": "cask",
+      "value": "225Lフレンチ・ヌヴェールオークの新樽100%",
+      "product": "Kanonkop Paul Sauer 2023"
+    },
+    {
+      "key": "age",
+      "value": "24か月",
+      "product": "Kanonkop Paul Sauer 2023"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kanonkop Pinotage 2023",
+      "abv": "14%",
+      "age": "18か月",
+      "cask": "225Lフレンチオーク（新樽80%、2回目の樽20%）"
+    },
+    {
+      "name": "Kanonkop Paul Sauer 2023",
+      "abv": "13%",
+      "age": "24か月",
+      "cask": "225Lフレンチオークの新樽100%",
+      "note": "ボルドー型のブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kanonkop Wine Estate",
+      "publisher": "Kanonkop",
+      "url": "https://kanonkop.co.za/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Kanonkop",
+      "url": "https://kanonkop.co.za/winemaking.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Kanonkop Pinotage",
+      "publisher": "Kanonkop",
+      "url": "https://kanonkop.co.za/shop/pinotage",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Kanonkop Paul Sauer",
+      "publisher": "Kanonkop",
+      "url": "https://kanonkop.co.za/shop/paul-sauer",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "updated": "2026-12-17"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "chateau-de-laubade",
+  "name": "シャトー・ド・ローバード",
+  "nameEn": "Château de Laubade",
+  "kana": "しゃとー ど ろーばーど",
+  "type": "brandy",
+  "country": "fr",
+  "area": "ジェール県ソルベ",
+  "maker": "レスグルグ家（Famille Lesgourgues）",
+  "founded": {
+    "year": 1870,
+    "what": "地所（ドメーヌ）が築かれた年"
+  },
+  "summary": "ジェール県ソルベにある、ひと続きの80ヘクタールの地所で造られるアルマニャック。",
+  "history": "公式サイトによると、地所は1870年に築かれ、3代にわたってレスグルグ家が所有している。一族はモーリス・レスグルグの当初の構想を受け継ぎ、定期的な試飲によってブレンドを決めているという。",
+  "production": "ブドウはバコ、ユニ・ブラン、フォル・ブランシュ、コロンバールなどの在来品種。1974年に特注した1基のアルマニャック式蒸留器で品種ごとに連続式で1回蒸留し、9つの熟成庫に約3000の420リットル樽を置いている。",
+  "taste": "メーカーはVSOP（6〜12年熟成のバ・アルマニャック）について、熟した果実やプラム、焼き菓子の強い香りがあり、繊細でなめらかな口当たりにバニラと柑橘が感じられ、余韻が長いと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/1972_Chateau_de_Laubade_Bas_Armagnac_Vintage.jpg/960px-1972_Chateau_de_Laubade_Bas_Armagnac_Vintage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:1972_Chateau_de_Laubade_Bas_Armagnac_Vintage.jpg",
+    "author": "Adam Baker",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "caption": "シャトー・ド・ローバードの1972年ヴィンテージのバ・アルマニャック"
+  },
+  "sources": [
+    {
+      "title": "Château de Laubade（公式サイト トップページ）",
+      "publisher": "Château de Laubade",
+      "url": "https://www.chateaudelaubade.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.distillation",
+        "spec.still",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "VSOP",
+      "publisher": "Château de Laubade",
+      "url": "https://www.chateaudelaubade.com/vsop/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "taste",
+        "production",
+        "spec.age",
+        "spec.grapes",
+        "spec.appellation",
+        "products"
+      ]
+    }
+  ],
+  "note": "度数は商品ページに無く（商品資料PDFは未確認）abv は null。1974年をレスグルグ家の取得年とする資料（検索結果の販売店等）があるが、公式サイトでは1974年は蒸留器の製作年としか書かれていないので取得年は書いていない。公式サイトは品種を「6つの在来品種」とし、VSOPは「所有地の4品種」のブレンドとしているため、品種数は書いていない。連絡先メールのドメインが maisonleda.fr だった。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "バ＝アルマニャック（Bas Armagnac）"
+    },
+    {
+      "key": "grapes",
+      "value": "バコ、ユニ・ブラン、フォル・ブランシュ、コロンバールなど（自社畑には土着品種が6種類ある）。土着品種プラン・ド・グレスも復活させている"
+    },
+    {
+      "key": "distillation",
+      "value": "連続式の1回蒸溜"
+    },
+    {
+      "key": "still",
+      "value": "1974年に造られたアルマニャック式の蒸溜器（alambic armagnacais）"
+    },
+    {
+      "key": "cask",
+      "value": "地元の樽職人がつくるガスコーニュ産オーク（ペドンキュラータ・オーク）の樽"
+    },
+    {
+      "key": "age",
+      "value": "6〜12年熟成",
+      "product": "シャトー・ド・ローバード VSOP"
+    }
+  ],
+  "products": [
+    {
+      "name": "Château de Laubade VSOP（L'Équilibre Fruité）",
+      "age": "6〜12年熟成"
+    },
+    {
+      "name": "Château de Laubade XO"
+    },
+    {
+      "name": "Château de Laubade Intemporel 12 ans",
+      "age": "12年"
+    },
+    {
+      "name": "Château de Laubade 21 ans",
+      "age": "21年"
+    },
+    {
+      "name": "Château de Laubade Intemporel N°5"
+    }
+  ],
+  "updated": "2026-12-16"
+}

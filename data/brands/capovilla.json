@@ -1,0 +1,113 @@
+{
+  "id": "capovilla",
+  "name": "カポヴィッラ",
+  "nameEn": "Capovilla",
+  "kana": "かぽゔぃっら かぽびっら",
+  "type": "grappa",
+  "country": "it",
+  "area": "ヴィチェンツァ県ロザ",
+  "maker": "Capovilla Distillati",
+  "abv": {
+    "value": "44%",
+    "product": "Capovilla Grappa di Brunello"
+  },
+  "summary": "イタリア・ヴィチェンツァ県ロザの Capovilla Distillati がつくる蒸留酒で、ブルネッロやアマローネの名のグラッパがある。",
+  "history": "公式サイトは、同社の歩みを30年以上続く旅と紹介している。",
+  "production": "メーカーの説明では、果実は自社の畑や信頼する生産者のものを使い、野生酵母で自然に発酵させて湯煎式で2回蒸留する。ステンレスタンクで休ませ、一部はさらに小樽で熟成させる。加水には湧き水を使う。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "湯煎式（バンマリー）で2回蒸留"
+    },
+    {
+      "key": "fermentation",
+      "value": "野生酵母による自然発酵"
+    },
+    {
+      "key": "water",
+      "value": "加水に湧き水"
+    },
+    {
+      "key": "still",
+      "value": "小型の銅製蒸留器",
+      "product": "Grappa di Brunello"
+    },
+    {
+      "key": "cask",
+      "value": "オーク、トネリコ、サクラ、アカシアの樽",
+      "product": "Grappa di Amarone Legno"
+    },
+    {
+      "key": "age",
+      "value": "4年以上",
+      "product": "Grappa di Amarone Legno"
+    }
+  ],
+  "products": [
+    {
+      "name": "Grappa di Brunello",
+      "abv": "44%",
+      "note": "ステンレスの容器で休ませる"
+    },
+    {
+      "name": "Grappa di Amarone Legno",
+      "abv": "46%",
+      "age": "4年以上",
+      "cask": "オーク、トネリコ、サクラ、アカシア"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Capovilla Distillati",
+      "publisher": "Capovilla Distillati",
+      "url": "https://www.capovilladistillati.it/en/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "history",
+        "production",
+        "spec.distillation",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Capovilla method",
+      "publisher": "Capovilla Distillati",
+      "url": "https://www.capovilladistillati.it/en/capovilla-method/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.distillation",
+        "spec.fermentation",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Grappa di Brunello",
+      "publisher": "Capovilla Distillati",
+      "url": "https://www.capovilladistillati.it/en/catalogue/grappa-di-brunello/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "products",
+        "summary",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Grappa di Amarone Legno",
+      "publisher": "Capovilla Distillati",
+      "url": "https://www.capovilladistillati.it/en/catalogue/grappa-di-amarone-legno/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "読んだページに創業年・創業者名の記載なし。",
+  "updated": "2026-12-17"
+}

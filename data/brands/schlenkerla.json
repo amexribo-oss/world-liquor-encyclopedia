@@ -1,0 +1,125 @@
+{
+  "id": "schlenkerla",
+  "name": "シュレンケルラ",
+  "nameEn": "Schlenkerla",
+  "nameLocal": "Aecht Schlenkerla Rauchbier",
+  "kana": "しゅれんけるら らうほびあ",
+  "type": "beer",
+  "country": "de",
+  "area": "バイエルン州バンベルク",
+  "maker": "Heller-Bräu Trum（シュレンケルラ）",
+  "abv": {
+    "value": "5.1%",
+    "product": "Aecht Schlenkerla Rauchbier Märzen"
+  },
+  "summary": "自家で麦芽を燻製にしてつくる、バンベルクの醸造所のラオホビア（燻製ビール）。",
+  "history": "建物は1405年に「青い獅子の家」として記録がある。1767年に桶職人で醸造家のヨハン・ヴォルフガング・ヘラーが所有者となって「ヘラー醸造所」と改め、のちにグラーザー家のアンドレアスの代に「シュレンケルラ」の名が加わった。",
+  "production": "醸造所は製麦も行い、ブナの薪を燃やす直火で麦芽を乾かして煙の香りをつける。銅釜でデコクション法により仕込み、建物の地下にある手掘りの岩窟で熟成させる。",
+  "taste": "メーカーは、看板のメルツェンを、煙の香りをもつ力強く独特な味わいの濃色ラガーで、岩窟での熟成を経てまろやかになると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "燻製ビール（下面発酵の濃色ラガー）",
+      "product": "Aecht Schlenkerla Rauchbier Märzen"
+    },
+    {
+      "key": "malt",
+      "value": "ブナの薪で燻して乾かした麦芽",
+      "product": "Aecht Schlenkerla Rauchbier Märzen"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "Aecht Schlenkerla Rauchbier Märzen"
+    },
+    {
+      "key": "age",
+      "value": "手掘りの岩窟で熟成",
+      "product": "Aecht Schlenkerla Rauchbier Märzen"
+    }
+  ],
+  "products": [
+    {
+      "name": "Smokebeer Märzen",
+      "abv": "5.1%",
+      "note": "看板の濃色燻製ラガー"
+    },
+    {
+      "name": "Smokebeer Wheat",
+      "abv": "5.2%",
+      "note": "無ろ過・瓶内熟成の小麦ビール。大麦麦芽のみ燻製"
+    },
+    {
+      "name": "Urbock",
+      "abv": "6.5%",
+      "note": "燻製のボック"
+    },
+    {
+      "name": "Oak Smoke Double Bock",
+      "abv": "8.0%",
+      "note": "ナラの薪で燻した麦芽を使うクリスマス向けのダブルボック"
+    },
+    {
+      "name": "Pale (Helles) Lager",
+      "abv": "4.3%",
+      "note": "燻製麦芽を使わないヘレス。ほのかに煙の風味がある"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Aecht_Schlenkerla_Rauchbier_M%C3%A4rzen_Flasche.jpg/960px-Aecht_Schlenkerla_Rauchbier_M%C3%A4rzen_Flasche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Aecht_Schlenkerla_Rauchbier_M%C3%A4rzen_Flasche.jpg",
+    "author": "Felix Stember",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "caption": "エヒト・シュレンケルラ・ラオホビア メルツェンの瓶"
+  },
+  "sources": [
+    {
+      "title": "Schlenkerla Smokebeer Varieties",
+      "publisher": "Schlenkerla",
+      "url": "https://www.schlenkerla.de/rauchbier/sorten/sortene.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "products",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Aecht Schlenkerla Rauchbier",
+      "publisher": "Schlenkerla",
+      "url": "https://www.schlenkerla.de/rauchbier/beschreibunge.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "summary",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.malt",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Brewing and building history of Schlenkerla",
+      "publisher": "Schlenkerla",
+      "url": "https://www.schlenkerla.de/schlenkerla/chronik/baugeschichtee.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Impressum（Anschrift）",
+      "publisher": "Schlenkerla",
+      "url": "https://www.schlenkerla.de/kontakt/anschrift.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker"
+      ]
+    }
+  ],
+  "updated": "2026-12-16"
+}

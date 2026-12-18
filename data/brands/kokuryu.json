@@ -1,0 +1,69 @@
+{
+  "id": "kokuryu",
+  "name": "黒龍",
+  "nameEn": "Kokuryu",
+  "kana": "こくりゅう",
+  "type": "sake",
+  "country": "jp",
+  "area": "福井県吉田郡永平寺町",
+  "maker": "黒龍酒造株式会社",
+  "founded": {
+    "year": 1804,
+    "what": "石田屋二左衛門が現在の永平寺町松岡で酒造業を創業（文化元年）"
+  },
+  "abv": {
+    "value": "16%",
+    "product": "黒龍 大吟醸 龍"
+  },
+  "summary": "福井県永平寺町の黒龍酒造が醸す日本酒の銘柄で、名前は九頭竜川の古い呼び名「黒龍川」にちなみ、1975年発売の大吟醸「龍」などを擁する。",
+  "history": "1804年（文化元年）、石田屋二左衛門が本家から分かれて現在の永平寺町松岡で酒造業を始めた。1894年当時の資料に銘柄「黒龍」の記録が残り、1963年に黒龍酒造株式会社となった。同社は1975年発売の「黒龍 大吟醸 龍」を、ワインの熟成を応用して全国に先駆けて売り出したロングセラーとしている。",
+  "production": "仕込み水には、白山山系の雪解け水が山の地層に磨かれた九頭竜川の伏流水（軟水）を使い、酒米は全国から選びながらも福井県産米に特にこだわる。2005年に建てた「兼定島 酒造りの里」では、原酒の低温熟成を徹底している。",
+  "taste": "メーカーは「黒龍 大吟醸 龍」を上品な果実香と上質な味わいの大吟醸と紹介しており、商品ページの解説では、華やかな香りに軽やかな酸とほのかな甘みがなめらかにまとまる味わいとされている。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Kokuryu_Shuzo_Tempo_%26_Shuoku.jpg/960px-Kokuryu_Shuzo_Tempo_%26_Shuoku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Kokuryu_Shuzo_Tempo_%26_Shuoku.jpg",
+    "author": "Suikotei",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "caption": "黒龍酒造の店舗兼主屋（永平寺町松岡春日）"
+  },
+  "sources": [
+    {
+      "title": "会社案内",
+      "publisher": "黒龍酒造",
+      "url": "https://www.kokuryu.co.jp/ja/company",
+      "accessed": "2026-12-14",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "黒龍 商品一覧",
+      "publisher": "黒龍酒造",
+      "url": "https://www.kokuryu.co.jp/ja/brew/kokuryu",
+      "accessed": "2026-12-14",
+      "supports": [
+        "abv",
+        "taste",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "黒龍の哲学",
+      "publisher": "黒龍酒造",
+      "url": "https://www.kokuryu.co.jp/ja/philosophy",
+      "accessed": "2026-12-14",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイトはNext.js製で、WebFetchではページタイトルしか取れなかったため、curlでHTMLを取得し、埋め込まれたページデータ（RSC）から本文を読んだ（/ja/company、/ja/brew/kokuryu、/ja/philosophy）。旧URLらしき /about・/en/about は404。会社案内には「会社創立 1948年（昭和23年4月）」の別記もあるが、founded は創業年の1804年を採用。taste 後半は商品ページ掲載の詳しい解説（ソムリエ岩田渉氏の紹介が同ページにある）の要約。",
+  "updated": "2026-12-14"
+}

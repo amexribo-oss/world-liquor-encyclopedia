@@ -1,0 +1,126 @@
+{
+  "id": "vergelegen",
+  "name": "ヴェルヘレン",
+  "nameEn": "Vergelegen",
+  "kana": "う゛ぇるへれん ふぇるへれん",
+  "type": "wine",
+  "country": "za",
+  "area": "サマーセット・ウェスト",
+  "maker": "Vergelegen",
+  "founded": {
+    "year": 1700,
+    "what": "公式サイトは、1700年2月1日にウィレム・アドリアーン・ファン・デル・ステルが領地（エステート）を創設したと記している"
+  },
+  "summary": "南アフリカのサマーセット・ウェストにある、1700年からの歴史をもつ領地で、ヘリテージ、リザーブ、エステート、アイコンの4つのレンジのワインを造っている。",
+  "history": "公式サイトによれば、1700年に創設されたと書かれており、当時のケープ総督はウィレム・アドリアーン・ファン・デル・ステルとある。1917年にライオネル・フィリップス卿が夫人のために購入し、夫人がブドウ畑をすべて取り除いた時期もあり、1987年にアングロ・アメリカンが購入したのち、1989年にブドウの植え付けが始まった。",
+  "production": "現在の植栽は117ヘクタールほどで、品種はカベルネ・ソーヴィニヨン、メルロー、カベルネ・フラン、マルベック、シラーズ、ソーヴィニヨン・ブラン、シャルドネ、セミヨン。畑は海抜140〜310メートルにあり、ワイナリーは丘の頂に建ち、重力を利用したワイン造りができるよう設計され、公式サイトは、これによりワインをできるだけやさしく扱えると説明している。",
+  "taste": "公式サイトは、リザーブ・レンジをミディアムからフルボディの赤と白と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、カベルネ・フラン、マルベック、シラーズ、ソーヴィニヨン・ブラン、シャルドネ、セミヨン（現在の植栽品種）"
+    },
+    {
+      "key": "cask",
+      "value": "選ばれた区画のブドウをフランス産オークの樽で発酵",
+      "product": "エステート・レンジ"
+    },
+    {
+      "key": "fermentation",
+      "value": "重力を利用したワイン造り（gravity-flow）ができるよう設計された、丘に埋め込まれたワイナリー"
+    }
+  ],
+  "products": [
+    {
+      "name": "Heritage Range（ヘリテージ・レンジ）",
+      "note": "ラベルは領地内の主な場所を表している"
+    },
+    {
+      "name": "Reserve Range（リザーブ・レンジ）",
+      "note": "ミディアムからフルボディの赤と白"
+    },
+    {
+      "name": "Estate Range（エステート・レンジ）",
+      "cask": "フランス産オークで樽発酵",
+      "note": "選ばれた区画のブドウから"
+    },
+    {
+      "name": "Icon Range（アイコン・レンジ）",
+      "note": "Vのために取り分けた区画のブドウを、出来のよい年に限り少量で"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1917,
+      "what": "ライオネル・フィリップス卿が領地を購入"
+    },
+    {
+      "year": 1941,
+      "what": "領地が競売にかけられ、バーロウ家の手に渡った"
+    },
+    {
+      "year": 1987,
+      "what": "アングロ・アメリカンが領地を購入"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vergelegen Estate（ホーム）",
+      "publisher": "Vergelegen",
+      "url": "http://www.vergelegen.co.za/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "Heritage",
+      "publisher": "Vergelegen",
+      "url": "https://vergelegen.co.za/heritage/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Vergelegen",
+      "url": "https://vergelegen.co.za/our-vineyards/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "The Cellar",
+      "publisher": "Vergelegen",
+      "url": "https://vergelegen.co.za/cellar/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Wine Range",
+      "publisher": "Vergelegen",
+      "url": "https://vergelegen.co.za/wine-range/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（ホーム、Heritage、Our Vineyards、Cellar、Wine Range）を読了。ABV・個別ワイン名はサイトに無い。所有者の記述は領地（エステート）の売買であり、ワイナリー事業の所有ではない。",
+  "updated": "2026-12-18"
+}

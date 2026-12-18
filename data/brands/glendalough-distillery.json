@@ -1,0 +1,94 @@
+{
+  "id": "glendalough-distillery",
+  "name": "グレンダロッホ蒸溜所",
+  "nameEn": "Glendalough Distillery",
+  "kana": "ぐれんだろっほ じょうりゅうしょ",
+  "type": "whisky",
+  "country": "ie",
+  "area": "アイルランド、ウィックロー州（ウィックロー山地のグレンダロッホの谷）",
+  "maker": "Glendalough Distillery",
+  "founded": {
+    "year": 2011,
+    "what": "蒸溜所が2011年に設立されたと公式ページの本文にある"
+  },
+  "summary": "アイルランドのウィックロー州に拠点を置く蒸溜所で、アイリッシュ・ウイスキーとジンを手がけている。",
+  "history": "公式ページには2011年創業と記されている。公式ページは、6世紀にこの谷へ集落を築いた聖ケヴィン（St Kevin）を紹介しており、聖ケヴィンは蒸溜所のボトルにも描かれている。",
+  "production": "ジンは、山で毎日手摘みした野生の植物を数時間以内に蒸溜所へ運び、250リットル未満のバッチで蒸溜するという。ウイスキーはアメリカン・ホワイトオークが熟成の土台で、、すべて2つ目、場合により3つ目の樽で仕上げると公式ページは説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ウィックロー山地で毎日手摘みする野生の植物（ジン）"
+    },
+    {
+      "key": "distillation",
+      "value": "250リットル未満のバッチで蒸溜（ジン）"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカン・ホワイトオークが熟成の土台で、すべて2つ目（場合により3つ目）の樽で仕上げる（ウイスキー）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Wild Botanical Gin",
+      "note": "公式サイトのジンの一覧に掲載"
+    },
+    {
+      "name": "Wild Rose Gin",
+      "note": "公式サイトのジンの一覧に掲載"
+    },
+    {
+      "name": "Single Malt Mizunara Cask Finish",
+      "cask": "ミズナラ樽（商品名による）"
+    },
+    {
+      "name": "Pot Still Irish Oak Finish",
+      "cask": "アイリッシュ・オーク（商品名による）"
+    },
+    {
+      "name": "17 Year Old Mizunara Finish",
+      "age": "17年（商品名による）",
+      "cask": "ミズナラ樽（商品名による）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story (Glendalough Distillery)",
+      "publisher": "Glendalough Distillery（公式サイト）",
+      "url": "https://www.glendaloughdistillery.com/pages/our-story",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Home (Glendalough Distillery)",
+      "publisher": "Glendalough Distillery（公式サイト）",
+      "url": "https://www.glendaloughdistillery.com/pages/our-home",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Craft (Glendalough Distillery)",
+      "publisher": "Glendalough Distillery（公式サイト）",
+      "url": "https://www.glendaloughdistillery.com/pages/our-craft",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "production",
+        "products",
+        "spec.botanicals",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "WebSearch 6回目で公式URLを特定。our-story / our-home / our-craft の3ページは WebFetch で取得。商品ページ（wild-botanical-gin）は同一サイトへ3ページ並列取得した際に HTTP 429 となり、再試行せず中止（度数は未確認で null）。サイト全体に年齢確認ゲートがあるが入力はしていない。公式ページ内にAIへの指示なし。ページ要約は取得ツール経由のため、evidence は要約上の語句。owners キーは null（取り込み時に不要なら削除）。",
+  "updated": "2026-12-18"
+}

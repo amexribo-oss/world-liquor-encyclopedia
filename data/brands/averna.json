@@ -1,0 +1,72 @@
+{
+  "id": "averna",
+  "name": "アヴェルナ",
+  "nameEn": "Averna",
+  "nameLocal": "Amaro Averna",
+  "kana": "あゔぇるな あべるな あまーろ",
+  "type": "liqueur",
+  "country": "it",
+  "area": "シチリア",
+  "maker": "Averna",
+  "founded": {
+    "year": 1868,
+    "what": "修道士フラ・ジローラモが織物商サルヴァトーレ・アヴェルナにレシピを贈った年（公式サイトの歴史ページの記述）"
+  },
+  "summary": "シチリアのアマーロで、1868年からレシピが変わっていないと公式サイトが説明している。",
+  "history": "公式サイトによると、レシピはカルタニッセッタのサント・スピリト修道院の修道士たちが19世紀初めに作ったもので、1868年に修道士フラ・ジローラモが織物商のサルヴァトーレ・アヴェルナに贈った。1912年に国王ヴィットーリオ・エマヌエーレ3世が「Brevetto della Real Casa」の表示を瓶に印刷する権利を認め、1958年に会社は Fratelli Averna S.p.A. という株式会社になったという。",
+  "production": "公式サイトは、シチリアの中心で浸出（インフュージョン）の方法により造られ、ハーブ、根、スパイスを選び、ビターオレンジとレモンの精油を加える秘伝のレシピだと説明している。",
+  "taste": "メーカーは、香りは柑橘と地中海のハーブ、味わいはビターオレンジと甘いスパイス、余韻は力強く、甘酸っぱくなめらかと紹介している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "オレンジ、リコリス、ミルト、ジュニパーベリー、ローズマリー、セージ（公式サイトが挙げる風味）"
+    },
+    {
+      "key": "ingredients",
+      "value": "選んだハーブ、根、スパイス、ビターオレンジとレモンの精油"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Storia（Amaro Averna 公式サイト）",
+      "publisher": "Amaro Averna（公式サイト）",
+      "url": "https://www.amaroaverna.com/it/storia/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Prodotto（Amaro Averna 公式サイト）",
+      "publisher": "Amaro Averna（公式サイト）",
+      "url": "https://www.amaroaverna.com/it/prodotto/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "area",
+        "spec.botanicals",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Product（Amaro Averna 公式サイト 国際版）",
+      "publisher": "Amaro Averna（公式サイト）",
+      "url": "https://www.amaroaverna.com/int/product/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "area",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "出典は公式サイトのみ（storia / prodotto / int product の3ページ。第三者の非小売の出典は見つからず）。度数は公式ページに記載なし。小売サイトは29%と表示しているが出典にしていない。所有者は公式ページに記載なしのため owners なし。公式歴史ページに1895年の金メダル等の記述があるが年の並びに矛盾があるため載せていない。maker は公式の説明どおり屋号のみ。商品は Amaro Averna のみ確認したので products なし。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "kirin-lager",
+  "name": "キリンラガービール",
+  "nameEn": "Kirin Lager Beer",
+  "kana": "きりんらがーびーる きりんびーる くらしっくらがー らがー",
+  "type": "beer",
+  "country": "jp",
+  "maker": "キリンビール株式会社",
+  "founded": {
+    "year": 1888,
+    "what": "ジャパン・ブルワリー・カンパニーから「キリンビール」のブランドで発売"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "キリンラガービール"
+  },
+  "summary": "1888年に「キリンビール」の名で発売され、のちに「キリンラガービール」へ名称が変わったキリンのラガービール。",
+  "history": "キリンの2020年の発表によると、1888年（明治21年）に、キリンビールの前身であるジャパン・ブルワリー・カンパニーから「キリンビール」のブランドで発売された。ドイツから設備を取り寄せ、ドイツ人醸造技師を招いて醸造し、後に「キリンラガービール」へ名称が変わっている。",
+  "production": "メーカーは、約マイナス1℃の低温で熟成させると説明している。2020年のリニューアル発表では、ドイツ産ヘルスブルッカーホップを使い、ホップの増量、ホップ配合の調整、仕込工程の最適化を行ったとしている。",
+  "taste": "メーカーは、ホップの効いた飲みごたえと締まりのある後味をもつビールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽・ホップ・米・コーン・スターチ",
+      "product": "キリンラガービール"
+    },
+    {
+      "key": "hops",
+      "value": "ドイツ産ヘルスブルッカーホップを使用（2020年リニューアルの発表）",
+      "product": "キリンラガービール"
+    },
+    {
+      "key": "fermentation",
+      "value": "約マイナス1℃の低温で熟成",
+      "product": "キリンラガービール"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽・ホップ・米・コーン・スターチ",
+      "product": "キリン クラシックラガー"
+    }
+  ],
+  "products": [
+    {
+      "name": "キリンラガービール",
+      "abv": "5%"
+    },
+    {
+      "name": "キリン クラシックラガー",
+      "abv": "4.5%",
+      "note": "昭和40年頃の味わいを再現するため、熱処理製法で造る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "商品ラインナップ｜キリンラガービール",
+      "publisher": "キリンビール株式会社",
+      "url": "https://www.kirin.co.jp/alcohol/beer/lager/lineup/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "「キリンラガービール」、10年ぶりにリニューアル（2020年7月7日）",
+      "publisher": "キリンビール株式会社",
+      "url": "https://www.kirinholdings.com/jp/newsroom/release/2020/0707_02.pdf",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "founded",
+        "summary",
+        "history",
+        "production",
+        "abv",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "既存の kirin-ichiban（一番搾り）とは別ブランド。ホップの情報は2020年の発表時点。",
+  "updated": "2026-12-17"
+}

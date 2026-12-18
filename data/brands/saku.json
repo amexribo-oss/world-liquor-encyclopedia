@@ -1,0 +1,132 @@
+{
+  "id": "saku",
+  "name": "サク",
+  "nameEn": "Saku",
+  "nameLocal": "Saku",
+  "kana": "さく さくおりじなーる",
+  "type": "beer",
+  "country": "ee",
+  "area": "ハリュ県サク",
+  "maker": "Saku Õlletehas（カールスバーグ・グループ）",
+  "founded": {
+    "year": 1820,
+    "what": "サク荘園の醸造場の開設（醸造所が創業としている年）"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "Saku Originaal"
+  },
+  "summary": "エストニアのサクで、1820年に荘園の醸造場から始まった醸造所のビール。",
+  "history": "醸造所によれば、1820年にカール・フリードリヒ・レービンダーがサク荘園に醸造場を設け、同年10月の醸造が記録に残る。1876年には蒸気式の新しい醸造所が建てられ、1899年にタリンへの鉄道連絡の開通と株式会社化があった。主力のSaku Originaalは1993年に発売された。",
+  "production": "Saku Originaalの商品ページは原料を水、大麦麦芽、大麦、ホップ、ホップエキスと表示している。醸造所の沿革によると、2009年にこのビールの処理は低温殺菌からクリスタルろ過に切り替えられた。",
+  "taste": "メーカーはSaku Originaalを、きりっとしてホップの効いた味の淡色ビールで、味わいはきれいで飲みやすいと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、大麦、ホップ、ホップエキス",
+      "product": "Saku Originaal"
+    },
+    {
+      "key": "filtration",
+      "value": "クリスタルろ過（2009年に低温殺菌から切り替え）",
+      "product": "Saku Originaal"
+    },
+    {
+      "key": "owner",
+      "value": "Carlsberg Group"
+    }
+  ],
+  "products": [
+    {
+      "name": "Saku Originaal",
+      "abv": "4.7%",
+      "note": "淡色ビール"
+    },
+    {
+      "name": "Saku Kuld",
+      "abv": "5.2%"
+    },
+    {
+      "name": "Saku Tume",
+      "abv": "6.7%",
+      "note": "濃色ビール"
+    },
+    {
+      "name": "Saku Porter",
+      "abv": "6.9%"
+    },
+    {
+      "name": "Saku Hele",
+      "abv": "5.2%"
+    },
+    {
+      "name": "Saku Pilsner",
+      "abv": "4.2%"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1991,
+      "what": "Pripps（スウェーデン）と Hartwall（フィンランド）の合弁 Baltic Beverages Holding が醸造会社の75%を取得"
+    },
+    {
+      "year": 2008,
+      "what": "カールスバーグが醸造会社の株式100%を取得し、タリン証券取引所の上場を廃止"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Saku Õlletehas",
+      "publisher": "Saku Õlletehas",
+      "url": "https://saku.ee/en/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "area",
+        "maker",
+        "history",
+        "summary",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Ajalugu（沿革）",
+      "publisher": "Saku Õlletehas",
+      "url": "https://saku.ee/et/olletehasest/ajalugu/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.filtration",
+        "spec.owner",
+        "summary"
+      ]
+    },
+    {
+      "title": "Õlled（ビール一覧）",
+      "publisher": "Saku Õlletehas",
+      "url": "https://saku.ee/et/joogid/olled/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Saku Originaal",
+      "publisher": "Saku Õlletehas",
+      "url": "https://saku.ee/et/products/saku/saku-originaal/?Ckey=35773",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "沿革ページ・一覧ページは WebFetch の要約で読んだ。",
+  "updated": "2026-12-17"
+}

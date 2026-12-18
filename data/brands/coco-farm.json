@@ -1,0 +1,135 @@
+{
+  "id": "coco-farm",
+  "name": "ココ・ファーム・ワイナリー",
+  "nameEn": "Coco Farm & Winery",
+  "kana": "ここふぁーむわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "栃木県足利市田島町",
+  "maker": "有限会社ココ・ファーム・ワイナリー",
+  "founded": {
+    "year": 1980,
+    "what": "会社の設立"
+  },
+  "abv": {
+    "value": "11.2%",
+    "product": "2024 第一楽章"
+  },
+  "summary": "栃木県足利市田島町のワイナリーのワインで、こころみ学園の葡萄畑や各地の畑のブドウを、野生酵母を中心に発酵させて造る。",
+  "history": "1950年代、足利市の特殊学級の中学生と担任教師の川田昇が山の急斜面に葡萄畑を開き、1969年にはその麓で障害者支援施設こころみ学園が始まった。1980年に会社が設立され、1984年に果実酒製造免許を得た。",
+  "production": "メーカーは、野生酵母（天然の自生酵母）を中心に醗酵させ、適地適品種の考え方を取り入れていると説明している。「2024 第一楽章」は足利市田島と佐野市赤見のマスカット・ベーリーAを使い、フランス産オークの古樽で約12か月熟成させ、無清澄・無濾過で瓶詰めする。",
+  "taste": "メーカーは「2024 第一楽章」の香りをサワーチェリーやイチゴジャムなどにたとえ、細かく伸びのある酸が上品なタンニンやコクのある苦みと一体になると紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "マスカット・ベーリーA 100%",
+      "product": "2024 第一楽章"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークの古樽で約12カ月",
+      "product": "2024 第一楽章"
+    },
+    {
+      "key": "filtration",
+      "value": "清澄せず無濾過でビン詰",
+      "product": "2024 第一楽章"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ99%、プティ・マンサン1%",
+      "product": "2023 山のシャルドネ"
+    },
+    {
+      "key": "cask",
+      "value": "500Lの木樽で7カ月",
+      "product": "2023 山のシャルドネ"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母（天然の自生酵母）を中心に醗酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "2024 第一楽章",
+      "abv": "11.2%",
+      "cask": "フランス産オークの古樽",
+      "note": "マスカット・ベーリーA100%の赤"
+    },
+    {
+      "name": "2023 山のシャルドネ",
+      "abv": "12.3%",
+      "cask": "500Lの木樽",
+      "note": "長野のシャルドネ99%とプティ・マンサン1%の白"
+    },
+    {
+      "name": "2025 農民ロッソ",
+      "abv": "11.5%",
+      "note": "メルロ、マスカット・ベーリーA、カベルネ・ソーヴィニョンなどのブレンドの赤"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "有限会社ココ・ファーム・ワイナリー",
+      "url": "https://cocowine.com/about_coco/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "ワインづくりのこと",
+      "publisher": "有限会社ココ・ファーム・ワイナリー",
+      "url": "https://cocowine.com/vineyard_winery/winemake/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "2024 第一楽章（ワインデータシート、PDF）",
+      "publisher": "有限会社ココ・ファーム・ワイナリー",
+      "url": "https://cocowine.com/ds/p4501/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.cask",
+        "spec.filtration",
+        "products"
+      ]
+    },
+    {
+      "title": "2023 山のシャルドネ（ワインデータシート、PDF）",
+      "publisher": "有限会社ココ・ファーム・ワイナリー",
+      "url": "https://cocowine.com/ds/p4078/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.grapes",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "2025 農民ロッソ（ワインデータシート、PDF）",
+      "publisher": "有限会社ココ・ファーム・ワイナリー",
+      "url": "https://cocowine.com/ds/p4528/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "データシートはPDF（WebFetchで取得し、テキスト抽出で読んだ）。カリフォルニアのブドウのワイン（オークバレル）もラインアップにある。",
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "lakan",
+  "name": "ラカン",
+  "nameEn": "Lakan",
+  "kana": "らかん",
+  "type": "lambanog",
+  "country": "ph",
+  "maker": "フィリピン・クラフト・ディスティラーズ（Philippine Craft Distillers, Inc.）",
+  "summary": "フィリピン・クラフト・ディスティラーズが、ココヤシの花の蜜（樹液）から造るプレミアムのランバノグ。",
+  "history": "メーカーの公式サイトは、何世代にもわたって楽しまれてきたフィリピンのランバノグの「伝説」という言葉で紹介し、銘柄名は植民地時代以前に交易を治めた戦士の支配者『ラカン』にちなむとしている。",
+  "production": "公式サイトによると、農園の働き手が高いココヤシに登って小さな花を切り、蜜を集める。蜜は添加物なしに自然に発酵し、マスター・アルティザンが何段階もの工程で手作業で蒸留する。",
+  "taste": "メーカーは、驚くほどなめらかで繊細な味わいと紹介している。",
+  "sources": [
+    {
+      "title": "Heritage（公式サイト トップページ）",
+      "publisher": "Philippine Craft Distillers, Inc.",
+      "url": "https://www.philippinedistillers.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Craft Distillery",
+      "publisher": "Philippine Craft Distillers, Inc.",
+      "url": "https://www.philippinedistillers.com/CraftDistillery.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "summary",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "The Legend（Lakan）",
+      "publisher": "Philippine Craft Distillers, Inc.",
+      "url": "https://www.philippinedistillers.com/Lakan.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "taste",
+        "summary"
+      ]
+    }
+  ],
+  "note": "ブランドの体験サイト lakan.com.ph は応答がなく読めなかった。メーカーの公式サイトには蒸留所の所在地・創業年・度数の記載がなく、area・founded・abv は null（Lakan のページは『90プルーフではなく伝統的な度数で』という趣旨の表現のみ）。報道ではバタンガス州リパ市の蒸留所とされるが、公式ページで確認できていないので書いていない。『何段階もの工程』はサイトの『multi-stage』の訳。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ココヤシの花の蜜（農園の働き手が木に登って小さな花を切り、集める）"
+    },
+    {
+      "key": "fermentation",
+      "value": "添加物を加えず、蜜が自然に発酵する"
+    },
+    {
+      "key": "distillation",
+      "value": "発酵が最適な時点を見はからい、マスター・アルティザンが何段階もの工程で手作業で蒸留"
+    }
+  ],
+  "updated": "2026-12-16"
+}

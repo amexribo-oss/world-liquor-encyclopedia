@@ -1,0 +1,132 @@
+{
+  "id": "ferrari-trento",
+  "name": "フェッラーリ（トレント）",
+  "nameEn": "Ferrari Trento",
+  "nameLocal": "Ferrari Trentodoc",
+  "kana": "ふぇっらーり とれんと とれんとどっく",
+  "type": "wine",
+  "country": "it",
+  "area": "トレント（トレンティーノ）",
+  "maker": "Ferrari f.lli Lunelli S.p.A.",
+  "founded": {
+    "year": 1902,
+    "what": "公式の沿革で、ジュリオ・フェッラーリの物語が始まったとされる年"
+  },
+  "summary": "トレントを拠点に、山のブドウ畑のシャルドネとピノ・ネーロで造るトレントドックのスパークリングワインを造るブランド。",
+  "history": "公式の沿革によると、物語は1902年にジュリオ・フェッラーリとともに始まった。1952年にブルーノ・ルネッリが会社を取得し、以後ルネッリ家が運営を続け、2011年にはマッテオ・ルネッリが社長兼CEOに任命された。",
+  "production": "公式サイトは、山のブドウ畑では暖かい昼と涼しい夜の寒暖差が果実味を高めると説明している。ブドウはシャルドネとピノ・ネーロで、手摘みで十分に熟してから収穫するという。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Trentodoc"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ（山地で栽培）",
+      "product": "Ferrari Brut"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ネーロ（ロゼとして醸造）とシャルドネ",
+      "product": "Ferrari Rosé"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ（山地で栽培したものだけ）",
+      "product": "Ferrari Vellutum"
+    },
+    {
+      "key": "owner",
+      "value": "ルネッリ家（1952年にブルーノ・ルネッリが会社を取得、現在は第3世代が運営と記載）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ferrari Brut",
+      "note": "Classic ラインの1つ。山地のシャルドネから造るとされる"
+    },
+    {
+      "name": "Ferrari Rosé",
+      "note": "Classic ラインの1つ。ロゼとして醸造したピノ・ネーロとシャルドネのキュヴェ"
+    },
+    {
+      "name": "Ferrari Vellutum",
+      "note": "Classic ラインの1つ。山地のシャルドネだけから造るとされる"
+    },
+    {
+      "name": "Maximum ライン",
+      "note": "ブラン・ド・ブランのほか、ロゼとドゥミ・セックがある"
+    },
+    {
+      "name": "Perlé ライン",
+      "note": "公式のコレクションの1つ"
+    },
+    {
+      "name": "Riserva ライン",
+      "note": "公式のコレクションの1つ"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1952,
+      "what": "ブルーノ・ルネッリが会社を取得し、以後ルネッリ家が運営（現在は第3世代）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Ferrari Trento",
+      "url": "https://www.ferraritrento.com/en/about-us/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "owners",
+        "area",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Our Territory",
+      "publisher": "Ferrari Trento",
+      "url": "https://www.ferraritrento.com/en/our-territory/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Classic",
+      "publisher": "Ferrari Trento",
+      "url": "https://www.ferraritrento.com/en/collection/classic/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Collections",
+      "publisher": "Ferrari Trento",
+      "url": "https://www.ferraritrento.com/en/collection/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Ferrari Trento",
+      "publisher": "Ferrari Trento",
+      "url": "https://www.ferraritrento.com/en/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "summary",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "受賞・『最初の』等の記述、公式の表現である『世界一/最多受賞』系は載せていない。製法（メトード・クラシコ等）という語は公式ページ本文で確認できなかったため書いていない。",
+  "updated": "2026-12-18"
+}

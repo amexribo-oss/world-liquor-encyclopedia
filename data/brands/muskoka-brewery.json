@@ -1,0 +1,144 @@
+{
+  "id": "muskoka-brewery",
+  "name": "マスコーカ・ブルワリー",
+  "nameEn": "Muskoka Brewery",
+  "kana": "ますこーか ぶるわりー",
+  "type": "beer",
+  "country": "ca",
+  "area": "マスコーカ（ブレイスブリッジにタップルーム）",
+  "maker": "Muskoka Brewery",
+  "founded": {
+    "year": 1996,
+    "what": "Cream Ale の初醸造（公式の商品ページ）"
+  },
+  "abv": {
+    "value": "5.0（ページの表示のまま。単位記号なし）",
+    "product": "Muskoka Cream Ale"
+  },
+  "summary": "カナダのマスコーカ地方のブルワリーで、クリームエールやラガー、セッションIPAなどを造っている。",
+  "history": "公式サイトの沿革ページによると、1996年にゲーリー・マクマレン氏と故カーク・エヴァンス氏が創業し、2012年にテイラー・ロードからマスコーカ・ビーチ・ロードへ移ってタップルームを開いた。2008年にはボブ・マクドナルド氏の一家が共同オーナーとして加わった。",
+  "production": "公式サイトの商品ページには、Cream Ale、Lager、Detour Session IPA のいずれも原料として麦芽、ホップ、酵母、水が挙げられている。Cream Ale の味わいの説明にはカスケードホップが出てくる。",
+  "taste": "公式サイトの説明では、Cream Ale は麦芽の風味にキャラメルやトフィーの香りがあり、カスケードホップの穏やかな苦味がバランスをもたらすとされる。Detour は桃、パイナップル、マンゴーの風味にフルーティーな苦味を合わせたセッションIPAと紹介されている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "クリームエール",
+      "product": "Muskoka Cream Ale"
+    },
+    {
+      "key": "style",
+      "value": "セッションIPA",
+      "product": "Detour Session IPA"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Muskoka Lager"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（モルテッドバーレー）、ホップ、酵母、水",
+      "product": "Muskoka Cream Ale"
+    },
+    {
+      "key": "hops",
+      "value": "カスケード（テイスティングノートに記載）",
+      "product": "Muskoka Cream Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Muskoka Cream Ale",
+      "abv": "5.0（ページの表示のまま）",
+      "note": "公式サイトに First brewed in 1996 とある"
+    },
+    {
+      "name": "Detour Session IPA",
+      "abv": "4.3（ページの表示のまま）",
+      "note": "ドライホップのセッションIPAと紹介"
+    },
+    {
+      "name": "Muskoka Lager",
+      "abv": "5.0（ページの表示のまま）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2008,
+      "what": "ボブ・マクドナルド氏の一家が共同オーナーとして加わる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Muskoka Brewery（トップページ）",
+      "publisher": "Muskoka Brewery",
+      "url": "https://www.muskokabrewery.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Muskoka Brewery",
+      "url": "https://www.muskokabrewery.com/our-story",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "owners",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Muskoka Brewery（ビール一覧）",
+      "publisher": "Muskoka Brewery",
+      "url": "https://muskokabrewery.com/brand/muskoka-brewery/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Cream Ale",
+      "publisher": "Muskoka Brewery",
+      "url": "https://muskokabrewery.com/beverages/cream-ale/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Detour Session IPA",
+      "publisher": "Muskoka Brewery",
+      "url": "https://muskokabrewery.com/beverages/beer-detour-session-ipa/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Muskoka Lager",
+      "publisher": "Muskoka Brewery",
+      "url": "https://muskokabrewery.com/beverages/lager/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の表示が重なるが本文は取得できた（入力はしていない）。ABVは単位記号なしの表示で、取得ツールの変換による欠落の可能性あり。ホーム・沿革ページの『1996年創業』はツールの要約で、商品ページ本文の確認できる語は First brewed in 1996 のみ。",
+  "updated": "2026-12-18"
+}

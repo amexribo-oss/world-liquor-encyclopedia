@@ -1,0 +1,119 @@
+{
+  "id": "agardi-palinka",
+  "name": "アガールディ・パーリンカ",
+  "nameEn": "Agárdi Pálinka",
+  "kana": "あがーるでぃ ぱーりんか",
+  "type": "palinka",
+  "country": "hu",
+  "area": "ヴェレンツェ湖畔のアガールド",
+  "maker": "アガールディ・パーリンカ蒸留所（Agárdi Pálinkafőzde）",
+  "abv": {
+    "value": "40%",
+    "product": "Agárdi Prémium Cigánymeggypálinka（サワーチェリーのパーリンカ）0.5 l"
+  },
+  "summary": "ブダペスト近郊、ヴェレンツェ湖畔のアガールドにある蒸留所が造るパーリンカ。",
+  "history": "公式サイトでは、20年以上にわたってハンガリーを代表するプレミアム酒の工房の一つであり、これまでに300以上の賞を受け、2015年には「年間最優秀パーリンカ蒸留所」の称号を再び得たと紹介している。",
+  "production": "蒸留所は果樹園に囲まれたアガールドの外れの農場にあり、最新の設備を使って蒸留しているという。果実のパーリンカは手作業で瓶詰めされ、通し番号を付けて数量限定で出荷される。",
+  "taste": "メーカーはサワーチェリーのパーリンカ（古いハンガリーのサワーチェリー品種から造る）について、新鮮でやや甘い果実の香りにほのかな胡椒の気配があり、マジパンやチェリーボンボンのような風味をもつと紹介している。",
+  "sources": [
+    {
+      "title": "Agárdi Pálinka（公式サイト トップページ）",
+      "publisher": "Agárdi Pálinkafőzde",
+      "url": "https://agardi.hu/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Az Agárdi Pálinkafőzde（蒸留所の紹介）",
+      "publisher": "Agárdi Pálinkafőzde",
+      "url": "https://agardi.hu/az-agardi-palinkafozde/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Cigánymeggypálinka 40% 0,5 l",
+      "publisher": "Agárdi Pálinkafőzde",
+      "url": "https://agardi.hu/termek/agardi-premium-ciganymeggypalinka-05-l/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.ingredients",
+        "products"
+      ]
+    },
+    {
+      "title": "Agárdi Pálinkák – Prémium, Miraculum, Amphora",
+      "publisher": "Agárdi Pálinkafőzde",
+      "url": "https://agardi.hu/agardi-palinkak-premium-miraculum-amphora/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.cask",
+        "spec.age",
+        "products"
+      ]
+    }
+  ],
+  "note": "創業年は、トップページの表題に『2002 óta a pálinka』とある一方、紹介ページの表題は『15 éve』、本文は『20年以上』と食い違い・あいまいさがあるため null。会社の法人名は確認できなかった。蒸留器の型（銅釜など）は公式サイトに記載がなく書いていない。Zwack（zwack.hu）はサイトに接続できず、Zwack Unicum のサイトの製品一覧にはパーリンカが無かったため、同じハンガリーのアガールディにした。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "新しい粘土のアンフォラで熟成",
+      "product": "アガールディ アンフォラ・パーリンカのシリーズ"
+    },
+    {
+      "key": "age",
+      "value": "樽で数年熟成",
+      "product": "アガールディの熟成パーリンカ（Érlelt）のシリーズ"
+    },
+    {
+      "key": "ingredients",
+      "value": "ハンガリーの古いサワーチェリー品種（チガーニメッジ）",
+      "product": "Agárdi Prémium Cigánymeggypálinka"
+    }
+  ],
+  "products": [
+    {
+      "name": "アガールディ・プレミアム チガーニメッジ・パーリンカ（Prémium Cigánymeggypálinka）",
+      "abv": "40%",
+      "note": "ハンガリーの古いサワーチェリー品種から造る"
+    },
+    {
+      "name": "アガールディ アンフォラ チガーニメッジ・パーリンカ（Amphora Cigánymeggypálinka）",
+      "abv": "40%",
+      "cask": "粘土のアンフォラ"
+    },
+    {
+      "name": "アガールディ アンフォラ イルシャイ・オリヴェール・ブドウのパーリンカ（Amphora Irsai Olivér szőlőpálinka）",
+      "abv": "40%",
+      "cask": "粘土のアンフォラ"
+    },
+    {
+      "name": "アガールディ ミラクルム ヴィルモシュ洋ナシのパーリンカ（Miraculum Vilmoskörte-pálinka）",
+      "abv": "40%"
+    },
+    {
+      "name": "アガールディ ミラクルム 黒サクランボのパーリンカ（Miraculum Fekete cseresznye pálinka）",
+      "abv": "40%"
+    },
+    {
+      "name": "アガールディ 熟成トパーズ・リンゴのパーリンカ（Érlelt Topaz almapálinka）",
+      "abv": "40%",
+      "cask": "樽"
+    },
+    {
+      "name": "アガールディ 熟成ソモヤ・サクランボのパーリンカ（Érlelt Szomolyai cseresznye pálinka）",
+      "abv": "40%",
+      "cask": "樽"
+    }
+  ],
+  "updated": "2026-12-16"
+}

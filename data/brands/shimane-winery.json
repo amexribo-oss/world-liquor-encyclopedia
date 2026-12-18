@@ -1,0 +1,127 @@
+{
+  "id": "shimane-winery",
+  "name": "島根ワイナリー",
+  "nameEn": "Shimane Winery",
+  "kana": "しまねわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "島根県出雲市大社町",
+  "maker": "株式会社島根ワイナリー",
+  "founded": {
+    "year": 1959,
+    "what": "会社の設立"
+  },
+  "abv": {
+    "value": "12.8%",
+    "product": "横田シャルドネ（数量限定醸造）"
+  },
+  "summary": "島根県出雲市大社町の島根ワイナリーが造るワインで、奥出雲の自社園のブドウによる「横田」シリーズや「縁結」シリーズなどがある。",
+  "history": "メーカーは起源を1959年（昭和34年）とし、有限会社大社ぶどう加工所としてデラウェア100%のワイン醸造を始めたと説明している。1985〜86年には、移転して新しいワイナリーをつくり、契約栽培・ワイン醸造・観光を柱とする計画が立てられた。",
+  "production": "「横田」シリーズは、標高430〜440メートルの自社園・横田ヴィンヤードのブドウを小仕込みのタンクで醸し、フレンチオークの小樽に移して、シャルドネは半年〜1年、カベルネ・ソーヴィニヨンは1年半〜2年熟成させる。",
+  "taste": "メーカーは「横田シャルドネ」について、酸味が穏やかで、なめらかで丸みのある口当たりの辛口と紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ（自社園 横田ヴィンヤード）",
+      "product": "横田シャルドネ"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオークの小樽で半年〜1年",
+      "product": "横田シャルドネ"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン（自社園 横田ヴィンヤード）",
+      "product": "横田カベルネ・ソーヴィニヨン"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオークの小樽で1.5〜2年",
+      "product": "横田カベルネ・ソーヴィニヨン"
+    }
+  ],
+  "products": [
+    {
+      "name": "横田シャルドネ",
+      "abv": "12.8%",
+      "cask": "フレンチオークの小樽",
+      "note": "奥出雲の自社園のシャルドネ。辛口の白。数量限定醸造"
+    },
+    {
+      "name": "横田カベルネ・ソーヴィニヨン",
+      "abv": "12.7%",
+      "cask": "フレンチオークの小樽",
+      "note": "奥出雲の自社園のカベルネ・ソーヴィニヨン。数量限定醸造"
+    },
+    {
+      "name": "縁結 甲州",
+      "abv": "12%",
+      "note": "出雲市の契約農園の甲州。辛口の白。数量限定醸造"
+    },
+    {
+      "name": "縁結 マスカット・ベーリーA",
+      "abv": "12%",
+      "note": "出雲市の契約農園のブドウによる、樽の香りがある赤。数量限定醸造"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Shimane_winery_2022_oct_2_various.jpeg/960px-Shimane_winery_2022_oct_2_various.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Shimane_winery_2022_oct_2_various.jpeg",
+    "author": "Nesnad",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "caption": "島根ワイナリー"
+  },
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "株式会社島根ワイナリー",
+      "url": "https://www.shimane-winery.jp/company/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "島根ワイン物語",
+      "publisher": "株式会社島根ワイナリー",
+      "url": "https://www.shimane-winery.jp/wine-content/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "横田シリーズ",
+      "publisher": "株式会社島根ワイナリー",
+      "url": "https://www.shimane-winery.jp/wine-content/yokota_series",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "縁結シリーズ",
+      "publisher": "株式会社島根ワイナリー",
+      "url": "https://www.shimane-winery.jp/wine-content/enmusubi_series",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "updated": "2026-12-16"
+}

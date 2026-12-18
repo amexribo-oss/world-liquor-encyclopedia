@@ -1,0 +1,105 @@
+{
+  "id": "huda-beer",
+  "name": "フダ",
+  "nameEn": "Huda",
+  "kana": "ふだ",
+  "type": "beer",
+  "country": "vn",
+  "area": "ベトナム中部",
+  "maker": "Hue Brewery Limited",
+  "founded": {
+    "year": 1990,
+    "what": "Huda ブランドの起点の年（カールスバーグ・ベトナムの製品ページに「since 1990」と表示）"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "Huda（ラガー）"
+  },
+  "summary": "ベトナム産のラガービール。カールスバーグ・ベトナムの公式サイトは、Huda を「1990年から」のブランドとして紹介している。",
+  "history": "公式サイトのヘリテージのページによると、カールスバーグは1994年に、中部ベトナムの Hue Brewery Limited（Huda ブランド）との合弁に入り、2011年にその単独の所有者になった。2013年にはプレミアムの派生ブランド Huda Gold が登場した。",
+  "production": "製品ページの原材料表示は水、大麦、米、ホップ。缶と瓶で販売されていると記されている。",
+  "taste": "派生ブランドの Huda Gold について、公式サイトはすっきりと軽い麦芽の味わいで、中部の辛みのある料理に合うと紹介している。Huda 本体の味わいの説明は載っていない。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦、米、ホップ",
+      "product": "Huda"
+    },
+    {
+      "key": "malt",
+      "value": "ピルゼン麦芽（選ばれたもの）",
+      "product": "Huda Gold"
+    },
+    {
+      "key": "hops",
+      "value": "ノーブル系のスパイシーなホップ",
+      "product": "Huda Gold"
+    }
+  ],
+  "products": [
+    {
+      "name": "Huda",
+      "abv": "4.7%",
+      "note": "ラガー。缶と瓶"
+    },
+    {
+      "name": "Huda Gold",
+      "abv": "4.7%",
+      "note": "Huda のプレミアムの派生ブランド。2013年から。公式は Central Pomelo（Thanh Tra）の香りに触れている"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1994,
+      "what": "カールスバーグが、中部ベトナムの Hue Brewery Limited（Huda ブランド）との合弁に入る"
+    },
+    {
+      "year": 2011,
+      "what": "カールスバーグが Hue Brewery Limited の単独の所有者になる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Huda（製品ページ）",
+      "publisher": "Carlsberg Vietnam",
+      "url": "https://www.carlsbergvietnam.vn/en/products/huda/huda/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "abv",
+        "founded",
+        "production",
+        "area",
+        "spec.ingredients",
+        "products"
+      ]
+    },
+    {
+      "title": "Heritage（沿革）",
+      "publisher": "Carlsberg Vietnam",
+      "url": "https://www.carlsbergvietnam.vn/en/about-us/heritage/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "maker",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Huda Gold（製品ページ）",
+      "publisher": "Carlsberg Vietnam",
+      "url": "https://www.carlsbergvietnam.vn/en/products/huda/huda-gold/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "taste",
+        "history",
+        "products",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "owners の主語は出典どおりカールスバーグ（Carlsberg）。製品ページには Huda 名の由来の説明が見つからず（取得ツールの要約には Hue と Danmach の合成との記述があったが、Huda Gold ページでは確認できず採用せず）。maker は沿革の「Hue Brewery Limited (Huda brand)」に基づく。",
+  "updated": "2026-12-19"
+}

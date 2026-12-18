@@ -1,0 +1,135 @@
+{
+  "id": "iseman-whisky",
+  "name": "伊勢萬のウイスキー（神路・伊勢）",
+  "nameEn": "Iseman Whisky (Kamiji / Ise)",
+  "kana": "いせまんのういすきー かみじ いせ",
+  "type": "whisky",
+  "country": "jp",
+  "area": "三重県伊勢市",
+  "maker": "株式会社伊勢萬",
+  "founded": {
+    "year": 2021,
+    "what": "「ブレンデッドウイスキー神路」の発売"
+  },
+  "abv": {
+    "value": "43%",
+    "product": "ブレンデッドウイスキー 神路（KAMIJI）"
+  },
+  "summary": "清酒「おかげさま」や焼酎も造る三重県伊勢市の伊勢萬が、伊勢蒸留所のモルト原酒を使って出すウイスキー。",
+  "history": "伊勢萬は2021年に「ブレンデッドウイスキー神路（KAMIJI）」を発売した。その後、ピュアモルトの神路や、伊勢蒸留所の原酒だけを使う「シングルモルトウイスキー伊勢」も出している。",
+  "production": "ブレンデッドの神路は、カナダ産グレーンスピリッツと伊勢蒸留所のモルトウイスキーを合わせる。ピュアモルトの神路は、シェリー樽とバーボン樽で熟成した同蒸留所のモルトに、バーボン樽で後熟成した長期熟成のスコットランドのウイスキーをブレンドしている。",
+  "taste": "メーカーは、ブレンデッドの神路を口当たりが柔らかく飲みやすい味わい、ピュアモルトの神路を甘みのある香りとやわらかで深みのある味わいと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ミディアムピート麦芽",
+      "product": "シングルモルトウイスキー 伊勢 -2025Edition-"
+    },
+    {
+      "key": "water",
+      "value": "伊勢の伏流水",
+      "product": "シングルモルトウイスキー 伊勢 -2025Edition-"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽3年、シングルカスク",
+      "product": "シングルモルトウイスキー 伊勢 -2025Edition-"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽・バーボン樽（伊勢蒸留所のモルト）、バーボン樽で後熟成（スコットランドのウイスキー）",
+      "product": "ピュアモルトウイスキー 神路（KAMIJI）"
+    },
+    {
+      "key": "ingredients",
+      "value": "グレーン、モルト",
+      "product": "ブレンデッドウイスキー 神路（KAMIJI）"
+    }
+  ],
+  "products": [
+    {
+      "name": "ブレンデッドウイスキー 神路（KAMIJI）",
+      "abv": "43%",
+      "note": "カナダ産グレーンスピリッツと伊勢蒸留所のモルトのブレンド"
+    },
+    {
+      "name": "ピュアモルトウイスキー 神路（KAMIJI）",
+      "abv": "43%",
+      "cask": "シェリー樽・バーボン樽など",
+      "note": "伊勢蒸留所のモルトとスコットランドのウイスキーのブレンド"
+    },
+    {
+      "name": "シングルモルトウイスキー 伊勢 -2025Edition-",
+      "abv": "47%",
+      "age": "3年",
+      "cask": "バーボン樽（シングルカスク）",
+      "note": "2025年版。250本限定。公式ページでは完売と表示"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社案内",
+      "publisher": "株式会社伊勢萬",
+      "url": "https://www.iseman.co.jp/profile/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "ブレンデッドウイスキー 神路（KAMIJI）",
+      "publisher": "株式会社伊勢萬",
+      "url": "https://www.iseman.co.jp/products/kamiji/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.ingredients",
+        "products"
+      ]
+    },
+    {
+      "title": "ピュアモルトウイスキー 神路（KAMIJI）",
+      "publisher": "株式会社伊勢萬",
+      "url": "https://www.iseman.co.jp/puremalt_kamiji/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "history",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "シングルモルトウイスキー 伊勢 -2025Edition-",
+      "publisher": "株式会社伊勢萬",
+      "url": "https://www.iseman.co.jp/singlemalt_ise2025/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "spec.malt",
+        "spec.water",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "伊勢神宮内宮前に、ウイスキーやクラフトジンを味わえる「伊勢萬 伊勢蒸留所直売所」が8月6日オープン",
+      "publisher": "PR TIMES（プレスリリース）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000123.000116691.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "founded はプレスリリースの記述。公式サイトの会社案内ページには創業年・沿革なし。",
+  "updated": "2026-12-17"
+}

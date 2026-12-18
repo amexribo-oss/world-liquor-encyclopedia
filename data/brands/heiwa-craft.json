@@ -1,0 +1,125 @@
+{
+  "id": "heiwa-craft",
+  "name": "平和クラフト",
+  "nameEn": "HEIWA CRAFT",
+  "kana": "へいわくらふと",
+  "type": "beer",
+  "country": "jp",
+  "area": "和歌山県海南市",
+  "maker": "平和酒造株式会社",
+  "abv": {
+    "value": "5.0%",
+    "product": "平和クラフト ペールエール"
+  },
+  "summary": "日本酒「紀土」なども造る平和酒造が、和歌山で造るクラフトビールのブランド。",
+  "history": "平和酒造は1928年（昭和3年）に山本保が創業した酒蔵で、2014年にビール製造免許を取得している。",
+  "production": "平和酒造のページは、清酒造りで培った微生物管理と低温発酵の技術を生かし、仕込み水に高野山の伏流水を使うと説明している。柚子や山椒など和歌山の農産物を使った商品もある。",
+  "taste": "平和酒造の商品ページは、ペールエールを「オーソドックスなモルト・ホップ・イーストを用いた王道的なペールエール」、山椒ゴールデンエールを和歌山県紀美野町産ぶどう山椒の香りを生かしたビールと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "高野山の伏流水"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽、ホップ",
+      "product": "平和クラフト ペールエール"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽、ホップ、ぶどう山椒（和歌山県産）",
+      "product": "平和クラフト 山椒ゴールデンエール"
+    }
+  ],
+  "products": [
+    {
+      "name": "平和クラフト ペールエール",
+      "abv": "5.0%"
+    },
+    {
+      "name": "平和クラフト レッドエール",
+      "abv": "5.0%",
+      "note": "焙炒した麦芽を全量使用と紹介されている"
+    },
+    {
+      "name": "平和クラフト 山椒ゴールデンエール",
+      "abv": "5.0%",
+      "note": "和歌山県紀美野町産ぶどう山椒を使用"
+    },
+    {
+      "name": "平和クラフト ホワイトエール"
+    },
+    {
+      "name": "平和クラフト IPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "平和酒造株式会社（トップページ）",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "平和クラフト -HEIWA CRAFT-",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/products/products-beer/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/about-us/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "平和クラフト ペールエール",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/items/kid01-2-10-2/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "平和クラフト レッドエール",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/items/kid01-2-10-2-6/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "平和クラフト 山椒ゴールデンエール",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/items/kid01-2-10-2-7/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "ビール事業の開始年は同サイト内で食い違う（ブランドページは2012年、会社情報はビール製造免許2014年）ため founded は null。ビールを造る場所（醸造所の所在地）は読んだ範囲に無く、areaは本社所在地（海南市溝ノ口）。受賞の記述は載せていない。仕込み水はブランドページで「高野山伏流水」「高野山の湧き水」と表記が揺れる。",
+  "updated": "2026-12-18"
+}

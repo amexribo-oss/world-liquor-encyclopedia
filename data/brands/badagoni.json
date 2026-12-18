@@ -1,0 +1,101 @@
+{
+  "id": "badagoni",
+  "name": "バダゴニ",
+  "nameEn": "Badagoni",
+  "kana": "ばだごに",
+  "type": "wine",
+  "country": "ge",
+  "area": "カヘティ地方（ゼモ・ホダシェニ）",
+  "maker": "Badagoni",
+  "founded": {
+    "year": 2006,
+    "what": "ギオルギ・サラカイアによる Badagoni の設立（公式サイトの Our story は founded Badagoni in 2006 in Zemo Khodasheni と記す）"
+  },
+  "summary": "ジョージアのカヘティ地方のワイナリー。公式サイトは、ジョージア固有品種を使い、クヴェヴリのワインも手がけると説明している。",
+  "history": "公式サイトによると、ギオルギ・サラカイアが2006年にカヘティのゼモ・ホダシェニで設立した。同じ2006年に、アラヴェルディ修道院の歴史的なワイン貯蔵庫の復元を支援したとしている。",
+  "production": "公式サイトによると、固有品種のブドウをイタリアの醸造技術で処理し、発酵はステンレスタンクで行い、一部のワインはアメリカ産・フランス産・スロベニア産のオーク樽で熟成させる。クヴェヴリのワインは地中に埋めた粘土の容器で造るという。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンクで発酵"
+    },
+    {
+      "key": "cask",
+      "value": "一部のワインはアメリカ産・フランス産・スロベニア産のオークで熟成"
+    },
+    {
+      "key": "style",
+      "value": "クヴェヴリ（地中に埋めた粘土の容器）で造るワイン",
+      "product": "Qvevri wine（カタログの区分）"
+    },
+    {
+      "key": "grapes",
+      "value": "サペラヴィ100%（辛口赤）",
+      "product": "Saperavi Qvevri"
+    },
+    {
+      "key": "grapes",
+      "value": "ルカツィテリ70%、カフリ・ムツヴァネ30%（辛口白）",
+      "product": "Kakhetian Noble White"
+    }
+  ],
+  "products": [
+    {
+      "name": "Saperavi Qvevri",
+      "note": "カタログ上はクヴェヴリのワイン。サペラヴィ100%の辛口赤"
+    },
+    {
+      "name": "Alaverdi Tradition White",
+      "note": "カタログ上はクヴェヴリのワイン。ルカツィテリ100%の辛口白"
+    },
+    {
+      "name": "Kakhetian Noble White",
+      "note": "ルカツィテリ70%、カフリ・ムツヴァネ30%の辛口白"
+    },
+    {
+      "name": "Kisi Qvevri",
+      "note": "カタログ上はクヴェヴリのワイン。キシ100%の辛口白"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our story",
+      "publisher": "Badagoni",
+      "url": "http://badagoni.com/story",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "maker",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Alaverdi Cellar",
+      "publisher": "Badagoni",
+      "url": "http://badagoni.com/alaverdi-monastery-cellar",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Wine catalogue",
+      "publisher": "Badagoni",
+      "url": "http://badagoni.com/catalogue",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは入口に年齢確認ボタンがあるが、操作せず取得ツールで本文を読めた。取得結果の整理（要約）経由の情報。カタログに度数・熟成の記載なし。カタログにはチャチャ（Chacha Classic / Original）もあるが載せていない。",
+  "updated": "2026-12-18"
+}

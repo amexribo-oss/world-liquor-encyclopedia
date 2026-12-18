@@ -1,0 +1,127 @@
+{
+  "id": "egon-muller",
+  "name": "エゴン・ミュラー",
+  "nameEn": "Egon Müller",
+  "nameLocal": "Weingut Egon Müller – Scharzhof",
+  "kana": "えごんみゅらー しゃるつほーふ しゃるつほーふべるく",
+  "type": "wine",
+  "country": "de",
+  "area": "ザール地域ヴィルティンゲン",
+  "maker": "Weingut Egon Müller – Scharzhof",
+  "summary": "ザールの畑シャルツホーフベルクなどからリースリングを造る、家族経営のワイナリー。",
+  "history": "公式サイトによれば、ジャン＝ジャック・コッホが1797年にフランス共和国からシャルツホーフを取得した。のちに娘エリザベートとフェリックス・ミュラーの家系に受け継がれ、1991年からはエゴン・ミュラー4世が経営している。",
+  "production": "粘板岩が主体の土壌のブドウを使い、搾った果汁は24時間おいてからフーダー樽かステンレスタンクに入れる。発酵は通常、自然発酵で、冷たいセラーで自然に止まって糖分が残ることが多く、収穫の翌年早くに澱引きして早めに瓶詰めする。",
+  "taste": "ワイナリーはシャルツホーフについて、甘さとミネラル感、ザールらしい酸の釣り合いが特徴で、若くても飲めて熟成もできると紹介している。",
+  "publicNote": "公式サイトが「1797年」として示すのは、ジャン＝ジャック・コッホがシャルツホーフを取得した年です。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "リースリング"
+    },
+    {
+      "key": "fermentation",
+      "value": "通常は自然発酵"
+    },
+    {
+      "key": "cask",
+      "value": "フーダー樽またはステンレスタンク"
+    }
+  ],
+  "products": [
+    {
+      "name": "Scharzhof",
+      "note": "入門的な位置づけ"
+    },
+    {
+      "name": "Scharzhofberger Kabinett"
+    },
+    {
+      "name": "Scharzhofberger Spätlese"
+    },
+    {
+      "name": "Scharzhofberger Auslese",
+      "note": "貴腐の影響を受けた甘口から極甘口"
+    },
+    {
+      "name": "Wiltinger braune Kupp Kabinett"
+    },
+    {
+      "name": "Eiswein",
+      "note": "凍ったブドウから造る"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Neuer_und_Alter_Scharzhof_1.jpg/960px-Neuer_und_Alter_Scharzhof_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Neuer_und_Alter_Scharzhof_1.jpg",
+    "author": "Helge Klaus Rieder",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "caption": "新シャルツホーフ（手前の大きな建物、エゴン・ミュラー所有）と旧シャルツホーフ（奥の小さな建物、別の醸造所所有）の外観"
+  },
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Weingut Egon Müller – Scharzhof",
+      "url": "https://www.egon-mueller.de/en_US/history",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "maker",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "Weingut Egon Müller – Scharzhof",
+      "url": "https://www.egon-mueller.de/en_US/vineyard",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Wine cellar",
+      "publisher": "Weingut Egon Müller – Scharzhof",
+      "url": "https://www.egon-mueller.de/en_US/wine-cellar",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Weingut Egon Müller – Scharzhof",
+      "url": "https://www.egon-mueller.de/en_US/wines",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "summary"
+      ]
+    },
+    {
+      "title": "Egon Müller",
+      "publisher": "Weingut Egon Müller – Scharzhof",
+      "url": "https://www.egon-mueller.de/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Legal notices",
+      "publisher": "Weingut Egon Müller – Scharzhof",
+      "url": "https://www.egon-mueller.de/en_US/legal-notices",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "1797年は取得の年で創業とは書かれていないため founded は null。度数は Kabinett 一般の 7〜10° という記述のみで、特定商品の値がないため abv は null。",
+  "updated": "2026-12-17"
+}

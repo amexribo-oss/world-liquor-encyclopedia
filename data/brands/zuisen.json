@@ -1,0 +1,130 @@
+{
+  "id": "zuisen",
+  "name": "瑞泉",
+  "nameEn": "Zuisen",
+  "kana": "ずいせん",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県那覇市首里",
+  "maker": "瑞泉酒造株式会社",
+  "founded": {
+    "year": 1887,
+    "what": "喜屋武幸永が喜屋武酒造場として創業した年（瑞泉酒造の創業）"
+  },
+  "abv": {
+    "value": "30%",
+    "product": "御酒USAKI（720ml）"
+  },
+  "summary": "那覇市首里の瑞泉酒造が造る琉球泡盛の銘柄で、名は首里城内の泉「瑞泉」（通称・龍樋）にちなむとされる。",
+  "history": "1887年（明治20年）に喜屋武幸永が喜屋武酒造場として創業した。1944年には原料米が手に入らず製造を休み、1951年に再開。1998年、戦前の黒麹菌（瑞泉菌）が東京大学で保存されていると分かり、翌1999年にこの菌で仕込んだ泡盛「御酒」を発売した。",
+  "production": "主にタイ米を原料に黒麹菌で麹を造り、発酵させたもろみを単式蒸留機で蒸留する。古酒の貯蔵量はトップクラスだとしており、ろ過を粗めにして旨味成分を多く残した「粗ろ過」商品も数量限定で出している。",
+  "taste": "メーカーは「御酒USAKI」を、果実を思わせる甘い香りと、まろやかで雑味のない澄んだ味わいの泡盛と紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/20080328Zuisen.jpg/960px-20080328Zuisen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:20080328Zuisen.jpg",
+    "author": "BehBeh",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "caption": "瑞泉酒造"
+  },
+  "sources": [
+    {
+      "title": "会社紹介 | 瑞泉酒造株式会社",
+      "publisher": "瑞泉酒造株式会社",
+      "url": "https://www.zuisen.co.jp/shoukai",
+      "accessed": "2026-12-14",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "企業概要 | 瑞泉酒造株式会社",
+      "publisher": "瑞泉酒造株式会社",
+      "url": "https://www.zuisen.co.jp/kigyou",
+      "accessed": "2026-12-14",
+      "supports": [
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "琉球泡盛 瑞泉酒造 御酒〜甦る泡盛の源流〜",
+      "publisher": "瑞泉酒造株式会社",
+      "url": "https://okinawa.zuisen.co.jp/usaki/history.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "琉球泡盛 瑞泉酒造 御酒〜甦る泡盛の源流〜",
+      "publisher": "瑞泉酒造株式会社",
+      "url": "https://okinawa.zuisen.co.jp/usaki/product.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation",
+        "products"
+      ]
+    },
+    {
+      "title": "泡盛とは | 瑞泉酒造株式会社",
+      "publisher": "瑞泉酒造株式会社",
+      "url": "https://www.zuisen.co.jp/awamori",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "当初の候補「久米仙」（久米仙酒造）の代わりに採用した。久米仙酒造の公式サイトでは銘柄の歴史や商品ごとの度数を確認できず、公式オンラインショップも取得時にアクセス制限（HTTP 429）で読めなかったため。度数は瑞泉酒造の「御酒」公式ページによる（公式オンラインショップは年齢確認があり読めなかった）。画像は首里の瑞泉酒造。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "米こうじ（タイ産米）",
+      "product": "御酒USAKI"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹菌（瑞泉菌）。1935年に坂口謹一郎博士が沖縄で採取し、東京大学のコレクションに残っていた菌株を1998年に発見、1999年に酒造りに使えるようになった",
+      "product": "御酒USAKI"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "御酒USAKI／御酒古酒USAKI KOSHU／御酒古酒2000USAKI KOSHU"
+    },
+    {
+      "key": "distillation",
+      "value": "単式蒸留機で蒸留"
+    }
+  ],
+  "products": [
+    {
+      "name": "御酒USAKI",
+      "abv": "30%",
+      "note": "720ml"
+    },
+    {
+      "name": "御酒古酒USAKI KOSHU",
+      "abv": "40%",
+      "note": "720ml"
+    },
+    {
+      "name": "御酒古酒2000USAKI KOSHU",
+      "abv": "39%",
+      "note": "720ml"
+    }
+  ],
+  "updated": "2026-12-16"
+}

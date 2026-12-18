@@ -1,0 +1,58 @@
+{
+  "id": "schramsberg",
+  "name": "シュラムズバーグ",
+  "nameEn": "Schramsberg Vineyards",
+  "kana": "しゅらむずばーぐ",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州ナパ・ヴァレー",
+  "founded": {
+    "year": 1862,
+    "what": "ジェイコブ・シュラムがマウント・ダイヤモンドの土地を購入し、斜面のブドウ畑づくりを始めた年（出典の年表による）"
+  },
+  "summary": "カリフォルニア州ナパ・ヴァレーのスパークリングワインのワイナリー。",
+  "history": "公式サイトの年表では、1862年にジェイコブ・シュラムがマウント・ダイヤモンドの土地を購入して斜面のブドウ畑づくりを始めた。1870年には中国人労働者が熟成・貯蔵用の洞窟を掘り、1912年にワイナリーは操業を止めて売却され、1965年にジャックとジェイミー・デイヴィス夫妻が敷地を修復した。",
+  "production": "トラディショナル方式で、瓶の中で二次発酵させて泡を生む。ベースワインはスチールタンクまたはオーク樽で発酵し、ブドウは手摘み、瓶は地下の洞窟に積んで手でリドリング（動瓶）すると説明されている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "スパークリングワイン（トラディショナル方式＝Méthode Traditionelle、瓶内二次発酵）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ベースワインはスチールタンクまたはオーク樽で発酵し、その後瓶内で二次発酵"
+    },
+    {
+      "key": "age",
+      "value": "ティート・ド・キュヴェは出荷前に7〜8年の瓶熟成、それ以外のワインは2年以上"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Schramsberg Vineyards",
+      "url": "https://www.schramsberg.com/about/history/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Schramsberg Vineyards",
+      "url": "https://www.schramsberg.com/about/winemaking/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "spec.style",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "WebFetch は要約を返すため引用は概ね。トップページは著作権表示が2016年の古い版に見えたため、商品名以外の事実は History / Winemaking ページから。デイヴィス家の所有（1965年）は「修復した」とのみ書かれ購入の表現が曖昧なので owners に入れていない。",
+  "updated": "2026-12-19"
+}

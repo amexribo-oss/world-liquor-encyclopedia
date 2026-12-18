@@ -1,0 +1,108 @@
+{
+  "id": "penderyn",
+  "name": "ペンデリン",
+  "nameEn": "Penderyn",
+  "kana": "ぺんでりん",
+  "type": "whisky",
+  "country": "gb",
+  "area": "ウェールズ、ペンデリン村ポントプレン（ブレコン・ビーコンズのふもと）",
+  "maker": "Penderyn Distillery Ltd",
+  "founded": {
+    "year": 2000,
+    "what": "ペンデリン蒸溜所の創業（公式サイトは founded in 2000 と記載。最初の蒸溜液が出たのは2000年9月14日）"
+  },
+  "summary": "ウェールズ南部のブレコン・ビーコンズのふもとで造られる、ファラデー式の銅製ポットスティルによるウイスキーの銘柄。",
+  "history": "公式サイトによると、ペンデリンは2000年に創業し、最初の蒸溜液は2000年9月14日に流れ出た。シングルモルトの発売は2004年3月1日（聖デイヴィッドの日）で、会社は60人を超える株主が所有する私有の会社だという。",
+  "production": "デイヴィッド・ファラデー博士が設計した銅製のポットスティル1基で、1回の蒸溜を行い、取り出す時点のアルコール度は92%だと公式サイトは説明している。熟成はバーボン樽（バッファロー・トレースの樽が多く、エヴァン・ウィリアムズの樽も使う）で始め、仕上げにはポルトガルのマデイラ樽などを使う。",
+  "taste": "公式サイトは、バーボン樽で熟成しマデイラ樽で仕上げたマデイラ・フィニッシュを「豊かな果実とバニラの風味」と紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製ポットスティル1基（デイヴィッド・ファラデー博士の設計）"
+    },
+    {
+      "key": "distillation",
+      "value": "1回の蒸溜（取り出し時のアルコール度92%と公式サイトは説明）"
+    },
+    {
+      "key": "cask",
+      "value": "初めにバーボン樽（バッファロー・トレース、エヴァン・ウィリアムズなどの樽）で熟成し、仕上げにポルトガルのマデイラ樽など"
+    },
+    {
+      "key": "owner",
+      "value": "Penderyn Distillery Ltd（60人を超える株主による私有）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Madeira Finish",
+      "cask": "バーボン樽で熟成後、マデイラのワイン樽で仕上げ",
+      "note": "公式サイトは「豊かな果実とバニラの風味」と紹介"
+    },
+    {
+      "name": "Sherrywood",
+      "cask": "オロロソ・シェリーの樽で仕上げ",
+      "note": "公式サイトは、ドライフルーツ、スパイス、ダークチョコレートの風味と紹介"
+    },
+    {
+      "name": "Rich Oak",
+      "cask": "バーボン樽と、再生したヨーロッパ産オーク樽の二重熟成",
+      "note": "公式サイトは、トフィーとオークのスパイスの層のある味わいと紹介"
+    },
+    {
+      "name": "Portwood",
+      "cask": "ドウロ渓谷のポート樽で仕上げ",
+      "note": "公式サイトは、ベリー系の果実味となめらかな余韻と紹介"
+    },
+    {
+      "name": "Peated",
+      "note": "公式サイトは、穏やかなスモークとペンデリンらしい果実の甘さを両立と紹介"
+    },
+    {
+      "name": "Serpent's Tears",
+      "note": "公式サイトは、軽くピートを効かせたシングルモルトと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Penderyn Welsh Whisky（トップページ）",
+      "publisher": "Penderyn Distillery Ltd",
+      "url": "https://www.penderyn.wales/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Penderyn Distillery Ltd",
+      "url": "https://penderyn.wales/our-story/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "production",
+        "spec.still",
+        "spec.distillation",
+        "spec.cask",
+        "spec.owner",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Whisky",
+      "publisher": "Penderyn Distillery Ltd",
+      "url": "https://penderyn.wales/our-whisky/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "商品ページでABV・年数の表示を確認できなかったため abv は null。Peated の樽は、商品一覧（バーボン樽）と Our Story（スコットランドのピート樽）で記述が食い違うため樽は載せていない。Age Statement の12・21・25年の個別商品は未確認。",
+  "updated": "2026-12-18"
+}

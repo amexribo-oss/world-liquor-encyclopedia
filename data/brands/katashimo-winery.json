@@ -1,0 +1,120 @@
+{
+  "id": "katashimo-winery",
+  "name": "カタシモワイナリー",
+  "nameEn": "Katashimo Winery",
+  "kana": "かたしもわいなりー かわちわいん かしわらわいん",
+  "type": "wine",
+  "country": "jp",
+  "area": "大阪府柏原市",
+  "maker": "カタシモワインフード株式会社",
+  "founded": {
+    "year": 1914,
+    "what": "高井作次郎によるカタシモ洋酒醸造所としての創業（大正3年）"
+  },
+  "summary": "大阪府柏原市のぶどう産地で、デラウェアなどからワインを造るワイナリー。ぶどうを原料とするブランデー「葡萄華」も手がける。",
+  "history": "明治初期に高井利三郎が河内堅下村の南斜面を開墾してぶどう栽培を始め、大正3年（1914年）に高井作次郎がワイン醸造に成功してカタシモ洋酒醸造所として創業した。1968年にカタシモワインフード株式会社として法人化し、2001年には単式蒸留機を導入してぶどうの皮を原料とするブランデーの製造販売を始めた。",
+  "production": "メーカーによると、大阪の気候に合わせて棚栽培を基本とし、除草剤を使わず減農薬で育てている。品種はデラウェア、マスカット・ベーリーA、甲州、シャルドネ、メルローなど。",
+  "taste": "メーカーの商品一覧では、「大阪デラウェア」は白の辛口、「たこシャン」は中口から辛口のスパークリングワインとされている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "デラウェア",
+      "product": "大阪デラウェア"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "K.S. シャルドネ"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロ",
+      "product": "合名山 メルロ"
+    },
+    {
+      "key": "distillation",
+      "value": "単式蒸留機",
+      "product": "葡萄華（ブランデー）"
+    },
+    {
+      "key": "owner",
+      "value": "カタシモワインフード株式会社"
+    }
+  ],
+  "products": [
+    {
+      "name": "大阪デラウェア",
+      "note": "白・辛口、限定生産"
+    },
+    {
+      "name": "たこシャン",
+      "note": "スパークリング、中口〜辛口、限定生産"
+    },
+    {
+      "name": "K.S. シャルドネ",
+      "note": "白・辛口"
+    },
+    {
+      "name": "堅下本葡萄 合名山南西畑",
+      "note": "白・辛口、限定生産"
+    },
+    {
+      "name": "合名山 メルロ",
+      "note": "赤・辛口、限定生産"
+    },
+    {
+      "name": "ジャパニーズブランデー（葡萄華）デラウェア葡萄・樽熟",
+      "note": "ブランデー"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%E3%82%AB%E3%82%BF%E3%82%B7%E3%83%A2%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC.jpg/960px-%E3%82%AB%E3%82%BF%E3%82%B7%E3%83%A2%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%82%AB%E3%82%BF%E3%82%B7%E3%83%A2%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC.jpg",
+    "author": "Popbeans",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "caption": "カタシモワイナリー（門のある外観）"
+  },
+  "sources": [
+    {
+      "title": "ワイナリー歴史",
+      "publisher": "カタシモワイナリー",
+      "url": "https://kashiwara-wine.com/history/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "production",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "カタシモワイナリー 公式サイト",
+      "publisher": "カタシモワイナリー",
+      "url": "https://www.kashiwara-wine.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "production",
+        "summary",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "カタシモワイナリー",
+      "url": "https://kashiwara-wine.com/products/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトに度数の記載が見つからず abv は null。「日本初」「西日本最古」などの主張、受賞は載せていない。",
+  "updated": "2026-12-17"
+}

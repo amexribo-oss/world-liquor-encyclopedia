@@ -1,0 +1,116 @@
+{
+  "id": "lumiere-winery",
+  "name": "ルミエール",
+  "nameEn": "Lumiere",
+  "kana": "るみえーる",
+  "type": "wine",
+  "country": "jp",
+  "area": "山梨県笛吹市一宮町",
+  "maker": "株式会社ルミエール",
+  "founded": {
+    "year": 1885,
+    "what": "降矢徳義による前身の醸造所の創業"
+  },
+  "abv": {
+    "value": "11%",
+    "product": "石蔵和飲 2024"
+  },
+  "summary": "山梨県笛吹市一宮町のワイナリーのワインで、1901年に造られた花崗岩の地下発酵槽を使う「石蔵和飲」などがある。",
+  "history": "1885年に降矢徳義が現在の会社の前身にあたる醸造所を創業した。1901年には石造りの発酵槽と地下貯蔵庫が完成し、1943年に株式会社甲州園へ改組、1992年に社名を株式会社ルミエールに改めた。",
+  "production": "メーカーによると、発酵槽は扇状地の傾斜を利用した地下の槽で、花崗岩製の10基が並び、1基で1万リットル以上を仕込める。「石蔵和飲」はこの槽にブドウを房ごとつぶし入れて発酵させる。",
+  "taste": "メーカーは「石蔵和飲」について、イチゴのようなアロマと柔らかなタンニンが特長と紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "マスカット・ベーリーA主体",
+      "product": "石蔵和飲 2024"
+    },
+    {
+      "key": "fermentation",
+      "value": "花崗岩の地下発酵槽にブドウを房ごとつぶし入れて発酵",
+      "product": "石蔵和飲"
+    },
+    {
+      "key": "classification",
+      "value": "日本ワイン（メーカーのワインリストの区分）",
+      "product": "石蔵和飲 2024"
+    }
+  ],
+  "products": [
+    {
+      "name": "石蔵和飲 2024",
+      "abv": "11%",
+      "note": "地下発酵槽で発酵させる赤。「日本ワイン」の区分"
+    },
+    {
+      "name": "光 甲州 2023",
+      "abv": "12%",
+      "note": "辛口の白。「日本ワイン」の区分"
+    },
+    {
+      "name": "甲州 シュールリー 2024",
+      "abv": "11%",
+      "note": "辛口の白。「日本ワイン」の区分"
+    },
+    {
+      "name": "ルミエール スパークリング 甲州 2023",
+      "abv": "11%",
+      "note": "辛口のスパークリング。「日本ワイン」の区分"
+    },
+    {
+      "name": "ルミエール イストワール 赤 2021",
+      "abv": "12%",
+      "note": "「日本ワイン」の区分の赤"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lumiere_wine_made_of_stone_fermentation_tanks.JPG/960px-Lumiere_wine_made_of_stone_fermentation_tanks.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Lumiere_wine_made_of_stone_fermentation_tanks.JPG",
+    "author": "Sakaori",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "caption": "マスカット・ベーリーAから石の発酵槽で造ったルミエールのワイン"
+  },
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "株式会社ルミエール",
+      "url": "https://www.lumiere.jp/company",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "石蔵発酵槽",
+      "publisher": "株式会社ルミエール",
+      "url": "https://www.lumiere.jp/ishigura",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "ワインリスト",
+      "publisher": "株式会社ルミエール",
+      "url": "https://www.lumiere.jp/winelist",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "products",
+        "spec.grapes",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "ワインリストには「輸入原料ブレンドワイン（国内製造ワイン）」の区分もあり、products には「日本ワイン」の見出し下の商品だけを入れた。",
+  "updated": "2026-12-16"
+}

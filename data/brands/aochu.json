@@ -1,0 +1,104 @@
+{
+  "id": "aochu",
+  "name": "青酎",
+  "nameEn": "Ao-chu",
+  "kana": "あおちゅう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "東京都青ヶ島村",
+  "maker": "青ヶ島酒造合資会社",
+  "founded": {
+    "year": 1984,
+    "what": "青ヶ島酒造合資会社の設立（東京都のサイトの表記）"
+  },
+  "abv": {
+    "value": "35度",
+    "product": "青酎の麦焼酎（35度。25度の品もある）"
+  },
+  "summary": "東京都の離島・青ヶ島で、複数の兼業の杜氏がそれぞれのやり方で造る芋や麦の焼酎。",
+  "history": "メーカーのサイトは、かつて島の女性たちが出稼ぎに出た男性の帰りを待ちながら庭先で造った酒で、造り方と味が代々受け継がれてきたと紹介している。東京都の島酒紹介サイトは、青ヶ島酒造の設立を1984年としている。",
+  "production": "炒った大麦に島の植物オオタニワタリの葉を使い、島に育まれた自然の麹を付けて麦麹を造る。メーカーによると、麹・さつまいも・水を一度に仕込む「どんぶり仕込み」と二段仕込みがあり、杜氏によって造り方も味も異なる。",
+  "taste": "メーカーは、芋と焦がし麦の香りがある癖のある酒で、杜氏ごとに個性があり年によっても味に幅があると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつまいも、麦麹用の大麦"
+    },
+    {
+      "key": "koji",
+      "value": "オオタニワタリを使う自然麹（黄麹・黒麹）"
+    },
+    {
+      "key": "fermentation",
+      "value": "二段仕込み、どんぶり仕込み"
+    }
+  ],
+  "products": [
+    {
+      "name": "青酎（麦）35度",
+      "abv": "35度",
+      "note": "メーカーは、6年以上寝かせたものとしている"
+    },
+    {
+      "name": "青酎（麦）25度",
+      "abv": "25度",
+      "note": "35度の酒に加水したもの"
+    },
+    {
+      "name": "青酎 伝承",
+      "note": "メーカーのサイトでは、杜氏の療養のため生産休止中で、在庫分で終了予定とされている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AO-CHUとは",
+      "publisher": "青ヶ島酒造合資会社",
+      "url": "https://ao-chu.com/what/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "AO-CHUの魅力",
+      "publisher": "青ヶ島酒造合資会社",
+      "url": "https://ao-chu.com/point/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "AO-CHUという文化",
+      "publisher": "青ヶ島酒造合資会社",
+      "url": "https://ao-chu.com/culture/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "東京ISLAND SPIRITS",
+      "publisher": "東京都",
+      "url": "https://www.t-treasureislands.metro.tokyo.lg.jp/tokyoislandsspirits/spirits",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式の商品一覧は商品名がテキストで読めず、products の名前は魅力ページの説明からの書き方。",
+  "updated": "2026-12-17"
+}

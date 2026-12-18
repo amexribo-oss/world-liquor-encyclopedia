@@ -1,0 +1,101 @@
+{
+  "id": "mcauslan-brewing",
+  "name": "マコーラン醸造所（セント・アンブロワーズ）",
+  "nameEn": "McAuslan Brewing (St-Ambroise)",
+  "nameLocal": "Brasserie McAuslan",
+  "kana": "まこーらんじょうぞうしょ せんとあんぶろわーず",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州モントリオール、サン＝タンリ地区",
+  "maker": "Brasserie McAuslan",
+  "founded": {
+    "year": 1989,
+    "what": "公式サイトの沿革で、モントリオールのサン＝タンブロワーズ通りに醸造所が設立された年（1月）"
+  },
+  "abv": {
+    "value": "0.5%未満",
+    "product": "Série Minim（低アルコールのシリーズ）"
+  },
+  "summary": "カナダ・ケベック州モントリオールの醸造所で、「St-Ambroise（セント・アンブロワーズ）」ブランドのビールを造っている。",
+  "history": "公式サイトの沿革によれば、1988年にイギリスから来た醸造長アラン・パグズリーがレシピ作りのために迎えられ、1989年1月にサン＝タンブロワーズ通りで醸造所が発足して、同年にペールエールを出した。同サイトには、2017年にサイダー「McAdam」、2020年12月に蒸溜所の設備が完成したとあり、スピリッツ「LOCK 4」のブランドも掲載されている。",
+  "production": "公式サイトは、英国諸島の醸造の伝統と地元の人材を組み合わせていると説明している。クラシックシリーズは、ヨークシャー由来の酵母を使い開放槽で発酵させるという。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "ヨークシャー酵母（levure du Yorkshire）",
+      "product": "Série Classique"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放槽（cuve ouverte）で発酵",
+      "product": "Série Classique"
+    },
+    {
+      "key": "ingredients",
+      "value": "ミレット（雑穀）、トウモロコシ、米",
+      "product": "Sans gluten（グルテンフリー）シリーズ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Série Classique",
+      "note": "ルース、ペールエール、ダブルIPA、ブロンド、スタウト、IPAなど。公式は英国の醸造の伝統に連なるシリーズと紹介"
+    },
+    {
+      "name": "Série Minim",
+      "abv": "0.5%未満",
+      "note": "ペールエール、IPA、ブロンド、アブリコ（あんず）の低アルコールのシリーズ"
+    },
+    {
+      "name": "Sans gluten（グルテンフリー）",
+      "note": "アブリコ、ブロンド、IPA。ミレット、トウモロコシ、米で醸造"
+    },
+    {
+      "name": "Série Ambroisies",
+      "note": "ヴィンテージ・エール、インペリアルスタウトなど。少量仕込みのシリーズで、オーク樽で熟成させたスタイルも含むと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie McAuslan（トップページ）",
+      "publisher": "Brasserie McAuslan",
+      "url": "http://www.mcauslan.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "L'histoire",
+      "publisher": "Brasserie McAuslan",
+      "url": "https://mcauslan.com/lhistoire/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "founded",
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "La brasserie",
+      "publisher": "Brasserie McAuslan",
+      "url": "https://mcauslan.com/la-brasserie/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "abv",
+        "products",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "年齢確認は OUI/NON ボタンのみ（生年月日なし）。所有（2013年に創業者が引退し Les Brasseurs RJ が所有者に）は取得の範囲が曖昧なので owners に入れていない。受賞の記述は載せていない。ホームページに『37年』と沿革ページに『35年』の食い違いあり（年数の表現は使っていない）。",
+  "updated": "2026-12-18"
+}

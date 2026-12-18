@@ -1,0 +1,120 @@
+{
+  "id": "tequila-ocho",
+  "name": "テキーラ・オチョ",
+  "nameEn": "Tequila Ocho",
+  "kana": "てきーらおちょ おちょ",
+  "type": "tequila",
+  "country": "mx",
+  "area": "ハリスコ州アランダス",
+  "maker": "Tequila Ocho（蒸留所: Tequilera Los Alambiques）",
+  "founded": {
+    "year": 2008,
+    "what": "カルロス・カマレナとトマス・エステスによるテキーラ・オチョの創設"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Ocho Plata"
+  },
+  "summary": "ひとつの畑のアガベだけで仕込む「シングルエステート」の考え方を掲げる、ハリスコ高地のテキーラ。",
+  "history": "テキーラ・オチョは2008年、アガベ農家で蒸留責任者のカルロス・カマレナと、バーやレストランを営んでいたトマス・エステスが、テキーラにテロワールはあるかを試そうと組んで始めた。メーカーによると、ブランドはカマレナ家がエステスのために作った8番目の試作品から生まれた。",
+  "production": "メーカーの説明では、ブルーウェーバー種のアガベをれんがの窯で48時間加熱してさらに24時間冷まし、ローラーミルで搾る。果汁は木桶で空気中の天然の酵母により100時間発酵させ、ポットスチルで2回、ゆっくり蒸留する。",
+  "taste": "メーカーはOcho Plataについて、アガベ、柑橘、白こしょう、ミネラルの香りがあり、口では加熱したアガベ、刈りたての草、土っぽさが感じられると紹介している。",
+  "specs": [
+    {
+      "key": "agave",
+      "value": "ブルーウェーバー"
+    },
+    {
+      "key": "cooking",
+      "value": "れんがの窯で48時間加熱し、窯の中でさらに24時間冷ます"
+    },
+    {
+      "key": "fermentation",
+      "value": "木桶で100時間、空気中の天然酵母"
+    },
+    {
+      "key": "distillation",
+      "value": "ポットスチルで2回（2回目はごく小さな総銅製）"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンウイスキーに使われ、テキーラを何度か詰めた200Lのアメリカンオーク樽（熟成タイプ）"
+    },
+    {
+      "key": "style",
+      "value": "シングルエステート（1つの畑のアガベで仕込む）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ocho Plata",
+      "abv": "40%",
+      "note": "熟成なし"
+    },
+    {
+      "name": "Ocho Reposado",
+      "abv": "40%",
+      "age": "8週間と8日",
+      "cask": "アメリカンウイスキーに使ったアメリカンオーク樽"
+    },
+    {
+      "name": "Ocho Añejo",
+      "abv": "40%",
+      "age": "1年",
+      "cask": "アメリカンウイスキーに使ったアメリカンオーク樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Origins",
+      "publisher": "Tequila Ocho",
+      "url": "https://ochotequila.com/origins/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Process",
+      "publisher": "Tequila Ocho",
+      "url": "https://ochotequila.com/process/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.agave",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Terroir",
+      "publisher": "Tequila Ocho",
+      "url": "https://ochotequila.com/terroir/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Tequila",
+      "publisher": "Tequila Ocho",
+      "url": "https://ochotequila.com/products-2/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "商品ページには3年熟成の4本目があるが、名称を読み取れなかったので products に入れていない。NOM番号は公式で未確認。",
+  "updated": "2026-12-17"
+}

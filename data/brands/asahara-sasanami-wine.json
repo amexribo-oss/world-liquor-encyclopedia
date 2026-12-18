@@ -1,0 +1,128 @@
+{
+  "id": "asahara-sasanami-wine",
+  "name": "SASANAMI（麻原酒造のワイン）",
+  "nameEn": "SASANAMI (Asahara Brewery)",
+  "kana": "ささなみ あさはらしゅぞう わいん",
+  "type": "wine",
+  "country": "jp",
+  "area": "埼玉県入間郡毛呂山町",
+  "maker": "麻原酒造株式会社",
+  "founded": {
+    "year": 1882,
+    "what": "麻原酒造の創業（明治15年）"
+  },
+  "abv": {
+    "value": "12%",
+    "product": "SASANAMI 甲州"
+  },
+  "summary": "埼玉県の日本酒蔵、麻原酒造が造るワイン（果実酒）で、公式サイトの果実酒の項には「SASANAMI」の名がつく商品とキャンベルアーリーの計6商品が並びます。",
+  "history": "麻原酒造は明治15年に創業した日本酒蔵で、日本酒造組合中央会の蔵情報には、果物を使用したリキュールやビール・ワインなど多種多様な酒類の製造も行うとあります。公式サイトの会社概要では、本社は毛呂山町、越生ブリュワリーは越生町にあるとしています。",
+  "production": "公式サイトの商品ページによると、「SASANAMI Unfiltered」はろ過をしていない無濾過のワインで、原材料は日本産のぶどうと酸化防止剤（亜硫酸塩）です。「SASANAMI 甲州」は甲州種を使っています。",
+  "taste": "メーカーは、SASANAMI 甲州を柑橘系の甘酸っぱい香りの白ワイン、SASANAMI Unfilteredをベリー系の華やかな香りと軽快な果実感が特徴のワインと紹介しています。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "甲州種",
+      "product": "SASANAMI 甲州"
+    },
+    {
+      "key": "ingredients",
+      "value": "ぶどう（日本産）、酸化防止剤（亜硫酸塩）",
+      "product": "SASANAMI Unfiltered"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過",
+      "product": "SASANAMI Unfiltered"
+    }
+  ],
+  "products": [
+    {
+      "name": "SASANAMI 甲州",
+      "abv": "12%",
+      "note": "720ml。原材料はぶどうと酸化防止剤（亜硫酸塩）"
+    },
+    {
+      "name": "SASANAMI Unfiltered",
+      "abv": "12%",
+      "note": "720ml。無濾過"
+    },
+    {
+      "name": "キャンベルアーリー",
+      "abv": "10%",
+      "note": "1800mlと720mlがある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "商品一覧 果実酒（武蔵野ワイン）",
+      "publisher": "麻原酒造株式会社",
+      "url": "https://www.musashino-asahara.jp/product/wine_musashino/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "SASANAMI 甲州",
+      "publisher": "麻原酒造株式会社",
+      "url": "https://www.musashino-asahara.jp/product/wine_musashino/sasanami%e3%80%80%e7%94%b2%e5%b7%9e/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "production",
+        "spec.grapes",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "SASANAMI Unfiltered",
+      "publisher": "麻原酒造株式会社",
+      "url": "https://www.musashino-asahara.jp/product/wine_musashino/wine6/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.filtration",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "キャンベルアーリー",
+      "publisher": "麻原酒造株式会社",
+      "url": "https://www.musashino-asahara.jp/product/wine_musashino/wine-2/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "麻原酒造株式会社",
+      "url": "https://www.musashino-asahara.jp/company.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "日本酒蔵 埼玉 麻原酒造（株）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/saitama/asahara-shuzou/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトは WebFetch で読めた（要約形式、商品ページは商品名・原材料・度数・短い説明のみで情報はやや薄い）。会社概要は本社=毛呂山町・越生ブリュワリー=越生町、組合の所在地は毛呂山町。創業明治15年・設立年1882年（組合）。『武蔵野』『琵琶のさゝ浪』等の日本酒は載せていない。ビール（MUSASHINO BEER）は詳細未確認。「SASANAMI」は商品名のシリーズ表記として使用。",
+  "updated": "2026-12-18"
+}

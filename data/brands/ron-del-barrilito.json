@@ -1,0 +1,117 @@
+{
+  "id": "ron-del-barrilito",
+  "name": "ロン・デル・バリリート",
+  "nameEn": "Ron del Barrilito",
+  "kana": "ろんでるばりりーと",
+  "type": "rum",
+  "country": "pr",
+  "area": "プエルトリコ、バヤモン（ハシエンダ・サンタ・アナ）",
+  "maker": "Ron del Barrilito（ハシエンダ・サンタ・アナ）",
+  "founded": {
+    "year": 1880,
+    "what": "ペドロ・フェルナンデスがロン・デル・バリリートの製法を確立した年（公式サイトの沿革による）"
+  },
+  "summary": "プエルトリコ・バヤモンのハシエンダ・サンタ・アナでつくられる、星の数で熟成の違いを示すラム。1880年から同じ方法でつくっていると公式サイトは説明している。",
+  "history": "公式サイトによると、ハシエンダ・サンタ・アナは1787年にスペイン王室からフェルナンデス家に与えられた。フランスで工学を学んだペドロ・フェルナンデスが戻り、1880年に製法を確立した。1933年に禁酒法の終了後、日常向けの若いラムとして2つ星を出し、2018年には4つ星と5つ星を限定版として出した。",
+  "production": "公式サイトは、ごく少量ずつ手作業でつくり、人工的な原料や着色料は使わないと説明している。熟成には、認定を受けたオロロソ・シェリーの樽を使う。",
+  "taste": "メーカーは、限定版の4つ星について、熟した南国の果実の風味と、キャラメル、バニラ、焼いたアーモンドの余韻と紹介している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "認定を受けたオロロソ・シェリー樽"
+    },
+    {
+      "key": "age",
+      "value": "少なくとも3〜5年の熟成",
+      "product": "Two Stars"
+    },
+    {
+      "key": "age",
+      "value": "6〜10年の熟成のラムのブレンド",
+      "product": "Three Stars"
+    },
+    {
+      "key": "age",
+      "value": "最長20年（限定版）",
+      "product": "Four Stars"
+    },
+    {
+      "key": "age",
+      "value": "最長35年（限定版）",
+      "product": "Five Stars"
+    },
+    {
+      "key": "filtration",
+      "value": "人工的な原料や着色料は使わない（公式サイトの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Two Stars",
+      "age": "少なくとも3〜5年",
+      "cask": "オロロソ・シェリー樽",
+      "note": "1933年に日常向け・カクテル向けの若いラムとして発売と沿革に書かれている"
+    },
+    {
+      "name": "Three Stars",
+      "age": "6〜10年",
+      "cask": "オロロソ・シェリー樽",
+      "note": "メーカーはストレートで飲むラムと紹介している"
+    },
+    {
+      "name": "Four Stars",
+      "age": "最長20年",
+      "cask": "オロロソ・シェリー樽",
+      "note": "限定版（2018年発売）"
+    },
+    {
+      "name": "Five Stars",
+      "age": "最長35年",
+      "cask": "オロロソ・シェリー樽",
+      "note": "限定版（2018年発売）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ron del Barrilito（トップページ）",
+      "publisher": "Ron del Barrilito",
+      "url": "https://rondelbarrilito.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "production",
+        "summary",
+        "maker",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Since 1880",
+      "publisher": "Ron del Barrilito",
+      "url": "https://rondelbarrilito.com/since-1880/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Products",
+      "publisher": "Ron del Barrilito",
+      "url": "https://rondelbarrilito.com/our-products/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "taste",
+        "production",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。ABVはどのページにも無く null。年齢確認（21歳以上）の表示はあるが本文は取得できた。取得ツールの要約に基づく。商品ごとの年数は product 付き。『3つ星のみが半世紀以上唯一』の記述などは載せていない。",
+  "updated": "2026-12-18"
+}

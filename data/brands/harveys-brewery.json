@@ -1,0 +1,122 @@
+{
+  "id": "harveys-brewery",
+  "name": "ハーヴェイズ",
+  "nameEn": "Harvey's",
+  "kana": "はーゔぇいず はーべいず",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、ルイス",
+  "maker": "Harvey & Son (Lewes) Ltd",
+  "founded": {
+    "year": 1820,
+    "what": "ジョン・ハーヴェイがベア・ヤードで季節の副業として醸造を始めていた時期（公式サイトの表記は「1820年ごろまでに」）"
+  },
+  "abv": {
+    "value": "4.0%",
+    "product": "Sussex Best"
+  },
+  "summary": "イングランド南部の町ルイスで造られる、家族が受け継いできた醸造所のエール。",
+  "history": "公式サイトによると、ジョン・ハーヴェイは1820年ごろまでに、現在の醸造所の向かいにあるベア・ヤードで季節の副業として醸造を始めていた。1838年にブリッジ・ワーフの用地を取得し、現在のゴシック様式の醸造所は1881年に建て直された。",
+  "production": "メーカーは、Sussex Bestをマリスオッター種の大麦麦芽に少量のクリスタル麦芽を加え、4種の地元産ホップをブレンドして造ると説明している。水はサセックスの丘陵サウス・ダウンズでろ過された水、酵母は自社独自の株を使うとしている。",
+  "taste": "メーカーはSussex Bestをホップの個性が際立つバランスの良いビター、Old Aleをデーツなどのドライフルーツを思わせる、コクのある濃色のエールと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "マリスオッター、クリスタル麦芽",
+      "product": "Sussex Best"
+    },
+    {
+      "key": "hops",
+      "value": "4種の地元品種のブレンド",
+      "product": "Sussex Best"
+    },
+    {
+      "key": "style",
+      "value": "ビター",
+      "product": "Sussex Best"
+    },
+    {
+      "key": "malt",
+      "value": "マリスオッター、ロースト麦芽",
+      "product": "Old Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sussex Best",
+      "abv": "4.0%",
+      "note": "ビター"
+    },
+    {
+      "name": "Old Ale（カスク）",
+      "abv": "4.3%",
+      "note": "カスクは10月から3月まで"
+    },
+    {
+      "name": "Old Ale（瓶）",
+      "abv": "3.6%",
+      "note": "瓶は通年販売"
+    },
+    {
+      "name": "Armada Ale"
+    },
+    {
+      "name": "Dark Mild"
+    },
+    {
+      "name": "Pells Pale"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Harvey's Story",
+      "publisher": "Harvey's Brewery",
+      "url": "https://harveys.org.uk/harveys-story",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Sussex Best",
+      "publisher": "Harvey's Brewery",
+      "url": "https://www.harveys.org.uk/beer/sussex-best",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.malt",
+        "spec.hops",
+        "spec.style",
+        "products"
+      ]
+    },
+    {
+      "title": "Old Ale",
+      "publisher": "Harvey's Brewery",
+      "url": "https://www.harveys.org.uk/beer/old-ale",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "spec.malt",
+        "products"
+      ]
+    },
+    {
+      "title": "Core Range (Cask)",
+      "publisher": "Harvey's Brewery",
+      "url": "https://www.harveys.org.uk/core-cask-range",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式は「by about 1820」。同ページには1790年から家族が受け継ぐ旨の記述もあるので、創業年としては扱わない。",
+  "updated": "2026-12-17"
+}

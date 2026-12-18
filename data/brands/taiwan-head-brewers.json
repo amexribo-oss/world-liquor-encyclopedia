@@ -1,0 +1,137 @@
+{
+  "id": "taiwan-head-brewers",
+  "name": "タイワン・ヘッド・ブリュワーズ（啤酒頭）",
+  "nameLocal": "啤酒頭",
+  "kana": "たいわんへっどぶりゅわーず ぴーじうとう ぴいちうとう",
+  "type": "beer",
+  "country": "tw",
+  "area": "新北市三重区",
+  "maker": "啤酒頭",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトの紹介ページに「2015 春天創業」とある（創業）"
+  },
+  "abv": {
+    "value": "9%",
+    "product": "小寒（チョコレート・スタウト）"
+  },
+  "summary": "台湾・新北市三重区のクラフトビール。公式サイトは、二十四節気にちなんだビールのシリーズを軸に、台湾らしさのあるビールを造っていると紹介している。",
+  "history": "公式サイトの紹介ページによると、自家醸造の経験を重ねた3人（段淵傑、宋培弘、葉奕辰）が2015年の春に創業し、最初のビールとして「立夏」と「穀雨」を出した。観光酒廠のページは、「啤酒頭釀造酒廠」が2022年12月に新北市三重区で正式に落成したと記している。",
+  "production": "公式サイトの紹介ページは、3人でレシピを作り、酒廠代工（他の醸造所への委託）でビールを造ってもらうと説明している。二十四節気ごとに「季節適飲」のビールを出す方針で、春分は台湾産の青梅、大暑と小暑は彰化産のジャスミン、小寒は屏東産のカカオ豆を使うと例を挙げる。",
+  "taste": "公式サイトの小寒のページは、深色麦芽の強い焙煎香と低温焙煎のカカオが、木質やスパイス、チョコレートの味わいを生み、乳清が口当たりをなめらかにすると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "チョコレート・スタウト（Chocolate Stout）",
+      "product": "小寒"
+    },
+    {
+      "key": "ibu",
+      "value": "36",
+      "product": "小寒"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦芽、二砂糖、乳糖、オートミール、ホップ、乳清、カカオ豆、酵母",
+      "product": "小寒"
+    },
+    {
+      "key": "style",
+      "value": "コーヒー・スタウト（Coffee Stout）",
+      "product": "大寒"
+    },
+    {
+      "key": "ibu",
+      "value": "35",
+      "product": "大寒"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦芽、二砂糖、乳糖、オートミール、ホップ、乳清、コーヒー豆、酵母",
+      "product": "大寒"
+    }
+  ],
+  "products": [
+    {
+      "name": "小寒（Minor Cold）",
+      "abv": "9%",
+      "note": "二十四節気シリーズ（季節のビール）。チョコレート・スタウト、330ml。屏東のカカオ豆と、チーズ作りで出た乳清を使うと公式サイトが説明"
+    },
+    {
+      "name": "大寒（Major Cold）",
+      "abv": "8.7%",
+      "note": "二十四節気シリーズ（季節のビール）。コーヒー・スタウト、330ml。阿里山産のコーヒー豆2種を使うと公式サイトが説明"
+    },
+    {
+      "name": "芒果CIDER（マンゴーシードル）",
+      "note": "公式サイトのトップページに掲載。度数の記載なし"
+    },
+    {
+      "name": "荔枝CIDER（ライチシードル）",
+      "note": "公式サイトのトップページに掲載。度数の記載なし"
+    }
+  ],
+  "sources": [
+    {
+      "title": "關於啤酒頭（About us）",
+      "publisher": "啤酒頭（公式サイト）",
+      "url": "https://headbrewers.com.tw/about-us/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "啤酒頭觀光酒廠",
+      "publisher": "啤酒頭（公式サイト）",
+      "url": "https://headbrewers.com.tw/brewery/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "小寒 – 巧克力司陶特",
+      "publisher": "啤酒頭（公式サイト）",
+      "url": "https://headbrewers.com.tw/product/minor-cold/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "大寒 – 咖啡啤酒",
+      "publisher": "啤酒頭（公式サイト）",
+      "url": "https://headbrewers.com.tw/product/major-cold/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "啤酒頭（トップページ）",
+      "publisher": "啤酒頭（公式サイト）",
+      "url": "https://headbrewers.com.tw/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "area"
+      ]
+    }
+  ],
+  "note": "英語表記 Taiwan Head Brewers は検索結果と公式サイト内の予約サイトのドメイン（taiwanheadbrewers）による。全ページに18歳確認のはい／いいえのポップアップ（生年月日フォームなし）があるが本文は取得できた。ページ上の受賞歴・「首座」などの主張は載せていない。about-us の「酒廠代工」は創業期の記述かどうか時点が不明なので、現在の製造体制としては断定していない。AIへの指示・証明書警告なし。",
+  "updated": "2026-12-18"
+}

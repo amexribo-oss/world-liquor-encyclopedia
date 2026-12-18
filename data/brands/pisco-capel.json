@@ -1,0 +1,114 @@
+{
+  "id": "pisco-capel",
+  "name": "ピスコ・カペル",
+  "nameEn": "Pisco Capel",
+  "kana": "ぴすこかぺる かぺる",
+  "type": "pisco",
+  "country": "cl",
+  "area": "コキンボ州ほかチリ北部",
+  "maker": "Cooperativa CAPEL",
+  "founded": {
+    "year": 1938,
+    "what": "協同組合 CAPEL の創設"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Capel 40° Reservado Transparente"
+  },
+  "summary": "チリ北部のぶどう生産者の協同組合 CAPEL がつくるピスコの銘柄。",
+  "history": "協同組合のサイトによると、CAPEL は1938年に創設され、当初から組合員1人が1票をもつ民主的な組織を維持している。アタカマ州とコキンボ州を基盤に、コピアポ、ワスコ、エルキ、リマリ、チョアパの5つの谷を産地として挙げている。",
+  "production": "熟成のしかたは商品によって異なる。40° Reservado Transparente はペドロ・ヒメネス種を使い2回蒸留してステンレス槽で1年おき、40° Reservado de Guarda はアメリカンオークの樽で6〜8か月、43° Gran Pisco Doble Destilado は同じくアメリカンオークの樽で3年を超えて熟成させる。",
+  "taste": "メーカー側は43° Gran Pisco にバニラとコーヒーの風味があるとして、そのままか氷を入れて飲むことをすすめ、40° Reservado Transparente はニュートラルで上品な味わいで柑橘を使うカクテルに合うと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ペドロ・ヒメネス",
+      "product": "Capel 40° Reservado Transparente"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留",
+      "product": "Capel 40° Reservado Transparente"
+    },
+    {
+      "key": "age",
+      "value": "ステンレス槽で1年",
+      "product": "Capel 40° Reservado Transparente"
+    },
+    {
+      "key": "age",
+      "value": "アメリカンオーク樽で6〜8か月",
+      "product": "Capel 40° Reservado de Guarda"
+    },
+    {
+      "key": "age",
+      "value": "アメリカンオーク樽で3年超",
+      "product": "Capel 43° Gran Pisco Doble Destilado"
+    }
+  ],
+  "products": [
+    {
+      "name": "Capel 43° Gran Pisco Doble Destilado",
+      "abv": "43%",
+      "age": "3年超",
+      "cask": "アメリカンオーク樽",
+      "note": "エルキ渓谷の高地のブドウ、2回蒸留"
+    },
+    {
+      "name": "Capel 40° Reservado de Guarda",
+      "abv": "40%",
+      "age": "6〜8か月",
+      "cask": "アメリカンオーク樽"
+    },
+    {
+      "name": "Capel 40° Reservado Transparente",
+      "abv": "40%",
+      "age": "1年",
+      "cask": "ステンレス槽"
+    },
+    {
+      "name": "Capel 35° Especial Doble Destilado",
+      "abv": "35%",
+      "age": "2か月",
+      "cask": "アメリカンオーク"
+    },
+    {
+      "name": "Capel Moai",
+      "abv": "40%",
+      "note": "ラパ・ヌイ文化へのオマージュ。モスカテル種"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Quiénes somos",
+      "publisher": "Cooperativa Capel",
+      "url": "https://www.cooperativacapel.cl/nosotros/quienes-somos",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Piscos",
+      "publisher": "Cooperativa Capel",
+      "url": "https://cooperativacapel.cl/nuestros-negocios/piscos",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "summary",
+        "spec.grapes",
+        "spec.distillation",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "Historia のページは本文が取れず、創設は Quiénes somos の記載のみ。創設人数は公式ページ間で割れているとの検索結果があり載せていない。組合は Alto del Carmen なども持つが Capel 名の商品だけを採った。正式な組合名は読み取り結果の綴りが怪しく、maker は略称にした。",
+  "updated": "2026-12-17"
+}

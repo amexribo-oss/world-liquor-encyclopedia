@@ -1,0 +1,127 @@
+{
+  "id": "lyme-bay-mead",
+  "name": "ライム・ベイ・ワイナリー ミード",
+  "nameEn": "Lyme Bay Winery Mead",
+  "kana": "らいむべい わいなりー みーど",
+  "type": "mead",
+  "country": "gb",
+  "area": "イングランド・イースト・デヴォン、アクスミンスター近郊シュート",
+  "maker": "Lyme Bay Winery（LBW Drinks Ltd）",
+  "abv": {
+    "value": "11%",
+    "product": "Traditional Mead"
+  },
+  "summary": "イングランド南西部デヴォン州のワイナリーが、果実やハーブ、スパイスを使うものも含めて造るミード。",
+  "history": "メーカーによれば、ワイナリーはイースト・デヴォンのアクスミンスター郊外で30年以上前に始まった。2019年3月付の同社ブログでは、ミード造りに15年以上取り組んできたと書かれている。",
+  "production": "メーカーによれば、独自に配合したハチミツを使い、発酵、調合、熟成を自社で行う。品ぞろえには、エルダーフラワーを漬け込んだものや、ルバーブを合わせたものなどがある。",
+  "taste": "メーカーは「Traditional Mead」について、深く豊かなハチミツの風味と、巣蜜のような余韻をもつ、甘くて味わいの濃いミードと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "独自に配合したハチミツ"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵・調合・熟成を自社で行う"
+    }
+  ],
+  "products": [
+    {
+      "name": "Traditional Mead",
+      "abv": "11%",
+      "note": "甘口"
+    },
+    {
+      "name": "Westcountry Mead",
+      "abv": "14.5%",
+      "note": "中甘口。甘くスパイシーな風味"
+    },
+    {
+      "name": "Elderflower Mead",
+      "abv": "11%",
+      "note": "地元のエルダーフラワーを漬け込む"
+    },
+    {
+      "name": "Rhubarb Mead",
+      "abv": "11%",
+      "note": "ハチミツにルバーブを合わせる"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Traditional_mead.jpg/960px-Traditional_mead.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Traditional_mead.jpg",
+    "author": "Matthewsmith959",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "ライム・ベイ・ワイナリーのミード"
+  },
+  "sources": [
+    {
+      "title": "About Lyme Bay Winery",
+      "publisher": "Lyme Bay Winery",
+      "url": "https://lymebaywinery.co.uk/about/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Mead: ancient drink, bright future",
+      "publisher": "Lyme Bay Winery",
+      "url": "https://lymebaywinery.co.uk/blog/mead-ancient-drink-bright-future/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Traditional Mead",
+      "publisher": "Lyme Bay Winery",
+      "url": "https://lymebaywinery.co.uk/product/traditional-mead/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Westcountry Mead",
+      "publisher": "Lyme Bay Winery",
+      "url": "https://lymebaywinery.co.uk/product/westcountry-mead/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Elderflower Mead",
+      "publisher": "Lyme Bay Winery",
+      "url": "https://lymebaywinery.co.uk/product/elderflower-mead/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Rhubarb Mead",
+      "publisher": "Lyme Bay Winery",
+      "url": "https://lymebaywinery.co.uk/product/rhubarb-mead/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products",
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年は公式に「30年以上前」としかないので founded は null。",
+  "updated": "2026-12-16"
+}

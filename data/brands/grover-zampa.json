@@ -1,0 +1,128 @@
+{
+  "id": "grover-zampa",
+  "name": "グローバー・ザンパ",
+  "nameEn": "Grover Zampa",
+  "kana": "ぐろーばーざんぱ",
+  "type": "wine",
+  "country": "in",
+  "area": "Nashik Valley（マハラシュトラ州）、Nandi Hills（カルナータカ州）",
+  "maker": "Grover Zampa Vineyards Ltd.",
+  "summary": "インドの Grover Zampa Vineyards Ltd. のワインで、ブドウ畑は Nashik Valley と Nandi Hills にあり、公式サイトには Art Collection、La Réserve といったワインのページがある。",
+  "history": "公式サイトのコンサルタント紹介は、Michel Rolland がグローバー氏とフランスで会った1994年に関わりが始まったと書いている。同氏は1994年からこの会社に助言しており、畑の管理の見直し、収量の抑制、醸造設備の近代化を手伝ったという。",
+  "production": "公式サイトによると、ブドウは手摘みで、選果台で未熟な粒や葉を取り除く。品種ごと、区画ごとに別のタンクで仕込み、タンクなどの設備は主にイタリアから輸入している。スパークリングは瓶内二次発酵の伝統的な方法で造るという。",
+  "taste": "メーカーは、Art Collection の Shiraz を「ラズベリー、ブラックベリー、アニス、黒こしょう、森の果実の香り」と紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Tempranillo 55%、Shiraz 45%",
+      "product": "Chêne"
+    },
+    {
+      "key": "grapes",
+      "value": "Cabernet Sauvignon 80%、Shiraz 20%",
+      "product": "La Réserve"
+    },
+    {
+      "key": "grapes",
+      "value": "Chenin Blanc",
+      "product": "Zampa Soirée Brut"
+    },
+    {
+      "key": "grapes",
+      "value": "Shiraz",
+      "product": "Zampa Soirée Brut Rosé"
+    },
+    {
+      "key": "cask",
+      "value": "新しいオーク樽で15〜20か月（Grand Réserve）",
+      "product": "Chêne"
+    },
+    {
+      "key": "cask",
+      "value": "新しいオーク樽で少なくとも6か月",
+      "product": "La Réserve"
+    },
+    {
+      "key": "fermentation",
+      "value": "22〜27℃",
+      "product": "La Réserve"
+    }
+  ],
+  "products": [
+    {
+      "name": "Chêne",
+      "note": "Tempranillo 55%、Shiraz 45%"
+    },
+    {
+      "name": "La Réserve",
+      "note": "Cabernet Sauvignon 80%、Shiraz 20%。最も古い樹のブドウを使うと公式サイトは説明"
+    },
+    {
+      "name": "Shiraz（Art Collection）",
+      "note": "Art Collection のシラーズ"
+    },
+    {
+      "name": "Chenin Blanc（Art Collection）",
+      "note": "Art Collection のシュナン・ブラン"
+    },
+    {
+      "name": "Zampa Soirée Brut",
+      "note": "ベースワインは Chenin Blanc、伝統的な方法のスパークリング"
+    },
+    {
+      "name": "Zampa Soirée Brut Rosé",
+      "note": "ベースワインは Shiraz、伝統的な方法のスパークリング"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grover Zampa Vineyards",
+      "publisher": "Grover Zampa Vineyards Ltd.",
+      "url": "https://www.groverzampa.in/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Grover Zampa Vineyards Ltd.",
+      "url": "https://www.groverzampa.in/about-us",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Art of Winemaking",
+      "publisher": "Grover Zampa Vineyards Ltd.",
+      "url": "https://www.groverzampa.in/about-us/art-of-winemaking",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Art Collection",
+      "publisher": "Grover Zampa Vineyards Ltd.",
+      "url": "https://www.groverzampa.in/art-collection",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページの要約に「1960年代に創業」との記述があったが、About Us・Art of Winemaking には創業年の記述が無く、年も確認できないため founded は null。ABV は読んだページに無し。Chêne の個別ページは404。",
+  "updated": "2026-12-19"
+}

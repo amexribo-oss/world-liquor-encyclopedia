@@ -1,0 +1,114 @@
+{
+  "id": "magpie-brewing",
+  "name": "マグパイ・ブルーイング",
+  "nameEn": "Magpie Brewing Co.",
+  "nameLocal": "맥파이 브루잉 컴퍼니",
+  "kana": "まぐぱい ぶるーいんぐ めくぱい",
+  "type": "beer",
+  "country": "kr",
+  "area": "済州市（ソウルにもブリューショップ）",
+  "maker": "Magpie Brewing Co.",
+  "founded": {
+    "year": 2011,
+    "what": "ソウルで4人の友人が始めた年（公式サイトの About）"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Magpie Pale Ale"
+  },
+  "summary": "2011年にソウルで4人の友人が始めたクラフトビールの醸造所で、現在は済州市に醸造所とタップルームがある。公式サイトでは、ペールエール、IPA、ケルシュ、ポーターの4種を通年の銘柄として並べている。",
+  "history": "公式サイトによると、2011年にソウルの4人の友人が始め、2012年にソウルの小さなブリューショップを開いてペールエールを出した。2016年に済州島の北側で、使われていなかったみかんの倉庫を改装した醸造所を開いたと記す。",
+  "production": "公式サイトは、季節ごとのシリーズでは1シーズンに少なくとも3種の新しいビールを済州の施設で造ると説明している。地元の素材として、済州のみかんの皮、山椒、燻製にした韓国のかぼちゃ（hobak）を使ったビールを最近造ったと記す。",
+  "taste": "公式サイトの Magpie Pale Ale のページは、杏のようなフルーティーな香りと柑橘系の味わいで、後味にわずかな苦みがあり、ボディは軽くすっきりしていると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカン・ペールエール（American Pale Ale）",
+      "product": "Magpie Pale Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "33",
+      "product": "Magpie Pale Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "60",
+      "product": "Magpie IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "23",
+      "product": "Magpie Kölsch"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "Magpie Porter"
+    }
+  ],
+  "products": [
+    {
+      "name": "Magpie Pale Ale（맥파이 페일 에일）",
+      "abv": "4.8%",
+      "note": "通年の銘柄"
+    },
+    {
+      "name": "Magpie IPA（맥파이 아이피에이）",
+      "abv": "6.5%",
+      "note": "通年の銘柄"
+    },
+    {
+      "name": "Magpie Kölsch（맥파이 쾰쉬）",
+      "abv": "4.8%",
+      "note": "通年の銘柄"
+    },
+    {
+      "name": "Magpie Porter（맥파이 포터）",
+      "abv": "5.6%",
+      "note": "通年の銘柄"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magpie Brewing Co.（トップページ）",
+      "publisher": "Magpie Brewing Co.（公式サイト）",
+      "url": "https://www.magpiebrewing.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "products",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Magpie Brewing Co.（公式サイト）",
+      "url": "https://www.magpiebrewing.com/about",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Magpie Pale Ale",
+      "publisher": "Magpie Brewing Co.（公式サイト）",
+      "url": "https://www.magpiebrewing.com/pale-ale",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "apex ドメイン magpiebrewing.com は証明書名不一致（Squarespace）のエラーが出たため開かず、証明書が正常な www.magpiebrewing.com のみを使用。年齢確認はボタン式（生年月日フォームなし）。「Founded in 2011」は取得ツールの要約を介した記述で、About 本文の語句は要再確認。期間限定の季節ビール4種（봄마실など）は ABV 記載なしのため載せていない。ページ上の「韓国初のサワー」「クラフトビールの始まり」等の主張は載せていない。AIへの指示なし。",
+  "updated": "2026-12-18"
+}

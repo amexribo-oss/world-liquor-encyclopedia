@@ -1,0 +1,82 @@
+{
+  "id": "morikuni-shodoshima",
+  "name": "小豆島酒造（MORIKUNI）",
+  "nameEn": "Morikuni",
+  "kana": "しょうどしましゅぞう もりくに しょうどしまのかがやき",
+  "type": "sake",
+  "country": "jp",
+  "area": "香川県小豆郡小豆島町馬木",
+  "maker": "小豆島酒造株式会社",
+  "founded": {
+    "year": 2015,
+    "what": "元佃煮工場を改装した酒蔵の立ち上げ"
+  },
+  "summary": "香川県小豆島の醤油産業のまち「醤の郷」にある、100石ほどの小さな酒蔵の日本酒。",
+  "history": "小豆島酒造は、築70年の元佃煮工場を改装して2015年に酒蔵を立ち上げた。同社は、これによって35年ぶりに島の地酒を復活させたと説明している。",
+  "production": "活性炭ろ過とブレンドをせず、酒は搾ったままの淡い山吹色になる。2019年には、小豆島のオリーブの実の表面から採った清酒酵母を使う酒造りに成功している。",
+  "taste": "メーカーは、さぬきオリーブ酵母で造る地酒の特徴を、果実のような香りとトロピカルな酸味と紹介している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "活性炭ろ過なし、ブレンドなし"
+    },
+    {
+      "key": "yeast",
+      "value": "さぬきオリーブ酵母（小豆島のオリーブの実の表面から採取した清酒酵母）",
+      "product": "さぬきオリーブ酵母の酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "小豆島にオリーブの実のなるころ･･･"
+    },
+    {
+      "name": "小豆島にオリーブの花の咲くころ･･･"
+    },
+    {
+      "name": "MORIKUNI ミモザの香る島"
+    },
+    {
+      "name": "MORIKUNI 小豆島のお米のお酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "香川県小豆島で唯一の酒蔵｜小豆島酒造（MORIKUNI）",
+      "publisher": "小豆島酒造株式会社",
+      "url": "https://www.morikuni.jp/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "小豆島酒造の酒造りの特徴を紹介します",
+      "publisher": "小豆島酒造株式会社",
+      "url": "https://www.morikuni.jp/?mode=f3",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "spec.filtration",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "日本酒一覧",
+      "publisher": "小豆島酒造株式会社",
+      "url": "https://www.morikuni.jp/?mode=cate&csid=0&cbid=1523159",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "商品ページは年齢確認画面のため答えず、度数などは未確認。日本酒造組合中央会のページでは2018年と書かれているが、公式の説明（2015年に立ち上げ）を採用し年の意味を限定した。サイトはEUC-JPでWebFetchでは文字化けするためcurlで読んだ。",
+  "updated": "2026-12-17"
+}

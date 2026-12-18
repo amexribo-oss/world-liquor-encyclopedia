@@ -1,0 +1,136 @@
+{
+  "id": "edradour",
+  "name": "エドラダワー",
+  "nameEn": "Edradour",
+  "kana": "えどらだわー えどらどあー",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド・パースシャー、ピトロッホリー",
+  "maker": "Edradour Distillery",
+  "founded": {
+    "year": 1825,
+    "what": "地元農家の協同組合による創業"
+  },
+  "abv": {
+    "value": "46%",
+    "product": "Edradour Caledonia 12 Year Old"
+  },
+  "summary": "スコットランド・パースシャーのピトロッホリーにある小規模な蒸溜所のシングルモルト・スコッチ・ウイスキー。",
+  "history": "公式サイトによると、1825年に地元農家の協同組合として始まった。その後、ニューヨークのマフィアによる所有や大企業による所有の時期を経て、スコットランドの手に戻ったと同サイトは説明している。",
+  "production": "鋳鉄製の開放式マッシュタンで仕込み、オレゴンパイン製の発酵槽2基で発酵させる。銅製の蒸留器2基で蒸留し、エドラダワー川の水で冷やす銅のワームタブで蒸気を液に戻す。ピートの強い Ballechin も同じ蒸溜所でつくっている。",
+  "taste": "メーカーは、オロロソ・シェリー樽で熟成した Caledonia 12年について、レーズンやイチジクとはちみつの香り、クリスマスケーキ、ローストアーモンド、ほのかなオレンジとスパイスの味わいと紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製の蒸留器2基、ワームタブ"
+    },
+    {
+      "key": "fermentation",
+      "value": "オレゴンパイン製の発酵槽2基"
+    },
+    {
+      "key": "cask",
+      "value": "オロロソ・シェリー樽",
+      "product": "Edradour Caledonia 12 Year Old"
+    },
+    {
+      "key": "cask",
+      "value": "主にバーボン樽、一部オロロソ・シェリー樽",
+      "product": "Ballechin 10 Year Old"
+    },
+    {
+      "key": "peat",
+      "value": "50ppm以上の麦芽",
+      "product": "Ballechin 10 Year Old"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却ろ過なし、着色なし",
+      "product": "Edradour Caledonia 12 Year Old"
+    }
+  ],
+  "products": [
+    {
+      "name": "Edradour 10 Year Old Distillery Edition（200 Years Edition）",
+      "abv": "46%",
+      "age": "10年",
+      "cask": "オロロソ・シェリー樽100%"
+    },
+    {
+      "name": "Edradour Caledonia 12 Year Old",
+      "abv": "46%",
+      "age": "12年",
+      "cask": "オロロソ・シェリー樽",
+      "note": "メーカーは少量生産のボトリングと説明している"
+    },
+    {
+      "name": "Ballechin 10 Year Old",
+      "abv": "46%",
+      "age": "10年",
+      "cask": "主にバーボン樽、一部オロロソ・シェリー樽",
+      "note": "ピートの強いシングルモルト"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Edradour_Distillery_-_geograph.org.uk_-_3153357.jpg/960px-Edradour_Distillery_-_geograph.org.uk_-_3153357.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Edradour_Distillery_-_geograph.org.uk_-_3153357.jpg",
+    "author": "Jo Turner",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "caption": "エドラダワー蒸留所"
+  },
+  "sources": [
+    {
+      "title": "Discover",
+      "publisher": "Edradour Distillery",
+      "url": "https://www.edradour.com/explore",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "summary",
+        "spec.still",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Caledonia 12 Year Old",
+      "publisher": "Edradour Distillery",
+      "url": "https://www.edradour.com/caledonia-12-year-old",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Edradour 10 Year Old Distillery Edition",
+      "publisher": "Edradour Distillery",
+      "url": "https://edradour.com/edradour-10-year-old-distillery-edition",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Ballechin 10 Year Old",
+      "publisher": "Edradour Distillery",
+      "url": "https://www.edradour.com/ballechin-10-year-old",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "products",
+        "spec.cask",
+        "spec.peat"
+      ]
+    }
+  ],
+  "note": "画像は依頼により未調査。所有交代の年は読んだページに無く owners なし。10年は200 Years Editionの表記があり、現行の定番かどうかはページから断定できない。",
+  "updated": "2026-12-17"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "don-q",
+  "name": "ドンQ",
+  "nameEn": "Don Q",
+  "kana": "どんきゅー どんQ",
+  "type": "rum",
+  "country": "pr",
+  "area": "プエルトリコ・ポンセ",
+  "maker": "Destilería Serrallés, Inc.",
+  "founded": {
+    "year": 1865,
+    "what": "フアン・セラジェスがアシエンダ・メルセディータで最初の樽のラムを造った年（メーカーの説明）"
+  },
+  "summary": "プエルトリコのポンセで、セラジェス家のデスティレリア・セラジェスが造るラム。",
+  "history": "メーカーによると、1865年にドン・フアン・セラジェスがポンセのアシエンダ・メルセディータで最初の樽のラムを造ったのが始まりで、セラジェス家が6世代にわたって受け継いでいる。名前はドン・キホーテの物語に由来する。",
+  "production": "商品によって熟成が異なり、公式サイトでは「Cristal」はアメリカンホワイトオーク樽で1年半から5年、「Reserva 7」は同じくアメリカンホワイトオーク樽で7年以上熟成させるとされる。「Gran Reserva XO」は9〜12年熟成のラムにソレラ方式のラムをブレンドする。",
+  "taste": "メーカーは「Gran Reserva XO」について、熟成したオーク、やわらかなキャラメル、ドライフルーツを思わせる味わいだと紹介している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "アメリカンホワイトオーク樽",
+      "product": "Don Q Cristal"
+    },
+    {
+      "key": "age",
+      "value": "1年半〜5年",
+      "product": "Don Q Cristal"
+    },
+    {
+      "key": "age",
+      "value": "7年以上",
+      "product": "Don Q Reserva 7"
+    },
+    {
+      "key": "age",
+      "value": "9〜12年熟成のラムと、最長50年のソレラのラムのブレンド",
+      "product": "Don Q Gran Reserva XO"
+    }
+  ],
+  "products": [
+    {
+      "name": "Don Q Cristal",
+      "age": "1年半〜5年",
+      "cask": "アメリカンホワイトオーク樽"
+    },
+    {
+      "name": "Don Q Gold"
+    },
+    {
+      "name": "Don Q Reserva 7",
+      "age": "7年以上",
+      "cask": "アメリカンホワイトオーク樽"
+    },
+    {
+      "name": "Don Q Gran Reserva XO",
+      "age": "9〜12年とソレラのラムのブレンド"
+    },
+    {
+      "name": "Don Q Oak Barrel Spiced"
+    },
+    {
+      "name": "Don Q 151°"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Legacy",
+      "publisher": "Don Q",
+      "url": "https://donq.com/our-legacy",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Don Q Rum",
+      "publisher": "Don Q",
+      "url": "https://donq.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "The Collection",
+      "publisher": "Don Q",
+      "url": "https://donq.com/the-collection",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Don Q Cristal",
+      "publisher": "Don Q",
+      "url": "https://donq.com/don-q-cristal",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.age",
+        "products"
+      ]
+    },
+    {
+      "title": "Don Q Reserva 7",
+      "publisher": "Don Q",
+      "url": "https://donq.com/don-q-reserva-7",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.age",
+        "products"
+      ]
+    },
+    {
+      "title": "Don Q Gran Reserva XO",
+      "publisher": "Don Q",
+      "url": "https://donq.com/don-q-gran-reserva-xo",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "spec.age",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは生年月日式の年齢確認が重なるが本文は取得できた（入力はしていない）。度数はページ下部のブランド共通表示（21〜75.5%）しか無く、商品ごとの値が無いので abv は null。",
+  "updated": "2026-12-17"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "paul-john",
+  "name": "ポールジョン",
+  "nameEn": "Paul John",
+  "kana": "ぽーるじょん",
+  "type": "whisky",
+  "country": "in",
+  "area": "ゴア州クンコリム",
+  "maker": "John Distilleries（ジョン・ディスティラリーズ）",
+  "founded": {
+    "year": 1996,
+    "what": "製造元ジョン・ディスティラリーズの設立"
+  },
+  "abv": {
+    "value": "46%",
+    "product": "Paul John Brilliance"
+  },
+  "summary": "インド西海岸ゴア州の蒸溜所で、インド産の六条大麦からつくられるシングルモルト・ウイスキー。",
+  "history": "製造元のジョン・ディスティラリーズは1996年設立で、ポール・P・ジョンが会長を務める。シングルモルト「ポールジョン」は2012年に英国で発売された。同社には米国のサゼラックが戦略的に出資している。",
+  "production": "北インド各地から調達する六条大麦を使い、焦がしたアメリカンホワイトオークの樽で熟成させる。メーカーは、ゴアの熱帯の気候が熟成を早め、蒸発で失われる量は年に8〜10%と説明している。",
+  "taste": "メーカーはノンピートのBrillianceについて、デメララ糖や蜂蜜、ほのかなシナモンの香り、蜂蜜のようななめらかさにココアが重なる味わい、バニラの効いた余韻があると紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "インディアン・シングルモルト・ウイスキー"
+    },
+    {
+      "key": "malt",
+      "value": "インド産の六条大麦"
+    },
+    {
+      "key": "water",
+      "value": "ゴアの地下水など"
+    },
+    {
+      "key": "cask",
+      "value": "焦がしたアメリカンホワイトオークの樽"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却ろ過なし",
+      "product": "Paul John Brilliance"
+    }
+  ],
+  "products": [
+    {
+      "name": "Paul John Brilliance",
+      "abv": "46%",
+      "note": "ノンピート"
+    },
+    {
+      "name": "Paul John Bold",
+      "abv": "46%",
+      "note": "ピーテッド"
+    },
+    {
+      "name": "Paul John Nirvana",
+      "abv": "40%",
+      "note": "ノンピート"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Paul John Whisky",
+      "url": "https://pauljohnwhisky.com/our-story.php",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Our Distillery",
+      "publisher": "Paul John Whisky",
+      "url": "https://pauljohnwhisky.com/our-distillery.php",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "summary",
+        "area",
+        "spec.malt",
+        "spec.cask",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Brilliance",
+      "publisher": "Paul John Whisky",
+      "url": "https://pauljohnwhisky.com/singlemalt/brilliance",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "summary",
+        "spec.filtration",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Bold",
+      "publisher": "Paul John Whisky",
+      "url": "https://pauljohnwhisky.com/bold.php",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Nirvana",
+      "publisher": "Paul John Whisky",
+      "url": "https://pauljohnwhisky.com/nirvana.php",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "Our Story は「全商品46%以上」とする一方、Nirvana の商品ページは40%と表示。度数は商品ページを優先。Sazerac の出資は年の記載がないため owners に入れず history に記載。",
+  "updated": "2026-12-16"
+}

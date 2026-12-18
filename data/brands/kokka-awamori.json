@@ -1,0 +1,126 @@
+{
+  "id": "kokka-awamori",
+  "name": "國華",
+  "nameEn": "Kokka",
+  "kana": "こっか",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県名護市",
+  "maker": "合資会社津嘉山酒造所",
+  "founded": {
+    "year": 1924,
+    "what": "津嘉山酒造所の創業（公式サイトの表記は大正13年、歴史ページでは大正13年頃）"
+  },
+  "abv": {
+    "value": "43%",
+    "product": "國華43度"
+  },
+  "summary": "沖縄県名護市の津嘉山酒造所が造る泡盛で、赤瓦の木造の酒造所で造られています。",
+  "history": "津嘉山酒造所は大正13年頃に名護町で創業し、現在の醸造所の建物は昭和2年から4年にかけて建てられました。沖縄県酒造組合連合会の紹介によると、1982年から一時休業し、1991年に醸造を再開し、建物は2009年に国の重要文化財に指定されています。",
+  "production": "蒸したタイ米に種麹をまいて麹を造り、酒造所の蒸留機でもろみから泡盛を造ると、津嘉山酒造所は説明しています。新酒は貯蔵タンクで通常1年ほど置いてから出荷されると紹介されています。",
+  "taste": "メーカーは「國華30度」について、原酒に和水とろ過をして「まろやかを強調」したものと説明しています。",
+  "publicNote": "公式サイトの記載では、津嘉山酒造所の創業年は「大正13年」と「大正13年頃」の表現があります。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "タイ米",
+      "product": "國華"
+    },
+    {
+      "key": "still",
+      "value": "自社の蒸留機（蒸気を吹き込んで蒸留する）"
+    },
+    {
+      "key": "filtration",
+      "value": "手作業で油を取り除く、無濾過に近い粗ろ過",
+      "product": "國華43度"
+    },
+    {
+      "key": "cask",
+      "value": "推定75年を過ぎる甕に43度を貯蔵",
+      "product": "國華古酒"
+    },
+    {
+      "key": "age",
+      "value": "ステンレスタンクで1、2年貯蔵後に瓶詰め",
+      "product": "國華43度"
+    }
+  ],
+  "products": [
+    {
+      "name": "國華43度",
+      "abv": "43%",
+      "note": "原酒。ステンレスタンクで1、2年貯蔵後に瓶詰め、とメーカーは説明"
+    },
+    {
+      "name": "國華30度",
+      "abv": "30%",
+      "note": "原酒に和水・ろ過をして「まろやかを強調」、とメーカーは説明"
+    },
+    {
+      "name": "國華古酒",
+      "abv": "43%",
+      "cask": "甕",
+      "note": "3年と15年があり、甕番号ごとに個性を楽しめる、とメーカーは説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "合資会社津嘉山酒造所",
+      "publisher": "沖縄県酒造組合連合会（泡盛 酒造所紹介）",
+      "url": "https://okinawa-awamori.or.jp/distilleries/tsukayama/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "津嘉山酒造所 國華 トップページ",
+      "publisher": "合資会社津嘉山酒造所",
+      "url": "http://www.awamori-kokka.co.jp",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "founded",
+        "history",
+        "production",
+        "spec.filtration",
+        "spec.cask",
+        "spec.age",
+        "publicNote",
+        "summary"
+      ]
+    },
+    {
+      "title": "津嘉山酒造所の歴史",
+      "publisher": "合資会社津嘉山酒造所",
+      "url": "https://www.awamori-kokka.co.jp/hpgen/HPB/entries/31.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "founded",
+        "publicNote",
+        "summary"
+      ]
+    },
+    {
+      "title": "國華製造過程",
+      "publisher": "合資会社津嘉山酒造所",
+      "url": "https://www.awamori-kokka.co.jp/hpgen/HPB/entries/28.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "公式サイト内で建物の建造年が日本語（昭和3年）と英語（1924年）で食い違うため、建造年は歴史ページの「昭和2年から4年」を採用。文化財の指定は歴史ページに登録（2006年）、トップと組合ページに2009年国指定重要文化財とあり、2009年のみ記載した。公式サイトの商品ページに価格・店頭限定品（六諭、香仙）があるが載せていない。",
+  "updated": "2026-12-18"
+}

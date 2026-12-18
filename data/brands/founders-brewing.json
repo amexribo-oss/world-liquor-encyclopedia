@@ -1,0 +1,185 @@
+{
+  "id": "founders-brewing",
+  "name": "ファウンダーズ",
+  "nameEn": "Founders Brewing Co.",
+  "kana": "ふぁうんだーず ふぁうんだーず・ぶりゅーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ミシガン州グランドラピッズ",
+  "maker": "Founders Brewing Co.",
+  "founded": {
+    "year": 1997,
+    "what": "公式ページの「Born & Brewed in Michigan since 1997」による"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "All Day IPA"
+  },
+  "summary": "公式ページが「Born & Brewed in Michigan since 1997」と記す、ミシガン州グランドラピッズのブルワリー。",
+  "history": "公式ページによると、共同創業者（co-founders）の Mike Stevens と Dave Engbers が1990年代にグランドラピッズのダウンタウンで醸造所を開いた。2000年代に元トラック車庫の建物（235 Cesar E. Chavez SW）に移り、グランドオープンは2007年11月20日だった。スペインの Mahou San Miguel との提携を発表し、2023年には Avery Brewing Company と Mahou Imports との正式な統合を発表し、Mahou USA が生まれたとある。",
+  "production": "公式ページは、190,000平方フィートの Barrel House が醸造・倉庫・配送を担い、バレルエイジング（樽熟成）の大部分を収めていると説明している。KBS はバーボン樽で熟成するとされる。",
+  "taste": "メーカーは All Day IPA を、柑橘・花・トロピカルフルーツのさわやかな香りで、苦味は中程度、キレのある後味と紹介している。KBS はローストしたコーヒー、チョコレート、キャラメル、バニラの香りに、オークとバーボンのノートが加わるとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "All Day IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "42",
+      "product": "All Day IPA"
+    },
+    {
+      "key": "hops",
+      "value": "Crystal、Cascade、Amarillo、Simcoe",
+      "product": "All Day IPA"
+    },
+    {
+      "key": "malt",
+      "value": "ウィートモルト、フレークコーン、フレークオーツ、クリスタルモルト",
+      "product": "All Day IPA"
+    },
+    {
+      "key": "style",
+      "value": "バレルエイジド（公式ページの説明では「big, bold imperial stout」）",
+      "product": "KBS"
+    },
+    {
+      "key": "ibu",
+      "value": "45",
+      "product": "KBS"
+    },
+    {
+      "key": "hops",
+      "value": "Nugget、Willamette",
+      "product": "KBS"
+    },
+    {
+      "key": "malt",
+      "value": "オーツ、チョコレートモルト、ローステッドバーレー、ウィート",
+      "product": "KBS"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽（熟成期間は出典に記載なし）",
+      "product": "KBS"
+    },
+    {
+      "key": "style",
+      "value": "エール",
+      "product": "Dirty Bastard"
+    },
+    {
+      "key": "ibu",
+      "value": "50",
+      "product": "Dirty Bastard"
+    },
+    {
+      "key": "hops",
+      "value": "Nugget、Willamette",
+      "product": "Dirty Bastard"
+    },
+    {
+      "key": "malt",
+      "value": "Abbey と Crystals",
+      "product": "Dirty Bastard"
+    }
+  ],
+  "products": [
+    {
+      "name": "All Day IPA",
+      "abv": "4.7%",
+      "note": "IPA。公式ページでは Year-Round"
+    },
+    {
+      "name": "KBS",
+      "abv": "12%",
+      "cask": "バーボン樽",
+      "note": "バレルエイジドのインペリアルスタウト。公式ページでは Year-round"
+    },
+    {
+      "name": "Dirty Bastard",
+      "abv": "8.5%",
+      "note": "エール。公式ページでは Year-Round"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2023,
+      "what": "Avery Brewing Company（コロラド州ボルダー）と Mahou Imports（フロリダ州マイアミ）との正式な統合を発表し、Mahou USA が生まれた（公式ページ）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Founders",
+      "publisher": "Founders Brewing Co. 公式サイト",
+      "url": "https://foundersbrewing.com/about-founders/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary",
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "All Day IPA",
+      "publisher": "Founders Brewing Co. 公式サイト",
+      "url": "https://foundersbrewing.com/our-beer/all-day-ipa/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops",
+        "spec.malt",
+        "products"
+      ]
+    },
+    {
+      "title": "KBS",
+      "publisher": "Founders Brewing Co. 公式サイト",
+      "url": "https://foundersbrewing.com/our-beer/kbs/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops",
+        "spec.malt",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Dirty Bastard",
+      "publisher": "Founders Brewing Co. 公式サイト",
+      "url": "https://foundersbrewing.com/our-beer/dirty-bastard/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "spec.style",
+        "spec.ibu",
+        "spec.hops",
+        "spec.malt",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Founders Brewing Co. 公式サイト",
+      "url": "https://foundersbrewing.com/our-beer/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "ビール一覧ページ（our-beer/）のアクセスは確認済みだが、商品ごとの ABV・スタイルは各商品ページで確認。RateBeer などの評価、「先駆者」「業界トップ」の主張、受賞は載せていない。Mahou San Miguel との提携は年が出典に無いため年を付けていない。",
+  "updated": "2026-12-18"
+}

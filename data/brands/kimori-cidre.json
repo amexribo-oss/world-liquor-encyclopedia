@@ -1,0 +1,74 @@
+{
+  "id": "kimori-cidre",
+  "name": "kimoriシードル",
+  "nameEn": "kimori Cidre",
+  "kana": "きもりしーどる",
+  "type": "cider",
+  "country": "jp",
+  "area": "青森県弘前市",
+  "maker": "株式会社百姓堂本舗",
+  "summary": "弘前市りんご公園の中にある弘前シードル工房kimoriで造られる、サンふじを主な原料にしたシードル。",
+  "history": "運営する百姓堂本舗は、2008年に津軽一帯のりんご農家が降雹で大きな被害を受けたことなどを経て、kimoriのプロジェクトが始まったと説明している。",
+  "production": "収穫したりんごを醸造所で搾り、果汁に酵母を加えてタンクで発酵させる。メーカーは、二度の発酵でやさしい炭酸を生み出すと説明している。",
+  "taste": "メーカーは、舌触りの良い優しい炭酸が特徴だと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "りんご（サンふじを主な原料）"
+    },
+    {
+      "key": "fermentation",
+      "value": "タンクで発酵、二度の発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "kimoriシードル ドライ",
+      "note": "750mlと375ml"
+    },
+    {
+      "name": "kimoriシードル スイート",
+      "note": "750mlと375ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "弘前シードル工房kimori",
+      "publisher": "株式会社百姓堂本舗",
+      "url": "http://kimori-cidre.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "商品",
+      "publisher": "株式会社百姓堂本舗",
+      "url": "http://kimori-cidre.com/product.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "株式会社百姓堂本舗",
+      "url": "http://kimori-cidre.com/company.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式の商品ページに度数の記載がなく abv は null。通販サイトは文字化けで読めず。URL は東北観光推進機構のページのリンクで確認。",
+  "updated": "2026-12-17"
+}

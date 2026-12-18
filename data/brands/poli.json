@@ -1,0 +1,121 @@
+{
+  "id": "poli",
+  "name": "ポーリ",
+  "nameEn": "Poli",
+  "nameLocal": "Poli Distillerie",
+  "kana": "ぽーり",
+  "type": "grappa",
+  "country": "it",
+  "area": "ヴェネト州ヴィチェンツァ県スキアヴォン",
+  "maker": "Poli Distillerie",
+  "founded": {
+    "year": 1898,
+    "what": "ジョバッタ・ポーリによるスキアヴォンでの蒸留所創業"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Sarpa di Poli"
+  },
+  "summary": "ヴェネト州スキアヴォンの蒸留所ポーリが、蒸気式や湯煎式の非連続式蒸留器で造るグラッパ。",
+  "history": "メーカーの年表によれば、ジョバッタ・ポーリが1898年にスキアヴォンで蒸留所を興し、釜3つの移動式蒸留器で蒸留を始めた。1921年には息子たちが事業を継いでカステニェーロとクルタローロにも蒸留所を開き、1929年には釜3つと塔1基の蒸気式蒸留器が据えられた。",
+  "production": "メーカーによれば、3基の蒸留器はいずれも非連続式で、加熱方式は蒸気、伝統的な湯煎、真空の湯煎と異なる。古い銅の蒸気式蒸留器は12の釜と3本の蒸留塔からなり、釜ごとに進み方が違うため蒸気を個別に割り振る。",
+  "taste": "メーカーは「Sarpa di Poli」について、刈りたての草のような青い香りがあり、ワインや、ゼラニウム、バラ、スミレといった赤い花の香りを持つ力強いグラッパと紹介している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "非連続式（蒸気、伝統的な湯煎、真空の湯煎の3方式）"
+    },
+    {
+      "key": "still",
+      "value": "12の釜と3本の蒸留塔からなる銅の蒸気式蒸留器（Ancient Steam Alembic）"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロー、カベルネ",
+      "product": "Sarpa di Poli"
+    },
+    {
+      "key": "cask",
+      "value": "オークのバリック",
+      "product": "Sarpa Oro di Poli"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sarpa di Poli",
+      "abv": "40%",
+      "note": "メルローとカベルネのグラッパ"
+    },
+    {
+      "name": "PO' di Poli Morbida",
+      "abv": "40%",
+      "note": "モスカートのグラッパ。湯煎式蒸留"
+    },
+    {
+      "name": "Sarpa Oro di Poli",
+      "abv": "40%",
+      "cask": "オークのバリック"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The milestones of Poli Distillerie",
+      "publisher": "Poli Distillerie",
+      "url": "https://www.poligrappa.com/eng/tappe-poli-distillerie/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "The ancient steam Alembic",
+      "publisher": "Poli Distillerie",
+      "url": "https://www.poligrappa.com/eng/production/the-still.php",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "summary",
+        "spec.distillation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Sarpa di Poli",
+      "publisher": "Poli Distillerie",
+      "url": "https://www.poligrappa.com/eng/grappas/sarpa",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "PO' di Poli Morbida",
+      "publisher": "Poli Distillerie",
+      "url": "https://www.poligrappa.com/eng/grappas/po-di-poli-morbida",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Sarpa Oro di Poli",
+      "publisher": "Poli Distillerie",
+      "url": "https://www.poligrappa.com/eng/grappas/sarpa-barrique",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業者名は公式年表の GioBatta Poli に従った。Sarpa Oro の樽の記述は貯蔵庫のバリック（225L、オーク）。",
+  "updated": "2026-12-16"
+}

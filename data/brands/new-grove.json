@@ -1,0 +1,136 @@
+{
+  "id": "new-grove",
+  "name": "ニュー・グローヴ",
+  "nameEn": "New Grove",
+  "kana": "にゅーぐろーゔ にゅーぐろーぶ",
+  "type": "rum",
+  "country": "mu",
+  "area": "パンプルムース県ボー・プラン",
+  "maker": "Grays Inc Ltd",
+  "founded": {
+    "year": 2003,
+    "what": "Grays Inc Ltd による New Grove ブランドの立ち上げ"
+  },
+  "abv": {
+    "value": "42%",
+    "product": "New Grove Authenticity 5 Years Old"
+  },
+  "summary": "モーリシャスのボー・プランにある New Grove 蒸留所のラムのブランド。",
+  "history": "ブランドの沿革によれば、Harel Frères グループが1932年に Mauritius OK Distillery の一部を取得し、1969年に完全に取得した会社が現在の Grays Inc Ltd（New Grove 蒸留所）である。Grays Inc Ltd は2003年に New Grove ブランドと熟成庫をつくった。",
+  "production": "メーカーは、畑からグラスまで自ら手がけると説明している。熟成は商品によって異なり、Beau Plan はバーボン樽とコニャック樽で3年、Authenticity 10 Years Old は新しいフレンチオーク樽とコニャック樽で最低10年寝かせる。",
+  "taste": "メーカーは Beau Plan について、果実とバニラ、木、キャラメルの香味に、みずみずしくわずかにスモーキーな味が続くと紹介している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "バーボン樽、コニャック樽",
+      "product": "New Grove Beau Plan"
+    },
+    {
+      "key": "age",
+      "value": "3年",
+      "product": "New Grove Beau Plan"
+    },
+    {
+      "key": "age",
+      "value": "最低5年",
+      "product": "New Grove Authenticity 5 Years Old"
+    },
+    {
+      "key": "cask",
+      "value": "新しいフレンチオーク樽、コニャック樽",
+      "product": "New Grove Authenticity 5 Years Old"
+    },
+    {
+      "key": "owner",
+      "value": "Grays Inc Ltd"
+    }
+  ],
+  "products": [
+    {
+      "name": "New Grove Bon Espoir",
+      "abv": "40%"
+    },
+    {
+      "name": "New Grove Beau Plan",
+      "abv": "40%",
+      "age": "3年",
+      "cask": "バーボン樽、コニャック樽"
+    },
+    {
+      "name": "New Grove Authenticity 5 Years Old",
+      "abv": "42%",
+      "age": "最低5年",
+      "cask": "新しいフレンチオーク樽、コニャック樽"
+    },
+    {
+      "name": "New Grove Authenticity 10 Years Old",
+      "abv": "42%",
+      "age": "最低10年"
+    },
+    {
+      "name": "New Grove Islay Whisky Cask Finish",
+      "abv": "46%",
+      "cask": "リムーザンオーク樽で7年の後、アイラのピーテッド・シングルモルトの樽で1年後熟"
+    },
+    {
+      "name": "New Grove Emotion 1969",
+      "abv": "47%",
+      "note": "1969年から2008年までのヴィンテージのブレンド"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1932,
+      "what": "Harel Frères が Mauritius OK Distillery（のちの Grays Inc Ltd）の一部を取得"
+    },
+    {
+      "year": 1969,
+      "what": "Harel Frères が同社を完全に取得"
+    }
+  ],
+  "sources": [
+    {
+      "title": "New Grove Rum",
+      "publisher": "New Grove（Grays Inc Ltd）",
+      "url": "https://www.newgrove.mu/en/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "owners",
+        "area",
+        "maker",
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Collections",
+      "publisher": "New Grove（Grays Inc Ltd）",
+      "url": "https://www.newgrove.mu/en/collections/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "New Grove Rum（Grays のブランドページ）",
+      "publisher": "Grays Inc Ltd",
+      "url": "https://grays.mu/?p=7881",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "production"
+      ]
+    }
+  ],
+  "note": "沿革の1932年・1969年の文は公式ページ上で表記が乱れている（WebFetch の読み取り）。",
+  "updated": "2026-12-17"
+}

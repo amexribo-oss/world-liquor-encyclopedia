@@ -1,0 +1,124 @@
+{
+  "id": "stone-brewing",
+  "name": "ストーン・ブリューイング",
+  "nameEn": "Stone Brewing",
+  "kana": "すとーんぶりゅーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "カリフォルニア州サンディエゴ郡",
+  "maker": "Stone Brewing",
+  "founded": {
+    "year": 1996,
+    "what": "Greg Koch と Steve Wagner による創業（カリフォルニア州サンマルコス）"
+  },
+  "abv": {
+    "value": "6.9%",
+    "product": "Stone IPA"
+  },
+  "summary": "カリフォルニア州サンディエゴ郡で1996年に創業し、IPAなど苦味の強いビールで知られるクラフトブルワリー。",
+  "history": "公式サイトの沿革によると、1996年にグレッグ・コッホとスティーブ・ワグナーがサンマルコスで創業し、同年7月26日に醸造所として営業を始めた。Stone IPA は1997年の1周年に登場し、2005年には醸造所をエスコンディードへ移した。",
+  "production": "公式サイトによると、Stone IPA は西海岸スタイルのIPAとして、柑橘・トロピカル・松のようなホップの風味を引き出すように造られたと説明されている。ホップにはマグナム、チヌーク、センテニアルなどが挙げられている。",
+  "taste": "公式サイトは Stone IPA について、澄んだ金色で、レモンの皮や松のホップの香りがあり、甘みはほとんど感じず、苦味が長く続くと紹介している。",
+  "publicNote": "創業地はサンマルコス、2005年にエスコンディードへ移転。現在のフッターの所在地表示はサンディエゴ。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "India Pale Ale（西海岸スタイル）",
+      "product": "Stone IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "71",
+      "product": "Stone IPA"
+    },
+    {
+      "key": "hops",
+      "value": "Magnum、Chinook、Centennial、Azacca、Calypso、Ella、Vic Secret",
+      "product": "Stone IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Stone IPA",
+      "abv": "6.9%",
+      "note": "1997年の1周年に初めて醸造されたと公式サイトに記載"
+    },
+    {
+      "name": "Arrogant Bastard Ale",
+      "abv": "7.2%",
+      "note": "1997年11月発売と公式サイトに記載"
+    },
+    {
+      "name": "Stone Buenaveza Lager",
+      "abv": "4.7%"
+    },
+    {
+      "name": "Stone Delicious IPA",
+      "abv": "7.7%"
+    },
+    {
+      "name": "Stone Hazy IPA",
+      "abv": "6.7%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Stone Brewing",
+      "url": "https://www.stonebrewing.com/about/history",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Stone IPA",
+      "publisher": "Stone Brewing",
+      "url": "https://www.stonebrewing.com/beer/year-round-releases/stone-ipa",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops",
+        "products"
+      ]
+    },
+    {
+      "title": "Arrogant Bastard Ale",
+      "publisher": "Stone Brewing",
+      "url": "https://www.stonebrewing.com/beer/arrogant-bastard-ale",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Stone Brewing（トップページ）",
+      "publisher": "Stone Brewing",
+      "url": "https://www.stonebrewing.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Stone Brewing",
+      "url": "https://www.stonebrewing.com/about",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページとも読めた（年齢確認の表示はあるが本文は取得できた）。所有者の変更は公式の沿革に記載が無いため owners は無し。サンマルコスでの創業地、エスコンディード移転（2005年）、現在の所在はフッターのサンディエゴの住所。",
+  "updated": "2026-12-18"
+}

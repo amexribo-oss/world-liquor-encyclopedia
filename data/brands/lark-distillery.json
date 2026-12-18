@@ -1,0 +1,110 @@
+{
+  "id": "lark-distillery",
+  "name": "ラーク",
+  "nameEn": "Lark",
+  "kana": "らーく",
+  "type": "whisky",
+  "country": "au",
+  "area": "タスマニア州ポントヴィル",
+  "maker": "LARK Distillery",
+  "founded": {
+    "year": 1992,
+    "what": "ラーク家がシングルモルトのスピリッツを造った年"
+  },
+  "abv": {
+    "value": "43%",
+    "product": "Classic Cask"
+  },
+  "summary": "タスマニアのウイスキー造りを、ビル・ラークと妻リンが家から始めた蒸留所。",
+  "history": "公式サイトによると、ビル・ラークは1989年、義父と出かけた釣りの旅をきっかけにタスマニアでのモルトウイスキー造りを考えた。夫妻は蒸留に関する法律の改正に動き、1992年にシングルモルトのスピリッツを造り、1998年にシングルモルトウイスキーの市販を始めた。",
+  "production": "メーカーによると、オーストラリア産の大麦をピートで燻し、もろみまで自社で仕込む。ピートはタスマニア高地にある自社の泥炭地から採り、1800Lの初留器と500Lの再留器で蒸留する。",
+  "taste": "メーカーはTasmanian Peatedを繊細なスモーキーさのある一本、Cask Strengthをドライフルーツとバタースコッチにタスマニア高地のピートの甘さが重なる味わいと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "オーストラリア産大麦をピートで燻す"
+    },
+    {
+      "key": "peat",
+      "value": "タスマニア高地の自社泥炭地のミズゴケ由来のピート"
+    },
+    {
+      "key": "still",
+      "value": "初留器1800L、再留器500L"
+    },
+    {
+      "key": "cask",
+      "value": "ポート樽と小樽",
+      "product": "Cask Strength 58%"
+    },
+    {
+      "key": "cask",
+      "value": "チノット（柑橘）でシーズニングした樽で後熟",
+      "product": "Chinotto Citrus Cask"
+    }
+  ],
+  "products": [
+    {
+      "name": "Classic Cask",
+      "abv": "43%"
+    },
+    {
+      "name": "Tasmanian Peated",
+      "abv": "46%"
+    },
+    {
+      "name": "Chinotto Citrus Cask",
+      "abv": "44%",
+      "cask": "チノットでシーズニングした樽で後熟"
+    },
+    {
+      "name": "Cask Strength 58%",
+      "abv": "58%",
+      "cask": "ポート樽、小樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our history",
+      "publisher": "LARK Distillery",
+      "url": "https://larkdistillery.com/pages/our-history",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "LARK Distillery",
+      "url": "https://www.larkdistillery.com/pages/about",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "production",
+        "area",
+        "maker",
+        "spec.malt",
+        "spec.peat",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Classic Collection",
+      "publisher": "LARK Distillery",
+      "url": "https://larkdistillery.com/pages/classic-collection",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "updated": "2026-12-17"
+}

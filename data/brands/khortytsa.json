@@ -1,0 +1,131 @@
+{
+  "id": "khortytsa",
+  "name": "ホルティツァ",
+  "nameEn": "Khortytsa",
+  "kana": "ほるてぃつぁ",
+  "type": "vodka",
+  "country": "ua",
+  "maker": "Khortytsa Distillery",
+  "founded": {
+    "year": 1998,
+    "what": "ブランドの発売年（公式サイトのトップは「Launched in 1998」と記載。歴史ページには同年にエフゲニー・チェルニャクがウクライナで流通会社を設立したとある）"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Khortytsa Platinum"
+  },
+  "summary": "ウクライナのウォッカで、Platinum、De Luxe、Premium などを揃え、公式サイトは小麦を中心とした穀物とアルテジアン水、7段階のろ過を説明している。",
+  "history": "公式サイトの歴史ページによると、1998年にエフゲニー・チェルニャクがウクライナで流通会社を設立し、2003年12月に新しいホルティツァ蒸留所の工場で最初の瓶が造られた。2011年には米国に代表事務所を開き、米国で販売を始めたという。",
+  "production": "公式サイトのトップは、パン用の穀物（小麦にライ麦と大麦を加えたもの）だけから造り、シュンガイトを含む地元のフィルター、石英砂、カバとハンノキの木炭を使った7段階のろ過を行うと説明している。De Luxe の商品ページは、銅製ポットスチルと連続式蒸留機で蒸留すると説明している。",
+  "taste": "Premium について、メーカーは特別ななめらかさの味わい、すっきり洗練された香り、さわやかで涼しい後味と紹介している。De Luxe は、シルキーな味わいと穏やかな後味と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "小麦にライ麦と大麦を加えたパン用の穀物のみ（公式トップの説明）"
+    },
+    {
+      "key": "filtration",
+      "value": "7段階。シュンガイトを含む地元のフィルター、石英砂、カバとハンノキの木炭"
+    },
+    {
+      "key": "still",
+      "value": "銅製ポットスチルと連続式蒸留機",
+      "product": "Khortytsa De Luxe"
+    },
+    {
+      "key": "filtration",
+      "value": "製造の一段階で銀による追加のろ過",
+      "product": "Khortytsa Premium"
+    },
+    {
+      "key": "water",
+      "value": "精製したアルテジアン水",
+      "product": "Khortytsa Premium"
+    }
+  ],
+  "products": [
+    {
+      "name": "Khortytsa Platinum",
+      "abv": "40%",
+      "note": "アルテジアン水と小麦由来のグレーンアルコール、オートミールの浸出液を使うと説明"
+    },
+    {
+      "name": "Khortytsa De Luxe",
+      "abv": "40%",
+      "note": "小麦ベース。銅製ポットスチルと連続式蒸留機で蒸留"
+    },
+    {
+      "name": "Khortytsa Premium",
+      "abv": "40%",
+      "note": "アルテジアン水と小麦由来のグレーンアルコール。製造の一段階で銀による追加のろ過"
+    },
+    {
+      "name": "Khortytsa White&Gold",
+      "note": "ミントとメントールを加えたウォッカと公式サイトが紹介（度数は確認していない）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Khortytsa 公式サイト（英語）トップページ",
+      "publisher": "Khortytsa",
+      "url": "https://en.khortytsa.com",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "production",
+        "summary",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "History（Khortytsa 公式サイト）",
+      "publisher": "Khortytsa",
+      "url": "https://en.khortytsa.com/history",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "Khortytsa Platinum（Khortytsa 公式サイト）",
+      "publisher": "Khortytsa",
+      "url": "https://en.khortytsa.com/products/platinum",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "products",
+        "summary"
+      ]
+    },
+    {
+      "title": "Khortytsa De Luxe（Khortytsa 公式サイト）",
+      "publisher": "Khortytsa",
+      "url": "https://en.khortytsa.com/products/de-luxe",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "summary",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Khortytsa Premium（Khortytsa 公式サイト）",
+      "publisher": "Khortytsa",
+      "url": "https://en.khortytsa.com/products/premium",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.filtration",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（5ページ）。トップの販売数・ランキングの記述と歴史ページの受賞・順位の記述は載せていない。フッターの著作権表示 GSH Trademarks Limited は所有者の根拠にしないため owners なし。蒸留所の所在地は公式ページに記載がないため area は null。年齢確認ページ（21歳以上）は答えず、本文は取得できた。maker は歴史ページの『Khortytsa Distillery』の呼称。",
+  "updated": "2026-12-18"
+}

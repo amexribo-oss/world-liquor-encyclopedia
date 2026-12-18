@@ -1,0 +1,124 @@
+{
+  "id": "yamanomori",
+  "name": "山乃守",
+  "nameEn": "Yamanomori",
+  "kana": "やまのもり",
+  "type": "shochu",
+  "country": "jp",
+  "area": "長崎県壱岐市郷ノ浦町",
+  "maker": "有限会社 山の守酒造場",
+  "summary": "長崎県壱岐市の山の守酒造場が造る麦焼酎で、一次仕込みと二次仕込みをどちらも甕で行う「壱岐焼酎」です。",
+  "history": "山の守酒造場は、日本酒造組合中央会の蔵情報で明治32年に創業したとされる壱岐の蔵です。壱岐は麦焼酎の発祥の地として知られ、1995年に「壱岐焼酎」が地理的表示の産地指定を受けたと公式サイトは紹介しています。",
+  "production": "公式サイトによると、山乃守は壱岐産の米麹（3分の1）と大麦（3分の2）を原料に、一次・二次仕込みとも甕で行い、単式蒸留機で常圧蒸留した後、タンクまたは甕で貯蔵します。",
+  "taste": "メーカーは、山乃守の特長を麦の香りと、米麹に由来する自然な甘みと説明しています。",
+  "publicNote": "公式サイトの紹介ページでは、創業年が「明治32年（1889年）」と書かれています（明治32年は西暦1899年です）。年の表記が一致しないため、創業の年は載せていません。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "壱岐産の大麦3分の2、米麹3分の1",
+      "product": "山乃守"
+    },
+    {
+      "key": "koji",
+      "value": "米麹",
+      "product": "山乃守"
+    },
+    {
+      "key": "fermentation",
+      "value": "一次仕込み・二次仕込みとも甕で行う",
+      "product": "山乃守"
+    },
+    {
+      "key": "still",
+      "value": "単式蒸留機",
+      "product": "山乃守"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "山乃守"
+    },
+    {
+      "key": "appellation",
+      "value": "壱岐焼酎（地理的表示）",
+      "product": "山乃守"
+    }
+  ],
+  "products": [
+    {
+      "name": "山乃守",
+      "note": "1,800ml・900ml・720ml・600ml・300mlの容量がある"
+    },
+    {
+      "name": "一洲"
+    },
+    {
+      "name": "岳の辻"
+    },
+    {
+      "name": "守政"
+    }
+  ],
+  "sources": [
+    {
+      "title": "焼酎作りへのこだわり",
+      "publisher": "有限会社 山の守酒造場",
+      "url": "https://mugishochu-yamanomori.com/quality/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "spec.mashbill",
+        "spec.distillation",
+        "spec.still",
+        "spec.fermentation",
+        "spec.appellation",
+        "spec.koji",
+        "spec.ingredients",
+        "summary"
+      ]
+    },
+    {
+      "title": "山の守酒造場について",
+      "publisher": "有限会社 山の守酒造場",
+      "url": "https://mugishochu-yamanomori.com/about/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "publicNote",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "有限会社 山の守酒造場",
+      "url": "https://mugishochu-yamanomori.com/company/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "有限会社 山の守酒造場",
+      "url": "https://mugishochu-yamanomori.com/item/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "日本酒蔵 長崎 有限会社山の守酒造場",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/nagasaki/yamanomori-shuzoujou/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトは WebFetch で読めた（要約形式）。about ページ本文は「明治32年（1889年）」と表記（明治32年=1899年で食い違い）、kumiai は設立年1899年・本文「明治32年に創業」。founded は年の食い違いのため null。度数は商品ページが読めず記載なし（abv null）。受賞歴・「最も古い」「唯一」は載せていない。商品名は商品一覧のリストのみ。",
+  "updated": "2026-12-18"
+}

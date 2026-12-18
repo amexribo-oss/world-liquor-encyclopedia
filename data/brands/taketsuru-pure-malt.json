@@ -1,0 +1,85 @@
+{
+  "id": "taketsuru-pure-malt",
+  "name": "竹鶴ピュアモルト",
+  "nameEn": "Taketsuru Pure Malt",
+  "kana": "たけつる ぴゅあもると にっか",
+  "type": "whisky",
+  "country": "jp",
+  "area": "余市蒸溜所・宮城峡蒸溜所のモルト原酒を使用",
+  "maker": "ニッカウヰスキー",
+  "founded": {
+    "year": 2000,
+    "what": "「竹鶴12年ピュアモルト」の発売"
+  },
+  "abv": {
+    "value": "43%",
+    "product": "竹鶴ピュアモルト"
+  },
+  "summary": "竹鶴政孝の名を冠し、余市蒸溜所と宮城峡蒸溜所のモルト原酒をブレンドするニッカのピュアモルトウイスキー。",
+  "history": "ニッカの年表では、2000年に「竹鶴12年ピュアモルト」が発売されている。同じ年表は、1984年発売の「ピュアモルト」（特級）を別の商品として載せている。",
+  "production": "メーカーは、シェリー樽で熟成した余市モルトと宮城峡モルト、リメード樽で熟成した宮城峡モルトをキーモルトとして、二つの蒸溜所のモルト原酒をブレンドすると説明している。",
+  "taste": "メーカーは、りんごや杏のような果実香にトーストやバニラを思わせる樽香が続き、フルーティーさとピートのコク、ビターチョコのような甘くほろ苦い余韻があると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピュアモルトウイスキー（余市と宮城峡のモルト原酒のブレンド）"
+    },
+    {
+      "key": "cask",
+      "value": "キーモルトはシェリー樽熟成の余市モルトと宮城峡モルト、リメード樽熟成の宮城峡モルト",
+      "product": "竹鶴ピュアモルト"
+    },
+    {
+      "key": "classification",
+      "value": "日本洋酒酒造組合のジャパニーズウイスキーの表示基準に合致",
+      "product": "竹鶴ピュアモルト"
+    }
+  ],
+  "products": [
+    {
+      "name": "竹鶴ピュアモルト",
+      "abv": "43%",
+      "note": "700ml。数量限定"
+    }
+  ],
+  "sources": [
+    {
+      "title": "竹鶴ピュアモルト（ブランドサイト）",
+      "publisher": "ニッカウヰスキー株式会社",
+      "url": "https://www.nikka.com/brands/taketsuru/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "竹鶴ピュアモルト（商品情報）",
+      "publisher": "アサヒビール株式会社",
+      "url": "https://www.asahibeer.co.jp/products/whisky_brandy/nikkamaltwhisky/taketsuru/taketsuru.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "products",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "ニッカの歴史",
+      "publisher": "ニッカウヰスキー株式会社",
+      "url": "https://www.nikka.com/story/history/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "既存の余市・宮城峡（シングルモルト）とは別ブランド。アサヒの商品ページは Shift_JIS 系で、curl で読んで文字コードを直して確認。",
+  "updated": "2026-12-17"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "bodega-colome",
+  "name": "ボデガ・コロメ",
+  "nameEn": "Bodega Colomé",
+  "kana": "ぼでが ころめ bodega colome",
+  "type": "wine",
+  "country": "ar",
+  "area": "サルタ州 カルチャキ渓谷（モリノス）",
+  "maker": "Bodega Colomé",
+  "founded": {
+    "year": 1831,
+    "what": "公式ページがワイン生産の起点として示す年"
+  },
+  "summary": "アルゼンチン北部サルタ州の高地、カルチャキ渓谷で、標高の異なる複数の畑のワインを造るワイナリー。",
+  "history": "公式ページは1831年を生産の起点として示している。1998年にドナルド・ヘスが南米でワイン産地を探し始め、標高2,600mのエル・アレナル畑を見つけ、その2年後に標高2,300mのコロメ畑を加えた。2001年にドナルドとウルスラのヘス夫妻がワイナリーを取得し、現在は第2世代が運営している。",
+  "production": "公式ページによれば、畑は標高1,700m（カファヤテのラ・ブラバ）から3,111m（アルトゥラ・マキシマ）まで4か所にあり、除草剤は使わず生物由来の肥料に頼っている。ワインの紹介ページには、木樽はほとんど使わず、赤ワインは熟成させるが新樽で行うことはまれだと書かれている。",
+  "taste": "メーカーは、各畑の風土に由来するブドウ本来の特徴的な味わいを保つと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "サルタ州のカルチャキ渓谷（Valles Calchaquíes）"
+    },
+    {
+      "key": "grapes",
+      "value": "マルベック（35ha・標高2,600m）",
+      "product": "エル・アレナル畑"
+    },
+    {
+      "key": "grapes",
+      "value": "マルベック、ピノ・ノワール、メルロー、シラー、トロンテス、ソーヴィニヨン・ブラン、シャルドネ（30ha・標高3,111m）",
+      "product": "アルトゥラ・マキシマ畑"
+    },
+    {
+      "key": "cask",
+      "value": "木樽はほとんど使わず、赤ワインの熟成でも新樽はまれ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Altura Máxima Malbec",
+      "note": "標高3,111mのアルトゥラ・マキシマ畑のワイン"
+    },
+    {
+      "name": "Colomé Estate Malbec"
+    },
+    {
+      "name": "Colomé El Arenal Malbec",
+      "note": "エル・アレナル畑のマルベック"
+    },
+    {
+      "name": "Colomé Torrontés"
+    },
+    {
+      "name": "Colomé Auténtico Malbec"
+    },
+    {
+      "name": "Lote Especial Malbec (La Brava)"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2001,
+      "what": "ドナルド・ヘスとウルスラ・ヘスがワイナリーを取得したと公式ページが説明している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bodega Colomé（トップページ）",
+      "publisher": "Bodega Colomé",
+      "url": "https://www.bodegacolome.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Quiénes somos",
+      "publisher": "Bodega Colomé",
+      "url": "https://bodegacolome.com/quienes-somos/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "owners"
+      ]
+    },
+    {
+      "title": "Vinos",
+      "publisher": "Bodega Colomé",
+      "url": "https://bodegacolome.com/vinos/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Viñedos",
+      "publisher": "Bodega Colomé",
+      "url": "https://bodegacolome.com/vinedos/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "ABVはどのページにも無く null。公式ページ内で『180年以上』『ほぼ200年』など年数表現が揺れるため、年は1831のみ採用。トップページは畑の標高を2,300〜3,111mとするが、畑ページにはラ・ブラバ1,700mもあり食い違うため、標高の範囲はproductionで畑ページの数値（1,700〜3,111m）のみ使い、summaryは数値を避けた。『最も古い』『最も高い』等の最上級表現は載せていない。年齢確認は無し。PDFパンフレットは読めず未使用。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "angostura-rum",
+  "name": "アンゴスチュラ ラム",
+  "nameEn": "Angostura Rum",
+  "kana": "あんごすちゅららむ あんごすとぅららむ あんごすとら",
+  "type": "rum",
+  "country": "tt",
+  "area": "トリニダード・トバゴ（ラベンティル）",
+  "maker": "Angostura Limited",
+  "summary": "ビターズで知られるトリニダード・トバゴのアンゴスチュラ社が造るラム。",
+  "history": "アンゴスチュラ社は、同社の物語を1824年のヨハン・シーゲルト博士によるアロマティック・ビターズの考案から始まるものとしている。同社はラムについて、75年以上造ってきたと説明している。",
+  "production": "メーカーによれば、発酵、蒸留、熟成、ブレンドから瓶詰めまでを手がける。5年物はバーボンのオーク樽で最低5年、Founders Reserve 1824 は焦がしたオーク樽で熟成する。",
+  "taste": "メーカーは Grand Reserve 1919 について、甘いバニラのトップノートに、リンゴ、トフィー、トーストしたオークの気配があると紹介している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "バーボンのオーク樽",
+      "product": "Angostura 5-Year-Old"
+    },
+    {
+      "key": "age",
+      "value": "最低5年",
+      "product": "Angostura 5-Year-Old"
+    },
+    {
+      "key": "age",
+      "value": "15年以上",
+      "product": "Angostura 15 Year Old"
+    },
+    {
+      "key": "cask",
+      "value": "焦がしたオーク樽",
+      "product": "Angostura Founders Reserve 1824"
+    },
+    {
+      "key": "filtration",
+      "value": "活性炭で2回ろ過",
+      "product": "Angostura 3-year-old"
+    }
+  ],
+  "products": [
+    {
+      "name": "Angostura 3-year-old",
+      "age": "3年まで",
+      "cask": "オーク樽",
+      "note": "活性炭で2回ろ過"
+    },
+    {
+      "name": "Angostura 5-Year-Old",
+      "age": "最低5年",
+      "cask": "バーボンのオーク樽"
+    },
+    {
+      "name": "Angostura 7-Year-Old",
+      "note": "ライト、ミディアム、ヘビーのラムのブレンド"
+    },
+    {
+      "name": "Angostura 15 Year Old",
+      "age": "15年以上"
+    },
+    {
+      "name": "Angostura Founders Reserve 1824",
+      "cask": "焦がしたオーク樽"
+    },
+    {
+      "name": "Angostura Grand Reserve 1919",
+      "note": "トリニダード・トバゴの熟成ラムのブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Angostura",
+      "url": "https://angostura.com/our-business/our-story/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Premium Rums",
+      "publisher": "Angostura",
+      "url": "https://angostura.com/brands/rums/premium-rums/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "products",
+        "spec.cask",
+        "spec.age",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "ANGOSTURA GRAND RESERVE 1919",
+      "publisher": "Angostura",
+      "url": "https://angostura.com/brands/rums/premium-rums/angostura-1919-2/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式の商品ページに度数の表示が見当たらず abv は null。1824年はビターズの話なので founded は null。",
+  "updated": "2026-12-17"
+}

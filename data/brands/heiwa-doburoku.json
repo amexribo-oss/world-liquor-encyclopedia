@@ -1,0 +1,81 @@
+{
+  "id": "heiwa-doburoku",
+  "name": "平和どぶろく",
+  "nameEn": "Heiwa Doburoku",
+  "kana": "へいわどぶろく",
+  "type": "doburoku",
+  "country": "jp",
+  "area": "東京都中央区日本橋兜町・大阪府大阪市（醸造所併設の店舗）",
+  "maker": "平和酒造株式会社",
+  "founded": {
+    "year": 2022,
+    "what": "「平和どぶろく兜町醸造所」の開設"
+  },
+  "summary": "和歌山県海南市の平和酒造が、東京と大阪の店舗併設の醸造所で造って提供するどぶろく。",
+  "history": "1928年創業の平和酒造は、2022年に東京・日本橋兜町に「平和どぶろく兜町醸造所」を開設し（6月17日開業）、2024年には大阪・難波の大阪高島屋内に「平和どぶろく難波醸造所」を開設した。",
+  "production": "同社は、日本酒が発酵後に搾って仕上げるのに対し、どぶろく造りではその搾りを行わないと説明している。醸造所で少量の仕込みを繰り返してできたてを出しており、定番のほかに黒豆、ホップ、小豆、フルーツなどを副原料に使う商品もある。",
+  "taste": "メーカーは、兜町の定番「プレーン」を、米の甘みとキリッとした酸味が調和したどぶろくと紹介している。",
+  "publicNote": "公式サイトで確認できたのは、醸造所併設の店舗で提供するどぶろくの説明で、アルコール度数は載っていない。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "搾りを行わない"
+    }
+  ],
+  "products": [
+    {
+      "name": "プレーン",
+      "note": "定番のどぶろく"
+    },
+    {
+      "name": "クラフトどぶろく",
+      "note": "黒豆、ホップ、小豆、フルーツなどを副原料に使う限定品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社情報｜平和酒造",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/about-us/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "平和どぶろく兜町醸造所｜平和酒造",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/experience/heiwa-doburoku-kabutocho/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "area",
+        "summary",
+        "spec.filtration",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "平和どぶろく難波醸造所｜平和酒造",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/experience/heiwa-doburoku-namba/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "area",
+        "summary",
+        "products",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式ページに度数・原材料表示がなく abv は null。",
+  "updated": "2026-12-16"
+}

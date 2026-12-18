@@ -1,0 +1,115 @@
+{
+  "id": "helios-whisky",
+  "name": "ヘリオスのウイスキー（許田・KURA・暦）",
+  "nameEn": "Helios Whisky (Kyoda / KURA The WHISKY / Reki)",
+  "kana": "へりおす きょだ くら れき",
+  "type": "whisky",
+  "country": "jp",
+  "area": "沖縄県名護市",
+  "maker": "ヘリオス酒造株式会社",
+  "founded": {
+    "year": 1963,
+    "what": "ヘリオス酒造（当時は太陽醸造）がウイスキーの製造を開始"
+  },
+  "abv": {
+    "value": "46%",
+    "product": "許田 Sherry Cask Finish"
+  },
+  "summary": "沖縄県名護市許田に本社を置くヘリオス酒造のウイスキー。",
+  "history": "ヘリオス酒造は1961年に太陽醸造として設立されてラムの製造で創業し、1963年にウイスキーの製造を始めた。1969年に現社名となり、1972年に本社・工場を現在地の名護市字許田に移した。",
+  "production": "「許田 Sherry Cask Finish」はノンピートのモルトを原料に、糖化、発酵、蒸留、熟成を許田蒸留所で行い、オロロソシェリー樽で後熟する。一方、「KURA The WHISKY Sherry Cask Finish」と「暦」は、スコットランドの原酒と自社の原酒などをブレンドした商品である。",
+  "taste": "メーカーは、「KURA The WHISKY Sherry Cask Finish」について、アプリコットのような熟した果実を思わせるアロマと、ヴァニラやチョコレートを感じる豊かな味わいが特徴と紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ノンピートのモルト",
+      "product": "許田 Sherry Cask Finish"
+    },
+    {
+      "key": "cask",
+      "value": "オロロソシェリー樽で後熟",
+      "product": "許田 Sherry Cask Finish"
+    },
+    {
+      "key": "filtration",
+      "value": "ノンチルフィルタード、ノンカラード",
+      "product": "許田 Sherry Cask Finish"
+    },
+    {
+      "key": "cask",
+      "value": "ラムの貯蔵に使用したアメリカンオーク樽",
+      "product": "KURA The WHISKY Rum Cask Finish"
+    },
+    {
+      "key": "age",
+      "value": "グレーンウイスキーを自社で3年追熟",
+      "product": "暦 ブレンデッドウイスキー"
+    }
+  ],
+  "products": [
+    {
+      "name": "Single Malt Japanese Whisky 許田 Sherry Cask Finish",
+      "abv": "46%",
+      "cask": "後熟にオロロソシェリー樽"
+    },
+    {
+      "name": "KURA The WHISKY Sherry Cask Finish",
+      "abv": "40%",
+      "cask": "後熟にオロロソシェリー樽",
+      "note": "スコットランドの原酒と自社蒸留の原酒をブレンド"
+    },
+    {
+      "name": "KURA The WHISKY Rum Cask Finish",
+      "abv": "40%",
+      "cask": "ラムの貯蔵に使用したアメリカンオーク樽"
+    },
+    {
+      "name": "暦（れき）ブレンデッドウイスキー",
+      "abv": "40%",
+      "note": "自社製造のモルト、スコットランド産モルト、自社で3年追熟したグレーンをブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "商品一覧（ウイスキー）",
+      "publisher": "ヘリオス酒造株式会社",
+      "url": "https://www.helios-syuzo.co.jp/products",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.cask",
+        "spec.filtration",
+        "spec.age",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "会社情報・受賞歴（沿革）",
+      "publisher": "ヘリオス酒造株式会社",
+      "url": "https://www.helios-syuzo.co.jp/company/history",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "ヘリオス酒造株式会社",
+      "url": "https://www.helios-syuzo.co.jp/company",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    }
+  ],
+  "note": "3ブランドをまとめて1銘柄にした（awamori-kura の「くら」は泡盛で別）。メーカーの「日本最南端」、受賞歴は採用していない。",
+  "updated": "2026-12-17",
+  "publicNote": "「KURA The WHISKY Sherry Cask Finish」と「暦」は、スコットランドの原酒を含む。"
+}

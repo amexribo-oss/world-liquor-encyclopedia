@@ -1,0 +1,80 @@
+{
+  "id": "kizakura-kyoto-mugishu",
+  "name": "黄桜 京都麦酒（黄桜のクラフトビール）",
+  "nameEn": "Kizakura Kyoto Beer (Kizakura Craft Beer)",
+  "kana": "きざくら きょうとむぎしゅ くらふとびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "京都府京都市伏見区",
+  "maker": "黄桜株式会社",
+  "founded": {
+    "year": 1995,
+    "what": "黄桜が地ビール事業に参入し、「京都麦酒」を発売（6月）"
+  },
+  "summary": "京都・伏見の黄桜が造るビール。1995年に地ビール事業に参入して「京都麦酒」を発売し、現在は「京都麦酒」シリーズのほか、ラッキーキャットなどを展開している。",
+  "history": "黄桜の会社概要は、1995年に地ビール事業に参入し、直営店「カッパカントリー」を開業したと記している。ビール専用サイトも、同年6月に「京都麦酒」を発売したと紹介している。",
+  "production": "ビール専用サイトによると、通常のろ過で取り除かれる酵母を残すため、あえて適度なにごりを残す緩やかなろ過を行う（「にごりは旨味」）。仕込みには、伏見の良質な水を生かしていると説明している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "緩やかなろ過で酵母を残し、適度なにごりを残す"
+    }
+  ],
+  "products": [
+    {
+      "name": "京都麦酒 ケルシュ"
+    },
+    {
+      "name": "京都麦酒 ペールエール"
+    },
+    {
+      "name": "京都麦酒 ブラウンエール"
+    },
+    {
+      "name": "京都麦酒 京都IPA"
+    },
+    {
+      "name": "ラッキーキャット"
+    }
+  ],
+  "sources": [
+    {
+      "title": "黄桜のクラフトビール（トップ・商品紹介）",
+      "publisher": "黄桜株式会社",
+      "url": "https://kizakurabeer.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "products",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "黄桜のビールとは",
+      "publisher": "黄桜株式会社",
+      "url": "https://kizakurabeer.com/beer.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "黄桜株式会社",
+      "url": "https://kizakura.co.jp/company/profile.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "maker",
+        "area",
+        "history",
+        "founded"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約経由で読んだ。ABV・麦芽・ホップは出典に無いので null/省略。area は本社所在地（醸造所の住所は出典に無い）。'京都初・全国7番目' は順位表現なので不採用。製品一覧のスタイル名は商品名の表記のみ。",
+  "updated": "2026-12-19"
+}

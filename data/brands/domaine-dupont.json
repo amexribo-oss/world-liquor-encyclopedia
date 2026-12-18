@@ -1,0 +1,122 @@
+{
+  "id": "domaine-dupont",
+  "name": "ドメーヌ・デュポン",
+  "nameEn": "Domaine Dupont",
+  "nameLocal": "Famille Dupont",
+  "kana": "どめーぬ でゅぽん",
+  "type": "brandy",
+  "country": "fr",
+  "area": "ノルマンディー地方、ペイ・ドージュ（Victot-Pontfol）",
+  "maker": "Famille Dupont",
+  "founded": {
+    "year": 1887,
+    "what": "ジュール・デュポンがラ・ヴィガヌリの農場経営者（fermier）となった年（公式サイトは1887年からシードルとカルヴァドスを造っていると説明）"
+  },
+  "summary": "ノルマンディーのペイ・ドージュ地方でデュポン家が営むドメーヌ。シードル、カルヴァドス（ペイ・ドージュ）、ポモーを造っており、果樹園は30ヘクタールある。",
+  "history": "公式サイトによれば、一家は3世紀以上前からペイ・ドージュに暮らし、1887年にジュール・デュポンがラ・ヴィガヌリの農場経営者となってシードルとカルヴァドスを造った。1980年にエティエンヌ・デュポンが引き継いでシードルとカルヴァドスに軸足を移し、2002年にはジェローム・デュポンが妹のアンヌ＝パミーとともに経営を担った。",
+  "production": "公式サイトによれば、ペイ・ドージュのカルヴァドスはアランビックで二回蒸留し、ペイ・ドージュの呼称で認められているのはこの二回蒸留だという。一回目は28〜30%vol.で、二回目は中心部だけを60〜80%vol.で取り、樽は若い樽を約3か月使ったあと古い樽でさらに熟成させる。",
+  "taste": "公式サイトは、カルヴァドスの定番品を、若いうちはフルーティーで生き生きとし、熟成が進むと柔らかく、木やバニラの印象が出ると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Calvados AOC Pays d'Auge"
+    },
+    {
+      "key": "distillation",
+      "value": "二回蒸留（一回目28〜30%vol.、二回目は中心部のみ60〜80%vol.）"
+    },
+    {
+      "key": "still",
+      "value": "アランビック（商品一覧ではシャラント式と記載）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽。若い樽は約3か月使い、その後は古い樽で熟成"
+    },
+    {
+      "key": "age",
+      "value": "商品により2年から40年超（商品一覧の記載）"
+    },
+    {
+      "key": "fermentation",
+      "value": "蒸留前のシードルは約2か月かけて発酵し、約6か月、細かい澱の上で熟成させる"
+    }
+  ],
+  "products": [
+    {
+      "name": "Calvados Pays d'Auge Original",
+      "age": "2年",
+      "cask": "古い樽",
+      "note": "公式サイトはフルーティーで若いと説明"
+    },
+    {
+      "name": "Calvados Pays d'Auge Réserve"
+    },
+    {
+      "name": "Calvados Pays d'Auge XO"
+    },
+    {
+      "name": "Pommeau",
+      "note": "カルヴァドスをタンニンの多い搾り用リンゴの果汁と合わせたもの"
+    },
+    {
+      "name": "Cidre Bouché",
+      "note": "有機、ペイ・ドージュの伝統的製法"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Famille Dupont（トップページ）",
+      "publisher": "Famille Dupont",
+      "url": "https://www.calvados-dupont.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Histoire de la famille Dupont",
+      "publisher": "Famille Dupont",
+      "url": "https://www.calvados-dupont.com/fr/domaine-famille-dupont.htm",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Élaboration du calvados",
+      "publisher": "Famille Dupont",
+      "url": "https://www.calvados-dupont.com/fr/elaboration-calvados.htm",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.distillation",
+        "spec.still",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Cidres et calvados（商品一覧）",
+      "publisher": "Famille Dupont",
+      "url": "https://www.calvados-dupont.com/fr/cidres-calvados.htm",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "summary",
+        "spec.appellation",
+        "spec.age",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "商品の度数はどのページにも無く null。ヴィンテージ品（1988など）・カスクフィニッシュ品は載せていない。トップページは住所を Victot-en-Auge と表示、沿革ページは Victot-Pontfol と表示。年齢確認なし。",
+  "updated": "2026-12-18"
+}

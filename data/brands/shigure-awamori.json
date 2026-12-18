@@ -1,0 +1,124 @@
+{
+  "id": "shigure-awamori",
+  "name": "時雨",
+  "nameEn": "Shigure",
+  "kana": "しぐれ しきなしゅぞう",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県那覇市首里赤田町",
+  "maker": "有限会社識名酒造",
+  "founded": {
+    "year": 1918,
+    "what": "識名酒造の創業"
+  },
+  "abv": {
+    "value": "30%",
+    "product": "時雨 30度"
+  },
+  "summary": "那覇市首里赤田町の識名酒造が造る泡盛。",
+  "history": "識名酒造は1918年（大正7年）、首里の城下の赤田町で創業した。蔵の沿革には、戦火で泡盛が失われたなかで、焼け残った壺の戦前の古酒を振る舞った話が記されている。",
+  "production": "蔵の説明では、蒸した米に黒麹菌をつけて約2日で米麹にし、水と酵母を加えて約2週間発酵させてから、単式蒸留機で蒸留する。原酒はタンクや甕で熟成させる。",
+  "taste": "メーカーは、43度の「時雨」を深みのある味と香り、「時雨 熟成7年古酒」を甘い香りとまろやかな甘みのある泡盛と紹介している。",
+  "specs": [
+    {
+      "key": "koji",
+      "value": "黒麹菌"
+    },
+    {
+      "key": "fermentation",
+      "value": "約2週間"
+    },
+    {
+      "key": "still",
+      "value": "単式蒸留機"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "時雨 熟成7年古酒"
+    },
+    {
+      "key": "age",
+      "value": "7年以上",
+      "product": "時雨 熟成7年古酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "時雨 30度",
+      "abv": "30%"
+    },
+    {
+      "name": "時雨 43度",
+      "abv": "43%"
+    },
+    {
+      "name": "時雨 熟成7年古酒",
+      "abv": "42%",
+      "age": "7年以上",
+      "note": "常圧蒸留"
+    },
+    {
+      "name": "歓（よろこび）",
+      "abv": "25%"
+    },
+    {
+      "name": "壺",
+      "abv": "43%",
+      "cask": "壺"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "有限会社識名酒造",
+      "url": "https://www.shikinashuzo.com/about/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "こだわり・泡盛ができるまで",
+      "publisher": "有限会社識名酒造",
+      "url": "https://www.shikinashuzo.com/policy/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.koji",
+        "spec.fermentation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "有限会社識名酒造",
+      "url": "https://www.shikinashuzo.com/item/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.distillation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "有限会社識名酒造",
+      "publisher": "沖縄県酒造組合",
+      "url": "https://okinawa-awamori.or.jp/distilleries/shikina/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "founded",
+        "maker"
+      ]
+    }
+  ],
+  "note": "組合ページに、識名酒造を装う偽サイト・フィッシングメールへの注意書きあり。出典は組合ページに載っている shikinashuzo.com のみ。",
+  "updated": "2026-12-16"
+}

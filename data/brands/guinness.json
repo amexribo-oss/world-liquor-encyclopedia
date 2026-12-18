@@ -1,0 +1,133 @@
+{
+  "id": "guinness",
+  "name": "ギネス",
+  "nameEn": "Guinness",
+  "kana": "ぎねす",
+  "type": "beer",
+  "country": "ie",
+  "area": "ダブリン（セント・ジェームズ・ゲート醸造所）",
+  "maker": "ギネス（ディアジオ）",
+  "founded": {
+    "year": 1759,
+    "what": "アーサー・ギネスがダブリンのセント・ジェームズ・ゲート醸造所を9,000年契約で借りた年"
+  },
+  "abv": {
+    "value": "4.2%",
+    "product": "ギネス ドラフト（英国向け公式サイト掲載値）"
+  },
+  "summary": "1759年にアイルランド・ダブリンのセント・ジェームズ・ゲート醸造所で始まった、世界的に知られるスタウトのブランド。",
+  "history": "1759年12月31日、アーサー・ギネスがダブリンのセント・ジェームズ・ゲートにあった使われていない醸造所を9,000年の契約で借りたのが始まり。1770年代にはポーターの醸造を始めた。ギネス ドラフトは、契約から200年を記念して1959年に初めて造られた。",
+  "production": "ギネス ドラフトは水、麦芽、大麦、焙煎した大麦、ホップ、酵母を原料とし、窒素を使って仕上げる。ギネスは1959年に世界で初めて窒素を使ったビールを発売したとしている。",
+  "taste": "メーカーはギネス ドラフトについて、苦み・甘み・焙煎香がなめらかに調和した、バランスのよい味わいだと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/St._James%27s_Gate.JPG/960px-St._James%27s_Gate.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:St._James%27s_Gate.JPG",
+    "author": "DubhEire",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "caption": "ギネス醸造所の入り口、セント・ジェームズ・ゲート"
+  },
+  "sources": [
+    {
+      "title": "Guinness",
+      "publisher": "Diageo",
+      "url": "https://www.diageo.com/en/our-brands/brand-explorer/guinness",
+      "accessed": "2026-12-14",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "The Story of Guinness",
+      "publisher": "Guinness Storehouse",
+      "url": "https://www.guinness-storehouse.com/en/discover/story-of-guinness",
+      "accessed": "2026-12-14",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Guinness Draught",
+      "publisher": "Guinness",
+      "url": "https://www.guinness.com/en-gb/beers/guinness-draught",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "history",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.ingredients",
+        "products"
+      ]
+    },
+    {
+      "title": "Guinness Original",
+      "publisher": "Guinness（Diageo）",
+      "url": "https://www.guinness.com/en-gb/beers/guinness-original",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Guinness Foreign Extra Stout",
+      "publisher": "Guinness（Diageo）",
+      "url": "https://www.guinness.com/en-gb/beers/guinness-foreign-extra-stout",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Guinness West Indies Porter",
+      "publisher": "Guinness（Diageo）",
+      "url": "https://www.guinness.com/en-gb/beers/guinness-west-indies-porter",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "度数は英国向け公式サイトの値。販売国によって異なる可能性がある。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アイリッシュ・スタウト",
+      "product": "Guinness Draught"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、大麦、ロースト大麦、ホップ、酵母、窒素",
+      "product": "Guinness Draught"
+    }
+  ],
+  "products": [
+    {
+      "name": "Guinness Draught（ギネス ドラフト）",
+      "abv": "4.2%"
+    },
+    {
+      "name": "Guinness Original（エクストラ・スタウト）",
+      "abv": "4.2%",
+      "note": "1821年に初めて醸造されたスーペリア・ポーターがもと"
+    },
+    {
+      "name": "Guinness Foreign Extra Stout",
+      "abv": "7.5%",
+      "note": "もとはウェスト・インディア・ポーターと呼ばれた"
+    },
+    {
+      "name": "Guinness West Indies Porter",
+      "abv": "6%",
+      "note": "1801年の醸造日誌の記載にもとづくポーター"
+    }
+  ],
+  "updated": "2026-12-16"
+}

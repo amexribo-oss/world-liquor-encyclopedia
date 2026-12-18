@@ -1,0 +1,85 @@
+{
+  "id": "san-matias",
+  "name": "サン・マティアス",
+  "nameEn": "San Matías",
+  "kana": "さんまてぃあす",
+  "type": "tequila",
+  "country": "mx",
+  "area": "ハリスコ州ロス・アルトス（オホ・デ・アグア）",
+  "maker": "Casa San Matías",
+  "founded": {
+    "year": 1886,
+    "what": "公式サイトが歴史の始まりとする年"
+  },
+  "summary": "ハリスコ州のテキーラメーカー Casa San Matías が手がける、Gran Reserva や Tahona などのテキーラ。",
+  "history": "公式サイトは歴史の始まりを1886年とし、ドン・デルフィノ・ゴンサレスがテキーラづくりに取り組んだとしている。後に蒸留所はロス・アルトスのオホ・デ・アグアへ移ったという。",
+  "production": "メーカーの説明では、San Matías Tahona はアガベを1886年からの同社のタオナ（石臼）で砕き、木桶で発酵させて、銅製のポットスチルで蒸留する。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "100%アガベ",
+      "product": "San Matías Tahona"
+    },
+    {
+      "key": "fermentation",
+      "value": "木桶",
+      "product": "San Matías Tahona"
+    },
+    {
+      "key": "still",
+      "value": "銅製ポットスチル",
+      "product": "San Matías Tahona"
+    }
+  ],
+  "products": [
+    {
+      "name": "San Matías Gran Reserva",
+      "age": "3年",
+      "note": "エクストラ・アネホ。一覧ページの度数表示は38%または40%"
+    },
+    {
+      "name": "San Matías Tahona Blanco",
+      "note": "100%アガベ"
+    },
+    {
+      "name": "San Matías Tahona Reposado",
+      "age": "3か月",
+      "note": "100%アガベ"
+    },
+    {
+      "name": "San Matías Tahona Añejo",
+      "age": "12か月",
+      "note": "100%アガベ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Casa San Matías",
+      "url": "https://www.sanmatias.com/eu/history",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Casa San Matías",
+      "url": "https://sanmatias.com/eu/en/products/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.classification",
+        "spec.fermentation",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "公式の年表は一部の年が画像のみ（移転の年など）のため年を書いていない。度数は一覧ページの並びだけでは商品との対応が取りきれず abv は null。NOM は読んだページに無い。",
+  "updated": "2026-12-17"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "dogfish-head",
+  "name": "ドッグフィッシュ・ヘッド",
+  "nameEn": "Dogfish Head",
+  "kana": "どっぐふぃっしゅ へっど dogfish head",
+  "type": "beer",
+  "country": "us",
+  "area": "デラウェア州ミルトン",
+  "maker": "Dogfish Head Craft Brewery & Dogfish Head Distilling Co.",
+  "founded": {
+    "year": 1995,
+    "what": "デラウェア州レホボスビーチで「Dogfish Head Brewings & Eats」を開き、ドッグフィッシュ・ヘッドが始まった年（公式ページは6月と記載）"
+  },
+  "summary": "米国デラウェア州のブルーパブから始まり、ビールに加えて蒸溜酒も手がける、ミルトンの醸造所・蒸溜所。",
+  "history": "公式ページによると、1995年6月にデラウェア州レホボスビーチで共同創業者のサム＆マライア・カラジョーネ（Sam & Mariah Calagione）がブルーパブを開いたのが始まり。2002年にはスチール製のタンクを改造したポットスチル「フランケンスティル」で蒸溜酒づくりを始め、のちに蒸溜の事業をミルトンのキャンパスへ広げた。",
+  "production": "公式ページは、型破りな材料に挑む姿勢を掲げ、自社を「off-centered ales for off-centered people」と表現している。ミルトンの施設には醸造所と蒸溜所があり、テイスティングルームには研究開発用の醸造設備で造る限定のビールが並び、蒸溜酒は「本物の料理用の食材から」造ると説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "スチール製のタンクを改造したポットスチル「フランケンスティル（Frankenstill）」（2002年、蒸溜酒づくり用）"
+    },
+    {
+      "key": "ingredients",
+      "value": "蒸溜酒は「本物の料理用の食材（real culinary ingredients）」から造ると公式ページが説明"
+    },
+    {
+      "key": "owner",
+      "value": "ボストン・ビール・カンパニー（2019年5月に合併）"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2019,
+      "what": "会社が2019年5月にボストン・ビール・カンパニーと合併したと公式ページが説明している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Company",
+      "publisher": "Dogfish Head",
+      "url": "https://dogfish.com/company",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "production",
+        "owners",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Dogfish Head",
+      "url": "https://www.dogfish.com/company/about-us",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "owners",
+        "spec.still",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Milton Brewery",
+      "publisher": "Dogfish Head",
+      "url": "https://www.dogfish.com/visit/milton-brewery",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Spirits",
+      "publisher": "Dogfish Head",
+      "url": "https://www.dogfish.com/drink/spirits",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式ページに個別のビール名・ABVが載っておらず（/drink/beer はカテゴリ説明のみ）、products は空・abv は null。ミルトンへ醸造所を移した年は公式ページに記載なし（蒸溜部門の拡大のみ）。『最初のブルーパブ』『最小の商業醸造所』という公式の表現は載せていない。",
+  "updated": "2026-12-18"
+}

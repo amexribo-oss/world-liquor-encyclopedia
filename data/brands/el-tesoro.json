@@ -1,0 +1,126 @@
+{
+  "id": "el-tesoro",
+  "name": "エル・テソロ",
+  "nameEn": "El Tesoro",
+  "kana": "えるてそろ",
+  "type": "tequila",
+  "country": "mx",
+  "area": "ハリスコ州の高地",
+  "maker": "ラ・アルテニャ蒸留所（La Alteña、ブランドはSuntory Global Spirits）",
+  "abv": {
+    "value": "40%",
+    "product": "El Tesoro De Don Felipe 100%アガベテキーラ（公式サイト共通のページ下部表示）"
+  },
+  "summary": "ハリスコ州高地のラ・アルテニャ蒸留所で、火山岩の石臼タオナを使って造られるテキーラ。",
+  "history": "公式サイトは、フェリペ・J・カマレナを創業者として紹介している。カマレナ家のジェニー・カマレナは建築を学んで設計の仕事をした後、2015年にラ・アルテニャ蒸留所へ戻り、同蒸留所で4人目のマスターディスティラーとされる。",
+  "production": "公式サイトによると、ブルーウェーバー種のアガベをオルノ（窯）で48時間蒸して丸一日冷まし、2トンの火山岩のタオナで砕く。果汁と繊維を一緒に開放式の木桶で天然酵母により発酵させ、小型の銅製ポットスチルで2回蒸留して、加水しなくてよい度数に仕上げる。",
+  "taste": "メーカーはブランコについて、新鮮なアガベにはちみつとグリーンオリーブを思わせる香りがあり、味は甘みとアガベに白こしょうと青い風味が重なると紹介している。",
+  "specs": [
+    {
+      "key": "agave",
+      "value": "ブルーウェーバー"
+    },
+    {
+      "key": "cooking",
+      "value": "オルノ（窯）で48時間、低温で蒸す"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放式の木桶、天然酵母、繊維ごと発酵"
+    },
+    {
+      "key": "distillation",
+      "value": "小型の銅製ポットスチルで2回"
+    }
+  ],
+  "products": [
+    {
+      "name": "El Tesoro Blanco",
+      "note": "熟成なし。蒸留後すぐに瓶詰め"
+    },
+    {
+      "name": "El Tesoro Reposado",
+      "age": "9〜11か月",
+      "cask": "バーボンに使ったアメリカンオーク樽"
+    },
+    {
+      "name": "El Tesoro Añejo",
+      "age": "2〜3年",
+      "cask": "バーボンに使ったアメリカンオーク樽"
+    },
+    {
+      "name": "El Tesoro Extra Añejo",
+      "age": "4〜5年",
+      "cask": "バーボンに使ったアメリカンオーク樽"
+    },
+    {
+      "name": "El Tesoro Paradiso",
+      "age": "5年",
+      "cask": "コニャックに使ったフレンチオーク樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "El Tesoro（トップページ）",
+      "publisher": "Suntory Global Spirits",
+      "url": "https://www.eltesorotequila.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Suntory Global Spirits",
+      "url": "https://www.eltesorotequila.com/our-process",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "production",
+        "spec.agave",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Suntory Global Spirits",
+      "url": "https://www.eltesorotequila.com/about-us",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "El Tesoro Blanco",
+      "publisher": "Suntory Global Spirits",
+      "url": "https://www.eltesorotequila.com/tequilas/el-tesoro-blanco",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "El Tesoro Reposado",
+      "publisher": "Suntory Global Spirits",
+      "url": "https://www.eltesorotequila.com/tequilas/el-tesoro-reposado",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "eltesorotequila.com は Difford's の蒸留所ページの Website 欄で確認。創業年は Suntory 系の別資料で1988年と1990年が混在するため null。",
+  "updated": "2026-12-17"
+}

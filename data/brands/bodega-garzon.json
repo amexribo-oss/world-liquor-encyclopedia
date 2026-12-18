@@ -1,0 +1,119 @@
+{
+  "id": "bodega-garzon",
+  "name": "ボデガ・ガルソン",
+  "nameEn": "Bodega Garzón",
+  "kana": "ぼでがかるそん ぼでががるそん がるそん",
+  "type": "wine",
+  "country": "uy",
+  "area": "ガルソン",
+  "maker": "ボデガ・ガルソン（Bodega Garzón）",
+  "abv": {
+    "value": "14.5%",
+    "product": "Tannat Single Vineyard 2016"
+  },
+  "summary": "アレハンドロ・ブルゲローニ夫妻がウルグアイのガルソンに築いたワイナリーで、タナなどのワインを造る。",
+  "history": "公式サイトによると、アレハンドロ・ブルゲローニと妻ベッティーナがガルソンの土地を見いだし、家族の夢としてワイナリーを築いた。丘陵に建つ醸造所は、北米以外で初めてLEED認証を受けた持続可能なワイナリーだとしている。",
+  "production": "ぶどう畑は大西洋から18km、標高160mにあり、風化した花崗岩質の水はけのよい土壌に1000以上の区画を持つ。醸造所は段状の設計で重力を使ってワインを造り、単一畑のタナは80ヘクトリットルのコンクリート槽で発酵させ、フランス産オークの樽で12〜18か月熟成させる。",
+  "taste": "ワイナリーは、タナの単一畑を深い紫色で、長く生き生きとした余韻をもつワインと紹介している。",
+  "sources": [
+    {
+      "title": "Bodega",
+      "publisher": "Bodega Garzón",
+      "url": "https://www.bodegagarzon.com/es/bodega/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "maker",
+        "area",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Viñedos",
+      "publisher": "Bodega Garzón",
+      "url": "https://www.bodegagarzon.com/es/vinedos/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Tannat Single Vineyard 2016（商品ページ）",
+      "publisher": "Bodega Garzón",
+      "url": "https://www.bodegagarzon.com/es/vino/single-vineyard-tannat/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "summary",
+        "spec.grapes",
+        "spec.fermentation",
+        "products"
+      ]
+    },
+    {
+      "title": "Bodega Garzón（トップページ）",
+      "publisher": "Bodega Garzón",
+      "url": "https://www.bodegagarzon.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Tannat 2024 (Single Vineyard)",
+      "publisher": "Bodega Garzón",
+      "url": "https://bodegagarzon.com/es/vino/tannat-2024-2/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.cask",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトに設立年・ぶどう畑の面積・植樹年の記載が無く founded は null。所在県（マルドナド）は TripAdvisor へのリンクURLにしか出てこないため area は町名『ガルソン』のみ。商品ページは2016年ヴィンテージで品切れ表示。Commons の検索が混雑エラーで画像は見つけられなかった。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "タナ100%",
+      "product": "Tannat Single Vineyard"
+    },
+    {
+      "key": "fermentation",
+      "value": "80ヘクトリットルのコンクリートタンクで発酵",
+      "product": "Tannat Single Vineyard"
+    },
+    {
+      "key": "cask",
+      "value": "焼き付けをしていないフランス産オークの樽（25・50ヘクトリットル）で12〜18か月",
+      "product": "Tannat Single Vineyard 2024"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tannat Single Vineyard 2024",
+      "abv": "14%",
+      "cask": "フランス産オーク樽で12〜18か月",
+      "note": "タナ100%"
+    },
+    {
+      "name": "Tannat Single Vineyard 2016",
+      "abv": "14.5%",
+      "note": "タナ100%（売り切れ）"
+    },
+    {
+      "name": "Albariño（アルバリーニョ）"
+    },
+    {
+      "name": "Petit Clos Cabernet Franc（プティ・クロ カベルネ・フラン）"
+    },
+    {
+      "name": "Marselan（マルスラン）"
+    }
+  ],
+  "updated": "2026-12-16"
+}

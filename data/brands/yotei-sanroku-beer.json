@@ -1,0 +1,91 @@
+{
+  "id": "yotei-sanroku-beer",
+  "name": "羊蹄山麓ビール",
+  "nameEn": "Yotei Beers",
+  "kana": "ようていさんろくびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "北海道虻田郡ニセコ町",
+  "maker": "ルピシア（LUPICIA）",
+  "abv": {
+    "value": "5.5%",
+    "product": "Niseko Ale"
+  },
+  "summary": "北海道ニセコ町で造られる、ルピシアのビール。公式サイトにはスタウト、IPA、ピルスナーのスタイルの商品が並ぶ。",
+  "history": "公式サイトによると、ルピシアは2020年に拠点を東京からニセコへ移した。醸造所の設立年は書かれていない。",
+  "production": "公式サイトの連絡先欄には、ニセコ町字羊蹄の所在地が載っている。缶入りの商品は2026年4月1日に登場したと案内している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Imperial Stout",
+      "product": "Niseko Stout"
+    },
+    {
+      "key": "ibu",
+      "value": "32.0",
+      "product": "Niseko Stout"
+    },
+    {
+      "key": "style",
+      "value": "American Pale Ale",
+      "product": "Niseko Ale"
+    },
+    {
+      "key": "style",
+      "value": "Pilsner",
+      "product": "Niseko Pilsner"
+    }
+  ],
+  "products": [
+    {
+      "name": "Niseko Stout（ニセコスタウト）",
+      "abv": "8.0%",
+      "note": "Imperial Stout。公式サイトのニュース欄で冬限定と紹介されている"
+    },
+    {
+      "name": "Nisecoise（ニセコワーズ）",
+      "abv": "6.5%",
+      "note": "Hazy IPA"
+    },
+    {
+      "name": "Niseko Ale（ニセコ エール）",
+      "abv": "5.5%",
+      "note": "American Pale Ale"
+    },
+    {
+      "name": "Niseko Pilsner（ニセコ ピルスナー）",
+      "abv": "4.5%",
+      "note": "Pilsner"
+    }
+  ],
+  "sources": [
+    {
+      "title": "羊蹄山麓ビール 公式サイト",
+      "publisher": "ルピシア（LUPICIA）",
+      "url": "https://www.yoteibeers.com/ja/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "history",
+        "production",
+        "abv",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "ルピシア 公式サイト（トップ）",
+      "publisher": "ルピシア（LUPICIA）",
+      "url": "https://www.lupicia.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "summary"
+      ]
+    }
+  ],
+  "note": "ルピシアの商品ページ（lupicia.com/shop/e/ebeer/）は文字化けが多く使わなかった。公式の1サイトが中心なので、採用するか編集側で判断してほしい。2026年7月に北大林檎の回収告知があったと取得ツールが報告（内容は未確認）。",
+  "updated": "2026-12-18"
+}

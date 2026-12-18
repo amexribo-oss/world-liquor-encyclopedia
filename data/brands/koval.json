@@ -1,0 +1,144 @@
+{
+  "id": "koval",
+  "name": "コーヴァル",
+  "nameEn": "KOVAL",
+  "kana": "こーゔぁる こーばる",
+  "type": "whisky",
+  "country": "us",
+  "area": "イリノイ州シカゴ",
+  "maker": "KOVAL",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトが「創業」とする年（ビルネッカー夫妻による）"
+  },
+  "abv": {
+    "value": "47%",
+    "product": "KOVAL Bourbon Whiskey"
+  },
+  "summary": "シカゴのラヴェンズウッド・アベニューに蒸溜所を構え、有機栽培の穀物からウイスキーやジンを造る蒸溜所。",
+  "history": "公式サイトによると、KOVALは2008年にロバート・ビルネッカー博士とソナット・ビルネッカー・ハート博士の夫妻が創業した。ロバート博士はオーストリア出身で、祖父から蒸溜を学んだと紹介されている。",
+  "production": "公式サイトは、穀物はすべて中西部の有機農場から調達し、蒸溜は自社の施設で行うと説明している。蒸溜にはドイツのコテ社製、容量5,000リットルの銅製ポットスチルを使い、蒸溜液の中心部分だけを使う「ハートカット」を行うという。",
+  "taste": "公式サイトの試飲コメントでは、KOVAL Bourbon Whiskeyはトロピカルフルーツの酸味や微かな甘み、ペッパー、バターを思わせる香りで、味わいはミレット由来の柔らかい粉っぽさにマンゴーチャツネとバニラの風味があるとされる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "中西部の有機農場から調達した穀物"
+    },
+    {
+      "key": "mashbill",
+      "value": "有機コーン51%・有機ミレット49%",
+      "product": "KOVAL Bourbon Whiskey"
+    },
+    {
+      "key": "mashbill",
+      "value": "有機ライ麦100%",
+      "product": "KOVAL Rye Whiskey"
+    },
+    {
+      "key": "still",
+      "value": "ドイツのコテ社製カスタム銅製ポットスチル（容量5,000リットル）"
+    },
+    {
+      "key": "distillation",
+      "value": "ハートカット（蒸溜液の中心部分のみを使用）"
+    },
+    {
+      "key": "cask",
+      "value": "新樽の焦がしたアメリカンオーク（30ガロン）、シングルバレル",
+      "product": "KOVAL Bourbon Whiskey"
+    },
+    {
+      "key": "cask",
+      "value": "新樽の焦がしたアメリカンオーク（30ガロン）、シングルバレル",
+      "product": "KOVAL Rye Whiskey"
+    },
+    {
+      "key": "botanicals",
+      "value": "13種のボタニカル（ジュニパー、アンジェリカルート、コリアンダー、グレインズ・オブ・パラダイス、ローズヒップを含む）",
+      "product": "KOVAL Dry Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "KOVAL Bourbon Whiskey",
+      "abv": "47%",
+      "cask": "新樽の焦がしたアメリカンオーク（30ガロン）",
+      "note": "有機コーン51%・有機ミレット49%、シングルバレル"
+    },
+    {
+      "name": "KOVAL Rye Whiskey",
+      "abv": "40%",
+      "cask": "新樽の焦がしたアメリカンオーク（30ガロン）",
+      "note": "有機ライ麦100%、シングルバレル"
+    },
+    {
+      "name": "KOVAL Dry Gin",
+      "abv": "47%",
+      "note": "有機ライ麦のホワイトウイスキーを土台にボタニカルと再蒸溜"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "KOVAL",
+      "url": "https://www.koval-distillery.com/about-us",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.ingredients",
+        "spec.still",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "KOVAL Bourbon Whiskey - Organic Craft Spirit",
+      "publisher": "KOVAL",
+      "url": "https://www.koval-distillery.com/whiskey/bourbon",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.mashbill",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "KOVAL Rye Whiskey - 100% Organic Single Barrel",
+      "publisher": "KOVAL",
+      "url": "https://www.koval-distillery.com/whiskey/rye",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.mashbill",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "KOVAL Dry Gin",
+      "publisher": "KOVAL",
+      "url": "https://www.koval-distillery.com/gin/dry-gin",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "KOVAL (トップページ：商品一覧)",
+      "publisher": "KOVAL",
+      "url": "https://www.koval-distillery.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "トップページに「21歳以上か」を問う確認画面（はい/いいえ）が出たが回答せず、サブページ（about-us など）は本文が取得できたものだけ使った。ライ麦ウイスキーの度数80proof=40%はFAQ表記とのこと（取得ツールの要約）。",
+  "updated": "2026-12-18"
+}

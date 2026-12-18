@@ -1,0 +1,144 @@
+{
+  "id": "cantillon",
+  "name": "カンティヨン",
+  "nameEn": "Cantillon",
+  "nameLocal": "Brasserie Cantillon",
+  "kana": "かんてぃよん かんてぃよんじょうぞうしょ らんびっく ぐーず",
+  "type": "beer",
+  "country": "be",
+  "area": "ブリュッセル（アンデルレヒト）",
+  "maker": "Brasserie Cantillon",
+  "founded": {
+    "year": 1900,
+    "what": "カンティヨン醸造所の創設"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "Gueuze"
+  },
+  "summary": "ブリュッセルで、自然発酵のランビックやグーズ、果実入りのビールを造る醸造所。",
+  "history": "公式サイトは醸造所の創設を1900年としている。自然発酵のビールが流行から外れた時期、ジャン＝ピエール・ファン・ロワが友人らと1978年にブリュッセル・グーズ博物館の協会を設立し、醸造所は今も動く博物館として公開されている。",
+  "production": "グーズは熟成年の異なるランビックのブレンドで、樽ごとに約10種を味見して5〜6種を選び、瓶詰め後に平均1年ほど寝かせて瓶内二次発酵で炭酸を得る。クリークはランビックに1リットルあたり200gのチェリーを合わせる。",
+  "taste": "メーカーはグーズを、酸味があって果実味があり、木の香りと繊細なアロマ、長い余韻をもつビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "熟成年の異なるランビックのブレンド",
+      "product": "Gueuze"
+    },
+    {
+      "key": "ingredients",
+      "value": "ランビック、チェリー（1リットルあたり200g）",
+      "product": "Kriek"
+    },
+    {
+      "key": "ingredients",
+      "value": "ランビック、ラズベリー（1リットルあたり200g）",
+      "product": "Rosé de Gambrinus"
+    },
+    {
+      "key": "malt",
+      "value": "ペールエール麦芽のみ",
+      "product": "Iris"
+    },
+    {
+      "key": "hops",
+      "value": "新しいホップ50%、3年置いたホップ50%。瓶詰め2週間前にコールドホッピング",
+      "product": "Iris"
+    },
+    {
+      "key": "age",
+      "value": "樽で2年",
+      "product": "Iris"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵。瓶内で二次発酵",
+      "product": "Gueuze"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gueuze",
+      "abv": "5.5%",
+      "note": "熟成年の異なるランビックのブレンド"
+    },
+    {
+      "name": "Kriek",
+      "note": "ランビックとチェリー（1リットルあたり200g）"
+    },
+    {
+      "name": "Rosé de Gambrinus",
+      "note": "ランビックとラズベリー（1リットルあたり200g）"
+    },
+    {
+      "name": "Iris",
+      "abv": "6.5%",
+      "cask": "樽で2年",
+      "note": "ペールエール麦芽のみで小麦を使わない自然発酵ビール"
+    },
+    {
+      "name": "Vigneronne",
+      "note": "16〜18か月のランビックにヴィオニエ種のブドウを合わせる"
+    },
+    {
+      "name": "Saint Lamvinus",
+      "note": "16〜18か月のランビックにメルロ種のブドウを合わせる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Visites",
+      "publisher": "Brasserie Cantillon",
+      "url": "https://www.cantillon.be/visites",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Gueuze",
+      "publisher": "Brasserie Cantillon",
+      "url": "https://www.cantillon.be/gueuze",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Brasserie Cantillon",
+      "url": "https://www.cantillon.be/beers",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Iris",
+      "publisher": "Brasserie Cantillon",
+      "url": "https://www.cantillon.be/iris",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約経由で読んだ。",
+  "updated": "2026-12-17"
+}

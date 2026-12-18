@@ -1,0 +1,120 @@
+{
+  "id": "pasteur-street",
+  "name": "パスツール・ストリート",
+  "nameEn": "Pasteur Street Craft Beer",
+  "kana": "ぱすつーるすとりーと",
+  "type": "beer",
+  "country": "vn",
+  "area": "ホーチミン市（サイゴン）",
+  "maker": "Pasteur Street Craft Beer",
+  "founded": {
+    "year": 2015,
+    "what": "最初のビールを出した時期（公式サイトの「pouring our first beer in January 2015」の記載）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Pasteur Street Pale Ale"
+  },
+  "summary": "ベトナムのサイゴンにある Pasteur Street Craft Beer のクラフトビールで、公式サイトには14種類のビールが ABV・IBU つきで載っている。",
+  "history": "公式サイトには「2015年1月に最初のビールを出して以来」という趣旨の記述があり、各地のタップルームでビールを出していると説明している。",
+  "production": "公式サイトは、国際的なクラフトビールの醸造技術とベトナムの食材を組み合わせると説明しており、ベルギーとドイツのローストモルト、アメリカ産（一部オーストラリア・ニュージーランド産）のホップを使い、ベトナムの果物・ハーブ・スパイスを加えるという。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ベルギーとドイツのローストモルト"
+    },
+    {
+      "key": "hops",
+      "value": "アメリカ産（一部オーストラリア・ニュージーランド産）"
+    },
+    {
+      "key": "ingredients",
+      "value": "ベトナムの果物・ハーブ・スパイス"
+    },
+    {
+      "key": "ibu",
+      "value": "32",
+      "product": "Pasteur Street Pale Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "50",
+      "product": "Jasmine IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pasteur Street Pale Ale",
+      "abv": "5%",
+      "note": "IBU 32"
+    },
+    {
+      "name": "Jasmine IPA",
+      "abv": "6.5%",
+      "note": "IBU 50"
+    },
+    {
+      "name": "Passion Fruit Wheat Ale",
+      "abv": "4%",
+      "note": "IBU 15"
+    },
+    {
+      "name": "Craft Lager",
+      "abv": "4.5%",
+      "note": "IBU 20"
+    },
+    {
+      "name": "Cyclo Imperial Chocolate Stout",
+      "abv": "13%",
+      "note": "IBU 55"
+    },
+    {
+      "name": "Bia Chanh Muoi",
+      "abv": "2.5%",
+      "note": "IBU 11"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pasteur Street Craft Beer",
+      "publisher": "Pasteur Street Craft Beer",
+      "url": "https://pasteurstreet.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Pasteur Street Craft Beer",
+      "url": "https://pasteurstreet.com/about-us/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "maker",
+        "spec.malt",
+        "spec.hops",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Pasteur Street Craft Beer",
+      "url": "https://pasteurstreet.com/beers/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "ビールのページに商品説明文は無く、味わいは null。タップルーム数・飲食店数は時点が不明なので載せていない。取得は トップ・About Us・Beers の3ページ。",
+  "updated": "2026-12-19"
+}

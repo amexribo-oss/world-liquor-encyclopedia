@@ -1,0 +1,121 @@
+{
+  "id": "sawahime",
+  "name": "澤姫",
+  "nameEn": "Sawahime",
+  "kana": "さわひめ",
+  "type": "sake",
+  "country": "jp",
+  "area": "栃木県宇都宮市白沢町",
+  "maker": "株式会社 井上清吉商店",
+  "founded": {
+    "year": 1868,
+    "what": "井上清吉商店の創業（明治元年）"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "澤姫（定番酒）"
+  },
+  "summary": "栃木県宇都宮市白沢町の井上清吉商店が醸す日本酒の銘柄で、「真・地酒宣言」をコンセプトに掲げています。",
+  "history": "井上清吉商店は、公式サイトの会社概要で創業を明治元年（1868年）としています。蔵のある白沢宿は奥州街道の最初の宿場町として栄え、現在は水路や水車が残る町だと紹介されています。",
+  "production": "公式サイトによると、普通酒から純米大吟醸、鑑評会出品酒まで、全製品の原料米に栃木県産米を100％使っています。「愛する地元の米を用い、ふるさとの清流を用い」ることを酒造りの考え方に掲げています。",
+  "taste": "メーカーは、定番酒の澤姫を「穏やかな香りのやや辛口タイプ」と紹介しています。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "栃木県産米（全製品で100%）"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "澤姫（定番酒）"
+    },
+    {
+      "key": "yeast",
+      "value": "K-701",
+      "product": "澤姫（定番酒）"
+    },
+    {
+      "key": "ingredients",
+      "value": "米・米こうじ・醸造アルコール",
+      "product": "澤姫（定番酒）"
+    }
+  ],
+  "products": [
+    {
+      "name": "澤姫（定番酒）",
+      "abv": "15%",
+      "note": "メーカーは「やや辛口でスッキリとしたお酒」と紹介している"
+    },
+    {
+      "name": "澤姫 辛口（SAWAHIME DRY）",
+      "abv": "15%",
+      "note": "メーカーは「後味のキレ良いスッキリとしたお酒」と紹介している"
+    },
+    {
+      "name": "澤姫 ヒメカップ（SAWAHIME HIMECUP）",
+      "abv": "15%",
+      "note": "180mlのカップ酒タイプ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "澤姫（株式会社 井上清吉商店）",
+      "publisher": "井上清吉商店",
+      "url": "https://sawahime.co.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "真・地酒宣言について",
+      "publisher": "井上清吉商店",
+      "url": "https://sawahime.co.jp/sake-making",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "井上清吉商店",
+      "url": "https://sawahime.co.jp/company/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "定番酒",
+      "publisher": "井上清吉商店",
+      "url": "https://sawahime.co.jp/teiban/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.polishing",
+        "spec.yeast",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "日本酒蔵 栃木 株式会社井上清吉商店",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/tochigi/inoue-seikichi-shouten/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "founded",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトは WebFetch で読めた。kumiai 蔵情報は創業1868年・所在地。会社概要に1909年古里酒造株式会社設立・1947年改称の記述もあるが採用せず。受賞歴は載せない。定番酒ページの原料等は3製品共通の表示、掲載は定番3製品（受注生産サイズ含む）。",
+  "updated": "2026-12-18"
+}

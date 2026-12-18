@@ -1,0 +1,161 @@
+{
+  "id": "ardbeg",
+  "name": "アードベッグ",
+  "nameEn": "Ardbeg",
+  "kana": "あーどべっぐ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド・アイラ島",
+  "maker": "グレンモーレンジィ社（The Glenmorangie Company）",
+  "founded": {
+    "year": 1815,
+    "what": "ジョン・マクドゥーガルが蒸溜免許を取得し、正規の蒸溜所となった年"
+  },
+  "summary": "スコットランドのアイラ島で1815年に創業した蒸溜所の、ピートを強く効かせたスモーキーなシングルモルト・スコッチ・ウイスキー。",
+  "history": "1815年にジョン・マクドゥーガルが免許を取り、正規の蒸溜所として歩み始めた。1981年に閉鎖されるなど苦境が続いたが、1997年にグレンモーレンジィ社が買収して操業を再開し、2000年には蒸溜所を二度と閉じさせないためのファン組織「アードベッグ・コミッティー」が結成された。",
+  "production": "ピートを強く焚き込んだ麦芽を、ウーガダール湖の水で仕込む。スピリットスチルのラインアームには「ピュリファイヤー」という装置があり、重い蒸気を集めて釜へ戻し、再び蒸溜させる。2021年には新しい蒸溜棟が完成し、蒸溜器は2基から4基に増えた。",
+  "taste": "メーカーは10年を、ピートの力強さと花のような甘さのバランスが際立つウイスキーと説明している。日本で扱うモエ ヘネシー ジャパンも、際立つスモーキーさとモルトのやさしい甘さが釣り合った複雑な味わいと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ardbeg_distillery_-_geograph.org.uk_-_5327975.jpg/960px-Ardbeg_distillery_-_geograph.org.uk_-_5327975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Ardbeg_distillery_-_geograph.org.uk_-_5327975.jpg",
+    "author": "Malcolm Neal",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "caption": "アードベッグ蒸留所"
+  },
+  "sources": [
+    {
+      "title": "Ardbeg History – Since 1815 | The Story of Islay's Iconic Peated Whisky",
+      "publisher": "Ardbeg",
+      "url": "https://www.ardbeg.com/en-gb/pages/history",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "production",
+        "taste",
+        "summary",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Ardbeg",
+      "url": "https://www.ardbeg.com/en-gb/pages/about-the-process",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "summary",
+        "spec.still",
+        "spec.malt",
+        "spec.water",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "アードベッグ",
+      "publisher": "モエ ヘネシー ジャパン",
+      "url": "https://www.moethennessyjapan.com/brands/ardbeg/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "area",
+        "taste",
+        "summary",
+        "production",
+        "spec.classification",
+        "products"
+      ]
+    },
+    {
+      "title": "アードベッグ ブランドヒストリー",
+      "publisher": "モエ ヘネシー ジャパン",
+      "url": "https://www.moethennessyjapan.com/brands/ardbeg/history",
+      "accessed": "2026-12-14",
+      "supports": [
+        "history",
+        "maker",
+        "founded"
+      ]
+    }
+  ],
+  "note": "度数は ardbeg.com の商品ページ（Ten Years Old）を何度開いても HTTP 429 で読めず、モエ ヘネシー ジャパンのページにも記載がないため null。ピートの値は出典で食い違う（ardbeg.com は「最低55ppm」、モエ ヘネシー ジャパンの日本語ページは「50-65ppm」、英語ページは「50-60ppm」）ため数値は書かず「業界でも最高水準」とした。2021年の蒸溜棟完成と2基→4基、ウーガダール湖の水は ardbeg.com の記述。現在の親会社（LVMH）については今回読んだページで明記を確認できなかったため maker はグレンモーレンジィ社とした。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "シングルモルト・スコッチ・ウイスキー"
+    },
+    {
+      "key": "still",
+      "value": "銅製のポットスチル（初留はウォッシュスチル、再留はスピリットスチル。再留釜のラインアームに「ピュリファイヤー」）"
+    },
+    {
+      "key": "malt",
+      "value": "ピートを焚いて乾燥させた麦芽（ピート値は出典により表記が異なるため数値は載せない）"
+    },
+    {
+      "key": "water",
+      "value": "蒸溜所の裏手、約3マイル上のウーガダール湖（Loch Uigeadail）の水"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽",
+      "product": "アードベッグ 10年"
+    },
+    {
+      "key": "cask",
+      "value": "オロロソ・シェリーのバット",
+      "product": "アードベッグ ウーガダール"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオークの新樽",
+      "product": "アードベッグ コリーヴレッカン"
+    }
+  ],
+  "products": [
+    {
+      "name": "アードベッグ ウィー・ビースティー 5年",
+      "age": "5年"
+    },
+    {
+      "name": "アードベッグ 10年",
+      "age": "10年",
+      "cask": "バーボン樽"
+    },
+    {
+      "name": "アードベッグ ウーガダール",
+      "cask": "バーボン樽熟成の原酒と長期熟成のシェリー樽原酒",
+      "note": "カスクストレングス"
+    },
+    {
+      "name": "アードベッグ コリーヴレッカン",
+      "cask": "フレンチオークの新樽",
+      "note": "カスクストレングス"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1838,
+      "what": "グラスゴーの酒商トーマス・ブキャナンが蒸溜所を1,800ポンドで購入"
+    },
+    {
+      "year": 1922,
+      "what": "アレクサンダー・マクドゥーガル社が1万9,000ポンドで買い取る"
+    },
+    {
+      "year": 1977,
+      "what": "ハイラム・ウォーカー社が買収"
+    },
+    {
+      "year": 1987,
+      "what": "アライド・ライオンズがハイラム・ウォーカーを買収し、アードベッグもその傘下に"
+    },
+    {
+      "year": 1997,
+      "what": "グレンモーレンジィ社が蒸溜所を買収し、操業を再開"
+    }
+  ],
+  "updated": "2026-12-16"
+}

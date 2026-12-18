@@ -1,0 +1,128 @@
+{
+  "id": "amabuki",
+  "name": "天吹",
+  "nameEn": "Amabuki",
+  "kana": "あまぶき",
+  "type": "sake",
+  "country": "jp",
+  "area": "佐賀県三養基郡みやき町",
+  "maker": "天吹酒造合資会社",
+  "abv": {
+    "value": "12度",
+    "product": "天吹 純米大吟醸 バナナ酵母"
+  },
+  "summary": "花から分離した酵母を酒造りに使う、佐賀県みやき町の天吹酒造の日本酒。",
+  "history": "天吹酒造は元禄年間（1688〜1704年）の創業とされる。名前は蔵の北東に位置する天吹山にちなみ、築100年を超える酒蔵群は国の登録有形文化財となっている。",
+  "production": "メーカーは、背振山系の伏流水と、雄町、山田錦、佐賀県産米などの米を使い、花から分離した花酵母で仕込むと説明している。",
+  "taste": "メーカーは「純米大吟醸 バナナ酵母」を完熟バナナ風味、「純米吟醸 ひまわり酵母」を滑らかな口当たりの酒と紹介している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "花酵母"
+    },
+    {
+      "key": "water",
+      "value": "背振山系の伏流水"
+    },
+    {
+      "key": "rice",
+      "value": "寿限無",
+      "product": "天吹 純米大吟醸 バナナ酵母"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "天吹 純米大吟醸 バナナ酵母"
+    },
+    {
+      "key": "yeast",
+      "value": "ひまわり酵母",
+      "product": "天吹 純米吟醸 ひまわり酵母"
+    }
+  ],
+  "products": [
+    {
+      "name": "天吹 純米大吟醸 バナナ酵母",
+      "abv": "12度",
+      "note": "寿限無、精米歩合50%"
+    },
+    {
+      "name": "天吹 純米吟醸 ひまわり酵母",
+      "note": "精米歩合55%、ひまわり酵母"
+    },
+    {
+      "name": "天吹 特別純米 60",
+      "note": "佐賀県産「佐賀の華」、精米歩合60%、月下美人の酵母"
+    }
+  ],
+  "sources": [
+    {
+      "title": "蔵元紹介",
+      "publisher": "天吹酒造合資会社",
+      "url": "https://amabuki.co.jp/brewery/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "天吹酒造 トップページ",
+      "publisher": "天吹酒造合資会社",
+      "url": "https://amabuki.co.jp/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "こだわり",
+      "publisher": "天吹酒造合資会社",
+      "url": "https://amabuki.co.jp/commitment/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "production",
+        "spec.yeast",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "天吹 純米大吟醸 バナナ酵母",
+      "publisher": "天吹酒造合資会社",
+      "url": "https://www.amabuki.co.jp/sake/000326.php",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "天吹 純米吟醸 ひまわり酵母",
+      "publisher": "天吹酒造合資会社",
+      "url": "https://www.amabuki.co.jp/sake/000163.php",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "天吹 特別純米 60",
+      "publisher": "天吹酒造合資会社",
+      "url": "https://www.amabuki.co.jp/sake/000601.php",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "創業は元禄年間とだけあり年は特定できないため founded は null。",
+  "updated": "2026-12-17"
+}

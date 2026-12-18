@@ -1,0 +1,95 @@
+{
+  "id": "carmel-winery",
+  "name": "カルメル・ワイナリー",
+  "nameEn": "Carmel Winery",
+  "nameLocal": "יקבי כרמל",
+  "kana": "かるめるわいなりー かーめるわいなりー",
+  "type": "wine",
+  "country": "il",
+  "maker": "カルメル・ワイナリー（יקבי כרמל）",
+  "summary": "公式サイトが「イスラエル国内で設立された最初の商業ワイナリーで、今も活動を続ける唯一のもの」と紹介するワイナリー。",
+  "history": "公式サイトによると、19世紀の終わりからワインを造り続けており、140年にわたって一度もヴィンテージを欠かさずに生産してきたという。",
+  "production": "公式サイトによると、108の栽培農家の家族と長年にわたる関係を保っている。上級シリーズ「カルメル・シグネチャー」には、ガリラヤ地方の標高770メートルにあるアドモンの畑のマルベックなど、単一畑のワインがある。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Carmel_Mizrahi_Winery_Zichron_Yaacov_01.jpg/960px-Carmel_Mizrahi_Winery_Zichron_Yaacov_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Carmel_Mizrahi_Winery_Zichron_Yaacov_01.jpg",
+    "author": "RickP",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "caption": "ジフロン・ヤアコブのカルメル・ミズラヒ・ワイナリー（南西からの眺め）"
+  },
+  "sources": [
+    {
+      "title": "אודות（About / Our Story）",
+      "publisher": "יקבי כרמל（Carmel Winery）",
+      "url": "https://www.carmelwines.co.il/%d7%a2%d7%9e%d7%95%d7%93-%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Carmel Signature",
+      "publisher": "יקבי כרמל（Carmel Winery）",
+      "url": "https://signature.carmelwines.co.il/carmel-signature/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "history",
+        "spec.cask",
+        "spec.grapes",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトはヘブライ語で、WebFetch の翻訳を介して読んだ。創業年、ロスチャイルド男爵、リション・レツィオンやジフロン・ヤアコブの醸造所については、読めた公式ページに記載がなく、founded・area は null。度数と味わいは商品ページを見つけられず null。Commons の画像の説明は「The Carmel Mizrahi winery in Zichron Yaacov」で、現在の公式サイトとの関係（旧社名など）は公式ページでは未確認。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "オーク樽（うち30%が新樽）で16か月",
+      "product": "カルメル リミテッド・エディション 2017"
+    },
+    {
+      "key": "grapes",
+      "value": "シラー、カリニャン、ムールヴェードル、グルナッシュ、タナ、ヴィオニエ",
+      "product": "カルメル メディテラニアン 2017"
+    },
+    {
+      "key": "cask",
+      "value": "コンクリートの槽で、木に触れさせずに造る",
+      "product": "カルメル コンクリート・ピュアネス"
+    }
+  ],
+  "products": [
+    {
+      "name": "カルメル リミテッド・エディション（Limited Edition）",
+      "note": "ボルドー品種のブレンド"
+    },
+    {
+      "name": "カルメル メディテラニアン（Mediterranean）",
+      "note": "地中海品種のブレンド。別々に7か月の後、フランス産オーク樽でさらに8か月"
+    },
+    {
+      "name": "アドモン マルベック（Admon）",
+      "cask": "フランス産オーク樽で15か月",
+      "note": "上ガリラヤのダルトン高原の単一畑"
+    },
+    {
+      "name": "カユーミ シラーズ（Kayoumi）",
+      "cask": "フランス産オーク樽で15か月",
+      "note": "標高約750mの単一畑"
+    },
+    {
+      "name": "ワディ・ミレク カリニャン（Wadi Milek）",
+      "note": "ジフロン・ヤアコヴ周辺の古木の単一畑"
+    },
+    {
+      "name": "マアリヤ（Ma'alya）",
+      "note": "エルサレム丘陵のブドウによる、ポート風の酒精強化赤ワイン。300リットル樽で1年"
+    }
+  ],
+  "updated": "2026-12-16"
+}

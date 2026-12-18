@@ -1,0 +1,115 @@
+{
+  "id": "woodstock-brewery",
+  "name": "ウッドストック・ブルワリー",
+  "nameEn": "Woodstock Brewery",
+  "kana": "うっどすとっく ぶるわりー",
+  "type": "beer",
+  "country": "za",
+  "area": "ケープタウン（ウッドストック地区）",
+  "maker": "Woodstock Brewery",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトの沿革の始まり。アンドレ・ビルヨーンがウッドストックの古い倉庫に目を留め、南アフリカに戻って醸造所兼会場にしようと考えた年"
+  },
+  "abv": {
+    "value": "4%",
+    "product": "Born Slippy"
+  },
+  "summary": "南アフリカ・ケープタウンのウッドストック地区にある、古い倉庫を拠点にしたクラフトビールの醸造所。",
+  "history": "公式サイトによれば、2014年に韓国で暮らしていたアンドレ・ビルヨーンが古い倉庫に目を留め、ビールやライブ音楽の会場にするため戻ってきたのが始まり。2020年のコロナ禍による酒類販売禁止の間は醸造設備でスープの炊き出し「マザー・スープ・プロジェクト」を行い、のちにマザー・シティ・キッチンになったという。",
+  "production": "公式サイトは、世界各地のスタイルに地元らしさを混ぜた小ロットのビールを造っていると説明している。ビールのページは「コア・レンジ」と「スペシャルティ」に分かれ、スペシャルティには樽で熟成させたビールも含まれる。",
+  "taste": "公式サイトは、Born Slippy を軽くてすっきり飲みやすいラガー、Moose Hammer を桃やマンゴーなどの風味が強いヘイジーなペールエールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Born Slippy"
+    },
+    {
+      "key": "style",
+      "value": "ジャーマン・ピルスナー",
+      "product": "Happy Pills"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過",
+      "product": "Happy Pills"
+    },
+    {
+      "key": "style",
+      "value": "アメリカン IPA",
+      "product": "The Californicator"
+    },
+    {
+      "key": "cask",
+      "value": "ヴァン・ド・コンスタンスの遅摘みデザートワイン樽で3カ月熟成",
+      "product": "Sweet Mary Jane"
+    }
+  ],
+  "products": [
+    {
+      "name": "Born Slippy",
+      "abv": "4%",
+      "note": "ラガー"
+    },
+    {
+      "name": "Happy Pills",
+      "abv": "5%",
+      "note": "ジャーマン・ピルスナー（無ろ過）"
+    },
+    {
+      "name": "Danzn",
+      "abv": "5%",
+      "note": "モダン・ヴァイス"
+    },
+    {
+      "name": "Moose Hammer",
+      "abv": "5.5%",
+      "note": "ヘイジー・ペールエール"
+    },
+    {
+      "name": "The Californicator",
+      "abv": "6.5%",
+      "note": "アメリカン IPA"
+    },
+    {
+      "name": "Sweet Mary Jane",
+      "abv": "9%",
+      "cask": "ヴァン・ド・コンスタンスの遅摘みデザートワイン樽で3カ月",
+      "note": "ベルジャン・トリペル（スペシャルティ）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Woodstock Brewery",
+      "url": "https://woodstockbrewery.co.za/about-us",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Woodstock Brewery",
+      "url": "https://woodstockbrewery.co.za/beers",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "production",
+        "spec.style",
+        "spec.filtration",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト 2ページ（About Us, Beers）を読了。年齢確認なし。受賞歴は書いていない。Sweet Mary Jane は Speciality Brews 欄の商品。",
+  "updated": "2026-12-18"
+}

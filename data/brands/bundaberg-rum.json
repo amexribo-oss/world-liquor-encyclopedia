@@ -1,0 +1,129 @@
+{
+  "id": "bundaberg-rum",
+  "name": "バンダバーグ・ラム",
+  "nameEn": "Bundaberg Rum",
+  "kana": "ばんだばーぐらむ ばんでぃ",
+  "type": "rum",
+  "country": "au",
+  "area": "クイーンズランド州バンダバーグ",
+  "maker": "バンダバーグ・ディスティリング・カンパニー（The Bundaberg Distilling Company Pty Limited）",
+  "founded": {
+    "year": 1888,
+    "what": "バンダバーグの蒸留所の始まり"
+  },
+  "summary": "1888年に始まった、クイーンズランド州バンダバーグの蒸留所が造るオーストラリアのラム。",
+  "history": "公式の歴史ページによると、蒸留所は7人のクイーンズランド人の発案で1888年に始まった。1907年に蒸留室で火災が起き、1936年には落雷による爆発で蒸留所が破壊され、1939年に再建を終えた。マスコットのシロクマは1961年にサム・マクマホンが生み出したとされる。",
+  "production": "公式サイトによると、糖蜜と水と酵母を2日間発酵させてアルコール分約8%にし、ウォッシュ・コラムとポットスチルで2回蒸留する。アルコール分78%の若いラムを、アパラチア山地産ホワイトオークの大樽で最低2年熟成させる。",
+  "taste": "公式サイトは、地元産の原料から生まれる濃厚で力強い味わいのラムと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/BundabergRumFactory.jpg/960px-BundabergRumFactory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:BundabergRumFactory.jpg",
+    "author": "Photnart",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "caption": "バンダバーグのラム工場"
+  },
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Bundaberg Rum",
+      "url": "https://www.bundabergrum.com.au/pages/history",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "The Craft of Rum",
+      "publisher": "Bundaberg Rum",
+      "url": "https://www.bundabergrum.com.au/pages/the-craft-of-rum",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.still",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Bundaberg Rum",
+      "url": "https://www.bundabergrum.com.au/pages/our-story",
+      "accessed": "2026-12-16",
+      "supports": [
+        "taste",
+        "production"
+      ]
+    },
+    {
+      "title": "Distillery",
+      "publisher": "Bundaberg Rum",
+      "url": "https://www.bundabergrum.com.au/pages/distillery",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "Bundaberg Rum（トップページ）",
+      "publisher": "Bundaberg Rum",
+      "url": "https://www.bundabergrum.com.au/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "主力の Bundaberg Original UP Rum の商品ページと商品一覧は HTTP 429 で読めず、度数は null（検索結果の要約には37%とあったが、ページを読めていないので採用していない）。トップページで読めた度数は Royal Liqueur の20%、Campfire Rum の37%など他商品だけ。歴史ページには1890〜93年の不況で管財人の管理下に入ったこと、1974年に瓶詰めを自社で行うようになったことも書かれている（未使用）。Commons の「File:Bundaberg Rum visitors building IGP4192.JPG」はライセンスが FAL（Free Art License）で、規則の対象外のため使わなかった。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "糖蜜（道路の向かいの製糖工場から地下パイプで送られる）"
+    },
+    {
+      "key": "fermentation",
+      "value": "糖蜜・水・自家培養の酵母で約2日、アルコール分約8%"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留（取り出し時のアルコール分78%）"
+    },
+    {
+      "key": "still",
+      "value": "大型のウォッシュ・コラムとポットスチル"
+    },
+    {
+      "key": "cask",
+      "value": "アパラチア山地産ホワイトオークの木製の大樽（バット）"
+    },
+    {
+      "key": "age",
+      "value": "最低2年"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bundaberg Black",
+      "note": "1985年に1つの大樽を10年熟成用に取り分け、1995年に限定品として発売"
+    },
+    {
+      "name": "Bundaberg Red",
+      "note": "2008年発売。レッドガムでろ過"
+    },
+    {
+      "name": "Bundaberg Dark & Stormy",
+      "note": "1993年、ラムとジンジャービアを1本にまとめた商品"
+    }
+  ],
+  "updated": "2026-12-16"
+}

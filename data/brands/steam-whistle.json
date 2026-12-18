@@ -1,0 +1,75 @@
+{
+  "id": "steam-whistle",
+  "name": "スチームホイッスル",
+  "nameEn": "Steam Whistle",
+  "kana": "すちーむほいっする",
+  "type": "beer",
+  "country": "ca",
+  "area": "オンタリオ州トロント",
+  "maker": "Steam Whistle Brewing",
+  "founded": {
+    "year": 1998,
+    "what": "創業者3人が構想を思いついた年（公式サイトの説明）"
+  },
+  "summary": "カナダ・トロントで造られるビールで、公式サイトは「Canada's Pilsner」と掲げている。",
+  "history": "公式サイトによれば、1998年の春にグレッグ・テイラー、キャム・ヒープス、グレッグ・クロムウェルの3人が、オンタリオでのカヌー旅行中に構想を思いついた。トロントのジョン・ストリート・ラウンドハウス（1929年に鉄道の整備用として建てられた建物）で、2001年から醸造している。",
+  "production": "水、麦芽、ホップ、酵母の4つの自然原料だけで造ると公式サイトのFAQは説明している。スタイルはチェコ風のラガーで、サーズ（Saaz）ホップを使う。",
+  "taste": "メーカーは、淡い黄金色で、麦芽の穏やかな香りとサーズホップのスパイシーな香りがあり、辛口ですっきりした後味のビールだと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、麦芽（malted barley）、ホップ、酵母"
+    },
+    {
+      "key": "hops",
+      "value": "サーズ（Saaz）"
+    },
+    {
+      "key": "style",
+      "value": "チェコ風のラガー（ピルスナー）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam Whistle Brewing（About）",
+      "publisher": "Steam Whistle Brewing",
+      "url": "https://steamwhistle.ca/pages/about",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "taste",
+        "spec.hops",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "FAQ",
+      "publisher": "Steam Whistle Brewing",
+      "url": "https://steamwhistle.ca/pages/faq",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "area",
+        "spec.ingredients",
+        "spec.style",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Brewery Tours",
+      "publisher": "Steam Whistle Brewing",
+      "url": "https://steamwhistle.ca/pages/tours",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "3ページとも WebFetch で読めた。ABV は FAQ に記載なし（null）。owners は出典に無いので入れていない。",
+  "updated": "2026-12-18"
+}

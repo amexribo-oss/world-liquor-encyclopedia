@@ -1,0 +1,126 @@
+{
+  "id": "hanyu-whisky",
+  "name": "羽生（東亜酒造）",
+  "nameEn": "Hanyu",
+  "kana": "はにゅう とうあしゅぞう ごーるでんほーす",
+  "type": "whisky",
+  "country": "jp",
+  "area": "埼玉県羽生市",
+  "maker": "株式会社東亜酒造（羽生蒸溜所）",
+  "founded": {
+    "year": 2021,
+    "what": "現在の羽生蒸溜所の竣工（3月）"
+  },
+  "abv": {
+    "value": "43%",
+    "product": "ゴールデンホース 武蔵（スコットランド産のウイスキーを使う商品）"
+  },
+  "summary": "埼玉県羽生市の東亜酒造が、羽生蒸溜所のシングルモルトと「ゴールデンホース」などを手がけるウイスキー。",
+  "history": "東亜酒造は1946年にウイスキー製造免許を取得し、1980年にポットスチルを入れて自社蒸留を始めたが、2000年に止めた。2016年にウイスキー事業を再開し、2021年3月に羽生蒸溜所が竣工、2025年2月に新しい蒸溜所の最初の商品「羽生GENESIS」を発売した。",
+  "production": "再開にあたっては、以前の手書きの設計図をもとに、初代と同じメーカーが造ったポットスチルを導入した。樽熟成も同じ敷地で行う。一方、「ゴールデンホース」にはスコットランド産のモルトなどを使う商品がある。",
+  "taste": "メーカーは「TONE 羽生 ラルガメンテ シングルモルトダブルカスク シェリー＆バーボン」の原酒について、シェリー樽の原酒には干しブドウやスパイスのような香り、ファーストフィルのバーボン樽の原酒にはメープルや蜂蜜のような甘みがあると説明している。",
+  "publicNote": "「ゴールデンホース 武蔵」「武州」は、メーカーの商品ページでスコットランド産のウイスキーを使う商品と説明されている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ポットスチル"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽、ファーストフィルバーボン樽",
+      "product": "TONE 羽生 ラルガメンテ シングルモルトダブルカスク シェリー＆バーボン"
+    },
+    {
+      "key": "peat",
+      "value": "ノンピート",
+      "product": "TONE 羽生 ラルガメンテ シングルモルトダブルカスク シェリー＆バーボン"
+    }
+  ],
+  "products": [
+    {
+      "name": "TONE 羽生 ラルガメンテ シングルモルトダブルカスク シェリー＆バーボン",
+      "cask": "シェリー樽、ファーストフィルバーボン樽",
+      "note": "羽生蒸溜所のノンピートのシングルモルト。2026年4月発売の限定品"
+    },
+    {
+      "name": "ゴールデンホース 武蔵",
+      "abv": "43%",
+      "note": "貯蔵年数の異なるスコットランド産モルトをブレンド"
+    },
+    {
+      "name": "ゴールデンホース 武州",
+      "abv": "43%",
+      "note": "スコットランド産ブレンドウイスキーにスコットランド産モルトを合わせる"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Toa_Shuzo_Head_Office.JPG/960px-Toa_Shuzo_Head_Office.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Toa_Shuzo_Head_Office.JPG",
+    "author": "Abasaa",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "caption": "造り手・東亜酒造の本社"
+  },
+  "sources": [
+    {
+      "title": "歴史",
+      "publisher": "株式会社東亜酒造",
+      "url": "https://www.toashuzo.com/history/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "羽生蒸溜所",
+      "publisher": "株式会社東亜酒造",
+      "url": "https://www.toashuzo.com/lineup/whisky/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "TONE-トーン-羽生 ラルガメンテ 発売のお知らせ",
+      "publisher": "株式会社東亜酒造",
+      "url": "https://www.toashuzo.com/news20260401",
+      "accessed": "2026-12-16",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.peat"
+      ]
+    },
+    {
+      "title": "ゴールデンホース 武蔵",
+      "publisher": "株式会社東亜酒造",
+      "url": "https://www.toashuzo.com/product/golden-horse-musashi/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "ゴールデンホース 武州",
+      "publisher": "株式会社東亜酒造",
+      "url": "https://www.toashuzo.com/product/golden-horse-bushu/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "products",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "TONE の度数は発売案内に記載なし。蒸溜所ページには製造の休止年として2004年の記述もあり、history には歴史ページの「2000年 自社蒸留停止」のみ使った。画像は探していない。",
+  "updated": "2026-12-16"
+}

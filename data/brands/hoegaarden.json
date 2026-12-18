@@ -1,0 +1,107 @@
+{
+  "id": "hoegaarden",
+  "name": "ヒューガルデン",
+  "nameEn": "Hoegaarden",
+  "kana": "ひゅーがるでん",
+  "type": "beer",
+  "country": "be",
+  "area": "ヒューガルデン村（発祥地）",
+  "maker": "AB InBev（アンハイザー・ブッシュ・インベブ）",
+  "abv": {
+    "value": "4.9%",
+    "product": "ヒューガルデン ホワイト 330ml瓶（日本の販売元 AB InBev Japan の公式通販ページ掲載品）"
+  },
+  "summary": "ベルギーのヒューガルデン村に由来する白ビール（小麦ビール）の銘柄で、コリアンダーとオレンジピールを加えて造る。",
+  "history": "公式サイトによると、1445年ごろに村の修道士が小麦ビールの製法を見いだし、のちにオレンジピールとコリアンダーを加えるようになった。村最後の醸造所トムサン（Tomsin）が1957年に閉じた後、牛乳屋のピエール・セリスが牛乳の作業小屋で醸造を始めて白ビールを復活させ、やがてより大きな醸造所「デ・クライス」へ移った。",
+  "production": "公式サイトによると、麦芽と小麦を仕込み、煮沸の段階でコリアンダー、乾燥オレンジピール、ホップを加える。瓶や樽に詰める際に糖と酵母を足して二次発酵させ、ろ過しないため濁った見た目となめらかな口当たりになるという。",
+  "taste": "日本の販売元は、オレンジピールとコリアンダーシードが生む華やかな香りとフルーティーな味わいを特徴に挙げ、公式サイトは爽やかな柑橘とコリアンダーの風味をうたっている。",
+  "publicNote": "日本の販売元（AB InBev Japan）の通販ページでは、「ヒューガルデン ホワイト」の瓶と缶の原産国が韓国と表示されています。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hoegaarden_white.JPG/960px-Hoegaarden_white.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hoegaarden_white.JPG",
+    "author": "マギ",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "caption": "ヒューガルデン・ホワイトと専用グラス"
+  },
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Hoegaarden（Anheuser-Busch InBev）",
+      "url": "https://www.hoegaarden.com/history",
+      "accessed": "2026-12-14",
+      "supports": [
+        "history",
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Brewing",
+      "publisher": "Hoegaarden（Anheuser-Busch InBev）",
+      "url": "https://www.hoegaarden.com/brewing",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "summary",
+        "spec.style",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Hoegaarden（公式サイト トップページ）",
+      "publisher": "Hoegaarden（Anheuser-Busch InBev）",
+      "url": "https://www.hoegaarden.com/",
+      "accessed": "2026-12-14",
+      "supports": [
+        "taste",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "ヒューガルデン ホワイト 瓶 330ml×24本",
+      "publisher": "AB InBev Japan合同会社（AB InBev 楽天市場店）",
+      "url": "https://item.rakuten.co.jp/abinbev/hogw330_btl_24/",
+      "accessed": "2026-12-14",
+      "supports": [
+        "abv",
+        "taste",
+        "maker",
+        "summary",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "ヒューガルデン ホワイト 缶 330ml 24本",
+      "publisher": "AB InBev Japan合同会社（AB InBev 楽天市場店）",
+      "url": "https://item.rakuten.co.jp/abinbev/hogw330_can_24/",
+      "accessed": "2026-12-14",
+      "supports": [
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイトは「in 1965, the villagers decided to take action」に続けてセリスの醸造開始を書くが、The Oxford Companion to Beer の辞書項目（beerandbrewing.com）は1966年にセリスが醸造所を構えたとしており年の扱いが分かれるため、founded は null とし本文にも年を入れていない。公式トップページに「Alkoholgehalt 4,9%」の栄養表示があるが商品名が付いていないため、度数は日本の販売元の商品ページ（EUC-JPのためWebFetchでは文字化け、curlで取得し変換して確認）を採用。同ページの原産国は「韓国」。公式サイトにある「1985年には年7万5000ヘクトリットル超」「米国輸出の直前に大火事」の話は年の関係があいまいなため省略。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "小麦ビール（ろ過しない）"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽、小麦、コリアンダー、乾燥オレンジピール、ホップ"
+    },
+    {
+      "key": "fermentation",
+      "value": "5日間の上面（高温）発酵の後、糖と酵母を加えて瓶内で約1週間の二次発酵"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過しない（安定のため低温殺菌する）"
+    }
+  ],
+  "updated": "2026-12-16"
+}

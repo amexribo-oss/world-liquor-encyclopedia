@@ -1,0 +1,110 @@
+{
+  "id": "bernard",
+  "name": "ベルナルド",
+  "nameEn": "Bernard",
+  "kana": "べるなるど べるなーるど",
+  "type": "beer",
+  "country": "cz",
+  "area": "フンポレツ",
+  "maker": "Rodinný pivovar BERNARD a.s.",
+  "founded": {
+    "year": 1991,
+    "what": "ベルナルドら3人がフンポレツの醸造所を競売で取得"
+  },
+  "abv": {
+    "value": "4.9%",
+    "product": "Bernard Bohemian Lager 12"
+  },
+  "summary": "チェコのフンポレツにあり、自社のフロアモルティング施設をもつ醸造所のビール。",
+  "history": "フンポレツの市民の醸造権は1597年にヘラーレツ領主の側へ移った。1991年、操業できない状態だった醸造所をスタニスラフ・ベルナルド、ヨゼフ・ヴァーヴラ、ルドルフ・シュメイカルが小規模民営化の競売で買い取り、2000年にはライフラトのフロアモルティング施設を購入した。",
+  "production": "2001年に、低温殺菌をせずに微生物をろ過で取り除く方式を導入した。ラガー12などは自社製麦所の大麦麦芽とザーツホップを使い、低温殺菌をしていない。",
+  "taste": "メーカーは、ボヘミアン・ラガー12を、均整のとれた苦味と豊かなボディ、ホップの香りと泡立ちをもつ淡色ラガーと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "自社製麦所の大麦麦芽",
+      "product": "Bernard Bohemian Lager 12"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツホップ、ホップエキス",
+      "product": "Bernard Bohemian Lager 12"
+    },
+    {
+      "key": "style",
+      "value": "淡色ラガー",
+      "product": "Bernard Bohemian Lager 12"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bohemian Lager 12",
+      "abv": "4.9%",
+      "note": "低温殺菌をしない淡色ラガー"
+    },
+    {
+      "name": "Bohemian Lager 11",
+      "abv": "4.5%",
+      "note": "低温殺菌をしない淡色ラガー"
+    },
+    {
+      "name": "Amber Lager",
+      "abv": "5.0%",
+      "note": "カラメルの香りがある琥珀色のラガー"
+    },
+    {
+      "name": "Dark Lager",
+      "abv": "5.0%",
+      "note": "4種類の麦芽でつくる濃色ラガー"
+    },
+    {
+      "name": "Bohemian Ale",
+      "abv": "8.2%",
+      "note": "コリアンダーを使う瓶内熟成のストロング・ゴールデンエール"
+    },
+    {
+      "name": "Free",
+      "abv": "0.5%",
+      "note": "ノンアルコール。低温殺菌あり"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2001,
+      "what": "ベルギーのデュベル・モルトガットが、会社の持分50%を取得"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History of the brewery",
+      "publisher": "Rodinný pivovar BERNARD",
+      "url": "https://www.bernard.cz/en/brewery/history-of-the-brewery",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "owners",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Bottled beer",
+      "publisher": "Rodinný pivovar BERNARD",
+      "url": "https://www.bernard.cz/en/our-beers/bottled",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.style"
+      ]
+    }
+  ],
+  "updated": "2026-12-16"
+}

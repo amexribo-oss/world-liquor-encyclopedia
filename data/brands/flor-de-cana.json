@@ -1,0 +1,126 @@
+{
+  "id": "flor-de-cana",
+  "name": "フロール・デ・カーニャ",
+  "nameEn": "Flor de Caña",
+  "kana": "ふろーるでかーにゃ",
+  "type": "rum",
+  "country": "ni",
+  "area": "サン・クリストバル火山のふもと",
+  "founded": {
+    "year": 1890,
+    "what": "公式サイトの沿革で「フロール・デ・カーニャの物語の始まり」とされている年"
+  },
+  "abv": {
+    "value": "45%",
+    "product": "Flor de Caña 130th Anniversary（20年熟成）"
+  },
+  "summary": "ニカラグアで最も高い活火山サン・クリストバルのふもとで造られる、同国のラムの銘柄。",
+  "history": "公式サイトによると、物語は1875年、イタリアのジェノヴァ出身の25歳の青年アルフレド・フランシスコ・ペラス・カネッサがニカラグアに渡ったことに始まる。沿革では1890年をフロール・デ・カーニャの物語の始まりとし、現在は5代目の家族経営だとしている。",
+  "production": "ブランドによると、自社のサトウキビ畑・蒸留所・熟成庫はいずれもサン・クリストバル火山にあり、ラムはアメリカン・ホワイトオークの樽で熟成させる。人工的な原料は使わずに熟成させ、どの商品にも糖分は残っていないと説明している。",
+  "taste": "ブランドは、18年物を樽の風味とともに非常になめらかな余韻をもつラムとして紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Flor_de_Cana_rum.JPG/960px-Flor_de_Cana_rum.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Flor_de_Cana_rum.JPG",
+    "author": "KF（英語版ウィキペディアからの転載）",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "caption": "フロール・デ・カーニャのラムの瓶"
+  },
+  "sources": [
+    {
+      "title": "Family Legacy",
+      "publisher": "Flor de Caña",
+      "url": "https://www.flordecana.com/family-legacy",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded",
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Volcanic Terroir",
+      "publisher": "Flor de Caña",
+      "url": "https://www.flordecana.com/volcanic-terroir",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "area",
+        "summary",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Premium Rums",
+      "publisher": "Flor de Caña",
+      "url": "https://www.flordecana.com/premium-rums",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Flor de Caña（トップページ）",
+      "publisher": "Flor de Caña",
+      "url": "https://www.flordecana.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "18 Year",
+      "publisher": "Flor de Caña",
+      "url": "https://www.flordecana.com/portfolio/18-year",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトで製造会社の正式名称は確認できず maker は null。1875年は創業者の渡航の年、1890年は見出し『1890 Flor de Caña Story Begins』とフッター『FAMILY ESTATE SINCE 1890』による。本文は1890年と具体的な出来事を直接結びつけていないので、founded.what は見出しの表現にとどめた。主力商品（12年・18年など）の度数は商品一覧に無く、度数の記載があったのは130th Anniversaryのみ。蒸留方法の記載なし。所在地の町名は記載なし。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "アメリカン・ホワイトオーク樽（自社の樽工房で手で組み立てる）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Flor de Caña 12 Year",
+      "age": "12年"
+    },
+    {
+      "name": "Flor de Caña 15 Year",
+      "age": "15年"
+    },
+    {
+      "name": "Flor de Caña 18 Year",
+      "age": "18年",
+      "cask": "アメリカン・ホワイトオーク樽"
+    },
+    {
+      "name": "Flor de Caña 130th Anniversary",
+      "abv": "45%",
+      "age": "20年"
+    },
+    {
+      "name": "Flor de Caña 25 Year",
+      "age": "25年"
+    },
+    {
+      "name": "Flor de Caña 35 Year",
+      "age": "35年"
+    },
+    {
+      "name": "Flor de Caña V Generaciones",
+      "note": "シングルカスク"
+    }
+  ],
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "pheasants-tears",
+  "name": "フェザンツ・ティアーズ",
+  "nameEn": "Pheasant's Tears",
+  "kana": "ふぇざんつてぃあーず",
+  "type": "wine",
+  "country": "ge",
+  "area": "シグナギ（Sighnaghi）",
+  "maker": "Pheasant's Tears",
+  "summary": "ジョージアのシグナギにあるワイナリー兼レストラン。すべてのワインをクヴェヴリ（甕）で発酵・熟成させると公式サイトは説明している。",
+  "history": "公式サイトによると、シグナギのレストランはジョン・ワーデマンにとって最初のレストランで、当初は同社のワインを引き立てる場としてつくられた。セラーは、ブドウを傷めないよう畑の中に建て、収穫後、通常は数時間で圧搾するという。",
+  "production": "公式サイトは、同社のワインはすべてクヴェヴリで発酵・熟成させると説明している。クヴェヴリは粘土製で内側を蜜蝋で覆い、地中に埋めて使う。赤も白も、発酵中に熟した果梗を加え、数週間から数か月かけて醸しを行う。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "クヴェヴリでの発酵。赤・白とも発酵中に熟した果梗を加え、数週間から数か月醸す"
+    },
+    {
+      "key": "cask",
+      "value": "クヴェヴリ（粘土製・内側は蜜蝋・地中に埋設）のみで熟成し、オーク樽は使わない"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wine & Vineyard",
+      "publisher": "Pheasant's Tears",
+      "url": "https://www.pheasantstears.com/winw-vineyard",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "history",
+        "summary",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Pheasant's Tears Restaurant",
+      "publisher": "Pheasant's Tears",
+      "url": "https://www.pheasantstears.com/about",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Pheasant's Tears（トップページ）",
+      "publisher": "Pheasant's Tears",
+      "url": "https://www.pheasantstears.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年・ブドウ品種・商品名は公式サイトで確認できず null / 省略。サイトに創業者の記載が無いので founder は書かない。シグナギの住所はトップページの住所表記（Baratasvili Str., Sighnaghi）。取得ツールの要約に基づく。『クヴェヴリが最初の容器』等の一般論は載せていない。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "kozuru",
+  "name": "小鶴（小正醸造）",
+  "nameEn": "Kozuru",
+  "kana": "こづる さつまこづる",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県日置市日吉町",
+  "maker": "小正醸造株式会社",
+  "founded": {
+    "year": 1883,
+    "what": "小正醸造の創業（明治16年）"
+  },
+  "summary": "鹿児島県日置市の小正醸造が、さつま芋を原料に造る焼酎のシリーズ。公式サイトでは、さつま小鶴・小鶴くろ・小鶴黄麹など、麹の種類やさつま芋の品種を変えた銘柄を紹介している。",
+  "history": "小正醸造の創業は明治16年（1883年）。「小鶴」の名は創業者の小正市助が命名したと公式サイトは説明し、瑞鳥の鶴が大空に羽ばたく姿にちなむとしている。",
+  "production": "小正醸造は、契約農家が育てたさつま芋を使い、種麹を付けて約42時間で麹を造る。一次もろみに水とさつま芋を加えた二次もろみを約10日間発酵させ、横型蒸留器で蒸留する。熟成した原酒をブレンドし、天然地下水で製品の度数に調整すると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつま芋（黄金千貫）、白麹",
+      "product": "さつま小鶴"
+    },
+    {
+      "key": "ingredients",
+      "value": "さつま芋（黄金千貫）、黒麹",
+      "product": "小鶴くろ"
+    },
+    {
+      "key": "ingredients",
+      "value": "さつま芋（黄金千貫）、黄麹",
+      "product": "小鶴黄麹"
+    },
+    {
+      "key": "ingredients",
+      "value": "さつま芋（農林2号・黄金千貫）、黒麹",
+      "product": "小鶴 初心者お断り"
+    },
+    {
+      "key": "still",
+      "value": "横型蒸留器（小正醸造の蒸留）"
+    },
+    {
+      "key": "water",
+      "value": "仕込みは地下水、割水は天然地下水（小正醸造の製造工程）"
+    }
+  ],
+  "products": [
+    {
+      "name": "さつま小鶴",
+      "note": "さつま芋は黄金千貫、麹は白麹"
+    },
+    {
+      "name": "小鶴くろ",
+      "note": "さつま芋は黄金千貫、麹は黒麹"
+    },
+    {
+      "name": "小鶴黄麹",
+      "note": "さつま芋は黄金千貫、麹は黄麹"
+    },
+    {
+      "name": "小鶴 初心者お断り",
+      "note": "さつま芋は農林2号・黄金千貫、麹は黒麹"
+    }
+  ],
+  "sources": [
+    {
+      "title": "小正醸造 トップページ",
+      "publisher": "小正醸造",
+      "url": "https://www.komasa.co.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "小正醸造 会社概要",
+      "publisher": "小正醸造",
+      "url": "https://www.komasa.co.jp/company",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "小正醸造 焼酎が出来るまで",
+      "publisher": "小正醸造",
+      "url": "https://www.komasa.co.jp/process",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "小正醸造 小鶴シリーズ",
+      "publisher": "小正醸造",
+      "url": "https://www.komasa.co.jp/products/kozuru",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約経由。度数・容量は商品ページに記載なし。PINK GOLD・the Banana・the Muscat・ニューコヅル等の派生品は不採用。嘉之助蒸溜所（whisky 既存 kanosuke）とは別。",
+  "updated": "2026-12-18"
+}

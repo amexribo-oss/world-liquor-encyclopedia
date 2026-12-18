@@ -1,0 +1,73 @@
+{
+  "id": "timboon-railway-shed-distillery",
+  "name": "ティンブーン・レイルウェイ・シェッド・ディスティラリー",
+  "nameEn": "Timboon Railway Shed Distillery",
+  "kana": "てぃんぶーん れいるうぇい しぇっど でぃすてぃらりー",
+  "type": "whisky",
+  "country": "au",
+  "area": "ビクトリア州ティンブーン",
+  "maker": "Timboon Railway Shed Distillery",
+  "founded": {
+    "year": 2007,
+    "what": "公式サイトは、2007年から敷地内でスモールバッチのシングルモルトを造っていると記している"
+  },
+  "summary": "オーストラリア、ビクトリア州ティンブーンの町で、シングルモルトウイスキーなどを造る蒸溜所。",
+  "history": "公式サイトは、19世紀後半にティンブーン周辺の森や谷に密造の蒸溜器があったという地域の歴史を紹介している。蒸溜所はこの過去から着想を得ているとし、現在は公然と合法的にウイスキーを造っていると説明している。",
+  "production": "原料の穀物は麦芽にした大麦で、仕込み（マッシング）は敷地内で行う。蒸溜所は、熟成には主にポートやシェリーの旧酒精強化ワイン樽（アメリカンオークまたはフレンチオーク）を使い、樽は自前の樽工房でチャー（内面の焼き）を強めに施すと説明している。",
+  "taste": "蒸溜所は、蒸溜器から出る新しい蒸溜液（ニューメイク）を、甘くバランスがよいと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "麦芽にした大麦（穀物原料はこれのみと説明）"
+    },
+    {
+      "key": "cask",
+      "value": "主に大型のポートまたはシェリーの旧酒精強化ワイン樽（アメリカンオークまたはフレンチオーク）、樽は自前の樽工房で用意しチャーを強めに施す"
+    },
+    {
+      "key": "still",
+      "value": "2020年に、より大きな2基目の蒸溜器を設置"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Timboon Railway Shed Distillery（ホーム）",
+      "publisher": "Timboon Railway Shed Distillery",
+      "url": "https://www.timboondistillery.com.au/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Timboon Railway Shed Distillery",
+      "url": "https://www.timboondistillery.com.au/pages/our-history",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Timboon Railway Shed Distillery",
+      "url": "https://www.timboondistillery.com.au/pages/our-process",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "spec.malt",
+        "spec.cask",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "ホーム・History・Process の3ページを読了。商品ページ(/collections/single-malt-whisky)は同サイトへの並列取得で429となり未取得のため products 空・abv null。年齢確認オーバーレイがあるが回答していない（本文は取得ツールで読めた）。創業者名・熟成年数は出典に無い。",
+  "updated": "2026-12-18"
+}

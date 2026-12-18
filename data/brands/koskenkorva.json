@@ -1,0 +1,126 @@
+{
+  "id": "koskenkorva",
+  "name": "コスケンコルヴァ",
+  "nameEn": "Koskenkorva",
+  "kana": "こすけんこるゔぁ こすけんこるば",
+  "type": "vodka",
+  "country": "fi",
+  "area": "南ポフヤンマー地方のコスケンコルヴァ村",
+  "maker": "アノラ（Anora）",
+  "summary": "フィンランドの南ポフヤンマー地方、コスケンコルヴァ村の蒸留所で、地元の大麦から造られるウオッカ。",
+  "history": "公式サイトによると、コスケンコルヴァ村の蒸留所の歴史は1930年代から1940年代への変わり目にさかのぼる。現在はアノラの主要な自社ブランドの一つとされている。",
+  "production": "地元の農家が育てた大麦と地元の湧き水を使い、村の蒸留所で連続式蒸留によって造る。公式サイトは、穀物を100%使い切っていると説明している。",
+  "taste": "メーカーはオリジナルについて、明るくニュートラルで、なめらかな澄んだ味わいのウオッカと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Koskenkorvan_tehtaat.jpg/960px-Koskenkorvan_tehtaat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Koskenkorvan_tehtaat.jpg",
+    "author": "Kaj Höglund",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "コスケンコルヴァの蒸留所"
+  },
+  "sources": [
+    {
+      "title": "About Koskenkorva",
+      "publisher": "Koskenkorva（公式サイト）",
+      "url": "https://koskenkorva.com/en/about-koskenkorva",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Koskenkorva Vodka Original",
+      "publisher": "Koskenkorva（公式サイト）",
+      "url": "https://koskenkorva.com/en/koskenkorva-vodka-original",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Our brands",
+      "publisher": "Anora Group",
+      "url": "https://anora.com/en/about-us/our-brands",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Koskenkorva（Anora）",
+      "url": "https://koskenkorva.com/en/products",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "History of Altia",
+      "publisher": "Anora Industrial",
+      "url": "https://anoraindustrial.com/en/history-altia",
+      "accessed": "2026-12-16",
+      "supports": [
+        "owners"
+      ]
+    },
+    {
+      "title": "Merger",
+      "publisher": "Anora Group",
+      "url": "https://anora.com/en/investors/merger",
+      "accessed": "2026-12-16",
+      "supports": [
+        "owners"
+      ]
+    }
+  ],
+  "note": "Finlandia（finlandia.com）は403で読めなかったため、同じ国・分類のコスケンコルヴァに替えた。度数は商品ページ（HTMLも確認）に記載がなく null。蒸留所の創業年は「1930年代から40年代への変わり目」という書き方のみで、特定の年は出典になく founded は null。ブランドサイトにはアノラの名が出ず、maker はアノラのブランド一覧ページによる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "地元産の大麦と地元の湧き水",
+      "product": "コスケンコルヴァ・ウオッカ オリジナル"
+    },
+    {
+      "key": "distillation",
+      "value": "連続式蒸留",
+      "product": "コスケンコルヴァ・ウオッカ オリジナル"
+    }
+  ],
+  "products": [
+    {
+      "name": "コスケンコルヴァ・ウオッカ オリジナル（Koskenkorva Vodka Original）"
+    },
+    {
+      "name": "コスケンコルヴァ・ウオッカ オーガニック（Koskenkorva Vodka Organic）"
+    },
+    {
+      "name": "コスケンコルヴァ・ウオッカ ブルーベリー・ジュニパー（Blueberry Juniper）"
+    },
+    {
+      "name": "コスケンコルヴァ・ウオッカ サウナ・バレル（Sauna Barrel）"
+    },
+    {
+      "name": "コスケンコルヴァ・サルミアッキ（Koskenkorva Salmiakki）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1999,
+      "what": "アルティア（Altia）がアルコから分離"
+    },
+    {
+      "year": 2021,
+      "what": "アルティアとアルクス（Arcus）の合併が完了し、アノラ（Anora）が発足"
+    }
+  ],
+  "updated": "2026-12-16"
+}

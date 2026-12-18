@@ -1,0 +1,105 @@
+{
+  "id": "ca-del-bosco",
+  "name": "カ・デル・ボスコ",
+  "nameEn": "Ca' del Bosco",
+  "kana": "か でる ぼすこ",
+  "type": "wine",
+  "country": "it",
+  "area": "エルブスコ（フランチャコルタ）",
+  "maker": "Ca' del Bosco",
+  "founded": {
+    "year": 1968,
+    "what": "ワイナリーの創業とされる年（フランチャコルタ協会のサイトは Founding year: 1968 と記載。公式サイトは最初のブドウ畑を1968年に植えたと記載）"
+  },
+  "summary": "イタリアのフランチャコルタ地域、エルブスコにあるワイナリー。フランチャコルタを中心に白・赤のワインも造る。",
+  "history": "公式サイトによると、物語は Annamaria Clementi Zanella が Ca' del Bosc を買ったところから始まり、最初のブドウ畑は支配人の Antonio Gandossi が植えた。息子の Maurizio Zanella は現在の President で、ワイナリーは独自性を保ったまま Gruppo Santa Margherita（Marzotto 家が率いる）に加わった。",
+  "production": "公式サイトによると、ブドウは手摘みしたうえで手で選別し、収穫した房は冷蔵室で冷やしてから全房を低温で圧搾して、果汁を3段階の品質に分ける。デゴルジュマンは無酸素の環境で行い、亜硫酸塩を減らすと説明している。ブドウ栽培は2014年から有機栽培の認証を受けている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Franciacorta、Curtefranca DOC（Bianco・Rosso）、IGT Sebino（フランチャコルタ協会のサイトに載るラベル）"
+    },
+    {
+      "key": "owner",
+      "value": "Gruppo Santa Margherita（Marzotto 家が率いるグループ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cuvée Prestige Edizione"
+    },
+    {
+      "name": "Vintage Collection Satèn"
+    },
+    {
+      "name": "Vintage Collection Dosage Zéro"
+    },
+    {
+      "name": "Annamaria Clementi"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Let's meet（トップページ）",
+      "publisher": "Ca' del Bosco",
+      "url": "https://www.cadelbosco.com/en",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Ca' del Bosco（1968年のブドウ畑）",
+      "publisher": "Ca' del Bosco",
+      "url": "https://www.cadelbosco.com/en/?p=2030",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded"
+      ]
+    },
+    {
+      "title": "History and Values",
+      "publisher": "Ca' del Bosco",
+      "url": "https://www.cadelbosco.com/en/identity/history-and-values/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "The Method",
+      "publisher": "Ca' del Bosco",
+      "url": "https://www.cadelbosco.com/en/identity/the-method/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Franciacorta wines",
+      "publisher": "Ca' del Bosco",
+      "url": "https://www.cadelbosco.com/en/wine-categories/franciacorta-wines/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Ca' del Bosco",
+      "publisher": "Consorzio Franciacorta",
+      "url": "https://franciacorta.wine/en/wineries/ca-del-bosco/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "spec.appellation",
+        "summary"
+      ]
+    }
+  ],
+  "note": "ブドウ品種・度数・熟成期間は読めた範囲に無く null。協会ページの面積（253ヘクタール）は specs に使える key が無く載せていない。Santa Margherita 傘下に入った年は出典に無く owners は付けていない。Ca' del Bosco の公式サイトにはヒストリーページに年の記載が少なかった。",
+  "updated": "2026-12-18"
+}

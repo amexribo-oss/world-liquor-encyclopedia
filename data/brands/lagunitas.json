@@ -1,0 +1,88 @@
+{
+  "id": "lagunitas",
+  "name": "ラグニタス",
+  "nameEn": "Lagunitas",
+  "kana": "らぐにたす",
+  "type": "beer",
+  "country": "us",
+  "area": "カリフォルニア州ペタルマ",
+  "maker": "The Lagunitas Brewing Company",
+  "founded": {
+    "year": 1993,
+    "what": "The Lagunitas Brewing Company が北カリフォルニアの台所のコンロで始まった年（出典の表現は began）"
+  },
+  "abv": {
+    "value": "6.2%",
+    "product": "IPA"
+  },
+  "summary": "カリフォルニア州ペタルマに醸造所を置くビールのブランドで、IPAをはじめ、ダブルIPAやノンアルコールのIPAなどをそろえている。",
+  "history": "The Lagunitas Brewing Company は1993年に北カリフォルニアの台所のコンロで始まり、トニー・マギーが5ガロンのホームブルー用キットで醸造していた。その後、フォレスト・ノールズの借りた部屋に移り、さらにペタルマに移った。同社のページには2015年にハイネケンと提携したとの記述がある。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Wheat IPA（出典の表記: A Smooth & Silky Wheat IPA）",
+      "product": "A Little Sumpin' Sumpin'"
+    },
+    {
+      "key": "style",
+      "value": "Double IPA（出典の表記: A Colossal Double IPA）",
+      "product": "Maximus"
+    }
+  ],
+  "products": [
+    {
+      "name": "IPA",
+      "abv": "6.2%",
+      "note": "公式ページの説明は The Legendary Flagship IPA"
+    },
+    {
+      "name": "A Little Sumpin' Sumpin'",
+      "abv": "7.5%",
+      "note": "公式ページの説明は A Smooth & Silky Wheat IPA"
+    },
+    {
+      "name": "DAYTIME",
+      "abv": "4.0%",
+      "note": "公式ページの説明は A Low-Cal Session IPA"
+    },
+    {
+      "name": "Maximus",
+      "abv": "9.0%",
+      "note": "公式ページの説明は A Colossal Double IPA"
+    },
+    {
+      "name": "IPNA",
+      "abv": "0.50%",
+      "note": "公式ページの説明は a full-flavored non-alc IPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "The Lagunitas Brewing Company",
+      "url": "https://www.lagunitas.com/en-us/about-us/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "The Lagunitas Brewing Company",
+      "url": "https://www.lagunitas.com/en-us/our-beers/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ハイネケンとの提携は出典に所有関係の説明が無いので owners には入れていない。限定品（Born Yesterday、Waldos' など）は products に入れていない。公式 URL は Wikipedia 外部リンクで確認。",
+  "updated": "2026-12-19"
+}

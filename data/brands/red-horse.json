@@ -1,0 +1,63 @@
+{
+  "id": "red-horse",
+  "name": "レッドホース",
+  "nameEn": "Red Horse Beer",
+  "kana": "れっどほーす",
+  "type": "beer",
+  "country": "ph",
+  "maker": "San Miguel Brewery",
+  "abv": {
+    "value": "8.0%",
+    "product": "Red Horse Beer"
+  },
+  "summary": "フィリピンのサンミゲル・ブルワリーが手がける、度数の高い淡い黄金色のラガー。",
+  "production": "メーカーは、オーストラリアとヨーロッパの麦芽、ホップ、特別な酵母を使って醸造していると説明している。",
+  "taste": "メーカーは、力強い味わいの高アルコールのラガーで、ほどよい苦味と果実のような風味、なめらかな後味があると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "高アルコールのラガー"
+    },
+    {
+      "key": "malt",
+      "value": "オーストラリア産・ヨーロッパ産の麦芽"
+    }
+  ],
+  "products": [
+    {
+      "name": "Red Horse Beer",
+      "abv": "8.0%",
+      "note": "瓶・缶・樽で販売"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Red Horse Beer",
+      "publisher": "San Miguel Brewery",
+      "url": "https://www.sanmiguelbrewery.com/red-horse-beer/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "maker",
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "San Miguel Brewery",
+      "url": "https://www.sanmiguelbrewery.com/our-history/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker",
+        "summary"
+      ]
+    }
+  ],
+  "note": "発売年は公式ページに記載が無く、founded と history は null。",
+  "updated": "2026-12-16"
+}

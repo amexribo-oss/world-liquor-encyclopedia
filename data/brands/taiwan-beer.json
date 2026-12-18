@@ -1,0 +1,111 @@
+{
+  "id": "taiwan-beer",
+  "name": "台湾ビール",
+  "nameEn": "Taiwan Beer",
+  "nameLocal": "台灣啤酒",
+  "kana": "たいわんびーる たいわんぴーじゅう",
+  "type": "beer",
+  "country": "tw",
+  "area": "台湾（竹南・善化・烏日の各工場と台北啤酒工場）",
+  "maker": "臺灣菸酒股份有限公司",
+  "founded": {
+    "year": 1919,
+    "what": "日本人が台北で設立した高砂麥酒株式會社による最初のビール製造（台湾ビールの前身）"
+  },
+  "summary": "臺灣菸酒股份有限公司が竹南・善化・烏日の3工場と台北啤酒工場で造る台湾のビールブランドで、1919年に台北で始まった醸造を前身とする。",
+  "history": "1919年、日本人が台北で設立した高砂麥酒株式會社が「高砂啤酒」を造り始めたのが前身で、日本統治期と戦後初期の専売制度の時代を経て今に至る。経典台湾ビールは2012年にレシピへ香り用・苦味用のホップと台湾産の蓬萊米を加え、2015年に外観を一新した。",
+  "production": "経典台湾ビールは輸入の上質な大麦麦芽、選んだ蓬萊米、香り用と苦味用のホップで醸造する。金牌台湾ビールは輸入麦芽・ホップ・上等の蓬萊米を主原料に、低温で発酵させ、貯蔵して熟成させる。",
+  "taste": "メーカーは経典台湾ビールを、ヨーロッパの伝統的な味わいのコクのあるタイプとし、濃い麦の香りと爽やかなホップの香りをもつ、新鮮で純正、すっきりした味わいだと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Taiwan_Beer_Classic_and_egg_tofu_20230416.jpg/960px-Taiwan_Beer_Classic_and_egg_tofu_20230416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Taiwan_Beer_Classic_and_egg_tofu_20230416.jpg",
+    "author": "Lirrel boyman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "テーブルに置かれた経典台湾ビールの瓶と卵豆腐"
+  },
+  "sources": [
+    {
+      "title": "關於台灣啤酒",
+      "publisher": "臺灣菸酒股份有限公司",
+      "url": "https://www.twbeer.com.tw/about",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "經典台灣啤酒",
+      "publisher": "臺灣菸酒股份有限公司",
+      "url": "https://www.twbeer.com.tw/product/Classic",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "taste",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "金牌台灣啤酒",
+      "publisher": "臺灣菸酒股份有限公司",
+      "url": "https://www.twbeer.com.tw/product/GoldMedal",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "maker",
+        "spec.ingredients",
+        "spec.fermentation",
+        "products"
+      ]
+    },
+    {
+      "title": "18天台灣生啤酒",
+      "publisher": "臺灣菸酒股份有限公司",
+      "url": "https://www.twbeer.com.tw/product/Only18Days",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.yeast",
+        "products"
+      ]
+    }
+  ],
+  "note": "台湾ビールのサイト（経典・金牌の商品ページ）と臺灣菸酒の商品一覧のいずれにもアルコール度数の表示が見当たらず abv は null。臺灣菸酒の沿革ページ（https://www.ttl.com.tw/about/history.aspx?sn=58）にはビールの記載が無かった。2015年の外観刷新は経典の商品ページによる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "輸入大麦麦芽、蓬莱米、ホップ",
+      "product": "金牌台湾啤酒"
+    },
+    {
+      "key": "fermentation",
+      "value": "低温発酵の後、貯蔵して熟成",
+      "product": "金牌台湾啤酒"
+    },
+    {
+      "key": "yeast",
+      "value": "ドイツのラガー酵母",
+      "product": "18天台湾生啤酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "經典台灣啤酒（クラシック）",
+      "note": "輸入大麦麦芽・蓬莱米・ホップ"
+    },
+    {
+      "name": "金牌台灣啤酒（ゴールドメダル）"
+    },
+    {
+      "name": "18天台灣生啤酒",
+      "note": "非加熱の生ビール。賞味期限18日"
+    }
+  ],
+  "updated": "2026-12-16"
+}

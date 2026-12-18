@@ -1,0 +1,130 @@
+{
+  "id": "ilegal-mezcal",
+  "name": "イレガル",
+  "nameEn": "Ilegal Mezcal",
+  "kana": "いれがる いれがるめすかる",
+  "type": "mezcal",
+  "country": "mx",
+  "area": "オアハカ州サンティアゴ・マタトラン渓谷",
+  "founded": {
+    "year": 2006,
+    "what": "ジョン・レクサーによるブランド「イレガル」の立ち上げ"
+  },
+  "summary": "グアテマラのバーのためにオアハカのメスカルを運んだことから生まれた、エスパディンのアガベを使うメスカルの銘柄。",
+  "history": "公式サイトによると、2004年ごろ創業者ジョン・レクサーが、グアテマラのアンティグアにある自分のバー「カフェ・ノ・セ」のためにオアハカからメスカルを運びはじめた。2006年に、もとはそのバーに供給するためだけにブランド「イレガル」をつくった。",
+  "production": "エスパディン種のアガベを100%使い、川石を敷いた土の穴で5〜7日焼き、馬が引く石臼（タオナ）で砕く。公式サイトによると、松の桶で空気中の野生酵母により7〜10日発酵させ、250リットルの銅の蒸留器で2回蒸留する。",
+  "taste": "公式サイトは、ホベン（熟成させないもの）を豊かなアガベの風味に軽いスモークと長く残る熱さをもつものと紹介している。",
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Ilegal Mezcal",
+      "url": "https://www.ilegalmezcal.com/story",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "Mezcal",
+      "publisher": "Ilegal Mezcal",
+      "url": "https://www.ilegalmezcal.com/mezcal",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "taste",
+        "area",
+        "summary",
+        "spec.agave",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.still",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Ilegal Mezcal（トップページ）",
+      "publisher": "Ilegal Mezcal",
+      "url": "https://www.ilegalmezcal.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Bacardi Acquires ILEGAL Mezcal",
+      "publisher": "Bacardi Limited",
+      "url": "https://www.bacardilimited.com/media/news-archive/bacardi-acquires-ilegal-mezcal-a-leading-artisanal-mezcal-brand-in-the-u-s/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "owners",
+        "spec.owner",
+        "spec.classification",
+        "spec.agave"
+      ]
+    }
+  ],
+  "note": "公式サイト本体に度数の記載が無く、商品ページ（shop.ilegalmezcal.com）は429で3回とも読めず abv は null。製造会社の正式名称の記載が無く maker は null。Commons にある『Ilegal mezcal şişeleri.jpg』は説明に偽造品の瓶とあるため使わなかった。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "メスカル・アルテサナル（メスカル規制委員会 CRM の認証）"
+    },
+    {
+      "key": "agave",
+      "value": "エスパディン（アガベ・アングスティフォリア Haw.）100%"
+    },
+    {
+      "key": "cooking",
+      "value": "川石を敷き詰めた地面の穴（ピット）で焼く"
+    },
+    {
+      "key": "fermentation",
+      "value": "空気中の自然酵母による開放発酵（7〜10日）"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留（1回目は繊維ごと、2回目は液体のみ）"
+    },
+    {
+      "key": "still",
+      "value": "250リットルの銅製蒸留器"
+    },
+    {
+      "key": "cask",
+      "value": "新樽と使用済み樽のアメリカンオーク（中程度の焦がし）",
+      "product": "Reposado・Añejo"
+    },
+    {
+      "key": "owner",
+      "value": "バカルディ社（Bacardi Limited）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ilegal Mezcal Joven",
+      "note": "熟成させないエスパディン"
+    },
+    {
+      "name": "Ilegal Mezcal Reposado",
+      "age": "6か月",
+      "cask": "アメリカンオーク（新樽・使用済み樽、中程度の焦がし）"
+    },
+    {
+      "name": "Ilegal Mezcal Añejo",
+      "age": "13か月",
+      "cask": "アメリカンオーク（新樽・使用済み樽、中程度の焦がし）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2023,
+      "what": "バカルディ社が取引を完了し、イレガル・メスカルの単独所有者となった"
+    }
+  ],
+  "updated": "2026-12-16"
+}

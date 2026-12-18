@@ -1,0 +1,110 @@
+{
+  "id": "bollinger",
+  "name": "ボランジェ",
+  "nameEn": "Bollinger",
+  "nameLocal": "Champagne Bollinger",
+  "kana": "ぼらんじぇ ぼらんじぇー しゃんぱーにゅ",
+  "type": "wine",
+  "country": "fr",
+  "area": "シャンパーニュ地方アイ（Aÿ）",
+  "maker": "Champagne Bollinger",
+  "founded": {
+    "year": 1829,
+    "what": "Renaudin-Bollinger & Cie としての創業（2月6日）"
+  },
+  "summary": "シャンパーニュ地方のアイに本拠を置く、ピノ・ノワールを軸にしたシャンパーニュ・メゾン。",
+  "history": "1829年2月6日、アタナーズ・ド・ヴィレルモン、ジョゼフ（ジャック）・ボランジェ、ポール・ルノダンが「Renaudin-Bollinger & Cie」として始めた。エリザベート・ボランジェが1971年まで経営し、2008年には家族外のジェローム・フィリポンが会長に就いた。",
+  "production": "自社畑は180ヘクタールで、ピノ・ノワールが60%超を占める。メゾンには常駐の樽職人がいて約4,000の古い樽を持ち、リザーヴワインはマグナム瓶で保存する。",
+  "taste": "メーカーはスペシャル・キュヴェを、熟した果実とスパイスの香りに焼きリンゴやコンポート、桃の気配があり、口では洋梨、ブリオッシュ、生のクルミを思わせると紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "シャンパーニュ（Champagne）"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール60%、シャルドネ25%、ムニエ15%",
+      "product": "Special Cuvée"
+    },
+    {
+      "key": "age",
+      "value": "リザーヴワイン5%（マグナム瓶で7〜15年）を含み、原産地呼称の規定の2倍を超える期間セラーで熟成",
+      "product": "Special Cuvée"
+    },
+    {
+      "key": "cask",
+      "value": "古い樽4,000（一部は100年近い）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Special Cuvée",
+      "note": "ピノ・ノワール60%、シャルドネ25%、ムニエ15%。ドザージュは1リットルあたり6〜7g"
+    },
+    {
+      "name": "Bollinger Rosé"
+    },
+    {
+      "name": "La Grande Année"
+    },
+    {
+      "name": "La Grande Année Rosé"
+    },
+    {
+      "name": "R.D."
+    },
+    {
+      "name": "Vieilles Vignes Françaises"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bollinger_NV.jpg/960px-Bollinger_NV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Bollinger_NV.jpg",
+    "author": "Geographer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "ボランジェ NV の瓶"
+  },
+  "sources": [
+    {
+      "title": "The House",
+      "publisher": "Champagne Bollinger",
+      "url": "https://www.champagne-bollinger.com/en/the-house",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "maker",
+        "area",
+        "summary",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Special Cuvée",
+      "publisher": "Champagne Bollinger",
+      "url": "https://www.champagne-bollinger.com/en/wine/special-cuvee",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Champagne Bollinger",
+      "publisher": "Champagne Bollinger",
+      "url": "https://www.champagne-bollinger.com/en/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "products",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "商品ページに度数の表示は見当たらず abv は null。The House ページでは創業者を Joseph \"Jacques\" と書いている。",
+  "updated": "2026-12-17"
+}

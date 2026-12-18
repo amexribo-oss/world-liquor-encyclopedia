@@ -1,0 +1,145 @@
+{
+  "id": "ouse-winery",
+  "name": "ふくしま逢瀬ワイナリー",
+  "nameEn": "Fukushima Ouse Winery",
+  "kana": "ふくしまおうせわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "福島県郡山市",
+  "maker": "ふくしま逢瀬ワイナリー",
+  "abv": {
+    "value": "12.5%",
+    "product": "Vin de Ollage 郡山メルロ2023"
+  },
+  "summary": "福島県郡山市のワイナリーで、郡山産のぶどうや福島県産の桃・りんごから、ワインやシードル、ブランデーを造っている。",
+  "history": "協力農家には、創業時から原料の果実を供給している福島県内の果樹農家と、ワイン用ぶどうの栽培を2015年に始めた郡山地域果実醸造研究会の農家がいる。",
+  "production": "果実は振動式の自動選果機と人の目で選果し、空気圧式膜圧搾機とバスケットプレスを使い分けて搾る。発酵は温度管理できるステンレスタンクで原則低温で行い、熟成にはステンレスタンク、オーク樽、コンクリートタンクを使い分ける。",
+  "taste": "ワイナリーは、郡山メルロ2023を黒系果実の香りとフレッシュな酸味を持つ辛口、郡山シャルドネ2023 樽熟成を青りんごやカリンの香りのやや辛口と紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "メルロ100%（郡山産）",
+      "product": "Vin de Ollage 郡山メルロ2023"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオーク樽で9か月熟成",
+      "product": "Vin de Ollage 郡山メルロ2023"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ100%（郡山産）",
+      "product": "Vin de Ollage 郡山シャルドネ2023 樽熟成"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオーク樽とアカシア樽",
+      "product": "Vin de Ollage 郡山シャルドネ2023 樽熟成"
+    },
+    {
+      "key": "fermentation",
+      "value": "温度管理できるステンレスタンクで原則低温発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vin de Ollage 郡山メルロ2023",
+      "abv": "12.5%",
+      "cask": "フレンチオーク樽で9か月",
+      "note": "赤・辛口・ミディアムボディ、750ml、メルロ100%"
+    },
+    {
+      "name": "Vin de Ollage 郡山シャルドネ2023 樽熟成",
+      "abv": "12.0%",
+      "cask": "フレンチオーク樽とアカシア樽",
+      "note": "白・やや辛口・ミディアムボディ、750ml、シャルドネ100%"
+    },
+    {
+      "name": "ふくしま もも SPARKLING",
+      "note": "甘口の軽いスパークリング、375ml、福島県産「あかつき」の桃100%"
+    },
+    {
+      "name": "シードル2024 スウィート",
+      "note": "福島県産「ふじ」のりんごから造る、やや甘口のシードル"
+    },
+    {
+      "name": "シードル2024 ドライ",
+      "note": "やや辛口のシードル"
+    },
+    {
+      "name": "ふくしま りんごのブランデー",
+      "note": "オー・ド・ヴィ・ド・ポム。福島県産りんごから造るブランデー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ふくしま逢瀬ワイナリー（トップページ）",
+      "publisher": "ふくしま逢瀬ワイナリー",
+      "url": "https://ousewinery.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "ワイン造り | ふくしま逢瀬ワイナリー",
+      "publisher": "ふくしま逢瀬ワイナリー",
+      "url": "https://ousewinery.jp/winemaking/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "商品ラインアップ | ふくしま逢瀬ワイナリー",
+      "publisher": "ふくしま逢瀬ワイナリー",
+      "url": "https://ousewinery.jp/lineup2/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Vin de Ollage 郡山メルロ2023",
+      "publisher": "ふくしま逢瀬ワイナリー",
+      "url": "https://ousewinery.jp/lineup/merlot2023/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Vin de Ollage 郡山シャルドネ2023 樽熟成",
+      "publisher": "ふくしま逢瀬ワイナリー",
+      "url": "https://ousewinery.jp/lineup/chardonnay2023/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "協力農家紹介 | ふくしま逢瀬ワイナリー",
+      "publisher": "ふくしま逢瀬ワイナリー",
+      "url": "https://ousewinery.jp/farmers/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "設立年は公式ページで読めず founded は null。各ページは取得ツールの要約で確認。受賞歴（日本ワインコンクール銅賞）は載せていない。協力農家ページの『2015年』は要約での確認。",
+  "updated": "2026-12-18"
+}

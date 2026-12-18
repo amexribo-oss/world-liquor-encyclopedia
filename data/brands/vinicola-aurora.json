@@ -1,0 +1,99 @@
+{
+  "id": "vinicola-aurora",
+  "name": "ヴィニコラ・アウローラ",
+  "nameEn": "Vinícola Aurora",
+  "nameLocal": "Cooperativa Vinícola Aurora",
+  "kana": "ゔぃにこらあうろーら",
+  "type": "wine",
+  "country": "br",
+  "area": "リオグランデ・ド・スル州ベント・ゴンサルヴェス",
+  "maker": "Cooperativa Vinícola Aurora",
+  "founded": {
+    "year": 1931,
+    "what": "協同組合が16家族によって設立された（公式サイトに「fundada em 14 de fevereiro de 1931」とある）"
+  },
+  "summary": "ブラジルのリオグランデ・ド・スル州セーラ・ガウーシャで、ワインやスパークリングワインを手がけるブドウ栽培・醸造の協同組合。公式サイトによると1931年に16家族で設立され、現在は1,100を超える家族が加盟している。",
+  "history": "公式サイトの沿革では、協同組合は1931年に16家族によって設立されたとされる。1950年に製品の輸出が始まり、1960年には協同組合が A Brasileira という企業を取得した。1986年には Aurora Varietal ラインを発売し、2019年にはヴァーレ・ドス・ヴィニェードスに新しい施設が開かれた。",
+  "production": "公式サイトは、セーラ・ガウーシャの11の自治体にまたがる栽培面積があり、56を超える品種（ヴィニフェラ種のほか、イザベルなどのアメリカ系・交配種）を扱うとしている。テロワールのページによれば、標高730mのアルトス・デ・ピント・バンデイラは、協同組合にとってヴィニフェラ種のブドウ生産量がいちばん多いテロワールで、2022年にD.O.（原産地呼称）を得た。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "D.O. Altos de Pinto Bandeira（シャルドネ、ピノ・ノワール、リースリング・イタリコが対象）",
+      "product": "Pinto Bandeira Espumante Extra Brut"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pinto Bandeira Espumante Extra Brut",
+      "note": "公式サイトの表示は「D.O Altos de Pinto Bandeira」"
+    },
+    {
+      "name": "Pinto Bandeira Espumante Extra Brut Rosé",
+      "note": "公式サイトの表示は「D.O Altos de Pinto Bandeira」"
+    },
+    {
+      "name": "Pinto Bandeira Chardonnay",
+      "note": "公式サイトの表示は「Pinto Bandeira - Serra Gaúcha」"
+    },
+    {
+      "name": "Pinto Bandeira Pinot Noir",
+      "note": "公式サイトの表示は「Pinto Bandeira - Serra Gaúcha」"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1960,
+      "what": "協同組合が A Brasileira という企業を取得した"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cooperativa Vinícola Aurora na história",
+      "publisher": "Cooperativa Vinícola Aurora",
+      "url": "https://www.vinicolaaurora.com.br/historia",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners",
+        "maker"
+      ]
+    },
+    {
+      "title": "Isso é Cooperativa Vinícola Aurora",
+      "publisher": "Cooperativa Vinícola Aurora",
+      "url": "https://www.vinicolaaurora.com.br/a-vinicola-aurora",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Terroir",
+      "publisher": "Cooperativa Vinícola Aurora",
+      "url": "https://www.vinicolaaurora.com.br/terroir",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Linha Pinto Bandeira",
+      "publisher": "Cooperativa Vinícola Aurora",
+      "url": "https://www.vinicolaaurora.com.br/linhas/pinto-bandeira",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "年齢確認（はい/いいえのボタン）が出るが本文は取得できた。生年月日の入力はなし。商品ページに度数・味わいの記述が無かったため abv・taste は null。会社の主張（最大、売上、受賞）は載せていない。",
+  "updated": "2026-12-19"
+}

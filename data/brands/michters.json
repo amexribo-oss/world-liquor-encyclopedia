@@ -1,0 +1,118 @@
+{
+  "id": "michters",
+  "name": "ミクターズ",
+  "nameEn": "Michter's",
+  "kana": "みくたーず みくたー",
+  "type": "whisky",
+  "country": "us",
+  "area": "ケンタッキー州ルイビル",
+  "maker": "Michter's Distillery",
+  "abv": {
+    "value": "45.7%",
+    "product": "Michter's US★1 Kentucky Straight Bourbon"
+  },
+  "summary": "ペンシルベニア州の蒸溜所に由来する名前を、ケンタッキー州で復活させたアメリカン・ウイスキーの銘柄。",
+  "history": "メーカーは、起源を1753年にスイス系メノナイトの農夫ジョン・シェンクがペンシルベニア州シェファーズタウンで始めた事業としており、ミクターズの名は1950年代にオーナーの一人ルー・フォーマンが息子マイケルとピーターの名から作ったと説明している。1989年に当時のオーナーが破産して操業地を放棄した後、1990年代にジョセフ・J・マグリオッコとリチャード・ニューマンが商標を申請し、ケンタッキー州でブランドを再始動させた。",
+  "production": "US★1 バーボンはトウモロコシを軸にした配合で、内側を焼いたアメリカンホワイトオークの新樽で熟成し、最大20樽分のタンクでバッチをまとめる。メーカーは、樽材を18〜60か月屋外で乾かすこと、樽詰めを103プルーフ（51.5%）で行うこと、冬に倉庫を温めては自然に冷ますことを特徴として挙げている。",
+  "taste": "メーカーは US★1 ケンタッキー・ストレート・バーボンを、豊かなキャラメルと均整のとれたバニラ、核果、スモーキーな深みに、オークの余韻と紹介している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "内側を焼いたアメリカンホワイトオークの新樽",
+      "product": "Michter's US★1 Kentucky Straight Bourbon"
+    },
+    {
+      "key": "mashbill",
+      "value": "トウモロコシを軸にした配合（比率の記載なし）",
+      "product": "Michter's US★1 Kentucky Straight Bourbon"
+    },
+    {
+      "key": "cask",
+      "value": "樽材を18〜60か月屋外で乾燥"
+    }
+  ],
+  "products": [
+    {
+      "name": "US★1 Kentucky Straight Bourbon",
+      "abv": "45.7%",
+      "note": "少量バッチ"
+    },
+    {
+      "name": "US★1 Kentucky Straight Rye",
+      "abv": "42.4%",
+      "note": "シングルバレル"
+    },
+    {
+      "name": "US★1 American Whiskey",
+      "abv": "41.7%",
+      "note": "少量バッチ"
+    },
+    {
+      "name": "US★1 Sour Mash",
+      "abv": "43%",
+      "note": "少量バッチ"
+    },
+    {
+      "name": "10 Year Kentucky Straight Bourbon",
+      "abv": "47.2%",
+      "age": "10年",
+      "note": "シングルバレル。限定"
+    },
+    {
+      "name": "US★1 Toasted Barrel Finish Bourbon",
+      "abv": "45.7%",
+      "cask": "2つ目の樽に、焼かずにトーストした樽を使う",
+      "note": "少量バッチ。限定"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Michter's US★1 Kentucky Straight Bourbon",
+      "publisher": "Michter's Distillery",
+      "url": "https://michters.com/kentucky-straight-bourbon/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "maker",
+        "area",
+        "products",
+        "spec.cask",
+        "spec.mashbill"
+      ]
+    },
+    {
+      "title": "Whiskeys",
+      "publisher": "Michter's Distillery",
+      "url": "https://michters.com/whiskeys/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Legacy",
+      "publisher": "Michter's Distillery",
+      "url": "https://michters.com/legacy",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Production",
+      "publisher": "Michter's Distillery",
+      "url": "https://michters.com/production/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "1753年は前身 Shenk's の起源としてメーカーが語る年で、現会社の創業年ではないため founded は null。ページに年齢確認のポップアップがあるが回答せず本文のみ読んだ。",
+  "updated": "2026-12-17"
+}

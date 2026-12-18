@@ -1,0 +1,157 @@
+{
+  "id": "budweiser-budvar",
+  "name": "ブドヴァイゼル・ブドヴァル",
+  "nameEn": "Budweiser Budvar",
+  "nameLocal": "Budějovický Budvar",
+  "kana": "ぶどゔぁいぜるぶどゔぁる ぶどゔぁる ぶじぇよゔぃつきーぶどゔぁる",
+  "type": "beer",
+  "country": "cz",
+  "area": "チェコ・チェスケー・ブジェヨヴィツェ",
+  "maker": "ブジェヨヴィツキー・ブドヴァル国営企業（Budějovický Budvar, n.p.）",
+  "founded": {
+    "year": 1895,
+    "what": "チェコ系市民がチェコ株式醸造所（Český akciový pivovar、現在のブジェヨヴィツキー・ブドヴァル）を設立した年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "ブドヴァイゼル・ブドヴァル オリジナル（Budweiser Budvar Original、淡色ラガー）"
+  },
+  "summary": "チェスケー・ブジェヨヴィツェで1895年に生まれた醸造所（現在は国営企業）が造る、チェコの淡色ラガー。",
+  "history": "1895年、ドイツ寄りの市民醸造所に不満をもつチェコの醸造権者の一部がチェコ株式醸造所を設立し、同年10月7日に醸造を始めた。1930年に輸出用ラガーの商標「Budvar」を登録し、1967年に国営企業ブジェヨヴィツキー・ブドヴァルとなった。2004年にはEUが「ブジェヨヴィツェのビール」を地理的表示として認めた。",
+  "production": "深さ300メートルの自社の自噴井戸の水と、モラヴィア産大麦の麦芽を使い、2回煮沸式（ダブル・デコクション）で仕込む。ホップは煮沸中に3回に分けて加え、主発酵は最高10℃で約10日間行い、ラガー貯蔵庫で長く熟成させる。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Budweiser_Budvar_brewery%2C_01.jpg/960px-Budweiser_Budvar_brewery%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Budweiser_Budvar_brewery,_01.jpg",
+    "author": "Czeva",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "チェスケー・ブジェヨヴィツェのブジェヨヴィツキー・ブドヴァル醸造所に積まれたビールケース"
+  },
+  "sources": [
+    {
+      "title": "Historie pivovaru",
+      "publisher": "Budějovický Budvar, n.p.",
+      "url": "https://www.budejovickybudvar.cz/pivovar/historie",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Budweiser Budvar Original",
+      "publisher": "Budějovický Budvar, n.p.",
+      "url": "https://www.budejovickybudvar.cz/sortiment/budweiser-budvar-original",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "summary",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu",
+        "products"
+      ]
+    },
+    {
+      "title": "Jak se vaří Budvar",
+      "publisher": "Budějovický Budvar, n.p.",
+      "url": "https://www.budejovickybudvar.cz/pivovar/jak-varime-pivo",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.yeast",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Budvar 33",
+      "publisher": "Budějovický Budvar, n.p.",
+      "url": "https://www.budejovickybudvar.cz/sortiment/budvar-33",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Budvar Tmavý ležák",
+      "publisher": "Budějovický Budvar, n.p.",
+      "url": "https://www.budejovickybudvar.cz/sortiment/budweiser-budvar-tmavy-lezak",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Budvar Reserve",
+      "publisher": "Budějovický Budvar, n.p.",
+      "url": "https://www.budejovickybudvar.cz/sortiment/budvar-reserve",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式の商品ページには具体的な味わいの説明がなく（「チェコビールの名を世界に広めるラガー」程度）taste は null。熟成の日数は公式ページに記載がない。ホップの産地（ジャテツ）はオリジナルの商品ページ・製法ページでは確認できず載せていない（トップページでは別商品 Budvar Reserve についてのみ記載）。日本語表記は定まったものがないため、英語名の読みを採った。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "淡色ラガー（světlý ležák）",
+      "product": "Budweiser Budvar Original"
+    },
+    {
+      "key": "malt",
+      "value": "モラヴィア産大麦の麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "ホール（毬花）ホップ",
+      "product": "Budweiser Budvar Original"
+    },
+    {
+      "key": "yeast",
+      "value": "醸造所独自の酵母"
+    },
+    {
+      "key": "water",
+      "value": "深さ300mの自家掘り抜き井戸の水"
+    },
+    {
+      "key": "fermentation",
+      "value": "主発酵はCKタンクで約10日間、最高10°C"
+    },
+    {
+      "key": "ibu",
+      "value": "22",
+      "product": "Budweiser Budvar Original"
+    }
+  ],
+  "products": [
+    {
+      "name": "Budweiser Budvar Original（淡色ラガー）",
+      "abv": "5%",
+      "note": "IBU 22"
+    },
+    {
+      "name": "Budvar 33（淡色ラガー）",
+      "abv": "4.6%",
+      "note": "苦味はおもにチェコのホップ Agnus によるとされる。IBU 33"
+    },
+    {
+      "name": "Budvar Tmavý ležák（ダーク・ラガー）",
+      "abv": "4.7%",
+      "note": "IBU 24"
+    },
+    {
+      "name": "Budvar Reserve（淡色の強いビール）",
+      "abv": "7.5%",
+      "note": "5か月以上熟成。IBU 26"
+    }
+  ],
+  "updated": "2026-12-16"
+}

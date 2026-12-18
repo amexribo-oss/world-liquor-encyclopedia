@@ -1,0 +1,123 @@
+{
+  "id": "whistlepig",
+  "name": "ウィスルピッグ",
+  "nameEn": "WhistlePig",
+  "kana": "うぃするぴっぐ",
+  "type": "whisky",
+  "country": "us",
+  "area": "バーモント州ショーラム",
+  "maker": "WhistlePig",
+  "founded": {
+    "year": 2015,
+    "what": "ショーラムの農場で蒸留所を正式に開所（秋）"
+  },
+  "abv": {
+    "value": "100 proof",
+    "product": "Small Batch Rye Aged 10 Years"
+  },
+  "summary": "バーモント州ショーラムの農場に蒸留所を構え、ライ・ウイスキーを中心に造るブランド。",
+  "history": "公式サイトのFAQによると、元は乳牛の農場だった土地を2007年に買い、蒸留所は2015年の秋に正式に開いた。初期の製品はカナダ産のライ原酒を買い、バーモントで度数を調整して瓶詰めしたものだった。",
+  "production": "公式サイトによると、ライ麦の比率が高い配合を使い、農場で収穫・仕込み・発酵・蒸留・樽詰め・熟成・瓶詰めまでを行うと説明している。樽には農場と周辺で伐った木から作ったバーモント・オークを使う製品もある。",
+  "taste": "公式サイトは10年熟成のスモールバッチ・ライについて、香りにオールスパイス、オレンジピール、アニス、味わいにキャラメルとバニラ、ライのスパイス、ミントがあると紹介している。",
+  "publicNote": "公式ページは度数を proof 表記で示しており、ABV（%）の表示は確認できていない。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ライ麦（ライ麦比率の高い配合）"
+    },
+    {
+      "key": "still",
+      "value": "容量750ガロンのハイブリッド・スチル「The Mortimer」"
+    },
+    {
+      "key": "cask",
+      "value": "農場と周辺の木で作ったバーモント・オーク樽（フィニッシュに使う製品がある）"
+    },
+    {
+      "key": "age",
+      "value": "10年",
+      "product": "Small Batch Rye Aged 10 Years"
+    }
+  ],
+  "products": [
+    {
+      "name": "PiggyBack 100% Rye"
+    },
+    {
+      "name": "Small Batch Rye Aged 10 Years",
+      "abv": "100 proof",
+      "age": "10年",
+      "note": "公式サイトは「ライ麦の比率が高く、スパイスの効いたウイスキー」と紹介"
+    },
+    {
+      "name": "Old World Rye Aged 12 Years",
+      "age": "12年"
+    },
+    {
+      "name": "Estate Oak Rye Aged 15 Years",
+      "age": "15年"
+    },
+    {
+      "name": "Snout-To-Tail Bourbon Aged 10 Years",
+      "age": "10年"
+    },
+    {
+      "name": "Declaration Wheat Whiskey"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Frequently Asked Questions",
+      "publisher": "WhistlePig",
+      "url": "https://whistlepigwhiskey.com/faq",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary",
+        "production",
+        "spec.still",
+        "spec.ingredients",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "WhistlePig",
+      "url": "https://www.whistlepigwhiskey.com/the-process",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Small Batch Rye Aged 10 Years",
+      "publisher": "WhistlePig",
+      "url": "https://www.whistlepigwhiskey.com/whiskeys/10-year",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.age",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "WhistlePig",
+      "url": "https://www.whistlepigwhiskey.com/our-story",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の表示があるが本文は取得できた（回答は求められていない）。商品ページは度数を proof でのみ表示。オーナー・創業者は公式ページに明記が無いため載せていない。",
+  "updated": "2026-12-18"
+}

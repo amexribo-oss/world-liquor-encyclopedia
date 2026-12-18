@@ -1,0 +1,108 @@
+{
+  "id": "cazulo",
+  "name": "カズロ",
+  "nameEn": "Cazulo",
+  "kana": "かずろ",
+  "type": "feni",
+  "country": "in",
+  "area": "ゴア州南部クンコリム",
+  "maker": "ヴァス家の瓶詰め会社（Cazulo Premium Feni）",
+  "founded": {
+    "year": 1982,
+    "what": "ウィルソンとメラニー・ヴァス夫妻による瓶詰め事業の開始"
+  },
+  "summary": "ゴア州南部クンコリムのヴァス家が、蒸留所から仕入れたフェニを熟成させて瓶詰めするブランド。",
+  "history": "公式サイトによると、1982年にウィルソンとメラニー・ヴァス夫妻がクンコリムの自宅の離れで瓶詰めを始め、現在は3人の息子が家業を継いでいる。",
+  "production": "公式サイトによると、フェニは蒸留所から直接仕入れ、ガラフォンと呼ぶ大きなガラス瓶で1年寝かせてから瓶詰めする。カシュー・フェニは手摘みの樹上で熟したカシューアップルの果汁を、加えた酵母などを使わずに自然に発酵させ、2回蒸留したものとしている。",
+  "taste": "メーカーはカシュー・フェニについて、明るい果実の風味と生き生きとした自然な香りをもつと紹介している。",
+  "sources": [
+    {
+      "title": "Cazulo Premium Feni（公式サイト トップページ）",
+      "publisher": "Cazulo Premium Feni",
+      "url": "https://www.cazulofeni.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Cazulo Premium Cashew Feni",
+      "publisher": "Cazulo Premium Feni",
+      "url": "http://cazulofeni.com/cazulo-premium-cashew-feni.php",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Cazulo Premium Coconut Feni",
+      "publisher": "Cazulo",
+      "url": "http://cazulofeni.com/cazulo-premium-coconut-feni.php",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.ingredients",
+        "spec.still",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトに度数の記載がなく abv は null。カズロは蒸留所ではなく、仕入れたフェニを熟成・瓶詰めする会社（サイトの文言は bottling unit）。トップページの冒頭に『Dona Maria』という名があるが、ブランドとの関係は説明されていない。商品はカシュー・フェニのほか、ココナッツ・フェニなどもある。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "手摘みした樹上完熟のカシューアップル",
+      "product": "Cazulo Premium Cashew Feni"
+    },
+    {
+      "key": "fermentation",
+      "value": "熱帯の野生酵母による、ゆっくりとした自然発酵",
+      "product": "Cazulo Premium Cashew Feni"
+    },
+    {
+      "key": "distillation",
+      "value": "搾りたての果汁を2回蒸留",
+      "product": "Cazulo Premium Cashew Feni"
+    },
+    {
+      "key": "cask",
+      "value": "古いガラスの大瓶（ガラフォン）で1年",
+      "product": "Cazulo Premium Cashew Feni"
+    },
+    {
+      "key": "ingredients",
+      "value": "手で採った甘いココナッツのトディ（樹液を発酵させたもの）",
+      "product": "Cazulo Premium Coconut Feni"
+    },
+    {
+      "key": "still",
+      "value": "小規模なバッチのポットスチル",
+      "product": "Cazulo Premium Coconut Feni"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cazulo Premium Cashew Feni",
+      "note": "カシューアップルが原料。2回蒸留、ガラフォンで1年"
+    },
+    {
+      "name": "Cazulo Premium Coconut Feni",
+      "note": "ココナッツのトディが原料。ポットスチルで蒸留"
+    },
+    {
+      "name": "Cazulo Premium Feni from Goa"
+    }
+  ],
+  "updated": "2026-12-16"
+}

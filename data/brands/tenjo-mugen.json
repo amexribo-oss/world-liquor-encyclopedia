@@ -1,0 +1,128 @@
+{
+  "id": "tenjo-mugen",
+  "name": "天上夢幻",
+  "nameEn": "Tenjo Mugen",
+  "kana": "てんじょうむげん",
+  "type": "sake",
+  "country": "jp",
+  "area": "宮城県加美郡加美町",
+  "maker": "株式会社中勇酒造店",
+  "founded": {
+    "year": 1906,
+    "what": "中勇酒造店の創業（明治39年）"
+  },
+  "summary": "宮城県加美町の中勇酒造店が造る日本酒の銘柄。同店は日本酒とリキュールの製造・販売を事業内容としている。",
+  "history": "中勇酒造店の会社概要によると、創業は1906年（明治39年）。日本酒造組合中央会の蔵情報には、銘柄として天上夢幻と花ノ文が載っている。",
+  "production": "仕込みには、蔵から約6km離れた採水地の「奥羽山系伏流水」を洗米から仕込みまで全工程で使うと公式サイトは説明している。蒸しは「直火和釜蒸し」、もろみは三段仕込みで低温でゆっくり発酵させるという。",
+  "taste": "メーカーは「天上夢幻 旨口 特別純米」を、旨味と香りのバランスが良く、柔らかな口当たりの淡麗旨口と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "奥羽山系伏流水"
+    },
+    {
+      "key": "cooking",
+      "value": "直火和釜蒸し"
+    },
+    {
+      "key": "fermentation",
+      "value": "三段仕込み（低温でゆっくり発酵）"
+    },
+    {
+      "key": "rice",
+      "value": "宮城県産米100%",
+      "product": "天上夢幻 旨口 特別純米"
+    },
+    {
+      "key": "rice",
+      "value": "吟のいろは100%",
+      "product": "天上夢幻 純米吟醸 吟のいろは"
+    },
+    {
+      "key": "rice",
+      "value": "宮城県産酒造好適米「蔵の華」100%",
+      "product": "天上夢幻 純米吟醸 蔵の華"
+    },
+    {
+      "key": "yeast",
+      "value": "宮城A酵母",
+      "product": "天上夢幻 旨口 特別純米"
+    }
+  ],
+  "products": [
+    {
+      "name": "天上夢幻 旨口 特別純米",
+      "note": "宮城県産米100%使用、宮城A酵母。1.8L／720mlと商品ページに記載"
+    },
+    {
+      "name": "天上夢幻 純米吟醸 吟のいろは",
+      "note": "吟のいろは100%使用。1.8L／720mlと商品ページに記載"
+    },
+    {
+      "name": "天上夢幻 純米吟醸 蔵の華",
+      "note": "宮城県産酒造好適米「蔵の華」100%使用。1.8L／720mlと商品ページに記載"
+    },
+    {
+      "name": "天上夢幻 大吟醸 山田錦",
+      "note": "1.8L／720mlと商品ページに記載"
+    },
+    {
+      "name": "蔵人仕込みのゆず梅酒",
+      "note": "リキュール（商品ページの区分）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "株式会社中勇酒造店",
+      "url": "https://tenjo-mugen.co.jp/profile/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "中勇酒造店の酒づくり",
+      "publisher": "株式会社中勇酒造店",
+      "url": "https://tenjo-mugen.co.jp/tenjo-mugen/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.cooking",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "株式会社中勇酒造店",
+      "url": "https://tenjo-mugen.co.jp/products/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "（株）中勇酒造店（蔵情報）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/miyagi/nakayuu-shuzouten/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "founded"
+      ]
+    }
+  ],
+  "note": "商品ページの説明は夏季・秋季・冬季限定品を別掲しており、products は通年欄の商品のみ。度数は商品ページに無く abv は null。組合の設立年1906と公式の創業1906は一致。",
+  "updated": "2026-12-18"
+}

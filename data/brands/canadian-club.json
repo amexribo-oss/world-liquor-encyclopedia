@@ -1,0 +1,120 @@
+{
+  "id": "canadian-club",
+  "name": "カナディアンクラブ",
+  "nameEn": "Canadian Club",
+  "kana": "かなでぃあんくらぶ",
+  "type": "whisky",
+  "country": "ca",
+  "area": "カナダ・オンタリオ州ウォーカービル",
+  "maker": "サントリーグローバルスピリッツ（ブランド所有）",
+  "founded": {
+    "year": 1858,
+    "what": "ハイラム・ウォーカーによる創業（ウォーカービルの蒸留所）"
+  },
+  "summary": "穀物商のハイラム・ウォーカーが1858年に創業した、カナダのブレンデッド・ウイスキーのブランド。",
+  "history": "1858年、ハイラム・ウォーカーが地元の穀物の質の高さを理由に、オンタリオ州ウォーカービルに最初の蒸留所を設けた。当初は「クラブ・ウイスキー」の名で米国で人気を集めたが、米国政府がカナダの蒸留業者に原産国の表示を求めたことから「カナディアンクラブ」の名になった。",
+  "production": "原料にはライ麦、ライ麦麦芽、大麦麦芽、トウモロコシを使い、ホワイトオークのアメリカン・バーボン樽で熟成させる。「1858」は、法律で定められた3年より長く樽で熟成させてから瓶詰めされる。",
+  "taste": "メーカーは「1858」を、アーモンドのようなナッツの香りとほのかなスパイス、オークとバニラの甘さを感じさせ、すっきりと辛口で長く続く余韻のウイスキーと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Walkerville_Ontario_Distillery_LOC_det.4a21202.jpg/960px-Walkerville_Ontario_Distillery_LOC_det.4a21202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Walkerville_Ontario_Distillery_LOC_det.4a21202.jpg",
+    "author": "Detroit",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "caption": "ウォーカーヴィル（現在のオンタリオ州ウィンザー）の蒸留所"
+  },
+  "sources": [
+    {
+      "title": "History of Canadian Whisky | Canadian Club",
+      "publisher": "Canadian Club",
+      "url": "https://www.canadianclub.com/en-ca/our-story",
+      "accessed": "2026-12-14",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "How to Make Whisky | Whisky Making Process | Canadian Club",
+      "publisher": "Canadian Club",
+      "url": "https://www.canadianclub.com/en-ca/our-process",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.mashbill",
+        "spec.cask",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "1858 Blended Canadian Whisky | Canadian Club",
+      "publisher": "Canadian Club",
+      "url": "https://www.canadianclub.com/en-ca/products/1858-blended-canadian-whisky",
+      "accessed": "2026-12-16",
+      "supports": [
+        "taste",
+        "production",
+        "spec.age",
+        "spec.classification",
+        "products"
+      ]
+    },
+    {
+      "title": "Canadian Club（公式サイト トップページ）",
+      "publisher": "Canadian Club",
+      "url": "https://www.canadianclub.com/home",
+      "accessed": "2026-12-14",
+      "supports": [
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "Brands（Suntory Global Spirits）",
+      "publisher": "Suntory Global Spirits",
+      "url": "https://www.suntoryglobalspirits.com/brands",
+      "accessed": "2026-12-14",
+      "supports": [
+        "maker",
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイトの度数表示はシリーズ全体の幅（40%、41.3%、50%）のみで、商品ごとの値を特定できなかったため abv は null。実際に蒸留を行う事業者は確認できず、maker はブランド所有者。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "ブレンデッド・カナディアン・ウイスキー"
+    },
+    {
+      "key": "mashbill",
+      "value": "ライ麦、ライ麦麦芽、大麦麦芽、トウモロコシ"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンホワイトオークのバーボン樽"
+    },
+    {
+      "key": "age",
+      "value": "法律が定める3年より長く熟成",
+      "product": "カナディアンクラブ 1858"
+    }
+  ],
+  "products": [
+    {
+      "name": "Canadian Club 1858 Blended Canadian Whisky",
+      "note": "法定の3年より長く熟成"
+    },
+    {
+      "name": "Canadian Club Classic 12 Year Old Canadian Whisky",
+      "age": "12年"
+    },
+    {
+      "name": "Canadian Club 100% Canadian Rye Whisky",
+      "note": "ライ・ウイスキー"
+    }
+  ],
+  "updated": "2026-12-16"
+}

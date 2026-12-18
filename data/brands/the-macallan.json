@@ -1,0 +1,63 @@
+{
+  "id": "the-macallan",
+  "name": "ザ・マッカラン",
+  "nameEn": "The Macallan",
+  "kana": "ざまっからん",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド・スペイサイド（スペイ川沿いのマッカラン・エステート）",
+  "founded": {
+    "year": 1824,
+    "what": "アレクサンダー・リードによる蒸留所の創設"
+  },
+  "summary": "スコットランドのスペイ川を見下ろす台地で1824年から続く蒸留所の、シングルモルトウイスキーのブランド。",
+  "history": "1824年にアレクサンダー・リードが創設し、リードは隣接する1700年築の邸宅イースター・エルキーズ・ハウスに住んだ時期もあった。蒸留器は1965年から1975年にかけて段階的に増やされ、2018年には新しい蒸留所が開業した。",
+  "production": "マッカランは、スペイサイドで最も小さいとされる小型の銅製蒸留器と、シェリーを入れていたスペイン・ヘレス産のオーク樽での熟成を、成功の理由に挙げている。",
+  "image": {
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/44/Macallan_Distillery_-_geograph.org.uk_-_6339993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Macallan_Distillery_-_geograph.org.uk_-_6339993.jpg",
+    "author": "Anne Burgess",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "caption": "マッカラン蒸留所"
+  },
+  "sources": [
+    {
+      "title": "MAB6135 - MACALLAN DISTILLERY - Aberdeenshire Council Historic Environment Record",
+      "publisher": "Aberdeenshire Council",
+      "url": "https://her.aberdeenshire.gov.uk/Monument/MAB6135",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "About The Macallan",
+      "publisher": "TFWA（Edrington Global Travel Retail のブランドページ）",
+      "url": "https://www.tfwa.com/brandpage/27/edrington-global-travel-retail/bca90f3b-63c8-eb11-80f3-005056ae0696",
+      "accessed": "2026-12-14",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト themacallan.com と edrington.com が HTTP 403 で読めず、度数・味わいは確認できなかったため null。製法の記述は自治体の歴史環境記録による。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "小さな銅製の蒸溜器（同社はスペイサイドで最も小さいとしている）。基数は1965年に6基→12基、1974年に18基、1975年に21基へ増設（1975年までの記録）"
+    },
+    {
+      "key": "cask",
+      "value": "シェリーを入れていたスペイン・ヘレス産のオーク樽で熟成（州の歴史環境記録による）"
+    }
+  ],
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "iwagijima-lemon-liqueur",
+  "name": "岩城島のレモンリキュール",
+  "nameEn": "Iwagijima Lemon Liqueur",
+  "kana": "いわぎじまのれもんりきゅーる さくらうづまきしゅぞう",
+  "type": "liqueur",
+  "country": "jp",
+  "area": "愛媛県松山市",
+  "maker": "桜うづまき酒造株式会社",
+  "founded": {
+    "year": 1871,
+    "what": "酒造業の創業（明治4年）"
+  },
+  "abv": {
+    "value": "20%",
+    "product": "岩城島のレモンリキュール すっきりドライ"
+  },
+  "summary": "松山市の酒蔵、桜うづまき酒造が造る、レモンの果汁と果皮を使ったリキュール。",
+  "history": "桜うづまき酒造は明治4年（1871年）に篠原半十郎が酒造業を始め、明治19年の洪水で製造場を失ったのち、明治21年に現在地で再興した。屋号を「桜うづまき酒造」としたのは昭和26年で、現在は清酒や焼酎に加えてリキュールも造っている。",
+  "production": "レモンの果汁・果皮と、天然水「ぞっこん四国」を使う。辛口寄りの「すっきりドライ」（20%）と、甘めの「とろっとスウィート」（12%）の2種がある。",
+  "taste": "メーカーは、すっきりドライをキリッとした味わい、とろっとスウィートを甘めに仕上げたリキュールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "レモン果汁・果皮、天然水「ぞっこん四国」"
+    }
+  ],
+  "products": [
+    {
+      "name": "岩城島のレモンリキュール すっきりドライ",
+      "abv": "20%",
+      "note": "500ml"
+    },
+    {
+      "name": "岩城島のレモンリキュール とろっとスウィート",
+      "abv": "12%",
+      "note": "500ml。甘めの仕立て"
+    }
+  ],
+  "sources": [
+    {
+      "title": "商品紹介（リキュール）",
+      "publisher": "桜うづまき酒造株式会社",
+      "url": "https://sakurauzumaki.com/products/index.php?cat_id=189",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "summary",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "桜うづまき酒造株式会社",
+      "url": "https://sakurauzumaki.com/company/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "桜うづまき酒造（株） | 酒蔵検索",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/ehime/sakurauzumaki-shuzou/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "founded"
+      ]
+    }
+  ],
+  "note": "先に試した水口酒造（道後ビール）はビール商品ページが HTTP 429 だったため再試行せず外した。",
+  "updated": "2026-12-17"
+}

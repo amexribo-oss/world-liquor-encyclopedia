@@ -1,0 +1,99 @@
+{
+  "id": "wolf-blass",
+  "name": "ウルフ・ブラス",
+  "nameEn": "Wolf Blass",
+  "kana": "うるふ ぶらす",
+  "type": "wine",
+  "country": "au",
+  "area": "南オーストラリア州バロッサ・ヴァレー（ヌリオタ）",
+  "maker": "Wolf Blass",
+  "founded": {
+    "year": 1966,
+    "what": "ウルフ・ブラスによる Wolf Blass Wines の設立"
+  },
+  "summary": "ドイツ生まれのウルフ・ブラスが南オーストラリアのバロッサ・ヴァレーで興したワイナリーで、複数の産地のブドウをブレンドしたワインを造っている。",
+  "history": "公式サイトによると、1934年にドイツで生まれたウルフ・ブラスは、1961年に南オーストラリアのバロッサ・ヴァレーへ移り、1966年に Wolf Blass Wines を設立した。",
+  "production": "公式サイトは、バロッサを本拠地としつつ南オーストラリア各地でブドウを調達し、畑・品種・産地をまたいでブレンドすると説明している。発酵には開放型の容器を使い、小ロットで行い、熟成はオーク樽で行うという。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "開放型の容器で小ロットの発酵"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Black Label Cabernet Shiraz Malbec 2021",
+      "note": "複数産地のブレンド。南オーストラリアの畑のブドウを使用（ヴィンテージ品）"
+    },
+    {
+      "name": "Gold Label Coonawarra Cabernet Sauvignon",
+      "note": "クナワラの産地名つき"
+    },
+    {
+      "name": "Grey Label McLaren Vale Shiraz",
+      "note": "マクラーレン・ヴェイルの産地名つき"
+    },
+    {
+      "name": "Yellow Label Riesling",
+      "note": "クレア・ヴァレーの産地のワインとして紹介"
+    },
+    {
+      "name": "Medlands Vineyard Platinum Label Shiraz",
+      "note": "バロッサ・ヴァレーの産地のワインとして紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wolf Blass - Our History",
+      "publisher": "Wolf Blass",
+      "url": "https://www.wolfblass.com/en-au/about/our-history.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Wolf Blass - Our Regions",
+      "publisher": "Wolf Blass",
+      "url": "https://www.wolfblass.com/en-au/about/our-regions.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Wolf Blass - Our Craft",
+      "publisher": "Wolf Blass",
+      "url": "https://www.wolfblass.com/en-au/about/our-craft.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask",
+        "area"
+      ]
+    },
+    {
+      "title": "Wolf Blass - Black Label",
+      "publisher": "Wolf Blass",
+      "url": "https://www.wolfblass.com/en-au/wines/black-label/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "商品ページに ABV 表記が見つからなかったので abv は null。taste も公式に商品の味わい説明が無く null。所有関係はページに無く owners は無し。年齢確認の表示はあったが本文は取得できた。",
+  "updated": "2026-12-18"
+}

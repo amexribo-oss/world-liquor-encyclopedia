@@ -1,0 +1,115 @@
+{
+  "id": "quinta-do-crasto",
+  "name": "キンタ・ド・クラスト",
+  "nameEn": "Quinta do Crasto",
+  "kana": "きんた ど くらすと",
+  "type": "wine",
+  "country": "pt",
+  "area": "ポルトガル北部、ドウロ地方シマ・コルゴ（ガウヴィニャス、サブローザ）",
+  "maker": "Quinta do Crasto",
+  "founded": {
+    "year": 1615,
+    "what": "領地とワイン生産についての最も古い記録（earliest records）が確認できる年（創業年ではない）"
+  },
+  "summary": "ポルトガル北部のドウロ地方、サブローザのガウヴィニャスにあるワイナリーで、ドウロのワインとポートワインを造っている。",
+  "history": "公式ページによると、この領地とワイン生産についての記録は1615年にさかのぼる。20世紀初めにコンスタンティーノ商会の創業者コンスタンティーノ・デ・アルメイダが取得し、1923年に息子のフェルナンド・モレイラ・ダルメイダが経営を引き継いだ。1981年からレオノール・ロケットとジョルジェ・ロケットが過半数の所有と経営を担い、ドウロDOCのワインを造り始めた。",
+  "production": "ポートワイン用のブドウは花崗岩のラガール（石の発酵槽）で足踏みされ、公式ページはワインのラガール発酵を4日間と説明している。自動の踏み機もあるが、ポートワインでは足踏みを続けているという。ブドウは区画ごとに別々に醸造し、最後にブレンドを組み立てる。",
+  "taste": "公式サイトは、Quinta do Crasto Vintage Porto について、深くほぼ不透明な色合いと、非常に熟した果実の強い香りがあると紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Douro DOC"
+    },
+    {
+      "key": "fermentation",
+      "value": "花崗岩のラガールで4日間（ポートワイン）"
+    },
+    {
+      "key": "age",
+      "value": "ポルトガル産オークで2年",
+      "product": "Quinta do Crasto Vintage Porto"
+    },
+    {
+      "key": "cask",
+      "value": "ポルトガル産オーク",
+      "product": "Quinta do Crasto Vintage Porto"
+    }
+  ],
+  "products": [
+    {
+      "name": "Quinta do Crasto Vintage Porto",
+      "age": "2年",
+      "cask": "ポルトガル産オーク",
+      "note": "足踏みで造るポートワイン。ヴィンテージは年ごとの技術資料に掲載"
+    },
+    {
+      "name": "Vinha Maria Teresa",
+      "note": "公式サイトのドウロ・ワインの一覧に掲載"
+    },
+    {
+      "name": "Vinha da Ponte",
+      "note": "公式サイトのドウロ・ワインの一覧に掲載"
+    },
+    {
+      "name": "Reserva Old Vines",
+      "note": "公式サイトのドウロ・ワインの一覧に掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1981,
+      "what": "レオノール・ロケットとジョルジェ・ロケットが過半数の所有権と経営を引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History (Quinta do Crasto)",
+      "publisher": "Quinta do Crasto（公式サイト）",
+      "url": "https://www.quintadocrasto.wine/en/history/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "maker",
+        "summary",
+        "products",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Quinta do Crasto terroir",
+      "publisher": "Quinta do Crasto（公式サイト）",
+      "url": "https://www.quintadocrasto.wine/en/quinta-crasto-terroir/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Lagares (Quinta do Crasto)",
+      "publisher": "Quinta do Crasto（公式サイト）",
+      "url": "https://www.quintadocrasto.wine/en/lagares/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Quinta do Crasto Vintage Porto",
+      "publisher": "Quinta do Crasto（公式サイト）",
+      "url": "https://www.quintadocrasto.wine/en/products/quinta-crasto-vintage-porto/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "WebSearch 2回（Hine は公式URLが出ず見送り、Crasto を採用）。型は wine（ポートも造るが公式のドウロ・ワイン中心）。度数は商品ページに無いため null。公式ページ内にAIへの指示なし。",
+  "updated": "2026-12-18"
+}

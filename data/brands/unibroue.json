@@ -1,0 +1,96 @@
+{
+  "id": "unibroue",
+  "name": "ユニブルー",
+  "nameEn": "Unibroue",
+  "kana": "ゆにぶるー",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州シャンブリー",
+  "maker": "Unibroue",
+  "founded": {
+    "year": 1992,
+    "what": "公式サイトが「1992年からシャンブリーで醸造」としている年"
+  },
+  "summary": "ケベック州シャンブリーで「ラ・ファン・デュ・モンド」や「モーディット」などを造るブルワリー。",
+  "history": "公式サイトは、1992年からシャンブリーで醸造していると掲げている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Strong Triple Blonde Beer",
+      "product": "La Fin du Monde"
+    },
+    {
+      "key": "style",
+      "value": "Abbey-Style Strong Red Amber Ale",
+      "product": "Maudite"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Fin du Monde",
+      "note": "強めのトリプルのブロンドビール"
+    },
+    {
+      "name": "Maudite",
+      "note": "修道院スタイルの強めの赤琥珀色のエール"
+    },
+    {
+      "name": "Blanche de Chambly",
+      "note": "定番（Classics）の1本"
+    },
+    {
+      "name": "Don de Dieu",
+      "note": "定番（Classics）の1本"
+    },
+    {
+      "name": "Trois Pistoles",
+      "note": "定番（Classics）の1本"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our story",
+      "publisher": "Unibroue",
+      "url": "https://www.unibroue.com/en-us/our-story",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our beers",
+      "publisher": "Unibroue",
+      "url": "https://unibroue.com/en/our-beers",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products",
+        "summary"
+      ]
+    },
+    {
+      "title": "La Fin du Monde",
+      "publisher": "Unibroue",
+      "url": "https://www.unibroue.com/en-us/beers/classics/la-fin-du-monde",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Maudite",
+      "publisher": "Unibroue",
+      "url": "https://www.unibroue.com/en-us/beers/classics/maudite",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトには年齢確認の表示があるが答えていない。WebFetchで読めたのは見出し、ページタイトル、ビール名一覧まで。度数・製法は公式ページ本文を読めず載せていない（検索結果の要約には9%とあるが不採用）。創業年は資料により割れる。",
+  "updated": "2026-12-17"
+}

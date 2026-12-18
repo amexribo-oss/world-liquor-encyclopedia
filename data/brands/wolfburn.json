@@ -1,0 +1,141 @@
+{
+  "id": "wolfburn",
+  "name": "ウルフバーン",
+  "nameEn": "Wolfburn",
+  "kana": "うるふばーん",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド、ケイスネス、サーソー（Henderson Park）",
+  "maker": "Wolfburn Distillery",
+  "founded": {
+    "year": 2013,
+    "what": "現在の Wolfburn が操業を再開した年（公式の沿革ページのタイムラインに「Wolfburn goes back on spirit」とある。最初の蒸溜所は1821年に William Smith が設けたと記される）"
+  },
+  "abv": {
+    "value": "58%",
+    "product": "Langskip"
+  },
+  "summary": "スコットランド北部ケイスネスのサーソーにある、独立系を名乗るシングルモルト・スコッチの蒸溜所。公式サイトによると、蒸溜器は2基。",
+  "history": "公式の沿革ページによると、1821年にウィリアム・スミス（William Smith）がサーソー郊外に蒸溜所を設けたが、1858年に閉鎖され、蒸溜器と糖化槽は競売で売られた。現在の蒸溜所は2012年に Forsyths of Rothes の設計・施工で建ち、2013年に操業を再開、2016年にシングルモルトのノースランドを蒸溜所で瓶詰めして発売した。",
+  "production": "公式サイトは、原料は水と麦芽、銅製のポットスチルと時間だけで、水はウルフ・バーン（Wolf Burn）のケイスネスの水だと説明している。長い発酵のあと穏やかに蒸溜し、2回蒸溜、自前で樽詰めして海辺のダナージ式貯蔵庫で熟成、蒸溜所内で瓶詰めする。チルフィルターによるろ過や着色はしないという。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "麦芽（malted barley）"
+    },
+    {
+      "key": "water",
+      "value": "ウルフ・バーン（Wolf Burn）のケイスネスの水"
+    },
+    {
+      "key": "still",
+      "value": "ポットスチル"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜（double-distils）、長い発酵のあとの穏やかな蒸溜"
+    },
+    {
+      "key": "filtration",
+      "value": "チルフィルターなし、着色なし"
+    },
+    {
+      "key": "peat",
+      "value": "かすかにピートを効かせる（a delicate touch of peat）",
+      "product": "Morven"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽とアイラ島のクォーターカスク",
+      "product": "Morven"
+    },
+    {
+      "key": "cask",
+      "value": "ファーストフィルのバーボン樽",
+      "product": "Langskip"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークとスペイン産オロロソの樽",
+      "product": "Aurora Double Cask"
+    }
+  ],
+  "products": [
+    {
+      "name": "Morven",
+      "note": "公式トップページの紹介では、かすかにピートを効かせ、バーボン樽とアイラ島のクォーターカスクで熟成"
+    },
+    {
+      "name": "Langskip",
+      "abv": "58%",
+      "cask": "ファーストフィルのバーボン樽"
+    },
+    {
+      "name": "Aurora Double Cask",
+      "cask": "アメリカンオークとスペイン産オロロソの樽"
+    },
+    {
+      "name": "10 Year Old Single Malt",
+      "age": "10年",
+      "cask": "シェリー樽（公式トップページに「100% sherry cask matured」とある）"
+    },
+    {
+      "name": "12 Year Old Single Malt",
+      "age": "12年",
+      "cask": "シェリーバットとバーボン樽"
+    },
+    {
+      "name": "8 Year Old Northland Single Malt",
+      "age": "8年",
+      "cask": "小さめのアメリカンオーク樽"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Wolfburn（公式トップページ）",
+      "publisher": "Wolfburn Distillery",
+      "url": "http://www.wolfburn.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "production",
+        "products",
+        "spec.still",
+        "spec.distillation",
+        "spec.filtration",
+        "spec.peat",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Story",
+      "publisher": "Wolfburn Distillery",
+      "url": "https://wolfburn.com/pages/story",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "The Distillery",
+      "publisher": "Wolfburn Distillery",
+      "url": "https://wolfburn.com/pages/the-distillery",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.still",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "公式サイトの3ページを確認。商品ページは429で読めなかったため、46%の度数はURL文字列のみで本文確認できず載せていない（Langskipの58%のみトップページ本文）。受賞・来訪者の話は載せていない。\"One of the most northerly\" の表現も載せていない。",
+  "updated": "2026-12-18"
+}

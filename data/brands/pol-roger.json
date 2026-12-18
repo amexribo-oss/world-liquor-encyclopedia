@@ -1,0 +1,112 @@
+{
+  "id": "pol-roger",
+  "name": "ポル・ロジェ",
+  "nameEn": "Pol Roger",
+  "kana": "ぽる ろじぇ",
+  "type": "wine",
+  "country": "fr",
+  "area": "エペルネ",
+  "maker": "Pol Roger",
+  "founded": {
+    "year": 1849,
+    "what": "ポル・ロジェが最初のワインを販売した年（公式サイトの歴史ページの記述）"
+  },
+  "summary": "エペルネに拠点を置くシャンパーニュのメゾンで、ブリュット・レゼルヴのほか、ピュール、リッシュ、ヴィンテージ、キュヴェ・サー・ウィンストン・チャーチルなどを造っている。",
+  "history": "公式サイトによると、ポル・ロジェは1849年1月2日にアイで最初のワインを売り、1851年に家族で会社をエペルネに移した。1900年2月に貯蔵庫と建物の一部が崩落する事故があり、その年に兄弟は家名をPol-Rogerとした。キュヴェ・サー・ウィンストン・チャーチルは1975年にブレナム宮殿で発売された。",
+  "production": "公式サイトによると、すべてのワインがマロラクティック発酵を経る。ブリュット・レゼルヴのページでは、アルコール発酵は低温（18℃）で行い、瓶内の二次発酵と熟成は地表から33メートル下のセラーで行い、1本ごとに手作業の動瓶を行うと説明している。",
+  "taste": "ブリュット・レゼルヴについて、メーカーは洋梨やマンゴー、ハニーサックルやブリオッシュの香りがあり、味わいにはマルメロのジャムやアプリコットジャム、アカシアの蜂蜜があると紹介している。",
+  "publicNote": "シャンパーニュ委員会によると、シャンパーニュの呼称で最もよく使われる品種はシャルドネ、ピノ・ノワール、ムニエとされる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、ピノ・ムニエ、シャルドネを同量（30のクリュ、リザーヴワイン25%）",
+      "product": "Réserve（Brut Réserve）"
+    },
+    {
+      "key": "age",
+      "value": "自社のセラーで4年の熟成",
+      "product": "Réserve（Brut Réserve）"
+    },
+    {
+      "key": "fermentation",
+      "value": "アルコール発酵は低温（18℃）、すべてのワインがマロラクティック発酵を経る"
+    }
+  ],
+  "products": [
+    {
+      "name": "Réserve",
+      "note": "ブリュット。ピノ・ノワール、ピノ・ムニエ、シャルドネの同量ブレンド"
+    },
+    {
+      "name": "Pure",
+      "note": "2007年発売（公式サイトの歴史ページ）"
+    },
+    {
+      "name": "Rich",
+      "note": "ドゥミ・セック。2001年発売（公式サイトの歴史ページ）"
+    },
+    {
+      "name": "Brut Vintage",
+      "note": "ヴィンテージ・シャンパーニュ"
+    },
+    {
+      "name": "Blanc de Blancs",
+      "note": "ヴィンテージ・シャンパーニュ"
+    },
+    {
+      "name": "Cuvée Sir Winston Churchill",
+      "note": "1975年にブレナム宮殿で発売。発売時はマグナムのみ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History（Pol Roger 公式サイト）",
+      "publisher": "Pol Roger",
+      "url": "http://www.polroger.com/en/history-champagne",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "products",
+        "summary"
+      ]
+    },
+    {
+      "title": "Champagnes（Pol Roger 公式サイト）",
+      "publisher": "Pol Roger",
+      "url": "http://www.polroger.com/en/champagnes",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "summary"
+      ]
+    },
+    {
+      "title": "Brut Réserve（Pol Roger 公式サイト）",
+      "publisher": "Pol Roger",
+      "url": "http://www.polroger.com/en/champagnes/2/brut-reserve",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.age",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Champagne and its grape varieties",
+      "publisher": "Comité Champagne（シャンパーニュ委員会）",
+      "url": "https://www.champagne.fr/en/about-champagne/a-great-blended-wine/champagne-and-its-grape-varieties",
+      "accessed": "2026-12-18",
+      "supports": [
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式トップは弔意告知のみ。度数は公式ページに記載なし。所有関係は公式ページに明記なし（家族の関与が6世代と記載）ため owners は付けない。",
+  "updated": "2026-12-18"
+}

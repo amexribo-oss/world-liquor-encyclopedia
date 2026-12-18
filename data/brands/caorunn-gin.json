@@ -1,0 +1,109 @@
+{
+  "id": "caorunn-gin",
+  "name": "カオルン",
+  "nameEn": "Caorunn Gin",
+  "kana": "かおるん かうるん かるーん",
+  "type": "gin",
+  "country": "gb",
+  "area": "スコットランド、スペイサイド地方（バルメナック蒸溜所）",
+  "maker": "Balmenach Distillery（公式サイトの記述）",
+  "founded": {
+    "year": 2009,
+    "what": "2009年からバルメナック蒸溜所で小ロットで造っている（公式サイトの記述）"
+  },
+  "summary": "スコットランド、スペイサイドのバルメナック蒸溜所で小ロットで造られるジン。ケルト由来のボタニカル5種とクラシックなジンのボタニカル6種を使う。",
+  "history": "公式サイトによると、バルメナック蒸溜所で2009年から手作りの小ロットでジンを造っている。名前はゲール語でナナカマドの実を指す言葉に由来し、「カルーン」と発音すると説明している。",
+  "production": "公式サイトは、蒸溜所から徒歩10分ほどの範囲で手摘みした5種のケルト由来のボタニカルと、6種のクラシックなジンのボタニカルを使うと説明している。蒸溜には、1920年代に米国で作られ、もとは香水の原料となる精油を抽出するために設計されたカッパー・ベリー・チェンバーを使う。",
+  "taste": "公式サイトは Caorunn Gin を、香りはフレッシュで花のようで柑橘とわずかなスパイス、味わいはクリーンでキレがあり甘みとコクがある、余韻は長くすっきりとややドライなものと紹介している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ナナカマドの実、ヘザー、コール・ブラッシュ種のリンゴ、タンポポ、ボグ・ミルト（ケルト由来の5種）。ジュニパー、レモンピール、コリアンダーシード、カッシア、オレンジピール、アンジェリカルート（クラシックな6種）"
+    },
+    {
+      "key": "still",
+      "value": "カッパー・ベリー・チェンバー（公式サイトは、1920年代に米国で作られ、もとは香水用の精油の抽出のために設計されたと説明）"
+    },
+    {
+      "key": "distillation",
+      "value": "小ロットの蒸溜（公式サイトの「small-batch distillation process」）"
+    },
+    {
+      "key": "owner",
+      "value": "International Beverage Holdings Ltd.（公式サイトがブランドの所有者として記載）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Caorunn Gin"
+    },
+    {
+      "name": "Blood Orange"
+    },
+    {
+      "name": "Scottish Raspberry"
+    },
+    {
+      "name": "Highland Strength"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About us",
+      "publisher": "Caorunn Gin",
+      "url": "https://caorunngin.com/about-us",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary",
+        "production",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Our unique process",
+      "publisher": "Caorunn Gin",
+      "url": "https://caorunngin.com/about-us/our-unique-process",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Gin botanicals",
+      "publisher": "Caorunn Gin",
+      "url": "https://caorunngin.com/about-us/gin-botanicals",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "production",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Caorunn Gin",
+      "publisher": "Caorunn Gin",
+      "url": "https://caorunngin.com/our-gins/13-caorunn-gin",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste"
+      ]
+    },
+    {
+      "title": "Caorunn Gin（トップページ）",
+      "publisher": "Caorunn Gin",
+      "url": "https://caorunngin.com",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "第9波 europe8。公式サイト caorunngin.com の4ページ＋トップを WebFetch で確認（年齢確認はオーバーレイ表示のみで本文は取得できた）。ABV は商品ページに無く null。公式は「世界で唯一の稼働するカッパー・ベリー・チェンバー」と自称しているが載せていない。所有の変化の記述は無いので owners は付けない。味わいは Caorunn Gin の商品ページ（Caorunn Classic Gin の表記）。",
+  "updated": "2026-12-18"
+}

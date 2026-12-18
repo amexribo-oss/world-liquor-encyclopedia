@@ -1,0 +1,140 @@
+{
+  "id": "boon",
+  "name": "ブーン",
+  "nameEn": "Boon",
+  "kana": "ぶーん ぼーん",
+  "type": "beer",
+  "country": "be",
+  "area": "フラームス＝ブラバント州レンベーク",
+  "maker": "Brouwerij Boon",
+  "founded": {
+    "year": 1975,
+    "what": "フランク・ブーンが独立したグーズのブレンド業者となる"
+  },
+  "abv": {
+    "value": "4%",
+    "product": "Kriek Boon"
+  },
+  "summary": "ベルギーのレンベークで、自然発酵のランビックからグーズやクリークなどをつくる家族経営の醸造所。",
+  "history": "フランク・ブーンは1972年にハレの小さな地下室でグーズのブレンドを始め、1975年に独立、1978年にレンベークの集落へ移った。1986年に自前の仕込み場の建設に着手して1990年に初仕込みを行い、2021年からは息子のヨスとカレルが経営している。",
+  "production": "自然発酵のランビックをオークの大樽（フードル）で熟成させ、ブレンドや果実の漬け込みに使う。クリーク・ブーンは熟成した古いランビックと若いランビックに、1リットルあたり250g以上の生のサクランボを使い、濃縮果汁は使わない。",
+  "taste": "メーカーは、クリーク・ブーンを穏やかな甘さと軽い酸味にサクランボの風味がしっかりある、まろやかで飲みやすいビールと紹介している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "自然発酵"
+    },
+    {
+      "key": "cask",
+      "value": "オークの大樽（フードル）"
+    },
+    {
+      "key": "ingredients",
+      "value": "古いランビックと若いランビック、生のサクランボ（1Lあたり250g以上）",
+      "product": "Kriek Boon"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kriek Boon",
+      "abv": "4%",
+      "note": "生のサクランボを使う自然発酵ビール"
+    },
+    {
+      "name": "Faro Boon",
+      "abv": "5%",
+      "note": "ランビックにキャンディシュガーなどを合わせたファロ"
+    },
+    {
+      "name": "Geuze Mariage Parfait",
+      "abv": "8%",
+      "note": "主に3年熟成のランビックでつくる、無糖・無ろ過のアウデ・グーズ"
+    },
+    {
+      "name": "Lambiek Boon",
+      "abv": "6.5%",
+      "age": "2年",
+      "cask": "オークのフードル",
+      "note": "炭酸のない樽出し用ランビック"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/OudegeuzeBoon.jpg/960px-OudegeuzeBoon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:OudegeuzeBoon.jpg",
+    "author": "Dirk Van Esbroeck",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "caption": "ブーンのアウデ・グーズの瓶"
+  },
+  "sources": [
+    {
+      "title": "The history of Boon",
+      "publisher": "Brouwerij Boon",
+      "url": "https://boon.be/en/the-brewery/history",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Meet the Boon Brewery",
+      "publisher": "Brouwerij Boon",
+      "url": "https://boon.be/en/the-brewery/who-are-we",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Fruit beers",
+      "publisher": "Brouwerij Boon",
+      "url": "https://boon.be/en/our-beers/fruit-beers",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Oude geuze",
+      "publisher": "Brouwerij Boon",
+      "url": "https://boon.be/en/our-beers/oude-geuze",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products",
+        "production"
+      ]
+    },
+    {
+      "title": "Faro",
+      "publisher": "Brouwerij Boon",
+      "url": "https://boon.be/en/our-beers/faro",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Lambiek Boon",
+      "publisher": "Brouwerij Boon",
+      "url": "https://boon.be/en/our-beers/exclusively-on-barrel/lambiek-boon",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products",
+        "production",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "updated": "2026-12-16"
+}

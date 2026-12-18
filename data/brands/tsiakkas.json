@@ -1,0 +1,125 @@
+{
+  "id": "tsiakkas",
+  "name": "ツィアッカス",
+  "nameEn": "Tsiakkas",
+  "kana": "つぃあっかす ちあっかす",
+  "type": "wine",
+  "country": "cy",
+  "area": "リマソール県ペレンドリ",
+  "maker": "Tsiakkas Winery",
+  "founded": {
+    "year": 1988,
+    "what": "ワイナリーの創業（公式サイトの「Since 1988」）"
+  },
+  "summary": "キプロスの山あいのペレンドリ村のはずれにある、1988年から続く家族経営のワイナリー。",
+  "history": "ワイナリーによれば、新婚の夫婦が1988年に小さく始め、いまは第2世代の造り手がワイナリーの運営に携わり始めている。ブドウは1995年から有機栽培で育てている。",
+  "production": "ワイナリーによれば、自社と契約の畑は18ヘクタールを超え、標高1,500mまでの急な斜面に接ぎ木をしていない樹がある。Yiannoudin、Promara、Xynisteri、Vamvakada などの土着品種と国際品種を使い、年におよそ20万本を造る。",
+  "taste": "ワイナリーは、Xynisteri にはネクタリン、ライム、グレープフルーツ、はちみつの、Commandaria にはベルガモット、マルメロ、はちみつ、イチジクの香りがあると紹介している。",
+  "publicNote": "度数はワイナリーの商品ページに記載がなく、載せていない。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Xynisteri 99%、Malaga 1%",
+      "product": "Xynisteri"
+    },
+    {
+      "key": "cask",
+      "value": "ステンレスタンクで澱とともに3か月",
+      "product": "Xynisteri"
+    },
+    {
+      "key": "grapes",
+      "value": "Xynisteri",
+      "product": "Commandaria"
+    },
+    {
+      "key": "style",
+      "value": "収穫後に10日間天日干ししたブドウで造り、酒精強化はしない",
+      "product": "Commandaria"
+    },
+    {
+      "key": "age",
+      "value": "フレンチオークとアメリカンオークで3年",
+      "product": "Commandaria"
+    }
+  ],
+  "products": [
+    {
+      "name": "Xynisteri",
+      "note": "Xynisteri 99%、Malaga 1% の白"
+    },
+    {
+      "name": "Commandaria",
+      "age": "3年",
+      "cask": "フレンチオーク、アメリカンオーク",
+      "note": "アギオス・ママスの単一畑。酒精強化をしない"
+    },
+    {
+      "name": "Promara"
+    },
+    {
+      "name": "Yiannoudin"
+    },
+    {
+      "name": "Vamvakada"
+    },
+    {
+      "name": "Oak-Aged Zivania",
+      "note": "樽で寝かせたジヴァニア"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Winery",
+      "publisher": "Tsiakkas Winery",
+      "url": "https://tsiakkaswinery.com/winery",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Collections",
+      "publisher": "Tsiakkas Winery",
+      "url": "https://tsiakkaswinery.com/collections",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Commandaria",
+      "publisher": "Tsiakkas Winery",
+      "url": "https://tsiakkaswinery.com/product/commandaria",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.style",
+        "spec.age",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Xynisteri",
+      "publisher": "Tsiakkas Winery",
+      "url": "https://tsiakkaswinery.com/product/xynisteri",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "Commandaria はこの商品の話。コマンダリアには酒精強化するものもある点は未調査。",
+  "updated": "2026-12-17"
+}

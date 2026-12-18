@@ -1,0 +1,88 @@
+{
+  "id": "coopers",
+  "name": "クーパーズ",
+  "nameEn": "Coopers",
+  "kana": "くーぱーず",
+  "type": "beer",
+  "country": "au",
+  "area": "南オーストラリア州リージェンシー・パーク",
+  "maker": "クーパーズ（Coopers）",
+  "founded": {
+    "year": 1862,
+    "what": "トーマス・クーパーが最初の醸造「A」を記録"
+  },
+  "summary": "1862年にトーマス・クーパーが最初の醸造を記録した、南オーストラリアのビール醸造所の銘柄。",
+  "history": "公式サイトによると、1826年にイングランドのスキップトンで生まれたトーマス・クーパーは1852年に南オーストラリアへ渡り、1862年5月13日に最初の醸造「A」を記録した。病気の妻のために家に伝わるレシピで造ったのが始まりとされ、醸造所は4人の息子に引き継がれて6世代続く家族の伝統になった。",
+  "production": "公式サイトの醸造工程の説明によると、瓶詰めした後、温度を管理した倉庫で瓶の中で二次発酵させてから出荷している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Coopers_brewery_brewhouse.jpg/960px-Coopers_brewery_brewhouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Coopers_brewery_brewhouse.jpg",
+    "author": "Marcus Wong (Wongm)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "caption": "リージェンシー・パークにあるクーパーズの醸造所の一部"
+  },
+  "sources": [
+    {
+      "title": "The Coopers story",
+      "publisher": "Coopers",
+      "url": "https://coopers.com.au/pages/the-coopers-story",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Thomas Cooper",
+      "publisher": "Coopers",
+      "url": "https://coopers.com.au/pages/thomas-cooper",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Brewing Process",
+      "publisher": "Coopers",
+      "url": "https://coopers.com.au/pages/brewing-process",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Coopers（トップページ）",
+      "publisher": "Coopers",
+      "url": "https://www.coopers.com.au/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "商品ページ（/products/original-pale-ale）とビール一覧は、WebFetch・curl とも何度試しても HTTP 429 で読めず、度数と味わいは null（検索結果の要約には Original Pale Ale 4.5% とあったが、ページを読めていないので採用していない）。Thomas Cooper のページでは1852年にプリマスを出航し同年8月24日に到着したとある。会社の正式名は読めたページで確認できず、maker はブランド名にした。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "オールモルト（糖などの発酵原料を加えない）"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽、ホップ、水、酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶詰め後、温度管理された倉庫で瓶内二次発酵"
+    }
+  ],
+  "updated": "2026-12-16"
+}

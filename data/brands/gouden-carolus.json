@@ -1,0 +1,126 @@
+{
+  "id": "gouden-carolus",
+  "name": "グーデン・カロルス",
+  "nameEn": "Gouden Carolus",
+  "kana": "ぐーでん かろるす",
+  "type": "beer",
+  "country": "be",
+  "area": "メヘレン（グロート・ベハインホフ）",
+  "maker": "Het Anker（ヘット・アンカー）",
+  "abv": {
+    "value": "9%",
+    "product": "Gouden Carolus Tripel"
+  },
+  "summary": "ベルギー・メヘレンの醸造所 Het Anker が造る、スペシャルティビールのシリーズ。",
+  "history": "Het Anker のサイトによると、メヘレンのグロート・ベハインホフの醸造所では1471年にすでにビールが造られ、シャルル豪胆公がその酒税などを免除した。1872年にブラースフェルトで蒸溜所を持っていたファン・ブレーダム家が醸造所を買い、1950年代後半にラガーをやめてスペシャルティビールに専念することを決め、1962年から1990年のミヒェル・ファン・ブレーダムの時代に Gouden Carolus が醸造所の旗艦になった。",
+  "production": "メーカーの説明では、Gouden Carolus Tripel はペールモルトだけで造る上面発酵のビールで、ホップは East Kent Golding、3週間のラガリングと瓶内熟成を行う。Gouden Carolus Classic はダークモルトとローストモルト、キャラメルモルト、アロマモルトを使い、ベルギー産のホップで上面発酵させたのち3週間のラガリングをする。",
+  "taste": "Tripel についてメーカーは、フレッシュでフルーティー、ハーブを感じさせ、ボディはしっかりして少しスパイシー、渇きを癒やすフレーバーと紹介している。Classic は、ローストとフルーティーさに、甘いキャラメルとビターチョコレートの印象があるとしている。",
+  "publicNote": "Gouden Carolus は Het Anker 醸造所のシリーズ名です。出典の沿革には1471年の記述がありますが、創業年としては載せていません。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "トリペル（金色のスペシャルティビール）",
+      "product": "Gouden Carolus Tripel"
+    },
+    {
+      "key": "style",
+      "value": "濃い赤色のスペシャルティビール（出典の表記は Grand Imperial Beer）",
+      "product": "Gouden Carolus Classic"
+    },
+    {
+      "key": "hops",
+      "value": "East Kent Golding",
+      "product": "Gouden Carolus Tripel"
+    },
+    {
+      "key": "hops",
+      "value": "ベルギー産のホップ",
+      "product": "Gouden Carolus Classic"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵、3週間のラガリングと瓶内熟成",
+      "product": "Gouden Carolus Tripel"
+    },
+    {
+      "key": "ibu",
+      "value": "EBU 22",
+      "product": "Gouden Carolus Tripel"
+    },
+    {
+      "key": "ibu",
+      "value": "EBU 16",
+      "product": "Gouden Carolus Classic"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gouden Carolus Tripel",
+      "abv": "9%",
+      "note": "メーカーのページに「1491年に金羊毛騎士団のために造られた」との記載がある"
+    },
+    {
+      "name": "Gouden Carolus Classic",
+      "abv": "8.5%",
+      "note": "ダークルビー色のスペシャルティビール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1872,
+      "what": "ブラースフェルトで蒸溜所を所有していたファン・ブレーダム家が、グロート・ベハインホフの醸造所を買った（Het Anker の沿革による）"
+    },
+    {
+      "year": 2025,
+      "what": "Het Anker が Brewery Huyghe とともに新しい章を始めた（出典は「買収により」と記し、買う側・買われる側は書いていない）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History - Het Anker",
+      "publisher": "Het Anker",
+      "url": "https://www.hetanker.be/en/history",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "maker",
+        "area",
+        "owners",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Gouden Carolus Tripel - Het Anker",
+      "publisher": "Het Anker",
+      "url": "https://www.hetanker.be/en/drinks/gouden-carolus-tripel",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "summary",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.hops",
+        "spec.fermentation",
+        "spec.ibu",
+        "products"
+      ]
+    },
+    {
+      "title": "Gouden Carolus Classic - Het Anker",
+      "publisher": "Het Anker",
+      "url": "https://www.hetanker.be/en/drinks/gouden-carolus-classic",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "founded は出典に創業年の明記なし（1471年は『すでにビールが造られていた』年）。年齢確認ゲートはあるが本文は取得できた。シリーズ名と会社名を区別して記述。",
+  "updated": "2026-12-18"
+}

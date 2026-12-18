@@ -1,0 +1,120 @@
+{
+  "id": "milk-and-honey",
+  "name": "ミルク&ハニー（M&H）",
+  "nameEn": "M&H (Milk & Honey)",
+  "kana": "みるくあんどはにー えむあんどえいち",
+  "type": "whisky",
+  "country": "il",
+  "area": "テルアビブ",
+  "maker": "M&H Distillery",
+  "abv": {
+    "value": "46%",
+    "product": "M&H Classic"
+  },
+  "summary": "イスラエルのテルアビブにある M&H 蒸留所のシングルモルトウイスキー。",
+  "history": "蒸留所の説明では、2013年に高温地域での蒸留の専門家ジム・スワン博士（1941-2017）をアドバイザー兼初代のマスターディスティラーとして迎え、樽を削って焼き直す STR の手法などを取り入れた。ヘッドディスティラーはトメル・ゴレンである。",
+  "production": "メーカーによれば、ノンピートの大麦麦芽を主に使い（半年ごとに2週間、40ppmのピート麦芽で仕込む）、60〜72時間ほど発酵させたもろみを銅製のポットスチルで2回蒸留する。熟成は空調をしない環境で最低3年行う。",
+  "taste": "メーカーは M&H Classic を、ボディは軽く、バニラ、キャラメル、はちみつの甘さに、オークの風味と黒こしょうの軽いスパイスが合わさると紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ノンピート大麦麦芽（半年ごとに2週間、40ppmのピート麦芽で仕込む）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ウォッシュバック6基、およそ60〜72時間"
+    },
+    {
+      "key": "distillation",
+      "value": "銅製スチルで2回蒸留、ニューメイクは約75%"
+    },
+    {
+      "key": "still",
+      "value": "特注の銅製ポットスチル"
+    },
+    {
+      "key": "water",
+      "value": "地元の地下水をろ過・浄化して使う"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽、STR 赤ワイン樽",
+      "product": "M&H Classic"
+    }
+  ],
+  "products": [
+    {
+      "name": "M&H Classic",
+      "abv": "46%",
+      "cask": "バーボン樽、STR 赤ワイン樽"
+    },
+    {
+      "name": "Elements Sherry Cask",
+      "cask": "オロロソとペドロ・ヒメネスでシーズニングしたコーシャのシェリー樽"
+    },
+    {
+      "name": "Elements Red Wine Cask",
+      "cask": "イスラエルの赤ワイン樽（主にカリニャン）"
+    },
+    {
+      "name": "Elements Lightly Peated",
+      "cask": "ピート原酒はバーボン樽、ノンピート原酒はアイラの樽"
+    },
+    {
+      "name": "Elements Pomegranate Wine Cask",
+      "cask": "ガリラヤの Rimon ワイナリーのザクロのワインの樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OUR STORY",
+      "publisher": "M&H Distillery",
+      "url": "https://mh-distillery.com/about-us/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "area",
+        "maker",
+        "summary",
+        "spec.still",
+        "production"
+      ]
+    },
+    {
+      "title": "OUR CRAFT & MAGIC",
+      "publisher": "M&H Distillery",
+      "url": "https://mh-distillery.com/our-craft-magic/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "M&H classic",
+      "publisher": "M&H Distillery",
+      "url": "https://mh-distillery.com/product_series/classic/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "ELEMENTS",
+      "publisher": "M&H Distillery",
+      "url": "https://mh-distillery.com/product_series/elements/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "創業年は公式ページに記載が見つからず null（第三者資料は2012と2013で割れている）。",
+  "updated": "2026-12-17"
+}

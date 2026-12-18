@@ -1,0 +1,96 @@
+{
+  "id": "ceylon-arrack",
+  "name": "セイロン・アラック",
+  "nameEn": "Ceylon Arrack",
+  "kana": "せいろんあらっく",
+  "type": "arak",
+  "country": "lk",
+  "area": "スリランカ",
+  "maker": "Rockland Distilleries",
+  "founded": {
+    "year": 1924,
+    "what": "ロックランド蒸溜所が家族経営の蒸溜所を設立（公式サイトの表現）"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Ceylon Arrack Original"
+  },
+  "summary": "スリランカのロックランド蒸溜所が造る、ココヤシの花の樹液（トディ）を原料にしたアラック。",
+  "history": "公式サイトによると、ロックランド蒸溜所は1924年に家族経営の蒸溜所として設立され、その技は4世代にわたる一族に受け継がれてきたと紹介している。",
+  "production": "公式サイトは、ココヤシの花から採った樹液（トディ）を自然に発酵させ、コラムスチルで1回蒸留すると説明している。蒸留後はスリランカ原産のハルミラ（halmilla）材の大桶で熟成させるという。",
+  "taste": "公式サイトは Ceylon Arrack Original について、香りは白い花、プラリネ、ドングリ、ヘーゼルナッツ、味わいはハチミツ、麦芽、レモンピール、余韻はジャスミンと軽い柑橘と記している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ココヤシの花の樹液（トディ）"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵（7.8% ABV に達するまで）"
+    },
+    {
+      "key": "distillation",
+      "value": "コラムスチルで1回蒸留"
+    },
+    {
+      "key": "still",
+      "value": "コラムスチル"
+    },
+    {
+      "key": "cask",
+      "value": "ハルミラ（halmilla）材の大桶"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ceylon Arrack Original",
+      "abv": "40%",
+      "cask": "ハルミラ（halmilla）材",
+      "note": "公式の香り: 白い花、プラリネ、ドングリ、ヘーゼルナッツ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our History",
+      "publisher": "Ceylon Arrack（ロックランド蒸溜所）",
+      "url": "https://ceylonarrack.com/our-history/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Ceylon Arrack",
+      "publisher": "Ceylon Arrack（ロックランド蒸溜所）",
+      "url": "https://ceylonarrack.com/ceylon-arrack/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "summary",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Process",
+      "publisher": "Ceylon Arrack（ロックランド蒸溜所）",
+      "url": "https://ceylonarrack.com/process/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.still",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは Yes/No の年齢確認ポップアップあり（生年月日入力なし）。ページ本文に 'You are not allowed to access this website' の文言あり。要約は WebFetch の小型モデル経由。ロックランドの 'Old Reserve' は別会社(IDL)のため対象外。",
+  "updated": "2026-12-18"
+}

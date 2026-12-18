@@ -1,0 +1,97 @@
+{
+  "id": "hiruzen-wine",
+  "name": "ひるぜんワイン",
+  "nameEn": "Hiruzen Wine",
+  "kana": "ひるぜんわいん",
+  "type": "wine",
+  "country": "jp",
+  "area": "岡山県真庭市蒜山上福田",
+  "maker": "農業生産法人 ひるぜんワイン有限会社",
+  "summary": "岡山県北部の蒜山で、ヤマブドウを栽培しながら造られているワイン。",
+  "history": "観光庁の多言語解説文データベースによると、蒜山では1979年に山ぶどうの栽培方法の研究が始まり、1987年からこの山ぶどうのワインが造られている。",
+  "production": "メーカーによると、蒜山高原に自生していた約1,000本の野生の木から、糖度が高く酸味の少ない木を選んで育ててきた。赤ワインはフランスのオーク樽で熟成させる。",
+  "taste": "メーカーは「三座」の赤を、熟したイチゴやプラムの香りに杉や樽由来の木の香りが重なる、タンニンの軽いミディアムボディと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ヤマブドウ（Vitis coignetiae）が中心"
+    },
+    {
+      "key": "grapes",
+      "value": "蒜山産の山ぶどうをベースに甲州をブレンド",
+      "product": "三座【ロゼワイン】"
+    },
+    {
+      "key": "cask",
+      "value": "フランスのオーク樽",
+      "product": "赤ワイン"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンク"
+    }
+  ],
+  "products": [
+    {
+      "name": "山葡萄【赤ワイン】",
+      "note": "フルボディ、720ml"
+    },
+    {
+      "name": "山葡萄【ロゼワイン】",
+      "note": "やや甘口、720ml"
+    },
+    {
+      "name": "三座【赤ワイン】",
+      "note": "ミディアムボディ、720ml"
+    },
+    {
+      "name": "三座【ロゼワイン】",
+      "note": "山ぶどうをベースに甲州をブレンドした中口"
+    },
+    {
+      "name": "山葡萄赤樽熟成48ヶ月",
+      "note": "フルボディ、720ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ひるぜんワイナリー",
+      "publisher": "ひるぜんワイン有限会社",
+      "url": "https://hiruzenwine.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "ワインの世界",
+      "publisher": "ひるぜんワイン有限会社",
+      "url": "https://hiruzenwine.com/winary/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "The Yamabudō Wines of Hiruzen Winery",
+      "publisher": "観光庁 多言語解説文データベース",
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00800.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式に度数の記載なし。/company/ は 500 で読めず、設立年は未確認。観光庁ページの所在地表記は米子市になっていたので使わず、公式の住所を採った。",
+  "updated": "2026-12-17"
+}

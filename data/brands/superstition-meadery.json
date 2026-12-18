@@ -1,0 +1,116 @@
+{
+  "id": "superstition-meadery",
+  "name": "スーパースティション・ミーダリー",
+  "nameEn": "Superstition Meadery",
+  "kana": "すーぱーすてぃしょん みーだりー",
+  "type": "mead",
+  "country": "us",
+  "area": "アリゾナ州プレスコット",
+  "maker": "Superstition Meadery",
+  "abv": {
+    "value": "13.5%",
+    "product": "Lagrimas de Oro"
+  },
+  "summary": "アリゾナ州プレスコットに拠点を置き、州産のハチミツなどでミードを造る造り手。",
+  "history": "公式サイトによると、2012年以来、600種類を超えるミードとハードサイダーを世に出してきた。プレスコットのW Gurley Streetにテイスティングルームを構える。",
+  "production": "メーカーの説明では、レシピごとに決めた比率でハチミツを水か果汁と合わせ、酵母と栄養分を加えて華氏75度ほどで発酵させ、ベントナイトで清澄してからろ過する。メーカーは自社のミードの多くを度数13〜15%にしているとしている。",
+  "taste": "メーカーはLagrimas de Oroをメスキートのハチミツに煙、レモン、オーク、バーボンが香るドライで爽やかな味わい、Marionをベリー感の濃い、甘さと酸のつり合った味わいと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "アリゾナ産メスキートハチミツ",
+      "product": "Lagrimas de Oro"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽",
+      "product": "Lagrimas de Oro"
+    },
+    {
+      "key": "ingredients",
+      "value": "アリゾナ産ワイルドフラワーハチミツ、ブラックベリー・ブルーベリー・ラズベリーの果汁",
+      "product": "Marion"
+    },
+    {
+      "key": "style",
+      "value": "セミスイート、スティル",
+      "product": "Marion"
+    },
+    {
+      "key": "fermentation",
+      "value": "華氏75度ほどで発酵"
+    },
+    {
+      "key": "filtration",
+      "value": "ベントナイトで清澄後、レンティキュラーフィルターでろ過"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lagrimas de Oro",
+      "abv": "13.5%",
+      "cask": "バーボン樽",
+      "note": "アリゾナ産メスキートハチミツ、750mL"
+    },
+    {
+      "name": "Marion",
+      "abv": "13.5%",
+      "note": "3種のベリー果汁とワイルドフラワーハチミツ、750mL"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Company Info",
+      "publisher": "Superstition Meadery",
+      "url": "https://superstitionmeadery.com/company-info/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Mead FAQs",
+      "publisher": "Superstition Meadery",
+      "url": "https://superstitionmeadery.com/faq/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "area",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Lagrimas de Oro",
+      "publisher": "Superstition Meadery",
+      "url": "https://superstitionmeadery.com/lagrimas-de-oro/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "summary",
+        "products",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Marion",
+      "publisher": "Superstition Meadery",
+      "url": "https://superstitionmeadery.com/marion/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "summary",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "「since 2012」は創業と明記されていないので founded は null。サイトの電話番号の表示と tel: リンクの番号が食い違っている（改ざんらしい内容は見当たらず）。",
+  "updated": "2026-12-17"
+}

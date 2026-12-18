@@ -1,0 +1,89 @@
+{
+  "id": "daisetsu-jibeer",
+  "name": "大雪地ビール",
+  "nameEn": "Daisetsu Ji-Beer",
+  "kana": "たいせつじびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "北海道旭川市",
+  "maker": "大雪地ビール株式会社",
+  "founded": {
+    "year": 1996,
+    "what": "大雪地ビール株式会社の設立（1月25日）"
+  },
+  "summary": "北海道旭川市の地ビール醸造所。道産の農産物を中心に使い、仕込みに「大雪山の静水」を使うと紹介している。",
+  "history": "大雪地ビール株式会社は1996年1月25日に設立された。同年10月にビール製造の期限付免許、1999年4月にビール製造の永久免許が交付されたと会社概要に記されている。",
+  "production": "公式ページによると、醸造所は明治時代に建てられたレンガ造りの倉庫を改装したもの。水には「大雪山の静水」を使い、北海道産の農産物を中心にビールと発泡酒を造る。",
+  "taste": "公式ページは、色・香り・味わいを楽しむビールとして紹介している。大雪ピルスナーは厳選モルト100％で仕上げたレギュラービールだという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "大雪山の静水"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "大雪ピルスナー"
+    },
+    {
+      "key": "malt",
+      "value": "厳選モルト100％",
+      "product": "大雪ピルスナー"
+    }
+  ],
+  "products": [
+    {
+      "name": "大雪ピルスナー",
+      "note": "レギュラービール"
+    },
+    {
+      "name": "IPA暁（あかつき）",
+      "note": "2020年にボトル販売開始の告知がある"
+    },
+    {
+      "name": "とうきびに合う限定ビール",
+      "note": "限定。2021年の告知"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "大雪地ビール",
+      "url": "https://ji-beer.com/home/gaiyou/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "クラフトビール醸造所",
+      "publisher": "大雪地ビール",
+      "url": "https://craft.ji-beer.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "大雪地ビール",
+      "url": "https://ji-beer.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "アルコール度数・IBUは公式ページで確認できず abv は null。会社概要ページでは「設立」と「創立」の表記で「創業」の語は無い。",
+  "updated": "2026-12-18"
+}

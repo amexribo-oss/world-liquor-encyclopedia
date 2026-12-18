@@ -1,0 +1,143 @@
+{
+  "id": "hitorimusume",
+  "name": "一人娘",
+  "nameEn": "Hitorimusume",
+  "kana": "ひとりむすめ",
+  "type": "sake",
+  "country": "jp",
+  "area": "茨城県常総市",
+  "maker": "株式会社山中酒造店",
+  "summary": "茨城県常総市の山中酒造店が造る清酒の銘柄で、純米無濾過一つ火や特別純米 花ことば入りなどの商品がある。",
+  "history": "公式サイトの歴史のページは、蔵が筑波山と鬼怒川にはさまれた関東平野にあり、八代続く蔵だと紹介している。「一人娘」の名は、出来上がった酒を我が子にたとえて名づけたと伝えられていると説明している。",
+  "production": "公式サイトによると、仕込み水には鬼怒の清流を汲み、酒づくりのページには軟水仕込みで造るとある。仕込みは二段仕込みで、もろみはタンクで20日余り発酵させる。",
+  "taste": "メーカーは「特別本醸造」をクラシックラベルの淡麗辛口酒、「再醸仕込みとろっと甘口」を濃厚で甘口の口当たりの酒と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "鬼怒の清流を汲んだ水（軟水仕込み）"
+    },
+    {
+      "key": "fermentation",
+      "value": "二段仕込み（もろみは20日余り発酵）"
+    },
+    {
+      "key": "ingredients",
+      "value": "茨城産米と水",
+      "product": "一人娘 特別純米 花ことば入り"
+    },
+    {
+      "key": "classification",
+      "value": "特別純米",
+      "product": "一人娘 特別純米 花ことば入り"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸（中取り原酒）（公式一覧で数量限定と表記）",
+      "product": "一人娘 純米大吟醸中取り原酒 壱ツ火"
+    },
+    {
+      "key": "classification",
+      "value": "特別本醸造",
+      "product": "一人娘 特別本醸造"
+    },
+    {
+      "key": "yeast",
+      "value": "ワイン酵母",
+      "product": "一人娘 ワイン酵母仕込み純米酒（熟成）"
+    },
+    {
+      "key": "age",
+      "value": "3年熟成",
+      "product": "一人娘 ワイン酵母仕込み純米酒（熟成）"
+    }
+  ],
+  "products": [
+    {
+      "name": "一人娘 特別純米 花ことば入り 720ml",
+      "note": "茨城産米と水で仕込んだ特別純米"
+    },
+    {
+      "name": "一人娘 純米無濾過一つ火 720ml",
+      "note": "火入れを一度のみ行った純米無濾過酒"
+    },
+    {
+      "name": "一人娘 ワイン酵母仕込み純米酒（熟成）720ml",
+      "age": "3年",
+      "note": "丸みのある酸味となめらかな口当たりと紹介"
+    },
+    {
+      "name": "一人娘 再醸仕込みとろっと甘口 720ml",
+      "note": "濃厚で甘口の口当たり"
+    },
+    {
+      "name": "一人娘 特別本醸造 1.8L",
+      "note": "クラシックラベルの淡麗辛口酒"
+    },
+    {
+      "name": "一人娘 自然派梅酒 500ml",
+      "note": "和歌山県産完熟南高梅使用の梅酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "蔵元紹介",
+      "publisher": "株式会社山中酒造店 公式サイト",
+      "url": "https://hitorimusume.co.jp/about/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "area",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "歴史と由来",
+      "publisher": "株式会社山中酒造店 公式サイト",
+      "url": "https://hitorimusume.co.jp/history/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "酒づくり",
+      "publisher": "株式会社山中酒造店 公式サイト",
+      "url": "https://hitorimusume.co.jp/brew/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "商品情報",
+      "publisher": "株式会社山中酒造店 公式サイト",
+      "url": "https://hitorimusume.co.jp/products/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "summary",
+        "spec.ingredients",
+        "spec.classification",
+        "spec.yeast",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "一人娘 トップページ",
+      "publisher": "株式会社山中酒造店 公式サイト",
+      "url": "https://hitorimusume.co.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "創業年・度数・使用米は商品ページに記載なし（founded/abv=null）。歴史ページに「山田錦、高嶺錦などを高精白」の旨の記述があるが銘柄特定の商品に紐づかないため不採用。受賞記述は不採用。期間限定・数量限定品は products に入れず。二段仕込みの「三段ではなく」は酒づくりページの記述（WebFetch要約）で要確認。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "bodega-bouza",
+  "name": "ボデガ・ボウサ",
+  "nameEn": "Bodega Bouza",
+  "kana": "ぼでがぼうさ ぼうさ ぼうざ ぶーさ",
+  "type": "wine",
+  "country": "uy",
+  "area": "モンテビデオ県メリージャ",
+  "maker": "Bodega Bouza",
+  "founded": {
+    "year": 1998,
+    "what": "カネロネスのラス・ビオレタスにある樹齢35年の畑を取得した年（公式サイトの歴史の起点）"
+  },
+  "summary": "モンテビデオ県メリージャに醸造所を置き、タナやアルバリーニョなどのワインを造るウルグアイのワイナリー。",
+  "history": "公式サイトによれば、1998年にカネロネスのラス・ビオレタスで樹齢35年の畑を取得し、2001年にはメリージャの土地を買って1950年代と1960年代の古い醸造所を修復した。2001年に1ヘクタール植えたアルバリーニョは2004年に初収穫を迎え、2018年にはカネロン・チコの畑が加わった。",
+  "production": "メーカーによれば、夜に手摘みしたブドウを粒単位で選別し、ポンプを使わずに容器まで運んで、区画ごとにステンレス、コンクリート、オークの容器で仕込む。熟成にはアメリカンオークとフレンチオークの小樽を使い、瓶でも6〜12か月寝かせると説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "区画ごとに50ヘクトリットルの容器（ステンレス、コンクリート、オーク）で仕込む"
+    },
+    {
+      "key": "grapes",
+      "value": "タナ 100%",
+      "product": "Tannat（2024年ヴィンテージ）"
+    },
+    {
+      "key": "age",
+      "value": "フレンチオークとアメリカンオークの小樽で11か月",
+      "product": "Tannat（2024年ヴィンテージ）"
+    },
+    {
+      "key": "grapes",
+      "value": "アルバリーニョ 100%",
+      "product": "Albariño（2026年ヴィンテージ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tannat",
+      "cask": "フレンチオーク、アメリカンオーク",
+      "age": "11か月",
+      "note": "2024年ヴィンテージの値。タナ100%、ステンレスタンク70%とオークの桶30%で発酵"
+    },
+    {
+      "name": "Albariño",
+      "note": "2026年ヴィンテージの値。アルバリーニョ100%、ステンレス90%とフレンチオーク樽10%で発酵し、澱の上で4か月"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Historia",
+      "publisher": "Bodega Bouza",
+      "url": "https://www.bodegabouza.com/historia",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Elaboración",
+      "publisher": "Bodega Bouza",
+      "url": "https://www.bodegabouza.com/elaboracion",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Tannat",
+      "publisher": "Bodega Bouza",
+      "url": "https://www.bodegabouza.com/p/tannat/362/767",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.age",
+        "summary"
+      ]
+    },
+    {
+      "title": "Albariño",
+      "publisher": "Bodega Bouza",
+      "url": "https://www.bodegabouza.com/p/albarino/385/811",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "summary"
+      ]
+    },
+    {
+      "title": "Bodega Bouza（トップページ）",
+      "publisher": "Bodega Bouza",
+      "url": "https://www.bodegabouza.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトに創業年の明示はなく、歴史ページの起点（1998年の畑の取得）を founded にした。度数と味わいの説明は読んだ商品ページになし。",
+  "updated": "2026-12-17"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "kumamoto-wine-farm",
+  "name": "熊本ワインファーム",
+  "nameEn": "Kumamoto Wine Farm",
+  "kana": "くまもとわいんふぁーむ",
+  "type": "wine",
+  "country": "jp",
+  "area": "熊本県山鹿市菊鹿町・熊本市北区",
+  "maker": "熊本ワインファーム株式会社",
+  "founded": {
+    "year": 1999,
+    "what": "熊本ワインファームの創業"
+  },
+  "summary": "熊本県山鹿市菊鹿町の「菊鹿ワイナリー」と熊本市北区の「熊本ワイナリー」でワインを造る熊本ワインファームの銘柄。",
+  "history": "同社によると、1999年に契約栽培の組織「菊鹿町葡萄生産振興会」を設立し、栽培経験のない契約生産者3軒とシャルドネとカベルネ・ソーヴィニヨンを植えるところから始めた。熊本ワイナリーは1999年、菊鹿ワイナリーは2018年の開業。",
+  "production": "菊鹿ワイナリーは自社農園、振興会との契約栽培、山鹿市産のブドウを使い、品種別に小仕込みを行って、ブドウ栽培から瓶詰めまで一貫して手がけている。熊本ワイナリーは熊本県産ブドウが中心で、主に8～10キロリットルのステンレスタンクで醸造し、約300本ほどの樽で熟成している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ、カベルネ・ソーヴィニヨン（植栽したワイン用ブドウ品種）"
+    },
+    {
+      "key": "cask",
+      "value": "約300本ほどの樽で熟成",
+      "product": "熊本ワイナリー"
+    }
+  ],
+  "products": [
+    {
+      "name": "醸音 デラウェア",
+      "note": "トップページにワイナリー限定商品として2023年産として掲載"
+    },
+    {
+      "name": "醸音 マスカット・ベーリーA",
+      "note": "トップページにワイナリー限定商品として2023年産として掲載"
+    },
+    {
+      "name": "醸音 ナイアガラ",
+      "note": "トップページにワイナリー限定商品として2024年産として掲載"
+    },
+    {
+      "name": "醸音 キャンベル",
+      "note": "トップページにワイナリー限定商品として2023年産として掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "熊本ワインファーム（トップページ）",
+      "publisher": "熊本ワインファーム株式会社",
+      "url": "https://kumamotowinefarm.co.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "熊本ワインファームについて",
+      "publisher": "熊本ワインファーム株式会社",
+      "url": "https://kumamotowinefarm.co.jp/about",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "菊鹿ワイナリー",
+      "publisher": "熊本ワインファーム株式会社",
+      "url": "https://kumamotowinefarm.co.jp/kikuka-winery",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "熊本ワイナリー",
+      "publisher": "熊本ワインファーム株式会社",
+      "url": "https://kumamotowinefarm.co.jp/kumamoto-winery",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "summary",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページの商品欄は醸音シリーズのみ（度数記載なし）。ヴィンテージ名つきで掲載されているため名称から年号を除き note に回した。菊鹿シャルドネ等の個別銘柄の説明ページは確認できず。about ページで見つけた「国内初」「受賞」の記述は載せていない。",
+  "updated": "2026-12-18"
+}

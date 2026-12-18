@@ -1,0 +1,149 @@
+{
+  "id": "rothaus",
+  "name": "ロートハウス",
+  "nameEn": "Rothaus",
+  "nameLocal": "Badische Staatsbrauerei Rothaus",
+  "kana": "ろーとはうす",
+  "type": "beer",
+  "country": "de",
+  "area": "高地シュヴァルツヴァルトのロートハウス",
+  "maker": "Badische Staatsbrauerei Rothaus AG",
+  "founded": {
+    "year": 1791,
+    "what": "ベネディクト会のザンクト・ブラジエン修道院による醸造所の設立"
+  },
+  "abv": {
+    "value": "5.1%",
+    "product": "Tannenzäpfle（タンネンツェップフレ）"
+  },
+  "summary": "高地シュヴァルツヴァルトの醸造所、バーディッシェ・シュターツブラウエライ・ロートハウスのビール銘柄。ピルスの「タンネンツェップフレ」や、酵母入りヴァイツェンの「ヴァイツェン・ツェップフレ」を醸造している。",
+  "history": "醸造所は1791年にベネディクト会のザンクト・ブラジエン修道院によって設立された。世俗化の後、1806年にバーデン大公国のものとなり、「Großherzogliche Badische Staatsbrauerei Rothaus」と呼ばれるようになった。1956年には、当時0.7リットル瓶が一般的だったなかで、ブラウエライ・ディレクターのエドヴィン・ネーゲレが0.33リットル瓶のタンネンツェップフレを導入した。",
+  "production": "公式サイトによれば、粉砕した麦芽を仕込み水と合わせて糖化し、ホップは煮沸の間に何回かに分けて加える。発酵は「古典的な長く低温の発酵」で、若ビールは少なくとも4週間の貯蔵・熟成を行うという。",
+  "taste": "公式サイトはタンネンツェップフレを、明るい黄金色で泡のきめが細かく、ホップの苦味と麦芽の甘みが少しずつ展開し、牧草地のハーブの香りがするビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルス",
+      "product": "Tannenzäpfle"
+    },
+    {
+      "key": "hops",
+      "value": "テットナングとハラタウのアロマホップ",
+      "product": "Tannenzäpfle"
+    },
+    {
+      "key": "malt",
+      "value": "地元産の夏大麦の麦芽",
+      "product": "Tannenzäpfle"
+    },
+    {
+      "key": "water",
+      "value": "高地シュヴァルツヴァルトの軟らかい湧き水",
+      "product": "Tannenzäpfle"
+    },
+    {
+      "key": "ibu",
+      "value": "31",
+      "product": "Tannenzäpfle"
+    },
+    {
+      "key": "fermentation",
+      "value": "古典的な長く低温の発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tannenzäpfle（タンネンツェップフレ）",
+      "abv": "5.1%",
+      "note": "公式サイトの表示はピルス"
+    },
+    {
+      "name": "Weizen Zäpfle（ヴァイツェン・ツェップフレ）",
+      "abv": "5.4%",
+      "note": "公式サイトの表示はヘーフェヴァイツェン"
+    },
+    {
+      "name": "Eiszäpfle（アイスツェップフレ）",
+      "abv": "5.6%",
+      "note": "公式サイトの表示はメルツェン"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1806,
+      "what": "世俗化の後、醸造所がバーデン大公国のものとなる（会社名は Großherzogliche Badische Staatsbrauerei Rothaus）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rothaus（トップページ）",
+      "publisher": "Badische Staatsbrauerei Rothaus AG",
+      "url": "https://www.rothaus.de",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Geschichte（歴史）",
+      "publisher": "Badische Staatsbrauerei Rothaus AG",
+      "url": "https://www.rothaus.de/brauerei/geschichte",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Brauprozess（醸造工程）",
+      "publisher": "Badische Staatsbrauerei Rothaus AG",
+      "url": "https://www.rothaus.de/brauerei/brauprozess",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Tannenzäpfle",
+      "publisher": "Badische Staatsbrauerei Rothaus AG",
+      "url": "https://www.rothaus.de/biere/tannenzaepfle",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "summary",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt",
+        "spec.water",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Weizen Zäpfle",
+      "publisher": "Badische Staatsbrauerei Rothaus AG",
+      "url": "https://www.rothaus.de/biere/weizenzaepfle",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "summary"
+      ]
+    },
+    {
+      "title": "Eiszäpfle",
+      "publisher": "Badische Staatsbrauerei Rothaus AG",
+      "url": "https://www.rothaus.de/biere/eiszaepfle",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "年齢確認（16歳以上か）の表示あり、入力せず本文は読めた。history ページは1806年を「Säkularisierung」と併記。brauprozess ページは水の産地・麦芽の種類を書いていない。maker はフッターの社名。",
+  "updated": "2026-12-18"
+}

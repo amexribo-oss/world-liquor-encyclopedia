@@ -1,0 +1,146 @@
+{
+  "id": "mojiko-beer",
+  "name": "門司港ビール",
+  "nameEn": "Mojiko Beer",
+  "kana": "もじこうびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "北九州市",
+  "maker": "門司港ビール",
+  "abv": {
+    "value": "約5.5%",
+    "product": "ヴァイツェン"
+  },
+  "summary": "北九州の港町で造られる地ビールの銘柄。ヴァイツェン、ペールエール、サクラビールを紹介している。",
+  "history": "公式サイトによると、創業者がアメリカ・タコマ市の「Engine house NO.9」というお店のヴァイツェンを飲んで感動し、地元北九州の港町でも味わってみたいと思ってスタートした。「サクラビール」は、1913年に門司で造られていたサクラビールを、当時の成分表をもとに復刻したものと説明されている。",
+  "production": "公式サイトによると、加熱殺菌と、ビール酵母を取り除くろ過は行っていない。1回の仕込みは700リットルの少量生産で、麦芽はドイツのミュニック・ワイヤマン社から13種類を使い、ビールごとに3〜6種類を選ぶ。",
+  "taste": "メーカーは「ヴァイツェン」を、フルーティーな香りと芳醇で優しい味わいと紹介している。「ペールエール」は、関門海峡の夕暮れのような美しい琥珀色で、ホップの苦みと香りがさわやかで上品だとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "南ドイツスタイル・ヘーフェヴァイツェン",
+      "product": "ヴァイツェン"
+    },
+    {
+      "key": "style",
+      "value": "イングリッシュスタイル・ペールエール",
+      "product": "ペールエール"
+    },
+    {
+      "key": "style",
+      "value": "ジャーマンピルスナー（ページ上の表記）",
+      "product": "サクラビール"
+    },
+    {
+      "key": "malt",
+      "value": "小麦麦芽を贅沢に60％使用",
+      "product": "ヴァイツェン"
+    },
+    {
+      "key": "malt",
+      "value": "ドイツのミュニック・ワイヤマン社から13種類を使用し、ビールごとに3〜6種類を選ぶ"
+    },
+    {
+      "key": "hops",
+      "value": "ドイツ産とアメリカ産の中から、ビールに合うものを多い場合で4種類使う"
+    },
+    {
+      "key": "yeast",
+      "value": "国内産を3種類使用"
+    },
+    {
+      "key": "filtration",
+      "value": "加熱殺菌と、ビール酵母を取り除くろ過は行わない"
+    },
+    {
+      "key": "ibu",
+      "value": "10",
+      "product": "ヴァイツェン"
+    },
+    {
+      "key": "ibu",
+      "value": "26",
+      "product": "ペールエール"
+    },
+    {
+      "key": "ibu",
+      "value": "21",
+      "product": "サクラビール"
+    }
+  ],
+  "products": [
+    {
+      "name": "ヴァイツェン",
+      "abv": "約5.5%"
+    },
+    {
+      "name": "ペールエール",
+      "abv": "約5.5%"
+    },
+    {
+      "name": "サクラビール",
+      "abv": "約5.0%",
+      "note": "1913年に門司で造られていたサクラビールの復刻"
+    },
+    {
+      "name": "ピルスナー",
+      "abv": "約5.0%",
+      "note": "公式サイトでは季節限定と記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "門司港ビール（トップページ）",
+      "publisher": "門司港ビール（公式サイト）",
+      "url": "http://mojibeer.ntf.ne.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "summary"
+      ]
+    },
+    {
+      "title": "門司港ビールについて（about-us）",
+      "publisher": "門司港ビール（公式サイト）",
+      "url": "https://mojibeer.ntf.ne.jp/category/about-us/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "ビールのご紹介",
+      "publisher": "門司港ビール（公式サイト）",
+      "url": "https://mojibeer.ntf.ne.jp/mojikobeer/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "history",
+        "summary",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "門司港ビール（ビール造り）",
+      "publisher": "門司港ビール（公式サイト）",
+      "url": "https://mojibeer.ntf.ne.jp/%e3%83%93%e3%83%bc%e3%83%ab%e9%80%a0%e3%82%8a/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "法人名・設立年・所在地（醸造所）は読んだ4ページに記載なし。トップページの門司区東港町の住所はレストランのものなので area は市名のみ。サイトはオンラインショップ・広告バナーあり。限定品（若松青みかんラガー等）は載せていない。",
+  "updated": "2026-12-18"
+}

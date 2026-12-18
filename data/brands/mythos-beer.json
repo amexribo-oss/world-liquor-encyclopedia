@@ -1,0 +1,96 @@
+{
+  "id": "mythos-beer",
+  "name": "ミトス",
+  "nameEn": "Mythos",
+  "nameLocal": "Μύθος",
+  "kana": "みとす みゅーとす",
+  "type": "beer",
+  "country": "gr",
+  "area": "ギリシャ",
+  "maker": "Olympic Brewery S.A.（Ολυμπιακή Ζυθοποιία Α.Ε.）",
+  "founded": {
+    "year": 1997,
+    "what": "ギリシャ市場での発売開始（公式サイトの沿革）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Mythos Lager"
+  },
+  "summary": "1997年にギリシャ市場に登場したビールで、ラガーのほか、アイス、ラドラー、0.0%の各タイプがある。",
+  "history": "公式サイトの沿革によると、ミトスは1990年代に生まれ、1997年にギリシャ市場に登場した。その後30か国以上へ輸出されるようになり、2014年にはビールとレモン果汁を合わせたミトス・ラドラーを発売している。",
+  "production": "公式サイトの表示では、ミトス・ラガーの原材料は水、大麦麦芽、マルトース、ホップ、酵母。アイスは大麦麦芽に加えて大麦とコーングリッツを使い、ラドラーはビール40%とレモネード60%を合わせた飲料とされる。",
+  "taste": "メーカーは、ミトス・ラガーを豊かな泡と明るい金色、複雑ながらはっきりした風味のビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Mythos Lager"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、マルトース、ホップ、酵母",
+      "product": "Mythos Lager"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mythos Lager",
+      "abv": "5%",
+      "note": "ラガー"
+    },
+    {
+      "name": "Mythos Ice",
+      "abv": "4.4%",
+      "note": "ラガー。公式の沿革では2020年発売、-1°Cまで冷やしてろ過すると記載"
+    },
+    {
+      "name": "Mythos Radler",
+      "abv": "2%",
+      "note": "ビール40%とレモネード60%を合わせた飲料"
+    },
+    {
+      "name": "Mythos 0.0%",
+      "abv": "0.0%",
+      "note": "ノンアルコール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mythos Beer（ギリシャ語版公式サイト）",
+      "publisher": "Mythos Brewery / Olympic Brewery",
+      "url": "https://www.mythosbeer.gr/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "abv",
+        "products",
+        "production",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Mythos Beer（英語版公式サイト）",
+      "publisher": "Mythos Brewery / Olympic Brewery",
+      "url": "https://mythosbeer.gr/en",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "abv",
+        "taste",
+        "products",
+        "production",
+        "spec.ingredients",
+        "spec.style",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトの年齢確認は18歳未満/以上のボタンのみ（生年月日フォームではない）。親会社（Carlsberg）は公式ページ本文が所有者として明記していないため載せていない。金賞・iTQi・『最も有名』等の記述は載せていない。ページ末尾に PHP 警告（DB テーブル crashed）が表示される不具合あり。全体の約9%（末尾）は未読。",
+  "updated": "2026-12-18"
+}

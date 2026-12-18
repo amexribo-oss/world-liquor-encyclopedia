@@ -1,0 +1,118 @@
+{
+  "id": "augustiner-braeu",
+  "name": "アウグスティナー",
+  "nameEn": "Augustiner-Bräu",
+  "nameLocal": "Augustiner-Bräu Wagner KG",
+  "kana": "あうぐすてぃなー あうぐすてぃなーぶろい えーでるしゅとふ",
+  "type": "beer",
+  "country": "de",
+  "area": "バイエルン州ミュンヘン",
+  "maker": "Augustiner-Bräu Wagner KG",
+  "abv": {
+    "value": "5.2%",
+    "product": "Lagerbier Hell"
+  },
+  "summary": "修道院の醸造所を起源とする、ミュンヘンのビール醸造所。",
+  "history": "醸造所によれば、アウグスティノ会の隠修士の修道院に14世紀初めに醸造所ができ、1328年に醸造所の名が初めて記録に現れる。1803年の世俗化で修道士が去った後も操業は続き、1829年にアントンとテレーゼのヴァーグナー夫妻が取得した。",
+  "production": "ラガーのヘレスは水、大麦麦芽、ホップで造る。品ぞろえにはエーデルシュトフ（1925年導入）、マキシマートル（1950年導入）、ピルス（1963年導入）などがあり、ヴァイスビアは伝統的な瓶内発酵で造る。",
+  "taste": "醸造所はラガービア・ヘルを、花のようなホップと軽い麦芽の風味をもつ、すっきりとして釣り合いのとれたボディに、やわらかなホップの苦味があるビールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ",
+      "product": "Lagerbier Hell"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、小麦麦芽、大麦麦芽、ホップ、酵母",
+      "product": "Augustiner Weißbier"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶内発酵",
+      "product": "Augustiner Weißbier"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lagerbier Hell",
+      "abv": "5.2%"
+    },
+    {
+      "name": "Augustiner Edelstoff",
+      "abv": "5.6%",
+      "note": "1925年導入"
+    },
+    {
+      "name": "Augustiner Dunkel",
+      "abv": "5.6%",
+      "note": "栗色の濃色ビール"
+    },
+    {
+      "name": "Augustiner Pils",
+      "abv": "5.6%",
+      "note": "1963年導入"
+    },
+    {
+      "name": "Augustiner Weißbier",
+      "abv": "5.4%",
+      "note": "瓶内発酵の小麦ビール"
+    },
+    {
+      "name": "Augustiner Maximator",
+      "abv": "7.5%",
+      "note": "濃色の強いビール。1950年導入"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1829,
+      "what": "アントンとテレーゼのヴァーグナー夫妻が取得し、家族経営の醸造所になる"
+    },
+    {
+      "year": 1996,
+      "what": "主な所有者エーディト・ハーバーラント＝ヴァーグナーが持分を自ら設立した財団に遺す（財団の持分は現在、醸造所の50%強）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our history",
+      "publisher": "Augustiner-Bräu",
+      "url": "https://augustiner-braeu.de/en/brewery/history",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "owners",
+        "products"
+      ]
+    },
+    {
+      "title": "Our beers",
+      "publisher": "Augustiner-Bräu",
+      "url": "https://augustiner-braeu.de/en/our-beers",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Augustiner Brewery",
+      "publisher": "Augustiner-Bräu Wagner KG",
+      "url": "https://augustiner-braeu.de/en/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "1328年は名が記録に初めて現れる年で、創業年ではないため founded は null。",
+  "updated": "2026-12-17"
+}

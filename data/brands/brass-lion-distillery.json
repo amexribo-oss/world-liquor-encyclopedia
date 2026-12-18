@@ -1,0 +1,120 @@
+{
+  "id": "brass-lion-distillery",
+  "name": "ブラス・ライオン・ディスティラリー",
+  "nameEn": "Brass Lion Distillery",
+  "kana": "ぶらすらいおん ぶらすらいおんでぃすてぃらりー",
+  "type": "gin",
+  "country": "sg",
+  "area": "シンガポール",
+  "maker": "Brass Lion Distillery",
+  "abv": {
+    "value": "40%",
+    "product": "The Singapore Dry Gin"
+  },
+  "summary": "シンガポールを拠点に、東南アジアらしさをうたうジンを造る蒸留所のブランド。",
+  "history": "ジェイミー・コー（Jamie Koh）は、なぜシンガポールには自国の酒がないのかと問い、6年がかりで蒸留所づくりに取り組んだと公式サイトは述べている。マスターディスティラーのフランクと60種を超える蒸留液を試作した末に、旗艦のシンガポール・ドライ・ジンに行き着いたという。",
+  "production": "蒸留器は、ポットスチルの趣とカラムスチルの精度を併せ持つとされる特注のハイブリッド銅製蒸留器「Nala」。ジュニパーとコリアンダーシードは釜に直接入れて浸漬し、柑橘の皮や花びらはボタニカルバスケットに入れて蒸気で香りを抽出し、ハートを使うと説明している。原料は市場、漢方薬店、自社のハーブ園から調達するという。",
+  "taste": "メーカーはThe Singapore Dry Ginを、香りはフレッシュで花のようでジュニパー由来のわずかな松の香りがあり、味わいはレモンとポメロの柑橘にトーチジンジャーの花によるわずかなスパイスと甘みがあると紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "特注のハイブリッド銅製蒸留器「Nala」（ポットスチルとカラムスチルの特徴を組み合わせたと説明）"
+    },
+    {
+      "key": "distillation",
+      "value": "小規模バッチ。ジュニパーとコリアンダーシードは釜で直接浸漬し、柑橘の皮や花びらはバスケットに入れてベイパーインフュージョン。ヘッド・ハート・テールのうちハートを使う"
+    },
+    {
+      "key": "botanicals",
+      "value": "22種",
+      "product": "The Singapore Dry Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "The Singapore Dry Gin",
+      "abv": "40%",
+      "note": "22種のボタニカルを使うと説明"
+    },
+    {
+      "name": "Butterfly Pea Gin",
+      "abv": "40%",
+      "note": "バタフライピーの花の深い藍色が、柑橘を加えると淡いすみれ色に変わると説明"
+    },
+    {
+      "name": "Navy Strength Gin",
+      "abv": "57%"
+    },
+    {
+      "name": "Pahit Pink Gin"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brass Lion Distillery トップページ",
+      "publisher": "Brass Lion Distillery（公式サイト）",
+      "url": "https://brassliondistillery.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Brass Lion Distillery（公式サイト）",
+      "url": "https://brassliondistillery.com/pages/our-story",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "How It's Made",
+      "publisher": "Brass Lion Distillery（公式サイト）",
+      "url": "https://brassliondistillery.com/pages/how-its-made",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "The Singapore Dry Gin",
+      "publisher": "Brass Lion Distillery（公式サイト）",
+      "url": "https://brassliondistillery.com/pages/the-singapore-dry-gin",
+      "accessed": "2026-12-19",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.botanicals",
+        "summary"
+      ]
+    },
+    {
+      "title": "Butterfly Pea Gin",
+      "publisher": "Brass Lion Distillery（公式サイト）",
+      "url": "https://brassliondistillery.com/pages/butterfly-pea-gin",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Navy Strength Gin",
+      "publisher": "Brass Lion Distillery（公式サイト）",
+      "url": "https://brassliondistillery.com/pages/navy-strength-gin",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "作業メモ: 公式サイトは18歳以上確認のポップアップあり（操作せず、ページ本文はWebFetchで取得できた）。住所は取得ページに無く area は国名のみ。創業年は取得ページに無く null。",
+  "updated": "2026-12-19"
+}

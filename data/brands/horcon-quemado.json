@@ -1,0 +1,81 @@
+{
+  "id": "horcon-quemado",
+  "name": "オルコン・ケマード",
+  "nameEn": "Horcón Quemado",
+  "kana": "おるこんけまーど",
+  "type": "pisco",
+  "country": "cl",
+  "area": "サン・フェリクス渓谷",
+  "maker": "CCU S.A.",
+  "founded": {
+    "year": 1909,
+    "what": "CCUのブランドページで「1909年から造られている」とされる年"
+  },
+  "abv": {
+    "value": "35%",
+    "product": "Horcón Quemado 1 año"
+  },
+  "summary": "チリのサン・フェリクス渓谷で1909年から造られているとされる、熟成年数を名前に入れたピスコの銘柄。",
+  "history": "CCUのブランドページによると、1909年から造られ、ムレ家（familia Mulet）が100年以上にわたって受け継いできた技術を守っている。",
+  "production": "CCUは、ムレ家から受け継いだ手づくりの丁寧な工程で造ると説明している。商品は1年・2年・3年、15年、20年と熟成年数ごとに分かれ、度数は35度から46度まである。",
+  "sources": [
+    {
+      "title": "Horcón Quemado（ブランドページ）",
+      "publisher": "CCU",
+      "url": "https://www.ccu.cl/marcas-productos/horcon-quemado/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "abv",
+        "area",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Nuestras marcas",
+      "publisher": "CCU",
+      "url": "https://www.ccu.cl/nuestras-marcas/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker"
+      ]
+    }
+  ],
+  "note": "ブランドページに味の説明・ぶどう品種・蒸留方法の記載が無く taste は null。maker はCCUのブランド一覧に載っていることによる（ページ上で製造会社名の明記は無い）。Commons の検索がたびたび混雑エラーになり画像は見つけられなかった。",
+  "products": [
+    {
+      "name": "Horcón Quemado 1 año",
+      "abv": "35%",
+      "age": "1年",
+      "note": "645cc"
+    },
+    {
+      "name": "Horcón Quemado 2 años",
+      "abv": "40%",
+      "age": "2年",
+      "note": "645cc"
+    },
+    {
+      "name": "Horcón Quemado 3 años",
+      "abv": "46%",
+      "age": "3年",
+      "note": "645cc"
+    },
+    {
+      "name": "Horcón Quemado Extra Añejado 15 años",
+      "abv": "46%",
+      "age": "15年",
+      "note": "645cc"
+    },
+    {
+      "name": "Horcón Quemado Añejado 20 años",
+      "abv": "46%",
+      "age": "20年",
+      "note": "645cc"
+    }
+  ],
+  "updated": "2026-12-16"
+}

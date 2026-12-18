@@ -1,0 +1,136 @@
+{
+  "id": "cvne",
+  "name": "CVNE（クネ）",
+  "nameEn": "CVNE",
+  "nameLocal": "Compañía Vinícola del Norte de España",
+  "kana": "くね しーぶいえぬいー",
+  "type": "wine",
+  "country": "es",
+  "area": "ハロ（ラ・リオハ）の歴史的なワイナリー。本社の住所はラグアルディア（アラバ）",
+  "maker": "CVNE（Compañía Vinícola del Norte de España）",
+  "founded": {
+    "year": 1879,
+    "what": "兄弟のエウセビオとライムンド・レアル・デ・アスーアが CVNE を創立した年（出典は fundan CVNE と記載）"
+  },
+  "summary": "スペインのワイン会社で、1879年にレアル・デ・アスーア兄弟が創立した。リオハのほか、リベラ・デル・ドゥエロ、バルデオラス、リアス・バイシャス、カバのワイナリーを擁している。",
+  "history": "1879年にエウセビオとライムンド・レアル・デ・アスーア兄弟が CVNE を創立し、同じ一族の経営が続いて、現在は5代目が率いているという。1973年には、フランスのシャトーをモデルにした Viñedos del Contino がラセルナ（Laserna）に作られた。",
+  "production": "傘下の Imperial は、ハロの CVNE 発祥の施設の中にある小さな独立した職人的ワイナリーで、区画（terroir）ごとに個別に管理し、フランスオークのさまざまな容量の大桶と、エッフェル棟（Nave Eiffel）の樽で熟成させると紹介している。",
+  "taste": "公式サイトは、傘下の Imperial を「独自のスタイルをもち、繊細で的確で力強い」と紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "DOCa Rioja（公式の一覧では Cune、Imperial、Viña Real、Viñedos del Contino、Monopole、Asúa が該当）"
+    },
+    {
+      "key": "appellation",
+      "value": "DO Ribera del Duero",
+      "product": "Bela（傘下のワイナリー名）"
+    },
+    {
+      "key": "appellation",
+      "value": "DO Valdeorras",
+      "product": "Virgen del Galir（傘下のワイナリー名）"
+    },
+    {
+      "key": "appellation",
+      "value": "DO Cava",
+      "product": "Roger Goulart（傘下のワイナリー名）"
+    },
+    {
+      "key": "cask",
+      "value": "フランスオークのさまざまな容量の大桶（tinas）と、エッフェル棟の樽",
+      "product": "Imperial（傘下のワイナリー名）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cune Crianza",
+      "note": "Cune のワイン"
+    },
+    {
+      "name": "Imperial Reserva",
+      "note": "Imperial のワイン"
+    },
+    {
+      "name": "Imperial Gran Reserva",
+      "note": "Imperial のワイン"
+    },
+    {
+      "name": "Viña Real Crianza",
+      "note": "Viña Real のワイン"
+    },
+    {
+      "name": "Contino Reserva",
+      "note": "Viñedos del Contino のワイン"
+    },
+    {
+      "name": "Monopole Clásico",
+      "note": "Monopole のワイン"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2017,
+      "what": "Roger Goulart がグループに加わる"
+    },
+    {
+      "year": 2018,
+      "what": "CVNE が Virgen del Galir（バルデオラス）を取得する"
+    },
+    {
+      "year": 2023,
+      "what": "La Val（リアス・バイシャス）がグループに加わる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Historia",
+      "publisher": "CVNE",
+      "url": "https://cvne.com/historia/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "owners"
+      ]
+    },
+    {
+      "title": "Bodegas",
+      "publisher": "CVNE",
+      "url": "https://cvne.com/bodegas/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Bodegas Imperial",
+      "publisher": "CVNE",
+      "url": "https://cvne.com/bodegas/imperial/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "area",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Vinos",
+      "publisher": "CVNE",
+      "url": "https://cvne.com/vinos/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式の年表の受賞・評価の記述は載せていない。商品一覧は名前のみでABV・品種は未掲載。2014年 Mikuni Wines、2019年 Castillo Davalillo、2024年 Vinoselección は主語・方向が出典で曖昧なため owners に入れていない。ラ・リオハのハロの所在は Imperial ページの住所による。Vega Sicilia は証明書の不一致、López de Heredia は接続タイムアウトのため取得できず外した。ドメインは Wikipedia の外部リンクで確認。",
+  "updated": "2026-12-18"
+}

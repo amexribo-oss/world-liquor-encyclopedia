@@ -1,0 +1,119 @@
+{
+  "id": "cockburns-port",
+  "name": "コックバーン",
+  "nameEn": "Cockburn's",
+  "kana": "こっくばーん こっけんず",
+  "type": "fortified-wine",
+  "country": "pt",
+  "area": "ヴィラ・ノヴァ・デ・ガイア（ロッジ）、ドウロ渓谷",
+  "summary": "ドウロ渓谷産のブドウによるポートワインの銘柄。公式サイトではスペシャル・リザーブ、ファイン・ルビー、ファイン・トーニー、ファイン・ホワイトなどを紹介している。",
+  "history": "公式サイトによると、スコットランド出身のロバート・コックバーンとジョン・コックバーンの兄弟が1815年、ポルトの商人の市を通さず、ドウロ川上流の農家から直接ブドウを買った。1969年には、ヴィンテージとルビーの橋渡しとなるスペシャル・リザーブを発売している。",
+  "production": "メーカーの説明では、ポートはヴィラ・ノヴァ・デ・ガイアのロッジで、オークの大樽（vats）に入れて熟成させる。公式サイトの商品ページには、スペシャル・リザーブが5年、ファイン・ルビーが2〜3年、ファイン・トーニーが最長3年のオーク熟成と記されている。",
+  "taste": "メーカーは、スペシャル・リザーブについて若々しいタンニンによるわずかな胡椒のような香辛料感と滑らかさ、ファイン・ルビーについて明るく果実味のあるスタイル、ファイン・トーニーについて果実味とキャラメルのようなナッツ感があると紹介している。",
+  "specs": [
+    {
+      "key": "age",
+      "value": "オークの大樽で5年",
+      "product": "Special Reserve"
+    },
+    {
+      "key": "age",
+      "value": "オークで2〜3年",
+      "product": "Fine Ruby Port"
+    },
+    {
+      "key": "age",
+      "value": "オークで最長3年",
+      "product": "Fine Tawny Port"
+    },
+    {
+      "key": "cask",
+      "value": "特注のオークの大樽（specially coopered oak vats）",
+      "product": "Special Reserve"
+    }
+  ],
+  "products": [
+    {
+      "name": "Special Reserve",
+      "age": "5年",
+      "cask": "オークの大樽",
+      "note": "公式サイトでは1969年の発売とされる"
+    },
+    {
+      "name": "Fine Ruby Port",
+      "age": "2〜3年（オーク熟成）"
+    },
+    {
+      "name": "Fine Tawny Port",
+      "age": "最長3年（オーク熟成）"
+    },
+    {
+      "name": "Fine White Port",
+      "note": "公式サイトのトップページに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cockburn's（公式トップページ）",
+      "publisher": "Cockburn's",
+      "url": "http://www.cockburns.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Our story",
+      "publisher": "Cockburn's",
+      "url": "https://www.cockburns.com/our-story",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Cockburn's Special Reserve",
+      "publisher": "Cockburn's",
+      "url": "https://www.cockburns.com/wine/cockburn-s-special-reserve/1",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "products",
+        "spec.age",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Cockburn's Fine Ruby Port",
+      "publisher": "Cockburn's",
+      "url": "https://www.cockburns.com/wine/cockburn-s-fine-ruby-port/2",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Cockburn's Fine Tawny Port",
+      "publisher": "Cockburn's",
+      "url": "https://www.cockburns.com/wine/cockburn-s-fine-tawny-port/5",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ABV は公式ページに無いため null。maker はフッターの Symington Family Estates 表記のみで本文に無いため入れず。公式サイトは年齢確認の表示つきだが本文は取得できた（年齢確認には答えていない）。創業年の語が無いため founded は null。",
+  "updated": "2026-12-19"
+}

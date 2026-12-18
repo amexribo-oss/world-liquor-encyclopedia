@@ -1,0 +1,64 @@
+{
+  "id": "filliers",
+  "name": "フィリエルス",
+  "nameEn": "Filliers",
+  "kana": "ふぃりえるす ふぃりーるす",
+  "type": "genever",
+  "country": "be",
+  "area": "デインゼ",
+  "maker": "フィリエルス蒸留所（Filliers）",
+  "founded": {
+    "year": 1880,
+    "what": "家族の農場で副業としてジュネヴァの蒸留を始めた年"
+  },
+  "summary": "ベルギーのデインゼで6世代にわたって続く一族の蒸留所が造るジュネヴァ。",
+  "history": "公式サイトによると、1880年に家族の農場の副業としてジュネヴァを蒸留し始めたのが始まりで、のちに3つの蒸留設備（actieve stokerijen）が稼働する本格的な蒸留所へと成長した。",
+  "production": "穀物を自社で挽き、モルトワイン（moutwijn）を銅の釜で自ら蒸留している。ベルギーに残る最後の「warme stokerij」の一つだとしている。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Deinze_-_Stokerij_Filliers.jpg/960px-Deinze_-_Stokerij_Filliers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Deinze_-_Stokerij_Filliers.jpg",
+    "author": "Spotter2",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "caption": "デインゼのフィリエルス蒸留所（Stokerij Filliers）"
+  },
+  "sources": [
+    {
+      "title": "Ons verhaal（私たちの物語）",
+      "publisher": "Filliers",
+      "url": "https://filliersdistillery.com/pages/verhaal",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area",
+        "summary",
+        "spec.distillation",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Filliers Distillery（公式サイト トップページ）",
+      "publisher": "Filliers",
+      "url": "https://filliersdistillery.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    }
+  ],
+  "note": "旧ドメイン filliers.be から filliersdistillery.com へ転送されていた。トップページで度数が分かったのは果実のジュネヴァ（各18%）だけで、穀物ジュネヴァの商品ページはアクセス制限（429）で読めなかったため abv と taste は null。原料の穀物の種類・ジュニパーの使用は公式ページに記載がなかった。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "自社で穀物を挽き、銅製の釜でモルトワイン（moutwijn）を自家蒸溜"
+    },
+    {
+      "key": "owner",
+      "value": "1880年から6代続く家族経営"
+    }
+  ],
+  "updated": "2026-12-16"
+}

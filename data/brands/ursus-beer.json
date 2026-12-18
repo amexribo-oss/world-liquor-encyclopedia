@@ -1,0 +1,69 @@
+{
+  "id": "ursus-beer",
+  "name": "ウルスス",
+  "nameEn": "Ursus",
+  "kana": "うるすす",
+  "type": "beer",
+  "country": "ro",
+  "maker": "Ursus Breweries",
+  "summary": "ルーマニアの Ursus Breweries のブランド群に入っているラガービール。",
+  "history": "Ursus Breweries の公式な沿革には、1878年にクルージュで造られていたビールの象徴が熊になったと書かれている。同社は2005年に SABMiller のルーマニア事業の新しい名前となり、2017年にアサヒグループホールディングスが SABMiller の旧事業とブランドの取得を完了した。",
+  "taste": "公式サイトは、ややほろ苦く、はっきりした個性のあるラガーと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー"
+    }
+  ],
+  "products": [
+    {
+      "name": "URSUS",
+      "note": "公式サイトの説明では、ややほろ苦く、はっきりした個性のあるラガー"
+    },
+    {
+      "name": "URSUS Cooler",
+      "note": "公式サイトはノンアルコールと説明している"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2002,
+      "what": "Ursus 社と Timișoreana 社が合併し、Compania de Bere România S.A. となる（同社の沿革の表記）"
+    },
+    {
+      "year": 2004,
+      "what": "SABMiller plc が Aurora Brașov の過半数株式を取得する"
+    },
+    {
+      "year": 2017,
+      "what": "アサヒグループホールディングスが SABMiller の旧事業とブランドの取得を完了し、Ursus Breweries は Asahi Europe & International の一部となる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Ursus Breweries (history)",
+      "publisher": "Ursus Breweries (ursus-breweries.ro)",
+      "url": "https://ursus-breweries.ro/en/ursus-breweries/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "owners",
+        "maker"
+      ]
+    },
+    {
+      "title": "Brands",
+      "publisher": "Ursus Breweries (ursus-breweries.ro)",
+      "url": "https://ursus-breweries.ro/en/brands/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ABV・原料・製法は公式ページに無く null。1878年の記述は『クルージュで造られたビールの象徴が熊になった』という沿革の一文のみで、Ursus ブランドの創業年とは書かれていないため founded は null。公式ページの『King of Beer』等の宣伝文句は載せていない。ursus-breweries.ro は年齢確認なしで読めた（フッターに未成年向けの注意書きのみ）。",
+  "updated": "2026-12-18"
+}

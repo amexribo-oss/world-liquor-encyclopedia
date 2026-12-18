@@ -1,0 +1,121 @@
+{
+  "id": "dr-konstantin-frank",
+  "name": "ドクター・コンスタンティン・フランク",
+  "nameEn": "Dr. Konstantin Frank Winery",
+  "kana": "どくたーこんすたんてぃんふらんく",
+  "type": "wine",
+  "country": "us",
+  "area": "ニューヨーク州ハモンズポート（フィンガー・レイクス地域、キューカ湖）",
+  "maker": "Dr. Konstantin Frank Winery",
+  "founded": {
+    "year": 1962,
+    "what": "コンスタンティン・フランクによる Vinifera Wine Cellars の設立"
+  },
+  "summary": "ニューヨーク州フィンガー・レイクス地域のキューカ湖畔にあるワイナリーで、リースリングやピノ・ノワールなどを造っている。",
+  "history": "公式サイトによると、コンスタンティン・フランクは1958年にキューカ湖西岸の188エーカーの土地を買ってヴィニフェラ種を植え、1962年に Vinifera Wine Cellars を設立した。",
+  "production": "公式サイトによると、キューカ湖のブドウ畑では11品種を70エーカーに植えている。白ワインは温度管理されたステンレスタンクで発酵させ、スパークリングはメトード・シャンプノワーズで造る。",
+  "taste": "公式サイトのトップページは、爽やかで香り高い白ワインと、豊かな赤ワインを紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "キューカ湖の畑: リースリング、シャルドネ、ルカツィテリ（Rkatsiteli）、ゲヴュルツトラミネール、ピノ・グリ、ピノ・ノワール、ピノ・ムニエ、カベルネ・フラン、メルロー、カベルネ・ソーヴィニヨン、アムール（11品種）"
+    },
+    {
+      "key": "yeast",
+      "value": "選んだドイツ酵母（白ワイン）"
+    },
+    {
+      "key": "fermentation",
+      "value": "白ワインは温度管理されたステンレスタンクで発酵。赤ワインは大型のオープントップ・バットで2〜4週間発酵し、キャップは1日3回手で沈める"
+    },
+    {
+      "key": "cask",
+      "value": "赤ワインの樽はフレンチオークが中心でハンガリー産の樽が少数。2〜4年使用した樽を好んで使う"
+    },
+    {
+      "key": "style",
+      "value": "メトード・シャンプノワーズ（瓶内二次発酵）のスパークリングワイン"
+    },
+    {
+      "key": "age",
+      "value": "澱とともに3〜4年",
+      "product": "Blanc de Blancs、Blanc de Noirs（スパークリング）"
+    },
+    {
+      "key": "age",
+      "value": "澱とともに1年",
+      "product": "Célèbre（スパークリング）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hilda Chardonnay",
+      "note": "公式サイトによると、樽発酵・樽熟成を行う"
+    },
+    {
+      "name": "Lena Reserve"
+    },
+    {
+      "name": "Amber Rkatsiteli",
+      "note": "公式サイトによると、アンフォラで熟成する"
+    },
+    {
+      "name": "Célèbre",
+      "note": "スパークリング。澱とともに1年熟成"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dr. Konstantin Frank Winery（トップページ）",
+      "publisher": "Dr. Konstantin Frank Winery",
+      "url": "https://www.drfrankwines.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Konstantin's Story",
+      "publisher": "Dr. Konstantin Frank Winery",
+      "url": "https://www.drfrankwines.com/konstantins-story/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Dr. Konstantin Frank Winery",
+      "url": "https://www.drfrankwines.com/our-vineyards/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Dr. Konstantin Frank Winery",
+      "url": "https://www.drfrankwines.com/winemaking/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "products",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.style",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "Konstantin's Story ページは年表に矛盾（1928年・1930年・1939年の学位など）があるため、1958年・1962年の記述だけ使った。Our Wines ページは、取得ツールがAIへの指示の埋め込みを報告したため使わず、商品名はトップページと Winemaking ページから取った。トップページに「65年以上」と「60年以上」の混在があるため、年数は60年以上とした。度数は出典に無く null。",
+  "updated": "2026-12-19"
+}

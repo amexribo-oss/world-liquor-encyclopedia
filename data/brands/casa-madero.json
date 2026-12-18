@@ -1,0 +1,82 @@
+{
+  "id": "casa-madero",
+  "name": "カサ・マデロ",
+  "nameEn": "Casa Madero",
+  "kana": "かさまでろ",
+  "type": "wine",
+  "country": "mx",
+  "area": "パラス渓谷（ハシエンダ・デ・サン・ロレンソ）",
+  "maker": "Casa Madero",
+  "founded": {
+    "year": 1597,
+    "what": "公式サイトの沿革で、ロレンソ・ガルシアに王室認可の土地授与（Merced）が出された年（ハシエンダの始まり）"
+  },
+  "summary": "メキシコ北部コアウイラ州のパラス渓谷にあり、サン・ロレンソのハシエンダの歴史を引き継ぐワイナリー。",
+  "history": "公式サイトの沿革によれば、1597年にロレンソ・ガルシアへ土地授与が出されたことがハシエンダの始まりとされる。1893年にエバリスト・マデロがサン・ロレンソ・メキシクの会社を取得し、1946年5月に現在の Casa Madero 社が組織された。",
+  "production": "公式サイトによると、畑があるパラス渓谷は標高1,400メートル超で半乾燥気候。同社の畑の土壌は粘土質の石灰質土壌が中心という。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、テンプラニーリョ",
+      "product": "Casa Madero 3V"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ、シュナン・ブラン",
+      "product": "Casa Madero 2V"
+    },
+    {
+      "key": "cask",
+      "value": "樽で12か月",
+      "product": "Casa Madero 3V"
+    }
+  ],
+  "products": [
+    {
+      "name": "Casa Madero 3V",
+      "cask": "樽で12か月",
+      "note": "公式の沿革ページはカベルネ・ソーヴィニヨン、メルロー、テンプラニーリョのブレンドと説明している"
+    },
+    {
+      "name": "Casa Madero 2V",
+      "note": "公式の沿革ページはシャルドネとシュナン・ブランの白と説明している"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1893,
+      "what": "エバリスト・マデロが、サン・ロレンソ・メキシクの会社を取得（公式サイトの沿革）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nuestra historia",
+      "publisher": "Casa Madero",
+      "url": "https://madero.com/en/pages/nuestra-historia",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "owners",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Nuestro terruño: Valle de Parras",
+      "publisher": "Casa Madero",
+      "url": "https://madero.com/en/pages/nuestro-terruno-valle-de-parras",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "3V商品ページは429で読めず（再試行せず）。ABV不明。Edison・電話・受賞の主張や『最古』は載せていない。年齢確認は Sí/No のボタンのみで、生年月日フォームは無し。",
+  "updated": "2026-12-18"
+}

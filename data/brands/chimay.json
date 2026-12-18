@@ -1,0 +1,143 @@
+{
+  "id": "chimay",
+  "name": "シメイ",
+  "nameEn": "Chimay",
+  "kana": "しめい",
+  "type": "beer",
+  "country": "be",
+  "area": "シメイ近郊のスクールモン（フォルジュ）",
+  "maker": "ビエール・ド・シメイ（Bières de Chimay）",
+  "founded": {
+    "year": 1862,
+    "what": "スクールモン修道院の修道士が最初のビールを造った年"
+  },
+  "abv": {
+    "value": "9%",
+    "product": "シメイ・ブルー（Chimay Blue / Bleue）"
+  },
+  "summary": "ベルギーのノートルダム・ド・スクールモン修道院で、修道士の管理のもとに造られるトラピストビールの銘柄。",
+  "history": "1850年、ウェストフレテレンの修道院から来た17人の修道士がシメイ近くのスクールモンに移り住み、1862年に最初のビールを造った。1948年にテオドール神父が現在も使われる酵母を分離し、1954年に造られたクリスマス用のビールが1956年から「ブルー」として通年で売られるようになった。",
+  "production": "上面発酵の後に瓶の中で再び発酵させる製法で、醸造所は1862年から修道院の敷地内にあり、仕込み水はすべて修道院の井戸から取る。国際トラピスト協会の認証ラベルを持つ製品で、修道院のすぐそばで修道士の監督のもとに造られる。",
+  "taste": "メーカーは、シメイ・ブルーを果実味豊かな香りとチョコレートを思わせる風味に、キャラメルやスパイスの印象が続き、砂糖漬けの果物のような温かい余韻で終わる濃い褐色のビールと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Chimay_Bleue.JPG/960px-Chimay_Bleue.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chimay_Bleue.JPG",
+    "author": "LeeKeoma",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "caption": "シメイ ブルー"
+  },
+  "sources": [
+    {
+      "title": "Since 1850",
+      "publisher": "Chimay",
+      "url": "https://chimay.com/en/discover/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded",
+        "spec.yeast",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Chimay Blue",
+      "publisher": "Chimay",
+      "url": "https://chimay.com/en/beers/chimay-blue/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Dossier de presse 2022",
+      "publisher": "Bières de Chimay",
+      "url": "https://chimay.com/wp-content/uploads/2022/11/03003-Chimay-Dossier-de-Presse-FR-2022.pdf",
+      "accessed": "2026-12-14",
+      "supports": [
+        "history",
+        "production",
+        "abv",
+        "taste",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Scourmont Abbey",
+      "publisher": "Chimay",
+      "url": "https://chimay.com/en/scourmont-abbey/",
+      "accessed": "2026-12-14",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Criteria for obtaining the ATP label",
+      "publisher": "International Trappist Association",
+      "url": "https://www.trappist.be/en/about-ita/atp-label/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "summary",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "chimay.com は年齢確認画面があるが WebFetch で本文を読めた。瓶内再発酵・醸造所が修道院の敷地内にあること・井戸水については公式プレスキット（2022年、PDF。pdftotextで本文抽出）による。ATPラベル保持は国際トラピスト協会のページの一覧（Chimay (B), Scourmont abbey）で確認。75clのブルーは「グランド・レゼルヴ」と呼ばれる（商品ページ）。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "トラピストビール（国際トラピスト協会の Authentic Trappist Product ラベル対象）"
+    },
+    {
+      "key": "yeast",
+      "value": "1948年にテオドール神父が分離した独自の酵母"
+    },
+    {
+      "key": "water",
+      "value": "修道院の井戸からくむ水"
+    }
+  ],
+  "products": [
+    {
+      "name": "Chimay Blue（シメイ・ブルー）",
+      "abv": "9%",
+      "note": "濃い褐色"
+    },
+    {
+      "name": "Chimay Red（シメイ・レッド）",
+      "abv": "7%",
+      "note": "褐色"
+    },
+    {
+      "name": "Chimay Triple（シメイ・トリプル）",
+      "abv": "8%",
+      "note": "ブロンド"
+    },
+    {
+      "name": "Chimay Gold（シメイ・ゴールド）",
+      "abv": "4.8%",
+      "note": "ブロンド"
+    },
+    {
+      "name": "Chimay 150（グリーン）",
+      "abv": "10%",
+      "note": "ストロング・ブロンド"
+    },
+    {
+      "name": "Chimay Yellow",
+      "abv": "6.5%",
+      "note": "ブロンド"
+    },
+    {
+      "name": "Grande Réserve（バレル・ファーメンテッド）",
+      "abv": "10.5%"
+    }
+  ],
+  "updated": "2026-12-16"
+}

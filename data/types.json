@@ -1,0 +1,2868 @@
+[
+  {
+    "id": "sake",
+    "name": "日本酒（清酒）",
+    "nameEn": "Sake (Nihonshu)",
+    "kana": "にほんしゅ せいしゅ さけ",
+    "group": "醸造酒",
+    "order": 1,
+    "origins": [
+      "jp"
+    ],
+    "summary": "米と米こうじ、水を発酵させてこした日本の醸造酒で、国産米を使い国内で造った清酒だけが「日本酒」と表示できる。",
+    "definition": "日本の酒税法（第3条第7号）は、清酒を、米・米こうじ・水を原料に発酵させてこしたものなどで、アルコール分22度未満の酒と定めている。国税庁が平成27年（2015年）12月25日に地理的表示（GI）に指定した「日本酒」は、米と米こうじに国内産米だけを使い、日本国内で造った清酒に限られる。",
+    "history": "日本酒造組合中央会によると、米を原料に酒を醸す歴史は約2,000年に及び、稲作の伝来とともに米の酒造りが始まったと推定される。平安時代には宮廷の造酒司が行事用の酒を造り、江戸時代中期（18世紀ごろ）までに、米麹・酒母・段仕込みによる現在とほぼ同じ製法が確立した。",
+    "production": "蒸した米に黄麹菌を育てて米麹をつくり、酵母を増やした酒母に麹・蒸米・水を4日がかりで3回に分けて加える「段仕込み」でもろみを造る。麹による糖化と酵母による発酵が同時に進む「並行複発酵」が特徴で、もろみは20日ほどで発酵を終え、搾ってろ過・火入れをして貯蔵する。",
+    "abvNote": "日本の酒税法では、清酒はアルコール分22度未満の酒と定められている。国税庁のGI「日本酒」生産基準も、日本酒の品質の特徴としてアルコール分22度未満を挙げている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Japanese_sake_glass_and_flask.jpg/960px-Japanese_sake_glass_and_flask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_sake_glass_and_flask.jpg",
+      "author": "Culture Japon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "日本酒のグラスと升、とっくり"
+    },
+    "sources": [
+      {
+        "title": "酒税法（昭和28年法律第6号）第3条",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "酒類の地理的表示一覧",
+        "publisher": "国税庁",
+        "url": "https://www.nta.go.jp/taxes/sake/hyoji/chiri/ichiran.htm",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition"
+        ]
+      },
+      {
+        "title": "別紙1　地理的表示「日本酒」生産基準",
+        "publisher": "国税庁",
+        "url": "https://www.nta.go.jp/taxes/sake/hyoji/chiri/besshi01.htm",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "日本酒の歴史",
+        "publisher": "日本酒造組合中央会",
+        "url": "https://japansake.or.jp/sake/about-sake/history-of-sake/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "日本酒の製造工程",
+        "publisher": "日本酒造組合中央会",
+        "url": "https://japansake.or.jp/sake/about-sake/sake-brewing-processes/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "production"
+        ]
+      },
+      {
+        "title": "日本酒（清酒）に関するもの",
+        "publisher": "東京国税局",
+        "url": "https://www.nta.go.jp/about/organization/tokyo/sake/abc/abc-sake.htm",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history",
+          "summary"
+        ]
+      }
+    ],
+    "note": "稲作の伝来と米の酒造りの始まりの年代は、日本酒造組合中央会（紀元前300〜200年頃と推定）と東京国税局（紀元前4世紀ころ）で表記が異なるため本文には載せていない。酒税法の条文はe-Gov法令API（laws.e-gov.go.jp/api/1）で取得して確認した。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "shochu",
+    "name": "焼酎",
+    "nameEn": "Shochu",
+    "kana": "しょうちゅう",
+    "group": "蒸留酒",
+    "order": 1,
+    "origins": [
+      "jp"
+    ],
+    "summary": "穀類や芋類などを麹で発酵させて蒸留する日本の蒸留酒で、酒税法では蒸留機の違いにより連続式蒸留焼酎と単式蒸留焼酎に分かれる。",
+    "definition": "日本の酒税法は、連続式蒸留機で蒸留したアルコール分36度未満のものを連続式蒸留焼酎、単式蒸留機で穀類・芋類とそのこうじ、水などを原料に蒸留した45度以下のものを単式蒸留焼酎と定める（第3条第9号・第10号）。単式蒸留焼酎のうち、決められた原料の組み合わせで造ったものが「本格焼酎」と呼ばれる。",
+    "history": "東京国税局（酒類総合研究所の資料）によると、単式蒸留焼酎は15世紀中頃にシャム（現在のタイ）から琉球王国へ伝わったとするのが定説で、16世紀に鹿児島へ渡って九州を北へ広がり、江戸時代には壱岐や伊豆諸島でも造られた。連続式蒸留焼酎が日本で初めて造られたのは1900年頃とされる。",
+    "production": "日本酒造組合中央会によると、本格焼酎は麹と水、酵母で造る一次もろみに芋・麦・米などの主原料と水を加え、約2週間発酵させた二次もろみを単式蒸留機で蒸留する。常圧蒸留は風味豊かに、1973年に福岡県の酒蔵が開発した減圧蒸留は軽い味わいに仕上がりやすく、多くは水で20〜25%に薄めて出荷される。",
+    "abvNote": "日本の酒税法では、連続式蒸留焼酎はアルコール分36度未満、単式蒸留焼酎は45度以下と定められている。日本酒造組合中央会によると、本格焼酎の多くは出荷前に水で20〜25%に調整される。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%E8%8A%8B_%E7%B1%B3_%E9%BA%A6_%E9%BB%92%E7%B3%96_%E6%B3%A1%E7%9B%9B_%285590107625%29.jpg/960px-%E8%8A%8B_%E7%B1%B3_%E9%BA%A6_%E9%BB%92%E7%B3%96_%E6%B3%A1%E7%9B%9B_%285590107625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:%E8%8A%8B_%E7%B1%B3_%E9%BA%A6_%E9%BB%92%E7%B3%96_%E6%B3%A1%E7%9B%9B_(5590107625).jpg",
+      "author": "Kiwamu Okabe from Kanagawa, Japan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "芋・米・麦・黒糖の焼酎と泡盛"
+    },
+    "sources": [
+      {
+        "title": "酒税法（昭和28年法律第6号）第3条",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "焼酎に関するもの",
+        "publisher": "東京国税局",
+        "url": "https://www.nta.go.jp/about/organization/tokyo/sake/abc/abc-shochu.htm",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "history"
+        ]
+      },
+      {
+        "title": "焼酎・泡盛の分類",
+        "publisher": "日本酒造組合中央会（本格焼酎・泡盛）",
+        "url": "https://www.honkakushochu-awamori.jp/about-shochu-and-awamori/classification-of-shochu-and-awamori/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "production"
+        ]
+      },
+      {
+        "title": "焼酎・泡盛の歴史",
+        "publisher": "日本酒造組合中央会（本格焼酎・泡盛）",
+        "url": "https://www.honkakushochu-awamori.jp/about-shochu-and-awamori/history-of-shochu/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "焼酎の製造工程",
+        "publisher": "日本酒造組合中央会（本格焼酎・泡盛）",
+        "url": "https://www.honkakushochu-awamori.jp/about-shochu-and-awamori/how-is-shochu-made-of/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "production",
+          "abvNote"
+        ]
+      }
+    ],
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "awamori",
+    "name": "泡盛",
+    "nameEn": "Awamori",
+    "kana": "あわもり",
+    "group": "蒸留酒",
+    "order": 2,
+    "origins": [
+      "jp"
+    ],
+    "summary": "黒麹菌で造った米麹を原料に発酵させ、単式蒸留機で蒸留する沖縄の伝統的な蒸留酒で、3年以上貯蔵したものは古酒（クース）と呼ばれる。",
+    "definition": "日本の酒税法上は主に単式蒸留焼酎に当たる。国税庁が平成7年（1995年）6月30日に指定した地理的表示「琉球」の生産基準は、黒こうじ菌（Aspergillus luchuensis）の米こうじと沖縄県内で採った水だけを原料とし、発酵・蒸留を沖縄県内で行い、単式蒸留機で蒸留することなどを定めている。",
+    "history": "国税庁の生産基準によると、泡盛の製法は500年以上前に東南アジアや大陸との交流を通じて伝わり、琉球の気候風土に合わせて独自に確立したとされる。「泡盛」の名は1671年ごろから公文書に使われ始め（日本酒造組合中央会）、原料のタイ米は大正末期に輸入が始まって昭和に定着した（沖縄県酒造組合）。",
+    "production": "沖縄県酒造組合によると、一部の銘柄を除き原料にはインディカ米が使われ、黒麹で造った米麹に水と酵母を加えて約2週間発酵させる1回だけの「全麹仕込み」の後、単式蒸留機で蒸留する。古酒の表示は、平成27年8月1日から全量を3年以上貯蔵したものに限られている。",
+    "abvNote": "日本の酒税法では単式蒸留焼酎はアルコール分45度以下とされ、45度を超えるものは原料用アルコールに区分される。地理的表示「琉球」の生産基準も、対象の品目を単式蒸留焼酎と原料用アルコールとしている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Four_types_of_Awamori_by_yajico.jpg/960px-Four_types_of_Awamori_by_yajico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Four_types_of_Awamori_by_yajico.jpg",
+      "author": "yajico from Tokyo",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "4種類の泡盛"
+    },
+    "sources": [
+      {
+        "title": "酒類の地理的表示一覧",
+        "publisher": "国税庁",
+        "url": "https://www.nta.go.jp/taxes/sake/hyoji/chiri/ichiran.htm",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition"
+        ]
+      },
+      {
+        "title": "別紙　地理的表示「琉球」生産基準",
+        "publisher": "国税庁",
+        "url": "https://www.nta.go.jp/taxes/sake/hyoji/chiri/180223_besshi03.htm",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "泡盛ってどんなお酒",
+        "publisher": "沖縄県酒造組合",
+        "url": "https://okinawa-awamori.or.jp/awamori/knowledge/what/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "production"
+        ]
+      },
+      {
+        "title": "泡盛に使う主原料について",
+        "publisher": "沖縄県酒造組合",
+        "url": "https://okinawa-awamori.or.jp/awamori/knowledge/thai_rice/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "古酒の定義",
+        "publisher": "沖縄県酒造組合",
+        "url": "https://okinawa-awamori.or.jp/kusu/heirloom/define/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "production"
+        ]
+      },
+      {
+        "title": "焼酎・泡盛の歴史",
+        "publisher": "日本酒造組合中央会（本格焼酎・泡盛）",
+        "url": "https://www.honkakushochu-awamori.jp/about-shochu-and-awamori/history-of-shochu/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "焼酎・泡盛の分類",
+        "publisher": "日本酒造組合中央会（本格焼酎・泡盛）",
+        "url": "https://www.honkakushochu-awamori.jp/about-shochu-and-awamori/classification-of-shochu-and-awamori/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition"
+        ]
+      },
+      {
+        "title": "酒税法（昭和28年法律第6号）第3条",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "accessed": "2026-12-14",
+        "supports": [
+          "abvNote"
+        ]
+      }
+    ],
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "baijiu",
+    "name": "白酒（パイチュウ）",
+    "nameEn": "Baijiu",
+    "nameLocal": "白酒",
+    "kana": "ぱいちゅう はくしゅ ばいじゅう",
+    "group": "蒸留酒",
+    "order": 9,
+    "origins": [
+      "cn"
+    ],
+    "summary": "高粱などの穀物を主原料に、曲（麹）で糖化・発酵させて蒸留する中国の伝統的な蒸留酒。",
+    "definition": "中国の国家標準「白酒工業術語」「飲料酒術語和分類」の改訂版（2022年6月1日施行）は、白酒を、穀物・豆類（粮谷）を主原料に大曲・小曲・麸曲や酵素剤・酵母を糖化発酵剤とし、蒸煮・糖化・発酵・蒸留・熟成・調合を経て造る蒸留酒と定義する。食品添加物を加えたものは白酒ではなく配制酒に分類される。",
+    "history": "中国非物質文化遺産網によると、中国の蒸留酒は古くは「焼酒」「醇酒」と呼ばれ、低い度数の米酒から発展して宋代ごろに形づくられ、800年以上の歴史をもつ。主な産地には四川・貴州・河南・河北などが挙げられている。",
+    "production": "穀物などのでんぷん原料を発酵させた酒醅（もろみ）を蒸留して造り、原料では高粱が最も適するとされる。中国の国家標準（GB/T 10781.6—2025）は、多種の微生物による固体（半固体）発酵と蒸留が白酒のさまざまな風味を生むとし、伝統的な白酒は醤香型・清香型・濃香型などの「十二大香型」に代表されると説明している。",
+    "abvNote": "中国の国家標準は香型ごとに品質規格を設けており、例えば鳳香型白酒の規格（GB/T 10781.6—2025）は製品の酒精度を25.0〜68.0%volとしている。中国非物質文化遺産網は、白酒をアルコール分の高い烈性酒と説明している。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Bai_jiu_1.jpg/960px-Bai_jiu_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Bai_jiu_1.jpg",
+      "author": "Anna Frodesiak",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "caption": "中国・海南省海口の酒の専門店で売られる地元産の白酒"
+    },
+    "sources": [
+      {
+        "title": "【温馨提示】6月1日起，这些酒不能再称之为“白酒”！（来源：明溪县市场监督管理局、2022-05-23）",
+        "publisher": "明溪县人民政府",
+        "url": "http://www.fjmx.gov.cn/zwgk/spypaq/spypxfjs/202205/t20220523_1789944.htm",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition"
+        ]
+      },
+      {
+        "title": "熟悉的“白牛二”今后不能叫“白酒”？（北京青年报の記事）",
+        "publisher": "新华网",
+        "url": "https://www.news.cn/food/20220531/d1d45af6a9234eb89a0019c53d50c09f/c.html",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition"
+        ]
+      },
+      {
+        "title": "GB/T 10781.6—2025 白酒质量要求 第6部分：凤香型白酒（国家市场监督管理总局・国家标准化管理委员会 发布）",
+        "publisher": "闽清县人民政府（食品安全标准として掲載）",
+        "url": "https://www.fzmq.gov.cn/xjwz/zwgk/zfxxgkzdgz/spypaq/spaqbz/202509/P020250904339784241910.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "蒸馏酒传统酿造技艺（衡水老白干传统酿造技艺）",
+        "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（中国非物质文化遗产保护中心）",
+        "url": "https://www.ihchina.cn/project_details/14588.html",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "中国の国家標準（白酒工業術語・飲料酒術語和分類）の原文は入手できず、定義は中国の地方政府サイト（明溪県）と新華網の記事に引用された文面で確認した。白酒全体に共通する度数の上下限は確認できなかった。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "huangjiu",
+    "name": "黄酒（ホワンチュウ）",
+    "nameEn": "Huangjiu (Chinese rice wine)",
+    "nameLocal": "黄酒",
+    "kana": "ほあんちゅう こうしゅ しょうこうしゅ",
+    "group": "醸造酒",
+    "order": 4,
+    "origins": [
+      "cn"
+    ],
+    "summary": "米などの穀物を麹で発酵させて造る中国の醸造酒で、長く熟成させたものは老酒と呼ばれ、浙江省紹興の紹興酒がよく知られる。",
+    "definition": "日本の酒税法では黄酒は「その他の醸造酒」に当たり（東京国税局）、この区分は穀類などを発酵させたアルコール分20度未満・エキス分2度以上の酒と定められている（第3条第19号）。東京国税局の解説では、紹興酒はもち米・小麦と紹興の鑑湖の水で造る良質な黄酒と定義され、輸出用には3年以上の貯蔵熟成が求められる。",
+    "history": "中国非物質文化遺産網によると、紹興の酒造りは文字の記録が春秋戦国時代までさかのぼり、紹興黄酒の醸造技術は春秋に源を発し、北宋で形づくられ、明清に栄えた。この技術は2006年に第1次の国家級無形文化遺産に選ばれている。",
+    "production": "紹興酒の場合、仕込みは大雪のころに始まり翌年の立春に終わる。もち米を蒸して冷まし、麦曲・淋飯（酒娘）・鑑湖の水を加えて主発酵させ、開耙（櫂入れ）と容器に詰めての後発酵を経て搾り、清澄・調合・加熱（煎酒）ののち容器に詰めて3年以上熟成させる。発酵期間は80日以上に及ぶ。",
+    "abvNote": "日本の酒税法では、黄酒が当たる「その他の醸造酒」はアルコール分20度未満と定められている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Shaoxing_wine_2018.jpg/960px-Shaoxing_wine_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Shaoxing_wine_2018.jpg",
+      "author": "S-alfeyev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "紹興酒「古越龍山 銀龍」"
+    },
+    "sources": [
+      {
+        "title": "その他のお酒に関するもの（資料提供：酒類総合研究所）",
+        "publisher": "東京国税局",
+        "url": "https://www.nta.go.jp/about/organization/tokyo/sake/abc/abc-other.htm",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition"
+        ]
+      },
+      {
+        "title": "酒税法（昭和28年法律第6号）第3条",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "绍兴黄酒酿制技艺",
+        "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（中国非物质文化遗产保护中心）",
+        "url": "https://www.ihchina.cn/project_details/14368.html",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history",
+          "production"
+        ]
+      }
+    ],
+    "note": "中国の国家標準（黄酒）の原文は入手できず、中国側の法的な定義と度数の決まりは確認できなかった。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "soju",
+    "name": "ソジュ（韓国焼酎）",
+    "nameEn": "Soju",
+    "nameLocal": "소주",
+    "kana": "そじゅ",
+    "group": "蒸留酒",
+    "order": 10,
+    "origins": [
+      "kr"
+    ],
+    "summary": "韓国を代表する蒸留酒で、穀物などを発酵させて蒸留する伝統的なものから、酒精を水で薄めて造るものまでを含む。",
+    "definition": "韓国の酒税法（주세법）の別表は、소주を、でんぷんを含む原料・麹・水を発酵させて連続式以外の方法で蒸留したものや、酒精・穀物酒精を水で薄めたものなどと定め、不揮発分は2度未満でなければならないとしている。蒸留したものについては、発芽させた穀類を原料にしたものや白樺の炭でろ過したものなどが除かれる。",
+    "history": "韓国の国家遺産庁によると、安東地方の名家に伝わった蒸留式の安東焼酎は、1920年に工場で商品化されたが、1962年の酒税法改正で穀物だけで造る焼酎の生産が禁じられて途絶えた。1987年に製法が無形文化遺産に指定され、1990年に民俗酒として生産が再開された。",
+    "production": "酒税法の定義のとおり、でんぷん原料を麹で発酵させて蒸留する方法と、酒精や穀物酒精を水で薄める方法がある。国家遺産庁が紹介する安東焼酎は、米・麦・粟・高粱・豆の5種の穀物を蒸して누룩（麹）を混ぜ、約10日発酵させたもろみを소주고리という蒸留器で蒸留して造る。",
+    "abvNote": "韓国の酒税法の別表では、소주の条件として度数の範囲ではなく、不揮発分が2度未満であることが示されている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Korean_drink-Soju-01.jpg/960px-Korean_drink-Soju-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_drink-Soju-01.jpg",
+      "author": "Charles Haynes",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "韓国のソジュ"
+    },
+    "sources": [
+      {
+        "title": "주세법（법률 제20618호、시행 2025. 1. 1.）제5조（주류의 종류）",
+        "publisher": "법제처 국가법령정보센터",
+        "url": "https://www.law.go.kr/법령/주세법",
+        "accessed": "2026-12-14",
+        "supports": []
+      },
+      {
+        "title": "주세법 [별표] 주류의 종류별 세부 내용（제5조제2항 관련）",
+        "publisher": "법제처 국가법령정보센터",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=147190857&bylClsCd=110201",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "안동소주 국가유산 설명（경상북도 무형유산）",
+        "publisher": "국가유산청 국가유산포털",
+        "url": "https://www.heritage.go.kr/DATA1/heritage/hub_img/html/cul_2223700120000.html",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "history",
+          "production"
+        ]
+      }
+    ],
+    "note": "소주の起源（伝来の時期など）を記した公的な出典は確認できず、歴史欄は国家遺産庁による安東焼酎の説明に限った。酒税法は2025年1月1日施行の現行法（법률 제20618호）の本文と別表で確認した。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "makgeolli",
+    "name": "マッコリ",
+    "nameEn": "Makgeolli",
+    "nameLocal": "막걸리",
+    "kana": "まっこり たくしゅ",
+    "group": "醸造酒",
+    "order": 5,
+    "origins": [
+      "kr"
+    ],
+    "summary": "米などの穀物と누룩（ヌルク、麹）、水で醸し、澄ませずに濁ったまま仕上げる韓国の伝統的な醸造酒。",
+    "definition": "韓国の酒税法（주세법）の別表は、막걸리が属する탁주（濁酒）を、でんぷんを含む原料（発芽させた穀類を除く）と麹・水を発酵させたもろみを、ろ過せずに濁った状態で仕上げたものなどと定める。国立国語院の標準国語大辞典は、막걸리を韓国固有の酒の一つとし、同義語に탁주を挙げている。",
+    "history": "韓国の国家遺産庁によると、막걸리は三国時代以前、農耕が始まったころから造られていたと推定され、高麗時代の文集に막걸리とみられる記録があり、朝鮮時代の料理書『규합총서』『음식디미방』に造り方が具体的に記されている。「막걸리 빚기（マッコリ造り）」は2021年6月15日に国家無形遺産に指定された。",
+    "production": "国家遺産庁は、水と米と누룩さえあれば誰でも簡単に造れることを막걸리の最大の特徴としている。朝鮮時代までは各家庭で家醸酒として造られていたが、近代以降は醸造所の막걸리が一般的になった。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Brewing_makgeolli.jpg/960px-Brewing_makgeolli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Brewing_makgeolli.jpg",
+      "author": "russik ryoo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "caption": "マッコリの仕込み"
+    },
+    "sources": [
+      {
+        "title": "주세법（법률 제20618호、시행 2025. 1. 1.）제5조（주류의 종류）",
+        "publisher": "법제처 국가법령정보센터",
+        "url": "https://www.law.go.kr/법령/주세법",
+        "accessed": "2026-12-14",
+        "supports": []
+      },
+      {
+        "title": "주세법 [별표] 주류의 종류별 세부 내용（제5조제2항 관련）",
+        "publisher": "법제처 국가법령정보센터",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=147190857&bylClsCd=110201",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition"
+        ]
+      },
+      {
+        "title": "표준국어대사전「막걸리」",
+        "publisher": "국립국어원",
+        "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?pageSize=10&searchKeyword=%EB%A7%89%EA%B1%B8%EB%A6%AC",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition",
+          "summary"
+        ]
+      },
+      {
+        "title": "국가무형유산 막걸리 빚기",
+        "publisher": "국가유산청 국가유산포털",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?pageNo=1_1_1_1&sngl=N&ccbaAsno=0001440000000&ccbaCpno=127ZZ01440000",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "막걸리 빚기 국가유산 설명",
+        "publisher": "국가유산청 국가유산포털",
+        "url": "https://www.heritage.go.kr/DATA1/heritage/hub_img/html/cul_127ZZ01440000.html",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "history",
+          "production"
+        ]
+      }
+    ],
+    "note": "酒税法の別表の탁주の項には度数の定めがなく、施行令は確認していないためabvNoteはnull。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "mezcal",
+    "name": "メスカル",
+    "nameEn": "Mezcal",
+    "kana": "めすかる",
+    "group": "蒸留酒",
+    "order": 8.5,
+    "origins": [
+      "mx"
+    ],
+    "summary": "アガベ（マゲイ）を原料とし、メキシコの原産地呼称で守られている蒸留酒。",
+    "definition": "メキシコの公式規格NOM-070-SCFI-2016は、原産地呼称の対象地域で収穫した成熟アガベの球茎を加熱して搾った汁を、自然または培養した微生物で発酵させて蒸留した、アガベ100%のメキシコの蒸留酒をメスカルと定め、呼称の権利はメキシコ国家に属するとしている。米国の連邦規則（27 CFR 5.148）も、メキシコの法令に従ってメキシコで造られたものだけをメスカルと認めている。",
+    "history": "1994年11月28日、メスカルの原産地呼称を保護する決定がメキシコの官報に掲載され、当初の対象はゲレロ、オアハカ、ドゥランゴ、サン・ルイス・ポトシ、サカテカスの5州だった。2001〜2015年の改正でグアナフアト、タマウリパス、ミチョアカン、プエブラの一部の市町村が加わり、現行の規格は2017年4月24日に施行された。",
+    "production": "規格は設備によって3つの区分を設ける。『メスカル』はオートクレーブや連続式蒸留機も使えるが、『アルテサナル』は地中や石組みの窯での加熱と銅釜や土器による直火蒸留、『アンセストラル』は地中の窯での加熱、木槌や石臼での粉砕、土器による直火蒸留が条件となる。熟成などによる『ブランコ（ホベン）』『レポサド』『アニェホ』などのクラスもある。",
+    "abvNote": "NOM-070-SCFI-2016は、20℃でのアルコール分を35〜55%と定めている。米国の連邦規則では、メスカルを含むアガベ・スピリッツの分類について瓶詰め時40%以上とされる。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Elaboraci%C3%B3n_de_mezcal_-_Alambique_y_destilador.jpg/960px-Elaboraci%C3%B3n_de_mezcal_-_Alambique_y_destilador.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Elaboraci%C3%B3n_de_mezcal_-_Alambique_y_destilador.jpg",
+      "author": "ProtoplasmaKid",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "オアハカ州テオティトラン・デル・バジェのメスカル工房の蒸留器"
+    },
+    "sources": [
+      {
+        "title": "NORMA Oficial Mexicana NOM-070-SCFI-2016, Bebidas alcohólicas-Mezcal-Especificaciones（Diario Oficial de la Federación 2017年2月23日掲載）",
+        "publisher": "Secretaría de Economía（メキシコ経済省）",
+        "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/070scfi2017.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "NOM-070-SCFI-2016（規格の現況：Vigente、DOF掲載 2017年2月23日、施行 2017年4月24日）",
+        "publisher": "Secretaría de Economía（PLATIICA）",
+        "url": "https://platiica.economia.gob.mx/normalizacion/NOM-070-SCFI-2016/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "RESOLUCIÓN por la que se modifica la Declaración General de Protección de la Denominación de Origen Mezcal（Diario Oficial de la Federación 2015年12月24日掲載）",
+        "publisher": "Instituto Mexicano de la Propiedad Industrial（IMPI）／gob.mx",
+        "url": "https://www.gob.mx/cms/uploads/attachment/file/695080/6.Mezcal.24.12.2015.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "history"
+        ]
+      },
+      {
+        "title": "27 CFR § 5.148 Agave spirits（eCFR API による条文、2026-12-01時点）",
+        "publisher": "eCFR（Office of the Federal Register, U.S. National Archives）",
+        "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-27.xml?part=5&section=5.148",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "NOM-070-SCFI-2016の本文は経済省（platiica）のPDFをテキスト化して確認。DOF（dof.gob.mx）は名前解決できず開けなかった。原産地呼称の対象地域の追加は2015年12月24日のIMPI決定（その前文に2001・2003・2012・2015年の改正の経緯あり）までを確認しており、2016年以降に追加された地域があるかは公式文書で確認していないため書いていない。規格は甘味料・着色料・香料などの添加も保健省の告示の範囲で認めている（3.17）。クラスは他に『マドゥラド・エン・ビドリオ』（ガラス容器で12か月超）、『アボカド・コン』『デスティラド・コン』がある。eCFRの通常ページ（/current/title-27/section-5.148）はボット対策で開けず、eCFR APIで条文を確認した。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "grappa",
+    "name": "グラッパ",
+    "nameEn": "Grappa",
+    "kana": "ぐらっぱ",
+    "group": "蒸留酒",
+    "order": 4.5,
+    "origins": [
+      "it"
+    ],
+    "summary": "イタリアで栽培・醸造したブドウの搾りかすを、イタリア国内で蒸留・加工してつくる地理的表示の蒸留酒。",
+    "definition": "EUの規則（2019/787）は、ブドウの搾りかすを発酵させて蒸留し、どの回の蒸留も86%未満で行い、最初の蒸留を搾りかすとともに行うものを『グレープ・マール・スピリッツ』とし、アルコールの添加を認めていない。イタリアの地理的表示『グラッパ』の技術書類は、この分類のうち、イタリアで栽培・醸造したブドウ由来の原料から国内の設備で蒸留・加工したものに名称を限る。日EU経済連携協定により日本でも保護されている（国税庁）。",
+    "history": "イタリア農業省は、EUの旧規則（110/2008）に基づき2011年の省令で地理的表示『グラッパ』の技術書類を定めた。当初はイタリア国内での瓶詰めも義務づけていたが、施行の延期を重ねた末、欧州委員会の求めを受けて2016年の省令で廃止し、新しい技術書類を同年8月1日から適用した。",
+    "production": "発酵済みまたは半発酵の搾りかすを、蒸気で直接、または水を加えて、単式・連続式の装置で蒸留する。ワインの澱（おり）は搾りかす100kgあたり25kgまで使えるが、澱に由来するアルコールは、製品に含まれるアルコール全体の35%以下に限られる。蒸留後は加水で度数を整え、冷却やろ過で油分を除き、糖（1リットルあたり20gまで）や伝統的な香草・果実の添加、木樽での熟成を行うこともある。",
+    "abvNote": "EUの規則と技術書類はいずれも最低37.5%と定める。技術書類では、塗装や内張りのない木製容器で12か月以上熟成させたものを『ヴェッキア』『インヴェッキアータ』、18か月以上のものを『リゼルヴァ』『ストラヴェッキア』と表示できる。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/A_glass_of_tasty_grappa.jpg/960px-A_glass_of_tasty_grappa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:A_glass_of_tasty_grappa.jpg",
+      "author": "Carsten Tolkmit from Kiel, Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "グラスに注いだグラッパ"
+    },
+    "sources": [
+      {
+        "title": "Regulation (EU) 2019/787 on spirit drinks, Annex I, category 6 'Grape marc spirit or grape marc' (consolidated version of 13.05.2024)",
+        "publisher": "Publications Office of the European Union (EUR-Lex)",
+        "url": "https://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0006.02/DOC_1",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Decreto 28 gennaio 2016: Modifica del decreto 1° agosto 2011, n. 5389 … Scheda tecnica della «Grappa»（Gazzetta Ufficiale Serie Generale n. 31 dell'8-2-2016、附属書『Scheda tecnica indicazione geografica «Grappa»』）",
+        "publisher": "Gazzetta Ufficiale della Repubblica Italiana",
+        "url": "https://www.gazzettaufficiale.it/eli/gu/2016/02/08/31/sg/pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Decreto 28 gennaio 2016（16A00865）掲載情報",
+        "publisher": "Gazzetta Ufficiale della Repubblica Italiana",
+        "url": "https://www.gazzettaufficiale.it/eli/id/2016/02/08/16A00865/sg",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "「経済上の連携に関する日本国と欧州連合との間の協定」により日本で保護する地理的表示（GI）一覧",
+        "publisher": "国税庁",
+        "url": "https://www.nta.go.jp/taxes/sake/hyoji/chiri/pdf/1901_besshi01.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition"
+        ]
+      }
+    ],
+    "note": "技術書類は2016年8月1日から適用の版（GU 2016年2月8日掲載）を確認。それ以降に全国版『グラッパ』の技術書類が改正されたかは未確認（2019年の改正告示は『Südtiroler Grappa』のもの）。EUの地理的表示登録簿eAmbrosiaはタイムアウトで開けなかった。GUの号全体のPDFをテキスト化して該当の省令を読んだ。地域名付きのグラッパ（Grappa piemontese、Grappa di Barolo など）も別の地理的表示として存在する（技術書類の表示規定に列挙）。歴史（起源の年代など）を示す公的資料は見つからなかったため、法制度の経緯のみ記載。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "raki",
+    "name": "ラク",
+    "nameEn": "Rakı / Raki",
+    "kana": "らく らき",
+    "group": "蒸留酒",
+    "order": 13.5,
+    "origins": [
+      "tr"
+    ],
+    "summary": "ブドウからつくる蒸留酒（スマ）を主な原料に、アニスの種とともに銅の蒸留器で蒸留してつくる、トルコの無色の蒸留酒。",
+    "definition": "トルコ食品コーデックスの蒸留酒告示（2026/18、2026年10月1日施行）は、スマ、または農産物由来のエチルアルコールを混ぜたスマを、トルコ産アニスの種とともに容量5000リットル以下の伝統的な銅製蒸留器で蒸留し、トルコ国内だけで造るものをラクと定める。蒸留器に入れるアルコールの65%以上をスマとし、香料や着色料は使えない。トルコ特許商標庁は2010年に『ラク』を原産地名称（menşe adı）として登録している。",
+    "history": "トルコ特許商標庁の登録文書によると、オスマン帝国時代の16世紀の文書にはアラクやラクに関する記録が数多く残る。1942年の法律でラクの製造は国の専売機関テケルの下に置かれ、2004年のテケル民営化をもって酒類の国家専売の時代は終わった。",
+    "production": "生または干しブドウの果汁を発酵させ、塔式や単式の蒸留器でアルコール分94.5%以下のスマをつくる。これを水で薄めてアニスの種とともに銅製の単式蒸留器で蒸留し、中間の部分だけを取って加水し、ステンレスタンクやオーク樽で1か月以上休ませてから瓶詰めする。グラスで水を加えると白く濁るのが特徴とされる。",
+    "abvNote": "食品コーデックスの告示と原産地名称の登録文書はいずれもアルコール分40%以上と定め、砂糖を使う場合は白砂糖で1リットルあたり10gまでとしている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Rak%C4%B1_toasting.jpg/960px-Rak%C4%B1_toasting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Rak%C4%B1_toasting.jpg",
+      "author": "Hedda Gabler (eski)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "ラクのグラスで乾杯"
+    },
+    "sources": [
+      {
+        "title": "Türk Gıda Kodeksi Distile Alkollü İçkiler Tebliği（Tebliğ No: 2026/18）EK-1「1) Rakı」（Resmî Gazete 2026年10月1日、第33387号）",
+        "publisher": "Resmî Gazete（トルコ共和国官報）",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-3-1.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Türk Gıda Kodeksi Distile Alkollü İçkiler Tebliği（Tebliğ No: 2026/18）本文（第7条・第8条・第23条）",
+        "publisher": "Resmî Gazete（トルコ共和国官報）",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-3.htm",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition"
+        ]
+      },
+      {
+        "title": "Rakı（Tescil No: 136、Menşe Adı、2010年6月18日登録）",
+        "publisher": "Türk Patent ve Marka Kurumu（TÜRKPATENT）",
+        "url": "https://ci.turkpatent.gov.tr/cografi-isaretler/38007",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition"
+        ]
+      },
+      {
+        "title": "Coğrafi İşaret Sicil Belgesi: No: 136 – Menşe Adı RAKI（2022年12月15日の変更公告を反映）",
+        "publisher": "Türk Patent ve Marka Kurumu（TÜRKPATENT）",
+        "url": "https://ci.turkpatent.gov.tr/files/legacy/GeographicalSigns/09804734-95dc-428b-9054-d6e0457a0c46.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "Resmî Gazeteの附属書（EK-1）は画像だけのPDFのため、ページを画像化して目視で読んだ。告示2026/18は2016/55号の告示を廃止し、既存の事業者には2027年7月1日までの経過期間がある（本文第22条・経過規定）。TÜRKPATENTの一覧には『Türk Rakısı』（No.25、原産地名称）という別の登録もあるが内容は未確認。TÜRKPATENTの登録文書は、トランスアネトール1リットルあたり800mg以上、メタノール上限などの基準も定める。EUでの地理的表示登録は確認していない。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "cider",
+    "name": "シードル",
+    "nameEn": "Cider / Cidre",
+    "kana": "しーどる さいだー りんごしゅ",
+    "group": "醸造酒",
+    "order": 2.5,
+    "summary": "リンゴ（国によってはナシも）の果汁を発酵させてつくる醸造酒で、英国では『サイダー』、フランスでは『シードル』と呼ばれる。",
+    "definition": "英国の2023年財政法（第2号、2023年8月施行の酒税規定）は、リンゴまたはナシの果汁を発酵させたもので、他の酒類や認められていない着色・着香の材料を加えず、果汁の割合の要件を満たし、アルコール分8.5%未満のものを『サイダー』とする。フランス政府の解説によると、1953年の政令にもとづき、『シードル』の名は、生のリンゴ、またはリンゴと生のナシの果汁を発酵させた飲料に限られる。日本の酒税法に『シードル』という品目はなく、果実を原料として発酵させた20度未満の酒は『果実酒』とされる（国税庁）。",
+    "production": "リンゴやナシの果汁を発酵させてつくる。英国の定義では、比重1033度以上のリンゴ・ナシの果汁が発酵前の混合液の35%以上を占め、発酵が始まったあとに加えた果汁を含めて最終製品の35%以上でなければならない。瓶内の炭酸ガス圧が20℃で大気圧を3バール以上上回るもの、またはマッシュルーム形の栓を留め具で固定したものは『スパークリング・サイダー』とされる。",
+    "abvNote": "英国の酒税法上のサイダーはアルコール分8.5%未満。日本の酒税法では果実酒は20度未満（糖類を加えて発酵させたものは15度未満）で、アルコール分11度未満（2026年9月30日までは10度未満）の発泡性のものは税の区分上『発泡性酒類』に含まれる。",
+    "publicNote": "英国の税法ではナシの果汁だけでつくったものも『サイダー』に含まれるが、フランスではナシだけのものを『ポワレ』と呼んで区別している。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cider_press_st_mabyn.JPG/960px-Cider_press_st_mabyn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Cider_press_st_mabyn.JPG",
+      "author": "Theroadislong",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "シードルの圧搾機（英国コーンウォール、セント・メイビンの農場）"
+    },
+    "sources": [
+      {
+        "title": "Finance (No. 2) Act 2023, Schedule 6: Categories of alcoholic products: interpretation（paragraphs 5–8 and 10: cider, permitted substance, juice content requirements, sparkling cider）",
+        "publisher": "legislation.gov.uk (The National Archives)",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/30/schedule/6?view=plain",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote",
+          "publicNote"
+        ]
+      },
+      {
+        "title": "Cidres et poirés（Décret n°53-978 du 30 septembre 1953 に基づく名称の定義）",
+        "publisher": "entreprises.gouv.fr（フランス政府）",
+        "url": "https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/cidres-et-poires",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "publicNote"
+        ]
+      },
+      {
+        "title": "酒税法における酒類の分類及び定義",
+        "publisher": "国税庁",
+        "url": "https://www.nta.go.jp/taxes/sake/qa/01/01.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "フランスの政令の条文（Légifrance）とINAOのAOPシードルのページはいずれも403で開けず、entreprises.gouv.fr の解説ページ（2025年4月15日更新）で名称の定義だけを確認した。フランスの度数・甘辛表示などの規定や、AOP（ペイ・ドージュ等）の内容は未確認。国税庁の資料はシードルに直接言及していないため、『果実酒』の一般的な定義として記載した。英国の『permitted substance』の具体的な一覧は未確認。種類全体の歴史を示す公的資料は見つからず history は null。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "wine",
+    "name": "ワイン",
+    "nameEn": "Wine",
+    "kana": "わいん ぶどうしゅ",
+    "group": "醸造酒",
+    "order": 2,
+    "summary": "新鮮なぶどうやぶどう果汁を発酵させて造る醸造酒。白ぶどうの果汁だけを発酵させる白ワインや、黒ぶどうを果皮や種子ごと発酵させる赤ワインなどがある。",
+    "definition": "国際ブドウ・ワイン機構（OIV）の国際醸造規範では、新鮮なぶどう（破砕の有無は問わない）またはぶどう果汁を、全部または一部アルコール発酵させただけで得られる飲料とされる。日本では酒税法上の「果実酒」と「甘味果実酒」がワインとして扱われ（国税庁の表示基準）、果実酒は果実を原料に発酵させたものなど、アルコール分20度未満の酒類と定められている。",
+    "history": "OIVは1924年、禁酒法や、干しぶどうなどから造る人工的なワインとの不公正な競争といった当時の課題に対応するため創設され、ワインの定義は1973年に正式に確立された。日本では国税庁が2015年に初めてワインの表示ルールを定め、国産ぶどうのみを原料に国内で造った果実酒を「日本ワイン」と表示できるようにした（2018年10月30日適用開始）。",
+    "production": "農林水産省の解説によると、白ワインは白ぶどうの果汁だけを発酵させ、赤ワインは黒ぶどうを果皮や種子ごと丸ごと発酵させて造る。ロゼワインは黒ぶどうを果皮ごと発酵させ、途中で果汁だけを取り出して発酵を続ける造り方が主流とされる。",
+    "abvNote": "OIVの規範では、ワインの実際のアルコール分は8.5%vol以上。気候・土壌・品種などを考慮した地域の法令で、総アルコール分の下限を7%volまで下げることもできる。日本の酒税法では、果実酒はアルコール分20度未満（糖類などを加えたものは15度以上のものなどを除く）。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Red_and_white_wine_12-2015.jpg/960px-Red_and_white_wine_12-2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_and_white_wine_12-2015.jpg",
+      "author": "A.Savin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "赤ワイン（左）と白ワイン"
+    },
+    "sources": [
+      {
+        "title": "Basic definition (I.3.1) - International Code of Oenological Practices",
+        "publisher": "International Organisation of Vine and Wine (OIV)",
+        "url": "https://www.oiv.int/standards/international-code-of-oenological-practices/part-i-definitions/wines/basic-definition",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "12 months, 12 resolutions: The definition of wine",
+        "publisher": "International Organisation of Vine and Wine (OIV)",
+        "url": "https://www.oiv.int/node/3366",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "酒税法（昭和二十八年法律第六号）第三条第十三号・第十四号",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "果実酒等の製法品質表示基準について（ワインのラベル表示のルール）",
+        "publisher": "国税庁",
+        "url": "https://www.nta.go.jp/publication/pamph/sake/winelabel.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition",
+          "history"
+        ]
+      },
+      {
+        "title": "世界も認める「日本ワイン」を知ろう！（広報誌aff 2021年1月号）",
+        "publisher": "農林水産省",
+        "url": "https://www.maff.go.jp/j/pr/aff/2101/spe1_01.html",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "production"
+        ]
+      }
+    ],
+    "note": "酒税法の条文はe-Gov法令API（第3条）で取得して確認した。国税庁の告示本文のページは文字化けで読めなかったため、「日本ワイン」の定義と適用開始日は国税庁のリーフレット（平成28年2月）の説明に基づく。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "beer",
+    "name": "ビール",
+    "nameEn": "Beer",
+    "kana": "びーる ばくしゅ",
+    "group": "醸造酒",
+    "order": 3,
+    "summary": "麦芽・ホップ・水を主な原料に、酵母で発酵させて造る醸造酒。日本の酒税法では、麦芽の使用比率や使ってよい副原料が細かく定められている。",
+    "definition": "日本の酒税法では、麦芽・ホップ・水を原料に発酵させたもの、またはこれに麦・米・とうもろこしなどの副原料を加え、麦芽が水とホップ以外の原料の重量の50%以上を占めるものなどで、アルコール分20度未満の酒類をビールとする。2018年4月の改正で麦芽比率の下限が67%から50%に下がり、果実や香味料も麦芽の重量の5%以内なら使えるようになった。",
+    "history": "ビール酒造組合によると、ビールの起源は紀元前8000〜4000年にさかのぼるといわれ、11世紀後半にはホップを使うと品質が大きく上がることが分かって広まった。ドイツでは1516年に「ビール純粋令」が出され、日本では1853年に蘭方医の川本幸民が江戸の自宅で試醸したのが醸造の起源とされる。",
+    "production": "ビール酒造組合によると、主に二条大麦から造った麦芽を粉砕して温水と混ぜ、でんぷんを糖に変えた麦汁をろ過し、ホップを加えて煮沸する。約5℃に冷やした麦汁に酵母を加えて7〜8日発酵させ、できた若ビールを0℃くらいで数十日貯蔵して熟成させた後、ろ過して容器に詰める。全工程はおよそ2〜3か月。",
+    "abvNote": "日本の酒税法の定義では、ビールはアルコール分20度未満の酒類とされている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Lager_beer_in_glass.jpg/960px-Lager_beer_in_glass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Lager_beer_in_glass.jpg",
+      "author": "Bjarki Sigursveinsson",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "caption": "グラスに注いだラガービール"
+    },
+    "sources": [
+      {
+        "title": "酒税法（昭和二十八年法律第六号）第三条第十二号",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "平成29年度税制改正によるビールの定義の改正に関するＱ＆Ａ（平成30年3月、令和元年9月改訂）",
+        "publisher": "国税庁",
+        "url": "https://www.nta.go.jp/publication/pamph/pdf/0018004-031_01.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition"
+        ]
+      },
+      {
+        "title": "ビールの豆知識｜ビールの歴史",
+        "publisher": "ビール酒造組合",
+        "url": "https://www.brewers.or.jp/tips/histry.html",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "ビールの豆知識｜ビールの造り方",
+        "publisher": "ビール酒造組合",
+        "url": "https://www.brewers.or.jp/tips/production.html",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "production"
+        ]
+      }
+    ],
+    "note": "酒税法の条文はe-Gov法令API（第3条）で取得して確認した。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "tequila",
+    "name": "テキーラ",
+    "nameEn": "Tequila",
+    "kana": "てきーら",
+    "group": "蒸留酒",
+    "order": 8,
+    "origins": [
+      "mx"
+    ],
+    "summary": "メキシコの原産地呼称で守られた蒸留酒。アガベ・テキラーナ・ウェベル種の青い品種（ブルー・アガベ）の、葉を切り落とした株の芯「ピーニャ」を原料に造る。",
+    "definition": "メキシコの公式規格NOM-006-SCFI-2012では、原産地域内の認可工場で、ブルー・アガベのピーニャから得た糖液を酵母で発酵させ蒸留した酒とされる。アガベ以外の糖は総糖分の49%まで加えられ、アガベの糖だけを使い産地内で瓶詰めしたものは「100%アガベ」と表示できる。米国の連邦規則でも、メキシコの法令に従い同国で造られる特有の製品とされる。",
+    "history": "メキシコでは1974年12月9日の官報で「テキーラ」の原産地呼称の保護が公布された。これに代わる1977年の一般宣言は、ハリスコ州全域と、グアナフアト、ミチョアカン、ナヤリット、タマウリパス各州の一部の市町村を原産地域と定めた。",
+    "production": "規格が示す工程は、収穫（ヒマ）、加水分解（加熱など）、糖分の抽出、もろみの調製、発酵、蒸留、熟成、必要に応じてろ過と瓶詰め。クラスはブランコ（熟成なしか2か月未満）、ホベン（ブランコに熟成品などを加えたもの）、レポサド（オーク容器で2か月以上）、アネホ（600L以下のオーク容器で1年以上）、エクストラ・アネホ（同3年以上）。",
+    "abvNote": "NOM-006-SCFI-2012では、ブランコからエクストラ・アネホまで全クラスでアルコール分は20℃で35〜55%と定められている。米国の連邦規則では、テキーラを含むアガベ・スピリッツは40%以上で瓶詰めすることとされる。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Paisaje_agavero_%28Tequila%2C_Jalisco%29_I.jpg/960px-Paisaje_agavero_%28Tequila%2C_Jalisco%29_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Paisaje_agavero_(Tequila,_Jalisco)_I.jpg",
+      "author": "Juan Carlos Fonseca Mata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "テキーラ火山のふもとのアガベ畑（メキシコ・ハリスコ州テキーラ）"
+    },
+    "sources": [
+      {
+        "title": "NORMA Oficial Mexicana NOM-006-SCFI-2012, Bebidas alcohólicas-Tequila-Especificaciones（官報2012年12月13日掲載）",
+        "publisher": "Secretaría de Economía（メキシコ経済省）",
+        "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/006scfi2012m.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "NOM-006-SCFI-2012（規格の現況：Vigente）",
+        "publisher": "Secretaría de Economía（メキシコ経済省）",
+        "url": "https://platiica.economia.gob.mx/normalizacion/nom-006-scfi-2012/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition"
+        ]
+      },
+      {
+        "title": "Declaración General de Protección a la Denominación de Origen \"Tequila\"（官報1977年10月13日）",
+        "publisher": "Gobierno de México（gob.mx）",
+        "url": "https://www.gob.mx/cms/uploads/attachment/file/695077/1.Tequila.Declaratoria.13.10.1977.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "history"
+        ]
+      },
+      {
+        "title": "27 CFR § 5.148 Agave spirits",
+        "publisher": "eCFR（米国連邦規則集）",
+        "url": "https://www.ecfr.gov/current/title-27/section-5.148",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "原産地域は1977年の宣言の記載に基づく（その後の市町村の追加・変更は未確認）。Consejo Regulador del Tequila（crt.org.mx）とメキシコ官報サイト（dof.gob.mx）は接続できず、規格本文は経済省サイトのPDFで確認した。eCFRは同サイトのAPIで本文を確認した。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "cachaca",
+    "name": "カシャーサ",
+    "nameEn": "Cachaça",
+    "kana": "かしゃっさ",
+    "group": "蒸留酒",
+    "order": 11,
+    "origins": [
+      "br"
+    ],
+    "summary": "サトウキビを原料とするブラジルの蒸留酒。「カシャーサ」の名は、ブラジルで造られた一定の度数のサトウキビ蒸留酒だけに使うことが法令で定められている。",
+    "definition": "ブラジルの大統領令第12.709号（2025年）では、カシャーサはブラジルで生産されたサトウキビ蒸留酒（アグアルデンテ・デ・カナ）だけに使える名称で、20℃でアルコール分38〜48%、独特の官能特性をもつものとされる。米国の連邦規則でも、ブラジルの法令に従って同国で造られる特有のラム酒とされ、ラベルには「Cachaça」か「rum」と表示できる。",
+    "history": "2001年12月21日のブラジル大統領令第4.062号は、「カシャーサ」を起源も用法もブラジル固有の語として地理的表示と定め、その使用を国内に拠点を置く生産者に限った。",
+    "production": "大統領令第12.709号では、サトウキビ蒸留酒はサトウキビ由来の蒸留液から、またはサトウキビ搾汁を発酵させたもろみを蒸留して造るとされる。「カシャーサ・デ・アランビッキ」は、生のサトウキビ搾汁のもろみを、すべて銅製の単式蒸留器（アランビッキ）で蒸留したものをいう。",
+    "abvNote": "ブラジルの大統領令第12.709号では、カシャーサのアルコール分は20℃で38〜48%。より広い区分のサトウキビ蒸留酒（アグアルデンテ・デ・カナ）は38〜54%とされる。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cacha%C3%A7a_bottles.jpg/960px-Cacha%C3%A7a_bottles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Cacha%C3%A7a_bottles.jpg",
+      "author": "Adrian Michael",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "パラチーの蒸留所に並ぶカシャーサの瓶"
+    },
+    "sources": [
+      {
+        "title": "Decreto nº 12.709, de 31 de outubro de 2025",
+        "publisher": "Presidência da República（ブラジル大統領府・Planalto）",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12709.htm",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Decreto nº 4.062, de 21 de dezembro de 2001",
+        "publisher": "Presidência da República（ブラジル大統領府・Planalto）",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/2001/D4062.htm",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "history"
+        ]
+      },
+      {
+        "title": "27 CFR § 5.147 Rum",
+        "publisher": "eCFR（米国連邦規則集）",
+        "url": "https://www.ecfr.gov/current/title-27/section-5.147",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition"
+        ]
+      }
+    ],
+    "note": "大統領令第12.709号（2025年10月31日付、官報11月3日掲載）は、旧規則の大統領令第6.871号（2009年）を廃止している（同令第240条）。砂糖の添加上限など細目は補完的な省令に委ねられており、今回は確認していない。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "pisco",
+    "name": "ピスコ",
+    "nameEn": "Pisco",
+    "kana": "ぴすこ",
+    "group": "蒸留酒",
+    "order": 12,
+    "origins": [
+      "pe",
+      "cl"
+    ],
+    "summary": "ぶどうを発酵させて蒸留する南米の蒸留酒。ペルーとチリがそれぞれ自国の原産地呼称として法令で定義しており、産地や原料品種、度数の決まりは両国で異なる。",
+    "definition": "ペルーの原産地呼称規則では、リマ・イカ・アレキパ・モケグア各県の沿岸部とタクナ県のロクンバ、サマ、カプリナ渓谷で、指定8品種のぶどうの発酵したての新鮮なもろみだけを蒸留したものとされる。チリ農業省の政令第521号では、アタカマ州とコキンボ州に植えた指定品種のぶどうのワインを蒸留し、同地域で瓶詰めした蒸留酒とされる。",
+    "history": "ペルーでは1990年12月12日の行政決定（Resolución Directoral）でピスコが同国の原産地呼称とされた。チリでは1999年12月30日付の政令第521号がピスコの原産地呼称規則を定めている。EUは2013年にペルーのピスコを地理的表示に登録したが、2002年のEU・チリ連合協定で保護されるチリ産品の名称使用は妨げないとしている。",
+    "production": "ペルーの規則では、精留塔のない単式蒸留器によるバッチ式の蒸留で、初留と後留を除いた中間部分だけを取り、瓶詰め前に最低3か月寝かせる。原料はケブランタやイタリアなど8品種に限られる。チリの規則は、モスカテル・デ・アレハンドリアやトロンテルなど5品種を主要品種、6品種を補助品種と定めている。",
+    "abvNote": "ペルーの規則では、アルコール分は20℃で38〜48%とされる。チリの政令第521号は種類ごとに最低度数を定め、ピスコ・コリエンテ（トラディシオナル）30度、エスペシアル35度、レセルバード40度、グラン・ピスコ43度としている。",
+    "sources": [
+      {
+        "title": "Regulation of Denomination of Origin Pisco（ペルーの原産地呼称ピスコ規則の英訳。地理的表示登録 GI 1027 の提出資料）",
+        "publisher": "Intellectual Property Office of New Zealand（提出者：ペルー国）",
+        "url": "https://www.iponz.govt.nz/assets/GIRegister/2818/NZGI1027-Translated-Regulation-of-Denomination-of-Origin-Pisco.PDF",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "PISCO（地理的表示登録 GI 1027）",
+        "publisher": "Intellectual Property Office of New Zealand",
+        "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/pisco/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "Decreto 521 Fija reglamento de la denominación de origen pisco",
+        "publisher": "Biblioteca del Congreso Nacional de Chile（Ley Chile）",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=169561",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Commission Regulation (EU) No 1065/2013 of 30 October 2013",
+        "publisher": "legislation.gov.uk（The National Archives）",
+        "url": "https://www.legislation.gov.uk/eur/2013/1065/data.xht",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "history"
+        ]
+      }
+    ],
+    "note": "ペルーとチリの規定は内容が異なるため、両国の定めを並べて記載した。ペルーの規則は、ペルー国がニュージーランドの地理的表示登録（2021年）に提出した英訳版で確認した。INDECOPIのサイト（gob.pe）は自動取得を拒否したため、より新しい版の規則の有無・内容は未確認。ペルーの最高政令の番号・日付は資料によって表記が異なる（001-91-ICTI/IND・1991年1月16日／001-01-ICTI-TKD・1991年1月17日）ため記載していない。チリの政令（農業省、Decreto 521）はLey ChileのXML版（https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=169561、2020年12月22日の改正を反映）で確認した。画像は一方の国に偏らないよう null にした。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "whisky",
+    "name": "ウイスキー",
+    "nameEn": "Whisky / Whiskey",
+    "kana": "ういすきー うぃすきー",
+    "group": "蒸留酒",
+    "order": 3,
+    "summary": "麦芽の働きで穀物を糖化・発酵させたもろみを蒸留し、一般には木樽で熟成させてつくる蒸留酒。",
+    "definition": "EUの規則（2019/787）では、麦芽を含む穀物のもろみを糖化・発酵させて94.8%未満で蒸留し、700リットル以下の木樽で3年以上熟成させたもので、加えてよいのは水とカラメル色素のみ。日本の酒税法では、発芽させた穀類と水で糖化・発酵させたものを留出時95度未満で蒸留したものをいい、原酒由来のアルコールが1割以上ならアルコールや香味料などを加えたものも含む。",
+    "history": "スコッチウイスキー協会によると、スコットランドで蒸留を示す最古の記録は1494年の財務記録で、修道士ジョン・コー（John Cor）にアクア・ヴィテ用の麦芽を渡したとある。1831年にはイーニアス・コフィー（Aeneas Coffey）が連続式蒸留機を発明し、グレーンウイスキーが生まれた。",
+    "production": "麦芽の力で穀物を糖に変え、酵母で発酵させたもろみを蒸留するのが基本で、できた原酒は樽で寝かせる。蒸留したては無色だが、樽の中で年月を経るうちに琥珀色を帯び、口当たりも丸くなる。大麦麦芽だけのモルト、トウモロコシなどが主原料のグレーン、両者を混ぜたブレンデッドなどのタイプがある（日本洋酒酒造組合）。",
+    "abvNote": "EUの規則と英国のスコッチウイスキー規則（2009年）はいずれも最低40%とし、スコッチはスコットランド国内で700リットル以下のオーク樽により3年以上熟成させる。日本洋酒酒造組合の基準（2021年制定）では、ジャパニーズウイスキーは国内で3年以上樽貯蔵し、瓶詰め時40度以上とされる。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Stills_at_Dallas_Dhu.jpg/960px-Stills_at_Dallas_Dhu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Stills_at_Dallas_Dhu.jpg",
+      "author": "Nilfanion",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "スコットランドのダラス・ドゥー蒸留所の2基の蒸留器"
+    },
+    "sources": [
+      {
+        "title": "Regulation (EU) 2019/787 on spirit drinks, Annex I, category 2 'Whisky or whiskey' (consolidated version of 13.05.2024)",
+        "publisher": "Publications Office of the European Union (EUR-Lex)",
+        "url": "https://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0006.02/DOC_1",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "酒税法（昭和二十八年法律第六号）第3条第15号（ウイスキー）",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition"
+        ]
+      },
+      {
+        "title": "The Scotch Whisky Regulations 2009, regulation 3",
+        "publisher": "legislation.gov.uk (The National Archives)",
+        "url": "https://www.legislation.gov.uk/uksi/2009/2890/regulation/3",
+        "accessed": "2026-12-14",
+        "supports": [
+          "abvNote"
+        ]
+      },
+      {
+        "title": "ウイスキーにおけるジャパニーズウイスキーの表示に関する基準（2021年2月12日制定）",
+        "publisher": "日本洋酒酒造組合",
+        "url": "https://www.yoshu.or.jp/files/libs/1525/202303291553482719.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Story of Scotch",
+        "publisher": "Scotch Whisky Association",
+        "url": "https://scotch-whisky.org.uk/discover-scotch/story-of-scotch/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "ウイスキー（知る・楽しむ）",
+        "publisher": "日本洋酒酒造組合",
+        "url": "https://www.yoshu.or.jp/pages/65/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "production"
+        ]
+      },
+      {
+        "title": "ウイスキーのタイプ",
+        "publisher": "日本洋酒酒造組合",
+        "url": "https://www.yoshu.or.jp/pages/66/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "production"
+        ]
+      },
+      {
+        "title": "「酒類の地理的表示としてジャパニーズウイスキー（蒸留酒）を指定する件(案）」に対する意見募集について（令和8年10月）",
+        "publisher": "国税庁（e-Govパブリック・コメント）",
+        "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000323244",
+        "accessed": "2026-12-14",
+        "supports": [
+          "publicNote"
+        ]
+      },
+      {
+        "title": "酒類の地理的表示一覧",
+        "publisher": "国税庁",
+        "url": "https://www.nta.go.jp/taxes/sake/hyoji/chiri/ichiran.htm",
+        "accessed": "2026-12-14",
+        "supports": [
+          "publicNote"
+        ]
+      }
+    ],
+    "note": "「ジャパニーズウイスキー」の基準は日本洋酒酒造組合の自主基準（2021年4月施行、経過措置は2024年3月末まで）。国税庁は2026年10月にジャパニーズウイスキーを酒類の地理的表示に指定する案の意見募集を行った（11月30日締切）が、2026-12-14に見た国税庁の地理的表示一覧には未掲載で、指定の有無は未確認。EU規則はEUR-Lexが自動取得できなかったため、EU出版局の同じ統合版テキストで確認。酒税法の条文はe-Gov法令API（https://laws.e-gov.go.jp/api/1/lawdata/328AC0000000006）で取得して確認した。",
+    "updated": "2026-12-14",
+    "publicNote": "国税庁は2026年10月、「ジャパニーズウイスキー」を酒類の地理的表示（GI）に指定する案について意見を募りました（締め切りは11月30日）。2026年12月14日に確認した国税庁の地理的表示の一覧には、まだ載っていません。"
+  },
+  {
+    "id": "brandy",
+    "name": "ブランデー",
+    "nameEn": "Brandy",
+    "kana": "ぶらんでー こにゃっく",
+    "group": "蒸留酒",
+    "order": 4,
+    "summary": "一般にはブドウからつくったワインを蒸留した酒を指し、広い意味では果実を原料とする蒸留酒全般を含む。",
+    "definition": "EUの規則（2019/787）では、ワインなどを86%未満で蒸留した「ワインスピリッツ」を主体に、1000リットル以上のオーク容器なら1年以上、それ未満のオーク樽なら6か月以上熟成させたものをブランデーとする。日本の酒税法では、果実を発酵させたものや果実酒（かすを含む）を留出時アルコール分95度未満で蒸留したものをいい、原料はブドウに限られない。",
+    "history": "名前は、オランダ語で「焼いた（蒸留した）ワイン」を意味する呼び名に由来するとされる（日本洋酒酒造組合、BNIC）。コニャックの業界団体BNICによると、オランダの商人が劣化を防ぐため産地のワインを蒸留したのがコニャックの始まりで、1909年に産地の範囲が定められ、1936年に原産地統制呼称となった。",
+    "production": "主に白ブドウのうち、糖分が少なく酸の強いものを搾って発酵させ、アルコール分の低いワインをつくり、単式蒸留器で2回蒸留する。蒸留したては無色で荒々しいため、樽で熟成させて豊かな香りと琥珀色を得る（日本洋酒酒造組合）。",
+    "abvNote": "EUの規則ではブランデーは最低36%、ワインスピリッツは最低37.5%。代表的な産地名ブランデーのコニャックは、オーク容器で2年以上熟成させないと販売できず、販売時のアルコール分は40%以上と定められている（BNIC）。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Big_Bertha_Pot_Still.jpg/960px-Big_Bertha_Pot_Still.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Big_Bertha_Pot_Still.jpg",
+      "author": "Danie Pretorius",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "南アフリカの蒸留所でブランデーの蒸留に使われる単式蒸留器"
+    },
+    "sources": [
+      {
+        "title": "Regulation (EU) 2019/787 on spirit drinks, Annex I, categories 4 'Wine spirit' and 5 'Brandy or Weinbrand' (consolidated version of 13.05.2024)",
+        "publisher": "Publications Office of the European Union (EUR-Lex)",
+        "url": "https://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0006.02/DOC_1",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "酒税法（昭和二十八年法律第六号）第3条第16号（ブランデー）",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition"
+        ]
+      },
+      {
+        "title": "ブランデー（知る・楽しむ）",
+        "publisher": "日本洋酒酒造組合",
+        "url": "https://www.yoshu.or.jp/pages/75/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "ブランデーのできるまで",
+        "publisher": "日本洋酒酒造組合",
+        "url": "https://www.yoshu.or.jp/pages/77/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "production"
+        ]
+      },
+      {
+        "title": "One culture, one history",
+        "publisher": "BNIC (Bureau National Interprofessionnel du Cognac)",
+        "url": "https://www.cognac.fr/en/discover/a-unique-spirit/one-culture-une-histoire/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "A Geographical Indication",
+        "publisher": "BNIC (Bureau National Interprofessionnel du Cognac)",
+        "url": "https://www.cognac.fr/en/a-protected-origin/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "BNICの歴史ページは、オランダ人が蒸留を持ち込んだ時期を冒頭で15世紀、年表で16世紀と書き、二回蒸留の登場時期も記述が一致しないため、それらの年代は採用しなかった。1936年のAOC認定はBNICの別ページで「1936年5月15日：生産条件の定義」とされている。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "rum",
+    "name": "ラム",
+    "nameEn": "Rum",
+    "kana": "らむ",
+    "group": "蒸留酒",
+    "order": 5,
+    "summary": "サトウキビの搾り汁や、砂糖をつくるときに出る糖蜜を発酵させ、蒸留してつくる蒸留酒。",
+    "definition": "EUの規則（2019/787）では、サトウキビ糖の製造で生じる糖蜜やシロップ、またはサトウキビの搾り汁を発酵させ、96%未満で蒸留してラムらしい風味を残したものと定める。香りづけは禁止、色の調整はカラメルのみ、甘味は1リットルあたり20gまで。日本では酒税法上の「スピリッツ」の代表例とされる（日本洋酒酒造組合）。",
+    "history": "日本洋酒酒造組合によると語源には諸説あるが、ラムに触れた最古の文献に1651年の記述があり、西インド諸島で「興奮」「騒動」を意味する「ラムバリオン（Rumbullion）」と呼ばれていたことから、これを語源とする説が有力とされる。",
+    "production": "日本洋酒酒造組合の説明では、サトウキビ果汁を煮詰めて砂糖を取り出した後の糖蜜が原料で、これを発酵させて蒸留し、熟成させる。EUの規則では、搾り汁だけを発酵・蒸留するなどの条件を満たすラムに「agricultural」と添えられるが、フランス海外県とマデイラ自治州の地理的表示に限られる。",
+    "abvNote": "EUの規則（2019/787）では最低アルコール分37.5%で、アルコールを加えることは認められていない。",
+    "image": {
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/23/A_glass_of_rum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:A_glass_of_rum.jpg",
+      "author": "Linus Bohman from Malmö, Sweden",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "グラスに注いだラム"
+    },
+    "sources": [
+      {
+        "title": "Regulation (EU) 2019/787 on spirit drinks, Annex I, category 1 'Rum' (consolidated version of 13.05.2024)",
+        "publisher": "Publications Office of the European Union (EUR-Lex)",
+        "url": "https://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0006.02/DOC_1",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "スピリッツ（ジン・ウオッカ・ラム）",
+        "publisher": "日本洋酒酒造組合",
+        "url": "https://www.yoshu.or.jp/pages/88/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production"
+        ]
+      }
+    ],
+    "note": "歴史は日本洋酒酒造組合の説明のみで、ほかの出典では照合していない（調査中にWeb検索の上限に達したため）。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "gin",
+    "name": "ジン",
+    "nameEn": "Gin",
+    "kana": "じん",
+    "group": "蒸留酒",
+    "order": 6,
+    "summary": "農産物由来のアルコールに、ジュニパーベリー（杜松の実）などの植物で香りをつけた蒸留酒。",
+    "definition": "EUの規則（2019/787）では、農産物由来のエチルアルコールにジュニパーベリーで香りをつけ、ジュニパーの味が主体のものをジンとする。植物とともに蒸留したものは「ディスティルド・ジン」、香りを蒸留だけで付け、着色せず甘味も1リットルあたり0.1g以下などを満たすものは「ロンドン・ジン」となる。日本では酒税法上の「スピリッツ」の代表例（日本洋酒酒造組合）。",
+    "history": "日本洋酒酒造組合によると、1660年にオランダ・ライデン大学のフランシスクス・シルビウス教授が、ジュニパーベリーを浸したアルコールを蒸留して利尿や解熱の薬をつくったのが始まりという。この酒はオランダで「ジュネバ」の名で広まり、イギリスに渡ってから「ジン」と縮めて呼ばれるようになったとされる。",
+    "production": "穀物からつくったスピリッツにジュニパーベリーをはじめとする草根木皮を漬け込み、もう一度蒸留して無色透明の酒に仕上げる（日本洋酒酒造組合）。EUの規則では、ディスティルド・ジンはアルコール分96%以上の農産物由来アルコールを植物とともに蒸留してつくり、香料やエッセンスを加えただけのものはこれに当たらない。",
+    "abvNote": "EUの規則（2019/787）では、ジン、ディスティルド・ジン、ロンドン・ジンのいずれも最低アルコール分37.5%。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Assorted_gin_bottles_on_a_store_shelf.jpg/960px-Assorted_gin_bottles_on_a_store_shelf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Assorted_gin_bottles_on_a_store_shelf.jpg",
+      "author": "Jon Worth",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "イタリアの店の棚に並ぶジンの瓶（2009年）"
+    },
+    "sources": [
+      {
+        "title": "Regulation (EU) 2019/787 on spirit drinks, Annex I, categories 20 'Gin', 21 'Distilled gin' and 22 'London gin' (consolidated version of 13.05.2024)",
+        "publisher": "Publications Office of the European Union (EUR-Lex)",
+        "url": "https://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0006.02/DOC_1",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "スピリッツ（ジン・ウオッカ・ラム）",
+        "publisher": "日本洋酒酒造組合",
+        "url": "https://www.yoshu.or.jp/pages/88/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production"
+        ]
+      }
+    ],
+    "note": "起源（1660年・シルビウス教授）は日本洋酒酒造組合の説明によるもので、ほかの出典では照合していない（調査中にWeb検索の上限に達したため）。日本の酒税法には「ジン」という品目名はない。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "vodka",
+    "name": "ウオッカ",
+    "nameEn": "Vodka",
+    "kana": "うぉっか",
+    "group": "蒸留酒",
+    "order": 7,
+    "summary": "穀物やジャガイモなどからつくったアルコールを、原料の風味を抑えるように蒸留・ろ過してつくる蒸留酒。",
+    "definition": "EUの規則（2019/787）では、ジャガイモや穀物などの農産物を酵母で発酵させたエチルアルコールを、原料や発酵に由来する風味を選択的に弱めるよう蒸留したものと定め、活性炭処理なども認める。着色は禁止、甘味は1リットルあたり8gまで。日本の酒税法では白樺の炭などでこしたものは焼酎から除かれ、スピリッツとなる（日本洋酒酒造組合）。",
+    "history": "日本洋酒酒造組合は、起源は定かでないとしつつ、ロシアでは12世紀ごろから蜂蜜の酒が飲まれ、15世紀に伝わった蒸留技術でライ麦や蜂蜜の酒を蒸留するようになったと説明している。名前は、ロシア語で「生命の水」を意味する言葉の「水（ヴァダー）」が愛称形に変わったものといわれる。",
+    "production": "原料はトウモロコシ・小麦・大麦などの穀物やジャガイモなどのイモ類で、糖化・発酵・蒸留して得たスピリッツを白樺の炭に通してろ過する（日本洋酒酒造組合）。EUの規則では、ジャガイモ・穀物以外の原料も使った場合は「〜から製造」と原料名を目立つように表示しなければならない。",
+    "abvNote": "EUの規則（2019/787）では最低アルコール分37.5%。原料アルコールのメタノールは純アルコール1ヘクトリットルあたり10g以下とされる。",
+    "sources": [
+      {
+        "title": "Regulation (EU) 2019/787 on spirit drinks, Annex I, category 15 'Vodka' (consolidated version of 13.05.2024)",
+        "publisher": "Publications Office of the European Union (EUR-Lex)",
+        "url": "https://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0006.02/DOC_1",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "酒税法（昭和二十八年法律第六号）第3条第9号・第10号・第20号",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition"
+        ]
+      },
+      {
+        "title": "スピリッツ（ジン・ウオッカ・ラム）",
+        "publisher": "日本洋酒酒造組合",
+        "url": "https://www.yoshu.or.jp/pages/88/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production"
+        ]
+      }
+    ],
+    "note": "歴史は日本洋酒酒造組合の説明のみで、ほかの出典では照合していない（調査中にWeb検索の上限に達したため）。表記は日本洋酒酒造組合の本文にならい「ウオッカ」とした（同組合サイトのメニューには「ウォッカ」表記もある）。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "liqueur",
+    "name": "リキュール",
+    "nameEn": "Liqueur",
+    "kana": "りきゅーる",
+    "group": "混成酒",
+    "order": 1,
+    "summary": "蒸留酒などのベースに、果実・香草・種子などの香味と砂糖などの甘味を加えてつくる混成酒。",
+    "definition": "EUの規則（2019/787）では、農産物由来のアルコールや蒸留酒に甘味と香味原料を加えたもので、糖分は原則1リットルあたり100g以上（ゲンチアン類やニガヨモギだけで香りづけしたものは80g、チェリー蒸留酒だけを使うチェリーリキュールは70g）とする。日本の酒税法では、酒類と糖類などを原料とし、エキス分が2度以上のもの（他の品目を除く）をいう。",
+    "history": "日本洋酒酒造組合によると、起源は薬草をワインや蒸留酒に溶かした薬のような飲み物とされ、蒸留酒の登場後にヨーロッパ各地でさまざまな種類が生まれた。なかでも香草・薬草系は最も古く、不老不死の妙薬としてつくられてきたという。",
+    "production": "原料の性質に合わせて、ベースの酒と一緒に蒸留して香味を移す蒸留法、酒に漬け込む浸漬法、熱湯を循環させるパーコレーション法などを単独または組み合わせて使う。香味原料によって香草・薬草系、果実系、種子系、クリームや卵黄などを使う特殊系に分けられる（日本洋酒酒造組合）。",
+    "abvNote": "EUの規則（2019/787）では最低アルコール分15%。日本の酒税法では度数ではなく、エキス分（15℃で100mL中に含まれる不揮発性成分のグラム数）が2度以上かどうかが区分の基準になる。",
+    "image": {
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Assortiment_Isi_d%27Or-likeuren.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Assortiment_Isi_d%27Or-likeuren.jpg",
+      "author": "Pleasme",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "caption": "イジ・ドール（Isi d'Or）のリキュールの瓶"
+    },
+    "sources": [
+      {
+        "title": "Regulation (EU) 2019/787 on spirit drinks, Annex I, category 33 'Liqueur' (consolidated version of 13.05.2024)",
+        "publisher": "Publications Office of the European Union (EUR-Lex)",
+        "url": "https://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0006.02/DOC_1",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "酒税法（昭和二十八年法律第六号）第3条第2号・第6号・第21号",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "リキュール（知る・楽しむ）",
+        "publisher": "日本洋酒酒造組合",
+        "url": "https://www.yoshu.or.jp/pages/79/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "history"
+        ]
+      },
+      {
+        "title": "リキュールのタイプ",
+        "publisher": "日本洋酒酒造組合",
+        "url": "https://www.yoshu.or.jp/pages/80/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "history",
+          "production"
+        ]
+      },
+      {
+        "title": "リキュールの抽出方法",
+        "publisher": "日本洋酒酒造組合",
+        "url": "https://www.yoshu.or.jp/pages/81/",
+        "accessed": "2026-12-14",
+        "supports": [
+          "production"
+        ]
+      }
+    ],
+    "note": "日本の酒税法上、リキュールは「混成酒類」に属する（第3条第6号）。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "ouzo",
+    "name": "ウーゾ",
+    "nameEn": "Ouzo / Ούζο",
+    "kana": "うーぞ",
+    "group": "蒸留酒",
+    "order": 13,
+    "origins": [
+      "gr",
+      "cy"
+    ],
+    "summary": "アニスなどの種子や植物でアルコールに香りをつけた、ギリシャとキプロスの地理的表示の蒸留酒。",
+    "definition": "EUの地理的表示（PGI-CY+GR-01828）で、EUの規則（2019/787）の「ディスティルド・アニス」に属する。登録文書は、アニスやフェンネル、キオス島のマスティハなどで蒸留または浸漬により香りをつけたアルコールを混ぜてつくり、香りづけから瓶詰めまでをギリシャかキプロスで行うと定める。日EU経済連携協定により日本でも保護される（国税庁）。",
+    "history": "登録文書によると、ルーツは16世紀にさかのぼるブドウの搾りかすの蒸留酒で、アトス山では遅くとも1590年には蒸留が知られていた。アニス風味の搾りかす蒸留酒を再蒸留した上質なものがテッサリア地方などでウーゾと呼ばれるようになり、1917年の法律第971号を機に、家庭で搾りかすを蒸留するチプロ（tsipouro）と区別された。",
+    "production": "アニスなどとともにアルコールを容量1000リットル以下の伝統的な銅製単式蒸留器で蒸留してアルコール分55〜80%の香味アルコールを得て、他の香味アルコールと混ぜ、甘味料（乾燥エキス分1リットルあたり50g以下）と水で仕上げる。水や氷を加えると、アネトールなどの香り成分で白く濁る（登録文書）。",
+    "abvNote": "登録文書では販売時のアルコール分を37.5%以上と定める。EUの規則（2019/787）では、ディスティルド・アニスの最低は35%、アニス風味スピリッツ全般の最低は15%。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Ouzo.jpg/960px-Ouzo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Ouzo.jpg",
+      "author": "de:Benutzer:Udm",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "冷やして白く濁ったウーゾ"
+    },
+    "sources": [
+      {
+        "title": "Geographical Indication GI-1234 'Ouzo / Oύζο' – registration and description of the product (EU technical file PGI-CY+GR-01828)",
+        "publisher": "WIPO Lisbon System (World Intellectual Property Organization)",
+        "url": "https://lisbon-express.wipo.int/pdf/CRTINF_25465_Current%20information%20-%20GI-1234.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Regulation (EU) 2019/787 on spirit drinks, Annex I, categories 25 'Aniseed-flavoured spirit drink' and 29 'Distilled anis' (consolidated version of 13.05.2024)",
+        "publisher": "Publications Office of the European Union (EUR-Lex)",
+        "url": "https://publications.europa.eu/resource/cellar/b3ba1f91-1214-11ef-a251-01aa75ed71a1.0006.02/DOC_1",
+        "accessed": "2026-12-14",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "「経済上の連携に関する日本国と欧州連合との間の協定」により日本で保護する地理的表示（GI）一覧",
+        "publisher": "国税庁",
+        "url": "https://www.nta.go.jp/taxes/sake/hyoji/chiri/pdf/1901_besshi01.pdf",
+        "accessed": "2026-12-14",
+        "supports": [
+          "summary",
+          "definition"
+        ]
+      }
+    ],
+    "note": "EU規則2019/787の附属書Iには「ウーゾ」という独立した分類はなく、ウーゾの細かな要件は地理的表示の登録文書（技術ファイル）で定められている。eAmbrosia（EUの地理的表示登録簿）は取得時にタイムアウトしたため、同じ内容を含むWIPOリスボン制度の登録文書（2021年6月22日登録）で確認した。",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "sotol",
+    "name": "ソトル",
+    "nameEn": "Sotol",
+    "kana": "そとる",
+    "group": "蒸留酒",
+    "order": 8.7,
+    "origins": [
+      "mx"
+    ],
+    "summary": "ダシリリオン属の植物（通称ソトル）を原料とし、メキシコの原産地呼称で守られている蒸留酒。",
+    "definition": "メキシコの公式規格NOM-159-SCFI-2004は、原産地呼称の地域内の工場で、ダシリリオン属の成熟した球茎を加熱または加水分解して砕き、その汁を発酵させて蒸留・精留した地域の酒をソトルと定め、呼称の権利はメキシコ国家に属するとしている。他の糖を49%まで加えたものも『ソトル』と呼べるが、ダシリリオン由来の糖だけで造り、地域内で瓶詰めしたものだけが『ソトル100%ピューロ』を名乗れる。",
+    "history": "ソトルの原産地呼称を保護する宣言は2002年8月8日にメキシコの官報に掲載され、規格NOM-159-SCFI-2004は2004年6月16日の官報に掲載された。規格の作成には、ソトル生産者の全国団体のほか、チワワ・コアウイラ・ドゥランゴ各州の政府などが参加している。",
+    "production": "規格は蒸留後の工程によって4つのタイプを設ける。『ブランコ』、ブランコとレポサドやアニェホを混ぜたものなどを含む『ホベン（オロ）』、木の容器で2か月以上置く『レポサド』、容量210リットル以下の木の容器などで1年以上熟成させる『アニェホ』で、輸出向けには『Silver』『Gold』『Aged』『Extra-aged』と表示してもよい。",
+    "abvNote": "NOM-159-SCFI-2004は、どのタイプも20℃でのアルコール分を35〜55%と定めている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Pi%C3%B1as_de_Sotol.jpg/960px-Pi%C3%B1as_de_Sotol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Pi%C3%B1as_de_Sotol.jpg",
+      "author": "Levi Martinez-Reza",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "いぶされたソトルの球茎（ピニャ）"
+    },
+    "sources": [
+      {
+        "title": "NORMA Oficial Mexicana NOM-159-SCFI-2004, Bebidas alcohólicas-Sotol-Especificaciones y métodos de prueba（Diario Oficial de la Federación 2004年6月16日掲載）",
+        "publisher": "Secretaría de Economía（メキシコ経済省）",
+        "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/159scfi.pdf",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "規格本文は経済省（platiica）のPDF（官報の紙面）をテキスト化して確認。原産地呼称の対象地域そのものは2002年の宣言に定められており、その宣言本文は開いていないため、対象州は書かず『規格の作成に3州政府が参加』とだけ書いた。米国の連邦規則（27 CFR 5.148 アガベ・スピリッツ、5.145 ブランデー）にはソトルの記載が見当たらなかったため、米国の扱いは書いていない。規格の4.1には、カラメル・オーク抽出物などによる『アボカド（abocado）』の工程（重量1%以下）も定められている。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "singani",
+    "name": "シンガニ",
+    "nameEn": "Singani",
+    "kana": "しんがに",
+    "group": "蒸留酒",
+    "order": 4.9,
+    "origins": [
+      "bo"
+    ],
+    "summary": "ブドウのワインを蒸留して造る、ボリビアの原産地呼称の蒸留酒。",
+    "definition": "ボリビアの法律第1334号（1992年）は、シンガニをボリビアの農産業の正統で独占的な産物とし、生産地域で造られた生のブドウの天然ワインを蒸留し、その地域で蒸留・瓶詰めした蒸留酒と定めている。2018年の最高政令第3528号は、原料をモスカテル・デ・アレハンドリア種のブドウと明記している。米国の連邦規則（27 CFR 5.145）も、ボリビアの法令に従ってボリビアで造られたブドウ由来のブランデーとしてシンガニを認めている。",
+    "history": "1992年5月4日の法律第1334号がシンガニの原産地呼称を認め、タリハ県の中央盆地、チュキサカ県のノル・シンティ、スル・シンティ、トミナ、ラパス県、ポトシ県の谷などを生産地域とした。2016年1月4日の法律第774号は、シンガニとボリビアの高地ワインを国の文化遺産と宣言している。",
+    "production": "ボリビアの法令では、生のブドウ（2018年の政令ではモスカテル・デ・アレハンドリア種）から造った天然のワインを蒸留し、原産地の生産地域の中で蒸留から瓶詰めまでを行う。",
+    "abvNote": "今回読んだボリビアの法令には度数の定めが見当たらなかった。米国の連邦規則では、シンガニを含むブランデーの分類について瓶詰め時40%以上とされる。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Botellas_de_Singani_-_Bodega_Los_Parrales.jpg/960px-Botellas_de_Singani_-_Bodega_Los_Parrales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Botellas_de_Singani_-_Bodega_Los_Parrales.jpg",
+      "author": "Ruditaly",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "ロス・パラレス醸造所のシンガニの瓶（ドブレ・オロ・レセルバ）"
+    },
+    "sources": [
+      {
+        "title": "Ley Nº 1334 de 4 de mayo de 1992（Denominación de Origen）",
+        "publisher": "Estado Plurinacional de Bolivia（FAOLEX 所収の法令本文）",
+        "url": "https://faolex.fao.org/docs/pdf/bol44587.pdf",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production"
+        ]
+      },
+      {
+        "title": "Decreto Supremo N° 3528（2018年4月11日、法律第774号の施行規則）",
+        "publisher": "Estado Plurinacional de Bolivia（FAOLEX 所収の法令本文）",
+        "url": "https://faolex.fao.org/docs/pdf/bol176688.pdf",
+        "accessed": "2026-12-16",
+        "supports": [
+          "definition",
+          "production"
+        ]
+      },
+      {
+        "title": "Ley N° 774 de 4 de enero de 2016（Ley de Promoción de la Uva, Singani, Vinos de Altura Bolivianos y Vinos Bolivianos）",
+        "publisher": "Estado Plurinacional de Bolivia（FAOLEX 所収の法令本文）",
+        "url": "https://faolex.fao.org/docs/pdf/bol151595.pdf",
+        "accessed": "2026-12-16",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "27 CFR § 5.145 Brandy（eCFR API による条文、2026-12-01時点）",
+        "publisher": "eCFR（Office of the Federal Register, U.S. National Archives）",
+        "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-27.xml?part=5&section=5.145",
+        "accessed": "2026-12-16",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "ボリビアの法令はFAOLEXに収められたPDF（官報等の写し）で確認した。ボリビア政府の官報サイトは今回開いていない。1988年の最高政令第21948号（シンガニの定義を含むとされる）は本文を開いておらず使っていない。法律第1334号の第12条は生産地域をタリハ県（セルカド、アビレス、メンデス、アルセ各郡）、チュキサカ県（ノル・シンティ、スル・シンティ）、ラパス県（ルリバイ、サパアキ、ロアイサ郡、ムリーリョ郡）、ポトシ県の各地とより細かく挙げており、第9条とは表記に少し違いがある（第9条はトミナ郡も含む）。米国でシンガニが独自の区分になった年（2023年とされる）は、連邦官報の本文を開いていないので書いていない。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "aguardiente",
+    "name": "アグアルディエンテ（コロンビア）",
+    "nameEn": "Aguardiente (Colombia)",
+    "kana": "あぐあるでぃえんて",
+    "group": "蒸留酒",
+    "order": 11.5,
+    "origins": [
+      "co"
+    ],
+    "summary": "コロンビアで『アグアルディエンテ』と呼ばれる、アニスの香りをつけた蒸留酒。",
+    "definition": "コロンビアの政令1686号（2012年、保健・社会保護省）は、アニスや同じ主要香気成分をもつ植物とともに蒸留するか、中性のアルコールにアニスの油や抽出物を加えて造る酒を『アニス（アニサード）』と定め、コロンビアではこれをアグアルディエンテと呼ぶとしている。同じ政令は、発酵させたもろみを蒸留した酒の総称としての『アグアルディエンテ』や、サトウキビの『アグアルディエンテ・デ・カーニャ』も別に定義している。",
+    "production": "政令では、アニス（普通のアニス、スターアニス、グリーンアニス）やフェンネルなどの種子を漬け込んで蒸留する方法と、中性またはエクストラ・ニュートラルの精留アルコールにアニスの油や抽出物を混ぜ、蒸留してもしなくてもよく、水で度数を整える方法を認めている。天然の甘味料や認められた着色料・香料を加えてもよい。",
+    "abvNote": "政令1686号は、アニス（アニサード）のアルコール分を20℃で24〜54度（grados alcoholimétricos）と定めている。",
+    "publicNote": "ここではコロンビアの法令でいうアニス風味のアグアルディエンテを扱う。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Botella_de_Aguardiente_Antioque%C3%B1o.jpg/960px-Botella_de_Aguardiente_Antioque%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Botella_de_Aguardiente_Antioque%C3%B1o.jpg",
+      "author": "Yussef90",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "caption": "アグアルディエンテ・アンティオケーニョの瓶"
+    },
+    "sources": [
+      {
+        "title": "Decreto 1686 de 2012（agosto 9）, Diario Oficial No. 48.517（改正を反映した編集版）",
+        "publisher": "DIAN（コロンビア国税・関税庁）法令集 Compilación Jurídica／発出は Ministerio de Salud y Protección Social",
+        "url": "https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1686_2012.htm",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote",
+          "publicNote"
+        ]
+      }
+    ],
+    "note": "DIAN の法令集は政令162号（2021年）・1083号（2025年）による改正の注記つきで、『Anís o anisado』の定義には改正の注記がなかった。歴史について公的な出典を見つけていないため history は null。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "arak",
+    "name": "アラック（レバノン）",
+    "nameEn": "Arak (Lebanon)",
+    "kana": "あらっく あらく",
+    "group": "蒸留酒",
+    "order": 13.7,
+    "origins": [
+      "lb"
+    ],
+    "summary": "ブドウから造ったアルコールをアニスシードとともに蒸留する、レバノンの蒸留酒。",
+    "definition": "レバノンの1998年の決定第171/1号（レバノンのアラックの製造と名称の条件）の要約によると、『アラック』の名は、ブドウを発酵させて得たアルコールをアニスシードとともに蒸留したものだけに使える。工業用アルコールや工業用のアニス精油を使うこと、精製糖・シロップ・糖蜜など発酵しうるものを加えることは禁じられている。",
+    "history": "決定第171/1号は1998年8月19日付で、1998年9月10日の官報第41号に掲載され、掲載の日から施行された。",
+    "production": "決定の要約によると、アルコールを得るためのブドウの蒸留は9月1日から12月15日までの期間に行い、度数を下げるために蒸留水を加えることは認められている。",
+    "abvNote": "決定第171/1号の要約では、飲用のアラックのアルコール分は40〜60度（ゲイ＝リュサック）とされる。",
+    "publicNote": "ここではレバノンの決定が定める、ブドウとアニスシードで造るアラックを扱う。",
+    "sources": [
+      {
+        "title": "Resolution No. 171/1 of 1998 defining the requirements for producing and naming the Lebanese Arack.（FAOLEX の要約）",
+        "publisher": "UNEP Law and Environment Assistance Platform（FAO・FAOLEX 提供の記録）",
+        "url": "https://leap.unep.org/en/countries/lb/national-legislation/resolution-no-1711-1998-defining-requirements-producing-and",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote",
+          "publicNote"
+        ]
+      }
+    ],
+    "note": "FAOLEX に収められたアラビア語原文のPDF（leb16565.pdf）はスキャン画像で文字を読み取れず、FAOLEX の英語の要約（UNEP LEAP の同じ記録ページ）に頼った。決定を出した省は記録に書かれておらず書いていない。蒸留回数や熟成についての法令上の定めは確認できなかった。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "feni",
+    "name": "フェニ",
+    "nameEn": "Feni",
+    "kana": "ふぇに ふぇにー",
+    "group": "蒸留酒",
+    "order": 14,
+    "origins": [
+      "in"
+    ],
+    "summary": "カシューアップル（カシューナッツの果托）の果汁を発酵・蒸留する、インド・ゴアの地理的表示の酒。",
+    "definition": "インドの地理的表示（GI）登録簿では、『Feni』がゴアを地域とする第33類（酒類）の産品として登録されている（出願番号120、登録証第105号、2009年3月5日）。GI公報に載った明細は、フェニを、熟して地面に落ちたカシューアップルの果汁を搾り、外来の原料を加えずに発酵・蒸留した酒としている。",
+    "history": "申請書によると、カシューの木は16世紀に海岸の土壌浸食を防ぐためにゴアへ持ち込まれ、のちに果実から酒が造られるようになった。1782年刊のクレメンテ・ダ・レスレイサン神父の著書にカシューアップルの酒造りの記述があるとし、フェニは少なくとも450年前から造られているとも伝えている。GIは2007年12月19日に出願され、2008年10月の公報掲載を経て2009年に登録された。",
+    "production": "カシューアップルが採れる3〜5月の3か月だけ造られる。伝統的な蒸留は『バッティ』と呼ばれ、まず発酵させた果汁を銅の釜で薪を焚いて蒸留し、竹の管と土器の壺で冷やして『トダップ』という酒を得る。次にトダップを新たな発酵果汁と合わせて再び蒸留し、フェニとする。",
+    "abvNote": "GIの明細では、フェニのエタノール分を37.1〜42.8%（v/v）としている。",
+    "publicNote": "ここではインドのGI『Feni』の明細（カシューアップルから造るもの）に沿って説明している。",
+    "image": {
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/98/Step_7_-_Fermented_juice_being_brought_to_a_boil_in_earthen_pots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Step_7_-_Fermented_juice_being_brought_to_a_boil_in_earthen_pots.jpg",
+      "author": "Draftcraft",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "ゴア北部アランボルの小さな蒸留所で、発酵させたカシューの果汁を土器の壺で加熱しているところ"
+    },
+    "sources": [
+      {
+        "title": "GI Application Details: Application Number 120, Feni（GI登録簿）",
+        "publisher": "Intellectual Property India（インド特許意匠商標総局）",
+        "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/120",
+        "accessed": "2026-12-16",
+        "supports": [
+          "definition",
+          "history"
+        ]
+      },
+      {
+        "title": "Geographical Indications Journal No. 27（2008年10月3日付）所収 Application No. 120 Feni（登録簿の『120 - GI - Journal Copy - 03-10-2008』）",
+        "publisher": "Intellectual Property India（Geographical Indications Registry）",
+        "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/120",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote",
+          "publicNote"
+        ]
+      }
+    ],
+    "note": "GI公報の写しは登録簿ページの文書一覧（フォーム送信でPDFを表示）から開いて読んだため、URLは登録簿ページにした。登録名は『Goa Cashew Feni』ではなく『Feni』。出願者名は登録簿では『Goa Cashew Feni Distillers & Bottlers Association』とゴア州政府の科学技術環境局、公報では『Goa Cashew Feni Manufacturers and Bottlers Association』と表記が違う。公報の『450年』は出願者の申し立て（Reportedly）として書いた。2回目の蒸留の産物の度数は公報では『grav』という単位で書かれており採用していない。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "lambanog",
+    "name": "ランバノグ",
+    "nameEn": "Lambanog",
+    "kana": "らんばのぐ",
+    "group": "蒸留酒",
+    "order": 14.2,
+    "origins": [
+      "ph"
+    ],
+    "summary": "ココヤシの花序から集めた樹液を自然発酵させて蒸留する、フィリピンの無色の蒸留酒。",
+    "definition": "フィリピン国家規格PNS/BAFS 47:2021（農業省 農業水産基準局）は、ランバノグを、ココヤシの花序から集めて自然発酵させた樹液を蒸留して得る無色の蒸留酒と定めている。木で熟成させたものもこの規格に含まれる。",
+    "history": "この規格は2011年の『ココナッツ・ランバノグ』の規格（PNS/BAFPS 47:2011）を、メタノールに関わる食品安全の問題に対応するため2021年に改めたもので、名称も『ランバノグ』に変わった。",
+    "production": "規格では、自然発酵させたココヤシの樹液を蒸留し、メタノールを含む最初の留出液（『バティン』）は捨て、2番目の留出液を製品とする。",
+    "abvNote": "PNS/BAFS 47:2021は、アルコール分（エタノール）を最低30%（v/v）としている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lambanog_from_Quezon%2C_May_2024.jpg/960px-Lambanog_from_Quezon%2C_May_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Lambanog_from_Quezon,_May_2024.jpg",
+      "author": "Ralff Nestor Nacor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "ケソン州のランバノグ（2024年5月）"
+    },
+    "sources": [
+      {
+        "title": "Philippine National Standard PNS/BAFS 47:2021 Distilled fermented coconut sap (Lambanog)",
+        "publisher": "Bureau of Agriculture and Fisheries Standards（フィリピン農業省 農業水産基準局）",
+        "url": "https://bafs.da.gov.ph/index.php/approved-philippine-national-standards/",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "規格本文は、BAFS の承認済み国家規格一覧ページにある Google Drive のリンクからPDFを開いて読んだ。フィリピン食品医薬品局（FDA）がWTOに通報した通達案（Ver3, 2023年11月14日）では『ピュア・ランバノグ』を40〜45%とする案が示されているが、案の段階の文書なので採用していない。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "palinka",
+    "name": "パーリンカ",
+    "nameEn": "Pálinka",
+    "kana": "ぱーりんか ぱりんか",
+    "group": "蒸留酒",
+    "order": 4.6,
+    "origins": [
+      "hu"
+    ],
+    "summary": "ハンガリーで育った果実を原料に、仕込みから瓶詰めまでをハンガリー国内で行う果実の蒸留酒。",
+    "definition": "ハンガリーの「パーリンカ、テルケイパーリンカ及びパーリンカ国家評議会に関する法律」（2008年法律第73号）では、ハンガリーで育った果実から造り、もろみの仕込み・蒸留・熟成・瓶詰めもハンガリーで行った果実蒸留酒だけをパーリンカと呼べる。ハンガリー産ブドウの搾りかすから同じ条件で造るものはテルケイパーリンカと呼び、どちらも香味付け・着色・甘味付けは認められない。",
+    "history": "パーリンカの名称と製造の条件を定めた同法は、2008年11月20日に公布された。",
+    "production": "同法では、容量1000リットル以下で銅の面を持つ蒸留器を使い、少なくとも2回の単式蒸留で造ったものを「キシュシュティ（小釜）パーリンカ」と呼べる。EUの規則（2019/787）の果実蒸留酒の区分では、蒸留はどの回もアルコール分86%未満で行い、原料に由来する香りと味を残すこととされている。",
+    "abvNote": "ハンガリーの同法はパーリンカを果実蒸留酒と位置づけている。EUの規則（2019/787）では、果実蒸留酒の最低アルコール分は37.5%。",
+    "image": {
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/Palinka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Palinka.jpg",
+      "author": "Guus Bosman",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "caption": "パーリンカの瓶"
+    },
+    "sources": [
+      {
+        "title": "2008. évi LXXIII. törvény a pálinkáról, a törkölypálinkáról és a Pálinka Nemzeti Tanácsról",
+        "publisher": "Nemzeti Jogszabálytár／Wolters Kluwer Jogtár（ハンガリー法令データベース）",
+        "url": "https://net.jogtar.hu/jogszabaly?docid=a0800073.tv",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Regulation (EU) 2019/787 on the definition, description, presentation and labelling of spirit drinks（Annex I, category 9 Fruit spirit）",
+        "publisher": "EUR-Lex（Publications Office of the European Union）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0787",
+        "accessed": "2026-12-16",
+        "supports": [
+          "production",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "ハンガリー法の本文はnet.jogtar.huで確認（現行版として表示されたもの）。同法の本文には最低アルコール分の数値は見当たらなかったため、abvNoteはEU規則の果実蒸留酒の値を、同法が『gyümölcspárlat（果実蒸留酒）』としている点と合わせて書いた。EUの地理的表示（GI）としての登録文書（eAmbrosia）は今回読んでいない。『キシュシュティ』はkisüstiの音写。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "rakija",
+    "name": "ラキヤ",
+    "nameEn": "Rakija / Rakia",
+    "kana": "らきや らきあ らくぃや",
+    "group": "蒸留酒",
+    "order": 4.7,
+    "origins": [],
+    "summary": "果実や穀物、ブドウの搾りかすなどを発酵させて蒸留した酒で、セルビアの法律では原料ごとに区分と基準が定められている。",
+    "definition": "セルビアの「強いアルコール飲料に関する法律」（Zakon o jakim alkoholnim pićima、Sl. glasnik RS 92/15）の附属書は、強いアルコール飲料の区分として、穀物のラキヤ、ワインのラキヤ、ブドウの搾りかすのラキヤ（コモヴィツァ）、果実の搾りかすのラキヤ、干しブドウのラキヤ、果実のラキヤ、リンゴ酒・洋ナシ酒のラキヤ、蜂蜜のラキヤなどを定めている。果実のラキヤは果実・ベリー・野菜の果肉や果汁を発酵させて蒸留したもので、販売名は「スモモのラキヤ（シュリヴォヴィツァ）」「ブドウのラキヤ」のように原料名を添えて表す。",
+    "history": "現行の同法は2015年11月14日に施行され、2016年1月1日から適用された。それまでのラキヤに関する法律と区分・品質の規則は、施行の日に効力を失った。",
+    "production": "同法の附属書では、果実のラキヤはアルコール分86%以下で蒸留して原料の香りと味を残すこととされ、アルコールの添加や香り付けは認められない。コモヴィツァは発酵させたブドウの搾りかすを直接蒸気で、または水を加えて蒸留し、蒸留・再蒸留ともアルコール分86%以下で行う。穀物のラキヤも香り付けはできず、加えられるのは色の調整のためのカラメルだけである。",
+    "abvNote": "同法の附属書では、果実のラキヤやコモヴィツァなど多くの区分で最低アルコール分を37.5%とし、穀物のラキヤは35%（「コルン」の名のものを除く）としている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Rakija_from_Serbia2.JPG/960px-Rakija_from_Serbia2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Rakija_from_Serbia2.JPG",
+      "author": "Laslovarga",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "伝統的な瓶に入ったセルビアのマルメロのラキヤ"
+    },
+    "sources": [
+      {
+        "title": "Zakon o jakim alkoholnim pićima（Sl. glasnik RS br. 92/15、基本テキスト：2015年11月14日施行、2016年1月1日適用）と附属書（Prilog: Kategorije jakih alkoholnih pića）",
+        "publisher": "Ministarstvo finansija Republike Srbije（セルビア財務省）掲載",
+        "url": "https://www.mfin.gov.rs//upload/media/swzPlN_6177db46e3a6f.pdf",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "出典はセルビア財務省のサイトに掲載された同法の本文（法令集 Cekos In Ekspert の『基本テキスト』版）。施行後の改正の有無は確認していない。以前の出典だった『ラキヤその他のアルコール飲料の区分・品質・表示に関する規則』（Sl. glasnik RS 74/10, 70/11）は同法第57条で廃止されたため、出典から外した。現行の附属書には、旧規則にあったロゾヴァチャやトラヴァリツァ（薬草のラキヤ）の区分は見当たらない。附属書の区分にはラム、ウイスキー、ブランデーなども並んでいる。ブルガリアやクロアチアの法令・地理的表示は調べていない。発祥地を述べた公的な出典は読めなかったため origins は空。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "chacha",
+    "name": "チャチャ",
+    "nameEn": "Chacha",
+    "kana": "ちゃちゃ",
+    "group": "蒸留酒",
+    "order": 4.8,
+    "origins": [
+      "ge"
+    ],
+    "summary": "ブドウの皮や種（搾りかす）から造るジョージアの伝統的な蒸留酒で、ジョージアの地理的表示の第1号。",
+    "definition": "ジョージアの地理的表示「ჭაჭა/Chacha」の仕様では、ジョージアの伝統的な蒸留酒で、ブドウの皮と種から造るものとされる。原料のブドウはカヘティ、カルトリ、イメレティ、アチャラなど指定された地域のブドウ畑で育てたワイン用の品種に限られ、蒸留・製品化・瓶詰めは産地の外でもよいがジョージア国内で行う。",
+    "history": "チャチャは2011年12月13日、ジョージアで地理的表示の登録番号1として登録された。申請者はジョージア農業省。",
+    "production": "仕様によると、搾ったブドウまたは搾っていないブドウを発酵させ、直接蒸気で、または水を加えて蒸留し、再蒸留してもよい。蒸留液のアルコール分は75%以下とされる。オークなどの木製容器で造ることや木材とともに置くこと、天然の香料による香り付け（表示が必要）は認められるが、他の蒸留酒の添加や糖分・アルコール分を人為的に高めることは禁じられている。",
+    "abvNote": "仕様では、販売できる状態のチャチャのアルコール分は40%以上とされる。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Chacha.jpg/960px-Chacha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Chacha.jpg",
+      "author": "Popo le Chien",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "caption": "ジョージアのチャチャ（ブドウから造る酒）"
+    },
+    "sources": [
+      {
+        "title": "„ჭაჭა/Chacha“ Registered in Georgia as a Geographical Indication, Registration №1（仕様書）",
+        "publisher": "GOV.UK（英国政府の保護名称登録に掲載されたジョージアの地理的表示の仕様。申請者：Ministry of Agriculture of Georgia）",
+        "url": "https://assets.publishing.service.gov.uk/media/642a8f0eddf8ad0013ac0be0/Chacha_sprirt_drink.pdf",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "仕様書はジョージア特許庁（Sakpatenti）のサイトではなく、英国政府（GOV.UK）が英国・ジョージア間の保護名称として掲載したPDFで確認した（脚注にSakpatentiの登録簿へのリンクあり）。仕様書が挙げる地域はカヘティ、レチフミ、カルトリ、グリア、メスヘティ、サメグレロ、イメレティ、アブハジア、ラチャ、アチャラ。summaryの『搾りかす』は仕様書の『peels and pits of grapes』を言い換えたもの。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "akvavit",
+    "name": "アクアビット",
+    "nameEn": "Akvavit / Aquavit",
+    "kana": "あくあびっと あくあゔぃっと あくゔぁゔぃっと あけゔぃっと",
+    "group": "蒸留酒",
+    "order": 6.4,
+    "origins": [
+      "no"
+    ],
+    "summary": "キャラウェイやディルの種子の蒸留液で香りを付けた蒸留酒で、ノルウェーの「ノルスク・アケヴィット」はEUの地理的表示に登録されている。",
+    "definition": "EUの規則（2019/787）では、アクアビットは植物や香辛料の蒸留液で香り付けした農産物由来のエチルアルコールを使い、キャラウェイまたはディルの種子（あるいは両方）で風味を付けた蒸留酒と定めている。香りの大部分はキャラウェイやディルの種子の蒸留液に由来しなければならず、精油の使用は禁じられている。",
+    "history": "2020年1月23日、EUの実施規則（2020/156）により、ノルウェーが2016年11月25日に申請した「Norsk Akevitt（ノルウェーのアクアビット）」が蒸留酒の地理的表示として登録された。",
+    "production": "EUの規則では、天然の香料などを補助的に加えてもよいが、苦味が目立ってはならず、乾燥エキス分は100mlあたり1.5g以下とされる。",
+    "abvNote": "EUの規則（2019/787）では最低アルコール分37.5%。",
+    "sources": [
+      {
+        "title": "Regulation (EU) 2019/787 on the definition, description, presentation and labelling of spirit drinks（Annex I, category 24 Akvavit or aquavit）",
+        "publisher": "EUR-Lex（Publications Office of the European Union）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0787",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Commission Implementing Regulation (EU) 2020/156 of 23 January 2020 registering a geographical indication of a spirit drink ‘Norsk Akevitt’/‘Norsk Aquavit’/‘Norsk Akvavit’/‘Norwegian Aquavit’",
+        "publisher": "legislation.gov.uk（The National Archives）",
+        "url": "https://www.legislation.gov.uk/eur/2020/156/data.xht",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "history"
+        ]
+      }
+    ],
+    "note": "EU規則2019/787の原文はEUR-Lexのページで確認。規則2020/156はEUR-Lexが空の応答を返したため legislation.gov.uk の収録版で確認。Norsk Akevitt の技術ファイルの要旨（OJ C 239, 16.7.2019）は開けず、原料のジャガイモの割合や樽熟成の条件は確認していない。スウェーデンやデンマークのアクアビットの地理的表示も今回は確認していないため、origins は確認できたノルウェーのみ。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "genever",
+    "name": "ジュネヴァ",
+    "nameEn": "Genever / Jenever / Genièvre",
+    "kana": "じゅねゔぁ じゅねばー いぇねーゔぇる じゅにえーゔる",
+    "group": "蒸留酒",
+    "order": 6.2,
+    "origins": [
+      "nl",
+      "be",
+      "fr",
+      "de"
+    ],
+    "summary": "穀物の蒸留液「モウトワイン」を一定以上含む、オランダ・ベルギーなどで造られるジュニパーベリー風味の蒸留酒。",
+    "definition": "EUの規則（2019/787）の地理的表示「Genièvre／Jenever／Genever」の仕様（フランス農業省が公示した版）では、農産物由来のエチルアルコールや穀物の蒸留液にセイヨウネズなどの実で香りを付けた蒸留酒で、穀物の蒸留液（モウトワイン）を少なくとも1.5%含むものとされる。産地はベルギー、オランダ、フランスのノール県とパ＝ド＝カレー県、ドイツのノルトライン＝ヴェストファーレン州とニーダーザクセン州。",
+    "history": "仕様によると、ジュネヴァは17世紀初めからオランダとベルギーで、18世紀後半からはフランス領フランドルとドイツで発展した。20世紀には第一次世界大戦で蒸留器の銅が弾薬用に使われ、1919年にベルギーで公共の場での蒸留酒の販売を禁じる法律ができたことなどから、消費は長く落ち込んだ。",
+    "production": "モウトワインは小麦、ライ麦、大麦、トウモロコシ、エンバク、ソバ、ライコムギを粗く挽いて糖化・発酵させ、アルコール分40〜80%で蒸留したもの。これを含むアルコールにジュニパーベリーで香りを付け、再蒸留やタンク・木樽での熟成を行うことができる。甘味は1リットルあたり20g未満に限られ、色の調整は普通のカラメルだけが使える。",
+    "abvNote": "仕様では完成品のアルコール分は30%以上。EUの規則（2019/787）でも、ジュニパー風味の蒸留酒の区分の最低アルコール分は30%とされる。",
+    "sources": [
+      {
+        "title": "Cahier des charges de l’indication géographique « Genièvre » / « Jenever » / « Genever »（arrêté du 9 décembre 2025、BO Agri 2025年12月25日掲載）",
+        "publisher": "Ministère de l'Agriculture（フランス農業省、BO Agri）",
+        "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c10b2264-69ee-4959-b58f-91314d6bcbb4/telechargement",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Regulation (EU) 2019/787 on the definition, description, presentation and labelling of spirit drinks（Annex I, category 19 Juniper-flavoured spirit drink）",
+        "publisher": "EUR-Lex（Publications Office of the European Union）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0787",
+        "accessed": "2026-12-16",
+        "supports": [
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "仕様書はフランス農業省（BO Agri）がフランス側の産地向けに公示した版。オランダ（RVO）の productdossier はPDFが403で読めず、オランダ・ベルギー政府側の文書は確認していない。仕様では、穀物だけを原料とするものは『de grains』、1年以上木樽熟成したものは熟成の表示ができる。若い（jonge）・古い（oude）ジュネヴァはそれぞれ別の地理的表示として登録されているが、その条件は今回読んでいない。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "poitin",
+    "name": "ポチーン",
+    "nameEn": "Poitín / Poteen",
+    "kana": "ぽちーん ぽてぃーん ぽっちーん",
+    "group": "蒸留酒",
+    "order": 7.2,
+    "origins": [
+      "ie"
+    ],
+    "summary": "アイルランド島で穀物やジャガイモ、テンサイ糖蜜などから造られる、熟成させない透明な蒸留酒で、長く密造酒として知られた。",
+    "definition": "アイルランド農業・食料・海洋省がまとめ、2019年3月27日にEUの欧州委員会に登録された地理的表示「Irish Poteen／Irish Poitín」の技術ファイルでは、北アイルランドを含むアイルランド島で蒸留した蒸留酒をいう。原料は穀物、ホエイ、テンサイ糖蜜、ジャガイモなどで、少なくとも50%はアイルランド産でなければならない。",
+    "history": "技術ファイルによると、名前はアイルランド語で鍋（ポット）を表す「pota」に由来し、小さなポットスチルを指す。1661年の物品税導入などにより、ポチーンの製造は1661年から1997年まで違法とされ、人里離れた農村で密かに造られていた。",
+    "production": "伝統的には小さなポットスチルで蒸留されるが、近年はハイブリッド型や連続式の蒸留器も使われる。蒸留時のアルコール分は94.7%以下で、活性炭ろ過などの処理は認められない。アイルランドの果実やハーブなどでの浸漬による香り付けや、条件を満たせば10週間以内の木樽での貯蔵も認められている。",
+    "abvNote": "技術ファイルによると、1997年以降のポチーンは最低アルコール分40%で、90%に達する製品もある。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/A_selection_of_Irish_Poit%C3%ADn.jpg/960px-A_selection_of_Irish_Poit%C3%ADn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:A_selection_of_Irish_Poit%C3%ADn.jpg",
+      "author": "Handyandy70",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "アイルランドのポチーンの数々"
+    },
+    "sources": [
+      {
+        "title": "Technical file setting out the specifications with which Irish Poteen/Irish Poitín must comply（As registered by the EU Commission Services on 27th March 2019）",
+        "publisher": "Department of Agriculture, Food and the Marine（アイルランド農業・食料・海洋省）作成／GOV.UK掲載版",
+        "url": "https://assets.publishing.service.gov.uk/media/66ace2eace1fd0da7b593258/Irish_Poteen_Technical_File_2019.pdf",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "技術ファイルはアイルランド農業省（DAFM）作成のもの。gov.ie のページは403で開けず、英国政府（GOV.UK）に掲載された2019年版のPDFで確認した。技術ファイルの区分は『その他の蒸留酒（Other spirit drink）』。産地は北アイルランドを含むアイルランド島のため、北アイルランド（英国）分は origins に入れていない。木樽貯蔵は、原料リストのうち少なくとも2種（うち1種は穀物以外）を使ったものに限られる。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "doburoku",
+    "name": "どぶろく",
+    "nameEn": "Doburoku",
+    "kana": "どぶろく だくしゅ",
+    "group": "醸造酒",
+    "order": 1.5,
+    "origins": [
+      "jp"
+    ],
+    "summary": "米・米こうじ・水などを発酵させ、もろみをこさずに仕上げる濁酒（だくしゅ）。国税庁の手引では、酒税法の「その他の醸造酒」の一種として扱われている。",
+    "definition": "日本の酒税法（第3条第19号）は、穀類や糖類などを原料に発酵させた酒類のうち清酒などほかの品目に当たらず、アルコール分20度未満（エキス分2度以上）のものを「その他の醸造酒」とする。国税庁の手引によると、構造改革特別区域法第28条の特例で造れる濁酒は、このうち米・米こうじ・水、または米・水と麦などの「特定物品」を原料に発酵させ、こさないものに限られる。",
+    "history": "構造改革特別区域法の特例で、特区内で農家民宿や農園レストランなどを営む農業者が自ら生産した米（またはこれに準ずるもの）で濁酒を造る場合、年間6キロリットルの最低製造数量基準が適用されない。国税庁の認定状況一覧には、2003年（平成15年）11月の第3回認定として、岩手県遠野市の「日本のふるさと再生特区」などが載っている。",
+    "production": "国税庁の手引では、上澄みを別の容器に取り分けることも含め、液とかすを分ける行為はすべて「こす」に当たり、こしたり蒸留したりすると濁酒以外の酒類を造ったことになる。一方、すりつぶすことや加熱殺菌はでき、発酵促進や腐敗防止のため必要最小限の乳酸などの酸類を加えることも認められている。",
+    "abvNote": "酒税法の「その他の醸造酒」はアルコール分20度未満のもの。国税庁の手引（2016年4月）によると、濁酒のうちアルコール分10度未満で発泡性があるものには「その他の発泡性酒類」の税率が適用される。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Doburoku.jpg/960px-Doburoku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Doburoku.jpg",
+      "author": "ウェルワィ",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "どぶろく（粒の様子が分かるように飲みかけを撮影したもの）"
+    },
+    "sources": [
+      {
+        "title": "酒税法（昭和28年法律第6号）第3条（その他の用語の定義）",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=328AC0000000006;article=3",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "構造改革特区における製造免許の手引 ②特定農業者による濁酒製造用（平成28年4月）",
+        "publisher": "国税庁",
+        "url": "https://www.nta.go.jp/taxes/sake/menkyo/tebiki/menkyo2.pdf",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "構造改革特別区域法による酒税法の特例措置の認定状況一覧（令和８年８月認定分まで）",
+        "publisher": "国税庁",
+        "url": "https://www.nta.go.jp/taxes/sake/qa/30/03/01.pdf",
+        "accessed": "2026-12-16",
+        "supports": [
+          "history"
+        ]
+      }
+    ],
+    "note": "酒税法の条文はe-Gov法令API（v1、第3条）のXMLで確認。手引は平成28年4月版（国税庁サイトのPDF）で、税率の金額（醸造酒類1kl当たり14万円、その他の発泡性酒類8万円）はその後の酒税改正で変わっている可能性があるため載せなかった。認定状況一覧のPDFは列の位置で「その他の醸造酒」欄の○を確認した（一覧は現存する認定の一覧で、最も古い回が第3回。第1・2回の認定があったかどうかは未確認のため「最初」とは書いていない）。特区以外でも「その他の醸造酒」の製造免許を受ければ濁酒を造れる（最低製造数量基準は適用）と手引の注2にある。画像の作者欄はCommonsのArtist値が「投稿者」となっているため、そのまま記録した。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "yakju",
+    "name": "薬酒（ヤクチュ）",
+    "nameEn": "Yakju",
+    "kana": "やくちゅ やくじゅ やくしゅ",
+    "group": "醸造酒",
+    "order": 5.2,
+    "origins": [
+      "kr"
+    ],
+    "summary": "でんぷんを含む原料と麹（국）で発酵させたもろみをこして仕上げる、韓国の酒税法上の発酵酒の一種。",
+    "definition": "韓国の주세법（酒税法、2025年1月1日施行）の別表は、薬酒（약주）を、でんぷんを含む原料（発芽させた穀類を除く）・麹（국）・水で発酵させたもろみをこして造るもの、またはこれに糖分や果物・野菜類を加えて造るものなどと定める。同じ原料でもろみをこさず濁った状態に仕上げたものは濁酒（탁주）、米（もち米を含む）と麹・水で造ってこしたものは清酒（청주）として別に分類される。",
+    "production": "法律上の要件は、原料を発酵させたもろみをこす（여과）ことで、発酵や仕上げの過程で大統領令が定める材料を加えることも認められている。別表は、薬酒の造りの途中で大統領令が定める酒類を混ぜて造るものも薬酒に含めている。",
+    "abvNote": "주세법の別表には薬酒の度数の上限・下限は直接書かれておらず、ほかの酒類を混ぜて造る場合のアルコール分の範囲は大統領令に委ねられている。",
+    "sources": [
+      {
+        "title": "주세법 [별표] 주류의 종류별 세부 내용(제5조제2항 관련)（PDF）",
+        "publisher": "국가법령정보센터（法制処 国家法令情報センター）",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=147190857&bylClsCd=110201",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "주세법 [시행 2025. 1. 1.] [법률 제20618호, 2024. 12. 31., 일부개정]（第5条 酒類の種類）",
+        "publisher": "국가법령정보센터（法制処 国家法令情報センター）",
+        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=267559&chrClsCd=010202&urlMode=lsInfoP&efYd=20250101&ancYnChk=0",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition"
+        ]
+      }
+    ],
+    "note": "law.go.kr の法令本文はJavaScriptで読み込まれるため、lsInfoR.do（本文）と別表のPDF（flDownload.do、同じ法令ページからリンク）を取得して確認した。The Sool Gallery（thesool.com）は自動取得がブロックされ読めなかった。歴史について公的機関の出典を確認できなかったため history は null。大統領令（주세법 시행령）の度数範囲は確認していない。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "pulque",
+    "name": "プルケ",
+    "nameEn": "Pulque",
+    "kana": "ぷるけ",
+    "group": "醸造酒",
+    "order": 5.5,
+    "origins": [
+      "mx"
+    ],
+    "summary": "マゲイ（アガベ）から得る甘い汁アグアミエルを自然に発酵させた、メキシコの伝統的な醸造酒。",
+    "definition": "メキシコの公式規格NOM-199-SCFI-2017は、去勢して削ったマゲイ（アガベ）の芯からにじみ出る糖分を含む汁（アグアミエル）が、衛生的に適した容器の中で自然に発酵してできる酒をプルケと定める。区分は、アグアミエルを発酵させた「プルケ・ナトゥラル」と、これに果汁や野菜、種子、乳製品などを加えた「プルケ・クラード」の2つ。",
+    "history": "FAOの資料は、プルケをメキシコの国民的な飲み物と紹介し、初期のアステカ人に始まったと言われているとしている。",
+    "production": "NOM-199-SCFI-2017によると、プルケの製造はバッチ式の発酵で、その発酵自体から生じた種（接種物）を使う。FAOの資料は、汁は8〜10年育った株から採り、発酵は自然に始まるが、前回の発酵の種を加えることもあるとしている。",
+    "abvNote": "NOM-199-SCFI-2017では、プルケ・ナトゥラルのアルコール分を4〜7.5%、プルケ・クラードを2〜7.5%と定めている。FAOの資料は6〜7%としている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Curados_de_pulque_en_la_Feria_Tlaxcala_2023_01.jpg/960px-Curados_de_pulque_en_la_Feria_Tlaxcala_2023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Curados_de_pulque_en_la_Feria_Tlaxcala_2023_01.jpg",
+      "author": "Isaacvp",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "caption": "2023年のトラスカラの祭り（フェリア）で出されたプルケのクラード（左からベリー、クルミ、ピスタチオ）"
+    },
+    "sources": [
+      {
+        "title": "NORMA Oficial Mexicana NOM-199-SCFI-2017, Bebidas alcohólicas-Denominación, especificaciones fisicoquímicas, información comercial y métodos de prueba（Diario Oficial de la Federación 2017年10月30日掲載）",
+        "publisher": "Secretaría de Economía（メキシコ経済省）",
+        "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/199scfi2017.pdf",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "NOM-199-SCFI-2017（規格の現況：Vigente、DOF掲載 2017年10月30日、施行 2017年12月29日）",
+        "publisher": "Secretaría de Economía（PLATIICA）",
+        "url": "https://platiica.economia.gob.mx/normalizacion/NOM-199-SCFI-2017/",
+        "accessed": "2026-12-16",
+        "supports": [
+          "definition"
+        ]
+      },
+      {
+        "title": "Fermented fruits and vegetables. A global perspective. Chapter 4: Products of yeast fermentation（4.2.3 Pulque）",
+        "publisher": "FAO（国際連合食糧農業機関）",
+        "url": "https://www.fao.org/4/x0560e/x0560e09.htm",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "history",
+          "production",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "依頼にあったNMX-V-037（1972年のプルケの規格）は公式の本文を見つけられず、現行の公式規格NOM-199-SCFI-2017（経済省のPDF）を使った。DOF（dof.gob.mx）とSIDOFは名前解決できず開けなかった。ブリタニカは取得できなかった。FAOの同じ節には「プルケを蒸留したものがメスカル」とする記述があるが、メスカルの公式規格（アガベの球茎を加熱した汁を発酵・蒸留）と合わないため採用しなかった。画像説明にある『Pulmex』は商品のブランド名。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "sorghum-beer",
+    "name": "ソルガムビール",
+    "nameEn": "Sorghum beer (traditional African beer)",
+    "kana": "そるがむびーる もろこしびーる",
+    "group": "醸造酒",
+    "order": 3.5,
+    "origins": [
+      "za",
+      "zw"
+    ],
+    "summary": "ソルガム（モロコシ）やトウモロコシなどの穀物を発酵させた、アフリカのいくつもの国で飲まれる不透明（オペーク）な伝統的なビール。",
+    "definition": "南アフリカの酒類法（Liquor Act, 2003）の附則1は、関税・物品税法に定義がない場合の「伝統的アフリカン・ビール」を、ソルガム、トウモロコシ、シコクビエ、トウジンビエの麦芽や未発芽の穀粒・粉を発酵させた液体（砂糖は穀物原料の重さの5%以下）で、エチルアルコールを加えず、発酵が止められておらず、ホップやその派生物を含まないものと定めている。",
+    "production": "FAOの資料によると、伝統的なオペーク（不透明）ビールにはポリフェノールの少ない白いソルガムが好まれ、糖化力の高い麦芽が使われる。ジンバブエではチブク、ブルンジではインペケ、マリとブルキナファソではドロ、ナイジェリアではピトと呼ばれ、日持ちが1週間ほどと短く、酸味があり固形分を含むのが特徴とされる。",
+    "abvNote": "南アフリカの酒類法の附則1の定義では、アルコール分3.5%以下。FAOの資料も、アルコール分が低いことを特徴の一つに挙げている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Boisson_locale_TCHOUKOUTOU_01.jpg/960px-Boisson_locale_TCHOUKOUTOU_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Boisson_locale_TCHOUKOUTOU_01.jpg",
+      "author": "Ubkoumbogny",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "トーゴの地元の飲み物「チュクトゥ」（Commonsの「Sorghum beer」の分類に入っている写真）"
+    },
+    "sources": [
+      {
+        "title": "Liquor Act, 2003（Act No. 59 of 2003、Government Gazette No. 26294, 2004年4月26日）",
+        "publisher": "South African Government（gov.za）",
+        "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a59-03.pdf",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Sorghum and millets in human nutrition（Processing の章：Traditional opaque beer など）",
+        "publisher": "FAO（国際連合食糧農業機関）",
+        "url": "https://www.fao.org/4/t0818e/t0818e0h.htm",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "production",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "南アフリカの酒類法の定義は『関税・物品税法（Customs and Excise Act, 1964）で定義が定められていない場合』のもので、関税・物品税法側の定義は確認していない。FAOの『Fermented cereals: a global perspective』第2章（x2184e07）も開いたが、ソルガムビール全般についての記述は表のみで列がずれて読み取れず、採用しなかった。FAOの資料（Sorghum and millets in human nutrition）は、チブクを『基本的に薄い発酵粥で、通常ソルガムから造る』とも説明している。ブリタニカは取得できなかった。歴史の出典は見つからず history は null。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "palm-wine",
+    "name": "ヤシ酒",
+    "nameEn": "Palm wine",
+    "kana": "やしざけ ぱーむわいん とでぃ",
+    "group": "醸造酒",
+    "order": 5.7,
+    "origins": [
+      "ng",
+      "gh"
+    ],
+    "summary": "ヤシの甘い樹液が自然に発酵してできる酒で、西アフリカのほか、インドやスリランカなどアジアでも造られる。",
+    "definition": "FAOの資料（Fermented fruits and vegetables. A global perspective）は、ヤシ酒を糖分を含むヤシの樹液から造る酒とし、西アフリカで最もよく樹液を採るヤシはラフィアヤシ（Raphia hookeri、R. vinifera）とアブラヤシ（Elaeis guineense）だとしている。インドやスリランカなどのトディは、ココヤシの樹液を発酵させた酒と説明している。",
+    "production": "FAOの資料によると、西アフリカでは幹に切り込みを入れてひょうたんの容器を結びつけ、1〜2日後に樹液を集める。樹液は加熱せず、集めてすぐに自然発酵が始まり、1日以上発酵を続けると酢に変わり始めるため、保存は1日程度が限度とされる。",
+    "abvNote": "FAOの資料では、西アフリカのヤシ酒は発酵72時間でアルコール分4.5〜5.2%になるとされ、アジアのトディは4〜6%とされる。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Palm_wine_in_a_local_jar.jpg/960px-Palm_wine_in_a_local_jar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Palm_wine_in_a_local_jar.jpg",
+      "author": "Iwai-Dialax",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "壺に入ったヤシ酒"
+    },
+    "sources": [
+      {
+        "title": "Fermented fruits and vegetables. A global perspective. Chapter 4: Products of yeast fermentation（4.2.1 Palm wine／4.2.2 Toddy）",
+        "publisher": "FAO（国際連合食糧農業機関）",
+        "url": "https://www.fao.org/4/x0560e/x0560e09.htm",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "法令によるヤシ酒の定義は見つけられず、FAOの資料の説明を definition に使った（文中にFAOと明記）。FAOの同じ節には『1〜2時間で最大4%』『24時間で1.5〜2.1%』『72時間で4.5〜5.2%』と、互いに整合しない数値があるため、abvNote には72時間の値だけを載せた。同じ節で ogogoro もヤシ酒の名前の一つとして挙げられているが、名前の一覧には入れなかった。トディ（4.2.2）の産地は『アジア全域、特にインドとスリランカ』。銘柄は公式情報のある代表的な商品を見つけられず、種類のみ。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "kumis",
+    "name": "クミス（馬乳酒）",
+    "nameEn": "Kumis / Kumys",
+    "kana": "くみす くーみす ばにゅうしゅ あいらぐ",
+    "group": "醸造酒",
+    "order": 5.9,
+    "origins": [
+      "mn"
+    ],
+    "summary": "乳を乳酸菌と酵母で発酵させた、アルコールを含む発酵乳。モンゴルでは馬乳の発酵飲料アイラグの伝統的な造り方がユネスコの無形文化遺産に記載されている。",
+    "definition": "FAOとWHOの国際食品規格（コーデックス規格 CODEX STAN 243-2003「発酵乳」）は、クミス（Kumys）を発酵乳の一種とし、乳酸菌ラクトバチルス・デルブリュッキー亜種ブルガリクスと酵母クルイベロマイセス・マルキシアヌスで発酵させるものとしている。規格の条件を満たす製品は、「発酵乳」の代わりにクミスの名で呼ぶことができる。",
+    "history": "モンゴルの「ホフール（牛革の容器）でアイラグを造る伝統技術と関連する慣習」が、2019年にユネスコの人類の無形文化遺産の代表一覧表に記載された。ユネスコは、アイラグを馬乳から造る発酵飲料とし、さまざまな祭りで大切な飲み物として出されると説明している。",
+    "production": "ユネスコの説明では、アイラグは馬の乳を搾って冷まし、発酵を助ける種を残したホフールの中で500回以上かき混ぜて造る。コーデックス規格では、クミスの滴定酸度を乳酸換算0.7%以上、乳脂肪を10%未満と定めている。",
+    "abvNote": "コーデックス規格では、クミスのエタノールを0.5%（vol/w）以上と定めている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Homemade_airag_in_Mongolia.jpg/960px-Homemade_airag_in_Mongolia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Homemade_airag_in_Mongolia.jpg",
+      "author": "Jpatokal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "モンゴルのゲルで出された自家製のアイラグ（馬乳を発酵させたもの）。後ろのプラスチックのたるで造られたもの"
+    },
+    "sources": [
+      {
+        "title": "Codex Standard for Fermented Milks（CODEX STAN 243-2003、2003年採択、2008・2010年改訂）",
+        "publisher": "FAO/WHO Codex Alimentarius Commission",
+        "url": "https://www.fao.org/input/download/standards/400/CXS_243e.pdf",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Traditional technique of making Airag in Khokhuur and its associated customs（Inscribed in 2019 (14.COM) on the Representative List）",
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "url": "https://ich.unesco.org/en/RL/traditional-technique-of-making-airag-in-khokhuur-and-its-associated-customs-01172",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "history",
+          "production"
+        ]
+      }
+    ],
+    "note": "コーデックス規格はクミスの原料乳の種類（馬乳かどうか）を定めていない。ユネスコのページには『kumis/koumiss』の語は無く、モンゴル語のアイラグとして説明されているため、クミスとアイラグを同じものとは書いていない。ユネスコのページはcurlではボット対策で読めず、WebFetchで内容を確認した。表のエタノール値がKumysの列であることはPDFの文字の位置で確認した。カザフスタンなど中央アジアのクミスについて、公的機関の出典は確認できなかった（origins は mn のみ）。銘柄は公式情報のある商品を見つけられず、種類のみ。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "fortified-wine",
+    "name": "酒精強化ワイン",
+    "nameEn": "Fortified wine / Liqueur wine",
+    "kana": "しゅせいきょうかわいん ふぉーてぃふぁいどわいん りきゅーるわいん",
+    "group": "混成酒",
+    "order": 2,
+    "origins": [
+      "es",
+      "pt"
+    ],
+    "summary": "発酵中または発酵後のワインにブドウ由来の蒸留酒やアルコールを加えて度数を高めたワインで、シェリー、ポート、マデイラなどが知られる。",
+    "definition": "EUの規則（Regulation (EU) No 1308/2013 附属書VII）は『リキュールワイン』を、発酵中のブドウ果汁やワインなどに、ブドウ由来の中性アルコール（96%以上）やワイン・干しブドウの蒸留酒（52〜86%）を加えたものと定めている。日本の酒税法では、果実酒にブランデーやアルコールを加えたものが果実酒にとどまるのは、加えた分が全体のアルコールの1割以下などの場合に限られ、それを超えるものは混成酒類の『甘味果実酒』に区分される。",
+    "history": "シェリーの統制委員会は、ワインにアルコールを加える習慣が、遠くの市場で飲まれるワインを安定させるために何世紀も前に始まったと説明している。マデイラの公的機関IVBAMによると、マデイラ島は1419年に発見され、入植から25年後にはワインの輸出が始まっており、16〜18世紀にはインディアス（Índias）やアメリカ大陸へも運ばれた。",
+    "production": "ポートは発酵の途中でアルコール分77%のブドウ由来の蒸留酒を加え、発酵を止めて造る。シェリーは発酵を終えた新酒にワインのアルコールを加え、フロール（酵母の膜）の下で熟成させるフィノやマンサニージャは15%、酸化熟成させるオロロソは17%以上にする。マデイラは96%のワインアルコールで発酵を止め、45〜50℃での加温（エストゥファジェン）や樽での熟成（カンテイロ）を経る。",
+    "abvNote": "EUの規則では、リキュールワインの実アルコール分は15〜22%、総アルコール分は17.5%以上（一部の原産地呼称には例外あり）。ポートの管理団体IVDPは、ポートの最終的なアルコール分を18%（特別なカテゴリーは19%）から最大22%と説明している。米国の連邦規則（27 CFR 4.21）は、14%超24%以下のブドウワインをデザートワインとし、加えたブランデーなどを含めて、シェリーは17%以上、ポートやマデイラは18%以上でその名を表示できるとしている。",
+    "publicNote": "シェリー、ポート、マデイラは産地の原産地呼称として守られた名前で、造り方や度数の決まりは産地ごとに異なります。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Blandy%27s_madeira_015.jpg/960px-Blandy%27s_madeira_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Blandy%27s_madeira_015.jpg",
+      "author": "Fernandes Paula c",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "フンシャルにあるブランディーズのロッジで熟成中のマデイラワイン"
+    },
+    "sources": [
+      {
+        "title": "Regulation (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, Annex VII Part II (3) Liqueur wine",
+        "publisher": "EUR-Lex（Publications Office of the European Union）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "27 CFR § 4.21 The standards of identity（eCFR API による条文、2026-12-11時点）",
+        "publisher": "eCFR（Office of the Federal Register, U.S. National Archives）",
+        "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-11/title-27.xml?part=4&section=4.21",
+        "accessed": "2026-12-16",
+        "supports": [
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Fortification | Production - Sherry Wines",
+        "publisher": "Consejo Regulador de las D.O. Jerez-Xérès-Sherry y Manzanilla-Sanlúcar de Barrameda",
+        "url": "https://www.sherry.wine/sherry-wine/production/fortification",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "history",
+          "production",
+          "publicNote"
+        ]
+      },
+      {
+        "title": "Vinhos do Porto - Vinificação",
+        "publisher": "IVDP（Instituto dos Vinhos do Douro e do Porto）",
+        "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/vinificacao/",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "production",
+          "abvNote",
+          "publicNote"
+        ]
+      },
+      {
+        "title": "História do Vinho Madeira",
+        "publisher": "IVBAM（Instituto do Vinho, do Bordado e do Artesanato da Madeira）／vinhomadeira.com",
+        "url": "https://vinhomadeira.com/o-vinho-madeira/historia",
+        "accessed": "2026-12-16",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "Processo de vinificação - Vinho Madeira",
+        "publisher": "IVBAM（Instituto do Vinho, do Bordado e do Artesanato da Madeira）／vinhomadeira.com",
+        "url": "https://vinhomadeira.com/o-vinho-madeira/vinificacao-e-envelhecimento",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "production"
+        ]
+      },
+      {
+        "title": "IVBAM（公式サイト トップページ：Vinho Madeira の紹介）",
+        "publisher": "IVBAM, IP-RAM",
+        "url": "https://ivbam.madeira.gov.pt/",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "production",
+          "publicNote"
+        ]
+      },
+      {
+        "title": "酒税法（昭和二十八年法律第六号）第3条第13号・第14号、第3条第6号（e-Gov法令API v2 による現行法令本文）",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "accessed": "2026-12-16",
+        "supports": [
+          "definition"
+        ]
+      }
+    ],
+    "note": "group は日本の酒税法の区分（酒精強化ワインに当たるものは多くが甘味果実酒＝混成酒類）に合わせて『混成酒』とした。EU では liqueur wine はワイン製品（附属書VII Part II）の一つであり、既存のデータでは tio-pepe と taylors が type: wine のままなので、fortified-wine への付け替えは編集側で判断してほしい。EU規則は EUR-Lex の当初本文（CELEX 32013R1308）で確認しており、その後の改正の有無は個別に確かめていない。日本の酒税法は e-Gov 法令API v2（law_revision_id 328AC0000000006_20260525_506AC0000000052）で本文を取得。シェリーの添加時期は統制委員会のページで『発酵後に澱引きした新酒』とあるのみで、正確な日数は書かれていない。米国規則で 18%以上とされる名称には angelica と muscatel も含まれる。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "vermouth",
+    "name": "ベルモット",
+    "nameEn": "Vermouth",
+    "kana": "べるもっと ゔぇるもっと ゔぇるむーと",
+    "group": "混成酒",
+    "order": 3,
+    "origins": [
+      "it"
+    ],
+    "summary": "ワインにアルコールを加え、ニガヨモギなどアルテミシア属の植物や香草・香辛料で香りをつけたアロマタイズドワイン。",
+    "definition": "EUの規則（Regulation (EU) No 251/2014）は、ブドウ由来の製品が全体の75%以上を占める香りづけしたワイン（アロマタイズドワイン）のうち、アルコールを加え、アルテミシア属の植物から得た物質で特有の味を出したものをベルモットと定めている。スイスの飲料に関する省令も同じくアルテミシア属の使用を条件とし、米国の連邦規則（27 CFR 4.21）はベルモットをブドウワインから造るアペリティフワインの一種としている。",
+    "history": "トリノのカルパーノは、1786年にアントニオ・ベネデット・カルパーノが香草や香辛料をマスカットのワインと組み合わせた処方を考案し、これがベルモットという分類の始まりになったと説明している。アスティで創業したジュリオ・コッキ社は、18世紀末からサヴォイア家の宮廷がトリノのベルモットを後押しし、ピエモンテに大きな産業が育ったと紹介している。",
+    "production": "EUの規則では、ワインなどのブドウ由来の製品にアルコール、着色料、ブドウ果汁を加えたり甘みをつけたりすることが認められている。甘さの表示には段階があり、糖分が1リットルあたり30g未満なら『エクストラドライ』、50g未満なら『ドライ』、130g以上なら『スイート』などと表示できる。",
+    "abvNote": "EUの規則では、アロマタイズドワインの実アルコール分は14.5%以上22%未満、総アルコール分は17.5%以上（エクストラドライは15%以上、ドライは16%以上でよい）。米国の連邦規則では、アペリティフワインのアルコール分を15%以上としている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Four_bottles_of_vermouth.jpg/960px-Four_bottles_of_vermouth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Four_bottles_of_vermouth.jpg",
+      "author": "Kenneth C. Zirkel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "スペイン、イタリア、フランスのベルモット4本の瓶"
+    },
+    "sources": [
+      {
+        "title": "Regulation (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products（Article 3, Annex II）",
+        "publisher": "EUR-Lex（Publications Office of the European Union）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0251",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "Verordnung des EDI über Getränke（SR 817.022.12、2026年8月1日時点）附属書13",
+        "publisher": "Fedlex（スイス連邦官報・法令集）",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2017-220-20260801-de-xml.xml",
+        "accessed": "2026-12-16",
+        "supports": [
+          "definition"
+        ]
+      },
+      {
+        "title": "27 CFR § 4.21 The standards of identity（eCFR API による条文、2026-12-11時点）",
+        "publisher": "eCFR（Office of the Federal Register, U.S. National Archives）",
+        "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-11/title-27.xml?part=4&section=4.21",
+        "accessed": "2026-12-16",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "The History",
+        "publisher": "Carpano（Fratelli Branca Distillerie）",
+        "url": "https://carpano.com/en/the-history/",
+        "accessed": "2026-12-16",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "Storico Vermouth di Torino",
+        "publisher": "Giulio Cocchi",
+        "url": "https://www.cocchi.it/vini/storico-vermouth-di-torino/",
+        "accessed": "2026-12-16",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "title": "History",
+        "publisher": "Giulio Cocchi",
+        "url": "https://www.cocchi.it/en/cocchi/history/",
+        "accessed": "2026-12-16",
+        "supports": [
+          "history"
+        ]
+      }
+    ],
+    "note": "group は日本の酒税法の区分（果実酒に植物を浸したものは甘味果実酒＝混成酒類、第3条第14号ニ）を参考に『混成酒』とした。歴史はメーカー（カルパーノ、コッキ）の説明で、メーカーの主張として書いている。Vermouth di Torino や Vermouth de Chambéry などの地理的表示は 251/2014 の当初本文には載っておらず（eAmbrosia で管理）、今回は確認していない。Martini（martini.com）と Noilly Prat（noillyprat.com）の公式サイトは Cloudflare で 403 となり読めなかった。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "absinthe",
+    "name": "アブサン",
+    "nameEn": "Absinthe",
+    "kana": "あぶさん あぶさんと",
+    "group": "蒸留酒",
+    "order": 13.9,
+    "origins": [
+      "ch"
+    ],
+    "summary": "ニガヨモギ（Artemisia absinthium）とアニスやフェンネルなどの植物で香りをつけて蒸留する、スイスのヴァル・ド・トラヴェールを発祥とする蒸留酒。",
+    "definition": "スイスの飲料に関する省令（Verordnung des EDI über Getränke）第147条は、農産物由来のエチルアルコールまたは蒸留液を、ニガヨモギとアニス・フェンネルなどの植物だけで香りづけし、浸漬と蒸留で造ったもので、苦味がありアニスかフェンネルの香りがして、水で割ると濁るものをアブサンと定めている。",
+    "history": "スイス連邦外務省の広報サイトによると、アブサンはフランスと接するヌーシャテル州のヴァル・ド・トラヴェールで生まれ、最初のレシピは18世紀半ばにアンリオ母さん（Mère Henriod）が考えたとされる。スイスでは1910年に禁止され、合法化されたのは2005年だった。",
+    "production": "スイスの省令では浸漬と蒸留で造ることが条件で、色をつける方法は、伝統的に使われてきた香りの植物を蒸留液に浸すか、オーク樽で貯蔵することに限られる。スイス連邦外務省の広報サイトは、ニガヨモギ、アニスとフェンネルの種に、レシピごとに異なる香草が加わると紹介している。",
+    "abvNote": "スイスの飲料に関する省令（附属書15）は、アブサンの最低アルコール分を45%と定めている。",
+    "publicNote": "ここではスイスの法令に沿って説明しています。",
+    "image": {
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Absinthe-glass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Absinthe-glass.jpg",
+      "author": "Eric Litton",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "caption": "水を加える前の緑色のアブサンを注いだグラスとアブサンスプーン"
+    },
+    "sources": [
+      {
+        "title": "Verordnung des EDI über Getränke（SR 817.022.12、2026年8月1日時点）第147条・附属書15",
+        "publisher": "Fedlex（スイス連邦官報・法令集）",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2017-220-20260801-de-xml.xml",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "production",
+          "abvNote",
+          "publicNote"
+        ]
+      },
+      {
+        "title": "Absinthe: Swiss local product leaves behind its shady past",
+        "publisher": "About Switzerland（Presence Switzerland, Federal Department of Foreign Affairs）",
+        "url": "https://www.aboutswitzerland.eda.admin.ch/en/absinthe-swiss-local-product-leaves-behind-its-shady-past",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "history",
+          "production"
+        ]
+      }
+    ],
+    "note": "EU の蒸留酒規則 (EU) 2019/787 の本文を検索したが、アブサン（absinthe/absinth）という独立したカテゴリーは見当たらなかった（Artemisia は génépi のリキュールで出てくるのみ）。米国の eCFR 27 CFR part 5 にも absinthe の語は見つからなかった。group はスイス法の『Spirituose』で蒸留により造るとされることから『蒸留酒』とした（既存の gin・ouzo と同じ扱い）。外務省広報サイトの写真説明には『1792年にクヴェでピエール・オルディネール博士が初めて蒸留』とあるが、本文の説明とは別なので使っていない。ヴァル・ド・トラヴェールのアブサンのIGPについては、取消しの報道などがあるが公式文書を確認していないため書いていない。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "mirin",
+    "name": "みりん",
+    "nameEn": "Mirin",
+    "kana": "みりん ほんみりん",
+    "group": "混成酒",
+    "order": 4,
+    "origins": [
+      "jp"
+    ],
+    "summary": "米と米こうじに焼酎やアルコールを加えて糖化・熟成させ、こして造る日本の甘い酒で、飲み物としても調味料としても使われてきた。",
+    "definition": "日本の酒税法（第3条第11号）は、米と米こうじに焼酎またはアルコールを加えてこしたものなどで、アルコール分15度未満のもののうち、エキス分40度以上などの要件（酒税法施行令第5条）を満たすものをみりんと定め、混成酒類に分類している。",
+    "history": "メーカーの角谷文治郎商店は、戦国時代にはすでにみりんが造られていたと文献に見え、起源には日本で生まれたとする説と、中国から伝わった甘い酒『密淋』に由来する説があると紹介している。同社によると、明治・大正期には滋養飲料や割烹の調味料として重宝され、第二次世界大戦中の昭和18年から8年間は米不足のため製造が禁じられた。",
+    "production": "蒸したもち米に米こうじと焼酎を合わせて仕込み、こうじの酵素で糖化・熟成させてから搾る。白扇酒造は、みりんは清酒と違って発酵させるのではなく糖化させて造るものだと説明している。",
+    "abvNote": "酒税法ではアルコール分15度未満、施行令でエキス分40度以上とされる。角谷文治郎商店は、自社の三州三河みりんのアルコール分を約14%としている。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mirin_%28Japanese_sweet_rice_wine_for_cooking%29.jpg/960px-Mirin_%28Japanese_sweet_rice_wine_for_cooking%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mirin_(Japanese_sweet_rice_wine_for_cooking).jpg",
+      "author": "Susan Slater",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "調理用のみりん"
+    },
+    "sources": [
+      {
+        "title": "酒税法施行令（昭和三十七年政令第九十七号）第5条（みりんの原料等）",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/337CO0000000097",
+        "accessed": "2026-12-16",
+        "supports": [
+          "definition",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "みりんの歴史",
+        "publisher": "株式会社角谷文治郎商店",
+        "url": "https://mikawamirin.jp/about/history",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "history"
+        ]
+      },
+      {
+        "title": "伝統を守る思い",
+        "publisher": "株式会社角谷文治郎商店",
+        "url": "https://mikawamirin.jp/about/type",
+        "accessed": "2026-12-16",
+        "supports": [
+          "abvNote"
+        ]
+      },
+      {
+        "title": "魂を込めたみりん造り",
+        "publisher": "白扇酒造株式会社",
+        "url": "https://www.hakusenshuzou.jp/kodawari/mirin.html",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "production"
+        ]
+      },
+      {
+        "title": "酒税法（昭和二十八年法律第六号）第3条第6号・第3条第11号（e-Gov法令API v2 による現行法令本文）",
+        "publisher": "e-Gov法令検索（デジタル庁）",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "abvNote"
+        ]
+      }
+    ],
+    "note": "歴史はメーカー（角谷文治郎商店）のサイトの説明で、メーカーの紹介として書いている。行政機関や業界団体（全国味淋協会など）の歴史の出典は今回探していない。酒税法上のみりんには、法第3条第11号ロ〜ニ（みりんにみりんかすを加えたもの等）や、施行令で定めるぶどう糖・水あめ等を原料に使うものも含まれる。角谷文治郎商店は、アルコールを含まず糖類などで造るものが昭和50年以降『みりん風調味料』と呼ばれるようになったと説明している。",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "mead",
+    "name": "ミード",
+    "nameEn": "Mead / Honey wine",
+    "kana": "みーど はちみつしゅ はちみつわいん ぷぅとらく ぽうとらく",
+    "group": "醸造酒",
+    "order": 2.7,
+    "origins": [
+      "pl"
+    ],
+    "summary": "はちみつと水を混ぜたものを発酵させて造る醸造酒で、はちみつ酒とも呼ばれる。",
+    "definition": "スイスの飲料に関する省令（第106・107条）は、はちみつと水の混合液をアルコール発酵させた飲み物を『Honigwein（Met）』とし、アルコール分7%以上、発酵前に糖類を加えることは禁止、香辛料やハーブでの香りづけは認めると定めている。米国の連邦規則（27 CFR 4.21）では、ブドウや果実以外の農産物から造るワインのうち、はちみつだけを原料とするものを『honey wine』と表示する。",
+    "history": "ポーランドの伝統的なミード4種（プゥトラク、ドゥヴイニャク、トゥルイニャク、チュフルニャク）は2008年にEUの伝統的特産品保証（TSG）に登録され、2017年に『スタロポルスキ・トラディツィニ（古ポーランドの伝統的な）』を付けた名前で登録し直された。その仕様書は、ポーランドでは1000年以上前からミードが造られ、最初の文字記録は10世紀にさかのぼるとしている。",
+    "production": "ポーランドのTSG『プゥトラク』の仕様書では、はちみつ1に水2の割合で原液を作り、煮沸（95〜105℃）するか20〜30℃のぬるま湯ではちみつを溶かしてから酵母で発酵させる。名前のもとになった『1.5』のとおり、完成品ではちみつ1に対して水0.5の割合になるよう、工程の途中でもはちみつを加える。",
+    "abvNote": "スイスの省令では最低7%。ポーランドのTSG『ポウトラク』の仕様書では、典型的なアルコール分を15〜18%としている。",
+    "publicNote": "ミードの決まりは国によって異なります。ここではスイスの法令、米国の規則、ポーランドの伝統的なミードのEU登録をもとに説明しています。",
+    "image": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mi%C3%B3d_Kurpiowski_Dw%C3%B3jniak.jpg/960px-Mi%C3%B3d_Kurpiowski_Dw%C3%B3jniak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mi%C3%B3d_Kurpiowski_Dw%C3%B3jniak.jpg",
+      "author": "Skitof",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "caption": "ミード『ミュート・クルピョフスキ・ドヴイニャク』"
+    },
+    "sources": [
+      {
+        "title": "Verordnung des EDI über Getränke（SR 817.022.12、2026年8月1日時点）第106条・第107条",
+        "publisher": "Fedlex（スイス連邦官報・法令集）",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2017-220-20260801-de-xml.xml",
+        "accessed": "2026-12-16",
+        "supports": [
+          "summary",
+          "definition",
+          "abvNote",
+          "publicNote"
+        ]
+      },
+      {
+        "title": "27 CFR § 4.21 The standards of identity（eCFR API による条文、2026-12-11時点）",
+        "publisher": "eCFR（Office of the Federal Register, U.S. National Archives）",
+        "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-11/title-27.xml?part=4&section=4.21",
+        "accessed": "2026-12-16",
+        "supports": [
+          "definition",
+          "publicNote"
+        ]
+      },
+      {
+        "title": "Commission Implementing Regulation (EU) 2017/1898 entering certain names in the register of traditional specialities guaranteed (Półtorak staropolski tradycyjny (TSG), Dwójniak staropolski tradycyjny (TSG), Trójniak staropolski tradycyjny (TSG), Czwórniak staropolski tradycyjny (TSG) ...)",
+        "publisher": "EUR-Lex（Publications Office of the European Union）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R1898",
+        "accessed": "2026-12-16",
+        "supports": [
+          "history",
+          "publicNote"
+        ]
+      },
+      {
+        "title": "Publication of an application for approval of an amendment ... ‘PÓŁTORAK STAROPOLSKI TRADYCYJNY’ (2020/C 214/09)",
+        "publisher": "EUR-Lex（Official Journal of the European Union C 214, 29.6.2020）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52020XC0629(02)",
+        "accessed": "2026-12-16",
+        "supports": [
+          "history",
+          "production",
+          "abvNote"
+        ]
+      },
+      {
+        "title": "お土産にしたいポーランドの食べ物",
+        "publisher": "Culture.pl（アダム・ミツキェヴィチ・インスティテュート）",
+        "url": "https://culture.pl/jp/article/affordable-culinary-souvenirs-from-poland",
+        "accessed": "2026-12-16",
+        "supports": [
+          "history"
+        ]
+      }
+    ],
+    "note": "仕様書の度数・製法は4種のうち『ポウトラク（Półtorak）』のもののみ確認。ほかの3種（ドヴイニャク＝はちみつ1:水1、トルイニャク＝1:2、チュヴルニャク＝1:3 とされることが多い）の割合は今回公式文書で確認していないので書いていない。日本の酒税法上の扱い（その他の醸造酒か等）は、はちみつを名指しした条文や国税庁の説明を確認できなかったため書いていない。group は発酵による酒であることから『醸造酒』とした。カナ表記のポーランド語名（ポウトラク等）は編集側で確認してほしい。",
+    "updated": "2026-12-16"
+  }
+]

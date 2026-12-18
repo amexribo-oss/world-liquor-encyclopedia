@@ -1,0 +1,124 @@
+{
+  "id": "warres-port",
+  "name": "ワーレ（ワレ）",
+  "nameEn": "Warre's",
+  "kana": "わーれ われ うぉーれ",
+  "type": "fortified-wine",
+  "country": "pt",
+  "area": "ドウロ（公式サイトでは Upper Douro、Quinta da Cavadinha のワイナリーに言及）",
+  "maker": "Warre's",
+  "founded": {
+    "year": 1670,
+    "what": "公式の沿革ページに「のちに Warre's となる商会が1670年に設立された」とある"
+  },
+  "summary": "ポルトガルのドウロで造られるポートの銘柄。公式サイトは、のちに Warre's となる商会の設立を1670年としている。",
+  "history": "公式の沿革ページによると、のちに Warre's となる商会は1670年に設立された。イギリス人の William Burgoyne と John Jackson が北ポルトガルに Burgoyne & Jackson として事務所を開いたとも書かれている（年は出典に無い）。1729年に William Warre が加わり、商会は Clark, Thornton & Warre となった。",
+  "production": "公式サイトの醸造ページは、上流ドウロでは足踏みが維持されていると説明する。Warre's は機械のピストンで足踏みするステンレス製の「自動 lagar」を開発し、2003年の収穫までに Quinta da Cavadinha に6基を設置した。発酵は約2日で、ブドウ由来のスピリッツを加える酒精強化で止める。",
+  "taste": "公式サイトは 2020 Vinhas Velhas Vintage Port を、果実味が強く、凝縮感と優雅さがあるワインと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Vintage、Cavadinha Vintage、Bottled-matured LBV、Late Bottled Vintage、Colheitas、Otima、Warrior、White、Tawny、Ruby（公式サイトの商品ページに並ぶスタイル名）"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵は約2日。発酵中のジュースにブドウ由来のスピリッツを加えて止める（元の糖の約半分がアルコールになった時点）"
+    },
+    {
+      "key": "cask",
+      "value": "木のみで熟成し、収穫の4〜6年後に瓶詰め",
+      "product": "Late Bottled Vintage"
+    },
+    {
+      "key": "grapes",
+      "value": "80〜100年の古木の混植（field blend）。Quinta da Cavadinha 53%、Quinta do Retiro 47%",
+      "product": "2020 Vinhas Velhas Vintage Port"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vintage",
+      "note": "公式サイトの商品ページに並ぶスタイル"
+    },
+    {
+      "name": "Late Bottled Vintage",
+      "note": "公式サイトは、木のみで熟成し収穫の4〜6年後に瓶詰め、瓶詰め前にろ過すると説明"
+    },
+    {
+      "name": "Colheitas",
+      "note": "公式サイトの商品ページに並ぶスタイル"
+    },
+    {
+      "name": "Tawny",
+      "note": "公式サイトの商品ページに並ぶスタイル"
+    },
+    {
+      "name": "Ruby",
+      "note": "公式サイトの商品ページに並ぶスタイル"
+    },
+    {
+      "name": "2020 Vinhas Velhas Vintage Port",
+      "note": "2020年のヴィンテージ。80〜100年の古木の混植"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Warre's Port",
+      "publisher": "Warre's 公式サイト",
+      "url": "https://www.warre.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.style",
+        "products"
+      ]
+    },
+    {
+      "title": "Origins",
+      "publisher": "Warre's 公式サイト",
+      "url": "https://www.warre.com/origins",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Warre's 公式サイト",
+      "url": "https://www.warre.com/winemaking",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "production",
+        "spec.fermentation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Late Bottled Vintage",
+      "publisher": "Warre's 公式サイト",
+      "url": "https://www.warre.com/wine/late-bottled-vintage/22",
+      "accessed": "2026-12-18",
+      "supports": [
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Vintage",
+      "publisher": "Warre's 公式サイト",
+      "url": "https://www.warre.com/wine/vintage/12",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "spec.grapes",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトにはクリックで年齢確認する表示があるが生年月日入力は無く、本文は読めた。ABV はどのページにも記載なし。ポートの商品ページ（Vintage は2020年、LBV は2015年表示）は年ごとの商品。Symington との所有関係は出典に書かれていないため owners なし。公式の「oldest British port company」等の主張は載せていない。",
+  "updated": "2026-12-18"
+}

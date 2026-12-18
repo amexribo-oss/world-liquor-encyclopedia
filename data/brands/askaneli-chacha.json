@@ -1,0 +1,107 @@
+{
+  "id": "askaneli-chacha",
+  "name": "アスカネリ・チャチャ",
+  "nameEn": "Askaneli Chacha",
+  "kana": "あすかねり ちゃちゃ",
+  "type": "chacha",
+  "country": "ge",
+  "maker": "アスカネリ（Askaneli）",
+  "founded": {
+    "year": 1998,
+    "what": "アスカネリ社の設立"
+  },
+  "abv": {
+    "value": "45.0%",
+    "product": "Askaneli Chacha Premium"
+  },
+  "summary": "ジョージアのワイン会社アスカネリが造るチャチャで、ルカツィテリ主体のブドウからなる。",
+  "history": "アスカネリ社は1998年に創業者ゴチャ・チハイゼが設立した。社名はグリア地方のアスカナ村に由来し、村には祖先アンティモズ・チハイゼの古い酒蔵と1880年にさかのぼる甕が残っているという。",
+  "production": "「チャチャ・プレミアム」は、ルカツィテリ90%、カフリ・ムツヴァネ5%、ツォリカウリ5%のブドウから造り、オーク樽で熟成させる。会社はカヘティとトビリシにワイン醸造所を、グリアに果実の蒸留所を持ち、ワインのほか熟成ブランデーやチャチャを造っている。",
+  "taste": "メーカーは「チャチャ・プレミアム」について、無色透明で、白いスモモやブドウ、甘いスパイスの香りがはっきり感じられ、ミディアムボディでビロードのような余韻があると紹介している。",
+  "sources": [
+    {
+      "title": "Askaneli Chacha Premium",
+      "publisher": "Askaneli",
+      "url": "https://askaneli.ge/product/84",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "summary",
+        "spec.grapes",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Story",
+      "publisher": "Askaneli",
+      "url": "https://askaneli.ge/story",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Askaneli Chacha Gold",
+      "publisher": "Askaneli",
+      "url": "https://askaneli.ge/product/85",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.grapes",
+        "products"
+      ]
+    },
+    {
+      "title": "Askaneli Chacha Platinum",
+      "publisher": "Askaneli",
+      "url": "https://askaneli.ge/product/86",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.grapes",
+        "spec.still",
+        "products"
+      ]
+    }
+  ],
+  "note": "チャチャの蒸留場所（グリアの果実蒸留所かどうか）は公式サイトで特定できず area は null。会社の主なブドウ畑はカヘティ地方クヴァレリのキンズマラウリ特別区域にあると Story ページにある。容量は画像ファイル名に700mlとあるが本文で確認できなかった。ジョージア文字の正式表記は確認していない（nameLocal は null）。Facebookのアカウント名『Askaneli1880』は創業年ではないため採用していない。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ルカツィテリ90%、カフリ・ムツヴァネ5%、ツォリカウリ5%",
+      "product": "アスカネリ・チャチャ（プレミアム・ゴールド・プラチナ）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成",
+      "product": "Askaneli Chacha Premium"
+    },
+    {
+      "key": "still",
+      "value": "連続式蒸留器（コラムスチル）",
+      "product": "Askaneli Chacha Platinum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Askaneli Chacha Premium",
+      "abv": "45.0%",
+      "cask": "オーク樽"
+    },
+    {
+      "name": "Askaneli Chacha Gold",
+      "abv": "45.0%"
+    },
+    {
+      "name": "Askaneli Chacha Platinum",
+      "abv": "45.0%",
+      "note": "連続式蒸留器で蒸留"
+    }
+  ],
+  "updated": "2026-12-16"
+}

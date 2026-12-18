@@ -1,0 +1,123 @@
+{
+  "id": "smirnoff",
+  "name": "スミノフ",
+  "nameEn": "Smirnoff",
+  "kana": "すみのふ",
+  "type": "vodka",
+  "country": "gb",
+  "area": "イングランド（Vinmonopolet掲載のSmirnoff No. 21の産地表示）",
+  "maker": "ディアジオ（Diageo）",
+  "founded": {
+    "year": 1864,
+    "what": "P.A.スミルノフによるモスクワでの創業"
+  },
+  "abv": {
+    "value": "37.5%",
+    "product": "Smirnoff No. 21（ノルウェーの酒類専売Vinmonopolet掲載の100cl瓶）"
+  },
+  "summary": "1864年のモスクワにルーツをもつディアジオ所有のウオッカで、主力のNo.21は130か国以上で売られている。",
+  "history": "1864年にP.A.スミルノフ（ピョートル・スミルノフ）がモスクワで始めたウオッカがルーツ。ロシア革命後、息子のウラジーミルが一族の名を英語風にした「Smirnoff」の名でヨーロッパで再出発させた。現在はディアジオが所有している。",
+  "production": "公式サイトによれば、スミノフNo.21は3回蒸留し、10回ろ過して造られる。原料は販売地域によって異なり、米国のスミノフはトウモロコシ、スウェーデンで売られる製品は穀物を原料としている。",
+  "taste": "ディアジオはクリスプでクリーン、なめらかな味わいと紹介し、スウェーデンの酒類専売Systembolagetは軽いパンや草、柑橘の皮を感じるクリーンな味と説明している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Smirnoff_Red_Label_8213.jpg/960px-Smirnoff_Red_Label_8213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Smirnoff_Red_Label_8213.jpg",
+    "author": "Ashley Pomeroy",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "caption": "スミノフ レッドラベルの瓶"
+  },
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Smirnoff（米国公式サイト）",
+      "url": "https://www.smirnoff.com/en-us/about-us",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "maker",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Smirnoff (Brand Explorer)",
+      "publisher": "Diageo",
+      "url": "https://www.diageo.com/en/our-brands/brand-explorer/smirnoff",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "founded",
+        "production",
+        "taste",
+        "maker",
+        "spec.distillation",
+        "spec.filtration",
+        "products"
+      ]
+    },
+    {
+      "title": "Smirnoff No. 21",
+      "publisher": "Vinmonopolet（ノルウェーの酒類小売専売）",
+      "url": "https://www.vinmonopolet.no/p/1206801",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "area",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Smirnoff",
+      "publisher": "Systembolaget（スウェーデンの酒類小売専売）",
+      "url": "https://www.systembolaget.se/10801",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "production",
+        "taste",
+        "abv",
+        "spec.ingredients",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "発祥はロシア（モスクワ）。公式サイトに現在の製造国の記載はなく、country はノルウェーの酒類専売Vinmonopoletが Smirnoff No. 21 の産地を England と表示していることに基づき gb とした。米国向けについては公式サイトが原料をトウモロコシと説明しており、製造国は販売市場によって異なりうる。度数は公式ページに記載がなく、Vinmonopolet と Systembolaget（いずれも北欧向けで37.5%）の掲載値。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "米国のスミノフはトウモロコシ、スウェーデンで売られる製品は穀物"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸留",
+      "product": "スミノフ No. 21"
+    },
+    {
+      "key": "filtration",
+      "value": "10回ろ過",
+      "product": "スミノフ No. 21"
+    }
+  ],
+  "products": [
+    {
+      "name": "スミノフ No. 21（Smirnoff No. 21）",
+      "abv": "37.5%",
+      "note": "ノルウェーの販売表示"
+    },
+    {
+      "name": "スミノフ100（Smirnoff 100）"
+    },
+    {
+      "name": "スミノフ アイス（Smirnoff Ice）"
+    }
+  ],
+  "updated": "2026-12-16",
+  "publicNote": "国は英国としています。ノルウェーの酒類専売店 Vinmonopolet の商品情報で、主力品「No. 21」の産地がイングランドと表示されているためです。ブランドの発祥はロシアのモスクワです。"
+}

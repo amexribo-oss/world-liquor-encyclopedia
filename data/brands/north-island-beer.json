@@ -1,0 +1,97 @@
+{
+  "id": "north-island-beer",
+  "name": "ノースアイランドビール",
+  "nameEn": "North Island Beer",
+  "kana": "のーすあいらんどびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "北海道江別市",
+  "maker": "SOCブルーイング株式会社",
+  "founded": {
+    "year": 2003,
+    "what": "札幌でのビール醸造開始"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "CORIANDER BLACK（コリアンダーブラック）"
+  },
+  "summary": "SOCブルーイングが北海道江別市で醸造するクラフトビール。",
+  "history": "札幌市の観光サイトによると、カナダで修業した造り手が2003年に札幌でビール醸造を始め、2009年に醸造所を江別へ移した。",
+  "production": "ラガーのピルスナーのほか、ブラウンエール、ヴァイツェン、IPA、コリアンダーを使う黒ビール「コリアンダーブラック」などを造り分けている。",
+  "taste": "メーカーは「ブラウンエール」を麦芽のコクと香ばしさのあるビール、「ピルスナー」をホップの香りと程よい苦みのあるビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "PILSNER"
+    },
+    {
+      "key": "hops",
+      "value": "アメリカンホップ",
+      "product": "I.P.A."
+    },
+    {
+      "key": "yeast",
+      "value": "ヴァイツェン酵母",
+      "product": "WEIZEN"
+    }
+  ],
+  "products": [
+    {
+      "name": "PILSNER（ピルスナー）",
+      "abv": "5%"
+    },
+    {
+      "name": "BROWN ALE（ブラウンエール）",
+      "abv": "5%"
+    },
+    {
+      "name": "WEIZEN（ヴァイツェン）",
+      "abv": "5%"
+    },
+    {
+      "name": "I.P.A.",
+      "abv": "6.5%",
+      "note": "アメリカンホップを使用"
+    },
+    {
+      "name": "CORIANDER BLACK（コリアンダーブラック）",
+      "abv": "5.5%",
+      "note": "コリアンダーを使う黒ビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NORTH ISLAND BEER",
+      "publisher": "SOCブルーイング",
+      "url": "https://northislandbeer.jp/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "maker",
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "NORTH ISLAND BEER（ノースアイランドビール）",
+      "publisher": "札幌市公式観光サイト",
+      "url": "https://www.sapporo.travel/?p=18488",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイトに創業年と所在地の記載がなく、年と所在地は札幌の観光サイトによる。",
+  "updated": "2026-12-16"
+}

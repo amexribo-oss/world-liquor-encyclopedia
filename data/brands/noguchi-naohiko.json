@@ -1,0 +1,85 @@
+{
+  "id": "noguchi-naohiko",
+  "name": "農口尚彦研究所",
+  "nameEn": "Noguchi Naohiko Sake Institute",
+  "kana": "のぐちなおひこけんきゅうじょ",
+  "type": "sake",
+  "country": "jp",
+  "area": "石川県小松市観音下町",
+  "maker": "株式会社農口尚彦研究所",
+  "summary": "石川県小松市の農口尚彦研究所が造る日本酒で、霊峰白山の伏流水を仕込み水に使うと公式サイトは説明している。",
+  "history": "公式サイトによると、研究所は小松市観音下町にあり、農口尚彦氏の腕と酒造りへの姿勢に惚れ込んだ蔵元が、その生き様を未来に残したいという思いで設立した。農口氏は28歳で杜氏になり、70年以上酒造りを続けてきたと紹介されている。",
+  "production": "公式サイトによると、霊峰白山の伏流水を仕込み水に使う。農口氏が長年書き残したデータの上に、最新技術によるデータを積み重ねているという。",
+  "taste": "公式サイトは、搾りたての味わいも魅力だが、熟成させるほどに味わいが深まるとし、五感に響く味わいを伝えたいとしている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "霊峰白山の伏流水（仕込み水）"
+    }
+  ],
+  "products": [
+    {
+      "name": "山廃純米大吟醸 山田錦 無濾過原酒",
+      "note": "公式サイトは、白桃・カサブランカ・ハチミツの香りと、密度の高い旨味、山廃由来のエレガントな酸と紹介している"
+    },
+    {
+      "name": "山廃愛山 無濾過生原酒",
+      "note": "公式サイトは、綿菓子やナッツのような熟成香、クリーミーな甘みとミネラル感と紹介している"
+    },
+    {
+      "name": "純米大吟醸 山田錦 無濾過生原酒",
+      "note": "公式サイトは、白桃・パイナップル・ライチのようなフルーティな香りと、凝縮した旨味と紹介している"
+    },
+    {
+      "name": "観音下 無濾過原酒",
+      "note": "公式サイトは、バナナブレッドやドライいちじくのような穏やかな香りの辛口と紹介している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "農口尚彦研究所（トップページ）",
+      "publisher": "株式会社農口尚彦研究所",
+      "url": "https://noguchi-naohiko.co.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "ABOUT",
+      "publisher": "株式会社農口尚彦研究所",
+      "url": "https://noguchi-naohiko.co.jp/about",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "spec.water",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "COMPANY",
+      "publisher": "株式会社農口尚彦研究所",
+      "url": "https://noguchi-naohiko.co.jp/company",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "PRODUCT",
+      "publisher": "株式会社農口尚彦研究所",
+      "url": "https://noguchi-naohiko.co.jp/product",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.rice"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約結果に基づく。COMPANY ページに設立・創業の年の記載なし（founded は null）。商品ページに度数・精米歩合の記載なし。季節・限定品は products に入れていない。",
+  "updated": "2026-12-18"
+}

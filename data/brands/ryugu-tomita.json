@@ -1,0 +1,111 @@
+{
+  "id": "ryugu-tomita",
+  "name": "龍宮",
+  "nameEn": "Ryugu",
+  "kana": "りゅうぐう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県奄美市名瀬",
+  "maker": "有限会社富田酒造場",
+  "founded": {
+    "year": 1951,
+    "what": "富田酒造場の創業（1951年11月1日）"
+  },
+  "abv": {
+    "value": "30度",
+    "product": "龍宮30度"
+  },
+  "summary": "奄美市名瀬の富田酒造場が、黒麹と大甕で仕込む奄美黒糖焼酎。",
+  "history": "富田酒造場は、奄美がアメリカの占領下にあった1951年（昭和26年）11月1日に名瀬で創業した。蔵は蘭舘山の麓にある。",
+  "production": "国産米を黒麹で仕込み、蔵付き酵母を使って大甕で1週間酒母を造った後、溶かした黒糖を加えてさらに2週間仕込み、蒸留する。「龍宮」「かめ仕込」「らんかん」には波照間島や多良間島などの黒糖、「まーらん舟」には徳之島の黒糖を使うとメーカーは説明している。",
+  "taste": "メーカーは黒麹と甕仕込みによるキレと深みを特徴に挙げ、波照間島や多良間島などの黒糖で造る酒はキリッとした潮風の味わいになると紹介している。",
+  "specs": [
+    {
+      "key": "koji",
+      "value": "黒麹（国産米）"
+    },
+    {
+      "key": "fermentation",
+      "value": "全量大甕（540L）仕込み"
+    },
+    {
+      "key": "yeast",
+      "value": "蔵付き酵母"
+    },
+    {
+      "key": "ingredients",
+      "value": "黒糖（波照間島や多良間島など）、米麹（国産米）",
+      "product": "龍宮"
+    }
+  ],
+  "products": [
+    {
+      "name": "龍宮30度",
+      "abv": "30度"
+    },
+    {
+      "name": "龍宮25度",
+      "abv": "25度"
+    },
+    {
+      "name": "まーらん舟33度",
+      "abv": "33度",
+      "note": "徳之島の黒糖を使用"
+    },
+    {
+      "name": "まーらん舟25度",
+      "abv": "25度",
+      "note": "徳之島の黒糖を使用"
+    },
+    {
+      "name": "かめ仕込"
+    },
+    {
+      "name": "らんかん"
+    }
+  ],
+  "sources": [
+    {
+      "title": "富田酒造場",
+      "publisher": "有限会社富田酒造場",
+      "url": "https://www.kokuto-ryugu.co.jp/tomitashuzojo/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "area",
+        "maker",
+        "taste",
+        "production",
+        "spec.koji",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "黒糖焼酎の話",
+      "publisher": "有限会社富田酒造場",
+      "url": "https://www.kokuto-ryugu.co.jp/kokutoshochu/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.koji",
+        "spec.yeast",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "有限会社富田酒造場",
+      "url": "https://www.kokuto-ryugu.co.jp/products/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "updated": "2026-12-17"
+}

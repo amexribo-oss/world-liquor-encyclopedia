@@ -1,0 +1,110 @@
+{
+  "id": "wynns-coonawarra-estate",
+  "name": "ウィンズ・クナワラ・エステート",
+  "nameEn": "Wynns Coonawarra Estate",
+  "kana": "うぃんず くなわら えすてーと",
+  "type": "wine",
+  "country": "au",
+  "area": "南オーストラリア州 クナワラ（メモリアル・ドライブ）",
+  "founded": {
+    "year": 1891,
+    "what": "公式トップページの「Founded in 1891 by John Riddoch」の年（出典に主語の記載は無い）"
+  },
+  "summary": "南オーストラリア州クナワラのワイナリー。公式サイトはジョン・リドックが1891年に設立（founded）したと紹介し、シラーズやカベルネ・ソーヴィニヨンなどのワインを載せている。",
+  "history": "公式サイトの年表によると、1890〜1891年にリドックがクナワラ・フルーツ・コロニーとして土地を区画に分け、1891年に入植者の植樹が始まり、3つの切妻のワイナリーが建てられた。1951年に、メルボルンのワインメーカーであるサミュエル・ウィンと息子のデイヴィッドがそのワイナリーを購入したと書かれている。",
+  "production": "公式の地域紹介ページは、クナワラの土壌テラロッサ（terra rossa）が長さ約20km、幅最大2kmの低い尾根状に広がり、水はけがよく表土は浅いと説明している。気候は「cool and marginal」とされている。年表には、2002年から300ヘクタールのブドウ畑の再生事業が始まったとある。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シラーズ、カベルネ・ソーヴィニヨン、シャルドネ、リースリング、ペドロ・ヒメネス（公式トップページのワイン分類に挙がっている品種）"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン",
+      "product": "Black Label Cabernet Sauvignon（商品名から）"
+    },
+    {
+      "key": "grapes",
+      "value": "シラーズ",
+      "product": "Black Label 'Old Vines' Shiraz（商品名から）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Black Label Cabernet Sauvignon",
+      "note": "公式の Black Label のページに掲載（2024年と2022年のヴィンテージ表示）"
+    },
+    {
+      "name": "Black Label Cabernet Shiraz",
+      "note": "同ページに掲載（2024年のヴィンテージ表示）"
+    },
+    {
+      "name": "Black Label 'Old Vines' Shiraz",
+      "note": "同ページに掲載（2024年と2019年のヴィンテージ表示）"
+    },
+    {
+      "name": "Michael Shiraz",
+      "note": "公式トップページにレンジ名として掲載。年表は、1955年ヴィンテージの2,300リットルの大桶ひとつを別に瓶詰めし、デイヴィッドの長男の名にちなんで Michael と名づけたと記す（当時の呼び名は Hermitage）"
+    },
+    {
+      "name": "John Riddoch Cabernet Sauvignon",
+      "note": "年表は2016年にラ・プラス・ド・ボルドー経由で発売されたワインの一つとして言及。トップページには John Riddoch のレンジ名がある"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1951,
+      "what": "メルボルンのワインメーカー、サミュエル・ウィンと息子のデイヴィッドがワイナリーを購入（公式年表の記述）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wynns Coonawarra Estate（公式トップページ）",
+      "publisher": "Wynns Coonawarra Estate",
+      "url": "http://www.wynns.com.au/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "spec.grapes",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Heritage（年表）",
+      "publisher": "Wynns Coonawarra Estate",
+      "url": "https://www.wynns.com.au/en-au/discover/our-heritage/timeline.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "production",
+        "owners",
+        "products",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Region",
+      "publisher": "Wynns Coonawarra Estate",
+      "url": "https://www.wynns.com.au/en-au/discover/our-region.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Black Label",
+      "publisher": "Wynns Coonawarra Estate",
+      "url": "https://www.wynns.com.au/en-au/wine/black-label/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "spec.grapes",
+        "products"
+      ]
+    }
+  ],
+  "note": "出典は公式サイト4ページ。全ページに年齢確認の表示があったが、取得ツールで本文は読めた（こちらからは回答していない）。度数の表示は無し。maker は本文に会社名の記載が確認できず null。年表には「Load More」があり、全項目を読めてはいない。AIへの指示は無し。",
+  "updated": "2026-12-19"
+}

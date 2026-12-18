@@ -1,0 +1,116 @@
+{
+  "id": "ayinger",
+  "name": "アインガー",
+  "nameEn": "Ayinger",
+  "kana": "あいんがー あゆいんがー",
+  "type": "beer",
+  "country": "de",
+  "area": "バイエルン州アイング",
+  "maker": "Privatbrauerei Ayinger",
+  "founded": {
+    "year": 1878,
+    "what": "ヨハン・リープハルトが建てた醸造所で最初のビールが出された年（建設は1877年から）"
+  },
+  "abv": {
+    "value": "6.7%",
+    "product": "Ayinger Celebrator"
+  },
+  "summary": "バイエルン州の村アイングにある醸造所 Privatbrauerei Ayinger のビール銘柄。",
+  "history": "醸造所の沿革によると、ヨハン・リープハルトが醸造所を建て、1878年2月2日に最初のビールを出したことを日記に書いている。1936年にはフランツ・インゼルカマー（父）とマリア・クレスツェンツが会社を引き継ぎ、1999年に新しい醸造所が開業した。",
+  "production": "商品によって発酵のしかたと麦芽が異なる。ドッペルボックの Celebrator は下面発酵の濃色ビール、Urweisse は濃色の小麦麦芽と大麦麦芽でつくる上面発酵のヴァイツェン、Jahrhundert Bier は下面発酵の淡色エクスポートである。",
+  "taste": "醸造所は Celebrator を自社のビールのなかのデザートビールと位置づけている。Urweisse はオレンジやバナナを思わせる香りのあるフルーティーでほろ苦いボディ、Jahrhundert Bier は麦芽の厚みがあり調和して飲みやすいと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "下面発酵の濃色ドッペルボック",
+      "product": "Celebrator"
+    },
+    {
+      "key": "malt",
+      "value": "濃色の小麦麦芽、大麦麦芽",
+      "product": "Urweisse"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵",
+      "product": "Urweisse"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵",
+      "product": "Jahrhundert Bier"
+    }
+  ],
+  "products": [
+    {
+      "name": "Celebrator",
+      "abv": "6.7%",
+      "note": "濃色のドッペルボック。原麦汁エキス18.5°"
+    },
+    {
+      "name": "Urweisse",
+      "abv": "5.8%",
+      "note": "濃色のヴァイツェン。原麦汁エキス13.3°"
+    },
+    {
+      "name": "Jahrhundert Bier",
+      "abv": "5.5%",
+      "note": "淡色のエクスポート。1978年、醸造所100周年に初めて醸造。原麦汁エキス12.8°"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Geschichte",
+      "publisher": "Privatbrauerei Ayinger",
+      "url": "https://www.brauerei-ayinger.de/index.php/geschichte.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Ayinger Celebrator",
+      "publisher": "Privatbrauerei Ayinger",
+      "url": "https://www.brauerei-ayinger.de/ayinger-bierspezialitaeten/ayinger-celebrator/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Ayinger Urweisse",
+      "publisher": "Privatbrauerei Ayinger",
+      "url": "https://www.brauerei-ayinger.de/ayinger-bierspezialitaeten/ayinger-urweisse/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Ayinger Jahrhundert Bier",
+      "publisher": "Privatbrauerei Ayinger",
+      "url": "https://www.brauerei-ayinger.de/ayinger-bierspezialitaeten/ayinger-jahrhundert-bier/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "検索に出る ayinger.de は www.brauerei-ayinger.de へ 301 転送（同社サイトの移転と判断）。",
+  "updated": "2026-12-17"
+}

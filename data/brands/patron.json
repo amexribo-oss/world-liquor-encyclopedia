@@ -1,0 +1,151 @@
+{
+  "id": "patron",
+  "name": "パトロン",
+  "nameEn": "Patrón",
+  "kana": "ぱとろん",
+  "type": "tequila",
+  "country": "mx",
+  "area": "メキシコ・ハリスコ州高地のアトトニルコ・エル・アルト（アシエンダ・パトロン）",
+  "maker": "バカルディ社（Bacardi Limited）",
+  "founded": {
+    "year": 1989,
+    "what": "パトロンの始まり（公式サイトの表現）"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "PATRÓN Silver"
+  },
+  "summary": "ハリスコ州高地のアシエンダ・パトロンで、ブルー・ウェバー・アガベ100%から少量ずつ造られるテキーラ。",
+  "history": "公式サイトは1989年をブランドの始まりとしている。成長した今も、故郷アトトニルコ・エル・アルトにあるアシエンダ・パトロンでパトロンだけを造り、生産はハリスコ州高地に限られている。現在はバカルディ社のブランドの一つ。",
+  "production": "熟すまで通常5年以上かかるアガベを収穫し、小さなれんが窯で焼いたあと、重さ2トンの火山石の石臼「タオナ」とローラーミルで砕く。3日間発酵させてから蒸留し、一部は熟成させる。甘味料やエキスは加えないとしている。",
+  "taste": "メーカーはパトロン シルバーについて、柑橘を感じさせるアガベと果実のフレッシュな香りと、クリーンでクリスプ、軽くペッパーを感じる余韻を紹介している。",
+  "image": {
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b3/PatronGoldBottle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:PatronGoldBottle.jpg",
+    "author": "Broncinbuck at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "caption": "パトロン ゴールドの瓶"
+  },
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "PATRÓN Tequila",
+      "url": "https://www.patrontequila.com/our-story.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.agave",
+        "spec.cooking",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "PATRÓN Silver",
+      "publisher": "PATRÓN Tequila",
+      "url": "https://www.patrontequila.com/products/patron-silver.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "PATRÓN (Our Brands)",
+      "publisher": "Bacardi Limited",
+      "url": "https://www.bacardilimited.com/our-brands/patron",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.agave",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Bacardi Completes Acquisition of Patrón",
+      "publisher": "Bacardi Limited",
+      "url": "https://www.bacardilimited.com/media/news-archive/bacardi-completes-acquisition-patron/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "owners",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "創業者名とバカルディ社による買収の年は公式ページで確認できなかった。画像は旧製品「パトロン ゴールド」のボトル（Commons上で原寸800×539px、サムネイルは原寸URL）。",
+  "specs": [
+    {
+      "key": "agave",
+      "value": "ブルーウェーバー・アガベ"
+    },
+    {
+      "key": "cooking",
+      "value": "小型のれんがのオーブンで焼く"
+    },
+    {
+      "key": "fermentation",
+      "value": "3日間"
+    },
+    {
+      "key": "owner",
+      "value": "バカルディ社（Bacardi Limited）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Patrón Silver",
+      "abv": "40%",
+      "note": "熟成させないシルバー"
+    },
+    {
+      "name": "Patrón Reposado",
+      "abv": "40%"
+    },
+    {
+      "name": "Patrón Añejo",
+      "abv": "40%",
+      "note": "樽熟成"
+    },
+    {
+      "name": "Patrón Extra Añejo",
+      "abv": "40%",
+      "age": "3年以上"
+    },
+    {
+      "name": "Patrón El Alto",
+      "abv": "40%",
+      "note": "熟成テキーラのブレンド"
+    },
+    {
+      "name": "Patrón El Cielo",
+      "abv": "40%",
+      "note": "4回蒸留"
+    },
+    {
+      "name": "Gran Patrón Platinum",
+      "abv": "40%"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2008,
+      "what": "バカルディ社がパトロン・スピリッツの株式30%（少数持分）を取得した"
+    },
+    {
+      "year": 2018,
+      "what": "バカルディ社がパトロン・スピリッツ・インターナショナルAGとPATRÓNブランドの単独所有者となった"
+    }
+  ],
+  "updated": "2026-12-16"
+}

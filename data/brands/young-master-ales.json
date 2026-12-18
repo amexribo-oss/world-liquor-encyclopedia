@@ -1,0 +1,125 @@
+{
+  "id": "young-master-ales",
+  "name": "ヤング・マスター・エールズ（少爺啤）",
+  "nameEn": "Young Master Ales",
+  "nameLocal": "少爺啤",
+  "kana": "やんぐますたーえーるず しょうやびー",
+  "type": "beer",
+  "country": "cn",
+  "area": "香港（Wong Chuk Hang）",
+  "founded": {
+    "year": 2013,
+    "what": "Young Master Brewery の創業（公式ページの「founded in 2013 in Hong Kong」の記載）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Classic Pale Ale"
+  },
+  "summary": "香港のブルワリー、Young Master Brewery（少爺啤）が造るビールの銘柄で、ペールエール、ラガー、インペリアルIPA、ゴーゼといったスタイルのビールを公式サイトに載せている。",
+  "history": "公式サイトによると、最初の醸造所は2013年11月に Ap Lei Chau で開き（同ページには2023年12月に稼働を終えたとある）、2016年8月に Wong Chuk Hang で2つめの醸造所が開いた。名前は、工場の若旦那を描いた映画『Young Master（工廠少爺）』に由来するとしている。",
+  "production": "Wong Chuk Hang の醸造所は40HL規模で、ドイツ GEA 社の全自動醸造設備（CraftStar）を備え、樽熟成のエリアと瓶詰め・缶詰めのラインもあると、公式サイトは説明している。",
+  "taste": "メーカーは、クラシック・ペールエールを「柑橘と花の香りが立つ」ビールとして紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Classic Pale Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "35",
+      "product": "Classic Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "アンフィルタード・ラガー",
+      "product": "Pilsner"
+    },
+    {
+      "key": "style",
+      "value": "インペリアルIPA",
+      "product": "1842"
+    },
+    {
+      "key": "style",
+      "value": "ソルテッド・ライム・ゴーゼ",
+      "product": "Cha Chaan Teng Sour"
+    }
+  ],
+  "products": [
+    {
+      "name": "Classic Pale Ale",
+      "abv": "5.0%",
+      "note": "ペールエール。公式ページの年間コレクション（Year Round Collection）に掲載"
+    },
+    {
+      "name": "Pilsner",
+      "abv": "4.5%",
+      "note": "アンフィルタード・ラガー"
+    },
+    {
+      "name": "1842",
+      "abv": "8.0%",
+      "note": "インペリアルIPA"
+    },
+    {
+      "name": "Zero",
+      "abv": "<0.5%",
+      "note": "ノンアルコールのペールエール（公式表記は Alcohol-Free Pale Ale）"
+    },
+    {
+      "name": "Cha Chaan Teng Sour",
+      "abv": "4.0%",
+      "note": "ソルテッド・ライム・ゴーゼ"
+    },
+    {
+      "name": "Another One",
+      "abv": "3.3%",
+      "note": "セッションエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "about us",
+      "publisher": "Young Master Ales",
+      "url": "https://www.youngmasterales.com/pages/about-us",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "who is young master",
+      "publisher": "Young Master Ales",
+      "url": "https://youngmasterales.com/pages/who-is-young-master",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Young Master Year Round Collection (Classic Pale Ale)",
+      "publisher": "Young Master Ales",
+      "url": "https://youngmasterales.com/pages/classic-pale-ale",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "data/countries.json に hk が無いため country は cn、area に香港と記載。取得は about-us、who-is-young-master、classic-pale-ale の3ページ。",
+  "updated": "2026-12-19"
+}

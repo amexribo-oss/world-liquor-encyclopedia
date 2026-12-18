@@ -1,0 +1,84 @@
+{
+  "id": "schloss-vollrads",
+  "name": "シュロス・フォルラーツ",
+  "nameEn": "Schloss Vollrads",
+  "kana": "しゅろす ふぉるらーつ",
+  "type": "wine",
+  "country": "de",
+  "area": "ラインガウ（エストリッヒ＝ヴィンケル）",
+  "maker": "Schloss Vollrads GmbH & Co. Besitz KG",
+  "summary": "ドイツ・ラインガウにあるリースリング専門のワイナリーで、約70ヘクタールのブドウ畑を持つ。",
+  "history": "公式サイトによると、フォン・グライフェンクラウ家の系譜は1097年にさかのぼり、1211年にはマインツの聖ヴィクトルシュティフトへの最初のワイン販売が文書に記録されている。1997年にエルヴァイン・マトゥシュカ＝グライフェンクラウ伯が亡くなって一族とワイナリーの関わりが終わり、1999年にNassauische Sparkasseが城とワイナリーの所有を引き継いだ。",
+  "production": "公式サイトによると、畑は約70ヘクタールで、リースリングだけを扱う。有機栽培への転換は2019年からで、2022年ヴィンテージで認証を受けた。ブドウの大半は手摘みで、数回に分けて選びながら収穫し、2024年の収穫に向けて新しい醸造所が使われ始めた。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "リースリングのみ"
+    },
+    {
+      "key": "cask",
+      "value": "ラインガウ産オークの1,200リットル樽で熟成",
+      "product": "Schlossberg GG 2024"
+    }
+  ],
+  "products": [
+    {
+      "name": "Schlossberg GG",
+      "note": "2024年。単一畑のリースリング"
+    },
+    {
+      "name": "Greiffenberg GG",
+      "note": "2024年。単一畑のリースリング"
+    },
+    {
+      "name": "Winkel Rheingau Riesling Kabinett",
+      "note": "2023年。フルーティー・スイート"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1999,
+      "what": "Nassauische Sparkasse が城とワイナリーの所有を引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Schloss Vollrads（トップページ）",
+      "publisher": "Schloss Vollrads",
+      "url": "http://www.schlossvollrads.com/en",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.grapes",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Schloss Vollrads（歴史・城）",
+      "publisher": "Schloss Vollrads",
+      "url": "http://www.schlossvollrads.com/en/schloss-en",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "owners",
+        "summary"
+      ]
+    },
+    {
+      "title": "Schloss Vollrads（ワイナリー）",
+      "publisher": "Schloss Vollrads",
+      "url": "http://www.schlossvollrads.com/en/weingut-en",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "summary",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "founded は出典に創業年の記載が無く null（1211年は最初のワイン販売の記録）。VDP の設立年が1897/1910で本文間に食い違いがあり不採用。受賞の記載は不採用。abv の記載なし。",
+  "updated": "2026-12-19"
+}

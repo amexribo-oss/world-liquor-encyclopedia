@@ -1,0 +1,129 @@
+{
+  "id": "garage-project",
+  "name": "ガレージ・プロジェクト",
+  "nameEn": "Garage Project",
+  "kana": "がれーじ ぷろじぇくと",
+  "type": "beer",
+  "country": "nz",
+  "area": "ウェリントン",
+  "maker": "Garage Project",
+  "abv": {
+    "value": "8%",
+    "product": "Pernicious Weed"
+  },
+  "summary": "公式サイトによると、ニュージーランドのウェリントンで始まった Garage Project のビール。",
+  "history": "公式サイトのAboutによると、Garage Project は Pete Gillespie と Jos Ruffell が、Pete の兄弟 Ian の協力を得て始めた。始めた当初は micro brewing ですらない nano brewing の規模で、小さい分だけ実験や冒険がしやすかったと説明している。",
+  "production": "公式サイトは、小さな規模で醸造するからこそ冒険ができ、何か新しいことを試したかったと説明している。商品ページでは、Pernicious Weed に Nelson Sauvin と Rakau のホップ、Hāpi Daze に Nelson Sauvin・Wai-iti・Motueka のホップを挙げている。",
+  "taste": "公式の商品ページは Pernicious Weed を「グレープフルーツの風味が大きい、飲みやすい強めのIPA」と紹介している。Hāpi Daze については、ホップがしっかり効きながら飲みやすく、色は明るい金色で、ニュージーランド産ホップを豊富に使うと説明している。",
+  "publicNote": "商品の内容と度数は、2026年12月19日に確認した公式ショップの表示にもとづく。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Monster Hop IIPA",
+      "product": "Pernicious Weed"
+    },
+    {
+      "key": "hops",
+      "value": "Nelson Sauvin、Rakau",
+      "product": "Pernicious Weed"
+    },
+    {
+      "key": "style",
+      "value": "Pacific Pale Ale",
+      "product": "Hāpi Daze"
+    },
+    {
+      "key": "hops",
+      "value": "Nelson Sauvin、Wai-iti、Motueka（説明文にはRiwakaの名も出る）",
+      "product": "Hāpi Daze"
+    },
+    {
+      "key": "ingredients",
+      "value": "ニュージーランド産の大麦（Brewed with New Zealand barley）",
+      "product": "Hāpi Daze"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pernicious Weed",
+      "abv": "8%",
+      "note": "Monster Hop IIPA。330ml缶（公式ショップの表示）"
+    },
+    {
+      "name": "Hāpi Daze",
+      "abv": "4.6%",
+      "note": "Pacific Pale Ale。330ml缶（公式ショップの表示）"
+    },
+    {
+      "name": "Aro Valley ESB",
+      "abv": "5.5%",
+      "note": "Traditional English Bitter。440ml缶（公式ショップの表示）"
+    },
+    {
+      "name": "Black Milk",
+      "abv": "8%",
+      "note": "Imperial Milk Stout。440ml缶（公式ショップの表示）"
+    },
+    {
+      "name": "Bliss",
+      "abv": "4.5%",
+      "note": "Kiwi Backyard Lager。330ml缶（公式ショップの表示）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About",
+      "publisher": "Garage Project",
+      "url": "https://garageproject.co.nz/pages/about",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Beer（コレクション）",
+      "publisher": "Garage Project",
+      "url": "https://garageproject.co.nz/collections/beer",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products",
+        "publicNote",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Pernicious Weed",
+      "publisher": "Garage Project",
+      "url": "https://garageproject.co.nz/products/pernicious-weed",
+      "accessed": "2026-12-19",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.style",
+        "spec.hops",
+        "products"
+      ]
+    },
+    {
+      "title": "Hāpi Daze",
+      "publisher": "Garage Project",
+      "url": "https://garageproject.co.nz/products/hapi-daze-1",
+      "accessed": "2026-12-19",
+      "supports": [
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "Wikipedia の外部リンクで公式URLを知り、公式ページを直接取得して確認。創業年は出典に無いため founded は null。products は公式ショップの一覧に出ていた通常品から選択（2026-12-19時点、季節品・限定品は除外）。年齢確認ゲートは表示されず。",
+  "updated": "2026-12-19"
+}

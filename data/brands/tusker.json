@@ -1,0 +1,123 @@
+{
+  "id": "tusker",
+  "name": "タスカー",
+  "nameEn": "Tusker",
+  "kana": "たすかー",
+  "type": "beer",
+  "country": "ke",
+  "maker": "ケニア・ブルワリーズ（Kenya Breweries Limited、East African Breweries グループ）",
+  "founded": {
+    "year": 1922,
+    "what": "ケニア・ブルワリーズ（KBL）でのタスカー・ラガーの最初の醸造"
+  },
+  "summary": "1922年にケニア・ブルワリーズで最初に醸造された、ケニアで世代を超えて親しまれているラガービール。",
+  "history": "公式サイトの年表によると、1922年にKBLで最初に醸造され、最初の注文はスタンリー・ホテルのバーからだった。1929年には輸入した麦芽エキスに代えて大麦麦芽を使い始め、その後タスカー・モルト（1987年）やタスカー・ライト（2011年）などが加わった。",
+  "production": "公式サイトによると、大麦はすべてマサイ・マラ地域のサバンナで育ったもので、水はアバーデア山地の湧き水を使う。製麦・焙燥・粉砕、仕込み、ホップを加えての煮沸、発酵、熟成を経て瓶詰めされる。",
+  "taste": "ブランドの公式サイトは、ひと口ごとに爽やかで、味わいのバランスがよいと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Tusker_Lager.jpg/960px-Tusker_Lager.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Tusker_Lager.jpg",
+    "author": "Floydcommatyke",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "caption": "グラスに注いだタスカーと瓶"
+  },
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Tusker（公式サイト）",
+      "url": "https://www.tusker.beer/history",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "Brewing",
+      "publisher": "Tusker（公式サイト）",
+      "url": "https://www.tusker.beer/brewing",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Lager",
+      "publisher": "Tusker（公式サイト）",
+      "url": "https://www.tusker.beer/lager",
+      "accessed": "2026-12-16",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Tusker（トップページ）",
+      "publisher": "Tusker（公式サイト）",
+      "url": "https://www.tusker.beer/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Business",
+      "publisher": "East African Breweries PLC",
+      "url": "https://www.eabl.com/our-business/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Tusker Malt",
+      "publisher": "Kenya Breweries Limited",
+      "url": "https://www.tusker.beer/malt",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Tusker Lite",
+      "publisher": "Kenya Breweries Limited",
+      "url": "https://www.tusker.beer/lite",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "度数はLagerの商品ページ内で食い違い（栄養表示は4.2%、パッケージ表示は4.5%）のため null。名前の由来（ゾウ）や創業者（ハード兄弟）は公式サイトで確認できず載せていない。公式サイトのフッターは「© Diageo 2026」。maker の「EABLグループ」は eabl.com の Our Business ページで KBL が EABL の事業として紹介されていることによる。area は KBL の醸造所の所在地で、タスカーがそこで造られているとは明記されていない。旧ドメイン tuskerlager.com と tusker.co.ke は接続できず。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "マサイマラのサバンナで育った大麦、アバーデア山地の湧き水、ホップ",
+      "product": "Tusker Lager"
+    },
+    {
+      "key": "yeast",
+      "value": "ケニアで開発された酵母（100%）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tusker Lager",
+      "note": "ラガー"
+    },
+    {
+      "name": "Tusker Malt",
+      "note": "麦芽・ホップ・水でつくるプレミアム・ラガー"
+    },
+    {
+      "name": "Tusker Lite",
+      "note": "大麦・コーンスターチ・ホップでつくるラガー"
+    }
+  ],
+  "updated": "2026-12-16"
+}

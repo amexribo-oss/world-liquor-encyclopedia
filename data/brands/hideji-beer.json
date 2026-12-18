@@ -1,0 +1,125 @@
+{
+  "id": "hideji-beer",
+  "name": "宮崎ひでじビール",
+  "nameEn": "Miyazaki Hideji Beer",
+  "kana": "みやざきひでじびーる ひでじびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "宮崎県延岡市",
+  "maker": "宮崎ひでじビール株式会社",
+  "founded": {
+    "year": 1996,
+    "what": "ひでじビール醸造所の設立"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "太陽のラガー"
+  },
+  "summary": "宮崎県延岡市、行縢山（むかばきやま）の麓の醸造所で造られるクラフトビール。",
+  "history": "1996年6月、延岡市行縢町にひでじビール醸造所が設立された。2010年7月に宮崎ひでじビール株式会社ができ、同年11月、株式会社ニシダからビールの製造・販売部門を従業員による買収（EBO）で取得した。",
+  "production": "2006年にビール酵母の純粋自家培養の技術を導入している。「YAHAZU」は宮崎県産大麦100%を自家製麦した麦芽で造られる。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "純粋自家培養したビール酵母"
+    },
+    {
+      "key": "malt",
+      "value": "宮崎県産大麦100%の自家製麦芽",
+      "product": "YAHAZU"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽・ホップ",
+      "product": "太陽のラガー"
+    }
+  ],
+  "products": [
+    {
+      "name": "太陽のラガー",
+      "abv": "5%",
+      "note": "ピルスナータイプのラガー"
+    },
+    {
+      "name": "森閑のペールエール",
+      "note": "ペールエール"
+    },
+    {
+      "name": "栗黒",
+      "note": "ダークチェスナットエール"
+    },
+    {
+      "name": "YAHAZU",
+      "note": "宮崎県産大麦100%の自家製麦芽を使用。宮崎県内の飲食店限定"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2010,
+      "what": "宮崎ひでじビール株式会社が、株式会社ニシダからビール製造・販売部門を従業員による買収（EBO）で取得"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社案内",
+      "publisher": "宮崎ひでじビール",
+      "url": "https://hideji-beer.jp/aboutus/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "ストーリー",
+      "publisher": "宮崎ひでじビール",
+      "url": "https://hideji-beer.jp/story/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "owners",
+        "spec.yeast",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "宮崎ひでじビール 公式サイト",
+      "publisher": "宮崎ひでじビール",
+      "url": "https://hideji-beer.jp/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "太陽のラガー 330ml 瓶",
+      "publisher": "宮崎ひでじビール（楽天市場の店舗）",
+      "url": "https://item.rakuten.co.jp/hidejibeer/2007280001/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "ラインナップ",
+      "publisher": "宮崎ひでじビール株式会社",
+      "url": "https://hideji-beer.jp/lineup/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "味わいのメーカー説明は、受賞の話を除くと十分に読めなかったため taste は null。",
+  "updated": "2026-12-16"
+}

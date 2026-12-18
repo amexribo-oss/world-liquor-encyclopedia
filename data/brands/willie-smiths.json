@@ -1,0 +1,88 @@
+{
+  "id": "willie-smiths",
+  "name": "ウィリー・スミス",
+  "nameEn": "Willie Smith's",
+  "kana": "うぃりーすみす",
+  "type": "cider",
+  "country": "au",
+  "area": "タスマニア州フォン・バレー",
+  "founded": {
+    "year": 1888,
+    "what": "ウィリー・スミスがフォン・バレーの果樹園で最初のリンゴの木を植える"
+  },
+  "abv": {
+    "value": "5.4%",
+    "product": "Willie Smith's Traditional Apple Cider"
+  },
+  "summary": "タスマニアのフォン・バレーの農場で、リンゴを育て、搾り、サイダーに仕上げているブランド。",
+  "history": "公式サイトによると、1888年にウィリー・スミスがフォン・バレーの果樹園で最初のリンゴの木を植えた。4世代を経た今も、同じ果樹園から収穫しているとしている。農場のアップルシェッドには、レストラン、蒸溜所、セラードア、リンゴ博物館がある。",
+  "production": "公式サイトは、サイダーは農場で育て、搾り、仕上げたものだと説明している。農場で収穫したリンゴを搾って果汁にし、その果汁を発酵させる工程を紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "リンゴ（搾った果汁が原料）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Willie Smith's Non Alc Apple Cider",
+      "abv": "0.5%未満"
+    },
+    {
+      "name": "Willie Smith's Gold Apple Cider",
+      "abv": "3.5%"
+    },
+    {
+      "name": "Willie Smith's Organic Apple Cider",
+      "abv": "5.0%"
+    },
+    {
+      "name": "Willie Smith's Traditional Apple Cider",
+      "abv": "5.4%"
+    },
+    {
+      "name": "Willie Smith's Bone Dry Apple Cider",
+      "abv": "6.5%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "A history of Willie Smith's",
+      "publisher": "Willie Smith's",
+      "url": "https://www.williesmiths.com.au/?p=1164",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "area",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "Willie Smith's（Four generations ... Our cider has been a long time in the making）",
+      "publisher": "Willie Smith's",
+      "url": "https://www.williesmiths.com.au/?p=120",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "production",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Cider Making",
+      "publisher": "Willie Smith's",
+      "url": "https://williesmiths.com.au/pages/cider-making",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "maker は出典に会社名の記載なしで null。商品ページ（core-range）は 429 で読めず、ABV は p=120 の商品一覧の値（16x355ml ケース表記）。リンゴ品種・発酵の詳細は出典になし。限定のヘリテージ・シリーズ、ジンジャービア、蒸溜酒類は載せていない。『初のオーガニック認証』等の主張は不採用。",
+  "updated": "2026-12-18"
+}

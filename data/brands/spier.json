@@ -1,0 +1,118 @@
+{
+  "id": "spier",
+  "name": "スピア",
+  "nameEn": "Spier",
+  "kana": "すぴあ",
+  "type": "wine",
+  "country": "za",
+  "area": "ステレンボッシュ",
+  "founded": {
+    "year": 1692,
+    "what": "スピアの設立（公式サイトの表記による）"
+  },
+  "summary": "南アフリカのステレンボッシュにあるスピア・ワイン・ファームのワイン。21 Gables、Creative Block、Seaward など複数のレンジを公式サイトで紹介している。",
+  "history": "公式サイトによると、スピアは1692年に設立され、現在も稼働するワイン農場として紹介されている。エントホーフェン家（Enthoven）が1993年にスピアを購入し、現在も所有している。",
+  "production": "公式サイトでは、Farmer Angus、Good Natured、Veld の3レンジを有機のワインとして挙げている。Farmer Angus のシュナン・ブランは自然発酵で、フレンチオークとセラミックエッグで熟成させると説明されている。Cap Classique はフランス式で造り、瓶内で発酵させたワインとして載っている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨンにメルロー、カベルネ・フラン、プティ・ヴェルド",
+      "product": "Frans K. Smit（赤）"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン／セミヨン",
+      "product": "Creative Block 2"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ／ピノ・ノワール",
+      "product": "Cap Classique Prestige Cuvée"
+    },
+    {
+      "key": "age",
+      "value": "26カ月",
+      "product": "21 Gables Cabernet Sauvignon"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵",
+      "product": "Farmer Angus Organic Chenin Blanc"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオークとセラミックエッグ",
+      "product": "Farmer Angus Organic Chenin Blanc"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶内発酵",
+      "product": "Cap Classique"
+    }
+  ],
+  "products": [
+    {
+      "name": "Frans K. Smit",
+      "note": "白と赤のブレンドの2本。赤はカベルネ・ソーヴィニヨンが主体（公式サイトの表記）"
+    },
+    {
+      "name": "21 Gables",
+      "note": "シュナン・ブラン、ソーヴィニヨン・ブラン、カベルネ・ソーヴィニヨン、ピノタージュ"
+    },
+    {
+      "name": "Creative Block",
+      "note": "Creative Block 2、3、5、8 のブレンド"
+    },
+    {
+      "name": "Seaward",
+      "note": "ソーヴィニヨン・ブラン、シュナン・ブラン、シャルドネ、ピノ・ノワール、シラーズ、カベルネ・ソーヴィニヨン、ピノタージュ"
+    },
+    {
+      "name": "Cap Classique",
+      "note": "ブリュット、ブリュット・ロゼ、プレステージ・キュヴェ"
+    },
+    {
+      "name": "Farmer Angus Organic",
+      "note": "シュナン・ブラン、シラーズのブラン・ド・ノワール（ロゼ）、メルロー／カベルネ・ソーヴィニヨン"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1993,
+      "what": "エントホーフェン家がスピアを購入"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Spier Wine Farm",
+      "url": "https://www.spier.co.za/our-story/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "owners"
+      ]
+    },
+    {
+      "title": "Wine",
+      "publisher": "Spier Wine Farm",
+      "url": "https://www.spier.co.za/wine/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.age",
+        "spec.fermentation",
+        "spec.cask",
+        "area"
+      ]
+    }
+  ],
+  "note": "ABVはページに無い。maker は会社名の記載が本文に無いため null。",
+  "updated": "2026-12-19"
+}

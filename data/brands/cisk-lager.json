@@ -1,0 +1,73 @@
+{
+  "id": "cisk-lager",
+  "name": "チスク",
+  "nameEn": "Cisk Lager",
+  "kana": "ちすく",
+  "type": "beer",
+  "country": "mt",
+  "area": "マルタ",
+  "maker": "Simonds Farsons Cisk plc",
+  "founded": {
+    "year": 1929,
+    "what": "Cisk Lager が発売されたとされる年（同社の沿革ページ）"
+  },
+  "summary": "マルタの Simonds Farsons Cisk plc が自社ブランドの一つに挙げるラガービール。",
+  "history": "同社の沿革ページによると、1928年に Malta Export Brewery が Scicluna's Bank に引き継がれ、その後まもなく Cisk Munchener が発売された。Cisk Lager は1929年に発売されたと書かれている。1948年には Simonds Farsons と Malta Export Brewery が合併し、Simonds Farsons Cisk Ltd となった。",
+  "products": [
+    {
+      "name": "Cisk Lager"
+    },
+    {
+      "name": "Cisk Excel"
+    },
+    {
+      "name": "Cisk 0.0"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1928,
+      "what": "Malta Export Brewery が Scicluna's Bank に引き継がれる（同社の沿革ページの表記）"
+    },
+    {
+      "year": 1948,
+      "what": "Simonds Farsons が Malta Export Brewery と合併し、Simonds Farsons Cisk Ltd となる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Timeline",
+      "publisher": "Simonds Farsons Cisk plc (farsons.com)",
+      "url": "https://www.farsons.com/en/timeline",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "founded",
+        "owners"
+      ]
+    },
+    {
+      "title": "Simonds Farsons Cisk",
+      "publisher": "Simonds Farsons Cisk plc (farsons.com)",
+      "url": "https://www.farsons.com/en/simonds-farsons-cisk",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Group heritage",
+      "publisher": "Simonds Farsons Cisk plc (farsons.com)",
+      "url": "https://farsons.com/en/group-heritage",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式ページにはABV・原料・製法・味わいの記載が無く、null にした。farsons.com は18歳以上かの確認ボタンのみ（生年月日フォームなし）で、本文は読めた。Cisk Excel と Cisk 0.0 は heritage ページで名前が出るだけ（受賞の話は載せていない）。Konyagi（出典の公式ページ2件あるが種類が分類できず）、Windhoek（nambrew.com が HTTP 500）、Brugal・Ararat（403）、Lion・Kamenitza（生年月日フォーム）などは外した。",
+  "updated": "2026-12-18"
+}

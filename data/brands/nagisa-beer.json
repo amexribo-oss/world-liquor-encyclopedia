@@ -1,0 +1,105 @@
+{
+  "id": "nagisa-beer",
+  "name": "ナギサビール",
+  "nameEn": "Nagisa Beer",
+  "kana": "なぎさびーる なんきしらはま",
+  "type": "beer",
+  "country": "jp",
+  "area": "和歌山県西牟婁郡白浜町",
+  "maker": "ナギサビール株式会社",
+  "founded": {
+    "year": 1996,
+    "what": "ナギサビールの会社設立（1996年11月）"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "アメリカンウィート"
+  },
+  "summary": "南紀白浜で、熱処理も減菌ろ過もしないビールを造るブルワリー。",
+  "history": "メーカーによると、眞鍋和矢氏がアメリカでビール造りを学んだのち生まれ故郷の白浜で会社を立ち上げ、1996年11月に設立、1997年に醸造・販売を始めた。当初はアメリカンウィートとペールエールの2種類を造り、2015年に工場を白浜桟橋からいそぎ公園内へ新築移転した。",
+  "production": "仕込みには白浜町内に水源をもつ地元の水「富田の水」を使い、熱処理や減菌ろ過をせずに仕上げる。瓶詰めの前には、瓶の中の空気を抜いて炭酸ガスに置き換える作業を2回行う。",
+  "taste": "メーカーは「アメリカンウィート」を、やわらかな飲み口ながらキレがあり、小麦麦芽によるかすかな甘味と酸味、ザーツ由来の穏やかな苦味と香りがあると紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "富田の水"
+    },
+    {
+      "key": "filtration",
+      "value": "熱処理・減菌ろ過なし"
+    },
+    {
+      "key": "style",
+      "value": "ウィートエール",
+      "product": "アメリカンウィート"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽、ホップ",
+      "product": "アメリカンウィート"
+    }
+  ],
+  "products": [
+    {
+      "name": "アメリカンウィート",
+      "abv": "5.5%",
+      "note": "ウィートエール"
+    },
+    {
+      "name": "ペールエール",
+      "note": "開業時からの銘柄"
+    },
+    {
+      "name": "IPA"
+    },
+    {
+      "name": "みかんエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "南紀白浜ナギサビール 公式サイト",
+      "publisher": "ナギサビール株式会社",
+      "url": "https://www.nagisa.co.jp/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.water",
+        "spec.filtration",
+        "summary"
+      ]
+    },
+    {
+      "title": "ナギサビールについて",
+      "publisher": "ナギサビール株式会社",
+      "url": "https://www.nagisa.co.jp/f/nagisa",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "アメリカンウィート",
+      "publisher": "ナギサビール株式会社",
+      "url": "https://www.nagisa.co.jp/f/nb-aw",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "定番4種はトップページの区分による。",
+  "updated": "2026-12-17"
+}

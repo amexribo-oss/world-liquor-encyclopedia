@@ -1,0 +1,84 @@
+{
+  "id": "kloud-beer",
+  "name": "クラウド",
+  "nameEn": "Kloud",
+  "nameLocal": "클라우드",
+  "kana": "くらうど",
+  "type": "beer",
+  "country": "kr",
+  "maker": "ロッテ七星飲料（LOTTE CHILSUNG BEVERAGE CO., LTD.）",
+  "founded": {
+    "year": 2014,
+    "what": "クラウドの発売（公式のブランド沿革の「2014年 클라우드 출시」）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "클라우드"
+  },
+  "summary": "韓国のロッテ七星飲料が手がけるビールのブランド。名前は韓国の「K」と、ビールの泡に似た雲（Cloud）を合わせたもの。",
+  "history": "公式のブランド沿革では、クラウドは2014年に発売され、2017年にペットボトル製品が出ている。パッケージのデザインは2021年、2025年、2026年に刷新されている。",
+  "production": "公式サイトは、水を足さない発酵原液100%で造る「オリジナル・グラビティ」製法をうたっている。原料の詳細は、読んだページには麦芽やホップの記載が無く、原料を厳選したとだけ書かれている。",
+  "taste": "ロッテ七星飲料は、ヨーロッパの伝統的なビールの味を実現した、深みと豊かさのあるビールと紹介している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "オリジナル・グラビティ製法（発酵原液100%に水を加えない）",
+      "product": "클라우드"
+    }
+  ],
+  "products": [
+    {
+      "name": "클라우드",
+      "abv": "5%",
+      "note": "公式サイトに、缶（355ml・500mlを含む）と瓶（330ml・500ml）が示されている"
+    },
+    {
+      "name": "클라우드 크러시 라이트"
+    },
+    {
+      "name": "클라우드 논알콜릭",
+      "note": "商品名のとおりノンアルコール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "클라우드",
+      "publisher": "롯데칠성음료（公式サイト・ブランド紹介）",
+      "url": "https://company.lottechilsung.co.kr/kor/brand/kloud/contentsid/640/index.do",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "summary",
+        "spec.fermentation",
+        "products"
+      ]
+    },
+    {
+      "title": "Kloud",
+      "publisher": "Lotte Chilsung Beverage（公式サイト・英語版）",
+      "url": "https://company.lottechilsung.co.kr/eng/brand/kloud/contentsid/786/index.do",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "주류（맥주）",
+      "publisher": "롯데칠성음료（公式サイト・製品一覧）",
+      "url": "https://company.lottechilsung.co.kr/kor/product/beer/contentsid/835/index.do",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式3ページ（韓国語ブランド・英語ブランド・製品一覧）を WebFetch で確認。麦芽・ホップ・醸造所は読んだページに無いので載せていない。製品一覧に「クラウド 퓨린컷다운」があるが画像の代替テキストが別製品名で食い違うため products に入れていない。缶容量は韓国語版が355/470/500ml、英語版が355/500mlと食い違うため、products の note には両版に共通する容量だけを書いた。",
+  "updated": "2026-12-18"
+}

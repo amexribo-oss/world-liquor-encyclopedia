@@ -1,0 +1,154 @@
+{
+  "id": "corsair-distillery",
+  "name": "コルセア・ディスティラリー",
+  "nameEn": "Corsair Distillery",
+  "kana": "こるせあでぃすてぃらりー",
+  "type": "whisky",
+  "country": "us",
+  "area": "テネシー州ナッシュビル",
+  "maker": "Corsair Distillery",
+  "founded": {
+    "year": 2008,
+    "what": "Corsair Distillery の設立（ケンタッキー州ボウリンググリーン）"
+  },
+  "summary": "テネシー州ナッシュビルに拠点を置くクラフト蒸溜所で、ウイスキーとジンを造っている。",
+  "history": "公式サイトによると、幼なじみのダレク・ベルとアンドリュー・ウェバーが、自宅ガレージでのビールやワインの自家醸造から始め、2008年にケンタッキー州ボウリンググリーンで Corsair Distillery を設立した。2016年1月にはナッシュビルで2つ目の拠点を開いたと書かれている。",
+  "production": "公式サイトは、地元の農場と、コルセアの地元の麦芽工場・燻製施設を使うと説明している。ジンは煮沸や浸漬ではなく、蒸気バスケット方式で蒸留するとしている。",
+  "taste": "公式サイトの商品ページでは、Dark Rye はチョコレート、コーヒー、スパイスを感じるライウイスキー、Triple Smoke は桜の木のスモークと苔むしたピートによるわずかな潮気を持つウイスキーと紹介されている。",
+  "publicNote": "公式サイトに度数の記載が見当たらなかったため、度数は載せていません。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "ライ麦麦芽61%、チョコレートライ麦麦芽4%、大麦麦芽35%（コーンは使わない）",
+      "product": "Corsair Dark Rye"
+    },
+    {
+      "key": "malt",
+      "value": "桜（ウィスコンシン産）、ブナ（ドイツ産）、ピート（スコットランド産）でそれぞれ燻した麦芽",
+      "product": "Corsair Triple Smoke"
+    },
+    {
+      "key": "distillation",
+      "value": "ポットスチルで蒸留",
+      "product": "Corsair Triple Smoke"
+    },
+    {
+      "key": "cask",
+      "value": "新品のアメリカン・チャーオーク（焦がした新樽）の小さな樽",
+      "product": "Corsair Triple Smoke"
+    },
+    {
+      "key": "cask",
+      "value": "使用済みのスパイスト・ラムの樽で休ませる",
+      "product": "Corsair Barreled Gin"
+    },
+    {
+      "key": "distillation",
+      "value": "蒸気バスケット方式で小ロット蒸留",
+      "product": "Corsair American Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Corsair Dark Rye",
+      "note": "公式サイトの紹介ではチョコレート、コーヒー、スパイスのあるライウイスキー"
+    },
+    {
+      "name": "Corsair Triple Smoke",
+      "note": "アメリカン・シングルモルト。3種類の燻した麦芽を使う"
+    },
+    {
+      "name": "Corsair Tennessee Single Malt"
+    },
+    {
+      "name": "Corsair American Gin",
+      "note": "公式サイトの紹介では柑橘が前に出るジン"
+    },
+    {
+      "name": "Corsair Barreled Gin",
+      "note": "使用済みのスパイスト・ラムの樽で休ませるジン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Corsair Distillery",
+      "url": "https://www.corsairdistillery.com/our-story/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Corsair Distillery（トップページ）",
+      "publisher": "Corsair Distillery",
+      "url": "https://www.corsairdistillery.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Corsair Dark Rye",
+      "publisher": "Corsair Distillery",
+      "url": "https://corsairdistillery.com/spirits/corsair-dark-rye/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "taste",
+        "products",
+        "spec.mashbill"
+      ]
+    },
+    {
+      "title": "Corsair Triple Smoke",
+      "publisher": "Corsair Distillery",
+      "url": "https://corsairdistillery.com/spirits/corsair-triple-smoke",
+      "accessed": "2026-12-19",
+      "supports": [
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Corsair American Gin",
+      "publisher": "Corsair Distillery",
+      "url": "https://corsairdistillery.com/spirits/corsair-american-gin",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "products",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Corsair Barreled Gin",
+      "publisher": "Corsair Distillery",
+      "url": "https://corsairdistillery.com/spirits/corsair-barreled-gin",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Corsair Tennessee Single Malt",
+      "publisher": "Corsair Distillery",
+      "url": "https://www.corsairdistillery.com/spirits/corsair-tennessee-single-malt/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "ABVはどの商品ページにも無く null。FAQページは未取得。Triple Smoke のページにある受賞の記述は載せていない。",
+  "updated": "2026-12-19"
+}

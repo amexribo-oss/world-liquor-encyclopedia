@@ -1,0 +1,117 @@
+{
+  "id": "born-sake",
+  "name": "梵",
+  "nameEn": "Born",
+  "kana": "ぼん",
+  "type": "sake",
+  "country": "jp",
+  "area": "福井県鯖江市",
+  "maker": "合資会社加藤吉平商店",
+  "founded": {
+    "year": 1860,
+    "what": "加藤家による酒造りの開始"
+  },
+  "abv": {
+    "value": "14度以上15度未満",
+    "product": "梵・ゴールド"
+  },
+  "summary": "福井県鯖江市の加藤吉平商店が造る日本酒。",
+  "history": "両替商や庄屋をしていた加藤家が、1860年（万延元年）に酒造りを始めた。もとは最上級の酒だけに付けられていた「梵」の名が、1963年に全商品の銘柄として統一された。",
+  "production": "メーカーは、原料は米と米麹と水だけとし、深さ約184mの井戸から汲み上げる白山連峰の伏流水を使うと説明している。酒はすべて氷点下の温度帯で、最低1年、長いもので10年以上熟成させるとしている。",
+  "taste": "メーカーは「梵・ゴールド」を芳醇旨口とし、透き通るような香りと、さわやかで存在感のある味が特徴と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "白山連峰の伏流水（地下約184mの井戸）"
+    },
+    {
+      "key": "age",
+      "value": "氷点下で最低1年、長いもので10年以上"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県特A地区産契約栽培山田錦",
+      "product": "梵・ゴールド"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "梵・ゴールド"
+    },
+    {
+      "key": "polishing",
+      "value": "38%",
+      "product": "梵・特撰純米大吟醸"
+    }
+  ],
+  "products": [
+    {
+      "name": "梵・ゴールド",
+      "abv": "14度以上15度未満",
+      "note": "山田錦、精米歩合50%。マイナス10℃で1年まで氷温熟成した酒をブレンド"
+    },
+    {
+      "name": "梵・特撰純米大吟醸",
+      "abv": "16度",
+      "note": "山田錦、精米歩合38%。0℃以下で1〜2年まで氷温熟成した酒をブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "歴史",
+      "publisher": "合資会社加藤吉平商店",
+      "url": "https://www.born.co.jp/history",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "継承（酒造り）",
+      "publisher": "合資会社加藤吉平商店",
+      "url": "https://www.born.co.jp/inheritance",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "梵・ゴールド",
+      "publisher": "合資会社加藤吉平商店",
+      "url": "https://www.born.co.jp/product/gold/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "梵・特撰純米大吟醸",
+      "publisher": "合資会社加藤吉平商店",
+      "url": "https://www.born.co.jp/product/tokusen_junmai_daiginjo/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "（資）加藤吉平商店 酒蔵検索",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/fukui/katou-kichibei-shouten/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "updated": "2026-12-17"
+}

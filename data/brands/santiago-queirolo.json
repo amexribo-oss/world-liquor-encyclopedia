@@ -1,0 +1,62 @@
+{
+  "id": "santiago-queirolo",
+  "name": "サンティアゴ・ケイロロ",
+  "nameEn": "Santiago Queirolo",
+  "nameLocal": "Viñas Queirolo",
+  "kana": "さんてぃあごけいろろ けいろろ",
+  "type": "pisco",
+  "country": "pe",
+  "area": "リマのプエブロ・リブレ（事務所）、畑はイカ県とカニェテ",
+  "maker": "Santiago Queirolo SAC",
+  "founded": {
+    "year": 1880,
+    "what": "ボデガ・ケイロロの創業"
+  },
+  "summary": "ペルーのリマで創業し、ピスコとワインを造るケイロロ家の醸造所。",
+  "history": "公式サイトの沿革によると、ケイロロ家は1877年にイタリアのジェノヴァからペルーに渡ってリマのプエブロ・リブレに住み、1880年にボデガ・ケイロロを創業した。創業者サンティアゴ・ケイロロは自らワインとピスコを造っていたという。1962年にはリマの都市化に伴って一家がカニェテの谷へ移り、2002年にイカの谷の畑を手に入れた。",
+  "production": "同社によると、ピスコの蒸留には「シャラント式」の単式蒸留器をいくつも備え、伝統的な「ファルカ」と呼ばれる蒸留器も使っている。畑はイカ（標高500m、800ha）とカニェテ（120ha）にある。",
+  "image": {
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Bodaga_Queirolo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bodaga_Queirolo.jpg",
+    "author": "Jorge Gobbi from Buenos Aires, Argentina",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "caption": "リマのプエブロ・リブレにある、ケイロロのピスコやワインを直売する店"
+  },
+  "sources": [
+    {
+      "title": "Viñas Queirolo（ポータル）",
+      "publisher": "Santiago Queirolo SAC",
+      "url": "https://santiagoqueirolo.com/es/portada1.php",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Viñas（Historia / Viñedos / Planta de producción）",
+      "publisher": "Santiago Queirolo SAC",
+      "url": "https://santiagoqueirolo.com/es/vinas.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Productos",
+      "publisher": "Santiago Queirolo SAC",
+      "url": "https://santiagoqueirolo.com/es/productos.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "商品一覧には「Pisco Queirolo Uva Quebranta」「Pisco Queirolo Acholado」などの名があるが商品ごとのページが無く、度数と味わいは null。同社はワイン（Intipalka など）も造るが、type は依頼の候補（ピスコの生産者）に合わせて pisco にした。蒸留器が「Charentais」型である点は WebFetch の要約による（原文の逐語は取得できず）ので、編集側で要確認。",
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "the-karuizawa-beer",
+  "name": "THE軽井沢ビール",
+  "nameEn": "The Karuizawa Beer",
+  "kana": "ざかるいざわびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "長野県佐久市",
+  "maker": "軽井沢ブルワリー株式会社",
+  "abv": {
+    "value": "5.5%",
+    "product": "プレミアム・クリア"
+  },
+  "summary": "長野県佐久市の工場で造られるビールのブランドで、軽井沢ブルワリー株式会社が「THE軽井沢ビール」の名で手がけている。",
+  "history": "会長兼社長の和田泰治が、万人が賞賛する本格派のビールを造りたいと考え、軽井沢ブルワリー株式会社を設立して「THE軽井沢ビール」のブランドで事業を始めた。公式の会社概要は、本社・工場の所在地を長野県佐久市としている。",
+  "production": "仕込み水には軽井沢の浅間山の冷涼な伏流水を使い、プレミアム・クリアとプレミアム・ダークは麦芽100%で、デコクション法とレイトホッピング法で造る。ビールの瓶ラベルと缶には、日本画家の千住博氏の絵画「星のふる夜に」が使われている。",
+  "taste": "メーカーは、プレミアム・クリアを華やかな香りと芳醇な味わい、すっきりした後味のピルスナータイプ、プレミアム・ダークをローストした麦芽の香ばしさと柔らかく豊潤な味わいのデュンケルタイプと紹介している。",
+  "publicNote": "会社の設立年が、同社サイトのページによって異なる表記になっているため、設立年は載せていない。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナータイプ（下面発酵のラガー）",
+      "product": "プレミアム・クリア"
+    },
+    {
+      "key": "style",
+      "value": "デュンケルまたはアンバーラガー（下面発酵のラガー）",
+      "product": "プレミアム・ダーク"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽100%",
+      "product": "プレミアム・クリア、プレミアム・ダーク"
+    },
+    {
+      "key": "hops",
+      "value": "ヨーロッパのアロマホップ（ザーツ）",
+      "product": "プレミアム・クリア、プレミアム・ダーク"
+    },
+    {
+      "key": "water",
+      "value": "軽井沢の浅間山の冷涼な水（仕込み水）"
+    }
+  ],
+  "products": [
+    {
+      "name": "プレミアム・クリア",
+      "abv": "5.5%",
+      "note": "ピルスナータイプ。缶350ml・瓶330ml"
+    },
+    {
+      "name": "プレミアム・ダーク",
+      "abv": "5.5%",
+      "note": "デュンケルまたはアンバーラガー。缶350ml・瓶330ml"
+    },
+    {
+      "name": "黒ビール（ブラック）",
+      "note": "焙煎麦芽の黒ビール"
+    },
+    {
+      "name": "白ビール（ヴァイス）",
+      "note": "小麦麦芽のビール"
+    },
+    {
+      "name": "赤ビール（アルト）",
+      "note": "赤ビール"
+    },
+    {
+      "name": "軽井沢エール＜エクセラン＞",
+      "note": "エールビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "軽井沢ブルワリー（トップページ）",
+      "publisher": "軽井沢ブルワリー株式会社",
+      "url": "https://brewery.co.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "area",
+        "products",
+        "spec.water",
+        "production"
+      ]
+    },
+    {
+      "title": "プレミアム・クリア",
+      "publisher": "軽井沢ブルワリー株式会社",
+      "url": "https://brewery.co.jp/product/premium-clear/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.water",
+        "products"
+      ]
+    },
+    {
+      "title": "プレミアム・ダーク",
+      "publisher": "軽井沢ブルワリー株式会社",
+      "url": "https://brewery.co.jp/product/premium-dark/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "production",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "products"
+      ]
+    },
+    {
+      "title": "企業設立の理念",
+      "publisher": "軽井沢ブルワリー株式会社",
+      "url": "https://brewery.co.jp/story/message/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "summary",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "工場理念",
+      "publisher": "軽井沢ブルワリー株式会社",
+      "url": "https://brewery.co.jp/about-factory/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "spec.water",
+        "production"
+      ]
+    }
+  ],
+  "note": "トップページの会社概要は『平成23年5月設立』、企業設立の理念ページは『2013年6月設立』で食い違うため founded は null。商品名一覧・スタイルは取得ツールの要約でトップページから確認。",
+  "updated": "2026-12-18"
+}

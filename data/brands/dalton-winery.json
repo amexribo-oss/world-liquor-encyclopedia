@@ -1,0 +1,98 @@
+{
+  "id": "dalton-winery",
+  "name": "ダルトン・ワイナリー",
+  "nameEn": "Dalton Winery",
+  "kana": "だるとん わいなりー",
+  "type": "wine",
+  "country": "il",
+  "area": "ガリラヤ（ケレム・ベン・ジムラ村のそば、メロム・ハガリル）",
+  "maker": "Dalton Winery Ltd.",
+  "founded": {
+    "year": 1995,
+    "what": "ワイナリーの創設（公式サイトは Established in 1995 by father and son Mat and Alex Haruni と記す）"
+  },
+  "abv": {
+    "value": "14.5%",
+    "product": "Galilo"
+  },
+  "summary": "イスラエルのガリラヤ地方にあるワイナリー。公式サイトによると、自社で管理するガリラヤの畑のブドウからワインを造っている。",
+  "history": "公式サイトによると、1995年に父と子のマットとアレックス・ハルニが創設し、上ガリラヤを「プレミアムワイン産地」になりうる場所と見ていた。初期のヴィンテージは地元の小さな施設で、地元の農家やコンサルタントの協力を得て造られた。",
+  "production": "公式サイトによると、ガリラヤに80ヘクタール（800ドゥナム）の畑を管理し、カベルネ・ソーヴィニヨンやシラーなどを栽培している。Estate Cabernet Sauvignon は、マロラクティック発酵を促したあと、2年目のフレンチ＆アメリカンオーク樽で約10か月熟成させるという。",
+  "taste": "メーカーは Estate Cabernet Sauvignon を「フルーティーでソフト」と説明し、フォレストフルーツ（カラント、ベリー、ミント）に樽由来の控えめなバニラが加わる、と紹介している。",
+  "publicNote": "度数・品種比率・熟成の記述は、公式サイトに載る特定の商品（Galilo、Estate Cabernet Sauvignon）のものです。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン50%（エルコシュの畑）、シラー40%（エルコシュ）、グルナッシュ・ノワール10%（エヴェン・メナヘム）。本文は「この年は」ブレンドと表記し、年の記載なし",
+      "product": "Galilo"
+    },
+    {
+      "key": "cask",
+      "value": "2年目のフレンチ＆アメリカンオーク樽で約10か月",
+      "product": "Estate Cabernet Sauvignon"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で20か月（本文は the finest oak と表記）",
+      "product": "Galilo"
+    }
+  ],
+  "products": [
+    {
+      "name": "Estate Cabernet Sauvignon",
+      "cask": "2年目のフレンチ＆アメリカンオーク樽で約10か月",
+      "note": "公式ページはフルーティーでソフトと説明"
+    },
+    {
+      "name": "Galilo",
+      "abv": "14.5%",
+      "age": "20か月",
+      "cask": "オーク樽",
+      "note": "品種構成は本文の「この年」のブレンド（カベルネ・ソーヴィニヨン50%、シラー40%、グルナッシュ・ノワール10%）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Winery",
+      "publisher": "Dalton Winery",
+      "url": "https://www.dalton-winery.com/en/the-winery/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Estate Cabernet Sauvignon",
+      "publisher": "Dalton Winery",
+      "url": "https://www.dalton-winery.com/en/product/estate-cabernet-sauvignon/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.cask",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Galilo",
+      "publisher": "Dalton Winery",
+      "url": "https://www.dalton-winery.com/en/product/galilo-2017/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイトは入口に年齢確認（Yes/No）があるが、回答せず取得ツールで本文を読めた。シリーズ名は9つ（ページ内の「4シリーズ」と食い違い）。ヴィンテージは本文にほぼ無い。受賞歴・Flagship の語は不使用。",
+  "updated": "2026-12-18"
+}

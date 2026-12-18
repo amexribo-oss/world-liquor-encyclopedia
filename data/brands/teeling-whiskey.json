@@ -1,0 +1,141 @@
+{
+  "id": "teeling-whiskey",
+  "name": "ティーリング",
+  "nameEn": "Teeling",
+  "kana": "てぃーりんぐ",
+  "type": "whisky",
+  "country": "ie",
+  "area": "ダブリン・リバティーズ地区",
+  "maker": "Teeling Whiskey Company（ティーリング・ウイスキー社）",
+  "founded": {
+    "year": 2015,
+    "what": "ダブリンのティーリング・ウイスキー蒸溜所の開業"
+  },
+  "abv": {
+    "value": "46%",
+    "product": "Teeling Small Batch"
+  },
+  "summary": "アイルランドの首都ダブリンのリバティーズ地区に蒸溜所を構える、アイリッシュ・ウイスキーのブランド。",
+  "history": "1782年にウォルター・ティーリングがダブリンのマローボーン・レーンに小さな蒸溜所を開いた家系に由来する。後の世代のジャックとスティーブンのティーリング兄弟が2012年にウイスキー事業を始め、2015年に創業の地に近いリバティーズ地区で新しい蒸溜所を開業した。",
+  "production": "Small Batchはグレーンとモルトのウイスキーをバーボン樽で熟成したあと、中米のラム樽で最長12か月合わせて寝かせる。Single Potは大麦麦芽50%と未発芽大麦50%を3回蒸留し、Single Grainはコーン95%・麦芽5%をコラムスチルで蒸留して赤ワイン樽で熟成させる。",
+  "taste": "ブランドはSmall Batchについて、花やハーブ、バニラ、ラムレーズンの香り、ドライフルーツやアプリコットを思わせるクリーミーな味わい、甘みとスパイス、オークが続く長い余韻があると紹介している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "コーン95%、大麦麦芽5%",
+      "product": "Teeling Single Grain"
+    },
+    {
+      "key": "mashbill",
+      "value": "大麦麦芽50%、未発芽大麦50%",
+      "product": "Teeling Single Pot Still"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸留",
+      "product": "Teeling Single Pot Still"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽で熟成後、中米のラム樽で最長12か月",
+      "product": "Teeling Small Batch"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカの赤ワイン樽",
+      "product": "Teeling Single Grain"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却ろ過なし"
+    }
+  ],
+  "products": [
+    {
+      "name": "Teeling Small Batch",
+      "abv": "46%",
+      "cask": "バーボン樽、ラム樽",
+      "note": "ブレンデッド"
+    },
+    {
+      "name": "Teeling Single Malt",
+      "abv": "46%",
+      "note": "大麦麦芽100%、3回蒸留"
+    },
+    {
+      "name": "Teeling Single Grain",
+      "cask": "アメリカの赤ワイン樽",
+      "note": "コーン95%、大麦麦芽5%"
+    },
+    {
+      "name": "Teeling Single Pot Still",
+      "cask": "アメリカンオークの新樽、バーボン樽、シェリー樽",
+      "note": "大麦麦芽と未発芽大麦を半々で3回蒸留"
+    },
+    {
+      "name": "Teeling Blackpitts Peated Single Malt",
+      "cask": "バーボン樽、ソーテルヌ樽",
+      "note": "ピーテッド、3回蒸留"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Teeling_Whiskey.jpg/960px-Teeling_Whiskey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Teeling_Whiskey.jpg",
+    "author": "Toxophilus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "ティーリング・ウイスキーの瓶"
+  },
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Teeling Whiskey",
+      "url": "https://www.teelingwhiskey.com/our-story",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area",
+        "summary",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Teeling Whiskeys",
+      "publisher": "Teeling Whiskey",
+      "url": "https://www.teelingwhiskey.com/teeling-whiskeys/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "products",
+        "spec.mashbill",
+        "spec.cask",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Small Batch",
+      "publisher": "Teeling Whiskey",
+      "url": "https://www.teelingwhiskey.com/teeling-whiskeys/small-batch-whiskey/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Single Malt",
+      "publisher": "Teeling Whiskey",
+      "url": "https://www.teelingwhiskey.com/teeling-whiskeys/single-malt-irish-whiskey/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "Single Malt の樽の内訳は一覧ページと商品ページで表記が一部異なるため、products では樽を書いていない。フッターに Bacardi のロゴがあるが所有関係の明記はなし。",
+  "updated": "2026-12-16"
+}

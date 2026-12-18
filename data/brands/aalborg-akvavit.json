@@ -1,0 +1,139 @@
+{
+  "id": "aalborg-akvavit",
+  "name": "オールボー・アクアビット",
+  "nameEn": "Aalborg Akvavit",
+  "kana": "おーるぼー あくあびっと おるぼー",
+  "type": "akvavit",
+  "country": "dk",
+  "maker": "Anora Group（公式サイトの表記：Anora Denmark Spirits）",
+  "founded": {
+    "year": 1846,
+    "what": "イシドア・ヘニウスがタッフェル・アクアビットを売り出した年（公式サイトの商品紹介。サイトは「1846年から」と掲げる）"
+  },
+  "abv": {
+    "value": "41%",
+    "product": "Aalborg Taffel Akvavit"
+  },
+  "summary": "デンマークのアクアビットの銘柄で、商品のタッフェル・アクアビットは「赤いオールボー」の愛称で呼ばれる。",
+  "history": "公式サイトによると、タッフェル・アクアビットは1846年にイシドア・ヘニウスが売り出したもので、デンマーク人からは「赤いオールボー（Rød Aalborg）」の愛称で呼ばれている。ヘニウスは、デンマークのスナップス造りを今日の品質水準に引き上げた人物と紹介されている。",
+  "taste": "メーカーはタッフェル・アクアビットについて、キャラウェイシードのはっきりした風味に、オレンジのほのかな後味が感じられると紹介し、マリネしたニシンなどに合うとしている。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Aalborg_Akvavit_bottle_70cl.jpg/960px-Aalborg_Akvavit_bottle_70cl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Aalborg_Akvavit_bottle_70cl.jpg",
+    "author": "Alex P. Kok",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "1970年代のオールボー・アクアビットの70cl瓶"
+  },
+  "sources": [
+    {
+      "title": "Aalborg Taffel Akvavit",
+      "publisher": "Anora Denmark Spirits",
+      "url": "https://www.aalborgakvavit.dk/taffel-akvavit/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "founded",
+        "history",
+        "taste",
+        "summary",
+        "spec.botanicals",
+        "products"
+      ]
+    },
+    {
+      "title": "Aalborg Akvavit（公式サイト トップページ）",
+      "publisher": "Anora Denmark Spirits",
+      "url": "https://www.aalborgakvavit.dk/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "Aalborg Jubilæums Akvavit",
+      "publisher": "Aalborg Akvavit",
+      "url": "https://www.aalborgakvavit.dk/jubilaeums-akvavit/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.botanicals",
+        "products"
+      ]
+    },
+    {
+      "title": "Aalborg Export Akvavit",
+      "publisher": "Aalborg Akvavit",
+      "url": "https://www.aalborgakvavit.dk/export-akvavit/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Aalborg Dild Akvavit",
+      "publisher": "Aalborg Akvavit",
+      "url": "https://www.aalborgakvavit.dk/dild-akvavit/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Aalborg Fad",
+      "publisher": "Aalborg Akvavit",
+      "url": "https://www.aalborgakvavit.dk/aalborg-fad/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.cask",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトに製法と現在の製造地の記載がなく production と area は null。プライバシーポリシーの管理者は Arcus ASA（ノルウェー）と書かれていた。O.P. Anderson（opanderson.se）は証明書の不一致で開けなかったため、デンマークの Aalborg にした。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "キャラウェイ",
+      "product": "オールボー・タッフェル・アクアビット"
+    },
+    {
+      "key": "botanicals",
+      "value": "ディルとコリアンダーシードの蒸溜液（キャラウェイは使わない）",
+      "product": "オールボー・ユビレウムス・アクアビット"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽で4か月",
+      "product": "オールボー・ファド"
+    }
+  ],
+  "products": [
+    {
+      "name": "Aalborg Taffel Akvavit",
+      "abv": "41%",
+      "note": "キャラウェイが主体の透明なアクアビット"
+    },
+    {
+      "name": "Aalborg Jubilæums Akvavit",
+      "abv": "38%",
+      "note": "ディルとコリアンダーシード"
+    },
+    {
+      "name": "Aalborg Export Akvavit",
+      "abv": "38%",
+      "note": "キャラウェイの蒸溜液をシェリーで仕上げ"
+    },
+    {
+      "name": "Aalborg Dild Akvavit",
+      "abv": "38%"
+    },
+    {
+      "name": "Aalborg Fad",
+      "abv": "37.5%",
+      "cask": "シェリー樽で4か月"
+    }
+  ],
+  "updated": "2026-12-16"
+}

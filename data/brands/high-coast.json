@@ -1,0 +1,140 @@
+{
+  "id": "high-coast",
+  "name": "ハイコースト",
+  "nameEn": "High Coast",
+  "kana": "はいこーすと",
+  "type": "whisky",
+  "country": "se",
+  "area": "オーダーレン地方、Bjärtrå",
+  "maker": "High Coast Distillery AB",
+  "founded": {
+    "year": 2007,
+    "what": "ウイスキー好きの友人たちによる会社の設立（当時の社名は Box Destilleri AB）"
+  },
+  "summary": "スウェーデン北部、オンゲルマン川のほとりで造られるシングルモルトウイスキー。",
+  "history": "公式サイトによると、会社は2007年に友人たちが設立し、2010年に銅の蒸留器が届いて樽詰めを始めた。2014年にウイスキーThe Pioneerを発売し、2018年には社名をBox Destilleri ABからHigh Coast Distillery ABに改めた。",
+  "production": "メーカーによると、麦芽の大半はスウェーデン産のピルスナー麦芽で、酵母はフランスの蒸留用の株、発酵は平均82.5時間。工程水はBålsjön湖の水を砂と炭でろ過して使い、銅のポットスチルで蒸留する。",
+  "taste": "メーカーは、ノンピートのÄlvにバニラ、ココナッツ、熟した洋梨やリンゴの印象を、スモーキーなTimmerにピートとレモンピール、焚き火の煙、灰の印象を挙げている。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大半がスウェーデン産ピルスナー麦芽（一部は有機）"
+    },
+    {
+      "key": "yeast",
+      "value": "フランスの蒸留用酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "平均82.5時間"
+    },
+    {
+      "key": "water",
+      "value": "Bålsjön湖の水（砂と炭でろ過）"
+    },
+    {
+      "key": "still",
+      "value": "銅製ポットスチル"
+    },
+    {
+      "key": "peat",
+      "value": "スモークした麦芽はスコットランド産ピート"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽",
+      "product": "Älv"
+    },
+    {
+      "key": "cask",
+      "value": "ファーストフィルのバーボン樽",
+      "product": "Timmer"
+    }
+  ],
+  "products": [
+    {
+      "name": "Älv",
+      "cask": "バーボン樽",
+      "note": "ノンピート"
+    },
+    {
+      "name": "Berg",
+      "note": "ノンピート"
+    },
+    {
+      "name": "Hav",
+      "note": "ライトリーピーテッド"
+    },
+    {
+      "name": "Timmer",
+      "cask": "ファーストフィルのバーボン樽",
+      "note": "スモーキー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Filosofi",
+      "publisher": "High Coast Distillery",
+      "url": "https://highcoastwhisky.se/filosofi",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "production",
+        "area",
+        "maker",
+        "spec.malt",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.water",
+        "spec.still",
+        "spec.peat"
+      ]
+    },
+    {
+      "title": "High Coast Whisky トップページ",
+      "publisher": "High Coast Distillery",
+      "url": "https://highcoastwhisky.se",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Produkter",
+      "publisher": "High Coast Distillery",
+      "url": "https://highcoastwhisky.se/produkter",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Älv",
+      "publisher": "High Coast Distillery",
+      "url": "https://highcoastwhisky.se/produkter/alv",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Timmer",
+      "publisher": "High Coast Distillery",
+      "url": "https://highcoastwhisky.se/produkter/timmer",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "商品ページに度数の記載なし。filosofiページはWebFetchの要約で読んだ。",
+  "updated": "2026-12-17"
+}

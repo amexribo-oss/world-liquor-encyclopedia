@@ -1,0 +1,126 @@
+{
+  "id": "furano-wine",
+  "name": "ふらのワイン",
+  "nameEn": "Furano Wine",
+  "kana": "ふらのわいん",
+  "type": "wine",
+  "country": "jp",
+  "area": "北海道富良野市清水山",
+  "maker": "富良野市ぶどう果樹研究所",
+  "abv": {
+    "value": "12%",
+    "product": "ふらのワイン(赤)"
+  },
+  "summary": "北海道富良野市が経営する自治体ワイナリー、富良野市ぶどう果樹研究所のワインで、公式サイトはすべてのぶどうを富良野産としている。",
+  "history": "富良野市ぶどう果樹研究所は1972年（昭和47年）に設置されてワインの試験醸造を始め、1976年（昭和51年）にワイン工場が完成し、1978年（昭和53年）に「ふらのワイン」の販売を始めたと公式サイトに書かれている。",
+  "production": "公式サイトによると、1976年のワイン工場の完成以降、仕込み・貯蔵・製品化まで一貫生産としている。赤ワイン「羆の晩酌」は、樽で1年、瓶で1年熟成させている。",
+  "taste": "公式サイトは、研究所オリジナルの品種「ふらの2号」を使った赤ワイン「羆の晩酌」について、山ぶどうならではのコクと酸味が特徴と紹介している。",
+  "publicNote": "公式サイトの年表は1972年の設置を記しているが、設立年として扱う書き方が公式内で揃っていないため、創業年は載せていない。",
+  "specs": [
+    {
+      "key": "owner",
+      "value": "富良野市（自治体ワイナリー）"
+    },
+    {
+      "key": "ingredients",
+      "value": "全てのぶどうを富良野産とする"
+    },
+    {
+      "key": "grapes",
+      "value": "セイベル5279",
+      "product": "ふらのワイン(白)"
+    },
+    {
+      "key": "grapes",
+      "value": "ふらの2号、ツバイゲルトレーベ",
+      "product": "羆の晩酌"
+    },
+    {
+      "key": "grapes",
+      "value": "ツバイゲルトレーベ",
+      "product": "ツバイゲルトレーベ"
+    },
+    {
+      "key": "grapes",
+      "value": "ケルナー",
+      "product": "ケルナー"
+    },
+    {
+      "key": "cask",
+      "value": "樽で1年（その後、瓶で1年熟成）",
+      "product": "羆の晩酌"
+    }
+  ],
+  "products": [
+    {
+      "name": "ふらのワイン(赤)",
+      "abv": "12%",
+      "note": "720ml"
+    },
+    {
+      "name": "ふらのワイン(白)",
+      "abv": "12%",
+      "note": "セイベル5279、720ml"
+    },
+    {
+      "name": "羆の晩酌",
+      "abv": "12.5%",
+      "note": "ふらの2号、ツバイゲルトレーベ、720ml。樽で1年、瓶で1年熟成",
+      "cask": "樽で1年、瓶で1年"
+    },
+    {
+      "name": "ツバイゲルトレーベ",
+      "abv": "13%",
+      "note": "720ml"
+    },
+    {
+      "name": "ケルナー",
+      "abv": "12%",
+      "note": "720ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ふらのワイン｜富良野市ぶどう果樹研究所",
+      "publisher": "富良野市ぶどう果樹研究所",
+      "url": "https://www.furanowine.jp/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "publicNote",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "ふらのワインとは",
+      "publisher": "富良野市ぶどう果樹研究所",
+      "url": "https://www.furanowine.jp/about.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "maker",
+        "area",
+        "publicNote",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "商品ラインナップ",
+      "publisher": "富良野市ぶどう果樹研究所",
+      "url": "https://www.furanowine.jp/lineup.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "abv",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "WebFetch が内容を要約して返したため、語句は要約経由。公式サイトのURLは検索結果の記載から知り、サイト内で自己の公式サイトと確認（ドメインは推測ではない）。受賞歴・『国内で初めて』のアイスワイン・限定品（市内限定・工場限定・販路限定）は載せていない。年齢確認なし。founded は年の食い違いのため null。",
+  "updated": "2026-12-19"
+}

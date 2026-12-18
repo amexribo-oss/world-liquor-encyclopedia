@@ -1,0 +1,70 @@
+{
+  "id": "nikka-coffey-gin",
+  "name": "ニッカ カフェジン",
+  "nameEn": "Nikka Coffey Gin",
+  "kana": "にっかかふぇじん",
+  "type": "gin",
+  "country": "jp",
+  "maker": "ニッカウヰスキー株式会社",
+  "founded": {
+    "year": 2017,
+    "what": "ニッカ カフェジンの発売"
+  },
+  "abv": {
+    "value": "47%",
+    "product": "ニッカ カフェジン"
+  },
+  "summary": "ニッカウヰスキーが、カフェ式連続式蒸溜機で造るスピリッツを生かしたジン。",
+  "history": "ニッカウヰスキーは1963年に西宮工場にカフェ式連続式蒸溜機を設置し、1999年に宮城峡蒸溜所へ移設した。「ニッカ カフェジン」は2017年に「ニッカ カフェウオッカ」とともに発売された。",
+  "production": "メーカーは、旧式のカフェ式連続式蒸溜機が原料由来の香味をしっかり残すと説明している。ボタニカルには、ジュニパーベリーに柚子、甘夏、かぼすなどの和柑橘や山椒を合わせる。",
+  "taste": "メーカーは、和柑橘の香りに山椒のほどよくスパイシーなアクセントが加わり、ふくよかさと長く複雑な余韻があると紹介している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー、柚子、甘夏、かぼすなどの和柑橘、山椒",
+      "product": "ニッカ カフェジン"
+    },
+    {
+      "key": "still",
+      "value": "カフェ式連続式蒸溜機",
+      "product": "ニッカ カフェジン"
+    }
+  ],
+  "products": [
+    {
+      "name": "ニッカ カフェジン",
+      "abv": "47%",
+      "note": "700ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ニッカ カフェジン／カフェウオッカ",
+      "publisher": "ニッカウヰスキー株式会社",
+      "url": "https://nikka.com/products/spirits/coffey/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "maker",
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.botanicals",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "ニッカの歴史",
+      "publisher": "ニッカウヰスキー株式会社",
+      "url": "https://www.nikka.com/story/history/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "ジンの製造場所を明記した公式記述は読めなかったので area は null（カフェスチルが宮城峡にあることは年表にあるが、ジンの産地とは書いていない）。なお蒸溜所ページはカフェスチル導入時期の書き方が年表と違う（miyagikyo.json の note 参照）。画像は探していない。",
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "minami-shinshu-beer",
+  "name": "南信州ビール（Ogna）",
+  "nameEn": "Minami Shinshu Beer (Ogna)",
+  "kana": "みなみしんしゅうびーる おぐな",
+  "type": "beer",
+  "country": "jp",
+  "area": "長野県上伊那郡宮田村",
+  "maker": "南信州ビール株式会社",
+  "founded": {
+    "year": 1996,
+    "what": "南信州ビール株式会社の営業開始"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "ゴールデンエール"
+  },
+  "summary": "長野県宮田村のマルス駒ヶ岳蒸溜所の敷地内にある駒ヶ岳醸造所で造られるクラフトビール。",
+  "history": "南信州ビール株式会社は平成8年（1996年）7月1日に営業を開始した。本坊酒造、駒ヶ根市、宮田村などが株主で、現在は社名をそのままに「Ogna（オグナ）」のブランドでビールを出している。",
+  "production": "駒ヶ岳醸造所は中央アルプス駒ヶ岳山麓の標高800m、本坊酒造のウイスキー工場（マルス駒ヶ岳蒸溜所）の敷地内にあり、同社は雪解け水を含む地下水で醸造していると説明している。「カスクレッド」「カスクIPA」のように、マルスのウイスキーを熟成させた樽で発酵・熟成させる商品もある。",
+  "taste": "メーカーは、ゴールデンエールはマスカットや柑橘系のフルーティな香りとすっきりした口当たり、アンバーエールはカラメルモルトの香ばしさにホップの苦みと香りが合わさった力強い味わいと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "雪解け水を豊富に含んだ地下水"
+    },
+    {
+      "key": "cask",
+      "value": "「岩井トラディションワインカスクフィニッシュ」を熟成させた樽で発酵、熟成",
+      "product": "CASK RED（カスクレッド）"
+    },
+    {
+      "key": "cask",
+      "value": "「シングルモルト駒ヶ岳」を熟成させたブランデー樽で発酵・熟成",
+      "product": "CASK IPA（カスクIPA）"
+    },
+    {
+      "key": "malt",
+      "value": "駒ヶ根・宮田村産「小春二条」麦芽",
+      "product": "OGNA HAZY（オグナヘイジー・数量限定）"
+    }
+  ],
+  "products": [
+    {
+      "name": "GOLDEN ALE（ゴールデンエール）",
+      "abv": "5.0%"
+    },
+    {
+      "name": "AMBER ALE（アンバーエール）",
+      "abv": "5.5%"
+    },
+    {
+      "name": "DUNKEL WEIZEN（デュンケルヴァイツェン）",
+      "abv": "6.0%",
+      "note": "小麦麦芽を使った黒ビール"
+    },
+    {
+      "name": "INDIA PALE ALE（インディアペールエール）",
+      "abv": "6.0%"
+    },
+    {
+      "name": "ALPS WEIZEN（アルプスヴァイツェン）",
+      "abv": "5.0%",
+      "note": "季節商品"
+    },
+    {
+      "name": "CASK IPA（カスクIPA）",
+      "abv": "9.0%",
+      "cask": "シングルモルト駒ヶ岳を熟成させたブランデー樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "南信州ビール株式会社",
+      "url": "https://ms-beer.co.jp/company",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "駒ヶ岳醸造所",
+      "publisher": "南信州ビール株式会社",
+      "url": "https://ms-beer.co.jp/brewery",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Ogna",
+      "publisher": "南信州ビール株式会社",
+      "url": "https://ms-beer.co.jp/ogna",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "history",
+        "production",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式URLは本坊酒造の会社概要ページの関連会社リンクから。サイトの「長野県第1号」は採用していない。",
+  "updated": "2026-12-17"
+}

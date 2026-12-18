@@ -1,0 +1,136 @@
+{
+  "id": "grace-wine",
+  "name": "グレイスワイン",
+  "nameEn": "Grace Wine",
+  "kana": "ぐれいすわいん ちゅうおうぶどうしゅ",
+  "type": "wine",
+  "country": "jp",
+  "area": "山梨県甲州市勝沼町",
+  "maker": "中央葡萄酒株式会社",
+  "founded": {
+    "year": 1923,
+    "what": "初代 三澤長太郎による勝沼町での創業"
+  },
+  "summary": "山梨県甲州市勝沼町の中央葡萄酒が造るワインで、甲州種のワインや、北杜市明野町の三澤農場のブドウによるワインなどをそろえる。",
+  "history": "1923年に初代の三澤長太郎が勝沼町で創業し、1953年に三代目の三澤一雄が中央葡萄酒株式会社を設立した。1957年には「GRACE 1957」が発売され、2002年には明野に自社管理の三澤農場が開かれた。",
+  "production": "「グレイス甲州」2024年は勝沼町の甲州をステンレスタンクで醗酵・貯蔵する辛口の白。「三澤甲州」2024年は三澤農場の甲州を畑の野生酵母で発酵させ、ステンレスタンクまたはフランス産の古いオーク樽で7か月熟成させる。",
+  "taste": "メーカーは「グレイス甲州」2024年について、ボリュームのある果実と、繊細で爽やかな味わいが融合したバランスのよいワインと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "甲州",
+      "product": "グレイス甲州 2024"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンク醗酵・貯蔵",
+      "product": "グレイス甲州 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "甲州",
+      "product": "三澤甲州 2024"
+    },
+    {
+      "key": "cask",
+      "value": "ステンレスタンクまたはフランス産の古樽で7か月",
+      "product": "三澤甲州 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロー56%、プティ・ヴェルド25%、カベルネ・フラン19%",
+      "product": "キュヴェ三澤 2022"
+    }
+  ],
+  "products": [
+    {
+      "name": "グレイス甲州",
+      "note": "勝沼町の甲州を使う辛口の白（2024年）"
+    },
+    {
+      "name": "三澤甲州",
+      "note": "明野の三澤農場の甲州による辛口の白（2024年）"
+    },
+    {
+      "name": "キュヴェ三澤",
+      "cask": "フレンチオーク樽",
+      "note": "三澤農場のメルロー、プティ・ヴェルド、カベルネ・フランの赤（2022年）"
+    },
+    {
+      "name": "周五郎",
+      "note": "甘口の酒精強化ワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HISTORY",
+      "publisher": "中央葡萄酒株式会社",
+      "url": "https://www.grace-wine.com/history/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "グレイス甲州（WINE LIST）",
+      "publisher": "中央葡萄酒株式会社",
+      "url": "https://www.grace-wine.com/wine_list/44/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.fermentation",
+        "products"
+      ]
+    },
+    {
+      "title": "三澤甲州（WINE LIST）",
+      "publisher": "中央葡萄酒株式会社",
+      "url": "https://www.grace-wine.com/wine_list/28/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "キュヴェ三澤（WINE LIST）",
+      "publisher": "中央葡萄酒株式会社",
+      "url": "https://www.grace-wine.com/wine_list/31/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.grapes",
+        "products"
+      ]
+    },
+    {
+      "title": "WINE LIST",
+      "publisher": "中央葡萄酒株式会社",
+      "url": "https://www.grace-wine.com/wine_list/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "WINERY",
+      "publisher": "中央葡萄酒株式会社",
+      "url": "https://www.grace-wine.com/winery/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "確認した商品ページに度数の記載が無く abv は null。キュヴェ三澤 2022 の樽熟成期間はページ内で18か月と15か月で食い違うため載せていない。",
+  "updated": "2026-12-16"
+}

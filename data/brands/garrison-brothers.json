@@ -1,0 +1,127 @@
+{
+  "id": "garrison-brothers",
+  "name": "ギャリソン・ブラザーズ",
+  "nameEn": "Garrison Brothers Distillery",
+  "kana": "ぎゃりそんぶらざーず",
+  "type": "whisky",
+  "country": "us",
+  "area": "テキサス州ヒル・カントリーのハイ（Hye）",
+  "maker": "Garrison Brothers Distillery",
+  "founded": {
+    "year": 2006,
+    "what": "公式サイトが記す、ダンとナンシー・ギャリソンによる創業"
+  },
+  "summary": "テキサス州ヒル・カントリーのハイにあるバーボンの蒸溜所。公式サイトは、ダンとナンシー・ギャリソンが2006年に創業したと説明している。",
+  "history": "公式サイトによると、2006年にダンとナンシー・ギャリソンが創業した。2008年に蒸留器に火を入れ、2010年に最初の瓶詰めを行ったと書かれている。",
+  "production": "公式サイトの製造ページは、穀物の配合を白トウモロコシ74%・冬小麦15%・麦芽大麦11%とし、牧場で集めた雨水を使うと説明している。発酵は4〜5日、酵母は同社独自の株で、蒸留は銅製のポットスチル、熟成にはアメリカンホワイトオークの樽を使うと書かれている。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "白トウモロコシ74%、冬小麦15%、麦芽大麦11%"
+    },
+    {
+      "key": "water",
+      "value": "牧場で集めた雨水（紫外線処理）"
+    },
+    {
+      "key": "yeast",
+      "value": "同社独自の酵母株"
+    },
+    {
+      "key": "fermentation",
+      "value": "4〜5日"
+    },
+    {
+      "key": "still",
+      "value": "銅製ポットスチル"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンホワイトオークの特注樽（内面を焦がし、トーストする）"
+    },
+    {
+      "key": "age",
+      "value": "少なくとも4年",
+      "product": "Small Batch"
+    },
+    {
+      "key": "age",
+      "value": "6年",
+      "product": "Single Barrel"
+    },
+    {
+      "key": "age",
+      "value": "少なくとも6年",
+      "product": "Bottled in Bond"
+    }
+  ],
+  "products": [
+    {
+      "name": "Small Batch",
+      "age": "少なくとも4年",
+      "note": "公式サイトの表示は94プルーフ。同社の看板として紹介"
+    },
+    {
+      "name": "HoneyDew",
+      "age": "4年",
+      "note": "80プルーフ。テキサス産の野花のはちみつを加えたバーボンと紹介"
+    },
+    {
+      "name": "Single Barrel",
+      "age": "6年",
+      "note": "94プルーフ"
+    },
+    {
+      "name": "Balmorhea",
+      "age": "10年",
+      "note": "115プルーフ。新樽で6年、さらに別の新樽で4年と紹介"
+    },
+    {
+      "name": "Bottled in Bond",
+      "age": "少なくとも6年",
+      "note": "100プルーフ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Garrison Brothers Distillery（トップページ）",
+      "publisher": "Garrison Brothers Distillery",
+      "url": "https://www.garrisonbros.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Grain to Glass",
+      "publisher": "Garrison Brothers Distillery",
+      "url": "https://www.garrisonbros.com/grain-to-glass/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.mashbill",
+        "spec.water",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Babies",
+      "publisher": "Garrison Brothers Distillery",
+      "url": "https://www.garrisonbros.com/our-babies/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトはプルーフ表示のみで ABV の記載なし（abv は null）。「テキサス初の合法ウイスキー蒸溜所」などの自己評価は書いていない。Wikipedia の外部リンク欄で公式URLを知った。",
+  "updated": "2026-12-18"
+}

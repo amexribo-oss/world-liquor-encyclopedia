@@ -1,0 +1,171 @@
+{
+  "id": "st-austell",
+  "name": "セント・オーステル",
+  "nameEn": "St Austell Brewery",
+  "kana": "せんと おーすてる",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、コーンウォール、セント・オーステル（ほかブリストルに Hare Brewery）",
+  "maker": "St Austell Brewery",
+  "founded": {
+    "year": 1851,
+    "what": "事業の創業（公式サイトは founded in 1851 と記載）"
+  },
+  "abv": {
+    "value": "4.2%",
+    "product": "Tribute Pale Ale"
+  },
+  "summary": "イングランド南西部コーンウォールのセント・オーステル醸造所のビール。Tribute、Proper Job、Korev、GEM などを公式サイトで紹介している。",
+  "history": "公式サイトによると、事業は1851年に小さなワイン商兼製麦業者として始まった。1893年にセント・オーステルの拠点にたどり着き、2015年に少量生産の Small Batch Brewery を開始、2016年には Bath Ales と力を合わせた。",
+  "production": "公式サイトは、セント・オーステルのヴィクトリア朝の醸造所とブリストルの Hare Brewery の2つの醸造所を紹介している。各商品のページにはホップと麦芽の名前が載り、たとえば Tribute は Cornish Gold と Maris Otter の麦芽、Fuggles・Celeia・Willamette のホップを使う。",
+  "taste": "公式サイトは Tribute を、麦芽の土台にオレンジとグレープフルーツの明るい香りが合わさるペールエールと紹介している。Proper Job は、柑橘、グレープフルーツ、パイナップルの風味にキレのある苦味の IPA としている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Tribute"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Proper Job"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Korev"
+    },
+    {
+      "key": "style",
+      "value": "アンバーエール",
+      "product": "GEM"
+    },
+    {
+      "key": "hops",
+      "value": "Fuggles、Celeia、Willamette",
+      "product": "Tribute"
+    },
+    {
+      "key": "malt",
+      "value": "Cornish Gold、Maris Otter",
+      "product": "Tribute"
+    },
+    {
+      "key": "hops",
+      "value": "Willamette、Cascade、Chinook",
+      "product": "Proper Job"
+    },
+    {
+      "key": "malt",
+      "value": "Maris Otter、Pale",
+      "product": "Proper Job"
+    },
+    {
+      "key": "hops",
+      "value": "Magnum、Hersbrucker、Saaz",
+      "product": "Korev"
+    },
+    {
+      "key": "malt",
+      "value": "Low Colour Pale、Flaked Maize、Caragold、Acidulated",
+      "product": "Korev"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tribute",
+      "abv": "4.2%",
+      "note": "ペールエール。カスク・ケグ・ボトル・缶で4.2%と表記"
+    },
+    {
+      "name": "Proper Job",
+      "abv": "カスク・ケグ4.5%、ボトル・缶5.5%",
+      "note": "IPA"
+    },
+    {
+      "name": "Korev",
+      "abv": "4.8%",
+      "note": "ラガー。ケグ・ボトル・缶で4.8%と表記"
+    },
+    {
+      "name": "GEM",
+      "note": "アンバーエール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2016,
+      "what": "同社が Bath Ales と力を合わせた（公式サイトは joined forces と記す。方向や形態の記載はない）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Beers",
+      "publisher": "St Austell Brewery",
+      "url": "https://staustellbrewery.co.uk/our-beers/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "maker",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Breweries",
+      "publisher": "St Austell Brewery",
+      "url": "https://www.staustellbrewery.co.uk/our-breweries",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "Tribute Pale Ale",
+      "publisher": "St Austell Brewery",
+      "url": "https://www.staustellbrewery.co.uk/our-beers/tribute",
+      "accessed": "2026-12-19",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Proper Job IPA",
+      "publisher": "St Austell Brewery",
+      "url": "https://www.staustellbrewery.co.uk/our-beers/proper-job",
+      "accessed": "2026-12-19",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Korev",
+      "publisher": "St Austell Brewery",
+      "url": "https://www.staustellbrewery.co.uk/our-beers/korev",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式 URL は Wikipedia extlinks で把握。flagship / pioneering / award 等は不採用。GEM は ABV が出典に無い。1893年の移転は our-breweries の 'moved to its St Austell site'。",
+  "updated": "2026-12-19"
+}

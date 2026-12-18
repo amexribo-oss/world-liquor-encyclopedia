@@ -1,0 +1,128 @@
+{
+  "id": "harpoon-brewery",
+  "name": "ハープーン・ブルワリー",
+  "nameEn": "Harpoon Brewery",
+  "kana": "はーぷーんぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "マサチューセッツ州ボストン",
+  "maker": "Harpoon Brewery",
+  "founded": {
+    "year": 1986,
+    "what": "Harpoon Brewery が醸造許可 #001（マサチューセッツのもの）を受けた年（出典の表現は It all started in 1986）"
+  },
+  "abv": {
+    "value": "6%",
+    "product": "Harpoon IPA"
+  },
+  "summary": "マサチューセッツ州ボストンに本拠を置くビール醸造所で、Harpoon IPA や Low Key などを出している。",
+  "history": "公式ページによると、1986年に Harpoon Brewery が醸造許可 #001（マサチューセッツのもの）を受けた。大学の友人3人（ダン・ケナリー、リッチ・ドイル、ジョージ・リゲティ）が、体験した素晴らしいビール文化をボストンに持ち込みたいと考えたのが始まりという。2000年にはバーモント州ウィンザーの旧 Catamount Brewery を購入している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "India Pale Ale",
+      "product": "Harpoon IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "42",
+      "product": "Harpoon IPA"
+    },
+    {
+      "key": "hops",
+      "value": "アメリカン・ホップ（distinctly American hops）。品種名は書かれていない",
+      "product": "Harpoon IPA"
+    },
+    {
+      "key": "style",
+      "value": "Lager",
+      "product": "Low Key"
+    }
+  ],
+  "products": [
+    {
+      "name": "Harpoon IPA",
+      "abv": "6%",
+      "note": "公式ページのスタイル表記は India Pale Ale。1993年に造られたと説明している"
+    },
+    {
+      "name": "Low Key",
+      "abv": "3.3%",
+      "note": "公式ページのスタイル表記は Lager"
+    },
+    {
+      "name": "Boston Irish Stout",
+      "note": "公式ページのスタイル表記は Dry Irish Stout"
+    },
+    {
+      "name": "Day Drifter",
+      "note": "公式ページのスタイル表記は India Pale Ale"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2000,
+      "what": "Harpoon が、バーモント州ウィンザーの旧 Catamount Brewery を購入"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Harpoon Brewery",
+      "url": "https://harpoonbrewery.com/who-we-are/history/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "owners"
+      ]
+    },
+    {
+      "title": "Harpoon Brewery（トップページ）",
+      "publisher": "Harpoon Brewery",
+      "url": "https://www.harpoonbrewery.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Harpoon IPA",
+      "publisher": "Harpoon Brewery",
+      "url": "https://harpoonbrewery.com/beer/harpoon-ipa/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Low Key",
+      "publisher": "Harpoon Brewery",
+      "url": "https://harpoonbrewery.com/beer/low-key/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Available Now",
+      "publisher": "Harpoon Brewery",
+      "url": "https://harpoonbrewery.com/beers/available-now",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "history ページに founded の語は無いので founded.what は出典の表現どおりにした。フッターの Barrel One Collective は本文に説明が無く owners には入れていない。Harpoon IPA ページの『Boston's first IPA』は書いていない。",
+  "updated": "2026-12-19"
+}

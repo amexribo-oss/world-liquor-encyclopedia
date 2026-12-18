@@ -1,0 +1,115 @@
+{
+  "id": "hida-takayama-distillery",
+  "name": "飛騨高山蒸溜所",
+  "nameEn": "Hida Takayama Distillery",
+  "kana": "ひだたかやまじょうりゅうしょ",
+  "type": "whisky",
+  "country": "jp",
+  "area": "岐阜県高山市高根町",
+  "maker": "舩坂酒造店",
+  "abv": {
+    "value": "50%",
+    "product": "MALTY･SMOKY（WORLD BLENDED WHISKY）"
+  },
+  "summary": "岐阜県高山市の旧高根小学校を使った蒸溜所で、舩坂酒造店が運営している。",
+  "history": "旧高根小学校は2007年に人口減少を理由に廃校となった。廃校後も地域の人々が校内を清掃・保存し、その思いが縁となって蒸溜所になったと説明されている。",
+  "production": "体育館の舞台に蒸留器を置き、教室で樽を貯蔵している。蒸留器は老子製作所製のZEMON Ⅱで、樽は主にファーストフィルのバーボンバレルを使うと案内している。",
+  "taste": "メーカーは MALTY･SMOKY を、リンゴの香りと力強いモルト感にスモーキーさがアクセント、と紹介している。",
+  "publicNote": "掲載の製品は、英国産のスコッチ原酒とこの蒸溜所の原酒をブレンドしたワールドブレンデッドウイスキー。公式ページは、シングルモルトでも日本の基準でいうジャパニーズウイスキーでもないと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ZEMON Ⅱのポットスチル2基（老子製作所製。ウォッシュスチル2,600L、スピリットスチル2,200L）"
+    },
+    {
+      "key": "cask",
+      "value": "主にファーストフィルのバーボンバレル。ほかに、高山の日進木工が作るアメリカンオークの樽「HIDA BARREL」も使う"
+    },
+    {
+      "key": "malt",
+      "value": "主にノンピート麦芽（1仕込み500kg）"
+    },
+    {
+      "key": "fermentation",
+      "value": "オーク製の発酵槽2基とラーチ製の発酵槽2基（各4,200L）、発酵は約4日間"
+    },
+    {
+      "key": "water",
+      "value": "乗鞍岳や御嶽山からの水"
+    },
+    {
+      "key": "peat",
+      "value": "この蒸溜所のピーテッド原酒を使用",
+      "product": "MALTY･SMOKY（WORLD BLENDED WHISKY）"
+    }
+  ],
+  "products": [
+    {
+      "name": "MALTY･SMOKY（WORLD BLENDED WHISKY）",
+      "abv": "50%",
+      "note": "500ml。5年以上熟成された厳選スコッチウイスキーに、この蒸溜所のニューメイクをブレンド。この蒸溜所のピーテッド原酒を使う。"
+    },
+    {
+      "name": "FRUITY･SMOOTH（WORLD BLENDED WHISKY）",
+      "abv": "50%",
+      "note": "500ml。この蒸溜所のノンピート原酒を使い、洋ナシやリンゴの香りと甘みが特徴と紹介されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "飛騨高山蒸溜所（トップページ）",
+      "publisher": "飛騨高山蒸溜所（舩坂酒造店）",
+      "url": "https://www.whisky-hida.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "history",
+        "production",
+        "abv",
+        "products",
+        "spec.water",
+        "spec.peat"
+      ]
+    },
+    {
+      "title": "DISTILLERY",
+      "publisher": "飛騨高山蒸溜所（舩坂酒造店）",
+      "url": "https://www.whisky-hida.com/distillery/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "production",
+        "spec.still",
+        "spec.cask",
+        "spec.malt",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "MALTY･SMOKY",
+      "publisher": "飛騨高山蒸溜所（舩坂酒造店）",
+      "url": "https://www.whisky-hida.com/products/malty-smoky/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.peat"
+      ]
+    },
+    {
+      "title": "FRUITY･SMOOTH",
+      "publisher": "飛騨高山蒸溜所（舩坂酒造店）",
+      "url": "https://www.whisky-hida.com/products/fruity-smooth/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "蒸溜所の開設年は公式ページに記載が無く founded は null。所在地の番地（高根町下之向164-2）は載せていない。ニュース内の発売延期の告知（ジャパニーズシングルモルト）は載せていない。",
+  "updated": "2026-12-18"
+}

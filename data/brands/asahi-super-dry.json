@@ -1,0 +1,91 @@
+{
+  "id": "asahi-super-dry",
+  "name": "アサヒスーパードライ",
+  "nameEn": "Asahi Super Dry",
+  "kana": "あさひすーぱーどらい",
+  "type": "beer",
+  "country": "jp",
+  "maker": "アサヒビール株式会社",
+  "founded": {
+    "year": 1987,
+    "what": "アサヒスーパードライの発売"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "アサヒスーパードライ"
+  },
+  "summary": "アサヒビールが1987年に「辛口」という新しいコンセプトを掲げて発売した、日本のビール。",
+  "history": "1987年3月に発売され、アサヒは「世界初の辛口生ビール」の誕生と位置づけている。その後、1993年の鮮度向上活動、2009年の「エクストラコールド」、2021年の「生ジョッキ缶」発売などで展開を広げてきた。",
+  "production": "グループが保有する多数の酵母の中から選んだ「318号酵母」を使っており、キレのある味をつくり発酵力も高い特別な酵母だという。この酵母に多く含まれる3種類の遺伝子が働くよう発酵条件を工夫し、キレを高めてきたとしている。",
+  "taste": "メーカーは、切れ味のよい辛口の味わいと、後に残らないすっきりとした後味を特長に挙げている。",
+  "image": {
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e8/AsahiSuperDry2018.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:AsahiSuperDry2018.jpg",
+    "author": "Miguel Andrade",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "caption": "アサヒスーパードライの瓶（2018年）"
+  },
+  "sources": [
+    {
+      "title": "アサヒスーパードライ ブランドサイト",
+      "publisher": "アサヒビール株式会社",
+      "url": "https://www.asahibeer.co.jp/superdry/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "abv",
+        "founded",
+        "history",
+        "taste",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Beer Development (Asahi Super Dry)",
+      "publisher": "Asahi Group Holdings",
+      "url": "https://www.asahigroup-holdings.com/en/rd/product/superdry.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "founded",
+        "production",
+        "spec.yeast",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Asahi Group's History",
+      "publisher": "Asahi Group Holdings",
+      "url": "https://www.asahigroup-holdings.com/en/company/history/",
+      "accessed": "2026-12-14",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式の商品情報ページは文字化け・アクセス拒否で読めず、原材料は未確認。製造工場（産地）も確認できなかったため area は null。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "318号酵母（グループの酵母ライブラリーから選ばれたもの）"
+    },
+    {
+      "key": "style",
+      "value": "辛口（karakuchi）の生ビール"
+    }
+  ],
+  "products": [
+    {
+      "name": "アサヒスーパードライ",
+      "abv": "5%"
+    },
+    {
+      "name": "アサヒスーパードライ ドライクリスタル",
+      "abv": "3.5%"
+    }
+  ],
+  "updated": "2026-12-16"
+}

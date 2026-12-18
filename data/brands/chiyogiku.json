@@ -1,0 +1,112 @@
+{
+  "id": "chiyogiku",
+  "name": "千代菊",
+  "nameEn": "Chiyogiku",
+  "kana": "ちよぎく",
+  "type": "sake",
+  "country": "jp",
+  "area": "岐阜県羽島市",
+  "maker": "千代菊株式会社",
+  "founded": {
+    "year": 1738,
+    "what": "七代目当主の又吉による酒造りの開始（元文3年）"
+  },
+  "summary": "岐阜県羽島市の千代菊株式会社が造る清酒で、長良川の伏流水と有機農法の米を使う酒造りを続けている。",
+  "history": "千代菊株式会社によると、1738年（元文3年）に七代目当主の又吉が竹ヶ鼻の地で酒造りを始め、当時の酒名は「薄紅葉」だった。のちに九代目の坂倉又吉が、現在の代表銘柄「千代菊」を生み出したという。",
+  "production": "仕込み水は長良川の伏流水を地下128メートルからくみ上げたもので、とても軟水と説明している。有機農法で育てた米を原料にする取り組みを続けており、麹と酵母が働きやすい環境を整えることが蔵の役割だとしている。",
+  "taste": "仕込み水がとても軟水のため、酵母ともろみの発酵が穏やかに進み、やさしい味わいの酒になるとメーカーは説明している。",
+  "publicNote": "商品ページは季節限定の欄に載っている商品を掲載しており、度数などは各商品に付けている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "長良川の伏流水（地下128メートルからくみ上げ、とても軟水）"
+    },
+    {
+      "key": "ingredients",
+      "value": "有機農法で育てた米を原料にする取り組みを続けている"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸（無濾過生原酒）",
+      "product": "光琳 ひだほまれ仕込み"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "光琳 ひだほまれ仕込み"
+    },
+    {
+      "key": "rice",
+      "value": "ひだほまれ（岐阜県産）",
+      "product": "光琳 ひだほまれ仕込み"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米吟醸無濾過生原酒 光琳 ひだほまれ仕込み",
+      "abv": "16.5%",
+      "note": "精米歩合55%、商品ページの季節限定欄に掲載"
+    },
+    {
+      "name": "無濾過原酒 純米吟醸「う」",
+      "abv": "16.5%",
+      "note": "精米歩合55%、商品ページの季節限定欄に掲載"
+    },
+    {
+      "name": "上撰 寿 金箔入り",
+      "abv": "15.3%",
+      "note": "精米歩合70%、商品ページの季節限定欄に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "千代菊株式会社",
+      "url": "https://chiyogiku.co.jp/company/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "千代菊のこだわり",
+      "publisher": "千代菊株式会社",
+      "url": "https://chiyogiku.co.jp/quality/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.water",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "千代菊の酒造り",
+      "publisher": "千代菊株式会社",
+      "url": "https://chiyogiku.co.jp/brewing/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "商品の紹介",
+      "publisher": "千代菊株式会社",
+      "url": "https://chiyogiku.co.jp/products/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.classification",
+        "spec.polishing",
+        "spec.rice",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "商品ページは全商品が「季節限定商品」見出しの下に並んでおり、通年/限定の区別が曖昧なため abv は銘柄全体では null、products の note に明記。千代菊の名の由来の時期は出典内で表現が揺れるので載せない。",
+  "updated": "2026-12-18"
+}

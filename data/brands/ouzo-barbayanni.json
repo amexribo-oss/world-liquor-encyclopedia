@@ -1,0 +1,121 @@
+{
+  "id": "ouzo-barbayanni",
+  "name": "ウゾ・バルバヤニ",
+  "nameEn": "Ouzo Barbayanni",
+  "nameLocal": "Ούζο Βαρβαγιάννη",
+  "kana": "うぞ ばるばやに うーぞ ばるばやんに",
+  "type": "ouzo",
+  "country": "gr",
+  "area": "ギリシャ・レスボス島プロマリ",
+  "maker": "Barbayannis Ouzo Distilleries Ltd",
+  "founded": {
+    "year": 1860,
+    "what": "エフスタティオス・バルバヤニスによるプロマリでの蒸留所創業"
+  },
+  "abv": {
+    "value": "46%",
+    "product": "Ούζο Βαρβαγιάννη Μπλε（ブルー）"
+  },
+  "summary": "レスボス島プロマリで、バルバヤニス家が代々造っているウーゾ。",
+  "history": "メーカーの沿革によれば、エフスタティオス・バルバヤニスが1860年にオデッサからプロマリへ移り、コンスタンティノープルで買った蒸留器などを携えて蒸留所を開いた。1946年にはイオアニス・バルバヤニスが新しい機械を入れて事業を立て直し、1987年に彼が亡くなると子ども3人が共同所有者になった。",
+  "production": "メーカーによれば、農産由来のアルコールにアニスと香草を合わせ、急な温度変化を避けてゆっくり蒸留し、中間の留分だけを次の蒸留に回す。得られた留液をステンレスのタンクで休ませ、プロマリの山の水で商品ごとの度数に割る。",
+  "taste": "メーカーはブルーラベルについて、香りがよく澄んでいて、味わいは豊かで、春のそよ風や日の当たる海を思わせると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "農産由来のエチルアルコール、アニス、香草"
+    },
+    {
+      "key": "distillation",
+      "value": "中間留分を取り、2回目・3回目の工程に回して蒸留"
+    },
+    {
+      "key": "water",
+      "value": "プロマリの山の水"
+    }
+  ],
+  "products": [
+    {
+      "name": "ブルー（Μπλε / Classic）",
+      "abv": "46%"
+    },
+    {
+      "name": "グリーン（Πράσινο / Soft）",
+      "abv": "42%",
+      "note": "1997年に登場。軽めの味わい"
+    },
+    {
+      "name": "アフロディティ（Αφροδίτη / Black）",
+      "abv": "48%",
+      "note": "アニスに香草と種子のブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ιστορία",
+      "publisher": "Βαρβαγιάννη（バルバヤニス蒸留所）",
+      "url": "https://www.varvayanni.com/history/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Διαδικασία",
+      "publisher": "Βαρβαγιάννη（バルバヤニス蒸留所）",
+      "url": "https://www.varvayanni.com/procedure/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Classic Blue",
+      "publisher": "Βαρβαγιάννη（バルバヤニス蒸留所）",
+      "url": "https://www.varvayanni.com/product/classic-blue/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Soft Green",
+      "publisher": "Βαρβαγιάννη（バルバヤニス蒸留所）",
+      "url": "https://www.varvayanni.com/product/soft-green/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Aphrodite Black",
+      "publisher": "Βαρβαγιάννη（バルバヤニス蒸留所）",
+      "url": "https://www.varvayanni.com/product/aphrodite-black/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "ΠΟΤΟΠΟΙΙΑ Ι. ΒΑΡΒΑΓΙΑΝΝΗ Ε.Π.Ε.（会員紹介）",
+      "publisher": "ΣΕΑΟΠ（ギリシャの蒸留酒業界団体）",
+      "url": "https://www.seaop.gr/en/profile/members/regular/potopoiia-i-barbagiannh-e-p-e",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker",
+        "area",
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイトは生年を入れる年齢確認を表示するが、入力はしていない（本文は WebFetch で読めた）。公式サイトの経験年数表記（164年）は更新時期によるので使っていない。",
+  "updated": "2026-12-16"
+}

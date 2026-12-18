@@ -1,0 +1,96 @@
+{
+  "id": "aass",
+  "name": "オース",
+  "nameEn": "Aass",
+  "nameLocal": "Aass",
+  "kana": "おーす あす",
+  "type": "beer",
+  "country": "no",
+  "area": "ドランメン",
+  "maker": "Aass Bryggeri",
+  "founded": {
+    "year": 1834,
+    "what": "醸造所の創業"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "Aass Pilsner"
+  },
+  "summary": "ノルウェー・ドランメンの、1834年創業の家族経営の醸造所のビール。",
+  "history": "醸造所によれば1834年の創業で、ハルヴォール・エリングセンとオーレ・ペーションが始め、当初は醸造を副業とする商館だった。1864年からオース家が会社を営んでおり、株式は現在、ポール・ラウリッツ・オースの子孫およそ100人が持つ。",
+  "production": "醸造所はドランメン川沿いにあり、Steinecker の仕込み設備と32基の発酵タンク、ろ過と低温殺菌の設備、瓶・缶・樽の3本の充填ラインを備える。Aass Pilsner は水、大麦麦芽、ホップを原料とし、苦味づけにザーツホップを使う。",
+  "taste": "メーカーは Aass Pilsner を、麦わら色で、さわやかでバランスのとれた味の淡色ラガーと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "淡色ラガー（Lys lager）",
+      "product": "Aass Pilsner"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ",
+      "product": "Aass Pilsner"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツ",
+      "product": "Aass Pilsner"
+    }
+  ],
+  "products": [
+    {
+      "name": "Aass Pilsner",
+      "abv": "4.7%",
+      "note": "淡色ラガー"
+    },
+    {
+      "name": "Aass Fatøl"
+    },
+    {
+      "name": "Aass Bock"
+    },
+    {
+      "name": "Aass Bayer"
+    },
+    {
+      "name": "Aass Juleøl",
+      "note": "クリスマス向けのビール"
+    },
+    {
+      "name": "Aass West Coast IPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The History of Aass Brewery",
+      "publisher": "Aass Bryggeri",
+      "url": "https://aass.no/en/about-us/the-history-of-aass-brewery",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Aass Pils",
+      "publisher": "Aass Bryggeri",
+      "url": "https://www.aass.no/produkter/aass-pilsner",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "Juleøl の「クリスマス向け」は商品名（jul=クリスマス）による。他商品の度数は未確認。",
+  "updated": "2026-12-17"
+}

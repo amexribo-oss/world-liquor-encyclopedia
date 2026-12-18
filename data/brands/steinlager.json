@@ -1,0 +1,102 @@
+{
+  "id": "steinlager",
+  "name": "スタインラガー",
+  "nameEn": "Steinlager",
+  "kana": "すたいんらがー",
+  "type": "beer",
+  "country": "nz",
+  "maker": "ライオン（Lion）",
+  "founded": {
+    "year": 1958,
+    "what": "ライオンによる「シュタイネッカー」（1962年にスタインラガーと改名）の生産開始"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Steinlager Classic"
+  },
+  "summary": "1958年にライオンが「シュタイネッカー」の名で造り始めた、ニュージーランドのラガー・ビール。",
+  "history": "公式サイトによると、当時の財務大臣ノードマイヤーが輸入を削減した「ブラック・バジェット」を受け、国際水準のラガーとして1958年に生まれた。1962年に名前がスタインラガーに改められ、1986年からオールブラックスのスポンサーを続けている。",
+  "production": "スタインラガー・クラシックには、南緯41度のネルソンで育つグリーン・バレット種のホップが使われていると紹介されている。",
+  "taste": "公式サイトは、スタインラガー・クラシックを、刈りたての草のような力強いホップの香りと、ドライでぴりっとした後味、すっきりした苦味のバランスがとれた味わいと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Steinlager.JPG/960px-Steinlager.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Steinlager.JPG",
+    "author": "FRED（フランス語版ウィキペディアの元の投稿者）",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "caption": "スタインラガーの瓶"
+  },
+  "sources": [
+    {
+      "title": "Our History",
+      "publisher": "Steinlager（Lion）",
+      "url": "https://www.steinlager.com/our-history/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded",
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Steinlager Classic",
+      "publisher": "Steinlager（Lion）",
+      "url": "https://www.steinlager.com/beer/steinlager-classic/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "history",
+        "spec.hops",
+        "products"
+      ]
+    },
+    {
+      "title": "Steinlager（トップページ）",
+      "publisher": "Steinlager（Lion）",
+      "url": "https://www.steinlager.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "summary"
+      ]
+    }
+  ],
+  "note": "醸造所の所在地は公式サイトで確認できず area は null（ネルソンはホップの産地として書かれているだけ）。沿革には1977〜80年の Les Amis du Vin Award、1985年の英国バートン・オン・トレントでの受賞なども書かれている（未使用）。画像の作者表示は Commons の Artist 欄「The original uploader was FRED at French Wikipedia.」による。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "ネルソン（南緯41度）で育ったグリーン・ブレット（Green Bullet）",
+      "product": "Steinlager Classic"
+    }
+  ],
+  "products": [
+    {
+      "name": "Steinlager Classic",
+      "abv": "5.0%"
+    },
+    {
+      "name": "Steinlager Pure",
+      "abv": "5.0%"
+    },
+    {
+      "name": "Steinlager Pure Gold",
+      "abv": "4.5%"
+    },
+    {
+      "name": "Steinlager Tokyo Dry",
+      "abv": "5%"
+    },
+    {
+      "name": "Steinlager Ultra Low Carb",
+      "abv": "4.2%"
+    },
+    {
+      "name": "Steinlager Light",
+      "abv": "2.5%"
+    }
+  ],
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "chibuku",
+  "name": "チブク",
+  "nameEn": "Chibuku",
+  "kana": "ちぶく",
+  "type": "sorghum-beer",
+  "country": "zw",
+  "maker": "Delta Corporation Limited（デルタ社、ジンバブエ）",
+  "founded": {
+    "year": 1962,
+    "what": "デルタ社の説明で、チブクがジンバブエで初めて醸造された年"
+  },
+  "summary": "ジンバブエのデルタ社のソルガムビールの銘柄で、同社は伝統的なアフリカン・ビールの分野の市場リーダーと紹介している。",
+  "history": "デルタ社によると、チブクは1962年にジンバブエで初めて醸造された。同社の沿革には、1967年2月にRhobrewが「Heinrich's Chibuku」の3分の1の株式を取得したことが記されている。",
+  "production": "デルタ社によると、主な容器は2種類で、炭酸を含まない「チブク・スカッド」と、ジンバブエで育ったトウモロコシとソルガムで造る炭酸入りの「チブク・スーパー」がある。",
+  "taste": "デルタ社は、チブク・スーパーにオリジナルのほか、バナナ、パイナップル、ジンジャーの味があると紹介している。",
+  "sources": [
+    {
+      "title": "Sorghum Brands（SORGHUM BEVERAGES）",
+      "publisher": "Delta Corporation Limited",
+      "url": "https://delta.co.zw/sorghum-brands/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "founded",
+        "maker",
+        "spec.ingredients",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Heritage（Our Historic Timeline）",
+      "publisher": "Delta Corporation Limited",
+      "url": "https://delta.co.zw/heritage/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    }
+  ],
+  "note": "依頼の例にあった南アフリカの United National Breweries の公式サイトは見つからず（unbl.co.za などは接続不可）、ジンバブエのデルタ社の公式サイトを使った。デルタ社の沿革には『2020年4月に United National Breweries の株式100%を取得』とあるが、南アフリカでのチブクの製造については確認していない。Rhobrew とデルタ社の関係（沿革には1978年4月に社名をDelta Corporationに変更とある）は、ページ上で直接結びつけて書かれていないため本文では触れていない。度数は公式サイトに記載がなく null。chibuku.com は同名の英国のクラブイベントのサイトで無関係。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ジンバブエ産のトウモロコシとソルガム",
+      "product": "チブク・スーパー"
+    }
+  ],
+  "products": [
+    {
+      "name": "チブク・スカッド（Chibuku Scud）",
+      "note": "炭酸を含まないタイプ"
+    },
+    {
+      "name": "チブク・スーパー（Chibuku Super）",
+      "note": "炭酸入り。オリジナル、バナナ、パイナップル、ジンジャーがある"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1967,
+      "what": "ロブルー（Rhobrew）がハインリッヒズ・チブク（Heinrich's Chibuku）の3分の1の株を取得（デルタ社の沿革）"
+    }
+  ],
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "quails-gate",
+  "name": "クエイルズ・ゲート",
+  "nameEn": "Quails' Gate Estate Winery",
+  "kana": "くえいるずげーと",
+  "type": "wine",
+  "country": "ca",
+  "area": "ブリティッシュ・コロンビア州 オカナガン・バレー（ウェスト・ケロウナ）",
+  "maker": "Quails' Gate Estate Winery",
+  "founded": {
+    "year": 1989,
+    "what": "ワイナリーの創業（出典の表記は founded）"
+  },
+  "summary": "ブリティッシュ・コロンビア州のオカナガン・バレーにあるスチュワート家のワイナリー。ウェスト・ケロウナのエステート畑のほか、レストランや宿泊施設も構えている。",
+  "history": "公式サイトによると、スチュワート家は1908年にリチャード・スチュワート・シニアがこの地に入植して以来の農家で、最初のブドウを植えたのは1961年。ワイナリーは1989年に創業した。",
+  "production": "ワイナリーは、死火山マウント・ブーシェリーの下に広がる緩やかな斜面の台地に160エーカーの土地があり、畑の95%に点滴灌漑を導入していると説明している。ロウアー・ブーシェリー・ベンチ畑では、シャスラ、シャルドネ、シュナン・ブラン、ピノ・ブラン、ピノ・ノワール、メルロー、シラーを栽培している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "BC VQA"
+    },
+    {
+      "key": "grapes",
+      "value": "シャスラ、シャルドネ、シュナン・ブラン、ピノ・ブラン、ピノ・ノワール、メルロー、シラー",
+      "product": "ロウアー・ブーシェリー・ベンチ畑（エステート畑）"
+    },
+    {
+      "key": "grapes",
+      "value": "ゲヴュルツトラミネール、リースリング",
+      "product": "ノートン＆フィプキ畑（サウス・ケロウナ）"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール（オレゴン産ブドウ、オカナガンで醸造）",
+      "product": "2023 Plume Pinot Noir"
+    }
+  ],
+  "products": [
+    {
+      "name": "2023 Plume Pinot Noir",
+      "note": "Plume コレクション。オレゴン産ブドウをオカナガンで醸造（ヴィンテージ限定の記載）"
+    },
+    {
+      "name": "2024 Plume Chardonnay",
+      "note": "Plume コレクション。オレゴン産ブドウをオカナガンで醸造"
+    },
+    {
+      "name": "2024 Plume Merlot",
+      "note": "Plume コレクション。ワシントン産ブドウをオカナガンで醸造"
+    },
+    {
+      "name": "2024 Plume Syrah",
+      "note": "Plume コレクション。ワシントン産ブドウをオカナガンで醸造"
+    },
+    {
+      "name": "2022 Cabernet Sauvignon",
+      "note": "シミルカミーン産ブドウをオカナガンで醸造"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Quails' Gate Estate Winery（トップページ）",
+      "publisher": "Quails' Gate Estate Winery",
+      "url": "https://www.quailsgate.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Quails' Gate Estate Winery",
+      "url": "https://www.quailsgate.com/our-story/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Quails' Gate Estate Winery",
+      "url": "https://www.quailsgate.com/our-vineyards/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Plume Collection",
+      "publisher": "Quails' Gate Estate Winery",
+      "url": "https://www.quailsgate.com/plume-collection/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約結果に基づく。畑ページは作業中の記載（「???」「to confirm」）があり、数値は160エーカー・95%・品種のみ採用。トップページのPlume赤の産地記述（ワシントン）と Plume ページ（オレゴンも）で表記が異なるためコレクション全体の産地は書かない。味わい・abv は載せない。",
+  "updated": "2026-12-19"
+}

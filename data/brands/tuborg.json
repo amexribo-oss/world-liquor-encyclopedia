@@ -1,0 +1,97 @@
+{
+  "id": "tuborg",
+  "name": "ツボルグ",
+  "nameEn": "Tuborg",
+  "kana": "つぼるぐ とぅぼるぐ",
+  "type": "beer",
+  "country": "dk",
+  "maker": "Tuborg",
+  "founded": {
+    "year": 1880,
+    "what": "公式サイトが「Since 1880」と掲げる年"
+  },
+  "abv": {
+    "value": "4.6%",
+    "product": "Tuborg Green"
+  },
+  "summary": "デンマークのビールで、公式サイトは「Since 1880」と掲げ、ボトムファーメンテーションのピルスナーだと説明している。",
+  "history": "公式サイトは「Since 1880」と掲げている。名前の由来は場所で、ヨナス・トゥーエが建てた建物にあった小さな宿を地元の人が「Thue's castle」と冗談めかして呼び、Thues Borg（borg はデンマーク語で城）が縮まって Tuborg になったと説明している。",
+  "production": "公式サイトによると、原料は麦芽にした大麦、ホップ、醸造用酵母、水。ボトムファーメンテーションのピルスナーで、軽く焙燥した麦芽を使い、約10℃で発酵させ、全体でおよそ15日かかると説明している。",
+  "taste": "公式サイトは Tuborg Green を、ほどよくリッチで生き生きとしており、後味に穏やかな苦みがあると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ボトムファーメンテーションのピルスナー（ラガー）"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽にした大麦、ホップ、醸造用酵母、水"
+    },
+    {
+      "key": "fermentation",
+      "value": "約10℃で発酵、全体でおよそ15日"
+    },
+    {
+      "key": "malt",
+      "value": "軽く焙燥した麦芽"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tuborg Green",
+      "abv": "4.6%",
+      "note": "公式サイトはボトムファーメンテーションのラガーと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Since 1880（Tuborg 公式サイト）",
+      "publisher": "Tuborg",
+      "url": "http://www.tuborg.com/en/since-1880/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Tuborg. The fun story of our name（Tuborg 公式サイト）",
+      "publisher": "Tuborg",
+      "url": "http://www.tuborg.com/en/since-1880/the-name/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "How is Tuborg brewed?（Tuborg 公式サイト）",
+      "publisher": "Tuborg",
+      "url": "http://www.tuborg.com/en/since-1880/how-is-tuborg-brewed/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "summary",
+        "spec.style",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Our beer（Tuborg 公式サイト）",
+      "publisher": "Tuborg",
+      "url": "http://www.tuborg.com/en/beers/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "出典は公式サイトのみ（4ページ）。場所（コペンハーゲン近郊など）・創業者・所有者は公式ページに記載がなく載せていない。度数は英語版の beers ページの Tuborg Green（市場により異なる可能性）。リングプルキャップの記述は「最初」に当たるため載せていない。",
+  "updated": "2026-12-18"
+}

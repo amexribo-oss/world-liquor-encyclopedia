@@ -1,0 +1,119 @@
+{
+  "id": "black-nikka",
+  "name": "ブラックニッカ",
+  "nameEn": "Black Nikka",
+  "kana": "ぶらっくにっか くりあ すぺしゃる りっちぶれんど でぃーぷぶれんど",
+  "type": "whisky",
+  "country": "jp",
+  "maker": "ニッカウヰスキー",
+  "founded": {
+    "year": 1956,
+    "what": "「ブラックニッカ」（特級）の発売"
+  },
+  "abv": {
+    "value": "37%",
+    "product": "ブラックニッカ クリア"
+  },
+  "summary": "ニッカのブレンデッドウイスキーのブランドで、ノンピートモルトを使う「クリア」やカフェグレーンを生かした「スペシャル」などがある。",
+  "history": "ニッカの年表では、1956年に「ブラックニッカ」（特級）、1965年にカフェグレーンをブレンドした「ブラックニッカ」（一級）、1997年に「ブラックニッカ クリアブレンド」が発売されている。",
+  "production": "「クリア」はピートを使わずに乾燥させた大麦麦芽を使う。「クリア」と「スペシャル」の商品ページには、輸入原酒を一部使い、モルトウイスキーとグレーンウイスキーに加えてグレーンスピリッツを使用しているとある。",
+  "taste": "メーカーは「クリア」をやわらかな香りとまろやかな味わいのクセのないウイスキー、「スペシャル」をモルトのコクと樽のビターさに、カフェグレーンの甘く伸びのある味わいをもつウイスキーと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ノンピートモルト（ピートを使用せず乾燥させた大麦麦芽）",
+      "product": "ブラックニッカ クリア"
+    },
+    {
+      "key": "ingredients",
+      "value": "モルトウイスキー、グレーンウイスキー、グレーンスピリッツ（輸入原酒を一部使用）",
+      "product": "ブラックニッカ クリア"
+    },
+    {
+      "key": "ingredients",
+      "value": "モルトウイスキー、グレーンウイスキー、グレーンスピリッツ（輸入原酒を一部使用）",
+      "product": "ブラックニッカ スペシャル"
+    }
+  ],
+  "products": [
+    {
+      "name": "ブラックニッカ クリア",
+      "abv": "37%",
+      "note": "ノンピートモルトを使用"
+    },
+    {
+      "name": "ブラックニッカ スペシャル",
+      "abv": "42%",
+      "note": "モルトのコクと樽のビターさ、カフェグレーンの甘さとメーカーが紹介"
+    },
+    {
+      "name": "ブラックニッカ リッチブレンド",
+      "note": "シェリー樽モルトとカフェグレーンのスイートな味わいとメーカーが紹介"
+    },
+    {
+      "name": "ブラックニッカ ディープブレンド",
+      "note": "樽の深いコクとモルトの甘い味わいとメーカーが紹介"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Black_nikka_revival_version_2015.jpg/960px-Black_nikka_revival_version_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_nikka_revival_version_2015.jpg",
+    "author": "Kentin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "ブラックニッカの2015年復刻版"
+  },
+  "sources": [
+    {
+      "title": "ニッカの歴史",
+      "publisher": "ニッカウヰスキー株式会社",
+      "url": "https://www.nikka.com/story/history/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "ブラックニッカ シリーズ（ブランドサイト）",
+      "publisher": "ニッカウヰスキー株式会社",
+      "url": "https://www.nikka.com/brands/blacknikkaseries/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "ブラックニッカ クリア（商品情報）",
+      "publisher": "アサヒビール株式会社",
+      "url": "https://www.asahibeer.co.jp/products/whisky_brandy/nikkablended/blacknikka/blacknikka.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "ブラックニッカ スペシャル（商品情報）",
+      "publisher": "アサヒビール株式会社",
+      "url": "https://www.asahibeer.co.jp/products/whisky_brandy/nikkablended/blacknikka/4B952.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "アサヒの商品ページは curl で読んで文字コードを直して確認。クリアとスペシャルは輸入原酒を一部使用。",
+  "updated": "2026-12-17"
+}

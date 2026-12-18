@@ -1,0 +1,176 @@
+{
+  "id": "jim-beam",
+  "name": "ジムビーム",
+  "nameEn": "Jim Beam",
+  "kana": "じむびーむ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ケンタッキー州クラーモント",
+  "maker": "サントリーグローバルスピリッツ（Suntory Global Spirits）",
+  "founded": {
+    "year": 1795,
+    "what": "ジェイコブ・ビームが最初の樽「オールド・ジェイク・ビーム・サワーマッシュ」を売った年"
+  },
+  "abv": {
+    "value": "40%（80プルーフ）",
+    "product": "ジムビーム オリジナル（Jim Beam Kentucky Straight Bourbon Whiskey）"
+  },
+  "summary": "1795年に最初の樽を売ったジェイコブ・ビームに始まり、ビーム家が代々造り継いできたケンタッキー・ストレート・バーボン。",
+  "history": "植民地時代に移り住んだベーム家がビームと名を改め、1795年にジェイコブ・ビームが最初の樽を売った。1894年にジェームズ・B・“ジム”・ビームが蒸溜所を継いだ。1933年に禁酒法が廃止されると、友人や家族の手を借りて、ケンタッキー州クラーモントに蒸溜所を手作業で再建した。",
+  "production": "トウモロコシを51%以上含む穀物に前回の蒸溜の残液（セットバック）を加えるサワーマッシュで仕込み、禁酒法明けから受け継ぐ酵母で発酵させる。ダブラーで2回目の蒸溜を行い、内側を強く焦がした（レベル4）新しいアメリカンホワイトオーク樽で4年間熟成させる。",
+  "taste": "メーカーは、オリジナルについて、オークとバニラの香りにスパイシーさが重なり、キャラメルとバニラがまろやかに感じられるミディアムボディのバーボンと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Jim_Beam_distillery.jpg/960px-Jim_Beam_distillery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Jim_Beam_distillery.jpg",
+    "author": "Shadle",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "caption": "ビーム・ハウスから見たジムビームの蒸留所"
+  },
+  "sources": [
+    {
+      "title": "Beam History",
+      "publisher": "Jim Beam",
+      "url": "https://www.jimbeam.com/our-story/beam-history",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "summary",
+        "owners"
+      ]
+    },
+    {
+      "title": "Bourbon Making Process: How Bourbon is Made",
+      "publisher": "Jim Beam",
+      "url": "https://www.jimbeam.com/en-us/our-story/bourbon-process",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.mashbill",
+        "spec.yeast",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Jim Beam® Original: Kentucky Straight Bourbon",
+      "publisher": "Jim Beam",
+      "url": "https://www.jimbeam.com/bourbons/jim-beam",
+      "accessed": "2026-12-16",
+      "supports": [
+        "taste",
+        "production",
+        "spec.classification",
+        "spec.age",
+        "spec.cask",
+        "spec.water",
+        "products"
+      ]
+    },
+    {
+      "title": "Jim Beam® Black: Extra Aged Bourbon",
+      "publisher": "Jim Beam",
+      "url": "https://www.jimbeam.com/bourbons/jim-beam-black",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "spec.age",
+        "products"
+      ]
+    },
+    {
+      "title": "Bourbon vs Whiskey: What's the Difference?",
+      "publisher": "Jim Beam",
+      "url": "https://www.jimbeam.com/our-story/bourbon-vs-whiskey",
+      "accessed": "2026-12-14",
+      "supports": [
+        "abv",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Brands",
+      "publisher": "Suntory Global Spirits",
+      "url": "https://www.suntoryglobalspirits.com/our-brands",
+      "accessed": "2026-12-14",
+      "supports": [
+        "maker",
+        "summary",
+        "founded"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Suntory Global Spirits",
+      "url": "https://www.suntoryglobalspirits.com/about-us",
+      "accessed": "2026-12-16",
+      "supports": [
+        "owners"
+      ]
+    }
+  ],
+  "note": "オリジナルの商品ページには度数の記載がなく、ジムビーム ブラックのページのFAQ「bottled at 90 proof instead of 80」（オリジナルとの比較）で80プルーフを確認し、同社の解説ページの「80 proof (40% ABV)」で換算を確認した。サントリーの日本語サイト（suntory.co.jp）は HTTP 403 で読めなかった。maker はサントリーグローバルスピリッツのブランド一覧に Jim Beam が載っていることに拠る（jimbeam.com のフッターも Suntory Global Spirits Inc.）。家系の世代数は資料により7代・8代と書き方が分かれるため本文に入れていない。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "ケンタッキー・ストレート・バーボン"
+    },
+    {
+      "key": "mashbill",
+      "value": "トウモロコシ（51%以上）、ライ麦、大麦麦芽"
+    },
+    {
+      "key": "water",
+      "value": "石灰岩でろ過された水"
+    },
+    {
+      "key": "yeast",
+      "value": "禁酒法の終わりから使い続ける自家の酵母株"
+    },
+    {
+      "key": "still",
+      "value": "2回目の蒸溜にダブラー（ポットスチルに似た装置）を使う"
+    },
+    {
+      "key": "cask",
+      "value": "チャーのレベル4で内側を焦がしたアメリカンホワイトオークの新樽"
+    },
+    {
+      "key": "age",
+      "value": "4年",
+      "product": "ジムビーム"
+    },
+    {
+      "key": "age",
+      "value": "7年",
+      "product": "ジムビーム ブラック"
+    }
+  ],
+  "products": [
+    {
+      "name": "Jim Beam（Original）",
+      "age": "4年"
+    },
+    {
+      "name": "Jim Beam Black",
+      "abv": "45%（90プルーフ）",
+      "age": "7年"
+    },
+    {
+      "name": "Jim Beam Rye"
+    },
+    {
+      "name": "Jim Beam Apple",
+      "note": "フレーバー"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2014,
+      "what": "サントリーホールディングスがビーム社を買収（同社の沿革は、これで今のサントリーグローバルスピリッツが生まれたとしている）"
+    }
+  ],
+  "updated": "2026-12-16"
+}

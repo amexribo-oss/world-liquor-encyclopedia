@@ -1,0 +1,116 @@
+{
+  "id": "salton",
+  "name": "サルトン",
+  "nameEn": "Salton",
+  "nameLocal": "Vinícola Salton",
+  "kana": "さるとん",
+  "type": "wine",
+  "country": "br",
+  "area": "リオグランデ・ド・スル州ベント・ゴンサルヴェス",
+  "maker": "Vinícola Salton S.A.",
+  "founded": {
+    "year": 1910,
+    "what": "会社が正式に設立された（公式サイトの沿革に「formalmente constituída em 1910」とある）"
+  },
+  "abv": {
+    "value": "11.5%",
+    "product": "Salton Brut"
+  },
+  "summary": "ブラジルのリオグランデ・ド・スル州で、スパークリングワイン（espumante）などを手がけるワイナリー。公式サイトの沿革は、1878年にイタリア・ヴェネト地方出身のアントニオ・ドメニコ・サルトンがブラジルへ来たところから語られている。",
+  "history": "公式サイトの沿革によると、アントニオ・ドメニコ・サルトンは1878年にヴェネト地方から来て、ドナ・イザベル（現在のベント・ゴンサルヴェス）の移民入植地に落ち着いた。1884年には一家で教会の正面に宿と食事の店「カーザ・ディ・パスト」を開き、裏手のブドウから造ったワインを出していた。会社は1910年に正式に設立され、2004年にはベント・ゴンサルヴェスのトゥイウティ地区に新しい生産施設が開かれた。",
+  "production": "公式サイトは、リオグランデ・ド・スル州各地の自社畑と、主に提携するブドウ栽培者のブドウを使うと説明している。テロワールのページでは、カンパーニャ・ガウーシャ（標高200m）の自社畑でシャルドネとピノ・ノワールを育て、セーラ・ガウーシャ（標高650m）の成熟は酸と糖のバランスが必要なスパークリングワインに向くとしている。",
+  "taste": "Salton Ouro Proseccoについて、同社は桃やアプリコットなど黄色い果実と柑橘の香り、爽やかな酸とクリーミーさがあると紹介している。Salton Brutは、果実の香りで、爽やかでクリーミー、繊細な味わいだと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ、プロセッコ、トレッビアーノ（セーラ・ガウーシャで栽培）",
+      "product": "Salton Brut"
+    },
+    {
+      "key": "grapes",
+      "value": "プロセッコ",
+      "product": "Salton Ouro Prosecco"
+    },
+    {
+      "key": "grapes",
+      "value": "モスカート（Moscato）",
+      "product": "Salton Ouro Moscatel"
+    }
+  ],
+  "products": [
+    {
+      "name": "Salton Ouro Prosecco",
+      "abv": "12%",
+      "note": "公式サイトの表示は「espumante natural branco seco」"
+    },
+    {
+      "name": "Salton Brut",
+      "abv": "11.5%",
+      "note": "公式サイトの表示は「espumante natural branco brut」"
+    },
+    {
+      "name": "Salton Ouro Moscatel",
+      "abv": "7.5%",
+      "note": "公式サイトの表示は「vinho moscatel espumante branco」"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nossa História（沿革）",
+      "publisher": "Salton",
+      "url": "https://www.salton.com.br/a-salton/a-nossa-historia",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Terroir Salton",
+      "publisher": "Salton",
+      "url": "https://www.salton.com.br/a-salton/o-terroir",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "SALTON OURO PROSECCO",
+      "publisher": "Salton",
+      "url": "https://www.salton.com.br/produto/salton-ouro-prosecco",
+      "accessed": "2026-12-19",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "SALTON BRUT",
+      "publisher": "Salton",
+      "url": "https://www.salton.com.br/produto/salton-brut",
+      "accessed": "2026-12-19",
+      "supports": [
+        "taste",
+        "abv",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "SALTON OURO MOSCATEL",
+      "publisher": "Salton",
+      "url": "https://www.salton.com.br/produto/salton-ouro-moscatel",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "年齢確認（はい/いいえのボタン）が出るが本文は取得できた。生年月日の入力はなし。1933年のスパークリング開始など沿革の他の年は、取得ツールの要約のみで逐語確認していないため載せていない。",
+  "updated": "2026-12-19"
+}

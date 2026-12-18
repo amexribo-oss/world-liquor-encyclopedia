@@ -1,0 +1,145 @@
+{
+  "id": "teerenpeli",
+  "name": "ティーレンペリ",
+  "nameEn": "Teerenpeli",
+  "kana": "てぃーれんぺり",
+  "type": "whisky",
+  "country": "fi",
+  "area": "フィンランド・ラハティ",
+  "maker": "Teerenpeli（Brewery & Distillery）",
+  "founded": {
+    "year": 2002,
+    "what": "蒸留所の設立（公式サイトに「2002年に蒸留所を設立した」とある）"
+  },
+  "abv": {
+    "value": "43%",
+    "product": "Teerenpeli Aged 10 Years"
+  },
+  "summary": "フィンランドのラハティを拠点とするブルワリー兼蒸留所が造る、シングルモルト・ウイスキーの銘柄。",
+  "history": "公式サイトによると、ラハティで1994年に事業が始まり、2002年には蒸留所を設立した。",
+  "production": "公式サイトによると、蒸留所は銅のポットスチルを使い、ラハティにある。Aged 10 Years はフィンランド産の大麦麦芽と地元の地下水で造られ、バーボン樽85%・シェリー樽15%で熟成させる。Savu にはピーテッドモルト（約30ppm）を使う。",
+  "taste": "メーカーは Aged 10 Years を、バタースコッチとバニラが感じられ、わずかにオークの個性もある中程度の軽さの味わいと紹介している。Savu は、軽やかでピート香と果実味があるとしている。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "フィンランド産の大麦麦芽",
+      "product": "Teerenpeli Aged 10 Years"
+    },
+    {
+      "key": "malt",
+      "value": "ピーテッドモルト（約30ppm）",
+      "product": "Teerenpeli Savu"
+    },
+    {
+      "key": "water",
+      "value": "地元の地下水",
+      "product": "Teerenpeli Aged 10 Years"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽85%・シェリー樽15%",
+      "product": "Teerenpeli Aged 10 Years"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽80%・ペドロ・ヒメネス・シェリー樽20%",
+      "product": "Teerenpeli Savu"
+    },
+    {
+      "key": "cask",
+      "value": "ペドロ・ヒメネスおよびオロロソのシェリー樽（シェリー樽100%）",
+      "product": "Teerenpeli Palo"
+    },
+    {
+      "key": "still",
+      "value": "銅のポットスチル"
+    }
+  ],
+  "products": [
+    {
+      "name": "Teerenpeli Aged 10 Years",
+      "abv": "43%",
+      "age": "10年",
+      "cask": "バーボン樽85%・シェリー樽15%",
+      "note": "公式サイトの表記は「Bourbon & Sherry Wood Matured Single Malt Whisky」"
+    },
+    {
+      "name": "Teerenpeli Savu",
+      "abv": "43%",
+      "cask": "バーボン樽80%・ペドロ・ヒメネス・シェリー樽20%",
+      "note": "年数表記なし。ピーテッドモルト（約30ppm）を使う"
+    },
+    {
+      "name": "Teerenpeli Palo",
+      "abv": "46%",
+      "cask": "ペドロ・ヒメネスおよびオロロソのシェリー樽",
+      "note": "年数表記なし。2022年秋の記念リリース"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Teerenpeli Aged 10 Years",
+      "publisher": "Teerenpeli",
+      "url": "https://teerenpeli.com/en/tuote/teerenpeli-aged-10-years/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Teerenpeli Savu",
+      "publisher": "Teerenpeli",
+      "url": "https://teerenpeli.com/en/tuote/savu/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "production",
+        "spec.malt",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Teerenpeli Palo",
+      "publisher": "Teerenpeli",
+      "url": "https://teerenpeli.com/en/tuote/palo/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Story of Teerenpeli",
+      "publisher": "Teerenpeli",
+      "url": "https://teerenpeli.com/en/company/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Brewery & Distillery",
+      "publisher": "Teerenpeli",
+      "url": "https://teerenpeli.com/en/brewery-distillery/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "production",
+        "spec.still",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト取得（WebFetch）。受賞歴・「フィンランド最大」等の主張は載せていない。会社の1994年は事業の開始（最初の店）で、蒸留所の設立は2002年。",
+  "updated": "2026-12-18"
+}

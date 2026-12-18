@@ -1,0 +1,98 @@
+{
+  "id": "cerveceria-centro-americana",
+  "name": "セルベセリア・セントロ・アメリカーナ",
+  "nameEn": "Cervecería Centro Americana",
+  "nameLocal": "Cervecería Centro Americana, S.A.",
+  "kana": "せるべせりあ せんとろ あめりかーな",
+  "type": "beer",
+  "country": "gt",
+  "maker": "Cervecería Centro Americana, S.A.",
+  "founded": {
+    "year": 1886,
+    "what": "兄弟マリアーノ・カスティージョ・コルドバとラファエル・カスティージョ・コルドバによる会社の創業（公式サイトの記述）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Gallo"
+  },
+  "summary": "グアテマラのビール会社 Cervecería Centro Americana。公式サイトのビール一覧には、ガージョ（Gallo）、モンテ・カルロ（Monte Carlo）、モーサ（Moza）などが並ぶ。",
+  "history": "公式サイトによると、会社は1886年にカスティージョ・コルドバ兄弟が創業した。Gallo は1896年に発売され、1929年にはケツァルテナンゴの Cervecería Nacional を買っている。",
+  "taste": "公式サイトは、Gallo を、ホップの苦みがきいた濃い金色の色合いで泡が明るく安定したビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "淡色ラガー",
+      "product": "Gallo 502"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gallo",
+      "abv": "5%"
+    },
+    {
+      "name": "Gallo 502",
+      "abv": "4.2%",
+      "note": "公式サイトは淡色のラガーと表示"
+    },
+    {
+      "name": "Gallo Light",
+      "abv": "4.2%",
+      "note": "公式サイトは低カロリーと表示"
+    },
+    {
+      "name": "Monte Carlo",
+      "abv": "5.3%"
+    },
+    {
+      "name": "Moza",
+      "abv": "5%",
+      "note": "公式サイトは黒系のビールと表示"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1929,
+      "what": "同社がケツァルテナンゴの Cervecería Nacional を買い入れる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cervecería Centro Americana（トップページ）",
+      "publisher": "Cervecería Centro Americana",
+      "url": "https://www.cerveceriacentroamericana.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Cervecería Centro Americana",
+      "url": "https://www.cerveceriacentroamericana.com/historia",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "founded",
+        "owners"
+      ]
+    },
+    {
+      "title": "Cervezas",
+      "publisher": "Cervecería Centro Americana",
+      "url": "https://www.cerveceriacentroamericana.com/cervezas",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文が読めた。tasteの原文は「dorado oscuro」。Gallo の「producto líder」などの評価は載せていない。",
+  "updated": "2026-12-19"
+}

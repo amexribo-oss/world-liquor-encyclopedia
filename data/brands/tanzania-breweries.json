@@ -1,0 +1,77 @@
+{
+  "id": "tanzania-breweries",
+  "name": "タンザニア・ブルワリーズ（TBL）",
+  "nameEn": "Tanzania Breweries (TBL Plc)",
+  "kana": "たんざにあ ぶるわりーず てぃーびーえる",
+  "type": "beer",
+  "country": "tz",
+  "area": "ダルエスサラーム、アルーシャ、ムワンザ、ムベヤ（醸造所の所在地）",
+  "maker": "TBL Plc",
+  "founded": {
+    "year": 1933,
+    "what": "Tanganyika Breweries として設立された年（公式サイトに「Established in 1933 as Tanganyika Breweries」とある）"
+  },
+  "summary": "タンザニアのビール会社 TBL。公式サイトによると、ダルエスサラーム、アルーシャ、ムワンザ、ムベヤに醸造所があり、Safari Lager や Kilimanjaro などを手がけている。",
+  "history": "公式サイトによると、1933年に Tanganyika Breweries として設立された。現在は AB InBev グループの一員で、公式サイトは TBL Plc を ABInBev の子会社と説明している。",
+  "production": "公式サイトによると、ダルエスサラーム、アルーシャ、ムワンザ、ムベヤで醸造所を運営し、ダルエスサラームに蒸溜所、モシ（キリマンジャロ）に製麦工場、国内に8つの配送拠点（depots）がある。",
+  "specs": [
+    {
+      "key": "owner",
+      "value": "AB InBev グループ（公式サイトは TBL Plc を ABInBev の子会社と説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Safari Lager"
+    },
+    {
+      "name": "Kilimanjaro Premium Lager"
+    },
+    {
+      "name": "Castle Lager"
+    },
+    {
+      "name": "Balimi Lager"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Tanzania Breweries Limited",
+      "url": "https://tanzaniabreweries.co.tz/about-us-new-build",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "More About Us",
+      "publisher": "Tanzania Breweries Limited",
+      "url": "https://tanzaniabreweries.co.tz/more-about-us",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "summary",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Home",
+      "publisher": "Tanzania Breweries Limited",
+      "url": "https://tanzaniabreweries.co.tz/home",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "summary",
+        "spec.owner",
+        "maker"
+      ]
+    }
+  ],
+  "note": "会社単位の項目。公式サイトのみ（3ページ）。度数・商品の説明・買収年は公式ページに無く省略。『最古・No.1』などの主張は載せていない。検索結果では設立年が資料により異なる（1932/1933 等）ため、公式の記述のみ採用。subsidiaries に Tanzania Distilleries Limited, Darbrew Limited とある。Konyagi は既に試して読めなかった銘柄のため products に入れていない。",
+  "updated": "2026-12-18"
+}

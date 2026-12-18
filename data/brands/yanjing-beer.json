@@ -1,0 +1,102 @@
+{
+  "id": "yanjing-beer",
+  "name": "燕京ビール",
+  "nameEn": "Yanjing Beer",
+  "nameLocal": "燕京啤酒",
+  "kana": "えんけいびーる",
+  "type": "beer",
+  "country": "cn",
+  "maker": "北京燕京啤酒股份有限公司",
+  "founded": {
+    "year": 1980,
+    "what": "燕京ビールの工場の設立（公式の沿革は「1980年設立、1981年操業開始」）"
+  },
+  "summary": "北京燕京啤酒股份有限公司が手がける、中国のビールブランド「燕京」。",
+  "history": "公式の沿革によると、1980年に設立され、1981年に操業を始め、1983年に商標を登録した。1993年に企業グループを組織し、1997年に上場している。",
+  "production": "公式サイトの製品ページには、ブランドごとに原料の違いが示されている。たとえば「燕京純生」は輸入麦芽、当年産米、輸入ホップを使い、無菌膜ろ過で風味を安定させるとされる。「燕京V10精酿白啤」は大麦麦芽と小麦麦芽の100%純麦と紹介されている。",
+  "taste": "公式の製品ページは、「燕京V10精酿白啤」を雲のような酒液とクリーミーな泡をもち、口当たりが清新でなめらかな白ビールと紹介している。「燕京S12ピルスナー」は金色で澄んだ酒体と持続する泡の、ドイツ式製法のビールと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大麦芽・小麦芽の100%純麦",
+      "product": "燕京V10精酿白啤"
+    },
+    {
+      "key": "ingredients",
+      "value": "輸入麦芽、当年産米、輸入ホップ",
+      "product": "燕京純生"
+    },
+    {
+      "key": "filtration",
+      "value": "無菌膜ろ過",
+      "product": "燕京純生"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー（ドイツ式製法）",
+      "product": "燕京S12ピルスナー"
+    }
+  ],
+  "products": [
+    {
+      "name": "燕京U8",
+      "note": "公式サイトは、製品名の「8」は原麦汁濃度を指すと説明している"
+    },
+    {
+      "name": "燕京V10精酿白啤",
+      "note": "大麦芽・小麦芽の白ビール"
+    },
+    {
+      "name": "燕京S12ピルスナー",
+      "note": "ピルスナー麦芽を使うとされる"
+    },
+    {
+      "name": "燕京純生",
+      "note": "輸入麦芽、当年産米、輸入ホップを使うとされる"
+    },
+    {
+      "name": "燕京12°P 獅王クラフト白ビール",
+      "note": "ろ過せず霧状に濁るとされる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "企业简介",
+      "publisher": "北京燕京啤酒股份有限公司（公式サイト）",
+      "url": "http://www.yanjing.com.cn/about/index.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "发展历程",
+      "publisher": "北京燕京啤酒股份有限公司（公式サイト）",
+      "url": "http://www.yanjing.com.cn/about/history.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "燕京产品",
+      "publisher": "北京燕京啤酒股份有限公司（公式サイト）",
+      "url": "http://www.yanjing.com.cn/product/index.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.ingredients",
+        "spec.filtration",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト yanjing.com.cn の3ページ（about/history/product）を WebFetch で確認。度数・所在地の記載は読めたページに無かったので null。上場地の記述は企業簡介と沿革で表現が違うため、上場先は書いていない。",
+  "updated": "2026-12-18"
+}

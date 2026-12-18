@@ -1,0 +1,136 @@
+{
+  "id": "tsutsumi-shuzo",
+  "name": "堤酒造",
+  "nameEn": "Tsutsumi Shuzo",
+  "kana": "つつみしゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "熊本県球磨郡あさぎり町",
+  "maker": "株式会社堤酒造",
+  "founded": {
+    "year": 1878,
+    "what": "堤酒造の創業（明治11年）"
+  },
+  "abv": {
+    "value": "25度",
+    "product": "吟球磨 堤（本格米焼酎）"
+  },
+  "summary": "熊本県球磨郡あさぎり町の堤酒造が造る球磨焼酎。「吟球磨 堤」「奥球磨桜」などの米焼酎を手がけている。",
+  "history": "堤酒造は明治11年（1878年）の創業。500年以上続く球磨焼酎の伝統を受け継ぎながら、新しい研究や設備も取り入れていくと同社は説明している。",
+  "production": "仕込み水には球磨川水系の地下水を使い、球磨の寒暖の差の激しい気候で育まれた米を使う。貯蔵には樽や陶器の甕、瓶内熟成などを用い、手作りの甕仕込みの焼酎も造っている。",
+  "taste": "メーカーは、黄麹と吟醸酵母を低温発酵させた「吟球磨 堤」を、吟醸酒のような米焼酎でなめらかな味わいと典雅な香りと紹介している。「奥球磨桜」については、シェリー樽で長期間熟成させて深みのある味に仕上げ、最後に麦焼酎を加えて切れ味を増したと説明している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "本格米焼酎",
+      "product": "吟球磨 堤"
+    },
+    {
+      "key": "koji",
+      "value": "清酒麹と呼ばれる黄麹",
+      "product": "吟球磨 堤"
+    },
+    {
+      "key": "yeast",
+      "value": "吟醸酵母",
+      "product": "吟球磨 堤"
+    },
+    {
+      "key": "fermentation",
+      "value": "通常より低温で発酵",
+      "product": "吟球磨 堤"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "奥球磨桜"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽で長期間熟成",
+      "product": "奥球磨桜"
+    },
+    {
+      "key": "water",
+      "value": "球磨川水系の地下水"
+    }
+  ],
+  "products": [
+    {
+      "name": "吟球磨 堤",
+      "abv": "25度",
+      "note": "本格米焼酎。黄麹と吟醸酵母を使い低温発酵（720ml）"
+    },
+    {
+      "name": "奥球磨桜",
+      "abv": "25度",
+      "cask": "シェリー樽",
+      "note": "長期熟成の米焼酎。黒麹を使い、最後に麦焼酎を加える（1800mlの商品ページの表示）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社情報",
+      "publisher": "株式会社堤酒造",
+      "url": "https://tsutsumi-syuzou.com/company/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "堤酒造（会社案内）",
+      "publisher": "株式会社堤酒造",
+      "url": "https://tsutsumi-syuzou.com/about/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "こだわりの製法",
+      "publisher": "株式会社堤酒造",
+      "url": "https://tsutsumi-syuzou.com/method/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "[本格米焼酎]吟球磨 堤",
+      "publisher": "株式会社堤酒造",
+      "url": "https://tsutsumi-syuzou.com/product/shochu/kome/143/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "summary",
+        "spec.classification",
+        "spec.koji",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "奥球磨桜（長期熟成米焼酎）",
+      "publisher": "株式会社堤酒造",
+      "url": "https://tsutsumi-syuzou.com/product/shochu/kome/135/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "summary",
+        "spec.koji",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "同じ球磨の繊月（堤酒造本店、人吉市）とは別会社。繊月の公式サイトは接続タイムアウトのため見ていない。蒸留方式は記載なし。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "glenora-distillery",
+  "name": "グレノラ蒸溜所（グレン・ブレトン）",
+  "nameEn": "Glenora Distillery (Glen Breton)",
+  "kana": "ぐれのらじょうりゅうしょ ぐれんぶれとん",
+  "type": "whisky",
+  "country": "ca",
+  "area": "ノバスコシア州ケープブレトン島グレンヴィル",
+  "maker": "Glenora Distillers Ltd.",
+  "founded": {
+    "year": 1990,
+    "what": "公式サイトの沿革で、蒸溜所がマクレランズ・ブルックの岸に建てられた年"
+  },
+  "summary": "カナダ・ノバスコシア州のケープブレトン島にあり、シングルモルトウイスキー「グレン・ブレトン」を造っている蒸溜所。",
+  "history": "公式サイトによれば、ブルース・ジャーディンがケープ・ブレトンのスコットランドの血筋にふさわしいウイスキーがあると考えたとされ、蒸溜所は1990年に建てられ、1994年に現在の所有者（スコットランドの血筋を引く家族）が取得した。初の瓶詰めは2000年11月で、「Glen Breton Rare」を500本の通し番号入りで出した。",
+  "production": "公式サイトは、大麦麦芽とケープブレトン高地の水で仕込み、木製のウォッシュバックで48〜72時間発酵させ、銅製のポットスチルで2回蒸留し、オーク樽で熟成させると説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大麦麦芽（malted barley）"
+    },
+    {
+      "key": "water",
+      "value": "ケープブレトン高地の水（Cape Breton Highland water）"
+    },
+    {
+      "key": "fermentation",
+      "value": "木製ウォッシュバックで48〜72時間"
+    },
+    {
+      "key": "distillation",
+      "value": "銅製ポットスチルで2回蒸留"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1994,
+      "what": "現在の所有者が蒸溜所を取得（公式サイトの説明）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glenora Inn & Glen Breton Distillery（History）",
+      "publisher": "Glenora Distillers",
+      "url": "https://glenoradistillery.com/history",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our Glen Breton Distillery",
+      "publisher": "Glenora Distillers",
+      "url": "https://www.glenoradistillery.com/distillery",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask",
+        "summary"
+      ]
+    }
+  ],
+  "note": "2ページとも読めた。ABV・商品の年数表はページに無く products は付けず。公式の『first』『ice wine barrels の世界初』などの主張は載せていない。ホームページが他ドメイン（glenbreton.com 等）へ送るリンクがあるが開いていない。",
+  "updated": "2026-12-18"
+}

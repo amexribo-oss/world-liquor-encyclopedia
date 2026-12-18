@@ -1,0 +1,109 @@
+{
+  "id": "brasserie-dupont",
+  "name": "ブラッスリー・デュポン",
+  "nameEn": "Brasserie Dupont",
+  "kana": "ぶらっする でゅぽん",
+  "type": "beer",
+  "country": "be",
+  "area": "トゥルプ（エノー）",
+  "maker": "Brasserie Dupont",
+  "founded": {
+    "year": 1844,
+    "what": "農場が農場醸造所（farm-brewery）になった年（出典の沿革の表記。話の始まりは1759年の農場）"
+  },
+  "abv": {
+    "value": "6.5%",
+    "product": "Saison Dupont"
+  },
+  "summary": "ベルギー・エノー地方のトゥルプにある農場醸造所で、セゾンの『Saison Dupont』などを造っている。",
+  "history": "出典によると、1759年にトゥルプの小さな農場で話が始まり、1844年にその農場が夏の農作業者向けのハニービールやセゾンを造る農場醸造所になった。1920年にルイ・デュポンがカナダ行きを望んだが、父アルフレッドが醸造所を買い与えて引き止め、ルイがセゾンのレシピを復活させたものが Saison Dupont になった。2002年にオリヴィエ・デデケールがマルク・ロジエから引き継いだ。",
+  "production": "Saison Dupont について醸造所は、冬に仕込み、木の樽で数か月発酵させてから夏に供するビールだと説明している。Moinette Ambrée は、厳選した5種類の麦芽を使って造るとしている。",
+  "taste": "Saison Dupont について醸造所は、グレープフルーツの柑橘、白い果実のエステル、クローブのスパイスとフェノール、はっきりした苦味があり、甘さはないと紹介している。",
+  "publicNote": "沿革の1759年は農場の話の始まりで、1844年に農場醸造所になったと出典に書かれています。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "クラシックなベルギーのシーズナルエール（ブロンド）",
+      "product": "Saison Dupont"
+    },
+    {
+      "key": "style",
+      "value": "アンバービール",
+      "product": "Moinette Ambrée"
+    },
+    {
+      "key": "fermentation",
+      "value": "冬に仕込み、木の樽で数か月発酵させてから夏に供する",
+      "product": "Saison Dupont"
+    },
+    {
+      "key": "malt",
+      "value": "厳選した5種類の麦芽",
+      "product": "Moinette Ambrée"
+    }
+  ],
+  "products": [
+    {
+      "name": "Saison Dupont",
+      "abv": "6.5%",
+      "note": "ページに『1844年から農場醸造所で造られている』とある"
+    },
+    {
+      "name": "Moinette Ambrée",
+      "abv": "8.5%",
+      "note": "アンバービール。公式サイトは、ブロンドとブラウンに続いて紹介している"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1920,
+      "what": "ルイ・デュポンの父アルフレッドが、ルイを引き止めるため醸造所を買い与えた（出典の沿革による）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our history - Brasserie Dupont",
+      "publisher": "Brasserie Dupont",
+      "url": "https://www.brasserie-dupont.com/en/our-history/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary",
+        "owners",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Saison Dupont - Brasserie Dupont",
+      "publisher": "Brasserie Dupont",
+      "url": "https://www.brasserie-dupont.com/en/saison-dupont/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "summary",
+        "spec.style",
+        "spec.fermentation",
+        "products"
+      ]
+    },
+    {
+      "title": "Moinette Ambrée - Brasserie Dupont",
+      "publisher": "Brasserie Dupont",
+      "url": "https://www.brasserie-dupont.com/en/moinette/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.style",
+        "spec.malt",
+        "products"
+      ]
+    }
+  ],
+  "note": "founded の1844年は『農場が農場醸造所になった』年。1759年は農場の話の始まり。会社所有ではなく家族の経営。",
+  "updated": "2026-12-18"
+}

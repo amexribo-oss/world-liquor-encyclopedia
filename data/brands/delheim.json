@@ -1,0 +1,81 @@
+{
+  "id": "delheim",
+  "name": "デルハイム",
+  "nameEn": "Delheim",
+  "kana": "でるはいむ",
+  "type": "wine",
+  "country": "za",
+  "area": "ステレンボッシュのシモンズベルグ地区（Simonsberg ward）",
+  "founded": {
+    "year": 1948,
+    "what": "最初のワイン（1948年ヴィンテージ）"
+  },
+  "summary": "南アフリカ・ステレンボッシュのシモンズベルグ地区にあるワイナリー。家族が所有し、公式サイトでは Family Estate Range などのレンジを案内している。",
+  "history": "公式サイトによると、1699年にケープ総督シモン・ファン・デル・ステルがロウレンツ・カンファーに土地を与え、農場は当初ドリースプロングと呼ばれた。最初のセラーは1944年に建てられ、最初のワインは1948年ヴィンテージで、1961年にドリースプロングはデルハイムに改称された。",
+  "production": "公式サイトによると、再生型の自然に配慮したブドウ栽培（regenerative nature-friendly viticulture）を実践し、水とエネルギーの効率化や生物多様性の最適化にも取り組んでいる。デルヴェラの畑は、より温暖で乾燥した気候と砂質の土壌と紹介されている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ステレンボッシュ内のシモンズベルグ地区（Simonsberg ward）"
+    },
+    {
+      "key": "owner",
+      "value": "シュペルリング家（Sperling）が所有"
+    }
+  ],
+  "products": [
+    {
+      "name": "Family Estate Range",
+      "note": "公式サイトに載るレンジ名"
+    },
+    {
+      "name": "Family Premium Range",
+      "note": "公式サイトに載るレンジ名"
+    },
+    {
+      "name": "Family Heritage Wines",
+      "note": "公式サイトに載るレンジ名"
+    },
+    {
+      "name": "Family Lifestyle Range",
+      "note": "公式サイトに載るレンジ名"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Delheim",
+      "url": "https://delheim.com/our-story/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "production",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "The Beginnings of Delheim on a farm named Driesprong",
+      "publisher": "Delheim",
+      "url": "https://delheim.com/the-beginnings-of-delheim-on-a-farm-named-driesprong/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Delheim",
+      "url": "https://delheim.com/our-wines/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "area",
+        "summary",
+        "spec.appellation",
+        "products"
+      ]
+    }
+  ],
+  "note": "our-story ページは農場購入を1938年、beginnings ページは1939年としており食い違うため購入年は載せていない。畑面積も資料間で食い違うため載せていない。ABV・品種は公式ページで未確認（Our Wines は範囲名のみ）。",
+  "updated": "2026-12-19"
+}

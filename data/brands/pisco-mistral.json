@@ -1,0 +1,103 @@
+{
+  "id": "pisco-mistral",
+  "name": "ピスコ・ミストラル",
+  "nameEn": "Mistral",
+  "nameLocal": "Pisco Mistral",
+  "kana": "ぴすこみすとらる みすとらる",
+  "type": "pisco",
+  "country": "cl",
+  "area": "ピスコ・エルキ",
+  "maker": "CCU S.A.",
+  "abv": {
+    "value": "35%",
+    "product": "Mistral 35°"
+  },
+  "summary": "チリの飲料会社CCUのピスコの銘柄で、商品の産地はピスコ・エルキとされている。",
+  "production": "CCUの商品紹介によると、Mistral 35°と40°はおもにペドロ・ヒメネスとモスカテル・デ・アレハンドリアのぶどうから造られ、どちらもアメリカンオークの樽で熟成させる。",
+  "taste": "CCUは、Mistral 35°・40°をオークの香りとバニラやチョコレートのやわらかな風味をもつピスコと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Destiler%C3%ADa_Pisco_Mistral.jpg/960px-Destiler%C3%ADa_Pisco_Mistral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Destiler%C3%ADa_Pisco_Mistral.jpg",
+    "author": "Rjcastillo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "エルキ渓谷にあるピスコ・ミストラルの蒸留所"
+  },
+  "sources": [
+    {
+      "title": "Mistral（ブランドページ）",
+      "publisher": "CCU",
+      "url": "https://www.ccu.cl/marcas-productos/mistral/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "area",
+        "production",
+        "taste",
+        "maker",
+        "summary",
+        "spec.grapes",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Nuestras marcas",
+      "publisher": "CCU",
+      "url": "https://www.ccu.cl/nuestras-marcas/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    }
+  ],
+  "note": "CCUのブランドページには発売年・名前の由来（ガブリエラ・ミストラル）・蒸留所の説明が無く、history・founded は null。名前の由来は Commons の画像説明にあるが事実の出典には使わない。子会社名（Compañía Pisquera de Chile）もページに無いため maker はページ下部の表示どおり CCU S.A.。Capel は公式サイト（capel.cl）が接続拒否で読めなかった。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ペドロ・ヒメネス、モスカテル・デ・アレハンドリア",
+      "product": "Mistral 35°・40°"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオーク樽",
+      "product": "Mistral 35°・40°"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mistral 35°",
+      "abv": "35%",
+      "cask": "アメリカンオーク樽"
+    },
+    {
+      "name": "Mistral 40°",
+      "abv": "40%",
+      "cask": "アメリカンオーク樽"
+    },
+    {
+      "name": "Mistral Nobel 40°",
+      "abv": "40%",
+      "cask": "新しいアメリカンオーク樽",
+      "note": "長期熟成（エクストラ・アネハード）"
+    },
+    {
+      "name": "Mistral Gran Nobel 40°",
+      "abv": "40%",
+      "age": "最長10年",
+      "note": "ピスコ・ミストラルの秘蔵原酒から"
+    },
+    {
+      "name": "Mistral Nobel Barrica Tostada 40°",
+      "abv": "40%",
+      "cask": "内側を焦がしトーストした樽"
+    },
+    {
+      "name": "Mistral Blanco Nobel Cristalino 40°",
+      "abv": "40%",
+      "note": "オーク樽で長く休ませた後、炭でろ過"
+    }
+  ],
+  "updated": "2026-12-16"
+}

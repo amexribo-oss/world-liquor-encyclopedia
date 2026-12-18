@@ -1,0 +1,122 @@
+{
+  "id": "courvoisier",
+  "name": "クルボアジェ",
+  "nameEn": "Courvoisier",
+  "kana": "くるぼあじぇ くるぶあじぇ",
+  "type": "brandy",
+  "country": "fr",
+  "maker": "Maison Courvoisier",
+  "founded": {
+    "year": 1828,
+    "what": "公式サイトのメニュー項目「Foundation 1828」に書かれた年（本文では200周年が近いとだけ説明）"
+  },
+  "summary": "フランスのコニャックで、VS、VSOP、XOなどを揃え、公式サイトはクリュのブレンドと自社の樽での熟成を説明している。",
+  "history": "公式サイトのメニューには「Foundation 1828」とあり、本文は200周年が近いハウスに新しいチーフブレンダーが加わったと伝えている。第7代チーフブレンダーのティボー・オンタンクは、第6代パトリス・ピネの後を継いだと紹介されている。",
+  "production": "公式サイトによると、コニャックは法で認められた6つのクリュのブドウから造られ、クルボアジェは主にグランド・シャンパーニュ、プティット・シャンパーニュ、ボルドリー、ファン・ボワの4つを使う。容量25ヘクトリットルの小型ポットスチルで2回蒸留し、ハート（中留）だけを使う。樽はフレンチオークを、木目の細かい材と粗い材を半々にして組むと説明している。",
+  "taste": "VSOPについて、メーカーは熟した核果、ジャスミン、ジンジャーブレッドの気配とシルキーな余韻があると紹介している。XOについては、イチジク、レーズン、プラム、砂糖漬けのオレンジの果実味とアイリスの花の香りがあると紹介している。",
+  "publicNote": "コニャックの産地は、グランド・シャンパーニュ、プティット・シャンパーニュ、ボルドリー、ファン・ボワ、ボン・ボワ、ボワ・ゾルディネールの6つのクリュに分けられるとBNIC（コニャック事務局）は説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "コニャック（法で認められた6つのクリュ）"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留。ハート（中留）だけを使う"
+    },
+    {
+      "key": "still",
+      "value": "容量25ヘクトリットルの小型ポットスチル"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオーク。木目の細かい材と粗い材を50/50で組む"
+    }
+  ],
+  "products": [
+    {
+      "name": "VS",
+      "note": "公式サイトはボン・ボワ（Bon Bois）、ファン・ボワ、プティット・シャンパーニュのクリュを挙げ、ボン・ボワとファン・ボワはリー（澱）なしで蒸留すると説明"
+    },
+    {
+      "name": "VSOP",
+      "age": "最長12年まで",
+      "note": "ボルドリー、プティット・シャンパーニュ、グランド・シャンパーニュ、ファン・ボワの4つのクリュのブレンドと説明"
+    },
+    {
+      "name": "XO",
+      "age": "11〜25年",
+      "note": "公式サイトのトップページは「aged from 11 to 25 years」と記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Courvoisier 公式サイト トップページ",
+      "publisher": "Courvoisier",
+      "url": "https://www.courvoisier.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "products",
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "How we make cognac（Courvoisier 公式サイト）",
+      "publisher": "Courvoisier",
+      "url": "https://www.courvoisier.com/how-we-make-cognac/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "history",
+        "spec.appellation",
+        "spec.distillation",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "VS（Courvoisier 公式サイト）",
+      "publisher": "Courvoisier",
+      "url": "https://www.courvoisier.com/cognac-collection/vs/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "VSOP（Courvoisier 公式サイト）",
+      "publisher": "Courvoisier",
+      "url": "https://www.courvoisier.com/cognac-collection/vsop/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "taste",
+        "summary"
+      ]
+    },
+    {
+      "title": "XO（Courvoisier 公式サイト）",
+      "publisher": "Courvoisier",
+      "url": "https://www.courvoisier.com/cognac-collection/xo/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Les crus de l'appellation Cognac",
+      "publisher": "BNIC（コニャック事務局）",
+      "url": "https://www.cognac.fr/en/discover/the-cognac-region/cognac-crus/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式のABV・所在地・所有者は読めたページに記載なし（フッターの著作権表示は根拠にしないので owners なし）。ヘリテージのページには年表の本文がなく、1828年はメニューの項目名のみ。VS/XO/VSOP の度数は各ページに記載なし。",
+  "updated": "2026-12-18"
+}

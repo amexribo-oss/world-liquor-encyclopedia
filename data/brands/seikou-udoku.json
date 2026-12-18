@@ -1,0 +1,99 @@
+{
+  "id": "seikou-udoku",
+  "name": "晴耕雨読",
+  "nameEn": "Seiko Udoku",
+  "nameLocal": "晴耕雨讀",
+  "kana": "せいこううどく",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県南九州市頴娃町",
+  "maker": "有限会社佐多宗二商店",
+  "abv": {
+    "value": "25度",
+    "product": "晴耕雨讀"
+  },
+  "summary": "南九州市頴娃町の佐多宗二商店が、南薩産の黄金千貫で造る芋焼酎。",
+  "production": "南薩産のさつま芋・黄金千貫を原料にする。通年商品のほか、かめ壺で仕込んで貯蔵する商品、黒麹でかめ壺仕込み・貯蔵する商品、米焼酎を20%ブレンドした「XX晴耕雨讀」がある。",
+  "taste": "メーカーは「晴耕雨讀」を、白い花や火打石、炊いた米を思わせる香りがあり、さつま芋の甘みと酸のキレがある焼酎と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつま芋（南薩産黄金千貫）、米麹（国産）、米",
+      "product": "晴耕雨讀"
+    },
+    {
+      "key": "cask",
+      "value": "かめ壺",
+      "product": "かめ壺仕込み・貯蔵晴耕雨讀"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "黒麹かめ壺仕込み・貯蔵晴耕雨讀"
+    }
+  ],
+  "products": [
+    {
+      "name": "晴耕雨讀",
+      "abv": "25度",
+      "note": "通年"
+    },
+    {
+      "name": "かめ壺仕込み・貯蔵晴耕雨讀",
+      "abv": "25度",
+      "cask": "かめ壺",
+      "note": "出荷は10〜12月"
+    },
+    {
+      "name": "黒麹かめ壺仕込み・貯蔵晴耕雨讀",
+      "abv": "25度",
+      "cask": "かめ壺",
+      "note": "黒麹。出荷は7〜9月"
+    },
+    {
+      "name": "XX晴耕雨讀",
+      "abv": "25度",
+      "note": "米焼酎を20%ブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "晴耕雨讀",
+      "publisher": "有限会社佐多宗二商店",
+      "url": "http://satasouji-shouten.co.jp/products/seikouudoku.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.cask",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "有限会社佐多宗二商店",
+      "url": "http://satasouji-shouten.co.jp/company/index.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "鹿児島県 酒蔵検索 佐多宗二商店",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/kagoshima/satasouji-shouten/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年は読んだページに記載がなく null。歴史の記述も未確認のため history は null。",
+  "updated": "2026-12-17"
+}

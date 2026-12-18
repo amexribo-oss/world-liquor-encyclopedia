@@ -1,0 +1,78 @@
+{
+  "id": "musashi-winery",
+  "name": "武蔵ワイナリー",
+  "nameEn": "Musashi Winery",
+  "kana": "むさしわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "埼玉県比企郡小川町",
+  "maker": "武蔵ワイナリー株式会社",
+  "founded": {
+    "year": 2015,
+    "what": "武蔵ワイナリー株式会社の設立"
+  },
+  "summary": "埼玉県小川町で小公子などのブドウを農薬を使わずに育て、ナチュラルなワインを造るワイナリー。",
+  "history": "メーカーの沿革によると、創業者の福島有造が2011年4月に小川町でブドウ栽培を始め、2015年1月に武蔵ワイナリー株式会社を設立した。",
+  "production": "メーカーは、肥料を使わず、害虫は手で取り、草を生やしたまま育てる栽培と、小川町の土着酵母による発酵を掲げている。畑では小公子、ヤマ・ソービニオン、メルロー、シャルドネ、アルバリーニョなどを育てている。",
+  "taste": "メーカーは自社のワインを、余計なものを加えないシンプルでナチュラルなワインと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "メルロー、シャルドネ、プティベルドー、セミヨン、アルバリーニョ、プティマンサン、小公子、ヤマソービニオン、デラウエア"
+    },
+    {
+      "key": "yeast",
+      "value": "小川町の土着酵母"
+    }
+  ],
+  "sources": [
+    {
+      "title": "武蔵ワイナリー",
+      "publisher": "武蔵ワイナリー株式会社",
+      "url": "https://musashiwinery.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "production",
+        "taste",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "武蔵ワイナリー株式会社",
+      "url": "https://musashiwinery.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "非常識ワインとは",
+      "publisher": "武蔵ワイナリー株式会社",
+      "url": "https://musashiwinery.com/unconventional-wine/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "ブドウ圃場のご紹介",
+      "publisher": "武蔵ワイナリー株式会社",
+      "url": "https://musashiwinery.com/vine-to-wine/grapefield/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式のオンラインストア musashiwinery.shop は 403 のため商品名・度数は未確認（products なし）。埼玉のイチローズモルトと秩父ワインは公式サイトが見つからず見送り。",
+  "updated": "2026-12-17"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "westland",
+  "name": "ウエストランド",
+  "nameEn": "Westland",
+  "kana": "うえすとらんど",
+  "type": "whisky",
+  "country": "us",
+  "area": "ワシントン州シアトル",
+  "maker": "Westland Distillery（ウエストランド蒸溜所、Rémy Cointreau グループのブランド）",
+  "summary": "米国ワシントン州シアトルの蒸溜所でつくられるアメリカン・シングルモルト・ウイスキー。",
+  "history": "マット・ホフマンとエマーソン・ランブが共同で創業し、その後シアトルのソードー地区に移った。現在はレミーコアントロー・グループのブランドで、2025年には同社初の年数表記のあるウイスキーとしてGarryana 10 Yearを発売した。",
+  "production": "シアトルのソードー地区で蒸留し、ワシントン州スカジット・バレーで熟成させる。樽にはアメリカンオークのほか、ギャリアナ（オレゴンホワイトオーク）なども使う。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "アメリカンオークの新樽、オロロソの樽",
+      "product": "Westland American Single Malt Flagship"
+    },
+    {
+      "key": "peat",
+      "value": "ピーテッド原酒を少量使用",
+      "product": "Westland American Single Malt Flagship"
+    }
+  ],
+  "products": [
+    {
+      "name": "Westland American Single Malt Flagship",
+      "cask": "アメリカンオークの新樽、オロロソの樽"
+    },
+    {
+      "name": "Westland Beer Cask Finish",
+      "cask": "セゾンとドッペルボックの樽で後熟"
+    },
+    {
+      "name": "Westland Wine Cask Finish",
+      "cask": "ワシントン州のワイン樽（カベルネ・ソーヴィニヨン、シラー、テンプラニーリョなど）"
+    },
+    {
+      "name": "Westland Garryana 10 Year",
+      "age": "10年",
+      "note": "2025年発売。限定品とみられる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Westland Distillery",
+      "publisher": "Rémy Cointreau",
+      "url": "https://www.remy-cointreau.com/en/brands/westland-distillery/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "maker",
+        "production",
+        "area",
+        "summary",
+        "products",
+        "spec.malt",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "About Westland",
+      "publisher": "Westland Distillery",
+      "url": "https://westlanddistillery.com/pages/about",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Westland Distillery（トップページ）",
+      "publisher": "Westland Distillery",
+      "url": "https://westlanddistillery.com",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products",
+        "spec.cask",
+        "spec.peat"
+      ]
+    }
+  ],
+  "note": "創業年はレミーコアントローのページが2010年、公式 About ページが2011年開始と食い違うため null。商品ページは HTTP 429 が続き読めず、度数・味わいは未記入。",
+  "updated": "2026-12-16"
+}

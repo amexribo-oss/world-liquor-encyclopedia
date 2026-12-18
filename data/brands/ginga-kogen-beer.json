@@ -1,0 +1,108 @@
+{
+  "id": "ginga-kogen-beer",
+  "name": "銀河高原ビール",
+  "nameEn": "Ginga Kogen Beer",
+  "kana": "ぎんがこうげんびーる",
+  "type": "beer",
+  "country": "jp",
+  "maker": "株式会社ヤッホーブルーイング",
+  "founded": {
+    "year": 1996,
+    "what": "銀河高原ビールの発売"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "銀河高原ビール 小麦のビール"
+  },
+  "summary": "ヤッホーブルーイングが手がける、ドイツ発祥のへーフェヴァイツェンのビールブランド。",
+  "history": "1996年に発売された。運営していた銀河高原ビール社は岩手県和賀郡の会社で、2017年9月、親会社の日本ハウスホールディングスが同社株式をヤッホーブルーイングへ譲渡すると発表した。岩手県の沢内醸造所は2020年3月、ヘリオス酒造が取得している。",
+  "production": "「小麦のビール」は麦芽とホップを原材料とする、ドイツ発祥の白ビールのスタイル「へーフェヴァイツェン」で、IBU（苦味度）は11。",
+  "taste": "メーカーは「小麦のビール」を、小麦と酵母によるまろやかな味わいのヴァイツェンと紹介している。",
+  "publicNote": "岩手県の沢内醸造所は2020年に別の会社（ヘリオス酒造）が取得しています。現在の製造場所は、参照した資料では確認できていません。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "へーフェヴァイツェン",
+      "product": "銀河高原ビール 小麦のビール"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（外国製造又は国内製造（5%未満））、ホップ",
+      "product": "銀河高原ビール 小麦のビール"
+    },
+    {
+      "key": "ibu",
+      "value": "11",
+      "product": "銀河高原ビール 小麦のビール"
+    }
+  ],
+  "products": [
+    {
+      "name": "銀河高原ビール 小麦のビール",
+      "abv": "5.5%",
+      "note": "へーフェヴァイツェン、IBU 11。350ml缶など"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2017,
+      "what": "日本ハウスホールディングスが、子会社の銀河高原ビール社の株式をヤッホーブルーイングへ譲渡すると発表（譲渡予定日は10月31日）"
+    },
+    {
+      "year": 2020,
+      "what": "ヘリオス酒造が、岩手県の沢内醸造所（銀河高原ビール社の醸造所）を3月1日付で取得"
+    }
+  ],
+  "sources": [
+    {
+      "title": "銀河高原ビール 小麦のビール",
+      "publisher": "ヤッホーブルーイング",
+      "url": "https://yohobrewing.com/products/gingakogen",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "abv",
+        "history",
+        "production",
+        "taste",
+        "founded",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "ヤッホーブルーイング",
+      "url": "https://yohobrewing.com/company/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker"
+      ]
+    },
+    {
+      "title": "日本ハウスホールディングスによる銀河高原ビールの株式譲渡のニュース",
+      "publisher": "M&Aキャピタルパートナーズ",
+      "url": "https://www.ma-cp.com/news/7955/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "ヘリオス酒造による沢内醸造所の取得の記事",
+      "publisher": "日本食糧新聞",
+      "url": "https://news.nissyoku.co.jp/?p=634788",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "owners",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "現在の製造場所は読んだページで確認できず area は null。2017年・2020年の経緯は公式ではなく M&A 情報サイトと業界紙による。",
+  "updated": "2026-12-16"
+}

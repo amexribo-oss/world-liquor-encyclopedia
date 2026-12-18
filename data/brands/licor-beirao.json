@@ -1,0 +1,86 @@
+{
+  "id": "licor-beirao",
+  "name": "リコール・ベイラォン",
+  "nameEn": "Licor Beirão",
+  "kana": "りこーるべいらおん りこるべいらん べいらおん",
+  "type": "liqueur",
+  "country": "pt",
+  "area": "コインブラ県ロウザン（キンタ・ド・メイラル）",
+  "maker": "J. Carranca Redondo, Lda.",
+  "founded": {
+    "year": 1940,
+    "what": "ジョゼ・カランカ・レドンドが工場を買い、J. Carranca Redondo Lda. を創業（名称 Licor Beirão は1929年から）"
+  },
+  "summary": "ポルトガル中部ロウザンで、種子、スパイス、香草を浸漬し、銅の蒸留器で蒸留して造るリキュール。",
+  "history": "公式サイトによれば、ロウザンの小さな工場で造られていたリキュールは1929年に正式に「リコール・ベイラォン」となった。1940年にジョゼ・カランカ・レドンドが売りに出ていた工場を買い、J. Carranca Redondo Lda. を興した。",
+  "production": "メーカーによれば、13種のスパイス、植物、芳香のある種子を農産物由来のアルコールとともに、ステンレスタンクで最低3週間、低温で浸漬する。これを銅の蒸留器で2回蒸留して72%のアルコラートとし、製品はろ過後ステンレスタンクで数か月おいてから瓶詰めする。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "13種のスパイス、植物、芳香のある種子（配合は非公開）"
+    },
+    {
+      "key": "water",
+      "value": "セラ・ダ・ロウザンの水"
+    },
+    {
+      "key": "distillation",
+      "value": "銅の蒸留器で2回蒸留（72%のアルコラートを得る）"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過後、25,000〜100,000Lのステンレスタンクで貯蔵"
+    }
+  ],
+  "products": [
+    {
+      "name": "Licor Beirão",
+      "note": "基幹商品のリキュール"
+    },
+    {
+      "name": "Beirão D'Honra",
+      "note": "カランカ・レドンドの生誕100年に合わせて2016年に発売"
+    },
+    {
+      "name": "Caipirão",
+      "note": "2001年に考案されたカクテル。2022年に缶のRTDが出た"
+    },
+    {
+      "name": "Morangão",
+      "note": "Caipirão に続いて生まれたカクテル。2022年に缶のRTD"
+    }
+  ],
+  "sources": [
+    {
+      "title": "História",
+      "publisher": "Licor Beirão",
+      "url": "https://www.licorbeirao.com/en/historia/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Produção",
+      "publisher": "Licor Beirão",
+      "url": "https://www.licorbeirao.com/en/producao/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "summary",
+        "area",
+        "products",
+        "spec.botanicals",
+        "spec.water",
+        "spec.distillation",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式英語ページをWebFetchの要約経由で読んだ。製品の度数は公式2ページに記載なし（72%はアルコラート）。",
+  "updated": "2026-12-17"
+}

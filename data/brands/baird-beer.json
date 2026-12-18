@@ -1,0 +1,68 @@
+{
+  "id": "baird-beer",
+  "name": "ベアードビール",
+  "nameEn": "Baird Beer",
+  "kana": "べあーどびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "静岡県伊豆市",
+  "maker": "Baird Brewing Company",
+  "founded": {
+    "year": 2000,
+    "what": "沼津でのベアードブルーイングの創業"
+  },
+  "summary": "静岡県伊豆市修善寺の醸造所で造られる、ベアードブルーイングのクラフトビール。",
+  "history": "ベアードブルーイングは、ブライアン・ベアードとさゆり・ベアードの夫妻が2000年に沼津で創業した。2014年春には、伊豆市大平の狩野川沿いに約3ヘクタールの農場型醸造所「ベアード・ブルワリーガーデン修善寺」を開いた。",
+  "production": "メーカーによると、伝統的なフロアモルティングの大麦麦芽、球果のままのホップだけ、敷地内の井戸から汲んで最小限の処理をした軟水を使う。炭酸は発酵中に生まれたものだけを生かし、多くのビールは熟成中にもホップを加える。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "フロアモルティングの大麦麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "球果のままのホップ（whole flower hops）のみ"
+    },
+    {
+      "key": "water",
+      "value": "敷地内の井戸水（軟水、最小限の処理）"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵中に生まれる炭酸による自然な発泡"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Baird Beer Way",
+      "publisher": "Baird Beer",
+      "url": "https://bairdbeer.com/pages/the-baird-beer-way",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "maker",
+        "history",
+        "founded",
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Baird Brewery Gardens Shuzenji",
+      "publisher": "Baird Beer",
+      "url": "https://bairdbeer.com/pages/brewery-gardens-shuzenji",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    }
+  ],
+  "note": "maker は公式サイトの表記 Baird Brewing Company（日本語の登記名は未確認）。定番一覧ページは429で読めず、products・abv・taste なし。",
+  "updated": "2026-12-16"
+}

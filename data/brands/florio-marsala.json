@@ -1,0 +1,111 @@
+{
+  "id": "florio-marsala",
+  "name": "フローリオ",
+  "nameEn": "Florio",
+  "kana": "ふろーりお まるさら",
+  "type": "fortified-wine",
+  "country": "it",
+  "area": "シチリア島マルサラ",
+  "maker": "Cantine Florio",
+  "founded": {
+    "year": 1833,
+    "what": "ヴィンチェンツォ・フローリオによるカンティーネ・フローリオの創設"
+  },
+  "summary": "シチリア島西部のマルサラで、酒精強化ワインのマルサラを造るワイナリーのブランド。",
+  "history": "公式サイトによると、カンティーネ・フローリオは1833年にヴィンチェンツォ・フローリオがマルサラで創設した。",
+  "production": "メーカーの説明では、グリッロ種から造ったワインを土台にし、発酵後にアルコールなどを加えて強化する。ヴェルジネはワインとアルコールを熟成させ、スペリオーレはさらにミステッラ（アルコールで発酵を止めた果汁）や煮詰めた果汁を加えて、オーク樽で熟成させる。",
+  "taste": "メーカーはDonna Francaについて、琥珀色の反射がある輝くトパーズ色で、スパイスと砂糖漬けの果実の風味が豊かにあり、キャラメルとビターアーモンドで締めくくられると紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Marsala DOC"
+    },
+    {
+      "key": "grapes",
+      "value": "グリッロ",
+      "product": "Vino Florio（マルサラの土台のワイン）"
+    },
+    {
+      "key": "age",
+      "value": "ヴェルジネ5年以上、ヴェルジネ・リゼルヴァ10年以上、スペリオーレ2年以上、スペリオーレ・リゼルヴァ4年以上"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽（大きさの違う3,000以上の容器）"
+    }
+  ],
+  "products": [
+    {
+      "name": "VecchioFlorio",
+      "age": "24か月以上",
+      "cask": "オーク樽",
+      "note": "マルサラ・スペリオーレ"
+    },
+    {
+      "name": "Baglio Florio",
+      "note": "マルサラ・ヴェルジネ・リゼルヴァ"
+    },
+    {
+      "name": "Donna Franca",
+      "note": "マルサラ・スペリオーレ・リゼルヴァ・セミセッコ。別々に熟成させたマルサラをブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cantine Florio（トップページ）",
+      "publisher": "Cantine Florio",
+      "url": "https://www.cantineflorio.it/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Marsala Florio",
+      "publisher": "Cantine Florio",
+      "url": "https://www.cantineflorio.it/marsala-florio/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.age",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "VecchioFlorio",
+      "publisher": "Cantine Florio",
+      "url": "https://www.cantineflorio.it/gamma-florio/vecchioflorio/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Baglio Florio & Donna Franca",
+      "publisher": "Cantine Florio",
+      "url": "https://www.cantineflorio.it/gamma-florio/baglio-florio-donna-franca/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Donna Franca",
+      "publisher": "Cantine Florio",
+      "url": "https://cantineflorio.it/gamma-florio/baglio-florio-donna-franca/donna-franca/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "度数は読んだ公式ページに記載なし。Baglio Florio の区分はシリーズページの並びからの対応。",
+  "updated": "2026-12-17"
+}

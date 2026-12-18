@@ -1,0 +1,108 @@
+{
+  "id": "quilmes",
+  "name": "キルメス",
+  "nameEn": "Quilmes",
+  "kana": "きるめす",
+  "type": "beer",
+  "country": "ar",
+  "maker": "セルベセリア・イ・マルテリア・キルメス（Cervecería y Maltería Quilmes）",
+  "founded": {
+    "year": 1890,
+    "what": "最初の生ビール（チョップ）が提供された年（1890年10月31日。会社の創業年ではない）"
+  },
+  "abv": {
+    "value": "4.9%",
+    "product": "Quilmes La Clásica"
+  },
+  "summary": "「アルゼンチンのビール」を名乗る、セルベセリア・イ・マルテリア・キルメスのビールの銘柄。",
+  "history": "公式サイトの沿革によると、名前は土地の古い先住民の呼び名にちなみ、1890年10月31日に最初の生ビールが出された。1927年には工場で働く人のための住宅地ビジャ・アルヘンティーナをつくり、2003年には音楽祭「キルメス・ロック」が初めて開かれた。",
+  "production": "主力のラ・クラシカは、公式サイトで典型的なラガーとされ、アルゼンチンの畑で育つ原料だけを使うと説明されている。",
+  "taste": "メーカーは、ラ・クラシカを澄んだ金色で、泡と味わいがしっかりした、よく釣り合いのとれたビールと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Planta_de_la_Cervecer%C3%ADa_y_Malter%C3%ADa_Quilmes.jpg/960px-Planta_de_la_Cervecer%C3%ADa_y_Malter%C3%ADa_Quilmes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Planta_de_la_Cervecer%C3%ADa_y_Malter%C3%ADa_Quilmes.jpg",
+    "author": "Ulises Icardi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "セルベセリア・イ・マルテリア・キルメスの工場"
+  },
+  "sources": [
+    {
+      "title": "Historia",
+      "publisher": "Quilmes（Cervecería y Maltería Quilmes）",
+      "url": "https://www.quilmes.com.ar/historia",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "La Clásica（商品ページ）",
+      "publisher": "Quilmes（Cervecería y Maltería Quilmes）",
+      "url": "https://www.quilmes.com.ar/clasica",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.style",
+        "products"
+      ]
+    },
+    {
+      "title": "Quilmes（トップページ）",
+      "publisher": "Quilmes（Cervecería y Maltería Quilmes）",
+      "url": "https://www.quilmes.com.ar/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Quilmes IPA",
+      "publisher": "Cervecería y Maltería Quilmes",
+      "url": "https://www.quilmes.com.ar/IPA",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Quilmes Stout",
+      "publisher": "Cervecería y Maltería Quilmes",
+      "url": "https://www.quilmes.com.ar/stout",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "沿革ページに創業者（オットー・ベンベルク）の名は無く、創業年の明記も無い。1938年に『primer cincuentenario（最初の50周年）』を迎えたとあり、1890年の最初の生ビールとは起点が異なる可能性があるため、founded は1890年の出来事として書いた。醸造所の所在地は公式ページに明記されておらず area は null（名前の由来の『localidad』は町名を挙げていない）。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Quilmes La Clásica"
+    }
+  ],
+  "products": [
+    {
+      "name": "Quilmes La Clásica",
+      "abv": "4.9%",
+      "note": "苦味の表示15"
+    },
+    {
+      "name": "Quilmes IPA",
+      "abv": "4.9%",
+      "note": "苦味の表示23"
+    },
+    {
+      "name": "Quilmes Stout",
+      "abv": "4.8%",
+      "note": "苦味の表示15"
+    }
+  ],
+  "updated": "2026-12-16"
+}

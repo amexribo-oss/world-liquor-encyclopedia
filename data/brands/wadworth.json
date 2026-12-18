@@ -1,0 +1,112 @@
+{
+  "id": "wadworth",
+  "name": "ウォズワース",
+  "nameEn": "Wadworth",
+  "kana": "うぉずわーす",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド・ウィルトシャー州デヴィジーズ",
+  "founded": {
+    "year": 1875,
+    "what": "Henry Alfred Wadworth による創業（公式サイトの記述）"
+  },
+  "abv": {
+    "value": "4.1%",
+    "product": "6X"
+  },
+  "summary": "イングランド・ウィルトシャー州のデヴィジーズを拠点とするビール醸造元で、6X、Horizon などのエールを造っている。",
+  "history": "公式サイトによると、1875年に Henry Alfred Wadworth が創業し、事業は創業時の共同経営者 John Smith Bartholomew に受け継がれた。同社は自らを家族所有（family-owned）の会社と紹介し、バートロミュー家の5代目にあたるという。2023年には Northgate の1885年の醸造所から、デヴィジーズの Folly Road の新しい醸造施設に移った。",
+  "production": "公式サイトは、新しい醸造施設によってこれまでのエール（traditional ales）の醸造を続けつつ、Folly Road のクラフトビールを出せるようになったと説明している。主力の「6X」の商品ページには、ホップは Fuggles と Goldings、麦芽は Pale Ale・Crystal・Black Malted Barley、酵母は Wadworth House Strain とある。",
+  "taste": "「6X」の商品ページは、ウォズワースの醸造家によるテイスティングノートとして、香りは麦芽と果実の風味に控えめなホップ、味わいは麦芽と果実の風味が強まり、麦芽の余韻が長く残ると紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "Fuggles、Goldings",
+      "product": "6X"
+    },
+    {
+      "key": "malt",
+      "value": "Pale Ale、Crystal、Black Malted Barley",
+      "product": "6X"
+    },
+    {
+      "key": "yeast",
+      "value": "Wadworth House Strain",
+      "product": "6X"
+    },
+    {
+      "key": "style",
+      "value": "Premium Bitter",
+      "product": "6X"
+    }
+  ],
+  "products": [
+    {
+      "name": "6X",
+      "abv": "4.1%",
+      "note": "公式サイトの説明は「Classic amber ale」"
+    },
+    {
+      "name": "Horizon",
+      "abv": "4%",
+      "note": "公式サイトの説明は「Crisp golden ale」"
+    },
+    {
+      "name": "Henry's IPA",
+      "abv": "3.4%",
+      "note": "公式サイトの説明は「Easy drinking session ale」"
+    },
+    {
+      "name": "Old Timer",
+      "abv": "5.8%",
+      "note": "公式サイトの説明は「Deep copper ale」"
+    },
+    {
+      "name": "Hazy IPA（Folly Road Craft Beer）",
+      "abv": "4.3%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About（Wadworth）",
+      "publisher": "Wadworth 公式サイト",
+      "url": "https://www.wadworth.co.uk/about",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Beers（Wadworth）",
+      "publisher": "Wadworth 公式サイト",
+      "url": "https://www.wadworth.co.uk/beers",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "6X（Wadworth）",
+      "publisher": "Wadworth 公式サイト",
+      "url": "https://www.wadworth.co.uk/beers/6x",
+      "accessed": "2026-12-19",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイトの3ページで確認。ページに会社の正式名称（Ltd など）の記載が見当たらないため maker は null。受賞の記述があるが載せていない。限定・季節品（6X 1923 など）は products に入れていない。",
+  "updated": "2026-12-19"
+}

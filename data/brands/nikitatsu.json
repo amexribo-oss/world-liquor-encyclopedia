@@ -1,0 +1,84 @@
+{
+  "id": "nikitatsu",
+  "name": "仁喜多津",
+  "nameEn": "Nikitatsu",
+  "kana": "にきたつ",
+  "type": "sake",
+  "country": "jp",
+  "area": "愛媛県松山市道後",
+  "maker": "水口酒造株式会社",
+  "founded": {
+    "year": 1895,
+    "what": "水口酒造の創業（「仁喜多津」の醸造を開始）"
+  },
+  "summary": "道後温泉の近くにある水口酒造が、創業以来造り続けている日本酒の銘柄。",
+  "history": "水口酒造は1895年（明治28年）に創業し、「仁喜多津」の醸造を始めた。銘柄名は、万葉集で「熟田津（にきたつ）」と詠まれた伊予・道後の地名にちなむと蔵が説明している。",
+  "production": "蔵は、愛媛県産の「山田錦」「しずく媛」「松山三井」を主に使い、仕込み水には石鎚山・高縄山系の伏流水を用いると説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "山田錦、しずく媛、松山三井（愛媛県産）"
+    },
+    {
+      "key": "water",
+      "value": "石鎚山・高縄山系の伏流水"
+    }
+  ],
+  "products": [
+    {
+      "name": "NIKITATSU 仁喜多津 純米大吟醸酒"
+    },
+    {
+      "name": "NIKITATSU 仁喜多津 大吟醸酒"
+    },
+    {
+      "name": "NIKITATSU 仁喜多津 純米吟醸酒"
+    },
+    {
+      "name": "NIKITATSU 仁喜多津 純米酒"
+    },
+    {
+      "name": "仁喜多津 純米吟醸酒 さくらひめ酵母",
+      "note": "720mlと300mlがある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社案内",
+      "publisher": "水口酒造株式会社",
+      "url": "https://minakuchi-shuzo.jp/pages/company",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "私たちについて",
+      "publisher": "水口酒造株式会社",
+      "url": "https://minakuchi-shuzo.jp/pages/philosophy",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.rice",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "水口酒造 オンラインショップ（トップ）",
+      "publisher": "水口酒造株式会社",
+      "url": "https://minakuchi-shuzo.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "道後ビールの商品ページ（/collections/beer）は429で読めず、再試行していない。会社案内の所在地欄は文字が欠けていたので、市区までを採用。同社サイトに道後ビールの商品情報は読めた範囲に無かった。",
+  "updated": "2026-12-18"
+}

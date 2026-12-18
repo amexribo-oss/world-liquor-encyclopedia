@@ -1,0 +1,84 @@
+{
+  "id": "delamain",
+  "name": "ドゥラマン",
+  "nameEn": "Delamain",
+  "kana": "どぅらまん でらまん",
+  "type": "brandy",
+  "country": "fr",
+  "area": "コニャック地方ジャルナック",
+  "maker": "Maison Delamain",
+  "founded": {
+    "year": 1824,
+    "what": "公式サイトが、この年からコニャックをつくっているとする年"
+  },
+  "abv": {
+    "value": "42%",
+    "product": "Delamain Pale & Dry XO"
+  },
+  "summary": "シャラント川沿いの町ジャルナックに拠点を置き、グランド・シャンパーニュのオー・ド・ヴィーだけを選ぶコニャックのメゾン。",
+  "history": "公式サイトによると、ジェームズ・ドゥラマンは1751年にフランスへ戻ってコニャックのオー・ド・ヴィーの取引に入り、1759年にジャルナックに居を定めた。同社は1824年からコニャックをつくっているとし、2017年には9代目の直系子孫シャルル・ブラースタッドが経営を率いることになった。",
+  "production": "メーカーの説明では、グランド・シャンパーニュからオー・ド・ヴィーを選び、ジャルナックのセラーの古いオーク樽で熟成させて、手作業でブレンドする。Pale & Dry XO はリムーザン産オークの350リットルの古樽で熟成する。",
+  "taste": "メーカーは Pale & Dry XO について、繊細なバニラとアンズの香りをパッションフルーツ、オレンジの皮、アーモンドの新鮮な調子が包むと紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "コニャック（グランド・シャンパーニュ）"
+    },
+    {
+      "key": "cask",
+      "value": "リムーザン産オークの350リットルの古樽",
+      "product": "Delamain Pale & Dry XO"
+    }
+  ],
+  "products": [
+    {
+      "name": "Delamain Pale & Dry XO",
+      "abv": "42%",
+      "cask": "リムーザン産オークの350リットルの古樽",
+      "note": "1920年にジャックとロベール・ドゥラマンがつくった"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The House",
+      "publisher": "Delamain",
+      "url": "https://www.delamain-cognac.com/en/la-maison/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "Savoir-faire",
+      "publisher": "Delamain",
+      "url": "https://www.delamain-cognac.com/en/savoir-faire/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "summary",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Pale & Dry XO",
+      "publisher": "Delamain",
+      "url": "https://www.delamain-cognac.com/en/collections/pale-dry-xo/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.cask",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "商品ページで確認できたのは Pale & Dry XO のみ。フッターに Bollinger Group へのリンクがあるが、資本の経緯は未確認のため owners なし。",
+  "updated": "2026-12-17"
+}

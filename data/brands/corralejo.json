@@ -1,0 +1,108 @@
+{
+  "id": "corralejo",
+  "name": "コラレホ",
+  "nameEn": "Corralejo",
+  "kana": "こられほ",
+  "type": "tequila",
+  "country": "mx",
+  "area": "グアナファト州、アシエンダ・コラレホ",
+  "maker": "Hacienda Corralejo（アシエンダ・コラレホ）",
+  "abv": {
+    "value": "40%",
+    "product": "Corralejo Tequila（ブランドサイトのページ下部の共通表示）"
+  },
+  "summary": "ハリスコ州の外、グアナファト州のアシエンダ（大農園）コラレホで蒸留されるテキーラ。",
+  "history": "ブランドのサイトによると、アシエンダ・コラレホは1755年に築かれた農園で、メキシコ独立運動のミゲル・イダルゴ・イ・コスティージャの生誕地である。同サイトは、ハリスコ州の外でテキーラ製造の公的な権利を持つ数少ない蒸留所の一つと説明している。",
+  "production": "ブランドのサイトによると、主に自社の畑で育てたブルー・ウェーバー種のアガベ100%を粘土の窯でゆっくり加熱し、農園内で培養した独自の酵母で発酵させる。蒸留は2回で、銅製のポットスチルと連続式蒸留器を組み合わせる。",
+  "specs": [
+    {
+      "key": "agave",
+      "value": "ブルー・ウェーバー種100%"
+    },
+    {
+      "key": "cooking",
+      "value": "粘土の窯でゆっくり加熱"
+    },
+    {
+      "key": "yeast",
+      "value": "アシエンダ内で培養した独自酵母"
+    },
+    {
+      "key": "distillation",
+      "value": "2回"
+    },
+    {
+      "key": "still",
+      "value": "銅製ポットスチルと連続式蒸留器の組み合わせ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Corralejo Silver",
+      "note": "2回蒸留し、アシエンダで瓶詰め"
+    },
+    {
+      "name": "Corralejo Reposado",
+      "age": "4か月"
+    },
+    {
+      "name": "Corralejo Añejo",
+      "age": "12か月"
+    },
+    {
+      "name": "Corralejo Extra Añejo",
+      "age": "3年",
+      "cask": "小型の樽"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Tequila_Corralejo_100ml_%28Blanco%2C_Anejo%2C_and_Reposado%29%2C_Mexico%2C_2026-03-30.jpg/960px-Tequila_Corralejo_100ml_%28Blanco%2C_Anejo%2C_and_Reposado%29%2C_Mexico%2C_2026-03-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Tequila_Corralejo_100ml_(Blanco,_Anejo,_and_Reposado),_Mexico,_2026-03-30.jpg",
+    "author": "Chris Woodrich",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "caption": "コラレホのブランコ、アニェホ、レポサド（各100ml瓶）"
+  },
+  "sources": [
+    {
+      "title": "Corralejo Tequila",
+      "publisher": "Corralejo Tequila（輸入元 Infinium Spirits）",
+      "url": "https://corralejotequila.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Roots",
+      "publisher": "Corralejo Tequila",
+      "url": "https://corralejotequila.com/pages/our-roots",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Craft",
+      "publisher": "Corralejo Tequila",
+      "url": "https://corralejotequila.com/pages/our-craft",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.agave",
+        "spec.cooking",
+        "spec.yeast",
+        "spec.distillation",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "corralejotequila.com は米国輸入元 Infinium Spirits が運営するブランドサイト。味わいの記述は未取得（商品ページは429）。農園の創設年は検索結果では1755/1770/1775と諸説あるため founded は null。",
+  "updated": "2026-12-16"
+}

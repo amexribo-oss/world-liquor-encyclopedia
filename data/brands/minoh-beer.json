@@ -1,0 +1,133 @@
+{
+  "id": "minoh-beer",
+  "name": "箕面ビール",
+  "nameEn": "Minoh Beer",
+  "kana": "みのおびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "大阪府箕面市",
+  "maker": "株式会社箕面ビール",
+  "founded": {
+    "year": 1997,
+    "what": "箕面での醸造開始"
+  },
+  "abv": {
+    "value": "9%",
+    "product": "W-IPA"
+  },
+  "summary": "大阪府北部の箕面市牧落で醸造されている、ろ過も熱処理もしないクラフトビール。",
+  "history": "株式会社箕面ビールは1996年10月17日に設立され、1997年に箕面で醸造を開始した。2022年からは「バトンビール」というシリーズも手がけている。",
+  "production": "メーカーによると、ろ過と熱処理を行わず、酵母が生きたままのビールにしている。季節に応じて桃や柚子などの素材も取り入れている。",
+  "taste": "メーカーは「スタウト」を、コーヒーやビターチョコレートを思わせる焙煎モルトの風味があり、なめらかでクリーミー、後味はドライなビールと紹介している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "無ろ過・非熱処理"
+    },
+    {
+      "key": "style",
+      "value": "スタウト",
+      "product": "スタウト"
+    },
+    {
+      "key": "hops",
+      "value": "チェコ産ザーツホップのみ",
+      "product": "ピルスナー"
+    }
+  ],
+  "products": [
+    {
+      "name": "スタウト",
+      "note": "焙煎モルトの風味がある黒ビール"
+    },
+    {
+      "name": "ピルスナー",
+      "note": "チェコ産ザーツホップのみを使うラガー"
+    },
+    {
+      "name": "ペールエール",
+      "note": "ホップの香りと苦味があるエール"
+    },
+    {
+      "name": "ヴァイツェン",
+      "note": "小麦麦芽を半分以上使う南ドイツ風のビール"
+    },
+    {
+      "name": "おさるIPA",
+      "note": "ホップの苦味と香りを効かせた淡色のエール"
+    },
+    {
+      "name": "W-IPA",
+      "abv": "9%",
+      "note": "モルトとホップを多く使うストロングエール"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%E7%AE%95%E9%9D%A2%E3%83%96%E3%83%AA%E3%83%A5%E3%83%AF%E3%83%AA%E3%83%BC.JPG/960px-%E7%AE%95%E9%9D%A2%E3%83%96%E3%83%AA%E3%83%A5%E3%83%AF%E3%83%AA%E3%83%BC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%AE%95%E9%9D%A2%E3%83%96%E3%83%AA%E3%83%A5%E3%83%AF%E3%83%AA%E3%83%BC.JPG",
+    "author": "Jojo2000",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "caption": "箕面ブリュワリー（2007年撮影）"
+  },
+  "sources": [
+    {
+      "title": "会社情報",
+      "publisher": "箕面ビール",
+      "url": "https://www.minoh-beer.jp/company/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "箕面ビールについて",
+      "publisher": "箕面ビール",
+      "url": "https://www.minoh-beer.jp/about/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "箕面ビール",
+      "url": "https://www.minoh-beer.jp/products/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "スタウト",
+      "publisher": "箕面ビール",
+      "url": "https://www.minoh-beer.jp/products/stout/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "ピルスナー",
+      "publisher": "箕面ビール",
+      "url": "https://www.minoh-beer.jp/products/pilsner/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "会社情報ページには醸造所名として「エイ.ジェイ.アイ.ビア株式会社 箕面ブリュワリー」も記載。定番のうち度数が公式に出ていたのは W-IPA のみ。",
+  "updated": "2026-12-16"
+}

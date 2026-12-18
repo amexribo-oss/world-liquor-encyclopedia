@@ -1,0 +1,101 @@
+{
+  "id": "cruzan",
+  "name": "クルザン",
+  "nameEn": "Cruzan",
+  "kana": "くるざん くるーざん",
+  "type": "rum",
+  "country": "vi",
+  "area": "米領ヴァージン諸島セントクロイ島フレデリクステッド",
+  "maker": "Cruzan（Cruzan Rum Distillery）",
+  "founded": {
+    "year": 1934,
+    "what": "「Cruzan Rum」の名で最初のラムを蒸留・瓶詰めした年（メーカーの説明）"
+  },
+  "summary": "米領ヴァージン諸島のセントクロイ島、エステート・ダイヤモンドの蒸留所で造られるラム。",
+  "history": "メーカーによると、蒸留所のあるエステート・ダイヤモンドの歴史は製糖所があった1760年にさかのぼり、1934年に「Cruzan Rum」の名の最初のラムが造られた。1940年からの10年ほどで単式蒸留から連続式のコラム蒸留に切り替わり、ネルスロップ家が代々ラム造りに携わってきた。",
+  "production": "メーカーによると、サトウキビの糖蜜を島の帯水層の水と自社の酵母で、上部の開いた発酵槽で約48時間発酵させ、5塔式の連続式蒸留機で蒸留する。熟成にはバーボンかウイスキーに使った、内側を焦がしたアメリカンオーク樽を用いる。",
+  "taste": "メーカーは「Cruzan Aged Dark Rum」について、なめらかでミディアムボディ、香り豊かなラムだと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "サトウキビの糖蜜"
+    },
+    {
+      "key": "water",
+      "value": "島の帯水層の水"
+    },
+    {
+      "key": "fermentation",
+      "value": "自社の酵母、上部の開いた発酵槽で約48時間"
+    },
+    {
+      "key": "distillation",
+      "value": "5塔式の連続式蒸留"
+    },
+    {
+      "key": "cask",
+      "value": "バーボンまたはウイスキーに使った、内側を焦がしたアメリカンオーク樽"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cruzan Aged Light Rum"
+    },
+    {
+      "name": "Cruzan Aged Dark Rum",
+      "age": "2〜4年",
+      "cask": "内側を焦がしたオーク樽"
+    },
+    {
+      "name": "Cruzan Hurricane Proof Aged Rum"
+    },
+    {
+      "name": "Cruzan Single Barrel Rum"
+    },
+    {
+      "name": "Cruzan Coconut Rum"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Cruzan Rum",
+      "url": "https://www.cruzanrum.com/our-story/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "How We Make Rum",
+      "publisher": "Cruzan Rum",
+      "url": "https://www.cruzanrum.com/how-we-make-rum",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Core Rums",
+      "publisher": "Cruzan Rum",
+      "url": "https://www.cruzanrum.com/our-rums/core-rums",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "度数はページ下部の共通表示（21〜75.5%）しか無いので abv は null。所有の経緯は年の出典を開いていないので owners は付けていない（公式サイトのフッターは Suntory Global Spirits へリンク）。",
+  "updated": "2026-12-17"
+}

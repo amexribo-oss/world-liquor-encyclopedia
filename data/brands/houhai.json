@@ -1,0 +1,136 @@
+{
+  "id": "houhai",
+  "name": "豊盃",
+  "nameEn": "Houhai",
+  "kana": "ほうはい",
+  "type": "sake",
+  "country": "jp",
+  "area": "青森県弘前市",
+  "maker": "三浦酒造株式会社",
+  "founded": {
+    "year": 1930,
+    "what": "昭和5年の創業（平成19年に法人化して三浦酒造株式会社となる）"
+  },
+  "summary": "青森県弘前市の三浦酒造株式会社が造る日本酒の銘柄で、同社は製造銘柄を「豊盃」としている。",
+  "history": "三浦酒造は昭和5年に創業し、平成19年に法人化して三浦酒造株式会社となった。蔵は家族を中心とした小さな蔵だと自らを紹介している。",
+  "production": "蔵が使う酒米は、蔵の周辺の農家が栽培する「豊盃米」「華吹雪」「華想い」が使用量の約80％で、残りは兵庫県西脇市産の「山田錦」「山田穂」と秋田県大潟村産の「亀の尾」「美郷錦」だという。仕込みの水はすべて、蔵の複数の井戸から湧く岩木山の伏流水としている。",
+  "taste": "蔵は自らの酒を、フレッシュで蜜のような甘さにほのかな酸味がある、津軽のりんごのような酒だと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "岩木山の伏流水（蔵の複数の井戸から湧き出る水）"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "豊盃 純米大吟醸 つるし酒"
+    },
+    {
+      "key": "polishing",
+      "value": "39%",
+      "product": "豊盃 純米大吟醸 つるし酒"
+    },
+    {
+      "key": "rice",
+      "value": "麹: 山田錦 / 掛: 豊盃米",
+      "product": "豊盃 純米大吟醸 緑ななこ塗模様"
+    },
+    {
+      "key": "polishing",
+      "value": "49%",
+      "product": "豊盃 純米大吟醸 緑ななこ塗模様"
+    },
+    {
+      "key": "rice",
+      "value": "豊盃米",
+      "product": "豊盃 純米吟醸 豊盃米"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "豊盃 純米吟醸 豊盃米"
+    },
+    {
+      "key": "rice",
+      "value": "麹: 豊盃米 / 掛: 豊盃米",
+      "product": "豊盃 特別純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "麹: 55% / 掛: 60%",
+      "product": "豊盃 特別純米酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "豊盃 純米大吟醸 つるし酒",
+      "note": "山田錦、精米歩合39%。蔵は、醪を綿袋に入れて棒につるし自然に垂れた一滴と説明している"
+    },
+    {
+      "name": "豊盃 純米大吟醸 緑ななこ塗模様",
+      "note": "麹は山田錦、掛は豊盃米、精米歩合は麹・掛とも49%"
+    },
+    {
+      "name": "豊盃 純米大吟醸 山田穂",
+      "note": "山田穂、精米歩合50%。蔵は2年間熟成させると説明している"
+    },
+    {
+      "name": "豊盃 純米吟醸 豊盃米",
+      "note": "豊盃米、精米歩合55%"
+    },
+    {
+      "name": "豊盃 特別純米酒",
+      "note": "麹・掛とも豊盃米、精米歩合は麹55%・掛60%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "豊盃（三浦酒造）トップページ",
+      "publisher": "三浦酒造株式会社",
+      "url": "https://houhai.co.jp/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "会社概要（三浦酒造）",
+      "publisher": "三浦酒造株式会社",
+      "url": "https://houhai.co.jp/aboutus/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "こだわり（Commitment To Product Creation）",
+      "publisher": "三浦酒造株式会社",
+      "url": "https://houhai.co.jp/commitment/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "taste",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品一覧（豊盃）",
+      "publisher": "三浦酒造株式会社",
+      "url": "https://houhai.co.jp/product/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "WebFetch が内容を要約して返したため、語句は要約経由。商品ページに度数の記載なし（abv は null）。限定品（花筏・月秋・夏ブルー・レインボー・しぼりたて・ん 純米酒）は products に入れていない。『唯一の蔵』などの主張は不使用。",
+  "updated": "2026-12-19"
+}

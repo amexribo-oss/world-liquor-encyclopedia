@@ -1,0 +1,155 @@
+{
+  "id": "izumo-fuji",
+  "name": "出雲富士",
+  "nameEn": "Izumo Fuji",
+  "kana": "いずもふじ",
+  "type": "sake",
+  "country": "jp",
+  "area": "島根県出雲市",
+  "maker": "富士酒造合資会社",
+  "founded": {
+    "year": 1939,
+    "what": "初代・今岡正一による富士酒造の創業（会社概要の表記は1939年（昭和14年））"
+  },
+  "abv": {
+    "value": "16%",
+    "product": "特別純米"
+  },
+  "summary": "島根県出雲市の富士酒造が造る日本酒で、木製の蒸籠や木槽を使った手づくりの造りを掲げています。",
+  "history": "蔵のページには、初代・今岡正一が1939年に創業し、「出雲富士」と命名したと書かれています。",
+  "production": "木製の四角い蒸篭型甑で米を蒸し、昔ながらの手づくりの製麹を行い、代々伝わる木槽で搾ると、富士酒造は紹介しています。原料の95％以上が島根県産米だとも説明しています。",
+  "taste": "メーカーは特別純米を「ふくよかな旨味と切れの良い味わい」、純米を「優しい純米酒」で優しさの中に爽やかさが広がり、やや辛口に仕上がっていると紹介しています。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "特別純米",
+      "product": "特別純米"
+    },
+    {
+      "key": "rice",
+      "value": "出雲産佐香錦100%",
+      "product": "特別純米"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "特別純米"
+    },
+    {
+      "key": "classification",
+      "value": "純米",
+      "product": "純米"
+    },
+    {
+      "key": "rice",
+      "value": "島根県産山田錦100%",
+      "product": "純米"
+    },
+    {
+      "key": "polishing",
+      "value": "掛米70%／麹米60%",
+      "product": "純米"
+    },
+    {
+      "key": "cooking",
+      "value": "木製の四角の蒸篭型甑で蒸す"
+    },
+    {
+      "key": "koji",
+      "value": "昔ながらの手づくりの製麹"
+    }
+  ],
+  "products": [
+    {
+      "name": "特別純米",
+      "abv": "16%",
+      "note": "720ml／1800ml。出雲産佐香錦100%、精米歩合60%"
+    },
+    {
+      "name": "純米",
+      "abv": "16%",
+      "note": "720ml／1800ml。島根県産山田錦100%、精米歩合は掛米70%／麹米60%"
+    },
+    {
+      "name": "純米吟醸",
+      "note": "メーカーは「心地よい吟醸の風味が楽しめます」と紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "富士酒造合資会社（島根の酒蔵）",
+      "publisher": "島根県酒造組合",
+      "url": "https://shimane-sake.or.jp/sakebrewery/fuji",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "出雲富士 トップページ",
+      "publisher": "富士酒造合資会社",
+      "url": "http://izumofuji.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "出雲富士とは",
+      "publisher": "富士酒造合資会社",
+      "url": "https://izumofuji.com/about",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.cooking",
+        "spec.koji",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "富士酒造合資会社",
+      "url": "https://izumofuji.com/company",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "特別純米",
+      "publisher": "富士酒造合資会社",
+      "url": "https://izumofuji.com/tokubetsu-junmai",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "純米",
+      "publisher": "富士酒造合資会社",
+      "url": "https://izumofuji.com/junmai",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "「日本一の酒」の語（出雲富士の命名由来）は載せていない。数量限定・出雲地区限定・季節の生原酒（夏雲・秋雲・雪雲・天の叢雲・手づくり純米等）は products に含めていない。",
+  "updated": "2026-12-18"
+}

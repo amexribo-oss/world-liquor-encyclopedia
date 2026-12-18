@@ -1,0 +1,105 @@
+{
+  "id": "shimokita-wine",
+  "name": "下北ワイン",
+  "nameEn": "Shimokita Wine",
+  "kana": "しもきたわいん さんまもるわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "青森県むつ市川内町",
+  "maker": "有限会社サンマモルワイナリー",
+  "abv": {
+    "value": "12%",
+    "product": "下北ワイン Joshua＆Claire 2025"
+  },
+  "summary": "青森県下北半島のむつ市で、サンマモルワイナリーが地元の畑のぶどうなどから造るワイン。",
+  "history": "サンマモルワイナリーは1998年にぶどう栽培を始めた。同社の紹介では、陸奥湾に面した丘陵地にある第1工場は2007年創業のワイナリーで、南津軽郡大鰐町には2016年に設けた第2工場もある。",
+  "production": "ぶどう畑は下北連山の裾に広がる12.3ヘクタールで、北緯41度に位置する。赤の「Joshua＆Claire」には、山ぶどうのサンカクヅルとピノ・ノワールを交配した同社独自の品種「北の夢」を100%使っている。",
+  "taste": "メーカーは「Joshua＆Claire 2025」を、ブラックベリージャムやカシス、スミレを思わせる香りのある濃厚な辛口の赤、「Danger 2025」をりんごやライチなどの香りがある甘口の白と紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "北の夢 100%",
+      "product": "下北ワイン Joshua＆Claire 2025"
+    },
+    {
+      "key": "grapes",
+      "value": "ライヒェンシュタイナー、シュロンブルガー",
+      "product": "下北ワインDanger 2025"
+    },
+    {
+      "key": "style",
+      "value": "辛口の赤",
+      "product": "下北ワイン Joshua＆Claire 2025"
+    },
+    {
+      "key": "style",
+      "value": "甘口の白",
+      "product": "下北ワインDanger 2025"
+    }
+  ],
+  "products": [
+    {
+      "name": "下北ワイン Joshua＆Claire 2025",
+      "abv": "12%",
+      "note": "北の夢100%の辛口赤"
+    },
+    {
+      "name": "下北ワインDanger 2025",
+      "abv": "12%",
+      "note": "ライヒェンシュタイナーとシュロンブルガーの甘口白"
+    }
+  ],
+  "sources": [
+    {
+      "title": "サンマモルワイナリーとは",
+      "publisher": "有限会社サンマモルワイナリー",
+      "url": "https://www.sunmamoru.com/html/page6.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "下北ワイン Joshua＆Claire 2025 720ml",
+      "publisher": "有限会社サンマモルワイナリー",
+      "url": "https://www.sunmamoru.com/shopdetail/000000000680/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "history",
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "下北ワインDanger 2025 720ml",
+      "publisher": "有限会社サンマモルワイナリー",
+      "url": "https://www.sunmamoru.com/shopdetail/000000000690/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "PURE JUICE Reichensteiner 2026（第2工場の紹介）",
+      "publisher": "有限会社サンマモルワイナリー",
+      "url": "https://www.sunmamoru.com/shopdetail/000000000709/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "公式メディアサイトに2025年で23周年との記事があり、第1工場の2007年創業と起点が違うため founded は null。第2工場産の「津軽ワイン」は別シリーズなので含めていない。",
+  "updated": "2026-12-17"
+}

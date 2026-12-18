@@ -1,0 +1,89 @@
+{
+  "id": "babylonstoren",
+  "name": "バビロンストーレン",
+  "nameEn": "Babylonstoren",
+  "kana": "ばびろんすとーれん",
+  "type": "wine",
+  "country": "za",
+  "area": "フランシュック・ワイン・バレー（シモンスバーグ）",
+  "maker": "Babylonstoren",
+  "summary": "フランシュックのワイン・バレーにあるケープ・ダッチ様式の農場、Babylonstorenのワイン。",
+  "history": "Babylonstoren は、シモンスバーグの麓、フランシュック・ワイン・バレーにあるケープ・ダッチ様式の農場だと公式サイトで紹介されている。ワインはシモンスバーグの土地に根ざし、ボーランドの物語を語るものとされている。",
+  "production": "公式サイトは、農場のセラーを世界各地で使われるワイン造りの方法の「ライブラリー」と紹介し、粘土のアンフォラ、開放型のセメント発酵槽、卵形のコンクリート容器を挙げている。標準のレンジはステンレスタンクやオーク樽などの方法で造られるとされる。",
+  "taste": "公式のワイン一覧は、Chenin Blanc をトロピカルフルーツ、メロン、グアバの香りと紹介し、Shiraz をホワイトペッパー、赤い果実、スパイスの印象でフレンチオークで熟成させたものと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "Sprankel"
+    },
+    {
+      "key": "style",
+      "value": "キャップ・クラシック（Cap Classique）",
+      "product": "Sprankel"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオーク",
+      "product": "Shiraz"
+    }
+  ],
+  "products": [
+    {
+      "name": "Chenin Blanc",
+      "note": "公式の紹介: トロピカルフルーツ、メロン、グアバ"
+    },
+    {
+      "name": "Viognier",
+      "note": "公式の紹介: 桃とアプリコット、軽くオークを使用"
+    },
+    {
+      "name": "Mourvèdre Rosé",
+      "note": "公式の紹介: 赤い果実とイチゴ"
+    },
+    {
+      "name": "Cabernet Sauvignon",
+      "note": "公式の紹介: 黒い果実、チェリー、カシス"
+    },
+    {
+      "name": "Shiraz",
+      "note": "公式の紹介: ホワイトペッパー、赤い果実、スパイス。フレンチオークで熟成"
+    },
+    {
+      "name": "Sprankel",
+      "note": "公式の紹介: キャップ・クラシック・スタイルのシャルドネ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About",
+      "publisher": "Babylonstoren",
+      "url": "https://babylonstoren.com/about",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Wine Range",
+      "publisher": "Babylonstoren",
+      "url": "https://babylonstoren.com/wine-range",
+      "accessed": "2026-12-19",
+      "supports": [
+        "taste",
+        "products",
+        "history",
+        "spec.grapes",
+        "spec.cask",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式ページに創業年・所有の記載なし（founded は null）。ページに書かれた受賞歴・『one of the oldest Cape Dutch farms』は評価・順位の主張のため不使用。ワイン一覧に度数の記載なし。ワインクラブ限定の品は載せていない。",
+  "updated": "2026-12-19"
+}

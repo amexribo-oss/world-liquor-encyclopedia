@@ -1,0 +1,138 @@
+{
+  "id": "tsuruume",
+  "name": "鶴梅",
+  "nameEn": "Tsuruume",
+  "kana": "つるうめ",
+  "type": "liqueur",
+  "country": "jp",
+  "area": "和歌山県",
+  "maker": "平和酒造株式会社",
+  "founded": {
+    "year": 2005,
+    "what": "リキュールブランド「鶴梅」の発売"
+  },
+  "abv": {
+    "value": "10%",
+    "product": "鶴梅 完熟"
+  },
+  "summary": "和歌山県の平和酒造が、南高梅や柚子など和歌山県産の果実で造るリキュールのブランド。",
+  "history": "平和酒造は1928年（昭和3年）に初代の山本保が酒造りを始めた蔵元で、2005年に紀州の南高梅を使うリキュールブランド「鶴梅」を発売した。",
+  "production": "メーカーは、完熟した南高梅は傷みやすいため、収穫したその日のうちに漬け込むと説明している。「完熟」は南高梅に日本酒、果糖液糖、醸造アルコールを使い、「すっぱい」は南高梅、日本酒、果糖液糖で造る。",
+  "taste": "メーカーは「完熟」を甘みが豊かでトロッとした口当たり、「すっぱい」を爽快な酸味のある個性派と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "南高梅（和歌山産）、日本酒、果糖液糖、醸造アルコール",
+      "product": "鶴梅 完熟"
+    },
+    {
+      "key": "ingredients",
+      "value": "南高梅（和歌山産）、梅ペースト、桃ペースト、果糖液糖、醸造アルコール",
+      "product": "鶴梅 完熟にごり"
+    },
+    {
+      "key": "ingredients",
+      "value": "南高梅（和歌山産）、日本酒、果糖液糖",
+      "product": "鶴梅 すっぱい"
+    },
+    {
+      "key": "ingredients",
+      "value": "柚子（和歌山産）、日本酒、果糖液糖",
+      "product": "鶴梅 柚子"
+    }
+  ],
+  "products": [
+    {
+      "name": "鶴梅 完熟",
+      "abv": "10%",
+      "note": "甘みが豊かでトロッとした口当たり"
+    },
+    {
+      "name": "鶴梅 完熟にごり",
+      "abv": "10%",
+      "note": "梅ペーストと桃ペーストをブレンドしたにごりタイプ"
+    },
+    {
+      "name": "鶴梅 すっぱい",
+      "abv": "11%",
+      "note": "日本酒ベースで酸味のある梅酒"
+    },
+    {
+      "name": "鶴梅 柚子",
+      "abv": "7%",
+      "note": "日本酒ベースで和歌山県産のゆず果汁を使う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "平和酒造について",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/about-us/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "梅酒鶴梅 -TSURUME-",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/products/products-tsuruume/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "鶴梅 完熟",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/items/kid01-2-4/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "鶴梅 完熟にごり",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/items/kid01-2-5/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "鶴梅 すっぱい",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/items/kid01-2-6/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "鶴梅 柚子",
+      "publisher": "平和酒造株式会社",
+      "url": "https://www.heiwashuzou.co.jp/items/kid01-2-7/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "同社の「平和どぶろく」は heiwa-doburoku.json に掲載済み。area は原料がすべて和歌山県産という同社ページと会社の所在地に基づき県までとした。画像は探していない。",
+  "updated": "2026-12-16"
+}

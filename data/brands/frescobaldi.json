@@ -1,0 +1,126 @@
+{
+  "id": "frescobaldi",
+  "name": "フレスコバルディ",
+  "nameEn": "Frescobaldi",
+  "kana": "ふれすこばるでぃ",
+  "type": "wine",
+  "country": "it",
+  "area": "トスカーナ州",
+  "maker": "Frescobaldi",
+  "abv": {
+    "value": "13%",
+    "product": "Nipozzano Riserva 2023"
+  },
+  "summary": "ニポッツァーノ城をはじめトスカーナの複数の地所でワインを造る、フレスコバルディ家のワイナリー。",
+  "history": "会社の説明によれば、一家は1300年代初めからおよそ700年にわたってトスカーナでワインを造り、1855年にはカベルネ・ソーヴィニヨン、メルロー、ピノ・ネロ、シャルドネなどを導入した。現在は30代目が率いている。",
+  "production": "ニポッツァーノ城の Montesodi はモンテゾディ畑のサンジョヴェーゼを手摘みし、30hLのオーストリアとフランスのオーク樽で18か月熟成する。Mormoreto はカベルネやプティ・ヴェルドなどを、フレンチオークのバリックで18か月熟成する。",
+  "taste": "メーカーは Nipozzano Riserva 2023 を、花と果実の香りにナツメグやクローブ、コーヒーの要素があり、果実味が詰まってミネラル感としっかりしたタンニンをもつと紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Chianti Rufina Riserva DOCG",
+      "product": "Nipozzano Riserva 2023"
+    },
+    {
+      "key": "grapes",
+      "value": "サンジョヴェーゼと補助品種",
+      "product": "Nipozzano Riserva 2023"
+    },
+    {
+      "key": "cask",
+      "value": "30hLのオーストリアおよびフランスのオーク樽",
+      "product": "Montesodi 2023"
+    },
+    {
+      "key": "age",
+      "value": "18か月",
+      "product": "Montesodi 2023"
+    },
+    {
+      "key": "appellation",
+      "value": "Toscana IGT",
+      "product": "Mormoreto 2023"
+    }
+  ],
+  "products": [
+    {
+      "name": "Nipozzano Riserva 2023",
+      "abv": "13%",
+      "cask": "バリック",
+      "note": "キャンティ・ルフィナ・リゼルヴァ"
+    },
+    {
+      "name": "Montesodi 2023",
+      "age": "18か月",
+      "cask": "30hLのオーク樽",
+      "note": "サンジョヴェーゼの単一畑ワイン"
+    },
+    {
+      "name": "Mormoreto 2023",
+      "age": "18か月",
+      "cask": "フレンチオークのバリック",
+      "note": "Toscana IGT の赤"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Company",
+      "publisher": "Frescobaldi",
+      "url": "https://www.frescobaldi.com/company/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Castello Nipozzano wines",
+      "publisher": "Frescobaldi",
+      "url": "https://www.frescobaldi.com/en/wines/estates/castello-nipozzano",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Nipozzano Riserva",
+      "publisher": "Frescobaldi",
+      "url": "https://www.frescobaldi.com/en/wines/nipozzano-riserva",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Montesodi",
+      "publisher": "Frescobaldi",
+      "url": "https://www.frescobaldi.com/en/wines/montesodi",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Mormoreto",
+      "publisher": "Frescobaldi",
+      "url": "https://www.frescobaldi.com/en/wines/mormoreto",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "products",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "updated": "2026-12-17"
+}

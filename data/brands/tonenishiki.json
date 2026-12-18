@@ -1,0 +1,115 @@
+{
+  "id": "tonenishiki",
+  "name": "利根錦",
+  "nameEn": "Tonenishiki",
+  "kana": "とねにしき",
+  "type": "sake",
+  "country": "jp",
+  "area": "群馬県沼田市下発知町",
+  "maker": "株式会社永井本家",
+  "founded": {
+    "year": 1893,
+    "what": "永井本家の設立（日本酒造組合中央会の蔵情報の「設立年」）"
+  },
+  "summary": "群馬県沼田市の株式会社永井本家が醸す日本酒の銘柄。蔵は自社を、群馬県北部の山沿いにある小さな田舎の酒蔵と紹介している。",
+  "history": "日本酒造組合中央会の蔵情報によると、永井本家の設立年は1893年。同社の公式サイトには、蔵が谷川連峰、武尊山の山並み、玉原高原、迦葉山の入り口に位置するとの紹介があるが、沿革の記載は見当たらない。",
+  "production": "公式サイトは、酒米として山田錦、美山錦、群馬県産の舞風を挙げ、利根川を水源とする伏流水で仕込むとしている。また「手造りを基本に酒を醸している」としている。",
+  "taste": "蔵元は「利根錦 大吟醸」を、米の旨味を引き出したふくらみのある味わい、「利根錦 純米酒」を、さっぱりした口当たりの中に純米酒の旨味がある味わいと紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "利根錦 大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦、美山錦、群馬県産 舞風（公式サイトの方針ページに酒米として挙げられている）"
+    },
+    {
+      "key": "water",
+      "value": "利根川を水源とする伏流水"
+    }
+  ],
+  "products": [
+    {
+      "name": "利根錦 大吟醸",
+      "note": "公式サイトでは山田錦と利根川の名水で仕上げた酒と紹介"
+    },
+    {
+      "name": "利根錦 純米酒"
+    },
+    {
+      "name": "利根錦 特別本醸造"
+    },
+    {
+      "name": "利根錦 本醸造 小松姫の酒"
+    },
+    {
+      "name": "利根錦 ブルーベリー酒",
+      "note": "公式サイトでは日本酒に地元産ブルーベリージュースを加えた日本酒カクテルと紹介"
+    },
+    {
+      "name": "利根錦 りんご梅酒",
+      "note": "公式サイトでは日本酒の梅酒に地元産りんごジュースを加えたものと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "永井本家（トップページ）",
+      "publisher": "株式会社永井本家（公式サイト）",
+      "url": "https://nagaihonke.co.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "永井本家のこだわり",
+      "publisher": "株式会社永井本家（公式サイト）",
+      "url": "https://www.nagaihonke.co.jp/guide/policy/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "おすすめ商品紹介",
+      "publisher": "株式会社永井本家（公式サイト）",
+      "url": "https://www.nagaihonke.co.jp/sake/recommend/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "株式会社永井本家（公式サイト）",
+      "url": "https://www.nagaihonke.co.jp/info/overview/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "（株）永井本家（群馬県）蔵情報",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/gunma/nagai-honke/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "同じ群馬の永井酒造（水芭蕉）は別の会社で既存。公式の商品ページに度数・精米歩合なし。top ページ取得時、オンラインショップが http のみとの指摘あり（使用せず）。",
+  "updated": "2026-12-18"
+}

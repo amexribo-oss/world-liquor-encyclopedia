@@ -1,0 +1,74 @@
+{
+  "id": "rietvallei",
+  "name": "リートヴァレイ・ワイン・エステート",
+  "nameEn": "Rietvallei Wine Estate",
+  "kana": "りーとゔぁれい わいん えすてーと",
+  "type": "wine",
+  "country": "za",
+  "area": "ロバートソン（ルート62）",
+  "maker": "Rietvallei Wine Estate",
+  "founded": {
+    "year": 1864,
+    "what": "リートヴァレイ・ワイン・エステートの創業（サイトの表記は founded / established in 1864）"
+  },
+  "summary": "南アフリカのロバートソン・ワイン・ヴァレーにあるワイン生産者。サイトによると1864年の創業で、サイトは家族所有のワイン・エステートと紹介している。",
+  "history": "サイトによると、1864年にアレウィン・ペトルス・バーガーが創業し、その後、息子のコース・バーガーに引き継がれた。1975年、ジョニー・バーガーの代に、ブドウの供給から独立したエステートへ移り、最初のエステート元詰めワインとしてリートヴァレイ・ルーイ・マスカデルを出した。2002年には息子のコビュス・バーガーが経営を引き継いだ。",
+  "production": "サイトによると、敷地は215ヘクタールで、ブドウ畑は100ヘクタール余り。現在、白品種が65%、赤品種が35%を占める。1908年に株仕立てで植えられたレッド・マスカデルの畑がある。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "白：ソーヴィニヨン・ブラン、シャルドネ、シュナン・ブラン。赤：カベルネ・ソーヴィニヨン、カベルネ・フラン、プティ・ヴェルド、メルロー、シラーズ。ほかにレッド・マスカデル（サイトが挙げる畑の品種）"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・フラン",
+      "product": "JMB Cabernet Franc"
+    }
+  ],
+  "products": [
+    {
+      "name": "JMB Cabernet Franc",
+      "note": "カベルネ・フランのワイン（サイトに掲載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rietvallei Wine Estate（トップページ）",
+      "publisher": "Rietvallei Wine Estate",
+      "url": "https://rietvallei.co.za/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Heritage",
+      "publisher": "Rietvallei Wine Estate",
+      "url": "https://www.rietvallei.co.za/pages/our-history",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Winemaking & Viticulture",
+      "publisher": "Rietvallei Wine Estate",
+      "url": "https://www.rietvallei.co.za/pages/winemaking-viticulture",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "WebFetch 要約経由。年齢確認なし。all-our-wines が 429 のため商品一覧・ABV は未取得（再試行せず）。トップのワイン・オブ・ザ・マンス等の価格・受賞は不使用。",
+  "updated": "2026-12-19"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "allagash-brewing",
+  "name": "アラガッシュ",
+  "nameEn": "Allagash Brewing Company",
+  "kana": "あらがっしゅ ありゃがっしゅ",
+  "type": "beer",
+  "country": "us",
+  "area": "メイン州ポートランド",
+  "maker": "Allagash Brewing Company",
+  "founded": {
+    "year": 1995,
+    "what": "Rob Tod がブルワリーを開いた年（公式の沿革による）"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "Allagash White"
+  },
+  "summary": "アメリカ・メイン州ポートランドで1995年に Rob Tod が開いた、ベルギー風の小麦ビール Allagash White から始まったブルワリー。",
+  "history": "公式の沿革によると、Rob Tod は Otter Creek Brewery で働いた翌年の1995年に、ポートランドの工業団地の倉庫の一角でブルワリーを開いた。ベルギー風の小麦ビール Allagash White の1種類から始めたいと考えていたとされ、のちに Jason Perkins が加わって品揃えを広げていった。",
+  "production": "公式の沿革は、2004年にバーボン樽で熟成したトリペルが Curieux になったこと、2007年のベルギー訪問をきっかけにメイン州で自然発酵ビールの醸造を始めたことを紹介している。Curieux はトリペルをバーボン樽で約7週間熟成し、新しいトリペルとブレンドする。",
+  "taste": "メーカーは Allagash White を、コリアンダーとキュラソーオレンジピールの独自のブレンドでスパイスを効かせたビールと紹介している。Tripel はパッションフルーツとハチミツのノートがあるとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ベルギー風の小麦ビール（Belgian-style wheat beer）",
+      "product": "Allagash White"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（Allagash 2-Row Malted Barley Blend、Local Pale Malt、Red Wheat Malt）、生の白小麦、オーツ、Carapils、コリアンダー、キュラソーオレンジピール",
+      "product": "Allagash White"
+    },
+    {
+      "key": "hops",
+      "value": "Nugget、Crystal、Czech Saaz",
+      "product": "Allagash White"
+    },
+    {
+      "key": "hops",
+      "value": "Nugget、Hallertau",
+      "product": "Tripel"
+    },
+    {
+      "key": "hops",
+      "value": "Nugget、Hallertau",
+      "product": "Curieux"
+    },
+    {
+      "key": "style",
+      "value": "ゴールデンエール",
+      "product": "Tripel"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽で約7週間熟成したトリペルを、新しいトリペルとブレンド",
+      "product": "Curieux"
+    }
+  ],
+  "products": [
+    {
+      "name": "Allagash White",
+      "abv": "5.2%",
+      "note": "ベルギー風の小麦ビール。公式の一覧で Year Round の表示"
+    },
+    {
+      "name": "Tripel",
+      "abv": "9%",
+      "note": "ゴールデンエール。公式の一覧で Year Round の表示"
+    },
+    {
+      "name": "Curieux",
+      "abv": "10.2%",
+      "cask": "バーボン樽（約7週間）",
+      "note": "バーボン樽熟成のトリペルを新しいトリペルとブレンド。公式の一覧で Year Round の表示"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Allagash Brewing Company 公式サイト",
+      "url": "https://www.allagash.com/about/our-story/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Allagash White",
+      "publisher": "Allagash Brewing Company 公式サイト",
+      "url": "https://allagash.com/beer/wheat/white",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops",
+        "products"
+      ]
+    },
+    {
+      "title": "Tripel",
+      "publisher": "Allagash Brewing Company 公式サイト",
+      "url": "https://www.allagash.com/beer/tripel/tripel/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "spec.style",
+        "spec.hops",
+        "products"
+      ]
+    },
+    {
+      "title": "Curieux",
+      "publisher": "Allagash Brewing Company 公式サイト",
+      "url": "https://www.allagash.com/beer/ale/curieux/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.hops",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Beer（銘柄一覧）",
+      "publisher": "Allagash Brewing Company 公式サイト",
+      "url": "https://www.allagash.com/beer/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式の一覧ページ（beer/）で Year Round と表示されていた商品のみ products に採用。受賞・「最初」の主張・B Corp 認証は載せていない。所有者は公式の沿革に記載がないため書いていない。",
+  "updated": "2026-12-18"
+}

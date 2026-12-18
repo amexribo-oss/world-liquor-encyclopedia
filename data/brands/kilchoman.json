@@ -1,0 +1,130 @@
+{
+  "id": "kilchoman",
+  "name": "キルホーマン",
+  "nameEn": "Kilchoman",
+  "kana": "きるほーまん きるこまん",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド・アイラ島（ロックサイド農場）",
+  "maker": "Kilchoman Distillery Company Ltd（キルホーマン蒸溜所）",
+  "founded": {
+    "year": 2005,
+    "what": "アンソニー・ウィルズが最初の樽詰めをした年（12月14日）"
+  },
+  "summary": "アイラ島のロックサイド農場にあり、農場で育てた大麦のフロアモルティングも手がける農場蒸溜所のシングルモルト・スコッチ。",
+  "history": "アンソニー・ウィルズが2001年にアイラ島に新しい蒸溜所をつくると決めて会社を設立し、2004年後半に着工、2005年12月14日に最初の樽詰めをした。2012年に定番のMachir Bay、2016年にSanaigを発売し、2019年には蒸留器2基などを足して蒸留棟を広げた。",
+  "production": "ロックサイド農場で育てた大麦をコンクリートの床に広げて手作業でフロアモルティングし、アイラ島のピートで燻す。発酵は90時間、熟成は主にバーボン樽とシェリー樽で、シングルモルトは敷地内で瓶詰めしている。",
+  "taste": "メーカーはMachir Bayについて、レモンの皮やバニラ、海辺を思わせる香り、トロピカルフルーツと温かな煙、蜂蜜や麦芽の味わいがあり、潮気とピート煙の余韻が続くと紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "アイラ・シングルモルト・スコッチ・ウイスキー"
+    },
+    {
+      "key": "malt",
+      "value": "ロックサイド農場産の大麦をフロアモルティング"
+    },
+    {
+      "key": "fermentation",
+      "value": "90時間"
+    },
+    {
+      "key": "cask",
+      "value": "主にバッファロートレースのバーボン樽と、ボデガ・ミゲル・マルティンのシェリーバット"
+    },
+    {
+      "key": "age",
+      "value": "最低1,130日"
+    },
+    {
+      "key": "peat",
+      "value": "50ppm",
+      "product": "Kilchoman Machir Bay"
+    },
+    {
+      "key": "peat",
+      "value": "50ppm",
+      "product": "Kilchoman Sanaig"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kilchoman Machir Bay",
+      "cask": "バーボン樽、シェリー樽",
+      "note": "定番。50ppm"
+    },
+    {
+      "name": "Kilchoman Sanaig",
+      "cask": "バーボン樽、シェリー樽",
+      "note": "オロロソ・シェリー樽の比率が高い。50ppm"
+    },
+    {
+      "name": "Kilchoman Batch Strength",
+      "abv": "57%",
+      "note": "2024年に定番3品目として発売"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kilchoman Distillery Timeline",
+      "publisher": "Kilchoman Distillery",
+      "url": "https://www.kilchomandistillery.com/?p=28064",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Farm Distillery",
+      "publisher": "Kilchoman Distillery",
+      "url": "https://www.kilchomandistillery.com/our-farm-distillery/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "summary",
+        "area",
+        "spec.malt",
+        "spec.peat",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Machir Bay",
+      "publisher": "Kilchoman Distillery",
+      "url": "https://www.kilchomandistillery.com/our-whisky/machir-bay/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "taste",
+        "products",
+        "spec.peat",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Sanaig",
+      "publisher": "Kilchoman Distillery",
+      "url": "https://www.kilchomandistillery.com/our-whisky/sanaig/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products",
+        "spec.peat"
+      ]
+    },
+    {
+      "title": "Our Whisky",
+      "publisher": "Kilchoman Distillery",
+      "url": "https://www.kilchomandistillery.com/our-whisky/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "定番商品ページに度数表示がなく abv は null。2015年に会社が借りていた農場を購入している（蒸溜所の所有の変化ではないため owners には入れていない）。",
+  "updated": "2026-12-16"
+}

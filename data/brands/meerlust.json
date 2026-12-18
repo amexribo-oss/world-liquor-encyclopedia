@@ -1,0 +1,124 @@
+{
+  "id": "meerlust",
+  "name": "メールラスト",
+  "nameEn": "Meerlust Estate",
+  "kana": "めーるらすと るびこん",
+  "type": "wine",
+  "country": "za",
+  "area": "ステレンボッシュ（フォールス湾から5kmの花崗岩の露頭に建つ母屋）",
+  "maker": "Meerlust Estate",
+  "founded": {
+    "year": 1693,
+    "what": "ドイツ人移民のヘニング・ホイジングが農場を開き、メールラストと名づけた年（公式サイトの沿革による）"
+  },
+  "summary": "南アフリカのステレンボッシュにある、自社畑のブドウだけでワインをつくる農園。ボルドー品種のブレンド「ルビコン」などを手がける。",
+  "history": "公式サイトによると、ドイツ人移民のヘニング・ホイジングが1693年に農場を開いてメールラストと名づけ、1756年にマイバーグ家が買い取った。メールラスト名義の最初のワインは1975年、ルビコンの最初の商業ヴィンテージは1980年で、1984年に最初のルビコンが一般に発売された。",
+  "production": "農園は、自社畑のブドウだけでワインをつくっていると説明している。伝統的な技術と現代的な技術の両方を使い、海からの風と夕方の霧が畑を冷やすとも書いている。畑は4つの区画（ローランズ、コンパニースドリフト、クオリー、リヴァー・テラス）に分かれている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、シャルドネ、カベルネ・フラン、ピノ・ノワール、プティ・ヴェルド（畑の植栽品種）"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、カベルネ・フラン、プティ・ヴェルド（割合は掲載なし。1980年の最初のリリースは70%、20%、10%の3品種）",
+      "product": "Rubicon"
+    },
+    {
+      "key": "cask",
+      "value": "品種ごとの区画を別々に発酵、300Lのフレンチ・バリックと大型のフーダーで8か月、ブレンド後さらに10か月熟成",
+      "product": "Rubicon"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rubicon",
+      "note": "公式サイトは、4つの異なるテロワールの果実を使うと説明している"
+    },
+    {
+      "name": "Cabernet Sauvignon"
+    },
+    {
+      "name": "Merlot"
+    },
+    {
+      "name": "Pinot Noir"
+    },
+    {
+      "name": "Estate Red"
+    },
+    {
+      "name": "Chardonnay",
+      "note": "公式サイトによると、農園で唯一つくる白ワイン"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1756,
+      "what": "マイバーグ家が農園を買い取る（以来、同家が八世代にわたりワインをつくっていると公式サイトは説明）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Estate",
+      "publisher": "Meerlust Estate",
+      "url": "https://meerlust.co.za/the-estate/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Meerlust Estate",
+      "url": "https://meerlust.co.za/our-story/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "owners",
+        "area",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Soils & Vineyards",
+      "publisher": "Meerlust Estate",
+      "url": "https://meerlust.co.za/soils-vineyards/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Meerlust Estate",
+      "url": "https://meerlust.co.za/our-wines/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Meerlust Rubicon",
+      "publisher": "Meerlust Estate",
+      "url": "https://meerlust.co.za/our-wines/meerlust-rubicon/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ。ABV・味わいは出典に無く null。ホイジングの没年など他ページの年とは矛盾しない。受賞等は載せていない。区画ごとの栽培面積の合計は取得ツールの計算値なので載せていない。",
+  "updated": "2026-12-18"
+}

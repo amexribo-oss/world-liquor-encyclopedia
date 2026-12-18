@@ -1,0 +1,99 @@
+{
+  "id": "schloss-gobelsburg",
+  "name": "シュロス・ゴーベルスブルク",
+  "nameEn": "Schloss Gobelsburg",
+  "kana": "しゅろす ごーべるすぶるく",
+  "type": "wine",
+  "country": "at",
+  "area": "オーストリア、ゴーベルスブルク（Schlossstrasse 16, 3550 Gobelsburg）",
+  "maker": "Schloss Gobelsburg",
+  "summary": "オーストリアのゴーベルスブルク城を拠点とするワイナリーで、ハイリゲンシュタインやガイスベルクなどの畑のリースリングと、グリューナー・ヴェルトリーナーを造っている。",
+  "history": "1137年にクーエンリング伯ハドマル1世がツヴェトル修道院を創設し、1171年に修道士たちが最初のブドウ畑を与えられた。1740年に修道会が城とブドウ畑を取得し、1784年にカンメルンとゴーベルスブルクの所領が「Schloss Gobelsburg Weingut des Cistercienser Stift Zwettl」として一つになった。1996年1月にミヒャエル・モースブルッガーが長期の賃貸借契約で引き継いでいる。",
+  "production": "セラーは「ダイナミック・セラー・コンセプト」と呼ばれる考え方で、ワインを車輪つきの樽で移して機械的な負荷を減らすと公式ページは説明している。オーク樽は、何世紀にもわたりマンハルツベルク産の木材で造られていると説明している。",
+  "taste": "公式サイトは、ゴーベルスブルガー・メスヴァイン（Messwein）を、教会の基準に沿って造る、軽くてすっきりしたグリューナー・ヴェルトリーナーとして紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "リースリング、グリューナー・ヴェルトリーナー"
+    },
+    {
+      "key": "cask",
+      "value": "何世紀にもわたり、マンハルツベルク産の木材のオーク樽"
+    }
+  ],
+  "products": [
+    {
+      "name": "MESSWEIN Grüner Veltliner",
+      "note": "ショップ掲載の品種はグリューナー・ヴェルトリーナー"
+    },
+    {
+      "name": "KAMPTAL Grüner Veltliner",
+      "note": "ショップ掲載の品種はグリューナー・ヴェルトリーナー"
+    },
+    {
+      "name": "KAMPTAL Riesling",
+      "note": "ショップ掲載の品種はリースリング"
+    },
+    {
+      "name": "URGESTEIN Riesling",
+      "note": "ショップ掲載の品種はリースリング"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1740,
+      "what": "ツヴェトル修道会が城とブドウ畑を取得する"
+    },
+    {
+      "year": 1996,
+      "what": "ミヒャエル・モースブルッガーが長期の賃貸借契約でこの所領を引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History (Schloss Gobelsburg)",
+      "publisher": "Schloss Gobelsburg（公式サイト）",
+      "url": "https://www.gobelsburg.at/en/castle/history/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "owners",
+        "area",
+        "maker",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Vineyards (Schloss Gobelsburg)",
+      "publisher": "Schloss Gobelsburg（公式サイト）",
+      "url": "https://www.gobelsburg.at/en/winery/vineyards/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Wine Cellar (Schloss Gobelsburg)",
+      "publisher": "Schloss Gobelsburg（公式サイト）",
+      "url": "https://www.gobelsburg.at/en/winery/wine-cellar/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Wines (Schloss Gobelsburg shop)",
+      "publisher": "Schloss Gobelsburg（公式ショップ）",
+      "url": "https://shop.gobelsburg.at/en/wines/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "WebSearch 2回で公式URL特定。/en/winery/ は socket hang up で未取得。",
+  "updated": "2026-12-18"
+}

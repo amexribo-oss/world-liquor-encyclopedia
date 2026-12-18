@@ -1,0 +1,115 @@
+{
+  "id": "gotemba-kogen-beer",
+  "name": "御殿場高原ビール",
+  "nameEn": "Gotemba Kogen Beer",
+  "kana": "ごてんばこうげんびーる",
+  "type": "beer",
+  "country": "jp",
+  "maker": "GKB株式会社",
+  "summary": "御殿場高原ビールは、GKB株式会社の公式サイトで紹介されているビールで、ピルス、シュバルツ、ヴァイツェンなどの種類がある。",
+  "production": "公式サイトによると、原料は麦、ホップ、酵母、水の4種類で、水には富士山の伏流水を使う。銅製の釜2つで、仕込みから発酵、熟成、ろ過まで約30日かかり、醸造量は年間400キロリットルとされている。",
+  "taste": "ショップのページは、ヴァイツェンを無ろ過ならではのコクとフルーティーな香りが特徴で白みがかった黄金色のビールと、ピルスを爽やかなのどごしとホップの香り、明るい黄金色が特徴のビールと紹介している。",
+  "publicNote": "公式サイトの運営会社表記はGKB株式会社だが、オンラインショップには運営会社として株式会社時之栖（静岡県御殿場市）の表示がある。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦、ホップ、酵母、水"
+    },
+    {
+      "key": "water",
+      "value": "富士山の伏流水"
+    },
+    {
+      "key": "style",
+      "value": "ピルス",
+      "product": "ピルス"
+    },
+    {
+      "key": "style",
+      "value": "ヴァイツェン（無ろ過）",
+      "product": "ヴァイツェン"
+    }
+  ],
+  "products": [
+    {
+      "name": "ピルス",
+      "note": "ショップのページは「御殿場高原ビール永遠の定番ビール」と紹介"
+    },
+    {
+      "name": "シュバルツ"
+    },
+    {
+      "name": "ヴァイツェン",
+      "note": "無ろ過。特殊な酵母と小麦麦芽を使用"
+    },
+    {
+      "name": "ヴァイツェンボック"
+    },
+    {
+      "name": "御殿場コシヒカリラガー",
+      "note": "地元の御殿場コシヒカリを使用"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GKB株式会社 公式サイト（トップページ）",
+      "publisher": "GKB株式会社",
+      "url": "https://www.gkb.co.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.water",
+        "spec.style",
+        "summary"
+      ]
+    },
+    {
+      "title": "アクセス",
+      "publisher": "GKB株式会社",
+      "url": "https://www.gkb.co.jp/access",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker"
+      ]
+    },
+    {
+      "title": "御殿場高原ビール オンラインショップ（トップページ）",
+      "publisher": "御殿場高原ビール オンラインショップ",
+      "url": "http://www.gotemba-craftbeer.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "products",
+        "summary",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "御殿場高原ビール 1L缶 ヴァイツェン",
+      "publisher": "御殿場高原ビール オンラインショップ",
+      "url": "https://www.gotemba-craftbeer.jp/view/item/000000000328",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "御殿場高原ビール 2Lサイフォン ピルス",
+      "publisher": "御殿場高原ビール オンラインショップ",
+      "url": "https://www.gotemba-craftbeer.jp/view/item/000000000259",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "アルコール度数・創業年は読んだページに無く null。醸造所の所在地を直接書いたページは無かった（御殿場市はショップの運営会社表記と銘柄名から）。ページ本文は WebFetch の要約経由。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,106 @@
+{
+  "id": "usagida-winery",
+  "name": "兎田ワイナリー",
+  "nameEn": "Usagida Winery",
+  "kana": "うさぎだわいなりー ちちぶ",
+  "type": "wine",
+  "country": "jp",
+  "area": "埼玉県秩父市下吉田",
+  "maker": "秩父ファーマーズファクトリー",
+  "founded": {
+    "year": 2013,
+    "what": "秩父ファーマーズファクトリーの創業"
+  },
+  "summary": "秩父市の吉田地区で、秩父産のブドウを主な原料に造るワイナリー。",
+  "history": "施設概要によると、秩父ファーマーズファクトリーの創業は2013年（平成25年）。2014年4月からはベリーAやメルローなどの植栽を進めた。",
+  "production": "2ヘクタールの自家畑と契約農場からブドウを得て、栽培から醸造まで自社で行うとメーカーは説明している。ミズナラ材のオークチップを漬け込むワインや、ウイスキー樽で熟成させるワインもある。",
+  "taste": "メーカーは「秩父ルージュ 赤」をベリー系の香りと心地よい酸のある赤、「秩父ブラン 白」を果実味が豊かで酸の穏やかな白と紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "セイベル9110、甲斐ブラン",
+      "product": "秩父ブラン 白"
+    },
+    {
+      "key": "grapes",
+      "value": "マスカット・ベーリーA、メルロー",
+      "product": "秩父ルージュ 赤"
+    },
+    {
+      "key": "cask",
+      "value": "ピーテッドウイスキー樽",
+      "product": "秩父ブラン 白（ピーテッドウィスキー樽熟成）"
+    }
+  ],
+  "products": [
+    {
+      "name": "秩父ブラン 白",
+      "note": "セイベル9110、甲斐ブラン"
+    },
+    {
+      "name": "秩父ルージュ 赤",
+      "note": "マスカット・ベーリーA、メルロー"
+    },
+    {
+      "name": "秩父 ロゼ",
+      "note": "秩父市産ブドウのロゼ"
+    },
+    {
+      "name": "秩父ブラン 白（ピーテッドウィスキー樽熟成）",
+      "cask": "ピーテッドウイスキー樽"
+    },
+    {
+      "name": "秩父ルージュ 兎雫",
+      "note": "マスカット・ベーリーA、富士の夢、メルロー。ウイスキー樽熟成後にミズナラチップを浸漬"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ワインのご紹介",
+      "publisher": "秩父ファーマーズファクトリー",
+      "url": "https://www.chichibu-ff.com/wine/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "ワイナリーのご紹介",
+      "publisher": "秩父ファーマーズファクトリー",
+      "url": "https://www.chichibu-ff.com/winery/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "施設概要",
+      "publisher": "秩父ファーマーズファクトリー",
+      "url": "https://www.chichibu-ff.com/aboutus/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "秩父ファーマーズファクトリー 公式サイト",
+      "publisher": "秩父ファーマーズファクトリー",
+      "url": "https://www.chichibu-ff.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "summary"
+      ]
+    }
+  ],
+  "note": "度数の記載なし。法人格つきの正式社名はページで確認できず、サイトの表記どおりにした。フルーツワイン（果実混合）は products に入れていない。",
+  "updated": "2026-12-17"
+}

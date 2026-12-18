@@ -1,0 +1,154 @@
+{
+  "id": "ommegang",
+  "name": "オメガング",
+  "nameEn": "Brewery Ommegang",
+  "kana": "おめがんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ニューヨーク州クーパーズタウン",
+  "maker": "Brewery Ommegang",
+  "founded": {
+    "year": 1996,
+    "what": "公式サイトの沿革に記された、ブルワリーの出発点（ベルギーの醸造所と輸入業者の提携）"
+  },
+  "abv": {
+    "value": "7.7%",
+    "product": "Hennepin"
+  },
+  "summary": "ニューヨーク州クーパーズタウンで、ベルギースタイルのビールを造るブルワリー。",
+  "history": "公式サイトの沿革によると、1996年にベルギーのデュベル・モルトガット、アフリジェム、スカルディスが、輸入業者のドン・ファインバーグ氏とウェンディ・リトルフィールド氏と手を組んだ。1997年の冬は Ommegang Abbey Dubbel で開業し、のちに Hennepin と Rare Vos を加えた。",
+  "production": "公式サイトは、140エーカーの昔のホップ農場にあるファームステッド型のブルワリーと説明している。Hennepin にはピルスナー麦芽とフレークコーン、Witte には小麦麦芽、未発芽小麦、フレークオーツが使われていると商品ページに書かれている。",
+  "taste": "公式サイトの説明では、Hennepin はオレンジピール、コリアンダー、ジンジャー、グレインズ・オブ・パラダイスで風味づけされ、シャンパンのような泡立ちと辛口の後味がある。Witte は小麦のエールで、オレンジピールとコリアンダーで味付けされ、柑橘とクローブの香りがあると紹介されている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ベルギースタイルのファームハウス・セゾン",
+      "product": "Hennepin"
+    },
+    {
+      "key": "hops",
+      "value": "スティリアン・ゴールディング、スパルター・セレクト",
+      "product": "Hennepin"
+    },
+    {
+      "key": "ingredients",
+      "value": "ピルスナー麦芽、フレークコーン、オレンジピール、コリアンダー、ジンジャー、グレインズ・オブ・パラダイス",
+      "product": "Hennepin"
+    },
+    {
+      "key": "ibu",
+      "value": "24",
+      "product": "Hennepin"
+    },
+    {
+      "key": "style",
+      "value": "ウィットビア",
+      "product": "Witte"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウ・スパルター・セレクト",
+      "product": "Witte"
+    },
+    {
+      "key": "ibu",
+      "value": "11",
+      "product": "Witte"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦麦芽・未発芽小麦、フレークオーツ、スイートオレンジピール、コリアンダー",
+      "product": "Witte"
+    },
+    {
+      "key": "style",
+      "value": "クアドルペルエールとベルギーのクリークのブレンド",
+      "product": "Three Philosophers"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hennepin",
+      "abv": "7.7%",
+      "note": "ベルギースタイルのファームハウス・セゾン。IBU 24"
+    },
+    {
+      "name": "Witte",
+      "abv": "5.2%",
+      "note": "ウィットビア。IBU 11"
+    },
+    {
+      "name": "Three Philosophers",
+      "abv": "9.7%",
+      "note": "クアドルペルとクリークのブレンド。IBU 21"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brewing History",
+      "publisher": "Brewery Ommegang",
+      "url": "https://www.ommegang.com/about-us/brewing-history/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Brewery Ommegang",
+      "publisher": "Brewery Ommegang",
+      "url": "https://www.ommegang.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Hennepin",
+      "publisher": "Brewery Ommegang",
+      "url": "https://www.ommegang.com/beerinfo/hennepin/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ingredients",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Witte",
+      "publisher": "Brewery Ommegang",
+      "url": "https://www.ommegang.com/beerinfo/witte-wheat-ale/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ingredients",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Three Philosophers",
+      "publisher": "Brewery Ommegang",
+      "url": "https://www.ommegang.com/beerinfo/three-philosophers/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の表示が重なるが本文は取得できた（入力はしていない）。『創業』の語は出典に無く、沿革の1996年の提携を出発点として記載。現所有者は取得したページに記載が無いため owners は無し。",
+  "updated": "2026-12-18"
+}

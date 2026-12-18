@@ -1,0 +1,138 @@
+{
+  "id": "floki",
+  "name": "フロキ",
+  "nameEn": "Flóki",
+  "nameLocal": "Flóki",
+  "kana": "ふろき ふろーき えいむゔぇるく",
+  "type": "whisky",
+  "country": "is",
+  "area": "ガルザバイル",
+  "maker": "Eimverk",
+  "founded": {
+    "year": 2009,
+    "what": "Eimverk 蒸留所の創業"
+  },
+  "summary": "アイスランド・ガルザバイルの家族経営の蒸留所 Eimverk が、アイスランド産の大麦で造るウイスキー。",
+  "history": "Eimverk は、地元の原料だけで蒸留酒を造ることを掲げて2009年に創業した家族経営の蒸留所である。Flóki のレシピは4年をかけ、163回の試験蒸留と熟成試験を経て作られ、Flóki Single Malt の第1版は2017年11月に発売された。",
+  "production": "メーカーによれば、原料はアイスランドで育てた大麦100%で、自家製のポットスチルを含む独自の設備で蒸留する。Young Malt Sheep Dung Smoke では、大麦をアイスランドの古くからのやり方で羊の糞の煙でいぶす。",
+  "taste": "メーカーは Icelandic Birch Finish について、リンゴの花、ヒース、苔の風味に、はちみつ、リコリス、ミントの甘い味があると紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "アイスランド産大麦100%"
+    },
+    {
+      "key": "still",
+      "value": "自家製のポットスチル"
+    },
+    {
+      "key": "cask",
+      "value": "Flóki Young Malt に使った樽（シングルバレル）",
+      "product": "Flóki Single Malt"
+    },
+    {
+      "key": "age",
+      "value": "3年",
+      "product": "Flóki Single Malt"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオーク樽で3年の後、アイスランドのカバの樽で3か月後熟",
+      "product": "Flóki Single Malt Icelandic Birch Finish"
+    },
+    {
+      "key": "peat",
+      "value": "羊の糞の煙で大麦をいぶす",
+      "product": "Flóki Young Malt Sheep Dung Smoke"
+    }
+  ],
+  "products": [
+    {
+      "name": "Flóki Single Malt",
+      "age": "3年",
+      "note": "シングルバレル"
+    },
+    {
+      "name": "Flóki Young Malt Sheep Dung Smoke",
+      "age": "2年",
+      "cask": "新しいオーク樽",
+      "note": "シングルバレル。大麦を羊の糞の煙でいぶす"
+    },
+    {
+      "name": "Flóki Single Malt Icelandic Birch Finish",
+      "cask": "アメリカンオーク樽、カバの樽で後熟",
+      "note": "シングルバレル。2019年に初めて発売"
+    },
+    {
+      "name": "Flóki Single Malt Sherry Cask Finish"
+    },
+    {
+      "name": "Flóki Single Malt Beer Cask Finish"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The distillery",
+      "publisher": "Eimverk distillery",
+      "url": "https://www.flokiwhisky.is/story",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "production",
+        "summary",
+        "spec.still",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "The products",
+      "publisher": "Eimverk distillery",
+      "url": "https://www.flokiwhisky.is/spirits",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Flóki Single Malt",
+      "publisher": "Eimverk distillery",
+      "url": "https://flokiwhisky.is/floki-single-malt",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Flóki Single Malt Icelandic Birch Finish",
+      "publisher": "Eimverk distillery",
+      "url": "https://flokiwhisky.is/floki-single-malt-icelandic-birch-finish",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Flóki Young Malt Sheep Dung Smoke",
+      "publisher": "Eimverk distillery",
+      "url": "https://flokiwhisky.is/floki-young-malt-sheep-dung-smoke",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "products",
+        "spec.peat"
+      ]
+    }
+  ],
+  "note": "度数は商品ページの本文に無い（Duty Free へのリンクURLに 47vol とあるだけなので不採用）。",
+  "updated": "2026-12-17"
+}

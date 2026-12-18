@@ -1,0 +1,122 @@
+{
+  "id": "barsol",
+  "name": "バルソル",
+  "nameEn": "BarSol",
+  "kana": "ばるそる",
+  "type": "pisco",
+  "country": "pe",
+  "area": "イカ",
+  "maker": "Bodega San Isidro（ボデガ・サン・イシドロ）",
+  "abv": {
+    "value": "41.3%",
+    "product": "BarSol Acholado"
+  },
+  "summary": "ペルー、イカの蒸留所ボデガ・サン・イシドロで蒸留・瓶詰めされるピスコのブランド。",
+  "history": "ブランドのサイトによると、創業者でマスター・ディスティラーのディエゴ・ロレト・デ・モラと、カルロス・フェレイロスが手がけるブランドで、蒸留と瓶詰めは築100年ほどの蒸留所ボデガ・サン・イシドロで行う。",
+  "production": "メーカーの説明では、ブドウを除梗して約24時間醸し、ブドウの野生酵母で通常10〜20日発酵させる。銅製のポットスチルで1回だけ蒸留して中留を取り、12か月以上休ませたのち、加水も添加もせずに瓶詰めする。",
+  "taste": "メーカーは Acholado を、熟したブドウや果樹園の果実に花と柑橘の香りが重なり、キャラメル、スパイス、ピーカンナッツを思わせる味で、余韻はやわらかく長いと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ケブランタ約70%、イタリア約20%、トロンテル約10%",
+      "product": "BarSol Acholado"
+    },
+    {
+      "key": "fermentation",
+      "value": "ブドウの野生酵母、通常10〜20日"
+    },
+    {
+      "key": "distillation",
+      "value": "単式で1回"
+    },
+    {
+      "key": "still",
+      "value": "銅製ポットスチル"
+    },
+    {
+      "key": "age",
+      "value": "12か月以上休ませる"
+    }
+  ],
+  "products": [
+    {
+      "name": "BarSol Quebranta",
+      "abv": "41.3%",
+      "note": "Puro（単一品種）"
+    },
+    {
+      "name": "BarSol Italia",
+      "abv": "41.3%",
+      "note": "Puro（単一品種）"
+    },
+    {
+      "name": "BarSol Torontel",
+      "abv": "41.3%",
+      "note": "Puro（単一品種）"
+    },
+    {
+      "name": "BarSol Acholado",
+      "abv": "41.3%",
+      "note": "ケブランタ、イタリア、トロンテルのブレンド"
+    },
+    {
+      "name": "BarSol Mosto Verde Quebranta",
+      "abv": "41.8%",
+      "note": "発酵途中の果汁から造るモスト・ベルデ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BarSol Pisco",
+      "publisher": "BarSol Pisco",
+      "url": "https://www.barsolpisco.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "BarSol Pisco",
+      "url": "https://www.barsolpisco.com/about-us/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "products",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.still",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Acholado",
+      "publisher": "BarSol Pisco",
+      "url": "https://www.barsolpisco.com/product/acholado/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Mosto Verde Quebranta",
+      "publisher": "BarSol Pisco",
+      "url": "https://www.barsolpisco.com/product/mosto-verde-quebranta/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "updated": "2026-12-16"
+}

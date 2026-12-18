@@ -1,0 +1,124 @@
+{
+  "id": "mezcal-vago",
+  "name": "メスカル・バゴ",
+  "nameEn": "Mezcal Vago",
+  "kana": "めすかるばご ばご",
+  "type": "mezcal",
+  "country": "mx",
+  "area": "オアハカ州",
+  "maker": "Mezcal Vago",
+  "abv": {
+    "value": "43%",
+    "product": "Vago El Manantial"
+  },
+  "summary": "オアハカ州の離れた村々にいる複数の造り手のメスカルを、造り手ごとに紹介するブランド。",
+  "history": "公式サイトによると、1994年にオアハカでメスカルに出会った創業者（サイトでは語り手）が、友人のディランと、義父でメスカル職人のアキリノ・ガルシア・ロペスとともにバゴを始めた。アキリノ氏はすでに亡くなっており、カンデラリア・イェゴレ村の蒸留小屋は息子のテモとマテオが受け継いでいる。",
+  "production": "ガルシア家の蒸留小屋では、アガベを穴窯で2〜4日蒸し焼きにし、ラバが引く石臼タオナで砕き、1,000L入りの松材の桶でおよそ1週間発酵させる。造り手によって方法は違い、ソラ・デ・ベガのティオ・レイは粘土の壺だけで蒸留する。",
+  "taste": "メーカーは、ホエルによるエスパディンをはちみつ、焼いたパイナップル、カラメル状のバナナ、ライムと表し、エミグディオによるエスパディンは、均整のとれた煙の香りに、煮た砂糖、はちみつ、ミント、花こう岩、潮風のような要素があると紹介している。",
+  "publicNote": "バゴは造り手や村によって原料のアガベ、蒸留器、味わいが大きく異なる。ここに書いた製法は、それぞれ名前を挙げた造り手や商品のもの。",
+  "specs": [
+    {
+      "key": "agave",
+      "value": "エスパディン",
+      "product": "Vago El Manantial"
+    },
+    {
+      "key": "cooking",
+      "value": "穴窯で2〜4日",
+      "product": "Hijos de Aquilino（ガルシア家）のメスカル"
+    },
+    {
+      "key": "fermentation",
+      "value": "1,000L入りの松材の桶で、通常およそ1週間",
+      "product": "Hijos de Aquilino（ガルシア家）のメスカル"
+    },
+    {
+      "key": "still",
+      "value": "粘土の壺（ollas de barro）",
+      "product": "Tío Rey のメスカル"
+    },
+    {
+      "key": "water",
+      "value": "タパナラの湧き水（加水にも使用）",
+      "product": "Vago El Manantial"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vago Elote",
+      "note": "エスパディン。2回目の蒸留で、あぶったトウモロコシを加える"
+    },
+    {
+      "name": "Vago Espadín by Emigdio",
+      "note": "ミアワトランの造り手エミグディオ・ハルキン・ラミレス。銅の蒸留器"
+    },
+    {
+      "name": "Vago Espadín by Joel",
+      "note": "タパナラの造り手ホエル・バリガ・アラゴン。銅の蒸留器"
+    },
+    {
+      "name": "Vago Ensamble en Barro",
+      "note": "ティオ・レイの粘土の壺蒸留。複数のアガベ、ロットごとに味が変わる"
+    },
+    {
+      "name": "Vago El Manantial",
+      "abv": "43%",
+      "note": "ホエル・バリガの息子たちによるエスパディン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mezcal Vago（トップページ）",
+      "publisher": "Mezcal Vago",
+      "url": "https://www.mezcalvago.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "production",
+        "spec.still",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Mezcal Vago",
+      "url": "https://mezcalvago.com/our-story/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Hijos de Aquilino",
+      "publisher": "Mezcal Vago",
+      "url": "https://mezcalvago.com/hijos-de-aquilino/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "production",
+        "spec.cooking",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Products",
+      "publisher": "Mezcal Vago",
+      "url": "https://mezcalvago.com/our-products/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.agave",
+        "spec.water",
+        "spec.still",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "設立年は公式に記載なし。度数の記載があったのは El Manantial だけ。",
+  "updated": "2026-12-17"
+}

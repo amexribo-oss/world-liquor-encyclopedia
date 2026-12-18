@@ -1,0 +1,104 @@
+{
+  "id": "kocour",
+  "name": "コツォウル",
+  "nameEn": "Kocour",
+  "nameLocal": "Pivovar Kocour",
+  "kana": "こつぉうる ぴぼばるこつぉうる",
+  "type": "beer",
+  "country": "cz",
+  "area": "チェコ・ヴァルンスドルフ",
+  "maker": "Kocour Brewery Varnsdorf",
+  "summary": "チェコのヴァルンスドルフにあるブルワリーで、下面発酵のラガーと上面発酵のエールの両方を造る。",
+  "history": "公式サイトは、海外の醸造家との協力で生まれたビールを紹介している。たとえば Kocour Ken はスコットランドの Inveralmond 醸造所の醸造責任者ケン・ダンカンがレシピを用意し、Kocour Samurai は日本の醸造家トシ・イシイが手がけた。",
+  "production": "公式サイトによると、容量13hlの銅の仕込み設備を持ち、熟成は容量13hlの密閉式の縦型タンクで行う。下面発酵のラガーのほか、スタウト、セゾン、ヴァイツェンなどの上面発酵ビールも造り、酵母が混ざらないよう密閉発酵を採っている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "下面発酵のラガーと、上面発酵のエール（スタウト、セゾン、ヴァイツェンなど）"
+    },
+    {
+      "key": "malt",
+      "value": "ラーヴェン（Raven）が供給するモラヴィア産麦芽、バンベルクのヴァイエルマンのスモークモルト"
+    },
+    {
+      "key": "hops",
+      "value": "チェコ産ビールにはジャテツ地方のホップ。スペシャル用の英国産は Fuggles、Northern Brewer、Challanger（公式の表記）、同じくスペシャル用の米国産は Cascade、Chinook、Centennial、Columbus"
+    },
+    {
+      "key": "yeast",
+      "value": "下面発酵の酵母は Pivo Praha 由来、上面発酵の酵母は米コロラド州の The Brewing Science Institute とともに用意"
+    },
+    {
+      "key": "water",
+      "value": "地元の水道水（公式サイトは処理が要らないと説明）"
+    },
+    {
+      "key": "fermentation",
+      "value": "酵母が混ざらないよう、密閉した容器で発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kocour 12° Stout",
+      "note": "上面発酵。商品名に12°とある"
+    },
+    {
+      "name": "Kocour 13° Weizen",
+      "note": "上面発酵。商品名に13°とある"
+    },
+    {
+      "name": "Kocour 14° Samurai IPA",
+      "note": "IPA。商品名に14°とある"
+    },
+    {
+      "name": "Kocour 17° Baltic Porter",
+      "note": "バルティック・ポーター。商品名に17°とある"
+    },
+    {
+      "name": "Kocour K 31°",
+      "abv": "12.3%",
+      "note": "公式サイトは「ale」と呼ぶ強いスペシャルとして紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brewery",
+      "publisher": "Kocour Brewery Varnsdorf",
+      "url": "https://www.pivovar-kocour.cz/en/brewery",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our beer",
+      "publisher": "Kocour Brewery Varnsdorf",
+      "url": "https://www.pivovar-kocour.cz/en/our-beer/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Top-fermented beers (shop)",
+      "publisher": "Kocour Brewery Varnsdorf",
+      "url": "https://shop.pivovar-kocour.cz/svrchne-kvasena-piva/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトに創業年の記載なし（founded は null）。ABVは K31 のみ記載。°の単位（プラトー度か）は出典に明記が無いため商品名のまま。公式サイトは本文の取得のみで足りた。",
+  "updated": "2026-12-18"
+}

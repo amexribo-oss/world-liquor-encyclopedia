@@ -1,0 +1,132 @@
+{
+  "id": "hacker-pschorr",
+  "name": "ハッカー・プショール",
+  "nameEn": "Hacker-Pschorr",
+  "kana": "はっかーぷしょーる",
+  "type": "beer",
+  "country": "de",
+  "area": "ミュンヘン",
+  "maker": "Hacker-Pschorr",
+  "founded": {
+    "year": 1417,
+    "what": "ハッカー醸造所が言及される（ミュンヘンのゼンドリンガー通りとハッケン通りの角）"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "Hacker-Pschorr Weissbier"
+  },
+  "summary": "ミュンヘンのビール醸造所で、ヴァイスビア、ケラービア、ミュンヒナー・ゴールドを公式サイトで紹介している。",
+  "history": "公式サイトの年表では、1417年にハッカー醸造所が言及され、1793年にヨーゼフ・プショールがハッカー家に入る形で結婚して家と醸造所を手に入れたとある。1841年に息子たちがハッカー醸造所とプショール醸造所を分け、1972年に両社が合併してHacker-Pschorr Bräu AGとなった。",
+  "production": "公式サイトによると、ヴァイスビアとケラービアはどちらも無濾過のビール。原料はヴァイスビアが水・小麦麦芽・大麦麦芽・酵母・ホップ、ケラービアが水・大麦麦芽・酵母・ホップとされている。",
+  "taste": "公式サイトはケラービアについて、キャラメルと蜂蜜を思わせる果実のような香りがあり、なめらかで穏やかと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "無濾過のヘーフェヴァイスビア",
+      "product": "Hacker-Pschorr Weissbier"
+    },
+    {
+      "key": "style",
+      "value": "ナトゥアトリュープ（無濾過）のケラービア",
+      "product": "Hacker-Pschorr Kellerbier"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウアー・ヘルクレス、ハラタウアー・タウルス",
+      "product": "Hacker-Pschorr Weissbier、Hacker-Pschorr Kellerbier"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウアー・トラディション、ハラタウアー・ヘルクレス",
+      "product": "Münchner Gold"
+    },
+    {
+      "key": "malt",
+      "value": "マルテ、グレース、カタマラン（大麦の品種）",
+      "product": "Hacker-Pschorr Kellerbier、Münchner Gold"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hacker-Pschorr Weissbier",
+      "abv": "5.5%",
+      "note": "無濾過のヘーフェヴァイスビア"
+    },
+    {
+      "name": "Hacker-Pschorr Kellerbier",
+      "abv": "5.5%",
+      "note": "無濾過で瓶詰めされるケラービア"
+    },
+    {
+      "name": "Münchner Gold",
+      "abv": "5.5%",
+      "note": "公式サイトはラガービアの特産品（lager beer speciality）として紹介"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1972,
+      "what": "ハッカー社とプショール社が合併し、Hacker-Pschorr Bräu AGとなる"
+    },
+    {
+      "year": 1979,
+      "what": "ミュンヘンの実業家ヨーゼフ・シェルクフーバーが過半数の株式を持つ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hacker-Pschorr（トップページ）",
+      "publisher": "Hacker-Pschorr",
+      "url": "https://www.hacker-pschorr.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Weissbier",
+      "publisher": "Hacker-Pschorr",
+      "url": "https://hacker-pschorr.com/our-beers/international/weissbier",
+      "accessed": "2026-12-19",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Kellerbier",
+      "publisher": "Hacker-Pschorr",
+      "url": "https://hacker-pschorr.com/our-beers/international/kellerbier",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Münchner Gold",
+      "publisher": "Hacker-Pschorr",
+      "url": "https://hacker-pschorr.com/our-beers/international/munchner-gold",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "サイトに年齢確認画面（18歳以上か）があるが回答せず、本文はそのまま取得できた。ビール詳細ページはinternational版。",
+  "updated": "2026-12-19"
+}

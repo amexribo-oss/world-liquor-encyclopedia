@@ -1,0 +1,59 @@
+{
+  "id": "cerveceria-hondurena",
+  "name": "セルベセリア・ホンドゥレーニャ",
+  "nameEn": "Cervecería Hondureña",
+  "nameLocal": "Cervecería Hondureña",
+  "kana": "せるべせりあ ほんどぅれーにゃ",
+  "type": "beer",
+  "country": "hn",
+  "maker": "Cervecería Hondureña",
+  "summary": "ホンジュラスのビール会社 Cervecería Hondureña。公式サイトは、同社が国内で事業を行い、ビールのブランドとしてサルバ・ビダ（Salva Vida）、バレーナ（Barena）、インペリアル（Imperial）を挙げている。",
+  "history": "公式サイトによると、ラ・セイバで設立された Compañía Industrial Ceibeña が1915年2月25日の政令第98号でビール製造の許可を得て、1916年に SalvaVida の工業生産を始めた。1935年に北部海岸の二社から Cervecería Hondureña が生まれ、1965年に、別々に運営されていた二つの工場が統合することにしたと記されている。",
+  "products": [
+    {
+      "name": "Salva Vida",
+      "note": "公式サイトのビール一覧で「Nacionales」に掲載"
+    },
+    {
+      "name": "Barena",
+      "note": "公式サイトのビール一覧で「Nacionales」に掲載"
+    },
+    {
+      "name": "Imperial",
+      "note": "公式サイトのビール一覧で「Nacionales」に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Historia",
+      "publisher": "Cervecería Hondureña",
+      "url": "https://www.cerveceriahondurena.com/historia",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Quiénes Somos",
+      "publisher": "Cervecería Hondureña",
+      "url": "https://www.cerveceriahondurena.com/quienes-somos",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Cervezas",
+      "publisher": "Cervecería Hondureña",
+      "url": "https://www.cerveceriahondurena.com/marcas/cervezas",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認のオーバーレイがあるが本文は読めた（年齢確認には答えていない）。/marcas ページの見出しに別社名「Cervecería Nacional」が出る（サイトの記載ゆれ）。founded は出典に会社の「設立」の語が無いので null。AB InBev への言及はフッターと概要ページのみで、所有変化の出典にしていない。",
+  "updated": "2026-12-19"
+}

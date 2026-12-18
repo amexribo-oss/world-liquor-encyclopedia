@@ -1,0 +1,119 @@
+{
+  "id": "marolo",
+  "name": "マローロ",
+  "nameEn": "Marolo",
+  "nameLocal": "Distilleria Santa Teresa",
+  "kana": "まろーろ",
+  "type": "grappa",
+  "country": "it",
+  "area": "ピエモンテ州アルバ",
+  "maker": "Distilleria Santa Teresa（Fratelli Marolo s.r.l.）",
+  "founded": {
+    "year": 1977,
+    "what": "パオロ・マローロによるサンタ・テレーザ蒸留所の設立"
+  },
+  "abv": {
+    "value": "44%",
+    "product": "Grappa di Nebbiolo"
+  },
+  "summary": "ピエモンテ州アルバのサンタ・テレーザ蒸留所が、湯煎式の非連続式蒸留器で造るグラッパ。",
+  "history": "メーカーによれば、アルバの醸造学校で薬草学とリキュール造りを教えていたパオロ・マローロが1977年にサンタ・テレーザ蒸留所を設立した。1980年には最初のバローロのグラッパをアカシアの小樽で熟成させ、2014年には息子のロレンツォが会社に加わっている。",
+  "production": "メーカーによれば、湯煎式の非連続式蒸留器を使い、白ブドウ用と黒ブドウ用で蒸留器を分けて、少量ずつ時間をかけて蒸留する。原料のブドウはランゲ、モンフェッラート、ロエーロの畑に由来する。",
+  "taste": "メーカーは「Grappa di Barolo」について、香りが豊かで、ローストしたようなバニラの深く鮮やかな風味があり、温かみのあるフルボディと紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "湯煎式の非連続式蒸留器（白ブドウ用と黒ブドウ用）"
+    },
+    {
+      "key": "age",
+      "value": "最低4年",
+      "product": "Grappa di Barolo"
+    },
+    {
+      "key": "cask",
+      "value": "オークのバリック",
+      "product": "Grappa di Barolo"
+    }
+  ],
+  "products": [
+    {
+      "name": "Grappa di Barolo",
+      "abv": "50%",
+      "age": "最低4年",
+      "cask": "オークのバリック"
+    },
+    {
+      "name": "Grappa di Moscato",
+      "abv": "42%",
+      "cask": "ステンレスタンク",
+      "note": "モスカート・ダスティの搾りかすから"
+    },
+    {
+      "name": "Grappa di Nebbiolo",
+      "abv": "44%",
+      "age": "ステンレスタンクの後、オーク樽で6か月",
+      "cask": "オーク樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Marolo",
+      "url": "https://www.marolo.com/en/history",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Distillery",
+      "publisher": "Marolo",
+      "url": "https://www.marolo.com/en/distillery",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "summary",
+        "area",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Grappa di Barolo",
+      "publisher": "Marolo",
+      "url": "https://www.marolo.com/en/products/the-classics/grappa-di-barolo.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "taste",
+        "products",
+        "spec.age",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Grappa di Moscato",
+      "publisher": "Marolo",
+      "url": "https://www.marolo.com/en/products/the-classics/grappa-di-moscato.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Grappa di Nebbiolo",
+      "publisher": "Marolo",
+      "url": "https://www.marolo.com/en/products/the-classics/grappa-di-nebbiolo.html",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "1980年のアカシア樽は公式の沿革の記述。現行の Grappa di Barolo の商品ページではオークのバリックで最低4年。",
+  "updated": "2026-12-16"
+}

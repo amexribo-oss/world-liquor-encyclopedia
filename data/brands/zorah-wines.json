@@ -1,0 +1,114 @@
+{
+  "id": "zorah-wines",
+  "name": "ゾラー",
+  "nameEn": "Zorah Wines",
+  "kana": "ぞらー",
+  "type": "wine",
+  "country": "am",
+  "area": "アルメニア（ヴァヨツ・ゾル）",
+  "maker": "Zorah Wines",
+  "summary": "アルメニアのワイナリーで、固有品種アレニから、地中に埋めた粘土製の容器カラシで熟成させるワインを造っている。",
+  "history": "公式サイトによれば、ゾリクは1998年に初めてアルメニアを訪れ、ソ連支配のあとでほとんど消えたように見えたワイン文化に出会った。そしてトスカーナで畑を買う道ではなくアルメニアを選び、妻とともに伝統的なワイン造りの価値を取り戻そうとしたと説明されている。",
+  "production": "公式サイトは、粘土製の容器カラセスを4分の3だけ地中に埋めて熟成に使い、温度管理できるコンクリートタンクやトーストしていない大樽も併用すると紹介している。酵母は自然のものを求め、手を加えすぎず、亜硫酸の使用はごく少ないとも述べている。",
+  "taste": "Karasi について、メーカーはスモーキーでなめらか、黒い果実やハーブ、コショウ、アニスの風味があると説明している。",
+  "publicNote": "創業年は、公式サイトに記載がなく資料によっても異なるため載せていない。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "アレニ（アルメニア固有品種、自根のブドウ樹）",
+      "product": "ZORAH Karasi"
+    },
+    {
+      "key": "fermentation",
+      "value": "温度管理されたコンクリートタンク",
+      "product": "ZORAH Karasi"
+    },
+    {
+      "key": "yeast",
+      "value": "自然酵母のみ",
+      "product": "ZORAH Karasi"
+    },
+    {
+      "key": "cask",
+      "value": "カラシと呼ばれる大きな粘土製容器（4分の3を地中に埋める）",
+      "product": "ZORAH Karasi"
+    },
+    {
+      "key": "age",
+      "value": "カラシで約12か月、そのあと瓶内で6か月",
+      "product": "ZORAH Karasi"
+    }
+  ],
+  "products": [
+    {
+      "name": "ZORAH Karasi"
+    },
+    {
+      "name": "Zorah Milar"
+    },
+    {
+      "name": "ZORAH Yeraz"
+    },
+    {
+      "name": "ZORAH Voski"
+    },
+    {
+      "name": "ZORAH Highlands Rosé"
+    },
+    {
+      "name": "ZORAH Heritage Chilar"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our story",
+      "publisher": "Zorah Wines",
+      "url": "https://www.zorahwines.com/our-story/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Winery",
+      "publisher": "Zorah Wines",
+      "url": "https://www.zorahwines.com/winery/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "ZORAH Karasi",
+      "publisher": "Zorah Wines",
+      "url": "https://zorahwines.com/wines/zorah-karasi",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "taste",
+        "area",
+        "spec.grapes",
+        "spec.age",
+        "spec.fermentation",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Zorah Wines",
+      "url": "https://www.zorahwines.com/wines/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "maker"
+      ]
+    }
+  ],
+  "note": "創業年・初ヴィンテージは公式サイトに明記が無く null（第三者資料は2000年/2010年で食い違う）。度数は未掲載。ウェブ検索結果の解説（Areni-1洞窟、畑面積15ha 等）は第三者情報なので使っていない。年齢確認なし。",
+  "updated": "2026-12-18"
+}

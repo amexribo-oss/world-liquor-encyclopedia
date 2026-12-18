@@ -1,0 +1,104 @@
+{
+  "id": "mezcal-union",
+  "name": "メスカル・ウニオン",
+  "nameEn": "Mezcal Unión",
+  "nameLocal": "Mezcal Unión",
+  "kana": "めすかるうにおん",
+  "type": "mezcal",
+  "country": "mx",
+  "area": "オアハカ州",
+  "maker": "Mezcal Unión",
+  "founded": {
+    "year": 2011,
+    "what": "Mezcal Unión の創設（Diageo のブランド紹介ページの記載）"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Mezcal Unión Uno Joven"
+  },
+  "summary": "オアハカの小規模な生産者を結びつけ支えることを目的に始まったメスカルのブランド。",
+  "history": "Diageo の運営する The Bar のブランドページによると、Mezcal Unión は小さな地元の生産者をまとめて支える目的で2011年に始まった。最初の商品の Uno は2011年にメキシコで、2014年に米国で発売されたと商品ページに書かれている。",
+  "production": "The Bar の商品ページでは、オアハカの複数の村の共同体と協力し、マエストロ・メスカレロ（メスカル職人）とアガベ農家が自分たちの事業を営めるよう支えながら手作りしていると説明されている。Uno と El Viejo のアガベは8〜14年育てたものとされる。",
+  "taste": "The Bar の商品ページは Uno Joven について、果実、洋梨とグリーンアップルウッド、煙と湿った土、ハーブのニュアンスがあると紹介している。",
+  "publicNote": "出典はブランド自身の公式サイトではなく、Diageo が運営する The Bar のページ。製造者・所有者についての記載は無いため載せていない。",
+  "specs": [
+    {
+      "key": "agave",
+      "value": "Espadín と Cirial（8〜14年育てたアガベ）",
+      "product": "Mezcal Unión Uno Joven"
+    },
+    {
+      "key": "agave",
+      "value": "Espadín と野生の Tobalá（8〜14年育てたアガベ）",
+      "product": "Mezcal Unión El Viejo"
+    },
+    {
+      "key": "classification",
+      "value": "ホーベン（熟成させないメスカル）",
+      "product": "Mezcal Unión El Viejo"
+    },
+    {
+      "key": "age",
+      "value": "スピリット自体は熟成なし",
+      "product": "Mezcal Unión Uno Joven"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mezcal Unión Uno Joven",
+      "abv": "40%",
+      "note": "Espadín と Cirial。メキシコで2011年、米国で2014年に発売と商品ページに記載"
+    },
+    {
+      "name": "Mezcal Unión El Viejo",
+      "abv": "45%",
+      "note": "Espadín と野生の Tobalá"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mezcal Unión（ブランドページ）",
+      "publisher": "The Bar（Diageo）",
+      "url": "https://www.thebar.com/en-us/brands/mezcal-union",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Mezcal Unión Uno Joven 750 ml",
+      "publisher": "The Bar（Diageo）",
+      "url": "https://www.thebar.com/en-us/products/mezcal-union-uno-joven-750-ml",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "history",
+        "production",
+        "taste",
+        "spec.agave",
+        "spec.age",
+        "products"
+      ]
+    },
+    {
+      "title": "Mezcal Unión El Viejo 750 ml",
+      "publisher": "The Bar（Diageo）",
+      "url": "https://www.thebar.com/en-us/products/mezcal-union-el-viejo-750-ml",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.agave",
+        "spec.classification",
+        "products"
+      ]
+    }
+  ],
+  "note": "mezcalunion.com は thebar.com（Diageo の米国向けサイト）へ転送される。出典はすべて Diageo 運営のサイトで、ブランドの公式サイトではなく販売会社側の紹介。フッターに Diageo の著作権表示があるが、所有者・製造者の記載ではないため owner は載せていない。製造方法（蒸し焼き・蒸留器など）の記載は無い。",
+  "updated": "2026-12-18"
+}

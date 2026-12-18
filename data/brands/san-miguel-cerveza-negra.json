@@ -1,0 +1,75 @@
+{
+  "id": "san-miguel-cerveza-negra",
+  "name": "サンミゲル セルベサ・ネグラ",
+  "nameEn": "San Miguel Cerveza Negra",
+  "kana": "さんみげる せるべさ ねぐら",
+  "type": "beer",
+  "country": "ph",
+  "maker": "San Miguel Brewery International",
+  "founded": {
+    "year": 1890,
+    "what": "サンミゲルがスペイン国王の勅許のもとで醸造したビールのひとつとして挙げられている年（公式の表記は「1890年に醸造された」ビールのひとつ）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "San Miguel Cerveza Negra"
+  },
+  "summary": "フィリピンのサンミゲルが手がける、スペイン起源とされるヨーロッパ式のダークラガー。",
+  "history": "公式サイトのビール紹介では、1890年にスペイン国王の特別な勅許のもとで醸造されたビールのひとつと位置づけられている。サンミゲル自体は同年にマニラで操業を始め、勅許を受けたと公式の沿革に書かれている。",
+  "production": "公式サイトによると、欧州とオーストラリア産の麦芽とホップを使って造られ、ローストした麦芽とホップのブレンドが風味の元になる。",
+  "taste": "メーカーは、キャラメルやコーヒー、チョコレートを思わせる風味をもち、複雑でしっかりした味わいと、なめらかな口当たりのフルボディのダークラガーと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ヨーロッパ式ダークラガー（スペイン起源）"
+    },
+    {
+      "key": "malt",
+      "value": "ローストした麦芽（欧州・オーストラリア産の麦芽を使用）"
+    },
+    {
+      "key": "hops",
+      "value": "欧州・オーストラリア産のホップ（ブレンド）"
+    }
+  ],
+  "products": [
+    {
+      "name": "San Miguel Cerveza Negra",
+      "abv": "5.0%",
+      "note": "330mLの瓶・缶と、15L・30Lの樽がある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "San Miguel Cerveza Negra",
+      "publisher": "San Miguel Brewery International（公式サイト）",
+      "url": "https://www.sanmiguelbrewery.com/cerveza-negra/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "summary",
+        "maker",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "products"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "San Miguel Brewery International（公式サイト）",
+      "url": "https://www.sanmiguelbrewery.com/our-history/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式2ページ（cerveza-negra, our-history）を WebFetch で確認。沿革ページに Cerveza Negra の個別の記述は無い。会社名は沿革ページでは 'San Miguel Brewery International' と 'La Fabrica de Cerveza de San Miguel' のみで、'San Miguel Brewery Inc.' とは書かれていない。製品ページは度数 5.0% のみ（地域差の注記なし）。容器は 330mL 瓶・缶、15/30L 樽。",
+  "updated": "2026-12-18"
+}

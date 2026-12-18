@@ -1,0 +1,113 @@
+{
+  "id": "belhaven",
+  "name": "ベルヘイブン",
+  "nameEn": "Belhaven",
+  "kana": "べるへいぶん",
+  "type": "beer",
+  "country": "gb",
+  "area": "スコットランド、イースト・ロジアン、ダンバー",
+  "maker": "ベルヘイブン醸造所（Belhaven Brewery）",
+  "founded": {
+    "year": 1719,
+    "what": "ベルヘイブン醸造所の設立（公式サイトは Established in 1719 と記載）"
+  },
+  "abv": {
+    "value": "3.2%",
+    "product": "Belhaven Best"
+  },
+  "summary": "スコットランド東部イースト・ロジアンのダンバーにあるベルヘイブン醸造所のビール。Belhaven Best、Belhaven Black などを公式サイトで紹介している。",
+  "history": "公式サイトによると、ベルヘイブン醸造所は1719年の設立。同サイトは、醸造所がベルヘイブン・パブの最初の親会社で、ベルヘイブン・グループが2005年にグリーン・キングに買収されたと説明している。",
+  "production": "公式サイトは、麦芽大麦、地元の湧き水、ベルヘイブン独自の酵母を使い、麦芽を粉砕・糖化して冷却、発酵させ、ろ過して包装する工程を紹介している。Belhaven Black はスコットランド産大麦、地元の水、醸造所独自の酵母で造るという。",
+  "taste": "公式サイトは Belhaven Best を、なめらかでバランスがよい明るい琥珀色のセッション・エールで、トフィーやキャラメルの風味があると紹介している。Belhaven Black は、ローストコーヒーとチョコレートの風味のスコティッシュ・スタウトとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "セッション・エール",
+      "product": "Belhaven Best"
+    },
+    {
+      "key": "style",
+      "value": "スコティッシュ・スタウト",
+      "product": "Belhaven Black"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽大麦、地元の湧き水、ベルヘイブン独自の酵母"
+    },
+    {
+      "key": "yeast",
+      "value": "ベルヘイブン独自の酵母（unique Belhaven yeast）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Belhaven Best",
+      "abv": "3.2%",
+      "note": "セッション・エール。明るい琥珀色"
+    },
+    {
+      "name": "Belhaven Black",
+      "abv": "4.2%",
+      "note": "スコティッシュ・スタウト"
+    },
+    {
+      "name": "Belhaven Scottish Ale"
+    },
+    {
+      "name": "Belhaven Wee Heavy"
+    },
+    {
+      "name": "Belhaven Scottish Oat Stout"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2005,
+      "what": "ベルヘイブン・グループ（Belhaven Group）がグリーン・キング（Greene King）に買収される"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Brewery",
+      "publisher": "Belhaven Brewery",
+      "url": "https://www.belhaven.co.uk/our-brewery",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Belhaven Brewery",
+      "url": "https://www.belhaven.co.uk/our-beers",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Belhaven Brewery",
+      "url": "https://www.belhaven.co.uk/about-us",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "owners",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式 URL は Wikipedia extlinks で把握。our-brewery/our-beers/about-us を取得。about-us の所有記述はパブ事業の文脈（Belhaven Group）。20 miles と 25 miles の表記ゆれがあるため距離は載せない。「oldest」等の最上級は不採用。",
+  "updated": "2026-12-19"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "vasse-felix",
+  "name": "ヴァス・フェリックス",
+  "nameEn": "Vasse Felix",
+  "kana": "ばす ふぇりっくす",
+  "type": "wine",
+  "country": "au",
+  "area": "西オーストラリア州 マーガレット・リバー地域（カウアラップ、ホーム・ヴィンヤードはウィラブラップ地区）",
+  "founded": {
+    "year": 1967,
+    "what": "Vasse Felix の設立（公式ページに「established in 1967 by ... Dr Thomas Brendan Cullity」とある）"
+  },
+  "summary": "西オーストラリア州のマーガレット・リバー地域にあるワイナリー。公式サイトによると、1967年にトーマス・ブレンダン・カリティ博士が設立した。",
+  "history": "公式サイトによると、1967年にマーガレット・リバーの開拓者であるトーマス・ブレンダン・カリティ博士が設立した。1972年のワインとして、カベルネ・ソーヴィニヨンとマルベックのブレンド、およびリースリングが挙げられている。1987年からホームズ・ア・コート家が導いているという。",
+  "production": "公式サイトは、小ロットで品質を重んじ、極力手を加えない（minimal intervention）つくりだと説明している。カベルネ・ソーヴィニヨンのページでは、野生酵母による小ロット発酵、最長30日のマセレーション、バスケットプレスでの搾汁、フレンチオークのバリックでの12〜18か月の熟成が書かれている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン",
+      "product": "Cabernet Sauvignon（公式のカベルネ・ソーヴィニヨンのページに掲載）"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "Chardonnay（公式のシャルドネのページに掲載）"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオークのバリックで12〜18か月",
+      "product": "Cabernet Sauvignon（公式のカベルネ・ソーヴィニヨンのページの説明）"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母のみ",
+      "product": "Chardonnay（公式のシャルドネのページの説明）"
+    },
+    {
+      "key": "fermentation",
+      "value": "早朝に収穫・冷却・圧搾し、清澄しないジュースのままフレンチオークのバリックで発酵",
+      "product": "Chardonnay（公式のシャルドネのページの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cabernet Sauvignon",
+      "note": "公式のカベルネ・ソーヴィニヨンのページに掲載（2023年のヴィンテージ表示）"
+    },
+    {
+      "name": "Filius Cabernet Sauvignon",
+      "note": "同ページに掲載。同ページはアダムズ・ロード・ヴィンヤード（1998年植樹）の果実を Regional（Filius）などのワインに使うと説明している"
+    },
+    {
+      "name": "Chardonnay",
+      "note": "公式のシャルドネのページに掲載（2025年のヴィンテージ表示）"
+    },
+    {
+      "name": "Filius Chardonnay",
+      "note": "同ページに掲載（2026年のヴィンテージ表示）"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Vasse Felix",
+      "url": "https://www.vassefelix.com.au/our-story",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Cabernet Sauvignon",
+      "publisher": "Vasse Felix",
+      "url": "https://www.vassefelix.com.au/cabernet-sauvignon",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Chardonnay",
+      "publisher": "Vasse Felix",
+      "url": "https://www.vassefelix.com.au/chardonnay",
+      "accessed": "2026-12-19",
+      "supports": [
+        "spec.grapes",
+        "spec.yeast",
+        "spec.fermentation",
+        "products"
+      ]
+    }
+  ],
+  "note": "出典は公式サイト3ページ（Our Story、カベルネ・ソーヴィニヨン、シャルドネ）。各ページに年齢確認の表示があったが、取得ツールで本文は読めた（こちらからは回答していない）。トップページでは TOM CULLITY がシャルドネ扱い、カベルネのページではカベルネ扱いと食い違うため商品には入れていない。AIへの指示は無し。",
+  "updated": "2026-12-19"
+}

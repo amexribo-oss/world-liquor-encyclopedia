@@ -1,0 +1,54 @@
+{
+  "id": "amarillo-de-manzanares",
+  "name": "アマリージョ・デ・マンサナレス",
+  "nameEn": "Aguardiente Amarillo de Manzanares",
+  "kana": "あまりーじょでまんさなれす",
+  "type": "aguardiente",
+  "country": "co",
+  "area": "カルダス県（製造者の所在地はマニサレス）",
+  "maker": "Industria Licorera de Caldas",
+  "abv": {
+    "value": "24%",
+    "product": "Aguardiente Amarillo de Manzanares（INVIMA の衛生登録上の度数、±1度）"
+  },
+  "summary": "コロンビア・カルダス県のインドゥストリア・リコレラ・デ・カルダスが造る、黄色みのあるアグアルディエンテ。",
+  "production": "ポルタフォリオによると、原料はゴロベタ種のサトウキビ、グアダルーペの丘で育てたアニス、サント・ドミンゴ川の水源の水。もとは手造りで完全には澄まなかったため黄色みがあり、同社はこの色を残したとしている。",
+  "publicNote": "処方を考えた人や年は資料によって異なる（経済紙ポルタフォリオはマンサナレスの農民カミロ・ヒメネスの処方を買い取ったものとし、ラ・レプブリカ紙は1905年にフアン・デ・ディオス・エチェベリが処方を作ったとしている）ため、歴史は載せていない。",
+  "sources": [
+    {
+      "title": "Resolución No. 2024006909 de 20 de febrero de 2024（Registro Sanitario L-0005 renovación）",
+      "publisher": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos（INVIMA）",
+      "url": "https://webservice.invima.gov.co/registros/pdf/16525989_2024006909.pdf",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Aguardiente Amarillo de Manzanares: la historia del licor de la Industria Licorera de Caldas",
+      "publisher": "Portafolio",
+      "url": "https://www.portafolio.co/negocios/empresas/aguardiente-amarillo-de-manzanares-la-historia-del-licor-de-la-industria-licorera-de-caldas-585607",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "production",
+        "summary",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Los perfumeros franceses destilaron los primeros aguardientes en Colombia",
+      "publisher": "La República",
+      "url": "https://www.larepublica.co/especiales/mis-documentos-semana-santa-2019/los-perfumeros-franceses-destilaron-los-primeros-aguardientes-en-colombia-2853202",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "INVIMA（コロンビア食品医薬品監視庁）の2024年2月の登録更新決定で、分類は『AGUARDIENTE-COLOMBIANO』、度数24%（±1）、容量250・375・750・1000 mL。同じ決定によると2014年の更新時は32%。起源の年は、ポルタフォリオ（2023年7月、Jessika Rodríguez M.）が『1885年に同社が処方を買い取った』とし、ラ・レプブリカ（2019年4月、Laura Neira Marciales）は『1905年にマンサナレスで正式に生まれた』としていて食い違うため載せていない。同社の設立も、ProColombia の企業紹介は1905年、ラ・レプブリカは1943年の条例第13号としていて食い違うため founded は null。公式サイト ilc.com.co は商品情報を読めなかった（所在地はマニサレスのフアンチート工業地区と表示）。",
+  "updated": "2026-12-16"
+}

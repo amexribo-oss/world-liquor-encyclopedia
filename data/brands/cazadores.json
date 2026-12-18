@@ -1,0 +1,100 @@
+{
+  "id": "cazadores",
+  "name": "カサドレス",
+  "nameEn": "Cazadores",
+  "kana": "かさどれす かざどれす",
+  "type": "tequila",
+  "country": "mx",
+  "area": "ハリスコ州ロス・アルトス（アランダス）",
+  "maker": "Tequila Cazadores",
+  "abv": {
+    "value": "40%",
+    "product": "Cazadores Tequila（ブランドサイトのページ下部の共通表示）"
+  },
+  "summary": "ハリスコ州の高地ロス・アルトスの、ブルー・ウェーバー種のアガベ100%で造られるテキーラ。",
+  "history": "ブランドのサイトでは、1922年にハリスコ州の高地のある人物が家族や友人のために仕上げたレシピが口伝えで受け継がれ、その孫が1970年代初めに蒸留所を開いたと語られている。名前の Cazadores は「狩人」を意味し、雄鹿がブランドの象徴になっている。",
+  "production": "ブランドのサイトによると、6〜8年育ったアガベのピニャを収穫し、ディフュージョン（拡散抽出）の工程で汁を搾り出して、時間をかけて発酵させる。",
+  "taste": "ブランドは Añejo Cristalino を、香りは穏やかな木、青りんご、アーモンド、余韻はなめらかで温かみがあり中くらいの長さと紹介している。",
+  "specs": [
+    {
+      "key": "agave",
+      "value": "ブルー・ウェーバー種100%"
+    },
+    {
+      "key": "filtration",
+      "value": "熟成後にろ過して色を抜く",
+      "product": "Cazadores Añejo Cristalino"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cazadores Blanco",
+      "note": "樽熟成なし"
+    },
+    {
+      "name": "Cazadores Reposado"
+    },
+    {
+      "name": "Cazadores Añejo"
+    },
+    {
+      "name": "Cazadores Añejo Cristalino",
+      "note": "アメリカンオークの樽で熟成し、ろ過して色を抜く"
+    },
+    {
+      "name": "Cazadores Extra Añejo"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Roots",
+      "publisher": "Tequila Cazadores",
+      "url": "https://www.cazadores.com/our-roots",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.agave"
+      ]
+    },
+    {
+      "title": "Our Tequila",
+      "publisher": "Tequila Cazadores",
+      "url": "https://www.cazadores.com/our-tequila",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "products",
+        "spec.agave"
+      ]
+    },
+    {
+      "title": "Cazadores Añejo Cristalino",
+      "publisher": "Tequila Cazadores",
+      "url": "https://www.cazadores.com/us/en/our-tequila/cazadores-anejo-cristalino/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "taste",
+        "products",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "FAQ",
+      "publisher": "Tequila Cazadores",
+      "url": "https://www.cazadores.com/us/en/faq/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "products",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "Cristalino の熟成期間は商品説明が12か月、FAQが24か月と食い違うため載せていない。度数はフッター共通表示。",
+  "updated": "2026-12-16"
+}

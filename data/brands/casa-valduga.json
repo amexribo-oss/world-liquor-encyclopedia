@@ -1,0 +1,134 @@
+{
+  "id": "casa-valduga",
+  "name": "カーザ・ヴァルドゥーガ",
+  "nameEn": "Casa Valduga",
+  "kana": "かーざ う゛ぁるどぅーが",
+  "type": "wine",
+  "country": "br",
+  "area": "リオグランデ・ド・スル州ベント・ゴンサルヴェス（ヴァーレ・ドス・ヴィニェードス）",
+  "maker": "Casa Valduga",
+  "founded": {
+    "year": 1875,
+    "what": "公式サイトの歴史ページに、一族が1875年に北イタリアから来たとある"
+  },
+  "summary": "ブラジル南部のヴァーレ・ドス・ヴィニェードスにあるワイナリーで、ワインのほかスパークリング、グラッパ、ブランデーなども手がける。",
+  "history": "公式サイトは、一族が1875年に北イタリアから来て、ワイン文化を伝えたと説明している。歴史のページによると、ロヴェレート出身の一族の移民がいまのヴァーレ・ドス・ヴィニェードスの中心部にブドウ畑を作り、現在も家族経営でエリエルソ氏、ジュアレス氏、ジョアン・ヴァルドゥーガ氏の兄弟が子どもたちとともに率いている。",
+  "production": "公式サイトの歴史のページによると、長期の熟成に向く赤ワインはフランス産オーク樽で熟成させたあと、長期熟成のために造られた地下のセラーに移される。",
+  "taste": "公式サイトの商品ページでは、Villa-Lobos（カベルネ・ソーヴィニヨン）はカシスなどの黒い果実とバニラ、コーヒー、チョコレートの香りがあると説明されている。Gran Chardonnay D.O は熟したトロピカルフルーツ、白チョコレート、バニラの香りと紹介されている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン",
+      "product": "Villa-Lobos（2020）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽で18か月、そのあとセラーで18か月",
+      "product": "Villa-Lobos（2020）"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "Gran Chardonnay D.O（2022）"
+    },
+    {
+      "key": "appellation",
+      "value": "ヴァーレ・ドス・ヴィニェードス（D.O）",
+      "product": "Gran Chardonnay D.O（2022）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽とフードルで12か月",
+      "product": "Gran Chardonnay D.O（2022）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Villa-Lobos",
+      "age": "オーク樽18か月、セラー18か月（2020年のヴィンテージ）",
+      "cask": "フランス産オーク",
+      "note": "カベルネ・ソーヴィニヨンの辛口赤"
+    },
+    {
+      "name": "Gran Chardonnay D.O",
+      "age": "12か月（2022年のヴィンテージ）",
+      "cask": "フランス産オーク樽とフードル",
+      "note": "シャルドネの辛口白"
+    },
+    {
+      "name": "Storia",
+      "note": "公式サイトは、特別な年にだけ限られた量を造ると説明している。ヴィンテージ名は Storia Merlot"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Casa Valduga（トップページ）",
+      "publisher": "Casa Valduga",
+      "url": "https://www.casavalduga.com.br/en/inicial/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "area",
+        "history",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "From Italian roots to the fulfillment of a dream",
+      "publisher": "Casa Valduga",
+      "url": "https://www.casavalduga.com.br/en/sobre/from-italian-roots-to-the-fulfillment-of-a-dream/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Casa Valduga",
+      "url": "https://www.casavalduga.com.br/en/linhas/wines/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Villa-Lobos",
+      "publisher": "Casa Valduga",
+      "url": "https://www.casavalduga.com.br/en/produtos/villa-lobos-2/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Gran Chardonnay D.O",
+      "publisher": "Casa Valduga",
+      "url": "https://www.casavalduga.com.br/en/produtos/gran-chardonnay-d-o-2/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.appellation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Storia",
+      "publisher": "Casa Valduga",
+      "url": "https://www.casavalduga.com.br/en/produtos/storia-2/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の表示が重なるが本文は取得できた（入力はしていない）。ABVは取得できた商品ページに記載なし。歴史ページは取得ツールの要約（原文の逐語確認はしていない）。Terroir Merlot のページは画像のみで読めず不使用。",
+  "updated": "2026-12-18"
+}

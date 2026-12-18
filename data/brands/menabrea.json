@@ -1,0 +1,134 @@
+{
+  "id": "menabrea",
+  "name": "メナブレア",
+  "nameEn": "Menabrea",
+  "nameLocal": "Birra Menabrea",
+  "kana": "めなぶれあ",
+  "type": "beer",
+  "country": "it",
+  "area": "ビエッラ（Biella）",
+  "maker": "Birra Menabrea",
+  "founded": {
+    "year": 1846,
+    "what": "醸造所の創業（公式サイトの表記は「Fondata nel 1846」）"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Menabrea La Gamma Bionda"
+  },
+  "summary": "ビエッラの市街中心部にある醸造所のビール銘柄で、淡色のプレミアムラガーやストロングラガーなどをラ・ガンマ（La Gamma）として展開している。",
+  "history": "醸造所は1854年にジュゼッペ・メナブレアらが借り受け、1864年に買い取った。1874年には熟成用の樽を貯蔵する円形の建物（ロトンダ）を建て、1896年にティーディ家の手に渡って以来、同家が経営を率いている。1991年にはフォルスト・グループの一員になった。",
+  "production": "メーカーは、ビエッラ・アルプスの水を使い、マスターブルワーが麦芽とホップを選ぶ昔ながらのレシピを今も守っていると説明している。醸造は創業の地にある歴史的な工場で続けられている。",
+  "taste": "メーカーは Menabrea La Gamma Bionda を、藁色で丸みのあるボディで、苦味は控えめでバランスのよいプレミアムラガーと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "プレミアムラガー（下面発酵の淡色ビール）",
+      "product": "Menabrea La Gamma Bionda"
+    },
+    {
+      "key": "style",
+      "value": "プレミアム・ストロングラガー（下面発酵、ダブルモルトの淡色ビール）",
+      "product": "Menabrea La Gamma Strong"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽、トウモロコシ、ホップ、水",
+      "product": "Menabrea La Gamma Bionda"
+    },
+    {
+      "key": "ibu",
+      "value": "22 EBU",
+      "product": "Menabrea La Gamma Bionda"
+    },
+    {
+      "key": "ibu",
+      "value": "31 EBU",
+      "product": "Menabrea La Gamma Strong"
+    },
+    {
+      "key": "water",
+      "value": "ビエッラ・アルプスの水"
+    }
+  ],
+  "products": [
+    {
+      "name": "Menabrea La Gamma Bionda",
+      "abv": "4.8%",
+      "note": "プレミアムラガー。原麦汁エキスは11.20°プラート。"
+    },
+    {
+      "name": "Menabrea La Gamma Strong",
+      "abv": "8%",
+      "note": "ダブルモルトのストロングラガー。"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1864,
+      "what": "ジュゼッペ・メナブレアとアントニオ・ツィンメルマンが醸造所を買い取る"
+    },
+    {
+      "year": 1896,
+      "what": "カルロ・メナブレアが会社をエミーリオ・ティーディらに引き継ぎ、以後ティーディ家が率いる"
+    },
+    {
+      "year": 1991,
+      "what": "南チロルの醸造会社フォルストのグループの一員になり、メナブレアは独自性と独立性を保った"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Birra Menabrea（公式トップページ）",
+      "publisher": "Birra Menabrea",
+      "url": "https://birramenabrea.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "production",
+        "spec.water",
+        "summary"
+      ]
+    },
+    {
+      "title": "Dal 1846 a oggi",
+      "publisher": "Birra Menabrea",
+      "url": "https://birramenabrea.com/it/il-birrificio/dal-1846-a-oggi",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Menabrea La Gamma Bionda",
+      "publisher": "Birra Menabrea",
+      "url": "https://birramenabrea.com/it/le-birre/la-gamma/la-gamma-bionda",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.ibu",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Menabrea La Gamma Strong",
+      "publisher": "Birra Menabrea",
+      "url": "https://birramenabrea.com/it/le-birre/la-gamma/la-gamma-strong",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式トップは「Fondata da Giuseppe Menabrea nel 1846」、歴史ページは創業者を別人（Welf と Caraccio 兄弟）とし食い違うため、創業者名は載せない（年のみ）。birramenabrea.it は birramenabrea.com へ転送（公式、Wikipedia 外部リンクで確認）。Bionda の水は「ビエッラ・アルプスの水」（公式トップ）。Strong の原料は不明。",
+  "updated": "2026-12-18"
+}

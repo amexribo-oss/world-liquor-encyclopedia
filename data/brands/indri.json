@@ -1,0 +1,124 @@
+{
+  "id": "indri",
+  "name": "インドリ",
+  "nameEn": "Indri",
+  "kana": "いんどり",
+  "type": "whisky",
+  "country": "in",
+  "area": "ハリヤーナー州インドリ",
+  "maker": "Piccadily Distilleries（ピカディリー）",
+  "founded": {
+    "year": 2010,
+    "what": "インドリの蒸留所の稼働開始"
+  },
+  "summary": "北インドのインドリ村にあるピカディリーの蒸留所で造られるシングルモルト・ウイスキーで、最初の製品「トリニ」をメーカーはインド初のトリプルカスク・シングルモルトとしている。",
+  "history": "ピカディリーがヤムナー川の流域、ヒマラヤの山麓にあるインドリ村に置いた蒸留所は2010年に稼働を始めた。最初の製品はインドリ・トリニで、その後は樽の後熟、限定品、コラボレーションなどに広げている。",
+  "production": "非ハイブリッド・非遺伝子組み換えの六条大麦を使い、スコットランド式の銅製ポットスチルで蒸留する。トリニは元バーボン樽・元フランスワイン樽・PXシェリー樽の3種で熟成させ、冷却ろ過も着色もしていない。メーカーによると、夏は50℃に達する北インドの亜熱帯気候のため、熟成中に失われる量（エンジェルズシェア）が10〜12%と高い。",
+  "taste": "メーカーはトリニについて、紅茶とパイナップルにオークがほのかに重なるおだやかな香りで、カラメリゼしたパイナップル、バニラ、レーズン、柑橘、かすかなナッツの風味があり、余韻は長く続くと紹介している。",
+  "sources": [
+    {
+      "title": "The Distillery",
+      "publisher": "Indri（Piccadily）",
+      "url": "https://www.indri.in/the-distillery",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "area",
+        "production",
+        "history",
+        "spec.still",
+        "spec.cask",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Indri（Piccadily）",
+      "url": "https://www.indri.in/our-story",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Indri Trini（The Whisky）",
+      "publisher": "Indri（Piccadily）",
+      "url": "https://www.indri.in/the-whisky",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "taste",
+        "spec.malt",
+        "spec.cask",
+        "spec.filtration",
+        "spec.classification",
+        "products"
+      ]
+    },
+    {
+      "title": "Tasting Notes",
+      "publisher": "Indri（Piccadily）",
+      "url": "https://www.indri.in/tasting-notes",
+      "accessed": "2026-12-16",
+      "supports": [
+        "taste"
+      ]
+    },
+    {
+      "title": "Indri Single Malt Indian Whisky（トップページ）",
+      "publisher": "Indri（Piccadily）",
+      "url": "https://www.indri.in/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "maker",
+        "summary"
+      ]
+    }
+  ],
+  "note": "トリニを含め、公式サイトの各ページに度数の表示が無く abv は null。インドリの発売年は今回読んだ公式ページに無く不採用（検索結果の報道では2021年と2022年で食い違い）。トリニのページは大麦をラージャスターン州産の六条大麦とするが、本文は蒸留所ページの記述に合わせた。Commons で該当画像は見つからず（検索結果は動物のインドリのみ）。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "インド伝統の六条大麦（非ハイブリッド・非遺伝子組み換え）"
+    },
+    {
+      "key": "still",
+      "value": "スコットランド式の銅製ポットスチル14基（25,000Lの初留釜7基、15,000Lの再留釜7基）"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークの新樽、バーボン樽、フランスのワイン樽、オロロソ、PXシェリー樽など"
+    },
+    {
+      "key": "cask",
+      "value": "ワイン樽・PXシェリー樽・バーボン樽の3種",
+      "product": "インドリ トリニ"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却ろ過をしていない（ノンチルフィルタード）と商品の特徴に記載"
+    }
+  ],
+  "products": [
+    {
+      "name": "Indri Trini",
+      "cask": "ワイン樽・PXシェリー樽・バーボン樽の3種",
+      "note": "スリーウッド"
+    },
+    {
+      "name": "Indri Dru"
+    },
+    {
+      "name": "Indri Founder's Reserve"
+    },
+    {
+      "name": "Indri Agneya"
+    },
+    {
+      "name": "Indri Ilika"
+    }
+  ],
+  "updated": "2026-12-16"
+}

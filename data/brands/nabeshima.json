@@ -1,0 +1,112 @@
+{
+  "id": "nabeshima",
+  "name": "鍋島",
+  "nameEn": "Nabeshima",
+  "kana": "なべしま ふくちよしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "佐賀県鹿島市",
+  "maker": "富久千代酒造有限会社",
+  "summary": "佐賀県鹿島市浜町の富久千代酒造が造る日本酒で、使用米や仕込みを変えた多くの商品がある銘柄。",
+  "history": "造り手の富久千代酒造は鹿島市浜町にある。公式サイトは、100年前の精米所が2014年にギャラリーとして生まれ変わったことを紹介している。",
+  "production": "メーカーは、こだわりの米と水を用い、手造りの麹と丁寧な仕込みで造ると説明している。商品ラインナップには山田錦、赤磐雄町米、愛山、山田穂、短稈渡船、きたしずく、五百万石などの米の名を付けた酒が並ぶ。",
+  "taste": "メーカーは、香りや辛さだけを追わず、やさしく五感を刺激して馴染んでいく「自然体の酒」を目指していると説明している。",
+  "specs": [
+    {
+      "key": "koji",
+      "value": "手造りによる麹造り"
+    }
+  ],
+  "products": [
+    {
+      "name": "鍋島 純米大吟醸 山田錦35%"
+    },
+    {
+      "name": "鍋島純米大吟醸 赤磐雄町米"
+    },
+    {
+      "name": "鍋島 純米吟醸 愛山",
+      "note": "数量限定"
+    },
+    {
+      "name": "鍋島 特別純米酒"
+    },
+    {
+      "name": "鍋島 60％純米 Harvest Moon"
+    },
+    {
+      "name": "鍋島 純米吟醸 隠し酒",
+      "note": "通称「裏鍋島」"
+    }
+  ],
+  "sources": [
+    {
+      "title": "酒蔵のご案内",
+      "publisher": "富久千代酒造有限会社",
+      "url": "https://nabeshima.biz/overview.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "育む・繋ぐ酒造り",
+      "publisher": "富久千代酒造有限会社",
+      "url": "https://nabeshima.biz/brewery.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "商品ラインナップ",
+      "publisher": "富久千代酒造有限会社",
+      "url": "https://nabeshima.biz/sake.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "酒・鍋島ストーリー",
+      "publisher": "富久千代酒造有限会社",
+      "url": "https://nabeshima.biz/story.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "富久千代酒造（有）｜酒蔵検索",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/saga/fukuchiyo-shuzou/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "蔵について",
+      "publisher": "富久千代酒造",
+      "url": "https://nabeshima.biz/brewery.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded"
+      ]
+    }
+  ],
+  "note": "商品一覧は名称のみで度数・精米歩合の欄が無い（商品名中の35%等は精米歩合と明記されていないため specs に入れず）。公式に創業年の記載は見つからず founded は null（中央会ページには 1888 とある）。",
+  "updated": "2026-12-17",
+  "founded": {
+    "year": 1998,
+    "what": "「鍋島」ブランドのスタート"
+  }
+}

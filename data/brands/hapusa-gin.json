@@ -1,0 +1,60 @@
+{
+  "id": "hapusa-gin",
+  "name": "ハプサ",
+  "nameEn": "Hapusa Himalayan Dry Gin",
+  "kana": "はぷさ",
+  "type": "gin",
+  "country": "in",
+  "maker": "NÄO Spirits",
+  "abv": {
+    "value": "43%",
+    "product": "Hapusa Himalayan Dry Gin"
+  },
+  "summary": "ヒマラヤ産のジュニパーとインド各地のボタニカルで造る、インドのクラフトジン。",
+  "history": "ジン・ギルドのページによると、製造元は NÄO Spirits で、ディアジオ・インディア（ユナイテッド・スピリッツ）が NÄO Spirits の過半を握る支配株の取得を発表し、同社は子会社になるとされている。",
+  "production": "ディアジオ・インディアの公式ページは、ヒマラヤ産のジュニパーに、インド各地から集めたコリアンダーシード、ターメリック、ショウガ、ゴンドラージ、カルダモン、マンゴー、アーモンドを合わせて蒸留したと説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ヒマラヤ産ジュニパー、コリアンダーシード、ターメリック、ショウガ、ゴンドラージ、カルダモン、マンゴー、アーモンド"
+    },
+    {
+      "key": "style",
+      "value": "ドライ・ジン（商品名は「Hapusa Himalayan Dry Gin」）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hapusa Himalayan Dry Gin",
+      "abv": "43%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hapusa",
+      "publisher": "Diageo India（公式サイト）",
+      "url": "https://www.diageoindia.com/en/brands/brand-explorer/hapusa",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "summary",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Hapusa Himalayan Dry Gin",
+      "publisher": "The Gin Guild（ジンの業界団体）",
+      "url": "https://www.theginguild.com/ginopedia/gin-brands/hapusa-himalayan-dry-gin/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "abv",
+        "history",
+        "spec.style",
+        "products"
+      ]
+    }
+  ],
+  "note": "Diageo India 公式（brand-explorer/hapusa）と Gin Guild（業界団体）の2ページを確認。蒸留所の所在地は検索結果の小売サイトどうしで Goa と Delhi に食い違い、読んだ2ページには無いので area は null。創業・発売年は読んだページに無い。ディアジオ・インディアによる NÄO Spirits の支配株取得の年は Gin Guild のページに無いので owners は付けていない。公式ページの受賞の記述は載せていない。",
+  "updated": "2026-12-18"
+}

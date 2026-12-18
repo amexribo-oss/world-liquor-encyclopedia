@@ -1,0 +1,128 @@
+{
+  "id": "bungo-seimei",
+  "name": "豊後清明",
+  "nameEn": "Bungo Seimei",
+  "kana": "ぶんごせいめい ぶんごのせいめい",
+  "type": "shochu",
+  "country": "jp",
+  "area": "大分県竹田市",
+  "maker": "萱島酒類株式会社",
+  "founded": {
+    "year": 2009,
+    "what": "萱島酒類の設立（日本酒造組合中央会の「設立年」）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "豊後清明 25度"
+  },
+  "summary": "大分県竹田市の萱島酒類が、米麹で仕込んで造る麦焼酎。",
+  "history": "日本酒造組合中央会の酒蔵検索は、萱島酒類株式会社の設立年を2009年としている。蔵は竹田市の中心部にある。",
+  "production": "竹田市の湧水を使い、白麹の米麹で立てた一次もろみに水と蒸した麦を加えて二次もろみとする。蒸留は常圧と減圧の2方式があり、「竹楽」は両方の原酒をブレンドする。",
+  "taste": "メーカーは「竹楽」について、爽やかな減圧蒸留原酒と、ふくよかで旨みの豊かな常圧蒸留原酒を合わせた芳醇タイプと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦、米麹"
+    },
+    {
+      "key": "koji",
+      "value": "米麹（白麹菌）"
+    },
+    {
+      "key": "water",
+      "value": "竹田市の湧水"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧蒸留原酒と常圧蒸留原酒のブレンド",
+      "product": "豊後清明 竹楽"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "豊後清明 十年超熟"
+    },
+    {
+      "key": "age",
+      "value": "全量十年以上貯蔵",
+      "product": "豊後清明 十年超熟"
+    }
+  ],
+  "products": [
+    {
+      "name": "豊後清明 25度",
+      "abv": "25%",
+      "note": "米麹仕込みの定番の麦焼酎"
+    },
+    {
+      "name": "豊後清明 20度",
+      "abv": "20%"
+    },
+    {
+      "name": "豊後清明 竹楽",
+      "note": "減圧と常圧の原酒をブレンド"
+    },
+    {
+      "name": "豊後清明 十年超熟",
+      "note": "常圧蒸留、全量十年以上貯蔵"
+    },
+    {
+      "name": "豊後清明 常圧麦 30度",
+      "abv": "30%",
+      "note": "常圧蒸留の無濾過原酒、全量十年以上貯蔵"
+    }
+  ],
+  "sources": [
+    {
+      "title": "萱島酒類の焼酎",
+      "publisher": "萱島酒類株式会社",
+      "url": "https://bungoseimei.com/item/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "summary",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "焼酎造り",
+      "publisher": "萱島酒類株式会社",
+      "url": "https://bungoseimei.com/flow/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "萱島酒類株式会社",
+      "url": "https://bungoseimei.com/company/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "area",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "萱島酒類（株）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/oita/kayajima-shurui/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "大分の他候補: 兼八は公式が shochuya.com（開かない指定）、ajimu-winery.co.jp と www.jyotokuya.com は 403。",
+  "updated": "2026-12-17"
+}

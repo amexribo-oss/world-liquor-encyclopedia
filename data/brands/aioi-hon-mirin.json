@@ -1,0 +1,103 @@
+{
+  "id": "aioi-hon-mirin",
+  "name": "相生 本みりん",
+  "nameEn": "Aioi Hon-Mirin",
+  "kana": "あいおいほんみりん",
+  "type": "mirin",
+  "country": "jp",
+  "area": "愛知県西尾市",
+  "maker": "相生ユニビオ株式会社",
+  "founded": {
+    "year": 1872,
+    "what": "愛知県碧南市弥生町で古久根勇蔵が相生みりんの製造を開始（沿革の記載）"
+  },
+  "summary": "愛知県の相生ユニビオが造る本みりん。「相生桜本みりん」「相生古式本みりん」「旧式三河相生本みりん」が掲載されている。",
+  "history": "公式の沿革によると、1872年（明治5年）に愛知県碧南市弥生町で古久根勇蔵が相生みりんの製造を始めた。2004年に相生ユニビオ株式会社が誕生している。",
+  "production": "公式ページでは、もち米・米麹・本格焼酎を原料に、三河地方に伝わる旧式製法で造る本みりんと説明している。相生桜は長期低温熟成を経て琥珀色に仕上げるという。",
+  "taste": "商品ページは、相生桜を芳醇な香りと甘味・酸味のバランスの取れた味わい、相生古式本みりんを甘みと酸味のバランスが取れた味わいと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "もち米（国産）、米麹（国産米）、焼酎乙類（国内製造）",
+      "product": "相生桜"
+    },
+    {
+      "key": "ingredients",
+      "value": "もち米（国産）、米麹（国産米）、醸造アルコール、焼酎乙類（国内製造）",
+      "product": "相生古式 本みりん"
+    },
+    {
+      "key": "age",
+      "value": "長期低温熟成",
+      "product": "相生桜"
+    },
+    {
+      "key": "classification",
+      "value": "純米本みりん",
+      "product": "相生桜"
+    }
+  ],
+  "products": [
+    {
+      "name": "相生桜 本みりん",
+      "note": "500ml。純米本みりん。長期低温熟成"
+    },
+    {
+      "name": "相生古式 本みりん",
+      "note": "500ml。古式製法で仕込んだ本みりん"
+    },
+    {
+      "name": "旧式三河相生本みりん",
+      "note": "公式サイトの商品紹介に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "相生ユニビオ",
+      "url": "https://unibio.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "沿革",
+      "publisher": "相生ユニビオ",
+      "url": "https://unibio.jp/history/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "製品紹介",
+      "publisher": "相生ユニビオ",
+      "url": "https://unibio.jp/about-products/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "本みりん",
+      "publisher": "相生ユニビオ（オンラインストア）",
+      "url": "https://store.unibio.jp/pages/mirinlp",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.age",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "アルコール分は公式ページに記載なし（個別商品ページは 429 で読めず、再試行しなかった）。沿革に「創業」の語は無く、みりん製造開始の年を founded とした。area は所在地（西尾市）、沿革の製造開始の地は碧南市。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "churchills-port",
+  "name": "チャーチルズ",
+  "nameEn": "Churchill's",
+  "kana": "ちゃーちるず",
+  "type": "fortified-wine",
+  "country": "pt",
+  "area": "ヴィラ・ノヴァ・デ・ガイア、ドウロ渓谷",
+  "maker": "Churchill's",
+  "founded": {
+    "year": 1981,
+    "what": "ジョニー・グラハムによるチャーチルズの創業（公式サイトは founded Churchill's in 1981 と記載）"
+  },
+  "summary": "ヴィラ・ノヴァ・デ・ガイアとドウロ渓谷を拠点とするポートワインの生産者の銘柄。公式サイトではドライ・ホワイト、タウニー、リザーブ、レイト・ボトルド・ヴィンテージなどのポートを紹介している。",
+  "history": "公式サイトによると、ジョニー・グラハムが29歳の1981年にチャーチルズを創業し、従来のポートの世界に、より辛口のスタイルと新鮮な雰囲気を持ち込むことを目指した。同社は自らを家族経営のポートおよびドウロワインの生産者と説明している。",
+  "production": "公式サイトの説明では、ブドウは手摘みで2回選別し、キンタ・ダ・グリシャの踏み桶で足踏みして破砕する。酵母は自生酵母のみを使い、発酵は業界標準より約12〜24時間長くなるよう遅らせている。",
+  "taste": "メーカーは、自社のポートを、ブドウの調達、自生酵母、ゆるやかな発酵に由来する、より辛口で引き締まった（firm grip）スタイルと説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "自生酵母のみ"
+    },
+    {
+      "key": "fermentation",
+      "value": "業界標準より約12〜24時間長くなるよう発酵を遅らせる"
+    },
+    {
+      "key": "age",
+      "value": "10年",
+      "product": "10 Year Old Tawny Port"
+    },
+    {
+      "key": "age",
+      "value": "20年",
+      "product": "20 Year Old Tawny Port"
+    },
+    {
+      "key": "age",
+      "value": "30年",
+      "product": "30 Year Old Tawny Port"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dry White Port"
+    },
+    {
+      "name": "Reserve Port"
+    },
+    {
+      "name": "10 Year Old Tawny Port",
+      "age": "10年"
+    },
+    {
+      "name": "20 Year Old Tawny Port",
+      "age": "20年"
+    },
+    {
+      "name": "30 Year Old Tawny Port",
+      "age": "30年"
+    },
+    {
+      "name": "Late Bottled Vintage Port"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Churchill's（公式トップページ）",
+      "publisher": "Churchill's",
+      "url": "https://drinkchurchills.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "products",
+        "area",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Churchill's",
+      "url": "https://drinkchurchills.com/pages/our-story",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Port and Winemaking",
+      "publisher": "Churchill's",
+      "url": "https://drinkchurchills.com/pages/port-and-winemaking",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "taste",
+        "spec.yeast",
+        "spec.fermentation",
+        "products"
+      ]
+    }
+  ],
+  "note": "ABV は公式ページに無いため null。公式サイトは年齢確認の表示つきだが本文は取得できた（年齢確認には答えていない）。取得ツールの要約に基づく記述のため、検証時は原文確認を推奨。",
+  "updated": "2026-12-19"
+}

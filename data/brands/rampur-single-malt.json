@@ -1,0 +1,113 @@
+{
+  "id": "rampur-single-malt",
+  "name": "ラムプール",
+  "nameEn": "Rampur Indian Single Malt",
+  "kana": "らむぷーる らんぷーる いんでぃあんしんぐるもると",
+  "type": "whisky",
+  "country": "in",
+  "area": "ヒマラヤ山麓（公式サイトの表記）",
+  "maker": "Radico Khaitan Ltd.（公式サイトの著作権表示）",
+  "summary": "インドのRadico Khaitanが手がける、ヒマラヤ山麓でつくり熟成させるとうたうインド産シングルモルトウイスキーのブランド。",
+  "history": "公式サイトは、ヒマラヤ山麓で手づくりし熟成させるウイスキーとして紹介し、80年の蒸留の経験をうたっている。同サイトには、Radico Khaitanは以前Rampur Distilleryとして知られていた、とも書かれている。",
+  "production": "公式サイトは、ブランドをヒマラヤ山麓で手づくり・熟成するインドのシングルモルトと説明し、ヒマラヤ地方の大きな気候差が風味に奥行きを与えるとしている。Double Caskはアメリカン・バーボン樽とヨーロピアン・オークのシェリー樽を合わせたもの。",
+  "taste": "公式サイトはSelectの香りを、果実とスパイスにバニラとキャラメルがわずかに重なると紹介している。Double Caskはトロピカルフルーツと麦芽の香りに、甘い果実と濃いシェリーのコクがあるという。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "アメリカン・バーボン樽とヨーロピアン・オークのシェリー樽",
+      "product": "Rampur Double Cask"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカン・バーボン樽で熟成し、インド産カベルネ・ソーヴィニヨンの樽で仕上げ",
+      "product": "Rampur Asava"
+    },
+    {
+      "key": "owner",
+      "value": "Radico Khaitan Ltd."
+    }
+  ],
+  "products": [
+    {
+      "name": "Rampur Select"
+    },
+    {
+      "name": "Rampur Double Cask",
+      "cask": "アメリカン・バーボン樽とヨーロピアン・オークのシェリー樽"
+    },
+    {
+      "name": "Rampur Asava",
+      "cask": "バーボン樽で熟成後、インド産カベルネ・ソーヴィニヨン樽で仕上げ"
+    },
+    {
+      "name": "Rampur Sangam",
+      "note": "副題は WORLD MALT WHISKY"
+    },
+    {
+      "name": "Rampur Signature Reserve",
+      "note": "公式サイトの限定版（Limited Edition）の項目に分類"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rampur Indian Single Malt（公式サイト トップ）",
+      "publisher": "Radico Khaitan Ltd.",
+      "url": "https://rampursinglemalt.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "area",
+        "products",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Select（商品ページ）",
+      "publisher": "Radico Khaitan Ltd.",
+      "url": "https://rampursinglemalt.com/select/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Double Cask（商品ページ）",
+      "publisher": "Radico Khaitan Ltd.",
+      "url": "https://rampursinglemalt.com/double-cask/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Asava（商品ページ）",
+      "publisher": "Radico Khaitan Ltd.",
+      "url": "https://rampursinglemalt.com/asava/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Sangam（商品ページ）",
+      "publisher": "Radico Khaitan Ltd.",
+      "url": "https://rampursinglemalt.com/sangam/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "度数は読めた商品ページ（Select・Double Cask・Asava・Sangam）のいずれにも記載なし。トップページの取得ツール要約は「1943年に設立」と述べたが、何の設立か原文で確認できず founded は null。Signature Reserve は商品ページ未取得で、サイトのメニュー分類（限定版）のみ。年齢確認ポップアップは操作していない。受賞歴の記載は採らない。蒸留器・麦芽・水は未確認。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "rydeen-beer",
+  "name": "ライディーンビール",
+  "nameEn": "RYDEEN BEER",
+  "kana": "らいでぃーんびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "新潟県南魚沼市",
+  "maker": "八海醸造株式会社",
+  "founded": {
+    "year": 1922,
+    "what": "八海醸造の創業（大正11年）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "ヴァイツェン"
+  },
+  "summary": "新潟県南魚沼市の八海醸造が造るビール。仕込み水には地元の湧き水「雷電様の清水」を使い、名前もこの水に由来する。",
+  "history": "八海醸造は会社概要で、事業内容の一つとして「ライディーンビール」の製造を挙げている。醸造所の猿倉山ビール醸造所は南魚沼市長森にあり、ビアバー・ベーカリー・リカーショップが併設されている。",
+  "production": "仕込み水は「雷電様の清水」で、公式サイトはこれを極軟水と説明している。米麹を使った発泡酒「麹ベルジャンホワイト」は麹クラフトシリーズの第一弾として紹介されている。",
+  "taste": "公式サイトは、ヴァイツェンを小麦麦芽のほのかな酸味とやわらかな香りで、苦味が少ないと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "雷電様の清水（極軟水）"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽・ホップ（麹ベルジャンホワイトは麦芽、オーツ麦、米麹、ホップ、オレンジピール、コリアンダーシード）"
+    },
+    {
+      "key": "style",
+      "value": "ヴァイツェン、アルト、IPA、ポーター、麹ベルジャンホワイト（発泡酒）",
+      "product": "通年商品"
+    }
+  ],
+  "products": [
+    {
+      "name": "ヴァイツェン",
+      "abv": "5%"
+    },
+    {
+      "name": "アルト",
+      "abv": "5%"
+    },
+    {
+      "name": "IPA",
+      "abv": "6%"
+    },
+    {
+      "name": "ポーター",
+      "abv": "5%"
+    },
+    {
+      "name": "麹ベルジャンホワイト（発泡酒）",
+      "abv": "5%",
+      "note": "麦芽、オーツ麦、米麹、ホップ、オレンジピール、コリアンダーシードを原料とする"
+    }
+  ],
+  "sources": [
+    {
+      "title": "RYDEEN BEER（ライディーンビール）公式サイト",
+      "publisher": "八海醸造",
+      "url": "https://www.rydeenbeer.jp/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "history",
+        "production",
+        "taste",
+        "products",
+        "spec.water",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "八海醸造株式会社",
+      "url": "https://www.hakkaisan.co.jp/company/about/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約経由で読んだ（原文の細部は要約）。季節限定: ピルスナー(春)、ペールエール(夏)、セッションIPA(秋)、アイリッシュレッドエール(冬)は通年商品ではないので products から除外。founded は八海醸造の創業で、ビールの開始年は出典に無い。specs.style は通年商品のみ。",
+  "updated": "2026-12-18"
+}

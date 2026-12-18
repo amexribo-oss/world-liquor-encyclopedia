@@ -1,0 +1,115 @@
+{
+  "id": "otaru-beer",
+  "name": "小樽ビール",
+  "nameEn": "Otaru Beer",
+  "kana": "おたるびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "北海道小樽市",
+  "maker": "小樽ビール",
+  "founded": {
+    "year": 1995,
+    "what": "小樽ビール醸造所・小樽倉庫No.1の開業（7月）"
+  },
+  "abv": {
+    "value": "4.9%",
+    "product": "ピルスナー"
+  },
+  "summary": "北海道小樽市で、ドイツのビール純粋令に基づいて醸造される地ビール。",
+  "history": "会社概要によると、小樽運河の倉庫群にある小樽倉庫No.1の醸造所は1995年7月に開業した。小樽市銭函の銭函醸造所は1999年6月の開業と記されている。",
+  "production": "理念のページでは、水・麦芽・ホップ・酵母だけで醸造し、1516年のビール純粋令に基づくと述べている。麦芽はドイツ南部の農家が、有機栽培の指示書に従って育てたものだという。",
+  "taste": "メーカーはピルスナーを「はじける爽快感」、ヴァイスをバナナのような風味でフルーティー、ドンケルをキャラメル麦芽のコクとクリーミーな泡と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、麦芽、ホップ、酵母のみ"
+    },
+    {
+      "key": "style",
+      "value": "バイエルン風の小麦ビール（バナナビールとも呼ばれる）",
+      "product": "ヴァイス"
+    },
+    {
+      "key": "style",
+      "value": "バイエルン風のダークビール（ダブルデコクション）",
+      "product": "ドンケル"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵（ピルゼン伝統の製法）",
+      "product": "ピルスナー"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵（自社開発の特製酵母）",
+      "product": "ヴァイス"
+    },
+    {
+      "key": "malt",
+      "value": "小麦麦芽と大麦麦芽（小麦が麦芽の50%超）",
+      "product": "ヴァイス"
+    }
+  ],
+  "products": [
+    {
+      "name": "ピルスナー",
+      "abv": "4.9%",
+      "note": "熟成8週間、セラミックろ過をしない"
+    },
+    {
+      "name": "ドンケル",
+      "abv": "5.2%",
+      "note": "熟成6週間、キャラメル麦芽を多く使う"
+    },
+    {
+      "name": "ヴァイス",
+      "abv": "5.4%",
+      "note": "熟成4週間、小麦ビール"
+    },
+    {
+      "name": "ノンアルコール ラガー 0.00%",
+      "abv": "0.00%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "小樽ビール",
+      "url": "https://otarubeer.com/jp/Ppage_id=554.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "SPIRIT（理念）",
+      "publisher": "小樽ビール",
+      "url": "https://otarubeer.com/jp/Ppage_id=37.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "summary",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "REGULER BEERS",
+      "publisher": "小樽ビール",
+      "url": "https://otarubeer.com/jp/Ppage_id=2286.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.fermentation",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "会社概要ページの見出しに「株式会社アレフ 小樽ビール銭函醸造所」とあるが、運営会社名としては書かず maker は「小樽ビール」にした。2026-12-18 時点の公式ページ（WebFetch）の内容。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "yokohama-bay-brewing",
+  "name": "横浜ベイブルーイング",
+  "nameEn": "Yokohama Bay Brewing",
+  "kana": "よこはまべいぶるーいんぐ",
+  "type": "beer",
+  "country": "jp",
+  "area": "神奈川県横浜市",
+  "maker": "横浜ベイブルーイング株式会社",
+  "founded": {
+    "year": 2013,
+    "what": "横浜ベイブルーイング株式会社の設立（個人事業の開業は2011年8月10日）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "ベイピルスナー"
+  },
+  "summary": "横浜市中区福富町に本店を置き、ボヘミアンピルスナーなどを造る横浜のクラフトビール。",
+  "history": "会社概要によると、2011年8月10日に個人事業として開業し、2013年9月20日に横浜ベイブルーイング株式会社を設立した。",
+  "production": "「ベイピルスナー」はチェコ産のザーツホップを使い、麦汁を煮込む作業を繰り返すトリプルデコクションで造る。「ベイヴァイス」はエステル香を閉じ込めるため、発酵温度をあえて低くしてゆっくり発酵させている。",
+  "taste": "メーカーは「ベイピルスナー」について、ザーツホップの爽やかな香りと、デコクションによる独特のカラメルフレーバーを特徴に挙げている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "オールドスタイル・ボヘミアンピルスナー",
+      "product": "ベイピルスナー"
+    },
+    {
+      "key": "style",
+      "value": "ヘーフェヴァイツェン",
+      "product": "ベイヴァイス"
+    },
+    {
+      "key": "hops",
+      "value": "チェコ産ザーツ（Saaz）",
+      "product": "ベイピルスナー"
+    },
+    {
+      "key": "ibu",
+      "value": "36",
+      "product": "ベイピルスナー"
+    }
+  ],
+  "products": [
+    {
+      "name": "ベイピルスナー",
+      "abv": "5.0%",
+      "note": "ボヘミアンピルスナー、IBU 36"
+    },
+    {
+      "name": "ベイヴァイス",
+      "abv": "5.0%",
+      "note": "ヘーフェヴァイツェン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "横浜ベイブルーイング株式会社",
+      "url": "https://www.yokohamabaybrewing.jp/company.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "ベイピルスナー",
+      "publisher": "横浜ベイブルーイング株式会社",
+      "url": "https://www.yokohamabaybrewing.jp/baypilsner.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "summary",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "ベイヴァイス",
+      "publisher": "横浜ベイブルーイング株式会社",
+      "url": "https://www.yokohamabaybrewing.jp/bayweiss.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "横浜ビール（yokohamabeer.com）は接続がタイムアウトしたため外した。",
+  "updated": "2026-12-17"
+}

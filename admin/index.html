@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>管理画面｜世界の酒類百科</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="bar">
+  <strong>世界の酒類百科　管理画面</strong>
+  <span class="bar-links"><a href="/" target="_blank">サイトを見る</a><button type="button" id="rebuild">サイトを作り直す</button></span>
+</header>
+<div class="layout">
+  <aside class="side">
+    <div class="tabs" role="tablist">
+      <button type="button" data-kind="brands" class="on">銘柄</button>
+      <button type="button" data-kind="types">種類</button>
+      <button type="button" data-kind="countries">国</button>
+    </div>
+    <input type="search" id="filter" placeholder="名前で絞り込み">
+    <button type="button" id="add" class="add">＋ 新しく追加</button>
+    <ul id="list" class="list"></ul>
+  </aside>
+  <main class="main">
+    <div id="msg" class="msg" hidden></div>
+    <div id="editor"><div class="welcome">
+      <h1>はじめに</h1>
+      <p>左の一覧から直したいものを選ぶか、「＋ 新しく追加」を押してください。</p>
+      <p>保存すると、自動でサイトが作り直されます。公開中のサイトに反映するには、保存したあとに GitHub へ送ります（手順は「データの追加と修正.md」）。</p>
+      <h2>守ってほしいこと</h2>
+      <ul>
+        <li>確かめられたことだけを書きます。推測は書きません。</li>
+        <li>出典は必ず入れます。文章や度数を書いた項目は、どの出典で確かめたかに✓を入れます（✓が無いと保存できません）。</li>
+        <li>文章は出典をそのまま写さず、自分の言葉で短くまとめます。</li>
+        <li>写真は Wikimedia Commons のファイルページURLから「利用条件を確認して取り込む」で入れます。メーカーの写真は使いません。</li>
+      </ul>
+    </div></div>
+  </main>
+</div>
+<script src="admin.js"></script>
+</body>
+</html>

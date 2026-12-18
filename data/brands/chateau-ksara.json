@@ -1,0 +1,99 @@
+{
+  "id": "chateau-ksara",
+  "name": "シャトー・クサラ",
+  "nameEn": "Château Ksara",
+  "kana": "しゃとー くさら けさら",
+  "type": "wine",
+  "country": "lb",
+  "area": "ベッカー高原",
+  "maker": "Château Ksara",
+  "founded": {
+    "year": 1857,
+    "what": "ワイナリーの創設（公式サイトの沿革が1857年の項目に記す）"
+  },
+  "summary": "レバノンのベッカー高原にあるワイナリー。公式サイトは1857年の創設と記し、ベッカー高原の複数の畑のブドウからワインを造っている。",
+  "history": "公式サイトによると、1857年の項目に、イエズス会の修道士がタナイルとザハレの間の25ヘクタールの土地を受け継いだとある。のちに、アルジェリアから取り寄せたフランスのブドウを植えるよう勧められたとも記している。1898年に古代ローマ時代の地下貯蔵洞が見つかり、1973年にはバチカンが修道院と伝道所に商業資産の売却を促したのを受け、投資家のコンソーシアムに option（選択権）の形で委ねられたと記している。",
+  "production": "公式サイトによると、畑はベッカー高原にあり平均標高は1,000メートルで、農薬と除草剤は使わず、ブドウは「ほぼオーガニック」で育てている。2キロメートルのローマ時代の洞窟は一年を通して温度と湿度が一定で、上級ワインの熟成に重要な役割を果たしてきたと説明している。",
+  "taste": "メーカーは、シグネチャーワインの Le Souverain を、フィルターをかけない、ふくよかで複雑な、黒い果実とスパイスが重なる味わいと紹介している。",
+  "publicNote": "ブドウ品種と熟成の記述は、公式ショップに載る特定の商品（Le Souverain、2023年の Blanc de l'Observatoire）のものです。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "アリナルノア、マルセラン（比率は記載なし）",
+      "product": "Le Souverain"
+    },
+    {
+      "key": "cask",
+      "value": "新品のフランス産オーク樽で24か月",
+      "product": "Le Souverain"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン、クレレット、ミュスカ（2023年、比率は記載なし）",
+      "product": "Blanc de l'Observatoire"
+    }
+  ],
+  "products": [
+    {
+      "name": "Le Souverain",
+      "cask": "新品のフランス産オーク樽で24か月",
+      "note": "公式ショップはシグネチャーワインと紹介。ブドウはアリナルノアとマルセラン"
+    },
+    {
+      "name": "Blanc de l'Observatoire",
+      "note": "公式ショップは「気軽に飲めるフレッシュでフルーティーなワイン」と紹介（2023年）。ブドウはソーヴィニヨン・ブラン、クレレット、ミュスカ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Legacy",
+      "publisher": "Château Ksara",
+      "url": "https://chateauksara.com/our-legacy/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Château Ksara",
+      "url": "https://chateauksara.com/our-vineyards/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Le Souverain",
+      "publisher": "Château Ksara（公式ショップ）",
+      "url": "https://shop.chateauksara.com/product/le-souverain",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Blanc De L'Observatoire",
+      "publisher": "Château Ksara（公式ショップ）",
+      "url": "https://shop.chateauksara.com/product/blanc-de-lobservatoire/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "同じ Château Ksara の arak（ksarak）は既存。ワインとしては別銘柄。公式のワイン一覧ページは404/本文なし。Réserve du Couvent は品種表記が出典内で食い違うため products から除外。ヴィンテージで変わる品種表記あり（Le Souverain 旧ヴィンテージは別構成）。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "kooksoondang-ihwaju",
+  "name": "麹醇堂 梨花酒",
+  "nameEn": "Kooksoondang Ihwaju",
+  "nameLocal": "국순당 이화주",
+  "kana": "くっすんだんいふぁじゅ こうじゅんどうりかしゅ いふぁじゅ",
+  "type": "makgeolli",
+  "country": "kr",
+  "maker": "麹醇堂（국순당）",
+  "summary": "麹醇堂が造る、スプーンですくえるほど濃い濁り酒（タクチュ）。",
+  "history": "メーカーは、韓国の酒を復元する自社のプロジェクトで二番目に復元した酒で、高麗時代の梨花酒の濃い味をよみがえらせたと説明している。名前の由来については、梨の花が咲くころに仕込むからという説と、酒の色が梨の花のように白いからという説があるとしている。",
+  "production": "メーカーの商品ページは、原料として梨花ヌルク（이화누룩）と、国産米で作る白い蒸し餅の백설기（ペクソルギ）を挙げている。",
+  "taste": "メーカーは、スプーンですくって食べられるほどとろりとしていて、甘味と酸味が調和した酒だと紹介している。",
+  "publicNote": "度数は、メーカーの商品ページの中で二通りの値（12.5度と14.5度）が書かれているため載せていない。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "梨花ヌルク、백설기（国産米の白い蒸し餅）",
+      "product": "국순당 이화주"
+    },
+    {
+      "key": "koji",
+      "value": "梨花ヌルク（이화누룩）",
+      "product": "국순당 이화주"
+    }
+  ],
+  "products": [
+    {
+      "name": "국순당 이화주",
+      "note": "400ml、700ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "막걸리 제품정보",
+      "publisher": "麹醇堂（국순당）",
+      "url": "https://www.ksdb.co.kr/ourbrands/mglinfo.asp",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "maker",
+        "spec.ingredients",
+        "spec.koji",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "국순당 막걸리",
+      "publisher": "麹醇堂（국순당）",
+      "url": "https://www.ksdb.co.kr/ourbrands/mgl.asp",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    }
+  ],
+  "note": "同じ商品ページ内で度数が12.5度と14.5度に分かれているため abv は null。メーカーのサイトでは막걸리のページに掲載され、本文では탁주と書かれている。Commons に File:Ihwa-ju.jpg があるが、この商品の写真と確認できないため image は null。",
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "don-papa-rum",
+  "name": "ドン・パパ",
+  "nameEn": "Don Papa Rum",
+  "kana": "どんぱぱ どんぱぱらむ",
+  "type": "rum",
+  "country": "ph",
+  "area": "ネグロス島（カンラオン山のふもと）",
+  "abv": {
+    "value": "40%",
+    "product": "Don Papa Rum（ドン・パパ ラム）"
+  },
+  "summary": "フィリピンのネグロス島で生まれた、サトウキビの糖蜜を原料にした熟成ラムのブランド。",
+  "history": "公式サイトでは、フィリピンは昔からラムをつくってきたが輸出はほとんどしてこなかった、と述べている。公式サイトのプレス欄に引用された記事は、英国生まれのスティーヴン・キャロルが2012年にネグロス島で高級ラムのブランドを興したと伝えている。",
+  "production": "公式サイトによると、サトウキビを搾って糖蜜をつくり、収穫・発酵・蒸留を経て、マスターブレンダーがブレンドして熟成させる。基本品はバーボンの空き樽（アメリカンオーク）とリオハの空き樽で、カンラオン山のふもとで熟成させるという。",
+  "taste": "公式サイトは基本品を、熟した果実とバニラクリームのしっかりした風味で、仕上がりにレモンの皮と乾いた焼きオークが少し感じられると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "サトウキビの糖蜜"
+    },
+    {
+      "key": "cask",
+      "value": "バーボンの空き樽・リオハの空き樽（アメリカンオーク）",
+      "product": "Don Papa Rum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Don Papa Rum",
+      "abv": "40%",
+      "cask": "バーボンの空き樽（アメリカンオーク）",
+      "note": "基本品"
+    },
+    {
+      "name": "Baroko",
+      "abv": "40%",
+      "note": "公式サイトはカンラオン山のふもとの糖蜜を使うと説明"
+    },
+    {
+      "name": "Gayuma"
+    },
+    {
+      "name": "Masskara"
+    },
+    {
+      "name": "Sherry Cask",
+      "note": "公式サイトの商品一覧では「Cask Finished」の項目に並ぶ"
+    },
+    {
+      "name": "Rye Cask"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Don Papa Rum（公式サイト トップ）",
+      "publisher": "Don Papa Rum（© Diageo）",
+      "url": "https://www.donpaparum.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Don Papa Rum（商品ページ）",
+      "publisher": "Don Papa Rum（© Diageo）",
+      "url": "https://www.donpaparum.com/products/don-papa",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "area",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Baroko（商品ページ）",
+      "publisher": "Don Papa Rum（© Diageo）",
+      "url": "https://www.donpaparum.com/products/baroko",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Don Papa Rum コレクション（商品一覧）",
+      "publisher": "Don Papa Rum（© Diageo）",
+      "url": "https://www.donpaparum.com/collections/don-papa-rum",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Press",
+      "publisher": "Don Papa Rum（© Diageo）",
+      "url": "https://www.donpaparum.com/blogs/press",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは製造者名・蒸留所名・創業年を自身の文では述べていない（Diageo はフッターの著作権表示のみ）。創業2012年はプレス欄に引用された第三者記事の文なので founded は null にして history に出典付きで記載。買収の年はサイトに無く owners は付けていない。Gayuma・Masskara・Rye Cask の度数は未確認。商品ページ表記は「40% AVB」。事実確認のため businesswire は403で読めず不使用。",
+  "updated": "2026-12-18"
+}

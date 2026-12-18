@@ -1,0 +1,128 @@
+{
+  "id": "bentenmusume",
+  "name": "辨天娘",
+  "nameEn": "Benten Musume",
+  "kana": "べんてんむすめ",
+  "type": "sake",
+  "country": "jp",
+  "area": "鳥取県八頭郡若桜町",
+  "maker": "有限会社太田酒造場",
+  "founded": {
+    "year": 1909,
+    "what": "太田酒造場の創業（明治42年）"
+  },
+  "summary": "鳥取県八頭郡若桜町の太田酒造場が造る日本酒の銘柄で、公式サイトでは純米酒の銘柄として紹介されています。",
+  "history": "太田酒造場は1909年に若桜町で酒造りを始めました。1992年に杜氏の高齢化と人員不足で休蔵して造りを委託し、2002年に中島敬之氏が杜氏となって酒造りを再開したと会社概要にあります。",
+  "production": "原料米は若桜町産の酒造好適米のみで、玉栄・五百万石・山田錦・強力・鳥姫の5種類を契約栽培と自社栽培で用意しています。単一品種の酒は生産者・品種ごとにタンクを分けてブレンドせずに仕込み、すべての仕込みで蒸し米は自然放冷、もろみは袋搾り（木槽）だと公式サイトは説明しています。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "若桜町産の酒造好適米（玉栄、五百万石、山田錦、強力、鳥姫の5種類）"
+    },
+    {
+      "key": "polishing",
+      "value": "45%",
+      "product": "純米大吟醸／山田錦"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "純米吟醸／山田錦"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "純米酒／玉栄"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "純米大吟醸／山田錦"
+    },
+    {
+      "key": "style",
+      "value": "生酛、酵母無添加",
+      "product": "純米酒 生酛／強力"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸／山田錦",
+      "note": "山田錦100%（契約栽培、若桜町産）、精米歩合45%"
+    },
+    {
+      "name": "純米吟醸／玉栄",
+      "note": "玉栄100%（契約栽培、若桜町産）、精米歩合55%"
+    },
+    {
+      "name": "純米酒／五百万石",
+      "note": "五百万石100%（契約栽培、若桜町産）、精米歩合75%"
+    },
+    {
+      "name": "純米酒 生酛／強力",
+      "note": "強力100%（契約栽培、若桜町産）、精米歩合75%、生酛、酵母無添加"
+    },
+    {
+      "name": "青ラベル（SAKE BLUE LABEL）",
+      "note": "酒造好適米で検査規格外のもの（粒が小さいなど）を契約栽培農家から買い取って使用、精米歩合75%、醸造アルコール添加なし"
+    }
+  ],
+  "sources": [
+    {
+      "title": "辨天娘（太田酒造場）",
+      "publisher": "有限会社太田酒造場",
+      "url": "https://www.bentenmusume.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "辨天娘の酒造り（太田酒造場について）",
+      "publisher": "有限会社太田酒造場",
+      "url": "https://www.bentenmusume.com/複製-太田酒造場について",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "production",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "有限会社太田酒造場",
+      "url": "https://www.bentenmusume.com/複製-会社概要",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "辨天娘の酒",
+      "publisher": "有限会社太田酒造場",
+      "url": "https://www.bentenmusume.com/辨天娘の酒",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "products",
+        "spec.polishing",
+        "spec.classification",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "日本酒蔵 鳥取 （有）太田酒造場",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/tottori/oota-shuzoujou/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトは WebFetch で読めた（要約形式）。kumiai は所在地・設立年1909年・公式URLのみで説明なし。度数の記載なしで abv は null。青ラベルは「純米酒」と名乗れない旨が公式にあるが載せていない。",
+  "updated": "2026-12-18"
+}

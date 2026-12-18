@@ -1,0 +1,143 @@
+{
+  "id": "tazawako-beer",
+  "name": "田沢湖ビール",
+  "nameEn": "Tazawako Beer",
+  "kana": "たざわこびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "秋田県仙北市",
+  "maker": "株式会社わらび座",
+  "abv": {
+    "value": "5%",
+    "product": "アルト"
+  },
+  "summary": "秋田県仙北市田沢湖卒田で、わらび座の地ビール事業として造られているドイツの造り方を土台にした地ビール。",
+  "history": "株式会社わらび座が地ビール事業の立ち上げにあたり、1996年に醸造責任者を迎えて始まった。2018年の酒税法改正の後は、秋田由来の副原料を使ったビールづくりにも取り組んでいる。",
+  "production": "奥羽山脈・和賀山塊の伏流水（超軟水）を仕込み水に、主にドイツのワイヤーマン社の麦芽を使い、ホップは一部の限定品を除きチェコ産ザーツを用いる。「ブナの森」は、秋田県内のブナの樹液から見つかった天然酵母で、通常の2〜3倍の発酵期間をかける。",
+  "taste": "メーカーは「アルト」をさわやかなホップの苦みと麦芽の風味がきいた滑らかな口当たり、「ブナの森」を森林浴を思わせる優しい香りと味わいと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "奥羽山脈・和賀山塊の伏流水（超軟水）"
+    },
+    {
+      "key": "malt",
+      "value": "ワイヤーマン社製（ドイツ）を主に使用"
+    },
+    {
+      "key": "hops",
+      "value": "チェコ産ザーツ（一部限定商品を除き100%）"
+    },
+    {
+      "key": "style",
+      "value": "ジャーマンアルト（上面発酵）",
+      "product": "アルト"
+    },
+    {
+      "key": "ibu",
+      "value": "29",
+      "product": "アルト"
+    },
+    {
+      "key": "yeast",
+      "value": "796（ナナキュウロク）酵母",
+      "product": "ブナの森"
+    },
+    {
+      "key": "ibu",
+      "value": "13",
+      "product": "ブナの森"
+    }
+  ],
+  "products": [
+    {
+      "name": "アルト",
+      "abv": "5%",
+      "note": "ジャーマンアルト、IBU 29"
+    },
+    {
+      "name": "ブナの森",
+      "abv": "5%",
+      "note": "ブナの樹液から見つかった796酵母、IBU 13"
+    },
+    {
+      "name": "ピルスナー"
+    },
+    {
+      "name": "ケルシュ"
+    },
+    {
+      "name": "バイツェン"
+    },
+    {
+      "name": "桜こまち",
+      "note": "桜の天然酵母を使用"
+    }
+  ],
+  "sources": [
+    {
+      "title": "田沢湖ビール",
+      "publisher": "田沢湖ビール（株式会社わらび座）",
+      "url": "https://beer.warabi.or.jp/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "田沢湖ビールのこだわり・原材料",
+      "publisher": "田沢湖ビール（株式会社わらび座）",
+      "url": "https://beer.warabi.or.jp/?page_id=538",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.water",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "田沢湖ビール（人物紹介）",
+      "publisher": "田沢湖ビール（株式会社わらび座）",
+      "url": "https://beer.warabi.or.jp/?page_id=546",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "アルト -Alt-",
+      "publisher": "田沢湖ビール（株式会社わらび座）",
+      "url": "https://beer.warabi.or.jp/?product=alt",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "ブナの森 -Bunanomori-",
+      "publisher": "田沢湖ビール（株式会社わらび座）",
+      "url": "https://beer.warabi.or.jp/?product=bunanomori",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.yeast",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "創業・醸造開始の年は公式ページに明記がなく founded は null（1996年は工場長の入社年で「入社・オープン」とある）。新政・雪の茅舎は検索で公式URLが見つからず、秋田はこれにした。",
+  "updated": "2026-12-17"
+}

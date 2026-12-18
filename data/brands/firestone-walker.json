@@ -1,0 +1,185 @@
+{
+  "id": "firestone-walker",
+  "name": "ファイアストン・ウォーカー",
+  "nameEn": "Firestone Walker Brewing Company",
+  "kana": "ふぁいあすとん・うぉーかー",
+  "type": "beer",
+  "country": "us",
+  "area": "カリフォルニア州パソロブレス",
+  "maker": "Firestone Walker Brewing Company",
+  "founded": {
+    "year": 1996,
+    "what": "公式ページの「California has been our home since we started in 1996」による、創業の年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "DBA"
+  },
+  "summary": "義理の兄弟の Adam Firestone と David Walker が設立した、カリフォルニア州パソロブレスの醸造所。最初の仕込みは Double Barrel Ale だったと公式ページは説明している。",
+  "history": "公式ページによると、Adam Firestone と David Walker の義理の兄弟が設立し、家族のブドウ畑の小屋で始めた。ワイン造りの設備を転用した中古の醸造設備で最初に仕込んだのが Double Barrel Ale で、醸造は2001年にパソロブレスへ移った。ブリューマスターは、この移転以来 Matt Brynildson が務めている。",
+  "production": "DBA は、イングランドの Burton Union 方式を手本にした木樽（Union System）で一次発酵させる。樽はミディアムとミディアムプラスのトーストをしたアメリカンオークで、Union Jack と Pivo はステンレスタンクで発酵させる。",
+  "taste": "メーカーは DBA について、オーク樽由来のバニラ、キャラメル、ウッディなノートがあると説明している。Pivo は「crisp, dry-hopped」なビールで、ドイツとイタリアのラガーに着想を得たと紹介している。",
+  "specs": [
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "DBA"
+    },
+    {
+      "key": "hops",
+      "value": "Styrian Golding、US Tettnanger",
+      "product": "DBA"
+    },
+    {
+      "key": "yeast",
+      "value": "自社の house ale yeast",
+      "product": "DBA"
+    },
+    {
+      "key": "fermentation",
+      "value": "Union System（Burton Union 方式を手本にした木樽）での一次発酵",
+      "product": "DBA"
+    },
+    {
+      "key": "cask",
+      "value": "ミディアムおよびミディアムプラスのトーストをしたアメリカンオーク",
+      "product": "DBA"
+    },
+    {
+      "key": "style",
+      "value": "West Coast IPA",
+      "product": "Union Jack"
+    },
+    {
+      "key": "ibu",
+      "value": "70",
+      "product": "Union Jack"
+    },
+    {
+      "key": "hops",
+      "value": "Simcoe、Chinook、Centennial",
+      "product": "Union Jack"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンク",
+      "product": "Union Jack"
+    },
+    {
+      "key": "style",
+      "value": "クラフト・ピルスナー",
+      "product": "Pivo"
+    },
+    {
+      "key": "ibu",
+      "value": "40",
+      "product": "Pivo"
+    },
+    {
+      "key": "malt",
+      "value": "ベースのピルスナーモルトを含む、ドイツ産麦芽100%",
+      "product": "Pivo"
+    },
+    {
+      "key": "hops",
+      "value": "Saphir",
+      "product": "Pivo"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンク",
+      "product": "Pivo"
+    }
+  ],
+  "products": [
+    {
+      "name": "DBA",
+      "abv": "5%",
+      "note": "公式ページでは「original barrel-fermented ale」。Union System の木樽で一次発酵"
+    },
+    {
+      "name": "Union Jack",
+      "abv": "7%",
+      "note": "West Coast IPA"
+    },
+    {
+      "name": "Pivo",
+      "abv": "5.3%",
+      "note": "クラフト・ピルスナー（Pilsner）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Firestone Walker Brewing Company 公式サイト",
+      "url": "https://www.firestonewalker.com/about-us/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "DBA",
+      "publisher": "Firestone Walker Brewing Company 公式サイト",
+      "url": "https://www.firestonewalker.com/beer/dba/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "summary",
+        "production",
+        "taste",
+        "spec.ibu",
+        "spec.hops",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Union Jack",
+      "publisher": "Firestone Walker Brewing Company 公式サイト",
+      "url": "https://www.firestonewalker.com/beer/union-jack/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops",
+        "spec.fermentation",
+        "products"
+      ]
+    },
+    {
+      "title": "Pivo",
+      "publisher": "Firestone Walker Brewing Company 公式サイト",
+      "url": "https://www.firestonewalker.com/beer/pivo/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "spec.style",
+        "spec.ibu",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Firestone Walker Brewing Company 公式サイト",
+      "url": "https://www.firestonewalker.com/our-beers/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "所有関係（Duvel など）は公式ページに記載がなく、載せていない。受賞・「icon」「definitive」などの評価語は載せていない。「30th anniversary」の記載はあるが年が明示されていないため使っていない。",
+  "updated": "2026-12-18"
+}

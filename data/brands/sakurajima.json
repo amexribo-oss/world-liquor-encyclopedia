@@ -1,0 +1,130 @@
+{
+  "id": "sakurajima",
+  "name": "桜島",
+  "nameEn": "Sakurajima",
+  "kana": "さくらじま",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県",
+  "maker": "本坊酒造株式会社",
+  "founded": {
+    "year": 1872,
+    "what": "本坊酒造の創業（明治5年。創業時の事業は製綿業）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "黒麹仕立て 桜島（20%の展開もある）"
+  },
+  "summary": "本坊酒造が知覧蒸溜所で造る、鹿児島県産さつまいもと国産米の麹による本格芋焼酎。",
+  "history": "本坊酒造は1872年（明治5年）に製綿業で創業し、1909年に焼酎の製造を始めた。1955年に株式会社に変更して本坊酒造株式会社を設立した。",
+  "production": "鹿児島県産のさつまいもと国産米の米麹を原料に、知覧蒸溜所で常圧蒸留する。「さくらじま」は白麹、「黒麹仕立て 桜島」は黒麹で造り、加水する商品の割り水には知覧天然水を使う。",
+  "taste": "メーカーは「黒麹仕立て 桜島」を、焼き芋を思わせる香ばしさと、濃厚でとろりとした甘さとうまさのある焼酎と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつま芋（鹿児島県産）、米麹（国産米）"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "黒麹仕立て 桜島"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "さくらじま"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留"
+    },
+    {
+      "key": "water",
+      "value": "知覧天然水（割り水）",
+      "product": "黒麹仕立て 桜島"
+    }
+  ],
+  "products": [
+    {
+      "name": "黒麹仕立て 桜島",
+      "abv": "25%・20%",
+      "note": "黒麹・常圧蒸留"
+    },
+    {
+      "name": "さくらじま",
+      "abv": "25%",
+      "note": "白麹・常圧蒸留"
+    },
+    {
+      "name": "原酒 桜島",
+      "abv": "37%",
+      "note": "白麹。割り水をせずに瓶詰めする"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要｜本坊酒造",
+      "publisher": "本坊酒造株式会社",
+      "url": "https://www.hombo.co.jp/company/profile/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "沿革｜本坊酒造",
+      "publisher": "本坊酒造株式会社",
+      "url": "https://www.hombo.co.jp/company/history/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "黒麹仕立て 桜島｜本坊酒造",
+      "publisher": "本坊酒造株式会社",
+      "url": "https://www.hombo.co.jp/product/kurokojijitate-sakurajima/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "summary",
+        "production",
+        "taste",
+        "area",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation",
+        "spec.water",
+        "products"
+      ]
+    },
+    {
+      "title": "さくらじま｜本坊酒造",
+      "publisher": "本坊酒造株式会社",
+      "url": "https://www.hombo.co.jp/product/sakurajima/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation",
+        "products"
+      ]
+    },
+    {
+      "title": "原酒 桜島｜本坊酒造",
+      "publisher": "本坊酒造株式会社",
+      "url": "https://www.hombo.co.jp/product/genshu-sakurajima/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "products"
+      ]
+    }
+  ],
+  "note": "知覧蒸溜所の詳しい所在地は読んだページで未確認のため area は県名まで。桜島の発売年は記載なし。founded は会社の創業年。",
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "gunma-izumi",
+  "name": "群馬泉",
+  "nameEn": "Gunma Izumi",
+  "kana": "ぐんまいずみ",
+  "type": "sake",
+  "country": "jp",
+  "area": "群馬県太田市由良町",
+  "maker": "島岡酒造株式会社",
+  "founded": {
+    "year": 1863,
+    "what": "島岡酒造の創業"
+  },
+  "abv": {
+    "value": "15.5度",
+    "product": "群馬泉 山廃純米"
+  },
+  "summary": "群馬県太田市の島岡酒造が、生酛系の山廃造りで醸す日本酒。",
+  "history": "島岡酒造は1863年（文久3年）の創業。公式サイトによると、創業以来、赤城山からの湧水に恵まれたこの地で酒造りを続けている。",
+  "production": "地元の酒米と「生もと系山廃造り」にこだわる。メーカーは、生酛系の造りを、冬の気候や蔵にすむ天然の乳酸菌など自然の力を利用して酒母を育てる伝統製法と説明している。",
+  "taste": "メーカーは酒質を力強く醇味豊かとし、「山廃純米」については、キレの良い酸味と米のうま味をじっくり味わえ、常温から燗に向く純米酒と紹介している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "生もと系山廃造り"
+    },
+    {
+      "key": "classification",
+      "value": "純米酒",
+      "product": "群馬泉 山廃純米"
+    },
+    {
+      "key": "rice",
+      "value": "若水・他",
+      "product": "群馬泉 山廃純米"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "群馬泉 山廃純米"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+3",
+      "product": "群馬泉 山廃純米"
+    },
+    {
+      "key": "acidity",
+      "value": "1.7",
+      "product": "群馬泉 山廃純米"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "群馬泉 大吟醸酒"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "群馬泉 大吟醸酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "群馬泉 山廃純米",
+      "abv": "15.5度",
+      "note": "若水・他、精米歩合60%"
+    },
+    {
+      "name": "群馬泉 大吟醸酒",
+      "abv": "17度",
+      "note": "山田錦、精米歩合35%、長期熟成"
+    },
+    {
+      "name": "群馬泉 純米吟醸",
+      "abv": "17度",
+      "note": "若水、精米歩合50%、長期熟成"
+    },
+    {
+      "name": "群馬泉 超特選",
+      "abv": "15.5度",
+      "note": "若水、精米歩合50%の純米酒"
+    },
+    {
+      "name": "群馬泉 本醸造酒",
+      "abv": "15.5度",
+      "note": "若水・他、精米歩合60%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "島岡酒造 公式サイト",
+      "publisher": "島岡酒造株式会社",
+      "url": "https://shimaokasyuzo.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "島岡酒造の酒",
+      "publisher": "島岡酒造株式会社",
+      "url": "https://shimaokasyuzo.com/products/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter",
+        "spec.acidity"
+      ]
+    }
+  ],
+  "note": "公式URLは群馬県「水のふるさとぐんまの地酒」の島岡酒造ページからのリンクで確認。季節限定酒は products に入れていない。",
+  "updated": "2026-12-17"
+}

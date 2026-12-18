@@ -1,0 +1,110 @@
+{
+  "id": "trimbach",
+  "name": "トリンバック",
+  "nameEn": "Maison Trimbach",
+  "kana": "とりんばっく めぞんとりんばっく とりむばっく",
+  "type": "wine",
+  "country": "fr",
+  "area": "アルザス地方リボーヴィレ",
+  "maker": "Maison F.E. Trimbach",
+  "founded": {
+    "year": 1626,
+    "what": "ジャン・トリンバックがリクヴィルに栽培・醸造家として居を定めた年"
+  },
+  "summary": "アルザスのリボーヴィレに本拠を置く家族経営のワイナリーで、リースリングの「クロ・サント・ユーヌ」や「フレデリック・エミール」などを手がける。",
+  "history": "メーカーによれば、1626年にジャン・トリンバックがリクヴィルに栽培・醸造家として居を定め、1840年にはユナヴィールへ、1920年には現在のリボーヴィレへ移った。1919年にリースリング「クロ・サント・ユーヌ」のラベルが生まれ、1967年には「キュヴェ・フレデリック・エミール」が作られた。",
+  "production": "メーカーは、発酵は温度管理したタンクで行い、ピノ・ノワールを除いてマロラクティック発酵はさせないと説明している。古い樽とステンレスタンクを併用し、細かい澱の上でワインごとに決めた期間、数か月熟成させる。",
+  "taste": "メーカーはクラシックのリースリングを辛口で精密、果実味があり溌剌とした味わいと、「リースリング フレデリック・エミール」を辛口で力強く、ミネラル感と整った酸のあるワインと紹介している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "温度管理したタンクで発酵。ピノ・ノワール以外はマロラクティック発酵なし"
+    },
+    {
+      "key": "cask",
+      "value": "古い樽とステンレスタンクを併用"
+    },
+    {
+      "key": "filtration",
+      "value": "セラミックフィルターによるクロスフロー（タンジェンシャル）ろ過"
+    },
+    {
+      "key": "grapes",
+      "value": "リースリング",
+      "product": "Riesling Clos Sainte Hune"
+    }
+  ],
+  "products": [
+    {
+      "name": "Riesling",
+      "note": "クラシックのレンジの辛口リースリング"
+    },
+    {
+      "name": "Gewurztraminer",
+      "note": "クラシックのレンジ。果実味とスパイス感のある辛口"
+    },
+    {
+      "name": "Riesling Frédéric Emile",
+      "note": "辛口で力強いリースリング"
+    },
+    {
+      "name": "Riesling Clos Sainte Hune",
+      "note": "クロ・サント・ユーヌのリースリング"
+    },
+    {
+      "name": "Riesling Grand Cru Schlossberg",
+      "note": "グラン・クリュの辛口リースリング"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our history",
+      "publisher": "Maison Trimbach",
+      "url": "https://www.trimbach.fr/en/notre-histoire",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Maison Trimbach（トップページ）",
+      "publisher": "Maison Trimbach",
+      "url": "https://www.trimbach.fr/en",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Cellar side",
+      "publisher": "Maison Trimbach",
+      "url": "https://www.trimbach.fr/en/a-la-cave",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Our wines",
+      "publisher": "Maison Trimbach",
+      "url": "https://www.trimbach.fr/en/vins-alsace",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト（英語版）をWebFetchで読んだ（要約経由）。ワイン一覧に度数の記載なし。歴史ページの1626年は「居を定めた」年で、ページ上に創業の語は確認していない。",
+  "updated": "2026-12-17"
+}

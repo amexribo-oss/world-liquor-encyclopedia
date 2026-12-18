@@ -1,0 +1,77 @@
+{
+  "id": "kyoto-brewing",
+  "name": "京都醸造",
+  "nameEn": "Kyoto Brewing Co.",
+  "kana": "きょうとじょうぞう",
+  "type": "beer",
+  "country": "jp",
+  "area": "京都府京都市南区",
+  "maker": "京都醸造株式会社",
+  "founded": {
+    "year": 2015,
+    "what": "ビール造りの開始"
+  },
+  "summary": "京都市南区西九条の、ベルギーの酵母を使ったスタイルを中心に造るクラフトビール醸造所。",
+  "history": "青森で出会ったベン、ポール、クリスの3人が立ち上げ、2015年春に京都市南区でビール造りを始めた。当初は各地のビアバーや飲食店への樽生ビールが中心で、2021年に缶商品の本格的な生産を始めている。",
+  "production": "創業時からベルギーの酵母を使うスタイルを軸にしており、ベルギーの酵母と現代的なホップを組み合わせた定番のほか、二次発酵させるビールや果実の酸味を生かしたサワーエールも手がけている。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "ベルギーの酵母",
+      "product": "定番シリーズ"
+    }
+  ],
+  "products": [
+    {
+      "name": "一期一会",
+      "note": "ベルギーの酵母を使う定番"
+    },
+    {
+      "name": "一意専心",
+      "note": "ベルギーの酵母を使う定番"
+    },
+    {
+      "name": "週休6日",
+      "note": "ベルギーの酵母を使う定番"
+    }
+  ],
+  "sources": [
+    {
+      "title": "京都醸造 公式サイト",
+      "publisher": "京都醸造",
+      "url": "https://kyotobrewing.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "products",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "京都醸造",
+      "url": "https://kyotobrewing.com/pages/companyprofile",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "京都醸造の歩み",
+      "publisher": "京都醸造",
+      "url": "https://kyotobrewing.com/pages/history-of-kbc",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "会社概要の設立日は2014年3月14日、歩みのページは2015年春に設立と読めて食い違うため、founded はビール造りの開始とした。個別の商品ページは429で読めず、abv と taste は null。",
+  "updated": "2026-12-16"
+}

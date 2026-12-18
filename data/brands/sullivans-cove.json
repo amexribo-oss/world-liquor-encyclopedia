@@ -1,0 +1,98 @@
+{
+  "id": "sullivans-cove",
+  "name": "サリヴァンズ・コーヴ",
+  "nameEn": "Sullivans Cove",
+  "kana": "さりばんず こーぶ sullivans cove",
+  "type": "whisky",
+  "country": "au",
+  "area": "タスマニア州ホバート",
+  "maker": "Sullivans Cove",
+  "summary": "オーストラリア・タスマニア島のホバートにある蒸溜所が、シングルモルト・ウイスキーを造るブランド。",
+  "history": "公式ページは「3つの十年」にわたる歩みをうたい、オールド＆レアのシリーズは1994年から続けてきた全サイズ樽での長期熟成によって成り立つと説明している。創業年そのものは、読んだ公式ページには書かれていなかった。",
+  "production": "公式ページによると、蒸溜は2回行い、ミルトル、ゴールディ、エヴァと名づけた蒸溜器とワームタブ（虫式）凝縮器を使う。原料はタスマニアの水と地元で育てた麦芽大麦100%で、発酵はゆっくりした伝統的な方法、熟成は容量200〜300Lの大型樽で温度管理をせずに行うという。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "2回蒸溜（ワームタブ凝縮器つき）"
+    },
+    {
+      "key": "still",
+      "value": "ミルトル（Myrtle）、ゴールディ（Goldie）、エヴァ（Eva）と名づけた蒸溜器"
+    },
+    {
+      "key": "malt",
+      "value": "地元で育てた麦芽大麦100%"
+    },
+    {
+      "key": "water",
+      "value": "タスマニアの水"
+    },
+    {
+      "key": "fermentation",
+      "value": "ゆっくりした伝統的な発酵"
+    },
+    {
+      "key": "cask",
+      "value": "容量200〜300Lの大型樽（熟成中の温度管理はしない）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Double Cask",
+      "note": "貯蔵庫にあるさまざまな熟成年とオーク由来の原酒を合わせるシリーズ"
+    },
+    {
+      "name": "American Oak",
+      "note": "シングルカスクのシリーズ"
+    },
+    {
+      "name": "French Oak"
+    },
+    {
+      "name": "Old & Rare",
+      "note": "1994年からの全サイズ樽での長期熟成によるシリーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About us（Our Story）",
+      "publisher": "Sullivans Cove",
+      "url": "https://sullivanscove.com/about-us/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Sullivans Cove",
+      "url": "https://sullivanscove.com/pages/our-process",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.distillation",
+        "spec.still",
+        "spec.malt",
+        "spec.water",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Sullivans Cove",
+      "url": "https://sullivanscove.com/pages/our-story",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式ページに創業年・ABVの記載なし（founded と abv は null）。フッターの住所はケンブリッジ（Tasmania）、本文はホバートと表記。製品コレクションページは429で読めず再試行していない。蒸溜器の素材（銅）・ポットスチルの語は公式ページに無く書いていない。受賞の記述は載せない。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "ontake-whisky",
+  "name": "御岳",
+  "nameEn": "Ontake",
+  "kana": "おんたけ",
+  "type": "whisky",
+  "country": "jp",
+  "area": "鹿児島県鹿児島市下福元町",
+  "maker": "西酒造株式会社（御岳蒸留所）",
+  "founded": {
+    "year": 2019,
+    "what": "御岳蒸留所で最初のニューポットの誕生（冬）"
+  },
+  "abv": {
+    "value": "43%",
+    "product": "JAPANESE SINGLE MALT WHISKY 御岳 2025"
+  },
+  "summary": "鹿児島市の西酒造が、錦江湾と桜島を望む丘陵地の御岳蒸留所で造るシングルモルトウイスキー。",
+  "history": "西酒造が設けた御岳蒸留所では、2019年の冬に最初のニューポット（熟成前の原酒）が生まれた。その後、「御岳 2023」をはじめ、年ごとの版やミズナラ樽の商品などを出している。",
+  "production": "二条大麦を原料に、西酒造が保有する酵母から選んだ酵母で発酵させる。初留・再留ともにラインアームが上向きの蒸留器を使い、仕込みには毎分1,000リットル以上湧き上がる天然の軟水を用いる。",
+  "taste": "メーカーは「御岳 2025」を、干しあんずやキャラメリゼしたリンゴを思わせる華やかな香りと、ドライフルーツや樽由来のバニラがある、なめらかな味わいと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "二条大麦"
+    },
+    {
+      "key": "yeast",
+      "value": "西酒造が保有する酵母から選抜"
+    },
+    {
+      "key": "water",
+      "value": "毎分1,000リットル以上湧き上がる天然軟水"
+    },
+    {
+      "key": "still",
+      "value": "初留・再留ともラインアームが上向き"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー古樽",
+      "product": "御岳 2025"
+    },
+    {
+      "key": "cask",
+      "value": "ミズナラ樽",
+      "product": "御岳 THE FIRST EDITION 2025 MIZUNARA"
+    }
+  ],
+  "products": [
+    {
+      "name": "御岳 2025",
+      "abv": "43%",
+      "cask": "シェリー古樽"
+    },
+    {
+      "name": "御岳 THE FIRST EDITION 2025 MIZUNARA",
+      "abv": "43%",
+      "cask": "ミズナラ樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "THE ONTAKE DISTILLERY",
+      "publisher": "西酒造株式会社",
+      "url": "https://www.nishi-shuzo.co.jp/ontake/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary",
+        "history",
+        "production",
+        "spec.malt",
+        "spec.yeast",
+        "spec.water",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "JAPANESE SINGLE MALT WHISKY 御岳 2025",
+      "publisher": "西酒造株式会社",
+      "url": "https://www.nishi-shuzo.co.jp/ontake/ontake-2025/?lang=jp",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "御岳 THE FIRST EDITION 2025 MIZUNARA",
+      "publisher": "西酒造株式会社",
+      "url": "https://www.nishi-shuzo.co.jp/ontake/mizunara-2025/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "蒸留所ページには熟成樽はすべてシェリー古樽とあるが、ミズナラ樽の商品もあるため cask は商品ごとに記録した。画像は探していない。",
+  "updated": "2026-12-16"
+}

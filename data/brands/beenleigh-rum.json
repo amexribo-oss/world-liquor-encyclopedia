@@ -1,0 +1,114 @@
+{
+  "id": "beenleigh-rum",
+  "name": "ビーンリー",
+  "nameEn": "Beenleigh",
+  "kana": "びーんりー",
+  "type": "rum",
+  "country": "au",
+  "area": "クイーンズランド州イーグルビー",
+  "maker": "Beenleigh Artisan Distillers",
+  "summary": "オーストラリア・クイーンズランド州イーグルビーの蒸留所がつくる、糖蜜原料のラム。",
+  "history": "メーカーによると、地名のビーンリーは1865年に土地を得た英国出身の2人組が、デヴォンシャーの旧農場の名から付けたもの。1884年には船 SS Walrus が岸に流れ着いたとされ、今も残る赤い建物は部分的に1884年の元の蒸留所だという。2012年には Vok Beverages がこのブランドを救ったとしている。",
+  "production": "メーカーの説明では、糖蜜に雨水と自社の酵母を合わせて発酵させ、アルコール分8%のもろみにする。これを連続式のカラムに通したあと、15,000リットルの銅製ポットスチルで蒸留し、木の容器で熟成させる。",
+  "taste": "メーカーは Double Cask Rum をなめらかなキャラメルの風味とスパイシーな樽の調子、Gold Rum をトロピカルフルーツとほのかな花の香りにトーストしたオークを添えた味わいと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "糖蜜、クイーンズランドの雨水、自社の酵母"
+    },
+    {
+      "key": "distillation",
+      "value": "連続式カラムの後、銅製ポットスチル"
+    },
+    {
+      "key": "still",
+      "value": "15,000リットルの銅製ポットスチル"
+    },
+    {
+      "key": "cask",
+      "value": "カウリマツの大桶、オーストラリアのブランデーの大桶、バーボン樽",
+      "product": "Double Cask Rum"
+    },
+    {
+      "key": "cask",
+      "value": "オーストラリアのブランデーの大桶とバーボン樽",
+      "product": "Beenleigh Gold Rum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Beenleigh Double Cask Rum",
+      "cask": "カウリマツの大桶、オーストラリアのブランデーの大桶、バーボン樽",
+      "note": "5つの熟成ラムのブレンド"
+    },
+    {
+      "name": "Beenleigh Gold Rum",
+      "cask": "オーストラリアのブランデーの大桶、バーボン樽",
+      "note": "商品ページの URL 上の名称は Copper Pot Distilled Rum"
+    },
+    {
+      "name": "Beenleigh White Rum"
+    },
+    {
+      "name": "Beenleigh Spiced Rum"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2012,
+      "what": "Vok Beverages が Beenleigh Rum ブランドを救う（公式サイトの表現は rescued）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About",
+      "publisher": "Beenleigh Artisan Distillers",
+      "url": "https://www.beenleighrum.com.au/about/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "history",
+        "production",
+        "owners",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Beenleigh Artisan Distillers",
+      "url": "https://www.beenleighrum.com.au/products/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Double Cask Rum",
+      "publisher": "Beenleigh Artisan Distillers",
+      "url": "https://www.beenleighrum.com.au/products/double-cask-rum/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Copper Pot Distilled Rum",
+      "publisher": "Beenleigh Artisan Distillers",
+      "url": "https://www.beenleighrum.com.au/products/copper-pot-distilled-rum/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "商品ページの本文に度数の表示が無く abv は null。創業年は公式 About に明記が無く founded は null。",
+  "updated": "2026-12-17"
+}

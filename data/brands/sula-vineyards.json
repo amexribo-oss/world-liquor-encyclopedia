@@ -1,0 +1,100 @@
+{
+  "id": "sula-vineyards",
+  "name": "スラ・ヴィンヤーズ",
+  "nameEn": "Sula Vineyards",
+  "kana": "すらゔぃんやーず すらびんやーず すら",
+  "type": "wine",
+  "country": "in",
+  "area": "マハラシュトラ州ナシク",
+  "maker": "Sula Vineyards",
+  "summary": "ラジーヴ・サマントが創業した、インド・ナシクのワイナリー。",
+  "history": "創業者のラジーヴ・サマントは、1994年に家族の土地を訪れたことをきっかけに、ナシクでのワイン用ブドウの栽培を目指した。ブランド名の Sula は、母親の名 Sulabha に由来する。",
+  "production": "シュナン・ブランはこの品種100%で、Dindori Reserve Shiraz はシラーズにカベルネ・ソーヴィニヨンを最大10%加え、アメリカンオーク樽で10〜12か月熟成する。",
+  "taste": "メーカーはシュナン・ブランを熟したトロピカルフルーツにほのかな蜂蜜、Dindori Reserve Shiraz をスモーキーでバニラやチェリー、赤い果実、スパイスの香りがあると紹介している。",
+  "publicNote": "創業年は、公式サイトのなかでも1996年とするページと1999年とするページがあるため載せていません。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シュナン・ブラン100%",
+      "product": "Sula Chenin Blanc"
+    },
+    {
+      "key": "grapes",
+      "value": "シラーズ、カベルネ・ソーヴィニヨン最大10%",
+      "product": "Dindori Reserve Shiraz"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオーク樽",
+      "product": "Dindori Reserve Shiraz"
+    },
+    {
+      "key": "age",
+      "value": "10〜12か月",
+      "product": "Dindori Reserve Shiraz"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sula Chenin Blanc",
+      "note": "シュナン・ブラン100%の白"
+    },
+    {
+      "name": "Dindori Reserve Shiraz",
+      "age": "10〜12か月",
+      "cask": "アメリカンオーク樽",
+      "note": "シラーズ主体の赤"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our story",
+      "publisher": "Sula Vineyards",
+      "url": "https://sulavineyards.com/our-story.php",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our people",
+      "publisher": "Sula Vineyards",
+      "url": "https://www.sulavineyards.com/our-people.php",
+      "accessed": "2026-12-17",
+      "supports": [
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Sula Chenin Blanc",
+      "publisher": "Sula Vineyards",
+      "url": "https://sulavineyards.com/sula-classics/chenin-blanc.php",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Dindori Reserve Shiraz",
+      "publisher": "Sula Vineyards",
+      "url": "https://sulavineyards.com/dindori/shiraz.php",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "創業年が公式サイト内で1996年（our-story）と1999年（our-people）に割れるため founded は null。商品ページに度数の表示なし。",
+  "updated": "2026-12-17"
+}

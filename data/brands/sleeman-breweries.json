@@ -1,0 +1,129 @@
+{
+  "id": "sleeman-breweries",
+  "name": "スリーマン・ブルワリーズ",
+  "nameEn": "Sleeman Breweries",
+  "kana": "すりーまん ぶるわりーず",
+  "type": "beer",
+  "country": "ca",
+  "area": "オンタリオ州ゲルフ（ほかにケベック州シャンブリー、ブリティッシュコロンビア州ヴァーノン、カルガリーにも醸造所）",
+  "maker": "Sleeman Breweries",
+  "founded": {
+    "year": 1988,
+    "what": "Sleeman Brewing and Malting の再設立（公式 About ページに「re-established in 1988」とある）"
+  },
+  "summary": "カナダのビール会社で、スリーマン、オカナガン・スプリング、ユニブルー、ワイルド・ローズなどのブランドを扱う。公式は拠点を「ゲルフから ヴァーノンまで」と紹介している。",
+  "history": "公式の About ページによると、1834年にジョン・H・スリーマンがイングランドのコーンウォールからオンタリオに渡り、1844年に Stamford Springs Brewery を設立した。家族の醸造所は1933年に閉鎖され、1988年にジョン・W・スリーマンが Sleeman Brewing and Malting を再設立したという。",
+  "production": "公式サイトの醸造所紹介は、ゲルフ、シャンブリー（Unibroue）、ヴァーノン（Okanagan Spring）、カルガリー（Wild Rose）の4か所を挙げている。About ページは、2002年に、日本の輸出市場の大半向けのサッポロビールの受託醸造を始めたと年表に書いている。",
+  "taste": "メーカーは Maclays Pale Ale を、金色で泡が細かく、穏やかなりんごの香りとクリーミーな口当たりをもつビールと紹介している。",
+  "publicNote": "公式サイトの中で、スリーマンの始まりが1834年と書かれた箇所と、醸造所の設立が1844年と書かれた箇所があるため、ここでは再設立の1988年を載せています。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ドイツ風のラガー（German-style lager）",
+      "product": "Upper Canada Lager"
+    },
+    {
+      "key": "style",
+      "value": "ボトル内で再発酵させるスペシャルティ・エール（bottle-refermented specialty ales）",
+      "product": "Unibroue"
+    },
+    {
+      "key": "owner",
+      "value": "サッポロ（公式トップページに「our parent company Sapporo」とある）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Upper Canada Lager",
+      "note": "ドイツ風のラガーと公式が説明"
+    },
+    {
+      "name": "Upper Canada Dark Ale",
+      "note": "麦芽の風味があり、栗色と公式が説明"
+    },
+    {
+      "name": "Maclays Pale Ale",
+      "note": "金色で泡が細かく、クリーミーな口当たりと公式が説明"
+    },
+    {
+      "name": "Lonestar",
+      "note": "太平洋岸北西部のホップ、大麦麦芽、コーンエキスで造ると公式が説明"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1996,
+      "what": "ブリティッシュコロンビア州の Okanagan Spring Brewery の購入（公式 About の年表）"
+    },
+    {
+      "year": 1998,
+      "what": "オンタリオ州の Upper Canada Brewing Company の購入（公式 About の年表）"
+    },
+    {
+      "year": 2004,
+      "what": "ケベック州の Unibroue の醸造所の購入（公式 About の年表）"
+    },
+    {
+      "year": 2006,
+      "what": "サッポロビールが Sleeman を買収することで合意した（公式 About の表記は「reached a deal to purchase」）"
+    },
+    {
+      "year": 2019,
+      "what": "同社がアルバータ州カルガリーの Wild Rose Brewery を取得した（公式 About）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About us",
+      "publisher": "Sleeman Breweries 公式サイト",
+      "url": "https://www.sleemanbreweries.ca/about",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "summary",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Breweries",
+      "publisher": "Sleeman Breweries 公式サイト",
+      "url": "https://www.sleemanbreweries.ca/breweries",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "production",
+        "spec.style",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Brands",
+      "publisher": "Sleeman Breweries 公式サイト",
+      "url": "https://www.sleemanbreweries.ca/brands",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Sleeman Breweries（トップページ）",
+      "publisher": "Sleeman Breweries 公式サイト",
+      "url": "https://www.sleemanbreweries.ca/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "spec.owner",
+        "summary"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（Hey, we gotta ask / legal drinking age）の表示があったが、答えずに WebFetch が返した本文だけを使った。ABV は公式ページに無いので null。Brands ページは Sleeman を「Founded in 1834」とする一方、About は1834年は渡航・1844年が醸造所設立としており食い違うため、創業年は載せず再設立の1988年を使用。第三者の評価（全国3位など）と買収額は載せない。Unibroue は既存ページ（unibroue）あり、ここでは同社の取得履歴としてのみ言及。",
+  "updated": "2026-12-18"
+}

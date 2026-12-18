@@ -1,0 +1,137 @@
+{
+  "id": "mikadomatsu",
+  "name": "帝松",
+  "nameEn": "Mikadomatsu",
+  "kana": "みかどまつ ていまつ",
+  "type": "sake",
+  "country": "jp",
+  "area": "埼玉県比企郡小川町",
+  "maker": "松岡醸造株式会社",
+  "founded": {
+    "year": 1851,
+    "what": "松岡醸造の創業（嘉永4年）"
+  },
+  "summary": "埼玉県小川町の松岡醸造が造る清酒の銘柄で、吟醸「社長の酒」などの商品がある。",
+  "history": "公式サイトによると、1851年（嘉永4年）に初代・松岡祐エ門が蔵ごと現在の地へ移築して創業した。当初は「大坂屋」の屋号で「松盛」という酒銘で販売し、その後「帝松」を代表銘柄とした。「社長の酒」は5代目祐治の時代に、特級でも一級でもない無鑑査の吟醸酒として売り出したという。",
+  "production": "公式サイトは、仕込み水に小川町の地下130メートルから汲み上げた天然水（硬度149mg/ℓ）を使うと説明している。米は酒造好適米で、使用品種として山田錦、備前雄町、さけ武蔵、山酒4号（玉苗）を挙げ、二重構造の低温発酵タンクで温度を管理するとしている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "小川町の地下130メートルから汲み上げた天然水（硬度149mg/ℓ）"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦（兵庫県産）、備前雄町（岡山県産）、さけ武蔵（埼玉県産）、山酒4号（山形県産・通称 玉苗）"
+    },
+    {
+      "key": "fermentation",
+      "value": "二重構造の低温発酵タンクで温度を管理して発酵"
+    },
+    {
+      "key": "rice",
+      "value": "雄町",
+      "product": "帝松 備前雄町 38％精白純米大吟醸『鳳翔』"
+    },
+    {
+      "key": "polishing",
+      "value": "38%",
+      "product": "帝松 備前雄町 38％精白純米大吟醸『鳳翔』"
+    },
+    {
+      "key": "rice",
+      "value": "山酒4号（玉苗）",
+      "product": "帝松 PREMIUM 純米吟醸生原酒"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "帝松 PREMIUM 純米吟醸生原酒"
+    },
+    {
+      "key": "rice",
+      "value": "雄町（岡山県産）",
+      "product": "帝松 赤磐雄町 純米 80％精米"
+    },
+    {
+      "key": "polishing",
+      "value": "80%",
+      "product": "帝松 赤磐雄町 純米 80％精米"
+    },
+    {
+      "key": "rice",
+      "value": "さけ武蔵（埼玉県産）",
+      "product": "帝松 龍躍 さけ武蔵 純米大吟醸"
+    }
+  ],
+  "products": [
+    {
+      "name": "帝松 備前雄町 38％精白純米大吟醸『鳳翔』",
+      "note": "原料米は雄町、精米歩合38%"
+    },
+    {
+      "name": "帝松 吟醸出世酒『社長の酒』"
+    },
+    {
+      "name": "帝松 PREMIUM 純米吟醸生原酒 720ml",
+      "note": "原料米は山酒4号（玉苗）、精米歩合60%。公式の商品一覧に「数量限定、売り切れ次第終了」とある"
+    },
+    {
+      "name": "帝松 赤磐雄町 純米 80％精米",
+      "note": "原料米は岡山県産の雄町、精米歩合80%"
+    },
+    {
+      "name": "帝松 龍躍 さけ武蔵 純米大吟醸",
+      "note": "原料米は埼玉県産のさけ武蔵"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "松岡醸造株式会社 公式サイト",
+      "url": "https://www.mikadomatsu.com/company/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "帝松の歴史",
+      "publisher": "松岡醸造株式会社 公式サイト",
+      "url": "https://www.mikadomatsu.com/history/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "帝松のこだわり",
+      "publisher": "松岡醸造株式会社 公式サイト",
+      "url": "https://www.mikadomatsu.com/about/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.rice",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "松岡醸造株式会社 公式サイト",
+      "url": "https://www.mikadomatsu.com/item/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "summary"
+      ]
+    }
+  ],
+  "note": "商品一覧ページに度数・日本酒度の記載なし（abv=null）。ぴっかり酎（米焼酎）・梅酒等は別種のため products に入れず。JASSA の表記は Teimatsu、公式サイトは Mikadomatsu。味わいの説明は読んでいないため taste=null。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,137 @@
+{
+  "id": "domaine-sigalas",
+  "name": "ドメーヌ・シガラス",
+  "nameEn": "Domaine Sigalas",
+  "kana": "どめーぬ しがらす",
+  "type": "wine",
+  "country": "gr",
+  "area": "サントリーニ島北部のオイアの平原",
+  "maker": "Domaine Sigalas",
+  "founded": {
+    "year": 1991,
+    "what": "1991年産のサントリーニを最初のヴィンテージとして活動を始める"
+  },
+  "abv": {
+    "value": "14%",
+    "product": "Santorini（2025年産）"
+  },
+  "summary": "ギリシャのサントリーニ島北部、オイアの平原にあるワイナリー。アシルティコのワインを中心に、ニクテリやマヴロトラガノのワインも手がける。",
+  "history": "公式サイトによると、パリス・シガラス氏が設立し、1991年産のサントリーニを最初のヴィンテージとして活動を始めた。2020年にステリオス・ブタリス氏が CEO の役に就くため戻ったと書かれている。",
+  "production": "公式サイトによると、約40ヘクタールのブドウ畑を持続可能な方法で栽培し、年産は約200,000本。PDOサントリーニ、同バレル、同ニクテリは、アシルティコを80%以上使い、アイダニとアティリで補うと説明されている。",
+  "taste": "メーカーは Santorini（2025年産）を、桃などの核果、レモンやライムの柑橘、白い花の香りがあり、塩味を感じさせる風味と生き生きした酸があると紹介している。",
+  "publicNote": "度数や熟成などの数値は、商品名に付けた年のヴィンテージの商品ページに書かれたものです。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "アシルティコ100%",
+      "product": "Santorini（2025年産）"
+    },
+    {
+      "key": "appellation",
+      "value": "PDO Santorini",
+      "product": "Santorini（2025年産）"
+    },
+    {
+      "key": "age",
+      "value": "澱の上で4か月以上（タンク内でバトナージュ）",
+      "product": "Santorini（2025年産）"
+    },
+    {
+      "key": "cask",
+      "value": "主に500リットルの古いフランスオーク樽で発酵、澱の上で20か月熟成",
+      "product": "Nychteri（2022年産）"
+    },
+    {
+      "key": "grapes",
+      "value": "マヴロトラガノ100%",
+      "product": "Mavrotragano（2023年産）"
+    },
+    {
+      "key": "appellation",
+      "value": "PGI Cyclades",
+      "product": "Mavrotragano（2023年産）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Santorini（2025年産）",
+      "abv": "14%",
+      "note": "アシルティコ100%、PDO Santorini の辛口白"
+    },
+    {
+      "name": "Nychteri（2022年産）",
+      "abv": "15%",
+      "cask": "主に500リットルの古いフランスオーク樽",
+      "note": "アシルティコ100%、PDO Santorini の辛口白。澱の上で20か月熟成"
+    },
+    {
+      "name": "Mavrotragano（2023年産）",
+      "abv": "14.5%",
+      "cask": "主に使用済みの500リットルのフランスオーク（12か月）",
+      "note": "マヴロトラガノ100%、PGI Cyclades の辛口赤"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About - Domaine Sigalas",
+      "publisher": "Domaine Sigalas（公式サイト）",
+      "url": "https://www.sigalas-wine.com/en/about-en/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Products - Domaine Sigalas",
+      "publisher": "Domaine Sigalas（公式サイト）",
+      "url": "https://sigalas-wine.com/products-en/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Santorini - Domaine Sigalas",
+      "publisher": "Domaine Sigalas（公式サイト）",
+      "url": "https://sigalas-wine.com/product/santorini/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "publicNote",
+        "spec.grapes",
+        "spec.appellation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Nychteri - Domaine Sigalas",
+      "publisher": "Domaine Sigalas（公式サイト）",
+      "url": "https://sigalas-wine.com/product/nychteri/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Mavrotragano - Domaine Sigalas",
+      "publisher": "Domaine Sigalas（公式サイト）",
+      "url": "https://sigalas-wine.com/product/mavrotragano/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "年産本数・畑面積は公式ページの記述（時点は書かれていない）。アシルティコが島の畑の約70%という記述は島全体の話なので使わず。2020年のブタリス氏のCEO就任は所有の変化ではないため owners には入れず。パリス・シガラス氏の退任時期などは他サイトで食い違うため載せない。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "godawan",
+  "name": "ゴダワン",
+  "nameEn": "Godawan",
+  "kana": "ごだわん",
+  "type": "whisky",
+  "country": "in",
+  "area": "ラジャスタン州",
+  "maker": "ディアジオ・インディア（Diageo India）",
+  "founded": {
+    "year": 2022,
+    "what": "ブランドの設立（Diageo India のブランドページに「Established 2022」）"
+  },
+  "summary": "ディアジオ・インディアが2022年に発表した、ラジャスタン州産のインド産シングルモルトウイスキー。",
+  "history": "ディアジオ・インディアは2022年にジャイプールでゴダワンを発表した。名前は、かつてインド各地にいて今は絶滅寸前とされるインドオオノガン（Great Indian Bustard）に由来し、その最後のよりどころがラジャスタンだという。",
+  "production": "ディアジオ・インディアの説明では、ラジャスタンの農場で採れた六条大麦を使い、ゆっくり滴下させる蒸留（slow-trickle distillation）で造る。熟成は気温が100°Fに達する環境で行われ、インドのボタニカルを施した特別な樽で仕上げる。",
+  "taste": "ディアジオ・インディアは、風味の地図を「ライト＆フローラル」「フルーティ＆スパイシー」「リッチ＆ラウンデッド」「フルボディ＆スモーキー」の4つに分け、ひとつの原酒でそのすべてを表現するよう設計したと説明している。",
+  "publicNote": "アルコール度数は、確認した公式ページに記載がなかったので載せていない。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "地元産の六条大麦（six-row barley）"
+    },
+    {
+      "key": "distillation",
+      "value": "slow-trickle distillation（蒸留器の種類は出典に記載なし）"
+    },
+    {
+      "key": "cask",
+      "value": "インドのボタニカル（Rasna と Jatamansi）を施した特別な樽でフィニッシュ",
+      "product": "Godawan 01・02"
+    }
+  ],
+  "products": [
+    {
+      "name": "Godawan 01",
+      "cask": "Rasna と Jatamansi を施した樽でフィニッシュ"
+    },
+    {
+      "name": "Godawan 02",
+      "cask": "Rasna と Jatamansi を施した樽でフィニッシュ"
+    },
+    {
+      "name": "Godawan 100",
+      "note": "出典の言葉では「bespoke collector's edition」"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Godawan（ブランド紹介）",
+      "publisher": "Diageo India",
+      "url": "https://www.diageoindia.com/en/brands/brand-explorer/godawan",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "The story of Godawan, the bird, and the artisanal single malt whisky it inspires",
+      "publisher": "Diageo India",
+      "url": "https://www.diageoindia.com/en/news-and-media/stories/2022/the-story-of-godawan-the-bird-and-the-artisanal-single-malt-whisky-it-inspires",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "production",
+        "spec.malt",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Godawan - the artisanal Indian single malt whisky taking the world by storm",
+      "publisher": "Diageo India（PR Newswire）",
+      "url": "https://prnewswire.com/news-releases/godawan---the-artisanal-indian-single-malt-whisky-taking-the-world-by-storm-302162160.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "spec.cask",
+        "spec.distillation",
+        "products",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "ブランドページは「our Alwar distillery」と書くが産地はラジャスタンとしか述べないので area は州まで。ABV はどのページにも無く null。第三者の記事（2024）にある受賞数や評価は載せていない。",
+  "updated": "2026-12-18"
+}

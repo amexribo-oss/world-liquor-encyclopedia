@@ -1,0 +1,85 @@
+{
+  "id": "thornbridge-brewery",
+  "name": "ソーンブリッジ",
+  "nameEn": "Thornbridge Brewery",
+  "kana": "そーんぶりっじ",
+  "type": "beer",
+  "country": "gb",
+  "area": "ベイクウェル（リバーサイド）",
+  "maker": "Thornbridge Brewery",
+  "founded": {
+    "year": 2005,
+    "what": "醸造を始める（ソーンブリッジ・ホールの敷地内）"
+  },
+  "abv": {
+    "value": "5.9%",
+    "product": "Jaipur（缶）"
+  },
+  "summary": "ソーンブリッジ・ホールの敷地で醸造を始め、現在はベイクウェルのリバーサイドに醸造所を置くブルワリー。",
+  "history": "創業者のジム・ハリソンとサイモン・ウェブスターが若い醸造家2人を迎え、2005年にソーンブリッジ・ホールの敷地内の離れで醸造を始めた。2009年には需要に応えるため、ベイクウェルのリバーサイドに新しい醸造所が建てられた。",
+  "production": "ホール時代の元の設備はリバーサイドのタップルームの隣に移され、現在も小規模な仕込みやカスクビールに使われている。ビールはカスク、樽、缶、瓶のいずれかで詰められる。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "マリス・オッター（ベースモルト）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Jaipur",
+      "abv": "5.9%",
+      "note": "缶入り。公式サイトはIPAとして掲載"
+    },
+    {
+      "name": "Green Mountain",
+      "note": "公式サイトはIPAとして掲載"
+    },
+    {
+      "name": "Kipling",
+      "note": "公式サイトはペールエールとして掲載"
+    },
+    {
+      "name": "Lukas",
+      "note": "公式サイトはラガーとして掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thornbridge Brewery（トップページ）",
+      "publisher": "Thornbridge Brewery",
+      "url": "https://thornbridgebrewery.co.uk/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "abv",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Thornbridge Brewery",
+      "url": "https://thornbridgebrewery.co.uk/pages/about-us",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "The Brewing Process",
+      "publisher": "Thornbridge Brewery",
+      "url": "https://thornbridgebrewery.co.uk/pages/the-brewing-process",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "Jaipur 商品ページは429で取得不可（再試行せず）。ABVはトップページの商品表示（Can 5.9% IPA）。ほかの商品のABVは未確認。",
+  "updated": "2026-12-19"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "andechs",
+  "name": "アンデクス",
+  "nameEn": "Andechs Monastery Brewery",
+  "kana": "あんでくす",
+  "type": "beer",
+  "country": "de",
+  "area": "アンデクス",
+  "maker": "Andechs Monastery Brewery（Kloster Andechs）",
+  "abv": {
+    "value": "5.9%",
+    "product": "Andechser Spezial Hell"
+  },
+  "summary": "ドイツ・アンデクスの修道院で醸造される、ヘルやドッペルボックなどのビールの銘柄。",
+  "history": "公式サイトの沿革では、1458年のアルブレヒト3世公の寄進状が、修道院にアンデクスの居酒屋とエルリングでビールを出す権利を与えた。修道院は1803年に解散し、1846年3月11日にルートヴィヒ1世が、計画中のミュンヘンの聖ボニファツ・ベネディクト会修道院の所領として敷地全体を取得して、醸造所も売買契約に含まれた。1846年に王の命でメッテンのベネディクト会士が管理を始め、1850年11月24日に聖ボニファツ修道院が創設された。",
+  "production": "公式サイトは、ビールはアンデクスだけで、複数段階のマッシング（出典の表記は traditional multiple mashing process）によって醸造すると説明している。",
+  "taste": "Spezial Hell について公式サイトは、明るい黄色で、麦芽の香りが前に出て、丸みのある麦芽の味わいに甘みとホップの苦味が釣り合うと紹介している。Doppelbock Dunkel は、暗い銅色で、甘みが目立ち、焙煎したココアの風味と軽いホップの苦味があるとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "フェストビア（祭りのビール）",
+      "product": "Andechser Spezial Hell"
+    },
+    {
+      "key": "style",
+      "value": "ダーク・ドッペルボック",
+      "product": "Andechser Doppelbock Dunkel"
+    },
+    {
+      "key": "ibu",
+      "value": "19 IBU",
+      "product": "Andechser Spezial Hell"
+    },
+    {
+      "key": "ibu",
+      "value": "21 IBU",
+      "product": "Andechser Doppelbock Dunkel"
+    }
+  ],
+  "products": [
+    {
+      "name": "Andechser Spezial Hell",
+      "abv": "5.9%",
+      "note": "フェストビア。苦味は19 IBU"
+    },
+    {
+      "name": "Andechser Doppelbock Dunkel",
+      "abv": "7.1%",
+      "note": "ダーク・ドッペルボック。苦味は21 IBU"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1846,
+      "what": "ルートヴィヒ1世が敷地全体（醸造所を含む）を65,000グルデンで取得した（出典は、計画中の聖ボニファツ・ベネディクト会修道院の所領としてと記す。売り手は出典に書かれていない）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Monastery Brewery - Andechs",
+      "publisher": "Kloster Andechs",
+      "url": "https://www.andechs.de/en/monastery-brewery.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "summary",
+        "maker",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "The beginnings (1455-1803) - Andechs",
+      "publisher": "Kloster Andechs",
+      "url": "https://www.andechs.de/en/monastery-brewery/history/the-beginnings.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Upheaval and change 1803-1850 - Andechs",
+      "publisher": "Kloster Andechs",
+      "url": "https://www.andechs.de/en/monastery-brewery/history/upheaval-and-change-1803-1850.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Spezial Hell - Andechs",
+      "publisher": "Kloster Andechs",
+      "url": "https://www.andechs.de/en/monastery-brewery/product-range/spezial-hell.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.style",
+        "spec.ibu",
+        "products"
+      ]
+    },
+    {
+      "title": "Doppelbock Dunkel - Andechs",
+      "publisher": "Kloster Andechs",
+      "url": "https://www.andechs.de/en/monastery-brewery/product-range/doppelbock-dunkel.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "spec.style",
+        "spec.ibu",
+        "products"
+      ]
+    }
+  ],
+  "note": "founded は出典に創業年の記載なし。年齢確認は16歳以上のはい/いいえ。ほかに Bergbock Hell など10品以上の商品名のみ確認。製法の説明は公式ページの『ビールの醸造』に限る。",
+  "updated": "2026-12-18"
+}

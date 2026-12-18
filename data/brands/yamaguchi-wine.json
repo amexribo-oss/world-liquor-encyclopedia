@@ -1,0 +1,105 @@
+{
+  "id": "yamaguchi-wine",
+  "name": "山口ワイン",
+  "nameEn": "Yamaguchi Wine",
+  "kana": "やまぐちわいん しゃとーやまぐち",
+  "type": "wine",
+  "country": "jp",
+  "area": "山口県山陽小野田市",
+  "maker": "永山酒造合名会社",
+  "founded": {
+    "year": 1996,
+    "what": "果実酒の製造開始と「山口ワイン」の発売"
+  },
+  "abv": {
+    "value": "13%",
+    "product": "シャトーヤマグチ カベルネソーヴィニヨン"
+  },
+  "summary": "山陽小野田市の日本酒の造り手、永山酒造が山口ワイナリーで造るワイン。",
+  "history": "永山酒造は、永山橘太郎が明治20年に山口県厚狭郡二俣瀬村（現宇部市）で創業した酒造家である。平成8年（1996年）に果実酒の製造を始めて「山口ワイン」を発売し、平成11年（1999年）に山口ワイナリーを開業した。",
+  "production": "自社の畑では、レインカットを使った垣根式の栽培で、カベルネソーヴィニヨンとシャルドネを中心にメルローとカベルネフランを育てている。シャトーヤマグチのカベルネソーヴィニヨンとシャルドネは自社農園のぶどうを使い、樫樽で貯蔵する。",
+  "taste": "メーカーは、シャトーヤマグチのカベルネソーヴィニヨンをバニラに似た樽香を含むカシス系の香りのフルボディ、シャルドネをバニラのような樽香がほどよくある辛口の白と紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネソーヴィニヨン、シャルドネを中心に、メルロー、カベルネフラン（自社の栽培品種）"
+    },
+    {
+      "key": "cask",
+      "value": "樫樽貯蔵",
+      "product": "シャトーヤマグチ カベルネソーヴィニヨン"
+    },
+    {
+      "key": "cask",
+      "value": "樫樽貯蔵",
+      "product": "シャトーヤマグチ シャルドネ"
+    }
+  ],
+  "products": [
+    {
+      "name": "シャトーヤマグチ カベルネソーヴィニヨン",
+      "abv": "13%",
+      "cask": "樫樽",
+      "note": "赤。自社農園のぶどうのみ使用"
+    },
+    {
+      "name": "シャトーヤマグチ シャルドネ",
+      "abv": "13%",
+      "cask": "樫樽",
+      "note": "白・辛口"
+    }
+  ],
+  "sources": [
+    {
+      "title": "永山酒造について",
+      "publisher": "永山酒造合名会社",
+      "url": "https://www.yamanosake.com/abouts/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "山口ワインファームランド",
+      "publisher": "永山酒造合名会社",
+      "url": "https://www.yamanosake.com/user_data/farmland.php",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "シャトーヤマグチ カベルネソーヴィニヨン",
+      "publisher": "永山酒造合名会社",
+      "url": "https://www.yamanosake.com/products/detail.php?product_id=46",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "abv",
+        "production",
+        "taste",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "シャトーヤマグチ シャルドネ",
+      "publisher": "永山酒造合名会社",
+      "url": "https://www.yamanosake.com/products/detail.php?product_id=47",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "production",
+        "taste",
+        "spec.cask",
+        "products"
+      ]
+    }
+  ],
+  "note": "会社概要の「設立」欄も明治20年。founded は山口ワインの発売年。",
+  "updated": "2026-12-17"
+}

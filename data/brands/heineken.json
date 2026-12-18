@@ -1,0 +1,114 @@
+{
+  "id": "heineken",
+  "name": "ハイネケン",
+  "nameEn": "Heineken",
+  "kana": "はいねけん",
+  "type": "beer",
+  "country": "nl",
+  "area": "アムステルダム",
+  "maker": "ハイネケン社（HEINEKEN）",
+  "founded": {
+    "year": 1864,
+    "what": "ジェラルド・アドリアーン・ハイネケンがアムステルダムの醸造所「干し草の山（デ・ホーイベルフ）」を引き継いだ年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "ハイネケン オリジナル（HEINEKENグループのGrupa Żywiecサイト掲載値）"
+  },
+  "summary": "1864年にアムステルダムの醸造所を引き継いだことに始まる、オランダ生まれのラガービール。",
+  "history": "1864年、ジェラルド・アドリアーン・ハイネケンがアムステルダムの醸造所「干し草の山（デ・ホーイベルフ）」を引き継いだ。1886年にはA酵母がハイネケンのピルスナーに独特の澄んだ個性をもたらし、1889年にはパリ万国博覧会でグランプリを受賞した。",
+  "production": "主な原料は麦芽、ホップエキス、水の3つで、トウモロコシや米、添加物は使わないとしている。独自のA酵母を表面積の大きい横型発酵タンクで働かせ、1回の醸造に28日をかける。",
+  "taste": "メーカーは、バランスのとれた味わい、さわやかな澄んだ飲み口、美しい黄金色を目指して造っていると説明し、ほのかに果実を思わせる豊かな風味があるとも紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Former_Heineken_Brewery_in_Amsterdam.jpg/960px-Former_Heineken_Brewery_in_Amsterdam.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Former_Heineken_Brewery_in_Amsterdam.jpg",
+    "author": "User:Mtcv",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "caption": "アムステルダム中心部の旧ハイネケン醸造所"
+  },
+  "sources": [
+    {
+      "title": "Our heritage",
+      "publisher": "The HEINEKEN Company",
+      "url": "https://www.theheinekencompany.com/our-company/our-heritage",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "spec.yeast",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our story",
+      "publisher": "Heineken",
+      "url": "https://www.heineken.com/global/en/our-story",
+      "accessed": "2026-12-14",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Brewing",
+      "publisher": "Heineken",
+      "url": "https://www.heineken.com/global/en/our-story/brewing",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Heineken Original",
+      "publisher": "Grupa Żywiec（HEINEKENグループ）",
+      "url": "https://grupazywiec.pl/en/marki/heineken-original/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "heineken.com の商品ページが見つからなかったため、度数は HEINEKEN グループのポーランド法人 Grupa Żywiec の商品ページで確認した。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽、ホップエキス、水"
+    },
+    {
+      "key": "yeast",
+      "value": "独自のA酵母（1886年から）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Heineken Original（ハイネケン オリジナル）",
+      "abv": "5%"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1864,
+      "what": "ジェラルド・アドリアーン・ハイネケンがアムステルダムのヘイスタック（De Hooiberg）醸造所を引き継ぐ"
+    },
+    {
+      "year": 1968,
+      "what": "ハイネケン社がアムステルと合併し、オランダでのシェアを55%に高める"
+    }
+  ],
+  "updated": "2026-12-16"
+}

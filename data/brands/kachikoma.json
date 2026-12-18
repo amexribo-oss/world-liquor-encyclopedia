@@ -1,0 +1,116 @@
+{
+  "id": "kachikoma",
+  "name": "勝駒",
+  "nameEn": "Kachikoma",
+  "kana": "かちこま",
+  "type": "sake",
+  "country": "jp",
+  "area": "富山県高岡市",
+  "maker": "有限会社清都酒造場",
+  "founded": {
+    "year": 1906,
+    "what": "清都酒造場の創業（明治三十九年）"
+  },
+  "abv": {
+    "value": "16度",
+    "product": "勝駒 純米酒"
+  },
+  "summary": "富山県高岡市の清都酒造場が造る日本酒の銘柄。",
+  "history": "清都酒造場は明治三十九年（1906年）の創業で、富山県高岡市京町にある。蔵は自らを「富山の小さな造り酒や」と紹介している。",
+  "production": "蔵の案内によると、造り手は五人の小さな手造りの蔵で、量産ではできない味わいを守ることを大切にしているという。",
+  "specs": [
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "勝駒 純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "勝駒 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "勝駒 大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "勝駒 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "勝駒 大吟醸"
+    }
+  ],
+  "products": [
+    {
+      "name": "勝駒 純米酒",
+      "abv": "16度",
+      "note": "精米歩合50%。"
+    },
+    {
+      "name": "勝駒 純米吟醸",
+      "abv": "16度",
+      "note": "原料米は山田錦、精米歩合50%。"
+    },
+    {
+      "name": "勝駒 大吟醸",
+      "abv": "17度",
+      "note": "原料米は山田錦、精米歩合40%。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "有限会社 清都酒造場（トップページ）",
+      "publisher": "有限会社清都酒造場",
+      "url": "https://www.kachikoma.com/index.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "勝駒 純米酒",
+      "publisher": "有限会社清都酒造場",
+      "url": "https://www.kachikoma.com/junmai.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "products",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "勝駒 純米吟醸",
+      "publisher": "有限会社清都酒造場",
+      "url": "https://www.kachikoma.com/junmaiginjou.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.polishing",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "勝駒 大吟醸",
+      "publisher": "有限会社清都酒造場",
+      "url": "https://www.kachikoma.com/daiginjou.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.polishing",
+        "spec.rice"
+      ]
+    }
+  ],
+  "note": "公式サイトに味わいの説明文は無かったため taste は null。価格は載せていない。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "fujizakura-kogen-beer",
+  "name": "富士桜高原麦酒",
+  "nameEn": "Fujizakura Kogen Beer",
+  "kana": "ふじざくらこうげんびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "山梨県富士河口湖町",
+  "maker": "富士観光開発株式会社",
+  "founded": {
+    "year": 1997,
+    "what": "富士桜高原麦酒の誕生"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "ヴァイツェン"
+  },
+  "summary": "富士観光開発が富士山の北麓、標高1000mの森の中にある醸造所で造る、ドイツ流の醸造技術を土台にした地ビール。",
+  "history": "富士桜高原麦酒は1997年に誕生した。",
+  "production": "メーカーによると、富士山麓の軟水を使い、オープンタンクで発酵させ、酵母を2回目、3回目と続けて使う。炭酸は発酵中に生まれるものを生かし、できたビールは煮沸もろ過もせずに瓶詰めする。",
+  "taste": "メーカーは「ヴァイツェン」を、バナナやクローブを思わせる香りがある、フルーティーでまろやかな味わいのビールと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "富士山麓の軟水"
+    },
+    {
+      "key": "fermentation",
+      "value": "オープンタンク、酵母を連続して使用"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過"
+    },
+    {
+      "key": "style",
+      "value": "バンベルクスタイル・ラオホビア",
+      "product": "ラオホ"
+    },
+    {
+      "key": "ibu",
+      "value": "12",
+      "product": "ヴァイツェン"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "ピルス"
+    }
+  ],
+  "products": [
+    {
+      "name": "ピルス",
+      "abv": "5.0%",
+      "note": "ジャーマン・ピルスナー、IBU 30"
+    },
+    {
+      "name": "ヴァイツェン",
+      "abv": "5.5%",
+      "note": "南ドイツのヘーフェヴァイツェン、IBU 12"
+    },
+    {
+      "name": "ラオホ",
+      "abv": "5.5%",
+      "note": "ブナのチップで燻した麦芽を使うラオホビア、IBU 21"
+    },
+    {
+      "name": "シュヴァルツ ヴァイツェン",
+      "abv": "5.0%",
+      "note": "デュンケルヴァイツェン、IBU 16"
+    }
+  ],
+  "sources": [
+    {
+      "title": "富士桜高原麦酒とは",
+      "publisher": "富士観光開発",
+      "url": "https://www.fujizakura-beer.jp/about/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "ビールと職人",
+      "publisher": "富士観光開発",
+      "url": "https://www.fujizakura-beer.jp/about/brewery/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "ビール一覧（商品情報）",
+      "publisher": "富士観光開発",
+      "url": "https://www.fujizakura-beer.jp/line-up/beers/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "富士観光開発",
+      "url": "https://www.fujikanko.co.jp/summary/corp_info",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    }
+  ],
+  "note": "area は富士観光開発の会社所在地による（醸造所の番地は読んでいない）。",
+  "updated": "2026-12-16"
+}

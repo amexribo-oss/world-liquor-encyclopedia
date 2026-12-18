@@ -1,0 +1,103 @@
+{
+  "id": "the-eyrie-vineyards",
+  "name": "ジ・アイリー・ヴィンヤーズ",
+  "nameEn": "The Eyrie Vineyards",
+  "kana": "じあいりーゔぃんやーず あいりーゔぃんやーず あいりーびんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州マクミンヴィル（畑はダンディー・ヒルズ）",
+  "maker": "The Eyrie Vineyards",
+  "founded": {
+    "year": 1965,
+    "what": "デイヴィッド・レットが最初のブドウを植えた年"
+  },
+  "summary": "オレゴン州のダンディー・ヒルズに畑をもち、ピノ・ノワールやピノ・グリを手がけるレット家のワイナリー。",
+  "history": "公式サイトによれば、デイヴィッド・レットは1965年に最初のブドウを植え、1966年にダイアナと出会って結婚した。第2世代のジェイソン・レットが醸造を担っている。",
+  "production": "畑では除草剤、農薬、耕起、灌漑を行ったことがなく、5つの自社畑はすべて有機認証を受けていると説明している。樽熟成のシャルドネとピノ・ノワールは通常は土着酵母で発酵させ、清澄はせずろ過は最小限で、新樽はおよそ25樽に1樽としている。",
+  "taste": "メーカーは自社のワインを、若いうちから親しみやすく、熟成によってさらに開いていくワインだと紹介している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "樽熟成のシャルドネとピノ・ノワールは通常は土着酵母、タンク熟成のピノ・ブランとピノ・グリは自社畑由来の培養酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "650Lと1,300Lの小型発酵槽。マロラクティック発酵は自然発生で最後まで行う"
+    },
+    {
+      "key": "filtration",
+      "value": "清澄なし、ろ過は最小限"
+    },
+    {
+      "key": "cask",
+      "value": "新樽はおよそ25樽に1樽"
+    },
+    {
+      "key": "age",
+      "value": "ボトリングまでピノ・グリは約11か月、シャルドネは最長18か月、ピノ・ノワールは最長2年"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pinot Noir",
+      "note": "最長2年熟成させる赤"
+    },
+    {
+      "name": "Pinot Gris",
+      "note": "約11か月熟成させる白"
+    },
+    {
+      "name": "Chardonnay",
+      "note": "最長18か月熟成させる白"
+    },
+    {
+      "name": "Pinot Blanc",
+      "note": "タンクで熟成させる白"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Eyrie Vineyards（トップページ）",
+      "publisher": "The Eyrie Vineyards",
+      "url": "https://eyrievineyards.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Grapegrowing",
+      "publisher": "The Eyrie Vineyards",
+      "url": "https://eyrievineyards.com/grapegrowing.shtml",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "The Eyrie Vineyards",
+      "url": "https://eyrievineyards.com/winemaking.shtml",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "summary",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.filtration",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ジェイソン・レットが戻った年はトップページで2005年、Grapegrowingページで1990年代と読めたため載せていない。founded の語はWebFetchの要約経由で確認。",
+  "updated": "2026-12-17"
+}

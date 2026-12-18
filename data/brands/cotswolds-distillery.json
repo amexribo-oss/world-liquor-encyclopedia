@@ -1,0 +1,54 @@
+{
+  "id": "cotswolds-distillery",
+  "name": "コッツウォルズ蒸溜所",
+  "nameEn": "Cotswolds Distillery",
+  "kana": "こっつうぉるず じょうりゅうしょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "ウォリックシャー州ストゥートン（シップストン・オン・ストゥア。コッツウォルズ地方）",
+  "maker": "Cotswolds Distillery",
+  "founded": {
+    "year": 2014,
+    "what": "蒸溜所の創業（公式サイトは Founded in 2014 by Dan Szor と記載。開業は2014年7月）"
+  },
+  "summary": "コッツウォルズ地方のストゥートンにある蒸溜所のシングルモルトの銘柄。",
+  "history": "公式サイトによると、蒸溜所は Dan Szor によって2014年に創業され、2014年7月に開業した。最初のシングルモルトはコッツウォルズ産の大麦で造られたと紹介されている。",
+  "production": "公式サイトは、最初のシングルモルトをコッツウォルズ産の大麦で造ったと説明している。商品はバーボン樽、シェリー樽、ピーテッドの樽によるシングルモルトなどに分かれている。",
+  "specs": [],
+  "products": [
+    {
+      "name": "Cotswolds Signature Single Malt Whisky"
+    },
+    {
+      "name": "Bourbon Cask Single Malt Whisky",
+      "cask": "バーボン樽"
+    },
+    {
+      "name": "Sherry Cask Single Malt Whisky",
+      "cask": "シェリー樽"
+    },
+    {
+      "name": "Peated Cask Single Malt Whisky",
+      "cask": "ピーテッドの樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cotswolds Distillery（トップページ）",
+      "publisher": "Cotswolds Distillery",
+      "url": "https://cotswoldsdistillery.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の画面あり（Yes/No。回答せず本文を取得）。トップページには度数・年数・蒸溜器・麦芽の記載がなく、abv と specs は空。maker は蒸溜所名のみ（会社名は未確認）。",
+  "updated": "2026-12-18"
+}

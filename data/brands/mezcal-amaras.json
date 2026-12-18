@@ -1,0 +1,83 @@
+{
+  "id": "mezcal-amaras",
+  "name": "メスカル・アマラス",
+  "nameEn": "Mezcal Amarás",
+  "kana": "めすかるあまらす あまらす",
+  "type": "mezcal",
+  "country": "mx",
+  "maker": "Mezcal Amarás",
+  "abv": {
+    "value": "37%",
+    "product": "Amarás Espadín Joven"
+  },
+  "summary": "複数のメスカル職人と組み、エスパディンやクプレアタなどのアガベで造る、メキシコのメスカルのブランド。",
+  "history": "公式サイトは、メスカルに魅せられた人たちのグループからブランドが生まれたと紹介しているが、創業年や創業者名は書いていない。同社は、2021年からカーボンニュートラルであり、WWFと協力していると説明している。",
+  "production": "メーカーの説明では、成熟したアガベを掘り取って芯（ピニャ）を加熱し、砕いて得た汁と繊維（バガソ）を、水を加えて木桶で発酵させる。できたもろみは蒸留器で2回蒸留する。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "木桶。汁と繊維（バガソ）に水を加えて発酵"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留"
+    }
+  ],
+  "products": [
+    {
+      "name": "Amarás Espadín Joven",
+      "abv": "37%"
+    },
+    {
+      "name": "Amarás Espadín Reposado",
+      "abv": "37%"
+    },
+    {
+      "name": "Amarás Cupreata",
+      "abv": "40.3%"
+    },
+    {
+      "name": "Amarás Reserva Especial Sierrudo + Ferdinand's",
+      "abv": "46%",
+      "note": "限定品のシリーズ Reserva Especial の商品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mezcal Amarás（英語版トップページ）",
+      "publisher": "Mezcal Amarás",
+      "url": "https://mezcalamaras.com/en",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "products",
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Manufacturing Process",
+      "publisher": "Mezcal Amarás",
+      "url": "https://mezcalamaras.com/en/pages/proceso-de-elaboracion",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Philosophy",
+      "publisher": "Mezcal Amarás",
+      "url": "https://mezcalamaras.com/en/pages/filosofia",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "summary",
+        "maker"
+      ]
+    }
+  ],
+  "note": "mezcalamaras.com は Mezcalculture のブランドページの公式URL欄で確認。商品ページ2件は 429 で読めず、度数はトップページの商品一覧の値。産地（州）は公式の読めたページに記載なし。味わいは未取得。",
+  "updated": "2026-12-17"
+}

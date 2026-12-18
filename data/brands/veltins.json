@@ -1,0 +1,119 @@
+{
+  "id": "veltins",
+  "name": "ファルティンス",
+  "nameEn": "Veltins",
+  "kana": "ふぁるてぃんす",
+  "type": "beer",
+  "country": "de",
+  "area": "Grevenstein（ザウアーラント）",
+  "maker": "Brauerei C. & A. VELTINS",
+  "founded": {
+    "year": 1824,
+    "what": "Grevenstein の小さな農村醸造所が、ドイツの純粋令に沿ったビールの醸造を始めた"
+  },
+  "abv": {
+    "value": "4.8%vol",
+    "product": "VELTINS Pilsener"
+  },
+  "summary": "ドイツ・ザウアーラントの Grevenstein にある醸造所のビール。公式サイトでは Pilsener や Helles Lager などを紹介している。",
+  "history": "公式サイトの沿革によると、1824年に Grevenstein の小さな農村醸造所がドイツの純粋令に沿ってビールの醸造を始め、1852年に Clemens Veltins が引き継いだ。1920年代初めに Carl Veltins jun. が跡を継ぎ、以後はピルスナー製法のビールだけを造る決定がなされた。",
+  "production": "公式サイトは、仕込み水を Hochsauerland の Naturpark Homert にある7つの自社の泉から引くと説明している。ホップはドイツ産の香りホップと苦味ホップで、ホップエキスは使わず、酵母は自社の純粋培養酵母だという。",
+  "taste": "メーカーの VELTINS Pilsener のページは、色は輝く金色、香りは干し草やハーブ、柑橘、ナッツを思わせ、苦みはとても心地よく、後味は軽い渋みを伴って調和すると紹介している。VELTINS Helles Lager は、まろやかでさわやかな味わいと紹介されている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "下面発酵のフォルビア、ピルスナー製法（untergäriges Vollbier nach Pilsener Brauart）",
+      "product": "VELTINS Pilsener"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ",
+      "product": "VELTINS Pilsener"
+    },
+    {
+      "key": "style",
+      "value": "下面発酵のろ過したフォルビア、ヘレス・ラガー（untergäriges filtriertes Vollbier, helles Lager）",
+      "product": "VELTINS Helles Lager"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ",
+      "product": "VELTINS Helles Lager"
+    },
+    {
+      "key": "water",
+      "value": "Hochsauerland の Naturpark Homert にある7つの自社の泉"
+    },
+    {
+      "key": "yeast",
+      "value": "自社の純粋培養酵母（eigene Reinzuchthefe）"
+    }
+  ],
+  "products": [
+    {
+      "name": "VELTINS Pilsener",
+      "abv": "4.8%vol",
+      "note": "下面発酵のフォルビア、ピルスナー製法"
+    },
+    {
+      "name": "VELTINS Helles Lager",
+      "abv": "5.0%vol",
+      "note": "下面発酵のろ過したフォルビア"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Historie",
+      "publisher": "Brauerei C. & A. VELTINS 公式サイト",
+      "url": "https://www.veltins.de/frisches-veltins/historie/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Frisches VELTINS（Brauverfahren）",
+      "publisher": "Brauerei C. & A. VELTINS 公式サイト",
+      "url": "https://www.veltins.de/frisches-veltins/brauverfahren/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "VELTINS Pilsener",
+      "publisher": "Brauerei C. & A. VELTINS 公式サイト",
+      "url": "https://www.veltins.de/sortiment/veltins-pilsener/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "abv",
+        "summary",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Helles Lager",
+      "publisher": "Brauerei C. & A. VELTINS 公式サイト",
+      "url": "https://www.veltins.de/sortiment/helles-lager/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト（ドイツ語）のみで確認。ピルスナー製法だけにした決定の年は出典に年が無く、1920年代初めに Carl Veltins jun. が跡を継いだ時としか書けない。ホップ・水の説明は Brauverfahren ページ。",
+  "updated": "2026-12-19"
+}

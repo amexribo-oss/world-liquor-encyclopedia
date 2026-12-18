@@ -1,0 +1,134 @@
+{
+  "id": "kagatobi",
+  "name": "加賀鳶",
+  "nameEn": "Kagatobi",
+  "kana": "かがとび",
+  "type": "sake",
+  "country": "jp",
+  "area": "石川県金沢市",
+  "maker": "株式会社福光屋",
+  "founded": {
+    "year": 1625,
+    "what": "福光屋の創業（寛永2年）"
+  },
+  "summary": "石川県金沢市の福光屋が造る日本酒ブランド。江戸時代の加賀藩の大名火消し「加賀鳶」にちなむ。",
+  "history": "福光屋は1625年（寛永2年）創業で、会社設立は1949年1月。ブランド名は加賀藩江戸屋敷お抱えの大名火消しに由来し、河竹黙阿弥の歌舞伎「盲長屋梅加賀鳶」が「粋」の世界観のもとになったという。",
+  "production": "福光屋は2001年度に全量を純米造りへ切り替えたと沿革に記し、現在はすべての日本酒を純米造りとしている。仕込み水は白山の麓に降った雨が百年かけて蔵に届くという地下水、米は契約栽培米を使う。",
+  "taste": "公式ページは「粋」をコンセプトに掲げ、単に辛いだけでなく、旨味を保った「キレ」を重視すると紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "いかづち 一閃"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦のみ",
+      "product": "いかづち 一閃"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "いかづち 一閃"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "吉祥"
+    },
+    {
+      "key": "polishing",
+      "value": "46%",
+      "product": "純米大吟醸46 百万石乃白"
+    },
+    {
+      "key": "rice",
+      "value": "百万石乃白",
+      "product": "純米大吟醸46 百万石乃白"
+    },
+    {
+      "key": "yeast",
+      "value": "金沢酵母",
+      "product": "純米大吟醸46 百万石乃白"
+    },
+    {
+      "key": "water",
+      "value": "百年水（福光屋の仕込み水）",
+      "product": "純米大吟醸46 百万石乃白"
+    }
+  ],
+  "products": [
+    {
+      "name": "いかづち 一閃",
+      "note": "純米大吟醸。山田錦のみ、精米歩合35%"
+    },
+    {
+      "name": "吉祥",
+      "note": "純米大吟醸。山田錦、精米歩合40%"
+    },
+    {
+      "name": "純米大吟醸46 百万石乃白",
+      "note": "百万石乃白、精米歩合46%、金沢酵母、百年水を使用"
+    },
+    {
+      "name": "山廃純米 超辛口",
+      "note": "公式ページの紹介は、酸味と深みのあるコク、鋭いキレ"
+    },
+    {
+      "name": "極寒純米 辛口",
+      "note": "公式ページの紹介は、軽快でキレのある辛口"
+    },
+    {
+      "name": "山廃純米吟醸 金沢限定",
+      "note": "金沢エリア限定"
+    },
+    {
+      "name": "極寒純米 無濾過・生",
+      "note": "季節もの。11月中旬から4月末の販売"
+    }
+  ],
+  "sources": [
+    {
+      "title": "加賀鳶",
+      "publisher": "福光屋",
+      "url": "https://www.fukumitsuya.co.jp/sake/kagatobi/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing",
+        "spec.yeast",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会社概要・沿革",
+      "publisher": "福光屋",
+      "url": "https://www.fukumitsuya.co.jp/company/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "福光屋の酒造り",
+      "publisher": "福光屋",
+      "url": "https://www.fukumitsuya.co.jp/about/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "商品ページ・公式通販ページではアルコール分・日本酒度・酸度の数値が取れなかったため abv は null。area は福光屋の本社所在地（金沢市石引）。味わいの紹介は WebFetch の要約（要点の言い換え）に基づく。",
+  "updated": "2026-12-18"
+}

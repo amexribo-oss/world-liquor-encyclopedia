@@ -1,0 +1,115 @@
+{
+  "id": "satsuma-gold-beer",
+  "name": "薩摩GOLD・RED・BLACK",
+  "nameEn": "Satsuma Gold / Red / Black",
+  "kana": "さつまごーるど さつまれっど さつまぶらっく",
+  "type": "beer",
+  "country": "jp",
+  "area": "鹿児島県",
+  "maker": "薩摩酒造株式会社",
+  "abv": {
+    "value": "4.5%",
+    "product": "薩摩GOLD"
+  },
+  "summary": "鹿児島県枕崎市の薩摩酒造が出す、さつま芋、麦芽、ホップを原料にした九州限定発売の発泡酒。",
+  "production": "3種ともさつま芋、麦芽、ホップを原料とする発泡酒で、産地は鹿児島県と表示されている。GOLDは南薩摩特産のさつま芋「黄金千貫」を原料に、ラガータイプの酵母で貯蔵・熟成し、REDは紫いもによる色と風味を特徴とする。",
+  "taste": "メーカーは、GOLDを琥珀色のピルスナータイプ、REDを上品な芳香とさわやかな味、BLACKを黒ビールタイプのさわやかな苦みと香ばしい芳香があるものとして紹介している。",
+  "publicNote": "原料にさつま芋を使っており、日本の酒類の品目としては「発泡酒」と表示されている。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "発泡酒"
+    },
+    {
+      "key": "ingredients",
+      "value": "さつま芋、麦芽、ホップ"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナータイプ",
+      "product": "薩摩GOLD"
+    },
+    {
+      "key": "style",
+      "value": "黒ビールタイプ",
+      "product": "薩摩BLACK"
+    }
+  ],
+  "products": [
+    {
+      "name": "薩摩GOLD",
+      "abv": "4.5%",
+      "note": "黄金千貫を使用、九州限定発売"
+    },
+    {
+      "name": "薩摩RED",
+      "abv": "4.5%",
+      "note": "紫いもの色と風味、九州限定発売"
+    },
+    {
+      "name": "薩摩BLACK",
+      "abv": "4.5%",
+      "note": "黒ビールタイプ、九州限定発売"
+    }
+  ],
+  "sources": [
+    {
+      "title": "薩摩GOLD",
+      "publisher": "薩摩酒造株式会社",
+      "url": "https://www.satsuma.co.jp/con-shouhin-beer-satsuma-gold.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "area",
+        "maker",
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.ingredients",
+        "spec.style",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "薩摩RED",
+      "publisher": "薩摩酒造株式会社",
+      "url": "https://www.satsuma.co.jp/con-shouhin-beer-satsuma-red.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "薩摩BLACK",
+      "publisher": "薩摩酒造株式会社",
+      "url": "https://www.satsuma.co.jp/con-shouhin-beer-satsuma-black.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "薩摩酒造株式会社",
+      "url": "https://www.satsuma.co.jp/con-kigyougaiyou.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "summary"
+      ]
+    }
+  ],
+  "note": "商品ページに製造場の市町村名は無いので area は「鹿児島県」まで。名簿 jp-beer.json には薩摩酒造㈱花渡川蒸溜所（枕崎市）がある。効能風の記述（ポリフェノール等）と受賞歴は採用していない。history は出典が足りず null。",
+  "updated": "2026-12-17"
+}

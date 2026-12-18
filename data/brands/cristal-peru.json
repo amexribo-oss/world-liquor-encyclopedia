@@ -1,0 +1,62 @@
+{
+  "id": "cristal-peru",
+  "name": "クリスタル（ペルー）",
+  "nameEn": "Cristal",
+  "nameLocal": "Cerveza Cristal",
+  "kana": "くりすたる ぺるー",
+  "type": "beer",
+  "country": "pe",
+  "maker": "Unión de Cervecerías Peruanas Backus y Johnston S.A.A.",
+  "founded": {
+    "year": 1922,
+    "what": "生産の開始（Backus の説明）"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Cristal"
+  },
+  "summary": "ペルーのバックス社がつくる、下町（バリオ）とサッカーとの結びつきを打ち出すラガー。",
+  "history": "バックス社は、クリスタルを1922年からつくっていると説明している。ブランドサイトの年表では、1950年代に「フェスティバル・クリスタル」が国外にも広がり、2015年には地域のつながりに立ち返る「バリオ」の取り組みを始めたとされる。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cristal",
+      "abv": "4.8%",
+      "note": "瓶（1L・650ml・305ml）と缶（473ml・355ml）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marcas",
+      "publisher": "Backus",
+      "url": "https://www.backus.pe/marcas",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "abv",
+        "summary",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Cristal (Backus)",
+      "url": "https://www.cristal.com.pe/historia",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "maker",
+        "summary"
+      ]
+    }
+  ],
+  "note": "製法と味の具体的な記述は公式ページに無く production と taste は null。",
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "adnams",
+  "name": "アドナムズ",
+  "nameEn": "Adnams",
+  "kana": "あどなむず",
+  "type": "beer",
+  "country": "gb",
+  "area": "サフォーク州サウスウォルド",
+  "maker": "Adnams PLC",
+  "founded": {
+    "year": 1872,
+    "what": "ジョージ・アドナムズとアーネスト・アドナムズがウィリアム・クリスプからソール・ベイ醸造所を買い取った年"
+  },
+  "abv": {
+    "value": "6%",
+    "product": "Broadside"
+  },
+  "summary": "イングランド東部サフォーク州の海辺の町サウスウォルドを拠点に、ビールのほかジン、ウォッカ、ウイスキーの蒸留酒も扱うアドナムズ。同社は醸造・蒸留のほか、ワイン商、小売、パブ、ホテルも営んでいる。",
+  "history": "公式サイトの沿革によれば、1872年にジョージとアーネスト・アドナムズがソール・ベイ醸造所をウィリアム・クリスプから買い取り、1890年に Adnams and Co. が設立された。2010年にはコッパー・ハウス蒸留所が開業している。",
+  "production": "公式サイトは、自社の製品を「サウスウォルドで穀物からグラスまで」造っていると説明し、地元産の原料を使うことを掲げている。",
+  "products": [
+    {
+      "name": "Broadside",
+      "abv": "6%",
+      "note": "公式サイトの表示はストロング・エール"
+    },
+    {
+      "name": "Ghost Ship Alcohol Free"
+    },
+    {
+      "name": "Copper House Dry Gin",
+      "note": "70cl"
+    },
+    {
+      "name": "Longshore Vodka",
+      "note": "70cl"
+    },
+    {
+      "name": "Single Malt Whisky",
+      "note": "70cl"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adnams Southwold（トップページ）",
+      "publisher": "Adnams PLC",
+      "url": "https://adnams.co.uk/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Adnams PLC",
+      "url": "https://adnams.co.uk/pages/our-history",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Adnams PLC",
+      "url": "https://adnams.co.uk/pages/about-us",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "production",
+        "products"
+      ]
+    }
+  ],
+  "note": "商品ページ（/collections/ale, /collections/gin）は429で読めず、再試行していない。Broadside の6%はトップページ、他の商品の度数は About Us ページの記載。Ghost Ship Pale Ale の4.1%は商品URLの文字列からの推定なので載せていない。沿革ページにある受賞歴・『UK初』等の記述は載せていない。",
+  "updated": "2026-12-18"
+}

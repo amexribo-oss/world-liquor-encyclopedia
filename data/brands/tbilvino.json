@@ -1,0 +1,105 @@
+{
+  "id": "tbilvino",
+  "name": "トビリヴィノ",
+  "nameEn": "Tbilvino",
+  "nameLocal": "თბილვინო",
+  "kana": "とびりびの",
+  "type": "wine",
+  "country": "ge",
+  "area": "ジョージア",
+  "maker": "TBILVINO",
+  "summary": "ジョージアのワイン会社。サペラヴィの赤ワインや、クヴェヴリで仕込むキシのワインなどを手がける。",
+  "history": "公式サイトのトップページは、同社が「60年目」を迎えていると記している。創業者に話を聞いたインタビュー記事も載っている。",
+  "production": "公式サイトのワインページによると、Saperavi はヴァチナジアニ（2015年植樹）とシャシアニ（2019年植樹）の畑のブドウを使い、ステンレスタンクで発酵させ、マセラシオンは20日間。Qvevris Kisi は粘土のクヴェヴリで最長6か月発酵させる。",
+  "taste": "メーカーは Saperavi を、濃い紫色で、カシス、ブラックベリー、熟したチェリーの香りがあり、きめ細かいタンニンと長い余韻をもつと紹介している。",
+  "publicNote": "公式サイトに創業年や度数の記載が見つからなかったため、載せていません。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "サペラヴィ",
+      "product": "Saperavi"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンクで発酵、マセラシオンは20日間",
+      "product": "Saperavi"
+    },
+    {
+      "key": "cask",
+      "value": "一部をフランスオークで4か月",
+      "product": "Saperavi"
+    },
+    {
+      "key": "grapes",
+      "value": "キシ",
+      "product": "Qvevris Kisi"
+    },
+    {
+      "key": "fermentation",
+      "value": "粘土のクヴェヴリで最長6か月",
+      "product": "Qvevris Kisi"
+    },
+    {
+      "key": "age",
+      "value": "樽で24か月、その後ボトルでも熟成",
+      "product": "Saperavi Vachnadziani Plot #4"
+    }
+  ],
+  "products": [
+    {
+      "name": "Saperavi",
+      "cask": "一部をフランスオークで4か月",
+      "note": "ヴァチナジアニとシャシアニの畑のサペラヴィ"
+    },
+    {
+      "name": "Qvevris Kisi",
+      "note": "キシを粘土のクヴェヴリで最長6か月発酵させる"
+    },
+    {
+      "name": "Saperavi Vachnadziani Plot #4",
+      "age": "樽で24か月",
+      "note": "ヴァチナジアニ畑の4番区画のサペラヴィ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "TBILVINO - Rarity Wines of Georgia",
+      "publisher": "TBILVINO（公式サイト）",
+      "url": "https://tbilvino.ge/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "maker",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "TBILVINO - Insights",
+      "publisher": "TBILVINO（公式サイト）",
+      "url": "https://tbilvino.ge/insights",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "TBILVINO - Rarity Wines Collection",
+      "publisher": "TBILVINO（公式サイト）",
+      "url": "https://tbilvino.ge/wines",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "publicNote",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "創業年は公式ページに無く、検索結果の第三者記述（1962年など）は食い違うため founded は null。ホームページは共同創業者と表記する一方、インタビューは企業がマルグヴェラシヴィリ氏らの生まれる前からあったと述べるため、創業者とは書かず。ワイナリーの所在地（トビリシ・クヴァレリ）は公式ページ本文で確認できず載せない。ABV は公式ページに記載なし。旧サイト tbilvino.com.ge は接続エラーで読めず。",
+  "updated": "2026-12-18"
+}

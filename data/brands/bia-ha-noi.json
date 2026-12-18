@@ -1,0 +1,78 @@
+{
+  "id": "bia-ha-noi",
+  "name": "ビア・ハノイ",
+  "nameEn": "Hanoi Beer",
+  "nameLocal": "Bia Hà Nội",
+  "kana": "びあはのい はのいびーる",
+  "type": "beer",
+  "country": "vn",
+  "area": "ハノイ",
+  "maker": "Tổng công ty Cổ phần Bia - Rượu - Nước giải khát Hà Nội（HABECO）",
+  "founded": {
+    "year": 1890,
+    "what": "前身のオメル（Hommel）醸造所の創設"
+  },
+  "abv": {
+    "value": "4.3%",
+    "product": "Bia Hà Nội 1890（瓶330ml）"
+  },
+  "summary": "ハノイ・ビール・アルコール・飲料総公社（HABECO）のビールブランドで、1890年にフランス人が創ったオメル醸造所に起源をたどる。",
+  "history": "1890年、フランス人がフランス遠征軍向けにオメル醸造所を創設した。1957年に工場が復旧されてハノイビール工場と改称され、1958年8月15日には瓶ビール「チュックバック（Trúc Bạch）」が登場した。2003年にHABECOが設立され、2008年に株式会社化された。",
+  "sources": [
+    {
+      "title": "Giới thiệu（About）",
+      "publisher": "HABECO",
+      "url": "https://www.habeco.com.vn/?page=about",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded",
+        "summary",
+        "maker",
+        "area",
+        "owners"
+      ]
+    },
+    {
+      "title": "HABECO - Sức bật Việt Nam（トップページ）",
+      "publisher": "HABECO",
+      "url": "https://www.habeco.com.vn/?page=home",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "maker",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトには原料・製法・味わいについての具体的な説明が無く production と taste は null（「Hanoi Premium」など別商品の説明はあるが銘柄全体の話にしないため不採用）。トップページの説明では歴史を「130年」「120年余り」と書き分けている。画像はCommons検索が混雑で結果を得られず null。",
+  "products": [
+    {
+      "name": "Bia Hà Nội 1890（瓶330ml）",
+      "abv": "4.3%"
+    },
+    {
+      "name": "Bia Hà Nội nhãn xanh（青ラベル。瓶450ml・缶330ml）",
+      "abv": "4.3%"
+    },
+    {
+      "name": "Bia Trúc Bạch（チュック・バック）",
+      "abv": "5.1%",
+      "note": "タンロン1000年記念の銘柄として、度数5.1%で発売"
+    },
+    {
+      "name": "Hanoi Premium",
+      "note": "ヨーロッパとオーストラリアから輸入した原料を使う"
+    },
+    {
+      "name": "Bia Hơi Hà Nội（ビア・ホイ）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2008,
+      "what": "HABECO が株式会社化され、国営総公社から株式総公社となる（6月16日から）"
+    }
+  ],
+  "updated": "2026-12-16"
+}

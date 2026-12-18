@@ -1,0 +1,115 @@
+{
+  "id": "kizakura-tamba-distillery",
+  "name": "黄桜 丹波蒸溜所（丹波シングルモルト）",
+  "nameEn": "Kizakura Tamba Distillery",
+  "kana": "きざくら たんばじょうりゅうしょ",
+  "type": "whisky",
+  "country": "jp",
+  "area": "兵庫県丹波篠山市",
+  "maker": "黄桜株式会社",
+  "founded": {
+    "year": 2018,
+    "what": "ウイスキー製造免許の取得とウイスキー製造の開始（蒸溜所の公式ページの記載）"
+  },
+  "summary": "清酒・ビールの黄桜が、兵庫県丹波篠山市の丹波蒸溜所で造るウイスキー。シングルモルト「丹波」やブレンデッドモルトなどを出している。",
+  "history": "公式サイトによると、丹波蒸溜所では2004年に単式蒸留の焼酎免許で蒸留を始め、2018年にウイスキー製造免許を得てウイスキーづくりを始めた。2021年にフォーサイス社の蒸留器2基を設置し、2022年にシングルモルト「丹波」とブレンデッドモルト「Sakura Chronos」を発売した。",
+  "production": "仕込みには英国産の麦芽を使い、ピート麦芽とノンピート麦芽の両方を用いるという。発酵では、杜氏の管理手法や清酒酵母をはじめとする様々な酵母を生かす。熟成にはバーボン樽、新樽、リチャーカスク、各種シェリー樽、ミズナラ樽などを使うと説明している。",
+  "taste": "公式サイトは、目指す味わいを「華やかで芯のある味わい」と説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "英国産麦芽（ピート・ノンピートの両方）"
+    },
+    {
+      "key": "yeast",
+      "value": "清酒酵母をはじめとした様々な酵母"
+    },
+    {
+      "key": "still",
+      "value": "フォーサイス社の蒸留器2基（2021年設置）"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽、新樽、リチャーカスク、各種シェリー樽、ミズナラ樽 など"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却ろ過・着色を行っていない",
+      "product": "シングルモルトのカテゴリー"
+    }
+  ],
+  "products": [
+    {
+      "name": "丹波シングルモルト"
+    },
+    {
+      "name": "ブレンデッドモルト Cask Magic 杉樽フィニッシュ",
+      "cask": "杉樽（フィニッシュ）"
+    },
+    {
+      "name": "ブレンデッドモルト Sakura Chronos",
+      "note": "2022年に発売"
+    }
+  ],
+  "sources": [
+    {
+      "title": "黄桜 丹波蒸溜所",
+      "publisher": "黄桜株式会社",
+      "url": "https://kizakura.co.jp/tamba/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "taste"
+      ]
+    },
+    {
+      "title": "丹波蒸溜所について",
+      "publisher": "黄桜株式会社",
+      "url": "https://kizakura.co.jp/tamba/about.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "founded",
+        "products",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "丹波蒸溜所のこだわり",
+      "publisher": "黄桜株式会社",
+      "url": "https://kizakura.co.jp/tamba/kodawari.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "黄桜株式会社",
+      "url": "https://kizakura.co.jp/tamba/item_all.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "黄桜株式会社",
+      "url": "https://kizakura.co.jp/company/profile.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "maker",
+        "history"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約経由。about.html の『設立 1925』は会社の年で、profile の『創業1925／設立昭和26年』と区別するため founded には使わない。ABV・熟成年数は出典に無い。受賞は載せない。2026年発売表示の商品は除外。運営会社名（黄桜丹波）は著作権表示のみなので maker は黄桜株式会社（profile の沿革でウイスキー事業開始）。",
+  "updated": "2026-12-19"
+}

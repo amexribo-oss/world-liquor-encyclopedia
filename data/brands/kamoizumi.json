@@ -1,0 +1,123 @@
+{
+  "id": "kamoizumi",
+  "name": "賀茂泉",
+  "nameEn": "Kamoizumi",
+  "kana": "かもいずみ",
+  "type": "sake",
+  "country": "jp",
+  "area": "広島県東広島市西条上市町",
+  "maker": "賀茂泉酒造",
+  "founded": {
+    "year": 1912,
+    "what": "賀茂泉酒造の創業（大正元年）"
+  },
+  "abv": {
+    "value": "16度",
+    "product": "朱泉本仕込（純米吟醸）"
+  },
+  "summary": "広島県東広島市西条の賀茂泉酒造が造る日本酒の銘柄で、米と米こうじだけで醸す純米醸造にこだわっている。",
+  "history": "賀茂泉酒造は1912年（大正元年）の創業。銘柄名は、京の都に由来する「賀茂」と、西国街道の名水「茗荷清水」から名付けられたと同社は説明している。",
+  "production": "米と米こうじのみで造り、広島杜氏に伝わる「三段仕込」を守って手造りで醸している。活性炭素ろ過は行わない。仕込み水は龍王山を起源とする伏流水で、硬度96mg/lの中硬水と紹介されている。",
+  "taste": "活性炭素ろ過を行わないことで、芳醇で豊かな味わいと山吹色の酒に仕上がるとメーカーは説明している。商品ページでは「朱泉本仕込」を「ふくよかな旨味とコク、爽やかなキレ」と紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "朱泉本仕込"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "朱泉本仕込"
+    },
+    {
+      "key": "rice",
+      "value": "広島八反・中生新千本（国産米100%）",
+      "product": "朱泉本仕込"
+    },
+    {
+      "key": "ingredients",
+      "value": "米と米こうじのみ"
+    },
+    {
+      "key": "filtration",
+      "value": "活性炭素ろ過を行わない"
+    },
+    {
+      "key": "water",
+      "value": "龍王山を起源とする伏流水（硬度96mg/lの中硬水）"
+    }
+  ],
+  "products": [
+    {
+      "name": "朱泉本仕込",
+      "abv": "16度",
+      "note": "純米吟醸、精米歩合60%"
+    },
+    {
+      "name": "山吹色の酒",
+      "abv": "15度",
+      "note": "純米吟醸、精米歩合60%"
+    },
+    {
+      "name": "壽",
+      "abv": "16度",
+      "note": "純米大吟醸、精米歩合40%、山田錦100%"
+    },
+    {
+      "name": "造賀",
+      "abv": "15度",
+      "note": "純米酒、精米歩合70%、山田錦100%"
+    },
+    {
+      "name": "一",
+      "abv": "15度",
+      "note": "純米酒、精米歩合75%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社案内",
+      "publisher": "賀茂泉酒造",
+      "url": "https://www.kamoizumi.co.jp/about/index.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "酒づくり",
+      "publisher": "賀茂泉酒造",
+      "url": "https://www.kamoizumi.co.jp/sakedukuri/index.html",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "賀茂泉酒造",
+      "url": "https://www.kamoizumi.co.jp/sake/index.php",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.polishing",
+        "spec.rice"
+      ]
+    }
+  ],
+  "note": "商品ページの一覧から、通年商品と思われるものだけを products に採用。季節品（造賀純米生酒など）は除外。",
+  "updated": "2026-12-18"
+}

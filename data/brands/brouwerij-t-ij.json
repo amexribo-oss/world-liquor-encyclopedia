@@ -1,0 +1,138 @@
+{
+  "id": "brouwerij-t-ij",
+  "name": "ブラウウェライ・'t IJ",
+  "nameEn": "Brouwerij 't IJ",
+  "kana": "ぶらうえらい てぃ あい ちぇいあい ていー とあい",
+  "type": "beer",
+  "country": "nl",
+  "area": "アムステルダム",
+  "maker": "Brouwerij 't IJ",
+  "founded": {
+    "year": 1985,
+    "what": "醸造所が1985年に始まった年（公式サイトの記述）"
+  },
+  "abv": {
+    "value": "8%",
+    "product": "Zatte Tripel"
+  },
+  "summary": "アムステルダムのブルワリーで、1985年に始まった。ベルギーの流儀に学んだ自分のレシピのビールを造る。",
+  "history": "公式サイトによると、ミュージシャンのカスパーが、海外公演で出会った多彩なクラフトビールが当時自分の街ではほとんど手に入らなかったことから、洗濯桶で自分のレシピのビールを造り始めた。近所の反応がいまひとつだったため醸造の場所を移し、市から旧公衆浴場を買い取った。",
+  "production": "公式サイトは、ベルギーの伝統にならった自分のレシピと説明している。Zatte Tripel の原料はアムステルダムの水道水、大麦麦芽、ホップで、IJwit は大麦麦芽と小麦麦芽、レモン、コリアンダーシード、ホップを使う。",
+  "taste": "公式サイトは Zatte Tripel を、軽やかな金色でふくよか、ほんのり甘みがあり、なめらかで辛口の後味で終わるビールと紹介している。IJwit は「ふくよかなフレッシュな小麦ビール」とされている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "トリペル（ベルギーの伝統にならう強めの金色のビール）",
+      "product": "Zatte Tripel"
+    },
+    {
+      "key": "ingredients",
+      "value": "アムステルダムの水道水、大麦麦芽、ホップ",
+      "product": "Zatte Tripel"
+    },
+    {
+      "key": "style",
+      "value": "小麦ビール",
+      "product": "IJwit"
+    },
+    {
+      "key": "ingredients",
+      "value": "アムステルダムの水道水、大麦麦芽、小麦麦芽、レモン、コリアンダーシード、ホップ",
+      "product": "IJwit"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "IPA"
+    },
+    {
+      "key": "ingredients",
+      "value": "アムステルダムの水道水、大麦麦芽、ホップ",
+      "product": "IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zatte Tripel",
+      "abv": "8%",
+      "note": "1985年に最初に造られたビール。公式ページは今も全国で販売されていると記す"
+    },
+    {
+      "name": "IJwit",
+      "abv": "6.5%",
+      "note": "小麦ビール"
+    },
+    {
+      "name": "IPA",
+      "abv": "6.5%",
+      "note": "公式ページは、醸造中と熟成中の両方でホップを加えると説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The brewery",
+      "publisher": "Brouwerij 't IJ",
+      "url": "https://brouwerijhetij.nl/en/the-brewery",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "De brouwerij (Dutch)",
+      "publisher": "Brouwerij 't IJ",
+      "url": "https://www.brouwerijhetij.nl/de-brouwerij/?lang=en",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Zatte Tripel",
+      "publisher": "Brouwerij 't IJ",
+      "url": "https://brouwerijhetij.nl/en/our-beers/zatte-tripel",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "IJwit",
+      "publisher": "Brouwerij 't IJ",
+      "url": "https://brouwerijhetij.nl/en/our-beers/ijwit",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "IPA",
+      "publisher": "Brouwerij 't IJ",
+      "url": "https://brouwerijhetij.nl/en/our-beers/ipa",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "第9波 europe8。公式ページ（/en/the-brewery, /en/our-beers/*）をWebFetchで確認。2015年のDuvel Moortgatとの提携は検索結果の抜粋のみで本文を読めていない（/history は404）ため owners に入れていない。住所は未確認のため area は市のみ。",
+  "updated": "2026-12-18"
+}

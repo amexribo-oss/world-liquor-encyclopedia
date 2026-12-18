@@ -1,0 +1,120 @@
+{
+  "id": "big-rock-brewery",
+  "name": "ビッグ・ロック・ブルワリー",
+  "nameEn": "Big Rock Brewery",
+  "kana": "びっぐろっくぶるわりー",
+  "type": "beer",
+  "country": "ca",
+  "maker": "Big Rock Brewery LP",
+  "founded": {
+    "year": 1985,
+    "what": "公式サイトの歴史ページが記す、エド・マクナリーによる創業"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Traditional Ale（イングリッシュ・スタイル・ブラウンエール）"
+  },
+  "summary": "カナダのビール会社。公式サイトは1985年にエド・マクナリーが創業したと説明し、定番と季節限定のビールを造っている。",
+  "history": "公式サイトの歴史ページによると、1985年にエド・マクナリーが創業した。当時は「ラガーA」か「ラガーB」ばかりだったため、既存の銘柄を輸入するのではなく自分でビールを造ることにしたと説明している。社名はカナダのプレーリーにある1万6千トンの巨石に由来すると書かれている。",
+  "production": "公式サイトの歴史ページは、カナダ中のビール好きに向けて、定番と季節限定のビールを造っていると説明している。商品ページには各ビールのスタイル、IBU、アルコール度数が載っている。",
+  "taste": "公式サイトの商品一覧は、Traditional Ale を「トーストしたような麦芽とキャラメルの甘みが先に来て、なめらかな余韻」、Grasshopper を「ホップを軽く効かせた小麦のエールで、柔らかな甘みと果実や柑橘の風味」と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "イングリッシュ・スタイル・ブラウンエール",
+      "product": "Traditional Ale"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジー IPA",
+      "product": "Wrangler"
+    },
+    {
+      "key": "ibu",
+      "value": "20",
+      "product": "Traditional Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "50",
+      "product": "Wrangler"
+    },
+    {
+      "key": "ibu",
+      "value": "16",
+      "product": "Grasshopper"
+    }
+  ],
+  "products": [
+    {
+      "name": "Traditional Ale",
+      "abv": "5%",
+      "note": "イングリッシュ・スタイル・ブラウンエール。IBU 20"
+    },
+    {
+      "name": "Grasshopper",
+      "abv": "5%",
+      "note": "ウィートエール。IBU 16"
+    },
+    {
+      "name": "Wrangler",
+      "abv": "6.2%",
+      "note": "ヘイジー IPA。IBU 50"
+    },
+    {
+      "name": "Unwinder",
+      "abv": "5.3%",
+      "note": "ヘイジー・ペールエール。IBU 25"
+    },
+    {
+      "name": "Bright Side",
+      "abv": "4.8%",
+      "note": "ラガー。IBU 16"
+    },
+    {
+      "name": "Honey Brown Lager",
+      "abv": "5%",
+      "note": "アンバーラガー。IBU 15.5"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brewery History",
+      "publisher": "Big Rock Brewery",
+      "url": "https://bigrockbeer.com/brewery-history/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Beer Listing",
+      "publisher": "Big Rock Brewery",
+      "url": "https://bigrockbeer.com/beer-listing/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Big Rock Brewery（トップページ）",
+      "publisher": "Big Rock Brewery",
+      "url": "https://www.bigrockbeer.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "maker"
+      ]
+    }
+  ],
+  "note": "area は公式ページ本文に所在地の明記が無いため null（カルガリーの店舗ページへのリンクはあるが本文では述べていない）。所有の変化は公式サイトに記載なし。Wikipedia の外部リンク欄で公式URLを知った。",
+  "updated": "2026-12-18"
+}

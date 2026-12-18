@@ -1,0 +1,114 @@
+{
+  "id": "kubler",
+  "name": "キューブラー",
+  "nameEn": "Kübler",
+  "kana": "きゅーぶらー",
+  "type": "absinthe",
+  "country": "ch",
+  "area": "ヌーシャテル州モティエ（ヴァル・ド・トラヴェール）",
+  "maker": "Blackmint SA（ブラックミント蒸留所）",
+  "founded": {
+    "year": 1863,
+    "what": "キューブラー家がヴァル・ド・トラヴェールでアブサンの蒸留を始め、キューブラーのブランドが生まれた年"
+  },
+  "abv": {
+    "value": "53%",
+    "product": "Absinthe Kübler（『Véritable Fée Verte du Val-de-Travers』、会社のパンフレットの記載）"
+  },
+  "summary": "1863年にヴァル・ド・トラヴェールでアブサンの蒸留を始めたキューブラー家のブランドで、創業者のひ孫がモティエのブラックミント蒸留所で造っている。",
+  "history": "キューブラー家は1863年からヴァル・ド・トラヴェールでアブサンを蒸留していたが、スイスでは1910年10月7日から禁止された。会社のパンフレットによると、創業者のひ孫イヴ・キューブラーが1990年に23歳でモティエのブラックミント蒸留所（当時はシロップのみ製造）を引き継ぎ、2001年10月10日にスイスの法令に合うアブサンのエキスを完成させ、禁止が解かれた後に『アブサン・キューブラー』を復活させた。",
+  "production": "ヴァル・ド・トラヴェールだけで栽培したグラン・ダプサン（ニガヨモギ）を含む香草の混合物とアルコールを伝統的な方法で蒸留し、同地だけで造るとメーカーは説明している。パンフレットによると、地元の農家の協力で、この地の固有種のニガヨモギなどの香草の栽培が再び始まった。",
+  "sources": [
+    {
+      "title": "Blackmint（公式サイト トップページ）",
+      "publisher": "Blackmint SA",
+      "url": "https://www.blackmint.swiss/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Notre histoire",
+      "publisher": "Blackmint SA",
+      "url": "https://www.blackmint.swiss/fr/absinthe/notre-histoire",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Kübler l'Originale",
+      "publisher": "Blackmint SA",
+      "url": "https://www.blackmint.swiss/fr/absinthe/kubler-loriginale",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "area",
+        "spec.botanicals",
+        "spec.distillation",
+        "products"
+      ]
+    },
+    {
+      "title": "Kübler Absinthe — Troublante d'inspiration（会社パンフレット、PDF）",
+      "publisher": "Blackmint SA",
+      "url": "https://www.blackmint.swiss/sites/default/files/pdf/kubler_leporello_fr_v2_130912_ld.pdf",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "history",
+        "founded",
+        "production",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Kübler «Verte suisse»",
+      "publisher": "Blackmint",
+      "url": "https://www.blackmint.swiss/fr/absinthe/kubler-verte-suisse",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.botanicals",
+        "products"
+      ]
+    }
+  ],
+  "note": "度数は商品ページに無く、会社のパンフレット（PDF、ファイル名から2012〜2013年頃のものと思われる）の『Absinthe Kübler 53% vol.』による。現行品の度数は未確認。味わいの説明は公式サイト・パンフレットとも見つからず taste は null。『Notre histoire』のページには『fondée en 1863』『1962 à 1990 のあいだ休止』とあるが、主語が会社か蒸留所かがはっきりしないので history には使っていない。パンフレットのアブサンの起源の説明（1769年頃のアンリオ母さん、1798年にクヴェで最初の工業的蒸留所）は、スイス外務省の広報サイト（18世紀半ば）と年が一致しないので使っていない。創業者の名前はパンフレットに『Frédéric Emile dit Fritz I』とある。Commons ではモティエのアブサン博物館（Maison de l'absinthe）の写真は見つかったが、キューブラーの瓶・蒸留所の写真は見つからず image は null。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ヴァル・ド・トラヴェールでだけ育てたグラン・ダブサント（ニガヨモギ）と香草",
+      "product": "Absinthe Kübler（L'Originale）"
+    },
+    {
+      "key": "distillation",
+      "value": "香草とニガヨモギとアルコールを合わせたものを蒸留",
+      "product": "Absinthe Kübler（L'Originale）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Absinthe Kübler（『Véritable Fée Verte du Val-de-Travers』）"
+    },
+    {
+      "name": "Kübler «Verte suisse»（ヴェルト・スイス）",
+      "abv": "72%",
+      "note": "天然の植物で色付けしたヴェルト（緑の）アブサン"
+    },
+    {
+      "name": "La Rincette（ラ・ランセット）",
+      "note": "1990年に開発。パンフレットはスイスで1908年の禁止後に初めて蒸留されたアニスのアペリティフと説明"
+    },
+    {
+      "name": "Kübler Swiss Dry Gin"
+    }
+  ],
+  "updated": "2026-12-16"
+}

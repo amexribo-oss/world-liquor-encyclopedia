@@ -1,0 +1,107 @@
+{
+  "id": "omar-whisky",
+  "name": "OMAR（オマー）",
+  "nameEn": "OMAR",
+  "nameLocal": "OMAR 威士忌",
+  "kana": "おまー おーまー なんとうしゅじょう",
+  "type": "whisky",
+  "country": "tw",
+  "area": "南投酒廠（南投）",
+  "maker": "臺灣菸酒股份有限公司 南投酒廠（台湾菸酒、Taiwan Tobacco & Liquor）",
+  "abv": {
+    "value": "46%",
+    "product": "OMAR單一麥芽威士忌（波本花香）、OMAR單一麥芽威士忌（雪莉果乾）"
+  },
+  "summary": "台湾の酒類会社、臺灣菸酒の南投酒廠がつくるシングルモルトウイスキーのブランド。",
+  "history": "臺灣菸酒の商品ページによると、OMARのシングルモルトは同社の南投酒廠で生産されている。同社が出している商品ページは2020年6月3日付で、酒事業部の公表となっている。",
+  "production": "臺灣菸酒の商品ページは、スコッチのモルトウイスキーの製法にならい、小型の蒸留器で蒸留し、冷却ろ過をしない（非冷凝過濾）と説明している。オーク樽で4年以上熟成し、バッチごとに調和するため、バッチで風味が少し変わるという。",
+  "taste": "臺灣菸酒は、「波本花香」を麦の甘い香りと花の香りに、パイナップルやマンゴーなどの南国果実の香りが重なると紹介している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "小型の蒸留器で蒸留",
+      "product": "OMAR單一麥芽威士忌（波本花香）"
+    },
+    {
+      "key": "age",
+      "value": "オーク樽で4年以上熟成",
+      "product": "OMAR單一麥芽威士忌（波本花香）"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却ろ過をしない（非冷凝過濾）",
+      "product": "OMAR單一麥芽威士忌（波本花香）"
+    },
+    {
+      "key": "owner",
+      "value": "臺灣菸酒股份有限公司"
+    }
+  ],
+  "products": [
+    {
+      "name": "OMAR單一麥芽威士忌（波本花香）",
+      "abv": "46%",
+      "age": "オーク樽で4年以上",
+      "note": "容量0.7L"
+    },
+    {
+      "name": "OMAR單一麥芽威士忌（雪莉果乾）",
+      "abv": "46%",
+      "age": "オーク樽で4年以上",
+      "note": "容量0.7L"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OMAR單一麥芽威士忌(波本花香)",
+      "publisher": "臺灣菸酒股份有限公司",
+      "url": "https://www.ttl.com.tw/products/products_view.aspx?sn=104&id=218",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "abv",
+        "maker",
+        "area",
+        "products",
+        "spec.distillation",
+        "spec.age",
+        "spec.filtration",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "OMAR單一麥芽威士忌(雪莉果乾)",
+      "publisher": "臺灣菸酒股份有限公司",
+      "url": "https://www.ttl.com.tw/products/products_view.aspx?sn=104&id=219",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "production",
+        "abv",
+        "products",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "南投酒廠(AP1) OMAR單一麥芽威士忌(波本花香)",
+      "publisher": "臺灣菸酒股份有限公司 南投酒廠",
+      "url": "https://event.ttl.com.tw/nt/products/01main_detail.aspx?sn=218",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "area",
+        "maker",
+        "abv",
+        "products",
+        "spec.distillation",
+        "spec.age",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式のOMARサイト（omarwhisky.com.tw、omarwhisky.ttl.com.tw）は接続タイムアウトで読めず、蒸溜所の創建年・原料・蒸留器の基数は未確認（founded=null）。商品ページのみで構成。価格・受賞歴は載せていない。TTL 商品ページに本文と別の「警語」風の指示文があったと取得ツールが報告したが従っていない。",
+  "updated": "2026-12-18"
+}

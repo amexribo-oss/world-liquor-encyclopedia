@@ -1,0 +1,97 @@
+{
+  "id": "grolsch",
+  "name": "グロルシュ",
+  "nameEn": "Grolsch",
+  "kana": "ぐろるしゅ",
+  "type": "beer",
+  "country": "nl",
+  "founded": {
+    "year": 1615,
+    "what": "Willem Neerfeldt がオランダの町 Grolle でブルワリーを開いた（出典: our founder ... opened a brewery in the Dutch town of Grolle in 1615）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Grolsch Premium Pilsner"
+  },
+  "summary": "オランダのビール銘柄で、公式サイトでは Grolsch Premium Pilsner のほか、Grolsch 0.0% と Grolsch Radler 0.0% を紹介している。",
+  "history": "公式サイトの沿革によると、創業者 Willem Neerfeldt が1615年にオランダの町 Grolle でブルワリーを開いた。1922年には Theo de Groen がエンスヘデのブルワリーを引き継ぎ、王冠が標準になってもスイングトップ瓶を使い続けた。",
+  "production": "公式サイトでは、Grolsch Premium Pilsner の原料は水・麦芽・ホップで、ホップはハラタウ（Hallertau）の2種、Emerald と Magnum、麦芽はオランダのペールモルト（pale Dutch malts）と説明している。",
+  "taste": "公式サイトでは、Grolsch Premium Pilsner を色は「ミディアムゴールド」で、すっきりと麦芽の風味があり、ホップの青々とした香りがあるピルスナーと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Grolsch Premium Pilsner"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、麦芽、ホップ",
+      "product": "Grolsch Premium Pilsner"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウ（Hallertau）の2種、Emerald と Magnum",
+      "product": "Grolsch Premium Pilsner"
+    },
+    {
+      "key": "malt",
+      "value": "オランダのペールモルト（pale Dutch malts）",
+      "product": "Grolsch Premium Pilsner"
+    }
+  ],
+  "products": [
+    {
+      "name": "Grolsch Premium Pilsner",
+      "abv": "5%",
+      "note": "公式サイトの紹介: ミディアムゴールドのピルスナー"
+    },
+    {
+      "name": "Grolsch 0.0%",
+      "note": "公式サイトに掲載"
+    },
+    {
+      "name": "Grolsch Radler 0.0%",
+      "note": "公式サイトに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grolsch (home)",
+      "publisher": "Grolsch",
+      "url": "https://www.grolsch.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Our story",
+      "publisher": "Grolsch",
+      "url": "https://www.grolsch.com/our-story",
+      "accessed": "2026-12-19",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Grolsch Premium Pilsner",
+      "publisher": "Grolsch",
+      "url": "https://www.grolsch.com/grolsch-premium-pilsner",
+      "accessed": "2026-12-19",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "WebFetch は要約を返すため原文の一字一句は未確認。maker はサイト著作権表示（Grolsch）しか無いため null。ブルワリーの現在地は出典に明記が無く area は null。「400年超」などの標語、サステナビリティの数値、栄養表示は載せていない。年齢確認（生年入力）の表示があるが入力せず、本文は読めた。",
+  "updated": "2026-12-19"
+}

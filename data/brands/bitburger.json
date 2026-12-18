@@ -1,0 +1,124 @@
+{
+  "id": "bitburger",
+  "name": "ビットブルガー",
+  "nameEn": "Bitburger",
+  "kana": "びっとぶるがー",
+  "type": "beer",
+  "country": "de",
+  "area": "ビットブルク",
+  "maker": "Bitburger Braugruppe GmbH",
+  "founded": {
+    "year": 1817,
+    "what": "ヨハン・ペーター・ヴァレンボルンがビットブルクで小さな田舎の醸造所を始めた年（公式サイトの歴史ページの記述）"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Bitburger Premium Pils"
+  },
+  "summary": "ビットブルクで1817年に始まった醸造所のビールで、Bitburger Premium Pilsのほか、ラドラー、ノンアルコールなどを造っている。",
+  "history": "公式サイトによると、1817年にヨハン・ペーター・ヴァレンボルンがビットブルクで小さな田舎の醸造所を始め、1842年に娘エリザベトと結婚したルートヴィヒ・ベルトラン・ジモンが引き継いだ。1883年には孫のテオバルト・ジモンが1月15日にピルスナーを仕込み、1971年に銘柄を単一のBitburger Pilsにまとめ、2017年に200周年を迎えた。",
+  "production": "公式サイトはドイツのビール純粋令に触れ、ビールの原料は水、大麦麦芽、ホップだとし、酵母を加えた4つが主な原料だと説明している。ホップについては、認証を受けたホップを「Our Green Gold」と呼んで品質保証のページを設けている。",
+  "taste": "公式サイトは Premium Pils を、強い風味と軽やかな上品さを併せ持つスリムなピルスナーと紹介し、きめ細かな生き生きとした感じが穏やかな果実味と爽快さ、わずかな麦の甘みを引き出すと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルス（Pilsner）",
+      "product": "Bitburger Premium Pils"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、酵母（公式サイトが挙げるビールの主な原料）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bitburger Premium Pils",
+      "abv": "4.8%",
+      "note": "原麦汁エキス11.3%と公式サイトに記載"
+    },
+    {
+      "name": "Bitburger Premium Pils 0.0%",
+      "abv": "0.0%",
+      "note": "公式サイトではノンアルコールとして紹介"
+    },
+    {
+      "name": "Bitburger Radler Naturtrüb",
+      "abv": "1.9%",
+      "note": "プレミアムピルス40%と自然に濁ったレモネード60%を混ぜたミックスビア"
+    },
+    {
+      "name": "Bitburger Gluten Reduced Lager",
+      "abv": "5.1%",
+      "note": "ヘレス・ラガー。醸造後にグルテンを取り除く特別な方法を用い、<20ppmと表示"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bitburger 公式サイト トップページ",
+      "publisher": "Bitburger Braugruppe GmbH",
+      "url": "http://www.bitburger.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "products",
+        "production"
+      ]
+    },
+    {
+      "title": "History（Bitburger 公式サイト）",
+      "publisher": "Bitburger Braugruppe GmbH",
+      "url": "https://bitburger.com/family-brewery/history",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Brewing process（Bitburger 公式サイト）",
+      "publisher": "Bitburger Braugruppe GmbH",
+      "url": "https://bitburger.com/taste/brewing-process",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Bitburger Premium Pils（Bitburger 公式サイト）",
+      "publisher": "Bitburger Braugruppe GmbH",
+      "url": "https://bitburger.com/beers/premium-classics/premium-pils",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "summary",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Bitburger Radler Naturtrüb（Bitburger 公式サイト）",
+      "publisher": "Bitburger Braugruppe GmbH",
+      "url": "https://bitburger.com/beers/premium-classics/bitburger-radler-naturtrueb",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Bitburger Gluten Reduced Lager（Bitburger 公式サイト）",
+      "publisher": "Bitburger Braugruppe GmbH",
+      "url": "https://bitburger.com/beers/premium-classics/gluten-removed-lager",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（6ページ）。歴史ページには1991年のケストリッツァー、2004年のケーニッヒ・リッヒャー買収などがあるが、Bitburger 自身の所有変更ではないので owners なし。1998年の醸造所移転と1980年の新醸造所の年の記述が揃わないため載せていない。受賞（1937年の金メダル）は載せていない。",
+  "updated": "2026-12-18"
+}

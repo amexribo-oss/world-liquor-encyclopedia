@@ -1,0 +1,120 @@
+{
+  "id": "matsu-no-kotobuki",
+  "name": "松の寿",
+  "nameEn": "Matsu no Kotobuki",
+  "kana": "まつのことぶき",
+  "type": "sake",
+  "country": "jp",
+  "area": "栃木県塩谷郡塩谷町",
+  "maker": "株式会社松井酒造店",
+  "founded": {
+    "year": 1865,
+    "what": "松井九郎治商店としての創業（慶応元年、酒造業を始める）"
+  },
+  "summary": "栃木県塩谷町の株式会社松井酒造店が造る日本酒の銘柄。大吟醸から本醸造まで、同名のシリーズを出している。",
+  "history": "公式サイトによると、松井酒造店は1865年（慶応元年）に松井九郎治商店として創業して酒造業を始め、1953年（昭和28年）に株式会社松井酒造店を創設した。社長の松井宣貴氏は杜氏を兼ねる蔵元杜氏で、自ら仕込みを手がけているという。",
+  "production": "公式サイトは、超軟水の仕込み水を使うと説明している。洗米は洗米袋に入れて手洗いし、蒸米は和釜で沸かした湯の蒸気で60分間蒸す。麹は二昼夜かけて仕上げ、搾りには袋吊り搾りとヤブタ式自動圧搾機を使うとしている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "超軟水（仕込み水）"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦（兵庫県産）",
+      "product": "松の寿 大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "松の寿 大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "五百万石（自社田栽培）",
+      "product": "松の寿 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "五百万石（栃木県産）",
+      "product": "松の寿 純米酒"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+10前後",
+      "product": "松の寿 辛口 超軟水湧水仕込"
+    }
+  ],
+  "products": [
+    {
+      "name": "松の寿 大吟醸",
+      "note": "公式サイトは、香り高くすっきりと飲みやすい大吟醸と紹介している。"
+    },
+    {
+      "name": "松の寿 純米吟醸",
+      "note": "公式サイトは、超軟水の自家湧水を生かした、香り高く柔らかい口当たりの純米吟醸と紹介している。"
+    },
+    {
+      "name": "松の寿 純米酒",
+      "note": "公式サイトは、穏やかな香りで味にハリがある純米酒と紹介している。"
+    },
+    {
+      "name": "松の寿 辛口 超軟水湧水仕込",
+      "note": "公式サイトは、日本酒度+10前後の辛口で、辛口ながらまろやかと紹介している。"
+    },
+    {
+      "name": "松の寿 本醸造 男の友情",
+      "note": "公式サイトは、船村徹氏が厳選し直筆した酒で、すっきりとした辛口と紹介している。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社案内",
+      "publisher": "株式会社松井酒造店（公式サイト）",
+      "url": "https://www.matsunokotobuki.jp/company/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "酒造り工程",
+      "publisher": "株式会社松井酒造店（公式サイト）",
+      "url": "https://www.matsunokotobuki.jp/flow/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品案内",
+      "publisher": "株式会社松井酒造店（公式サイト）",
+      "url": "https://www.matsunokotobuki.jp/product/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "summary",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter"
+      ]
+    },
+    {
+      "title": "(株)松井酒造店（栃木県の蔵）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/tochigi/matsui-shuzouten/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトの商品ページは度数・酸度・酵母が未記載のため abv は null。日光ご当地限定商品、受賞歴は載せていない。組合ページは「設立年1865年」と表記、公式は「創業」と表記しているため founded は公式の言葉を使用。",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "lindemans",
+  "name": "リンデマンス",
+  "nameEn": "Lindemans",
+  "kana": "りんでまんす",
+  "type": "beer",
+  "country": "be",
+  "area": "フレゼンベーク（Vlezenbeek）",
+  "maker": "Lindemans",
+  "founded": {
+    "year": 1822,
+    "what": "リンデマンス家のランビック醸造の始まり（公式サイトは「1822年から」と説明）"
+  },
+  "abv": {
+    "value": "7%",
+    "product": "Lindemans Double Kriek"
+  },
+  "summary": "ベルギーのランビック（自然発酵ビール）の醸造所で、クリークやフランボワーズのフルーツ・ランビックと、伝統的な酸味のあるグーズ「Oude Gueuze Cuvée René」を公式サイトに載せている。",
+  "history": "公式サイトによれば、1822年にヨース・フランス・リンデマンスが妻の実家の農場ホフ・テル・クワデヴェーヘンを引き継ぎ、最初の年に360樽を醸造した。1992年には新しい醸造所が建てられ、オーク樽1,200本の樽室が設けられた。2006年からは6代目のディルクとヘールト・リンデマンスが経営を担っている。",
+  "production": "公式サイトによれば、仕込みは大麦麦芽70%と小麦30%で、2〜3年寝かせたホップを煮沸で使う。麦汁はクールシップで一晩冷やして野生酵母による自然発酵に任せ、大きなオーク樽（フーダー）またはステンレス槽で約6〜7か月発酵、その後少なくとも6か月熟成させる。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ランビック（自然発酵）"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽70%、小麦30%"
+    },
+    {
+      "key": "hops",
+      "value": "2〜3年寝かせたホップ"
+    },
+    {
+      "key": "fermentation",
+      "value": "クールシップで一晩冷やして自然発酵、大きなオーク樽（フーダー）またはステンレス槽で約6〜7か月"
+    },
+    {
+      "key": "age",
+      "value": "発酵の後、少なくとも6か月"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lindemans Double Kriek",
+      "abv": "7%"
+    },
+    {
+      "name": "Lindemans Kriek 0,0%",
+      "abv": "0.0%",
+      "note": "ノンアルコール"
+    },
+    {
+      "name": "Lindemans Pecheresse 0,0%",
+      "abv": "0.0%",
+      "note": "ノンアルコール"
+    },
+    {
+      "name": "Oude Gueuze Cuvée René",
+      "note": "公式サイトでは伝統的な酸味ランビックに分類"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lindemans（トップページ）",
+      "publisher": "Lindemans",
+      "url": "https://www.lindemans.be/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Lindemans",
+      "url": "https://www.lindemans.be/pages/our-history",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Lindemans Lambic Brewing Process",
+      "publisher": "Lindemans",
+      "url": "https://www.lindemans.be/pages/lindemans-lambic-brewing-process",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "トップページに生年月日入力の年齢確認フォームあり。入力せず、取得ツールが本文を返した。founded は公式の『Since 1822』に基づき、醸造所の設立年とは書いていない。maker は『リンデマンス家が経営』という記述から Lindemans とした。",
+  "updated": "2026-12-18"
+}

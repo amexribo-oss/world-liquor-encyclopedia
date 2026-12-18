@@ -1,0 +1,85 @@
+{
+  "id": "henry-of-pelham",
+  "name": "ヘンリー・オブ・ペラム",
+  "nameEn": "Henry of Pelham Family Estate Winery",
+  "kana": "へんりーおぶぺらむ",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州ナイアガラ半島（ショート・ヒルズ・ベンチ）",
+  "maker": "Henry of Pelham Family Estate Winery",
+  "founded": {
+    "year": 1984,
+    "what": "スペック兄弟が両親とともにワイナリーを創業（出典は、家族の事業が1984年に始まったと説明）"
+  },
+  "summary": "カナダ・オンタリオ州ナイアガラ半島のショート・ヒルズ・ベンチに300エーカーの畑を持つ、家族所有のワイナリー。",
+  "history": "ワイナリーの説明では、1794年にニコラス・スミスが土地を与えられ、1982年にポール・スペック・シニアとボビー・スペックが元の農場の隣接する複数の区画を購入した。1984年には両親が3人の息子にリースリングとシャルドネの樹を手で植えさせ、ワイナリー名は先祖の息子ヘンリーにちなむ。",
+  "production": "Estate と Speck Family Reserve のワインに使うブドウはすべてショート・ヒルズ・ベンチで育てたもの。赤ワインはフランスとアメリカのオークを組み合わせて熟成するという。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ショート・ヒルズ・ベンチ（ナイアガラ半島のサブアペラシオン）"
+    },
+    {
+      "key": "cask",
+      "value": "赤ワインはフランスとアメリカのオークを組み合わせて熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Special Select Late Harvest Vidal Canadian Icewine",
+      "note": "商品名にヴィダルと表示されているアイスワイン"
+    },
+    {
+      "name": "Riesling Icewine"
+    },
+    {
+      "name": "Cuvée Catharine",
+      "note": "ワイナリーは手摘みの瓶内発酵スパークリングワインで、長く熟成させると説明"
+    },
+    {
+      "name": "Speck Family Reserve Baco Noir"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Henry of Pelham Family Estate Winery（トップページ）",
+      "publisher": "Henry of Pelham Family Estate Winery",
+      "url": "http://henryofpelham.com/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About（Our history ほか）",
+      "publisher": "Henry of Pelham Family Estate Winery",
+      "url": "https://henryofpelham.com/about/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.appellation",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Wine",
+      "publisher": "Henry of Pelham Family Estate Winery",
+      "url": "https://henryofpelham.com/our-wines/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products",
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "WebFetch は要約を返すため引用は概ね。abv は商品ページに記載なし。",
+  "updated": "2026-12-19"
+}

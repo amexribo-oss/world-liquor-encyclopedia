@@ -1,0 +1,97 @@
+{
+  "id": "starward",
+  "name": "スターワード",
+  "nameEn": "Starward",
+  "kana": "すたーわーど",
+  "type": "whisky",
+  "country": "au",
+  "area": "ビクトリア州ポートメルボルン",
+  "maker": "Starward（スターワード）",
+  "abv": {
+    "value": "41%",
+    "product": "Starward Nova"
+  },
+  "summary": "オーストラリアのメルボルンで、主に国産の穀物とオーストラリアの赤ワイン樽を使ってつくられるウイスキー。",
+  "history": "デイヴィッド・ヴィターレが創業し、最初の蒸溜所はエッセンドン・フィールズにあるカンタス航空の古い格納庫に置かれた。その後ポートメルボルンに移転し、2018年には小麦のウイスキーとシングルモルトを合わせたTwo-Foldを発売、2022年に15周年を迎えた。",
+  "production": "NovaとSoleraはオーストラリア産の大麦麦芽を醸造用酵母で発酵させ、Two-Foldには小麦も使う。樽は近隣のワイナリーから調達し、詰める前に蒸気洗浄か軽いチャーを施す。ブランドは、寒暖の変わりやすいメルボルンの気候が樽との作用を早めると説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "オーストラリア産の大麦麦芽",
+      "product": "Starward Nova / Solera"
+    },
+    {
+      "key": "yeast",
+      "value": "醸造用酵母（brewers' yeast）",
+      "product": "Starward Nova / Solera"
+    },
+    {
+      "key": "cask",
+      "value": "オーストラリアの赤ワイン樽",
+      "product": "Starward Nova"
+    }
+  ],
+  "products": [
+    {
+      "name": "Starward Nova",
+      "abv": "41%",
+      "cask": "赤ワイン樽",
+      "note": "シングルモルト"
+    },
+    {
+      "name": "Starward Two-Fold",
+      "note": "小麦のウイスキーとシングルモルトのブレンド"
+    },
+    {
+      "name": "Starward Solera",
+      "cask": "オーストラリアのアペラ（酒精強化ワイン）樽"
+    },
+    {
+      "name": "Starward Left-Field",
+      "cask": "フレンチオーク樽",
+      "note": "シングルモルト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "15 moments that made Starward",
+      "publisher": "Starward Whisky",
+      "url": "https://starward.com.au/blogs/journal/15-moments-that-made-starward",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Method",
+      "publisher": "Starward Whisky",
+      "url": "https://starward.com.au/blogs/journal/method",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "abv",
+        "products",
+        "spec.malt",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Ethos",
+      "publisher": "Starward Whisky",
+      "url": "https://starward.com.au/pages/ethos",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "summary",
+        "abv",
+        "production",
+        "history"
+      ]
+    }
+  ],
+  "note": "創業年は読んだ本文に年の明記がなく（15周年が2022年との記述のみ）founded は null。味わいは商品ページが HTTP 429 で読めず null。",
+  "updated": "2026-12-16"
+}

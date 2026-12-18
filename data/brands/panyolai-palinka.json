@@ -1,0 +1,130 @@
+{
+  "id": "panyolai-palinka",
+  "name": "パニョライ・パーリンカ",
+  "nameEn": "Panyolai Pálinka",
+  "kana": "ぱにょらい ぱーりんか",
+  "type": "palinka",
+  "country": "hu",
+  "area": "ハンガリー・サトマール地方パニョラ",
+  "maker": "Panyolai Szilvórium Zrt.",
+  "founded": {
+    "year": 2002,
+    "what": "Panyolai Szilvórium Zrt. の前身会社の設立"
+  },
+  "abv": {
+    "value": "45%",
+    "product": "Elixír Érlelt Szatmári szilva"
+  },
+  "summary": "ハンガリー東部サトマール地方のパニョラ村で、プラムやアンズなどの果実から造られるパーリンカ。",
+  "history": "メーカーによれば、パニョラでは19世紀から蒸留所が稼働し、第二次世界大戦の終わりまでは事業として、その後は1989年まで地元の農業協同組合が運営した。現在のPanyolai Szilvórium Zrt.の前身会社は2002年に設立された。",
+  "production": "メーカーによれば、品種ごとに分けた果実を洗い、種を除いて砕き、5〜8週間かけて管理しながら発酵させる。kisüsti（小型釜）のパーリンカでは、銅の蒸留器で2回蒸留し、2回目に前留と後留を分けて中留だけを取る。",
+  "taste": "メーカーは「Elixír Érlelt Szatmári szilva」について、桑材の樽での熟成によるつやのある黄色と、長く続く印象的な香りを特徴に挙げている。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "5〜8週間の管理発酵"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留（2回目で前留・後留を分ける）",
+      "product": "kisüsti（小型釜）のパーリンカ"
+    },
+    {
+      "key": "still",
+      "value": "銅の蒸留器",
+      "product": "kisüsti（小型釜）のパーリンカ"
+    },
+    {
+      "key": "cask",
+      "value": "桑材の樽",
+      "product": "Elixír Érlelt Szatmári szilva"
+    }
+  ],
+  "products": [
+    {
+      "name": "Elixír Érlelt Szatmári szilva",
+      "abv": "45%",
+      "cask": "桑材の樽",
+      "note": "サトマールのプラム"
+    },
+    {
+      "name": "Elixír Kajszibarack",
+      "abv": "40%",
+      "note": "アンズ"
+    },
+    {
+      "name": "SQ Szatmári szilva",
+      "abv": "52%",
+      "note": "サトマールのプラム"
+    }
+  ],
+  "sources": [
+    {
+      "title": "A cégről",
+      "publisher": "Panyolai Szilvórium Zrt.",
+      "url": "https://panyolai.hu/a-cegrol/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Pálinkafőzés",
+      "publisher": "Panyolai Szilvórium Zrt.",
+      "url": "https://panyolai.hu/palinkafozes/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "summary",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Elixír Érlelt Szatmári szilva 0,5 l.",
+      "publisher": "Panyolai Szilvórium Zrt.",
+      "url": "https://panyolai.hu/adatlap/elixir-erlelt-szatmari-szilvapalinka",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Elixír Kajszibarack 0,5 l.",
+      "publisher": "Panyolai Szilvórium Zrt.",
+      "url": "https://panyolai.hu/adatlap/elixir-kajszibarack-05-l",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products",
+        "summary"
+      ]
+    },
+    {
+      "title": "SQ Szatmári szilva 0,5 l.",
+      "publisher": "Panyolai Szilvórium Zrt.",
+      "url": "https://panyolai.hu/adatlap/sq-szatmari-szilva-05-l",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Panyolai Szilvórium",
+      "publisher": "Hello Hungary",
+      "url": "https://hellohungary.hu/en/gastronomy/panyolai-szilvorium",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "トップページには「1732年からの伝統」という記述もある。創業年としては使っていない。",
+  "updated": "2026-12-16"
+}

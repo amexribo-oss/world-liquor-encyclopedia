@@ -1,0 +1,133 @@
+{
+  "id": "frapin",
+  "name": "フラパン",
+  "nameEn": "Frapin",
+  "nameLocal": "Cognac Frapin",
+  "kana": "ふらぱん",
+  "type": "brandy",
+  "country": "fr",
+  "area": "フランス・シャラント県スゴンザック（グランド・シャンパーニュ）",
+  "maker": "Cognac Frapin",
+  "founded": {
+    "year": 1270,
+    "what": "メーカーが創設年としている年（フラパン家がスゴンザック近くに移り住んだ年）"
+  },
+  "summary": "グランド・シャンパーニュにある家族の畑のブドウだけから造られるコニャック。",
+  "history": "メーカーによれば、フラパン家は1270年にスゴンザック近くに移り住み、ブドウ栽培を営んできた。1872年にはアンリ・フラパンがシャトー・フォンピノに3つの塔を加え、1892年にはエッフェルのチームがスゴンザックの貯蔵庫の骨組みを手がけた。2024年の時点では、マリー・フラパンの孫ジャン＝ピエール・コアントローが社長を務めている。",
+  "production": "メーカーによれば、240ヘクタールの自社畑のユニ・ブランを使い、25ヘクトリットルの銅の単式蒸留器6基で澱とともに2回蒸留する。熟成はリムーザン・オークの樽で、新樽から古い樽へと移し、地上階の湿った貯蔵庫と屋根裏の乾いた貯蔵庫を使い分ける。",
+  "taste": "メーカーは「Frapin VSOP」について、オレンジ、ドライフラワー、控えめなバニラの香りがあり、余韻にはシナモンやコショウのスパイス感があると紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "コニャック（グランド・シャンパーニュ）"
+    },
+    {
+      "key": "grapes",
+      "value": "ユニ・ブラン（自社畑）"
+    },
+    {
+      "key": "distillation",
+      "value": "澱とともに2回蒸留"
+    },
+    {
+      "key": "still",
+      "value": "25ヘクトリットルの銅製単式蒸留器6基"
+    },
+    {
+      "key": "cask",
+      "value": "リムーザン・オークの樽（新樽、古樽、100年ほどの樽）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Frapin 1270",
+      "cask": "リムーザン・オークの新樽"
+    },
+    {
+      "name": "Frapin VSOP",
+      "cask": "リムーザン・オークの樽"
+    },
+    {
+      "name": "XO VIP",
+      "age": "数十年",
+      "note": "湿った貯蔵庫で熟成"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Frapin_-_Johannes_Malling_bottle.JPG/960px-Frapin_-_Johannes_Malling_bottle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Frapin_-_Johannes_Malling_bottle.JPG",
+    "author": "ChickenFalls",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "caption": "フラパンのコニャック「Special Reserve Johannes Malling」（グランド・シャンパーニュ）の瓶"
+  },
+  "sources": [
+    {
+      "title": "Our story",
+      "publisher": "Cognac Frapin",
+      "url": "https://www.cognac-frapin.com/en/story",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "The terroir",
+      "publisher": "Cognac Frapin",
+      "url": "https://www.cognac-frapin.com/en/terroir",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our know-how",
+      "publisher": "Cognac Frapin",
+      "url": "https://www.cognac-frapin.com/en/expertise",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "spec.distillation",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Frapin VSOP",
+      "publisher": "Cognac Frapin",
+      "url": "https://www.cognac-frapin.com/en/cognacs/heritage-de-la-maison/frapin-vsop",
+      "accessed": "2026-12-16",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Frapin 1270",
+      "publisher": "Cognac Frapin",
+      "url": "https://www.cognac-frapin.com/en/cognacs/heritage-de-la-maison/frapin-1270",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "XO VIP",
+      "publisher": "Cognac Frapin",
+      "url": "https://www.cognac-frapin.com/en/cognacs/heritage-de-la-maison/xo-vip",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "読んだ商品ページには度数の表示がなく abv は null。camus.fr は 429 が続いたためコニャックはフラパンにした。公式の沿革には1889/1900年の金賞の年の記述にずれがある（受賞は載せていない）。",
+  "updated": "2026-12-16"
+}

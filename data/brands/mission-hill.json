@@ -1,0 +1,96 @@
+{
+  "id": "mission-hill",
+  "name": "ミッション・ヒル・ファミリー・エステート",
+  "nameEn": "Mission Hill Family Estate",
+  "kana": "みっしょん ひる ふぁみりー えすてーと mission hill",
+  "type": "wine",
+  "country": "ca",
+  "area": "ブリティッシュ・コロンビア州 オカナガン・バレー（ウェスト・ケロウナ）",
+  "maker": "Mission Hill Family Estate",
+  "founded": {
+    "year": 1981,
+    "what": "公式ページが、アンソニー・フォン・マンドルがミッション・ヒル・ワイナリーを創業した年とする年"
+  },
+  "summary": "カナダ、ブリティッシュ・コロンビア州のオカナガン・バレーで、自社畑のワインを造る家族経営のワイナリー。",
+  "history": "公式ページによると、アンソニー・フォン・マンドルが1981年にオカナガン・バレーの初期のワイナリーの一つとして創業した。1997年から6年がかりで、建築家トム・クンディグの設計による敷地の改築が進められた。",
+  "production": "公式ページには、ナラマタのナラマタ・ランチ、オリバーのブラック・セージ・ベンチにあるジャギド・ロック、オソユースのボーダー・ビスタの3つの畑が挙げられている。発酵・熟成にはコンクリート・エッグやクレイ・アンフォラ、さまざまなオーク樽を使い、畑ではミツバチ、ハヤブサ、ニワトリが農薬や殺虫剤の代わりをするとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "オカナガン・バレー"
+    },
+    {
+      "key": "fermentation",
+      "value": "コンクリート・エッグ、クレイ・アンフォラなどの容器（公式ページの説明）"
+    },
+    {
+      "key": "cask",
+      "value": "さまざまなオーク樽（フレンチかアメリカンかは公式ページに記載なし）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Oculus",
+      "note": "公式ページがボルドー・スタイルのワインとして紹介"
+    },
+    {
+      "name": "Compendium",
+      "note": "レガシー・コレクション。公式ページは小ロットの限定生産と説明"
+    },
+    {
+      "name": "Quatrain",
+      "note": "レガシー・コレクション。公式ページは小ロットの限定生産と説明"
+    },
+    {
+      "name": "Perpetua",
+      "note": "レガシー・コレクション。公式ページは小ロットの限定生産と説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mission Hill Family Estate（トップページ）",
+      "publisher": "Mission Hill Family Estate",
+      "url": "https://www.missionhillwinery.com",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "The Winery",
+      "publisher": "Mission Hill Family Estate",
+      "url": "https://www.missionhillwinery.com/the-winery/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Winemaking",
+      "publisher": "Mission Hill Family Estate",
+      "url": "https://www.missionhillwinery.com/our-winemaking/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Mission Hill Family Estate",
+      "url": "https://www.missionhillwinery.com/our-wines/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "ABV・味わいは公式ページに無く null。受賞（Winery of the Year、100点評価など）は載せない。検索の要約に1966年創業とする記述があったが読んだ公式ページと食い違うため公式の1981年のみ採用（要確認）。『ブドウ品種』は公式ページに列挙なし。",
+  "updated": "2026-12-18"
+}

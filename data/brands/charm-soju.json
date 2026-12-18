@@ -1,0 +1,115 @@
+{
+  "id": "charm-soju",
+  "name": "チャムソジュ",
+  "nameEn": "Charm Soju",
+  "nameLocal": "참소주",
+  "kana": "ちゃむそじゅ きんぷくじゅ くむぼくじゅ",
+  "type": "soju",
+  "country": "kr",
+  "area": "大邱広域市",
+  "maker": "株式会社金福酒（주식회사 금복주）",
+  "founded": {
+    "year": 1957,
+    "what": "金福酒の前身、三山物産（삼산물산）の創立"
+  },
+  "abv": {
+    "value": "15.5%",
+    "product": "깨끗한 아침, 참"
+  },
+  "summary": "大邱に拠点を置く酒類会社、金福酒のソジュの銘柄。",
+  "history": "金福酒のサイトの沿革によると、同社は1957年に三山物産として創立され、1975年に社名を株式会社金福酒に改めた。",
+  "production": "メーカーは「깨끗한 아침, 참」について、二重のろ過工程（デュアルろ過）で不純物や雑味を取り除くと説明している。",
+  "taste": "メーカーは「깨끗한 아침, 참」を、より澄んですっきりした味で、のどごしがなめらかだと紹介している。",
+  "publicNote": "発売年は、メーカーのサイトと韓国民族文化大百科事典とで記載が違うため載せていない。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "デュアルろ過（듀얼여과）",
+      "product": "깨끗한 아침, 참"
+    },
+    {
+      "key": "water",
+      "value": "海洋深層水",
+      "product": "참 아일랜드 독도"
+    }
+  ],
+  "products": [
+    {
+      "name": "깨끗한 아침, 참（ケックタン・アチム、チャム）",
+      "abv": "15.5%",
+      "note": "360mlの瓶やペットボトルで販売"
+    },
+    {
+      "name": "참 아일랜드 독도（チャム アイランド 独島）",
+      "abv": "16%",
+      "note": "海洋深層水を使用"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1975,
+      "what": "金福酒の前身の会社が慶北焼酎（경북소주）と合併し、株式会社金福酒となる（韓国民族文化大百科事典の記述）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "금복주（トップページ・연혁）",
+      "publisher": "金福酒",
+      "url": "https://www.kumbokju.co.kr/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "깨끗한 아침, 참（제품소개）",
+      "publisher": "金福酒",
+      "url": "https://www.kumbokju.co.kr/product/product1",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.filtration",
+        "products"
+      ]
+    },
+    {
+      "title": "참 아일랜드 독도（제품소개）",
+      "publisher": "金福酒",
+      "url": "https://www.kumbokju.co.kr/product/product1_9",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.water",
+        "products"
+      ]
+    },
+    {
+      "title": "금복주（회사소개）",
+      "publisher": "金福酒",
+      "url": "https://www.kumbokju.co.kr/company/aboutus1",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "금복주",
+      "publisher": "韓国学中央研究院 韓国民族文化大百科事典",
+      "url": "https://encykorea.aks.ac.kr/Article/E0079974",
+      "accessed": "2026-12-16",
+      "supports": [
+        "owners",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "참소주の発売年は公式トップの沿革（1997）と韓国民族文化大百科事典（1994年12月）で食い違うため本文に書いていない。thesool.com は WebFetch で HTTP 400。",
+  "updated": "2026-12-16"
+}

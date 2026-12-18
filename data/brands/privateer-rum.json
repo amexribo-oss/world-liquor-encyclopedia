@@ -1,0 +1,107 @@
+{
+  "id": "privateer-rum",
+  "name": "プライヴァティア・ラム",
+  "nameEn": "Privateer Rum",
+  "kana": "ぷらいゔぁてぃあ らむ ぷらいべてぃあ らむ",
+  "type": "rum",
+  "country": "us",
+  "area": "マサチューセッツ州イプスウィッチ",
+  "maker": "Privateer",
+  "founded": {
+    "year": 2011,
+    "what": "Privateer のイプスウィッチ（マサチューセッツ州）での開業（公式ページの「2011 / Privateer Launch」の項）"
+  },
+  "abv": {
+    "value": "50%",
+    "product": "Bottled in Bond"
+  },
+  "summary": "マサチューセッツ州イプスウィッチの蒸溜所で、糖蜜だけを原料にしたラムを造っている。",
+  "history": "公式ページによると、2011年にマサチューセッツ州イプスウィッチで開業し、19世紀のニューイングランドのラムの水準を目標に、100%糖蜜のラムを蒸溜しているという。",
+  "production": "公式サイトは、原料に100%グレードAの糖蜜を使い、焼いたアメリカンオークでニューイングランドで熟成させ、添加物は入れないと説明している。甘味づけもろ過もしないとも書いている。Queen's Share は3回目の蒸留をかけた商品とされる。",
+  "taste": "メーカーは、Bottled in Bond を「rich and complex（豊かで複雑）」なラムと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "100%グレードAの糖蜜（公式表記は 100% Grade A Molasses）"
+    },
+    {
+      "key": "cask",
+      "value": "焼いたアメリカンオーク（Charred American Oak）。ニューイングランドで熟成（Aged in New England）"
+    },
+    {
+      "key": "age",
+      "value": "4年以上（not less than 4 years）",
+      "product": "Bottled in Bond"
+    },
+    {
+      "key": "distillation",
+      "value": "3回目の蒸留（third distillation）をかける",
+      "product": "Queen's Share"
+    },
+    {
+      "key": "filtration",
+      "value": "甘味づけなし・ろ過なし（公式表記は never sweetened, never filtered）。添加物なし（No Additives）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bottled in Bond",
+      "abv": "50%",
+      "age": "4年以上",
+      "note": "公式は「rich and complex」なラムとしている"
+    },
+    {
+      "name": "Navy Yard",
+      "age": "4年以上",
+      "note": "公式は自社のフラッグシップで、カスクストレングスのシングルカスクと説明"
+    },
+    {
+      "name": "Queen's Share",
+      "age": "4年以上",
+      "note": "公式は、いちばん良い部分（richest cuts）を使い、3回目の蒸留をかけたと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Spirit",
+      "publisher": "Privateer Rum 公式サイト",
+      "url": "https://privateerrum.com/our-spirit/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "summary",
+        "products",
+        "spec.ingredients",
+        "spec.cask",
+        "spec.age",
+        "spec.distillation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "New England Rum",
+      "publisher": "Privateer Rum 公式サイト",
+      "url": "https://privateerrum.com/new-england-rum/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "Who We Are",
+      "publisher": "Privateer Rum 公式サイト",
+      "url": "https://privateerrum.com/who-we-are/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "トップページと Who We Are にはライセンス年齢確認の表示（21歳以上かの問い）があったが、答えずに WebFetch が返した本文だけを使った。Who We Are に創業者・所有者の記載なし。トップページの封印画像の alt（established 2011）は使わず、New England Rum 本文の 2011 を使用。Letter of Marque・Distiller's Drawer は限定リリースなので載せない。",
+  "updated": "2026-12-18"
+}

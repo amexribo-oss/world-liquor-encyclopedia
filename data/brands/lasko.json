@@ -1,0 +1,110 @@
+{
+  "id": "lasko",
+  "name": "ラシュコ",
+  "nameEn": "Laško",
+  "kana": "らしゅこ らっしゅこ",
+  "type": "beer",
+  "country": "si",
+  "area": "ラシュコ（スロベニア）",
+  "maker": "Pivovarna Laško Union d.o.o.",
+  "founded": {
+    "year": 1825,
+    "what": "公式サイトの年表で「最初の醸造所の開業」とされる年"
+  },
+  "abv": {
+    "value": "4.9%",
+    "product": "Laško Zlatorog"
+  },
+  "summary": "スロベニアのラシュコの醸造所で造られるビールのブランドで、ゾラトログ（Zlatorog）やゴールディング（Golding）などの銘柄がある。",
+  "history": "公式サイトの年表では1825年に最初の醸造所が開業し、フランツ・ガイヤー（Franz Geyer）がラシュコに最初の醸造所を建てたと紹介している。1889年の破産後はシモン・クケツ（Simon Kukec）が引き継いで「ラシュコ・ビールの父」と呼ばれ、1995年に株式会社になり、2002年にウニオン醸造所の引き継ぎがあり、2015年にハイネケンがラシュコ・ウニオンを引き継いだ。",
+  "production": "公式サイトによると、すべての製品に周辺の丘の水を使い、ホップはアウローラ、ツェレイア、サヴィニスキ・ゴールディングの各種を使う。発酵は5〜7日、その後0〜-1℃で熟成させ、熟成は少なくとも3〜4週間とされる。",
+  "taste": "メーカーはゾラトログを「特有の味わいの淡色ビール」、ゴールディングをサヴィニスキ・ゴールディングによる繊細なホップの香りと調和した苦味のビールと紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "アウローラ、ツェレイア、サヴィニスキ・ゴールディング"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵は5〜7日"
+    },
+    {
+      "key": "age",
+      "value": "0〜-1℃で熟成、少なくとも3〜4週間"
+    }
+  ],
+  "products": [
+    {
+      "name": "Laško Zlatorog",
+      "abv": "4.9%",
+      "note": "淡色ビール"
+    },
+    {
+      "name": "Laško Zlatorog temno",
+      "abv": "4.9%",
+      "note": "デザート向けの黒ビール（公式の説明）"
+    },
+    {
+      "name": "Laško Golding",
+      "abv": "5.4%",
+      "note": "サヴィニスキ・ゴールディングを使うビール"
+    },
+    {
+      "name": "Laško Zlatorog 0,0",
+      "abv": "0%",
+      "note": "ノンアルコール版"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2002,
+      "what": "ウニオン醸造所（Pivovarna Union）の引き継ぎ"
+    },
+    {
+      "year": 2015,
+      "what": "ハイネケンがラシュコ・ウニオン（Pivovarna Laško Union）を引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zgodba（ラシュコの歴史と製法）",
+      "publisher": "Pivovarna Laško Union（ラシュコ公式サイト）",
+      "url": "https://www.lasko.eu/si/zgodba",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.hops",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Naše pivo（ラシュコの商品）",
+      "publisher": "Pivovarna Laško Union（ラシュコ公式サイト）",
+      "url": "https://www.lasko.eu/si/nase-pivo",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "summary"
+      ]
+    },
+    {
+      "title": "Kontakti（連絡先・醸造所）",
+      "publisher": "Pivovarna Laško Union d.o.o.",
+      "url": "https://www.pivovarnalaskounion.com/sl/kontakti",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式 kontakti ページには年齢確認チェック（Ste polnoletni?）があるが本文は取得できた。ページの要約は WebFetch の小型モデル経由。Zlatorog の度数は商品ページで 4,9 %（年表の見出しには「around 4,5 %」の旧ラベル記載があるが採用せず）。",
+  "updated": "2026-12-18"
+}

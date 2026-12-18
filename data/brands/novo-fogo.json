@@ -1,0 +1,113 @@
+{
+  "id": "novo-fogo",
+  "name": "ノヴォ・フォゴ",
+  "nameEn": "Novo Fogo",
+  "kana": "のゔぉふぉご のぼふぉご",
+  "type": "cachaca",
+  "country": "br",
+  "area": "パラナ州モヘテス",
+  "maker": "Novo Fogo",
+  "abv": {
+    "value": "40%",
+    "product": "Novo Fogo Silver Cachaça"
+  },
+  "summary": "ブラジル南部パラナ州のモヘテスに、有機栽培のサトウキビ畑と蒸留所をもつカシャッサのブランド。",
+  "production": "メーカーの説明では、大西洋岸森林の縁で育てた有機サトウキビを手で刈り取り、新鮮なうちに蒸留する。蒸留所は山の斜面に建てられて液体を重力で部屋から部屋へ送り、蒸留の蒸気は次の回の予熱に使われる。",
+  "taste": "メーカーはSilver Cachaçaについて、バナナの香りにパッションフルーツとライムの花が続き、海塩が奥行きを加え、甘い赤ピーマンを思わせる余韻があると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "有機栽培のサトウキビ"
+    },
+    {
+      "key": "cask",
+      "value": "53ガロンのアメリカンオーク樽（解体して削り、焼き直したもの）",
+      "product": "Novo Fogo Barrel-Aged Cachaça"
+    }
+  ],
+  "products": [
+    {
+      "name": "Silver Cachaça",
+      "abv": "40%",
+      "note": "ステンレスタンクで休ませたもの"
+    },
+    {
+      "name": "Barrel-Aged Cachaça",
+      "abv": "40%",
+      "cask": "アメリカンオーク樽"
+    },
+    {
+      "name": "Chameleon Cachaça",
+      "abv": "43%",
+      "age": "1年",
+      "cask": "再利用のアメリカンオーク樽"
+    },
+    {
+      "name": "Colibri Cachaça",
+      "abv": "42%",
+      "cask": "再利用のオーク樽とアンブラナ材の樽"
+    },
+    {
+      "name": "Graciosa Cachaça",
+      "abv": "42%",
+      "age": "オークで2年、その後18か月",
+      "cask": "再利用のオーク樽、ブラジルナッツの木の樽で後熟"
+    },
+    {
+      "name": "Tanager Cachaça",
+      "abv": "42%",
+      "cask": "再利用のオークとアラリバ材",
+      "note": "材のゼブラウッドの樽は残り1本とメーカーが書いている、事実上の限定品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Novo Fogo（トップページ）",
+      "publisher": "Novo Fogo",
+      "url": "https://novofogo.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "maker",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Novo Fogo",
+      "url": "https://novofogo.com/about/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Stewardship",
+      "publisher": "Novo Fogo",
+      "url": "https://novofogo.com/sustainability-ethos/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Organic Cachaças",
+      "publisher": "Novo Fogo",
+      "url": "https://novofogo.com/organic-cachacas/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトに創業年・創業者・発酵や蒸留器の詳細は読めず。Single Barrel は度数表示が42%と46%で食い違うため products に入れていない。",
+  "updated": "2026-12-17"
+}

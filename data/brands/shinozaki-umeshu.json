@@ -1,0 +1,124 @@
+{
+  "id": "shinozaki-umeshu",
+  "name": "篠崎の梅酒",
+  "nameEn": "Shinozaki Umeshu",
+  "kana": "しのざきのうめしゅ あまおううめしゅ あさくらうめしゅ",
+  "type": "liqueur",
+  "country": "jp",
+  "area": "福岡県朝倉市",
+  "maker": "株式会社篠崎",
+  "abv": {
+    "value": "6%",
+    "product": "あまおう梅酒"
+  },
+  "summary": "日本酒や焼酎を造る朝倉市の篠崎が出している、あまおう果汁入りや樽熟成などの梅酒。",
+  "history": "篠崎は約200年前に日本酒造りから始まった会社で、現在は朝倉製造場で日本酒や焼酎を、2021年に開設したSHINDO LABでウイスキーやワインを造っている。2017年の九州北部豪雨では製造場に泥が流れ込んだ。",
+  "production": "メーカーによれば、「あまおう梅酒」は地元JAから仕入れたあまおうの果汁を自社の梅酒とブレンドし、原材料には麦焼酎も含む。数量限定の「朝倉 UMESHU」は、「朝倉」の原酒に使った樽で梅酒を熟成させる。",
+  "taste": "メーカーは「あまおう梅酒」を、とろっとした飲み口で、濃いいちご果汁と梅酒が調和した芳醇な甘みの酒と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "いちご果汁・梅原酒・糖類・麦焼酎・酸味料・香料",
+      "product": "あまおう梅酒"
+    },
+    {
+      "key": "ingredients",
+      "value": "本格焼酎（国内製造）・スピリッツ・梅実・グラニュー糖・リキュール",
+      "product": "朝倉 UMESHU"
+    },
+    {
+      "key": "cask",
+      "value": "「朝倉」原酒の熟成に使った樽",
+      "product": "朝倉 UMESHU"
+    }
+  ],
+  "products": [
+    {
+      "name": "あまおう梅酒",
+      "abv": "6%",
+      "note": "あまおう果汁と梅酒のブレンド。500ml"
+    },
+    {
+      "name": "朝倉 UMESHU",
+      "abv": "20%",
+      "cask": "「朝倉」原酒に使った樽",
+      "note": "数量限定。500ml"
+    },
+    {
+      "name": "千年の眠り 梅酒",
+      "note": "720ml"
+    },
+    {
+      "name": "ゆず梅酒",
+      "note": "500ml"
+    },
+    {
+      "name": "もも梅酒",
+      "note": "500ml"
+    },
+    {
+      "name": "マンゴー梅酒",
+      "note": "500ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "あまおう梅酒",
+      "publisher": "株式会社篠崎",
+      "url": "http://shop.shinozaki-shochu.co.jp/view/item/000000000024",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "summary"
+      ]
+    },
+    {
+      "title": "朝倉 UMESHU",
+      "publisher": "株式会社篠崎",
+      "url": "http://shop.shinozaki-shochu.co.jp/view/item/000000000009",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.cask",
+        "summary"
+      ]
+    },
+    {
+      "title": "梅酒（商品一覧）",
+      "publisher": "株式会社篠崎",
+      "url": "http://shop.shinozaki-shochu.co.jp/view/category/umeshu",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "篠崎の酒造り",
+      "publisher": "株式会社篠崎",
+      "url": "http://shop.shinozaki-shochu.co.jp/view/page/brewery",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "㈱篠崎 | 酒蔵検索",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/fukuoka/shinozaki/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式URL https://www.shinozaki-shochu.co.jp/ は同じドメインの http://shop. に転送（http のみで読んだ）。創業は約200年前とされ年が出ていないため founded は null。",
+  "updated": "2026-12-17"
+}

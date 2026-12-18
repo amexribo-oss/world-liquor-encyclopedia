@@ -1,0 +1,105 @@
+{
+  "id": "hellyers-road",
+  "name": "ヘリヤーズ・ロード",
+  "nameEn": "Hellyers Road",
+  "kana": "へりやーずろーど",
+  "type": "whisky",
+  "country": "au",
+  "area": "タスマニア州北西部",
+  "maker": "Hellyers Road Distillery",
+  "founded": {
+    "year": 1997,
+    "what": "酪農家の協同組合が多角化のためウイスキー蒸留所を始めた年"
+  },
+  "summary": "オーストラリア・タスマニア島の北西部で、自前でもろみ（ウォッシュ）を仕込み、シングルモルト・ウイスキーをつくる蒸留所。",
+  "history": "蒸留所の公式サイトによると、1956年に家族経営の酪農家たちが協同組合をつくり、その組合が事業の多角化を目指して1997年にウイスキー蒸留所を始めた。現在も、その酪農家の子孫が大部分を所有しているという。",
+  "production": "蒸留所は、シングルモルト用のもろみ（ウォッシュ）を自前でつくっていると説明している。ウォッシュ・スチルは作業容量4万2000リットル、スピリット・スチルは同2万リットルで、発酵は最高32度に冷やしながら平均およそ50時間行う。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ウォッシュ・スチル（作業容量42,000L、総容量60,000L）とスピリット・スチル（作業容量20,000L、総容量30,000L）"
+    },
+    {
+      "key": "fermentation",
+      "value": "最高32度に冷やして発酵。平均およそ50時間"
+    },
+    {
+      "key": "ingredients",
+      "value": "タスマニア産の大麦。ピートを効かせたものにはスコットランドの製麦所のピート麦芽も使う"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカン・オーク（アメリカのバーボン生産者の樽）、フレンチ・オーク、ポート、シェリー、ヴィン・サント、モーリー・ランシオ、マルサラの酒精強化・デザートワイン樽。酒精強化ワインの樽は、使い込んだ樽ではなく熟成専用の樽を使うと説明している"
+    },
+    {
+      "key": "peat",
+      "value": "麦芽のフェノール値45〜55PPM（100%強くピートを効かせた大麦）",
+      "product": "Richly Peated 9 Year Old"
+    }
+  ],
+  "products": [
+    {
+      "name": "Peated 7 Year Old Tasmanian Single Malt Whisky",
+      "age": "7年"
+    },
+    {
+      "name": "Richly Peated 9 Year Old Tasmanian Single Malt Whisky",
+      "age": "9年"
+    },
+    {
+      "name": "American Oak 10 Year Old Tasmanian Single Malt Whisky",
+      "age": "10年",
+      "cask": "アメリカン・オーク"
+    },
+    {
+      "name": "Oloroso de Jerez 10 Year Old Tasmanian Single Malt Whisky",
+      "age": "10年",
+      "cask": "オロロソ・デ・ヘレス"
+    },
+    {
+      "name": "Double Cask Tasmanian Single Malt Whisky",
+      "cask": "ダブルカスク"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Hellyers Road Distillery",
+      "url": "https://hellyersroaddistillery.com.au/pages/ourstory",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "The Distillery",
+      "publisher": "Hellyers Road Distillery",
+      "url": "https://hellyersroaddistillery.com.au/pages/the-distillery",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.peat",
+        "spec.ingredients",
+        "summary"
+      ]
+    },
+    {
+      "title": "Hellyers Road Tasmanian Single Malt Whisky",
+      "publisher": "Hellyers Road Distillery",
+      "url": "https://hellyersroaddistillery.com.au/pages/hellyers-road-tasmanian-single-malt-whisky",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。ABV・テイスティングは出典に無く null。『最古』『受賞』の記述は載せていない。ウォッシュ・スチル総容量等は出典どおり。",
+  "updated": "2026-12-18"
+}

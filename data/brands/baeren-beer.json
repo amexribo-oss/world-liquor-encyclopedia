@@ -1,0 +1,96 @@
+{
+  "id": "baeren-beer",
+  "name": "ベアレンビール",
+  "nameEn": "Baeren Beer",
+  "kana": "べあれんびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "岩手県盛岡市",
+  "maker": "株式会社ベアレン醸造所",
+  "founded": {
+    "year": 2001,
+    "what": "株式会社ベアレン醸造所の設立"
+  },
+  "summary": "岩手県盛岡市のベアレン醸造所が、ドイツから運んだ古い醸造設備で造るビール。",
+  "history": "株式会社ベアレン醸造所は2001年2月20日に設立された。ドイツ南部の街で買い付けたヴィンテージの設備を船で日本に運んでおり、本社工場は盛岡市北山、ほかに岩手郡雫石町に雫石工場がある。",
+  "production": "メーカーは、100年以上前にドイツで使われていた醸造設備を用い、当時のビール造りを受け継いでマイスターが手造りしていると説明している。定番のほかに、ライ麦ビール、マイボックなどの限定ビールも造る。",
+  "taste": "メーカーは看板の「クラシック」をコクと苦みのバランスがよいラガー、「シュバルツ」をすっきりとまろやかな黒ラガーと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "黒ラガー",
+      "product": "シュバルツ"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦麦芽50%以上使用",
+      "product": "ヴァイツェン"
+    }
+  ],
+  "products": [
+    {
+      "name": "クラシック",
+      "note": "定番のラガー"
+    },
+    {
+      "name": "シュバルツ",
+      "note": "定番の黒ラガー"
+    },
+    {
+      "name": "ヴァイツェン",
+      "note": "小麦麦芽を50%以上使う小麦ビール"
+    },
+    {
+      "name": "TGピルスナー",
+      "note": "定番のピルスナー"
+    },
+    {
+      "name": "レモンラードラー",
+      "note": "ビールのレモネード割（）。シチリア産レモン果汁を使用"
+    },
+    {
+      "name": "アルト",
+      "note": "限定ビールの区分。ドイツ産ホップを使う褐色のエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "株式会社ベアレン醸造所",
+      "url": "https://www.baerenbier.co.jp/corp-summary/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "ベアレンとは",
+      "publisher": "株式会社ベアレン醸造所",
+      "url": "https://www.baerenbier.co.jp/brewery/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "商品のご紹介",
+      "publisher": "株式会社ベアレン醸造所",
+      "url": "https://www.baerenbier.co.jp/ourbeer/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "度数は公式サイトの商品一覧に記載なし。公式オンラインショップ baeren.jp は 429 が返ったので開き直していない。",
+  "updated": "2026-12-17"
+}

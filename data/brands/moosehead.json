@@ -1,0 +1,90 @@
+{
+  "id": "moosehead",
+  "name": "ムースヘッド",
+  "nameEn": "Moosehead",
+  "kana": "むーすへっど",
+  "type": "beer",
+  "country": "ca",
+  "area": "ニューブランズウィック州セントジョン",
+  "maker": "Moosehead Breweries Limited",
+  "founded": {
+    "year": 1867,
+    "what": "ノバスコシア州ダートマスでオーランド家の醸造事業が始まる"
+  },
+  "abv": {
+    "value": "4%",
+    "product": "Moosehead Light"
+  },
+  "summary": "カナダ東部セントジョンに拠点を置き、オーランド家が率いる醸造会社のビール。",
+  "history": "1867年、スザンナ・オーランドが夫ジョンとともにダートマスで醸造事業を始めた。一族は1917年のハリファックス大爆発で醸造所を失い、1918年にセントジョンの醸造所を買収、1928年にムースヘッドの名のビールをつくり、1947年に社名をムースヘッド・ブルワリーズとした。",
+  "products": [
+    {
+      "name": "Moosehead Canadian Lager"
+    },
+    {
+      "name": "Moosehead Light",
+      "abv": "4%",
+      "note": "ライトラガー"
+    },
+    {
+      "name": "Alpine Lager",
+      "note": "1937年からニューブランズウィックでつくられているとメーカーが説明するラガー"
+    },
+    {
+      "name": "Moosehead Radler"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1895,
+      "what": "ジョージ・W・C・オーランドが醸造会社を英国のシンジケートに売却（本人らは経営者として残った。シンジケートとの関係は1909年までに終わる）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Moosehead Breweries",
+      "url": "https://moosehead.ca/?p=58",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary",
+        "owners",
+        "products"
+      ]
+    },
+    {
+      "title": "Moosehead Light",
+      "publisher": "Moosehead Breweries",
+      "url": "https://moosehead.ca/brands/moosehead-light/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Moosehead Canadian Lager",
+      "publisher": "Moosehead Breweries",
+      "url": "https://moosehead.ca/brands/moosehead-canadian-lager/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Alpine Lager",
+      "publisher": "Moosehead Breweries",
+      "url": "https://moosehead.ca/brands/alpine-lager/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "看板の Canadian Lager の度数は公式ページに記載なし。製法・味の具体的な記述が無いため production と taste は null。",
+  "updated": "2026-12-16"
+}

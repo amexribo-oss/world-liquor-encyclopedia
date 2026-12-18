@@ -1,0 +1,76 @@
+{
+  "id": "willamette-valley-vineyards",
+  "name": "ウィラメット・ヴァレー・ヴィンヤーズ",
+  "nameEn": "Willamette Valley Vineyards",
+  "kana": "うぃらめっと う゛ぁれー う゛ぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州ターナー（ウィラメット・ヴァレー）",
+  "maker": "Willamette Valley Vineyards",
+  "founded": {
+    "year": 1983,
+    "what": "ジム・バーナウによる創業（公式 Our Story に1983年の創業とある）"
+  },
+  "summary": "オレゴン州のウィラメット・ヴァレーで、ピノ・ノワールなどのワインを造るワイナリー。",
+  "history": "公式の Our Story によると、1983年にジム・バーナウが創業し、セーラム・ヒルズの古いプラム園を開墾してピノ・ノワールを植えた。ドリップ灌漑がなく、最初の夏は75フィートのホース17本分を使って手で水をやったという。",
+  "production": "公式サイトは、冷涼な気候の品種に力を入れ、畑のロットごとに別々に発酵・樽詰めして、とくによいロットを単一畑名の瓶詰めにすると説明している。自社畑はすべて LIVE と Salmon-Safe の認証を受け、Bernau Estate はデメターのビオディナミ認証も受けているという。",
+  "taste": "メーカーは、純粋な品種の果実味、深み、豊かな口当たり、バランスを大事にしたスタイルだと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ウィラメット・ヴァレー（Willamette Valley Appellation）。畑ごとの AVA は、タラティン・ヒルズ、イオラ・エイミティ・ヒルズ、ダンディー・ヒルズなど"
+    },
+    {
+      "key": "grapes",
+      "value": "主にピノ・ノワール（ディジョン・クローン667、777、ポマール、ヴェーデンスヴィル）。一部にピノ・グリ、シャルドネ（ディジョン・クローン76、96）",
+      "product": "Estate Vineyard（ターナーの自社畑）"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、シャルドネ、リースリング、ゲヴュルツトラミネール、ミュスカ、ピノ・ブラン",
+      "product": "Tualatin Estate Vineyard（タラティン・エステート）"
+    },
+    {
+      "key": "fermentation",
+      "value": "畑のロットごとに別々に発酵・樽詰めする"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1997,
+      "what": "Tualatin Estate Vineyard（1973年開設）が Willamette Valley Vineyards と合併した（公式 Vineyards ページ）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Willamette Valley Vineyards 公式サイト",
+      "url": "https://www.wvv.com/about-us/our-story/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "summary",
+        "area",
+        "maker",
+        "spec.appellation",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Willamette Valley Vineyards 公式サイト",
+      "url": "https://www.wvv.com/about-us/vineyards/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "owners",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "商品ページ（shop-wines）は商品一覧が動的で WebFetch では銘柄名・度数が取れず、products と abv は省略。トップページの株式・限定品（Vintage 50）の情報、Wine Enthusiast の評価は載せない。年齢確認の表示なし。Our Story は WebFetch の要約で確認（原文の長い引用は取得できない）。",
+  "updated": "2026-12-18"
+}

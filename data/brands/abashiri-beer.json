@@ -1,0 +1,122 @@
+{
+  "id": "abashiri-beer",
+  "name": "網走ビール",
+  "nameEn": "Abashiri Beer",
+  "kana": "あばしりびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "北海道網走市",
+  "maker": "網走ビール株式会社",
+  "founded": {
+    "year": 1998,
+    "what": "網走ビール株式会社の設立"
+  },
+  "summary": "北海道網走市の網走ビール株式会社が、地元の産品を生かして造るビールと発泡酒。",
+  "history": "網走ビール株式会社は1998年（平成10年）9月1日に設立された。",
+  "production": "青い発泡酒「流氷ドラフト」は仕込み水に流氷を使い、天然色素のクチナシで色をつけている。「あばしりホワイトエール」は網走産の小麦「きたほなみ」にオレンジピールとコリアンダーシードを合わせ、ろ過をせずに造る。",
+  "taste": "メーカーは「流氷ドラフト」を、苦味を抑えたすっきりとした飲み口と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "流氷を仕込み水に使用",
+      "product": "流氷ドラフト"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過",
+      "product": "あばしりホワイトエール"
+    },
+    {
+      "key": "malt",
+      "value": "網走産大麦麦芽",
+      "product": "ABASHIRIプレミアムビール"
+    },
+    {
+      "key": "hops",
+      "value": "アメリカンホップ",
+      "product": "ABASHIRIプレミアムビール"
+    },
+    {
+      "key": "yeast",
+      "value": "ヴァイツェン酵母",
+      "product": "ABASHIRI Artisan Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "流氷ドラフト",
+      "note": "発泡酒。流氷を仕込み水に使い、クチナシで青く色づけ"
+    },
+    {
+      "name": "知床ドラフト",
+      "note": "知床の新緑を緑色で表現"
+    },
+    {
+      "name": "ABASHIRIプレミアムビール",
+      "note": "網走産大麦麦芽とアメリカンホップを使用"
+    },
+    {
+      "name": "監極の黒",
+      "note": "5種類の麦芽を使う黒ビール"
+    },
+    {
+      "name": "あばしりホワイトエール",
+      "note": "網走産小麦きたほなみ、オレンジピール、コリアンダーシードを使用"
+    },
+    {
+      "name": "ABASHIRI Golden Ale",
+      "note": "網走産大麦麦芽とドイツ産麦芽を使用"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Yakiniku-Abashiri-Beer-Kan01.JPG/960px-Yakiniku-Abashiri-Beer-Kan01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Yakiniku-Abashiri-Beer-Kan01.JPG",
+    "author": "RJD",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "caption": "「YAKINIKU 網走ビール館」の建物（網走市）"
+  },
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "網走ビール",
+      "url": "https://www.abashiribeer.jp/company/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "流氷ドラフトについて",
+      "publisher": "網走ビール",
+      "url": "https://www.abashiribeer.jp/development/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "taste",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "ラインナップ",
+      "publisher": "網走ビール",
+      "url": "https://www.abashiribeer.jp/lineup/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.filtration",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "度数は公式ページで読めず null。",
+  "updated": "2026-12-16"
+}

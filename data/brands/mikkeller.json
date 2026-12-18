@@ -1,0 +1,91 @@
+{
+  "id": "mikkeller",
+  "name": "ミッケラー",
+  "nameEn": "Mikkeller",
+  "kana": "みっけらー",
+  "type": "beer",
+  "country": "dk",
+  "area": "デンマーク・コペンハーゲン",
+  "maker": "Mikkeller ApS",
+  "summary": "コペンハーゲンに拠点を置くデンマークの会社で、ビールを中心に据えながら、バーやワインなどにも手を広げている。",
+  "history": "同社の説明では、ミッケル・ビャーグソーが学校の先生をしていたころ、家の台所での趣味のホームブルーイングから始まった。2006年のコーヒースタウト「Beer Geek Breakfast」が醸造家としての歩みの転機になったとしている。最初はデンマークの GourmetBryggeriet で醸造し、のちに大きな委託先を必要とした。",
+  "production": "同社は、自社の醸造所を持たずにパートナー醸造所へレシピを渡して造らせる「ジプシー・ブルワー」と自らを呼んでいる。ベルギーの De Proef Brouwerij とは2007年から協力し、コペンハーゲンの Warpigs Brewpub は2015年4月にオープンした。",
+  "publicNote": "創業年は、公式ページで確かめられなかったため載せていません。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "コーヒースタウト",
+      "product": "Beer Geek Breakfast"
+    },
+    {
+      "key": "hops",
+      "value": "同じレシピでホップだけを変えた21種のビール",
+      "product": "Single Hop シリーズ"
+    },
+    {
+      "key": "fermentation",
+      "value": "樽熟成・自然発酵",
+      "product": "Spontan シリーズ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Beer Geek Breakfast",
+      "note": "2006年のコーヒースタウト"
+    },
+    {
+      "name": "Single Hop シリーズ",
+      "note": "同じレシピでホップを変えた21種"
+    },
+    {
+      "name": "Spontan シリーズ",
+      "note": "樽熟成の自然発酵ビール"
+    },
+    {
+      "name": "Wine Geek Riesling",
+      "note": "公式サイトによれば、2015年に買ったドイツのブドウ畑から生まれた最初のワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Why our beer tastes so good",
+      "publisher": "Mikkeller",
+      "url": "https://mikkeller.com/why-our-beer-tastes-so-good",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "production",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Not only beer",
+      "publisher": "Mikkeller",
+      "url": "https://mikkeller.com/everything-else",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Mikkeller brewery (About us)",
+      "publisher": "Mikkeller",
+      "url": "https://www.mikkeller.com/brewery",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式ページに創業年の記載が取れず（「How it all started」ページは URL 不明で未読）、founded は null。ABV は商品ページを読めていないため null。事業所の住所はオフィスのもの。",
+  "updated": "2026-12-18"
+}

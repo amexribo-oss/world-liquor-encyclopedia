@@ -1,0 +1,102 @@
+{
+  "id": "yuengling",
+  "name": "イングリング",
+  "nameEn": "Yuengling",
+  "kana": "いんぐりんぐ ゆんぐりんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ペンシルベニア州ポッツビル",
+  "maker": "D. G. Yuengling & Son",
+  "founded": {
+    "year": 1829,
+    "what": "デイヴィッド・G・ユングリングによるイーグル醸造所の創業（メーカーの標記）"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Yuengling Traditional Lager"
+  },
+  "summary": "ペンシルベニア州ポッツビルで一族が経営する醸造所の、琥珀色のラガーを看板とするビール。",
+  "history": "ドイツから移住したデイヴィッド・G・ユングリングが、ポッツビルでイーグル醸造所を開いた。最初の醸造所が火事で失われた後、マハントンゴ通りに現在の醸造所を築いた。禁酒法の時代は低アルコールの「ニアビール」や乳製品の事業を手がけた。",
+  "production": "トラディショナル・ラガーはアメリカのカスケードとクラスターのホップを使う。ダークブリュード・ポーターは、カラメル麦芽と濃く焙煎した麦芽を使い、ラガーの方式で醸造される。",
+  "taste": "メーカーは、トラディショナル・ラガーを深い琥珀色で、豊かなカラメル風味をもつビールと紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "カスケード、クラスター",
+      "product": "Yuengling Traditional Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "12",
+      "product": "Yuengling Traditional Lager"
+    },
+    {
+      "key": "malt",
+      "value": "カラメル麦芽、濃色ロースト麦芽",
+      "product": "Yuengling Dark Brewed Porter"
+    }
+  ],
+  "products": [
+    {
+      "name": "Yuengling Traditional Lager",
+      "abv": "4.5%",
+      "note": "看板の琥珀色のラガー"
+    },
+    {
+      "name": "Yuengling Dark Brewed Porter",
+      "abv": "4.7%",
+      "note": "ダークチョコレートを思わせる風味があるとメーカーが紹介する濃色ビール"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Yuengling_Brewery.jpg/960px-Yuengling_Brewery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Yuengling_Brewery.jpg",
+    "author": "Kublanov",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "ポッツビルのイングリング醸造所"
+  },
+  "sources": [
+    {
+      "title": "Our History",
+      "publisher": "D. G. Yuengling & Son",
+      "url": "https://yuengling.com/our-history",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Traditional Lager",
+      "publisher": "D. G. Yuengling & Son",
+      "url": "https://www.yuengling.com/our-beer/traditional-lager/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "summary",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Dark Brewed Porter",
+      "publisher": "D. G. Yuengling & Son",
+      "url": "https://www.yuengling.com/our-beer/porter/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "products",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式の年表画像には1828もある。創業年はメーカーの標記 Since 1829 に従った。",
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "bushmills",
+  "name": "ブッシュミルズ",
+  "nameEn": "Bushmills",
+  "kana": "ぶっしゅみるず",
+  "type": "whisky",
+  "country": "gb",
+  "area": "北アイルランド（英国）・アントリム州ブッシュミルズ",
+  "maker": "オールド・ブッシュミルズ蒸溜所（The \"Old Bushmills\" Distillery Company Limited）",
+  "founded": {
+    "year": 1608,
+    "what": "国王ジェームズ1世がサー・トマス・フィリップスに、この地域での蒸溜と販売の免許を与えた年（ブランドが起点とする年）"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "ブッシュミルズ アイリッシュウイスキー（Bushmills Irish Whiskey。米国の公式サイトの各ページ下部にある共通の表示）"
+  },
+  "summary": "北アイルランドのブッシュミルズ村で造られるアイリッシュ・ウイスキーで、1608年の蒸溜免許を起点に「世界最古の認可ウイスキー蒸溜所」を名乗っている。",
+  "history": "公式サイトによると、1608年に国王ジェームズ1世がサー・トマス・フィリップスにこの地域での蒸溜と販売の免許を与えた。1885年の大火で蒸溜所のほぼ全体を失ったが再建され、2023年にはすべてグリーン電力でまかなう新しい「コーズウェイ蒸溜所」を開いた。",
+  "production": "大麦麦芽100%の原酒を銅製ポットスチルで3回蒸溜するのが特徴。シングルモルトは大麦麦芽だけで造り、看板のブレンデッドはそのモルト原酒に軽やかなグレーン原酒を合わせている。",
+  "taste": "メーカーは、オリジナルにバニラやキャラメル、オートミールの風味があり、10年はアップルタルトやチョコレート、ハチミツを思わせると紹介している。",
+  "publicNote": "アイリッシュ・ウイスキーとして知られるが、蒸溜所は英国の北アイルランドにあるため、国はイギリスに分類している。",
+  "image": {
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/02/Old_Bushmills_Distillery%2C_County_Antrim_-_geograph.org.uk_-_867132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Bushmills_Distillery,_County_Antrim_-_geograph.org.uk_-_867132.jpg",
+    "author": "Chris Burrell",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "caption": "アントリム州のオールド・ブッシュミルズ蒸留所"
+  },
+  "sources": [
+    {
+      "title": "Legacy",
+      "publisher": "Bushmills Irish Whiskey",
+      "url": "https://bushmills.com/pages/legacy",
+      "accessed": "2026-12-14",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "FAQ",
+      "publisher": "Bushmills Irish Whiskey",
+      "url": "https://bushmills.com/pages/faq",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "maker",
+        "production",
+        "summary",
+        "abv",
+        "founded",
+        "spec.classification",
+        "spec.distillation",
+        "spec.malt",
+        "spec.cask",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Distillery",
+      "publisher": "Bushmills Irish Whiskey",
+      "url": "https://bushmills.com/pages/distillery",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "area",
+        "spec.distillation",
+        "spec.still",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Bushmills Irish Whiskey（トップページ）",
+      "publisher": "Bushmills Irish Whiskey",
+      "url": "https://bushmills.com/",
+      "accessed": "2026-12-14",
+      "supports": [
+        "taste",
+        "abv"
+      ]
+    }
+  ],
+  "note": "商品ページ（/products/the-original）と商品一覧は何度開いても HTTP 429 で読めなかった。度数40%は各ページ下部の共通表示「Bushmills® Irish Whiskey. 40% Alc./Vol. (80 proof).」に拠るもので、個別商品（オリジナル）のページでの確認はできていない。公式サイトの著作権表示は「©2026 Proximo」。蒸溜所ページは所在地を「County Antrim, Ireland」と表記するが、FAQは「located in Northern Ireland」と明記し、郵便番号も BT57 8XH のため、ISO の国コードは gb とした。コーズウェイ蒸溜所の英文は「run entirely on electricity from green sources」。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "アイリッシュ・ウイスキー"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸溜（大麦麦芽100%を銅製のポットスチルで）"
+    },
+    {
+      "key": "still",
+      "value": "銅製のポットスチル"
+    },
+    {
+      "key": "malt",
+      "value": "大麦麦芽100%",
+      "product": "ブッシュミルズ シングルモルト"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオーク樽とシェリーで風味づけした樽"
+    },
+    {
+      "key": "cask",
+      "value": "オロロソ・シェリー樽とバーボン樽",
+      "product": "ブラックブッシュ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bushmills Single Malt",
+      "note": "大麦麦芽100%"
+    },
+    {
+      "name": "Black Bush",
+      "cask": "オロロソ・シェリー樽とバーボン樽"
+    }
+  ],
+  "updated": "2026-12-16"
+}

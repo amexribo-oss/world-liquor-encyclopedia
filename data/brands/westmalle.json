@@ -1,0 +1,131 @@
+{
+  "id": "westmalle",
+  "name": "ウェストマール",
+  "nameEn": "Westmalle",
+  "kana": "うぇすとまーる ヴぇすとまーれ",
+  "type": "beer",
+  "country": "be",
+  "area": "アントワープ州マレ（Malle）",
+  "maker": "Brouwerij der Trappisten van Westmalle",
+  "abv": {
+    "value": "9.5%",
+    "product": "Westmalle Tripel"
+  },
+  "summary": "ベルギー北部のトラピスト修道院の壁の内側にある醸造所のビール。",
+  "history": "公式サイトによると、醸造所は厳律シトー会（トラピスト）の修道院の敷地内にあり、修道士が方針を決めて運営を見守っている。公式サイトではTripelの醸造は1934年からとされ、Dubbelの名は、修道士が自分たち用に造っていた軽いビールの原料を倍にしたことに由来する。",
+  "production": "メーカーは、特注の麦芽、欧州産のホップの花、地下深くのディースト層の水、砂糖、自家酵母の5つを原料に挙げている。安定剤は加えず、低温殺菌もしない。TripelとDubbelは上面発酵で、瓶内で再発酵させる。",
+  "taste": "メーカーはTripelを、やわらかくクリーミーで、果実香に支えられた苦味のある黄金色のビール、Dubbelをキャラメル、麦芽、熟したバナナを思わせるエステルと長くドライな余韻のある赤茶色のビールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽、ホップ、水、砂糖、酵母"
+    },
+    {
+      "key": "water",
+      "value": "地下深くのディースト層の水"
+    },
+    {
+      "key": "yeast",
+      "value": "自家酵母"
+    },
+    {
+      "key": "hops",
+      "value": "欧州産フラワーホップ6品種",
+      "product": "Westmalle Tripel"
+    },
+    {
+      "key": "hops",
+      "value": "欧州産フラワーホップ6品種",
+      "product": "Westmalle Dubbel"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵、瓶内再発酵",
+      "product": "Westmalle Tripel"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵、瓶内再発酵",
+      "product": "Westmalle Dubbel"
+    }
+  ],
+  "products": [
+    {
+      "name": "Westmalle Tripel",
+      "abv": "9.5%",
+      "note": "黄金色、11 EBC"
+    },
+    {
+      "name": "Westmalle Dubbel",
+      "abv": "7%",
+      "note": "赤茶色、86 EBC"
+    },
+    {
+      "name": "Westmalle Extra"
+    },
+    {
+      "name": "Westmalle Duo",
+      "abv": "7.2%",
+      "note": "TripelとExtraのブレンド、樽生のみ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Westmalle（トップページ）",
+      "publisher": "Brouwerij der Trappisten van Westmalle",
+      "url": "https://www.trappistwestmalle.be/en/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Trappist beer",
+      "publisher": "Brouwerij der Trappisten van Westmalle",
+      "url": "https://www.trappistwestmalle.be/en/trappist-beer/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.water",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Westmalle Tripel",
+      "publisher": "Brouwerij der Trappisten van Westmalle",
+      "url": "https://www.trappistwestmalle.be/en/trappist-beer/westmalle-tripel/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "history",
+        "production",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Westmalle Dubbel",
+      "publisher": "Brouwerij der Trappisten van Westmalle",
+      "url": "https://www.trappistwestmalle.be/en/trappist-beer/westmalle-dubbel/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式URLは輸入元Merchant du Vinのページのリンクで確認（輸入元ページは出典にしていない）。公式トップのチーズ欄にステージング用ドメインへのリンクがある（開いていない）。",
+  "updated": "2026-12-17"
+}

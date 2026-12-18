@@ -1,0 +1,98 @@
+{
+  "id": "delicata",
+  "name": "デリカータ",
+  "nameEn": "Delicata",
+  "kana": "でりかーた",
+  "type": "wine",
+  "country": "mt",
+  "area": "マルタ",
+  "maker": "Delicata",
+  "founded": {
+    "year": 1907,
+    "what": "エドゥアルド・デリカータによる創業"
+  },
+  "summary": "マルタのデリカータ家が営むワイナリーで、マルタ産のDOK・IGTワインなどを造っている。",
+  "history": "公式サイトによれば、1907年にエドゥアルド・デリカータが事業を興し、1936年に息子のエマヌエルが19歳で後を継いだ。1960年代半ばに現在の場所へ移り、専用のワイナリーを建てたと説明されている。",
+  "production": "公式サイトは、温度管理のできるステンレス製の発酵槽やマイクロフィルトレーションを備え、熟成にはフランス産とアメリカ産のオーク樽を使うと紹介している。2007年12月に同社のワインにDOKとIGTの表示が初めて使われ、マルタ島とゴゾ島に多くの畑を植えたとも述べている。",
+  "taste": "メーカーは、果実味のあるフレッシュなワインを造っていると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "DOK（マルタ／ゴゾ）、IGT（マルタ諸島）"
+    },
+    {
+      "key": "fermentation",
+      "value": "温度管理のできるステンレス製の発酵槽"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産とアメリカ産のオーク樽（熟成）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gran Cavalier"
+    },
+    {
+      "name": "Medina"
+    },
+    {
+      "name": "Victoria Heights"
+    },
+    {
+      "name": "Lachryma Vitis"
+    },
+    {
+      "name": "Eskwiżit"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Roots, Our Vision",
+      "publisher": "Delicata",
+      "url": "https://www.delicata.com/about/our-roots/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.cask",
+        "spec.fermentation",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Delicata",
+      "url": "https://www.delicata.com/about/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "taste",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Wines（ワイン一覧）",
+      "publisher": "Delicata",
+      "url": "https://www.delicata.com/portfolio/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "DOK Gozo",
+      "publisher": "Wines of Malta（マルタ政府のワイン案内）",
+      "url": "https://winesofmalta.gov.mt/dok-gozo/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "各ワインの度数・品種はポートフォリオページに無く未確認。受賞数の主張（100以上）や『最古のワインブランド』等は載せていない。年齢確認なし。DOK Gozo ページは Delicata に言及しないので appellation の補強のみ。",
+  "updated": "2026-12-18"
+}

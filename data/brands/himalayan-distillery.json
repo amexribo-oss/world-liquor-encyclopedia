@@ -1,0 +1,113 @@
+{
+  "id": "himalayan-distillery",
+  "name": "ヒマラヤン・ディスティラリー",
+  "nameEn": "Himalayan Distillery",
+  "kana": "ひまらやん でぃすてぃらりー しゅろっく",
+  "type": "rum",
+  "country": "np",
+  "area": "ネパール",
+  "maker": "Himalayan Distillery Limited",
+  "founded": {
+    "year": 1985,
+    "what": "公式サイトの会社概要に「Established in 1985 AD」とある（会社についての記述）"
+  },
+  "abv": {
+    "value": "42.8%",
+    "product": "Shlok Himalayan Premium XXX Rum"
+  },
+  "summary": "ネパールの Himalayan Distillery Limited。公式サイトには、ラムの Shlok XXX Rum、Shlok Whiskey、Black Oak、Golden Oak、Silver Oak、Passion Lemonade、Passion Cooler Cola、Himalayan Aaila の8つの銘柄が並ぶ。",
+  "history": "公式サイトの会社概要は「Established in 1985 AD」と記し、新型コロナの時期に生産が一時的に落ち込んだものの、その後は市場の需要に合わせて回復したと説明している。ネパール国内で、小売店向けと飲食店向けの両方に強い販売網を持つという。",
+  "production": "公式サイトは、米国の KATZEN が設計した 30 KLPD の蒸留プラントを持ち、エクストラ・ニュートラル・アルコール（ENA）の年間生産能力は約600万リットルと説明している。Black Oak はプレミアムモルトと国産のグレーン・スピリットのブレンドで、焦がしたシェリーオーク樽で二重に熟成させると記す。",
+  "taste": "公式サイトの Shlok Himalayan Premium XXX Rum のページは、香りにバニラ、ダークカラメル、焦がしたオーク、熟したプルーン、温かみのあるスパイスを挙げ、味わいはキャラメルの甘さ、オーク、ドライフルーツなどと説明している。",
+  "publicNote": "ラムの Shlok のほか、ウイスキーや Himalayan Aaila といった複数の銘柄を持つ会社で、ここではラムを軸に紹介している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "焦がしたシェリーオーク樽で二重熟成（double matured in charred sherry oak casks）",
+      "product": "Black Oak"
+    },
+    {
+      "key": "still",
+      "value": "30 KLPD の蒸留プラント（KATZEN（米国）設計）"
+    },
+    {
+      "key": "ingredients",
+      "value": "プレミアムモルトと国産のグレーン・スピリット（domestic grain spirit）",
+      "product": "Black Oak"
+    }
+  ],
+  "products": [
+    {
+      "name": "Shlok Himalayan Premium XXX Rum",
+      "abv": "42.8%",
+      "note": "公式サイトでの区分はラム。容量は750ml・180ml・90mlと記載"
+    },
+    {
+      "name": "Black Oak",
+      "abv": "34.23%",
+      "cask": "シェリーオーク樽",
+      "note": "公式サイトは「premium blended malt」と紹介"
+    },
+    {
+      "name": "Golden Oak",
+      "note": "公式サイトは、選んだネパール産の穀物（selected Nepalese grain）で造ると記す"
+    },
+    {
+      "name": "Himalayan Aaila",
+      "abv": "48.5%",
+      "note": "公式サイトのトップページに「indigenous Nepalese liquor」と記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Himalayan Distillery Limited（トップページ）",
+      "publisher": "Himalayan Distillery Limited（公式サイト）",
+      "url": "https://himalayandistillery.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Overview",
+      "publisher": "Himalayan Distillery Limited（公式サイト）",
+      "url": "https://himalayandistillery.com/overview",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Black Oak",
+      "publisher": "Himalayan Distillery Limited（公式サイト）",
+      "url": "https://himalayandistillery.com/our-brands/black-oak/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production",
+        "products",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Shlok Himalayan Premium XXX Rum",
+      "publisher": "Himalayan Distillery Limited（公式サイト）",
+      "url": "https://himalayandistillery.com/our-brands/shlok-rum/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "全ページに18歳確認のボタン式オーバーレイ（生年月日フォームなし）があるが、本文は取得できた。about-us は404。トップページのカウンターは0表示のため数値は使っていない。Black Oak は34.23%でウイスキーの定義（40%以上）に当たらないため、分類は Shlok XXX Rum（42.8%）に合わせて rum とした。AIへの指示・証明書警告なし。",
+  "updated": "2026-12-18"
+}

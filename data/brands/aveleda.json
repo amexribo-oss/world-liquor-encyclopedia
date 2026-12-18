@@ -1,0 +1,86 @@
+{
+  "id": "aveleda",
+  "name": "アヴェレーダ",
+  "nameEn": "Aveleda",
+  "kana": "あゔぇれーだ あべれーだ",
+  "type": "wine",
+  "country": "pt",
+  "area": "ポルトガル・ペナフィエル（ヴィーニョ・ヴェルデ地方）",
+  "maker": "Aveleda SA",
+  "founded": {
+    "year": 1870,
+    "what": "アヴェレーダ社の起源とされる年（会社サイトによる）"
+  },
+  "abv": {
+    "value": "9.5%",
+    "product": "Aveleda Fonte Vinho Verde White 2025（技術資料）"
+  },
+  "summary": "ポルトガルのヴィーニョ・ヴェルデ地方で、在来品種のブドウからワインを造る家族経営の生産者。",
+  "history": "会社サイトによると、起源は1870年で、マノエル・ペドロ・ゲデスが創業した家族経営の会社として5世代続いている。ブランドの沿革では、ゲデスがバルクワインの生産から瓶詰めへと移り、ベルリンやパリで自社のワインを紹介したとされる。",
+  "production": "メーカーによると、アヴェレーダ・フォンテの白はロウレイロ、アリント、フェルナン・ピレス、トラジャドゥーラから造る DOC ヴィーニョ・ヴェルデのワインで、ブドウの新鮮さを保つため夜に収穫し、低い圧でやさしく搾ってステンレスタンクで温度を管理しながら発酵させる。",
+  "taste": "メーカーはフォンテの白について、青リンゴとライムの香りがあり、きりっとしてミネラル感とかんきつの調子が際立つ味わいだと紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Quinta_da_Aveleda%2C_Penafiel%2C_Region_de_Porto%2C_Portugal.jpg/960px-Quinta_da_Aveleda%2C_Penafiel%2C_Region_de_Porto%2C_Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Quinta_da_Aveleda,_Penafiel,_Region_de_Porto,_Portugal.jpg",
+    "author": "Basilicofresco",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "ペナフィエルのキンタ・ダ・アヴェレーダにある、アヴェレーダのワイナリーの歴史的な建物"
+  },
+  "sources": [
+    {
+      "title": "Aveleda（会社サイト トップページ）",
+      "publisher": "Aveleda",
+      "url": "https://company.aveleda.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Aveleda",
+      "url": "https://aveledavinhoverde.com/en/history/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Aveleda Fonte White",
+      "publisher": "Aveleda",
+      "url": "https://aveledavinhoverde.com/en/aveleda-fonte-branco/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "Technical Sheet: Aveleda Fonte Vinho Verde White 2025 (PDF)",
+      "publisher": "Aveleda SA",
+      "url": "https://aveledavinhoverde.com/wp-content/uploads/2026/09/TS-Aveleda-Fonte-White-2025-Screwcap.pdf",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Aveleda Vinho Verde（公式サイト トップページ）",
+      "publisher": "Aveleda",
+      "url": "https://aveledavinhoverde.com/en/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "aveleda.com/en が aveledavinhoverde.com に転送され、技術資料に Aveleda SA（ペナフィエル）と www.company.aveleda.com の記載があるため公式と判断。技術資料 PDF は WebFetch で取得し pdftotext で読んだ。会社サイトではキンタ・ダ・アヴェレーダが「11世代」一族の所有とも書かれているが、5世代との関係が説明されていないため本文に入れていない。度数はヴィンテージで変わりうる。",
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "koloa-rum",
+  "name": "コロア・ラム",
+  "nameEn": "Kōloa Rum",
+  "kana": "ころあらむ",
+  "type": "rum",
+  "country": "us",
+  "area": "ハワイ州カウアイ島リフエ",
+  "maker": "Kōloa Rum Company",
+  "founded": {
+    "year": 2009,
+    "what": "最初のバッチの蒸留と瓶詰め（2009年9月）"
+  },
+  "summary": "ハワイ・カウアイ島のリフエを拠点とする Kōloa Rum Company のラム。",
+  "history": "メーカーによると、最初のバッチは2009年9月に蒸留・瓶詰めされ、同じ時期にリフエのキロハナ・プランテーションにテイスティングルームと直売店を開いた。名前のコロアは、1835年にハワイの商業的な砂糖プランテーションが築かれた町として同社が紹介している土地の名。",
+  "production": "メーカーの説明では、地元の原料としてサトウキビの砂糖とワイアレアレ山の雨水を使い、銅製のポットスチルで2回蒸留する。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "サトウキビの砂糖、ワイアレアレ山の雨水"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留"
+    },
+    {
+      "key": "still",
+      "value": "銅製ポットスチル"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kōloa Kauaʻi White Rum"
+    },
+    {
+      "name": "Kōloa Kauaʻi Gold Rum"
+    },
+    {
+      "name": "Kōloa Kauaʻi Dark Rum"
+    },
+    {
+      "name": "Kōloa Kauaʻi Spice Rum"
+    },
+    {
+      "name": "Kōloa Kauaʻi Coconut Rum"
+    },
+    {
+      "name": "Kōloa Kauaʻi Cane Fire Rum"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About the Kōloa",
+      "publisher": "Kōloa Rum Company",
+      "url": "https://koloarum.com/about/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Rums",
+      "publisher": "Kōloa Rum Company",
+      "url": "https://koloarum.com/rums/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式の About とラム一覧に度数・味わいの記載が無いため abv・taste は null。",
+  "updated": "2026-12-17"
+}

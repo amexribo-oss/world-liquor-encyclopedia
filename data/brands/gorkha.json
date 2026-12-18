@@ -1,0 +1,87 @@
+{
+  "id": "gorkha",
+  "name": "ゴルカ",
+  "nameEn": "Gorkha",
+  "kana": "ごるか",
+  "type": "beer",
+  "country": "np",
+  "area": "ナワルパラシ郡ムクンダプル（ネパール）",
+  "maker": "Gorkha Brewery",
+  "abv": {
+    "value": "5%",
+    "product": "Gorkha"
+  },
+  "summary": "ネパールのゴルカ・ブルワリーが造るラガービールで、同社の公式サイトでは自社の地元ビールとして紹介されている。",
+  "history": "公式サイトによると、ゴルカ・ブルワリーは当初は合弁会社で、1990年にトゥボルグ（Tuborg）を導入し、2007年に自社の地元ビール「ゴルカ」を発売した。2010年にカールスバーググループが経営を引き継ぎ、2024年にカールスバーグが同社を正式に取得したと説明している。",
+  "production": "公式サイトは、ナワルパラシ郡ムクンダプルにある醸造所での製造がカールスバーグの世界基準に沿っていると説明している。醸造工程のページでは、麦芽を粉砕して仕込み、麦汁を煮沸し、煮沸中にホップを加えると紹介している。",
+  "publicNote": "公式サイト内で会社の設立年の記載が一致しないため、設立年は載せていない。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Gorkha"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gorkha",
+      "abv": "5%",
+      "note": "ラガー"
+    },
+    {
+      "name": "Gorkha Strong",
+      "abv": "6%",
+      "note": "ラガー"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2010,
+      "what": "カールスバーググループが同社の経営を引き継ぐ"
+    },
+    {
+      "year": 2024,
+      "what": "カールスバーグが同社を正式に取得する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gorkha Brewery（会社紹介）",
+      "publisher": "Gorkha Brewery",
+      "url": "https://gorkhabrewery.com/en/who-we-are/gorkha-brewery/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "history",
+        "production",
+        "owners",
+        "summary",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Brands you love（ブランド一覧）",
+      "publisher": "Gorkha Brewery",
+      "url": "https://gorkhabrewery.com/en/brands-you-love/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "summary"
+      ]
+    },
+    {
+      "title": "The brewing process（醸造工程）",
+      "publisher": "Gorkha Brewery",
+      "url": "https://gorkhabrewery.com/en/exbeerience/the-brewing-process/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "設立年: 会社紹介ページの本文は1988年、同ページのKey factsは1989年（WebFetch要約による）で食い違うため founded は null。トップページの要約には Gorkha の発売が2006年とする商品タグラインもあったが、会社紹介の2007年を採用。ページ要約は WebFetch の小型モデル経由。",
+  "updated": "2026-12-18"
+}

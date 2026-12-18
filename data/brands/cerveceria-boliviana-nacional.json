@@ -1,0 +1,89 @@
+{
+  "id": "cerveceria-boliviana-nacional",
+  "name": "セルベセリア・ボリビアナ・ナシオナル（CBN）",
+  "nameEn": "Cervecería Boliviana Nacional",
+  "nameLocal": "Cervecería Boliviana Nacional S.A.",
+  "kana": "せるべせりあ ぼりびあな なしおなる",
+  "type": "beer",
+  "country": "bo",
+  "maker": "Cervecería Boliviana Nacional S.A.",
+  "summary": "ボリビアのビール・清涼飲料の会社 Cervecería Boliviana Nacional（CBN）。公式サイトはビールのブランドとして、パセーニャ（Paceña）、ウアリ（Huari）、ゴールデン（Golden）、タキーニャ（Taquiña）、ドゥカル（Ducal）などを挙げている。",
+  "history": "公式サイトによると、1877年にドイツ人の醸造マイスター、アレクサンダー・ヴォルフがレシピを考案し、その結果が Paceña だった。1886年10月20日に Cervecería Nacional と Cervecería Americana から Cervecería Boliviana Nacional が生まれ、1920年に株式会社（Sociedad Anónima）となって、ラパスを拠点に事業を固めたと記されている。",
+  "production": "公式サイトの「ビールのつくり方」のページは、ビールの原料として水、大麦、ホップ、酵母を挙げ、これらを管理された方法で組み合わせて加工すると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦、ホップ、酵母"
+    }
+  ],
+  "products": [
+    {
+      "name": "Paceña",
+      "note": "公式サイトは、1886年からボリビアの人々の祝いの場に寄り添い、同じレシピを守っていると記す"
+    },
+    {
+      "name": "Huari"
+    },
+    {
+      "name": "Golden"
+    },
+    {
+      "name": "Taquiña"
+    },
+    {
+      "name": "Ducal"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cervecería Boliviana Nacional（トップページ）",
+      "publisher": "Cervecería Boliviana Nacional",
+      "url": "https://www.cbn.bo/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Nuestra historia",
+      "publisher": "Cervecería Boliviana Nacional",
+      "url": "https://www.cbn.bo/nosotros/nuestra-historia",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Cómo hacemos la cerveza",
+      "publisher": "Cervecería Boliviana Nacional",
+      "url": "https://www.cbn.bo/nosotros/como-hacemos-la-cerveza",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Marcas",
+      "publisher": "Cervecería Boliviana Nacional",
+      "url": "https://www.cbn.bo/marcas",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Paceña",
+      "publisher": "Cervecería Boliviana Nacional",
+      "url": "https://www.cbn.bo/marcas/bebidas-alcoholicas/cervezas/pacena",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "年齢確認のオーバーレイがあるが本文は読めた（年齢確認には答えていない）。ブランド一覧には Budweiser など他社ブランドも並ぶので products には自社系と思われる名前のみ。Paceña の受賞数の主張は載せていない。founded は出典に「設立」の語が無いので null。",
+  "updated": "2026-12-19"
+}

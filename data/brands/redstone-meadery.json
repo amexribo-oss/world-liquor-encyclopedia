@@ -1,0 +1,113 @@
+{
+  "id": "redstone-meadery",
+  "name": "レッドストーン・ミーダリー",
+  "nameEn": "Redstone Meadery",
+  "kana": "れっどすとーん みーだりー れっどすとーん",
+  "type": "mead",
+  "country": "us",
+  "area": "コロラド州ボルダー",
+  "maker": "Redstone Meadery",
+  "founded": {
+    "year": 2001,
+    "what": "デイビッド・マイヤーズによる Redstone Meadery の創業（公式 About ページに「founded Redstone Meadery in 2001」とある）"
+  },
+  "abv": {
+    "value": "8%",
+    "product": "Nectars（ネクターズ・シリーズ。シリーズ共通の表示）"
+  },
+  "summary": "コロラド州ボルダーで、蜂蜜を発酵させた「ハニーワイン」を造っているミード醸造所。",
+  "history": "公式サイトによると、デイビッド・マイヤーズが長年の自家醸造を経て2001年に Redstone Meadery を創業し、最初の看板商品はブラックラズベリーのネクターだった。2003年には International Mead Festival をボルダーに持ち込んだとしており、この催しは現在 Mazer Cup と呼ばれている。",
+  "production": "公式サイトは、蜂蜜の風味を主役にした、果実や香辛料を使うバランスのよいミードを造ると説明している。亜硫酸塩は加えず（蜂蜜自身が天然の保存料だとする）、加熱殺菌するのは未発酵の仕込み液（must）だけで、煮沸はしないという。",
+  "taste": "メーカーは、炭酸入りのネクターズを「軽く、すっきりして爽やか」、非発泡のマウンテン・ハニー・ワインを「ボディがあり複雑」と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "炭酸入りのセッション・ミード（中甘口）",
+      "product": "Nectars"
+    },
+    {
+      "key": "style",
+      "value": "非発泡（still）のミード",
+      "product": "Mountain Honey Wines"
+    },
+    {
+      "key": "style",
+      "value": "非発泡のデザート・ミード。ときどきしか造らず、5年以上熟成させるという",
+      "product": "Reserves"
+    },
+    {
+      "key": "ingredients",
+      "value": "蜂蜜（造るミードに合わせて異なる蜂蜜を使うと説明）。本物の果実や香辛料を使うものがある"
+    }
+  ],
+  "products": [
+    {
+      "name": "Nectars（シリーズ）",
+      "abv": "8%",
+      "note": "炭酸入りの中甘口ミード。Black Raspberry、Sunshine、Boysenberry、Apple などの名がある"
+    },
+    {
+      "name": "Mountain Honey Wines（シリーズ）",
+      "abv": "12%",
+      "note": "非発泡。Traditional、Tart Cherry、Plum、Vanilla Beans and Cinnamon Sticks、Barrel Aged Traditional などの名がある"
+    },
+    {
+      "name": "Reserves（シリーズ）",
+      "abv": "13〜14%",
+      "note": "非発泡のデザート・ミード。5年以上熟成させ、ときどきしか造らないと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Redstone Meadery",
+      "publisher": "Redstone Meadery 公式サイト",
+      "url": "https://www.redstonemeadery.com/about/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "summary",
+        "maker",
+        "spec.style",
+        "spec.ingredients",
+        "products"
+      ]
+    },
+    {
+      "title": "Mountain Honey Wines",
+      "publisher": "Redstone Meadery 公式サイト",
+      "url": "https://www.redstonemeadery.com/product-category/mead/mountain-honey-wines/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "spec.style",
+        "products"
+      ]
+    },
+    {
+      "title": "Nectars",
+      "publisher": "Redstone Meadery 公式サイト",
+      "url": "https://www.redstonemeadery.com/product-category/mead/nectars/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.style",
+        "products"
+      ]
+    },
+    {
+      "title": "Redstone Meadery（トップページ）",
+      "publisher": "Redstone Meadery 公式サイト",
+      "url": "https://www.redstonemeadery.com/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式 About ページは2回の WebFetch 要約で内容を確認。蜂蜜の産地は公式に無いので書かない。トップページに年齢確認なし、AI への指示なし。",
+  "updated": "2026-12-18"
+}

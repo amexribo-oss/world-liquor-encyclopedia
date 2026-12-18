@@ -1,0 +1,108 @@
+{
+  "id": "achaia-clauss",
+  "name": "アハイア・クラウス",
+  "nameEn": "Achaia Clauss",
+  "kana": "あはいあ くらうす",
+  "type": "wine",
+  "country": "gr",
+  "area": "パトラの上方",
+  "founded": {
+    "year": 1861,
+    "what": "ワイナリーが正式に事業を始めた（出典の表記は officially begins its professional activities）"
+  },
+  "summary": "ギリシャのパトラの上方にあるワイナリーで、公式サイトでは1861年に正式な事業を始めたと紹介されている。",
+  "history": "公式サイトの年表によると、グスタフ・クラウスは1852年にパトラへ来て、1859年に最初の土地を買い、1873年に甘口マヴロダフネの最初のヴィンテージを造った。1919年にはギリシャ国家が国際競売に出した同社の株式をヴラシス・アントノプロスが買い、2008年にはスイートのマヴロダフネ以外の全商業コードの生産が国外（ドイツ）に移った。2017年にニコラオス・カラパノスが「Castro Clauss」を立ち上げ、2025年にはアハイア・クラウスがギリシャでの生産活動を再開したとある。",
+  "production": "公式サイトのワインづくりのページによると、収穫は夜間に行い、除梗は手で行う。発酵は小さな縦型の木製発酵槽、圧搾は縦型の木製油圧プレスで、収穫からワインづくりまで電気を使わず、オーク樽で熟成し、清澄とろ過をせずに手動の打栓機でびん詰めする。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "Castro Clauss CHR 9"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "Castro Clauss CHW"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン",
+      "product": "Castro Clauss CS 84"
+    },
+    {
+      "key": "fermentation",
+      "value": "小さな縦型の木製発酵槽",
+      "product": "公式サイトのワインづくりのページ（Clauss Heritage名義の記述）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成",
+      "product": "公式サイトのワインづくりのページ（Clauss Heritage名義の記述）"
+    },
+    {
+      "key": "filtration",
+      "value": "清澄・ろ過なしでびん詰め",
+      "product": "公式サイトのワインづくりのページ（Clauss Heritage名義の記述）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Castro Clauss CHR 9",
+      "note": "シャルドネ"
+    },
+    {
+      "name": "Castro Clauss CHW",
+      "note": "シャルドネ"
+    },
+    {
+      "name": "Castro Clauss CS 84",
+      "note": "カベルネ・ソーヴィニヨン"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1919,
+      "what": "ヴラシス・アントノプロスが、ギリシャ国家が国際競売に出した同社の株式を買う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clauss Heritage（トップページ）",
+      "publisher": "Clauss Heritage / Achaia Clauss",
+      "url": "http://www.achaiaclauss.gr/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Timeline",
+      "publisher": "Clauss Heritage / Achaia Clauss",
+      "url": "https://www.achaiaclauss.gr/pages/timeline",
+      "accessed": "2026-12-19",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "summary"
+      ]
+    },
+    {
+      "title": "Winemaking & Terroir",
+      "publisher": "Clauss Heritage / Achaia Clauss",
+      "url": "https://www.achaiaclauss.gr/pages/winemaking",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトは Clauss Heritage / Castro Clauss 名義。ワインづくりのページの対象が Castro Clauss かアハイア・クラウス全体かは明記が無いので、production はページの記述のまま。価格・abv の記載は不採用/なし。maker は本文に会社名が無く null。",
+  "updated": "2026-12-19"
+}

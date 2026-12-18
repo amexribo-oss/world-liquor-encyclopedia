@@ -1,0 +1,122 @@
+{
+  "id": "ty-harbor",
+  "name": "T.Y.HARBOR",
+  "nameEn": "T.Y.HARBOR Brewery",
+  "kana": "てぃーわいはーばー",
+  "type": "beer",
+  "country": "jp",
+  "area": "東京都品川区東品川",
+  "founded": {
+    "year": 1997,
+    "what": "T.Y.HARBOR の開業（1997年4月）"
+  },
+  "summary": "東京・天王洲にある、醸造所を併設したブルワリーレストランT.Y.HARBORのクラフトビール。ペールエールなどの通年ビールと、季節限定ビールがある。",
+  "history": "公式サイトの年表によると、T.Y.HARBORは1997年4月に、倉庫の一つを改装して開業した。ストーリーのページでは、アメリカ西海岸のブルワリーレストランをモデルに作られたと説明している。",
+  "production": "ブルワリーのページは、大麦の麦芽を糖化して麦汁を作り、煮沸中にホップを複数回加え、酵母で発酵させたのち、密閉タンクで数週間熟成させる工程を説明している。同社のビールはろ過も低温殺菌もしていないとしている。",
+  "taste": "公式のラインナップのページは、通年ビールのペールエールをモルトの風味が豊かで中程度のボディ、柑橘とフローラルな香りがバランスよいビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Pale Ale"
+    },
+    {
+      "key": "hops",
+      "value": "カスケード",
+      "product": "Pale Ale"
+    },
+    {
+      "key": "malt",
+      "value": "5種類のモルトをブレンド",
+      "product": "Amber Ale"
+    },
+    {
+      "key": "malt",
+      "value": "大麦、小麦",
+      "product": "Wheat Ale"
+    },
+    {
+      "key": "hops",
+      "value": "7種類の柑橘系アロマを持つホップをブレンド",
+      "product": "India Pale Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pale Ale",
+      "note": "通年ビール。公式は、柑橘とフローラルな香りがバランスよく、カスケードホップを使うと紹介している"
+    },
+    {
+      "name": "Amber Ale",
+      "note": "通年ビール。公式は、5種類のモルトをブレンドした、甘みと風味の豊かなエールと紹介している"
+    },
+    {
+      "name": "Wheat Ale",
+      "note": "通年ビール。公式は、バナナのようなフルーティな香りとクローブのスパイス香が特徴と紹介している"
+    },
+    {
+      "name": "India Pale Ale",
+      "note": "公式は、柑橘系の7種類のアロマと、力強く豊かな苦味が楽しめると紹介している"
+    },
+    {
+      "name": "Imperial Stout",
+      "note": "通年ビール。公式は、コーヒーとキャラメルの風味に心地よい苦味の後味と紹介している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "T.Y.HARBOR",
+      "publisher": "株式会社タイソンズアンドカンパニー",
+      "url": "https://www.tysons.jp/tyharbor/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "T.Y.HARBOR ストーリー",
+      "publisher": "株式会社タイソンズアンドカンパニー",
+      "url": "https://www.tysons.jp/tyharbor/story",
+      "accessed": "2026-12-18",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "ブルワリー",
+      "publisher": "株式会社タイソンズアンドカンパニー",
+      "url": "https://www.tysons.jp/brewery",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "T.Y.HARBOR Brewery ABOUT（英語版）",
+      "publisher": "株式会社タイソンズアンドカンパニー",
+      "url": "https://www.tysons.jp/brewery/en/?p=135",
+      "accessed": "2026-12-18",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "T.Y.HARBOR Brewery LINE-UP（英語版）",
+      "publisher": "株式会社タイソンズアンドカンパニー",
+      "url": "https://www.tysons.jp/brewery/en/lineup",
+      "accessed": "2026-12-18",
+      "supports": [
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約結果に基づく（英語版ブルワリーページを含む）。ラインナップのページに通年ビールの度数・IBUの記載なし。季節限定・限定ビールは載せていない。",
+  "updated": "2026-12-18"
+}

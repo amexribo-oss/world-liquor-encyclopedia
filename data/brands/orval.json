@@ -1,0 +1,86 @@
+{
+  "id": "orval",
+  "name": "オルヴァル",
+  "nameEn": "Orval",
+  "kana": "おるう゛ぁる おるばる",
+  "type": "beer",
+  "country": "be",
+  "area": "ヴィレール＝ドゥヴァン＝オルヴァル",
+  "maker": "Brasserie d'Orval s.a.",
+  "founded": {
+    "year": 1931,
+    "what": "醸造所の創設（ビールの初仕込みも同年）"
+  },
+  "summary": "ベルギーのオルヴァル修道院の敷地内にある醸造所がつくる上面発酵ビール。",
+  "history": "醸造所は、オルヴァルの大規模な再建工事の資金を得るため1931年に設けられた。レシピは醸造責任者のパッペンハイマーが考案し、当初から修道士ではない働き手を雇っていた。",
+  "production": "4〜5日の主発酵のあと、ホップと野生酵母ブレタノマイセスを加えて15℃で2〜3週間熟成させる。遠心分離をし、液状のキャンディシュガーと新しい酵母を加えて瓶詰めし、15℃で3〜5週間、瓶内で再発酵させる。",
+  "taste": "メーカーは、若いものはホップの新鮮な香りと果実香、はっきりした苦味があり、6か月ほどたつと苦味が穏やかになって酵母の香りやかすかな酸味、カラメルを思わせる風味が出ると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "上面発酵ビール"
+    },
+    {
+      "key": "malt",
+      "value": "淡色麦芽、少量のカラメル麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウ（バイエルン）、スティリアン・ゴールディング（スロベニア）、ストリッセルスパルト（アルザス）"
+    },
+    {
+      "key": "yeast",
+      "value": "オルヴァル独自のサッカロマイセス株、熟成時にブレタノマイセス"
+    },
+    {
+      "key": "water",
+      "value": "マチルドの泉の水"
+    },
+    {
+      "key": "fermentation",
+      "value": "主発酵4〜5日（15〜23℃）、熟成2〜3週間（15℃）、瓶内再発酵3〜5週間（15℃）"
+    }
+  ],
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Orval_Trappist_Ale_with_traditional_glass.JPG/960px-Orval_Trappist_Ale_with_traditional_glass.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Orval_Trappist_Ale_with_traditional_glass.JPG",
+    "author": "Schwars1",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "caption": "オルヴァルの瓶と専用グラス"
+  },
+  "sources": [
+    {
+      "title": "How Orval beer is made",
+      "publisher": "Abbaye Notre-Dame d'Orval",
+      "url": "https://www.orval.be/en/page/485-how-orval-beer-is-made",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "taste",
+        "summary",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Brewery",
+      "publisher": "Abbaye Notre-Dame d'Orval",
+      "url": "https://orval.be/en/page/447-brewery",
+      "accessed": "2026-12-16",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "summary",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "製法ページに書かれた6.2%は主発酵終了時の値で、製品の度数ではないため abv は null。",
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "mountain-goat-beer",
+  "name": "マウンテン・ゴート・ビール",
+  "nameEn": "Mountain Goat Beer",
+  "kana": "まうんてん ごーと びーる",
+  "type": "beer",
+  "country": "au",
+  "area": "ビクトリア州リッチモンド",
+  "maker": "Mountain Goat Beer",
+  "abv": {
+    "value": "4.2%",
+    "product": "Very Enjoyable Beer"
+  },
+  "summary": "ビクトリア州リッチモンドの醸造所が造るオーストラリアのビールで、ラガー、ペールエール、IPAなどさまざまなスタイルを出している。",
+  "production": "公式サイトでは商品ごとに製法が紹介されている。たとえば Steam Ale はエールをラガーのように低温発酵させ、Hazy Pale Ale は Galaxy と Azacca のホップを6g/Lでドライホップするという。",
+  "taste": "公式サイトは Tasty Pale Ale を「フルボディでフルーティーな味わい」、IPA を「ドライな後味のボールドなアメリカンスタイル」と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ウェストコースト・スタイルのIPA",
+      "product": "IPA"
+    },
+    {
+      "key": "hops",
+      "value": "Galaxy、Ella（オーストラリア産）",
+      "product": "Very Enjoyable Beer"
+    },
+    {
+      "key": "hops",
+      "value": "Galaxy、Azacca（6g/Lでドライホップ）",
+      "product": "Hazy Pale Ale"
+    },
+    {
+      "key": "malt",
+      "value": "ニュージーランド産のピルスナーモルトと小麦麦芽",
+      "product": "Hazy Pale Ale"
+    },
+    {
+      "key": "fermentation",
+      "value": "ラガーのように低温発酵させたエール",
+      "product": "Steam Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Very Enjoyable Beer",
+      "abv": "4.2%",
+      "note": "ラガー"
+    },
+    {
+      "name": "Steam Ale",
+      "abv": "4.5%",
+      "note": "ラガーのように低温発酵させるエール"
+    },
+    {
+      "name": "Tasty Pale Ale",
+      "abv": "4.4%",
+      "note": "ペールエール。アメリカ産ホップのみを使用"
+    },
+    {
+      "name": "Billy the Mid",
+      "abv": "3.5%",
+      "note": "ミッドストレングスのペールエール"
+    },
+    {
+      "name": "IPA",
+      "abv": "6.5%",
+      "note": "ウェストコースト・スタイル"
+    },
+    {
+      "name": "Hazy Pale Ale",
+      "abv": "4.6%",
+      "note": "ヘイジーなペールエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mountain Goat Beer - Goat",
+      "publisher": "Mountain Goat Beer",
+      "url": "https://www.goatbeer.com.au/beer/goat/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Mountain Goat Beer - Core Range",
+      "publisher": "Mountain Goat Beer",
+      "url": "https://www.goatbeer.com.au/our-beers/core-range",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトに創業年・沿革の記載が見つからず（出典は商品ページ2つ）、history と founded は null。年齢確認（Yes/No）の画面があったが答えずに本文を取得できた。情報はやや薄い。",
+  "updated": "2026-12-18"
+}

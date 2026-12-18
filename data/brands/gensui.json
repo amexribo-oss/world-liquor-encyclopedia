@@ -1,0 +1,125 @@
+{
+  "id": "gensui",
+  "name": "元帥",
+  "nameEn": "Gensui",
+  "kana": "げんすい",
+  "type": "sake",
+  "country": "jp",
+  "area": "鳥取県倉吉市",
+  "maker": "元帥酒造株式会社",
+  "abv": {
+    "value": "17%",
+    "product": "大吟醸 斗瓶囲い"
+  },
+  "summary": "鳥取県倉吉市の元帥酒造株式会社が醸す日本酒の銘柄。",
+  "history": "元帥酒造は嘉永年間の創業で、創業当初の酒銘は「旭正宗」だった。1913年（大正2年）4月、東郷平八郎大将が「元帥」の称号を受けたことにちなみ、酒銘を「元帥」に改めたと同社は記している。",
+  "production": "公式サイトの「大吟醸 斗瓶囲い」の商品ページには、山田錦を35％まで精米し、吊るした搾り袋から自然に落ちる雫を斗瓶に集めて低温で熟成させると書かれている。",
+  "taste": "メーカーは「大吟醸 斗瓶囲い」の味わいを「香味バランスのとれた爽やかな味覚」と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "大吟醸 斗瓶囲い"
+    },
+    {
+      "key": "polishing",
+      "value": "35％",
+      "product": "大吟醸 斗瓶囲い"
+    },
+    {
+      "key": "rice",
+      "value": "鳥取県産 強力",
+      "product": "純米大吟醸 原酒"
+    },
+    {
+      "key": "polishing",
+      "value": "40％",
+      "product": "純米大吟醸 原酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "大吟醸 斗瓶囲い",
+      "abv": "17%"
+    },
+    {
+      "name": "純米大吟醸 原酒",
+      "abv": "17%"
+    },
+    {
+      "name": "にごり酒",
+      "abv": "20%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "元帥酒造 トップページ",
+      "publisher": "元帥酒造株式会社",
+      "url": "https://gensui.jp/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "元帥酒造について",
+      "publisher": "元帥酒造株式会社",
+      "url": "https://gensui.jp/html/information.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "summary",
+        "maker",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "大吟醸 斗瓶囲い",
+      "publisher": "元帥酒造株式会社",
+      "url": "https://gensui.jp/html/daiginjo/tobinkakoi.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "純米大吟醸 原酒",
+      "publisher": "元帥酒造株式会社",
+      "url": "https://gensui.jp/html/junmaidaiginjo/junmaidaiginjo_gensyu.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "にごり酒",
+      "publisher": "元帥酒造株式会社",
+      "url": "https://gensui.jp/html/kosyu/shin_nigorisyu2.html",
+      "accessed": "2026-12-19",
+      "supports": [
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "元帥酒造（鳥取県）蔵情報",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/tottori/gensui-shuzou/",
+      "accessed": "2026-12-19",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "founded は創業年が嘉永年間としか書かれていないため null（組合の設立年1848は混ぜない）。受賞歴は載せない。",
+  "updated": "2026-12-19"
+}

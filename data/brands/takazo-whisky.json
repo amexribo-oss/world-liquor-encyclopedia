@@ -1,0 +1,100 @@
+{
+  "id": "takazo-whisky",
+  "name": "高藏",
+  "nameEn": "Takazo",
+  "kana": "たかぞう たかぞうじょうりゅうしょ めいりしゅるい",
+  "type": "whisky",
+  "country": "jp",
+  "area": "茨城県水戸市元吉田町",
+  "maker": "明利酒類株式会社",
+  "founded": {
+    "year": 2022,
+    "what": "ウイスキー製造免許の取得と、ウイスキー製造の再開"
+  },
+  "abv": {
+    "value": "48%",
+    "product": "高藏 the First（限定品）"
+  },
+  "summary": "水戸市の明利酒類が、敷地内の高藏蒸留所で造るウイスキー。",
+  "history": "明利酒類は1952年にウイスキー事業を始めたが、火災を経て製造を終えた。2022年にウイスキー製造免許を取得し、約60年ぶりに製造を再開した。",
+  "production": "水戸市元吉田町の同社敷地内で、発酵、蒸留、熟成を一貫して行い、2022年に稼働したポットスチルで蒸留する。樽はバーボン、シェリー、ラム、ミズナラと、自社の「百年梅酒」を熟成させたプラムワイン樽などを使う。",
+  "taste": "メーカーは「高藏 the First」を、プラムワイン樽由来の華やかな果実味を核に、厚みのあるバニラ香があるウイスキーとして紹介している。",
+  "publicNote": "TAKAZO PURE MALT WHISKY の各商品の原酒が、どこで蒸留されたものかは確認できなかった。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ポットスチル"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン、シェリー、ラム、ミズナラ、プラムワイン樽など"
+    },
+    {
+      "key": "age",
+      "value": "3年熟成",
+      "product": "高藏 the First CASK STRENGTH"
+    },
+    {
+      "key": "owner",
+      "value": "明利酒類株式会社"
+    }
+  ],
+  "products": [
+    {
+      "name": "高藏 the First",
+      "abv": "48%",
+      "note": "5,800本限定"
+    },
+    {
+      "name": "高藏 the First CASK STRENGTH",
+      "abv": "61%",
+      "age": "3年",
+      "note": "500本限定、加水なし"
+    },
+    {
+      "name": "TAKAZO PURE MALT WHISKY REBORN PLUM WINE CASK FINISH",
+      "abv": "46%",
+      "cask": "プラムワイン樽フィニッシュ"
+    },
+    {
+      "name": "TAKAZO PURE MALT WHISKY REBORN MIZUNARA CASK FINISH",
+      "abv": "46%",
+      "cask": "ミズナラ樽フィニッシュ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "高藏蒸留所",
+      "publisher": "明利酒類株式会社",
+      "url": "https://shop.meirishurui.com/pages/takazo",
+      "accessed": "2026-12-17",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "abv",
+        "products",
+        "area",
+        "summary",
+        "spec.still",
+        "spec.cask",
+        "spec.age",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "明利酒類 公式サイト",
+      "publisher": "明利酒類株式会社",
+      "url": "https://www.meirishurui.com/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "area",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "publicNote は、ブランドページに PURE MALT 各商品の原酒の産地の記載を確認できなかったという作業上の注記。",
+  "updated": "2026-12-17"
+}

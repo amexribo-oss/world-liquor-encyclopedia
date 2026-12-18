@@ -1,0 +1,156 @@
+{
+  "id": "casa-real-singani",
+  "name": "カサ・レアル",
+  "nameEn": "Casa Real",
+  "kana": "かされある",
+  "type": "singani",
+  "country": "bo",
+  "area": "タリハ県サンタアナ地域（タリハ市から18km、標高1850m）",
+  "maker": "カサ・レアル（Casa Real）",
+  "founded": {
+    "year": 1925,
+    "what": "公式サイトが、シンガニ造りがグラニエル家の仕事になった年として示す年"
+  },
+  "summary": "タリハ近郊サンタアナの蒸留所で、モスカテル・デ・アレハンドリア種のブドウから造るボリビアのシンガニ。",
+  "history": "公式サイトによると、化学技術者のフリオ・オルティス・リナレスがチュキサカ県シンティの谷で初めて工業的なシンガニ生産を行い、その義理の息子ルイス・グラニエル・バジビアンが後に子どもたちと現在の会社を興した。同社は、シンガニ造りが1925年からグラニエル家の仕事で、4世代をかけて磨かれてきたとしている。",
+  "production": "公式サイトによると、モスカテル・デ・アレハンドリア種のブドウを発酵させ、フランスから輸入した銅の蒸留器で蒸留し、8か月休ませる。グラン・シンガニ（エティケタ・ネグラ）はフランス製の蒸留器で2回蒸留し、ステンレスのタンクで酸化熟成させるとしている。",
+  "taste": "メーカーはグラン・シンガニ（エティケタ・ネグラ）について、ブドウ由来の繊細な柑橘や花の香りがあり、口当たりはなめらかでとろりとしていると紹介している。",
+  "image": {
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Destiler%C3%ADa_de_singani_Casa_Real_en_Tarija_-_Cercado%2C_Bolivia.jpg/960px-Destiler%C3%ADa_de_singani_Casa_Real_en_Tarija_-_Cercado%2C_Bolivia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Destiler%C3%ADa_de_singani_Casa_Real_en_Tarija_-_Cercado,_Bolivia.jpg",
+    "author": "Ruditaly",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "タリハ市（セルカド郡）サンタアナ谷にあるカサ・レアルのシンガニ蒸留所の入口"
+  },
+  "sources": [
+    {
+      "title": "Singani Casa Real（公式サイト トップページ）",
+      "publisher": "Casa Real",
+      "url": "https://singanicasareal.com/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Historia del Singani（Casa Real）",
+      "publisher": "Casa Real",
+      "url": "https://www.singanicasareal.com/historia-del-singani/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Destilería de Singani（Proceso）",
+      "publisher": "Casa Real",
+      "url": "https://www.singanicasareal.com/destileria-de-singani/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "summary",
+        "spec.grapes",
+        "spec.still",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Gran Singani",
+      "publisher": "Casa Real",
+      "url": "https://www.singanicasareal.com/gran-singani/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "production",
+        "taste",
+        "summary",
+        "spec.grapes",
+        "spec.distillation",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Etiqueta Roja",
+      "publisher": "Casa Real",
+      "url": "https://www.singanicasareal.com/etiqueta-roja/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.distillation",
+        "products"
+      ]
+    },
+    {
+      "title": "Etiqueta Azul",
+      "publisher": "Casa Real",
+      "url": "https://www.singanicasareal.com/etiqueta-azul/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "spec.distillation",
+        "spec.cask",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトの商品ページ（グラン・シンガニ、エティケタ・ロハ）に度数の記載がなく abv は null。旧ドメイン casa-real.com は singanicasareal.com へ転送される。歴史のページは1925年を『DESDE 1925』と掲げ、オルティス・リナレスによるシンティでの工業生産の開始年とは明記していないため、founded はトップページの『グラニエル家のシンガニ造りは1925年から』の表現に合わせた。エティケタ・ロハは連続式蒸留と単式2回蒸留の原酒のブレンドとされる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "モスカテル・デ・アレハンドリア（自社畑と契約先のブドウ）"
+    },
+    {
+      "key": "still",
+      "value": "フランスから輸入した銅の蒸留器（アランビック）",
+      "product": "Gran Singani Etiqueta Negra"
+    },
+    {
+      "key": "distillation",
+      "value": "アランビックで2回蒸留",
+      "product": "Gran Singani Etiqueta Negra"
+    },
+    {
+      "key": "distillation",
+      "value": "連続式蒸留",
+      "product": "Singani Casa Real Etiqueta Azul"
+    },
+    {
+      "key": "distillation",
+      "value": "連続式蒸留の原酒とアランビックで2回蒸留した原酒のブレンド",
+      "product": "Singani Casa Real Etiqueta Roja"
+    },
+    {
+      "key": "cask",
+      "value": "ステンレスタンクで酸化熟成",
+      "product": "Gran Singani Etiqueta Negra・Etiqueta Azul"
+    },
+    {
+      "key": "age",
+      "value": "8か月休ませる"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gran Singani Etiqueta Negra",
+      "note": "アランビックで2回蒸留。1000ml・750ml・375ml"
+    },
+    {
+      "name": "Singani Casa Real Etiqueta Roja",
+      "note": "連続式とアランビック2回蒸留の原酒をブレンド。750ml・375ml"
+    },
+    {
+      "name": "Singani Casa Real Etiqueta Azul",
+      "note": "連続式蒸留。750ml"
+    },
+    {
+      "name": "Singani63",
+      "note": "同社の「私たちのシンガニ」に並ぶ銘柄"
+    }
+  ],
+  "updated": "2026-12-16"
+}

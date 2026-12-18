@@ -1,0 +1,48 @@
+{
+  "id": "arak-gantous-abou-raad",
+  "name": "アラック・ガントゥース＆アブー・ラアド",
+  "nameEn": "Arak Gantous & Abou Raad",
+  "kana": "あらっく がんとぅーす あぶーらあど どめーぬわるでぃ",
+  "type": "arak",
+  "country": "lb",
+  "area": "ザハレ",
+  "maker": "ドメーヌ・ワルディ（Domaine Wardy）",
+  "founded": {
+    "year": 1893,
+    "what": "ブランド Gantous & Abou Raad の創設（ドメーヌ・ワルディの説明）"
+  },
+  "summary": "レバノン・ザハレのワイナリー、ドメーヌ・ワルディが持つアラックのブランド。",
+  "history": "ドメーヌ・ワルディによると、Gantous & Abou Raad は1893年に生まれたアラックのブランドで、1971年にワルディ家のジョルジュとアジズがアブー・ラアド側の持分を買った。1996年にはガントゥース側の持分も買って「Arak Wardy」の製造をワインと並行して始め、2017年に次の世代が Solifed 社と Gantous & Abou Raad の全持分を取得した。",
+  "owners": [
+    {
+      "year": 1971,
+      "what": "ワルディ家のジョルジュとアジズが Gantous & Abou Raad のアブー・ラアド側の持分を買う"
+    },
+    {
+      "year": 1996,
+      "what": "ワルディ家がガントゥース側の持分を買う"
+    },
+    {
+      "year": 2017,
+      "what": "ワルディ家の次の世代が Solifed 社と Gantous & Abou Raad の全持分を取得"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Wardys, product of a winery",
+      "publisher": "Domaine Wardy",
+      "url": "https://www.domainewardy.com/pages/the-wardys-product-of-a-winery",
+      "accessed": "2026-12-16",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary",
+        "history",
+        "owners"
+      ]
+    }
+  ],
+  "note": "公式サイトの商品一覧（/collections/all、/collections/arak）は WebFetch で HTTP 429 が続き読めなかったため、度数・原料・味わい・products は空欄。後日読めれば足せる。「レバノン随一」という同社の評価は載せていない。",
+  "updated": "2026-12-16"
+}

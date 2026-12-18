@@ -1,0 +1,106 @@
+{
+  "id": "lapostolle",
+  "name": "ラポストール",
+  "nameEn": "Lapostolle",
+  "kana": "らぽすとーる",
+  "type": "wine",
+  "country": "cl",
+  "area": "アパルタ渓谷（Valle de Apalta）",
+  "maker": "Lapostolle",
+  "founded": {
+    "year": 1994,
+    "what": "アレクサンドラ・マルニエ・ラポストールと夫シリル・ド・ブルネによる Lapostolle の設立（公式サイトに「設立された」と記載）"
+  },
+  "summary": "チリのアパルタ渓谷でワインを手がけるワイナリー。クロ・アパルタ、クロ・デュ・リカン、サン・ホセの3つの畑を持つ。",
+  "history": "公式サイトによると、1994年にアレクサンドラ・マルニエ・ラポストールと夫シリル・ド・ブルネが設立した。チリを訪れた2人がアパルタ渓谷に魅せられ、この国の高品質ワインづくりの可能性に気づいたと説明している。現在はシャルル・ド・ブルネが7代目として率いる。",
+  "production": "公式サイトでは、アパルタ渓谷に3つの畑（クロ・アパルタ、クロ・デュ・リカン、サン・ホセ）を持ち、さまざまなテロワールのモザイクを成していると説明している。目標はフランスの経験とチリのテロワールを組み合わせた世界水準のワインづくりだと述べている。",
+  "publicNote": "ブドウ品種の比率はヴィンテージごとに変わるため、商品名に付けた年のものです。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン90%、カルメネール6%、プティ・ヴェルド4%",
+      "product": "Grand Selection Cabernet Sauvignon 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "カルメネール87%、メルロ10%、プティ・ヴェルド3%",
+      "product": "Grand Selection Carmenère 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン69%、シラー14%、メルロ13%、プティ・ヴェルド4%",
+      "product": "Apalta 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン100%",
+      "product": "La Parcelle 8 2023"
+    },
+    {
+      "key": "grapes",
+      "value": "ムールヴェードル、サンソー、グルナッシュ、シラー（サン・ホセの畑）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Grand Selection",
+      "note": "カベルネ・ソーヴィニヨン、カルメネール、メルロ、ソーヴィニヨン・ブランのライン"
+    },
+    {
+      "name": "Le Rosé",
+      "note": "サンソー、グルナッシュ、シラー、ムールヴェードルのブレンド（2025年）"
+    },
+    {
+      "name": "Apalta",
+      "note": "カベルネ・ソーヴィニヨンを主体とするブレンド（2024年）"
+    },
+    {
+      "name": "Cuvée Alexandre",
+      "note": "カベルネ・ソーヴィニヨン、カルメネール、メルロ、カベルネ・フランのライン"
+    },
+    {
+      "name": "La Parcelle 8",
+      "note": "カベルネ・ソーヴィニヨン100%（2023年）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine（歴史・チーム）",
+      "publisher": "Lapostolle",
+      "url": "https://lapostollewines.com/domaine/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Viñedos",
+      "publisher": "Lapostolle",
+      "url": "https://lapostollewines.com/vinedos/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vinos",
+      "publisher": "Lapostolle",
+      "url": "https://lapostollewines.com/en/vinos/",
+      "accessed": "2026-12-18",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイトの3ページを読んだ（年齢確認フォームなし）。ABV はページに無い。Grand Selection Merlot の配合表記に誤記らしき箇所があったため載せていない。Collection（Vigno など）は限定性が不明なため products に入れていない。品種比率はヴィンテージ付き商品ごとの値。",
+  "updated": "2026-12-18"
+}

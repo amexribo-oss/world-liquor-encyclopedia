@@ -1,0 +1,100 @@
+{
+  "id": "nakanaka",
+  "name": "中々",
+  "nameEn": "Nakanaka",
+  "kana": "なかなか くろきほんてん とうみんなかなか",
+  "type": "shochu",
+  "country": "jp",
+  "area": "宮崎県児湯郡高鍋町",
+  "maker": "株式会社黒木本店",
+  "founded": {
+    "year": 1885,
+    "what": "株式会社黒木本店の会社概要が「設立」とする年（明治18年）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "中々（20度の商品もある）"
+  },
+  "summary": "宮崎県高鍋町の黒木本店が、麦と麦麹を原料に造る麦焼酎。",
+  "history": "造り手の黒木本店は、会社概要で設立を明治18年（1885年）としている。",
+  "production": "メーカーは、尾鈴山水脈から流れる小丸川の伏流水とされる地下水を濾過して発酵や割水に使い、麹は人の手で育て、自家培養した酵母を原料などに応じて使い分けると説明している。",
+  "taste": "メーカーは「中々」を上品で香ばしく、ほんのり甘い穀物の香りを持つ焼酎、「陶眠 中々」を香ばしさと力強さが共存した香りの焼酎と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦、麦麹",
+      "product": "中々"
+    },
+    {
+      "key": "koji",
+      "value": "麦麹",
+      "product": "中々"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦、麦麹",
+      "product": "陶眠 中々"
+    },
+    {
+      "key": "water",
+      "value": "尾鈴山水脈より流れ出る小丸川の伏流水とされる地下水"
+    },
+    {
+      "key": "yeast",
+      "value": "自家培養した酵母を原料や品種に応じて使い分け"
+    }
+  ],
+  "products": [
+    {
+      "name": "中々",
+      "abv": "20%・25%",
+      "note": "麦、麦麹"
+    },
+    {
+      "name": "陶眠 中々",
+      "abv": "28%",
+      "note": "麦、麦麹"
+    }
+  ],
+  "sources": [
+    {
+      "title": "焼酎",
+      "publisher": "株式会社黒木本店",
+      "url": "https://kurokihonten.co.jp/shochu",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "summary",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "造り方",
+      "publisher": "株式会社黒木本店",
+      "url": "https://kurokihonten.co.jp/production",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "黒木本店（会社概要）",
+      "publisher": "株式会社黒木本店",
+      "url": "https://kurokihonten.co.jp/company",
+      "accessed": "2026-12-17",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "同じ黒木本店の百年の孤独は既存（hyakunen-no-kodoku）。造り方ページは会社全体の説明。",
+  "updated": "2026-12-17"
+}

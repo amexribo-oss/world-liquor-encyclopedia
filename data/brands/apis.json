@@ -1,0 +1,107 @@
+{
+  "id": "apis",
+  "name": "アピス",
+  "nameEn": "Apis",
+  "nameLocal": "Spółdzielnia Pszczelarska APIS",
+  "kana": "あぴす",
+  "type": "mead",
+  "country": "pl",
+  "area": "ルブリン",
+  "maker": "Spółdzielnia Pszczelarska APIS（養蜂協同組合アピス）",
+  "founded": {
+    "year": 1932,
+    "what": "前身の協同組合『Związek Pszczelarzy（養蜂家連合）』の設立集会（1932年5月18日）"
+  },
+  "abv": {
+    "value": "16%",
+    "product": "Półtorak lubelski（ポウトラク・ルベルスキ）"
+  },
+  "summary": "1932年に始まったルブリンの養蜂協同組合で、ポーランドの伝統的な製法によるミードを数多く造っている。",
+  "history": "1932年5月18日に15人の創立メンバーが集まり、『Związek Pszczelarzy』の名で協同組合の設立集会を開いた。同組合は、EUの伝統的特産品保証（TSG）に登録されたトルイニャクの製法について、仕様に適合しているという検査に合格したポーランドで唯一の造り手だと説明している。",
+  "production": "ポウトラク・ルベルスキは、花蜜由来のはちみつと水を体積で1対0.5の割合にした原液から造り、森の果実のジュースを加える。何年もの熟成を経て安定し、完全に澄んだ状態になると同組合は説明している。",
+  "taste": "メーカーはポウトラク・ルベルスキについて、繊細ながら独特な香りが特徴だと紹介している。",
+  "sources": [
+    {
+      "title": "Historia",
+      "publisher": "Spółdzielnia Pszczelarska APIS",
+      "url": "https://apis.pl/o-firmie/historia/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Firma obecnie",
+      "publisher": "Spółdzielnia Pszczelarska APIS",
+      "url": "https://apis.pl/o-firmie/firma-obecnie/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Półtorak lubelski",
+      "publisher": "Spółdzielnia Pszczelarska APIS",
+      "url": "https://apis.pl/honey/poltorak-lubelski/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.classification",
+        "spec.ingredients",
+        "spec.age",
+        "products"
+      ]
+    },
+    {
+      "title": "Trójniak Staropolski Tradycyjny",
+      "publisher": "Spółdzielnia Pszczelarska APIS",
+      "url": "https://apis.pl/honey/trojniak-staropolski-tradycyjny/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "history",
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "Historia のページには『1942年に名称を Apis – Spółdzielnia Handlowo-Przetwórcza に変更』とあるが、その記述が『LATA 1932-1939』の見出しの下に置かれていて年の対応がはっきりしないため使っていない。現在の正式名称は公式サイトの表記『Spółdzielnia Pszczelarska APIS』（ルブリン）。summary の『数多く』は、ミードの商品一覧に多数の銘柄（ポウトラク、ドヴイニャク、トルイニャク、チュヴルニャク等）が並ぶことによる。Commons の検索では、Apis の製品と確認できる写真は見つからず image は null。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "ポウトラク（蜂蜜1に対し水0.5）",
+      "product": "Półtorak lubelski"
+    },
+    {
+      "key": "ingredients",
+      "value": "花蜜の蜂蜜、水、森の木の実の果汁",
+      "product": "Półtorak lubelski"
+    },
+    {
+      "key": "age",
+      "value": "何年にもわたる熟成",
+      "product": "Półtorak lubelski"
+    }
+  ],
+  "products": [
+    {
+      "name": "Półtorak lubelski（ポウトラク・ルベルスキ）",
+      "abv": "16%"
+    },
+    {
+      "name": "DWÓJNIAK z nutą wiśni SERCE SADU 500 ml（ドヴイニャク）",
+      "abv": "16%"
+    },
+    {
+      "name": "Trójniak staropolski tradycyjny（トルイニャク）",
+      "note": "EUの「伝統的特産品保証（GTS）」の表示が認められた製品"
+    }
+  ],
+  "updated": "2026-12-16"
+}

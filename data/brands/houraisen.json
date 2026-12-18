@@ -1,0 +1,123 @@
+{
+  "id": "houraisen",
+  "name": "蓬莱泉",
+  "nameEn": "Houraisen",
+  "kana": "ほうらいせん",
+  "type": "sake",
+  "country": "jp",
+  "area": "愛知県北設楽郡設楽町",
+  "maker": "関谷醸造株式会社",
+  "founded": {
+    "year": 1864,
+    "what": "創業"
+  },
+  "abv": {
+    "value": "15度",
+    "product": "蓬莱泉 純米吟醸 和"
+  },
+  "summary": "愛知県設楽町の関谷醸造が造る日本酒。",
+  "history": "関谷醸造は1864年（元治元年）に設楽町で創業した。1930年に合資会社、1999年に株式会社となり、2004年には吟醸工房（稲武工場）を開いている。",
+  "production": "メーカーは、自社開発の酒造好適米「夢山水」や「チヨニシキ」などを使い、米の一部は自社で栽培していると説明している。麹は黄麹菌を蒸米にふり、麹室でおよそ50時間かけて造る。",
+  "taste": "メーカーは「純米吟醸 和」をやわらかな甘味と、さわやかな酸味によるキレが調和した酒と紹介している。",
+  "specs": [
+    {
+      "key": "koji",
+      "value": "黄麹菌、麹室でおよそ50時間"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦（麹米・掛米）",
+      "product": "蓬莱泉 純米大吟醸 空"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "蓬莱泉 純米大吟醸 空"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "蓬莱泉 純米吟醸 和"
+    }
+  ],
+  "products": [
+    {
+      "name": "蓬莱泉 純米吟醸 和",
+      "abv": "15度",
+      "note": "精米歩合50%。通年販売"
+    },
+    {
+      "name": "蓬莱泉 純米大吟醸 空",
+      "abv": "15度",
+      "note": "山田錦、精米歩合40%。予約限定品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "関谷醸造株式会社",
+      "url": "https://houraisen.co.jp/ja/company-information.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "酒造り",
+      "publisher": "関谷醸造株式会社",
+      "url": "https://houraisen.co.jp/ja/sake-brewing.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "production",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "純米吟醸 和",
+      "publisher": "関谷醸造株式会社",
+      "url": "https://www.houraisen.co.jp/ja/product/houraisen/wa.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "純米大吟醸 空",
+      "publisher": "関谷醸造株式会社",
+      "url": "https://www.houraisen.co.jp/ja/product/houraisen/kuu.html",
+      "accessed": "2026-12-17",
+      "supports": [
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "関谷醸造（株） 酒蔵検索",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/aichi/sekiya-jouzou/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "蓬莱泉（トップページ）",
+      "publisher": "関谷醸造株式会社",
+      "url": "https://houraisen.co.jp/ja/",
+      "accessed": "2026-12-17",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "updated": "2026-12-17"
+}
