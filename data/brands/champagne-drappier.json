@@ -1,0 +1,116 @@
+{
+  "id": "champagne-drappier",
+  "name": "ドラピエ",
+  "nameEn": "Champagne Drappier",
+  "kana": "どらぴえ",
+  "type": "wine",
+  "country": "fr",
+  "area": "ユルヴィル（Urville）",
+  "maker": "Maison Drappier",
+  "founded": {
+    "year": 1808,
+    "what": "一族の祖先フランソワがユルヴィルに居を構え、ブドウ畑を営み始めた年（公式の沿革ページ）"
+  },
+  "summary": "オーブ県のユルヴィルにある、1808年から続く家族経営のシャンパーニュ・メゾン。公式サイトは、ピノ・ノワールを軸にしたシャンパーニュを紹介している。",
+  "history": "公式の沿革ページによると、一族の祖先フランソワが1808年にユルヴィルに居を構え、ブドウ畑を営み始めた。1952年にアンドレとミシュリーヌ・ドラピエがキュヴェ Carte d'Or を、1990年には6月18日のアピールの50周年にあわせて Charles de Gaulle のキュヴェを造った。2016年にはミシェルとシルヴィ・ドラピエのもとに第8世代の3人が加わった。",
+  "production": "公式のブドウ畑のページによると、農園の100%が有機栽培で、Ecocert の認証を受けている。基盤はキンメリッジアン上部の強い石灰質で、ピノ・ノワールのほか、アルバンヌ、プティ・メリエ、ブラン・ヴレ、フロマントーという古い品種を4ヘクタールで栽培するという。",
+  "taste": "公式の Carte d'Or のページは、このシャンパーニュにはピノ・ノワールの香りが表れ、赤い果実の繊細なニュアンスが特徴的だと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール70%、ピノ・ムニエ15%、シャルドネ9%、古い品種6%（農園の畑の割合。公式のブドウ畑のページ）"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワールが少なくとも80%",
+      "product": "Carte d'Or"
+    },
+    {
+      "key": "style",
+      "value": "エクストラ・ブリュット（ページの表示）",
+      "product": "Carte d'Or"
+    }
+  ],
+  "products": [
+    {
+      "name": "Carte d'Or",
+      "note": "エクストラ・ブリュットの表示。ピノ・ノワールが主体"
+    },
+    {
+      "name": "Brut Nature",
+      "note": "公式の一覧に載るキュヴェ"
+    },
+    {
+      "name": "Rosé de Saignée",
+      "note": "公式の一覧に載るキュヴェ"
+    },
+    {
+      "name": "Blanc de Blancs",
+      "note": "公式の一覧に載るキュヴェ"
+    },
+    {
+      "name": "Clarevallis",
+      "note": "公式の一覧で有機を示す印が付いている"
+    },
+    {
+      "name": "Grande Sendrée",
+      "note": "公式の一覧に載るキュヴェ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Champagne Drappier（トップページ）",
+      "publisher": "Champagne Drappier 公式サイト",
+      "url": "http://www.champagne-drappier.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Histoire de famille（沿革）",
+      "publisher": "Champagne Drappier 公式サイト",
+      "url": "https://www.champagne-drappier.com/fr/histoire-de-famille/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Le vignoble（ブドウ畑）",
+      "publisher": "Champagne Drappier 公式サイト",
+      "url": "https://www.champagne-drappier.com/fr/le-vignoble/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Les Cuvées Drappier（キュヴェ一覧）",
+      "publisher": "Champagne Drappier 公式サイト",
+      "url": "https://www.champagne-drappier.com/fr/les-cuvees-drappier/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Carte d'Or",
+      "publisher": "Champagne Drappier 公式サイト",
+      "url": "https://www.champagne-drappier.com/fr/cuvee/carte-dor/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに年齢確認の表示（5か国語の はい/いいえ）があったが回答していない（本文は取得できた）。Carte d'Or の「少なくとも80%」の指す品種は要約ではピノ・ノワールとされた。個別のキュヴェに度数・熟成期間・ドザージュ量の記載が無く、abv は null。",
+  "updated": "2026-12-23"
+}

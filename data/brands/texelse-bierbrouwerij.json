@@ -1,0 +1,146 @@
+{
+  "id": "texelse-bierbrouwerij",
+  "name": "テクセル・ビールブルワリー",
+  "nameEn": "Texelse Bierbrouwerij",
+  "kana": "てくせる びーるぶるわりー",
+  "type": "beer",
+  "country": "nl",
+  "area": "テセル島ウーデスヒルト（Oudeschild）",
+  "maker": "Texelse Bierbrouwerij",
+  "founded": {
+    "year": 1999,
+    "what": "公式サイトが「1999年から Texels はスペシャルビールを醸造している」とする年"
+  },
+  "abv": {
+    "value": "6.0%",
+    "product": "Texels Skuumkoppe"
+  },
+  "summary": "オランダのテセル島ウーデスヒルトにある醸造所。公式サイトは、旧酪農工場の建物でスペシャルビールを造ると紹介している。",
+  "history": "公式サイトによると、1999年からスペシャルビールを醸造しており、基礎を築いたのは熱心なホームブルワーたちだった。現在は醸造責任者がチームを率いている。醸造所はウーデスヒルトの旧酪農工場にあり、かつてチーズを造っていた場所に今は銅の醸造釜が並ぶという。",
+  "production": "公式の醸造工程のページによると、大麦と小麦の穀粒を洗浄・浸漬・発芽・乾燥させて麦芽にし、軽く焙煎した麦芽は淡い色のビール、強く焙煎した麦芽は濃い色のビールに使う。ホップは雌花だけを使い、ペレットで加える。ビールには天然の原料だけを使うと説明している。",
+  "taste": "公式の商品ページは、Skuumkoppe をキャラメルとアプリコットを思わせる、コクのある小麦ビールと紹介している。Tuunwal Tripel については、ほのかな甘みと個性的なホップの苦みがあるとしている。",
+  "publicNote": "公式サイトは、島を守るために一部のビールを本土（「Overkant」）で醸造していると述べている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "上面発酵のダークな小麦ビール",
+      "product": "Texels Skuumkoppe"
+    },
+    {
+      "key": "style",
+      "value": "ブロンドのスペシャルビール",
+      "product": "Texels Zeebries"
+    },
+    {
+      "key": "ingredients",
+      "value": "原料に海フェンネル（zeevenkel）を使う",
+      "product": "Texels Zeebries"
+    },
+    {
+      "key": "style",
+      "value": "ベルギーのアビイビールの伝統にならったトリペル",
+      "product": "Texels Tuunwal Tripel"
+    },
+    {
+      "key": "style",
+      "value": "ヴィットビア（小麦ビール）",
+      "product": "Texels Skiller Wit"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Texels Overzee IPA"
+    },
+    {
+      "key": "hops",
+      "value": "カスケード、シムコー",
+      "product": "Texels Overzee IPA"
+    },
+    {
+      "key": "ingredients",
+      "value": "天然の原料（テセル産の大麦を含む）",
+      "product": "Texels Overzee IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Texels Skuumkoppe",
+      "abv": "6.0%",
+      "note": "ダークな小麦ビール"
+    },
+    {
+      "name": "Texels Zeebries",
+      "abv": "5.0%",
+      "note": "ブロンドのスペシャルビール。海フェンネルを使う"
+    },
+    {
+      "name": "Texels Tuunwal Tripel",
+      "abv": "8.5%",
+      "note": "アビイビールの伝統にならったトリペル"
+    },
+    {
+      "name": "Texels Skiller Wit",
+      "abv": "5.0%",
+      "note": "ヴィットビア"
+    },
+    {
+      "name": "Texels Overzee IPA",
+      "abv": "6.0%",
+      "note": "カスケードとシムコーのホップ"
+    },
+    {
+      "name": "Texels Goudkoppe",
+      "abv": "6.0%",
+      "note": "ろ過していない金色のブロンドビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Texelse Bierbrouwerij（トップページ）",
+      "publisher": "Texelse Bierbrouwerij 公式サイト",
+      "url": "https://www.texels.nl/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Over Texelse Bierbrouwerij（醸造所について）",
+      "publisher": "Texelse Bierbrouwerij 公式サイト",
+      "url": "https://texels.nl/over-de-brouwerij/over-texelse-bierbrouwerij",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "summary",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Bierbrouwproces（醸造工程）",
+      "publisher": "Texelse Bierbrouwerij 公式サイト",
+      "url": "https://texels.nl/over-de-brouwerij/bierbrouwproces",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Bieren（ビール一覧）",
+      "publisher": "Texelse Bierbrouwerij 公式サイト",
+      "url": "https://texels.nl/bieren",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。年齢確認の表示なし。工程ページの説明はビール造り全般の記述（8工程）で、個別の商品の製法ではない。季節限定品（Jutters Bock、Noorderwiend など）は products に入れていない。「受賞」の語は公式の文にあるが載せていない。",
+  "updated": "2026-12-23"
+}

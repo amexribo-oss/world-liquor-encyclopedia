@@ -1,0 +1,93 @@
+{
+  "id": "amaro-braulio",
+  "name": "アマーロ・ブラウリオ",
+  "nameEn": "Amaro Braulio",
+  "kana": "あまーろ ぶらうりお",
+  "type": "liqueur",
+  "country": "it",
+  "area": "ボルミオ（ステルヴィオ国立公園内）",
+  "founded": {
+    "year": 1875,
+    "what": "ジュゼッペ・ペローニ博士の息子フランチェスコがアマーロ・ブラウリオをつくった年（公式の沿革ページ）"
+  },
+  "abv": {
+    "value": "21%",
+    "product": "Braulio（公式の製造ページの説明。商品ページには度数の記載なし）"
+  },
+  "summary": "ボルミオで1875年に生まれたとされるハーブ系のアマーロ。公式サイトは、ハーブ・根・ベリーを使い、スラヴォニアオークの樽で熟成させると説明している。",
+  "history": "公式の沿革ページによると、ボルミオの薬局を営んでいたジュゼッペ・ペローニ博士の息子フランチェスコが、1875年にアマーロ・ブラウリオをつくった。レシピは息子のアッティリオに明かされ、その後、甥のエジディオ・タラントラ・ペローニ（Egidio Tarantola Peloni）に渡った。",
+  "production": "公式の製造ページによると、ハーブ・植物・根・ベリーを洗浄して乾燥させ、砕いて粉にしたあと、含水アルコール溶液で30日間浸出する。ろ過・希釈してアルコール分を21%にし、ボルミオ旧市街の真下にある地下セラーのスラヴォニアオーク樽で最長2年熟成させるという。",
+  "taste": "公式の商品ページは、琥珀がかった茶色に赤みがあり、ゲンチアナを中心に木や根の香りがすると紹介している。味わいはハーブと精油の力強さがあり、ゲンチアナとニガヨモギの苦みが長く続くという。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ハーブ・植物・根・ベリー。商品ページはニガヨモギ、セイヨウノコギリソウ、ジュニパー、ゲンチアナの4種を挙げ、全体の種類数は11・13・15種のいずれかとされていて確定していない"
+    },
+    {
+      "key": "cask",
+      "value": "スラヴォニアオークの樽（樽材は Quercus Petraea と Quercus Pedunculata の2種のオーク）"
+    },
+    {
+      "key": "age",
+      "value": "樽で最長2年"
+    }
+  ],
+  "products": [
+    {
+      "name": "Braulio",
+      "note": "公式の商品ページは「イタリアの熟成アマーロ」と紹介している"
+    },
+    {
+      "name": "Braulio Riserva（Amaro Braulio Riserva Speciale）",
+      "note": "商品ページの説明文は Braulio と同じ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amaro Braulio（トップページ）",
+      "publisher": "Amaro Braulio 公式サイト",
+      "url": "https://www.amarobraulio.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "History（沿革）",
+      "publisher": "Amaro Braulio 公式サイト",
+      "url": "https://www.amarobraulio.com/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Production（製造）",
+      "publisher": "Amaro Braulio 公式サイト",
+      "url": "https://www.amarobraulio.com/production/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "spec.botanicals",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Products（商品）",
+      "publisher": "Amaro Braulio 公式サイト",
+      "url": "https://www.amarobraulio.com/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに年齢確認用のマークアップがあったが回答していない（本文は取得できた）。会社名は本文に出ないため maker は null。商品ページに度数の記載が無く、21% は製造ページの説明に基づく。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "raventos-i-blanc",
+  "name": "ラヴェントス・イ・ブラン",
+  "nameEn": "Raventós i Blanc",
+  "kana": "らう゛ぇんとす い ぶらん",
+  "type": "wine",
+  "country": "es",
+  "area": "コンカ・デル・リウ・アノイア（Conca del riu Anoia）",
+  "maker": "Raventós i Blanc",
+  "founded": {
+    "year": 1986,
+    "what": "ジュゼップ・マリア・ラヴェントス・イ・ブランが Raventós i Blanc のセラーを設立した年（公式の沿革ページ）"
+  },
+  "summary": "ラヴェントス家が1497年から畑を営むと公式サイトが記す、スパークリングワインのワイナリー。畑は有機認証とビオディナミ認証を受けている。",
+  "history": "公式の沿革ページによると、農場は1497年にラヴェントス家のものになった。1986年にジュゼップ・マリア・ラヴェントス・イ・ブランが Raventós i Blanc のセラーを設立し、同じ年にマヌエル・ラヴェントス・イ・ネグラが単一農園のカバ（cava de finca）を造った。2012年にはスパークリングワインに「Conca del riu Anoia」の名を採用し、新しい DO の設立を目指したという。",
+  "production": "公式サイトによると、スパークリングワインには地元の品種だけを使い、畑は2009年から CCPAE の有機認証、2013年から Demeter のビオディナミ認証を受けている。品種のページは、Xarel·lo が農園の50%を占めるとし、Macabeu、Parellada、Sumoll、Monastrell なども挙げている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "スパークリングワイン（vins escumosos）"
+    },
+    {
+      "key": "appellation",
+      "value": "Conca del riu Anoia（2012年に自社のスパークリングワインに採用した名称。公式の沿革ページ）"
+    },
+    {
+      "key": "grapes",
+      "value": "Xarel·lo が農園の50%。ほかに Xarel·lo vermell、Sumoll、Parellada、Macabeu、Monastrell、Bastard negre、Malvasia de Sitges の畑を挙げている（品種のページ）"
+    },
+    {
+      "key": "age",
+      "value": "100か月以上",
+      "product": "Mas del Serral 2009"
+    }
+  ],
+  "products": [
+    {
+      "name": "Manuel Raventós Negra",
+      "note": "コレクション一覧の表示は2018年"
+    },
+    {
+      "name": "Textures de Pedra",
+      "note": "コレクション一覧の表示は2022年"
+    },
+    {
+      "name": "De la Finca",
+      "note": "コレクション一覧の表示は2023年"
+    },
+    {
+      "name": "De Nit",
+      "note": "コレクション一覧の表示は2024年。Monastrell は2006年から De Nit のブレンドに使うと品種のページにある"
+    },
+    {
+      "name": "Blanc de Blancs",
+      "note": "コレクション一覧の表示は2024年"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Raventós i Blanc（トップページ）",
+      "publisher": "Raventós i Blanc 公式サイト",
+      "url": "https://www.raventos.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.age",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Viticultors（沿革）",
+      "publisher": "Raventós i Blanc 公式サイト",
+      "url": "https://www.raventos.com/origens/viticultors",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "spec.appellation",
+        "summary"
+      ]
+    },
+    {
+      "title": "La planta（ブドウ品種）",
+      "publisher": "Raventós i Blanc 公式サイト",
+      "url": "https://www.raventos.com/la_nostra_finca/la_planta",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "products"
+      ]
+    },
+    {
+      "title": "Escumosos（スパークリングワイン）",
+      "publisher": "Raventós i Blanc 公式サイト",
+      "url": "https://www.raventos.com/colleccio/escumosos",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに成人確認の表示（\"Sóc major d'edat\"）があったが回答していない（本文は取得できた）。沿革ページの年表に1658年と1681年の食い違いがあるため、その項目は使っていない。個別のワインの度数・熟成月数・品種比率は公式の一覧に無く abv は null。Mas del Serral は別サイト（masdelserral.com）へのリンクで、商品には入れていない。",
+  "updated": "2026-12-23"
+}

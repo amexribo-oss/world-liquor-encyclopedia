@@ -1,0 +1,114 @@
+{
+  "id": "dois-corvos",
+  "name": "ドイス・コルヴォス",
+  "nameEn": "Dois Corvos",
+  "kana": "どいす こるう゛ぉす",
+  "type": "beer",
+  "country": "pt",
+  "area": "リスボン",
+  "maker": "Dois Corvos",
+  "founded": {
+    "year": 2015,
+    "what": "Susana Cascais と Scott Steffens が設立した年（公式の「About」ページ）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Prata（ピルスナー）"
+  },
+  "summary": "リスボンのクラフトビール醸造所。公式サイトは、ラガーやIPA、サワー、樽熟成のビールなど幅広いスタイルを紹介している。",
+  "history": "公式の「About」ページによると、2015年に Susana Cascais と Scott Steffens が設立し、800リットルの手動の醸造設備で始めた。2017年に2000リットルの醸造設備へ移り、2019年に6000リットルのタンク10基などを備えた現在の生産スペースに拡張したという。",
+  "production": "公式の「About」ページによると、ホップを重視し、混合発酵のビールやサワーには野生酵母と細菌を使い、果実やワインの果汁、スパイスも使う。ポートワイン、モスカテル、バーボン、カルカヴェロスのワイン、ウイスキー、ラム、赤・白ワインなどの樽約350個によるバレルプログラムと、120年前のアンフォラも持つという。",
+  "taste": "公式の商品ページは、Prata を、フローラルなドイツ産ホップからすっきりした麦芽の風味へと続くビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー（ラガーにも分類）",
+      "product": "Prata"
+    },
+    {
+      "key": "hops",
+      "value": "Saphir、Spalter Select、Tettnanger",
+      "product": "Prata"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー麦芽、Barke Pils",
+      "product": "Prata"
+    },
+    {
+      "key": "cask",
+      "value": "ポート、モスカテル、バーボン、カルカヴェロスのワイン、ウイスキー、ラム、赤・白ワインなどの樽（約350個）。バレルプログラム（公式の「About」ページ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Prata",
+      "abv": "5%",
+      "note": "ピルスナー。公式の商品ページでコアレンジに入っている"
+    },
+    {
+      "name": "Whole Nine Yards",
+      "note": "公式の一覧の表示は「Triple NEIPA」。通常品か単発品かの区分はページにない"
+    },
+    {
+      "name": "Hazy For You To Say",
+      "note": "公式の一覧の表示は「NE DIPA」。通常品か単発品かの区分はページにない"
+    },
+    {
+      "name": "Chill Peel",
+      "note": "公式の一覧の表示は「Fruit Sour」。通常品か単発品かの区分はページにない"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dois Corvos（トップページ）",
+      "publisher": "Dois Corvos 公式サイト",
+      "url": "https://www.doiscorvos.pt/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Dois Corvos 公式サイト",
+      "url": "https://doiscorvos.pt/en/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.cask",
+        "area"
+      ]
+    },
+    {
+      "title": "Beers（ビール一覧）",
+      "publisher": "Dois Corvos 公式サイト",
+      "url": "https://doiscorvos.pt/en/beer/all",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Prata",
+      "publisher": "Dois Corvos 公式サイト",
+      "url": "https://doiscorvos.pt/en/beer/prata",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに18歳以上かを尋ねる表示があったが回答していない（本文は取得できた）。ビールは数が多く入れ替わりがあるため、度数・原料を確かめた Prata 以外は一覧の名称とスタイルだけを載せた。Lisa（ライスラガー）は「Occasional」表示のため載せていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "satsuma-godai",
+  "name": "さつま五代（山元酒造）",
+  "nameEn": "Satsuma Godai (Yamamoto Shuzo)",
+  "kana": "さつまごだい やまもとしゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県薩摩川内市五代町2725",
+  "maker": "山元酒造株式会社",
+  "founded": {
+    "year": 1912,
+    "what": "山元酒造の創業（大正元年）"
+  },
+  "abv": {
+    "value": "25度",
+    "product": "さつま五代"
+  },
+  "summary": "鹿児島県薩摩川内市の山元酒造が造る焼酎の銘柄。公式サイトの商品一覧には、さつま五代、蔵の神、さつまおごじょ、麦五代の焼酎が載っている。",
+  "history": "公式サイトのトップページは大正元年の創業としており、歴史のページには、1912年に初代の山元鶴三が焼酎造りを始め、1991年に山元酒造株式会社を設立したと書かれている。2012年に創業100周年を迎えたとも記されている。",
+  "production": "公式サイトの「焼酎へのこだわり」では、鹿児島県産のさつまいもを仕込み時点で新鮮なうちに使い、仕込水と割水には「冠嶽山」の地下水を使うと説明している。商品ページには、さつま五代の原材料がさつま芋（鹿児島県産）と米麹（国産米）、種麹が白麹と書かれている。",
+  "taste": "公式の商品ページは、さつま五代を「芋本来の醍醐味」がそのまま伝わる力と深さがあると説明し、多めのお湯で割っても味が崩れにくいとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつま芋（鹿児島県産）、米麹（国産米）",
+      "product": "さつま五代 25度"
+    },
+    {
+      "key": "koji",
+      "value": "白麹（種麹）",
+      "product": "さつま五代 25度"
+    },
+    {
+      "key": "water",
+      "value": "冠嶽山の地下水（仕込水と割水）"
+    }
+  ],
+  "products": [
+    {
+      "name": "さつま五代",
+      "abv": "25度",
+      "note": "芋焼酎。公式ページの原材料は、さつま芋（鹿児島県産）と米麹（国産米）。"
+    },
+    {
+      "name": "五代原酒",
+      "abv": "37度"
+    },
+    {
+      "name": "蔵の神",
+      "abv": "25度",
+      "note": "芋焼酎。"
+    },
+    {
+      "name": "さつまおごじょ",
+      "abv": "25度",
+      "note": "公式の商品一覧では甕壷仕込み焼酎の区分にある。"
+    },
+    {
+      "name": "農林二号",
+      "abv": "25度"
+    },
+    {
+      "name": "麦五代",
+      "abv": "25度",
+      "note": "麦焼酎。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山元酒造株式会社（トップページ）",
+      "publisher": "山元酒造株式会社",
+      "url": "https://www.satsuma-godai.co.jp/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "山元酒造の歴史",
+      "publisher": "山元酒造株式会社",
+      "url": "https://www.satsuma-godai.co.jp/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "焼酎へのこだわり",
+      "publisher": "山元酒造株式会社",
+      "url": "https://www.satsuma-godai.co.jp/formality/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "山元酒造株式会社",
+      "url": "https://www.satsuma-godai.co.jp/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "さつま五代 25度",
+      "publisher": "山元酒造株式会社",
+      "url": "https://www.satsuma-godai.co.jp/products/satuma_gadai/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.koji"
+      ]
+    }
+  ],
+  "note": "歴史・商品一覧は WebFetch の要約（英語の要約もあり）経由。年表の取得・譲受の項目は主語が曖昧なので載せていない。トップページの製法（黒麹・甕壷仕込み）は対象商品が分からないので使っていない。",
+  "updated": "2026-12-23"
+}

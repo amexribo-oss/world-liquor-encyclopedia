@@ -1,0 +1,126 @@
+{
+  "id": "svaneke-bryghus",
+  "name": "スヴァネケ・ブリュグス",
+  "nameEn": "Svaneke Bryghus",
+  "kana": "すう゛ぁねけ ぶりゅぐす",
+  "type": "beer",
+  "country": "dk",
+  "area": "ボーンホルム島スヴァネケ（Svaneke）",
+  "maker": "Svaneke Bryghus",
+  "founded": {
+    "year": 2000,
+    "what": "地元のビール愛好家が設立した年（公式サイトに「Founded by a local beer enthusiast in 2000」とある）"
+  },
+  "abv": {
+    "value": "4.6%",
+    "product": "Svaneke Bryghus Classic（ウィーンスタイルのラガー）"
+  },
+  "summary": "デンマークのボーンホルム島スヴァネケにある醸造所で、レストランも運営している。公式サイトは、原料はオーガニックだけと説明している。",
+  "history": "公式サイトによると、醸造所は2000年に地元のビール愛好家が設立し、2018年の初めから100%オーガニックになった。醸造所の所在地はスヴァネケ（ボーンホルム島）で、レストランが別の場所にある。",
+  "production": "公式サイトによると、使う原料はオーガニックのものだけで、ビールは常にろ過せず、水はボーンホルム島東部のものを処理せずに使う。冷たい温度で長期間熟成させるという。",
+  "taste": "公式の商品ページは、Classic を麦芽・果実・キャラメル・ホップの香りと紹介している。Sweet Mary については、プラムとアルコールの香りにはっきりした甘みとコクがあるという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ウィーンラガー",
+      "product": "Svaneke Bryghus Classic"
+    },
+    {
+      "key": "hops",
+      "value": "Magnum、Spalter Select",
+      "product": "Svaneke Bryghus Classic"
+    },
+    {
+      "key": "style",
+      "value": "ミュンヘナー・ドゥンケル",
+      "product": "Svaneke Bryghus Mørk Guld"
+    },
+    {
+      "key": "hops",
+      "value": "Magnum",
+      "product": "Svaneke Bryghus Mørk Guld"
+    },
+    {
+      "key": "style",
+      "value": "ドッペルボック",
+      "product": "Svaneke Bryghus Sweet Mary"
+    },
+    {
+      "key": "hops",
+      "value": "Ariana、Saphir",
+      "product": "Svaneke Bryghus Sweet Mary"
+    },
+    {
+      "key": "water",
+      "value": "ボーンホルム島東部の水（処理せずに使う）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Svaneke Bryghus Classic",
+      "abv": "4.6%",
+      "note": "ウィーンラガー"
+    },
+    {
+      "name": "Svaneke Bryghus Mørk Guld",
+      "abv": "5.7%",
+      "note": "ミュンヘナー・ドゥンケル"
+    },
+    {
+      "name": "Svaneke Bryghus Calma",
+      "abv": "4.6%",
+      "note": "シチリア風と表示されたラガー"
+    },
+    {
+      "name": "Svaneke Bryghus Bingo Gringo",
+      "abv": "4.6%",
+      "note": "メキシカンラガー"
+    },
+    {
+      "name": "Svaneke Bryghus Sweet Mary",
+      "abv": "7.9%",
+      "note": "ドッペルボック"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Svaneke Bryghus（トップページ）",
+      "publisher": "Svaneke Bryghus 公式サイト",
+      "url": "https://svanekebryghus.dk/en",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Brewery（醸造所）",
+      "publisher": "Svaneke Bryghus 公式サイト",
+      "url": "https://svanekebryghus.dk/en/brewery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.water",
+        "summary"
+      ]
+    },
+    {
+      "title": "Lager（ラガー）",
+      "publisher": "Svaneke Bryghus 公式サイト",
+      "url": "https://svanekebryghus.dk/en/beer/lager",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。年齢確認の表示は取得した本文には出なかった。公式は「デンマーク最初期のマイクロブルワリーの一つ」と述べるが、順位・初物の主張にあたるため載せていない。水質の受賞や CO2 についての記述も載せていない。",
+  "updated": "2026-12-23"
+}

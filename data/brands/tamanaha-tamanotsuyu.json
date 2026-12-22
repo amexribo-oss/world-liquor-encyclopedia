@@ -1,0 +1,96 @@
+{
+  "id": "tamanaha-tamanotsuyu",
+  "name": "玉の露（玉那覇酒造所）",
+  "nameEn": "Tama no Tsuyu (Tamanaha Shuzo)",
+  "kana": "たまのつゆ たまなはしゅぞうしょ",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県石垣市字石垣47番地",
+  "maker": "玉那覇酒造所",
+  "abv": {
+    "value": "30度",
+    "product": "玉の露 白 720ml"
+  },
+  "summary": "沖縄県石垣市の玉那覇酒造所が造る泡盛。公式サイトの商品一覧には、玉の露の白（30度）、赤（43度）、5年古酒 金（43度）が載っている。",
+  "history": "沖縄県酒造組合の蔵紹介は、玉那覇酒造所を、明治末期に首里から分家して石垣島へ渡ったと伝える蔵元だと書いている。創業年は出典に書かれていない。",
+  "production": "公式サイトの酒蔵のページは、原料にタイ米（インディカ米）を使い、蒸した米に泡盛の黒麹菌（種麹）を散布して製麹棚で麹を育て、麹に水と酵母を加えてもろみを作ると説明している。蒸留は、地釜を使う「直釜式蒸留」を今に伝えているとしている。",
+  "publicNote": "創業年は資料に書かれていないため載せていない。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "タイ米（インディカ米）"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹菌（種麹）"
+    },
+    {
+      "key": "distillation",
+      "value": "直釜式蒸留（地釜を使用）"
+    }
+  ],
+  "products": [
+    {
+      "name": "玉の露 白",
+      "abv": "30度",
+      "note": "720ml。"
+    },
+    {
+      "name": "玉の露 赤",
+      "abv": "43度",
+      "note": "720ml。"
+    },
+    {
+      "name": "玉の露 5年古酒 金",
+      "abv": "43度",
+      "age": "5年",
+      "note": "720ml。"
+    },
+    {
+      "name": "玉の露 一升瓶",
+      "abv": "30度／43度",
+      "note": "1800ml。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "玉那覇酒造所（トップページ）",
+      "publisher": "玉那覇酒造所",
+      "url": "http://www.tamanotuyu.com",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "酒蔵",
+      "publisher": "玉那覇酒造所",
+      "url": "https://tamanotuyu.com/cellar/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "株式会社玉那覇酒造所",
+      "publisher": "沖縄県酒造組合",
+      "url": "https://okinawa-awamori.or.jp/distilleries/tamanaha/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "area",
+        "maker",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約経由。創業年は組合に『明治末期』とのみあり、公式にも年の記載が無い（メールアドレスの数字は根拠にしていない）。『八重山最古』『唯一の銘柄』『手作業』などの表現は使っていない。",
+  "updated": "2026-12-23"
+}

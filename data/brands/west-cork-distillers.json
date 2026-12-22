@@ -1,0 +1,117 @@
+{
+  "id": "west-cork-distillers",
+  "name": "ウェスト・コーク蒸溜所",
+  "nameEn": "West Cork Distillers",
+  "kana": "うぇすと こーく じょうりゅうしょ",
+  "type": "whisky",
+  "country": "ie",
+  "area": "スキバリーン（Skibbereen、ウェスト・コーク）",
+  "maker": "West Cork Distillers",
+  "founded": {
+    "year": 2003,
+    "what": "幼なじみの John O'Connell、Ger McCarthy、Denis McCarthy が会社を設立した年（公式のストーリーページ）"
+  },
+  "summary": "アイルランドのスキバリーンにある蒸溜所。公式サイトは、West Cork Irish Whiskey を中心に、ジン（Garnish Island）とウォッカ（Two Trees）のブランドも紹介している。",
+  "history": "公式のストーリーページによると、2003年に幼なじみの3人が会社を設立し、当初はユニオン・ホールにある Denis McCarthy の家の奥の部屋で営まれていた。最初の2基の小さな蒸溜器はスイスのシュナップス生産者から買い、2014年にスキバリーンの新しい蒸溜所へ移ったという。",
+  "production": "公式のストーリーページによると、コアレンジのウイスキーは3回蒸溜し、最低3年熟成させたのち、ウェスト・コークで瓶詰めする。公式の商品ページは、West Cork Original については最低5年、ファーストフィルのバーボン樽で熟成させると説明している。",
+  "taste": "公式の商品ページは、Original をバニラと果樹園の果実に、ハチミツと穀物の軽い甘みが添うと紹介している。Black Cask は、トーストしたオークとダークキャラメルに、かすかな焦げ香があるとしている。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "3回蒸溜（triple distilled）。公式のストーリーページがコアレンジについて述べている"
+    },
+    {
+      "key": "cask",
+      "value": "ファーストフィルのバーボン樽",
+      "product": "West Cork Original"
+    },
+    {
+      "key": "age",
+      "value": "最低5年",
+      "product": "West Cork Original"
+    },
+    {
+      "key": "cask",
+      "value": "焦がした樽（樽の種類の記載なし）",
+      "product": "West Cork Black Cask"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽",
+      "product": "West Cork Maritime Sherry Cask"
+    },
+    {
+      "key": "cask",
+      "value": "ラム樽",
+      "product": "West Cork Maritime Rum Cask"
+    },
+    {
+      "key": "cask",
+      "value": "この商品のためにトーストしたバージンオーク樽",
+      "product": "West Cork Maritime Virgin Oak"
+    }
+  ],
+  "products": [
+    {
+      "name": "West Cork Original",
+      "note": "最低5年熟成、ファーストフィルのバーボン樽"
+    },
+    {
+      "name": "West Cork Black Cask",
+      "note": "焦がした樽"
+    },
+    {
+      "name": "West Cork Maritime Sherry Cask",
+      "note": "シェリー樽"
+    },
+    {
+      "name": "West Cork Maritime Rum Cask",
+      "note": "ラム樽"
+    },
+    {
+      "name": "West Cork Maritime Virgin Oak",
+      "note": "トーストしたバージンオーク樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "West Cork Distillers（トップページ）",
+      "publisher": "West Cork Distillers 公式サイト",
+      "url": "http://www.westcorkdistillers.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story（ストーリー）",
+      "publisher": "West Cork Distillers 公式サイト",
+      "url": "https://www.westcorkdistillers.com/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "summary",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "The Whiskey（ウイスキー）",
+      "publisher": "West Cork Irish Whiskey 公式サイト",
+      "url": "https://www.westcorkirishwhiskey.com/the-whiskey/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。年齢確認の表示は取得した本文には出なかった。公式の商品ページに度数の記載が無く abv は null。ストーリーページの「最低3年」と商品ページの Original の「最低5年」は対象が異なるものとして両方載せた。受賞歴・「アイルランド資本最大」などの主張は載せていない。Iced Toddy は飲み方の紹介のため products に入れていない。",
+  "updated": "2026-12-23"
+}

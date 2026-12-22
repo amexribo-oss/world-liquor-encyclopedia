@@ -1,0 +1,162 @@
+{
+  "id": "de-ranke",
+  "name": "デ・ランケ",
+  "nameEn": "De Ranke",
+  "kana": "で らんけ",
+  "type": "beer",
+  "country": "be",
+  "area": "ドッティニー（エノー州）",
+  "maker": "De Ranke",
+  "founded": {
+    "year": 1997,
+    "what": "ニノ・バセル（Nino Bacelle）とギド・デヴォス（Guido Devos）が共同で De Ranke 醸造所を設立（公式の沿革）"
+  },
+  "abv": {
+    "value": "6%",
+    "product": "XX-Bitter"
+  },
+  "summary": "ベルギーのドッティニーにある醸造所。公式サイトは、ホップの毬花そのままを使い、ろ過も低温殺菌もしないビールを造ると説明している。",
+  "history": "公式の沿革によると、1994年にニノ・バセルの醸造所が生まれ、最初のビール「Guldenberg」などはウォーステンの Deca の借り設備で造られた。1997年にバセルとギド・デヴォスが De Ranke を共同で設立し、Deca での11年間のあと、2005年にドッティニーで自前の醸造所を構えた。",
+  "production": "公式の沿革ページの説明によると、上面発酵（18〜30℃）が基本で、Kriek と Cuvée はランビックの自然発酵を含む混合発酵という例外になる。ろ過も低温殺菌もせず、ホップはポペリンゲ地方産の毬花そのままで、抽出物やペレットは使わない。瓶詰めのときに糖と酵母を加え、瓶内で再発酵させるという。",
+  "taste": "公式の商品ページは、Guldenberg を、甘みと苦みがよく合った、率直でバランスのよいアビイ（修道院系）ビールと紹介している。XX-Bitter については、強いがバランスのとれた苦みがあり、ホップの強い印象が口に残るという。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "上面発酵（18〜30℃）。Kriek と Cuvée はランビックの自然発酵を含む混合発酵（公式の沿革ページの説明）"
+    },
+    {
+      "key": "style",
+      "value": "上面発酵のアビイ（abbaye）ビール、金色（12 EBC）",
+      "product": "Guldenberg"
+    },
+    {
+      "key": "hops",
+      "value": "Hallertau Mittelfrüh（ドライホッピングに使用）",
+      "product": "Guldenberg"
+    },
+    {
+      "key": "ibu",
+      "value": "40",
+      "product": "Guldenberg"
+    },
+    {
+      "key": "style",
+      "value": "上面発酵のペールな麦わら色のブロンドビール（10 EBC）",
+      "product": "XX-Bitter"
+    },
+    {
+      "key": "hops",
+      "value": "Brewers Gold、Hallertau Mittelfrüh",
+      "product": "XX-Bitter"
+    },
+    {
+      "key": "ibu",
+      "value": "60〜65",
+      "product": "XX-Bitter"
+    },
+    {
+      "key": "style",
+      "value": "上面発酵のエノー地方のセゾン、琥珀色（16 EBC）",
+      "product": "Saison de Dottignies"
+    },
+    {
+      "key": "hops",
+      "value": "Challenger、Brewers Gold、Hallertau Mittelfrüh、Styrian Golding",
+      "product": "Saison de Dottignies"
+    },
+    {
+      "key": "ibu",
+      "value": "45",
+      "product": "Saison de Dottignies"
+    }
+  ],
+  "products": [
+    {
+      "name": "Guldenberg",
+      "abv": "8%",
+      "note": "アビイ系の金色のビール"
+    },
+    {
+      "name": "XX-Bitter",
+      "abv": "6%",
+      "note": "公式は、同醸造所の上面発酵ビールのなかでいちばん苦いと説明している"
+    },
+    {
+      "name": "Saison de Dottignies",
+      "abv": "5.5%",
+      "note": "琥珀色のセゾン"
+    },
+    {
+      "name": "Kriek De Ranke",
+      "note": "公式の沿革ページは、酸味のあるビールで、グリオット種のサクランボとパヨッテンラントのランビックに結びつけて紹介している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "De brouwerij / La brasserie（醸造所・沿革）",
+      "publisher": "De Ranke 公式サイト",
+      "url": "https://www.deranke.be/fr/de-brouwerij",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.fermentation",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Bières（ビール一覧）",
+      "publisher": "De Ranke 公式サイト",
+      "url": "https://www.deranke.be/fr/bieren",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Guldenberg",
+      "publisher": "De Ranke 公式サイト",
+      "url": "https://www.deranke.be/fr/bier/guldenberg",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "XX-Bitter",
+      "publisher": "De Ranke 公式サイト",
+      "url": "https://www.deranke.be/fr/bier/xx-bitter",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Saison de Dottignies",
+      "publisher": "De Ranke 公式サイト",
+      "url": "https://www.deranke.be/fr/bier/saison-de-dottignies",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。ビール一覧ページには銘柄名だけで度数は無く、個別ページで確かめた3銘柄のみ度数を載せた。製造の説明は沿革ページの「Procédé」にある。トップページの文字化け（エンコード）あり。",
+  "updated": "2026-12-23"
+}

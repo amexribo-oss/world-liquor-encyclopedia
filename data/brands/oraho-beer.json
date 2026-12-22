@@ -1,0 +1,138 @@
+{
+  "id": "oraho-beer",
+  "name": "オラホビール",
+  "nameEn": "Oh! La! Ho Beer",
+  "kana": "おらほびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "長野県東御市和3875",
+  "maker": "株式会社 信州東御市振興公社",
+  "founded": {
+    "year": 1996,
+    "what": "オラホビールの誕生（公式サイトに「1996年、長野県東御市で誕生」とある）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "ゴールデンエール"
+  },
+  "summary": "長野県東御市のオラホビール。公式サイトは、ゴールデンエール、アンバーエール、セゾン、ペールエール、IPAのラインナップを紹介している。",
+  "history": "公式サイトによると、オラホビールは地域振興の一環として1996年に長野県東御市で誕生した。当初からエールという種類のビールづくりに取り組み、2020年には併設レストランに新しい醸造設備を導入している。",
+  "production": "公式サイトは、東御市は日照時間が長く降水量が少ない「晴れのまち」で、水はけの良い土壌がホップ栽培に適していると説明している。ホップは2010年から自社栽培に取り組み、一部のビールで新鮮なホップを使っている。",
+  "taste": "メーカーは、ゴールデンエールを、黄金色で鼻に抜ける柑橘系ホップの香りが心地よく、きりりとした味わいと紹介している。雷電カンヌキIPAは、トロピカルなアロマホップが口いっぱいに広がる華やかな味わいと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ゴールデンエール",
+      "product": "ゴールデンエール"
+    },
+    {
+      "key": "ibu",
+      "value": "35",
+      "product": "ゴールデンエール"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "雷電カンヌキIPA"
+    },
+    {
+      "key": "ibu",
+      "value": "63",
+      "product": "雷電カンヌキIPA"
+    },
+    {
+      "key": "hops",
+      "value": "2010年から自社栽培に取り組み、一部のビールで新鮮なホップを使用"
+    }
+  ],
+  "products": [
+    {
+      "name": "ゴールデンエール",
+      "abv": "5%",
+      "note": "IBU 35。"
+    },
+    {
+      "name": "アンバーエール",
+      "abv": "5%",
+      "note": "IBU 45。"
+    },
+    {
+      "name": "ヌーベルセゾン",
+      "abv": "5%",
+      "note": "セゾン。IBU 11。"
+    },
+    {
+      "name": "キャプテンクロウ",
+      "abv": "5%",
+      "note": "ペールエール。IBU 57。"
+    },
+    {
+      "name": "雷電カンヌキIPA",
+      "abv": "6%",
+      "note": "IPA。IBU 63。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "オラホビール（トップページ）",
+      "publisher": "オラホビール（株式会社 信州東御市振興公社）",
+      "url": "https://ohlahobeer.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "ABOUT",
+      "publisher": "オラホビール（株式会社 信州東御市振興公社）",
+      "url": "https://ohlahobeer.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "オラホビール（株式会社 信州東御市振興公社）",
+      "url": "https://ohlahobeer.com/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "ゴールデンエール",
+      "publisher": "オラホビール（株式会社 信州東御市振興公社）",
+      "url": "https://ohlahobeer.com/goldenale/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "雷電カンヌキIPA",
+      "publisher": "オラホビール（株式会社 信州東御市振興公社）",
+      "url": "https://ohlahobeer.com/raidenipa/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "WebFetchの要約経由。公式URLは長野県上田地域振興局の「上田地域のお酒情報」ページで確認。会社概要の設立は平成6年7月1日（信州東御市振興公社）でビール誕生1996年とは別の出来事のため founded はビール誕生年。公式サイトの受賞記述は不採用。ビエール・ド・雷電（季節仕込み）は商品に含めず。",
+  "updated": "2026-12-23"
+}

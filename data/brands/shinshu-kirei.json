@@ -1,0 +1,92 @@
+{
+  "id": "shinshu-kirei",
+  "name": "信州亀齢",
+  "nameEn": "Shinshu Kirei",
+  "kana": "しんしゅうきれい",
+  "type": "sake",
+  "country": "jp",
+  "area": "長野県上田市中央4丁目7-33",
+  "maker": "岡崎酒造株式会社",
+  "founded": {
+    "year": 1665,
+    "what": "岡崎酒造の創業（会社概要の「創業」は寛文5年（1665年））"
+  },
+  "summary": "長野県上田市の岡崎酒造が造る清酒の銘柄。公式サイトは、純米大吟醸、純米吟醸、純米酒を、金紋錦、美山錦、ひとごこち、山田錦といった米の名を付けて紹介している。",
+  "history": "公式サイトによると、岡崎酒造は寛文5年（1665年）に創業し、蔵は長野県上田市の柳町にある。柳町は中山道と北陸道を結んだ北国街道の要所だと説明している。",
+  "production": "公式サイトの醸造のページは、長野県内の酒米を中心に使い、仕込み水には菅平山系の山々が磨いた水を「恵みの水」と位置づけている。蔵は、日本棚田百選に選ばれた稲倉の棚田で、酒米の栽培と環境保全に取り組んでいるとしている。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "長野県内の酒米を中心に使用"
+    },
+    {
+      "key": "water",
+      "value": "菅平山系の山々が磨いた水"
+    }
+  ],
+  "products": [
+    {
+      "name": "金亀 金紋錦 純米大吟醸"
+    },
+    {
+      "name": "銀亀 美山錦 純米大吟醸"
+    },
+    {
+      "name": "ひとごこち 純米吟醸"
+    },
+    {
+      "name": "山田錦 純米吟醸"
+    },
+    {
+      "name": "ひとごこち 純米酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "岡崎酒造 信州亀齢（トップページ）",
+      "publisher": "岡崎酒造株式会社",
+      "url": "https://shinshu-kirei.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "蔵",
+      "publisher": "岡崎酒造株式会社",
+      "url": "https://shinshu-kirei.com/kura",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "醸造",
+      "publisher": "岡崎酒造株式会社",
+      "url": "https://shinshu-kirei.com/jozo",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "酒",
+      "publisher": "岡崎酒造株式会社",
+      "url": "https://shinshu-kirei.com/sake",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "WebFetchの要約経由。公式URLは長野県上田地域振興局の「上田地域のお酒情報」ページで確認。商品ごとの個別ページが無く、精米歩合・度数・味わいは未確認のため abv・taste は null。使用米の品種は商品名に含まれるものを products 名として記載したのみ。",
+  "updated": "2026-12-23"
+}

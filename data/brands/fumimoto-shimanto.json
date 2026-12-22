@@ -1,0 +1,111 @@
+{
+  "id": "fumimoto-shimanto",
+  "name": "SHIMANTO（文本酒造）",
+  "nameEn": "SHIMANTO (Fumimoto Brewery)",
+  "kana": "しまんと ふみもとしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "高知県高岡郡四万十町本町4-23",
+  "maker": "文本酒造株式会社",
+  "founded": {
+    "year": 1903,
+    "what": "文本酒造の創業"
+  },
+  "abv": {
+    "value": "16%",
+    "product": "純米大吟醸 SHIMANTO BLUEラベル【火入】"
+  },
+  "summary": "高知県四万十町の文本酒造が造る清酒の銘柄。公式サイトは、同社を「窪川最後の酒蔵」と紹介している。",
+  "history": "公式サイトによると、文本酒造は1903年に四万十川のほとりで創業した。窪川にはかつて8軒の酒蔵があったが、現在残るのはこの蔵だけだと英語ページで説明している。同社は創業から120年がたった2022年に、蔵の刷新とともに生まれ変わったとしている。",
+  "production": "公式サイトの英語ページには、米は仁井田米を100％使い、山あいの契約農家が育てると書かれている。水は四万十川の水を使うと日本酒造組合中央会の蔵情報にある。生原酒は火入れをせずに瓶詰めし、「火入」と表示した商品は火入れ（加熱殺菌）をしていると公式の商品一覧に書かれている。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "SHIMANTO BLUEラベル"
+    },
+    {
+      "key": "rice",
+      "value": "仁井田米100％（公式の英語ページの記載）"
+    },
+    {
+      "key": "water",
+      "value": "四万十川の水（日本酒造組合中央会の蔵情報の記載）"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸 SHIMANTO BLUEラベル【火入】",
+      "abv": "16%",
+      "note": "720ml。"
+    },
+    {
+      "name": "純米大吟醸 SHIMANTO BLUEラベル【生原酒】",
+      "abv": "17%",
+      "note": "720ml。火入れをせずに瓶詰めした生原酒。"
+    },
+    {
+      "name": "SHIMANTO BLACK",
+      "abv": "15%",
+      "note": "720ml。"
+    },
+    {
+      "name": "霧の里",
+      "note": "純米大吟醸のにごりと公式の英語ページにある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "文本酒造（トップページ・商品一覧）",
+      "publisher": "文本酒造株式会社",
+      "url": "https://fumimoto.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "summary",
+        "founded",
+        "area",
+        "maker",
+        "products",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "文本酒造について",
+      "publisher": "文本酒造株式会社",
+      "url": "https://fumimoto.jp/pages/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Fumimoto Brewery（英語ページ）",
+      "publisher": "文本酒造株式会社",
+      "url": "https://fumimoto.jp/pages/fumimoto-brewery-en",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "products",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "蔵情報 文本酒造（株）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/kochi/fumimoto-shuzou/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "area",
+        "production",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約経由。英語ページの 'SHIMANTO WHITE LABEL 35%' は精米歩合の誤記の可能性があり使っていない。英語ページの仁井田米（Nikomaru）の括弧書きは日本語ページで未確認なので書いていない。精米歩合・酵母は出典に無い。",
+  "updated": "2026-12-23"
+}

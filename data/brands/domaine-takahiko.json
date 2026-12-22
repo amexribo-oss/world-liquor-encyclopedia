@@ -1,0 +1,118 @@
+{
+  "id": "domaine-takahiko",
+  "name": "ドメーヌ・タカヒコ",
+  "nameEn": "Domaine Takahiko",
+  "kana": "どめーぬ たかひこ",
+  "type": "wine",
+  "country": "jp",
+  "area": "北海道余市郡余市町登町1395",
+  "maker": "Domaine Takahiko（ドメーヌ・タカヒコ）",
+  "founded": {
+    "year": 2010,
+    "what": "ドメーヌ・タカヒコの設立（公式サイトに「曽我貴彦が2010年に設立」とある）"
+  },
+  "abv": {
+    "value": "12.5%",
+    "product": "ナナツモリ ピノ・ノワール 2024"
+  },
+  "summary": "北海道余市町登町にあるワイナリー。公式サイトは、自社畑「ナナツモリ」のピノ・ノワールのワインと、契約農家のぶどうによるヨイチノボリのワインを紹介している。",
+  "history": "公式サイトによると、ドメーヌ・タカヒコは長野県の小布施ワイナリーの二男である曽我貴彦が2010年に設立した。曽我はココ・ファーム・ワイナリーで農場長を務めたのち、余市町で4.6haの農地を購入してドメーヌを設立したとある。",
+  "production": "公式サイトによると、畑にはビオで管理されたピノ・ノワール（約9000本）がある。発酵は全房（除梗なし）で行い、酵母は添加せず自然な発酵を促すと説明している。",
+  "taste": "メーカーは、ナナツモリ ピノ・ノワール 2024を、クミン、シナモン、カルダモンといったスパイスと黒系果実の香りに、松茸、トリュフ、ミントといった森を思わせる香りが加わり、余韻が長く旨味があると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール100%（ナナツモリ畑）",
+      "product": "ナナツモリ ピノ・ノワール 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール55%、ツヴァイゲルト45%",
+      "product": "ナナツモリ パストゥグラン 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール70%、ツヴァイゲルト30%（余市町登地区の契約農家から購入したぶどう）",
+      "product": "ヨイチノボリ パストゥグラン 2024"
+    },
+    {
+      "key": "fermentation",
+      "value": "全房（除梗なし）で発酵"
+    },
+    {
+      "key": "yeast",
+      "value": "酵母を添加せず自然な発酵（野生酵母）"
+    },
+    {
+      "key": "cask",
+      "value": "樽で12か月熟成（83%は古樽、17%は新樽）",
+      "product": "ナナツモリ ピノ・ノワール 2024"
+    }
+  ],
+  "products": [
+    {
+      "name": "ナナツモリ ピノ・ノワール 2024",
+      "abv": "12.5%",
+      "note": "ピノ・ノワール100%。樹脂タンクで全房発酵、樽で12か月熟成。"
+    },
+    {
+      "name": "ナナツモリ パストゥグラン 2024",
+      "abv": "12.0%",
+      "note": "ピノ・ノワール55%、ツヴァイゲルト45%。"
+    },
+    {
+      "name": "ヨイチノボリ パストゥグラン 2024",
+      "abv": "12.0%",
+      "note": "契約農家から購入したぶどう。ラベルには「Takahiko Soga」とだけ表記。"
+    },
+    {
+      "name": "ナナツモリ ブラン・ド・ノワール MV",
+      "abv": "13.5%",
+      "note": "2022年・2023年のぶどうのマルチヴィンテージ。ピノ・ノワール100%。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine Takahiko（トップページ）",
+      "publisher": "Domaine Takahiko",
+      "url": "https://takahiko.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.fermentation",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "ABOUT US",
+      "publisher": "Domaine Takahiko",
+      "url": "https://takahiko.co.jp/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "WINE LIST",
+      "publisher": "Domaine Takahiko",
+      "url": "https://takahiko.co.jp/info/menu",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "summary",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "WebFetchの要約経由（ワインリストは英語表記の要約を日本語化）。ワインリストは2024年ヴィンテージ等の年次限定の内容のため、商品名にヴィンテージを付け、銘柄全体の値にしていない。公式サイトの『最高級』『旗艦』的表現は採用せず。about ページの要約には設立年等の記載が無いとされたが、トップページで本文の記載を引用確認した。",
+  "updated": "2026-12-23"
+}

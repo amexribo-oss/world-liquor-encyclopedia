@@ -1,0 +1,101 @@
+{
+  "id": "mackmyra",
+  "name": "マックミラ",
+  "nameEn": "Mackmyra",
+  "nameLocal": "Mackmyra Svensk Whisky",
+  "kana": "まっくみら",
+  "type": "whisky",
+  "country": "se",
+  "maker": "Mackmyra Svensk Whisky",
+  "founded": {
+    "year": 1999,
+    "what": "Mackmyra Svensk Whisky が設立された年（公式の沿革ページに「ett år senare, 1999, grundades」とある）"
+  },
+  "abv": {
+    "value": "46.1%",
+    "product": "Mackmyra Svensk Ek（70cl）"
+  },
+  "summary": "スウェーデンのウイスキーメーカー。公式サイトは、スウェーデン産の原料と、旧ボーダス鉱山での貯蔵などを紹介している。",
+  "history": "公式の沿革ページによると、スウェーデン産のウイスキーを造るというアイデアは、8人の友人が1998年に山小屋で思いついたもので、その1年後の1999年に Mackmyra Svensk Whisky が設立された。ページは、現在は新しい所有者のもとで No.1 Beverage Group の一員になっているとも述べている（時期の記載はない）。",
+  "production": "公式の沿革ページによると、地元で育てた大麦、湧き水、スウェーデン産オークを使うことを目指し、より強く熟成するとして容量30リットルの小さな樽を開発した。スモーキーなレシピには地元で切った泥炭とジュニパーを使い、ウイスキーは蒸溜所の近くの旧ボーダス鉱山の地下約50メートルに貯蔵する。現在は重力を利用する Gravity Distillery で生産しているという。",
+  "taste": "公式の商品ページは、Svensk Ek を、ナシやアプリコット、柑橘の香りに、ドライジンジャー、キャラメル、スパイシーなオークが続く、個性の強いウイスキーと紹介している。Svensk Rök については、焚き火とジュニパー、柑橘、バニラファッジの香りがあるとしている。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "200Lのエックスバーボン樽68%、128Lの新しいオロロソ樽12%、100Lの新しいスウェーデン産オーク樽10%、128Lの新しいアメリカンオーク樽10%",
+      "product": "Mackmyra Svensk Ek"
+    },
+    {
+      "key": "peat",
+      "value": "泥炭（torv）を使い、ジュニパーの煙（enris）を重ねる",
+      "product": "Mackmyra Svensk Rök"
+    },
+    {
+      "key": "cask",
+      "value": "エックスバーボン樽81%（すべてピート使用）、200Lのアメリカンオーク樽17%、100Lのスウェーデン産オーク樽1%、128Lのオロロソ樽1%",
+      "product": "Mackmyra Svensk Rök"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mackmyra Svensk Ek",
+      "abv": "46.1%",
+      "note": "70cl のページの表示"
+    },
+    {
+      "name": "Mackmyra Svensk Rök",
+      "abv": "46.1%",
+      "note": "70cl のページの表示。ピート使用でジュニパーを重ねる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mackmyra（トップページ）",
+      "publisher": "Mackmyra 公式サイト",
+      "url": "http://www.mackmyra.se/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Vår historia（沿革）",
+      "publisher": "Mackmyra 公式サイト",
+      "url": "https://www.mackmyra.se/var-historia",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Svensk Ek",
+      "publisher": "Mackmyra 公式サイト",
+      "url": "https://www.mackmyra.se/produkter/svensk-ek",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Svensk Rök",
+      "publisher": "Mackmyra 公式サイト",
+      "url": "https://www.mackmyra.se/produkter/svensk-rok",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.peat"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに年齢確認の表示があったが回答していない（本文は取得できた）。蒸溜所の所在地は取得した本文に明記が無いため area は null。所有の変化は年が無いため owners には入れず history に書いた。Svensk Rök のページはタイトルが Svensk Ek のままだった。",
+  "updated": "2026-12-23"
+}

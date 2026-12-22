@@ -1,0 +1,102 @@
+{
+  "id": "varnelli",
+  "name": "ヴァルネッリ",
+  "nameEn": "Distilleria Varnelli",
+  "kana": "う゛ぁるねっり",
+  "type": "liqueur",
+  "country": "it",
+  "area": "ムッチャ（Muccia、マチェラータ県）",
+  "maker": "Distilleria Varnelli",
+  "founded": {
+    "year": 1868,
+    "what": "ジローラモ・ヴァルネッリ（Girolamo Varnelli）の薬草の知識をもとに創業した年（公式の企業情報ページ「Fondata nel 1868」）"
+  },
+  "abv": {
+    "value": "46%",
+    "product": "Il Varnelli"
+  },
+  "summary": "マチェラータ県ムッチャに生産拠点があるイタリアの蒸溜所。公式サイトは、アニスのリキュール Il Varnelli と、モンティ・シビッリーニの名を冠したアマーロ・シビッラを紹介している。",
+  "history": "公式の企業情報ページによると、蒸溜所は1868年にジローラモ・ヴァルネッリの薬草の知識をもとに創業し、4世代の薬草師を通じて伝統的な製法を守ってきた。1988年に株式会社になり、資本はすべてヴァルネッリ家のものだという。",
+  "production": "公式の商品ページによると、アマーロ・シビッラは、薪火で煮出した煎じ液を基にモンティ・シビッリーニのハチミツで甘みをつけ、長くデカントし、布で仕上げて瓶詰めする。ゲンチアナとキナなどの薬用植物を使う。",
+  "taste": "公式の商品ページは、Il Varnelli を「辛口できっぱりした味（gusto secco e deciso）」と紹介している。Amaro Sibilla については、食後酒として供され、バーテンダーが評価する骨格と香り、色があると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アニスのリキュール（liquore all'anice）",
+      "product": "Il Varnelli（Anice Secco Speciale）"
+    },
+    {
+      "key": "botanicals",
+      "value": "ゲンチアナ（genziana）、キナ（china）、ほかの薬用植物（種類の全体は非公表）",
+      "product": "Amaro Sibilla"
+    },
+    {
+      "key": "ingredients",
+      "value": "モンティ・シビッリーニのハチミツで甘みをつける",
+      "product": "Amaro Sibilla"
+    }
+  ],
+  "products": [
+    {
+      "name": "Il Varnelli",
+      "abv": "46%",
+      "note": "アニスのリキュール"
+    },
+    {
+      "name": "Amaro Sibilla",
+      "abv": "34%",
+      "note": "モンティ・シビッリーニにちなむアマーロ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distilleria Varnelli（トップページ）",
+      "publisher": "Distilleria Varnelli 公式サイト",
+      "url": "http://www.varnelli.it/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Azienda（企業情報）",
+      "publisher": "Distilleria Varnelli 公式サイト",
+      "url": "https://www.varnelli.it/it/azienda",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Il Varnelli",
+      "publisher": "Distilleria Varnelli 公式サイト",
+      "url": "https://www.varnelli.it/it/il-varnelli",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Amaro Sibilla",
+      "publisher": "Distilleria Varnelli 公式サイト",
+      "url": "https://www.varnelli.it/it/amaro-sibilla",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.botanicals",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに年齢確認の表示（NO/SI）があったが回答していない（本文は取得できた）。登記上の本社は Pievebovigliana（Valfornace）、生産拠点は Muccia で、area は生産拠点を採った。トップページの商品名は Anice Secco Speciale、商品ページの名称は Il Varnelli。",
+  "updated": "2026-12-23"
+}

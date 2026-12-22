@@ -1,0 +1,89 @@
+{
+  "id": "amanohashidate-winery",
+  "name": "天橋立ワイン（天橋立ワイナリー）",
+  "nameEn": "Amanohashidate Winery",
+  "kana": "あまのはしだてわいん あまのはしだてわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "京都府宮津市国分123",
+  "maker": "天橋立ワイン株式会社",
+  "founded": {
+    "year": 1999,
+    "what": "天橋立ワイン株式会社の設立"
+  },
+  "summary": "京都府宮津市にある天橋立ワイナリー（天橋立ワイン株式会社）のワイン。公式サイトには、白ワイン・赤ワイン・ロゼワインが載っている。",
+  "history": "公式サイトによると、1989年にぶどうの植栽を始め、1991年に有限会社たんごワイナリーを設立して醸造用ぶどうの栽培を始めた。1999年に天橋立ワイン株式会社を設立し、2001年にワイナリー（自社醸造所）が完成したと書かれている。",
+  "production": "公式サイトは、2001年の自社醸造所完成後はドイツ人醸造責任者の指導のもとで醸造しており、ぶどう本来の風味を生かすため加熱殺菌処理を一切行わない「生葡萄酒」だと説明している。ぶどうの品種として、白ワイン「こだま」にセイベル9110、赤ワイン「茜」にセイベル13053を挙げている。",
+  "publicNote": "原料のぶどうについて、公式サイトのトップページは「自社農園で栽培された100％国産葡萄」とし、農林水産省近畿農政局の紹介記事は「大半が自社畑で、自社農場以外のぶどうは能登や北海道から仕入れている」としており、表現が異なる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "セイベル9110",
+      "product": "こだま（白ワイン）"
+    },
+    {
+      "key": "grapes",
+      "value": "セイベル13053",
+      "product": "茜（赤ワイン）"
+    },
+    {
+      "key": "style",
+      "value": "加熱殺菌処理を行わない「生葡萄酒」"
+    }
+  ],
+  "products": [
+    {
+      "name": "こだま",
+      "note": "白ワイン。公式サイトにセイベル9110を使うとある。"
+    },
+    {
+      "name": "茜（あかね）",
+      "note": "赤ワイン。公式サイトにセイベル13053を使うとある。"
+    },
+    {
+      "name": "ケルナー甘口",
+      "note": "公式サイトにケルナーを使ったワインとして載っている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "天橋立ワイナリー（トップページ）",
+      "publisher": "天橋立ワイナリー",
+      "url": "https://www.amanohashidate.org/wein/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "ワイナリーについて",
+      "publisher": "天橋立ワイナリー",
+      "url": "https://www.amanohashidate.org/wein/welcome/aboutwinery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.style",
+        "publicNote",
+        "maker"
+      ]
+    },
+    {
+      "title": "天橋立ワイン（農林水産省近畿農政局）",
+      "publisher": "農林水産省近畿農政局",
+      "url": "https://www.maff.go.jp/kinki/tiiki/kyoto/240215_amanohasidatewine.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約経由。公式の公式サイトのドメイン（amanohashidate.org）は農水省近畿農政局の記事から知った。受賞・皇室視察の記述は書いていない。トップページには創業年の記載なし。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "buerklin-wolf",
+  "name": "ドクター・ビュルクリン＝ヴォルフ",
+  "nameEn": "Dr. Bürklin-Wolf",
+  "nameLocal": "Weingut Dr. Bürklin-Wolf",
+  "kana": "どくたー びゅるくりん う゛ぉるふ",
+  "type": "wine",
+  "country": "de",
+  "area": "ヴァッヘンハイム・アン・デア・ヴァインシュトラーセ（Wachenheim an der Weinstraße）",
+  "maker": "Weingut Dr. Bürklin-Wolf",
+  "founded": {
+    "year": 1597,
+    "what": "公式トップページが、家族経営ワイナリーとしての伝統がさかのぼるとする年"
+  },
+  "summary": "ヴァッヘンハイム・アン・デア・ヴァインシュトラーセにある家族経営のワイナリー。公式サイトは、フォルスト、ヴァッヘンハイム、ダイデスハイム、ルッパーツベルクの畑のリースリングを紹介している。",
+  "history": "公式サイトは、家族経営のワイナリーとしての伝統が1597年にさかのぼると記す。沿革ページでは、ヴァッヘンハイムの市書記官で後に市長となったベルンハルト・ビュルクリン（1580〜1636）が畑と農地を得た人物として挙がり、1875年のルイーゼ・ヴォルフとアルベルト・ビュルクリン博士の結婚で四つの村の畑が共同の家産になった。1990年にはユッタ・ビュルクリンが長女のベッティーナ・ビュルクリン＝フォン・グラディツェに家産を引き継いだ。",
+  "production": "公式の「テロワール」ページによると、1990年から、地質と気候の知見に基づく独自の基準で畑を格付けしている。最上位の G.C. と、その次にあたる P.C. は自然発酵させ、大きな木の樽で熟成させるという。哲学のページは、2005年に畑全体をビオディナミ農法に転換したと述べている。",
+  "publicNote": "公式トップページは1597年まで伝統がさかのぼると記すが、沿革ページに載る最古の年は1580年（ベルンハルト・ビュルクリンの生年）で、1597年に起きたことの説明は見つからなかった。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "リースリング（公式のアペラシオンのページが、各区分の原料として挙げている品種）"
+    },
+    {
+      "key": "classification",
+      "value": "独自の格付け：G.C.（ミッテルハールトのグラン・クリュ）、P.C.（プルミエ・クリュ相当）、村名ワイン（ヴァッヘンハイム、フォルスト、ダイデスハイム、ルッパーツベルク）、グーツリースリング"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵",
+      "product": "G.C. と P.C. のワイン"
+    },
+    {
+      "key": "cask",
+      "value": "大きな木の樽で熟成",
+      "product": "G.C. と P.C. のワイン"
+    }
+  ],
+  "products": [
+    {
+      "name": "Wachenheim Riesling Village",
+      "note": "公式トップページに載る村名ワイン"
+    },
+    {
+      "name": "Cuvée Brut Sekt",
+      "note": "公式トップページに載る商品名"
+    },
+    {
+      "name": "Cuvée Blanc",
+      "note": "公式トップページに載る商品名"
+    },
+    {
+      "name": "Forst Pechstein（G.C.）",
+      "note": "アペラシオンのページで G.C. に分類された畑のワイン"
+    },
+    {
+      "name": "Ruppertsberger Gaisböhl Monopol（G.C.）",
+      "note": "アペラシオンのページで G.C. に分類された畑のワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Dr. Bürklin-Wolf（トップページ）",
+      "publisher": "Weingut Dr. Bürklin-Wolf 公式サイト",
+      "url": "https://www.buerklin-wolf.de/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Geschichte（沿革）",
+      "publisher": "Weingut Dr. Bürklin-Wolf 公式サイト",
+      "url": "https://www.buerklin-wolf.de/geschichte",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Terroir",
+      "publisher": "Weingut Dr. Bürklin-Wolf 公式サイト",
+      "url": "https://www.buerklin-wolf.de/terroir",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.classification",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Appellation",
+      "publisher": "Weingut Dr. Bürklin-Wolf 公式サイト",
+      "url": "https://www.buerklin-wolf.de/appellation",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Philosophie",
+      "publisher": "Weingut Dr. Bürklin-Wolf 公式サイト",
+      "url": "https://www.buerklin-wolf.de/philosophie",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。1597年はトップページにだけ現れ、沿革ページには無い（沿革ページの最古の年は1580年）。度数・熟成期間などワインごとの値は公式の本文に無いため入れていない。Kirchenstück の面積は文脈が異なる数値（0.6ha/3.6ha）が出るため載せていない。",
+  "updated": "2026-12-23"
+}

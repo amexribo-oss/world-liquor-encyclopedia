@@ -1,0 +1,119 @@
+{
+  "id": "brasserie-lancelot",
+  "name": "ブラスリー・ランスロ",
+  "nameEn": "Brasserie Lancelot",
+  "kana": "ぶらすりー らんすろ",
+  "type": "beer",
+  "country": "fr",
+  "area": "ヴァル・ドゥースト（Val d'Oust）、ブロセリアンドの森のはずれ",
+  "maker": "Brasserie Lancelot",
+  "founded": {
+    "year": 1990,
+    "what": "養蜂家のベルナール・ランスロ（Bernard Lancelot）が醸造所を創業した年（公式の沿革）"
+  },
+  "abv": {
+    "value": "3.3%",
+    "product": "Blanche Hermine（Blanche）"
+  },
+  "summary": "ブルターニュの歴史と文化を意識したビールを造る、ヴァル・ドゥーストの醸造所。公式サイトは1990年の創業を記している。",
+  "history": "公式の沿革ページによると、1990年に養蜂家のベルナール・ランスロが、ブルターニュの歴史と文化に結びつくものを造ろうと醸造所を始め、最初のビールは蜂蜜・ホップ・麦芽のセルヴォワーズだった。1999年には旧金・錫鉱山（Mine de la Villeder）の跡地に移った。2005年に経営はステファン・ケルドデとエリック・オリヴェに引き継がれた。",
+  "production": "公式の沿革ページによると、2006年に協会「De La Terre à la Bière」の設立に加わった。この協会は、製麦までを含め、ブルターニュ産の有機大麦をブルターニュの醸造者に供給するものだという。",
+  "taste": "公式の商品ページは、Blanche Hermine を、小麦と柑橘の風味のある軽くて爽やかな白ビールと紹介している。Duchesse Anne Triple については、麦芽とアルコール、ドライフルーツの香りで、丸くキャラメルのような口当たりに苦い余韻があるという。",
+  "publicNote": "公式の商品ページでは、同じ商品名でも種類によって度数が違う（例: Blanche Hermine は Blanche が3.3%、IPA が5.6%）。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ブルターニュの軽いビール（bière légère bretonne）",
+      "product": "Blanche Hermine"
+    },
+    {
+      "key": "style",
+      "value": "ベルギーの修道院スタイル（de style monastique belge）のトリプル",
+      "product": "Duchesse Anne Triple"
+    }
+  ],
+  "products": [
+    {
+      "name": "Blanche Hermine",
+      "abv": "3.3%",
+      "note": "白ビール。IPA 版は5.6%"
+    },
+    {
+      "name": "Duchesse Anne Triple",
+      "note": "ベルギーの修道院スタイル。度数はページに7.5%と6.9%の2通りの表示がある"
+    },
+    {
+      "name": "Lancelot Neipa",
+      "abv": "6%",
+      "note": "公式トップページの表示（75cl と20L樽）"
+    },
+    {
+      "name": "Bonnets Rouges",
+      "note": "公式の沿革ページは、エルダーベリーによる、わずかにフルーティーな味のビールとして紹介している"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2005,
+      "what": "ベルナール・ランスロが、ステファン・ケルドデ（商務）とエリック・オリヴェ（生産）に経営を引き継ぐ（公式の沿革）"
+    },
+    {
+      "year": 2021,
+      "what": "Agrial 協同組合が Phare Ouest グループの過半数株主になる予定と公式の沿革ページに書かれている（ランスロがこのグループに属するとは明記されていない）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie Lancelot（トップページ）",
+      "publisher": "Brasserie Lancelot 公式サイト",
+      "url": "https://brasserie-lancelot.bzh/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "Notre Brasserie（醸造所について）",
+      "publisher": "Brasserie Lancelot 公式サイト",
+      "url": "https://brasserie-lancelot.bzh/la-brasserie/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area",
+        "owners",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Blanche Hermine",
+      "publisher": "Brasserie Lancelot 公式サイト",
+      "url": "https://brasserie-lancelot.bzh/univers/blanche-hermine/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Duchesse Anne",
+      "publisher": "Brasserie Lancelot 公式サイト",
+      "url": "https://brasserie-lancelot.bzh/univers/duchesse-anne/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに18歳以上かを尋ねる年齢確認の表示があったが回答していない（本文は取得できた）。2021年の Agrial の項目は Phare Ouest グループについての記述で、ランスロ醸造所がそのグループに属すると沿革ページの文脈から読み取っている（本文の直接確認は要約経由）。Lancelot Neipa の度数はトップページの表示。",
+  "updated": "2026-12-23"
+}

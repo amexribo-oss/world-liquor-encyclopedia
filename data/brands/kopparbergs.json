@@ -1,0 +1,94 @@
+{
+  "id": "kopparbergs",
+  "name": "コッパルベリ",
+  "nameEn": "Kopparbergs Bryggeri",
+  "kana": "こっぱるべり",
+  "type": "cider",
+  "country": "se",
+  "area": "ヴェストマンランド地方のコッパルベリ（Kopparberg）",
+  "maker": "Kopparbergs Bryggeri",
+  "founded": {
+    "year": 1882,
+    "what": "ある数の弱ビール（svagdricka）の醸造者が集まって Kopparbergs Bryggeri を設立した年（公式の説明）"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Kopparberg Naked Apple（33cl 瓶）"
+  },
+  "summary": "スウェーデンのコッパルベリにある醸造所。公式サイトによると、シードル、ビール、ユールムスト、イースターのムスト、炭酸水、蒸留酒を造っている。",
+  "history": "公式の説明によると、1882年に弱ビールの醸造者たちが Kopparbergs Bryggeri を設立した。1994年3月18日にペーテル・ブロンスマンと弟のダン＝アンデシュが閉鎖中の醸造所の鍵を受け取り、1995年2月の火災を経て、1995〜96年ごろに、スウェーデンで多い英国式のシードルより甘い Kopparberg の強めのシードルの発想が生まれたという。",
+  "publicNote": "公式の商品一覧には、同じ商品名でも容器によって度数が違うものがある（例: Kopparberg Pear は33cl 瓶で4.5%、50cl 缶で7.0%）。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "半辛口（halvtorr）",
+      "product": "Kopparberg Naked Apple"
+    },
+    {
+      "key": "style",
+      "value": "甘口（söt）",
+      "product": "Kopparberg Pear"
+    },
+    {
+      "key": "style",
+      "value": "甘口（söt）",
+      "product": "Kopparberg Cherry"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kopparberg Naked Apple",
+      "abv": "4.5%",
+      "note": "半辛口。33cl 瓶・50cl 缶の表示"
+    },
+    {
+      "name": "Kopparberg Pear",
+      "abv": "4.5%",
+      "note": "甘口。33cl 瓶の表示。50cl 缶は7.0%"
+    },
+    {
+      "name": "Kopparberg Cherry",
+      "abv": "6%",
+      "note": "甘口。33cl 缶の表示"
+    },
+    {
+      "name": "Kopparberg Apple",
+      "abv": "7.0%",
+      "note": "甘口。50cl 缶の表示"
+    },
+    {
+      "name": "Kopparberg Fruit Lager",
+      "abv": "5.0%",
+      "note": "ビール。33cl 瓶の表示（3.5% の表示もある）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Om Kopparbergs Bryggeri（醸造所について）",
+      "publisher": "Kopparbergs Bryggeri 公式サイト",
+      "url": "https://www.kopparbergs.se/om-bryggeriet/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Våra produkter（商品）",
+      "publisher": "Kopparbergs Bryggeri 公式サイト",
+      "url": "https://www.kopparbergs.se/vara-produkter/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.style",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに25歳以上かを尋ねる年齢確認の表示があったが回答していない（本文は取得できた）。製造方法・味わいの説明は公式の本文に無いため null。ビールも造る会社だが、公式の商品一覧の筆頭がシードルで、商品名にも Kopparberg のシードルが並ぶため type は cider。度数は同じ商品でも容器で異なる（商品一覧の表示）。",
+  "updated": "2026-12-23"
+}

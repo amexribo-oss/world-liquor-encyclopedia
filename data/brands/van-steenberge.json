@@ -1,0 +1,154 @@
+{
+  "id": "van-steenberge",
+  "name": "ファン・ステーンベルヘ醸造所",
+  "nameEn": "Brouwerij Van Steenberge",
+  "kana": "ふぁん すてーんべるへ じょうぞうしょ",
+  "type": "beer",
+  "country": "be",
+  "area": "エフェルヘム（Evergem）",
+  "maker": "Brouwerij Van Steenberge",
+  "founded": {
+    "year": 1784,
+    "what": "公式サイトが「1784年から続く家族の伝統（Familietraditie sinds 1784）」とする年"
+  },
+  "abv": {
+    "value": "10.5%",
+    "product": "Gulden Draak Classic（75cl）"
+  },
+  "summary": "ベルギーのエフェルヘムにある醸造所。公式サイトは1784年からの家族の伝統をうたい、Gulden Draak や Piraat などの上面発酵ビールを紹介している。",
+  "history": "公式の沿革ページによると、1784年から続く家族の伝統は6世代に及び、創業者はジャン・バティスト・デ・ブルーイン（Jean Baptiste De Bruin）とされる。1919年にブラウウェライ・ビオス（Brouwerij Bios）の名を採用した。1998年からは醸造所が曾孫のジェフ・フェルセレ（Jef Versele）の手にあるという。",
+  "production": "公式の醸造工程ページによると、水や数種の麦芽・ホップなどから麦汁をつくり、円錐円筒形のタンクで22〜25℃で発酵させる。0℃で貯蔵してろ過したのち、瓶詰めのとき酵母と糖を加えて瓶内で再発酵させ、約20℃で約2週間寝かせる。再発酵には2種類の酵母を使うという。",
+  "taste": "公式の商品ページは、Gulden Draak を、麦芽の豊かな立ち上がりとキャラメル、スパイスを思わせる香りのバランスのよいビールと説明している。Piraat は、香りはほろ苦くスパイシーで、甘みとホップの苦みが調和すると紹介している。",
+  "publicNote": "公式の沿革ページは「1784年から続く家族の伝統」としているが、1784年に何が起きたか（創業など）は明記していない。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "円錐円筒形タンクで22〜25℃で発酵させ、瓶詰め時に酵母と糖を加えて瓶内で再発酵（約20℃で約2週間）。再発酵には2種類の酵母を使う（公式の醸造工程ページの説明）"
+    },
+    {
+      "key": "style",
+      "value": "ダークな大麦ワイン（gerstewijn）、ルビー色のトリペル",
+      "product": "Gulden Draak Classic"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、砂糖、ホップ、酵母、カラメル",
+      "product": "Gulden Draak Classic"
+    },
+    {
+      "key": "yeast",
+      "value": "再発酵にワイン酵母を使う",
+      "product": "Gulden Draak Classic"
+    },
+    {
+      "key": "style",
+      "value": "強めのブロンド、トリペル",
+      "product": "Piraat"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、砂糖、米、ホップ、酵母",
+      "product": "Piraat"
+    },
+    {
+      "key": "ibu",
+      "value": "18 EBU（ページの表記）",
+      "product": "Piraat"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gulden Draak Classic",
+      "abv": "10.5%",
+      "note": "75cl のページの表示。ルビー色のトリペル"
+    },
+    {
+      "name": "Piraat",
+      "abv": "10.5%",
+      "note": "33cl のページの表示。強めのブロンド"
+    },
+    {
+      "name": "Augustijn",
+      "note": "公式の一覧は「上面発酵の修道院ビール（kloosterbier van hoge gisting）」と紹介している"
+    },
+    {
+      "name": "Bornem",
+      "note": "公式の一覧は「生きた修道院ビール（een levend abdijbier）」と紹介している"
+    },
+    {
+      "name": "Fourchette",
+      "note": "公式の一覧は「やわらかな苦みで心地よく爽やか」と紹介している"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1998,
+      "what": "醸造所（vestiging）が曾孫のジェフ・フェルセレ（Jef Versele）の手にある（公式の沿革ページに「sinds 1998」とある）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brouwerij Van Steenberge（トップページ）",
+      "publisher": "Brouwerij Van Steenberge 公式サイト",
+      "url": "https://www.vansteenberge.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Sinds 1784（沿革）",
+      "publisher": "Brouwerij Van Steenberge 公式サイト",
+      "url": "https://www.vansteenberge.com/sinds-1784/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "owners",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Brouwproces（醸造工程）",
+      "publisher": "Brouwerij Van Steenberge 公式サイト",
+      "url": "https://www.vansteenberge.com/brouwproces/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Gulden Draak",
+      "publisher": "Brouwerij Van Steenberge 公式サイト",
+      "url": "https://www.vansteenberge.com/onze-bieren/gulden-draak/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Piraat",
+      "publisher": "Brouwerij Van Steenberge 公式サイト",
+      "url": "https://www.vansteenberge.com/onze-bieren/piraat/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに年齢確認の表示があったが回答していない（本文は取得できた）。沿革ページには1784年に何が起きたかの明記が無く、「家族の伝統が1784年から」としている。1962年・1990年の引き継ぎは年だけ括弧書きで説明が無いため載せていない。",
+  "updated": "2026-12-23"
+}

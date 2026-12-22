@@ -1,0 +1,125 @@
+{
+  "id": "gramona",
+  "name": "ガモナ",
+  "nameEn": "Gramona",
+  "kana": "がもな",
+  "type": "wine",
+  "country": "es",
+  "area": "ペネデス地方 サン・サドゥルニ・ダノヤ（Sant Sadurní d'Anoia）",
+  "maker": "Gramona",
+  "founded": {
+    "year": 1850,
+    "what": "公式の沿革ページが「ガモナの物語が始まる」とする年（バトゥイ家が農民・小作人として Can Romeu にいた時代）"
+  },
+  "summary": "ペネデス地方のサン・サドゥルニ・ダノヤにある家族経営のワイナリー。公式サイトは自社のスパークリングワイン（escumosos）に Corpinnat の名称を添えている。",
+  "history": "公式の沿革ページによると、ガモナの物語は1850年に始まり、バトゥイ家は Can Romeu の農民・小作人だった。「第3世代」の節（見出しは1913年）によると、ピラール・バトゥイとバルトメウ・ガモナが、伝統方式によるスパークリングワインの造りを始めたという。現在は第6世代のロック（Roc）とレオナール（Leonard）が家業を率いる。",
+  "production": "公式サイトによると、品種ごと・畑ごとに別々に醸造し、味わったうえでブレンドを決める。瓶に基酒と果汁、酵母を加えて二次発酵させ、天然コルクで栓をして、瓶を積んで数か月から数年休ませる。その間に酵母の自己分解が香りや味わい、質感を加えるという。栽培では有機・ビオディナミ・リジェネラティブ農法に触れている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "スパークリングワイン（escumosos）。伝統方式（mètode tradicional）で、基酒・果汁・酵母を加えた瓶内で二次発酵させる"
+    },
+    {
+      "key": "appellation",
+      "value": "Corpinnat（公式トップページが、自社のスパークリングワインはこの名称の下にあると記している）"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "Gramona Argent Blanc de Blancs"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール",
+      "product": "Gramona Argent Blanc de Noirs"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワールとグルナッシュ",
+      "product": "Gramona Roent"
+    },
+    {
+      "key": "grapes",
+      "value": "Xarel·lo",
+      "product": "Gramona Innoble"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gramona Argent Blanc de Blancs",
+      "note": "シャルドネ。商品ページの表示はブリュット"
+    },
+    {
+      "name": "Gramona Argent Blanc de Noirs",
+      "note": "ピノ・ノワール。商品ページの表示はブリュット・ナチュール"
+    },
+    {
+      "name": "Gramona Roent",
+      "note": "ロゼのスパークリング。ピノ・ノワールとグルナッシュのブレンド。表示はブリュット"
+    },
+    {
+      "name": "Gramona Innoble",
+      "note": "Xarel·lo。表示はブリュット・ナチュール"
+    },
+    {
+      "name": "Gramona Aliances",
+      "note": "表示はエクストラ・ブリュット"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gramona（トップページ）",
+      "publisher": "Gramona 公式サイト",
+      "url": "http://www.gramona.com/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.style",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Llegat（沿革）",
+      "publisher": "Gramona 公式サイト",
+      "url": "https://gramona.com/llegat/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Artesans del temps（製造）",
+      "publisher": "Gramona 公式サイト",
+      "url": "https://gramona.com/artesans-del-temps/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Viticultura viva（栽培）",
+      "publisher": "Gramona 公式サイト",
+      "url": "https://gramona.com/viticultura-viva/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Collection（商品一覧）",
+      "publisher": "Gramona 公式サイト",
+      "url": "https://gramona.com/en/collection/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに生年を尋ねる年齢確認の表示があったが回答していない（本文は取得できた）。公式の商品一覧はヴィンテージ・限定品が中心で度数の記載が無く、abv は null。Xarel·lo の日本語表記は慣用の「シャレッロ」を使用。",
+  "updated": "2026-12-23"
+}

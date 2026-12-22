@@ -1,0 +1,101 @@
+{
+  "id": "fukuda-shuzo-kuma",
+  "name": "福田酒造の球磨焼酎（樽御輿・山河）",
+  "nameEn": "Fukuda Shuzo (Tarumikoshi / Sanga)",
+  "kana": "ふくだしゅぞう たるみこし さんが",
+  "type": "shochu",
+  "country": "jp",
+  "area": "熊本県人吉市西間下町137-2",
+  "maker": "株式会社福田酒造",
+  "founded": {
+    "year": 1935,
+    "what": "福田酒造の創業（昭和10年）"
+  },
+  "summary": "熊本県人吉市の福田酒造が造る球磨焼酎。公式サイトには、樽貯蔵の樽御輿、国産米100％の山河、はなてばこが載っている。",
+  "history": "公式サイトの歴史ページには、1935（昭和10）年に初代の福田國彦が人吉市で創業し、創業時の銘柄は「福の露」だったとある。1954（昭和29）年には合資会社福田酒造商店を設立したと記されている。",
+  "production": "公式サイトは、球磨焼酎は米だけを原料に、人吉球磨の地下水で仕込んだもろみを人吉球磨で蒸留し、瓶詰めしたものだけを指すと説明している。製造過程のページでは、麹と酵母の様子を五感で観ることが重要だとし、冬は盆地ならではの寒さで水温も低く、発酵タンクの冷却に都合がよいと書いている。",
+  "taste": "公式の商品ページは、樽御輿を樽の香りとほのかに漂う甘みが特徴と紹介し、はなてばこをやさしい香りとすっきりした後味、山河を口当たりが良く深い味わいと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "球磨焼酎（地理的表示）"
+    },
+    {
+      "key": "ingredients",
+      "value": "国産米100％（純米焼酎）",
+      "product": "山河"
+    },
+    {
+      "key": "cask",
+      "value": "樽貯蔵（長時間樽にて貯蔵・熟成した純米焼酎の原酒）",
+      "product": "樽御輿"
+    }
+  ],
+  "products": [
+    {
+      "name": "樽御輿",
+      "cask": "樽",
+      "note": "純米焼酎を長時間樽で貯蔵・熟成した樽焼酎の原酒と公式にある。"
+    },
+    {
+      "name": "山河",
+      "note": "国産米100％の純米焼酎と公式にある。"
+    },
+    {
+      "name": "はなてばこ",
+      "note": "良質の米を仕込みに使い、貯蔵・熟成させると公式にある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "福田酒造（トップページ）",
+      "publisher": "株式会社福田酒造",
+      "url": "https://fukudashuzo.com",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "taste",
+        "area",
+        "maker",
+        "founded",
+        "products",
+        "spec.ingredients",
+        "spec.cask",
+        "production"
+      ]
+    },
+    {
+      "title": "福田酒造の歴史",
+      "publisher": "株式会社福田酒造",
+      "url": "https://fukudashuzo.com/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "福田酒造の製造過程",
+      "publisher": "株式会社福田酒造",
+      "url": "https://fukudashuzo.com/kodawari/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "樽御輿",
+      "publisher": "株式会社福田酒造",
+      "url": "https://fukudashuzo.com/items/tarumikosi/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約経由。歴史ページの減圧蒸留機導入年（昭和57/59）と株式会社への組織変更年（平成20/2014）が公式内で食い違うので書いていない。受賞歴は書いていない。度数は商品ページに無い。maker の株式会社福田酒造はトップページの会社名（フッターは福田酒蔵表記あり）。",
+  "updated": "2026-12-23"
+}

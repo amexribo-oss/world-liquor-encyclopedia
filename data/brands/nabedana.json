@@ -1,0 +1,110 @@
+{
+  "id": "nabedana",
+  "name": "鍋店（仁勇・不動）",
+  "nameEn": "Nabedana (Jiyu, Fudo)",
+  "kana": "なべだな じんゆう ふどう",
+  "type": "sake",
+  "country": "jp",
+  "area": "千葉県成田市本町338番地（本社）／千葉県香取郡神崎町神崎本宿1916番地（神崎酒造蔵）",
+  "maker": "鍋店株式会社",
+  "founded": {
+    "year": 1689,
+    "what": "元禄2年（1689年）に成田山新勝寺の門前で酒造りを始めた（公式の沿革）"
+  },
+  "abv": {
+    "value": "15度",
+    "product": "仁勇 純米吟醸"
+  },
+  "summary": "千葉県の鍋店株式会社が造る清酒の銘柄群。公式サイトは「仁勇」と、2004年に誕生した「不動」の2つの銘柄を紹介している。",
+  "history": "公式サイトの沿革によると、鍋店は1689年に成田山新勝寺の門前で酒造りを始め、1900年に香取郡神崎町に出蔵を設けた。1942年には企業整備令により3つの蔵を閉鎖して神崎蔵に集約し、2004年に専門店向けの「不動シリーズ」を発売している。",
+  "production": "公式サイトの酒造りのページは、原料米に山田錦（兵庫県産）、美山錦・酒こまち（秋田県産）、総の舞（千葉県産）などを契約栽培で購入していると説明している。不動は炭素濾過を行わず、火入れ酒は瓶詰め時に一度だけ火入れするとトップページにある。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "山田錦（兵庫県産）、美山錦・酒こまち（秋田県産）、総の舞（千葉県産）などを契約栽培で購入"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "不動 吊るししぼり 山田錦３５％精米 純米大吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "仁勇 純米吟醸"
+    },
+    {
+      "key": "filtration",
+      "value": "炭素濾過は行わない。火入れ酒は瓶詰め時に一度だけ火入れ",
+      "product": "不動"
+    }
+  ],
+  "products": [
+    {
+      "name": "仁勇 純米吟醸",
+      "abv": "15度"
+    },
+    {
+      "name": "仁勇 純米酒 白麹仕込み",
+      "abv": "15度"
+    },
+    {
+      "name": "不動 吊るししぼり 山田錦３５％精米 純米大吟醸",
+      "abv": "16度"
+    },
+    {
+      "name": "不動 一度火入れ 純米吟醸",
+      "abv": "15度"
+    }
+  ],
+  "sources": [
+    {
+      "title": "鍋店株式会社（トップページ）",
+      "publisher": "鍋店株式会社",
+      "url": "https://www.nabedana.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.filtration",
+        "products"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "鍋店株式会社",
+      "url": "https://www.nabedana.co.jp/company.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "鍋店の酒造り",
+      "publisher": "鍋店株式会社",
+      "url": "https://www.nabedana.co.jp/process_details.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "商品案内",
+      "publisher": "鍋店株式会社",
+      "url": "https://www.nabedana.co.jp/posts/item/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.polishing",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "WebFetchの要約経由。公式URLは検索結果に出た観光ページ経由で知りトップページを取得して確認。酒造りのページは一般的な工程説明が中心のため、原料米の記述のみ使用。仕込み水の名称は書かれていない。味わいの記述は商品個別ページを読んでいないため null。1913年に鍋店合名会社、1921年に株式会社を設立と会社概要にあるが、銘柄の founded には使わず。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "yoneshima-kumejima",
+  "name": "久米島（米島酒造）",
+  "nameEn": "Kumejima (Yoneshima Shuzo)",
+  "kana": "くめじま よねしましゅぞう",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県島尻郡久米島町大田499",
+  "maker": "米島酒造株式会社",
+  "founded": {
+    "year": 1948,
+    "what": "米島酒造の創業"
+  },
+  "abv": {
+    "value": "43度",
+    "product": "久米島 43度"
+  },
+  "summary": "沖縄県久米島町の米島酒造が造る泡盛の銘柄。公式サイトや沖縄県酒造組合の紹介には、久米島、美ら蛍といった銘柄が挙がっている。",
+  "history": "公式サイトの会社情報には、1948年に初代の田場良徳が7名の仲間と「米島興業合資会社」を設立して創業し、1962年に初代が個人会社として米島酒造を存続させたとある。1986年に4合瓶の「久米島30度」を発売し、米島酒造株式会社の設立は2014年10月16日と記されている。",
+  "production": "公式サイトの「米島酒造のこだわり」では、米は水圧式洗米器で洗って回転ドラムで一度に500kgを蒸し、麹は黒麹菌で造ると説明している。仕込みでは差し酛も使いながら蔵内酵母を活用し、蒸留機は先代から受け継いだものを使い、貯蔵では「次仕ぎ」と呼ぶブレンドの技術で品質を管理するという。水は白瀬川の水を使うと書かれている。",
+  "specs": [
+    {
+      "key": "koji",
+      "value": "黒麹菌"
+    },
+    {
+      "key": "water",
+      "value": "白瀬川の水"
+    },
+    {
+      "key": "yeast",
+      "value": "蔵内酵母（差し酛も使う）"
+    },
+    {
+      "key": "cooking",
+      "value": "回転ドラムで一度に500kgを蒸す"
+    }
+  ],
+  "products": [
+    {
+      "name": "久米島 43度",
+      "abv": "43度"
+    },
+    {
+      "name": "美ら蛍",
+      "abv": "30度"
+    },
+    {
+      "name": "星の灯",
+      "abv": "25度"
+    },
+    {
+      "name": "青/Blue",
+      "abv": "15度"
+    }
+  ],
+  "sources": [
+    {
+      "title": "米島酒造（トップページ）",
+      "publisher": "米島酒造株式会社",
+      "url": "https://yoneshima-shuzo.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "米島酒造のこだわり",
+      "publisher": "米島酒造株式会社",
+      "url": "https://yoneshima-shuzo.co.jp/pages/about-yoneshima",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.koji",
+        "spec.water",
+        "spec.yeast",
+        "spec.cooking"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "米島酒造株式会社",
+      "url": "https://yoneshima-shuzo.co.jp/pages/about-company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "米島酒造株式会社",
+      "publisher": "沖縄県酒造組合",
+      "url": "https://okinawa-awamori.or.jp/distilleries/yonesima/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "取得は WebFetch の要約経由。商品一覧ページ(collections/awamori)は 429 だったので再試行しておらず、商品の説明・味わいは載せていない。組合ページの「評判」の表現は評価なので使っていない。度数は公式トップの商品名表記から。",
+  "updated": "2026-12-23"
+}

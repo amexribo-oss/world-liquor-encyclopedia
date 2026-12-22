@@ -1,0 +1,135 @@
+{
+  "id": "takaragawa",
+  "name": "宝川（田中酒造）",
+  "nameEn": "Takaragawa",
+  "kana": "たからがわ",
+  "type": "sake",
+  "country": "jp",
+  "area": "北海道小樽市色内3丁目2番5号",
+  "maker": "田中酒造株式会社",
+  "founded": {
+    "year": 1899,
+    "what": "田中酒造の創業（会社概要の「創業」は1899年（明治32年）。小樽市色内町で創業）"
+  },
+  "abv": {
+    "value": "14%",
+    "product": "純米酒 宝川 720ml"
+  },
+  "summary": "北海道小樽市の田中酒造が造る清酒の銘柄。公式サイトによると、田中酒造は小樽で1年を通して酒造りを行う「四季醸造蔵」だという。",
+  "history": "公式サイトの会社概要によると、田中酒造は1899年に小樽市色内町で初代の田中市太郎が創業し、1956年7月4日に田中酒造株式会社を創立した。1995年には製造場を「亀甲蔵」と命名し、見学できる観光蔵に改造している。",
+  "production": "公式サイトによると、仕込み水は小樽市の天狗山に降った雪解け水が伏流水となったもので、亀甲蔵では地下約70メートルから汲み上げている。1998年に北海道で酒造好適米が開発されたことを機に、現在は主原料の酒造好適米をすべて北海道産とし、精米機を自社で所有している。",
+  "taste": "メーカーの製品紹介は、純米酒 宝川を辛口でスッキリした口当たりと、純米大吟醸酒 宝川 50％精米を辛口で吟醸香とふくよかな旨味があると紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米酒",
+      "product": "純米酒 宝川 720ml"
+    },
+    {
+      "key": "rice",
+      "value": "北海道産米100%",
+      "product": "純米酒 宝川 720ml"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "純米酒 宝川 720ml"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+1～5",
+      "product": "純米酒 宝川 720ml"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "純米大吟醸酒 宝川 40％精米"
+    },
+    {
+      "key": "water",
+      "value": "小樽市の天狗山に降った雪解け水が伏流水となったもの（亀甲蔵では地下約70メートルから汲み上げ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米酒 宝川 720ml",
+      "abv": "14%",
+      "note": "北海道産米100%、精米歩合70%。"
+    },
+    {
+      "name": "醇良純米酒 宝川 720ml",
+      "abv": "15%",
+      "note": "北海道産酒造好適米100%、精米歩合60%。"
+    },
+    {
+      "name": "純米大吟醸酒 宝川 50％精米 720ml",
+      "abv": "15%",
+      "note": "北海道産酒造好適米100%、精米歩合50%。"
+    },
+    {
+      "name": "純米大吟醸酒 宝川 40％精米 720ml",
+      "abv": "15～16%",
+      "note": "精米歩合40%。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "田中酒造（トップページ）",
+      "publisher": "田中酒造株式会社",
+      "url": "https://tanakashuzo.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "田中酒造株式会社",
+      "url": "https://tanakashuzo.com/about/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "仕込み水",
+      "publisher": "田中酒造株式会社",
+      "url": "https://tanakashuzo.com/about/water/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "道産米",
+      "publisher": "田中酒造株式会社",
+      "url": "https://tanakashuzo.com/about/rice/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "製品紹介",
+      "publisher": "田中酒造株式会社",
+      "url": "https://tanakashuzo.com/product",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "WebFetchの要約経由。製品一覧は表形式の要約で、完売・販売終了品が多いので『掲載あり』の定番の宝川のみ products に採用。公式サイトの受賞歴ページ・「代表銘柄」の語は不採用。",
+  "updated": "2026-12-23"
+}
