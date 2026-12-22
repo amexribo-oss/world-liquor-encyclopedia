@@ -1,0 +1,138 @@
+{
+  "id": "barbeito",
+  "name": "バルベイト",
+  "nameEn": "Barbeito",
+  "nameLocal": "Vinhos Barbeito",
+  "kana": "ばるべいと",
+  "type": "fortified-wine",
+  "country": "pt",
+  "area": "マデイラ（ポルトガル）",
+  "maker": "Vinhos Barbeito",
+  "founded": {
+    "year": 1946,
+    "what": "公式サイトが会社の創業の年とするもの（創業者はマリオ・バルベイト・デ・ヴァスコンセロス）"
+  },
+  "summary": "マデイラのワイン会社で、公式サイトによると創業以来、家族が経営してきた。熟成・生産・ブレンドに専念すると説明している。",
+  "history": "公式サイトによると、会社は1946年に創業者のマリオ・バルベイト・デ・ヴァスコンセロスが創り、以来家族の手で運営されてきた。1991年にはリカルド・ヴァスコンセロス・フレイタスが加わり、同じ年にバルクでの輸出をやめて瓶詰めワインに集中したという。",
+  "production": "公式サイトは、会社が熟成・生産・ブレンドに専念していると述べ、良質なブドウを買い付けて栽培農家との関係を深めているとしている。「シングル・ハーベスト」はティンタ・ネグラ種で、伝統的なカンテイロ方式で熟成し、熟成後に選んだものを限定数で瓶詰めする。「フラスケイラ」は樽で最低20年熟成させる最長熟の特別ボトルとされる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ティンタ・ネグラ",
+      "product": "Single Harvest"
+    },
+    {
+      "key": "style",
+      "value": "ミディアム・ドライ（商品ページの表示）",
+      "product": "Single Harvest"
+    },
+    {
+      "key": "age",
+      "value": "樽で最低20年",
+      "product": "Frasqueira"
+    },
+    {
+      "key": "age",
+      "value": "10年",
+      "product": "Old Reserve 10 Year Old シリーズ（セルシアル、ヴェルデーリョ、ボアル、マルヴァジア）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Barbeito Single Harvest",
+      "note": "ミディアム・ドライ。ティンタ・ネグラ種。ヴィンテージ表示の商品"
+    },
+    {
+      "name": "Barbeito Single Cask",
+      "note": "選んだ樽をボトリングする。公式の説明では通常500〜1200本（500ml）で、1本ずつ番号入り"
+    },
+    {
+      "name": "Barbeito Frasqueira",
+      "note": "樽で最低20年。セルシアル、ヴェルデーリョ、ボアル、マルヴァジアの品種がある"
+    },
+    {
+      "name": "Barbeito Sercial Old Reserve 10 Year Old",
+      "age": "10年",
+      "note": "商品ページの表示はドライ"
+    },
+    {
+      "name": "Barbeito Malvasia Old Reserve 10 Year Old",
+      "age": "10年",
+      "note": "商品ページの表示はスイート"
+    },
+    {
+      "name": "Barbeito Rainwater Reserve",
+      "age": "5年",
+      "note": "商品ページの表示はミディアム・ドライ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vinhos Barbeito（トップページ）",
+      "publisher": "Vinhos Barbeito 公式サイト",
+      "url": "https://www.vinhosbarbeito.com/en/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Our philosophy（会社の考え方）",
+      "publisher": "Vinhos Barbeito 公式サイト",
+      "url": "https://www.vinhosbarbeito.com/en/barbeito-wine-company/our-philosophy.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our wines（商品の紹介）",
+      "publisher": "Vinhos Barbeito 公式サイト",
+      "url": "https://www.vinhosbarbeito.com/en/our-wines/introduction-21159.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Single Harvest（商品一覧）",
+      "publisher": "Vinhos Barbeito 公式サイト",
+      "url": "https://www.vinhosbarbeito.com/en/our-wines/single-harvest.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "10 Year Old（商品一覧）",
+      "publisher": "Vinhos Barbeito 公式サイト",
+      "url": "https://www.vinhosbarbeito.com/en/our-wines/10-year-old.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "5 Year Old（商品一覧）",
+      "publisher": "Vinhos Barbeito 公式サイト",
+      "url": "https://www.vinhosbarbeito.com/en/our-wines/5-year-old.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。度数の記載は読んだページに無く abv は null。所在地の町名は TripAdvisor へのリンクにしか無いため area はマデイラのみ。ホームページは1946年を会社の創業、とのみ確認。",
+  "updated": "2026-12-23"
+}

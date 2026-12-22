@@ -1,0 +1,89 @@
+{
+  "id": "karuizawa-whisky-distillery",
+  "name": "軽井沢ウイスキー",
+  "nameEn": "Karuizawa Whisky",
+  "kana": "かるいざわういすきー",
+  "type": "whisky",
+  "country": "jp",
+  "area": "長野県北佐久郡軽井沢町",
+  "maker": "軽井沢ウイスキー株式会社",
+  "founded": {
+    "year": 2019,
+    "what": "軽井沢ウイスキー株式会社の設立（2019年11月）"
+  },
+  "summary": "長野県軽井沢町の軽井沢ウイスキー株式会社が手がけるウイスキー。製麦から熟成までを軽井沢町の工場で一貫して行うと公式サイトは説明している。",
+  "history": "公式サイトによると、1653年創業の戸塚酒造の16代目・戸塚繁氏が軽井沢町発地に開いた蒸留所で、土地の取得から会社設立までに13年かかったという。旧蒸留所の最後の工場長だった中里美行氏を招き、2022年12月に初蒸留、2023年初めに初の樽詰めを行った。",
+  "production": "公式サイトは、仕込みに浅間山の水を使うと説明している。蒸溜器はスコットランドから取り寄せたForsyths社製のランタン型ポットスチルで、初留5000L・再留3600L。熟成は最低10年とし、初蒸留分が10年を迎えるのは2033年としている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "浅間山の水（カルシウムとマグネシウムなどのミネラル分を豊富に含んだ硬水と説明）"
+    },
+    {
+      "key": "malt",
+      "value": "当面は輸入麦芽を使用"
+    },
+    {
+      "key": "still",
+      "value": "Forsyths社製ランタン型ポットスチル（初留5000L／再留3600L）"
+    },
+    {
+      "key": "age",
+      "value": "熟成期間は最低10年間"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "軽井沢ウイスキー（トップページ）",
+      "publisher": "軽井沢ウイスキー株式会社 公式サイト",
+      "url": "https://www.karuizawa-whisky.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "HISTORY",
+      "publisher": "軽井沢ウイスキー株式会社 公式サイト",
+      "url": "https://www.karuizawa-whisky.co.jp/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "QUALITY",
+      "publisher": "軽井沢ウイスキー株式会社 公式サイト",
+      "url": "https://www.karuizawa-whisky.co.jp/quality/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water",
+        "spec.malt",
+        "spec.still",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "COMPANY",
+      "publisher": "軽井沢ウイスキー株式会社 公式サイト",
+      "url": "https://www.karuizawa-whisky.co.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "area",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "商品ページが無く、ニューメイクの販売はしないと公式サイトに明記されているため products は空。度数の記載なし。",
+  "updated": "2026-12-23",
+  "publicNote": "公式サイトの会社概要は設立を2019年11月としているが、沿革のページには「2022年に創業」とも書かれている。"
+}

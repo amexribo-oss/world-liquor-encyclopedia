@@ -1,0 +1,147 @@
+{
+  "id": "takenoi",
+  "name": "武の井・青煌",
+  "nameEn": "Takenoi / Saykoh",
+  "kana": "たけのい せいこう",
+  "type": "sake",
+  "country": "jp",
+  "area": "山梨県北杜市高根町箕輪",
+  "maker": "武の井酒造株式会社",
+  "founded": {
+    "year": 1865,
+    "what": "清水武左衛門が箕輪村（現・北杜市高根町）で創業した年（会社概要では「1865～7年（慶応年間）」、公式トップでは「慶応元年」とある）"
+  },
+  "abv": {
+    "value": "15度",
+    "product": "青煌 純米吟醸 雄町"
+  },
+  "summary": "山梨県北杜市高根町の武の井酒造が造る清酒の銘柄。公式サイトでは、純米銘柄の「青煌」と、長く続く銘柄の「武の井」の2つを紹介している。",
+  "history": "公式サイトの会社沿革によると、1972年に清水酒造店から武の井酒造株式会社へ法人化し、1997年に杜氏招聘制度を廃止して完全社内製造に移った。2001年にナデシコ酵母（花酵母）の使用を始め、2007年に純米銘柄「青煌」の販売を始めている。",
+  "production": "公式サイトは、原料米は全国各地から取り寄せた酒造好適米を使い、仕込水には三分一湧水がある八ヶ岳山麓の伏流水を使うと説明している。発酵には、東京農業大学が花から分離した花酵母を主に使うとしている。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "青煌 純米吟醸 雄町"
+    },
+    {
+      "key": "rice",
+      "value": "雄町",
+      "product": "青煌 純米吟醸 雄町"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "青煌 純米吟醸 雄町"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "青煌 純米大吟醸 愛山"
+    },
+    {
+      "key": "rice",
+      "value": "愛山",
+      "product": "青煌 純米大吟醸 愛山"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "青煌 純米大吟醸 愛山"
+    },
+    {
+      "key": "rice",
+      "value": "ひとごこち（山梨県北杜市産）",
+      "product": "武の井 純米吟醸 ひとごこち"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "武の井 純米吟醸 ひとごこち"
+    },
+    {
+      "key": "water",
+      "value": "三分一湧水がある八ヶ岳山麓の伏流水"
+    },
+    {
+      "key": "yeast",
+      "value": "東京農業大学が花から分離した花酵母（主に使用）"
+    }
+  ],
+  "products": [
+    {
+      "name": "青煌 純米吟醸 雄町",
+      "abv": "15度",
+      "note": "雄町、精米歩合50%。"
+    },
+    {
+      "name": "青煌 純米大吟醸 愛山",
+      "abv": "16度",
+      "note": "愛山、精米歩合40%。"
+    },
+    {
+      "name": "青煌 特別純米 辛口",
+      "abv": "15度",
+      "note": "精米歩合60%。"
+    },
+    {
+      "name": "青煌 純米70 ひとごこち",
+      "abv": "15度",
+      "note": "山梨県北杜市産のひとごこち、精米歩合70%。"
+    },
+    {
+      "name": "武の井 純米吟醸 ひとごこち",
+      "abv": "15度",
+      "note": "山梨県北杜市産のひとごこち、精米歩合60%。"
+    },
+    {
+      "name": "武の井 特別本醸造 古酒",
+      "abv": "15度",
+      "note": "精米歩合60%。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "武の井酒造株式会社",
+      "url": "http://takenoishuzo.jp/company.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "武の井酒造",
+      "publisher": "武の井酒造株式会社",
+      "url": "http://takenoishuzo.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "founded",
+        "spec.water",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "武の井酒造株式会社",
+      "url": "http://takenoishuzo.jp/products.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "商品一覧ページには味わいの記載が無く taste は null。季節限定品・限定品・四季シリーズ・焼酎は載せていない。公式サイトのリンクは相対パスで、取得ツールの要約を介した読み取り。",
+  "updated": "2026-12-23",
+  "publicNote": "創業の年は、公式サイトの会社概要では「1865～7年（慶応年間）」と幅があり、公式トップでは「慶応元年」とある。"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "felinfoel",
+  "name": "フェリンフォエル",
+  "nameEn": "Felinfoel Brewery",
+  "nameLocal": "Bragdy Felinfoel",
+  "kana": "ふぇりんふぉえる",
+  "type": "beer",
+  "country": "gb",
+  "area": "ウェールズ フェリンフォエル（Felinfoel、スランエリ近郊）",
+  "maker": "The Felinfoel Brewery Company Ltd",
+  "founded": {
+    "year": 1878,
+    "what": "公式の沿革が、デイヴィッド・ジョンが石造りの醸造所を建てたとする年（公式サイトのヘッダーにも「Since 1878」と表示）"
+  },
+  "abv": {
+    "value": "4.2%",
+    "product": "Double Dragon"
+  },
+  "summary": "ウェールズ南部、スランエリ近郊のフェリンフォエル村にあるビールの醸造所。公式サイトによると、1878年に建てた醸造所で今も醸造しているという。",
+  "history": "公式の沿革によると、1878年にデイヴィッド・ジョンが宿屋の向かいにある自宅の敷地に石造りの醸造所を建て、その場所で今も醸造している。1935年12月3日に缶入りビールを製造し、1936年3月に一般に発売した。1991年には残りの株式を買い戻して、会社はルイス家のもとに戻ったと記されている。1996年にはラガーのセルティック・ゴールドを発売した。",
+  "production": "公式サイトは、醸造にウェールズの水と英国産のホップを使い、醸造職人が造ると説明している。商品ページでは、ダブル・ドラゴンのホップに WGV とチャレンジャーが挙がっている。",
+  "taste": "公式の商品ページは、ダブル・ドラゴンをモルトの風味が強く、ホップは控えめなウェルシュ・エールとし、濃い銅赤色で、赤い果実の酸味にナッツとトフィーの風味があると説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "WGV、チャレンジャー",
+      "product": "Double Dragon"
+    },
+    {
+      "key": "water",
+      "value": "ウェールズの水（公式サイトの表記は Welsh water）"
+    },
+    {
+      "key": "style",
+      "value": "ウェルシュ・エール（公式の表示は premium Welsh Ale）",
+      "product": "Double Dragon"
+    }
+  ],
+  "products": [
+    {
+      "name": "Double Dragon",
+      "abv": "4.2%",
+      "note": "公式の表示はプレミアム・ウェルシュ・エール。濃い銅赤色"
+    },
+    {
+      "name": "Celtic Gold Craft Lager",
+      "note": "公式の沿革によると、1996年発売のラガー"
+    },
+    {
+      "name": "Nut Brown Ale",
+      "note": "公式サイトの表示はブラウンエール"
+    },
+    {
+      "name": "IPA",
+      "note": "公式サイトの表示は Craft IPA（一覧では IPA）"
+    },
+    {
+      "name": "Stout",
+      "note": "公式サイトの表示はスタウト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Felinfoel Brewery（トップページ）",
+      "publisher": "Felinfoel Brewery 公式サイト",
+      "url": "https://www.felinfoel.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "production",
+        "products",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "A little bit of history（沿革）",
+      "publisher": "Felinfoel Brewery 公式サイト",
+      "url": "https://www.felinfoel.com/little-bit-history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Double Dragon（商品ページ）",
+      "publisher": "Felinfoel Brewery 公式サイト",
+      "url": "https://www.felinfoel.com/beer/double-dragon/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。『世界初の缶入りクラフトエール』『最古の缶ビール』等の主張・受賞歴は載せていない。Celtic Gold の商品ページには度数等が無かった。所有の変遷（1965年の買収提案など）は経緯が複雑なため owners には入れていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,145 @@
+{
+  "id": "shonosato",
+  "name": "荘の郷",
+  "nameEn": "Shono-sato",
+  "kana": "しょうのさと",
+  "type": "sake",
+  "country": "jp",
+  "area": "大阪府泉佐野市日根野",
+  "maker": "有限会社 北庄司酒造店",
+  "founded": {
+    "year": 1921,
+    "what": "北庄司酒造店の創業（会社概要では「1921年（大正10年）10月1日」とある）"
+  },
+  "summary": "大阪府泉佐野市日根野の北庄司酒造店が造る清酒の銘柄。公式サイトの商品ページには、「荘の郷」の大吟醸や純米酒のほか、「上神谷」「北シリーズ」などが載っている。",
+  "history": "公式サイトの会社概要は、北庄司酒造店の創業を1921年（大正10年）10月1日としている。",
+  "production": "公式サイトは、酒造好適米の山田錦と五百万石を使い、和泉山系の清水と肥沃な土壌に恵まれた泉佐野市日根野の地を生かした酒造りだと説明している。酵母は、酒母を造る段階で純粋に培養したものを使うとしている。",
+  "taste": "メーカーは、荘の郷 純米酒と荘の郷 吟醸 花穂を、いずれもすっきりした辛口と紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "大吟醸",
+      "product": "荘の郷 大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦特等米100%",
+      "product": "荘の郷 大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "荘の郷 大吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米酒",
+      "product": "荘の郷 純米酒"
+    },
+    {
+      "key": "rice",
+      "value": "五百万石100%",
+      "product": "荘の郷 純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "荘の郷 純米酒"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "荘の郷 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦100%",
+      "product": "荘の郷 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "荘の郷 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦100%（農薬・化学肥料不使用、不耕起栽培）",
+      "product": "上神谷 純米酒"
+    },
+    {
+      "key": "rice",
+      "value": "酒造好適米の山田錦、五百万石"
+    },
+    {
+      "key": "yeast",
+      "value": "純粋に培養した酵母（酒母を造る段階で使用）"
+    }
+  ],
+  "products": [
+    {
+      "name": "荘の郷 大吟醸",
+      "note": "山田錦特等米100%、精米歩合35%。"
+    },
+    {
+      "name": "荘の郷 純米吟醸",
+      "note": "山田錦100%、精米歩合55%。"
+    },
+    {
+      "name": "荘の郷 純米酒",
+      "note": "五百万石100%、精米歩合65%。すっきりした辛口とメーカーは紹介している。"
+    },
+    {
+      "name": "荘の郷 吟醸 花穂",
+      "note": "五百万石100%、精米歩合55%。すっきりした辛口とメーカーは紹介している。"
+    },
+    {
+      "name": "上神谷 純米酒",
+      "note": "山田錦100%（農薬・化学肥料不使用、不耕起栽培）。"
+    },
+    {
+      "name": "しょうのさと 北シリーズ 辛口純米酒 大阪産山田錦 火入れ急冷タイプ",
+      "note": "東大阪市産山田錦100%（契約栽培）。公式は「正規取扱店限定流通酒」としている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "有限会社 北庄司酒造店",
+      "url": "https://kitashouji.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "酒造りについて",
+      "publisher": "有限会社 北庄司酒造店",
+      "url": "https://kitashouji.jp/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "有限会社 北庄司酒造店",
+      "url": "https://kitashouji.jp/sake/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "商品ページには度数・日本酒度・酸度の記載が無いので abv は null。季節限定・数量限定品、鑑評会の記述は載せていない。",
+  "updated": "2026-12-23"
+}

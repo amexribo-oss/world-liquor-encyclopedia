@@ -1,0 +1,96 @@
+{
+  "id": "niigata-kameda-distillery",
+  "name": "新潟亀田蒸溜所",
+  "nameEn": "Niigata Kameda Distillery",
+  "kana": "にいがたかめだじょうりゅうじょ",
+  "type": "whisky",
+  "country": "jp",
+  "area": "新潟県新潟市江南区",
+  "maker": "株式会社大谷",
+  "founded": {
+    "year": 2019,
+    "what": "蒸溜所の設立（2019年3月）"
+  },
+  "abv": {
+    "value": "55%",
+    "product": "New Born 2Years（200mL）"
+  },
+  "summary": "新潟市江南区にあるウイスキー蒸溜所。原材料をすべて新潟産にした「MADE IN NIIGATA」のウイスキーを目指すと公式サイトで述べている。",
+  "history": "公式サイトによると、蒸溜所は2019年に立ち上げられた。英語ページは、創業者個人に知識も経験もなく、茨城と鹿児島の醸造家の助けを得て設備を調達し、研修も受けたと説明している。",
+  "production": "公式サイトの英語ページは、粉砕した麦芽に温水と酵母を加えて発酵させ、蒸溜は2回行うと説明している。水には阿賀野川の水を使うという。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽（商品の原材料表示は「Malt」）"
+    },
+    {
+      "key": "water",
+      "value": "阿賀野川の水"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜"
+    }
+  ],
+  "products": [
+    {
+      "name": "New Born 2Years",
+      "abv": "55%",
+      "note": "容量200mL"
+    },
+    {
+      "name": "New Pot Peated",
+      "abv": "60%",
+      "note": "容量200mL"
+    },
+    {
+      "name": "New Born Sherry Cask Finish",
+      "abv": "55%",
+      "note": "容量200mL"
+    }
+  ],
+  "sources": [
+    {
+      "title": "新潟亀田蒸溜所（トップページ）",
+      "publisher": "新潟亀田蒸溜所 公式サイト",
+      "url": "https://kameda-distillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "亀田蒸溜所について",
+      "publisher": "新潟亀田蒸溜所 公式サイト",
+      "url": "https://kameda-distillery.com/pages/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "ENGLISH",
+      "publisher": "新潟亀田蒸溜所 公式サイト",
+      "url": "https://kameda-distillery.com/pages/english",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "history",
+        "spec.ingredients",
+        "spec.water",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約は蒸溜器の型式を記載なしとしている。度数は商品名ごとに異なる（55%・60%）。Pisces の樽の記述は採用していない。",
+  "updated": "2026-12-23"
+}

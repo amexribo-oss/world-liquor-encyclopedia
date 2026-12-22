@@ -1,0 +1,50 @@
+{
+  "id": "shibuya-winery-tokyo",
+  "name": "渋谷ワイナリー東京",
+  "nameEn": "Shibuya Winery Tokyo",
+  "kana": "しぶやわいなりーとうきょう",
+  "type": "wine",
+  "country": "jp",
+  "area": "東京都渋谷区神宮前（MIYASHITA PARK North 3F）",
+  "summary": "東京都渋谷区のMIYASHITA PARKにある都市型のワイナリー。店内の醸造所でワインを造り、料理もワインから考えるという方針を掲げている。",
+  "production": "公式サイトによると、店内の醸造所でぶどうの仕込みから発酵、熟成、瓶詰めまでを一貫して行う。秋に長野や山梨でぶどうを収穫して日本ワインを造り、春には南半球から届いたぶどうで国産ワインを造るという。12月ごろに海中へ沈め、翌年6月ごろに引き上げる「海底熟成ワイン」も手がけている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "山梨県甲府市・相良農園の有機栽培のマスカット・ベーリーA",
+      "product": "マスカットベイリーA（山梨県/甲府市/相良農園/有機栽培）"
+    }
+  ],
+  "products": [
+    {
+      "name": "マスカットベイリーA（山梨県/甲府市/相良農園/有機栽培）",
+      "note": "公式サイトのワインリストに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "レストランについて",
+      "publisher": "渋谷ワイナリー東京 公式サイト",
+      "url": "https://shibuya.wine/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "醸造について",
+      "publisher": "渋谷ワイナリー東京 公式サイト",
+      "url": "https://www.shibuya.wine/winery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "ワインリストは残量表示つきで時期により入れ替わる。度数・容量の記載なし。同じ運営の深川ワイナリー東京・大阪エアポートワイナリーとは別の店・醸造所として扱う。",
+  "updated": "2026-12-23"
+}

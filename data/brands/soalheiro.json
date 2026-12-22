@@ -1,0 +1,112 @@
+{
+  "id": "soalheiro",
+  "name": "ソアリェイロ",
+  "nameEn": "Soalheiro",
+  "kana": "そありぇいろ",
+  "type": "wine",
+  "country": "pt",
+  "area": "ヴィーニョ・ヴェルデ モンサォン・エ・メルガッソ（Monção e Melgaço）、アルヴァレド（Alvaredo）",
+  "maker": "Soalheiro",
+  "founded": {
+    "year": 1974,
+    "what": "公式の沿革が、セルデイラ家がメルガッソで初めて連続したアルバリーニョの畑を植えた年とするもの"
+  },
+  "abv": {
+    "value": "12.5%",
+    "product": "Soalheiro Alvarinho（クラシコ）"
+  },
+  "summary": "ポルトガル北部のモンサォンとメルガッソでアルバリーニョ種を軸にワインを造る家族のワイナリー。公式サイトによると、第3世代が受け継いでいる。",
+  "history": "公式の沿革によると、1974年にジョアン・アントニオ・セルデイラが家族とともにメルガッソで初めて連続したアルバリーニョの畑を植えた。1982年にワイナリーが建ち、最初の「クラシコ」を造った。1995年には初のアルバリーニョのスパークリング、2006年にはすべての畑の有機認証とBIOラインの開始が記されている。",
+  "production": "公式の商品ページによると、定番の「Soalheiro Alvarinho」は手摘みのブドウを使い、搾汁後に低温で清澄してからステンレスタンクで発酵させ、細かい澱に触れさせて熟成してから瓶詰めする。公式サイトはアルバリーニョのほか、ロウレイロ、ソーヴィニヨン・ブラン、ピノ・ノワール、アルヴァレリャォンも扱うとしている。",
+  "taste": "公式の商品ページは、Soalheiro Alvarinho の色を明るいレモンイエローとし、トロピカルな果実とミネラルの印象が強く、酸味と控えめなアルコールで釣り合うと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Monção e Melgaço、ヴィーニョ・ヴェルデ DOC",
+      "product": "Soalheiro Alvarinho（クラシコ）"
+    },
+    {
+      "key": "grapes",
+      "value": "アルバリーニョ",
+      "product": "Soalheiro Alvarinho（クラシコ）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンクで発酵し、細かい澱と接触させて熟成",
+      "product": "Soalheiro Alvarinho（クラシコ）"
+    },
+    {
+      "key": "grapes",
+      "value": "アルバリーニョとロウレイロ",
+      "product": "ALLO"
+    }
+  ],
+  "products": [
+    {
+      "name": "Soalheiro Alvarinho（クラシコ）",
+      "abv": "12.5%",
+      "note": "アルバリーニョ100%。手摘み。度数は2025年ヴィンテージの表示"
+    },
+    {
+      "name": "Soalheiro Granit Alvarinho"
+    },
+    {
+      "name": "Soalheiro Primeiras Vinhas Alvarinho"
+    },
+    {
+      "name": "Soalheiro Reserva Alvarinho"
+    },
+    {
+      "name": "Soalheiro Bruto Alvarinho",
+      "note": "スパークリング"
+    },
+    {
+      "name": "Soalheiro ALLO",
+      "note": "アルバリーニョとロウレイロ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Soalheiro（トップページ）",
+      "publisher": "Soalheiro 公式サイト",
+      "url": "https://www.soalheiro.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "A nossa história（沿革）",
+      "publisher": "Soalheiro 公式サイト",
+      "url": "https://www.soalheiro.com/pages/a-nossa-historia",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Soalheiro Alvarinho Clássico（商品ページ）",
+      "publisher": "Soalheiro 公式サイト",
+      "url": "https://www.soalheiro.com/pages/soalheiro-alvarinho-classico",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。沿革ページは第2世代以降の経営者について書いているが、トップページの『第3世代が続けている』のみ採用。商品ページは日本語化の際に『tropical and mineral notes intense』を要約。",
+  "updated": "2026-12-23"
+}

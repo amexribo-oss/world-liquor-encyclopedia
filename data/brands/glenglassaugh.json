@@ -1,0 +1,150 @@
+{
+  "id": "glenglassaugh",
+  "name": "グレングラッソー",
+  "nameEn": "Glenglassaugh",
+  "kana": "ぐれんぐらっそー",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド北東部の海岸沿い（サンデンドとポートソイの間）",
+  "maker": "Glenglassaugh",
+  "founded": {
+    "year": 1875,
+    "what": "公式サイトが、蒸溜所の最初の石が据えられた年とするもの（創業者はジェームズ・モイア大佐）"
+  },
+  "abv": {
+    "value": "45%",
+    "product": "Glenglassaugh 12 Years Old"
+  },
+  "summary": "スコットランド北東部の海沿い、サンデンドとポートソイの間にあるモルトウイスキーの蒸溜所。公式サイトは自社を「コースタル（海辺の）シングルモルト」と呼んでいる。",
+  "history": "公式サイトによると、1875年にジェームズ・モイア大佐が蒸溜所の礎を築いた。1907年に業界の不振で閉鎖し、1959年にハイランド・ディスティラリーズが引き継いで新しい生産棟を建てたが、1986年に生産を止めて貯蔵庫だけが残った。2008年に Glenglassaugh Distillery Company Limited が設立され、同年12月に新しい蒸溜が始まった。",
+  "production": "公式サイトによると、1959年の生産棟には糖化・発酵・蒸溜の設備があり、2008年に設備を整え直して生産を再開した。トップページは曲線を描く銅の蒸溜器とオーク樽に触れ、熟成は北海の空気に面した沿岸の貯蔵庫で行うとしている。グラッソーの泉の水が各製品の味わいに影響すると説明している。",
+  "taste": "公式の商品ページは、12年を「豊かで、トロピカルで、海辺」の個性が調和した味わいとし、ポートソイは、ピートの効いたフルボディのシングルモルトで、ダークチョコレートと海塩の風味があると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "グラッソーの泉（Glassaugh spring）の水。公式サイトは、これが各製品の甘くトロピカルな味わいに影響すると説明"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽、シェリー樽、赤ワイン樽",
+      "product": "Glenglassaugh 12 Years Old"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽、バーボン樽、ポート樽",
+      "product": "Portsoy"
+    },
+    {
+      "key": "age",
+      "value": "12年",
+      "product": "Glenglassaugh 12 Years Old"
+    },
+    {
+      "key": "peat",
+      "value": "ピートの効いた（richly peated）。ppm の記載は無し",
+      "product": "Portsoy"
+    }
+  ],
+  "products": [
+    {
+      "name": "Glenglassaugh 12 Years Old",
+      "abv": "45%",
+      "age": "12年",
+      "cask": "バーボン、シェリー、赤ワインの樽"
+    },
+    {
+      "name": "Glenglassaugh Portsoy",
+      "abv": "49.1%",
+      "cask": "シェリー、バーボン、ポートの樽",
+      "note": "公式の表示は richly peated single malt"
+    },
+    {
+      "name": "Glenglassaugh Sandend",
+      "cask": "バーボン、シェリー、マンサニーリャの樽"
+    },
+    {
+      "name": "Glenglassaugh 15 Years Old",
+      "age": "15年",
+      "cask": "ペドロ・ヒメネス・シェリー、スペインワインの樽"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1959,
+      "what": "ハイランド・ディスティラリーズが引き継ぐ（公式の表記は took over）"
+    },
+    {
+      "year": 2008,
+      "what": "Glenglassaugh Distillery Company Limited が設立される"
+    },
+    {
+      "year": 2016,
+      "what": "ブラウン・フォーマンがブランドを買収する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glenglassaugh（トップページ）",
+      "publisher": "Glenglassaugh 公式サイト",
+      "url": "http://glenglassaugh.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "products",
+        "production"
+      ]
+    },
+    {
+      "title": "The Place（蒸溜所の場所と歴史）",
+      "publisher": "Glenglassaugh 公式サイト",
+      "url": "https://www.glenglassaugh.com/the-place/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "Discover（発見）",
+      "publisher": "Glenglassaugh 公式サイト",
+      "url": "https://www.glenglassaugh.com/discover/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "12 Years Old（商品ページ）",
+      "publisher": "Glenglassaugh 公式サイト",
+      "url": "https://www.glenglassaugh.com/core-range/12-year/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Portsoy（商品ページ）",
+      "publisher": "Glenglassaugh 公式サイト",
+      "url": "https://www.glenglassaugh.com/core-range/portsoy/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.peat"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページの『銅のポットスチル（curving copper stills）』と『1892年に所有者が何度も変わった』は年と主語が曖昧なため採用しない部分あり。輸入元ブラウン・フォーマンと所有の記述は分けた。2023年の新商品は限定性の記述が無いが年の記載のみで載せていない。",
+  "updated": "2026-12-23"
+}

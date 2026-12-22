@@ -1,0 +1,93 @@
+{
+  "id": "fujisan-winery",
+  "name": "富士山ワイナリー",
+  "nameEn": "Fujisan Winery",
+  "kana": "ふじさんわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "静岡県富士宮市根原字宝山",
+  "maker": "株式会社富士山ワイナリー",
+  "summary": "静岡県富士宮市の朝霧高原にあるワイナリー。自社で栽培したぶどうからワインを造っている。",
+  "history": "公式サイトによると、創業者はアーネスト・シンガー氏。2007年に富士宮市根原宝山で2ヘクタールの畑を開いた。同年、近隣や長野県の上田・塩尻、山梨県の牧丘にも植樹し、甲州を合計10,000本植えている。2013年には甲州でトラディショナル方式のスパークリングワインの仕込みも始めた。",
+  "production": "公式サイトは「良いワインは良いぶどうから生まれる」という考えから、自社で100%ぶどうを栽培していると説明している。「ドメーヌ・シゼン 甲州 キュヴェ・ドゥニ・デュブルデュー」は山梨県牧丘の垣根栽培の甲州を使い、ステンレスタンクで6か月間シュール・リー熟成する。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "甲州（山梨県牧丘の垣根栽培）",
+      "product": "ドメーヌ・シゼン 甲州 キュヴェ・ドゥニ・デュブルデュー"
+    },
+    {
+      "key": "age",
+      "value": "ステンレスタンクで6か月間シュール・リー熟成",
+      "product": "ドメーヌ・シゼン 甲州 キュヴェ・ドゥニ・デュブルデュー"
+    },
+    {
+      "key": "fermentation",
+      "value": "トラディショナル方式のスパークリングワイン",
+      "product": "シゼン スパークリング 甲州"
+    },
+    {
+      "key": "grapes",
+      "value": "マスカット・ベーリーAとメルロのブレンド",
+      "product": "シゼン・アカフジ・リザーヴ"
+    }
+  ],
+  "products": [
+    {
+      "name": "ドメーヌ・シゼン 甲州 キュヴェ・ドゥニ・デュブルデュー",
+      "note": "甲州。ステンレスタンクで6か月間シュール・リー熟成"
+    },
+    {
+      "name": "シゼン スパークリング 甲州",
+      "note": "トラディショナル方式のスパークリングワイン"
+    },
+    {
+      "name": "シゼン・アカフジ・リザーヴ",
+      "note": "赤ワイン。マスカット・ベーリーAとメルロのブレンド"
+    },
+    {
+      "name": "フジサンワイナリー 甲州",
+      "note": "山梨県牧丘の棚仕立ての甲州"
+    }
+  ],
+  "sources": [
+    {
+      "title": "富士山ワイナリー（トップページ）",
+      "publisher": "富士山ワイナリー 公式サイト",
+      "url": "https://fujisanwinery.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our story",
+      "publisher": "富士山ワイナリー 公式サイト",
+      "url": "https://www.fujisanwinery.co.jp/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our wines",
+      "publisher": "富士山ワイナリー 公式サイト",
+      "url": "https://www.fujisanwinery.co.jp/our-wine",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.age",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "設立年・会社の正式名称の記載が見当たらないため founded は null、maker はサイト名の表記。度数・容量の記載なし。畑の所在地は富士宮市根原宝山と山梨・長野の複数地。",
+  "updated": "2026-12-23"
+}

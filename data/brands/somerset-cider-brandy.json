@@ -1,0 +1,80 @@
+{
+  "id": "somerset-cider-brandy",
+  "name": "サマセット・サイダー・ブランデー（バロウ・ヒル）",
+  "nameEn": "The Somerset Cider Brandy Company / Burrow Hill",
+  "kana": "さませっと さいだー ぶらんでー ばろう ひる",
+  "type": "brandy",
+  "country": "gb",
+  "area": "イングランド サマセット バロウ・ヒル（Burrow Hill、キングスベリー・エピスコピ）",
+  "maker": "The Somerset Cider Brandy Company",
+  "summary": "イングランド南西部サマセットのバロウ・ヒルで、シードルとシードル・ブランデーを造る農園。公式サイトによると、サマセット・サイダー・ブランデーは地理的表示（PGI）を持つ。",
+  "history": "公式サイトによると、テンパリー家は1960年代にバロウ・ヒルへ来て、古い果樹園の復元と植樹を続けてきた。一族の祖先はキングスベリー・エピスコピで1770年代からシードルを造っていたという。1989年に会社は本格的なシードル蒸溜の免許を得て、創業者はジュリアン・テンパリーとされる。",
+  "production": "公式サイトによると、新鮮に搾った果汁だけから造るシードルを蒸溜し、1リットルのオー・ド・ヴィに11リットル以上のシードルを使う。蒸溜したオー・ド・ヴィは小さなオーク樽に入れて熟成する。発酵、蒸溜、オーク樽熟成、瓶詰めはすべて農園内で行うという。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Somerset Cider Brandy（地理的表示 PGI。サマセット内での蒸溜・オーク樽熟成・瓶詰めが要件と公式サイトは説明）"
+    },
+    {
+      "key": "ingredients",
+      "value": "サマセットで育てた伝統的なシードル用リンゴ（公式サイトは20品種以上の使用が要件と説明）"
+    },
+    {
+      "key": "age",
+      "value": "オーク樽で最低3年（PGIの要件）"
+    },
+    {
+      "key": "cask",
+      "value": "小さなオーク樽"
+    }
+  ],
+  "products": [
+    {
+      "name": "Somerset Cider Brandy",
+      "age": "3年・5年・10年・15年・20年の各熟成",
+      "cask": "小さなオーク樽",
+      "note": "公式サイトは、3・5・10・15・20年の各瓶詰めがあると記す。度数の記載は無し"
+    },
+    {
+      "name": "Somerset Kingston Black Aperitif",
+      "note": "リキュール。度数の記載は無し"
+    },
+    {
+      "name": "Somerset Pomona",
+      "note": "公式サイトはリキュールとして挙げる。度数の記載は無し"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About us",
+      "publisher": "The Somerset Cider Brandy Company 公式サイト",
+      "url": "https://somersetciderbrandy.com/aboutus",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Somerset Cider Brandy（蒸溜所・商品）",
+      "publisher": "The Somerset Cider Brandy Company 公式サイト",
+      "url": "https://somersetciderbrandy.com/somersetciderbrandy",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.appellation",
+        "spec.ingredients",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。『初』『唯一』の主張、受賞歴、限定ボトル（Shipwreck、Single Cask 等）、価格は載せていない。シードル自体の商品の度数は未確認。founded は出典に会社の設立年が無く null。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "tankyu-distillery",
+  "name": "丹丘蒸留所",
+  "nameEn": "Tankyu Distillery",
+  "kana": "たんきゅうじょうりゅうじょ",
+  "type": "gin",
+  "country": "jp",
+  "area": "北海道上川郡東川町",
+  "maker": "丹丘蒸留所株式会社",
+  "founded": {
+    "year": 2025,
+    "what": "蒸留免許の認可を受け、クラフトジンの蒸留を開始（2025年7月）"
+  },
+  "abv": {
+    "value": "45%",
+    "product": "雪の窓 ドライジン"
+  },
+  "summary": "北海道東川町にある、町と民間が連携した「公設民営型」のクラフト蒸留所。ジンとウイスキーを造っている。",
+  "history": "公式サイトの沿革によると、2018年に創業者が香港でPerfume Trees Ginを発表し、2024年9月に建設工事が始まった。2025年7月に蒸留免許が認可されてクラフトジンの蒸留が始まり、同年9月にはウイスキーの蒸留も始まっている。",
+  "production": "公式サイトは、仕込みに大雪山の伏流水を使い、発酵には168時間以上かけると説明している。ジン「雪の窓 ドライジン」は13種のボタニカルを使い、ジュニパー、米麹、トドマツ、柚子、ラベンダーを含むという。",
+  "publicNote": "ウイスキーは熟成中のため、ここに載せた商品は2026年12月時点の公式サイトの商品情報にあるジン・リキュール・ニューポットです。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "13種（ジュニパー、米麹、トドマツ、柚子、ラベンダーを含む）",
+      "product": "雪の窓 ドライジン"
+    },
+    {
+      "key": "water",
+      "value": "大雪山の伏流水"
+    },
+    {
+      "key": "fermentation",
+      "value": "168時間以上"
+    },
+    {
+      "key": "still",
+      "value": "iStill",
+      "product": "国産モルト ニューポット"
+    }
+  ],
+  "products": [
+    {
+      "name": "雪の窓 ドライジン",
+      "abv": "45%",
+      "note": "13種のボタニカルを使用。容量は500mLと120mL"
+    },
+    {
+      "name": "雪の窓 アロニアベリーリキュール",
+      "abv": "28%",
+      "note": "スロージンスタイルのリキュール。アロニアベリーと北海道産はちみつを使う。公式サイトは冬季限定・1,500本で、なくなり次第終了と記す"
+    },
+    {
+      "name": "国産モルト ニューポット",
+      "abv": "63%",
+      "note": "樽熟成前の原酒。容量は120mL。公式サイトは2026年12月発売・国内1,000本限定と記す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "丹丘蒸留所（トップページ）",
+      "publisher": "丹丘蒸留所 公式サイト",
+      "url": "https://tankyudistillery.jp/ja",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "私たちについて",
+      "publisher": "丹丘蒸留所 公式サイト",
+      "url": "https://tankyudistillery.jp/ja/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "商品情報",
+      "publisher": "丹丘蒸留所 公式サイト",
+      "url": "https://tankyudistillery.jp/ja/spirits",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "production",
+        "publicNote",
+        "spec.botanicals",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "特定商取引法に基づく表記",
+      "publisher": "丹丘蒸留所 公式サイト",
+      "url": "https://tankyudistillery.jp/ja/tokushoho",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは日本語版 /ja。ウイスキー（シングルモルト）は熟成中で商品なし。Perfume Trees Gin など香港由来の商品は載せていない。",
+  "updated": "2026-12-23"
+}

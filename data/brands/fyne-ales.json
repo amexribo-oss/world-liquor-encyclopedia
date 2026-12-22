@@ -1,0 +1,117 @@
+{
+  "id": "fyne-ales",
+  "name": "ファイン・エールズ",
+  "nameEn": "Fyne Ales",
+  "kana": "ふぁいん えーるず",
+  "type": "beer",
+  "country": "gb",
+  "area": "スコットランド アーガイル ケアンドウ（Cairndow）、グレン・ファインのアキャドゥナン・エステート",
+  "maker": "Fyne Ales",
+  "founded": {
+    "year": 2001,
+    "what": "公式サイトが、元の乳牛舎に醸造所を設けて最初のビール「ハイランダー」を仕込んだ年（ロゴには「Est. 2001」と表示）"
+  },
+  "summary": "スコットランドのアーガイル、グレン・ファインのアキャドゥナン・エステート内にあるファームブルワリー。公式サイトによると、地域に雇用と産業、観光をもたらすことを目指して始まった。",
+  "history": "公式の沿革によると、タギー・ノーブルと夫のジョニー・デラップが領地へ戻り、元の乳牛舎を醸造所に改装して、2001年11月30日に最初のレシピ「ハイランダー」を仕込んだ。2014年には、羊舎を改装した建物に6,500リットルの新しい醸造設備を入れ、元の醸造所は2017年末にオリジンズ・ブルーイングとして再出発した。",
+  "production": "公式サイトによると、新しい醸造所は英国メーカー（マスク）製の40BBL（6,500リットル）の設備で、フルサイズのホップバックにより、ホールリーフホップの風味を最大限に引き出すとしている。元の醸造所はオリジンズ・ブルーイングとして、混合発酵や木での熟成（wood-aging）、地元で採った材料を使った小ロットのファームハウス系ビールを造る。",
+  "taste": "公式の商品ページは、ジャール（Jarl）を看板のセッション・ブロンドとし、シトラの柑橘の風味ときれいな後味と説明している。ハイランダーは「ほろ苦い」アンバーエールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "シトラのセッション・ブロンド",
+      "product": "Jarl"
+    },
+    {
+      "key": "style",
+      "value": "伝統的なスコティッシュ・アンバー",
+      "product": "Highlander"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Avalanche"
+    },
+    {
+      "key": "hops",
+      "value": "シトラ",
+      "product": "Jarl"
+    },
+    {
+      "key": "hops",
+      "value": "カスケード、チャレンジャー、マウントフッド",
+      "product": "Avalanche"
+    },
+    {
+      "key": "hops",
+      "value": "カスケード、アマリロ（ペールモルトを土台にしたブロンドエール）",
+      "product": "Hurricane Jack"
+    }
+  ],
+  "products": [
+    {
+      "name": "Highlander",
+      "note": "公式の表示は「Traditional Scottish Amber」。2001年に最初に仕込まれたレシピ"
+    },
+    {
+      "name": "Jarl",
+      "note": "公式の表示は「Citra Session Blonde」。ホップはシトラ"
+    },
+    {
+      "name": "Avalanche",
+      "note": "公式の表示は「Thirst-Quenching Pale」。ホップはカスケード、チャレンジャー、マウントフッド"
+    },
+    {
+      "name": "Hurricane Jack",
+      "note": "公式の表示は「Gluten Free Blonde Ale」。ホップはカスケードとアマリロ"
+    },
+    {
+      "name": "Workbench",
+      "note": "公式の表示は「New World IPA」"
+    },
+    {
+      "name": "Fyne Helles",
+      "note": "公式の表示は「Clean, Crisp Lager」"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History（沿革）",
+      "publisher": "Fyne Ales 公式サイト",
+      "url": "https://www.fyneales.com/farm-brewery/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Brewing（醸造）",
+      "publisher": "Fyne Ales 公式サイト",
+      "url": "https://www.fyneales.com/farm-brewery/brewing/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Fyne Ales Shop（商品）",
+      "publisher": "Fyne Ales 公式ショップ",
+      "url": "https://shop.fyneales.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。ショップのページにABVの表示が無いため abv は null。ショップは shop.fyneales.com（公式サイトからの301転送先）。受賞歴の記述は載せていない。ホームページの旧URL /beer/ は shop へ転送。",
+  "updated": "2026-12-23"
+}

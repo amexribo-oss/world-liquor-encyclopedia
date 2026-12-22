@@ -1,0 +1,100 @@
+{
+  "id": "onuma-beer",
+  "name": "大沼ビール",
+  "nameEn": "Onuma Beer",
+  "kana": "おおぬまびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "北海道亀田郡七飯町大沼町",
+  "maker": "株式会社ブロイハウス大沼",
+  "abv": {
+    "value": "5%",
+    "product": "ケルシュ"
+  },
+  "summary": "北海道七飯町の大沼にある「ブロイハウス大沼」の地ビール。店内で製造工程を見学できると公式サイトで案内している。",
+  "production": "公式サイトは、すべてのビールに天然アルカリイオン水と生きたビール酵母を使うと説明している。",
+  "taste": "公式サイトはアルトを、麦芽とホップの風味のバランスがよく、ドライでホップの苦味が感じられるビールと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "天然アルカリイオン水"
+    },
+    {
+      "key": "style",
+      "value": "ドイツ式のケルシュ",
+      "product": "ケルシュ"
+    },
+    {
+      "key": "style",
+      "value": "デュッセルドルフ風のアルト",
+      "product": "アルト"
+    },
+    {
+      "key": "style",
+      "value": "イングリッシュスタイルのIPA",
+      "product": "インディア・ペールエール"
+    }
+  ],
+  "products": [
+    {
+      "name": "ケルシュ",
+      "abv": "5%",
+      "note": "すっきりとしたキレのある後味と紹介されている"
+    },
+    {
+      "name": "アルト",
+      "abv": "5%",
+      "note": "デュッセルドルフ風のアルト"
+    },
+    {
+      "name": "インディア・ペールエール",
+      "abv": "8%",
+      "note": "ホップの苦味とフルーティーな香りと紹介されている"
+    },
+    {
+      "name": "スタウト",
+      "abv": "6.5%",
+      "note": "麦芽の香ばしさがコーヒーを思わせると紹介されている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大沼ビール（トップページ）",
+      "publisher": "株式会社ブロイハウス大沼 公式サイト",
+      "url": "https://onumabeer.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "株式会社ブロイハウス大沼 公式サイト",
+      "url": "https://onumabeer.com/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "大沼ビールの紹介",
+      "publisher": "株式会社ブロイハウス大沼 公式サイト",
+      "url": "https://onumabeer.com/intro-beer",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.water",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "創業・設立年の記載なし。ビアコンテストの受賞歴は載せていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "michizakura",
+  "name": "三千櫻",
+  "nameEn": "Michizakura",
+  "kana": "みちざくら",
+  "type": "sake",
+  "country": "jp",
+  "area": "北海道上川郡東川町",
+  "maker": "三千櫻酒造株式会社",
+  "founded": {
+    "year": 1877,
+    "what": "三千櫻酒造の創業（公式サイトでは「明治10年」。岐阜県中津川で創業した）"
+  },
+  "summary": "北海道上川郡東川町の三千櫻酒造が造る清酒の銘柄。公式サイトの商品情報には、愛山・彗星・きたしずくを使った純米大吟醸や純米吟醸などが載っている。",
+  "history": "公式サイトによると、三千櫻酒造は明治10年に岐阜県中津川で創業し、2020年11月7日に東川町の公設酒蔵として新たなスタートを切った。",
+  "production": "公式サイトは、酒米の「彗星」と「きたしずく」をひがしかわJA有志と共同で育成していると紹介している。東川町では大雪山からの天然の雪解け水を使うとしている。",
+  "taste": "メーカーは、純米大吟醸 彗星45を軽快でキレが良く、やさしい味わいと柔らかな余韻、純米大吟醸 きたしずく45をやさしい甘味と爽やかな後口、ふくよかさとキレの両立と紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "純米大吟醸 愛山40"
+    },
+    {
+      "key": "rice",
+      "value": "愛山",
+      "product": "純米大吟醸 愛山40"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "純米大吟醸 彗星45"
+    },
+    {
+      "key": "rice",
+      "value": "彗星",
+      "product": "純米大吟醸 彗星45"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "純米大吟醸 きたしずく45"
+    },
+    {
+      "key": "rice",
+      "value": "きたしずく",
+      "product": "純米大吟醸 きたしずく45"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "純米 Rclass"
+    },
+    {
+      "key": "water",
+      "value": "大雪山からの天然の雪解け水"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸 愛山40",
+      "note": "愛山。華やかさの中にふくよかな米の味わいとメーカーは紹介している。"
+    },
+    {
+      "name": "純米大吟醸 彗星45",
+      "note": "彗星。軽快でキレが良いとメーカーは紹介している。"
+    },
+    {
+      "name": "純米大吟醸 きたしずく45",
+      "note": "きたしずく。やさしい甘味と爽やかな後口とメーカーは紹介している。"
+    },
+    {
+      "name": "純米吟醸 彗星55",
+      "note": "彗星。"
+    },
+    {
+      "name": "純米 Rclass",
+      "note": "精米歩合65%。燗酒にも向くとメーカーは紹介している。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "三千櫻酒造株式会社",
+      "url": "https://michizakura.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "三千櫻酒造",
+      "publisher": "三千櫻酒造株式会社",
+      "url": "https://michizakura.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "三千櫻の酒造り",
+      "publisher": "三千櫻酒造株式会社",
+      "url": "https://michizakura.jp/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品情報",
+      "publisher": "三千櫻酒造株式会社",
+      "url": "https://michizakura.jp/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "商品名の数字が精米歩合かはページから判断できないため spec にしていない。度数は季節商品のみ記載で abv は null。季節商品は載せていない。取得ツールの要約を介した読み取り。",
+  "updated": "2026-12-23"
+}

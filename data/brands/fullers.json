@@ -1,0 +1,90 @@
+{
+  "id": "fullers",
+  "name": "フラーズ",
+  "nameEn": "Fuller's",
+  "nameLocal": "Fuller's Griffin Brewery",
+  "kana": "ふらーず",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド ロンドン チズウィック（Griffin Brewery、Chiswick Lane South）",
+  "maker": "Fuller's Griffin Brewery",
+  "founded": {
+    "year": 1845,
+    "what": "公式サイトが、フラー、スミス＆ターナーの共同経営の書類が正式に署名されたとする年"
+  },
+  "summary": "ロンドンのチズウィックのグリフィン醸造所で造られるビール。公式サイトによると、1845年にフラー、スミス＆ターナーの共同経営が正式に始まった。",
+  "history": "公式の沿革によると、この土地では17世紀後半から醸造が行われ、チズウィック・モールのベッドフォード・ハウスなどに私的な醸造所があった。1816年にはダグラスとヘンリーのトンプソンがグリフィンの名と紋章を手に入れ、1845年にフラー、スミス＆ターナーの共同経営の書類が署名された。1930年にチズウィック・ビターが登場し、1971年に ESB が発売、1997年に最初のヴィンテージ・エールが発売されたと記されている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ビター",
+      "product": "Chiswick Bitter"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Griffin IPA"
+    },
+    {
+      "key": "style",
+      "value": "レッドエール",
+      "product": "Red Fox"
+    }
+  ],
+  "products": [
+    {
+      "name": "Chiswick Bitter",
+      "note": "公式サイトの表示はビター"
+    },
+    {
+      "name": "Griffin IPA",
+      "note": "公式サイトの表示は IPA"
+    },
+    {
+      "name": "Red Fox",
+      "note": "公式サイトの表示はレッドエール"
+    },
+    {
+      "name": "Vintage Ale",
+      "note": "公式サイトの沿革は1997年に最初のヴィンテージ・エールが発売されたと記す"
+    },
+    {
+      "name": "London Pride",
+      "note": "公式サイトの沿革が1950年代の項で言及している銘柄"
+    },
+    {
+      "name": "ESB",
+      "note": "公式サイトの沿革が1971年の発売として言及している銘柄"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fuller's Brewery（トップページ）",
+      "publisher": "Fuller's 公式サイト",
+      "url": "https://www.fullersbrewery.co.uk/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Fuller's 公式サイト",
+      "url": "https://www.fullersbrewery.co.uk/pages/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。商品一覧ページ（/collections/core-range-1）は 429 で読めず再試行していない。度数・醸造法は読んだページに無く null。トップページのフッターにアサヒの表記があるが所有の根拠にしていない（owners は無し）。受賞の記述は載せていない。",
+  "updated": "2026-12-23"
+}

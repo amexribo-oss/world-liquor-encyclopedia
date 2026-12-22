@@ -1,0 +1,96 @@
+{
+  "id": "valdespino",
+  "name": "バルデスピーノ",
+  "nameEn": "Valdespino",
+  "nameLocal": "Bodegas Valdespino",
+  "kana": "ばるですぴーの",
+  "type": "fortified-wine",
+  "country": "es",
+  "area": "アンダルシア ヘレス（Marco de Jerez）、マチャルヌード・アルト（Macharnudo Alto）のビーニャ・バルデスピーノ",
+  "maker": "Grupo Bodeguero José Estévez（バルデスピーノはグループの3つのボデガの一つ）",
+  "summary": "ヘレスのシェリーのボデガで、ホセ・エステベス・グループに属する。公式のグループサイトは、ビーニャ・バルデスピーノの畑とワインの直接のつながりを保つと紹介している。",
+  "production": "公式のグループサイトによると、看板商品のフィノ・イノセンテはビーニャ・バルデスピーノの単一畑のパロミノ・フィノを使い、アメリカンオークの樽で発酵させる。ソレラには10段のクリアデラがあり、フロールの下で生物学的に熟成するという。2026年春のリリースからは、ろ過などを最小限にした「エン・ラマ」のみで瓶詰めするとしている。",
+  "taste": "公式の商品ページは、イノセンテ・エン・ラマを淡いわら色とし、鋭く繊細で複雑、アーモンドの香りがはっきりと出て、後味はみずみずしく塩気があると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "マルコ・デ・ヘレス（公式サイトがワイナリーの所在地として記す）"
+    },
+    {
+      "key": "grapes",
+      "value": "パロミノ・フィノ100%",
+      "product": "Inocente en Rama"
+    },
+    {
+      "key": "fermentation",
+      "value": "アメリカンオークの樽で発酵",
+      "product": "Inocente en Rama"
+    },
+    {
+      "key": "age",
+      "value": "平均10年。フロール下の生物学的熟成。ソレラに10段のクリアデラ",
+      "product": "Inocente en Rama"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークの樽",
+      "product": "Inocente en Rama"
+    },
+    {
+      "key": "filtration",
+      "value": "「エン・ラマ」のみで瓶詰め（2026年春のリリースから）",
+      "product": "Fino Inocente"
+    }
+  ],
+  "products": [
+    {
+      "name": "Inocente en Rama",
+      "age": "平均10年",
+      "cask": "アメリカンオークの樽",
+      "note": "フィノ。パロミノ・フィノ100%。マチャルヌード・アルトの単一畑。度数の記載は無し"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grupo Bodeguero José Estévez（トップページ）",
+      "publisher": "Grupo Estévez 公式サイト",
+      "url": "https://www.grupoestevez.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Inocente en Rama（商品ページ）",
+      "publisher": "Grupo Estévez 公式サイト",
+      "url": "https://www.grupoestevez.com/tienda/inocente/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.age",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Valdespino refuerza la autenticidad de su Fino Inocente（お知らせ）",
+      "publisher": "Grupo Estévez 公式サイト",
+      "url": "https://www.grupoestevez.com/valdespino-refuerza-la-autenticidad-de-su-fino-inocente-embotellandolo-exclusivamente-en-rama/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式のグループサイトのみ（本文は WebFetch の要約経由）。創業年・歴史・度数は読んだページに無く null。平均熟成年数はお知らせでは約11年とあり、商品ページの10年と食い違うため商品ページの値のみ採用。受賞・点数の記述は載せていない。Wikipedia の外部リンク欄で知った旧URL（grupoestevez.es）は301でグループサイトへ移っていた。",
+  "updated": "2026-12-23"
+}

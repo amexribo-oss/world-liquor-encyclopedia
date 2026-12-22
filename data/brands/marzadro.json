@@ -1,0 +1,99 @@
+{
+  "id": "marzadro",
+  "name": "マルツァドロ",
+  "nameEn": "Marzadro",
+  "nameLocal": "Distilleria Marzadro",
+  "kana": "まるつぁどろ",
+  "type": "grappa",
+  "country": "it",
+  "area": "トレンティーノ ノガレード（Nogaredo、トレント県）",
+  "maker": "Distilleria Marzadro",
+  "founded": {
+    "year": 1949,
+    "what": "公式の沿革が「転機の年」とする、ブランコリーノ・ディ・ノガレードの家で最初の蒸溜器を据えた年"
+  },
+  "summary": "トレンティーノのノガレードで、グラッパとリキュールを造る家族の蒸溜所。公式サイトは、トレンティーノ産の新鮮なブドウの搾りかすを、湯煎式の蒸溜器で蒸溜するとしている。",
+  "history": "公式の沿革によると、サビーナ・マルツァドロがローマでの奉公からトレンティーノに戻って蒸溜を始め、1949年にブランコリーノ・ディ・ノガレードの家に最初の蒸溜器を据えた。1960年に兄弟のアッティリオが引き継ぎ、1980年代前半には子どもたちの世代に責任が移った。2002年にグラッパ「レ・ディチョット・ルーネ」を出し、2004年に移ったノガレードの蒸溜所には、湯煎式の蒸溜器が8基ある。",
+  "production": "公式サイトによると、蒸溜は9月から12月までの100日間、昼夜を通して行い、毎日、トレンティーノの在来品種の新鮮な搾りかすを選ぶ。搾りかすは「まだ果汁がしたたる」状態で届き、品種の香りを保つという。伝統的な湯煎（bagnomaria）方式の単式蒸溜器を使い、手作りの銅製で、各工程はコンピューターで温度が一定になるよう管理されている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "トレンティーノの在来品種のブドウの搾りかす（新鮮なもの。毎日選ぶ）"
+    },
+    {
+      "key": "distillation",
+      "value": "湯煎（bagnomaria）方式の単式（非連続）蒸溜器。蒸溜は9月〜12月の100日間、昼夜を通して行う"
+    },
+    {
+      "key": "still",
+      "value": "手作りの銅製の蒸溜器。2004年に移ったノガレードの蒸溜所には湯煎式の蒸溜器が8基"
+    },
+    {
+      "key": "age",
+      "value": "小樽で最低18か月",
+      "product": "Grappa Stravecchia Le Diciotto Lune"
+    }
+  ],
+  "products": [
+    {
+      "name": "Grappa Stravecchia Le Diciotto Lune",
+      "age": "小樽で最低18か月",
+      "note": "公式の沿革によると2002年に発売"
+    },
+    {
+      "name": "Bivitigni",
+      "note": "グラッパの系列（公式サイトの表記は Grappe Bivitigno）。詳細ページは読んでいない"
+    },
+    {
+      "name": "Anfora",
+      "note": "グラッパ。公式サイトでは詳細ページを案内"
+    },
+    {
+      "name": "Amaro Re Laurino",
+      "note": "リキュール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distilleria Marzadro（トップページ）",
+      "publisher": "Distilleria Marzadro 公式サイト",
+      "url": "http://www.marzadro.it/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "La storia（沿革）",
+      "publisher": "Distilleria Marzadro 公式サイト",
+      "url": "https://www.marzadro.it/la-storia.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "history",
+        "products",
+        "spec.still",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "La distillazione（蒸溜）",
+      "publisher": "Distilleria Marzadro 公式サイト",
+      "url": "https://www.marzadro.it/la-distillazione.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。度数は読んだページに無く null。Anfora の詳細ページは読んでいない。",
+  "updated": "2026-12-23"
+}

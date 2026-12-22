@@ -1,0 +1,98 @@
+{
+  "id": "lakes-distillery",
+  "name": "レイクス蒸溜所",
+  "nameEn": "The Lakes Distillery",
+  "kana": "れいくす じょうりゅうじょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "イングランド 湖水地方（Lake District National Park）",
+  "maker": "The Lakes Distillery",
+  "summary": "イングランドの湖水地方でシングルモルトやブレンデッドのウイスキー、ジン、ウォッカを造る蒸溜所。公式サイトは、熟成を積極的に管理する「エルヴァージュ」の考え方を打ち出している。",
+  "production": "公式サイトによると、ノンピートのウイスキーは煙で乾燥させない麦芽を、湖水地方の水で仕込む。発酵は最長96時間で、3種類の酵母を使い、マロラクティック発酵も起こるとしている。蒸溜はウォッシュ・スチルと銅製のポット・スチルで時間をかけて行い、熟成はシェリーを感じさせる樽を中心に、保管場所や環境を変えながら管理し、瓶詰め前に最長1年なじませるという。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ノンピート（煙で乾燥させない麦芽）"
+    },
+    {
+      "key": "water",
+      "value": "湖水地方国立公園（Lake District National Park）の水"
+    },
+    {
+      "key": "yeast",
+      "value": "3種類の酵母を使用（発酵は最長96時間）"
+    },
+    {
+      "key": "still",
+      "value": "ウォッシュ・スチルと銅製のポット・スチルで蒸溜"
+    },
+    {
+      "key": "cask",
+      "value": "シェリーを漬けたオーク樽（sherry-seasoned oak casks）を中心とした熟成。多くは特別仕様で造った樽"
+    }
+  ],
+  "products": [
+    {
+      "name": "The Lakes Single Malt Signature",
+      "note": "シングルモルト"
+    },
+    {
+      "name": "The Lakes Single Malt The Chocolatier",
+      "note": "シングルモルト"
+    },
+    {
+      "name": "The One Sherry Cask Finished Whisky",
+      "note": "ブレンデッド・ウイスキー"
+    },
+    {
+      "name": "The Lakes Gin",
+      "note": "公式の表示は Classic English Gin"
+    },
+    {
+      "name": "The Lakes Vodka",
+      "note": "公式の表示は Ultra-Smooth English Vodka"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Lakes Distillery（トップページ）",
+      "publisher": "The Lakes Distillery 公式サイト",
+      "url": "https://www.lakesdistillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Whisky Story",
+      "publisher": "The Lakes Distillery 公式サイト",
+      "url": "https://www.lakesdistillery.com/pages/whisky-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.water",
+        "spec.yeast",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Crafted with Élevage",
+      "publisher": "The Lakes Distillery 公式サイト",
+      "url": "https://www.lakesdistillery.com/pages/elevage",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。商品ページ（/products/signature）は 429 で読めず再試行していない。創業年・所在地・度数は読んだページに無く null。『世界一』等の受賞表記と価格は載せていない。公式の登記事務所はロンドンで蒸溜所の所在地ではない。",
+  "updated": "2026-12-23"
+}

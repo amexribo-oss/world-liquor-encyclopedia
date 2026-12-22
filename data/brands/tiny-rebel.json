@@ -1,0 +1,139 @@
+{
+  "id": "tiny-rebel",
+  "name": "タイニー・レベル",
+  "nameEn": "Tiny Rebel",
+  "nameLocal": "Tiny Rebel Brewing Co",
+  "kana": "たいにー れべる",
+  "type": "beer",
+  "country": "gb",
+  "area": "ウェールズ（サウス・ウェールズ）ニューポート",
+  "maker": "Tiny Rebel",
+  "founded": {
+    "year": 2012,
+    "what": "公式サイトが、友人のブラッドとギャズによる創業とする年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Clwb Tropica"
+  },
+  "summary": "ウェールズのニューポートに拠点を置くクラフトビール醸造所。公式サイトは、友人どうしのブラッドとギャズが2012年に始めたと紹介している。",
+  "history": "公式サイトによると、2012年に友人のブラッドとギャズが創業し、始まりはガレージで、最初の醸造所はニューポートの工業団地の小さな建物だった。2014年に最初のラガー「ボー・ホー」を出し、2017年1月に新しく建てた醸造所とタップルームで醸造を始め、同年7月に一般に公開した。",
+  "production": "公式サイトによると、2017年からは専用に建てた醸造所で醸造している。商品ページでは、クルブ・トロピカは大麦と小麦のモルトにシトラ、シムコー、モザイクのホップを使い、レベルIPAはペール、Tウィート、ミュンヘンのモルトにカスケード、シトラ、モザイクを使うと記されている。",
+  "taste": "公式の商品ページは、クルブ・トロピカをパイナップル、マンゴー、桃、パッションフルーツをひとつにしたIPAと説明し、レベルIPAは柑橘の風味を伴う、すっきりした口当たりのセッションIPAだとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Clwb Tropica"
+    },
+    {
+      "key": "hops",
+      "value": "シトラ、シムコー、モザイク",
+      "product": "Clwb Tropica"
+    },
+    {
+      "key": "malt",
+      "value": "大麦、小麦",
+      "product": "Clwb Tropica"
+    },
+    {
+      "key": "style",
+      "value": "セッションIPA",
+      "product": "Rebel IPA"
+    },
+    {
+      "key": "hops",
+      "value": "カスケード、シトラ、モザイク",
+      "product": "Rebel IPA"
+    },
+    {
+      "key": "malt",
+      "value": "ペール、Tウィート、ミュンヘン",
+      "product": "Rebel IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Clwb Tropica",
+      "abv": "5%",
+      "note": "IPA。大麦と小麦のモルト"
+    },
+    {
+      "name": "Rebel IPA",
+      "abv": "4.3%",
+      "note": "セッションIPA"
+    },
+    {
+      "name": "Pineapple Express",
+      "abv": "6.2%",
+      "note": "商品ページの表示はヘイジーIPAにパイナップルを加えたもの"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tiny Rebel（トップページ）",
+      "publisher": "Tiny Rebel 公式サイト",
+      "url": "https://www.tinyrebel.co.uk/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "About Tiny Rebel",
+      "publisher": "Tiny Rebel 公式サイト",
+      "url": "https://www.tinyrebel.co.uk/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Clwb Tropica（商品ページ）",
+      "publisher": "Tiny Rebel 公式サイト",
+      "url": "https://www.tinyrebel.co.uk/beer/clwb-tropica-1210",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Rebel IPA（商品ページ）",
+      "publisher": "Tiny Rebel 公式サイト",
+      "url": "https://www.tinyrebel.co.uk/beer/rebel-ipa",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Pineapple Express（商品ページ）",
+      "publisher": "Tiny Rebel 公式サイト",
+      "url": "https://www.tinyrebel.co.uk/beer/pineapple-express",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。Pineapple Express のホップはトップページ（Columbus, Mosaic, Cascade）と商品ページ（Cascade, Mosaic, Chinook）で食い違うため載せていない。受賞歴・「最大の独立系」等の順位の記述は載せていない。",
+  "updated": "2026-12-23"
+}

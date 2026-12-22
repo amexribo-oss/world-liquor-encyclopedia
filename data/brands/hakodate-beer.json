@@ -1,0 +1,107 @@
+{
+  "id": "hakodate-beer",
+  "name": "はこだてビール",
+  "nameEn": "Hakodate Beer",
+  "kana": "はこだてびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "北海道函館市大手町",
+  "maker": "株式会社マルカツ興産",
+  "founded": {
+    "year": 1979,
+    "what": "株式会社マルカツ興産の設立（昭和54年6月）"
+  },
+  "abv": {
+    "value": "約10%",
+    "product": "ストロングエール"
+  },
+  "summary": "函館市大手町の明治館通りにある「HAKODATE FACTORY」で造られる地ビール。1階にブルワリーとレストランがあり、醸造タンクを店内から眺められると公式サイトは紹介している。",
+  "production": "公式サイトは、ヴァイツェンは小麦麦芽を50%以上使い、ケルシュはペールモルトだけで造ると説明している。ストロングエールは通常の2倍の麦芽を使い、1か月熟成させるとしている。",
+  "taste": "公式サイトはケルシュを、色が淡く、すっきりした苦味とフルーティーな酸味のあるビールと紹介している。",
+  "publicNote": "設立年（1979年）はビールを製造・販売する会社そのものの設立年で、ビール造りを始めた年ではありません。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "小麦麦芽を50%以上",
+      "product": "ヴァイツェン"
+    },
+    {
+      "key": "malt",
+      "value": "ペールモルトのみ",
+      "product": "ケルシュ"
+    },
+    {
+      "key": "style",
+      "value": "デュッセルドルフ発祥の上面発酵ビール",
+      "product": "アルト"
+    },
+    {
+      "key": "age",
+      "value": "1か月熟成",
+      "product": "ストロングエール"
+    }
+  ],
+  "products": [
+    {
+      "name": "ヴァイツェン",
+      "note": "小麦麦芽を50%以上使うバイエルン風の小麦ビール"
+    },
+    {
+      "name": "アルト",
+      "note": "濃色麦芽を使う"
+    },
+    {
+      "name": "ケルシュ",
+      "note": "ペールモルトのみ"
+    },
+    {
+      "name": "セッションIPA"
+    },
+    {
+      "name": "ストロングエール",
+      "abv": "約10%",
+      "age": "1か月",
+      "note": "通常の2倍の麦芽を使う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HAKODATE BEER",
+      "publisher": "HAKODATE FACTORY（はこだてマルカツグループ）公式サイト",
+      "url": "http://www.hakodate-factory.com/beer/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "はこだてビールの種類",
+      "publisher": "HAKODATE FACTORY（はこだてマルカツグループ）公式サイト",
+      "url": "https://www.hakodate-factory.com/beer/type/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.style",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "HAKODATE FACTORY（はこだてマルカツグループ）公式サイト",
+      "url": "https://www.hakodate-factory.com/campany/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "ページに「函館の地ビールでは元祖」「函館で唯一」等の評価語があるが載せていない。他のビールの度数の記載なし。創業年はグループ会社の設立年で、ビール事業の開始年ではない。",
+  "updated": "2026-12-23"
+}

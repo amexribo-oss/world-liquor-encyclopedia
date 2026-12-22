@@ -1,0 +1,90 @@
+{
+  "id": "kingsbarns",
+  "name": "キングスバーンズ",
+  "nameEn": "Kingsbarns Distillery",
+  "kana": "きんぐすばーんず",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド ファイフ キングスバーンズ（East Neuk of Fife、ロウランド）",
+  "maker": "Kingsbarns Distillery",
+  "summary": "スコットランド東岸、ファイフのイースト・ニュークにある農場の蒸溜所。公式サイトは、ファイフで育てた大麦を使うシングルモルトを造ると説明している。",
+  "history": "公式サイトによると、蒸溜所は「独立を守り、静かに決意を固めている」とされ、名前は地域の農業の歴史に由来する。最初の商品は「ドリーム・トゥ・ドラム」で、看板商品の「ドゥーコット」は樽での熟成をさらに重ねたのち、2023年に登場した。",
+  "production": "公式サイトによると、大麦は地元ファイフの農場から調達し、水は蒸溜所の帯水層から引いて砂岩でろ過する。酵母は英国とフランスの2系統で、発酵は3〜5日。銅製のポットスチルで蒸溜し、アメリカ、ポルトガル、フランス、スペインから調達した樽で熟成するとしている。ドゥーコットは、バーボン樽9割とSTR（削って焼き直した）アメリカンオーク樽1割を使う。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ファイフの農場産の大麦"
+    },
+    {
+      "key": "water",
+      "value": "蒸溜所の帯水層の水を砂岩でろ過したもの"
+    },
+    {
+      "key": "yeast",
+      "value": "英国とフランスの2系統"
+    },
+    {
+      "key": "fermentation",
+      "value": "3〜5日"
+    },
+    {
+      "key": "still",
+      "value": "銅製のポットスチル"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽90%、STR（削って焼き直した）アメリカンオーク樽10%",
+      "product": "Doocot"
+    }
+  ],
+  "products": [
+    {
+      "name": "Doocot",
+      "cask": "バーボン樽90%、STRアメリカンオーク樽10%",
+      "note": "シングルモルト。公式は2023年に登場した看板商品としている"
+    },
+    {
+      "name": "Balcomie",
+      "note": "シングルモルト"
+    },
+    {
+      "name": "Coaltown",
+      "note": "シングルモルト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kingsbarns Distillery（トップページ）",
+      "publisher": "Kingsbarns Distillery 公式サイト",
+      "url": "https://www.kingsbarnsdistillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Kingsbarns' Story",
+      "publisher": "Kingsbarns Distillery 公式サイト",
+      "url": "https://www.kingsbarnsdistillery.com/pages/about-kingsbarns",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "history",
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.still",
+        "spec.cask",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。商品ページ（/products/doocot-70cl）は 429 で読めず再試行していない。度数・創業年は読んだページに無く null。受賞歴は載せていない。",
+  "updated": "2026-12-23"
+}

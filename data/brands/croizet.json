@@ -1,0 +1,84 @@
+{
+  "id": "croizet",
+  "name": "クロワゼ",
+  "nameEn": "Croizet",
+  "nameLocal": "Maison Croizet",
+  "kana": "くろわぜ",
+  "type": "brandy",
+  "country": "fr",
+  "area": "コニャック地方 グランド・シャンパーニュ サン＝メーム＝レ＝カリエール（Saint-Même-les-Carrières）",
+  "maker": "Croizet SAS",
+  "founded": {
+    "year": 1805,
+    "what": "公式サイトが、シモン・クロワゼによるメゾンの創業とする年"
+  },
+  "summary": "コニャック地方のグランド・シャンパーニュにあるコニャックのメゾン。公式サイトは、石灰岩の採石場跡を使った地下の貯蔵庫で熟成させると紹介している。",
+  "history": "公式サイトによると、ナポレオン1世の軍の指揮下にいたソムリエのシモン・クロワゼが、1805年にメゾンを創業した。以来8世代の貯蔵庫の責任者が引き継いできたという。レオン・ブノワ・クロワゼ（1842〜1911）は、フィロキセラへの対応を最初に行った人物の一人として紹介されている。",
+  "production": "公式サイトによると、コニャックの規定に従い、銅製のシャラント式ポットスチルで2回蒸溜する。蒸溜は10月から3月31日まで。原酒はリムーザンとトロンセのオークの樽に入れ、12世紀から石を切り出した石灰岩の採石場跡の地下貯蔵庫で熟成する。最も古い原酒は「パラディ」と呼ぶガラスのデミジョンに移し、オークとの接触なしで寝かせるという。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "コニャック（グランド・シャンパーニュ。公式サイトは AOC の規則に従うと記す）"
+    },
+    {
+      "key": "distillation",
+      "value": "銅製のシャラント式ポットスチルによる2回蒸溜（1回目の「ブルイ」で約28〜32%、2回目の「ボンヌ・シャウフ」で約70%）。蒸溜期間は10月〜3月31日"
+    },
+    {
+      "key": "still",
+      "value": "シャラント式ポットスチル（alambics charentais）、銅製"
+    },
+    {
+      "key": "cask",
+      "value": "リムーザン産・トロンセ産のオーク樽。最も古い原酒はガラスのデミジョン（パラディ）に移す"
+    }
+  ],
+  "products": [
+    {
+      "name": "Croizet VSOP",
+      "note": "エリジウム（Elysium）コレクション。年数・度数の記載は無し"
+    },
+    {
+      "name": "Croizet Black Legend",
+      "note": "エリジウム（Elysium）コレクション。年数・度数の記載は無し"
+    },
+    {
+      "name": "Croizet XO",
+      "note": "エリジウム（Elysium）コレクション。年数・度数の記載は無し"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Croizet（トップページ）",
+      "publisher": "Maison Croizet 公式サイト",
+      "url": "https://www.croizet.fr/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "La Maison（メゾン）",
+      "publisher": "Maison Croizet 公式サイト",
+      "url": "https://www.croizet.fr/maison",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.distillation",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。年数・度数は読んだページに無く null。受賞歴・ギネス記録・『3つのメゾンだけ』の記述は載せていない。商品の価格は載せていない。",
+  "updated": "2026-12-23"
+}
