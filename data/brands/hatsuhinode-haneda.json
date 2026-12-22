@@ -1,0 +1,131 @@
+{
+  "id": "hatsuhinode-haneda",
+  "name": "初日の出",
+  "nameEn": "Hatsuhinode",
+  "kana": "はつひので",
+  "type": "sake",
+  "country": "jp",
+  "area": "京都府京都市右京区京北周山町下台20",
+  "maker": "羽田酒造有限会社",
+  "founded": {
+    "year": 1893,
+    "what": "羽田酒造の設立年（日本酒造組合中央会の蔵情報。明治26年）"
+  },
+  "summary": "京都市右京区京北の羽田酒造が造る清酒の銘柄。公式サイトでは、同社の清酒として「初日の出」と「羽田」が紹介されている。",
+  "history": "公式サイトは、京北の地で昔ながらの酒造りを続けて創業120年余りと説明している。日本酒造組合中央会の蔵情報では、羽田酒造の設立年は1893年（明治26年）とされている。",
+  "production": "公式サイトによると、仕込みには上桂川の伏流水を使い、市内の水より少しミネラルが高い中硬水（硬度130度）だという。蔵の敷地内には酒米「祝米」を育てる田が約15アールあり、醸造では木桶を使うと書かれている。",
+  "taste": "公式サイトの商品紹介は、初日の出 からくち原酒を「淡麗で後味スッキリ」、京都北山 初日の出 純米酒を「スッキリとした中に米の旨味を感じる」と説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "上桂川の伏流水（中硬水、硬度130度）"
+    },
+    {
+      "key": "cask",
+      "value": "木桶を使う醸造"
+    },
+    {
+      "key": "rice",
+      "value": "京都府産「五百万石」100%",
+      "product": "初日の出 純米大吟醸無濾過生原酒"
+    },
+    {
+      "key": "yeast",
+      "value": "京の恋（京都市産業技術研究所が開発）",
+      "product": "初日の出 純米大吟醸無濾過生原酒"
+    },
+    {
+      "key": "yeast",
+      "value": "京都酵母「京の琴」",
+      "product": "京都北山 初日の出 純米酒"
+    },
+    {
+      "key": "rice",
+      "value": "麹米「祝」、掛米「京の輝き」",
+      "product": "京都北山「初日の出」純米大吟醸"
+    }
+  ],
+  "products": [
+    {
+      "name": "初日の出 純米大吟醸無濾過生原酒",
+      "note": "公式ページに京都府産「五百万石」100%、酵母「京の恋」とある。"
+    },
+    {
+      "name": "京都北山「初日の出」純米大吟醸",
+      "note": "公式ページに麹米「祝」と掛米「京の輝き」だけで醸すとある。"
+    },
+    {
+      "name": "京都北山 初日の出 純米酒",
+      "note": "公式ページに京都酵母「京の琴」使用とある。"
+    },
+    {
+      "name": "初日の出 からくち原酒",
+      "note": "公式ページに低温発酵と記されている。"
+    },
+    {
+      "name": "上撰 初日の出",
+      "note": "公式の商品紹介に載っている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "蔵のこだわり",
+      "publisher": "羽田酒造有限会社",
+      "url": "https://www.hanedashuzo.co.jp/about/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "production",
+        "spec.water",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "清酒ご紹介",
+      "publisher": "羽田酒造有限会社",
+      "url": "https://www.hanedashuzo.co.jp/item/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "羽田酒造有限会社",
+      "url": "https://www.hanedashuzo.co.jp/company/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "羽田酒造 トップページ",
+      "publisher": "羽田酒造有限会社",
+      "url": "https://hanedashuzo.co.jp/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "蔵情報 羽田酒造（有）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/kyoto/haneda-shuzou/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "取得は WebFetch の要約経由。公式の会社概要ページには創業年が無く、「創業120年余り」は時点の無い表現。設立年は組合の1893年のみなので founded に出典を明記した。銘柄「羽田」も同じ会社の清酒だが、このエントリは「初日の出」に限った。トップページの「桂川上流の伏流水」と about の「上桂川の伏流水」は表記が違うので about の言葉を採用。限定品・季節品は products に入れていない。",
+  "updated": "2026-12-22"
+}

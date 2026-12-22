@@ -1,0 +1,110 @@
+{
+  "id": "akita-takashimizu",
+  "name": "高清水",
+  "nameEn": "Takashimizu",
+  "kana": "たかしみず",
+  "type": "sake",
+  "country": "jp",
+  "area": "秋田県秋田市川元むつみ町4番12号（本社蔵）",
+  "maker": "秋田酒類製造株式会社",
+  "founded": {
+    "year": 1944,
+    "what": "秋田酒類製造株式会社の設立（昭和19年8月1日）"
+  },
+  "summary": "秋田県秋田市の秋田酒類製造が造る清酒の銘柄。公式サイトの商品ページには、純米大吟醸、生酛特別純米酒、秋田限定の「秀麗無比」シリーズが載っている。",
+  "history": "公式サイトの沿革によると、秋田酒類製造株式会社は1944年8月1日に24の酒造業者で設立され、12の業者が残って現在に至る。1947年に、公募で酒銘「高清水」「千秋桜」が決まった。",
+  "production": "公式サイトによると、使用米は兵庫県産山田錦などの一部を除き、ほとんどが秋田県産米で、年間3万俵（令和5酒造年度）。酒造好適米として秋田酒こまち、美山錦、山田錦、秋の精を使い、麹歩合は本醸造と「高清水精撰」を含めて25%以上にしている。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "秋田酒こまち、美山錦、山田錦、秋の精（高清水で使う酒造好適米）"
+    },
+    {
+      "key": "koji",
+      "value": "麹歩合25%以上（本醸造と「高清水精撰」を含む）"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸",
+      "note": "公式の商品ページに、秋田流寒仕込みで醸したとある。"
+    },
+    {
+      "name": "生酛特別純米酒",
+      "note": "公式の商品ページに、生酛造りとある。"
+    },
+    {
+      "name": "秀麗無比 特別純米酒",
+      "note": "公式の商品ページに、秋田限定の「秀麗無比」シリーズとある。"
+    },
+    {
+      "name": "秀麗無比 山廃純米",
+      "note": "公式の商品ページに、秋田限定の「秀麗無比」シリーズとある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "秋田酒類製造株式会社",
+      "url": "https://www.takashimizu.co.jp/company/outline",
+      "accessed": "2026-12-22",
+      "supports": [
+        "maker",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "高清水の歴史",
+      "publisher": "秋田酒類製造株式会社",
+      "url": "https://www.takashimizu.co.jp/kodawari/history",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "酒造り（精米・麹・酒母）",
+      "publisher": "秋田酒類製造株式会社",
+      "url": "https://www.takashimizu.co.jp/kodawari/sakezukuri/seiho",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "お酒ができるまで",
+      "publisher": "秋田酒類製造株式会社",
+      "url": "https://www.takashimizu.co.jp/kodawari/dekirumade",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "商品情報（純米酒）",
+      "publisher": "秋田酒類製造株式会社",
+      "url": "https://www.takashimizu.co.jp/products/junmai",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "商品情報（秋田高清水）",
+      "publisher": "秋田酒類製造株式会社",
+      "url": "https://www.takashimizu.co.jp/products/akitakashimizu",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。商品ページに精米歩合・度数は無いので省略。dekirumade ページは一般的な工程の説明で、使用米の品種の1文だけ採用。",
+  "updated": "2026-12-22"
+}

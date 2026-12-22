@@ -1,0 +1,115 @@
+{
+  "id": "kokushimuso",
+  "name": "国士無双",
+  "nameEn": "Kokushi Muso",
+  "kana": "こくしむそう",
+  "type": "sake",
+  "country": "jp",
+  "area": "北海道旭川市宮下通17丁目右1号",
+  "maker": "髙砂酒造株式会社",
+  "founded": {
+    "year": 1899,
+    "what": "小檜山酒造店の創業（公式の沿革。1965年に社名を髙砂酒造株式会社に改める）"
+  },
+  "summary": "北海道旭川市の髙砂酒造が造る清酒の銘柄。公式サイトの銘柄紹介には「国士無双」「旭神威」「大雪」が載っており、辛口の「国士無双」は1975年に生み出されたとある。",
+  "history": "公式の沿革によると、1899年に小檜山鐵三郎が酒造道具一式を譲り受けて小檜山酒造店を創業した。1965年に石崎酒造と合併して社名を髙砂酒造株式会社に改め、1975年に辛口の「国士無双」を生み出した。",
+  "production": "公式サイトによると、水は忠別川流域の地下水を使い、道産米の比率は80％超で、「国士無双」シリーズは9割以上が道産米。雪中貯蔵酒は、醸造した酒をタンクごと美瑛へ運び、雪で覆って長期低温熟成させる方法で、1997年から始めたという。",
+  "taste": "メーカーは、国士無双を、1975年の誕生以来、男性的で爽やかな辛口の味わいと説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "忠別川流域の地下水"
+    },
+    {
+      "key": "rice",
+      "value": "道産米の比率は80％超（「国士無双」シリーズは9割以上が道産米）"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県産の山田錦",
+      "product": "旭神威"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "旭神威"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸酒 国士無双 零",
+      "note": "公式トップページに商品名が載っている。"
+    },
+    {
+      "name": "旭神威",
+      "note": "公式の銘柄紹介に、大吟醸酒・純米大吟醸酒で、兵庫県産山田錦を35%まで高精米、2017年に誕生とある。"
+    },
+    {
+      "name": "大雪",
+      "note": "公式の銘柄紹介に、地元北海道産米を使い、大雪山連峰から流れる伏流水で仕込むとある。"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1965,
+      "what": "石崎酒造と合併し、社名を髙砂酒造株式会社に改める（公式の沿革）"
+    },
+    {
+      "year": 2005,
+      "what": "日本清酒の支援を受け、子会社として酒造りを続ける（公式の沿革）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "髙砂酒造 トップページ",
+      "publisher": "髙砂酒造株式会社",
+      "url": "https://takasagoshuzo.com/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "髙砂酒造の歴史",
+      "publisher": "髙砂酒造株式会社",
+      "url": "https://takasagoshuzo.com/history/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "summary"
+      ]
+    },
+    {
+      "title": "酒造り",
+      "publisher": "髙砂酒造株式会社",
+      "url": "https://takasagoshuzo.com/sakebrewing/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "area",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "銘柄紹介",
+      "publisher": "髙砂酒造株式会社",
+      "url": "https://takasagoshuzo.com/brand/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "taste",
+        "summary",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。度数の記載なし。受賞歴・民事再生の記述は採用していない。owners の1965年の合併は、沿革の記述のとおり主語を足していない。",
+  "updated": "2026-12-22"
+}

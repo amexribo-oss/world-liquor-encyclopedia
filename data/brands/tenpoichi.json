@@ -1,0 +1,108 @@
+{
+  "id": "tenpoichi",
+  "name": "天寶一",
+  "nameEn": "Tenpoichi",
+  "kana": "てんぽういち",
+  "type": "sake",
+  "country": "jp",
+  "area": "広島県福山市神辺町大字川北660",
+  "maker": "株式会社天寶一",
+  "founded": {
+    "year": 1910,
+    "what": "天寶一の創業（明治43年）"
+  },
+  "summary": "広島県福山市神辺町の天寶一が造る清酒の銘柄。公式サイトは、料理を引き立てる日本酒を目指すと説明している。",
+  "history": "公式サイトの会社概要には「1910年（明治43年創業）」と書かれ、日本酒造組合中央会の蔵情報でも設立年は1910年とされている。公式サイトは広島県福山市神辺町で酒造りを続けていると説明している。",
+  "production": "公式サイトによると、酒米は千本錦、八反錦、山田錦、萌えいぶきなどの広島県産米を全量使用し、仕込み水は地下200メートルからくみ上げた超軟水を使う。上槽は通常は自動醪圧搾機で行い、特別なお酒は袋吊りで雫を集めると書かれている。",
+  "taste": "公式サイトは、天寶一のコンセプトを「和の食材、食文化を最大限に生かす名脇役」と表現し、麹づくりでは穏やかな旨味とキレを目指していると説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "千本錦、八反錦、山田錦、萌えいぶきなどの広島県産米（全量）"
+    },
+    {
+      "key": "water",
+      "value": "地下200メートルからくみ上げた超軟水"
+    },
+    {
+      "key": "filtration",
+      "value": "上槽は通常は自動醪圧搾機、特別なお酒は袋吊り"
+    }
+  ],
+  "products": [
+    {
+      "name": "超辛純米 直汲み",
+      "note": "公式トップページの商品一覧に載っている。"
+    },
+    {
+      "name": "生酛 純米酒",
+      "note": "公式トップページの商品一覧に載っている。"
+    },
+    {
+      "name": "限定醸造 袋吊り",
+      "note": "公式トップページの商品一覧に載っている限定品。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "株式会社天寶一",
+      "url": "https://www.tenpo1.co.jp/pages/company",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "maker",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "天寶一の想い",
+      "publisher": "株式会社天寶一",
+      "url": "https://www.tenpo1.co.jp/pages/about",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "spec.rice",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "酒造り",
+      "publisher": "株式会社天寶一",
+      "url": "https://www.tenpo1.co.jp/pages/sakeprocess",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "天寶一 トップページ（商品一覧）",
+      "publisher": "株式会社天寶一",
+      "url": "https://tenpo1.co.jp/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "蔵情報 （株）天寶一",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/hiroshima/tenpouichi/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "取得は WebFetch の要約経由。Shopify 系で /collections/standard は 429 になり商品ページは読めていない（再試行せず）。商品は公式トップページの商品名のみで、度数・精米歩合は未確認。about ページの「福山市で唯一の酒蔵」は自己評価に近いので書いていない。",
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "gizaemon-wakaebisu",
+  "name": "義左衛門",
+  "nameEn": "Gizaemon",
+  "kana": "ぎざえもん",
+  "type": "sake",
+  "country": "jp",
+  "area": "三重県伊賀市阿保1317",
+  "maker": "若戎酒造株式会社",
+  "founded": {
+    "year": 1853,
+    "what": "若戎酒造の創業（嘉永6年）"
+  },
+  "summary": "三重県伊賀市の若戎酒造が造る清酒の銘柄。公式サイトは、創業者の名をとった銘柄だと紹介している。",
+  "history": "公式サイトの歴史のページによると、若戎酒造は1853年（嘉永6年）に重藤義左衛門が創業した。「義左衛門」は創業者の名を冠した銘柄で、1983年に5代目の重藤久一が純米吟醸として発売したという。",
+  "production": "公式サイトの蔵元紹介によると、若戎酒造の仕込み水は青山高原の伏流水の軟水で、酒米には「三重山田錦」か三重県オリジナルの酒米「神の穂」を使う。酵母は製品ごとに多種多様なものを使い分けると書かれている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "青山高原の伏流水（軟水）"
+    },
+    {
+      "key": "rice",
+      "value": "「三重山田錦」または三重県オリジナルの酒米「神の穂」"
+    },
+    {
+      "key": "yeast",
+      "value": "製品ごとに多種多様な酵母を使い分ける"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米吟醸 義左衛門",
+      "note": "公式のブランドページに載っている。"
+    },
+    {
+      "name": "純米吟醸 義左衛門 生",
+      "note": "公式のブランドページに載っている。"
+    },
+    {
+      "name": "貴醸酒 ギザエモンノコイビト",
+      "note": "公式のブランドページに載っている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "若戎酒造の歴史",
+      "publisher": "若戎酒造株式会社",
+      "url": "https://wakaebis.co.jp/history/index.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "蔵元の紹介",
+      "publisher": "若戎酒造株式会社",
+      "url": "https://wakaebis.co.jp/profile/index.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "founded",
+        "maker",
+        "area",
+        "spec.water",
+        "spec.rice",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "義左衛門 ブランドページ",
+      "publisher": "若戎酒造株式会社",
+      "url": "https://wakaebis.co.jp/brand/gizaemon/index.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "蔵情報 若戎酒造（株）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/mie/wakaebisu-shuzou/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "取得は WebFetch の要約経由。商品ごとの精米歩合・度数は公式ページに無く（直売サイトは文字化けで不使用）、products は商品名のみ。水・米・酵母は会社（若戎酒造）の説明で、義左衛門専用の値ではない。「代表銘柄」「受賞歴」は書いていない。歴史ページの『義左衛門はオーケストラ』などブレンドの話は時期が不明なので不使用。",
+  "updated": "2026-12-22"
+}

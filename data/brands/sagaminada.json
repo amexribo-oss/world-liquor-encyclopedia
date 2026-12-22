@@ -1,0 +1,142 @@
+{
+  "id": "sagaminada",
+  "name": "相模灘",
+  "nameEn": "Sagaminada",
+  "kana": "さがみなだ",
+  "type": "sake",
+  "country": "jp",
+  "area": "神奈川県相模原市緑区根小屋702",
+  "maker": "久保田酒造株式会社",
+  "founded": {
+    "year": 1844,
+    "what": "久保田酒造の創業（弘化元年）"
+  },
+  "summary": "神奈川県相模原市の久保田酒造が造る清酒の銘柄。公式サイトは、相模原で地酒「相模灘」を醸す蔵として自社を紹介している。",
+  "history": "公式サイトによると、久保田酒造の創業は弘化元年（1844年）。",
+  "production": "公式サイトによると、仕込み水は蔵の裏山から湧き出す丹沢山系の湧水で、中硬水。原料米は長野産美山錦を中心に、岡山産雄町、兵庫産山田錦の3種類を使い、平成21年度の仕込みの精米歩合の平均は53%だった。",
+  "taste": "メーカーは、米の旨味を生かしたバランスの良い食中酒を目指していると説明している。香りは控えめで、含み香に自然な吟醸香があるという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "丹沢山系の湧水（中硬水）"
+    },
+    {
+      "key": "rice",
+      "value": "長野産美山錦、岡山産雄町、兵庫産山田錦（原料米についての蔵の説明）"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫産山田錦100％",
+      "product": "相模灘 純米吟醸 山田錦"
+    },
+    {
+      "key": "polishing",
+      "value": "50％",
+      "product": "相模灘 純米吟醸 山田錦"
+    },
+    {
+      "key": "yeast",
+      "value": "9号酵母",
+      "product": "相模灘 純米吟醸 山田錦"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+2",
+      "product": "相模灘 純米吟醸 山田錦"
+    },
+    {
+      "key": "acidity",
+      "value": "1.6",
+      "product": "相模灘 純米吟醸 山田錦"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米吟醸 山田錦",
+      "note": "公式ページに兵庫産山田錦100％、精米歩合50％、9号酵母とある。"
+    },
+    {
+      "name": "純米吟醸 雄町",
+      "note": "公式の定番商品ページに載っている。"
+    },
+    {
+      "name": "純米吟醸 美山錦",
+      "note": "公式の定番商品ページに載っている。"
+    },
+    {
+      "name": "特別純米",
+      "note": "公式の定番商品ページに載っている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "久保田酒造 相模灘 トップページ",
+      "publisher": "久保田酒造株式会社",
+      "url": "https://www.tsukui.ne.jp/kubota/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "相模灘の酒造り 仕込み水",
+      "publisher": "久保田酒造株式会社",
+      "url": "https://www.tsukui.ne.jp/kubota/cn6/pg3445347.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "production",
+        "founded",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "相模灘の酒造り 原料米",
+      "publisher": "久保田酒造株式会社",
+      "url": "https://www.tsukui.ne.jp/kubota/cn6/pg3448824.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "相模灘の酒造り コンセプト",
+      "publisher": "久保田酒造株式会社",
+      "url": "https://www.tsukui.ne.jp/kubota/cn6/pg3445344.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "taste"
+      ]
+    },
+    {
+      "title": "定番商品",
+      "publisher": "久保田酒造株式会社",
+      "url": "https://www.tsukui.ne.jp/kubota/products/index.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "相模灘 純米吟醸 山田錦",
+      "publisher": "久保田酒造株式会社",
+      "url": "https://www.tsukui.ne.jp/kubota/products/detail/pg210.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.yeast",
+        "spec.sakeMeter",
+        "spec.acidity"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。abv は商品ページに無いので null。",
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "koganesawa",
+  "name": "黄金澤",
+  "nameEn": "Koganesawa",
+  "kana": "こがねさわ",
+  "type": "sake",
+  "country": "jp",
+  "area": "宮城県遠田郡美里町二郷字高玉六号7",
+  "maker": "合名会社川敬商店",
+  "founded": {
+    "year": 1902,
+    "what": "川敬商店の創業（初代の川名敬治が涌谷町で創業）"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "黄金澤 純米酒"
+  },
+  "summary": "宮城県美里町の川敬商店が造る清酒の銘柄。公式サイトでは、創業以来の生もと系山廃仕込みを守っていると説明している。",
+  "history": "公式サイトによると、川敬商店は1902年（明治35年）に初代の川名敬治が涌谷町で創業し、のちに美里町（旧・南郷町）へ移った。創業前は、涌谷藩主伊達家の御用商人として金物店を営んでいたという。",
+  "production": "公式サイトは、乳酸を添加せず、蔵の中の自然界の乳酸菌で乳酸を生み出す「生もと系山廃仕込み」を創業以来守り続けていると説明している。米については、宮城県屈指の穀倉地帯の恵みを受けて造ると書いている。",
+  "taste": "メーカーは、黄金澤 純米酒を、爽やかで奥行きのある味わいで、冷酒からお燗まで楽しめると紹介している。純米吟醸については、切りたてのオレンジを思わせる甘酸っぱい香りと書いている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "生もと系山廃仕込み"
+    },
+    {
+      "key": "rice",
+      "value": "宮城県産米",
+      "product": "黄金澤 純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "黄金澤 純米酒"
+    },
+    {
+      "key": "rice",
+      "value": "岡山県産「雄町」",
+      "product": "黄金澤 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "黄金澤 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県産「山田錦」",
+      "product": "黄金澤 純米大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "黄金澤 純米大吟醸"
+    }
+  ],
+  "products": [
+    {
+      "name": "黄金澤 純米酒",
+      "abv": "15%",
+      "note": "公式ページに宮城県産米、精米歩合60%とある。"
+    },
+    {
+      "name": "黄金澤 純米吟醸",
+      "abv": "15%",
+      "note": "公式ページに岡山県産「雄町」、精米歩合50%とある。"
+    },
+    {
+      "name": "黄金澤 純米大吟醸",
+      "abv": "16%",
+      "note": "公式ページに兵庫県産「山田錦」、精米歩合40%とある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "川敬商店 黄金澤 トップページ",
+      "publisher": "合名会社川敬商店",
+      "url": "https://www.koganesawa.com/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "summary",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "黄金澤 全商品",
+      "publisher": "合名会社川敬商店",
+      "url": "https://www.koganesawa.com/koganesawa.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "WebFetchの要約経由。「日本最古の金の産地」という由来の記述は採用していない。季節商品は products に入れていない。",
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "beaus-brewing",
+  "name": "ボーズ",
+  "nameEn": "Beau's Brewing",
+  "kana": "ぼーず",
+  "type": "beer",
+  "country": "ca",
+  "area": "オンタリオ州ヴァンクリーク・ヒル",
+  "maker": "Beau's Brewing",
+  "founded": {
+    "year": 2006,
+    "what": "公式サイトに「brewed since 2006」とあり、2006年から醸造している（会社の設立年とは書かれていない）"
+  },
+  "summary": "カナダ・オンタリオ州のヴァンクリーク・ヒルにあるクラフトビールの醸造所。公式サイトによると、2006年からビールを造っている。",
+  "history": "公式サイトの「Our Story」は、会社の始まりを「1杯のビールを前に思いついた」ものとし、2006年から造っていると説明している。醸造所の住所はヴァンクリーク・ヒルのテリー・フォックス・ドライブ10番だと案内されている。",
+  "production": "公式サイトは、質のよい原料を使ってクラフトビールを造り、ビール造りの長い伝統に敬意を払ったレシピを大切にしていると説明している。",
+  "taste": "メーカーはバーン・バーナーを軽い口当たりで飲みやすいアンバーエール、ワンダー・クラッシュを軽快でにごりがあり柑橘の風味のヘイジーIPAと紹介している。",
+  "publicNote": "商品ごとの度数は、確認できた公式ページに記載がないため載せていません。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガード・エール",
+      "product": "Lug Tread"
+    },
+    {
+      "key": "style",
+      "value": "ライト・ラガー",
+      "product": "Beau's Lite"
+    },
+    {
+      "key": "style",
+      "value": "アンバーエール",
+      "product": "Barn Burner"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジーIPA",
+      "product": "Wonder Crush"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lug Tread",
+      "note": "ラガード・エール（公式サイトの表示では通年販売）"
+    },
+    {
+      "name": "Beau's Lite",
+      "note": "ライト・ラガー"
+    },
+    {
+      "name": "Barn Burner",
+      "note": "アンバーエール"
+    },
+    {
+      "name": "Wonder Crush",
+      "note": "ヘイジーIPA（公式サイトの表示では通年販売）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About（公式サイト）",
+      "publisher": "Beau's Brewing",
+      "url": "https://beaus.ca/pages/about",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "トップページ（公式サイト）",
+      "publisher": "Beau's Brewing",
+      "url": "http://www.beaus.ca/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "area",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "商品ページは429で読めず（再試行せず）、度数は未確認。オーガニック・所有者は出典に記載なし。",
+  "updated": "2026-12-22"
+}

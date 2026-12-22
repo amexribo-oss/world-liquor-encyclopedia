@@ -1,0 +1,127 @@
+{
+  "id": "komaizumi-shichinohe",
+  "name": "駒泉",
+  "nameEn": "Komaizumi",
+  "kana": "こまいずみ",
+  "type": "sake",
+  "country": "jp",
+  "area": "青森県上北郡七戸町七戸230",
+  "maker": "株式会社盛田庄兵衛",
+  "founded": {
+    "year": 1777,
+    "what": "盛田庄兵衛の創業（会社概要では安永6年）"
+  },
+  "abv": {
+    "value": "16度以上17度未満",
+    "product": "駒泉 真心 黒ラベル（大吟醸純米）"
+  },
+  "summary": "青森県七戸町の盛田庄兵衛が造る清酒の銘柄の一つ。公式サイトの商品情報には、「駒泉」のほか「朔田」「作田」「七力」が載っている。",
+  "history": "公式の会社概要では、盛田庄兵衛の創業は安永6年（1777年）で、杜氏は盛田平治兵衛。公式トップページには、蔵がおよそ250年にわたり酒造りを続けてきたとある。",
+  "production": "公式サイトによると、原料米はすべて青森県産米で、南部地方の地米「まっしぐら」と、青森県が開発した酒造好適米の華想い・華吹雪・華さやか・吟烏帽子を選んでいる。仕込み水は八甲田山系を水源とする高瀬川の伏流水で、精米歩合は35〜60％、全銘柄の平均は約55％としている。",
+  "publicNote": "生産者の盛田庄兵衛は「駒泉」のほか「朔田」「作田」「七力」の銘柄も造っている。酒造りの説明は、蔵全体についてのもの。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "八甲田山系を水源とする高瀬川の伏流水"
+    },
+    {
+      "key": "rice",
+      "value": "華想い",
+      "product": "駒泉 真心 黒ラベル（大吟醸純米）"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "駒泉 真心 黒ラベル（大吟醸純米）"
+    },
+    {
+      "key": "rice",
+      "value": "華吹雪",
+      "product": "駒泉 山廃（純米吟醸）"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "駒泉 山廃（純米吟醸）"
+    },
+    {
+      "key": "yeast",
+      "value": "蔵付酵母",
+      "product": "駒泉 山廃（純米吟醸）"
+    }
+  ],
+  "products": [
+    {
+      "name": "駒泉 真心 黒ラベル（大吟醸純米）",
+      "abv": "16度以上17度未満",
+      "note": "公式ページに華想い、精米歩合40%とある。"
+    },
+    {
+      "name": "駒泉 真心 白ラベル（味大吟醸）",
+      "abv": "16度以上17度未満",
+      "note": "公式ページに華想い、精米歩合55%とある。"
+    },
+    {
+      "name": "駒泉 山廃（純米吟醸）",
+      "abv": "15度以上16度未満",
+      "note": "公式ページに華吹雪、精米歩合55%、蔵付酵母とある。"
+    },
+    {
+      "name": "駒泉 辛口 赤ラベル（特別本醸造）",
+      "abv": "15度以上16度未満",
+      "note": "公式ページに華想い、精米歩合60%とある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "盛田庄兵衛について（会社概要）",
+      "publisher": "株式会社盛田庄兵衛",
+      "url": "https://www.morishou.co.jp/company.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "盛田庄兵衛 トップページ",
+      "publisher": "株式会社盛田庄兵衛",
+      "url": "https://www.morishou.co.jp/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "盛田庄兵衛の酒造り",
+      "publisher": "株式会社盛田庄兵衛",
+      "url": "https://www.morishou.co.jp/brewing.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品情報",
+      "publisher": "株式会社盛田庄兵衛",
+      "url": "https://www.morishou.co.jp/product.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.yeast",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。盛田庄兵衛は朔田・作田・七力も造るため、駒泉の商品だけを products に入れた。季節限定品は除いた。酒造りのページの米・水・精米歩合は蔵全体の説明（駒泉だけの説明ではない）。",
+  "updated": "2026-12-22"
+}

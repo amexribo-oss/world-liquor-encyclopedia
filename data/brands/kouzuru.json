@@ -1,0 +1,118 @@
+{
+  "id": "kouzuru",
+  "name": "國府鶴",
+  "nameEn": "Kouzuru",
+  "kana": "こうづる",
+  "type": "sake",
+  "country": "jp",
+  "area": "東京都府中市寿町2丁目4番地ノ8（酒造場）",
+  "maker": "合名会社野口酒造店",
+  "founded": {
+    "year": 1860,
+    "what": "野口酒造店の創業（公式の会社概要では1860年（万延元年））"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "國府鶴 純米吟醸"
+  },
+  "summary": "東京都府中市の野口酒造店が造る清酒の銘柄。公式サイトは、創業時からの代表銘柄として「國府鶴」を紹介している。",
+  "history": "公式サイトによると、野口酒造店は1860年に創業し、銘柄は府中に武蔵国の国府があったことにちなんで「國府鶴」と定めた。昭和末頃から長野県の酒蔵への委託醸造を続け、令和6年（2024年）に約40年ぶりに自醸酒として復活したと説明している。",
+  "production": "公式サイトは、府中の水は酒造りに適しているという信念で醸造に取り組むと説明している。自家醸造の再開にあたり新たに井戸を掘り、地下160メートルまで掘って水脈に至ったとし、水源は「武蔵野台地の地下伏流水」で軟水だという。",
+  "taste": "メーカーは、國府鶴 純米吟醸を、もぎたての果実のような華やかで瑞々しい香りと味わいと紹介している。",
+  "specs": [
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "國府鶴 純米"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "國府鶴 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "國府鶴 純米大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "雄町",
+      "product": "國府鶴 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "さくら福姫（全量使用）",
+      "product": "國府鶴 さくら福姫"
+    },
+    {
+      "key": "water",
+      "value": "武蔵野台地の地下伏流水"
+    }
+  ],
+  "products": [
+    {
+      "name": "國府鶴 純米",
+      "abv": "15%",
+      "note": "公式ページに精米歩合65%とある。"
+    },
+    {
+      "name": "國府鶴 純米吟醸",
+      "abv": "15%",
+      "note": "公式ページに雄町、精米歩合55%とあり、フラッグシップ商品と紹介されている。"
+    },
+    {
+      "name": "國府鶴 さくら福姫",
+      "abv": "15%",
+      "note": "公式ページに、東京農工大学育種米の「さくら福姫」を全量使用とある。"
+    },
+    {
+      "name": "國府鶴 純米大吟醸",
+      "abv": "15%",
+      "note": "公式ページに精米歩合50%とある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "野口酒造店 トップページ",
+      "publisher": "合名会社野口酒造店",
+      "url": "https://www.noguchi-brewery.co.jp/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "summary",
+        "production",
+        "history"
+      ]
+    },
+    {
+      "title": "野口酒造店の歴史",
+      "publisher": "合名会社野口酒造店",
+      "url": "https://www.noguchi-brewery.co.jp/history/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "武蔵府中の地酒 國府鶴",
+      "publisher": "合名会社野口酒造店",
+      "url": "https://www.noguchi-brewery.co.jp/kouzuru/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "taste",
+        "abv",
+        "products",
+        "spec.polishing",
+        "spec.rice",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。期間限定品（純米辛口・Overture）は products に入れていない。公式の見出しの「フラッグシップ」はそのまま note に記載（publicNote には書いていない）。",
+  "updated": "2026-12-22"
+}

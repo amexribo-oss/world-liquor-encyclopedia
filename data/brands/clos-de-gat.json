@@ -1,0 +1,72 @@
+{
+  "id": "clos-de-gat",
+  "name": "クロ・ド・ガット",
+  "nameEn": "Clos de Gat",
+  "kana": "くろどがっと",
+  "type": "wine",
+  "country": "il",
+  "area": "ユダヤ山地のふもと（アヤロン渓谷に隣接）",
+  "maker": "Clos de Gat",
+  "summary": "イスラエルのユダヤ山地のふもとにあり、アヤロン渓谷に隣接するワイナリー。公式サイトは、家のそばに古代のワイン搾り場「ガット」があることを紹介している。",
+  "history": "公式サイトによると、ワイナリーが隣接するアヤロン渓谷は、聖書でヨシュアが5人の王を破った場所とされ、この一帯は数千年にわたってブドウ栽培を支えてきたという。家のそばにあるガット（ワイン搾り場）は、ローマ時代より1000年前にさかのぼると説明されている。",
+  "production": "公式サイトは、石灰岩の岩盤の上に薄い表土がのる畑で、畑の天然酵母で発酵させると説明している。赤は温度管理されたステンレスタンクで発酵し、樽熟成のあと数週間タンクで静置して無ろ過で瓶詰めする。白のシャルドネはフレンチオーク樽でアルコール発酵と乳酸発酵を行い、澱とともに12か月熟成させる。",
+  "publicNote": "創業年や商品ごとの度数は、確認できた公式ページに記載がないため載せていません。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、プティ・ヴェルド、シラー、シャルドネ（ほかにソーヴィニヨン・ブランとヴィオニエを試験的に栽培）"
+    },
+    {
+      "key": "yeast",
+      "value": "畑の天然酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "赤は温度管理されたステンレスタンク（開放式と密閉式）、シャルドネはフレンチオーク樽でアルコール発酵と乳酸発酵"
+    },
+    {
+      "key": "cask",
+      "value": "2つの樽メーカーから輸入したフレンチオーク樽"
+    },
+    {
+      "key": "age",
+      "value": "シャルドネは澱とともに12か月"
+    },
+    {
+      "key": "filtration",
+      "value": "赤は樽熟成のあと数週間タンクで静置し、無ろ過で瓶詰め"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About（公式サイト）",
+      "publisher": "Clos de Gat",
+      "url": "https://closdegat.com/pages/about",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Wine Making（公式サイト）",
+      "publisher": "Clos de Gat",
+      "url": "https://closdegat.com/pages/wine-making",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.age",
+        "spec.filtration",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "商品ページは429のため読めず（再試行せず）。創業年・度数・商品は載せていない。",
+  "updated": "2026-12-22"
+}

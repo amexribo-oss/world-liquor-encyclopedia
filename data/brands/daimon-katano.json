@@ -1,0 +1,149 @@
+{
+  "id": "daimon-katano",
+  "name": "大門",
+  "nameEn": "Daimon",
+  "kana": "だいもん",
+  "type": "sake",
+  "country": "jp",
+  "area": "大阪府交野市森南3丁目12番1号",
+  "maker": "大門酒造株式会社",
+  "founded": {
+    "year": 1826,
+    "what": "大門酒造の創業（文政9年）"
+  },
+  "abv": {
+    "value": "18度",
+    "product": "大門 35 純米大吟醸酒"
+  },
+  "summary": "大阪府交野市の大門酒造が造る清酒の銘柄。公式サイトの商品紹介には、大門35・大門45・大門55などの商品が載っている。",
+  "history": "公式サイトの歴史のページによると、1826年（文政9年）に創業者の半左衛門喜之が屋号を「酒半」として酒造りを始めた。その後六代にわたり、190年あまりを重ねて現在に至るという。",
+  "production": "公式サイトは、すべての酒を「吟醸造り」で仕込み、低温でゆっくり発酵させると説明している。水は「穏やかな軟水」、麹は「突破精麹（つきはぜこうじ）」と呼ぶものを造ると書かれている。",
+  "taste": "公式サイトの商品紹介は、大門 35 純米大吟醸酒を「すっきりとした旨味とフルーティーな味わい」、大門 45 純米大吟醸酒を「しっかりとした酸味の中にたっぷりとした旨味」と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "穏やかな軟水"
+    },
+    {
+      "key": "koji",
+      "value": "突破精麹（つきはぜこうじ）"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫山田錦100%",
+      "product": "大門 35 純米大吟醸酒"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "大門 35 純米大吟醸酒"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫山田錦100%",
+      "product": "大門 45 純米大吟醸酒"
+    },
+    {
+      "key": "polishing",
+      "value": "45%",
+      "product": "大門 45 純米大吟醸酒"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "純米吟醸酒 静香"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "特別本醸造酒 磐船"
+    }
+  ],
+  "products": [
+    {
+      "name": "大門 35 純米大吟醸酒",
+      "abv": "18度",
+      "note": "公式ページに兵庫山田錦100%・精米歩合35%とある。"
+    },
+    {
+      "name": "大門 45 純米大吟醸酒",
+      "abv": "18度",
+      "note": "公式ページに兵庫山田錦100%・精米歩合45%とある。"
+    },
+    {
+      "name": "大門 55 純米吟醸酒",
+      "abv": "16度",
+      "note": "公式ページに兵庫山田錦100%・精米歩合55%とある。"
+    },
+    {
+      "name": "純米吟醸酒 静香",
+      "abv": "15度",
+      "note": "公式ページに兵庫山田錦100%・精米歩合55%とある。"
+    },
+    {
+      "name": "特別純米酒 青山緑水",
+      "abv": "16度",
+      "note": "公式ページに精米歩合60%とある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大門酒造の歴史",
+      "publisher": "大門酒造株式会社",
+      "url": "https://daimonbrewery.jp/about-history/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "酒づくり",
+      "publisher": "大門酒造株式会社",
+      "url": "https://daimonbrewery.jp/about-sake/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "大門酒造株式会社",
+      "url": "https://daimonbrewery.jp/product/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "taste",
+        "abv",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "大門酒造 トップページ",
+      "publisher": "大門酒造株式会社",
+      "url": "https://daimonbrewery.jp/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "蔵情報 大門酒造（株）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/osaka/daimon-shuzou/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "取得は WebFetch の要約経由。公式 URL は組合の記載 daimonbrewery.com で、アクセスすると daimonbrewery.jp に302リダイレクトされた（同社サイトとして使用）。限定の杜氏シリーズは products に入れていない。歴史ページの「手造りの心」「酒造りの伝統」などは書いていない。",
+  "updated": "2026-12-22"
+}

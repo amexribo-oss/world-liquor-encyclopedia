@@ -1,0 +1,137 @@
+{
+  "id": "taiten-shiragiku",
+  "name": "大典白菊",
+  "nameEn": "Taiten Shiragiku",
+  "kana": "たいてんしらぎく",
+  "type": "sake",
+  "country": "jp",
+  "area": "岡山県高梁市成羽町下日名163-1",
+  "maker": "白菊酒造株式会社",
+  "founded": {
+    "year": 1886,
+    "what": "白菊酒造の創業（明治19年）"
+  },
+  "summary": "岡山県高梁市成羽町の白菊酒造が造る清酒の銘柄。公式サイトは、原料米はすべて岡山県産で、備中杜氏の技を用いると説明している。",
+  "history": "公式サイトによると、1886年（明治19年）に備中国川上郡成羽村で渡辺廣太郎が創業し、「白菊」を醸造した。1928年（昭和3年）に「大典白菊」と名付け、1972年の集中豪雨による大洪水で旧蔵が水没した翌年、現在地の日名地区に新しい蔵が完成した。",
+  "production": "公式サイトは、仕込みと蔵水に成羽川上流の石灰岩の大地から湧き出る伏流水を自社井戸で汲み上げて使い、原料米はすべて岡山県産で雄町、山田錦、五百万石、朝日などを使うと説明している。備中杜氏の技による造りを重んじつつ、最新の設備も取り入れるという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "成羽川上流の石灰岩の大地から湧き出る伏流水（自社井戸）"
+    },
+    {
+      "key": "rice",
+      "value": "岡山県産の雄町、山田錦、五百万石、朝日など"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦（岡山県産）",
+      "product": "大吟醸 斗瓶採りしずく酒"
+    },
+    {
+      "key": "polishing",
+      "value": "32%",
+      "product": "大吟醸 斗瓶採りしずく酒"
+    },
+    {
+      "key": "rice",
+      "value": "雄町",
+      "product": "純米大吟醸 雄町"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米大吟醸 雄町"
+    },
+    {
+      "key": "rice",
+      "value": "雄町",
+      "product": "生酛純米 雄町七十"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "生酛純米 雄町七十"
+    },
+    {
+      "key": "style",
+      "value": "生酛",
+      "product": "生酛純米 雄町七十"
+    }
+  ],
+  "products": [
+    {
+      "name": "大吟醸 斗瓶採りしずく酒",
+      "note": "公式ページに山田錦（岡山県産）・精米歩合32%とある。"
+    },
+    {
+      "name": "純米大吟醸 雄町",
+      "note": "公式ページに雄町・精米歩合50%とある。"
+    },
+    {
+      "name": "生酛純米 雄町七十",
+      "note": "公式ページに雄町・精米歩合70%、生酛とある。"
+    },
+    {
+      "name": "本醸造 超辛",
+      "note": "公式ページに岡山県産の五百万石を使用とある。"
+    },
+    {
+      "name": "純米吟醸 備州",
+      "note": "公式ページに岡山の地米、山田錦、雄町、朝日で醸したとある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大典白菊を育む環境",
+      "publisher": "白菊酒造株式会社",
+      "url": "https://www.shiragiku.com/01environment/environment.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "白菊酒造 トップページ",
+      "publisher": "白菊酒造株式会社",
+      "url": "http://www.shiragiku.com/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "岡山・備中の地酒（商品紹介）",
+      "publisher": "白菊酒造株式会社",
+      "url": "https://www.shiragiku.com/02arealiquor/arealiquor.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.style",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "蔵情報 白菊酒造（株）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/okayama/shiragiku-shuzou/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "取得は WebFetch の要約経由。トップページは http://www.shiragiku.com/ にリダイレクトされた。1928年の命名は全国品評会の評価に結びつく記述があるが、評価は書かず命名の年だけを書いた。味わいの記述が見当たらず taste は null。「造酒錦」「白菊」の酒米復活は書いていない。2007年の社名変更は書いていない。限定販売の商品は products に入れていない。",
+  "updated": "2026-12-22"
+}

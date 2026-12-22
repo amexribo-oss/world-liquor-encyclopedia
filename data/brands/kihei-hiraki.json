@@ -1,0 +1,153 @@
+{
+  "id": "kihei-hiraki",
+  "name": "喜平",
+  "nameEn": "Kihei",
+  "kana": "きへい",
+  "type": "sake",
+  "country": "jp",
+  "area": "岡山県浅口市鴨方町鴨方1283",
+  "maker": "平喜酒造株式会社",
+  "founded": {
+    "year": 1928,
+    "what": "平喜酒造の創業（昭和3年）"
+  },
+  "abv": {
+    "value": "15度以上16度未満",
+    "product": "本醸造 喜平"
+  },
+  "summary": "岡山県浅口市の平喜酒造が造る清酒の銘柄。公式サイトの沿革には、1989年に清酒「喜平」が誕生したと書かれている。",
+  "history": "公式サイトの沿革によると、1928年に岡山県浅口郡鴨方町で酒類製造業の免許を受けた。「喜平」の名は、グループの開祖・戸塚喜平の名を冠したものだと説明されている。",
+  "production": "公式サイトは、仕込みに鴨方にそびえる遥照山の湧水を使い、米は岡山の「雄町」「あけぼの」など厳選した米のみを使うと説明している。製法は伝統工法を基本に、コンピューター制御などの最新設備も使うと書かれている。",
+  "taste": "公式サイトの商品紹介では、超特撰 喜平 大吟醸を「気品あふれる華やかな香りと、淡麗で澄んだ味わい」と説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "鴨方にそびえる遥照山の湧水"
+    },
+    {
+      "key": "rice",
+      "value": "岡山の「雄町」「あけぼの」など"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "超特撰 喜平 大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "超特撰 喜平 大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "本醸造 喜平"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "喜平 七段仕込"
+    }
+  ],
+  "products": [
+    {
+      "name": "超特撰 喜平 大吟醸",
+      "abv": "16度以上17度未満",
+      "note": "公式ページに山田錦・精米歩合35%とある。"
+    },
+    {
+      "name": "本醸造 喜平",
+      "abv": "15度以上16度未満",
+      "note": "公式ページに国産米・精米歩合65%とある。"
+    },
+    {
+      "name": "喜平 七段仕込",
+      "abv": "15度以上16度未満",
+      "note": "公式ページに「七段仕込」で醸したとあり、国産米・精米歩合60%とある。"
+    },
+    {
+      "name": "喜平 純米吟醸 曙乃郷",
+      "note": "公式の商品一覧に載っている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "平喜酒造のあゆみ",
+      "publisher": "平喜酒造株式会社",
+      "url": "https://hirakishuzo.co.jp/history/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "会社案内（会社概要・沿革）",
+      "publisher": "平喜酒造株式会社",
+      "url": "https://hirakishuzo.co.jp/company/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "maker",
+        "area",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "平喜酒造のこだわり",
+      "publisher": "平喜酒造株式会社",
+      "url": "https://hirakishuzo.co.jp/commitment/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "超特撰 喜平 大吟醸（商品ページ）",
+      "publisher": "平喜酒造株式会社",
+      "url": "https://hirakishuzo.co.jp/product/daiginjo01/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "taste",
+        "products",
+        "spec.polishing",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "本醸造 喜平（商品ページ）",
+      "publisher": "平喜酒造株式会社",
+      "url": "https://hirakishuzo.co.jp/product/honjozo01/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "abv",
+        "products",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "喜平 七段仕込（商品ページ）",
+      "publisher": "平喜酒造株式会社",
+      "url": "https://hirakishuzo.co.jp/product/junmai01/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "products",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "平喜酒造株式会社",
+      "url": "https://hirakishuzo.co.jp/product/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "取得は WebFetch の要約経由。トップページに「ひやおろし」「しぼりたて」など限定品の記載があるが products には入れていない。会社概要の「創業」と沿革の「免許を受ける」は同じ1928年。1967年の合併は会社概要（設立）と沿革（社名変更）で書き方が違うので owners に入れていない。全国新酒鑑評会の受賞は書かない。",
+  "updated": "2026-12-22"
+}
