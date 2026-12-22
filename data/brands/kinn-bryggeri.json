@@ -1,0 +1,170 @@
+{
+  "id": "kinn-bryggeri",
+  "name": "キン・ブリッゲリ",
+  "nameEn": "Kinn Bryggeri",
+  "kana": "きん ぶりっげり",
+  "type": "beer",
+  "country": "no",
+  "area": "フロレ（Florø）",
+  "maker": "Kinn Bryggeri AS",
+  "founded": {
+    "year": 2009,
+    "what": "Kinn Bryggeri AS の法人設立（4月）。同年11月30日に製造免許を受け、最初の仕込みは Pilegrim（公式の沿革ページ）"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "Pilegrim"
+  },
+  "summary": "ノルウェーのフロレにあるクラフトビールの醸造所で、公式サイトは開放発酵と瓶内二次発酵を特徴として説明している。",
+  "history": "公式の紹介ページによると、創業者は2007年2月に理科教師の仕事を辞めて醸造所を始めることを決め、Kinn Bryggeri AS は2009年4月に設立された。2009年11月30日に製造免許を受け、最初の仕込みは Pilegrim だった。2013年夏に、現在の住所であるビョルンダール通りの建物へ移った。",
+  "production": "公式サイトの説明では、発酵は半開きの蓋をした大きな開放タンクで行い、これを Kinn の工程の要としている。ビールはろ過も低温殺菌もせず、圧力タンクに少量の糖を加えて、瓶や樽の中で残った酵母に炭酸を作らせる。アルコール度数の高いビールは、10〜12℃の暗く冷たい貯蔵庫で最長2年熟成させるという。",
+  "taste": "公式の商品ページは、Pilegrim を軽くて爽やかなヨークシャー風のレギュラービールで、すっきりした苦みとホップの新鮮な香りがあると説明している。Helgen は、すっきりとした新鮮なホップの香りがある、軽くて明るい IPA だという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "グルテンフリーのペールエール（ヨークシャー風のレギュラー）",
+      "product": "Pilegrim"
+    },
+    {
+      "key": "malt",
+      "value": "Maris Otter Pale Ale 麦芽、ライトカラメル麦芽",
+      "product": "Pilegrim"
+    },
+    {
+      "key": "hops",
+      "value": "Target、Fuggles、Centennial、Amarillo",
+      "product": "Pilegrim"
+    },
+    {
+      "key": "yeast",
+      "value": "Wyeast 3787 Trappist High Gravity",
+      "product": "Pilegrim"
+    },
+    {
+      "key": "ibu",
+      "value": "28 IBU",
+      "product": "Pilegrim"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Helgen"
+    },
+    {
+      "key": "yeast",
+      "value": "Wyeast 1318 London ale",
+      "product": "Helgen"
+    },
+    {
+      "key": "ibu",
+      "value": "35 IBU",
+      "product": "Helgen"
+    },
+    {
+      "key": "fermentation",
+      "value": "半開きの蓋をした大きな開放タンクでの開放発酵"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過も低温殺菌もしない（瓶・樽の中に生きた酵母が残る）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pilegrim",
+      "abv": "4.7%",
+      "note": "グルテンフリーのペールエール。33cl 瓶と 20L の keykeg"
+    },
+    {
+      "name": "Helgen",
+      "abv": "4.7%",
+      "note": "IPA。44cl 缶"
+    },
+    {
+      "name": "Kinn Pils",
+      "abv": "4.7%",
+      "note": "ペール・ラガー"
+    },
+    {
+      "name": "Dreng",
+      "abv": "4.7%",
+      "note": "ベルジャン・ブロンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About（醸造所について）",
+      "publisher": "Kinn Bryggeri 公式サイト",
+      "url": "https://www.kinn.no/en/brewery/about/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Brewing process（醸造の工程）",
+      "publisher": "Kinn Bryggeri 公式サイト",
+      "url": "https://www.kinn.no/en/brewery/brewing-process/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "production",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Under 5% ABV（4.7%までのビール一覧）",
+      "publisher": "Kinn Bryggeri 公式サイト",
+      "url": "https://www.kinn.no/en/category/under-5-abv/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Pilegrim",
+      "publisher": "Kinn Bryggeri 公式サイト",
+      "url": "https://kinn.no/en/kinn-beers/pilegrim/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Helgen",
+      "publisher": "Kinn Bryggeri 公式サイト",
+      "url": "https://kinn.no/en/kinn-beers/helgen/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.yeast",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Kinn Bryggeri（トップページ）",
+      "publisher": "Kinn Bryggeri 公式サイト",
+      "url": "https://www.kinn.no/en/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイト（英語版）のみ。WebFetch の要約経由。創業者名は要約ツールが写真キャプションから推測したものなので書かない。Helgen の麦芽・ホップの表記にタイプミスがあったため採用していない。受賞・順位の記述は無し。",
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "bauskas-alus",
+  "name": "バウスカス・アルス",
+  "nameEn": "Bauskas Alus",
+  "kana": "ばうすかす あるす",
+  "type": "beer",
+  "country": "lv",
+  "area": "バウスカ",
+  "maker": "SIA Bauskas Alus",
+  "founded": {
+    "year": 1981,
+    "what": "Bauskas Alus 醸造所の操業開始（1979年に建設が始まった）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Bauskas alus Klasika"
+  },
+  "summary": "ラトビアのバウスカにある醸造所のビールで、公式サイトはラガーの Klasika など4種類のビールを載せている。",
+  "history": "公式サイトは、バウスカのビールの伝統を16世紀にさかのぼるものとして説明している。1979年にムーサ川の岸で Bauskas Alus 醸造所の建設が始まり、1981年に操業を開始した。2000〜2002年にはセラー、ろ過設備、仕込み設備などの改修と近代化が行われ、2019年には醸造所の見学が始まったという。",
+  "production": "公式サイトの商品ページによると、Bauskas alus Klasika は、開放型の発酵槽（atvērta tipa raudzēšanas kubli）で発酵させるラガーである。",
+  "taste": "公式の商品ページは、Klasika の香りを、甘い麦芽の感じとホップの新鮮さがあると紹介している。味わいはバランスがよく、軽い麦芽の甘みと穏やかなホップの苦みがあるという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Bauskas alus Klasika"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放型の発酵槽での発酵",
+      "product": "Bauskas alus Klasika"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bauskas alus Klasika",
+      "abv": "5.0%",
+      "note": "ラガー"
+    },
+    {
+      "name": "Bauskas Gaišais Speciālais alus",
+      "abv": "4.8%"
+    },
+    {
+      "name": "Bauskas Tumšais Speciālais alus",
+      "abv": "5.5%"
+    },
+    {
+      "name": "Bauskas Senču gaišais alus",
+      "abv": "4.0%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Par mums（会社について）",
+      "publisher": "Bauskas Alus 公式サイト",
+      "url": "https://bauskasalus.lv/par-mums/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Bauskas alus Klasika",
+      "publisher": "Bauskas Alus 公式サイト",
+      "url": "https://bauskasalus.lv/produkti/alus/bauskas-alus-klasika/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Alus（ビール一覧）",
+      "publisher": "Bauskas Alus 公式サイト",
+      "url": "https://bauskasalus.lv/produkti/alus/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト（ラトビア語）のみ。WebFetch の要約経由。トップページに年齢確認の表示があったが回答していない（本文は取得できた）。一覧ページでスタイルが無い3種は度数のみ載せた。製造工程ページは一般的な説明のため使っていない。受賞歴（Gada prece など）は書いていない。16世紀の修道士による醸造は会社の説明のため、history では伝統として述べるにとどめた。",
+  "updated": "2026-12-22"
+}

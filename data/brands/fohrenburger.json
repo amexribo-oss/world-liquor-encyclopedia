@@ -1,0 +1,135 @@
+{
+  "id": "fohrenburger",
+  "name": "フォーレンブルガー",
+  "nameEn": "Fohrenburger",
+  "kana": "ふぉーれんぶるがー",
+  "type": "beer",
+  "country": "at",
+  "area": "フォアアールベルク州ブルーデンツ",
+  "maker": "Brauerei Fohrenburg",
+  "founded": {
+    "year": 1881,
+    "what": "フェルディナント・ガスナーが「Bierbrauerei Fohrenburg F. Gassner & Comp.」を11人の共同出資者と創業（公式の沿革ページ）"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "Fohrenburger Jubiläum"
+  },
+  "summary": "オーストリアのブルーデンツにあるフォーレンブルク醸造所のビールで、公式サイトはスペシャルビア、メルツェン、ヴァイツェン、ノンアルコールなど8種類を紹介している。",
+  "history": "公式の沿革によると、1881年にフェルディナント・ガスナーが11人の共同出資者とともに醸造所を創業し、2月に従業員21人で操業を始めた。1934年にブルーデンツの繊維会社 Getzner, Mutter & Cie. が最大の株主になり、2011年には新しい醸造棟が稼働した。",
+  "production": "公式サイトの商品ページによると、各ビールの原材料は水、大麦麦芽、ホップ、ホップエキスで、ヴァイツェンには小麦麦芽と酵母も使う。Fohrenburger Oberländer は、穏やかな低温発酵と、特に長いセラーでの熟成を経て、ティトナンクとアルザス産の球花ホップを使うという。沿革ページによると、2008年に新しい酵母セラーが稼働して自社の小麦ビールの製造を始め、自社の純粋培養酵母株を使っている。",
+  "taste": "公式の商品ページは、Jubiläum をスパイシーで新鮮なスペシャルビア、Oberländer を力強くコクのあるスペシャルビア、Stift（Stiftle）を軽くて飲みやすく穏やかなホップの香りのメルツェンと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "スペシャルビア（Spezialbier）",
+      "product": "Fohrenburger Jubiläum"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、ホップエキス",
+      "product": "Fohrenburger Jubiläum"
+    },
+    {
+      "key": "style",
+      "value": "メルツェン（Märzenbier）",
+      "product": "Fohrenburger Stift（Stiftle）"
+    },
+    {
+      "key": "style",
+      "value": "スペシャルビア、ヴァイツェン（上面発酵・濁りあり）",
+      "product": "Fohrenburger Weizen"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、小麦麦芽、ホップ、ホップエキス、酵母",
+      "product": "Fohrenburger Weizen"
+    },
+    {
+      "key": "hops",
+      "value": "ティトナンクとアルザス産の球花ホップ",
+      "product": "Fohrenburger Oberländer"
+    },
+    {
+      "key": "fermentation",
+      "value": "穏やかな低温発酵（Kaltgärung）と、特に長いセラーでの熟成",
+      "product": "Fohrenburger Oberländer"
+    }
+  ],
+  "products": [
+    {
+      "name": "Fohrenburger Jubiläum",
+      "abv": "5.5%",
+      "note": "スペシャルビア"
+    },
+    {
+      "name": "Fohrenburger Oberländer",
+      "abv": "5.6%",
+      "note": "スペシャルビア"
+    },
+    {
+      "name": "Fohrenburger Stift（Stiftle）",
+      "abv": "4.8%",
+      "note": "メルツェン"
+    },
+    {
+      "name": "Fohrenburger Weizen",
+      "abv": "5.2%",
+      "note": "ヴァイツェン"
+    },
+    {
+      "name": "Engelburg Bräu",
+      "abv": "4.2%",
+      "note": "シャンクビア（Schankbier）。ブルーデンツでは1978年から造られているとある"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1934,
+      "what": "ブルーデンツの繊維会社 Getzner, Mutter & Cie. が最大の株主になる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Geschichte（沿革）",
+      "publisher": "Fohrenburger 公式サイト",
+      "url": "https://www.fohrenburger.at/geschichte/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "owners",
+        "production"
+      ]
+    },
+    {
+      "title": "Sortiment（商品一覧）",
+      "publisher": "Fohrenburger 公式サイト",
+      "url": "https://www.fohrenburger.at/sortiment/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Fohrenburger（トップページ）",
+      "publisher": "Fohrenburger 公式サイト",
+      "url": "http://www.fohrenburger.at/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイト（ドイツ語）のみ。WebFetch の要約経由。Brau Union との関係はページに記述が無いため所有には書かない。受賞（European Beer Star など）・「初」「最大」の主張は書いていない。Saurer Radler とノンアルコール品は載せていない。",
+  "updated": "2026-12-22"
+}

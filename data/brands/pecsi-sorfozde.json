@@ -1,0 +1,104 @@
+{
+  "id": "pecsi-sorfozde",
+  "name": "ペーチ醸造所（ペーチ・シェルフェゼデ）",
+  "nameEn": "Pécsi Sörfőzde",
+  "nameLocal": "Pécsi Sörfőzde",
+  "kana": "ぺーち しぇるふぇぜで",
+  "type": "beer",
+  "country": "hu",
+  "area": "ペーチ",
+  "maker": "Pécsi Sörfőzde",
+  "founded": {
+    "year": 1848,
+    "what": "商人のヒルシュフェルド・リポート（Hirschfeld Lipót）が醸造所を創業（公式の紹介ページ）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Bio Pécsi Prémium Lager"
+  },
+  "summary": "ハンガリーのペーチにある醸造所で、公式サイトはオーガニックのラガー、グルテンフリーのラガー、非ろ過のピルスなどを載せている。",
+  "history": "公式の紹介ページによると、1848年に商人のヒルシュフェルド・リポートが醸造所を創業し、1907年にはサロン・シェル（Szalon Sör）のブランドが商工会議所に登録された。1993年にオーストリアの Ottakringer グループが会社を買い、2017年にはセメレイ家が買ってハンガリー資本に戻ったという。",
+  "production": "公式サイトによると、2017年からは小規模醸造所（kisüzemi főzde）に分類され、年間18万ヘクトリットル以上のビールを醸造している。2019年にはオーガニックのビールとグルテンフリーのラガーを造り始めたという。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "有機（Biokontroll Hungária の認証）",
+      "product": "Bio Pécsi Prémium Lager"
+    },
+    {
+      "key": "classification",
+      "value": "グルテンフリー",
+      "product": "Bio Pécsi Prémium Gluténmentes Lager"
+    },
+    {
+      "key": "style",
+      "value": "ピルス（非ろ過）",
+      "product": "Pécsi Prémium Szűretlen Pils"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bio Pécsi Prémium Lager",
+      "abv": "5%",
+      "note": "有機認証のラガー。エキス分は11.2°（公式サイトの表示）"
+    },
+    {
+      "name": "Bio Pécsi Prémium Gluténmentes Lager",
+      "abv": "5%",
+      "note": "グルテンフリーのラガー"
+    },
+    {
+      "name": "Pécsi Prémium Szűretlen Pils",
+      "abv": "4.7%",
+      "note": "非ろ過のピルス"
+    },
+    {
+      "name": "Pécsi Prémium Meggy",
+      "abv": "4%",
+      "note": "公式サイトでサクランボ風味とされている"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1993,
+      "what": "オーストリアの Ottakringer グループが会社を買い、生産設備を近代化する"
+    },
+    {
+      "year": 2017,
+      "what": "セメレイ（Szemerey）家が会社を買い、ハンガリーの所有に戻る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rólunk（会社について）",
+      "publisher": "Pécsi Sörfőzde 公式サイト",
+      "url": "https://pecsisor.hu/rolunk/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "owners",
+        "production",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Pécsi Sörfőzde（トップページ・ネットショップ）",
+      "publisher": "Pécsi Sörfőzde 公式サイト",
+      "url": "http://pecsisor.hu/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "公式サイト（ハンガリー語）のみ（2ページ）。WebFetch の要約経由。創業者名がページ内で Leopold/Lipót と揺れていたため Lipót を採用。『ハンガリー最古の醸造所』という自称、受賞歴、1301年のフランシスコ会修道院での醸造の記述は書いていない。味わいの記述が無いため taste は null。水の出どころの記述は紹介ページとトップページで表現が異なるため載せていない。",
+  "updated": "2026-12-22"
+}

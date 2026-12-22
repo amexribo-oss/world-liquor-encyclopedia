@@ -1,0 +1,120 @@
+{
+  "id": "hyakurakumon",
+  "name": "百楽門",
+  "nameEn": "Hyakurakumon",
+  "kana": "ひゃくらくもん",
+  "type": "sake",
+  "country": "jp",
+  "area": "奈良県御所市名柄",
+  "maker": "葛城酒造株式会社",
+  "founded": {
+    "year": 1887,
+    "what": "葛城酒造の創業（会社概要に「明治20年」）"
+  },
+  "summary": "奈良県御所市の葛城酒造株式会社が造る清酒の銘柄。公式サイトの会社概要には、主要銘柄として「百楽門」が挙げられている。",
+  "history": "公式サイトの歴史のページによると、本家（現・久保本家）は大宇陀町（現・宇陀市）にあって元禄年間創業とされ、明治20年に現在の御所市に分家した。昭和37年2月に久保酒造株式会社を設立し、昭和48年12月に葛城酒造株式会社に名称を変更している。",
+  "production": "公式サイトによると、葛城酒造は金剛・葛城国定公園の麓にあり、金剛山と葛城山からの地下水が盆地に流れ込み、100メートルほど掘ると中硬水が出てくるという。酒造好適米の「備前雄町」は欠かせないと書き、季節商品を除いて酒は0℃～5℃の低温で貯蔵・熟成させると説明している。",
+  "taste": "公式の商品一覧は、純米酒を「米からの自然な甘味、清らかな酸味、まろやかなふくらみ」、特別純米 冴を「超辛口純米酒」と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "金剛山・葛城山からの地下水（約100メートル掘って得る中硬水）"
+    },
+    {
+      "key": "rice",
+      "value": "岡山県産酒造好適米「雄町」100%",
+      "product": "純米吟醸原酒"
+    },
+    {
+      "key": "rice",
+      "value": "五百万石",
+      "product": "純米生原酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米酒",
+      "note": "公式の商品一覧に載っている。"
+    },
+    {
+      "name": "特別純米 冴",
+      "note": "公式の商品一覧に「超辛口純米酒。ワンカップ有。」とある。"
+    },
+    {
+      "name": "純米吟醸原酒",
+      "note": "公式の商品一覧に、岡山県産酒造好適米「雄町」100%使用とある。"
+    },
+    {
+      "name": "純米生原酒",
+      "note": "公式の商品一覧に、五百万石使用、季節限定とある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "葛城酒造（トップページ）",
+      "publisher": "葛城酒造株式会社",
+      "url": "http://hyakurakumon-sake.com/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "葛城酒造の歴史",
+      "publisher": "葛城酒造株式会社",
+      "url": "http://hyakurakumon-sake.com/history.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "厳選の素材",
+      "publisher": "葛城酒造株式会社",
+      "url": "http://hyakurakumon-sake.com/materials.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "葛城酒造株式会社",
+      "url": "http://hyakurakumon-sake.com/outline.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "葛城酒造株式会社",
+      "url": "http://hyakurakumon-sake.com/products.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "taste",
+        "products",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "蔵情報 葛城酒造（株）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/nara/katsuragi-shuzou/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "商品一覧に精米歩合・度数は無く abv は null。「最高峰」等の評価、受賞（全国金賞など）、「4大酒造米」等の一般説明は書いていない。取得は WebFetch の要約経由。",
+  "updated": "2026-12-22"
+}

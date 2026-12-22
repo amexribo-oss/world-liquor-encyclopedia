@@ -1,0 +1,103 @@
+{
+  "id": "brevnov-monastery-brewery",
+  "name": "ブジェヴノフ修道院醸造所",
+  "nameEn": "Břevnov Monastery Brewery",
+  "nameLocal": "Břevnovský klášterní pivovar sv. Vojtěcha",
+  "kana": "ぶじぇう゛のふ しゅうどういん じょうぞうじょ",
+  "type": "beer",
+  "country": "cz",
+  "area": "プラハ6区ブジェヴノフ",
+  "maker": "Břevnovský klášterní pivovar sv. Vojtěcha a.s.",
+  "founded": {
+    "year": 2011,
+    "what": "ブジェヴノフ修道院の旧厩舎に新しい醸造所が開く（公式の紹介ページ）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Světlý ležák"
+  },
+  "summary": "プラハのブジェヴノフ修道院の敷地にある醸造所で、公式サイトは常設の6種類のビールと季節の限定ビールを造っていると説明している。",
+  "history": "公式の紹介ページによると、ブジェヴノフ修道院は993年に創設され、ビールとの結びつきが続いてきた。修道院での醸造は何度かの中断をはさみ1889年まで行われ、2011年にバロック様式の旧厩舎に新しい醸造所が開いて、千年の伝統を引き継ぐとしている。",
+  "production": "公式サイトによると、年間に最大20種類のビールを造り、そのうち6種類は常設である。年間の生産量は最大6,000ヘクトリットルで、醸造所には銅製の仕込み釜（Měděná varna）がある。ビールの一部は長期保存に向き、木樽で熟成させるものもあるという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ležák（ラガー）",
+      "product": "Světlý ležák"
+    },
+    {
+      "key": "style",
+      "value": "ヴァイツェン",
+      "product": "Pšeničné pivo"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Klášterní IPA"
+    },
+    {
+      "key": "cask",
+      "value": "一部のビールは木樽で熟成させる"
+    }
+  ],
+  "products": [
+    {
+      "name": "Světlý ležák",
+      "abv": "5.0%",
+      "note": "ラガー。公式サイトの樽生ビールの一覧にある"
+    },
+    {
+      "name": "Tmavý ležák",
+      "abv": "4.5%",
+      "note": "ラガー。樽生ビールの一覧にある"
+    },
+    {
+      "name": "Pšeničné pivo",
+      "abv": "4.5%",
+      "note": "ヴァイツェン。樽生ビールの一覧にある"
+    },
+    {
+      "name": "Klášterní IPA",
+      "abv": "6.5%",
+      "note": "IPA。樽生ビールの一覧にある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "O pivovaru（醸造所について）",
+      "publisher": "Břevnovský klášterní pivovar 公式サイト",
+      "url": "https://brevnovskypivovar.cz/o-pivovaru/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "maker",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Prodej piva（ビールの販売）",
+      "publisher": "Břevnovský klášterní pivovar 公式サイト",
+      "url": "https://brevnovskypivovar.cz/prodej-piva/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Břevnovský klášterní pivovar（トップページ）",
+      "publisher": "Břevnovský klášterní pivovar 公式サイト",
+      "url": "https://brevnovskypivovar.cz/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（チェコ語）。WebFetch の要約経由。「最古のチェコの醸造所」「ボヘミアで最初にビールが書かれた」という自称は書いていない。味わいの説明が公式ページに無いため taste は null。maker は紹介ページのフッターの運営会社表記から（原文の語順は要約ツール経由）。トップページには「今年で15年」とあり2011年と矛盾しない。",
+  "updated": "2026-12-22"
+}

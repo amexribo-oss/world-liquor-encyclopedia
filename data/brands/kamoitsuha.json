@@ -1,0 +1,76 @@
+{
+  "id": "kamoitsuha",
+  "name": "加茂五葉",
+  "nameEn": "Kamoitsuha",
+  "kana": "かもいつは",
+  "type": "sake",
+  "country": "jp",
+  "area": "岡山県津山市楢",
+  "maker": "株式会社多胡本家酒造場",
+  "summary": "岡山県津山市楢の株式会社多胡本家酒造場が造る清酒の銘柄。公式サイトの商品の分類には、清酒「加茂五葉」のほか、津山ビールや焼酎・リキュールが並んでいる。",
+  "history": "公式サイトの会社紹介は、江戸寛文年間（1661〜1673）に創業したと書き、創業から約350年、地元の素材にこだわって普段の食卓に寄り添う酒造りを続けていると述べている。「加茂五葉」の名は、酒蔵に縁の深い加茂川と五葉松にちなんで付けられたという。",
+  "production": "公式サイトによると、仕込み水は「おかやま清流37」に選ばれた加茂川の伏流水で、硬度は70だという。米は近隣の契約農家が育てた「日本晴」を使い、主な原料米には兵庫県産の特等山田錦もあると書かれている。",
+  "taste": "公式サイトは、加茂五葉の味わいを「まろやかな旨口、香りふくよかにして淡麗」と表現し、ふだんの食事に合わせやすい食中酒としての味わいを大事にしていると説明している。",
+  "publicNote": "創業の時期は、公式サイトの「江戸寛文年間（1661〜1673）」と、日本酒造組合中央会の蔵情報の「1680年頃」で食い違うため、創業年は載せていない。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "加茂川の伏流水（「おかやま清流37」に選ばれた水、硬度70）"
+    },
+    {
+      "key": "rice",
+      "value": "「日本晴」（近隣の契約農家の栽培）、兵庫県産の特等山田錦（主な原料米の一つ）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "多胡本家酒造場（トップページ）",
+      "publisher": "株式会社多胡本家酒造場",
+      "url": "https://tagobrewery.co.jp/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "多胡本家酒造場のこと",
+      "publisher": "株式会社多胡本家酒造場",
+      "url": "https://tagobrewery.co.jp/pages/about",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "maker",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "清酒 加茂五葉のこと",
+      "publisher": "株式会社多胡本家酒造場",
+      "url": "https://tagobrewery.co.jp/pages/kamoitsuha",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "蔵情報 （株）多胡本家酒造場",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/okayama/tago-honke-shuzoujou/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "area",
+        "maker",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式は寛文年間（1661〜1673）、組合の蔵情報は設立年「1680年頃」と食い違うので founded は null。商品ページ（collections）は 429 が返り再試行しなかったので products・精米歩合・度数は未確認。受賞（金賞等）の記述は書いていない。取得は WebFetch の要約経由。",
+  "updated": "2026-12-22"
+}

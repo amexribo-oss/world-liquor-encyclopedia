@@ -1,0 +1,118 @@
+{
+  "id": "kannabi-no-sato",
+  "name": "かんなびの里",
+  "nameEn": "Kannabi no Sato",
+  "kana": "かんなびのさと",
+  "type": "sake",
+  "country": "jp",
+  "area": "栃木県塩谷郡塩谷町風見",
+  "maker": "合資会社小島酒造店",
+  "founded": {
+    "year": 1937,
+    "what": "小島酒造店の会社設立（昭和12年11月。創業は「明治初期」と書かれている）"
+  },
+  "abv": {
+    "value": "14.5%",
+    "product": "かんなびの里 純米"
+  },
+  "summary": "栃木県塩谷町の合資会社小島酒造店が造る清酒の銘柄。公式サイトには、食事に合わせて楽しむ食中酒で、栃木県内でのみ販売されていると書かれている。",
+  "history": "公式サイトの会社概要には、創業は明治初期、会社設立は昭和12年11月とある。代表者は6代目の小嶋拓で、代表銘柄としてかんなびの里、新郎、Premium SINRO が挙げられている。",
+  "production": "公式サイトによると、水は鬼怒川の伏流水、米は栃木県産米を使い、すべての工程に代表者が中心となって関わっている。昔ながらの搾り機で3日間かけてゆっくり搾り、雑味の少ないソフトな味わいに仕上げるという。",
+  "taste": "公式の銘柄ページは、かんなびの里 純米を「程よく味わいがありすっきり飲みやすく」、バナナのような香りにほのかな熟成香のナッツ系の香りが特徴と、純米吟醸をリンゴのような香りがほのかに口に広がる甘口でと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "鬼怒川の伏流水"
+    },
+    {
+      "key": "rice",
+      "value": "栃木県産米"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+4",
+      "product": "かんなびの里 純米"
+    },
+    {
+      "key": "acidity",
+      "value": "1.5",
+      "product": "かんなびの里 純米"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "-2",
+      "product": "かんなびの里 純米吟醸"
+    },
+    {
+      "key": "acidity",
+      "value": "1.4",
+      "product": "かんなびの里 純米吟醸"
+    }
+  ],
+  "products": [
+    {
+      "name": "かんなびの里 純米",
+      "abv": "14.5%",
+      "note": "公式の銘柄ページに、日本酒度+4、酸度1.5、アミノ酸度1.3とある。"
+    },
+    {
+      "name": "かんなびの里 純米吟醸",
+      "abv": "14.5%",
+      "note": "公式の銘柄ページに、日本酒度-2、酸度1.4、アミノ酸度1とある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "小島酒造店（トップページ）",
+      "publisher": "合資会社小島酒造店",
+      "url": "https://r.goope.jp/kojimashuzou/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water",
+        "spec.rice",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "酒造について",
+      "publisher": "合資会社小島酒造店",
+      "url": "https://r.goope.jp/kojimashuzou/about",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "かんなびの里",
+      "publisher": "合資会社小島酒造店",
+      "url": "https://r.goope.jp/kojimashuzou/free/maigara",
+      "accessed": "2026-12-22",
+      "supports": [
+        "taste",
+        "abv",
+        "products",
+        "spec.sakeMeter",
+        "spec.acidity"
+      ]
+    },
+    {
+      "title": "蔵情報 (資)小島酒造店",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/tochigi/kojima-shuzouten/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "「日本最小クラス」等の規模の評価は書いていない。創業は「明治初期」で年が無いため、founded は会社設立（1937）。組合の蔵情報の設立年も1937年。アルコール度数は数字のみ（14.5）の表記で%を付けて記録。取得は WebFetch の要約経由。使用米・精米歩合の商品別記載は無い。",
+  "updated": "2026-12-22"
+}

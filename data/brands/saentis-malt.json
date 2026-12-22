@@ -1,0 +1,120 @@
+{
+  "id": "saentis-malt",
+  "name": "ゼンティス・モルト",
+  "nameEn": "Säntis Malt",
+  "kana": "ぜんてぃす もると",
+  "type": "whisky",
+  "country": "ch",
+  "area": "アッペンツェル",
+  "maker": "Brauerei Locher AG",
+  "founded": {
+    "year": 1999,
+    "what": "ブラウエライ・ロッヒャーの醸造責任者カール・ロッヒャーが、古いビール樽で Säntis Malt の製造を始める（公式の沿革ページ）"
+  },
+  "abv": {
+    "value": "48%",
+    "product": "Säntis Malt Edition Kamor"
+  },
+  "summary": "スイス・アッペンツェルの醸造所ブラウエライ・ロッヒャーが造るウイスキー。公式サイトは、古いビール樽で熟成させ、世界各地の樽でフィニッシュすると説明している。",
+  "history": "公式の沿革ページによると、ロッヒャー家は1886年にアッペンツェルの醸造所を引き継いだ。穀物の蒸留酒の製造禁止が解かれた後の1999年に、醸造責任者のカール・ロッヒャーが Säntis Malt の製造を始め、2002年にブラウエライ・ロッヒャー社が最初の製品を出した。",
+  "production": "公式サイトによると、仕込み水はアルプシュタイン山麓にある自社のゲッテリ（Gätteri）の湧き水で、処理せずに使う。麦芽用の大麦はグラウビュンデン州の農家35軒が高地で育てたもので、蒸留ではポットスチルの中間留分だけを使う。熟成の中心は、醸造所の貯蔵庫にある樽齢60〜130年の古いオーク樽で、ポートやシェリー、バーボンなどが入っていた世界各地の樽でフィニッシュする。",
+  "taste": "公式の商品ページは、Edition Kamor を、かすかな煙の香りがあり、やや土を思わせ、トフィーとバニラのニュアンスのあるウイスキーと紹介している。Edition Himmelberg は、ワインを思わせる甘い香りが前に出て、洋ナシとスパイスの後にダークココアとベリーが続くという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "アルプシュタイン山麓の自社のゲッテリ（Gätteri）の湧き水。処理せずに使う"
+    },
+    {
+      "key": "malt",
+      "value": "グラウビュンデン州の農家35軒が高地で育てた大麦の麦芽"
+    },
+    {
+      "key": "still",
+      "value": "ポットスチル（蒸留では中間留分だけを使う）"
+    },
+    {
+      "key": "cask",
+      "value": "ブラウエライ・ロッヒャーの貯蔵庫の古いオーク樽（樽齢60〜130年）で熟成し、ポート、シェリー、バーボン、甘口ワイン、ピノ・ノワール、ラムなどが入っていた世界各地の樽でフィニッシュする"
+    },
+    {
+      "key": "cask",
+      "value": "ビール樽、ポート樽、シェリー樽",
+      "product": "Säntis Malt Triple Cask"
+    }
+  ],
+  "products": [
+    {
+      "name": "Säntis Malt Edition Kamor",
+      "abv": "48%"
+    },
+    {
+      "name": "Säntis Malt Edition Himmelberg",
+      "abv": "43%"
+    },
+    {
+      "name": "Säntis Malt Edition Sigel",
+      "abv": "40%"
+    },
+    {
+      "name": "Säntis Malt Triple Cask",
+      "abv": "44%",
+      "cask": "ビール樽、ポート樽、シェリー樽"
+    },
+    {
+      "name": "Säntis Malt Golfer's Birdie Water",
+      "abv": "46%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Geschichte（沿革）",
+      "publisher": "Säntis Malt 公式サイト（Brauerei Locher）",
+      "url": "https://saentismalt.com/destillerie/geschichte/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Herstellung（製造）",
+      "publisher": "Säntis Malt 公式サイト（Brauerei Locher）",
+      "url": "https://saentismalt.com/destillerie/herstellung/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.malt",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Säntis Malt Classics",
+      "publisher": "Säntis Malt 公式サイト（Brauerei Locher）",
+      "url": "https://saentismalt.com/sortiment/saentis-malt-classics/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Säntis Malt（トップページ）",
+      "publisher": "Säntis Malt 公式サイト（Brauerei Locher）",
+      "url": "https://www.saentismalt.com/de/service1/home.html",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（ドイツ語）。WebFetch の要約経由で読んだ。受賞歴・「パイオニア」等の評価は載せていない。Classics ページの Triple Cask の樽は『ショップのリンク名による』との注記があったが、沿革ページ（2023年）の記述と一致するため採用。Edition Marwees（クリーム系）、Brosli、Liechtenstein は容量表示が食い違うため不採用。スチルの材質（銅）は要約ツールの記述のみで原文未確認のため書かない。",
+  "updated": "2026-12-22"
+}

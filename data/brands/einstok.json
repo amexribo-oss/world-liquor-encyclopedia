@@ -1,0 +1,185 @@
+{
+  "id": "einstok",
+  "name": "アインストック",
+  "nameEn": "Einstök",
+  "nameLocal": "Einstök Ölgerð",
+  "kana": "あいんすとっく",
+  "type": "beer",
+  "country": "is",
+  "area": "アークレイリ",
+  "maker": "Einstök Ölgerð",
+  "abv": {
+    "value": "5.2%",
+    "product": "Icelandic White Ale"
+  },
+  "summary": "アイスランドのアークレイリにある Einstök Ölgerð のビールで、公式サイトはホワイトエール、ペールエール、ポーター、ウィー・ヘビー、ラガーなどを紹介している。",
+  "production": "公式サイトによると、仕込み水は雨と氷河に由来し、Hlíðarfjall の山を流れ下って古い溶岩原を通る。新しいスタイルの発売までには、材料を試して何度も仕込むため9〜12か月かかるという。",
+  "taste": "公式の商品ページは、Icelandic White Ale を、すっきりして切れがあり、口当たりがなめらかで、柑橘とスパイスの余韻があると紹介している。Icelandic Toasted Porter は、ローストしたコーヒーの風味とトーストした麦芽があり、チョコレート、トフィー、リコリスのニュアンスがあるという。",
+  "publicNote": "公式サイトには創業年や沿革の記述が見当たらないため、創業年は載せていない。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ベルジャン・ウィットビア",
+      "product": "Icelandic White Ale"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦麦芽、ピルスナー麦芽、オーツ、コリアンダー、オレンジピール",
+      "product": "Icelandic White Ale"
+    },
+    {
+      "key": "hops",
+      "value": "バイエルンのノーブルホップ",
+      "product": "Icelandic White Ale"
+    },
+    {
+      "key": "malt",
+      "value": "ペールエール麦芽、クリスタル麦芽、チョコレート麦芽",
+      "product": "Icelandic Arctic Pale Ale"
+    },
+    {
+      "key": "hops",
+      "value": "Cascade（球花）、Hallertau Tradition、バイエルンの Northern Brewer",
+      "product": "Icelandic Arctic Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "バルティック・ポーター",
+      "product": "Icelandic Toasted Porter"
+    },
+    {
+      "key": "malt",
+      "value": "ラガー麦芽、ミュンヘン麦芽、チョコレート麦芽",
+      "product": "Icelandic Toasted Porter"
+    },
+    {
+      "key": "yeast",
+      "value": "ラガー酵母",
+      "product": "Icelandic Toasted Porter"
+    },
+    {
+      "key": "ingredients",
+      "value": "アイスランドで焙煎したコーヒー",
+      "product": "Icelandic Toasted Porter"
+    },
+    {
+      "key": "malt",
+      "value": "アイスランド産の燻製した大麦、ペールエール麦芽、クリスタル麦芽、チョコレート麦芽",
+      "product": "Icelandic Wee Heavy"
+    },
+    {
+      "key": "malt",
+      "value": "ミュンヘン麦芽、ピルスナー麦芽",
+      "product": "Arctic Lager"
+    },
+    {
+      "key": "hops",
+      "value": "Hallertau Tradition、ドライホップに Citra と Citra Cryo",
+      "product": "Arctic Lager"
+    }
+  ],
+  "products": [
+    {
+      "name": "Icelandic White Ale",
+      "abv": "5.2%",
+      "note": "ベルジャン・ウィットビア"
+    },
+    {
+      "name": "Icelandic Arctic Pale Ale",
+      "abv": "5.6%",
+      "note": "ペールエール"
+    },
+    {
+      "name": "Icelandic Toasted Porter",
+      "abv": "6.0%",
+      "note": "バルティック・ポーター"
+    },
+    {
+      "name": "Icelandic Wee Heavy",
+      "abv": "8.0%",
+      "note": "スコッチエール。アイスランド産の燻製した大麦とアンジェリカの根を使う"
+    },
+    {
+      "name": "Arctic Lager",
+      "abv": "4.7%",
+      "note": "ホップを前面に出したラガー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Einstök Beer（トップページ）",
+      "publisher": "Einstök Beer 公式サイト",
+      "url": "https://einstokbeer.com/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Icelandic White Ale",
+      "publisher": "Einstök Beer 公式サイト",
+      "url": "https://einstokbeer.com/our-ales/icelandic-white-ale/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Icelandic Arctic Pale Ale",
+      "publisher": "Einstök Beer 公式サイト",
+      "url": "https://einstokbeer.com/our-ales/icelandic-arctic-pale-ale/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "products",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Icelandic Toasted Porter",
+      "publisher": "Einstök Beer 公式サイト",
+      "url": "https://einstokbeer.com/our-ales/icelandic-toasted-porter/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.yeast",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Icelandic Wee Heavy",
+      "publisher": "Einstök Beer 公式サイト",
+      "url": "https://einstokbeer.com/our-ales/icelandic-wee-heavy/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "products",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Arctic Lager",
+      "publisher": "Einstök Beer 公式サイト",
+      "url": "https://einstokbeer.com/our-brews/arctic-lager/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "products",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイト（英語）のみ。WebFetch の要約経由。公式サイトに創業年・沿革の記述が見つからなかったため founded と history は null。『世界最高のホワイトエール』『世界で最も純粋な水』『受賞歴』などの自称は書いていない。公式のサイトの綴りは Einstök Ölgerð。トップページのニュースラベル（2020〜2021年のもの）は使っていない。",
+  "updated": "2026-12-22"
+}

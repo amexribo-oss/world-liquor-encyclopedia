@@ -1,0 +1,121 @@
+{
+  "id": "sababay-winery",
+  "name": "サババイ・ワイナリー",
+  "nameEn": "Sababay Winery",
+  "kana": "さばばいわいなりー",
+  "type": "wine",
+  "country": "id",
+  "area": "バリ島",
+  "maker": "Sababay Winery",
+  "abv": {
+    "value": "12%",
+    "product": "Pink Blossom"
+  },
+  "summary": "インドネシアのバリ島で、地元のブドウからワインを造るワイナリー。ロゼ、スパークリング、酒精強化のほか、ブドウ由来の蒸留酒ブランド SABA も手がけている。",
+  "history": "公式ページによると、バリ島の北岸で創業し、現在は地元のブドウを使ってワインを造っている。ボルドーで学んだギヨーム・ケロン（Guillaume Quéron）が、ワインメーカーとして2022年に加わったという。",
+  "production": "醸造責任者のケロンは、ボルドーで学んだ経験をバリの火山性のテロワールに合わせて生かし、亜硫酸塩を大きく減らしていると公式ページに書かれている。公式ページは、緯度50度より高いか30度より低い場所で育てたブドウのワインを「ニュー・ラティテュード」と定義し、インドネシアもその試みの国に挙げている。",
+  "taste": "メーカーはロゼ・シリーズを「フレッシュで表情豊か、華やかな果実味と繊細な花の香り」、スパークリング・シリーズを「明るい果実味と爽やかな酸、きめ細かな泡」のワインと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、シラー",
+      "product": "Pink Blossom"
+    },
+    {
+      "key": "grapes",
+      "value": "ミュスカ・サン・ヴァリエ（Muscat St. Vallier）",
+      "product": "Moscato De Bali"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・グリージョ、ミュスカ・サン・ヴァリエ",
+      "product": "Ascaro Brut"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、シラー、アルフォンス・ラヴァレ（Alphonse Lavallée）",
+      "product": "Reserve Red"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pink Blossom",
+      "abv": "12%",
+      "note": "ロゼ・シリーズ"
+    },
+    {
+      "name": "Moscato De Bali",
+      "abv": "10%",
+      "note": "スパークリング・シリーズ"
+    },
+    {
+      "name": "Ascaro Brut",
+      "abv": "12%",
+      "note": "スパークリング・シリーズ"
+    },
+    {
+      "name": "Reserve Red",
+      "abv": "13.5%",
+      "note": "リザーブ・シリーズ"
+    },
+    {
+      "name": "Mascetti",
+      "abv": "19%",
+      "note": "酒精強化ワイン。シラーとアルフォンス・ラヴァレから"
+    },
+    {
+      "name": "SABA Vodka",
+      "abv": "40%",
+      "note": "SABA シリーズ（ミュスカ・サン・ヴァリエ由来の蒸留酒）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sababay Winery トップページ",
+      "publisher": "Sababay Winery（公式サイト）",
+      "url": "https://sababaywinery.com/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Sababay Story",
+      "publisher": "Sababay Winery（公式サイト）",
+      "url": "https://sababaywinery.com/pages/sababay-story",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Winemaker",
+      "publisher": "Sababay Winery（公式サイト）",
+      "url": "https://sababaywinery.com/pages/our-winemaker",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Sababay Wine Collection",
+      "publisher": "Sababay Winery（公式サイト）",
+      "url": "https://sababaywinery.com/pages/sababay-wine-collection",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "abv",
+        "taste",
+        "spec.grapes",
+        "products"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約経由で読んだ。公式の商品一覧ページにシリーズごとの説明と品種・度数が載っている。創業年は公式ページに見当たらないため null（検索結果の第三者記事では2010年とあるが採用していない）。受賞数の記述は載せていない。",
+  "updated": "2026-12-22"
+}

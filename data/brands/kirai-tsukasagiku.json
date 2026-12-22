@@ -1,0 +1,113 @@
+{
+  "id": "kirai-tsukasagiku",
+  "name": "きらい",
+  "nameEn": "Kirai",
+  "kana": "きらい",
+  "type": "sake",
+  "country": "jp",
+  "area": "徳島県美馬市美馬町字妙見93",
+  "maker": "司菊酒造株式会社",
+  "founded": {
+    "year": 1896,
+    "what": "司菊酒造の創業（明治29年）"
+  },
+  "summary": "徳島県美馬市の司菊酒造が造る清酒の銘柄。公式サイトでは、2016年に発売した銘柄として年表に載っている。",
+  "history": "司菊酒造の公式サイトの年表には、銘柄を「鬼龍」として創業したとあり、2016年に「更なる進化を追求し、純米酒蔵宣言」をして銘柄「きらい」を発売したと書かれている。日本酒造組合中央会の蔵情報でも設立年は1896年とされている。",
+  "production": "公式サイトによると、仕込水は酒蔵の敷地内にある四国山系竜王山の地下伏流水（井戸水）で、軟水だという。原料米は「山田錦」「吟のさと」など徳島産の米を選んでいると説明し、「きらい」は酒造好適米「吟のさと」を初めて原料に使った「喜来」を進化させた酒だと書いている。",
+  "taste": "公式サイトの商品ページは、純米大吟醸 きらい銀を「澄み渡る上品な香り、口当たりやさしく」、純米酒 ごっつい辛口 きらい白を「際立つ辛さ、比類なき後口」と紹介している。",
+  "specs": [
+    {
+      "key": "polishing",
+      "value": "43%",
+      "product": "純米大吟醸 きらい銀"
+    },
+    {
+      "key": "polishing",
+      "value": "53%",
+      "product": "純米吟醸 豊潤きらい赤"
+    },
+    {
+      "key": "polishing",
+      "value": "63%",
+      "product": "特別純米酒 旨口 きらい黒"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "純米酒 ごっつい辛口 きらい白"
+    },
+    {
+      "key": "rice",
+      "value": "「山田錦」「吟のさと」など徳島産の米（原料米についての蔵の説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸 きらい銀",
+      "note": "公式の商品ページに精米歩合43%とある。"
+    },
+    {
+      "name": "純米吟醸 豊潤きらい赤",
+      "note": "公式の商品ページに精米歩合53%とある。"
+    },
+    {
+      "name": "特別純米酒 旨口 きらい黒",
+      "note": "公式の商品ページに精米歩合63%とある。"
+    },
+    {
+      "name": "純米酒 ごっつい辛口 きらい白",
+      "note": "公式の商品ページに精米歩合70%とある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "司菊酒造について",
+      "publisher": "司菊酒造株式会社",
+      "url": "https://www.tsukasagiku.co.jp/about/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "酒造りのこだわり",
+      "publisher": "司菊酒造株式会社",
+      "url": "https://www.tsukasagiku.co.jp/brewing/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "history"
+      ]
+    },
+    {
+      "title": "日本酒（商品ページ）",
+      "publisher": "司菊酒造株式会社",
+      "url": "https://www.tsukasagiku.co.jp/products/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.polishing",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "蔵情報 司菊酒造（株）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/tokushima/tsukasagiku-shuzou/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトの年表は純米酒蔵宣言を2016年、brewing ページは平成27年と書いていて食い違うので、年は history に書かず「2016年に発売」だけ年表から採用した。取得は WebFetch の要約経由。abv は商品ページに無いので null。",
+  "updated": "2026-12-22"
+}

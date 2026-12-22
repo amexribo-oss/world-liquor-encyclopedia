@@ -1,0 +1,151 @@
+{
+  "id": "higen-asama",
+  "name": "秘幻",
+  "nameEn": "Higen",
+  "kana": "ひげん",
+  "type": "sake",
+  "country": "jp",
+  "area": "群馬県吾妻郡長野原町",
+  "maker": "浅間酒造株式会社",
+  "abv": {
+    "value": "15%",
+    "product": "大吟醸 秘幻"
+  },
+  "summary": "群馬県吾妻郡長野原町の浅間酒造が造る清酒の銘柄。公式サイトの商品ページには、秘幻シリーズとして大吟醸、純米吟醸、純米、本醸造などが並んでいる。",
+  "history": "浅間酒造の沿革には、明治5年8月に県から酒造業の免許を受け、明治42年に長野原町長野原へ移転し、昭和28年10月に浅間酒造株式会社を設立したと書かれている。公式サイトは、群馬県の酒蔵では最も西に蔵を構える造り酒屋だと自社を紹介している。",
+  "production": "公式サイトは、標高約600メートルの高地で、山脈から流れる柔らかい水と、麹の旨味を引き出す乾いた環境を生かすと書いている。2011年（平成23年）から酒米の栽培を始め、品種は「改良信交」で、米づくりから仕込み、貯蔵、出荷管理まで一貫して行っているという。",
+  "taste": "公式の商品ページは、大吟醸 秘幻を果汁のような爽やかさと梨のような甘酸っぱい香りが特徴と紹介し、純米 秘幻 ざんからを日本酒度+15の大辛口と紹介している。",
+  "publicNote": "創業の時期は、公式サイトの中でも「明治五年創業」と「寛政年間」という2つの記載があるため、創業年は載せていない。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "標高約600メートルの高地で、山脈から流れる柔らかい水"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県産山田錦100%",
+      "product": "大吟醸 秘幻"
+    },
+    {
+      "key": "polishing",
+      "value": "48%",
+      "product": "大吟醸 秘幻"
+    },
+    {
+      "key": "rice",
+      "value": "国産米100%",
+      "product": "純米吟醸 秘幻"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米吟醸 秘幻"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県産山田錦100%",
+      "product": "純米 秘幻 ざんから"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "純米 秘幻 ざんから"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+15",
+      "product": "純米 秘幻 ざんから"
+    }
+  ],
+  "products": [
+    {
+      "name": "プレミアム純米大吟醸 秘幻",
+      "abv": "16%",
+      "note": "公式の商品ページに、兵庫県産山田錦100%、精米歩合35%とある。"
+    },
+    {
+      "name": "大吟醸 秘幻",
+      "abv": "15%",
+      "note": "公式の商品ページに、兵庫県産山田錦100%、精米歩合48%とある。"
+    },
+    {
+      "name": "純米吟醸 秘幻",
+      "abv": "15%",
+      "note": "公式の商品ページに、国産米100%、精米歩合50%とある。"
+    },
+    {
+      "name": "純米 秘幻 ざんから",
+      "abv": "15%",
+      "note": "公式の商品ページに、兵庫県産山田錦100%、精米歩合60%、日本酒度+15とある。"
+    },
+    {
+      "name": "本醸造 秘幻 生貯蔵酒",
+      "abv": "15%",
+      "note": "公式の商品ページに、国産米100%、精米歩合60%とある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "浅間酒造株式会社（トップページ）",
+      "publisher": "浅間酒造株式会社",
+      "url": "https://www.asama-sakagura.co.jp/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "publicNote",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "浅間酒造について（About Us）",
+      "publisher": "浅間酒造株式会社",
+      "url": "https://www.asama-sakagura.co.jp/aboutus",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "publicNote",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "酒造り（Brewing Process）",
+      "publisher": "浅間酒造株式会社",
+      "url": "https://www.asama-sakagura.co.jp/brewing",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品紹介 秘幻",
+      "publisher": "浅間酒造株式会社",
+      "url": "https://www.asama-sakagura.co.jp/products/sake/brand/higen",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "taste",
+        "abv",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter"
+      ]
+    },
+    {
+      "title": "蔵情報 浅間酒造株式会社",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/gunma/asama-shuzou/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "area",
+        "maker",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "トップページは「明治五年創業」、会社案内は「天明三年浅間山大噴火後の寛政年間時代」と食い違うため founded は null。組合の設立年欄は明治五年。取得は WebFetch の要約経由（商品説明は要約で返ってきたため、taste は意味の範囲で書いた）。受賞の記述は書いていない。",
+  "updated": "2026-12-22"
+}

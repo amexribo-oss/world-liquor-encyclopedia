@@ -1,0 +1,137 @@
+{
+  "id": "perla-browary-lubelskie",
+  "name": "ペルワ",
+  "nameEn": "Perła",
+  "nameLocal": "Perła – Browary Lubelskie",
+  "kana": "ぺるわ",
+  "type": "beer",
+  "country": "pl",
+  "area": "ルブリン",
+  "maker": "Perła – Browary Lubelskie S.A.",
+  "founded": {
+    "year": 1846,
+    "what": "カロル・フェッテル（Karol Vetter）がルブリンで醸造所を開く（公式の紹介ページ）"
+  },
+  "abv": {
+    "value": "6.0%",
+    "product": "Perła Chmielowa"
+  },
+  "summary": "ポーランドのルブリンにある Perła – Browary Lubelskie S.A. のビールで、公式サイトは Chmielowa、Export、Porter Bałtycki などを紹介している。",
+  "history": "公式の紹介ページによると、1844年にカロル・フェッテルが旧修道院の廃墟だった建物を買ってルブリンに定住し、1846年に醸造所を開いた。1912年には別の醸造所「Browar Parowy Jeleń」が開き、1948年から1993年まで二つの醸造所は国有化されていた。2001年に全生産が新しい工場に移り、2004年に現在の社名 Perła – Browary Lubelskie S.A. になったという。",
+  "production": "公式サイトのトップページは、同社が地元のホップ品種を使うと説明しており、Perła Chmielowa の商品ページも地元のホップで造ると述べている。Perła Porter Bałtycki は5種類のロースト麦芽と、ホップ2品種（Lubelski、Marynka）を使い、数か月にわたる長い熟成期間をとるという。",
+  "taste": "公式の商品ページは、Perła Chmielowa を、芳香のあるホップの強く心地よい香りと特有の苦みがあるビールと説明している。Perła Export は、控えめなホップの香りと洗練された苦みがあるとし、Perła Porter Bałtycki は、チョコレートからキャラメル、コーヒーまでの風味があるという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "淡色のフルボディ（「Piwo jasne pełne」とある）",
+      "product": "Perła Chmielowa"
+    },
+    {
+      "key": "style",
+      "value": "淡色のフルボディ（「Piwo jasne pełne」）、ページではライトラガー（lekki lager）とも表現",
+      "product": "Perła Export"
+    },
+    {
+      "key": "style",
+      "value": "濃色の強いビール（「Piwo ciemne mocne」とある）",
+      "product": "Perła Porter Bałtycki"
+    },
+    {
+      "key": "malt",
+      "value": "5種類のロースト麦芽（pale ale、karmelowy ciemny、aromatyczny、karmelowy jasny、barwiący）",
+      "product": "Perła Porter Bałtycki"
+    },
+    {
+      "key": "hops",
+      "value": "Lubelski、Marynka",
+      "product": "Perła Porter Bałtycki"
+    },
+    {
+      "key": "age",
+      "value": "数か月にわたる長い熟成期間（leżakowania）",
+      "product": "Perła Porter Bałtycki"
+    }
+  ],
+  "products": [
+    {
+      "name": "Perła Chmielowa",
+      "abv": "6.0%",
+      "note": "淡色のフルボディ"
+    },
+    {
+      "name": "Perła Export",
+      "abv": "5.2%",
+      "note": "淡色。ライトラガーとも表現されている"
+    },
+    {
+      "name": "Perła Porter Bałtycki",
+      "abv": "9.2%",
+      "note": "濃色の強いビール。330ml 瓶"
+    }
+  ],
+  "sources": [
+    {
+      "title": "O nas（会社について）",
+      "publisher": "Perła – Browary Lubelskie 公式サイト",
+      "url": "https://perla.pl/o-nas/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Perła（トップページ）",
+      "publisher": "Perła – Browary Lubelskie 公式サイト",
+      "url": "https://perla.pl/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Perła Chmielowa",
+      "publisher": "Perła – Browary Lubelskie 公式サイト",
+      "url": "https://perla.pl/produkty/perla-chmielowa/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Perła Export",
+      "publisher": "Perła – Browary Lubelskie 公式サイト",
+      "url": "https://perla.pl/produkty/perla-export/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Perła Porter Bałtycki",
+      "publisher": "Perła – Browary Lubelskie 公式サイト",
+      "url": "https://perla.pl/produkty/perla-porter/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト（ポーランド語）のみ。WebFetch の要約経由。トップページに年齢確認の表示（生年月日入力）があったが回答していない。『ルブリン地方のリーダー』などの順位の主張、『旗艦ビール』という表現は使っていない。所有者はページに記載が無いため owners は省略。",
+  "updated": "2026-12-22"
+}

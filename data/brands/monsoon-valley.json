@@ -1,0 +1,89 @@
+{
+  "id": "monsoon-valley",
+  "name": "モンスーン・バレー",
+  "nameEn": "Monsoon Valley",
+  "kana": "もんすーんばれー",
+  "type": "wine",
+  "country": "th",
+  "area": "プラチュワップキーリーカン県（モンスーン・バレー・ヴィンヤード）",
+  "maker": "シャム・ワイナリー（Siam Winery）",
+  "summary": "タイのシャム・ワイナリーのワインブランドで、プラチュワップキーリーカン県の自社ヴィンヤードで育てた国際品種のブドウからワインを造っている。",
+  "history": "ヴィンヤードの公式ページによると、2006年にフアヒンの畑で最初のヴィンテージを収穫し、2010年にブラン・ド・ブランのスパークリングワインを出した。2017年にはフアヒン・ヒルズ・ヴィンヤードがモンスーン・バレー・ヴィンヤードの名で再スタートしたと書かれている。",
+  "production": "ヴィンヤードの公式ページは、畑の水やりは雨水だけで、雨期に集めた水を池にためて乾期に使うと説明している。ブドウは常緑のため年2サイクルで管理して乾期に1回収穫し、収穫期は2月中旬から4月中旬と書かれている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シラーズ、コロンバール、シュナン・ブラン、ドルンフェルダー、サンジョヴェーゼ（ヴィンヤードのページの品種紹介に挙がっているもの）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Signature White",
+      "note": "シグネチャー・レンジ（公式の商品一覧）"
+    },
+    {
+      "name": "Signature Red",
+      "note": "シグネチャー・レンジ"
+    },
+    {
+      "name": "Brut Prestige Sparkling Wine",
+      "note": "シグネチャー・レンジ"
+    },
+    {
+      "name": "Solaris",
+      "note": "シグネチャー・レンジ"
+    },
+    {
+      "name": "Pinotin",
+      "note": "シグネチャー・レンジ"
+    },
+    {
+      "name": "Donbrusco",
+      "note": "シグネチャー・レンジ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Monsoon Valley（公式サイト）",
+      "url": "https://monsoonvalley.com/en/our-story",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Monsoon Valley（公式サイト）",
+      "url": "https://monsoonvalley.com/en/our-vineyards",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Signature（商品一覧）",
+      "publisher": "Monsoon Valley（公式サイト）",
+      "url": "https://monsoonvalley.com/en/our-wines/_01-monsoon-valley-wine/signature",
+      "accessed": "2026-12-22",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Overview（会社概要）",
+      "publisher": "Siam Winery（公式サイト）",
+      "url": "https://www.siamwinery.com/en/about-us/overview",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式のストーリーページは「2001年創設」、Siam Winery の概要は「2002年に Monsoon Valley を発売」と書いており、創業年は食い違いの可能性があるため founded は null。畑の面積もページ間で食い違う（300 rai / 700 rai 以上）ので載せていない。ワインごとの度数・品種・味わいは商品ページに無い。ページには受賞の記述があるが載せない。",
+  "updated": "2026-12-22"
+}

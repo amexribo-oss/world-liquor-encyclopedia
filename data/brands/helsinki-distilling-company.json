@@ -1,0 +1,119 @@
+{
+  "id": "helsinki-distilling-company",
+  "name": "ヘルシンキ・ディスティリング・カンパニー",
+  "nameEn": "The Helsinki Distilling Company",
+  "kana": "へるしんき でぃすてぃりんぐ かんぱにー",
+  "type": "gin",
+  "country": "fi",
+  "area": "ヘルシンキのトゥラスタモ（Teurastamo）",
+  "maker": "The Helsinki Distilling Company",
+  "founded": {
+    "year": 2014,
+    "what": "ザ・ヘルシンキ・ディスティリング・カンパニーの設立（公式サイトに「Est. 2014」とある）"
+  },
+  "summary": "フィンランドのヘルシンキにある蒸留所で、公式サイトはヘルシンキ・ドライ・ジンのほか、アクアヴィット、アップルジャック、ウイスキーなどを紹介している。",
+  "history": "公式サイトによると、同社は2014年に、旧友どうしのカイ・キルピネンとミッコ・ミュッカネンが設立した。蒸留所があるトゥラスタモの建物は、1930年代から1990年代まで市の食肉処理場だった場所で、建物は発電所、石けん工場、ミートボール工場、洗車場、ワイン貯蔵庫としても使われたという。",
+  "production": "公式サイトによると、ヘルシンキ・ドライ・ジンは9種類のボタニカルで造り、フィンランドの水で調整する。ヘルシンキ・アクアヴィットは、フィンランド産の穀物スピリッツにボタニカルを浸してから銅製のスチルで蒸留し、数か月間さまざまなオーク樽で熟成させる。使い終えた醪はバイオガス化に回し、蒸留の冷却水は仕込みに再利用するという。",
+  "taste": "公式の商品ページは、ヘルシンキ・ドライ・ジンを、ボディがしっかりしてバランスがよく、北欧の森と花や柑橘の香りがあると紹介している。ヘルシンキ・アクアヴィットは、なめらかでスパイシーだと説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "9種類（フィンランドのリンゴンベリー、バルカン産ジュニパー、セビリアオレンジの皮、レモンの皮、フェンネルシード、コリアンダーシード、オリスの根、アンジェリカの根、バラの花びら）",
+      "product": "Helsinki Dry Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "フィンランド産のキャラウェイ、フェンネル、ディルのシード、レモンの皮",
+      "product": "Helsinki Akvavit"
+    },
+    {
+      "key": "ingredients",
+      "value": "フィンランド産の穀物スピリッツ",
+      "product": "Helsinki Akvavit"
+    },
+    {
+      "key": "distillation",
+      "value": "ボタニカルをスピリッツに浸してから、銅製のスチルで蒸留する",
+      "product": "Helsinki Akvavit"
+    },
+    {
+      "key": "cask",
+      "value": "さまざまな種類のオーク樽で数か月間熟成",
+      "product": "Helsinki Akvavit"
+    }
+  ],
+  "products": [
+    {
+      "name": "Helsinki Dry Gin",
+      "note": "ボタニカルは9種類"
+    },
+    {
+      "name": "Helsinki Akvavit",
+      "cask": "さまざまな種類のオーク樽（数か月間）"
+    },
+    {
+      "name": "Sailor's Gin",
+      "note": "公式サイトの商品一覧に載っている"
+    },
+    {
+      "name": "Helsinki Applejack",
+      "note": "公式サイトでは、フィンランド産のリンゴで造ると紹介されている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Story",
+      "publisher": "The Helsinki Distilling Company 公式サイト",
+      "url": "https://hdco.fi/story/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Spirits（商品一覧）",
+      "publisher": "The Helsinki Distilling Company 公式サイト",
+      "url": "https://hdco.fi/products/spirits/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Helsinki Dry Gin",
+      "publisher": "The Helsinki Distilling Company 公式サイト",
+      "url": "https://hdco.fi/drinks/helsinki-dry-gin/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Helsinki Akvavit",
+      "publisher": "The Helsinki Distilling Company 公式サイト",
+      "url": "https://hdco.fi/drinks/helsinki-akvavit/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.botanicals",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。ストーリーのページと商品ページは『内容が長さのため切り詰められた』と表示され、度数・ベース・蒸留器などは取得できなかったため abv は null。ジンのボタニカルの数は公式サイト（9種類）に従った（他のサイトには8種類とするものもある）。受賞歴・「ヘルシンキで100年以上ぶりの蒸留所」という自称は書いていない。",
+  "updated": "2026-12-22"
+}

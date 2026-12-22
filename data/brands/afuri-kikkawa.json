@@ -1,0 +1,102 @@
+{
+  "id": "afuri-kikkawa",
+  "name": "雨降",
+  "nameEn": "Afuri",
+  "kana": "あふり",
+  "type": "sake",
+  "country": "jp",
+  "area": "神奈川県伊勢原市神戸",
+  "maker": "吉川醸造株式会社",
+  "founded": {
+    "year": 1912,
+    "what": "吉川醸造の創業（会社概要に「1912年（大正元年）」）"
+  },
+  "summary": "神奈川県伊勢原市の吉川醸造株式会社が造る清酒の銘柄。公式サイトのトップには、雨降 NARI、雨降 MIZUMOTO、雨降 OHANA、雨降 KASUMI が載っている。",
+  "history": "吉川醸造の会社概要には創業が1912年（大正元年）と書かれている。公式サイトは、伊勢原市神戸に蔵を築いて百余年になると述べ、丹沢大山の山頂が霧や霞に覆われることが多く、古来「雨降山（あふりやま）」と呼ばれてきたと紹介している。",
+  "production": "公式サイトは、洗米から仕込み水まで井戸から湧き出る水を使い、その水は硬度150～160の硬水（弱アルカリ性）だと説明している。「削らない」製法にも取り組み、精米歩合90％の酒も造っているという。蔵の紹介ページには、麹蓋を用いた麹造りや、生酛系酒母と山廃仕込の復活に取り組んでいることも書かれている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "井戸から湧き出る水（硬度150～160の硬水、弱アルカリ性）"
+    }
+  ],
+  "products": [
+    {
+      "name": "雨降 NARI（純米大吟醸 成）",
+      "note": "公式サイトのトップに載っている。ページを読んだ時点では売り切れと表示されていた。"
+    },
+    {
+      "name": "雨降 MIZUMOTO",
+      "note": "公式サイトのトップに載っている。ページを読んだ時点では売り切れと表示されていた。"
+    },
+    {
+      "name": "雨降 OHANA",
+      "note": "公式サイトのトップに載っている。ページを読んだ時点では売り切れと表示されていた。"
+    },
+    {
+      "name": "雨降 KASUMI",
+      "note": "公式サイトのトップに載っている。ページを読んだ時点では売り切れと表示されていた。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "吉川醸造（トップページ）",
+      "publisher": "吉川醸造株式会社",
+      "url": "https://kikkawa-jozo.com/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "products",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "酒と雨降山",
+      "publisher": "吉川醸造株式会社",
+      "url": "https://kikkawa-jozo.com/pages/concept",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "production",
+        "spec.water",
+        "area"
+      ]
+    },
+    {
+      "title": "蔵と醸し人",
+      "publisher": "吉川醸造株式会社",
+      "url": "https://kikkawa-jozo.com/pages/about",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "吉川醸造株式会社",
+      "url": "https://kikkawa-jozo.com/pages/company",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "蔵情報 吉川醸造（株）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/kanagawa/kikkawa-jozo/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "商品ページ・オンラインストアは 429 が返り、再試行しなかったので、products はトップの商品名のみ（精米歩合・度数など未確認）。IWC 受賞の記載は書いていない。取得は WebFetch の要約経由。",
+  "updated": "2026-12-22"
+}

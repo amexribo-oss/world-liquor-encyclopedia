@@ -1,0 +1,98 @@
+{
+  "id": "fukucho",
+  "name": "富久長",
+  "nameEn": "Fukucho",
+  "kana": "ふくちょう",
+  "type": "sake",
+  "country": "jp",
+  "area": "広島県東広島市安芸津町三津",
+  "maker": "株式会社今田酒造本店",
+  "founded": {
+    "year": 1868,
+    "what": "今田酒造本店の創業（会社沿革に「明治元年 創業」）"
+  },
+  "summary": "広島県東広島市安芸津町三津の株式会社今田酒造本店が造る清酒の銘柄。公式サイトには、八反草を使った商品が定番の欄にいくつも載っている。",
+  "history": "公式サイトの会社沿革には、1868年（明治元年）に創業、1910年に「富久長」を商標登録、1950年に株式会社今田酒造本店として法人化したと書かれている。2000年に今田美穂が杜氏に就任し、2017年に代表取締役に就任したとも記されている。",
+  "production": "公式サイトは、安芸津町は瀬戸内海に面した小さな港町だと紹介し、軟水を使う仕込みで、低温で醸す吟醸造りの酒だと説明している。100年以上姿を消していた八反草を、ひと握りの種もみから少しずつ増やし、2001年から復活栽培に取り組んでいるという。",
+  "taste": "公式サイトは、主に広島県産米と広島県酵母を使い、軟水仕込みで醸したおだやかでやさしい味わいと、吟醸造りならではの繊細できれいな香りを目指していると書いている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "軟水（軟水仕込み）"
+    },
+    {
+      "key": "rice",
+      "value": "八反草",
+      "product": "富久長 八反草 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "八反草",
+      "product": "富久長 八反草 純米 軟水仕込 辛口"
+    }
+  ],
+  "products": [
+    {
+      "name": "富久長 八反草 純米吟醸",
+      "note": "公式の商品一覧の定番（CLASSICS）の欄に載っている。"
+    },
+    {
+      "name": "富久長 八反草 純米 軟水仕込 辛口",
+      "note": "公式の商品一覧の定番（CLASSICS）の欄に載っている。"
+    },
+    {
+      "name": "富久長 八反草 純米大吟醸 【特別栽培米】",
+      "note": "公式の商品一覧の NEW CLASSICS の欄に載っている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "富久長の想い",
+      "publisher": "株式会社今田酒造本店",
+      "url": "https://fukucho.jp/pages/philosophy",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "taste",
+        "spec.water",
+        "area"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "株式会社今田酒造本店",
+      "url": "https://fukucho.jp/pages/company",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "富久長の酒（商品一覧）",
+      "publisher": "株式会社今田酒造本店",
+      "url": "https://fukucho.jp/collections",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "products",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "蔵情報 （株）今田酒造本店",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/hiroshima/imada-shuzou-honten/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "商品ページ（fukucho.jp/collections/classics/products/...）は 429 が返り、再試行しなかったため、products は商品一覧の名前のみで、精米歩合・度数などは未確認。受賞（KURA MASTER 等）や「最古の在来品種」等の評価は書いていない。取得は WebFetch の要約経由。",
+  "updated": "2026-12-22"
+}

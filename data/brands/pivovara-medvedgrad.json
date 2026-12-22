@@ -1,0 +1,141 @@
+{
+  "id": "pivovara-medvedgrad",
+  "name": "メドヴェドグラド醸造所",
+  "nameEn": "Pivovara Medvedgrad",
+  "kana": "めどう゛ぇどぐらど じょうぞうじょ",
+  "type": "beer",
+  "country": "hr",
+  "area": "ザグレブ",
+  "maker": "Pivovara Medvedgrad d.o.o.",
+  "founded": {
+    "year": 1994,
+    "what": "公式サイトが、Medvedgrad の物語が始まった年として挙げる年（「nastala je 1994. godine」）"
+  },
+  "abv": {
+    "value": "4.4%",
+    "product": "Zlatni medvjed"
+  },
+  "summary": "クロアチアのザグレブにある家族経営のクラフトビール醸造所で、公式サイトは常時のラガーやIPAのほか、季節限定や共同開発のビールを多く紹介している。",
+  "history": "公式の紹介ページによると、Medvedgrad の物語は1994年に始まった。当時、家族に4人の息子がいたことから、醸造所は最初「Četiri dečka（4人の少年）」と呼ばれ、ビールにはTref、Herc、Karo、Pik の名が付いていた。その後、ザグレブ近郊のメドヴェドニツァにある中世の要塞メドヴェドグラードにちなんで、バイエルンの習慣に倣った名前になったという。2019年には新しく大きな醸造所が開いた。",
+  "production": "公式の紹介ページによると、醸造所は開業当初から自社で醸造設備を造り、醸造家はチェコの醸造長のもとで学び、ラガーはチェコの Beer Institute との長期の協力で開発したという。発酵・熟成のセラーは36万リットル、瓶詰めラインは1時間に5,000本を詰める。Zlatni medvjed はピルスナー麦芽と、Aurora、Golding、Saaz のホップで造るとされている。",
+  "taste": "公式のビール一覧は、Grička vještica を、おいしくクリーミーで飲みやすく、ほどよい甘みと麦芽の豊かな性格があると紹介している。Fakin IPA は、はっきりしたホップの性格と苦みに、豊かな果実の香りが合わさると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Zlatni medvjed"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー麦芽",
+      "product": "Zlatni medvjed"
+    },
+    {
+      "key": "hops",
+      "value": "Aurora、Golding、Saaz",
+      "product": "Zlatni medvjed"
+    },
+    {
+      "key": "ibu",
+      "value": "25 IBU",
+      "product": "Zlatni medvjed"
+    },
+    {
+      "key": "style",
+      "value": "濃色の強いラガー（Jaki tamni lager）",
+      "product": "Grička vještica"
+    },
+    {
+      "key": "ibu",
+      "value": "21 IBU",
+      "product": "Grička vještica"
+    },
+    {
+      "key": "style",
+      "value": "India Pale Ale",
+      "product": "Fakin IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "55 IBU",
+      "product": "Fakin IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zlatni medvjed",
+      "abv": "4.4%",
+      "note": "ピルスナー。公式サイトの通年のビール（Stalna piva）"
+    },
+    {
+      "name": "Grička vještica",
+      "abv": "7.5%",
+      "note": "濃色の強いラガー。通年のビール"
+    },
+    {
+      "name": "Baltazar",
+      "abv": "5.0%",
+      "note": "ホッピーなラガー。通年のビール"
+    },
+    {
+      "name": "Fakin IPA",
+      "abv": "6.5%",
+      "note": "IPA。通年のビール"
+    },
+    {
+      "name": "Crna kraljica",
+      "abv": "4.8%",
+      "note": "シュヴァルツビア。通年のビール"
+    },
+    {
+      "name": "Dva klasa",
+      "abv": "4.6%",
+      "note": "ヴァイツェン。通年のビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "O nama（会社について）",
+      "publisher": "Pivovara Medvedgrad 公式サイト",
+      "url": "https://pivovara-medvedgrad.hr/o-nama/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Pivovara Medvedgrad（トップページ）",
+      "publisher": "Pivovara Medvedgrad 公式サイト",
+      "url": "https://www.pivovara-medvedgrad.hr/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Pivo（ビール一覧）",
+      "publisher": "Pivovara Medvedgrad 公式サイト",
+      "url": "https://pivovara-medvedgrad.hr/pivo/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "abv",
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイト（クロアチア語）のみ。WebFetch の要約経由。公式サイトのドメインは検索結果に出たものを開き、内容が Medvedgrad のものであることを確認した。『クロアチア最大のクラフト醸造所』などの自称、受賞歴、限定・コラボのビールは載せていない。",
+  "updated": "2026-12-22"
+}

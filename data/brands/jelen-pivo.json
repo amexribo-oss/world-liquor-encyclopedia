@@ -1,0 +1,106 @@
+{
+  "id": "jelen-pivo",
+  "name": "イェレン",
+  "nameEn": "Jelen Pivo",
+  "nameLocal": "Jelen pivo",
+  "kana": "いぇれん ぴぼ",
+  "type": "beer",
+  "country": "rs",
+  "area": "アパティン",
+  "maker": "Apatinska pivara",
+  "founded": {
+    "year": 1756,
+    "what": "ウィーンの帝室の会議所（Bečka carska komora）がアパティンの醸造所を創設し、「Carska pivara（帝国醸造所）」として操業を始める（公式の沿革ページ）"
+  },
+  "summary": "セルビアのアパティンの醸造所のビールブランドで、公式サイトは Jelen pivo のほか、Jelen Fresh、Jelen Cool などを紹介している。",
+  "history": "公式の沿革ページによると、アパティンの醸造所は1756年にウィーンの帝室の会議所（Bečka carska komora）が創設し、「Carska pivara（帝国醸造所）」として操業を始めた。19世紀後半に民間の所有となり、1935年に生産が止まったが、1945年に再開された。1970年代には自動化された大量生産ラインが導入されたという。",
+  "production": "公式の商品ページによると、Jelen pivo の味の土台は強い苦みのホップで、香りのホップがそれを補う。サイトは、天然の材料から造ると説明している。",
+  "taste": "公式の商品ページは、Jelen pivo を、金色で軽く爽やかな印象があり、泡からビールの香りが立ち、ほのかで心地よい苦みと軽い炭酸のある、味のしっかりしたビールと説明している。",
+  "publicNote": "ここに書いた沿革や所有の変化は、Jelen ブランドではなく、ビールを造るアパティンの醸造所についての記述です。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "土台に強い苦みのホップ、香り付けに香りのホップ（品種は記載なし）",
+      "product": "Jelen pivo"
+    }
+  ],
+  "products": [
+    {
+      "name": "Jelen pivo",
+      "note": "公式サイトでは缶と瓶（ガラスびん）の形で載っている"
+    },
+    {
+      "name": "Jelen Fresh",
+      "abv": "2%",
+      "note": "レモン＆ミント、グレープフルーツ、エルダーフラワーの風味がある"
+    },
+    {
+      "name": "Jelen Cool",
+      "note": "公式サイトでは、アパティン醸造所の特別なレシピによるノンアルコールの淡色のビールとされる"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2003,
+      "what": "ベルギーの Interbrew の一部になり、2005年に InBev のネットワークの一部になる"
+    },
+    {
+      "year": 2009,
+      "what": "醸造所が StarBev グループの一員になる（12月）"
+    },
+    {
+      "year": 2012,
+      "what": "醸造所が Molson Coors Europe（本社プラハ）の一員になる（6月）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Istorija（沿革）",
+      "publisher": "Jelen Pivo 公式サイト",
+      "url": "https://www.jelenpivo.com/istorija/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "owners",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Jelen pivo（ブランドのページ）",
+      "publisher": "Jelen Pivo 公式サイト",
+      "url": "https://www.jelenpivo.com/brand/jelen-pivo/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Jelen Pivo（トップページ）",
+      "publisher": "Jelen Pivo 公式サイト",
+      "url": "https://www.jelenpivo.com/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "products",
+        "production"
+      ]
+    },
+    {
+      "title": "Apatinska pivara（トップページ）",
+      "publisher": "Apatinska pivara 公式サイト",
+      "url": "https://apatinskapivara.rs/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト（セルビア語）のみ。WebFetch の要約経由。年齢確認（生年月日入力）の表示があったが回答していない（本文は取得できた）。ブランド Jelen と Apatin の醸造所の沿革を分けて書く必要があるため、history/founded/owners は『アパティンの醸造所』の話として書いた（Jelen ブランド自体の誕生年は確認できていない）。度数は商品ページに無いため abv は null。『最初の国産ノンアルコールビール』という自称は書いていない。",
+  "updated": "2026-12-22"
+}

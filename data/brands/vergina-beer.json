@@ -1,0 +1,139 @@
+{
+  "id": "vergina-beer",
+  "name": "ヴェルギナ",
+  "nameEn": "Vergina",
+  "nameLocal": "ΒΕΡΓΙΝΑ",
+  "kana": "う゛ぇるぎな",
+  "type": "beer",
+  "country": "gr",
+  "area": "コモティニ",
+  "maker": "Macedonian Thrace Brewery S.A.（Ζυθοποιία Μακεδονίας Θράκης）",
+  "founded": {
+    "year": 1996,
+    "what": "ディミトリス・ポリトプロス（Dimitris Politopoulos）が、コモティニの地域に Macedonian Thrace Brewery を創業（公式の沿革ページ）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Vergina Lager"
+  },
+  "summary": "ギリシャのコモティニにある醸造所のビールで、公式サイトはラガー、レッド、ヴァイス、ブラック、ラドラーなどを紹介している。",
+  "history": "公式の沿革によると、醸造所は1996年に、水質のよさを理由に選んだコモティニの地域で創業した。1998年2月13日に Vergina Premium Lager が発売され、2014年には麦芽工場（βυνοποιείο）が開き、2017年の拡張で容量が2倍になったという。",
+  "production": "公式サイトによると、醸造所は自社の麦芽 Thrace Malt（Βύνη Θράκης）を造っており、Vergina Lager はトラキア産麦芽100%で造られる。ラガーは9〜10℃の古典的なラガー発酵で、ヨーロッパのラガーの基準（Reinheitsgebot）で造るという。",
+  "taste": "公式の商品ページは、Vergina Lager を、新鮮で軽やかでありながらコクのある味わいで、金色に澄んだビールと説明している。Vergina Weiss は、クローブとバナナの香りが強く出た、コクのある味わいだという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Vergina Lager"
+    },
+    {
+      "key": "malt",
+      "value": "Thrace Malt（Blonde、Dark、F.B.A.）",
+      "product": "Vergina Lager"
+    },
+    {
+      "key": "hops",
+      "value": "Magnum、Tettnanger、Gold（表記は H. Magnum、T. Tettnanger、H. Gold）",
+      "product": "Vergina Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "18〜22 IBU",
+      "product": "Vergina Lager"
+    },
+    {
+      "key": "fermentation",
+      "value": "9〜10℃の古典的なラガー発酵",
+      "product": "Vergina Lager"
+    },
+    {
+      "key": "style",
+      "value": "ヘーフェヴァイツェン（非ろ過の小麦ビール）",
+      "product": "Vergina Weiss"
+    },
+    {
+      "key": "hops",
+      "value": "Magnum、Tettnanger",
+      "product": "Vergina Weiss"
+    },
+    {
+      "key": "ibu",
+      "value": "14〜16 IBU",
+      "product": "Vergina Weiss"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vergina Lager",
+      "abv": "5%",
+      "note": "ラガー。1998年2月に発売された Vergina Premium Lager"
+    },
+    {
+      "name": "Vergina Weiss",
+      "abv": "5.4%",
+      "note": "ヘーフェヴァイツェン。2003年6月発売"
+    },
+    {
+      "name": "Vergina Radler",
+      "abv": "2%",
+      "note": "ラガーとレモン果汁、花の蜂蜜のブレンド。2022年春発売"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History（沿革）",
+      "publisher": "Vergina 公式サイト",
+      "url": "https://www.verginabeer.com/history/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Vergina（トップページ）",
+      "publisher": "Vergina 公式サイト",
+      "url": "https://www.verginabeer.com/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Vergina Lager",
+      "publisher": "Vergina 公式サイト",
+      "url": "https://www.verginabeer.com/beer/vergina-lager/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Vergina Weiss",
+      "publisher": "Vergina 公式サイト",
+      "url": "https://www.verginabeer.com/beer/vergina-weiss/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイト（ギリシャ語・英語）のみ。WebFetch の要約経由。トップページに年齢確認の表示があったが回答していない（本文は取得できた）。『ギリシャ初の100%国産ビール』『ギリシャ人所有で初の麦芽工場』などの『初』の主張、受賞歴は書いていない。Weiss の麦芽はページ内で記述が2通りあったため載せていない。Radler の度数は沿革ページの記述（2%）で、商品ページでは未確認。",
+  "updated": "2026-12-22"
+}

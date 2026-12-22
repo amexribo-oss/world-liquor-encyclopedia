@@ -1,0 +1,124 @@
+{
+  "id": "kashoku-yutaka",
+  "name": "華燭",
+  "nameEn": "Kashoku",
+  "kana": "かしょく",
+  "type": "sake",
+  "country": "jp",
+  "area": "福井県鯖江市下野田町",
+  "maker": "豊酒造株式会社",
+  "founded": {
+    "year": 1753,
+    "what": "豊酒造の創業（宝暦三年）"
+  },
+  "abv": {
+    "value": "9%",
+    "product": "華燭 スパークリング メトード・リュラル"
+  },
+  "summary": "福井県鯖江市の豊酒造株式会社が造る清酒の銘柄。公式サイトには、スパークリング日本酒のシリーズや、仕込み方を変えた ANOTHER シリーズが載っている。",
+  "history": "公式サイトは、豊酒造が宝暦三年（1753年）に豊村野田の地（現・鯖江市）に創業したと書き、現在の代表取締役は十二代目の佐々木克宗とある。「華燭」の名は、結婚式の「華燭の典」にちなみ、大正天皇のご成婚（1900年）を記念して名づけられたとされると説明している。",
+  "production": "公式サイトによると、九頭竜川水系の一級河川である日野川の伏流水を汲み上げて使い、原料米は全量が福井県産米で、酒米には五百万石を選んでいる。すべての仕込みを700kg以下の「小仕込み」にし、蔵元杜氏が酒ごとに温度管理をするという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "九頭竜川水系の一級河川である日野川の伏流水"
+    },
+    {
+      "key": "rice",
+      "value": "全量が福井県産米（酒米は五百万石）"
+    }
+  ],
+  "products": [
+    {
+      "name": "華燭 スパークリング メトード・リュラル",
+      "abv": "9%",
+      "note": "公式ページによると、スパークリングシリーズの商品で、名前は「田舎方式」を指すという。"
+    },
+    {
+      "name": "華燭 ANOTHERシリーズ",
+      "note": "公式ページに、一段仕込、四割麹仕込、十水仕込みという3つの仕込み方法の説明がある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "豊酒造（トップページ）",
+      "publisher": "豊酒造株式会社",
+      "url": "https://yutaka-shuzou.com/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "酒蔵",
+      "publisher": "豊酒造株式会社",
+      "url": "https://www.yutaka-shuzou.com/酒蔵",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "酒造り",
+      "publisher": "豊酒造株式会社",
+      "url": "https://www.yutaka-shuzou.com/酒造り",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "豊酒造株式会社",
+      "url": "https://www.yutaka-shuzou.com/会社概要",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "華燭 スパークリング メトード・リュラル",
+      "publisher": "豊酒造株式会社",
+      "url": "https://www.yutaka-shuzou.com/華燭-sparklingシリーズ",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "華燭 ANOTHERシリーズ",
+      "publisher": "豊酒造株式会社",
+      "url": "https://www.yutaka-shuzou.com/華燭-anotherシリーズ",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "蔵情報 豊酒造（株）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/fukui/yutaka-shuzou/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "ANOTHERシリーズのページには精米歩合・度数などは無く、仕込み方法の説明のみ。取得は WebFetch の要約経由で、一部のページは英語で要約されて返った。",
+  "updated": "2026-12-22"
+}

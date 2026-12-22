@@ -1,0 +1,100 @@
+{
+  "id": "kobai-kousaka",
+  "name": "香梅",
+  "nameEn": "Kobai",
+  "kana": "こうばい",
+  "type": "sake",
+  "country": "jp",
+  "area": "山形県米沢市中央",
+  "maker": "香坂酒造株式会社",
+  "founded": {
+    "year": 1923,
+    "what": "香坂酒造の創業（大正12年）"
+  },
+  "summary": "山形県米沢市の香坂酒造株式会社が醸す清酒の銘柄。公式サイトの商品一覧は、限定商品、定番商品、ギフト商品に分けて載せている。",
+  "history": "公式サイトの会社概要には、香坂酒造が大正12年（1923年）に創業したとあり、挨拶文の末尾に五代目蔵元として香坂洋平の名が載っている。",
+  "production": "公式サイトによると、奥羽山脈の吾妻山から流れ出る雪解け水を使い、米沢の寒さを活かした「寒仕込み」にこだわっている。蔵内は2℃～3℃に保たれ、±0.5℃～1℃といった細かな温度調整ができると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "奥羽山脈の吾妻山から流れ出る雪解け水"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米 香梅",
+      "note": "公式の商品一覧の定番商品の欄に載っている。"
+    },
+    {
+      "name": "純米吟醸 香梅",
+      "note": "公式の商品一覧の定番商品の欄に載っている。"
+    },
+    {
+      "name": "純米大吟醸 香梅",
+      "note": "公式の商品一覧の定番商品の欄に載っている。"
+    },
+    {
+      "name": "純米吟醸 良縁",
+      "note": "公式の商品一覧の定番商品の欄に載っている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "香坂酒造（トップページ）",
+      "publisher": "香坂酒造株式会社",
+      "url": "https://kousaka-shuzo.com/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "香坂酒造について",
+      "publisher": "香坂酒造株式会社",
+      "url": "https://kousaka-shuzo.com/about/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "香坂酒造株式会社",
+      "url": "https://kousaka-shuzo.com/kaisya_gaiyou/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "香坂酒造株式会社",
+      "url": "https://kousaka-shuzo.com/shohin_itiran/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "蔵情報 香坂酒造（株）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/yamagata/kousaka-shuzou/",
+      "accessed": "2026-12-22",
+      "supports": [
+        "founded",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "商品ページ（個別）は読んでおらず、商品一覧は名前のみ（原料米・精米歩合・度数は未確認）。「手作業」「環境の優位性」等の記述は書いていない。取得は WebFetch の要約経由。",
+  "updated": "2026-12-22"
+}
