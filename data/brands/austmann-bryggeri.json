@@ -1,0 +1,45 @@
+{
+  "id": "austmann-bryggeri",
+  "name": "アウストマン醸造所",
+  "nameEn": "Austmann Bryggeri",
+  "kana": "あうすとまん ぶりっげり",
+  "type": "beer",
+  "country": "no",
+  "area": "トロンハイム",
+  "maker": "Austmann Bryggeri AS",
+  "founded": {
+    "year": 2013,
+    "what": "最初の仕込み（公式サイトは「Første batch 2013」と記す）"
+  },
+  "summary": "ノルウェーのトロンハイムで造るクラフトビールの醸造所。公式サイトは、クラシックなピルスナーから実験的な醸造まで幅広い品ぞろえだと説明している。",
+  "history": "公式サイトによると、2012年に3家族が自宅を担保に資金を作り、トロンハイムのフィヨルド沿いに醸造所を建てた。設備は閉鎖された乳製品工場から再利用したもので、最初の仕込みは2013年。2017年にトロンハイムのスルッペン地区へ移った。",
+  "production": "公式サイトによると、当初の醸造設備は9ヘクトリットル規模だった。移転後は30ヘクトリットルの醸造設備、自社の検査室、包装設備を備えているという。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Om Austmann（会社概要・沿革）",
+      "publisher": "Austmann Bryggeri 公式サイト",
+      "url": "https://austmann.no/om",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Austmann Bryggeri（トップページ）",
+      "publisher": "Austmann Bryggeri 公式サイト",
+      "url": "https://www.austmann.no/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上）が出るが回答せず、本文のみ使用（取得ツールの要約経由）。ビール一覧ページ(/ol)は商品が読み込まれず、商品・度数は載せていない。Hansa Borg が50%出資のパートナーになったという記述は年・方向が不明確なため owners に入れず。",
+  "updated": "2026-12-24"
+}

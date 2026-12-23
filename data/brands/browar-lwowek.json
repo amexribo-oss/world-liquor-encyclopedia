@@ -1,0 +1,91 @@
+{
+  "id": "browar-lwowek",
+  "name": "ブロヴァル・ルヴーヴェク",
+  "nameEn": "Browar Lwówek",
+  "kana": "ぶろばる るぶーべく",
+  "type": "beer",
+  "country": "pl",
+  "area": "ドルヌィ・シロンスク県ルヴーヴェク・シロンスキ",
+  "maker": "Browar Lwówek",
+  "summary": "ポーランド南西部、ルヴーヴェク・シロンスキ（Lwówek Śląski）の醸造所。公式サイトは、天然の原料だけでビールを造っていると説明している。",
+  "production": "公式サイトは、醸造所の特徴として、あまり見られなくなった開放発酵と伝統的なレシピの維持を挙げている。商品ごとの説明では、Książęcyと Porter はデコクション（煮沸）方式のマッシュで造るとしている。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "開放発酵（公式サイトの醸造所の説明）"
+    },
+    {
+      "key": "cooking",
+      "value": "デコクション方式のマッシュ",
+      "product": "Książęcy"
+    },
+    {
+      "key": "style",
+      "value": "淡色のフルボディ（pale full）のビール（エキス分12.1%）",
+      "product": "Książęcy"
+    },
+    {
+      "key": "hops",
+      "value": "5種類のホップを使用（ろ過しない「Lwóweckie ALE」スタイル）",
+      "product": "Jankes"
+    }
+  ],
+  "products": [
+    {
+      "name": "Książęcy",
+      "abv": "5,5%",
+      "note": "公式サイトの商品表の値"
+    },
+    {
+      "name": "Ratuszowy",
+      "abv": "6,2%",
+      "note": "下面発酵の淡色ラガー"
+    },
+    {
+      "name": "Wrocławskie",
+      "abv": "4,2%",
+      "note": "下面発酵の軽いビール（パスチャライズ）"
+    },
+    {
+      "name": "Porter",
+      "abv": "8,5%",
+      "note": "下面発酵のダークビール（パスチャライズ）"
+    },
+    {
+      "name": "Jankes",
+      "abv": "4,2%",
+      "note": "上面発酵のエール、ろ過しない（パスチャライズ）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Browar Lwówek（トップ・商品表）",
+      "publisher": "Browar Lwówek 公式サイト",
+      "url": "http://www.browarlwowek.pl/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "products",
+        "spec.cooking",
+        "spec.style",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Aktualności（ニュース）",
+      "publisher": "Browar Lwówek 公式サイト",
+      "url": "http://www.browarlwowek.pl/browar/aktualnosci.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "年齢確認（18歳以上）が出るが回答せず、本文のみ使用。取得ツールの要約経由。ブランド名の「1209」の意味は本文に説明が無く、創業年・沿革は書かず。ニュースページにBrowary Regionalne Jakubiakグループの一員との記載があるが所有の変化ではないため owners に入れず。メダル記録は書かず。",
+  "updated": "2026-12-24"
+}

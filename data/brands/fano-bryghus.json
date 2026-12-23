@@ -1,0 +1,74 @@
+{
+  "id": "fano-bryghus",
+  "name": "ファノー醸造所",
+  "nameEn": "Fanø Bryghus",
+  "kana": "ふぁのー ぶりゅぐす",
+  "type": "beer",
+  "country": "dk",
+  "area": "ファノー島（Strandvejen 5, 6720 Fanø）",
+  "maker": "Fanø Bryghus ApS",
+  "summary": "デンマーク西部、ワッデン海の中にあるファノー島の小さな醸造所兼タップルーム。公式サイトは「デンマークの最も西にある醸造所（Danmarks vestligste bryghus）」と自己紹介している。",
+  "production": "公式サイトによると、フレッシュなIPAと、デンマーク史の象徴的な人物にちなんだ風味豊かなスタウトを造り、樽熟成のバリエーションも増えているという。",
+  "publicNote": "商品の度数は、公式サイトのタップ一覧（掲載は入れ替わる）に載っていたもの。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Fanø Pilsner"
+    },
+    {
+      "key": "style",
+      "value": "ウエストコースト IPA",
+      "product": "Straight Outta Fanø"
+    },
+    {
+      "key": "style",
+      "value": "ブラウンエール",
+      "product": "Fanø Vadehav"
+    }
+  ],
+  "products": [
+    {
+      "name": "Fanø Pilsner",
+      "abv": "4,6%",
+      "note": "公式サイトの「週52のタップ一覧」（変更あり）に掲載"
+    },
+    {
+      "name": "Straight Outta Fanø",
+      "abv": "7,5%",
+      "note": "同上のタップ一覧に掲載"
+    },
+    {
+      "name": "Fanø Vadehav",
+      "abv": "6,5%",
+      "note": "同上のタップ一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Om os（会社概要）",
+      "publisher": "Fanø Bryghus 公式サイト",
+      "url": "https://fanoebryghus.dk/pages/om-os",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Fanø Bryghus（トップページ）",
+      "publisher": "Fanø Bryghus 公式サイト",
+      "url": "http://www.fanoebryghus.dk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイトのページには創業年・沿革の記載なし（founded・history は null）。「prisvindende（受賞歴のある）」は書かず。オンライン購入時のMitID年齢確認の注意書きがあるが本文は読めた。商品はトップページのタップ一覧（週52、入れ替わりあり）の掲載時点の値。取得ツールの要約経由。",
+  "updated": "2026-12-24"
+}

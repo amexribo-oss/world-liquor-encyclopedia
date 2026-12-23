@@ -1,0 +1,82 @@
+{
+  "id": "pivovar-litovel",
+  "name": "リトヴェル醸造所",
+  "nameEn": "Pivovar Litovel",
+  "nameLocal": "Litovelský pivovar",
+  "kana": "りとべる ぴぼばる",
+  "type": "beer",
+  "country": "cz",
+  "area": "ハナー地方リトヴェル",
+  "founded": {
+    "year": 1892,
+    "what": "ハナーの農民の団体による醸造所の設立（公式サイトの沿革。最初の仕込みは1893年と記す）"
+  },
+  "summary": "チェコのハナー地方、リトヴェルにある醸造所。公式サイトは、良いビールには急ぐことよりも誠実な原料と時間が必要だと考えて造っていると説明している。",
+  "history": "公式サイトの沿革によると、1880年に宿屋の主人ヨゼフ・スヴォジルがハナーの醸造所という構想を生み、1892年にハナーの農民の団体が醸造所を設立し、1893年に最初の仕込みが行われた。1948年に国の管理下に入り、1993年に独立に戻り、2024年にはKofolaがリトヴェル・ホルバ・ズブルの3醸造所の過半数所有者になったと記している。",
+  "production": "公式サイトによると、地元の原料を使い、仕込んだ麦汁は開放式の発酵槽に送って一次発酵させる。ビールはラガー用のセラーで1〜2℃前後で熟成させ、ろ過で濁りや不純物を取り除くという。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "開放式の発酵槽（spilka）で低温の一次発酵"
+    },
+    {
+      "key": "age",
+      "value": "ラガー用セラー（ležácké sklepy）で1〜2℃前後で熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bohatá 12"
+    },
+    {
+      "name": "Vyzrálá 11"
+    },
+    {
+      "name": "Moravan"
+    },
+    {
+      "name": "Úrodná 10"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1948,
+      "what": "醸造所が国の管理下に入る"
+    },
+    {
+      "year": 2024,
+      "what": "Kofolaが、リトヴェル・ホルバ・ズブルの3醸造所の過半数所有者になる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovar（醸造所の歴史と製法）",
+      "publisher": "Pivovar Litovel 公式サイト",
+      "url": "http://www.litovel.cz/pivovar",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "owners",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Litovel（トップページ）",
+      "publisher": "Pivovar Litovel 公式サイト",
+      "url": "http://www.litovel.cz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "area"
+      ]
+    }
+  ],
+  "note": "年齢確認（18歳以上）が出るが回答せず、本文のみ使用（取得ツールの要約経由）。商品ページに度数の記載なし。1906年のウィーンでの賞（金と銅の食い違いあり）は書かず。『725年以上』の記述は醸造の歴史の主張で、醸造所の創業年と異なるため書かず。",
+  "updated": "2026-12-24"
+}
