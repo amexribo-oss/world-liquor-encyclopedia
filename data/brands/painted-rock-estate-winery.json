@@ -1,0 +1,79 @@
+{
+  "id": "painted-rock-estate-winery",
+  "name": "ペインテッド・ロック・エステート・ワイナリー",
+  "nameEn": "Painted Rock Estate Winery",
+  "kana": "ぺいんてっど ろっく えすてーと わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州ペンティクトン（スカハ湖を望むスカハ・ベンチ）",
+  "maker": "Painted Rock Estate Winery",
+  "founded": {
+    "year": 2004,
+    "what": "スキナー夫妻が、現在の畑がある56エーカーの台地を購入"
+  },
+  "summary": "ブリティッシュコロンビア州ペンティクトンにある家族経営のワイナリー。公式サイトによると、ワインは単一の自社畑のブドウだけで造り、旗艦のブレンドとして Red Icon がある。",
+  "history": "公式サイトによると、ジョンとトリッシュのスキナー夫妻が2004年にスカハ湖を望む56エーカーの台地を購入した。以前はアンズの大きな果樹園で、1980年代から休耕していた。2005年に植え付けの準備をし、2009年にワインを出し、名前は敷地の裏で見つかったおよそ500年前とされるピクトグラフ（岩絵）にちなむ。",
+  "production": "畑は27エーカーで、高密度に植えたブドウは57,500本を超え、列は東西に走る。品種はメルロー、カベルネ・フラン、カベルネ・ソーヴィニヨン、プティ・ヴェルド、マルベック、シャルドネ、シラー。収穫は手摘みで、除梗と選果をし、赤ワインはろ過をしないと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "メルロー、カベルネ・フラン、カベルネ・ソーヴィニヨン、プティ・ヴェルド、マルベック、シャルドネ、シラー（自社畑の品種）"
+    },
+    {
+      "key": "appellation",
+      "value": "スカハ・ベンチ（2018年にオカナガン・ヴァレー内のサブGIとして認められ）"
+    },
+    {
+      "key": "filtration",
+      "value": "赤ワインはろ過をしない"
+    }
+  ],
+  "products": [
+    {
+      "name": "Red Icon",
+      "note": "公式サイトが旗艦のブレンドとして挙げる赤ワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Painted Rock Estate Winery（トップページ）",
+      "publisher": "Painted Rock Estate Winery 公式サイト",
+      "url": "https://www.paintedrock.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Painted Rock Estate Winery 公式サイト",
+      "url": "https://paintedrock.ca/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.filtration",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Vineyard",
+      "publisher": "Painted Rock Estate Winery 公式サイト",
+      "url": "https://paintedrock.ca/our-vineyard/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読めた。取得ツールは内容を要約して返すため、引用は要約文ベース。ABV・個別商品の一覧は商品ページに載っておらず省略（Library Releases・Member Exclusive の区分は商品に含めず）。Decanter の Wine of the Year の記述は評価なので書かず。創業年は出典に無く、土地購入年を founded に入れた。",
+  "updated": "2026-12-24"
+}

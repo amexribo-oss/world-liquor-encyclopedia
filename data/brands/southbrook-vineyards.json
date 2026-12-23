@@ -1,0 +1,79 @@
+{
+  "id": "southbrook-vineyards",
+  "name": "サウスブルック・ヴィンヤーズ",
+  "nameEn": "Southbrook Vineyards",
+  "kana": "さうすぶるっく ゔぃんやーず",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州ナイアガラ・オン・ザ・レイク",
+  "maker": "Southbrook Vineyards",
+  "summary": "オンタリオ州ナイアガラ・オン・ザ・レイクのワイナリー。公式サイトによると、オーガニックとビオディナミ、リジェネラティブな農法でブドウを育てている。",
+  "history": "公式サイトによると、レデルマイヤー家が農産物の直売所から事業を広げ、1980年代に Southbrook Farms として農場マーケットを営み、のちにワイナリーを開いた。ナイアガラ・オン・ザ・レイクのフォー・マイル・クリークに74エーカー（うち36エーカーが植栽済み）の土地を得て、名称を Southbrook Vineyards に改めた。",
+  "production": "公式サイトによると、赤ワインは天然酵母で発酵させ、畑の区画ごとに別々に仕込む。赤は80ヘクトリットルのオーク製開放槽で発酵し、12か月樽で熟成する。白とロゼはステンレスタンクで発酵させ、シャルドネは10か月樽熟成する。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "赤ワインは天然酵母（白とロゼも、条件が許せば天然酵母）"
+    },
+    {
+      "key": "fermentation",
+      "value": "赤は80ヘクトリットルのオーク製開放槽、白とロゼはステンレスタンク"
+    },
+    {
+      "key": "cask",
+      "value": "赤は12か月樽熟成。シャルドネは個別のバッチで樽に入れ、10か月熟成してからブレンド"
+    }
+  ],
+  "products": [
+    {
+      "name": "Triomphe",
+      "note": "公式サイトの醸造のページで、シャルドネ樽熟成後のブレンド先として挙げられている"
+    },
+    {
+      "name": "Whimsy!",
+      "note": "公式サイトの醸造のページで、シャルドネ樽熟成後のブレンド先として挙げられている"
+    },
+    {
+      "name": "Poetica",
+      "note": "公式サイトの醸造のページで、シャルドネ樽熟成後のブレンド先として挙げられている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Southbrook Vineyards（トップページ）",
+      "publisher": "Southbrook Vineyards 公式サイト",
+      "url": "https://www.southbrook.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Southbrook Vineyards 公式サイト",
+      "url": "https://www.southbrook.com/our-history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Southbrook Vineyards 公式サイト",
+      "url": "https://www.southbrook.com/winemaking/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読めた。『カナダ初の認証〜』『ボルドーに勝った』などの評価は書かず。創業年は出典の見出しが曖昧（1991〜1992年）なので founded は null。商品名は醸造ページに出るもののみで、ABVなし。history では土地取得の年を書かず、1980年代のみ記載。",
+  "updated": "2026-12-24"
+}

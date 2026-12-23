@@ -1,0 +1,106 @@
+{
+  "id": "hidden-bench-estate-winery",
+  "name": "ヒドゥン・ベンチ・エステート・ワイナリー",
+  "nameEn": "Hidden Bench Estate Winery",
+  "kana": "ひどぅん べんち えすてーと わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州ビームズヴィル（ビームズヴィル・ベンチ）",
+  "maker": "Hidden Bench Estate Winery",
+  "founded": {
+    "year": 2003,
+    "what": "ハラルド・ティールと家族によるワイナリーの設立（公式サイトの表記は founded in 2003）"
+  },
+  "summary": "オンタリオ州のビームズヴィル・ベンチにあるワイナリー。公式サイトによると、ワインには自社畑のブドウだけを使い、ピノ・ノワール、シャルドネ、リースリングを主な品種としている。",
+  "history": "公式サイトによると、ハラルド・ティールと家族が2003年にワイナリーを設立した。ワイナリーがあるロカスト・レーン畑は2003年に取得した畑で、1998年に植えられたブドウがある。ロソメル畑は2004年、フェルゼック畑は2007年春に取得した。",
+  "production": "自社畑は3つで、広さは21、23、34エーカー。2010年から有機・ビオディナミの考え方で栽培し、2013年からすべての自社畑が Procert の有機認証を受けている。発酵では商業的に選ばれた酵母を避けて天然酵母を使い、容器はオーク、ステンレス、コンクリートと使い分ける。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、シャルドネ、リースリング（主な品種として公式サイトが挙げる）"
+    },
+    {
+      "key": "appellation",
+      "value": "ビームズヴィル・ベンチ VQA（サブアペラシオン）"
+    },
+    {
+      "key": "yeast",
+      "value": "商業的に選ばれた酵母を避け、天然酵母による発酵（特に白）"
+    },
+    {
+      "key": "fermentation",
+      "value": "オーク、ステンレス、コンクリートを混ぜて使う（公式サイトの表記は a mix of vessels）"
+    },
+    {
+      "key": "filtration",
+      "value": "可能なかぎり無清澄・無ろ過で瓶詰めをめざす"
+    }
+  ],
+  "products": [
+    {
+      "name": "Estate Series",
+      "note": "公式サイトによると、3つの自社畑のブドウをブレンドしたシリーズ"
+    },
+    {
+      "name": "Natur",
+      "note": "伝統方式のスパークリング。公式サイトの履歴ページに記載"
+    },
+    {
+      "name": "Rachis & Derma",
+      "note": "公式サイトがナチュラルワインとして紹介するシリーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hidden Bench Estate Winery（トップページ）",
+      "publisher": "Hidden Bench 公式サイト",
+      "url": "https://www.hiddenbench.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "History & Legacy",
+      "publisher": "Hidden Bench 公式サイト",
+      "url": "https://hiddenbench.com/about/history-legacy/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Hidden Bench 公式サイト",
+      "url": "https://hiddenbench.com/about/vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Viniculture",
+      "publisher": "Hidden Bench 公式サイト",
+      "url": "https://hiddenbench.com/about/viniculture/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読めた。Terroir Series は限定生産とあるため、生産量・Wine Club向けの記述は載せず。2004年の格下げ（declassified）の話は評価に近いため不使用。",
+  "updated": "2026-12-24"
+}

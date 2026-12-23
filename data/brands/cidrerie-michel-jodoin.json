@@ -1,0 +1,65 @@
+{
+  "id": "cidrerie-michel-jodoin",
+  "name": "シドルリー・ミシェル・ジョドワン",
+  "nameEn": "Cidrerie Michel Jodoin",
+  "kana": "しどるりー みしぇる じょどわん",
+  "type": "cider",
+  "country": "ca",
+  "area": "ケベック州ルージュモン",
+  "maker": "Cidrerie Michel Jodoin",
+  "founded": {
+    "year": 1901,
+    "what": "ジャン＝バティスト・ジョドワンが、リンゴの木が100本ほどある果樹園を購入"
+  },
+  "summary": "ケベック州ルージュモンのシードル醸造所。公式サイトによると、微発泡や非発泡、発泡のシードルとロゼのシードル、蒸溜酒、アルコールを含まないリンゴ果汁（ムー）を販売している。",
+  "history": "公式サイトによると、1901年にジャン＝バティスト・ジョドワンが100本ほどのリンゴの木がある果樹園を買い、1937年にアーネスト・ジョドワンが受け継いだ。シードルの生産は、始めて6か月で150本、1990年に5,000本、2004年に100,000本と増えたという。",
+  "production": "公式サイトによると、シードルは伝統方式（méthode traditionnelle）で造る。自社では赤い果肉のリンゴ「ジェネヴァ（Geneva）」も生産していると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "伝統方式（méthode traditionnelle）のシードル"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pétillant Rosé",
+      "note": "公式サイトのトップページに記載。ロゼの微発泡シードル"
+    },
+    {
+      "name": "Mousseux Rosé",
+      "note": "公式サイトのトップページに記載。ロゼの発泡シードル"
+    },
+    {
+      "name": "Ambre du Québec",
+      "note": "公式サイトの『Nos spiritueux』（蒸溜酒）の区分に記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cidrerie Michel Jodoin（トップページ）",
+      "publisher": "Cidrerie Michel Jodoin 公式サイト",
+      "url": "https://www.micheljodoin.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Historique",
+      "publisher": "Cidrerie Michel Jodoin 公式サイト",
+      "url": "https://www.micheljodoin.ca/pages/historique",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読めた（商品ページは 429 のため取得せず、再試行もしていない）。ABV・原料リンゴの詳細は出典に無く省略。『先駆者』『北米最大の生産者』『カナダ初のマイクロ蒸溜所』などの自己主張は書かず。創業年は出典に『1901年に果樹園を購入』とあり、シードル醸造所の開業年は出典に無いため、founded は果樹園購入の年。",
+  "updated": "2026-12-24"
+}

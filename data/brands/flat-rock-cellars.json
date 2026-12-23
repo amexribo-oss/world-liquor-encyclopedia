@@ -1,0 +1,101 @@
+{
+  "id": "flat-rock-cellars",
+  "name": "フラット・ロック・セラーズ",
+  "nameEn": "Flat Rock Cellars",
+  "kana": "ふらっと ろっく せらーず",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州ジョーダン（ナイアガラ半島、トゥエンティ・マイル・ベンチ）",
+  "maker": "Flat Rock Cellars",
+  "summary": "オンタリオ州ナイアガラ半島のトゥエンティ・マイル・ベンチにあるワイナリー。公式サイトによると、ピノ・ノワール、シャルドネ、リースリングとスパークリングを造り、5階層の重力式（グラビティ・フロー）の醸造設備を使う。",
+  "production": "畑は80エーカーで、シャルドネ、ピノ・ノワール、リースリングが大半を占め、ゲヴュルツトラミネールを少し植える。公式サイトはピノ・ノワールを例に、手摘みのブドウを選果台で選び、発酵中は6時間ごとに手で果帽を沈め、重力でフランス産オーク樽へ移すと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ、ピノ・ノワール、リースリングが大半、ゲヴュルツトラミネールを少し"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽",
+      "product": "ピノ・ノワール（公式サイトが醸造工程の例に挙げた品種）"
+    },
+    {
+      "key": "fermentation",
+      "value": "6時間ごとに果帽を手で沈める",
+      "product": "ピノ・ノワール（公式サイトが醸造工程の例に挙げた品種）"
+    }
+  ],
+  "products": [
+    {
+      "name": "GRAVITY",
+      "note": "ピノ・ノワール。公式サイトでリザーブの区分"
+    },
+    {
+      "name": "Estate Pinot Noir",
+      "note": "公式サイトでエステートの区分"
+    },
+    {
+      "name": "THE RUSTY SHED",
+      "note": "シャルドネ。公式サイトでリザーブの区分"
+    },
+    {
+      "name": "Estate Chardonnay",
+      "note": "公式サイトでエステートの区分"
+    },
+    {
+      "name": "NADJA'S VINEYARD",
+      "note": "リースリング。公式サイトでリザーブの区分"
+    },
+    {
+      "name": "Estate Riesling",
+      "note": "公式サイトでエステートの区分"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Flat Rock Cellars（トップページ）",
+      "publisher": "Flat Rock Cellars 公式サイト",
+      "url": "https://www.flatrockcellars.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Flat Rock Cellars 公式サイト",
+      "url": "https://www.flatrockcellars.com/about-us/our-vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our History（醸造の工程）",
+      "publisher": "Flat Rock Cellars 公式サイト",
+      "url": "https://www.flatrockcellars.com/about-us/our-history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Current Releases",
+      "publisher": "Flat Rock Cellars 公式サイト",
+      "url": "https://www.flatrockcellars.com/wines/current-releases/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読めた。創業年・歴史は出典に無く、founded・history は null。『Ed Madronich 社長』は載せず。『Ontario Certified sustainable』などの認証・『premier winery』は書かず。醸造の説明はピノ・ノワールを例にしたものなので product を付けた。",
+  "updated": "2026-12-24"
+}

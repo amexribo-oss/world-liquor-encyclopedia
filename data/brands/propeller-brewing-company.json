@@ -1,0 +1,73 @@
+{
+  "id": "propeller-brewing-company",
+  "name": "プロペラ・ブリューイング・カンパニー",
+  "nameEn": "Propeller Brewing Company",
+  "kana": "ぷろぺらー ぶりゅーいんぐ かんぱにー",
+  "type": "beer",
+  "country": "ca",
+  "area": "ノバスコシア州ハリファックス",
+  "founded": {
+    "year": 1997,
+    "what": "ジョン・アレンがハリファックスのゴッティンゲン通りでプロペラを開業"
+  },
+  "summary": "ノバスコシア州ハリファックスのブルワリー。公式サイトによると、元映画の小道具係ジョン・アレンが1997年にゴッティンゲン通りで開き、現在は4か所の拠点のうち3か所がタップルームになっている。",
+  "history": "公式サイトによると、ジョン・アレンは1990年代の初めから友人や家族のためにビールを造り、仕事を辞めて1997年にプロペラを開いた。息子のマイクがのちに加わり、2013年にウィンドミル・ロードの醸造所が主な生産拠点になった。",
+  "production": "公式サイトによると、大量の仕込みはウィンドミル・ロードの醸造所で行い、少量の仕込みや実験的なビールはタップルームで提供する。ヘッドブルワーはキャメロン・クレラー。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "インディア・ペール・エール",
+      "product": "India Pale Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "India Pale Ale",
+      "note": "公式サイトのトップページと紹介ページに記載"
+    },
+    {
+      "name": "Extra Special Bitter",
+      "note": "公式サイトのトップページに ESB として記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Propeller Brewing Company 公式サイト",
+      "url": "https://drinkpropeller.ca/pages/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.style",
+        "products",
+        "area"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Propeller Brewing Company 公式サイト",
+      "url": "https://www.drinkpropeller.ca/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Propeller（トップページ）",
+      "publisher": "Propeller Brewing Company 公式サイト",
+      "url": "https://www.drinkpropeller.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読めた（ビール一覧ページは 429 のため取得せず、再試行もしていない）。ABV・個別の商品説明は出典に無く省略。『最も売れている IPA』などの順位の主張、Pumpkin Spiced Ale（季節品）は書かず。",
+  "updated": "2026-12-24"
+}

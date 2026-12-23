@@ -1,0 +1,88 @@
+{
+  "id": "reif-estate-winery",
+  "name": "ライフ・エステート・ワイナリー",
+  "nameEn": "Reif Estate Winery",
+  "kana": "らいふ えすてーと わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州ナイアガラ・オン・ザ・レイク（ナイアガラ・リバー・サブアペラシオン）",
+  "maker": "Reif Estate Winery",
+  "founded": {
+    "year": 1982,
+    "what": "ライフ家によるワイナリーの設立（公式サイトの表記は established in 1982）"
+  },
+  "summary": "オンタリオ州ナイアガラ・オン・ザ・レイクのワイナリー。公式サイトによると、ナイアガラ・リバーのサブアペラシオンに125エーカーの畑を持ち、白・赤・ロゼ・スパークリングに加えてアイスワインも扱う。",
+  "history": "公式サイトによると、ワイナリーは1982年にライフ家が設立した。ドイツ生まれのユーヴァルト・ライフがカナダに移ってエステートを設立し、のちにクラウス・W・ライフが引き継いだとしている。畑は125エーカーで、植え付けは1977年に始まった。",
+  "production": "公式サイトによると、畑はナイアガラ川の影響で生育期間が長く、春先と晩秋の霜が和らぐ。アイスワインのページには、ヴィダルを使ったアイスワイン、遅摘みのヴィダル、ブランデーで酒精強化したカベルネ・ソーヴィニヨンのリキュール VINEA が載っている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ナイアガラ・リバー（サブアペラシオン）"
+    },
+    {
+      "key": "grapes",
+      "value": "ヴィダル",
+      "product": "Vidal Icewine"
+    },
+    {
+      "key": "style",
+      "value": "ブランデーで酒精強化したカベルネ・ソーヴィニヨン",
+      "product": "Vinea"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vidal Icewine",
+      "note": "公式ショップのアイスワイン＆VINEAの一覧に掲載。ヴィダル100%"
+    },
+    {
+      "name": "Grand Reserve Vidal Icewine",
+      "note": "公式ショップのアイスワイン＆VINEAの一覧に掲載"
+    },
+    {
+      "name": "Vinea",
+      "note": "ブランデーで酒精強化したカベルネ・ソーヴィニヨン。公式ショップの一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reif Estate Winery（トップページ）",
+      "publisher": "Reif Estate Winery 公式サイト",
+      "url": "https://www.reifwinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Reif Estate Winery 公式サイト",
+      "url": "https://reifwinery.com/pages/our-history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Icewine & VINEA",
+      "publisher": "Reif Estate Winery 公式ショップ",
+      "url": "https://reifwinery.360winery.com/icewine-vinea",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式トップとショップ（360winery のサブドメイン）の本文は読めた。ショップの個別商品はヴィンテージ・容量つきで、表記に食い違い（Cabernet Icewine の年号など）があったためABVは書かず、ヴィンテージを外した商品名のみ。Drea's Sparkling Icewine は small batch、赤アイスワインはヴィンテージ依存のため載せず。ライフ家と創業者の人物関係は出典の要約が曖昧で、history は『ユーヴァルト・ライフがカナダへ移った』点を中心にした。",
+  "updated": "2026-12-24"
+}

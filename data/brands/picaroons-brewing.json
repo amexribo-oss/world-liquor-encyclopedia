@@ -1,0 +1,144 @@
+{
+  "id": "picaroons-brewing",
+  "name": "ピカルーンズ・ブリューイング",
+  "nameEn": "Picaroons Brewing",
+  "kana": "ぴかるーんず ぶりゅーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "ニューブランズウィック州フレデリクトン",
+  "founded": {
+    "year": 1995,
+    "what": "醸造の開始（公式サイトの表記は BREWING SINCE 1995）"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "Best Bitter"
+  },
+  "summary": "ニューブランズウィック州フレデリクトンのブルワリー。公式サイトによると、1995年から醸造を続け、イングリッシュ・スタイルのエールに力を入れている。",
+  "history": "公式サイトは「BREWING SINCE 1995」と掲げ、フレデリクトンのラウンドハウスとセントジョンのジェネラル・ストアを拠点にしている。Best Bitter は1995年に醸造され、アラン・パグズリーが設計し、当時の名前は Piper's Best Bitter だったと説明している。",
+  "production": "公式サイトは、ピーター・オースティン・ブリューイング・システムで醸造すると説明している。冷ました麦汁を開放式の発酵槽に移して自社のリングウッド酵母を加え、発酵は3日ほど、熟成は4日ほどで、8日目に清澄剤を加え、9日目にDEフィルターを通す。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "リングウッド酵母（自社のもの）"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放式（オープントップ）の発酵槽。発酵は3日ほど、続けて4日ほど熟成"
+    },
+    {
+      "key": "filtration",
+      "value": "DEフィルターを通し、炭酸を加える"
+    },
+    {
+      "key": "style",
+      "value": "イングリッシュ・ビター・エール",
+      "product": "Best Bitter"
+    },
+    {
+      "key": "hops",
+      "value": "イースト・ケント・ゴールド",
+      "product": "Best Bitter"
+    },
+    {
+      "key": "malt",
+      "value": "マリス・オッター、クリスタル・ダーク、ウィート",
+      "product": "Best Bitter"
+    },
+    {
+      "key": "ibu",
+      "value": "37",
+      "product": "Best Bitter"
+    }
+  ],
+  "products": [
+    {
+      "name": "Best Bitter",
+      "abv": "5.2%",
+      "note": "イングリッシュ・ビター・エール。IBU 37"
+    },
+    {
+      "name": "Blonde",
+      "note": "イングリッシュ・ブロンド・エール"
+    },
+    {
+      "name": "506 Golden Ale",
+      "note": "ゴールデン・エール"
+    },
+    {
+      "name": "Irish Red",
+      "note": "アイリッシュ・レッド"
+    },
+    {
+      "name": "Man's Best Friend",
+      "note": "イングリッシュ・ポーター"
+    },
+    {
+      "name": "JED IPA",
+      "note": "インディア・ペール・エール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Picaroons（トップページ）",
+      "publisher": "Picaroons 公式サイト",
+      "url": "https://www.picaroons.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Picaroons 公式サイト",
+      "url": "https://picaroons.ca/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Brewing System",
+      "publisher": "Picaroons 公式サイト",
+      "url": "https://picaroons.ca/brewing-system/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Picaroons 公式サイト",
+      "url": "https://picaroons.ca/our-beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Best Bitter",
+      "publisher": "Picaroons 公式サイト",
+      "url": "https://picaroons.ca/our-beer/best-bitter/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "history",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読めた。『Atlantic Canada で唯一の開放発酵』の自己主張・受賞歴・価値観は書かず。商品一覧（26銘柄）は季節の可能性があるもの（Winter Warmer など）を除外。ABV は Best Bitter の商品ページの値のみ。",
+  "updated": "2026-12-24"
+}

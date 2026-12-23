@@ -1,0 +1,79 @@
+{
+  "id": "hester-creek-estate-winery",
+  "name": "ヘスター・クリーク・エステート・ワイナリー",
+  "nameEn": "Hester Creek Estate Winery",
+  "kana": "へすたー くりーく えすてーと わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州オリバー近郊（南オカナガン、ゴールデン・マイル・ベンチ）",
+  "founded": {
+    "year": 1968,
+    "what": "ジョー・ブスナルドによるヴィニフェラ種ブドウの植え付け（公式サイトは畑の植栽がこの年にさかのぼると説明）"
+  },
+  "summary": "ブリティッシュコロンビア州南オカナガン、オリバー近郊のゴールデン・マイル・ベンチにあるワイナリー。公式サイトによると、畑の植栽は1968年にさかのぼる。",
+  "history": "公式サイトによると、1967年にジョー・ブスナルドが土地を買い、翌1968年にイタリアから持ち帰ったヴィニフェラ種の穂木を植えた。2004年にBC州の起業家カート・ガーランドがワイナリーを購入し、宿泊や食事を備えた「トスカーナ体験」を目指して投資したと説明している。",
+  "production": "敷地は115エーカーで、88エーカーにブドウを植えている。畑は水はけのよい扇状地の土壌にあり、1968年の植栽から残るピノ・ブラン、トレッビアーノ、メルロー、カベルネ・フランが残る。収穫と選果は手で行い、ブドウは破砕せず、白は全房でそのまま圧搾、赤は粒のまま発酵タンクに入れる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "1968年からの樹が残るピノ・ブラン、トレッビアーノ、メルロー、カベルネ・フラン。のちにカベルネ・ソーヴィニヨン、シャルドネ、マルベック、プティ・ヴェルド、ピノ・グリ、セミヨン、シラーも植えた"
+    },
+    {
+      "key": "fermentation",
+      "value": "白はステンレスタンクで発酵。赤はイタリア式のガニメデ・タンクで、発酵で出る二酸化炭素がキャップ（果皮と種）を混ぜる"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産とアメリカ産のオーク（新樽とニュートラルな樽）。赤の熟成の大半とシャルドネの発酵・熟成に使う。2013年にマーク・ホプリーが加わってから、フランス産オークへの移行が進んだ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hester Creek Estate Winery（トップページ）",
+      "publisher": "Hester Creek Estate Winery 公式サイト",
+      "url": "https://www.hestercreek.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "The Hester Creek Story",
+      "publisher": "Hester Creek Estate Winery 公式サイト",
+      "url": "https://www.hestercreek.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Vineyard",
+      "publisher": "Hester Creek Estate Winery 公式サイト",
+      "url": "https://www.hestercreek.com/our-story/our-vineyard/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Hester Creek Estate Winery 公式サイト",
+      "url": "https://www.hestercreek.com/our-story/winemaking/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読めた。商品ページに商品の一覧が無く（受賞バナーの名前のみ）、products は null。「南オカナガンで最古級」の自己評価・「Canadian winery of choice」などは書かず。1968年は畑の植栽の年なので founded の what にそう明記。",
+  "updated": "2026-12-24"
+}

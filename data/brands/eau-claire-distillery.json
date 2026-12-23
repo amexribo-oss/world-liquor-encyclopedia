@@ -1,0 +1,78 @@
+{
+  "id": "eau-claire-distillery",
+  "name": "オー・クレア蒸溜所",
+  "nameEn": "Eau Claire Distillery",
+  "kana": "おー くれあ じょうりゅうじょ",
+  "type": "whisky",
+  "country": "ca",
+  "area": "アルバータ州ターナー・バレー",
+  "maker": "Eau Claire Distillery",
+  "summary": "アルバータ州ターナー・バレーの蒸溜所。公式サイトによると、ウォッカ、ジン、バレル熟成のライ・ウイスキー、カナディアン・ウイスキーを造っている。",
+  "history": "公式サイトの紹介ページは、1914年にカナダの石油・ガス産業で栄えたターナー・バレーの歴史と結びつけて自らを語っている。禁酒法で酒の取引が絶たれると、地元の住民が近くの牧場に違法な蒸溜器を置いたといい、蒸溜所は1920年代を再現する体験プログラムも開いている。",
+  "production": "公式サイトによると、蒸溜所は創業以来20エーカーほどの大麦を、ペルシュロン種の馬と1920年代の農機具で育ててきた。水はロッキー山脈からシープ・リバー流域を流れる石灰岩の氷河・山の水源のものを使い、樽は南アルバータの寒暖差とチヌークの風を受けて風味が育つと説明している。",
+  "publicNote": "ウイスキーのほか、ウォッカとジンも造る蒸溜所です。分類は便宜上ウイスキーとしています。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ウォッカはアルバータ産の大麦をロッキー山脈の氷河の雪解け水に浸して造ると説明"
+    },
+    {
+      "key": "water",
+      "value": "ロッキー山脈からシープ・リバー流域を流れる、石灰岩の氷河・山の水源"
+    },
+    {
+      "key": "cask",
+      "value": "バレル熟成",
+      "product": "Stampede Rye Whisky"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rupert's Exceptional Canadian Whisky",
+      "note": "カナディアン・ウイスキー"
+    },
+    {
+      "name": "Stampede Rye Whisky",
+      "note": "バレル熟成のライ・ウイスキー"
+    },
+    {
+      "name": "Parlour Gin",
+      "note": "ジン"
+    },
+    {
+      "name": "Vodka",
+      "note": "ウォッカ。公式サイトのトップページに商品名なしで記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eau Claire Distillery（トップページ）",
+      "publisher": "Eau Claire Distillery 公式サイト",
+      "url": "https://www.eauclairedistillery.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.ingredients",
+        "spec.cask",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Eau Claire Distillery 公式サイト",
+      "url": "https://www.eauclairedistillery.ca/pages/who-we-are",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読めた（商品ページは 429 のため取得せず、再試行もしていない）。ABV・創業年は出典に無く省略。『アルバータ初のクラフト蒸溜所』の自己主張、価格、缶カクテル・季節品は書かず。分類は whisky としたが、ウォッカやジンも造る蒸溜所。",
+  "updated": "2026-12-24"
+}

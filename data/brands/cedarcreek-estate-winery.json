@@ -1,0 +1,83 @@
+{
+  "id": "cedarcreek-estate-winery",
+  "name": "シダークリーク・エステート・ワイナリー",
+  "nameEn": "CedarCreek Estate Winery",
+  "kana": "しだーくりーく えすてーと わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州ケロウナ（オカナガン湖東岸）",
+  "maker": "CedarCreek Estate Winery",
+  "summary": "ブリティッシュコロンビア州ケロウナの、オカナガン湖を望む斜面にあるワイナリー。公式サイトによると、敷地を囲むホーム・ブロック畑で育てたブドウでワインを造っている。",
+  "history": "公式サイトによると、1987年からワインを出しており、ケロウナのレイクショア・ロードにワイナリーを構えている。畑では40年を超える年月、生態系に耳を傾ける栽培をしてきたと説明している。",
+  "production": "ホーム・ブロック畑は湖の東岸に沿って東西に延び、斜面の向き・土壌・微気候が場所ごとに違う。ピノ・ノワール、リースリング、シャルドネ、ピノ・グリを区画ごとに育て、アルファルファとクリムゾンのカバークロップ、ミツバチ、ニワトリ、スコティッシュ・ハイランド牛を畑の営みに取り入れている。ワインは敷地内で造り、果実は敷地の外に出ないという。",
+  "taste": "公式サイトは、北オカナガンの冷涼な気候でブドウがゆっくり熟すことを個性の理由に挙げ、明るく生き生きとしたワインを目指すと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ホーム・ブロックの区画で、ピノ・ノワール、リースリング、シャルドネ、ピノ・グリ、ロゼ用のピノ・ノワール"
+    }
+  ],
+  "products": [
+    {
+      "name": "Estate Collection",
+      "note": "公式サイトによると、自社畑のブドウだけで造り、オカナガン・ヴァレーを北から南まで表現するブレンドのシリーズ"
+    },
+    {
+      "name": "Platinum Collection",
+      "note": "公式サイトによると、北のホーム・ブロックから南のヘインズ・クリークまで、個性のある単一畑のワインのシリーズ"
+    },
+    {
+      "name": "Aspect Collection",
+      "note": "公式サイトによると、日当たりのよい向きの優れた区画から造る単一ブロックのワインのシリーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CedarCreek Estate Winery（トップページ）",
+      "publisher": "CedarCreek Estate Winery 公式サイト",
+      "url": "https://www.cedarcreek.bc.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "taste",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Winery",
+      "publisher": "CedarCreek Estate Winery 公式サイト",
+      "url": "https://www.cedarcreek.bc.ca/our-winery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "taste",
+        "area"
+      ]
+    },
+    {
+      "title": "How We Farm",
+      "publisher": "CedarCreek Estate Winery 公式サイト",
+      "url": "https://www.cedarcreek.bc.ca/how-we-farm/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "CedarCreek Estate Winery 公式サイト",
+      "url": "https://www.cedarcreek.bc.ca/our-wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読めた。個別のワイン名・ABVはサイトに無く、コレクション名のみ products に記録。創業年は出典に無く、1987年は『最初のボトルを出した年』なので founded にせず history に書いた。",
+  "updated": "2026-12-24"
+}
