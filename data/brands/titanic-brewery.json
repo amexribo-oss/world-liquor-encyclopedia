@@ -1,0 +1,129 @@
+{
+  "id": "titanic-brewery",
+  "name": "タイタニック・ブルワリー",
+  "nameEn": "Titanic Brewery",
+  "kana": "たいたにっく ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、スタッフォードシャー州ストーク・オン・トレント",
+  "maker": "Titanic Brewery",
+  "founded": {
+    "year": 1985,
+    "what": "ストーク・オン・トレントのバースレムで Titanic Brewery が創業（公式の About Us に1985年とある）"
+  },
+  "abv": {
+    "value": "4.9%",
+    "product": "Plum Porter"
+  },
+  "summary": "イングランド中部スタッフォードシャー州、ストーク・オン・トレント（ポッタリーズ地域）のブルワリー。公式サイトによると、キャスク・ボトル・樽・缶で複数のビールを出し、直営のパブも持つ。",
+  "history": "公式の About Us によると、1985年にバースレムで創業し、創業者はトラベラーズ・レスト・パブの当時の店主ジョン・パジオ。最初のビールは Titanic Premium だった。のちにスタッフォードシャー出身のキース・ボットとデイヴ・ボットの兄弟が「ストークの醸造所を買い取り、自分たちで運営する」ことにしたとされる。",
+  "production": "公式の About Us は、各ビールの仕上げに時間をかけ、実験には前向きだが妥協はしないと説明している。新しいビールは「distinctive, refreshing and darn right quaffable」でなければ Titanic の名を付けないという。",
+  "taste": "公式サイトは Plum Porter を、プラムや核果（ストーンフルーツ）を思わせる、甘く果実味のある香りのビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "スペシャルティ・ポーター",
+      "product": "Plum Porter"
+    },
+    {
+      "key": "style",
+      "value": "セッション・ペールエール",
+      "product": "Steerage"
+    },
+    {
+      "key": "hops",
+      "value": "Summit（発酵の後半に加える）",
+      "product": "White Star"
+    },
+    {
+      "key": "hops",
+      "value": "米国産のホップ品種",
+      "product": "Iceberg"
+    },
+    {
+      "key": "malt",
+      "value": "ローストした大麦",
+      "product": "True Stout Nitro"
+    },
+    {
+      "key": "style",
+      "value": "ドイツのヘレスに倣ったラガー",
+      "product": "Two:20 Lager"
+    }
+  ],
+  "products": [
+    {
+      "name": "Plum Porter",
+      "abv": "4.9%",
+      "note": "公式のビール一覧で Flagship Range（通年販売とされる）に分類。キャスクとボトル"
+    },
+    {
+      "name": "Steerage",
+      "abv": "3.8%",
+      "note": "Flagship Range に分類。もとは Titanic Best Bitter として造られたとある。キャスクとボトル"
+    },
+    {
+      "name": "Iceberg",
+      "abv": "4.1%",
+      "note": "Flagship Range に分類。キャスクとボトル"
+    },
+    {
+      "name": "White Star",
+      "abv": "4.5%",
+      "note": "Flagship Range に分類。キャスクとボトル"
+    },
+    {
+      "name": "True Stout Nitro",
+      "abv": "4.5%",
+      "note": "Flagship Range に分類。樽と缶"
+    },
+    {
+      "name": "Two:20 Lager",
+      "abv": "4.0%",
+      "note": "Flagship Range に分類。樽と缶"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Titanic Brewery（トップページ）",
+      "publisher": "Titanic Brewery 公式サイト",
+      "url": "http://www.titanicbrewery.co.uk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Titanic Brewery 公式サイト",
+      "url": "http://www.titanicbrewery.co.uk/brewery/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Titanic Brewery 公式サイト",
+      "url": "http://www.titanicbrewery.co.uk/brewery/our-beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "abv",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイトは法定年齢の確認が出たが回答せず、本文は取得できた。トップページは創業から40年、About Us は三十数年と年数表記が食い違うため、年数の記述は書かず、1985年だけ採用。ビール数・生産量・従業員数・受賞は書かず。",
+  "updated": "2026-12-24"
+}

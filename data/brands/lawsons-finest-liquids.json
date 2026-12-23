@@ -1,0 +1,94 @@
+{
+  "id": "lawsons-finest-liquids",
+  "name": "ローソンズ・ファイネスト・リクィッズ",
+  "nameEn": "Lawson's Finest Liquids",
+  "kana": "ろーそんず ふぁいねすと りくぃっず",
+  "type": "beer",
+  "country": "us",
+  "area": "バーモント州ウェイツフィールド",
+  "founded": {
+    "year": 2008,
+    "what": "会社が設立された（公式の歴史ページに、ワーレンで1バレルの醸造設備と卸売ライセンスをもって設立とある）"
+  },
+  "summary": "バーモント州ウェイツフィールドに拠点を置くブルワリー。公式サイトは Sip of Sunshine などのIPAのほか、ピルスナーやスタウト、メープルを使ったビールも一覧に載せている。",
+  "history": "公式の歴史ページによると、ホームブルワーのショーン・ローソンが2008年にバーモント州ワーレンで会社を興し、妻のカレンも共同の所有者になっている。2011年に7バレルの醸造設備へ拡張し、2018年にウェイツフィールドの醸造所・タップルーム・小売店が開いた。",
+  "production": "公式の歴史ページによると、メープルを使ったビール（Fayston Maple Imperial Stout、Maple Tripple Ale）と、ホップを前面に出したIPA（Double Sunshine、Sip of Sunshine）が紹介されている。2014年から流通を広げるため Two Roads Brewing での委託醸造を始めた。トップページは「冷蔵で保管・出荷・陳列」する方針を掲げている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "インディア・ペール・エール",
+      "product": "Sip of Sunshine"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジーIPA",
+      "product": "Hop Wired"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Scrag Mountain Pils"
+    },
+    {
+      "key": "style",
+      "value": "アイリッシュスタイルのドライスタウト",
+      "product": "Nitro Stout"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sip of Sunshine",
+      "note": "IPA。公式のビール一覧で Year Round に分類"
+    },
+    {
+      "name": "Hop Wired",
+      "note": "ヘイジーIPA。Year Round に分類"
+    },
+    {
+      "name": "Scrag Mountain Pils",
+      "note": "ピルスナー。Year Round に分類"
+    },
+    {
+      "name": "Nitro Stout",
+      "note": "アイリッシュスタイルのドライスタウト。Year Round に分類"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lawson's Finest（トップページ）",
+      "publisher": "Lawson's Finest 公式サイト",
+      "url": "https://www.lawsonsfinest.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Lawson's Finest 公式サイト",
+      "url": "https://www.lawsonsfinest.com/about-us/history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Lawson's Finest 公式サイト",
+      "url": "https://www.lawsonsfinest.com/beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは21歳以上の確認が出たが回答せず、本文は取得できた。maker は出典に社名の正式表記が無く null。ABV は一覧ページに無く書かず。B Corp 認証・資金調達額などは書かず。",
+  "updated": "2026-12-24"
+}

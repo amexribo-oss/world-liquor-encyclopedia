@@ -1,0 +1,141 @@
+{
+  "id": "bent-paddle-brewing",
+  "name": "ベント・パドル・ブルーイング",
+  "nameEn": "Bent Paddle Brewing Co.",
+  "kana": "べんと ぱどる ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ミネソタ州ダルース",
+  "maker": "Bent Paddle Brewing Co.",
+  "founded": {
+    "year": 2013,
+    "what": "ダルースで Bent Paddle が始動（公式の紹介ページに2013年5月とある）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Venture Pils"
+  },
+  "summary": "ミネソタ州ダルースのブルワリー。公式サイトによると、家族による所有・運営をうたい、通年のビールと季節ごとの限定ビールを出している。",
+  "history": "公式の紹介ページによると、2013年5月にダルースで始動した。ブライオン・トニス、カレン・トニス、コリン・マレン、ローラ・マレンが共同の創業者として挙げられ、ブライオンとコリンはどちらもヘッドブルワーだった頃に醸造の考え方で意気投合し、持続可能な形で運営する醸造所を思い描いたという。",
+  "production": "公式サイトによると、タップルームと事務所は W Michigan Street 1832番地、生産用の醸造所は同1912番地にあり、30バレル規模の醸造所とされる。紹介ページは、古典的なビアスタイルに独自の工夫を加える「Bend the Tradition」を掲げ、すべての製品にスペリオル湖の水を使い、その水は軟らかくチェコのピルゼンの水に似ていると説明している。",
+  "taste": "Venture Pils について公式ページは、ノーブルホップと北米・欧州の麦芽を調和させたクラフトラガーで、麦わら色、ボヘミアと北ドイツのピルスナーの伝統にアメリカらしさを少し加え、後味はすっきりして穏やかな花のホップ香があると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー（ラガー）",
+      "product": "Venture Pils"
+    },
+    {
+      "key": "style",
+      "value": "インディア・ペール・エール",
+      "product": "Bent Hop"
+    },
+    {
+      "key": "ibu",
+      "value": "38",
+      "product": "Venture Pils"
+    },
+    {
+      "key": "ibu",
+      "value": "68",
+      "product": "Bent Hop"
+    },
+    {
+      "key": "hops",
+      "value": "German Tradition、Mandarina Bavaria、Sterling",
+      "product": "Venture Pils"
+    },
+    {
+      "key": "hops",
+      "value": "Centennial、UK Sovereign、Cascade、El Dorado、Glacier",
+      "product": "Bent Hop"
+    },
+    {
+      "key": "malt",
+      "value": "Pilsener、2-Row、Carafoam、Acidulated",
+      "product": "Venture Pils"
+    },
+    {
+      "key": "water",
+      "value": "スペリオル湖の水（紹介ページは、軟らかくチェコのピルゼンの水に似ていると説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Venture Pils",
+      "abv": "5.0%",
+      "note": "ピルスナー。ビール一覧では Year-Round に分類されている"
+    },
+    {
+      "name": "Bent Hop",
+      "abv": "6.2%",
+      "note": "インディア・ペール・エール。ビール一覧では Year-Round に分類されている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bent Paddle Brewing Co.（トップページ）",
+      "publisher": "Bent Paddle Brewing Co. 公式サイト",
+      "url": "https://www.bentpaddlebrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Bent Paddle Brewing Co. 公式サイト",
+      "url": "https://www.bentpaddlebrewing.com/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Beer list",
+      "publisher": "Bent Paddle Brewing Co. 公式サイト",
+      "url": "https://www.bentpaddlebrewing.com/beer-list/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Venture Pils",
+      "publisher": "Bent Paddle Brewing Co. 公式サイト",
+      "url": "https://www.bentpaddlebrewing.com/beer/venture-pils/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Bent Hop",
+      "publisher": "Bent Paddle Brewing Co. 公式サイト",
+      "url": "https://www.bentpaddlebrewing.com/beer/bent-hop/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトは21歳以上の年齢確認が出たが回答せず、本文は取得できた。2013年以外の創業年は出典に無い。受賞数・生産量順位は書かず。大麻由来飲料の製造も紹介ページにあるが書かず。14 ESB のページは商品名が URL と本文で違うため products に入れず。",
+  "updated": "2026-12-24"
+}

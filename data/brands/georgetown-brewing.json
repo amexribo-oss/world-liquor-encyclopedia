@@ -1,0 +1,115 @@
+{
+  "id": "georgetown-brewing",
+  "name": "ジョージタウン・ブルーイング",
+  "nameEn": "Georgetown Brewing Company",
+  "kana": "じょーじたうん ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ワシントン州シアトル",
+  "maker": "Georgetown Brewing Company",
+  "founded": {
+    "year": 2002,
+    "what": "Georgetown Brewing Company の法人設立（公式の Brewery facts に Incorporated 2002 とある）"
+  },
+  "abv": {
+    "value": "5.4%",
+    "product": "Manny's Pale Ale"
+  },
+  "summary": "ワシントン州シアトルのブルワリー。公式サイトは「独立所有のシアトルのクラフトブルワリー」と自称し、IPA、ペールエール、ピルスナー、ポーターなどを通年（Full-Time）のビールとして出している。",
+  "history": "公式の Brewery facts によると、会社は2002年に法人化され、最初の樽は2003年2月27日にLatona Pubへ売られた。公式トップページによると、2017年5月までは樽詰め中心の生産で、同月から一部の定番ビールの缶詰を始めた。",
+  "production": "公式の Brewery facts によると、5槽式の60バレル醸造設備と3槽式の15バレル設備、1バレルのパイロット設備があり、バンケ社の2系統は2024〜2025年に設置された。エールはすべて同社独自の酵母で造り、ビールは「常にろ過していない」と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Manny's Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "インディア・ペール・エール",
+      "product": "Bodhizafa"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Roger's"
+    },
+    {
+      "key": "yeast",
+      "value": "エールにはすべて同社独自の酵母（proprietary yeast）を使用"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過しない（Our beer has always been unfiltered）。清澄度は遠心分離機（Westfalia）で調整"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bodhizafa",
+      "abv": "6.9%",
+      "note": "インディア・ペール・エール。公式のビール一覧で Full-Time に分類"
+    },
+    {
+      "name": "Manny's Pale Ale",
+      "abv": "5.4%",
+      "note": "ペールエール。Full-Time に分類"
+    },
+    {
+      "name": "Roger's",
+      "abv": "4.9%",
+      "note": "ピルスナー。Full-Time に分類"
+    },
+    {
+      "name": "Lucille",
+      "abv": "7.0%",
+      "note": "インディア・ペール・エール。Full-Time に分類"
+    },
+    {
+      "name": "Tavern Beer",
+      "abv": "4.2%",
+      "note": "ラガー。Full-Time に分類"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Georgetown Brewing Company（トップページ）",
+      "publisher": "Georgetown Brewing Company 公式サイト",
+      "url": "http://www.georgetownbeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Brewery facts",
+      "publisher": "Georgetown Brewing Company 公式サイト",
+      "url": "http://www.georgetownbeer.com/pages/brewery-facts",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.yeast",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Available beer",
+      "publisher": "Georgetown Brewing Company 公式サイト",
+      "url": "http://www.georgetownbeer.com/pages/available-beer",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式トップページは年齢確認なしで取得できた。味わいの説明は出典に無く taste は null。生産量・缶数・「最大の樽詰め専用」等の記述は書かず。所有会社は出典に無い。2017年5月の缶詰開始はトップページの記述（draft-only から canning select full-time beers）。",
+  "updated": "2026-12-24"
+}

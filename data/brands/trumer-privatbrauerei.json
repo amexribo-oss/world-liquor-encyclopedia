@@ -1,0 +1,95 @@
+{
+  "id": "trumer-privatbrauerei",
+  "name": "トルーマー私営醸造所",
+  "nameEn": "Trumer Privatbrauerei",
+  "nameLocal": "Trumer Privatbrauerei",
+  "kana": "とるーまー しえいじょうぞうしょ",
+  "type": "beer",
+  "country": "at",
+  "area": "オーバートルム・アム・ゼー（ザルツブルガー・ゼーンラント）",
+  "founded": {
+    "year": 1601,
+    "what": "オーバートルムでの醸造権（Braugerechtsamkeit）が認められた（公式の歴史ページ。同サイトは1601年から醸造していると説明）"
+  },
+  "summary": "オーストリアのオーバートルム・アム・ゼーにある家族経営の私営醸造所。公式サイトは「Slow Brewing」を掲げ、Trumer Pils などを紹介している。",
+  "history": "公式の歴史ページによると、1601年にヴォルフ・ディートリヒ大司教がオーバートルムでの醸造権を認め、1775年にヨーゼフ・ジーグル1世が居酒屋と醸造所を買い取って以来、ジーグル家が所有している。1909年に現在の場所に仕込み場と貯蔵庫を建て、1972年に小麦ビール「Weizengold」を出し、1985年にピルスナーに力を入れ、2004年にカリフォルニア州バークレーで醸造所を開いた。",
+  "production": "公式サイトのビール一覧ページは、「offen vergoren（開放で発酵）、より長い時間、最良の天然ホップ」で妥協なく造ると説明し、「良いビールには時間がかかる」という考えを掲げている。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "開放で発酵（offen vergoren）"
+    },
+    {
+      "key": "hops",
+      "value": "天然ホップ（公式の説明では「最良の天然ホップ」）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Trumer Pils",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Obertrumer Märzen",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Obertrumer Original Bio Zwickl",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Salzburger Landbier",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Trumer Freispiel alkoholfrei",
+      "note": "公式のビール一覧に掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1775,
+      "what": "ヨーゼフ・ジーグル1世がオーバートルムの居酒屋と醸造所を買い取り、以後ジーグル家が所有している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Trumer Privatbrauerei（トップページ）",
+      "publisher": "Trumer Privatbrauerei 公式サイト",
+      "url": "https://www.trumer.at/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Seit 1601（歴史）",
+      "publisher": "Trumer Privatbrauerei 公式サイト",
+      "url": "https://www.trumer.at/geschichte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Unsere Biere",
+      "publisher": "Trumer Privatbrauerei 公式サイト",
+      "url": "https://www.trumer.at/bier/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.fermentation",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトは16歳以上の確認が出たが回答せず、本文は取得できた。ABV・ビアスタイルの説明は出典に無く書かず。maker の社名は出典に無く null。展示・受賞は書かず。",
+  "updated": "2026-12-24"
+}

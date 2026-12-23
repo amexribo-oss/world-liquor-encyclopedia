@@ -1,0 +1,99 @@
+{
+  "id": "brauerei-gutmann",
+  "name": "ブラウエライ・グートマン",
+  "nameEn": "Brauerei Gutmann",
+  "kana": "ぶらうえらい ぐーとまん",
+  "type": "beer",
+  "country": "de",
+  "area": "ティッティング",
+  "summary": "ドイツのティッティングにあるヴァイツェン（小麦ビール）の醸造所。公式サイトは、白と黒のヘーフェヴァイツェンやヴァイツェンボック、ノンアルコールのヘーフェヴァイツェンなどを紹介している。",
+  "history": "公式サイトの醸造所紹介によると、醸造所は300年を超える歴史を持つ。歴史ある醸造所の建物（文化財保護の対象）には、現在、製麦所、仕込み場、品質管理の施設が入っている。",
+  "production": "公式サイトの醸造工程のページによると、仕込み水はティッティング近くの保護された乾いた谷にある深さ約60メートルの井戸から汲み、敷地内でミネラルを一部取り除いて軟らかくする。穀物は地域の生産者団体のもの、ホップはハラタウとシュパルトの産地のものを使い、自社の製麦所で麦芽をつくる。ヴァイツェンには自社の上面発酵酵母「グートマン酵母」を使い、1778年に遡るとされる歴史ある地下貯蔵庫（ケラー）で開放式の浅い容器で発酵させ、瓶詰め時に酵母と麦汁を加えて瓶内で二次発酵させる。ろ過も瞬間殺菌もしない。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ティッティング近くの深さ約60メートルの井戸の水（敷地内でミネラルを一部取り除いて軟らかくする）"
+    },
+    {
+      "key": "ingredients",
+      "value": "穀物は生産者団体 Jura-Land のもの。ホップはハラタウとシュパルトの産地のもの"
+    },
+    {
+      "key": "malt",
+      "value": "自社の製麦所でつくる"
+    },
+    {
+      "key": "yeast",
+      "value": "自社の上面発酵酵母（グートマン酵母）"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放式の浅い容器で発酵。瓶詰め時に酵母と麦汁を加え、約2週間・約20℃で瓶内二次発酵"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過も瞬間殺菌もしない"
+    }
+  ],
+  "products": [
+    {
+      "name": "Helles Hefeweizen",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Dunkles Hefeweizen",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Heller Weizenbock",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Dunkler Weizenbock",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Alkoholfreies Hefeweizen",
+      "note": "公式サイトのビール一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei Gutmann（トップページ）",
+      "publisher": "Brauerei Gutmann 公式サイト",
+      "url": "https://www.brauerei-gutmann.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Brauerei Gutmann 公式サイト",
+      "url": "https://www.brauerei-gutmann.de/brauerei/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Brauverfahren",
+      "publisher": "Brauerei Gutmann 公式サイト",
+      "url": "https://www.brauerei-gutmann.de/brauverfahren/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "創業年・所有者は出典に無く null。maker の正式な社名も本文に無く null。ABV・味わいの記述なし。商品名はナビゲーションの掲載。ヴァイツェンは瓶のみで樽詰めしないという記述はあるが、一部商品かは不明で書かず。Reinheitsgebot の記述は一般論なので書かず。年齢確認は出なかった。",
+  "updated": "2026-12-24"
+}

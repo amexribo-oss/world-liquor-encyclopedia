@@ -1,0 +1,106 @@
+{
+  "id": "samuel-smiths-old-brewery",
+  "name": "サミュエル・スミス・オールド・ブルワリー",
+  "nameEn": "Samuel Smith's Old Brewery",
+  "kana": "さみゅえる すみす おーるど ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、ヨークシャー州タドキャスター",
+  "maker": "Samuel Smith Old Brewery (Tadcaster)",
+  "founded": {
+    "year": 1758,
+    "what": "公式サイトに Est. 1758（1758年設立）と表記されている"
+  },
+  "summary": "ヨークシャー州タドキャスターのブルワリー。公式サイトは、本物の自然な原料だけで幅広いビールを醸造していると説明し、エール、スタウト、ラガー、フルーツビールなどを出している。",
+  "production": "公式サイトによると、エールとスタウトは、Sovereign と Extra Stout を除き、スレートの塊でできた「ヨークシャー・スクエア」で発酵させ、発酵中は酵母を動かして酸素を与える。糖化は銅のマッシュ・タンで麦芽と加熱した井戸水を合わせ、ホップはフッガルやゴールディングなどの英国産を使う。自然熟成のエールにはオーク樽を使い、醸造所内の樽製造所が樽をつくり修理する。",
+  "taste": "公式サイトは、石のスクエアでの発酵が「particularly full-bodied, rich, malty tasting beer」を生むと説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "スレートの塊でできたヨークシャー・スクエアで発酵（Sovereign と Extra Stout を除く）。発酵中に酵母を動かす"
+    },
+    {
+      "key": "yeast",
+      "value": "同じ酵母株を1800年代から使っているとされる"
+    },
+    {
+      "key": "water",
+      "value": "井戸水（糖化・洗い出しに使用）"
+    },
+    {
+      "key": "hops",
+      "value": "フッガル、ゴールディングなどの英国産ホップ"
+    },
+    {
+      "key": "cask",
+      "value": "自然熟成のエールにオーク樽を使用（醸造所内の樽製造所で製造・修理）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Nut Brown Ale",
+      "note": "公式のボトル一覧に掲載"
+    },
+    {
+      "name": "Oatmeal Stout",
+      "note": "公式のボトル一覧に掲載"
+    },
+    {
+      "name": "Taddy Porter",
+      "note": "公式のボトル一覧に掲載"
+    },
+    {
+      "name": "Imperial Stout",
+      "note": "公式のボトル一覧に掲載"
+    },
+    {
+      "name": "Pure Organic Lager",
+      "note": "公式のボトル一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Samuel Smith's Brewery（トップページ）",
+      "publisher": "Samuel Smith Old Brewery (Tadcaster) 公式サイト",
+      "url": "http://www.samuelsmithsbrewery.co.uk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "The Brewery",
+      "publisher": "Samuel Smith Old Brewery (Tadcaster) 公式サイト",
+      "url": "http://www.samuelsmithsbrewery.co.uk/the-brewery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "maker",
+        "production",
+        "taste",
+        "spec.fermentation",
+        "spec.yeast",
+        "spec.water",
+        "spec.hops",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Bottles",
+      "publisher": "Samuel Smith Old Brewery (Tadcaster) 公式サイト",
+      "url": "http://www.samuelsmithsbrewery.co.uk/bottles/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページに『Yorkshire's Oldest Brewery』とあるが最古の主張なので書かず。歴史・ABV は出典に無く null。maker はフッターの法人表記。商品ページ（ABV・説明）は未取得。",
+  "updated": "2026-12-24"
+}

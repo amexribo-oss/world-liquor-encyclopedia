@@ -1,0 +1,110 @@
+{
+  "id": "real-ale-brewing",
+  "name": "リアル・エール・ブルーイング",
+  "nameEn": "Real Ale Brewing Company",
+  "kana": "りある えーる ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "テキサス州ブランコ",
+  "maker": "Real Ale Brewing Company",
+  "founded": {
+    "year": 1996,
+    "what": "フィリップとダイアン・コナーがブランコのダウンタウンの地下室で醸造を始め、Real Ale Brewing Company が生まれた（公式の Our Story）"
+  },
+  "summary": "テキサス・ヒルカントリーのブランコにあるブルワリー。公式サイトによると、ビールのほか蒸留酒も同じブランコで造っており、ビールは通年のものと季節のものに分けて紹介されている。",
+  "history": "公式の Our Story によると、1996年にフィリップとダイアン・コナーが地下室で醸造を始め、1998年にフィリップが醸造事業から離れてブラッド・ファーブスタインが貯蓄でその醸造所を買い取った。2007年にブランコの市域のすぐ外の施設へ移り、2015年にタップルームが公開され、2017年に Real Spirits Distilling Co. が始まった。",
+  "production": "公式の醸造工程のページは、できるだけ加工を抑えて造ると説明している。仕込みの試作には8バレルのパイロット設備を使い、ホップの種類や添加のタイミング、酵母、発酵温度や時間を試してから、大きな醸造設備へ移すとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ブロンドエール",
+      "product": "Firemans #4"
+    },
+    {
+      "key": "style",
+      "value": "ジャーマンスタイル・ピルスナー",
+      "product": "Hans' Pils"
+    },
+    {
+      "key": "style",
+      "value": "ベルギースタイル・トリペル",
+      "product": "Devil's Backbone"
+    },
+    {
+      "key": "style",
+      "value": "アメリカン・スタウト",
+      "product": "Dark Matter"
+    }
+  ],
+  "products": [
+    {
+      "name": "Firemans #4",
+      "note": "ブロンドエール。公式のビール一覧で Year-Round に分類"
+    },
+    {
+      "name": "Hans' Pils",
+      "note": "ジャーマンスタイル・ピルスナー。Year-Round に分類"
+    },
+    {
+      "name": "Devil's Backbone",
+      "note": "ベルギースタイル・トリペル。Year-Round に分類"
+    },
+    {
+      "name": "Dark Matter",
+      "note": "アメリカン・スタウト。Year-Round に分類"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1998,
+      "what": "フィリップ・コナーが醸造事業から離れ、ブラッド・ファーブスタインが醸造所を買い取った"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Real Ale Brewing Company（トップページ）",
+      "publisher": "Real Ale Brewing Company 公式サイト",
+      "url": "http://www.realalebrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Real Ale Brewing Company 公式サイト",
+      "url": "https://realalebrewing.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Brewing Process",
+      "publisher": "Real Ale Brewing Company 公式サイト",
+      "url": "https://realalebrewing.com/brewing-process/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Real Ale Brewing Company 公式サイト",
+      "url": "https://realalebrewing.com/beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページは年齢確認なしで取得できた。ABV は出典に無い。GABF のメダル等は書かず。Devil's Backbone の名前は他の醸造所の同名ブランドと紛らわしいが、Real Ale の一覧に載っている商品名として記載。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "cervezas-alhambra",
+  "name": "アルハンブラ",
+  "nameEn": "Cervezas Alhambra",
+  "nameLocal": "Cervezas Alhambra",
+  "kana": "あるはんぶら",
+  "type": "beer",
+  "country": "es",
+  "maker": "Fábrica de Cervezas Alhambra",
+  "founded": {
+    "year": 1925,
+    "what": "公式サイトが「1925年からゆっくり時間をかけて独自のビールを造っている」と説明する年"
+  },
+  "summary": "スペインのビール銘柄。公式サイトは、1925年から時間をかけてビールを造ってきたと説明し、Reserva 1925、Reserva Roja、Especial、Reserva Citra IPA、Tradicional などを紹介している。",
+  "history": "公式サイトによると、1925年から「ゆっくり時間をかけて」独自のビールを造っており、Alhambra Reserva 1925 の生みの親としてミゲル・エライスの名が挙げられている。サイトには「100年の物語」と題した記事や、1964年を冠した限定版の紹介もある。",
+  "production": "公式サイトのビール紹介は、ナバラ、アルバセテ、セビーリャで育てたスペイン産の大麦と、1種類の酵母を使うと説明し、Alhambra Especial は発酵をゆっくり行うラガーとしている。Barrica de Ron Granadino はグラナダのラム酒の樽で熟成させたビールとされる。",
+  "taste": "公式サイトは Alhambra Reserva Citra IPA を、柑橘と果実の香りがあり、バランスのとれた味のIPAと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アンバー・ラガー",
+      "product": "Alhambra Reserva 1925"
+    },
+    {
+      "key": "style",
+      "value": "ボック",
+      "product": "Alhambra Reserva Roja"
+    },
+    {
+      "key": "style",
+      "value": "ラガー（発酵が遅く、まろやかでボディがあるとされる）",
+      "product": "Alhambra Especial"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Alhambra Reserva Citra IPA"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Alhambra Tradicional"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦はナバラ、アルバセテ、セビーリャで育てたスペイン産"
+    },
+    {
+      "key": "yeast",
+      "value": "酵母は1種類の株"
+    },
+    {
+      "key": "cask",
+      "value": "グラナダのラム酒の樽で熟成",
+      "product": "Alhambra Barrica de Ron Granadino"
+    }
+  ],
+  "products": [
+    {
+      "name": "Alhambra Reserva 1925",
+      "note": "アンバー・ラガー"
+    },
+    {
+      "name": "Alhambra Reserva Roja",
+      "note": "ボック"
+    },
+    {
+      "name": "Alhambra Especial",
+      "note": "ラガー"
+    },
+    {
+      "name": "Alhambra Reserva Citra IPA",
+      "note": "IPA"
+    },
+    {
+      "name": "Alhambra Tradicional",
+      "note": "ピルスナー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cervezas Alhambra（トップページ）",
+      "publisher": "Cervezas Alhambra 公式サイト",
+      "url": "https://www.cervezasalhambra.com/es",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Nuestras cervezas",
+      "publisher": "Cervezas Alhambra 公式サイト",
+      "url": "https://www.cervezasalhambra.com/es/nuestras-cervezas",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Centenario Alhambra",
+      "publisher": "Cervezas Alhambra 公式サイト",
+      "url": "https://www.cervezasalhambra.com/es/centenario-alhambra",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトは成人確認（¿Eres mayor de edad?）が出たが回答せず、本文は取得できた。所在地は本文に無く area は null（グラナダは着想の源としてのみ登場）。サイトの所有はMahou San Miguelと記載されるがサイト所有であり銘柄の所有関係の根拠にならないため owners は書かず。ABV・ホップの記述は個別に無い。『最も象徴的なビール』等の評価は書かず。",
+  "updated": "2026-12-24"
+}

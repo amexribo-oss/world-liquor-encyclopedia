@@ -1,0 +1,131 @@
+{
+  "id": "pivovar-ferdinand",
+  "name": "フェルディナンド醸造所",
+  "nameEn": "Pivovar Ferdinand",
+  "nameLocal": "Pivovar Ferdinand",
+  "kana": "ふぇるでぃなんど じょうぞうしょ",
+  "type": "beer",
+  "country": "cz",
+  "area": "ベネショフ",
+  "maker": "Pivovar Ferdinand, s.r.o.",
+  "founded": {
+    "year": 1897,
+    "what": "コノピシュチェの醸造が終わり、ベネショフに新しい醸造所が設立された（公式の歴史ページ。操業開始は1898年）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Světlý ležák Premium 12 %"
+  },
+  "summary": "チェコのベネショフ（Táborská通り）にある醸造所。公式サイトによると、自社の製麦所を持ち、淡色ラガーから濃色の特別なビール、ノンアルコールまで造っている。",
+  "history": "公式の歴史ページによると、ベネショフでは1495年から市民によるビール醸造の記録があり、現在の醸造所は、コノピシュチェでの醸造が終わった1897年にベネショフで設立され、1898年3月に操業を始めた。ブランド名のフェルディナンドは1992年に始まり、醸造所の元の創設者に敬意を表したものだという。",
+  "production": "公式サイトによると、自社の製麦所を持ち、ホップはチェコ産のものを使う。仕込み水は一定のミネラル含有量に調整し、麦汁は醸造所内で煮沸（CKタンクではない）、開放式の発酵槽で発酵させ、地下の貯蔵庫で約3か月熟成させるとしている。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "自社の製麦所（humnová sladovna）でつくる"
+    },
+    {
+      "key": "hops",
+      "value": "チェコ産のホップ"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放式の発酵槽で発酵"
+    },
+    {
+      "key": "age",
+      "value": "貯蔵期間60日",
+      "product": "Světlý ležák Premium 12 %"
+    },
+    {
+      "key": "age",
+      "value": "貯蔵期間90日",
+      "product": "Tmavý ležák Diplomat 11 %"
+    }
+  ],
+  "products": [
+    {
+      "name": "Světlý ležák Premium 12 %",
+      "abv": "5%",
+      "note": "淡色ラガー。公式の一覧で貯蔵期間60日、苦味30 EBU"
+    },
+    {
+      "name": "Dvorní ležák 12 %",
+      "abv": "5.0%",
+      "note": "公式の一覧で貯蔵期間60日"
+    },
+    {
+      "name": "Tmavý ležák Diplomat 11 %",
+      "abv": "4.7%",
+      "note": "濃色ラガー。公式の一覧で貯蔵期間90日"
+    },
+    {
+      "name": "Silně ochucené polotmavé pivo Sedm kulí 13 %",
+      "abv": "5.5%",
+      "note": "公式の一覧で貯蔵期間90日"
+    },
+    {
+      "name": "Vídeňský ležák 13 %",
+      "abv": "5.4%",
+      "note": "公式の一覧で貯蔵期間90日"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1887,
+      "what": "大公フランツ・フェルディナント・デステがコノピシュチェ城と地元の醸造所を買い取り、近代化した"
+    },
+    {
+      "year": 1921,
+      "what": "第一次大戦中の1917年に銅製の仕込み釜が徴用され、1921年に醸造所が国有化された"
+    },
+    {
+      "year": 1993,
+      "what": "Pivovary Benešov, spol. s r.o. の一部になった"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovar Ferdinand（トップページ）",
+      "publisher": "Pivovar Ferdinand 公式サイト",
+      "url": "http://www.pivovarferdinand.cz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "O pivovaru（歴史）",
+      "publisher": "Pivovar Ferdinand 公式サイト",
+      "url": "http://www.pivovarferdinand.cz/o-pivovaru/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Naše piva",
+      "publisher": "Pivovar Ferdinand 公式サイト",
+      "url": "http://www.pivovarferdinand.cz/sortiment-1/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "取得ツールの出力でチェコ語の文字化けがあり、数字・年号と固有名のみを採用。2007年ごろの経営危機・新オーナーの名前は文字化けで読めず書かず。生産量・麦芽の年間量は書かず。公式の同意バナーに18歳以上の確認があったが回答せず本文は取得できた。",
+  "updated": "2026-12-24"
+}

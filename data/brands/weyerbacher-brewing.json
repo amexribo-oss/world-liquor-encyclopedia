@@ -1,0 +1,87 @@
+{
+  "id": "weyerbacher-brewing",
+  "name": "ウェイヤーバッハー・ブルーイング",
+  "nameEn": "Weyerbacher Brewing Company",
+  "kana": "うぇいやーばっはー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ペンシルベニア州イーストン",
+  "maker": "Weyerbacher Brewing Company",
+  "abv": {
+    "value": "9.3%",
+    "product": "Merry Monks"
+  },
+  "summary": "ペンシルベニア州イーストンで醸造するブルワリー。公式サイトによると、ベルギースタイルのエール、ピルスナー、サワー、ヘイジー、IPAなどを造り、イーストンとアレンタウンにタップルームがある。",
+  "taste": "公式サイトは Merry Monks を、スパイスやバナナ、洋ナシのような香りがあり、後味は中程度から辛口のベルギー・トリペルと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ベルギー・トリペル",
+      "product": "Merry Monks"
+    },
+    {
+      "key": "style",
+      "value": "イングリッシュ・バーレーワイン",
+      "product": "Blithering Idiot"
+    },
+    {
+      "key": "style",
+      "value": "ベルギー・クアドルペル",
+      "product": "Quad"
+    },
+    {
+      "key": "style",
+      "value": "インペリアルスタウト",
+      "product": "Tiny"
+    }
+  ],
+  "products": [
+    {
+      "name": "Merry Monks",
+      "abv": "9.3%",
+      "note": "ベルギー・トリペル"
+    },
+    {
+      "name": "Blithering Idiot",
+      "abv": "11.1%",
+      "note": "イングリッシュ・バーレーワイン"
+    },
+    {
+      "name": "Quad",
+      "abv": "11.8%",
+      "note": "ベルギー・クアドルペル"
+    },
+    {
+      "name": "Tiny",
+      "abv": "11.8%",
+      "note": "インペリアルスタウト。公式の説明ではアビー酵母のベルギー的な性格を持つ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weyerbacher Brewing Company（トップページ）",
+      "publisher": "Weyerbacher Brewing Company 公式サイト",
+      "url": "https://weyerbacher.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Big Beers",
+      "publisher": "Weyerbacher Brewing Company 公式サイト",
+      "url": "https://weyerbacher.com/beer/big-beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "出典はトップページと Big Beers の2ページ。創業年・歴史・製法は出典に無く null。年齢確認は出なかった。タップルーム住所はトップページにあるが書かず。",
+  "updated": "2026-12-24"
+}

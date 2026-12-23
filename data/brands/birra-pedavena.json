@@ -1,0 +1,145 @@
+{
+  "id": "birra-pedavena",
+  "name": "ビッラ・ペダヴェーナ",
+  "nameEn": "Birra Pedavena",
+  "kana": "びっら ぺだゔぇーな",
+  "type": "beer",
+  "country": "it",
+  "area": "ベッルーノ県ペダヴェーナ",
+  "maker": "Birra Castello S.p.A.",
+  "founded": {
+    "year": 1897,
+    "what": "ルチアーニ家がペダヴェーナでビールの醸造を始めた（公式の Le Birrerie のページ）"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "Pils Superiore"
+  },
+  "summary": "イタリアのペダヴェーナ（ベッルーノ県）で醸造されるビール。公式サイトによると、製造工場はペダヴェーナにあり、運営会社は Birra Castello S.p.A.。Pils Superiore、Originale、Ambrata、Speciale の4種を紹介している。",
+  "history": "公式の Le Birrerie のページによると、1897年にルチアーニ家がペダヴェーナでビールを造り始めた。その後、ペダヴェーナの醸造所の雰囲気を他の町へ届けようという考えから、ビアホールのチェーン「Fabbrica in Pedavena」が生まれ、Birra Dolomiti の醸造所も同じ流れにあるとされる。",
+  "production": "公式サイトのビール一覧ページは、ビールは「ドロミテの非常に清らかな水」で造ると説明している。Pils Superiore のページでは、伝統的なデコクション（煮沸）式の糖化を用い、麦芽はピルスタイプのみ、原料は100%イタリア産とし、Originale のページでは、長く低温で行う発酵が力強いボディを生むとしている。",
+  "taste": "公式サイトは Pils Superiore を、色は明るく澄み、味は辛口ですっきりして後味に心地よい苦みがあり、泡はきめ細かく長持ちすると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルス",
+      "product": "Pils Superiore"
+    },
+    {
+      "key": "style",
+      "value": "ラガー（淡色）",
+      "product": "Originale"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ",
+      "product": "Pils Superiore"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、トウモロコシ、ホップ",
+      "product": "Originale"
+    },
+    {
+      "key": "water",
+      "value": "ドロミテの非常に清らかな水（公式サイトの説明）"
+    },
+    {
+      "key": "cooking",
+      "value": "伝統的なデコクション（煮沸）式の糖化",
+      "product": "Pils Superiore"
+    },
+    {
+      "key": "fermentation",
+      "value": "長時間の低温発酵",
+      "product": "Originale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pils Superiore",
+      "abv": "5.2%",
+      "note": "ピルス。苦味31 BU（公式表示）"
+    },
+    {
+      "name": "Originale",
+      "abv": "5.0%",
+      "note": "淡色のラガー。苦味21 BU（公式表示）"
+    },
+    {
+      "name": "Ambrata",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Speciale",
+      "note": "公式のビール一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Birra Pedavena（トップページ）",
+      "publisher": "Birra Pedavena 公式サイト",
+      "url": "https://www.birrapedavena.it/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Le Birrerie",
+      "publisher": "Birra Pedavena 公式サイト",
+      "url": "https://birrapedavena.it/le-birrerie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Le nostre birre",
+      "publisher": "Birra Pedavena 公式サイト",
+      "url": "https://birrapedavena.it/le-nostre-birre/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Pils Superiore",
+      "publisher": "Birra Pedavena 公式サイト",
+      "url": "https://birrapedavena.it/le-nostre-birre/pils-superiore/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.cooking"
+      ]
+    },
+    {
+      "title": "Originale",
+      "publisher": "Birra Pedavena 公式サイト",
+      "url": "https://birrapedavena.it/le-nostre-birre/originale/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトは18歳以上の確認（Sono maggiorenne）が出たが回答せず、本文は取得できた。『イタリア最大のビアホール』の記述は最大の主張なので書かず。maker は公式のLe Birrerieにある所有会社の記載（製造元と販売元の区別は出典に無い）。トップページの『高地の水』とビール一覧の『ドロミテの水』は表現が違うため、一覧ページの表現のみ採用。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "pyynikin-brewing",
+  "name": "ピュニキン・ブルーイング",
+  "nameEn": "Pyynikin Brewing Company",
+  "nameLocal": "Pyynikin Brewing Oy",
+  "kana": "ぴゅにきん ぶるーいんぐ",
+  "type": "beer",
+  "country": "fi",
+  "area": "タンペレ（Pyynikin Brewhouse）、エストニア北東部ハリャラ（醸造所）",
+  "maker": "Pyynikin Brewing Oy",
+  "abv": {
+    "value": "4.7%",
+    "product": "Mosaic Lager"
+  },
+  "summary": "フィンランドのタンペレ中心部にある Pyynikin Brewhouse と、エストニア北東部ハリャラの醸造所で造られるビール。公式サイトはラガーを中心に、IPA、ポーター、ブランシュなどを一覧に載せている。",
+  "history": "公式の醸造所ページによると、ハリャラの醸造所は1975年に設立され、設備は1990年代から2000年代初めにかけて更新された。Pyynikin Brewing Oy は2022年10月にこの醸造所で操業を始めたとされる。",
+  "production": "公式の醸造所ページによると、タンペレの Pyynikin Brewhouse では特別なビールや特別な小ロットを造り、ハリャラの醸造所ではビールのほかサイダーやその他のRTD飲料、清涼飲料も造る。ハリャラの醸造所が使う水はすべて醸造所自前の井戸から得ている。",
+  "taste": "公式サイトは Mosaic Lager を、ホップを強くきかせた、熱帯果実のようなラガーと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー（ホップをきかせたタイプ）",
+      "product": "Mosaic Lager"
+    },
+    {
+      "key": "hops",
+      "value": "Mosaic",
+      "product": "Mosaic Lager"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー麦芽",
+      "product": "Mosaic Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "Mosaic Lager"
+    },
+    {
+      "key": "water",
+      "value": "ハリャラの醸造所は水をすべて自前の井戸から得ている"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mosaic Lager",
+      "abv": "4.7%",
+      "note": "ホップは Mosaic、麦芽はピルスナー。公式ページには「Currently in production」とある"
+    },
+    {
+      "name": "Citra California Lager",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Pacific Pale Ale",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Atlantic Porter",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Pyynikin Premium Blanche",
+      "note": "公式のビール一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pyynikin（トップページ）",
+      "publisher": "Pyynikin Brewing Company 公式サイト",
+      "url": "https://pyynikin.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Panimot",
+      "publisher": "Pyynikin Brewing Company 公式サイト",
+      "url": "https://pyynikin.com/panimot/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Oluet",
+      "publisher": "Pyynikin Brewing Company 公式サイト",
+      "url": "https://pyynikin.com/oluet/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Mosaic Lager",
+      "publisher": "Pyynikin Brewing Company 公式サイト",
+      "url": "https://pyynikin.com/beer/mosaic-lager/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "年齢確認は出なかった。創業年は出典に無く null（1975年はハリャラの醸造所の設立、2022年10月は Pyynikin Brewing Oy の操業開始で、混ぜないよう history にのみ記載）。World Beer Awards の受賞やフィンランドで最も評価されるという記述は書かず。maker はトップページの Pyynikin Brewing Oy 表記。",
+  "updated": "2026-12-24"
+}
