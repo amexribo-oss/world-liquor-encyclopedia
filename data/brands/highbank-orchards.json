@@ -1,0 +1,96 @@
+{
+  "id": "highbank-orchards",
+  "name": "ハイバンク・オーチャーズ",
+  "nameEn": "Highbank Orchards",
+  "kana": "はいばんく おーちゃーず",
+  "type": "cider",
+  "country": "ie",
+  "area": "キルケニー州カフズグランジ",
+  "maker": "Highbank Organic Farm",
+  "summary": "キルケニー州カフズグランジのオーガニック農園。公式サイトによると、ロッドとジュリーのカルダー＝ポッツ夫妻が営む5代目の農場で、リンゴからシロップ、シードル、酢、蒸溜酒を造る。",
+  "history": "公式サイトによると、一家は1961年にアイルランドへ戻って現在の農場を買い、父の南アフリカの農場にちなんで「ハイバンク」と名づけた。リンゴは1969年に最初の木を植え、1994年に有機栽培へ転換した。蒸溜所「ドドヌス（Dodonus）」は2014年に元の乳製品工房（Highbank Dairy）の建物で開かれた。",
+  "production": "公式サイトによると、リンゴには化学薬品を散布せず、除草剤や化学肥料も使わない。土壌はキルケニーの石灰岩で、品種は搾汁に向くものを選んでいる。メディーバル・サイダーは野生酵母で熟成させ、亜硫酸塩を加えないと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "有機栽培のリンゴ（化学薬品の散布、除草剤、化学肥料を使わない）"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母で熟成、亜硫酸塩は無添加",
+      "product": "Highbank Medieval Cider"
+    },
+    {
+      "key": "age",
+      "value": "7年",
+      "product": "Highbank Orchard Spirit Single Estate 7 Year Old"
+    }
+  ],
+  "products": [
+    {
+      "name": "Highbank Proper Cider",
+      "note": "公式サイトのシードル。330mlの瓶で売られている"
+    },
+    {
+      "name": "Highbank Medieval Cider",
+      "note": "野生酵母で熟成し、亜硫酸塩を加えないシードル"
+    },
+    {
+      "name": "Highbank Orchard Syrup",
+      "note": "リンゴのシロップ"
+    },
+    {
+      "name": "Highbank Orchard Spirit Single Estate 7 Year Old",
+      "age": "7年",
+      "note": "ショップのページに「7 year old」と記載"
+    },
+    {
+      "name": "Dark Doyle Organic Apple Rum",
+      "note": "リンゴから造るラム"
+    },
+    {
+      "name": "Organic Kilkenny Apple Gin",
+      "note": "ショップのページに載るジン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Highbank Orchards（トップページ）",
+      "publisher": "Highbank Orchards 公式サイト",
+      "url": "https://highbankorchards.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Highbank Orchards 公式サイト",
+      "url": "https://highbankorchards.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Shop",
+      "publisher": "Highbank Orchards 公式サイト",
+      "url": "https://highbankorchards.com/shop",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ABV はどのページにも無く null。『世界一小さい蒸溜所』『受賞』などの記述は書かず。2016年産のアップルワイン、ミニチュアのセット、ハンパーは載せていない。Drivers Cider（ノンアルコール）は在庫切れ表示のため products に入れていない。",
+  "updated": "2026-12-24"
+}

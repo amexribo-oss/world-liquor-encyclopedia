@@ -1,0 +1,83 @@
+{
+  "id": "killowen-distillery",
+  "name": "キロウェン蒸溜所",
+  "nameEn": "Killowen Distillery",
+  "kana": "きろうぇん じょうりゅうしょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "北アイルランド・ダウン州モーン山地のキロウェン",
+  "maker": "Killowen Distillery",
+  "summary": "北アイルランド、ダウン州のモーン山地にある蒸溜所。公式サイトは「クラフトのアイリッシュ・シングルポットスチル蒸溜所」と名乗り、ウイスキー、ポチーン、ジン、ラムなどを造る。",
+  "history": "公式サイトによると、蒸溜所は蒸溜家ブレンダン・カーティ（Brendan Carty）が創業した。創業の年は、読めたページには書かれていなかった。",
+  "production": "公式サイトによると、ハンドメイドのポットスチル2基（クリストイル＝1000リットル、ブロック＝800リットル）を持ち、どちらも火で加熱する（flame fed）。冷却器はワームタブで、古い形と大きさの蒸溜器、火による加熱、ワームタブでの凝縮が蒸溜酒の持ち味を生むと考えていると説明している。",
+  "taste": "公式サイトは、シグネチャー・ラム＆レーズンについて、PXシェリーのプルーン、イチジク、レーズンと、ラム樽のココナッツ、バニラの風味があると紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ポットスチル2基（Christoir 1000リットル、Broc 800リットル）、火で加熱（flame fed）、ワームタブ冷却器"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽で5年熟成した後、同蒸溜所のダークラム樽とPXシェリーのバット樽で仕上げ",
+      "product": "Signature Rum & Raisin"
+    },
+    {
+      "key": "malt",
+      "value": "ラウス州産の麦芽",
+      "product": "Signature Rum & Raisin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Signature Rum & Raisin",
+      "cask": "バーボン樽（5年）、ダークラム樽とPXシェリーのバット樽で仕上げ",
+      "note": "公式サイトがシングルモルトのアイリッシュ・ウイスキーと紹介する銘柄"
+    },
+    {
+      "name": "Pangur Irish Poitín",
+      "note": "公式サイトの蒸溜酒の一覧に載るポチーン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Killowen Distillery（トップページ）",
+      "publisher": "Killowen Distillery 公式サイト",
+      "url": "https://killowendistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Killowen Distillery 公式サイト",
+      "url": "https://killowendistillery.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Whiskey",
+      "publisher": "Killowen Distillery 公式サイト",
+      "url": "https://www.killowendistillery.com/whiskey/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "創業年・ABV はどのページにも無く null。Bonded Experimental Series（特別シリーズ）、Barántúil、ジン・ラム・リキュールの個別銘柄は載せていない。Pangur のページ自体は開いておらず、名前のみ（トップページの一覧）。『アイルランドで唯一ワームタブにこだわる』等の主張は書かず。",
+  "updated": "2026-12-24"
+}

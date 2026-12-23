@@ -1,0 +1,96 @@
+{
+  "id": "everards-brewery",
+  "name": "エヴェラーズ醸造所",
+  "nameEn": "Everards Brewery",
+  "kana": "えゔぇらーず じょうぞうしょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "レスター（レスターシャー）",
+  "maker": "Everards of Leicestershire",
+  "founded": {
+    "year": 1849,
+    "what": "公式サイトが「ウィリアム・エヴェラードが麦芽業者のトーマス・ハルと組んで創業した」とする年。レスターのサウスゲート通りの小さな醸造所を借りて始めたと記す"
+  },
+  "summary": "レスターで1849年に創業したエヴェラード家の醸造所。公式サイトによると、1899年に家族が会社の完全な所有者となり、現在はレスターシャーのエヴェラーズ・メドウズの醸造所でビールを造る。",
+  "history": "公式サイトの沿革によると、1849年にウィリアム・エヴェラードがレスターで創業し、1875年にサウスゲート通りに新しい醸造所を建てた。1931年までに醸造はタイガー醸造所へ移り、1985年にキャッスル・エーカーズの醸造所が開かれ、1988年にリチャード・エヴェラードが5代目の会長になった。",
+  "production": "公式サイトによると、レスターシャーのエヴェラーズ・メドウズにある醸造所で醸造し、できたてのビールをビアホールや傘下のパブで出している。同じ場所の小規模醸造設備（Small Batch）ではIPA、スタウト、ポーター、フルーツサワーなどを試し、そのビールはエヴェラーズ・メドウズのビアホールで出すと説明している。",
+  "taste": "公式サイトはコアビールを、タイガーは「バランスのよい銅色のエール」、オールド・オリジナルは「豊かで果実味のあるルビー色のエール」、サンチェイサーは「さわやかで柑橘風味の金色のエール」と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "銅色のエール（カスクエール）",
+      "product": "Tiger"
+    },
+    {
+      "key": "style",
+      "value": "ルビー色のエール",
+      "product": "Old Original"
+    },
+    {
+      "key": "style",
+      "value": "金色のエール",
+      "product": "Sunchaser"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tiger",
+      "note": "公式サイトが「旗艦のカスクエール」とし、1972年から出していると記す銅色のエール"
+    },
+    {
+      "name": "Old Original",
+      "note": "ルビー色のエール"
+    },
+    {
+      "name": "Sunchaser",
+      "note": "金色のエール。公式サイトは風味をしっかり楽しみたい人向けの、より軽い一本と説明している"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1899,
+      "what": "エヴェラード家が会社の完全な所有権を持つ（公式サイトは、これで独立を保ったと記す）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About / Our story",
+      "publisher": "Everards 公式サイト",
+      "url": "https://www.everards.co.uk/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Everards（トップページ）",
+      "publisher": "Everards 公式サイト",
+      "url": "https://www.everards.co.uk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Our beers",
+      "publisher": "Everards 公式サイト",
+      "url": "https://www.everards.co.uk/beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ABV は公式サイトのどのページにも無く null。限定ビール・小規模醸造の個別銘柄は載せていない。創業の「1849」は沿革ページの本文（フッターの©表記は根拠にしていない）。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "brasserie-du-mont-blanc",
+  "name": "ブラスリー・デュ・モン＝ブラン",
+  "nameEn": "Brasserie du Mont-Blanc",
+  "kana": "ぶらすりー でゅ もん ぶらん",
+  "type": "beer",
+  "country": "fr",
+  "area": "ラ・モット＝セルヴォレクス",
+  "maker": "Brasserie du Mont-Blanc",
+  "founded": {
+    "year": 1999,
+    "what": "公式サイトの沿革が、シルヴァン・シロンが「Bière du Mont Blanc」を立ち上げ直し、ラ・モット＝セルヴォレクスに醸造所を構えたとする年"
+  },
+  "summary": "ラ・モット＝セルヴォレクスの醸造所。公式サイトによると、モンブランの斜面で取水した無処理の水を使い、すべてのビールを上面発酵で造る。2023年9月にデュヴェル・モルトガット・グループに加わった。",
+  "history": "公式サイトの沿革によると、「Bière du Mont Blanc」の銘柄は1911年に作られ、1966年に生産が止まった。1999年にシルヴァン・シロンが同銘柄を立ち上げ直し、ラ・モット＝セルヴォレクスに醸造所を置いた。2023年9月にデュヴェル・モルトガット・グループに加わった。",
+  "production": "公式サイトによると、水はモンブランの斜面の高所で取水し、モレーン（氷堆石）の砂と砂利でろ過した無処理のもの。仕込みは12時間かけ、麦汁を重力でろ過する。麦汁が25℃になったら酵母を加え、すべてのビールを上面発酵させ、スペシャルティのビールは冷温で最長4週間熟成させる。",
+  "taste": "公式サイトは、ラ・ブランシュをベルギータイプの白ビールで苦みのあるオレンジピールとコリアンダーの風味、ラ・クリスタルをごく軽く焙燥した麦芽とノーブルホップのザーツを使う軽いビールと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "モンブランの斜面の高所で取水し、モレーンの砂と砂利でろ過した無処理の水"
+    },
+    {
+      "key": "fermentation",
+      "value": "すべて上面発酵（fermentation haute）。麦汁が25℃になってから酵母を加える"
+    },
+    {
+      "key": "style",
+      "value": "ベルギータイプの白ビール",
+      "product": "La Blanche"
+    },
+    {
+      "key": "ingredients",
+      "value": "苦みのあるオレンジピール、コリアンダーの風味",
+      "product": "La Blanche"
+    },
+    {
+      "key": "malt",
+      "value": "ごく軽く焙燥した麦芽",
+      "product": "La Cristal"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツ（ノーブルホップ）",
+      "product": "La Cristal"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Blanche",
+      "note": "ベルギータイプの白ビール。オレンジピールとコリアンダー"
+    },
+    {
+      "name": "La Cristal",
+      "note": "軽く焙燥した麦芽とザーツホップを使う軽いビール"
+    },
+    {
+      "name": "La Cristal IPA",
+      "note": "公式サイトは「軽やかでバランスのとれた、ほのかにホップの効いた金色のビール」と紹介している"
+    },
+    {
+      "name": "La Verte",
+      "note": "2005年に作られた銘柄。公式サイトはジェネピ（génépi）の花の香りがあると紹介している"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2023,
+      "what": "2023年9月、醸造所がデュヴェル・モルトガット・グループに加わる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "L'Histoire",
+      "publisher": "Brasserie du Mont-Blanc 公式サイト",
+      "url": "https://www.brasserie-montblanc.com/histoire/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "owners",
+        "products"
+      ]
+    },
+    {
+      "title": "Savoir-faire",
+      "publisher": "Brasserie du Mont-Blanc 公式サイト",
+      "url": "https://www.brasserie-montblanc.com/savoir-faire/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Bières désaltérantes",
+      "publisher": "Brasserie du Mont-Blanc 公式サイト",
+      "url": "https://www.brasserie-montblanc.com/bieres-desalterantes/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Brasserie du Mont-Blanc（トップページ）",
+      "publisher": "Brasserie du Mont-Blanc 公式サイト",
+      "url": "https://www.brasserie-montblanc.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "ABV はどのページにも無く null。創業者を『フランスのクラフトビールの先駆者』とする記述や受賞・メダルの数は書かず。Cristal Rosée（新商品）、地域限定の販売表記は載せていない。ホップ・麦芽の品種は一部商品のみ。",
+  "updated": "2026-12-24"
+}

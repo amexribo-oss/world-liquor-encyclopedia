@@ -1,0 +1,98 @@
+{
+  "id": "skinners-brewery",
+  "name": "スキナーズ醸造所",
+  "nameEn": "Skinner's Brewery",
+  "kana": "すきなーず じょうぞうしょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "コーンウォール州インディアン・クイーンズ",
+  "maker": "Skinner's Brewery",
+  "founded": {
+    "year": 1997,
+    "what": "公式サイトが、スティーヴ・スキナーがジャージー島から移って醸造所を始めた年として挙げる年"
+  },
+  "summary": "コーンウォール州のビール醸造所。公式サイトによると、1997年にスティーヴ・スキナーが始め、コーンウォールの伝承や海辺の町にちなんだ名のビールを造る。2022年に閉鎖後、2023年にグッド・ブルーイング・カンパニーが引き継いで復活した。",
+  "history": "公式サイトによると、1997年にスティーヴ・スキナーがジャージー島から移って醸造所を始めた。2022年に閉鎖したが、同じコーンウォールの独立系醸造所グッド・ブルーイング・カンパニー（Goodh Brewing Co.）が2023年に事業を取得し、ビールを復活させた。",
+  "production": "公式サイトによると、コーンウォールのビターのほか、ホップの効いたペールエールやスタウトを造り、定番の銘柄と並べて季節のビールも醸造している。ビールの名前は、コーンウォールの人物、物語、海岸線から取っている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ミルクスタウト",
+      "product": "PennyComeQuick"
+    },
+    {
+      "key": "style",
+      "value": "コーンウォールのビター",
+      "product": "Betty Stogs"
+    }
+  ],
+  "products": [
+    {
+      "name": "Betty Stogs",
+      "note": "公式サイトがコーンウォールのビターと紹介する銘柄"
+    },
+    {
+      "name": "Lushingtons",
+      "note": "公式サイトは「夏の果物がたっぷり入った爽やかな」ビールと紹介している"
+    },
+    {
+      "name": "Porthleven",
+      "note": "コーンウォールのサーフスポットにちなんだ名のビール"
+    },
+    {
+      "name": "PennyComeQuick",
+      "note": "公式サイトがコーンウォールのミルクスタウトと紹介する銘柄"
+    },
+    {
+      "name": "Cornish Knocker",
+      "note": "「ノッカー」（錫鉱山に住むという伝承の小人）にちなんだ名のビール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2023,
+      "what": "2022年に閉鎖した後、Goodh Brewing Co. が事業を取得し、ビールを復活させた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Skinner's Brewery 公式サイト",
+      "url": "https://www.skinnersbrewery.com/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners",
+        "production",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Skinner's Brewery（トップページ）",
+      "publisher": "Skinner's Brewery 公式サイト",
+      "url": "https://www.skinnersbrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Skinner's Brewery 公式サイト",
+      "url": "https://www.skinnersbrewery.com/our-beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ABV はどのページにも無く null。住所（Unit 3 Moorland Road, Indian Queens）はトップページと About に記載。『創業地はトルロ』とも読める記述があり（About）、場所は住所のみを area に書いた。一部のビールは 'Back 2027' 表記で休止中なので products に入れていない。",
+  "updated": "2026-12-24"
+}

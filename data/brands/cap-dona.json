@@ -1,0 +1,90 @@
+{
+  "id": "cap-dona",
+  "name": "キャップ・ドナ",
+  "nameEn": "Cap d'Ona",
+  "kana": "きゃっぷ どな",
+  "type": "beer",
+  "country": "fr",
+  "area": "セレ",
+  "maker": "Cap d'Ona",
+  "summary": "フランス南部のセレにあるビールの醸造所兼蒸溜所。公式サイトによると、醸造家グレゴール・エングラーが創業し、有機（BIO）のビールを含むビールのほか、ジンやモルトスピリット、ウォッカなどを出している。",
+  "history": "公式サイトによると、醸造所兼蒸溜所は醸造家グレゴール・エングラーが創業した。創業年はトップページが1998年、理念のページが1999年としており、食い違っている。",
+  "production": "公式サイトによると、フランスとオクシタニーの土地の知恵を守り、有機の地元産原料を調達することを掲げている。蒸溜酒はビールなどの穀物の麦汁から蒸溜し、熟成にはリヴザルトやバニュルスなど天然甘口ワインの大樽（foudres）を使うと説明している。",
+  "publicNote": "公式サイトの2つのページで創業年（1998年と1999年）が食い違っているため、創業年は載せていません。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "天然甘口ワイン（リヴザルトのオー・ダージュ、バニュルス・リマージュなど）の大樽（foudres）で熟成（出典は、どの蒸溜酒かを書いていない）"
+    },
+    {
+      "key": "ingredients",
+      "value": "7種の穀物",
+      "product": "Vodka 7 céréales MAL DE CAP"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Blonde",
+      "note": "缶入りのビール"
+    },
+    {
+      "name": "Brune au Seigle BIO",
+      "note": "公式サイトの商品名にライ麦（seigle）と有機（BIO）の表記がある"
+    },
+    {
+      "name": "Rousse aux Marrons BIO sans gluten",
+      "note": "公式サイトの商品名に栗（marrons）、有機（BIO）、グルテンフリーの表記がある"
+    },
+    {
+      "name": "Gin CAP D'ONA",
+      "note": "公式サイトの蒸溜酒の一覧に載るジン"
+    },
+    {
+      "name": "Vodka 7 céréales MAL DE CAP",
+      "note": "7種の穀物を使うウォッカ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cap d'Ona（トップページ）",
+      "publisher": "Cap d'Ona 公式サイト",
+      "url": "https://www.cap-dona.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "L'Esprit Cap d'Ona",
+      "publisher": "Cap d'Ona 公式サイト",
+      "url": "https://www.cap-dona.com/lesvaleurs",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Spiritueux",
+      "publisher": "Cap d'Ona 公式サイト",
+      "url": "https://www.cap-dona.com/spiritueux",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年はトップページ1998年・理念ページ1999年で食い違うため null。『1er brasseur au monde』『Best Beer in the World』『先駆者』等の評価は書かず。限定の『CAP SI GRAN』、在庫切れの単一樽ウイスキーは載せていない。ABV はウォッカの画像表示（44%）のみで本文に無く、書かず。ビールの味わい・原料の説明文は読めたページに無い（商品名のみ）。",
+  "updated": "2026-12-24"
+}

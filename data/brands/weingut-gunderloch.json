@@ -1,0 +1,74 @@
+{
+  "id": "weingut-gunderloch",
+  "name": "ヴァイングート・グンダーロッホ",
+  "nameEn": "Weingut Gunderloch",
+  "kana": "ゔぁいんぐーと ぐんだーろっほ",
+  "type": "wine",
+  "country": "de",
+  "area": "ラインヘッセン、ナッケンハイム",
+  "maker": "Weingut Gunderloch",
+  "founded": {
+    "year": 1890,
+    "what": "公式サイトが、銀行家カール・グンダーロッホがナッケンハイマー・ロートベルクを手に入れたとする年"
+  },
+  "summary": "ラインヘッセンのナッケンハイムにあるワイナリー。公式サイトによると、1890年に銀行家カール・グンダーロッホがロートベルクを取得したことに遡り、24ヘクタールを営み、リースリングが面積の約85%を占める。",
+  "history": "公式サイトによると、1890年に銀行家カール・グンダーロッホがナッケンハイマー・ロートベルクを手に入れたことに遡り、カール・グンダーロッホのワイナリーはドイツ・プレディカーツヴァインゲーテ協会（VDP）の創立会員の一つだった。6世代が営み、現当主のヨハネス・ハッセルバッハはカールの玄孫にあたる。",
+  "production": "公式サイトによると、現在24ヘクタールを営み、うち約半分の12ヘクタールが急斜面・超急斜面。主な畑はロートベルクで、後からペッテンタールとヒッピングも加わった。ワインは長いマセラシオン、木樽とステンレスタンクでのやさしい熟成、長い酵母（シュール・リー）熟成を重んじると説明している。",
+  "taste": "公式サイトは、ロート・ハング（赤い斜面）の鮮やかな赤い土壌がブドウにミネラル感のある個性を与え、ワインの背骨になると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "リースリングが面積の約85%。ほかにヴァイスブルグンダー、グラウブルグンダー、シルヴァーナー、ソーヴィニヨン・ブラン、シャルドネ、シュペートブルグンダー"
+    },
+    {
+      "key": "appellation",
+      "value": "ラインヘッセン（ロートベルク、ペッテンタール、ヒッピングの畑）"
+    },
+    {
+      "key": "cask",
+      "value": "木樽とステンレスタンクでのやさしい熟成、長い酵母（シュール・リー）熟成"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut（ワイナリー紹介）",
+      "publisher": "Weingut Gunderloch 公式サイト",
+      "url": "https://www.gunderloch.de/weingut/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Weinberg（畑）",
+      "publisher": "Weingut Gunderloch 公式サイト",
+      "url": "https://www.gunderloch.de/weinberg/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Weine（ワイン）",
+      "publisher": "Weingut Gunderloch 公式サイト",
+      "url": "https://www.gunderloch.de/weine/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "ワイン名・度数は公式サイトに載っておらず products と abv は無し。Weine ページは通販サイトへ誘導しており銘柄一覧が無い。ウェブサイトの『Roter Hang』が別の畑名かロートベルク一帯の呼称かは不明なため畑名には入れていない。",
+  "updated": "2026-12-24"
+}

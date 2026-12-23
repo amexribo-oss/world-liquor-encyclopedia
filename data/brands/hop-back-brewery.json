@@ -1,0 +1,105 @@
+{
+  "id": "hop-back-brewery",
+  "name": "ホップ・バック醸造所",
+  "nameEn": "Hop Back Brewery",
+  "kana": "ほっぷ ばっく じょうぞうしょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "ソールズベリー南のダウントン",
+  "maker": "Hop Back Brewery",
+  "founded": {
+    "year": 1991,
+    "what": "公式サイトの沿革が「10月に Hop Back Brewery Ltd が設立された」とする年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Summer Lightning"
+  },
+  "summary": "ソールズベリー南のダウントンにあるエールの醸造所。公式サイトの沿革によると、ジョン・ギルバートが1986年にソールズベリーのパブ、ウィンダム・アームズを買ったことが始まりで、看板のビールはゴールデンエールのサマー・ライトニング。",
+  "history": "公式サイトの沿革によると、バターシーとブリクストンの醸造所を経営した経験のあるジョン・ギルバートが、1986年にトロウブリッジのアッシャーズからウィンダム・アームズを買った。1991年10月に Hop Back Brewery Ltd が設立され、1992年6月にダウントンの20バレルの設備で醸造が始まった。",
+  "production": "公式サイトの沿革によると、生産量はひと月350バレルまで増え、1995年には1,000バレルになり、1996年には瓶内発酵（ボトルコンディション）のビール向けに瓶詰めラインを加えた。商品ページはサマー・ライトニングを通年醸造し、アロマホップにイースト・ケント・ゴールディングスを使うと説明している。",
+  "taste": "公式の商品ページは、サマー・ライトニングを淡い麦わら色で、はっきりした苦味と長く辛口の余韻があるビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ゴールデンエール",
+      "product": "Summer Lightning"
+    },
+    {
+      "key": "hops",
+      "value": "イースト・ケント・ゴールディングス（アロマホップ）",
+      "product": "Summer Lightning"
+    },
+    {
+      "key": "malt",
+      "value": "マイズ（トウモロコシ）と大麦の麦芽",
+      "product": "Taiphoon"
+    },
+    {
+      "key": "ingredients",
+      "value": "コリアンダーとレモングラスを加える",
+      "product": "Taiphoon"
+    }
+  ],
+  "products": [
+    {
+      "name": "Summer Lightning",
+      "abv": "5%",
+      "note": "淡い麦わら色のエール。公式サイトの沿革は看板のゴールデンエールと記す"
+    },
+    {
+      "name": "GFB",
+      "abv": "3.4%",
+      "note": "金色のライトなセッションエール。イースト・ケント・ゴールディングスを使う"
+    },
+    {
+      "name": "Citra",
+      "abv": "4.0%",
+      "note": "アメリカ産シトラホップを使った金色のエール"
+    },
+    {
+      "name": "Taiphoon",
+      "abv": "4.2%",
+      "note": "コリアンダーとレモングラスを加えた淡色のエール"
+    },
+    {
+      "name": "Entire Stout",
+      "abv": "4.5%",
+      "note": "ロースト麦芽の風味が強い黒いスタウト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Hop Back Brewery 公式サイト",
+      "url": "https://www.hopback.co.uk/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Hop Back Brewery 公式サイト",
+      "url": "https://www.hopback.co.uk/collections/our-beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "トップページには「Brewing award winning beer since 1987」とあり、沿革の1986年（パブ購入）・1992年6月（ダウントンで醸造開始）と年が合わないため、トップページは出典にせず、醸造開始の年は書かなかった。ホップの数はトップページ（4種）と商品ページ（5種）で食い違うため書かず。受賞数・『最も受賞した』は書かず。季節限定ビールは載せていない。",
+  "updated": "2026-12-24"
+}

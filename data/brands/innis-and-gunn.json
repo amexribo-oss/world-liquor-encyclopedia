@@ -1,0 +1,104 @@
+{
+  "id": "innis-and-gunn",
+  "name": "イニス・アンド・ガン",
+  "nameEn": "Innis & Gunn",
+  "kana": "いにす あんど がん",
+  "type": "beer",
+  "country": "gb",
+  "area": "スコットランド",
+  "maker": "Innis & Gunn",
+  "abv": {
+    "value": "6.6%",
+    "product": "The Original"
+  },
+  "summary": "スコットランド発のビールブランド。公式サイトは、看板のオリジナルを「シングルモルトウイスキーの樽で熟成させたスコットランドのビール」と紹介し、ラム樽熟成のものやラガー、黄金色のエールも出している。",
+  "history": "公式サイトのトップページは、オリジナルを「すべての始まりとなったビール」と紹介している。創業の年や場所の記述は、読めたページには無かった。",
+  "production": "公式サイトによると、オリジナルはシングルモルトウイスキーの樽で熟成させ、カリビアン・ラム・カスクはカリブ海産ラムの樽で熟成させる。オッシアン（OSSIAN）には、ゆっくり焙燥した麦芽とビスケットのような風味の小麦を使うと説明している。",
+  "taste": "公式サイトは、オリジナルについて豊かで滑らかな麦芽の風味があり、バニラ、トフィー、オークの香味があると紹介している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "シングルモルトウイスキーの樽で熟成",
+      "product": "The Original"
+    },
+    {
+      "key": "cask",
+      "value": "カリビアン・ラムの樽で熟成",
+      "product": "Caribbean Rum Cask"
+    },
+    {
+      "key": "style",
+      "value": "スコットランドの赤いビール",
+      "product": "Caribbean Rum Cask"
+    },
+    {
+      "key": "style",
+      "value": "スコットランドのゴールデンエール",
+      "product": "OSSIAN"
+    },
+    {
+      "key": "malt",
+      "value": "ゆっくり焙燥した麦芽、ビスケットのような風味の小麦",
+      "product": "OSSIAN"
+    }
+  ],
+  "products": [
+    {
+      "name": "The Original",
+      "abv": "6.6%",
+      "cask": "シングルモルトウイスキーの樽",
+      "note": "公式サイトがスコットランドのビールとして紹介する看板の銘柄"
+    },
+    {
+      "name": "Caribbean Rum Cask",
+      "abv": "6.8%",
+      "cask": "カリビアン・ラムの樽",
+      "note": "スコットランドの赤いビール"
+    },
+    {
+      "name": "OSSIAN",
+      "abv": "4.1%",
+      "note": "スコットランドのゴールデンエール"
+    },
+    {
+      "name": "Innis & Gunn Lager",
+      "abv": "4.6%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Innis & Gunn（トップページ）",
+      "publisher": "Innis & Gunn 公式サイト",
+      "url": "https://www.innisandgunn.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Products",
+      "publisher": "Innis & Gunn 公式サイト",
+      "url": "https://www.innisandgunn.com/our-products/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "summary",
+        "production",
+        "products",
+        "spec.cask",
+        "spec.style",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "/our-story は404。創業年・所在地は読めたページに無く null。OSSIAN のホップは商品ページ（First Gold, Cascade, Fuggles）とトップページ（Herkules, Citra, Cascade, Celeia）で食い違うため書かず。セッションIPA（ドラフトのみ・ABV記載なし）は載せていない。",
+  "updated": "2026-12-24"
+}

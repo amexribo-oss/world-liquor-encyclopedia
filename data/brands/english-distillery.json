@@ -1,0 +1,74 @@
+{
+  "id": "english-distillery",
+  "name": "イングリッシュ・ディスティラリー",
+  "nameEn": "The English Distillery",
+  "kana": "いんぐりっしゅ でぃすてぃらりー",
+  "type": "whisky",
+  "country": "gb",
+  "area": "ノーフォーク州ルーダム",
+  "maker": "The English Distillery",
+  "summary": "ノーフォーク州ルーダムのウイスキー蒸溜所。公式サイトによると、父と息子が創業し、現在も家族経営。ザ・イングリッシュ・オリジナルやスモーキーなどを出している。",
+  "history": "公式サイトによると、2006年にイングランドで登録された稼働中のウイスキー蒸溜所になった。父と息子の二人が創業し、創業者としてアンドルー・ネルストロップの名を挙げ、現在も家族経営だと説明している。",
+  "production": "公式サイトは、蒸溜所が甘く（sweet）ミネラル分の豊富な水源の真上にあり、2006年から同じ水源を使っていると説明している。ウイスキーはすべて敷地内の樽で熟成させ、その環境を樽熟成に向いた微気候と位置づけている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "蒸溜所の真上にある、甘く（sweet）ミネラル分の豊富な水源"
+    },
+    {
+      "key": "cask",
+      "value": "敷地内の樽で熟成"
+    },
+    {
+      "key": "age",
+      "value": "11年",
+      "product": "The English 11 Year Old"
+    }
+  ],
+  "products": [
+    {
+      "name": "The English Original",
+      "note": "公式サイトのトップページに載る銘柄"
+    },
+    {
+      "name": "The English Smokey",
+      "note": "公式サイトのトップページに載る銘柄"
+    },
+    {
+      "name": "The English 11 Year Old",
+      "age": "11年"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us / Our Story",
+      "publisher": "The English Distillery 公式サイト",
+      "url": "https://www.englishwhisky.co.uk/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.water",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "The English Whisky Co.（トップページ）",
+      "publisher": "The English Distillery 公式サイト",
+      "url": "https://www.englishwhisky.co.uk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ABV・原料・蒸溜器の記述は読めたページに無く null。トップページにある『World's Best Small Batch Single Malt』等の評価、『イングランド初』に当たる記述は書かず。/collections/core-range は 429 だったので再試行していない。トップページの商品は名前と価格だけ（Original と Smokey の説明は無く、note はページに載る事実のみ）。",
+  "updated": "2026-12-24"
+}

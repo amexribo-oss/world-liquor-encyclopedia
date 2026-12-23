@@ -1,0 +1,115 @@
+{
+  "id": "wye-valley-brewery",
+  "name": "ワイ・ヴァレー醸造所",
+  "nameEn": "Wye Valley Brewery",
+  "kana": "わい ゔぁれー じょうぞうしょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "ヘレフォードシャー州ストーク・レイシー",
+  "maker": "Wye Valley Brewery",
+  "founded": {
+    "year": 1985,
+    "what": "公式サイトが「ピーター・エイモーが醸造所を創業した」とする年。キャノン・パイオンのパブ、ナグズ・ヘッドの裏で醸造を始めたと記す"
+  },
+  "summary": "ヘレフォードシャー州ストーク・レイシーの醸造所。公式サイトによると、1985年にピーター・エイモーが創業し、2002年に旧サイダー工場のある現在地へ移った。HPAやバティ・バッハなどのビールを造る。",
+  "history": "公式サイトによると、ピーター・エイモーが1985年にキャノン・パイオンのナグズ・ヘッドの裏で醸造を始め、1986年にヘレフォードのザ・バレルズへ移った。2002年にヘレフォードの北10マイルにある旧サイダー工場の敷地へ移転し、息子のヴァーノン・エイモーが現在は専務取締役を務める。",
+  "production": "公式サイトは、原料に水・麦芽にした大麦・ホップ・酵母を挙げ、ホップの半分以上を醸造所から10マイル以内で調達していると説明している。2013年の醸造設備の更新で1回の仕込み量が倍になり、1回の仕込みで約23,000パイントを造るとも記す。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、麦芽にした大麦、ホップ、酵母"
+    },
+    {
+      "key": "hops",
+      "value": "ホップの半分以上を醸造所から10マイル以内で調達（公式サイトの説明）"
+    },
+    {
+      "key": "style",
+      "value": "スムースでクリーミーなブリティッシュ・スタウト（窒素ガス入り、2022年発売）",
+      "product": "Nightjar"
+    },
+    {
+      "key": "style",
+      "value": "ブリティッシュ・ラガー",
+      "product": "1985"
+    },
+    {
+      "key": "style",
+      "value": "セッションIPA",
+      "product": "Hopfather"
+    }
+  ],
+  "products": [
+    {
+      "name": "Butty Bach",
+      "note": "公式サイトがHPAとともに看板とするエール。1998年10月に初めて醸造された"
+    },
+    {
+      "name": "HPA",
+      "note": "公式サイトがバティ・バッハとともに看板とするエール"
+    },
+    {
+      "name": "1985",
+      "note": "公式サイトがラガーとして紹介する銘柄"
+    },
+    {
+      "name": "Nightjar",
+      "note": "窒素ガス入りのスタウト。2022年発売"
+    },
+    {
+      "name": "Hopfather",
+      "note": "公式サイトがセッションIPAとして紹介する銘柄"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Wye Valley Brewery 公式サイト",
+      "url": "https://www.wyevalleybrewery.co.uk/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "The Brewery",
+      "publisher": "Wye Valley Brewery 公式サイト",
+      "url": "https://www.wyevalleybrewery.co.uk/our-brewery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "production",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Wye Valley Brewery（トップページ）",
+      "publisher": "Wye Valley Brewery 公式サイト",
+      "url": "https://www.wyevalleybrewery.co.uk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Wye Valley Brewery 公式サイト",
+      "url": "https://www.wyevalleybrewery.co.uk/our-beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "ABV・風味の記述は公式サイトのどのページにも無く、abv と taste は null。『1回約23,000パイント』は our-story の記述（醸造量の「約」は出典どおり）。限定リリース（Limited Release）は載せていない。",
+  "updated": "2026-12-24"
+}

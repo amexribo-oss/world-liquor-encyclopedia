@@ -1,0 +1,114 @@
+{
+  "id": "weingut-prieler",
+  "name": "ヴァイングート・プリーラー",
+  "nameEn": "Weingut Prieler",
+  "kana": "ゔぁいんぐーと ぷりーらー",
+  "type": "wine",
+  "country": "at",
+  "area": "シュッツェン・アム・ゲビルゲ（オーストリア）",
+  "maker": "Weingut Familie Prieler",
+  "summary": "オーストリアのシュッツェン・アム・ゲビルゲにある家族経営のワイナリー。公式サイトは、ワインをピノ・ブラン、ブラウフレンキッシュ、その他の品種に分けて紹介している。",
+  "history": "公式サイトによると、プリーラー家の名は1347年にシュッツェンの文書に現れる。祖父がワインの瓶詰めを始め、両親は畑を選んで買い、メルロとカベルネ・ソーヴィニヨン、小さなオーク樽を取り入れた。現当主のゲオルクは2004年からセラーで働き、2012年から全責任を負い、畑を有機栽培に転換した。",
+  "production": "公式サイトによると、畑の土壌は石灰岩とスレートで、石灰岩がスレートの上に重なる場所もある。ノイジードラー湖と東からの暖かい空気、レイタ山地の冷たい風が気候を形づくる。ブラウフレンキッシュは木樽で熟成させ、ヨハネスヘーエは大樽で熟成させると説明している。",
+  "taste": "公式サイトのワイン一覧は、ピノ・ブランのリート・ゼーベルクを「フレッシュでライムの余韻」、ブラウフレンキッシュのヨハネスヘーエを「ジューシーな赤い果実味」と紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ブラン",
+      "product": "Schützen am Gebirge, Ried Seeberg"
+    },
+    {
+      "key": "grapes",
+      "value": "ブラウフレンキッシュ",
+      "product": "Oggau am Neusiedlersee, Johanneshöhe"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロ100%",
+      "product": "Merlot Schützner Stein"
+    },
+    {
+      "key": "cask",
+      "value": "大樽（large wooden casks）で熟成",
+      "product": "Oggau am Neusiedlersee, Johanneshöhe"
+    },
+    {
+      "key": "appellation",
+      "value": "ライタベルクDAC",
+      "product": "Leithaberg DAC, Alte Reben（ピノ・ブラン）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pinot Blanc Schützen am Gebirge, Ried Seeberg",
+      "note": "公式サイトがピノ・ブランの白で「プリーラーのクラシック（Klassiker）」と呼ぶ1本"
+    },
+    {
+      "name": "Pinot Blanc Leithaberg DAC, Alte Reben"
+    },
+    {
+      "name": "Blaufränkisch Oggau am Neusiedlersee, Johanneshöhe",
+      "note": "大樽で熟成する赤。公式サイトは「プリーラーのクラシック（Klassiker）」と呼ぶ"
+    },
+    {
+      "name": "Blaufränkisch Ried Goldberg"
+    },
+    {
+      "name": "Merlot Schützner Stein",
+      "note": "メルロ100%の赤"
+    },
+    {
+      "name": "Gemischter Satz Kalkterrassen",
+      "note": "石灰質の土壌で育つ複数の品種を混ぜた白（混植・混醸のGemischter Satz）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Prieler（トップページ）",
+      "publisher": "Weingut Prieler 公式サイト",
+      "url": "https://www.prieler.at/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Familie",
+      "publisher": "Weingut Prieler 公式サイト",
+      "url": "https://www.prieler.at/familie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Natur",
+      "publisher": "Weingut Prieler 公式サイト",
+      "url": "https://www.prieler.at/natur/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Weine",
+      "publisher": "Weingut Prieler 公式サイト",
+      "url": "https://www.prieler.at/weine/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "ヴィンテージ・ポイント表記（トップページ）は載せていない。創業年は無く null（1347年は家名の初出）。『公式サイトが…とする』の「Klassiker」はワイン一覧の語。ブドウ品種・面積は Natur ページに無い。",
+  "updated": "2026-12-24"
+}
