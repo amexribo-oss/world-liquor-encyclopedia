@@ -1,0 +1,114 @@
+{
+  "id": "8-wired-brewing",
+  "name": "エイト・ワイヤード・ブルーイング",
+  "nameEn": "8 Wired Brewing",
+  "kana": "えいと わいやーど ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "ワークワース（オークランドの北）",
+  "maker": "8 Wired Brewing",
+  "founded": {
+    "year": 2009,
+    "what": "公式サイトが、最初のビールを醸造したとする年（10月。当初は他社の設備を借りた委託醸造）"
+  },
+  "abv": {
+    "value": "7.3%",
+    "product": "Hopwired"
+  },
+  "summary": "ニュージーランドのビール醸造所。公式サイトによると、ソーレン・エリクセンらが2009年10月に最初のビールを造り、現在はオークランドの北にあるワークワースの自社醸造所で醸造と包装を行っている。",
+  "history": "公式サイトによると、2005年のクリスマスにモニクから自家醸造キットを贈られたのが始まりで、当時は西オーストラリア州パースに住んでいた。数年後にニュージーランドへ移り、ブレナムのルネサンス・ブルーイングで経験を積み、その設備とタンクを借りて2009年10月に最初のビールを醸造した。約5年間、国内の4つの醸造所で委託醸造を続けたのち、ワークワースに自社の醸造所を持った。",
+  "production": "公式サイトは自社のスタイルを「旧世界のスタイルの新世界的な解釈」と説明している。ホップの効いたIPA、セゾン、ポーター、スタウトのほか、樽熟成とサワービールのプログラムがあり、約200樽（各225リットル）と7基のフォーダー（1,500〜4,000リットル）を使い、多くはワイナリーの使用済み樽だという。サワービールは生きた培養菌と「100% brettanomyces ferments」で酸味をつけると書いている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "NZ IPA",
+      "product": "Hopwired"
+    },
+    {
+      "key": "style",
+      "value": "ニュージーランド・ピルスナー",
+      "product": "Pinnacle"
+    },
+    {
+      "key": "style",
+      "value": "インペリアルスタウト",
+      "product": "iStout"
+    },
+    {
+      "key": "fermentation",
+      "value": "サワービールは生きた培養菌による自然な酸味づけで、発酵は100%ブレタノマイセス（brettanomyces）"
+    },
+    {
+      "key": "cask",
+      "value": "約200樽（各225リットル）と7基のフォーダー（1,500〜4,000リットル）。多くはワイナリーの使用済み樽"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hopwired",
+      "abv": "7.3%",
+      "note": "公式サイトのキーレンジに載るNZ IPA"
+    },
+    {
+      "name": "Pinnacle New Zealand Pilsner",
+      "abv": "5.0%",
+      "note": "公式サイトのキーレンジに載るピルスナー"
+    },
+    {
+      "name": "Terra New Zealand Pale Ale",
+      "abv": "5.0%",
+      "note": "公式サイトのキーレンジに載るペールエール"
+    },
+    {
+      "name": "Tallboy",
+      "abv": "5.5%",
+      "note": "公式サイトのキーレンジに載るIPA"
+    },
+    {
+      "name": "iStout",
+      "abv": "10%",
+      "note": "公式サイトのキーレンジに載るインペリアルスタウト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "8 Wired Brewing（トップページ）",
+      "publisher": "8 Wired Brewing 公式サイト",
+      "url": "https://www.8wired.co.nz/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "8 Wired Brewing 公式サイト",
+      "url": "https://www.8wired.co.nz/pages/story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "8 Wired Brewing 公式サイト",
+      "url": "https://www.8wired.co.nz/pages/beers",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。トップページに年齢確認（18歳以上、Enter/Exit）が出たが回答せず、本文は取得できた。『NZ's Champion Brewery 2023』などの受賞は書かず。ビール一覧は要約ツール経由の表で、IBU・ホップ・モルトの記載は無い。ジン・グラッパ・ウイスキーも扱うが、載せていない。ブレナム（ブレナムのルネサンス）は出典のとおり。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "maximin-gruenhaus",
+  "name": "マクシミン・グリュンハウス",
+  "nameEn": "Weingut Maximin Grünhaus",
+  "kana": "まくしみん ぐりゅんはうす",
+  "type": "wine",
+  "country": "de",
+  "area": "メルテスドルフ（Mertesdorf）、Maximin Grünhaus 1",
+  "summary": "ドイツ、メルテスドルフにあるワイナリー。公式サイトによると、畑は34ヘクタールで、リースリングが90%、ピノ・ノワールとピノ・ブランが5%ずつ。アプツベルク、ヘレンベルク、ブルーダーベルクの3つのモノポール（単独所有）の畑がある。",
+  "history": "公式サイトによると、10世紀に「グリュンハウス」の名が記録に現れ、トリーアのベネディクト会サンクト・マクシミン修道院の拠点として、市内の修道士にワインを供給した。ナポレオンによる世俗化で修道院の所有は終わり、1811年に最初の世俗の所有者へ売却された。その後シューベルト家の所有になり、現在は6代目のマクシミンとアメリー・フォン・シューベルトが運営している。",
+  "production": "公式サイトによると、34ヘクタールの畑のうち、アプツベルクは14ヘクタールで土壌はスレート、ヘレンベルクは19ヘクタール、ブルーダーベルクは1ヘクタール。畑の名は修道院の位階にちなみ、ワインは自然発酵で造るという。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "リースリング90%、ピノ・ノワール5%、ピノ・ブラン5%（畑34ヘクタールの内訳）"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "Schloss Riesling",
+      "note": "公式サイトのワイン紹介が、辛口のリースリングとして挙げる"
+    },
+    {
+      "name": "Maximin",
+      "note": "公式サイトのワイン紹介が、やや甘口（off-dry）のリースリングとして挙げる"
+    },
+    {
+      "name": "Grünhäuser Feinherb",
+      "note": "公式サイトのワイン紹介が、やや甘口（off-dry）のリースリングとして挙げる"
+    },
+    {
+      "name": "Maximin Sekt",
+      "note": "公式サイトのワイン紹介が、リースリングのスパークリング（Sekt）として挙げる"
+    },
+    {
+      "name": "Pinot Blanc",
+      "note": "公式サイトのワイン紹介に掲載"
+    },
+    {
+      "name": "Pinot Noir",
+      "note": "公式サイトのワイン紹介に掲載"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Home（トップページ）",
+      "publisher": "Weingut Maximin Grünhaus 公式サイト",
+      "url": "https://maximingruenhaus.de/en/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "History（沿革）",
+      "publisher": "Weingut Maximin Grünhaus 公式サイト",
+      "url": "https://maximingruenhaus.de/en/winery/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Vineyards（畑）",
+      "publisher": "Weingut Maximin Grünhaus 公式サイト",
+      "url": "https://maximingruenhaus.de/en/vineyards",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Style & Classification（スタイル）",
+      "publisher": "Weingut Maximin Grünhaus 公式サイト",
+      "url": "https://maximingruenhaus.de/en/wines/taste",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由、5ページ）。沿革ページは見出しの年が重複（1811が2回）しており、1881年のシュトゥム＝ハルベルク家による購入は年を載せていない（検索結果では1882年とする記述もあり食い違い）。ラウヴァー（Ruwer）の地名は公式サイトの本文要約で確認できた範囲では載せていない。VDP の格付け呼称、評価的な表現、プレディカート名（Kabinett 等）は載せていない。ABVはページに無い。",
+  "updated": "2026-12-23"
+}

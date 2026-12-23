@@ -1,0 +1,110 @@
+{
+  "id": "cigar-city-brewing",
+  "name": "シガー・シティ・ブルーイング",
+  "nameEn": "Cigar City Brewing",
+  "kana": "しがー してぃ ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "フロリダ州タンパ",
+  "maker": "Cigar City Brewing",
+  "founded": {
+    "year": 2009,
+    "what": "公式サイトが、Cigar City Brewingが設立された（Founded）とする年"
+  },
+  "abv": {
+    "value": "7.5%",
+    "product": "Jai Alai"
+  },
+  "summary": "フロリダ州タンパのビール醸造所。公式サイトによると2009年に設立され、タンパの文化・歴史・料理を国際的な聴衆に届けたいという思いから生まれた。",
+  "history": "公式サイトによると、2009年に設立され、タンパ・ベイ地域でビールを提供してきた。公式サイト（2026年12月23日閲覧）は、スプルース・ストリートの店は閉鎖され、イボー・シティの醸造所は建設中で2027年初めの開業予定と案内し、現在はアリーナと空港で提供していると書いている。",
+  "production": "公式サイトによると、フロリダを思わせる太陽と柑橘を感じさせるエールとラガーを造り、タンパの礎となった葉巻産業からヒントを得ているという。初期のビールは、熱帯の発想と料理の系譜から着想したと説明している。",
+  "taste": "メーカーはジャイ・アライを、タンジェリンと砂糖漬けのオレンジピールの香りに、クレメンタイン、バレンシアオレンジと控えめなキャラメルの風味があり、苦みは穏やかなアメリカンIPAと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカンIPA",
+      "product": "Jai Alai"
+    },
+    {
+      "key": "style",
+      "value": "ダブルIPA",
+      "product": "Florida Man"
+    },
+    {
+      "key": "hops",
+      "value": "アザッカ、シトラ、エル・ドラード、マンダリナ・バヴァリア",
+      "product": "Florida Man"
+    },
+    {
+      "key": "malt",
+      "value": "カナダ産ハニーモルトを少量（dash）",
+      "product": "Florida Man"
+    }
+  ],
+  "products": [
+    {
+      "name": "Jai Alai",
+      "abv": "7.5%",
+      "note": "公式サイトによるとアメリカンIPA"
+    },
+    {
+      "name": "Florida Man",
+      "abv": "9.0%",
+      "note": "公式サイトによるとダブルIPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cigar City Brewing（トップページ）",
+      "publisher": "Cigar City Brewing 公式サイト",
+      "url": "https://www.cigarcitybrewing.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Cigar City Brewing 公式サイト",
+      "url": "https://cigarcitybrewing.com/our-story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Jai Alai",
+      "publisher": "Cigar City Brewing 公式サイト",
+      "url": "https://cigarcitybrewing.com/beer/jai-alai",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Florida Man",
+      "publisher": "Cigar City Brewing 公式サイト",
+      "url": "https://cigarcitybrewing.com/beer/florida-man/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。トップページに年齢確認（21歳以上）が出たが回答せず、本文は取得できた。『award-winning』は書かず。ジャイ・アライのホップは Our Story ページで『six hop varieties』、ビールページでは5品種の列挙で食い違うため載せていない。所有者は出典に無く書かず。",
+  "updated": "2026-12-23"
+}

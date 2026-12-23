@@ -1,0 +1,98 @@
+{
+  "id": "wilderer-distillery",
+  "name": "ヴィルダラー蒸溜所",
+  "nameEn": "Wilderer Distillery",
+  "kana": "う゛ぃるだらー じょうりゅうじょ",
+  "type": "gin",
+  "country": "za",
+  "area": "西ケープ州パール（シモンディウム＝パールのウィルダラー・エステートと、スパイス・ルートの敷地）",
+  "maker": "Wilderer Distillery",
+  "summary": "南アフリカ、パール地区の蒸溜所。公式サイトによると、ドイツ出身のヘルムート・ウィルダラーが1994年に蒸溜の免許を申請し、現在はグラッパ、オー・ド・ヴィ、リキュール、ジン、ラム、ウォッカ、ムーンシャインを扱っている。",
+  "history": "公式サイトによると、ヘルムート・ウィルダラーは1994年1月のゴルフ大会の優勝で南アフリカを訪れ、国内でグラッパやオー・ド・ヴィが手に入らないことに気づいた。アパルトヘイト時代の禁止法が廃止されたあと、同年4月に蒸溜の免許を申請し、11月に息子のクリスチャンとケープに渡った。2000年1月に蒸溜所がウィルダラー・エステートへ移り、2013年1月からはスパイス・ルートの敷地にも拠点がある。ヘルムートは2016年12月に亡くなり、息子のクリスチャンと長年のチームが引き継いでいる。",
+  "production": "公式サイトによると、容量700リットルの銅の蒸溜器（ウルリッヒ・コーテ製の特注で、愛称は「Big H」）を使い、蒸溜は工程を通して細かく監視される。ジンには、フランシュフックの山の水を使う。果実は木で熟したものを手で選別して搾り、発酵は温度管理のもとで行うと説明している。",
+  "publicNote": "グラッパ、オー・ド・ヴィ、リキュール、ラム、ウォッカなども造る蒸溜所です。ここでは、公式サイトで原料や製法が確かめられたジンを分類にしています。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "容量700リットルの銅の蒸溜器（ウルリッヒ・コーテ製の特注。愛称「Big H」）"
+    },
+    {
+      "key": "botanicals",
+      "value": "バチュ、ハニーブッシュ、ワイルド・ダッガ、デビルズ・クロー",
+      "product": "Fynbos Gin"
+    },
+    {
+      "key": "water",
+      "value": "フランシュフックの山の水（ジン）"
+    },
+    {
+      "key": "grapes",
+      "value": "ムスカット、ピノタージュ、シラーズ（グラッパ）"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオーク（グラッパの熟成）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Fynbos Gin",
+      "note": "公式サイトによると、バチュ、ハニーブッシュ、ワイルド・ダッガ、デビルズ・クローを使う"
+    },
+    {
+      "name": "Rosewater Gin",
+      "note": "公式サイトのトップページに載る"
+    },
+    {
+      "name": "Rogue Fynbos Vodka",
+      "note": "公式サイトのトップページに載る"
+    },
+    {
+      "name": "Rogue Fynbos Spiced Rum",
+      "note": "公式サイトのトップページに載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wilderer Distillery（トップページ）",
+      "publisher": "Wilderer Distillery 公式サイト",
+      "url": "https://wilderer.co.za/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Wilderer Distillery 公式サイト",
+      "url": "https://wilderer.co.za/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "The Distillery",
+      "publisher": "Wilderer Distillery 公式サイト",
+      "url": "https://wilderer.co.za/distillery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.still",
+        "spec.botanicals",
+        "spec.water",
+        "spec.grapes",
+        "spec.cask",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認なし。『South Africa's first craft distillery』『Pappa Grappa』『Healing Herb Bitter』は書かず。設立年は、トップページのツール要約に1995とあるが、Aboutページは1994年の経緯のみで年が食い違うため founded は null。ABV・価格は載せていない。グラッパやオー・ド・ヴィが中心の蒸溜所だが、公式の記述で製法・原料が確かめられたのがジンのため、分類はジンにした。",
+  "updated": "2026-12-23"
+}

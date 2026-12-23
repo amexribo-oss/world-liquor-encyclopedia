@@ -1,0 +1,106 @@
+{
+  "id": "ozeki-nishinomiya",
+  "name": "大関（大関株式会社）",
+  "nameEn": "Ozeki",
+  "kana": "おおぜき おおぜきかぶしきがいしゃ",
+  "type": "sake",
+  "country": "jp",
+  "area": "兵庫県西宮市今津出在家町",
+  "maker": "大関株式会社",
+  "founded": {
+    "year": 1711,
+    "what": "初代大坂屋長兵衛が酒造りを始めた年（企業情報の記載）"
+  },
+  "summary": "兵庫県西宮市の大関株式会社が造る日本酒の銘柄。公式サイトは、ワンカップ大関、辛丹波、のものも、創家 大坂屋、魁蔵などを紹介している。",
+  "history": "公式サイトの企業情報によると、1711年に初代大坂屋長兵衛が酒造りを始めた蔵元で、屋号は「大坂屋」。本社のある兵庫県西宮市今津の地で酒造りを始めたと記している。",
+  "production": "公式サイトのトップページは、「のものも」を大関の酵母と新三段仕込を使う酒として紹介している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "大関独自酵母",
+      "product": "のものも"
+    },
+    {
+      "key": "style",
+      "value": "新三段仕込",
+      "product": "のものも"
+    },
+    {
+      "key": "classification",
+      "value": "純米酒（有機米を使用）",
+      "product": "#J"
+    }
+  ],
+  "products": [
+    {
+      "name": "ワンカップ大関"
+    },
+    {
+      "name": "辛丹波"
+    },
+    {
+      "name": "のものも",
+      "note": "大関独自酵母と新三段仕込を使う。"
+    },
+    {
+      "name": "創家 大坂屋"
+    },
+    {
+      "name": "魁蔵"
+    },
+    {
+      "name": "#J",
+      "note": "有機米使用純米酒としてトップページに掲載されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大関 公式サイト トップページ",
+      "publisher": "大関",
+      "url": "https://ozeki.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.yeast",
+        "spec.style",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "企業情報",
+      "publisher": "大関",
+      "url": "https://ozeki.co.jp/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "商品ラインナップ",
+      "publisher": "大関",
+      "url": "https://ozeki.co.jp/product/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "蔵元情報 大関株式会社",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/hyogo/oozeki/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。企業情報は『1711年に初代大坂屋長兵衛が酒造りを始めた』、トップページは『創醸』と書いており、起点は企業情報の記述のみを使った。商品ラインナップのページに各商品の仕様（精米歩合・度数・原料米）の記載なし。『季節・期間限定品』カテゴリは products に入れていない。『いにしえの舞』は酒米の名のため載せていない。『310余年』などの年数表現・提携は載せていない。",
+  "updated": "2026-12-23"
+}

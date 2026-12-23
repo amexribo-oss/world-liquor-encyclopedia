@@ -1,0 +1,98 @@
+{
+  "id": "gere-attila-winery",
+  "name": "ゲレ・アッティラ・ワイナリー",
+  "nameEn": "Attila Gere Winery",
+  "nameLocal": "Gere Attila Pincészete",
+  "kana": "げれ あっていら わいなりー",
+  "type": "wine",
+  "country": "hu",
+  "area": "ヴィラーニ（Villány）",
+  "summary": "ハンガリー、ヴィラーニのワイナリー。公式サイトによると、ワイナリーの歴史は7世代前に始まり、栽培面積は75ヘクタールで、カベルネ・フラン、カベルネ・ソーヴィニヨン、メルロ、ポルトギーザー、シラーなどの品種を育てている。",
+  "history": "公式サイトは、ゲレ・アッティラ・ワイナリーの歴史は7世代前に始まったと記す。コンコイ（Konkoly）の畑は40年放棄された後、1998年から植え直され、最初の収穫は2001年。チッラグヴェルジ（Csillagvölgy）では、2005年に10ヘクタールの畑を買った。",
+  "production": "公式サイトによると、2010年から一族のワイナリーの畑はすべて有機栽培で、収穫は手摘み。発酵は温度管理したスチールタンクか木桶で1〜3週間（品種による）かけ、ワイナリーで選んだ自生の酵母を使う。マロラクティック発酵は自然に起こし、赤ワインは樽で平均14〜18か月熟成させる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・フラン、カベルネ・ソーヴィニヨン、メルロ、ポルトギーザー、ピノ・ノワール、シラー、メドック・ノワール、テンプラニーリョ、ケークフランコシュ、フェケテ・ヤールドヴァーニュ（公式サイトが75ヘクタールの畑の品種として挙げる）"
+    },
+    {
+      "key": "yeast",
+      "value": "ワイナリーで選んだ自生の酵母を使う"
+    },
+    {
+      "key": "fermentation",
+      "value": "温度管理したスチールタンクまたは木桶で、品種により1〜3週間"
+    },
+    {
+      "key": "cask",
+      "value": "赤ワインは樽で平均14〜18か月（マロラクティック発酵は、ほとんどが新樽のハンガリー産・フランス産オークで行う）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Solus",
+      "note": "公式サイトが、コパール（Kopár）の畑のブドウから造るとする"
+    },
+    {
+      "name": "Kopar",
+      "note": "公式サイトが、コパール（Kopár）の畑のブドウから造るとする"
+    },
+    {
+      "name": "Kopar Cuvée",
+      "note": "公式サイトが、コンコイ（Konkoly）のブドウも一部使うとする"
+    },
+    {
+      "name": "Cabernet Sauvignon Barrique",
+      "note": "公式サイトが、チッラグヴェルジ（Csillagvölgy）のブドウから造るとする"
+    },
+    {
+      "name": "A.Gere Syrah",
+      "note": "公式サイトのトップページに掲載（2023年）"
+    },
+    {
+      "name": "A.Gere Portugieser Organikus",
+      "note": "公式サイトのトップページに掲載（2024年）"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "History（沿革）",
+      "publisher": "Gere Attila Pincészete 公式サイト",
+      "url": "https://gere.hu/en/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Estate（畑とワイナリー）",
+      "publisher": "Gere Attila Pincészete 公式サイト",
+      "url": "https://gere.hu/en/estate/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "A.Gere（トップページ）",
+      "publisher": "Gere Attila Pincészete 公式サイト",
+      "url": "http://www.gere.hu/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由、3ページ）。創業年は無く founded は null。ホテル、レストランなど関連事業、ミシュランの掲載、畑の「最高の畑の一つ」といった評価、各畑の面積（栽培面積か全体面積かが不明）は載せていない。有機栽培に移った年は、historyの頁の「約10年前」という記述と estate の頁の「2010年」を比べず estate の頁の2010年を使った。ABVはページに無い。",
+  "updated": "2026-12-23"
+}

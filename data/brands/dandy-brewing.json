@@ -1,0 +1,85 @@
+{
+  "id": "dandy-brewing",
+  "name": "ダンディ・ブルーイング",
+  "nameEn": "Dandy Brewing",
+  "kana": "だんでぃ ぶるーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "アルバータ州カルガリー（2003 11 Street SE）",
+  "maker": "Dandy Brewing",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトが「2014年に生まれた（born in 2014）」とする年"
+  },
+  "summary": "アルバータ州カルガリーのビール醸造所。公式サイトによると2014年に生まれ、「小さな規模は大きな気配り」を掲げ、醸造所とタップルームを構えている。",
+  "history": "公式サイトによると、友人たちの仲間（our gang of OG friends）が、1台分のガレージで自作の設備を使ってビールを造り始めた。「ルールブックなしで始めた」と書き、パンクを源流とするDIYの姿勢を打ち出している。その後生産は増えたと説明している。",
+  "production": "公式サイトは「小さな規模は大きな気配り（SMALL SCALE MEANS BIG CARE）」「苦労して造ったビール（BEER BREWED THE HARD WAY）」を掲げる。ビール一覧には、アルバータ産モルト、焼き米、現代的なヨーロッパのホップを使うラガーがあり、ほかのブルワリーとのコラボ醸造も載っている。",
+  "taste": "メーカーはT2Gを、力強くバランスがよく、口当たりが豊かで、柑橘の風味が大きいIPAと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "アルバータ産モルトと焼き米",
+      "product": "Import Style Premium Lager（公式サイトの一覧での表記）"
+    },
+    {
+      "key": "hops",
+      "value": "現代的なヨーロッパのホップ",
+      "product": "Import Style Premium Lager（公式サイトの一覧での表記）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Import Style Premium Lager",
+      "abv": "5%",
+      "note": "公式サイトの缶のページで、現行の一覧に掲載"
+    },
+    {
+      "name": "New Beer Smell IPA",
+      "abv": "5.8%",
+      "note": "公式サイトの缶のページで、現行の一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dandy Brewing（トップページ）",
+      "publisher": "Dandy Brewing 公式サイト",
+      "url": "http://www.thedandybrewingcompany.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Dandy Brewing 公式サイト",
+      "url": "http://www.thedandybrewingcompany.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Beers We Make",
+      "publisher": "Dandy Brewing 公式サイト",
+      "url": "http://www.thedandybrewingcompany.com/cans",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認なし。『Alberta's first small brewery』は書かず。創業者名は出典に無い。ビール一覧は要約ツール経由の表で、一覧に載る商品の現行性は不明なので閲覧日を併記。ラガー（Import Style Premium Lager）は一覧では名前が付いていない表記。IBUは無し。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "otafuku-tsuka-akitsu",
+  "name": "於多福（柄酒造）",
+  "nameEn": "Otafuku (Tsuka Shuzo)",
+  "kana": "おたふく つかしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "広島県東広島市安芸津町三津",
+  "maker": "柄酒造株式会社",
+  "founded": {
+    "year": 1848,
+    "what": "柄酒造の創業（嘉永元年）"
+  },
+  "summary": "広島県東広島市の柄酒造が造る日本酒の銘柄。公式サイトは、於多福の大吟醸、純米吟醸、純米、本醸造などを紹介している。",
+  "history": "公式サイトによると、嘉永元年（1848年）に「柄本家酒造場」として創業し、創業時の酒名は『於多福』だった。2018年7月の西日本豪雨で母屋や酒蔵が1メートル以上浸水して麹室を含む多くの設備を失ったが、2019年に酒造りを再開し、早春に被災後初の新酒が完成したと記している。",
+  "production": "公式サイトによると、100%広島県産の酒造好適米を使い、千本錦と八反錦を用いている。安芸津は軟水の地で、明治期に三浦仙三郎が軟水醸造法を生み出したとし、軟水の特性を活かして時間をかけてゆっくり発酵させると説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "100%広島県産の酒造好適米（千本錦、八反錦）"
+    },
+    {
+      "key": "fermentation",
+      "value": "軟水の特性を活かし、時間をかけてゆっくり発酵させる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "柄酒造 公式サイト トップページ",
+      "publisher": "柄酒造",
+      "url": "https://tsukasyuzou.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "私たちの想いとあゆみ",
+      "publisher": "柄酒造",
+      "url": "https://tsukasyuzou.jp/pages/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "柄酒造",
+      "url": "https://tsukasyuzou.jp/pages/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "酒造りへのこだわり",
+      "publisher": "柄酒造",
+      "url": "https://tsukasyuzou.jp/pages/commitment",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。商品一覧ページ（collections/all）は429で取得できなかったため再試行せず、products は空。トップページの商品はしぼりたて・初しぼりの生酒でいずれも売り切れ表示のため載せていない。創業者名・『関西一』の銘柄は載せていない。受賞は載せていない。",
+  "updated": "2026-12-23"
+}

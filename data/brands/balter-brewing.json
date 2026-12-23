@@ -1,0 +1,109 @@
+{
+  "id": "balter-brewing",
+  "name": "バルター・ブルーイング",
+  "nameEn": "Balter Brewing Company",
+  "kana": "ばるたー ぶるーいんぐ",
+  "type": "beer",
+  "country": "au",
+  "area": "クイーンズランド州カランビン・ウォーターズ（ゴールドコースト）",
+  "maker": "Balter Brewing Company",
+  "founded": {
+    "year": 2016,
+    "what": "公式サイトが「2016年3月に始めて以来」と書く起点の年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "XPA"
+  },
+  "summary": "オーストラリア、クイーンズランド州ゴールドコーストのカランビン・ウォーターズにあるビール醸造所。公式サイトによると、2016年3月に始まり、醸造所の本部（Balter HQ）にタップルームやイベントスペースを備えている。",
+  "history": "公式サイトのAboutは、2016年3月に始めて以来と書き、複数の創業者を紹介している。ヘッドブルワーのスコッティ・ハーグレイヴは、2006年3月に醸造にのめり込み、自家醸造から始めたと紹介されている。",
+  "production": "公式サイトによると、本部（Balter HQ）は倉庫スタイルの醸造所で、醸造設備のそばでの試飲、ツアー、イベントを行う。公式サイトは「味覚を第一にする」ことをいちばんの方針とし、「良いビールはみんなのもの」と書いている。",
+  "taste": "メーカーはXPAを、色は淡いが力があり、トロピカルとフローラルな香りから果実味のある味わいへ続く、ホップの効いた飲みやすいビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "エクストラ・ペールエール（XPA）",
+      "product": "XPA"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "XPA"
+    },
+    {
+      "key": "style",
+      "value": "ウエストコースト IPA",
+      "product": "Club Enjoyment（限定品）"
+    }
+  ],
+  "products": [
+    {
+      "name": "XPA",
+      "abv": "5%",
+      "note": "公式サイトによるとエクストラ・ペールエールでIBU 30"
+    },
+    {
+      "name": "LPA (Light Pale Ale)",
+      "abv": "2.7%",
+      "note": "公式サイトのトップページに載る"
+    },
+    {
+      "name": "IPA",
+      "note": "公式サイトのビール一覧に載る"
+    },
+    {
+      "name": "Black Lager",
+      "note": "公式サイトのトップページに載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Balter Brewing Company（トップページ）",
+      "publisher": "Balter Brewing Company 公式サイト",
+      "url": "http://www.balter.com.au/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Balter Brewing Company 公式サイト",
+      "url": "https://www.balter.com.au/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Taproom About",
+      "publisher": "Balter Brewing Company 公式サイト",
+      "url": "https://www.balter.com.au/tap-room/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "XPA",
+      "publisher": "Balter Brewing Company 公式サイト",
+      "url": "https://www.balter.com.au/beers/xpa",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。トップページに年齢確認（18歳以上）が出たが回答せず、本文は取得できた。『won a bunch of awards』『Beer Got Us Here』は書かず。創業者の名前・経歴（プロサーファーなど）は載せていない。フッターにAsahiのリンクがあるが所有関係は本文に無く書かず。LPA/IPA/Black Lager のABV・スタイルはトップページに記載が無く省略。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "weingut-fritz-haag",
+  "name": "ヴァイングート・フリッツ・ハーグ",
+  "nameEn": "Weingut Fritz Haag",
+  "kana": "う゛ぁいんぐーと ふりっつ はーぐ",
+  "type": "wine",
+  "country": "de",
+  "area": "ミッテルモーゼル（Mittelmosel）のブラウンベルク（Brauneberg、かつての地名はドゥゼモント Dusemond）",
+  "summary": "ドイツ、ミッテルモーゼルのブラウンベルクにあるワイナリー。公式サイトによると、ブラウンベルガー・ユファー（約32ヘクタール）とその内側のユファー・ゾンネンウーア（約10.5ヘクタール）のリースリングを挙げ、現在はオリヴァー・ハーグが運営する。",
+  "history": "公式サイトによると、このワイナリーは1605年に初めて文書に現れ、当時の地名はドゥゼモント（Dusemond）だった。1925年に村名がブラウンベルクに改まった。2005年に父ヴィルヘルム・ハーグからオリヴァー・ハーグが引き継ぎ、妻のジェシカと運営している。",
+  "production": "公式サイトによると、畑は南向きの急斜面で、勾配は80%、土壌はデボン紀のスレートが細かく風化したものと記す。手仕事（Handwerk）を保ち、穏やかで持続可能、選別的に作業するとしており、セラーではステンレスタンクでモストがワインになる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "リースリング（公式サイトが、ブラウンベルガー・ユファーとブラウンベルガー・ユファー・ゾンネンウーアの畑について挙げる品種）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンク（公式サイトは「Im Edelstahltank wird aus Most Wein」と記す）"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Historie（沿革）",
+      "publisher": "Weingut Fritz Haag 公式サイト",
+      "url": "https://weingut-fritz-haag.de/historie/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Ursprung – Natur（畑と自然）",
+      "publisher": "Weingut Fritz Haag 公式サイト",
+      "url": "https://weingut-fritz-haag.de/ursprung-natur/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Ursprung – Handwerk（手仕事）",
+      "publisher": "Weingut Fritz Haag 公式サイト",
+      "url": "https://weingut-fritz-haag.de/ursprung-handwerk/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由、4ページ）。商品名はワインのページに画像ファイル名としてしか現れないため products は空。ABV・商品別の品種はページに無い。VDP の格付け、ナポレオンが畑を評価したとする記述、年代別の優良ヴィンテージの列挙、畑全体の面積（29.65ヘクタール）は載せていない。founded は「1605年に初めて文書に現れる」だけで創業年とは書かれていないため null。",
+  "updated": "2026-12-23"
+}

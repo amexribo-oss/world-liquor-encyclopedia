@@ -1,0 +1,138 @@
+{
+  "id": "nanakanba-hikami",
+  "name": "七冠馬（簸上清酒）",
+  "nameEn": "Nanakanba (Hikami Seishu)",
+  "kana": "ひかみせいしゅ",
+  "type": "sake",
+  "country": "jp",
+  "area": "島根県仁多郡奥出雲町横田",
+  "maker": "簸上清酒合名会社",
+  "abv": {
+    "value": "17%",
+    "product": "七冠馬純米大吟醸"
+  },
+  "summary": "島根県奥出雲町の簸上清酒が造る日本酒の銘柄。公式サイトは、七冠馬の純米大吟醸、特別純米、純米と、玉鋼を紹介している。",
+  "history": "公式サイトによると、簸上清酒は江戸時代中期から酒造りを続けている。銘酒「七冠馬」は、シンボリルドルフが七冠を達成してから10年後の1996年に誕生したと記している。2022年に新しいブランドロゴとともにブランドが始まったと記している。",
+  "production": "公式サイトによると、七冠馬は純米から純米吟醸を中心としたラインナップで、出雲杜氏の技によって安定した酒質を生み出すとしている。酵母には協会901号酵母を使うと記している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "協会901号酵母",
+      "product": "七冠馬"
+    },
+    {
+      "key": "rice",
+      "value": "佐香錦",
+      "product": "七冠馬純米大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "七冠馬純米大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "七冠馬 特別純米 漆黒のS"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "七冠馬 特別純米 漆黒のS"
+    },
+    {
+      "key": "rice",
+      "value": "島根県産酒造好適米",
+      "product": "七冠馬特別純米"
+    },
+    {
+      "key": "polishing",
+      "value": "58%",
+      "product": "七冠馬特別純米"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "七冠馬純米"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県産山田錦",
+      "product": "玉鋼大吟醸 袋取り斗瓶囲い"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "玉鋼大吟醸 袋取り斗瓶囲い"
+    }
+  ],
+  "products": [
+    {
+      "name": "七冠馬純米大吟醸",
+      "abv": "17%",
+      "note": "佐香錦、精米歩合40%。"
+    },
+    {
+      "name": "七冠馬 特別純米 漆黒のS",
+      "abv": "16%",
+      "note": "山田錦、精米歩合55%。"
+    },
+    {
+      "name": "七冠馬特別純米",
+      "abv": "15%",
+      "note": "島根県産酒造好適米、精米歩合58%。"
+    },
+    {
+      "name": "七冠馬純米",
+      "abv": "15%",
+      "note": "精米歩合70%。"
+    },
+    {
+      "name": "玉鋼大吟醸 袋取り斗瓶囲い",
+      "abv": "17%",
+      "note": "兵庫県産山田錦、精米歩合35%。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "簸上清酒 公式サイト トップページ",
+      "publisher": "簸上清酒",
+      "url": "https://sake-hikami.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "七冠馬を知る",
+      "publisher": "簸上清酒",
+      "url": "https://sake-hikami.co.jp/guide",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "history",
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "商品情報",
+      "publisher": "簸上清酒",
+      "url": "https://sake-hikami.co.jp/products",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。創業年の記載はなく founded は null（『江戸時代中期から』は年の根拠にしない）。『七冠馬』の読みを確認できず、kana は蔵の名のみ。『一番人気』の名のつく純米大吟醸は商品名が評価に当たるため products に入れていない。簸上正宗上撰も入れていない。商品の特定名称は商品名による。水・日本酒度・酸度の記載なし。",
+  "updated": "2026-12-23"
+}

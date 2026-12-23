@@ -1,0 +1,124 @@
+{
+  "id": "3-floyds-brewing",
+  "name": "スリー・フロイズ・ブルーイング",
+  "nameEn": "3 Floyds Brewing",
+  "kana": "すりー ふろいず ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "インディアナ州マンスター",
+  "maker": "3 Floyds Brewing",
+  "founded": {
+    "year": 1996,
+    "what": "公式サイトの沿革の最初の年（アルファ・キングが登場し、ニック・フロイドがインディアナ州ハモンドで醸造を始めたとする年）"
+  },
+  "abv": {
+    "value": "6.5%",
+    "product": "Zombie Dust"
+  },
+  "summary": "インディアナ州マンスターのビール醸造所。公式サイトによると、ニック・フロイドが数百ドルと5バレルの釜でハモンドで醸造を始め、のちにマンスターへ移った。蒸溜所も併設している。",
+  "history": "公式サイトの沿革によると、1996年にアルファ・キングが登場し、2001年にハモンドからマンスターへ移った。2004年にブリューパブが開き、2007年に30バレルの醸造設備を導入し、2015年に瓶詰めラインを備えた3万平方フィートの増設を行った。のちに缶詰用の第2醸造所とウイスキー・ジン・ラム・アクアヴィットの蒸溜所が加わったと説明している。",
+  "production": "公式サイトによると、ホップの効いた「not normal」なエールとラガーを造り、世界中から調達した原料と確かな技術を重んじると説明している。ワイルドエールの実験用にオーク製のフォーダー（大樽）を導入し、缶詰用の第2の醸造所も持つ。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アンデッド・ペールエール（Undead Pale Ale）",
+      "product": "Zombie Dust"
+    },
+    {
+      "key": "hops",
+      "value": "シトラを多用（intensely Citra-hopped）",
+      "product": "Zombie Dust"
+    },
+    {
+      "key": "style",
+      "value": "アメリカン・ウィート・ペールエール",
+      "product": "Gumballhead"
+    },
+    {
+      "key": "style",
+      "value": "ダブルIPA",
+      "product": "Dreadnaught"
+    },
+    {
+      "key": "ibu",
+      "value": "85",
+      "product": "Dreadnaught"
+    },
+    {
+      "key": "ingredients",
+      "value": "パシージャ・アンチョの唐辛子、バニラ、カカオ、シナモン、コーヒー、乳糖を使うバレル熟成インペリアルスタウト",
+      "product": "Black Colossus"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zombie Dust",
+      "abv": "6.5%",
+      "note": "公式サイトのビール一覧でYear-Roundに分類され、アンデッド・ペールエール"
+    },
+    {
+      "name": "Gumballhead",
+      "abv": "5.6%",
+      "note": "公式サイトのビール一覧でYear-Roundに分類され、アメリカン・ウィート・ペールエール"
+    },
+    {
+      "name": "Alpha King",
+      "abv": "6.66%",
+      "note": "公式サイトのビール一覧でYear-Roundに分類され、ペールエール"
+    },
+    {
+      "name": "Dreadnaught",
+      "abv": "9.4%",
+      "note": "公式サイトのビール一覧ではダブルIPA。沿革ページには85 IBUとある"
+    },
+    {
+      "name": "Floyds Deluxe",
+      "abv": "4.5%",
+      "note": "公式サイトのビール一覧でYear-Roundに分類され、軽めのラガー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "3 Floyds Brewing（トップページ）",
+      "publisher": "3 Floyds Brewing 公式サイト",
+      "url": "https://www.3floyds.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "3 Floyds Brewing 公式サイト",
+      "url": "https://www.3floyds.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.hops",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "3 Floyds Brewing 公式サイト",
+      "url": "https://www.3floyds.com/beers/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。トップページに年齢確認（21歳以上）が出たが回答せず、本文は取得できた。『first Imperial IPA east of the Mississippi』『Dark Lord Day の来場者数』は書かず。蒸溜所の開始年は出典に無く書かず。",
+  "updated": "2026-12-23"
+}

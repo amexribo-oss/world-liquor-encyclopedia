@@ -1,0 +1,92 @@
+{
+  "id": "ceretto",
+  "name": "チェレット",
+  "nameEn": "Ceretto",
+  "kana": "ちぇれっと",
+  "type": "wine",
+  "country": "it",
+  "area": "ピエモンテ州 アルバ（Alba）。公式サイトはランゲとロエロに畑があると記す",
+  "summary": "イタリア、ピエモンテ州アルバのワイナリー。公式サイトによると、1930年代にリッカルド・チェレットが始め、息子のブルーノとマルチェッロを経て、3代目の4人（アレッサンドロ、フェデリコ、リサ、ロベルタ）が受け継いでいる。ランゲとロエロに約180ヘクタールを栽培していると記す。",
+  "history": "公式サイトによると、1960年代に家族は畑への投資を決め、ブルーノとマルチェッロがバローロとバルバレスコの主要なクリュ（畑）を取得していった。バルバレスコのアジリに最初の畑を得てブリッコ・アジリを立ち上げ、1976年にはモスカート・ダスティを手がける I Vignaioli di Santo Stefano を設立した。サステナビリティを中核に据え、2015年にオーガニック認証を取得したとしている。",
+  "production": "公式サイトのワイン一覧は、モンソルド・ベルナルディーナ、ブリッコ・アジリ、ブリッコ・ロッケ、I Vignaioli di Santo Stefano の4つの区分で商品を紹介している。バローロ、バルバレスコ、ネッビオーロ・ダルバはネッビオーロ、モスカート・ダスティとアスティ・スプマンテはモスカートの品種名が示されている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ネッビオーロ",
+      "product": "Barolo D.O.C.G. Bricco Rocche"
+    },
+    {
+      "key": "grapes",
+      "value": "ネッビオーロ",
+      "product": "Barbaresco D.O.C.G. Asili"
+    },
+    {
+      "key": "grapes",
+      "value": "アルネイス",
+      "product": "Langhe D.O.C. Arneis Blangé"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロ、シラー",
+      "product": "Langhe D.O.C. Rosso Monsordo Rosso"
+    },
+    {
+      "key": "grapes",
+      "value": "モスカート",
+      "product": "Moscato d'Asti D.O.C.G."
+    }
+  ],
+  "products": [
+    {
+      "name": "Barolo D.O.C.G. Bricco Rocche",
+      "note": "公式サイトのワイン一覧に掲載。ネッビオーロ"
+    },
+    {
+      "name": "Barbaresco D.O.C.G. Asili",
+      "note": "公式サイトのワイン一覧に掲載。ネッビオーロ"
+    },
+    {
+      "name": "Langhe D.O.C. Arneis Blangé",
+      "note": "公式サイトのワイン一覧に掲載。アルネイス"
+    },
+    {
+      "name": "Langhe D.O.C. Rosso Monsordo Rosso",
+      "note": "公式サイトのワイン一覧に掲載。カベルネ・ソーヴィニヨン、メルロ、シラー"
+    },
+    {
+      "name": "Moscato d'Asti D.O.C.G.",
+      "note": "公式サイトのワイン一覧に掲載。モスカート"
+    },
+    {
+      "name": "Barolo chinato",
+      "note": "公式サイトのワイン一覧に掲載。バローロ D.O.C.G. のワインとアロマティックなハーブ"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "A story of a family（家族の物語）",
+      "publisher": "Ceretto 公式サイト",
+      "url": "https://ceretto.com/en/family",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Wines（ワイン一覧）",
+      "publisher": "Ceretto 公式サイト",
+      "url": "https://ceretto.com/en/wines",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由、2ページ）。創業は「1930年代」としか書かれず年が特定できないため founded は null。ミシュラン星・レストラン・アート事業・UNESCO関連は載せていない。ワイン一覧の「About ○ ha」は何の面積か不明のため載せていない。ABVはページに無い。",
+  "updated": "2026-12-23"
+}

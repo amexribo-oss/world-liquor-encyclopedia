@@ -1,0 +1,88 @@
+{
+  "id": "yoshinogawa-nagaoka",
+  "name": "吉乃川（吉乃川株式会社）",
+  "nameEn": "Yoshinogawa",
+  "kana": "よしのがわ",
+  "type": "sake",
+  "country": "jp",
+  "area": "新潟県長岡市摂田屋",
+  "maker": "吉乃川株式会社",
+  "founded": {
+    "year": 1548,
+    "what": "吉乃川の創業（天文17年）"
+  },
+  "summary": "新潟県長岡市の吉乃川が造る日本酒の銘柄。公式サイトは、日々の酒、至高の酒、特別な酒、原点の酒、故郷の酒、季節の酒などの区分で紹介している。",
+  "history": "公式サイトの会社概要によると、吉乃川の創業は天文17年（1548年）。",
+  "production": "公式サイトによると、仕込みには敷地内の井戸から汲み上げる「天下甘露泉」を使う。手造りの小規模仕込みと先進設備による大型仕込みの両方を行い、四季醸造として年間を通じて仕込む。冷蔵瓶貯蔵の倉庫を導入しているとしている。",
+  "taste": "メーカーは、清流美 純米吟醸をなめらかで食事に寄り添う純米吟醸酒、渓流美 純米を爽やかな果実味と軽快な飲み口の純米酒と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "敷地内の井戸から汲み上げる「天下甘露泉」（長岡東山連峰の積雪が地層に染み込んだ伏流水。やや軟水）"
+    }
+  ],
+  "products": [
+    {
+      "name": "清流美 純米吟醸"
+    },
+    {
+      "name": "清流美 純米大吟醸"
+    },
+    {
+      "name": "清流美 純米"
+    },
+    {
+      "name": "渓流美 純米"
+    },
+    {
+      "name": "渓流美 純米スパークリング"
+    }
+  ],
+  "sources": [
+    {
+      "title": "吉乃川 公式サイト トップページ",
+      "publisher": "吉乃川",
+      "url": "https://yoshi1548.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "吉乃川",
+      "url": "https://yoshi1548.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "お酒づくり",
+      "publisher": "吉乃川",
+      "url": "https://yoshi1548.jp/pride/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "日々の酒",
+      "publisher": "吉乃川",
+      "url": "https://yoshi1548.jp/products/everyday/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。公式URLは日本酒造組合中央会の蔵元情報にある yosinogawa.co.jp からの転送先（yoshi1548.jp）。会社概要は創業のみで沿革の年表はなく、設立の記載もない。日々の酒のページは商品名と説明のみで、使用米・精米歩合・度数の記載なし。至高の酒・特別な酒・季節の酒・故郷の酒（限定）は products に入れていない。『最高峰』などの評価・受賞・売上は載せていない。",
+  "updated": "2026-12-23"
+}

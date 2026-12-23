@@ -1,0 +1,97 @@
+{
+  "id": "great-western-brewing",
+  "name": "グレート・ウェスタン・ブルーイング",
+  "nameEn": "The Great Western Brewing Company",
+  "kana": "ぐれーと うぇすたん ぶるーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "サスカチュワン州サスカトゥーン",
+  "maker": "The Great Western Brewing Company",
+  "founded": {
+    "year": 1990,
+    "what": "公式サイトの「Our Process」が、オリジナル16（Original 16）の従業員たちが設立したとする年"
+  },
+  "summary": "サスカチュワン州サスカトゥーンのビール醸造所。公式サイトによると、1989年に工場の閉鎖の知らせを受けた16人の従業員が資金を出し合って始めた会社で、独立した100%カナダ資本だと説明している。",
+  "history": "公式サイトによると、この醸造所は1927年にハブ・シティ・ブルーイング（Hub City Brewing Company）としてサスカトゥーンに建てられ、1956年にオーキーフ・ブルーイング（O'Keefe Brewing）となった。1989年にカーリングとモルソンの合併でサスカトゥーンの醸造所が閉鎖されると従業員に知らされ、16人の従業員が資金を出し合って、グレート・ウェスタン・ブルーイング・カンパニーを始めた。",
+  "production": "公式サイトによると、西カナダの農家の大麦を使い、サスカチュワンの製麦業者や農業関連の供給元と協力して、カナダの大麦地帯で醸造している。2026年に容量125ヘクトリットルの新しい醸造設備を導入し、造れる飲料の幅が広がったという。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "二条のプレーリー大麦（two-row Prairie barley）",
+      "product": "Original 16"
+    },
+    {
+      "key": "hops",
+      "value": "5品種のホップ（品種名は書かれていない）",
+      "product": "Original 16"
+    },
+    {
+      "key": "ingredients",
+      "value": "西カナダの農家のモルト大麦",
+      "product": "Great Western"
+    },
+    {
+      "key": "owner",
+      "value": "独立系で、創業時から100%カナダ資本（independent, 100% Canadian-owned from day one）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Original 16",
+      "note": "公式サイトによると、二条のプレーリー大麦と5品種のホップを使う"
+    },
+    {
+      "name": "Great Western",
+      "note": "公式サイトによると、冷たい状態で貯蔵し熟成させる、西カナダの大麦を使ったビール"
+    },
+    {
+      "name": "Brewhouse",
+      "note": "公式サイトによると、西カナダの大麦を使い、冷たいろ過と自然な熟成を経るビール"
+    },
+    {
+      "name": "Original 16 Zero",
+      "abv": "0.0%",
+      "note": "公式サイトによるとアルコール0.0%の商品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Great Western Brewing Company（トップページ）",
+      "publisher": "Great Western Brewing Company 公式サイト",
+      "url": "https://www.gwbc.ca/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Great Western Brewing Company 公式サイト",
+      "url": "https://gwbc.ca/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.owner",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Great Western Brewing Company 公式サイト",
+      "url": "https://gwbc.ca/our-beers",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認なし。『highest quality』『Proudly Brewed』などの評価語は書かず。ビール一覧ページにスタイル・IBUは無く、ABVはOriginal 16 Zeroのみ。創業年は『Our Process』の記述（Our Storyページの本文は年を書かない）。同社サイトのOlympia（ワシントン州発祥・カナダ醸造）は書かず。",
+  "updated": "2026-12-23"
+}

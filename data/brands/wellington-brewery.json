@@ -1,0 +1,117 @@
+{
+  "id": "wellington-brewery",
+  "name": "ウェリントン・ブルワリー",
+  "nameEn": "Wellington Brewery",
+  "kana": "うぇりんとん ぶるわりー",
+  "type": "beer",
+  "country": "ca",
+  "area": "オンタリオ州ゲルフ",
+  "maker": "Wellington Brewery",
+  "founded": {
+    "year": 1985,
+    "what": "公式サイトが、ゲルフで創業した（Founded in 1985 in Guelph）とする年"
+  },
+  "abv": {
+    "value": "4%",
+    "product": "Arkell Best Bitter"
+  },
+  "summary": "オンタリオ州ゲルフのビール醸造所。公式サイトによると1985年にゲルフで創業し、創業者のフィル・ゴスリングは英国式のカスク・コンディション（Real Ale）をオンタリオにもたらそうとした。",
+  "history": "公式サイトによると、オンタリオ州が小規模醸造を認める法改正を行ったあとに現れた独立系マイクロブルワリーの第一波の一つとして1985年に開業した。当初は大手ブルワリーが主流の市場で地元のマイクロブルワリーのビールを売るのに苦労したが、次第に支持を広げたという。のちにタンクを増やし、新しい包装形態を導入し、ビールのラベルを変え、醸造設備と包装ラインをすべて入れ替えたと説明している。",
+  "production": "公式サイトは、天然の原料だけを使い、伝統に着想を得た風味豊かなビールを造ると説明している。水の使用量は、ボルテア（Voltea）の脱イオン装置、閉ループのボイラー、板フィルターに代わる遠心分離機で減らしているという。",
+  "taste": "メーカーはアーケル・ベスト・ビターを、なめらかでバランスがよく飲み進めやすい（sessionable）ビターで、麦芽の甘みと土っぽい苦みの釣り合いがとれていると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "イングリッシュ・スタイルのビター（アンバーのセッションエールとも説明）",
+      "product": "Arkell Best Bitter"
+    },
+    {
+      "key": "ibu",
+      "value": "20",
+      "product": "Arkell Best Bitter"
+    },
+    {
+      "key": "malt",
+      "value": "穏やかなキャラメルとビスケットのモルト（品種名は書かれていない）",
+      "product": "Arkell Best Bitter"
+    },
+    {
+      "key": "owner",
+      "value": "独立系（independently owned）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Arkell Best Bitter",
+      "abv": "4%",
+      "note": "公式サイトによると、1985年に最初に出したビールで、IBU 20"
+    },
+    {
+      "name": "Special Pale Ale",
+      "note": "公式サイトによると、コアのラインアップのうち、今も造られているオリジナルのレシピ"
+    },
+    {
+      "name": "County Brown Ale",
+      "note": "公式サイトによると、コアのラインアップのうち、今も造られているオリジナルのレシピ"
+    },
+    {
+      "name": "Upside IPA",
+      "note": "公式サイトのYear Roundの一覧に載る"
+    },
+    {
+      "name": "Helles Lager",
+      "note": "公式サイトのYear Roundの一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wellington Brewery（トップページ）",
+      "publisher": "Wellington Brewery 公式サイト",
+      "url": "https://wellingtonbrewery.ca/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Wellington Brewery 公式サイト",
+      "url": "https://wellingtonbrewery.ca/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Year Round beers",
+      "publisher": "Wellington Brewery 公式サイト",
+      "url": "https://wellingtonbrewery.ca/beers/year-round",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Arkell Best Bitter",
+      "publisher": "Wellington Brewery 公式サイト",
+      "url": "https://wellingtonbrewery.ca/beers/year-round/arkell-best-bitter",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。年齢確認なし。『award-winning』『one of Canada's original craft breweries』は書かず。創業者の目的は公式の記述どおり（English-style cask-conditioned Real Ale）。Special Pale Ale と County Brown Ale のABV・スタイルは一覧に無く省略。",
+  "updated": "2026-12-23"
+}

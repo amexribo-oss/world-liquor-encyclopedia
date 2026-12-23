@@ -1,0 +1,120 @@
+{
+  "id": "noutaka-joetsu",
+  "name": "能鷹（田中酒造）",
+  "nameEn": "Noutaka (Tanaka Shuzo)",
+  "kana": "のうたか たなかしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "新潟県上越市長浜",
+  "maker": "田中酒造株式会社",
+  "founded": {
+    "year": 1643,
+    "what": "田中酒造の創業（寛永20年）。会社の設立は昭和30年2月と記載"
+  },
+  "summary": "新潟県上越市の田中酒造が造る日本酒の銘柄。公式サイトは、能鷹の純米酒、特別純米酒、純米大吟醸、吟醸、本醸造などを紹介している。",
+  "history": "公式サイトによると、1643年（寛永20年）に創業し、創業当初の銘柄は「公乃松」だった。昭和18年に店主の田中キミが、屋号の頭文字「能」と格言から取った「鷹」で「能鷹」と命名したと記している。昭和30年に株式会社を設立した。",
+  "production": "公式サイトによると、酒米は五百万石を基本とし、吟醸酒には越淡麗、大吟醸酒には山田錦を使う。仕込み水は横井戸から湧き出る軟水。醪は通常約20日、吟醸酒は低温で25〜30日程度発酵させ、大吟醸クラスは圧を掛けない吊るし搾りで上槽すると説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "五百万石を基本とし、吟醸酒には越淡麗、大吟醸酒には山田錦を使う"
+    },
+    {
+      "key": "water",
+      "value": "横井戸から湧き出る軟水"
+    },
+    {
+      "key": "fermentation",
+      "value": "醪は通常約20日、吟醸酒は低温で25〜30日程度"
+    },
+    {
+      "key": "style",
+      "value": "大吟醸クラスは圧を掛けない吊るし搾りで上槽する"
+    }
+  ],
+  "products": [
+    {
+      "name": "能鷹 純米酒",
+      "note": "純米酒。"
+    },
+    {
+      "name": "能鷹 特別純米酒",
+      "note": "特別純米酒。"
+    },
+    {
+      "name": "能鷹 純米大吟醸",
+      "note": "純米吟醸酒のカテゴリに掲載されている。"
+    },
+    {
+      "name": "能鷹 吟醸",
+      "note": "吟醸酒。"
+    },
+    {
+      "name": "能鷹 黒松",
+      "note": "本醸造。"
+    },
+    {
+      "name": "能鷹 金印",
+      "note": "普通酒。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "田中酒造（能鷹） 公式サイト トップページ",
+      "publisher": "田中酒造",
+      "url": "https://noutaka.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "歴史と由来",
+      "publisher": "田中酒造",
+      "url": "https://noutaka.jp/about/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "田中酒造",
+      "url": "https://noutaka.jp/about/outline/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "製造工程",
+      "publisher": "田中酒造",
+      "url": "https://noutaka.jp/concept/process/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.water",
+        "spec.fermentation",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "商品案内",
+      "publisher": "田中酒造",
+      "url": "https://noutaka.jp/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。商品案内は商品名とカテゴリ見出しのみで規格（精米歩合・度数・原料米）の記載なし。『純米大吟醸』が純米吟醸酒の見出しの下に載っているのは掲載のまま。季節限定（しぼりたて生原酒 うすにごり、特別純米熟成酒 秋いろ）、記念酒（山鳥毛・五十年古酒・公乃松）、生貯蔵酒は products に入れていない。受賞は載せていない。製造工程のページは酒蔵の工程説明で、玄米のたんぱく質などの一般的な解説は載せていない。",
+  "updated": "2026-12-23"
+}

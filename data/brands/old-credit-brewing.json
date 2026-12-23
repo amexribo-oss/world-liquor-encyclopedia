@@ -1,0 +1,76 @@
+{
+  "id": "old-credit-brewing",
+  "name": "オールド・クレジット・ブルーイング",
+  "nameEn": "Old Credit Brewing",
+  "kana": "おーるど くれじっと ぶるーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "オンタリオ州ミシサガ（ポート・クレジット）",
+  "maker": "Old Credit Brewing",
+  "founded": {
+    "year": 1994,
+    "what": "公式サイトが、アルド・リスタ（Aldo Lista）が正式に立ち上げた（officially launched）とする年"
+  },
+  "summary": "オンタリオ州ミシサガのポート・クレジット地区にあるビール醸造所。公式サイトによると、アルド・リスタが1994年に立ち上げ、湖のすぐそばで30年以上醸造を続けている。",
+  "history": "公式サイトによると、醸造所の建物は1980年代にコナーズ・ブルーイング（Conner's Brewing）の施設として建てられた。アルド・リスタが建物をコナーズに貸していたが、コナーズが去ったあと、残された設備を使って自分の醸造所を開き、1994年に正式にオールド・クレジット・ブルーイングを始めた。醸造長のオリン・ベスコがビールの設計を手伝った。",
+  "production": "公式サイトによると、アルドとベスコはアンバーエール、ペール・ピルスナー、ホリデー・ハニーを設計した。長い低温コンディショニング（同社が「アイス・エイジング（Ice Aging）」と呼ぶ工程）を取り入れ、すべての銘柄にすっきりとキレのある後味をもたらすと説明している。",
+  "specs": [
+    {
+      "key": "age",
+      "value": "長い低温コンディショニング（同社が「Ice Aging」と呼ぶ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Amber Ale",
+      "note": "公式サイトのトップページが、おなじみの銘柄（familiar favourites）として挙げ、アルドとベスコが設計したビールの一つ"
+    },
+    {
+      "name": "Honey Ale",
+      "note": "公式サイトのトップページが、おなじみの銘柄（familiar favourites）として挙げる"
+    },
+    {
+      "name": "Pale Pilsner",
+      "note": "公式サイトのトップページのビール一覧に載り、アルドとベスコが設計したビールの一つ"
+    },
+    {
+      "name": "Helles Lager",
+      "note": "公式サイトのトップページのビール一覧に載る"
+    },
+    {
+      "name": "Pale Ale",
+      "note": "公式サイトのトップページのビール一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Old Credit Brewing（トップページ）",
+      "publisher": "Old Credit Brewing 公式サイト",
+      "url": "http://www.oldcreditbrewing.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Old Credit Brewing 公式サイト",
+      "url": "http://www.oldcreditbrewing.com/pages/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（ビール一覧ページは429で取得できず、ABV・IBU・スタイルは null/省略）。年齢確認なし。『one of Mississauga's original beer makers』は書かず。ホリデー・ハニーは季節商品の可能性があり products に入れていない。トップページの価格は書かない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "abita-brewing",
+  "name": "アビタ・ブルーイング",
+  "nameEn": "Abita Brewing Company",
+  "kana": "あびた ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ルイジアナ州（ニューオーリンズから30マイル北の松林の中）",
+  "maker": "Abita Brewing Company",
+  "founded": {
+    "year": 1986,
+    "what": "公式サイトが「1986年から（since 1986）」とする年"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Abita Amber"
+  },
+  "summary": "ルイジアナ州、ニューオーリンズの北30マイルの松林にあるビール醸造所。公式サイトによると1986年からのもので、水はアビタ・スプリングスの深井戸から引き、保存料・添加物・安定剤は使わないと説明している。",
+  "history": "公式サイトによると、最初の1年は1,500バレルのビールを造った。1994年までに最初の敷地では手狭になり、少し先の大きな施設に移った。最初の敷地は今、100席のブリューパブ兼レストランになっている。",
+  "production": "公式サイトによると、水はアビタ・スプリングスの深い井戸から引き、手を加えていない。ミネラルが適しており、天然の軟水だと説明している。ビールには保存料・添加物・安定剤を使わず、低温ろ過（cold filtered）を行う。",
+  "taste": "メーカーはアビタ・アンバーを、なめらかで麦芽の風味が豊かなほのかなキャラメル味と、濃い琥珀色のビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ミュンヘン・スタイルのラガー",
+      "product": "Abita Amber"
+    },
+    {
+      "key": "malt",
+      "value": "ペールとキャラメルのモルト",
+      "product": "Abita Amber"
+    },
+    {
+      "key": "hops",
+      "value": "ジャーマン・ペルレ（German Perle）",
+      "product": "Abita Amber"
+    },
+    {
+      "key": "ibu",
+      "value": "17",
+      "product": "Abita Amber"
+    },
+    {
+      "key": "water",
+      "value": "アビタ・スプリングスの深井戸の水（手を加えていない）"
+    },
+    {
+      "key": "filtration",
+      "value": "低温ろ過（cold filtered）。保存料・添加物・安定剤は使わない"
+    }
+  ],
+  "products": [
+    {
+      "name": "Abita Amber",
+      "abv": "4.5%",
+      "note": "公式サイトによるとミュンヘン・スタイルのラガーでIBU 17"
+    },
+    {
+      "name": "Purple Haze",
+      "abv": "4.2%",
+      "note": "公式サイトのトップページではラガー"
+    },
+    {
+      "name": "Jockamo Juicy IPA",
+      "abv": "6%",
+      "note": "公式サイトのトップページではIPA"
+    },
+    {
+      "name": "The Boot",
+      "abv": "4.8%",
+      "note": "公式サイトのトップページではラガー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Abita Brewing Company（トップページ）",
+      "publisher": "Abita Brewing Company 公式サイト",
+      "url": "https://abita.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Abita Brewing Company 公式サイト",
+      "url": "https://abita.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.water",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Amber",
+      "publisher": "Abita Brewing Company 公式サイト",
+      "url": "https://abita.com/brew/amber/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認なし。『Louisiana's original craft brewery』は書かず。創業者名・所有者は出典に無い。ABVはトップページの一覧（Purple Haze 4.2%、Jockamo Juicy IPA 6%、The Boot 4.8%）。所在の町名は出典の本文に無く（タップルームの住所はコヴィントン）、書かず。",
+  "updated": "2026-12-23"
+}

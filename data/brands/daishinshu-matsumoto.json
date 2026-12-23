@@ -1,0 +1,120 @@
+{
+  "id": "daishinshu-matsumoto",
+  "name": "大信州（大信州酒造）",
+  "nameEn": "Daishinshu (Daishinshu Shuzo)",
+  "kana": "だいしんしゅう だいしんしゅうしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "長野県松本市島立",
+  "maker": "大信州酒造株式会社",
+  "founded": {
+    "year": 1880,
+    "what": "大信州酒造の設立年月日として記載（明治13年5月）"
+  },
+  "summary": "長野県松本市の大信州酒造が造る日本酒の銘柄。公式サイトは、手いっぱい、手の内、超辛口純米吟醸、金紋錦、ひとごこちなどを紹介している。",
+  "history": "公式サイトによると、会社の設立年月日は明治13年5月。大信州の前身は「原田屋酒造店」と紹介され、令和1酒造年度（2019BY）の造りをもって豊野蔵を閉じ、令和2酒造年度（2020BY）から酒造りの全工程を松本蔵で行っていると記している。",
+  "production": "公式サイトによると、里を潤す北アルプス連峰の雪解け水に触れ、酒米は契約農家と取り組んでいる。玄米で仕入れて自家精米することは、先代の大杜氏が大切にしていたことと記している。「手いっぱい」は、契約栽培農家が育てた長野県産の金紋錦を、麹米38%、掛米45%の精米歩合で仕込むと説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "長野県産契約栽培米「金紋錦」",
+      "product": "手いっぱい"
+    },
+    {
+      "key": "polishing",
+      "value": "麹米38%、掛米45%",
+      "product": "手いっぱい"
+    },
+    {
+      "key": "rice",
+      "value": "長野県産契約栽培米「ひとごこち」",
+      "product": "超辛口純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "長野県産契約栽培米「金紋錦」",
+      "product": "手の内 生詰"
+    }
+  ],
+  "products": [
+    {
+      "name": "手いっぱい",
+      "note": "長野県産契約栽培米「金紋錦」、麹米38%・掛米45%。"
+    },
+    {
+      "name": "手の内 生詰",
+      "note": "長野県産契約栽培米「金紋錦」。"
+    },
+    {
+      "name": "超辛口純米吟醸",
+      "note": "長野県産契約栽培米「ひとごこち」。"
+    },
+    {
+      "name": "金紋錦 きんもんにしき",
+      "note": "長野県産契約栽培米「金紋錦」。"
+    },
+    {
+      "name": "ひとごこち",
+      "note": "長野県産契約栽培米「ひとごこち」。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大信州酒造 公式サイト トップページ",
+      "publisher": "大信州酒造",
+      "url": "http://daishinsyu.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "summary",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "大信州酒造",
+      "url": "https://www.daishinsyu.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "大信州ものがたり",
+      "publisher": "大信州酒造",
+      "url": "https://www.daishinsyu.com/story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "大信州の酒造り",
+      "publisher": "大信州酒造",
+      "url": "https://www.daishinsyu.com/kamosu",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "商品情報",
+      "publisher": "大信州酒造",
+      "url": "https://www.daishinsyu.com/products",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.rice"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。会社情報は『設立年月日 明治13年5月』のみで創業の記載はないため、founded は設立として記した。トップページ・商品情報には精米歩合のほか度数・日本酒度の記載なし。季節限定・特別な商品（香月シリーズなど）は products に入れていない。受賞は載せていない。『前身』の語は大杜氏の話として書かれた文に基づく。",
+  "updated": "2026-12-23"
+}

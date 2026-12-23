@@ -1,0 +1,98 @@
+{
+  "id": "hope-distillery",
+  "name": "ホープ・ディスティラリー",
+  "nameEn": "Hope Distillery",
+  "kana": "ほーぷ でぃすてぃらりー",
+  "type": "gin",
+  "country": "za",
+  "area": "ケープタウン、ソルトリバー（7 Hopkins Street）",
+  "maker": "Hope Distillery",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトが、ルーシー・ベアードとレイ・リスクがソルトリバーの倉庫で設立したとする年"
+  },
+  "summary": "南アフリカ、ケープタウンのソルトリバーにある蒸溜所。公式サイトによると、ルーシー・ベアードとレイ・リスクが2014年に倉庫で設立し、ジン、ウォッカ、アガベ・スピリッツ、ラム・アグリコールなどを手がけている。",
+  "history": "公式サイトによると、2014年にソルトリバーの倉庫で設立され、2016年にウォッカとアガベ・スピリッツの製造が始まり、地中海風のジンも加わった。2018年にはカラムスチル「マッド・メアリー（Mad Mary）」が加わって生産能力と幅が広がった。ほかのブランドやホテル、レストランのためのジンの設計・蒸溜も手がけると説明している。",
+  "production": "公式サイトによると、スピリッツの個性に合わせて選んだポットスチルと銅のカラムスチルを使い、ジンは「maceration（浸漬）とvapour infusion（蒸気浸出）を組み合わせて」香りをつける。浸漬する植物は蒸溜前にスピリッツに漬け、繊細なものは蒸気で香りを移すバスケットに入れる。ラム・アグリコールは搾りたてのサトウキビの汁を発酵させ、アガベ・スピリッツはメキシコから輸入した有機のブルーウェーバー種を使う。",
+  "taste": "メーカーはアフリカン・ボタニカル・ジンを、パンチのある果実の風味にほのかな松の香りがあるジンと紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "マッド・メアリー（銅のハイブリッド型カラムスチル。ジンはこの蒸溜器で造る）、モード（ステンレス製のポットスチル）、ミルドレッド＆モウマ（ステンレス製のポットスチル2基）"
+    },
+    {
+      "key": "distillation",
+      "value": "ジンはmaceration（浸漬）とvapour infusion（蒸気浸出）の組み合わせ"
+    },
+    {
+      "key": "ingredients",
+      "value": "ラム・アグリコールは搾りたてのサトウキビ汁、アガベ・スピリッツはメキシコから輸入した有機のブルーウェーバー種"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、柑橘、レモン・ペラルゴニウム（公式サイトのロンドン・ドライ・ジンの説明に挙がる）",
+      "product": "London Dry Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Navy Strength Gin",
+      "note": "公式サイトのトップページでは、ジュニパーとスパイスのジン"
+    },
+    {
+      "name": "London Dry Gin",
+      "note": "公式サイトのトップページでは、ジュニパー、柑橘、レモン・ペラルゴニウムのジン"
+    },
+    {
+      "name": "Mediterranean Gin",
+      "note": "公式サイトのトップページでは、香味豊かでオリーブを思わせる香りにオレンジピールのヒントがあるジン"
+    },
+    {
+      "name": "African Botanical Gin",
+      "note": "公式サイトのトップページでは、パンチのある果実の風味にほのかな松の香りがあるジン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hope Distillery（トップページ）",
+      "publisher": "Hope Distillery 公式サイト",
+      "url": "https://hopedistillery.co.za/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "taste",
+        "products",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Hope Distillery 公式サイト",
+      "url": "https://www.hopedistillery.co.za/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "The Distillery",
+      "publisher": "Hope Distillery 公式サイト",
+      "url": "https://www.hopedistillery.co.za/distillery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.still",
+        "spec.distillation",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページのうち3ページを使用。トップページに年齢確認（18歳以上、YES/NO）が出たが回答せず、本文は取得できた。『first licensed craft distillery』『Cape Town's first small-batch distillery』は書かず。ABV・価格は載せていない。ベーススピリッツ（麦芽原料など）は出典に無く書かず。",
+  "updated": "2026-12-23"
+}

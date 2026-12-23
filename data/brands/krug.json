@@ -1,0 +1,96 @@
+{
+  "id": "krug",
+  "name": "クリュッグ",
+  "nameEn": "Krug",
+  "kana": "くりゅっぐ",
+  "type": "wine",
+  "country": "fr",
+  "area": "シャンパーニュ地方 ランス（Reims）",
+  "founded": {
+    "year": 1843,
+    "what": "公式サイトが、ジョゼフ・クリュッグがランスでメゾン・クリュッグを創業（founded）したとする年"
+  },
+  "summary": "フランス、ランスを拠点とするシャンパーニュ・ハウス。公式サイトによると、1843年にジョゼフ・クリュッグが創業し、クリュッグ家が6世代にわたってハウスを率いている。",
+  "history": "公式サイトによると、1843年にジョゼフ・クリュッグがランスで創業し、1848年に自分の考えを記したノートを書き始めた。1970年代初めに、5代目のレミとアンリのクリュッグ兄弟がル・メニル＝シュル＝オジェの壁に囲まれた畑を買い、1979年の収穫から初めてクロ・デュ・メニルを造った。2024年にはアンボネで「Joseph」の建設が始まった。",
+  "production": "公式サイトによると、区画ごとに別々に収穫し、圧搾と発酵も区画ごとに別々に行う。ブレンドには、その年の新しいワインと過去の年の貯蔵ワインを使い、10以上の異なる年にわたる400のワインについて約5,000のテイスティングノートを取るとしている。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "区画ごとに別々に圧搾し、発酵も別々に行う"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ（単一の区画、単一の年）",
+      "product": "Krug Clos du Mesnil"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール（単一の区画、単一の年）",
+      "product": "Krug Clos d'Ambonnay"
+    }
+  ],
+  "products": [
+    {
+      "name": "Krug Grande Cuvée",
+      "note": "公式サイトでは、174ème Édition までが挙げられている"
+    },
+    {
+      "name": "Krug Rosé",
+      "note": "公式サイトのシャンパーニュ一覧に掲載"
+    },
+    {
+      "name": "Krug Vintage",
+      "note": "公式サイトのシャンパーニュ一覧に掲載"
+    },
+    {
+      "name": "Krug Collection",
+      "note": "公式サイトのシャンパーニュ一覧に掲載"
+    },
+    {
+      "name": "Krug Clos du Mesnil",
+      "note": "公式サイトでは、単一の区画のシャンパーニュ（シャルドネ）として掲載"
+    },
+    {
+      "name": "Krug Clos d'Ambonnay",
+      "note": "公式サイトでは、単一の区画のシャンパーニュ（ピノ・ノワール）として掲載"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Krug（トップページ）",
+      "publisher": "Maison Krug 公式サイト",
+      "url": "https://www.krug.com/en",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our story（沿革）",
+      "publisher": "Maison Krug 公式サイト",
+      "url": "https://www.krug.com/en-int/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Craftsmanship（ものづくり）",
+      "publisher": "Maison Krug 公式サイト",
+      "url": "https://www.krug.com/en-int/craftsmanship",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由、4ページ）。所有者（LVMH など）はページに無く載せていない。ブレンドに使う品種・割合、樽の使用、ABVはページに無い。エディション番号（165〜174など）は載せていない。「最高のシャンパーニュを造る」という創業者の志の記述など、評価に当たるものは載せていない。",
+  "updated": "2026-12-23"
+}

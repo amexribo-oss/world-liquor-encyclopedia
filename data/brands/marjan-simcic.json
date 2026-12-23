@@ -1,0 +1,85 @@
+{
+  "id": "marjan-simcic",
+  "name": "マリヤン・シムチッチ",
+  "nameEn": "Marjan Simčič Domaine",
+  "kana": "まりやん しむちっち",
+  "type": "wine",
+  "country": "si",
+  "area": "ゴリシュカ・ブルダ（Goriška Brda）のメダナ（Medana）。セラーは近くのツェグロ（Ceglo）村にある",
+  "summary": "スロベニア、ゴリシュカ・ブルダのシムチッチ家のワイナリー。公式サイトによると、1860年にヨジェフ・シムチッチがメダナで農場を買ってブドウ栽培とワイン造りを始め、サイトは、マリヤンを5代目、レオナルドを6代目として挙げている。",
+  "history": "公式サイトによると、1860年にヨジェフ・シムチッチがメダナの農場を買い、ブドウを育ててワインを造り始めた。第二次世界大戦後に土地の一部や宿、店が国有化されたが、家族は仕事を続け、1988年にマリヤンが農場の経営を引き継いだ。1997年にはツェグロに新しいセラーを建てている。",
+  "production": "公式サイトによると、有機とバイオダイナミックの農法を使い、畑の作業は手で行うことが多く、灌漑はしない。熟成にはコンクリート、オーク、スチールの容器を使い、樽で16〜54か月熟成してから瓶詰めする。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "コンクリート、オーク、スチールの容器を使う"
+    },
+    {
+      "key": "age",
+      "value": "樽で16〜54か月熟成してから瓶詰め（公式サイトの記載）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Brda Classic",
+      "note": "公式サイトのトップページに、ワインの名として掲載"
+    },
+    {
+      "name": "Cru Selection",
+      "note": "公式サイトのトップページに、ワインの名として掲載"
+    },
+    {
+      "name": "Opoka Cru",
+      "note": "公式サイトのトップページに、ワインの名として掲載"
+    },
+    {
+      "name": "Leonardo - Passito",
+      "note": "公式サイトのトップページに、ワインの名として掲載"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Marjan Simčič Domaine（トップページ）",
+      "publisher": "Marjan Simčič Domaine 公式サイト",
+      "url": "http://www.simcic.si/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Our Legacy",
+      "publisher": "Marjan Simčič Domaine 公式サイト",
+      "url": "https://www.simcic.si/en/our-story/our-legacy",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Organic Viticulture",
+      "publisher": "Marjan Simčič Domaine 公式サイト",
+      "url": "https://www.simcic.si/en/our-story/organic-viticulture",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Marjan Simčič Domaine 公式サイト",
+      "url": "https://www.simcic.si/en/our-domaine/winemaking",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由、4ページ）。トップページに「成人向け」の確認ボタンの表示があるが、本文は取得できたため使用（ボタンは操作していない）。founded は創業年が書かれていないため null（1860年は農場の購入）。1786年のヨーゼフ2世のワイン格付け、BIGOT Index、SI-EKO-001 の表示、品種・畑の面積（ページに無い）は載せていない。ABVはページに無い。",
+  "updated": "2026-12-23"
+}

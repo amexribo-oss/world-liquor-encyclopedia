@@ -1,0 +1,85 @@
+{
+  "id": "kikuzakari-shinshu-meijo",
+  "name": "喜久盛（信州銘醸）",
+  "nameEn": "Kikuzakari (Shinshu Meijo)",
+  "kana": "きくざかり しんしゅうめいじょう",
+  "type": "sake",
+  "country": "jp",
+  "area": "長野県上田市長瀬",
+  "maker": "信州銘醸株式会社",
+  "summary": "長野県上田市の信州銘醸が造る日本酒の銘柄。公式サイトは、喜久盛と瀧澤のほか、秀峰喜久盛、明峰喜久盛、梁山泊、黒耀などを紹介している。",
+  "history": "公式サイトの会社概要によると、江戸や明治の世から続いた4つの蔵が、共同瓶詰を始めた昭和33年に誕生した。同年4月に法人の信州銘醸株式会社を設立し、昭和48年には造りもひとつになったと記している。",
+  "production": "公式サイトによると、長野県産酒造好適米、超軟水の黒耀水、依田川伏流水を中心にした酒造りを掲げている。酒米の入荷元は、長野県安曇野産から、上田市丸子地区・武石地区の多数の農家との契約栽培に切り替えたとしている。",
+  "publicNote": "公式サイトは創業を天保5年（1834年）と表の欄に、1835年頃と本文に書いており、年が一致しないため創業年は載せていない。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "超軟水の黒耀水、依田川伏流水"
+    },
+    {
+      "key": "rice",
+      "value": "長野県産酒造好適米（上田市丸子地区・武石地区の農家との契約栽培）"
+    }
+  ],
+  "products": [
+    {
+      "name": "瀧澤",
+      "note": "昔造りの仕込みと紹介されている。"
+    },
+    {
+      "name": "秀峰喜久盛"
+    },
+    {
+      "name": "明峰喜久盛",
+      "note": "レギュラークラスの酒と紹介されている。"
+    },
+    {
+      "name": "梁山泊",
+      "note": "吟醸酒。"
+    },
+    {
+      "name": "黒耀",
+      "note": "仕込み水に超軟水を使うと紹介されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "信州銘醸 公式サイト トップページ",
+      "publisher": "信州銘醸",
+      "url": "http://www.shinmei-net.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "信州銘醸",
+      "url": "http://www.shinmei-net.com/Company/about.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "history",
+        "production",
+        "spec.water",
+        "spec.rice",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "信州銘醸",
+      "url": "http://www.shinmei-net.com/Products/products.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。酒造りのページ（Works/tukuri.html）は一般的な工程の説明のため載せていない。商品紹介は商品名と短い説明のみで規格の記載なし。特別酒・季節限定酒・甘酒は products に入れていない。受賞（金賞の回数）・輸出国数は載せていない。トップページに商品宣伝の外部リンク（takizawa-info.com）があったが開いていない。",
+  "updated": "2026-12-23"
+}
