@@ -1,0 +1,83 @@
+{
+  "id": "taittinger",
+  "name": "テタンジェ",
+  "nameEn": "Taittinger",
+  "kana": "てたんじぇ",
+  "type": "wine",
+  "country": "fr",
+  "area": "シャンパーニュ地方ランス",
+  "maker": "Maison Taittinger",
+  "summary": "シャンパーニュ地方ランスのシャンパーニュ・メゾン。公式サイトによると、4世代にわたる家族が経営し、シャルドネを特徴の品種とする。メゾンの畑は288ヘクタール。",
+  "history": "公式サイトは、メゾンは4世代にわたって家族が関わってきたと説明している。ランスのサン＝ニケーズの丘には、白亜の採掘、修道院の建設を経た歴史があり、その地下にメゾンのカーヴがあると紹介し、ガロ＝ロマン時代の白亜の採掘場跡（クレイエール）も遺産として挙げている。",
+  "production": "公式サイトによると、シャルドネを軸に、品種、クリュ、年を組み合わせてブレンドを組み立て、キュヴェごとの個性を持たせる。メゾンの畑は288ヘクタールと記している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネを特徴の品種とする（比率は出典に無し）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Brut Réserve"
+    },
+    {
+      "name": "Prestige Rosé"
+    },
+    {
+      "name": "Prélude Grands Crus"
+    },
+    {
+      "name": "Nocturne"
+    },
+    {
+      "name": "Nocturne Rosé"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Taittinger（トップページ）",
+      "publisher": "Taittinger 公式サイト",
+      "url": "https://www.taittinger.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "L'esprit Taittinger",
+      "publisher": "Taittinger 公式サイト",
+      "url": "https://www.taittinger.com/l-esprit-taittinger",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Les champagnes",
+      "publisher": "Taittinger 公式サイト",
+      "url": "https://www.taittinger.com/les-champagnes",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Webzine",
+      "publisher": "Taittinger 公式サイト",
+      "url": "https://www.taittinger.com/webzine",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "history"
+      ]
+    }
+  ],
+  "note": "【情報が薄い】公式サイトは年齢確認（成人確認）が出たが回答せず、本文は取得できた。創業年は出典に無く null。商品ページ（個別）は未取得で商品は名前のみ。ブレンド比率・ドザージュ・ABVは出典に無し。Comtes de Champagne（グラン・クリュ表記の上級キュヴェ）、Brut Millésimé（ヴィンテージ）は載せない。『最大級の畑』の自称は書かず。必要なら不採用にしてよい。",
+  "updated": "2026-12-24"
+}

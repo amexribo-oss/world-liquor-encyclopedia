@@ -1,0 +1,111 @@
+{
+  "id": "marques-de-caceres",
+  "name": "マルケス・デ・カセレス",
+  "nameEn": "Marqués de Cáceres",
+  "nameLocal": "Bodegas Marqués de Cáceres",
+  "kana": "まるけす で かせれす",
+  "type": "wine",
+  "country": "es",
+  "area": "ラ・リオハ州セニセロ",
+  "maker": "Bodegas Marqués de Cáceres",
+  "founded": {
+    "year": 1970,
+    "what": "公式サイトが、エンリケ・フォルネルがボデガを創設したとする年"
+  },
+  "summary": "ラ・リオハ州セニセロに本拠を置くワイナリー。公式サイトは「1970年からのリオハのワイン」を掲げ、リオハに加えてルエダ（セラーダ）にもボデガを持つと説明している。",
+  "history": "公式サイトによると、1920年にエンリケ・フォルネルの父と祖父がシャグント（バレンシア）でビニコラ・フォルネルを創業した。エンリケは1963年にボルドーのオー・メドックでシャトー・カマンサックとシャトー・ラローズ・トランタドンを取得し、1968年にスペインに戻ってセニセロを選び、1970年にボデガを創設した。1974年にはマルケス・デ・カセレスの名を商業用に使えるようになったと記している。",
+  "production": "公式サイトによると、リオハの畑はセニセロ、ランシエゴ、ラグアルディア、ラプエブラ、サン・ビセンテ・デ・ラ・ソンシエラにあり、ルエダの畑はセラーダとラ・セカにある（ルエダは125ヘクタールで、2014年にルエダ原産地呼称に進出したと記す）。収穫は手摘みで、容器にはステンレスタンク、コンクリート製の卵形タンク、オーク製の大樽、樽を使い分けるとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "リオハ（セニセロ）とルエダ（セラーダ、ラ・セカ）に畑"
+    },
+    {
+      "key": "grapes",
+      "value": "ベルデホ（ルエダの畑に注力と説明。他の品種名は出典に無し）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンク、コンクリート製の卵形タンク、オーク製の発酵槽、樽（ワインにより使い分け）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Crianza",
+      "note": "公式サイトの「A tu manera」のうち Genuina ライン"
+    },
+    {
+      "name": "Reserva",
+      "note": "Genuina ライン"
+    },
+    {
+      "name": "Gran Reserva",
+      "note": "Genuina ライン"
+    },
+    {
+      "name": "Verdejo",
+      "note": "Genuina ライン"
+    },
+    {
+      "name": "Cava",
+      "note": "Genuina ライン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marqués de Cáceres（トップページ）",
+      "publisher": "Bodegas Marqués de Cáceres 公式サイト",
+      "url": "https://www.marquesdecaceres.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Nuestra historia",
+      "publisher": "Bodegas Marqués de Cáceres 公式サイト",
+      "url": "https://www.marquesdecaceres.com/nuestra-historia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Nuestras bodegas",
+      "publisher": "Bodegas Marqués de Cáceres 公式サイト",
+      "url": "https://www.marquesdecaceres.com/nuestras-bodegas/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Viticultura y terroir",
+      "publisher": "Bodegas Marqués de Cáceres 公式サイト",
+      "url": "https://www.marquesdecaceres.com/viticultura-y-terroir/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Vinos",
+      "publisher": "Bodegas Marqués de Cáceres 公式サイト",
+      "url": "https://www.marquesdecaceres.com/vinos/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "セニセロの畑面積は公式サイト内で数字が合わない（500+800ha と約985ha）ため書かず。リオハ全体の1,400ha超も書かず。『ベストワイン』『100点』等の評価語、ヴィンテージ・限定（La Capilla、Gaudium、50 Aniversario 等）は載せない。商品はGenuinaラインの定番名のみ（品種・熟成は出典に無し）。株主・所有関係は出典に無く owners なし。",
+  "updated": "2026-12-24"
+}

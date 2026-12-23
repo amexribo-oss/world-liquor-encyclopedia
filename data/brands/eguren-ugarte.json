@@ -1,0 +1,91 @@
+{
+  "id": "eguren-ugarte",
+  "name": "エグレン・ウガルテ",
+  "nameEn": "Eguren Ugarte",
+  "nameLocal": "Bodegas Eguren Ugarte",
+  "kana": "えぐれん うがるて",
+  "type": "wine",
+  "country": "es",
+  "area": "リオハ・アラベサ（ラグアルディア）",
+  "maker": "Bodegas Eguren Ugarte",
+  "founded": {
+    "year": 1870,
+    "what": "公式サイトのボデガのページが見出しに掲げる「Desde 1870（1870年から）」の年。家族の「ワイン農家」としての歴史を指すと読める記述で、ボデガ自体の創業年とは明記していない"
+  },
+  "summary": "リオハ・アラベサのラグアルディアにある家族経営のワイナリー。公式サイトによると、自社畑は93ヘクタールで、シエラ・カンタブリアのふもとにボデガがある。",
+  "history": "公式サイトによると、家族は「6世代にわたるワイン農家」で、第5世代のビトリノが1989年に、家族最大の畑ソトビン（パガノス）にボデガを建てると決めた。",
+  "production": "公式サイトによると、畑はラグアルディア、ラバスティダ、パガノス、レサ（フィンカ・ボネッリ）にあり、標高は600〜700m前後で、土壌は粘土石灰質。伝統的な栽培と新しい技術を組み合わせ、2012年にHAZIから統合生産の認証を受けたと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "赤はテンプラニーリョ、マトゥラーナ。白はシャルドネ、ガルナッチャ・ブランカ、ソーヴィニヨン・ブラン、ビウラ（公式サイトの畑のページ）"
+    },
+    {
+      "key": "appellation",
+      "value": "リオハ（リオハ・アラベサ）"
+    },
+    {
+      "key": "fermentation",
+      "value": "炭酸ガス浸漬法（マセラシオン・カルボニカ）のワインを造る",
+      "product": "Vino maceración carbónica Rioja"
+    }
+  ],
+  "products": [
+    {
+      "name": "Reserva",
+      "note": "赤"
+    },
+    {
+      "name": "Martín Cendoya",
+      "note": "リオハの赤"
+    },
+    {
+      "name": "Anastasio"
+    },
+    {
+      "name": "Malvasía"
+    },
+    {
+      "name": "Vino maceración carbónica Rioja"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eguren Ugarte（トップページ）",
+      "publisher": "Bodegas Eguren Ugarte 公式サイト",
+      "url": "https://egurenugarte.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.appellation",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Bodega",
+      "publisher": "Bodegas Eguren Ugarte 公式サイト",
+      "url": "https://egurenugarte.com/bodega/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Viñedo",
+      "publisher": "Bodegas Eguren Ugarte 公式サイト",
+      "url": "https://egurenugarte.com/vinedo/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "『Desde 1870』が創業年かは出典で明言されないため founded の説明にその旨を書いた（年を創業年と断定しない）。画像ファイル名由来の受賞情報は使わず。熟成・樽の情報は出典に無し。ABVなし。",
+  "updated": "2026-12-24"
+}

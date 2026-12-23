@@ -1,0 +1,101 @@
+{
+  "id": "ruinart",
+  "name": "ルイナール",
+  "nameEn": "Ruinart",
+  "kana": "るいなーる",
+  "type": "wine",
+  "country": "fr",
+  "area": "シャンパーニュ地方ランス",
+  "maker": "Maison Ruinart",
+  "founded": {
+    "year": 1729,
+    "what": "公式サイトが、1729年9月1日にランスでニコラ・リュイナール（ドン・ティエリ・リュイナールの甥）がメゾンの創設憲章を起草したとする年"
+  },
+  "summary": "シャンパーニュ地方ランスのシャンパーニュ・メゾン。公式サイトはシャルドネをメゾンの象徴とし、キュヴェのブレンドにはシャルドネ、ピノ・ノワール、ピノ・ムニエの3品種を使うと説明している。",
+  "history": "公式サイトによると、1729年9月1日にランスで、ドン・ティエリ・リュイナールの甥ニコラ・リュイナールがメゾンの創設憲章を起草した。18世紀半ばにランスの地下にある古い白亜の採掘跡（クレイエール）を取得して瓶の貯蔵に使い、1764年にはロゼ・シャンパーニュをヨーロッパ各地へ出荷したと記している。",
+  "production": "公式サイトによると、圧搾はゆるやかに段階的に行い、発酵は温度管理したステンレスタンクで低温から始め、その後マロラクティック発酵を行う。ワインはクレイエールで熟成させ、ノンヴィンテージは最長3年、ドム・ルイナールは9〜10年としている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ、ピノ・ノワール、ピノ・ムニエの3品種（シャルドネがメゾンの象徴）"
+    },
+    {
+      "key": "fermentation",
+      "value": "温度管理したステンレスタンクで低温から発酵し、その後マロラクティック発酵"
+    },
+    {
+      "key": "age",
+      "value": "クレイエールで最長3年（ノンヴィンテージ）",
+      "product": "ノンヴィンテージ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ruinart Blanc de Blancs"
+    },
+    {
+      "name": "Ruinart Rosé",
+      "note": "公式サイトはシャルドネとピノ・ノワールのブレンドと説明している"
+    },
+    {
+      "name": "R de Ruinart",
+      "note": "公式サイトの英語ナビゲーションでは「Ruinart Brut」と表記"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ruinart（トップページ）",
+      "publisher": "Maison Ruinart 公式サイト",
+      "url": "https://www.ruinart.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Our history",
+      "publisher": "Maison Ruinart 公式サイト",
+      "url": "https://www.ruinart.com/en-int/notrehistoire.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Our vineyard",
+      "publisher": "Maison Ruinart 公式サイト",
+      "url": "https://www.ruinart.com/en-int/notrevignoble.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "From vine to wine",
+      "publisher": "Maison Ruinart 公式サイト",
+      "url": "https://www.ruinart.com/en-int/lesgestes.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Our champagnes",
+      "publisher": "Maison Ruinart 公式サイト",
+      "url": "https://www.ruinart.com/en-int/noschampagnes.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（生年月日）が出たが回答せず、ゲート下の本文が取得できた。商品ページは年齢確認だけで本文が取れず、商品は名前のみ。ドム・ルイナール（2013/2009年のヴィンテージ）は載せない。LVMH との関係は本文の根拠が弱いので owners に書かず。『世界初のシャンパーニュ会社』の主張は書かず。",
+  "updated": "2026-12-24"
+}

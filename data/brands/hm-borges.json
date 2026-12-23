@@ -1,0 +1,100 @@
+{
+  "id": "hm-borges",
+  "name": "H.M.ボルジェス",
+  "nameEn": "H.M. Borges",
+  "nameLocal": "H.M. Borges, Sucrs. Lda.",
+  "kana": "えいち えむ ぼるじぇす",
+  "type": "fortified-wine",
+  "country": "pt",
+  "area": "マデイラ島フンシャル",
+  "maker": "H.M. Borges, Sucrs. Lda.",
+  "founded": {
+    "year": 1877,
+    "what": "公式サイトが、ヘンリケ・メネゼス・ボルジェスがフンシャルで創業したとする年"
+  },
+  "summary": "マデイラ島フンシャルのマデイラワインの生産者・輸出業者。公式サイトによると、1877年にヘンリケ・メネゼス・ボルジェスが創業し、現在は家族の第4世代が経営している。",
+  "history": "公式サイトによると、1877年にフンシャル中心部のメルカド・ドス・ラヴラドーレス近くで創業したが、輸出に必要な設備が足りなかった。1924年に19世紀の穀物製粉所だった現在の建物に移り、元の建築を残したまま、マデイラワインの生産者・輸出業者になったと記している。",
+  "production": "公式サイトのマデイラワイン解説ページは、ブドウは手摘みで収穫し、破砕した果汁をステンレスタンクで発酵させ、96%のワイン由来アルコールを加えて発酵を止めると説明している。熟成にはタンクで加熱するエストゥファージェン（50℃以下で最低3か月）と、樽を梁の上に置いて自然に熟成させるカンテイロの2方式があると記している。",
+  "publicNote": "製法や品種の説明は、同社の公式サイトに載るマデイラワイン全般の解説をもとにしています。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "公式サイトのマデイラ解説ページが挙げる品種は、ティンタ・ネグラ、セルシアル、ヴェルデーリョ、ボアル、マルヴァジア、テランテス（マデイラワイン一般の解説）"
+    },
+    {
+      "key": "age",
+      "value": "最低3年の熟成",
+      "product": "Lote"
+    },
+    {
+      "key": "age",
+      "value": "表示年数は5・10・15・20・30・40・50年と50年超",
+      "product": "年数表示のマデイラ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lote（Blend）",
+      "note": "公式サイトは最低3年の熟成と説明。年数を表示しないブレンド"
+    },
+    {
+      "name": "年数表示のマデイラ",
+      "note": "公式サイトのマデイラ解説ページが、表示年数として5・10・15・20・30・40・50年、50年超を挙げる"
+    },
+    {
+      "name": "Reserva Especial（Special Reserve）",
+      "note": "公式サイトの商品ラインとして名前のみ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "H.M. Borges（トップページ）",
+      "publisher": "H.M. Borges 公式サイト",
+      "url": "https://www.hmborges.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "H.M. Borges (English)",
+      "publisher": "H.M. Borges 公式サイト",
+      "url": "https://hmborges.com/en/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Vinhos da Madeira",
+      "publisher": "H.M. Borges 公式サイト",
+      "url": "https://hmborges.com/vinhos-maderia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.age",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Vinhos",
+      "publisher": "H.M. Borges 公式サイト",
+      "url": "https://hmborges.com/vinhos/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（「Entrar」ボタン）が出たが操作せず、本文は取得できた。製法・品種はサイト内のマデイラワイン一般の解説ページの記述で、同社固有の製法とは書いていない（production欄はそう明記）。Colheita・Frasqueira は年号付きの商品なので載せない。ABVは出典に無し。傘下ブランド（J.H. Gonçalves 等）は書かず。『高品質』などのミッション文は書かず。",
+  "updated": "2026-12-24"
+}
