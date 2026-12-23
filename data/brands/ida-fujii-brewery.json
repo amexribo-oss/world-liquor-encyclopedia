@@ -1,0 +1,138 @@
+{
+  "id": "ida-fujii-brewery",
+  "name": "IDA FUJII BREWERY（藤居醸造のクラフトビール）",
+  "nameEn": "IDA FUJII BREWERY",
+  "kana": "いだふじいぶるわりー",
+  "type": "beer",
+  "country": "jp",
+  "area": "大分県豊後大野市千歳町新殿150-1",
+  "maker": "藤居醸造合資会社",
+  "founded": {
+    "year": 1929,
+    "what": "藤居醸造の創業（公式サイトは「昭和四年創業」と記載。ビールの醸造開始年の記載は無い）"
+  },
+  "summary": "大分県豊後大野市の麦焼酎の蔵・藤居醸造合資会社が「IDA FUJII BREWERY」の名で造るビール。ラガー、ペールエール、IPAを公式サイトに掲載している。",
+  "history": "公式サイトによると、藤居醸造合資会社は昭和四年の創業。同社のページにはFUJII BREWERYの商品としてIDA LAGER、IDA PALE ALE、IDA IPAが載っている。",
+  "production": "公式サイトの商品ページによると、IDA LAGERは10℃以下の低温で時間をかけて発酵させ、貯蔵タンクで2次発酵を行い、約1ヶ月半熟成させる。IDA IPAは他の2銘柄の1.5倍量のホップを使い、麦汁濃度を高めている。",
+  "taste": "公式サイトは、IDA PALE ALEをホップ由来のほのかな苦味のなかに柑橘系の爽やかな香りとふくよかな余韻を感じさせるビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "IDA LAGER"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "IDA PALE ALE"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "IDA IPA"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽（独製造）",
+      "product": "IDA LAGER"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽（英製造）",
+      "product": "IDA PALE ALE"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽（米・英製造）",
+      "product": "IDA IPA"
+    },
+    {
+      "key": "fermentation",
+      "value": "10℃以下の低温で時間をかけて発酵し、貯蔵タンクで2次発酵",
+      "product": "IDA LAGER"
+    },
+    {
+      "key": "age",
+      "value": "貯蔵タンクで約1ヶ月半",
+      "product": "IDA LAGER"
+    }
+  ],
+  "products": [
+    {
+      "name": "IDA LAGER",
+      "note": "ラガー。発泡酒。330ml"
+    },
+    {
+      "name": "IDA PALE ALE",
+      "note": "ペールエール。発泡酒。330ml"
+    },
+    {
+      "name": "IDA IPA",
+      "note": "IPA。発泡酒。330ml。他の2銘柄の1.5倍量のホップを使用"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IDA LAGER",
+      "publisher": "藤居醸造 公式サイト",
+      "url": "https://taimei-fujii.co.jp/product/ida_lager.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "IDA PALE ALE",
+      "publisher": "藤居醸造 公式サイト",
+      "url": "https://taimei-fujii.co.jp/product/ida_pale-ale.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "IDA IPA",
+      "publisher": "藤居醸造 公式サイト",
+      "url": "https://taimei-fujii.co.jp/product/ida_ipa.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "藤居醸造 公式サイト",
+      "url": "https://taimei-fujii.co.jp/about.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "藤居醸造（トップページ）",
+      "publisher": "藤居醸造 公式サイト",
+      "url": "https://taimei-fujii.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    }
+  ],
+  "note": "度数・仕込み水・醸造開始年の記載なし。品目は3商品とも発泡酒（商品ページの表記）。同じ会社の麦焼酎は taimei（別銘柄）。生産規模や受賞の記載は載せていない。",
+  "updated": "2026-12-23"
+}

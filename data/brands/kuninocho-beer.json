@@ -1,0 +1,104 @@
+{
+  "id": "kuninocho-beer",
+  "name": "國乃長ビール（壽酒造）",
+  "nameEn": "Kuninocho Beer",
+  "kana": "くにのちょうびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "大阪府高槻市富田町三丁目26-12",
+  "maker": "壽酒造株式会社",
+  "founded": {
+    "year": 1995,
+    "what": "壽酒造のビール醸造の開始（公式サイトの沿革の記載）"
+  },
+  "summary": "大阪府高槻市の酒蔵・壽酒造が造るクラフトビール。清酒造りの技術を応用した貴醸エールシリーズなどがある。",
+  "history": "公式サイトの沿革によると、壽酒造の創醸は文政5年（1822年）で、ビール醸造は1995年に始めた。主力ブランド「國乃長」から「國乃長ビール」と名付けたと書かれている。",
+  "production": "公式サイトによると、定番は「蔵シリーズ」で、料理を選ばず何杯でも飲めるビールをめざす。貴醸エールシリーズは、麦汁を清酒酵母で醸し、発酵の途中で純米酒を加える製法で、水は阿武山山系の伏流水を蔵の井戸からくみ上げて仕込みに使う。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "清酒酵母",
+      "product": "貴醸エールシリーズ"
+    },
+    {
+      "key": "fermentation",
+      "value": "麦汁を清酒酵母で醸し、発酵の途中で純米酒を加える",
+      "product": "貴醸エールシリーズ"
+    },
+    {
+      "key": "water",
+      "value": "阿武山山系の伏流水（蔵の井戸からくみ上げ）"
+    },
+    {
+      "key": "style",
+      "value": "貴醸エール（発泡酒）",
+      "product": "貴醸GOLD"
+    }
+  ],
+  "products": [
+    {
+      "name": "蔵ケルシュ",
+      "note": "公式サイトのビールのページに掲載"
+    },
+    {
+      "name": "蔵アンバー",
+      "note": "公式サイトのビールのページに掲載"
+    },
+    {
+      "name": "貴醸GOLD",
+      "note": "貴醸エール（発泡酒）"
+    },
+    {
+      "name": "北新地ビール",
+      "note": "公式サイトのビールのページに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ビール",
+      "publisher": "壽酒造（國乃長） 公式サイト",
+      "url": "https://kuninocho.jp/beer",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Philosophy",
+      "publisher": "壽酒造（國乃長） 公式サイト",
+      "url": "https://kuninocho.jp/philosophy",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "壽酒造（國乃長） 公式サイト",
+      "url": "https://kuninocho.jp/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Company Profile",
+      "publisher": "壽酒造（國乃長） 公式サイト",
+      "url": "https://kuninocho.jp/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "history"
+      ]
+    }
+  ],
+  "note": "度数・原材料の記載なし。受賞歴は載せていない。貴醸BROWNは季節限定のため products に入れていない。同じ蔵の清酒は kuninocho、焼酎は kuninocho-osaka-shochu（別銘柄）。「大阪で最初」という趣旨の記述は評価のため不使用。蔵シリーズ（定番）に蔵ケルシュ・蔵アンバーが含まれるかはページに明記なし。",
+  "updated": "2026-12-23"
+}

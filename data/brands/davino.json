@@ -1,0 +1,93 @@
+{
+  "id": "davino",
+  "name": "ダヴィーノ",
+  "nameEn": "Davino",
+  "kana": "だう゛ぃーの",
+  "type": "wine",
+  "country": "ro",
+  "area": "デアル・マレ（Dealu Mare）のツェプトゥラ（Ceptura）",
+  "summary": "ルーマニア、デアル・マレのツェプトゥラにあるワイナリー。公式サイトは、西向きの丘は鉄酸化物の多い粘土、東向きの丘は軽いサルマティアン期の石灰質の土壌と説明している。",
+  "production": "公式サイトによると、畑の土壌は非常に不均質で、西向きの丘は酸化鉄を多く含む粘土で赤ワイン用の品種に向き、東向きの丘は軽いサルマティアン期の石灰質で香りのあるワインに向くという。土の機械作業をなるべく減らす簡略化した耕作を行い、燃料の使用とカーボンフットプリントを抑えるとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロ、フェテアスカ・ネアグラ",
+      "product": "Flamboyant"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロ、フェテアスカ・ネアグラ",
+      "product": "Domaine Ceptura Rouge"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン、フェテアスカ・アルバ、リースリング・イタリコ",
+      "product": "Domaine Ceptura Blanc"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン、フェテアスカ・アルバ",
+      "product": "Revelatio"
+    }
+  ],
+  "products": [
+    {
+      "name": "Flamboyant",
+      "note": "公式サイトの一覧では、カベルネ・ソーヴィニヨン、メルロ、フェテアスカ・ネアグラ"
+    },
+    {
+      "name": "Domaine Ceptura Rouge",
+      "note": "公式サイトの一覧では、カベルネ・ソーヴィニヨン、メルロ、フェテアスカ・ネアグラ"
+    },
+    {
+      "name": "Domaine Ceptura Blanc",
+      "note": "公式サイトの一覧では、ソーヴィニヨン・ブラン、フェテアスカ・アルバ、リースリング・イタリコ"
+    },
+    {
+      "name": "Revelatio",
+      "note": "公式サイトの一覧では、ソーヴィニヨン・ブラン、フェテアスカ・アルバ"
+    },
+    {
+      "name": "Iacob Alb",
+      "note": "公式サイトの一覧では、ソーヴィニヨン・ブラン、フェテアスカ・アルバ"
+    },
+    {
+      "name": "Faurar Rosu",
+      "note": "公式サイトの一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crama Davino din Ceptura, Dealu Mare（トップページ）",
+      "publisher": "Davino 公式サイト",
+      "url": "https://davino.ro/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Terroir（テロワール）",
+      "publisher": "Davino 公式サイト",
+      "url": "https://davino.ro/terroir",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Vinul（ワイン）",
+      "publisher": "Davino 公式サイト",
+      "url": "https://davino.ro/vinul",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページは短い標語とナビだけで、テロワールとワインの頁を使った。創業年・畑の面積・ブドウ以外の製法・ABV・DOC表記はページに無く載せていない。情報は薄め。一覧で品種が書かれていない商品（Vast、Alba Valahica、Purpura Valahia）は載せていない。Faurar Rosu の品種は一覧の表記が不明瞭（Merlot & Cabernet Sauvignon Feteasca Neagra）のため品種は載せていない。気候の数値は載せていない。maker は記載が無く null。",
+  "updated": "2026-12-23"
+}

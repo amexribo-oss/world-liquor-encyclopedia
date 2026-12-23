@@ -1,0 +1,115 @@
+{
+  "id": "osuzuyama-whisky",
+  "name": "尾鈴山蒸留所のウイスキー（OSUZU MALT）",
+  "nameEn": "OSUZU MALT (Osuzuyama Distillery)",
+  "kana": "おすずやまじょうりゅうしょのういすきー",
+  "type": "whisky",
+  "country": "jp",
+  "area": "宮崎県児湯郡木城町石河内字倉谷656番17",
+  "maker": "尾鈴山蒸留所（OSUZUYAMA DISTILLERY）",
+  "founded": {
+    "year": 1998,
+    "what": "尾鈴山蒸留所の創業（公式サイトは「創業 1998年」と記載。黒木本店の別蔵として開設）"
+  },
+  "abv": {
+    "value": "46%",
+    "product": "OSUZU MALT American Oak Barrel"
+  },
+  "summary": "宮崎県木城町の尾鈴山蒸留所が造るジャパニーズシングルモルトウイスキー。原料の大麦は自家農園「甦る大地の会」が栽培したものを使うと公式サイトは紹介している。",
+  "history": "公式サイトによると、尾鈴山蒸留所が黒木本店の別蔵として開設されたのは1998年。尾鈴山の水源に近い上流から水を引いて酒造りを行うという。",
+  "production": "公式サイトによると、OSUZU MALTの麦芽には「甦る大地の会」が栽培した大麦を使い、American Oak Barrelはアメリカンオーク樽で、Chestnut Barrelは宮崎県産の栗とアメリカンオーク樽で熟成させる。水は尾鈴山の水源に近い上流から引き、ミネラルを含む極軟水と説明している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "ジャパニーズシングルモルトウイスキー",
+      "product": "OSUZU MALT American Oak Barrel"
+    },
+    {
+      "key": "malt",
+      "value": "「甦る大地の会」が栽培した大麦の麦芽",
+      "product": "OSUZU MALT"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオーク樽",
+      "product": "OSUZU MALT American Oak Barrel"
+    },
+    {
+      "key": "cask",
+      "value": "宮崎県産の栗とアメリカンオーク樽",
+      "product": "OSUZU MALT Chestnut Barrel"
+    },
+    {
+      "key": "age",
+      "value": "18カ月",
+      "product": "OSUZU MALT New Born"
+    },
+    {
+      "key": "water",
+      "value": "尾鈴山の水源に近い上流から引いた水（ミネラルを含む極軟水）"
+    }
+  ],
+  "products": [
+    {
+      "name": "OSUZU MALT American Oak Barrel",
+      "abv": "46%",
+      "cask": "アメリカンオーク樽",
+      "note": "シングルモルト。200ml・700ml"
+    },
+    {
+      "name": "OSUZU MALT Chestnut Barrel",
+      "abv": "59%",
+      "cask": "宮崎県産の栗とアメリカンオーク樽",
+      "note": "シングルモルト。200ml・700ml"
+    },
+    {
+      "name": "OSUZU MALT New Born",
+      "abv": "59%",
+      "age": "18カ月",
+      "cask": "宮崎県産の栗とアメリカンオークを使った樽",
+      "note": "200ml・700ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ウイスキー",
+      "publisher": "尾鈴山蒸留所 公式サイト",
+      "url": "https://osuzuyama.co.jp/products/whisky/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "products",
+        "spec.classification",
+        "spec.malt",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Land（philosophy）",
+      "publisher": "尾鈴山蒸留所 公式サイト",
+      "url": "https://osuzuyama.co.jp/philosophy/land/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Distiller",
+      "publisher": "尾鈴山蒸留所 公式サイト",
+      "url": "https://osuzuyama.co.jp/distiller/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded"
+      ]
+    }
+  ],
+  "note": "同じ蒸留所の焼酎は osuzuyama-distillery（別銘柄・shochu）で、概要にウイスキーへの言及あり。蒸留器・仕込み水・ウイスキー製造の開始年はウイスキーページに記載なし。New Born はページ上で「ニューメイク」と「18カ月熟成」が併記されていたため分類は載せていない。「手作業」でのモルティングという記述は不使用。",
+  "updated": "2026-12-23"
+}

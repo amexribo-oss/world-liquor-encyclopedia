@@ -1,0 +1,132 @@
+{
+  "id": "tono-zumona-beer",
+  "name": "遠野麦酒 ZUMONA（上閉伊酒造）",
+  "nameEn": "Tono Bakushu ZUMONA",
+  "kana": "とおのびーるずもな",
+  "type": "beer",
+  "country": "jp",
+  "area": "岩手県遠野市青笹町糠前31-19-7",
+  "maker": "上閉伊酒造株式会社",
+  "founded": {
+    "year": 1999,
+    "what": "上閉伊酒造のビール醸造の開始（会社概要の沿革の記載）"
+  },
+  "summary": "岩手県遠野市の酒蔵・上閉伊酒造が造るクラフトビール「遠野麦酒 ZUMONA」。公式サイトは、日本酒蔵が手がけるからこそできる発酵への深い理解を掲げている。",
+  "history": "公式サイトの沿革によると、上閉伊酒造は1789年（寛政元年）に建屋酒造として創業した蔵を前身とし、1944年9月に設立された。ビールの醸造は1999年に始めたとある。",
+  "production": "公式サイトによると、岩手県遠野市で育った国産ホップ「遠野産ホップ〈IBUKI〉」を使い、酵母の管理や温度制御を細かく行って雑味を抑えたクリアな味わいをめざす。一度に造る量を抑え、少量ずつ仕込む。",
+  "taste": "公式サイトの商品ページは、ZUMONA WEIZENを遠野産ホップ「IBUKI」の爽やかな香りとバナナを思わせるフルーティーな香り、小麦ならではのやわらかな口当たりが特長と紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "遠野産ホップ「IBUKI」"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽（ドイツ製造）、小麦麦芽",
+      "product": "ZUMONA WEIZEN"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵",
+      "product": "ZUMONA WEIZEN"
+    },
+    {
+      "key": "style",
+      "value": "ヴァイツェン",
+      "product": "ZUMONA WEIZEN"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジーIPA",
+      "product": "HAZY IPA"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "GOLDEN PILSNER"
+    },
+    {
+      "key": "style",
+      "value": "アルト",
+      "product": "ALTBIER"
+    },
+    {
+      "key": "style",
+      "value": "ゴールデンエール",
+      "product": "GOLDEN ALE"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "仙人秘水BEER"
+    }
+  ],
+  "products": [
+    {
+      "name": "ZUMONA WEIZEN",
+      "note": "ヴァイツェン。通年商品"
+    },
+    {
+      "name": "HAZY IPA",
+      "note": "ヘイジーIPA。通年商品"
+    },
+    {
+      "name": "GOLDEN PILSNER",
+      "note": "ピルスナー。通年商品"
+    },
+    {
+      "name": "ALTBIER",
+      "note": "アルト。通年商品"
+    },
+    {
+      "name": "GOLDEN ALE",
+      "note": "ゴールデンエール。通年商品"
+    },
+    {
+      "name": "仙人秘水BEER",
+      "note": "IPA。通年商品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ビールについて",
+      "publisher": "上閉伊酒造 公式サイト",
+      "url": "https://kamihei-shuzo.jp/beer",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.hops",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About（会社概要・沿革）",
+      "publisher": "上閉伊酒造 公式サイト",
+      "url": "https://kamihei-shuzo.jp/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "遠野麦酒ZUMONA ヴァイツェン",
+      "publisher": "上閉伊酒造 公式サイト",
+      "url": "https://kamihei-shuzo.jp/product/zumona_weizen/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "spec.malt",
+        "spec.fermentation",
+        "spec.hops",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "度数は商品ページに「5」とだけあり単位の記載が無いため載せていない（ZUMONA WEIZEN）。限定商品（遠野の華・遠野雪華・りんごエール等）は products に載せていない。水・麦芽の記載はビールの概要ページに無い。受賞歴は載せていない。同じ蔵の清酒は kokka-no-kaori、梅酒は tono-monogatari-umeshu（別銘柄）。",
+  "updated": "2026-12-23"
+}

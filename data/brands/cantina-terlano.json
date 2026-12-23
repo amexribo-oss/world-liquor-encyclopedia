@@ -1,0 +1,109 @@
+{
+  "id": "cantina-terlano",
+  "name": "カンティーナ・テルラーノ",
+  "nameEn": "Cantina Terlano",
+  "kana": "かんてぃーな てるらーの",
+  "type": "wine",
+  "country": "it",
+  "area": "南チロル（アルト・アディジェ）テルラーノ（Terlano）、Via Silberleiten 7",
+  "founded": {
+    "year": 1893,
+    "what": "公式サイトが、テルラーノのワイン生産者組合（Terlano Wine Growers' Cooperative）としてカンティーナ・テルラーノが設立（founded）されたとする年"
+  },
+  "summary": "イタリア、南チロルのテルラーノにあるワイン生産者の協同組合。公式サイトによると、1893年に24人のブドウ生産者が設立し、143の生産者が参加していて、生産の70%が白、30%が赤。",
+  "history": "公式サイトによると、カンティーナ・テルラーノは1893年に、24人のテルラーノのブドウ生産者によってワイン生産者組合として設立された。当時としては思い切った一歩（a daring departure）だったと表現している。公式サイトは、テルラーノが1893年の時点ですでに白ワインの産地として知られていたとも記す。",
+  "production": "公式サイトによると、生産は赤30%・白70%で、すべてDOCの品質。貯蔵スペースは1万8000立方メートルで、2009年に改修した。新しい棟の外壁は赤い斑岩の自然石で、トップページは畑が火山起源の赤い斑岩の上にあると説明している。Selection のワインは、選んだブドウをオーク樽とステンレスのタンクで醸造すると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "アルト・アディジェ（Alto Adige）の原産地表示に加え、テルラーノ（Terlano）の表示。標高は250〜900メートルの畑（公式サイトのDOCの頁）"
+    },
+    {
+      "key": "cask",
+      "value": "選んだブドウをオーク樽とステンレスのタンクで醸造（公式サイトの説明）",
+      "product": "Selection（ライン）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Terlaner I Grande Cuvée",
+      "note": "公式サイトのワイン一覧で Primo のラインに掲載"
+    },
+    {
+      "name": "Nova Domus",
+      "note": "公式サイトのワイン一覧で Selection の白に掲載（Terlaner Cuvée と併記）"
+    },
+    {
+      "name": "Vorberg",
+      "note": "公式サイトのワイン一覧で Selection の白に掲載"
+    },
+    {
+      "name": "Porphyr",
+      "note": "公式サイトのワイン一覧で Selection の赤に掲載"
+    },
+    {
+      "name": "Pinot Bianco",
+      "note": "公式サイトのワイン一覧で Tradition の白に掲載"
+    },
+    {
+      "name": "Lagrein",
+      "note": "公式サイトのワイン一覧で Tradition の赤に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cantina Terlano（トップページ）",
+      "publisher": "Cantina Terlano 公式サイト",
+      "url": "https://www.cantina-terlano.com/en/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "History（沿革）",
+      "publisher": "Cantina Terlano 公式サイト",
+      "url": "https://www.cantina-terlano.com/en/terlano/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Winery（ワイナリー）",
+      "publisher": "Cantina Terlano 公式サイト",
+      "url": "https://www.cantina-terlano.com/en/terlano/winery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "DOC appellation（DOC）",
+      "publisher": "Cantina Terlano 公式サイト",
+      "url": "https://www.cantina-terlano.com/en/terroir/doc-appellation/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Wines（ワイン）",
+      "publisher": "Cantina Terlano 公式サイト",
+      "url": "https://www.cantina-terlano.com/en/wines/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。品種・ABV・畑の面積はページに無く載せていない（品種は商品名から推測できるものも書いていない）。ワインの設立後の合併・所有の変化はページに無い。『Rarity』の10年以上の熟成、評価・格付けの頁（ratings）は読んでいない。maker は記載が無く null。Rarity・Primo の評価的な説明は載せていない。",
+  "updated": "2026-12-23"
+}

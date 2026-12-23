@@ -1,0 +1,152 @@
+{
+  "id": "sanriku-beer",
+  "name": "三陸ビール（三陸ブルーイング・カンパニー）",
+  "nameEn": "Sanriku Beer",
+  "kana": "さんりくびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "岩手県大船渡市大船渡町字野々田12-33",
+  "maker": "三陸ブルーイング・カンパニー合同会社",
+  "founded": {
+    "year": 2018,
+    "what": "三陸ブルーイング・カンパニー合同会社の設立（会社概要は2018年6月25日と記載）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "週末のうみねこ"
+  },
+  "summary": "岩手県大船渡市の三陸ブルーイング・カンパニーが造るクラフトビール。三陸地域で育った素材を使うと公式サイトは説明している。",
+  "history": "公式サイトの会社概要によると、三陸ブルーイング・カンパニー合同会社は2018年6月25日に設立された。事業内容にはクラフトビールおよびその他飲料の企画・委託製造・販売などが挙げられている。",
+  "production": "公式サイトによると、どのスタイルもボディは軽めに設計している。週末のうみねこには岩手県気仙地区で採取した気仙椿の茶葉、恋するセゾンには柚子の果皮、伊達男IPAには宮城県登米産の「だて正夢」を使う。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ベルジャンホワイト",
+      "product": "週末のうみねこ"
+    },
+    {
+      "key": "style",
+      "value": "フレンチセゾン",
+      "product": "恋するセゾン"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "伊達男IPA"
+    },
+    {
+      "key": "style",
+      "value": "ベルジャンIPA",
+      "product": "白ひつじのエール"
+    },
+    {
+      "key": "style",
+      "value": "ブラックIPA",
+      "product": "黒ひつじのエール"
+    },
+    {
+      "key": "ibu",
+      "value": "15",
+      "product": "週末のうみねこ"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "恋するセゾン"
+    },
+    {
+      "key": "ibu",
+      "value": "50",
+      "product": "伊達男IPA"
+    },
+    {
+      "key": "hops",
+      "value": "Saaz",
+      "product": "週末のうみねこ"
+    },
+    {
+      "key": "hops",
+      "value": "Simcoe（シングルホップ）",
+      "product": "恋するセゾン"
+    },
+    {
+      "key": "hops",
+      "value": "Centennial、Simcoe、Citra、Amarillo",
+      "product": "伊達男IPA"
+    },
+    {
+      "key": "ingredients",
+      "value": "気仙椿の茶葉、コリアンダーシード、オレンジピール",
+      "product": "週末のうみねこ"
+    },
+    {
+      "key": "ingredients",
+      "value": "北限のゆずの果皮",
+      "product": "恋するセゾン"
+    },
+    {
+      "key": "ingredients",
+      "value": "宮城県登米産の米「だて正夢」",
+      "product": "伊達男IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "週末のうみねこ",
+      "abv": "5.0%",
+      "note": "ベルジャンホワイト。IBU 15"
+    },
+    {
+      "name": "恋するセゾン",
+      "abv": "6.0%",
+      "note": "フレンチセゾン。IBU 25"
+    },
+    {
+      "name": "伊達男IPA",
+      "abv": "6.0%",
+      "note": "IPA。IBU 50。宮城県登米産の米「だて正夢」を使用"
+    },
+    {
+      "name": "白ひつじのエール",
+      "abv": "6.0%",
+      "note": "ベルジャンIPA"
+    },
+    {
+      "name": "黒ひつじのエール",
+      "abv": "6.0%",
+      "note": "ブラックIPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "クラフトビール",
+      "publisher": "三陸ビール 公式サイト",
+      "url": "https://sanrikubeer.com/pages/craftbeer",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "会社概要（About）",
+      "publisher": "三陸ビール 公式サイト",
+      "url": "https://sanrikubeer.com/pages/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "三陸ビール公式のトップページ・タップルームは未使用。ジンジャーエールは酒類ではないため除外。ビールページに定番・限定の区分の記載なし（「定番3種飲み比べセット」の語のみ）。恋するセゾンの産地表記は「岩手県陸前高田」の誤記らしい表記があるため産地は書かず。",
+  "updated": "2026-12-23"
+}

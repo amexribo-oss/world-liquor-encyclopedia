@@ -1,0 +1,79 @@
+{
+  "id": "tokaj-hetszolo",
+  "name": "トカイ・ヘートセーリュー",
+  "nameEn": "Tokaj-Hétszőlő",
+  "kana": "とかい へーとせーりゅー",
+  "type": "wine",
+  "country": "hu",
+  "area": "トカイ（Tokaj）。公式サイトは「ヘートセーリューのテロワール」と記す",
+  "founded": {
+    "year": 1502,
+    "what": "公式サイトが「Est.1502」とし、領地の歴史の始まりとする年（ガライ家がトカイ山の7つの区画を選んだ）"
+  },
+  "summary": "ハンガリー、トカイのワイナリー。公式サイトによると、領地の歴史は1502年に始まり、畑は55ヘクタールで、すべて有機栽培で自社のブドウだけでワインを造る。",
+  "history": "公式サイトによると、1502年にガライ家がトカイ山の最良の7つの区画を選んで領地をつくり、これがヘートセーリュー（Hét-Szőlő、7つのブドウ畑の意）の名の由来という。公式サイトは、斜面では1950年代から1990年までブドウ栽培が行われず、1991年に環境にやさしい方法で植え直したと説明している。",
+  "production": "公式サイトによると、55ヘクタールの畑すべてを有機で栽培し、ハンガリーの認証機関 Hungária Ökogarancia の認証を受けている。転換の手続きは2009年に始まり、最初の有機ワインは2014年ヴィンテージの辛口フルミント。辛口は2015年から、甘口は2017年から認証を受けている。化学肥料と除草剤は使わず、殺虫剤は使ったことがないと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "辛口はブレンドも単一品種もあり、単一畑の辛口では畑名（dűlő）がラベルに目立つと説明している"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dry Tokaj（辛口）",
+      "note": "公式サイトのワインの区分名"
+    },
+    {
+      "name": "Sweet Tokaj（甘口）",
+      "note": "公式サイトのワインの区分名"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tokaj-Hétszőlő（トップページ）",
+      "publisher": "Tokaj-Hétszőlő 公式サイト",
+      "url": "https://tokajhetszolo.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "History（沿革）",
+      "publisher": "Tokaj-Hétszőlő 公式サイト",
+      "url": "https://tokajhetszolo.com/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Being organic（有機栽培）",
+      "publisher": "Tokaj-Hétszőlő 公式サイト",
+      "url": "https://tokajhetszolo.com/being-organic/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Dry Tokaj（辛口）",
+      "publisher": "Tokaj-Hétszőlő 公式サイト",
+      "url": "https://tokajhetszolo.com/dry-tokaj/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "spec.grapes",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに18歳以上の確認（ARE YOU OVER 18?）が表示されたが回答していない（本文は読めた）。トップは有機認証を2015年と記し、有機栽培の頁は辛口2015年・甘口2017年と記すため、年は後者だけを使った。1772年のプルミエ・クリュの格付け（頁の記述に「オーストリア＝ハンガリー」との時代の食い違いがある）、ルイ14世の宮廷の逸話、受賞は載せていない。ミシェル・レイビエ関連のグループ会社は頁が所有関係を説明していないため owners は載せていない。品種の割合・ABV・畑名は読んだ頁に無い。画像の名前だけの情報（2008年のアスー）は使っていない。maker は記載が無く null。",
+  "updated": "2026-12-23"
+}

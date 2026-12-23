@@ -1,0 +1,128 @@
+{
+  "id": "kamakura-beer",
+  "name": "鎌倉ビール（鎌倉ビール醸造）",
+  "nameEn": "Kamakura Beer",
+  "kana": "かまくらびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "神奈川県鎌倉市大町5丁目（名越坂ブルワリーハウス）",
+  "maker": "鎌倉ビール醸造株式会社",
+  "founded": {
+    "year": 1997,
+    "what": "鎌倉ビール醸造株式会社の設立（会社概要は1997年2月と記載）"
+  },
+  "summary": "神奈川県鎌倉市の鎌倉ビール醸造が造るクラフトビール。公式サイトは「素直な味わいを追求したビール」と紹介している。",
+  "history": "公式サイトの会社概要によると、鎌倉ビール醸造株式会社は1997年2月に設立され、1998年3月26日付で鎌倉税務署からビールの製造免許を受けた。1998年7月に「鎌倉ビール 月（アルト）」の販売を始めたとある。",
+  "production": "公式サイトによると、麦芽はピルスナーモルトとクリスタルモルトを使い、上面発酵酵母で仕込んで約1か月熟成させる。酵母はろ過せず、生きたまま瓶詰めする。名越坂ブルワリーで醸造しており、設備はオーストラリア製という。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ピルスナーモルトとクリスタルモルト"
+    },
+    {
+      "key": "yeast",
+      "value": "上面発酵酵母"
+    },
+    {
+      "key": "filtration",
+      "value": "酵母をろ過せず、生きたまま瓶詰め"
+    },
+    {
+      "key": "age",
+      "value": "約1か月熟成"
+    },
+    {
+      "key": "style",
+      "value": "アルト",
+      "product": "鎌倉ビール 月"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "鎌倉ビール 星"
+    },
+    {
+      "key": "style",
+      "value": "ブラウン",
+      "product": "鎌倉ビール 花"
+    },
+    {
+      "key": "style",
+      "value": "オーストラリアン ペールエール",
+      "product": "葉山ビール"
+    },
+    {
+      "key": "style",
+      "value": "アメリカンスタイルペールエール",
+      "product": "江の島ビール"
+    }
+  ],
+  "products": [
+    {
+      "name": "鎌倉ビール 月",
+      "note": "アルト。1998年7月に販売開始"
+    },
+    {
+      "name": "鎌倉ビール 星",
+      "note": "ペールエール"
+    },
+    {
+      "name": "鎌倉ビール 花",
+      "note": "ブラウン"
+    },
+    {
+      "name": "葉山ビール",
+      "note": "オーストラリアン ペールエール"
+    },
+    {
+      "name": "江の島ビール",
+      "note": "アメリカンスタイルペールエール"
+    },
+    {
+      "name": "鎌倉大佛麦酒 〜縁〜",
+      "note": "公式サイトはコンセプトビールとして掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "商品案内",
+      "publisher": "鎌倉ビール 公式サイト",
+      "url": "https://www.kamakura-beer.co.jp/product/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "鎌倉ビールの製造へのこだわり",
+      "publisher": "鎌倉ビール 公式サイト",
+      "url": "https://www.kamakura-beer.co.jp/kodawari/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "history",
+        "spec.malt",
+        "spec.yeast",
+        "spec.filtration",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "会社概要・沿革",
+      "publisher": "鎌倉ビール 公式サイト",
+      "url": "https://www.kamakura-beer.co.jp/about/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "products"
+      ]
+    }
+  ],
+  "note": "度数の記載は終売の横須賀ビール（5.5%）以外なし。2009年の合資会社今村酒店との合併は合併の方向が出典に明記されないため owners に入れていない。「手作業」の記述は不使用。商品の定番・限定の区分は商品案内に記載なし。",
+  "updated": "2026-12-23"
+}

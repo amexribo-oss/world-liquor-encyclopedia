@@ -1,0 +1,70 @@
+{
+  "id": "weingut-dr-heger",
+  "name": "ドクター・ヘーガー",
+  "nameEn": "Weingut Dr. Heger",
+  "kana": "どくたー へーがー",
+  "type": "wine",
+  "country": "de",
+  "area": "カイザーシュトゥール（Kaiserstuhl）のイーリンゲン（Ihringen）。畑はアハカラー・シュロスベルクとイーリンガー・ヴィンクラーベルク",
+  "maker": "Weingut Dr. Heger",
+  "summary": "ドイツ、カイザーシュトゥールのイーリンゲンにあるワイナリー。公式サイトの沿革は1935年に始まり、イーリンゲンの田舎医のヘーガー博士が少しずつシュロスベルクとヴィンクラーベルクの畑を買い足したと記している。",
+  "history": "公式サイトの沿革によると、沿革は1935年に始まり、イーリンゲンの田舎医（Landarzt）のヘーガー博士が少しずつシュロスベルクとヴィンクラーベルクの畑を買い足した。1949年に息子のヴォルフガングに引き継ぎ、1981年には孫のヨアヒムが醸造の仕事を担い、1986年にヨアヒムがヴァインハウス・ヘーガー（Weinhaus Heger）を興した。1992年にヨアヒムと妻のシルヴィアが3代目として引き継ぎ、2020年3月には娘のレベッカが父とともにワインの生産を率いるようになった。",
+  "production": "公式サイトによると、畑はアハカラー・シュロスベルク（Achkarrer Schlossberg）とイーリンガー・ヴィンクラーベルク（Ihringer Winklerberg）。ショップではワインを VDP.グローセ・ラーゲ、VDP.エアステ・ラーゲ、VDP.オルツヴァイン、キュヴェ、ムスカテラー、ジルヴァーナーに分けて載せている。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "VDP.グローセ・ラーゲ、VDP.エアステ・ラーゲ、VDP.オルツヴァイン（公式サイトのショップの区分）"
+    }
+  ],
+  "products": [
+    {
+      "name": "VDP.Grosse Lage",
+      "note": "公式サイトのショップの区分（Weingut Dr. Heger）"
+    },
+    {
+      "name": "VDP.Erste Lage",
+      "note": "公式サイトのショップの区分（Weingut Dr. Heger）"
+    },
+    {
+      "name": "VDP.Ortswein",
+      "note": "公式サイトのショップの区分（Weingut Dr. Heger）"
+    },
+    {
+      "name": "Muskateller",
+      "note": "公式サイトのショップの区分（Weingut Dr. Heger）"
+    },
+    {
+      "name": "Silvaner",
+      "note": "公式サイトのショップの区分（Weingut Dr. Heger）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Dr. Heger & Weinhaus Heger（トップページ）",
+      "publisher": "Weingut Dr. Heger 公式サイト",
+      "url": "https://www.heger-weine.de/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Geschichte（沿革）",
+      "publisher": "Weingut Dr. Heger 公式サイト",
+      "url": "https://www.heger-weine.de/de/weingut-dr-heger/geschichte.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに18歳以上の確認（Ich bin volljährig）が表示されたが回答していない（本文は読めた）。公式サイトはワイナリー（Weingut Dr. Heger）とヴァインハウス・ヘーガー（Weinhaus Heger）を同じサイトで扱うため、Weingut Dr. Heger の区分だけを載せた（Weinhaus・Fischer の区分は載せていない）。畑の面積・ブドウの割合・ABV・製法はページに無い。バーデンの語はページに無く area に入れていない。「Spitzenlagen」の評価語、VDP 地域連盟の会長職は載せていない。1949年・1992年は家族内の継承のため owners には入れていない。孫・3代目・4代目の関係は沿革頁の「息子ヨアヒム」の記載に従い、summary の「4代目」は頁の Fourth generation（娘のカタリーナとレベッカ）による。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "buergerspital-wuerzburg",
+  "name": "ビュルガーシュピタール（ヴュルツブルク）",
+  "nameEn": "Bürgerspital Würzburg",
+  "kana": "びゅるがーしゅぴたーる う゛ゅるつぶるく",
+  "type": "wine",
+  "country": "de",
+  "area": "フランケン ヴュルツブルク（Würzburg、Theaterstraße 19）",
+  "maker": "Bürgerspital（ヴュルツブルク）",
+  "founded": {
+    "year": 1316,
+    "what": "公式サイトが、ビュルガーシュピタールの設立（Gründung）とする年。ワイナリーだけの設立年ではない"
+  },
+  "summary": "ドイツ、フランケンのヴュルツブルクにあるVDPワイナリー。公式サイトによると、ビュルガーシュピタール（財団）は1316年の設立から700年以上がたち、120ヘクタールの畑でシルヴァーナー、リースリング、ブルグンダーを育てる。",
+  "history": "公式サイトによると、ビュルガーシュピタール（財団）は1316年の設立から700年以上がたち、ワイナリーはVDPのワイナリーとしてフランケンでワインを造っている。",
+  "production": "公式サイトによると、畑は120ヘクタールで、シルヴァーナー、リースリング、ブルグンダーを「クラシック」として栽培する。畑はヴュルツブルガー・シュタイン（Würzburger Stein）、シュタイン＝ベルク（Stein-Berg）、単独所有畑（Monopollage）のシュタイン＝ハルフェ（Stein-Harfe）などで、最良のワインはボックスボイテル（Bocksbeutel）に詰める。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シルヴァーナー、リースリング、ブルグンダー（公式サイトが「クラシック」として挙げる）"
+    },
+    {
+      "key": "classification",
+      "value": "VDP.ワイナリー（VDP.Weingut）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Steinwein",
+      "note": "公式サイトのワイナリーの頁が、ショップのワインとして挙げる"
+    },
+    {
+      "name": "Riesling",
+      "note": "公式サイトのワイナリーの頁が、ショップのワインとして挙げる"
+    },
+    {
+      "name": "Silvaner",
+      "note": "公式サイトのワイナリーの頁が、ショップのワインとして挙げる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bürgerspital Würzburg（トップページ）",
+      "publisher": "Bürgerspital 公式サイト",
+      "url": "https://www.buergerspital.de/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Weingut（ワイナリー）",
+      "publisher": "Bürgerspital 公式サイト",
+      "url": "https://www.buergerspital.de/weingut/index.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。ビュルガーシュピタールは高齢者の住まい・介護なども運営する財団で、ここでは公式サイトのワイナリーの話だけを載せた（1316年は財団全体の設立年）。ABV・ブドウの割合・土壌・熟成はページに無く載せていない（トップの「ムシェルカルクの土壌」はヴュルツブルガー・シュタインとの結びつきが曖昧なため載せていない）。スタッフ数、イベントの日程、メニューの「1540er Steinwein」は載せていない。「ブルグンダー」は公式の表記のまま（ピノ系の品種名は頁に無い）。maker は公式サイトの表記（Bürgerspital in Würzburg）による。",
+  "updated": "2026-12-23"
+}

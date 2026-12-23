@@ -1,0 +1,121 @@
+{
+  "id": "hakata-draft-okura-fukuoka",
+  "name": "博多ドラフト（ホテルオークラ福岡）",
+  "nameEn": "Hakata Draft",
+  "kana": "はかたどらふと",
+  "type": "beer",
+  "country": "jp",
+  "area": "福岡県福岡市博多区下川端町3-2（ホテルオークラ福岡 館内）",
+  "maker": "株式会社ホテルオークラ福岡",
+  "founded": {
+    "year": 1999,
+    "what": "ホテルオークラ福岡の開業（会社概要は平成11年3月と記載）"
+  },
+  "abv": {
+    "value": "4%",
+    "product": "Als"
+  },
+  "summary": "福岡市のホテルオークラ福岡が、館内の醸造所で造るクラフトビール。公式サイトは「MADE in 博多」にこだわった自社製のビールと紹介している。",
+  "history": "公式サイトの会社概要によると、株式会社ホテルオークラ福岡の創立は平成8年2月、開業は平成11年3月。博多ドラフトのページには「1999年の開業以来」ビール職人が仕込みを重ねてきたとある。",
+  "production": "公式サイトによると、館内にある醸造所で鮮度を重視して造る。ドイツから仕入れた二条大麦や小麦などの麦芽を数種類ブレンドし、ホップはハラタウやザーツなどをスタイルに合わせて使い、酵母は国内外で仕入れたフレッシュイーストを使う。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ドイツから仕入れた二条大麦、小麦などの麦芽（数種類をブレンド）"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウ、ザーツなど（スタイルに合わせて数種類）"
+    },
+    {
+      "key": "yeast",
+      "value": "国内外で仕入れたフレッシュイースト"
+    },
+    {
+      "key": "style",
+      "value": "ケルシュ",
+      "product": "Als"
+    },
+    {
+      "key": "style",
+      "value": "アルト",
+      "product": "SchÖn Alt"
+    },
+    {
+      "key": "style",
+      "value": "スタウト",
+      "product": "DAIKOKU"
+    },
+    {
+      "key": "style",
+      "value": "ヴァイツェン",
+      "product": "Weizen"
+    }
+  ],
+  "products": [
+    {
+      "name": "Als",
+      "abv": "4%",
+      "note": "ケルシュ"
+    },
+    {
+      "name": "SchÖn Alt",
+      "abv": "5%",
+      "note": "アルト"
+    },
+    {
+      "name": "DAIKOKU",
+      "abv": "6%",
+      "note": "スタウト"
+    },
+    {
+      "name": "Weizen",
+      "abv": "5.5%",
+      "note": "ヴァイツェン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "博多ドラフト（ブルワリー）",
+      "publisher": "ホテルオークラ福岡 公式サイト",
+      "url": "https://www.fuk.hotelokura.co.jp/restaurant/brewery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "history",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "ビアレストラン オークラブルワリー",
+      "publisher": "ホテルオークラ福岡 公式サイト",
+      "url": "https://www.fuk.hotelokura.co.jp/restaurant/okurabrewery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "ホテルオークラ福岡 公式サイト",
+      "url": "https://www.fuk.hotelokura.co.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "季節ごとのスペシャルビア（IPA・セゾン・オリジナルラガー等）は度数の記載がなく products に載せていない。水の記載なし。醸造開始年の記載なし（founded はホテルの開業）。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "chateau-cheval-blanc",
+  "name": "シャトー・シュヴァル・ブラン",
+  "nameEn": "Château Cheval Blanc",
+  "kana": "しゃとー しゅう゛ぁる ぶらん",
+  "type": "wine",
+  "country": "fr",
+  "area": "ボルドー サン＝テミリオン（Saint-Émilion）。公式サイトは右岸（rive droite）と記す",
+  "summary": "フランス、サン＝テミリオンにあるシャトー。公式サイトによると、畑は42ヘクタールを56の区画に分け、カベルネ・フラン、メルロ、カベルネ・ソーヴィニヨンを育てる。",
+  "history": "公式サイトによると、1832年にジャン＝ジャック・デュカスが領地の中核を買い、その後の20年ほどでシャトー・フィジャックの区画を買い足して39ヘクタールの領地が整った。1998年の秋にはベルナール・アルノーとアルベール・フレール男爵がシャトーを取得した。",
+  "production": "公式サイトによると、畑は粘土・砂利・砂の3つの土壌からなり、区画ごとに別々のタンクで醸造する。ブドウはポンプを使わず重力でタンクに入れ、発酵は天然酵母で始め、マロラクティック発酵はタンク内で行う。熟成は16〜18か月、225リットルの樽で、樽はすべて毎年入れ替えると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・フラン55%、メルロ40%、カベルネ・ソーヴィニヨン5%（公式サイトの畑の頁が挙げる割合）"
+    },
+    {
+      "key": "yeast",
+      "value": "天然酵母（発酵は2日目に天然酵母のスターターで始まる）"
+    },
+    {
+      "key": "fermentation",
+      "value": "区画ごとに専用のタンクで醸造。ブドウは重力でタンクに入れ、ポンプを使わない。マロラクティック発酵はタンク内で行う"
+    },
+    {
+      "key": "cask",
+      "value": "225リットルの樽で16〜18か月熟成。1ヴィンテージを300〜450本の樽に分け、樽は毎年すべて入れ替える（フランス産オーク）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Château Cheval Blanc",
+      "note": "公式サイトのワインの一覧に掲載"
+    },
+    {
+      "name": "Le Petit Cheval",
+      "note": "公式サイトのワインの一覧に掲載"
+    },
+    {
+      "name": "Le Petit Cheval, le blanc",
+      "note": "公式サイトのワインの一覧に掲載"
+    },
+    {
+      "name": "Château Quinault L'Enclos",
+      "note": "公式サイトのワインの一覧に掲載"
+    },
+    {
+      "name": "Cheval des Andes",
+      "note": "公式サイトのワインの一覧に掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1832,
+      "what": "ジャン＝ジャック・デュカスが領地の中核を買う"
+    },
+    {
+      "year": 1998,
+      "what": "ベルナール・アルノーとアルベール・フレール男爵がシャトーを取得する（公式サイトは秋と記す）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Château Cheval Blanc（トップページ）",
+      "publisher": "Château Cheval Blanc 公式サイト",
+      "url": "https://www.chateau-cheval-blanc.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "L'histoire（沿革）",
+      "publisher": "Château Cheval Blanc 公式サイト",
+      "url": "https://www.chateau-cheval-blanc.com/histoire/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Le vignoble（畑）",
+      "publisher": "Château Cheval Blanc 公式サイト",
+      "url": "https://www.chateau-cheval-blanc.com/le-vignoble/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "La vinification（醸造）",
+      "publisher": "Château Cheval Blanc 公式サイト",
+      "url": "https://www.chateau-cheval-blanc.com/la-vinification/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。同じサイトの歴史・畑・醸造の頁を1ページずつ順番に読んだ。畑の頁の「55/40/5%」は、頁が畑の品種構成かブレンドかを区別していない可能性があるため、割合の数字だけを記した。新樽の割合・ABVはページに無い。プルミエ・グラン・クリュ・クラッセ A などの格付け、2021年に格付けから退いたこと、1862〜1886年の博覧会のメダルは評価に当たるため載せていない。1832年の買い手の肩書（リブルヌの裁判所の所長）、2006年のラ・トゥール・デュ・パン取得は載せていない。maker は記載が無く null。",
+  "updated": "2026-12-23"
+}
