@@ -1,0 +1,95 @@
+{
+  "id": "fulton-beer",
+  "name": "フルトン・ビール",
+  "nameEn": "Fulton Beer",
+  "kana": "ふるとん びーる",
+  "type": "beer",
+  "country": "us",
+  "area": "ミネソタ州ミネアポリス",
+  "maker": "Fulton Beer",
+  "founded": {
+    "year": 2006,
+    "what": "公式サイトの Our Story が、4人の友人がミネアポリスのフルトン地区のガレージで週末にホームブルーイングを始めたとする年"
+  },
+  "summary": "ミネソタ州ミネアポリスのクラフトビール醸造所。公式サイトによると、フルトン地区のガレージでの趣味の醸造から始まり、Sweet Child of Vine（IPA）や The Lonely Blonde（ブロンドエール）を造っている。",
+  "history": "公式サイトによると、2006年にミネアポリス南部のフルトン地区で4人の友人がガレージでホームブルーイングを始めた。2009年は自前の醸造所を持つ資金がなく、ウィスコンシン州のサンド・クリーク・ブルーイングに委託醸造し、同年10月28日に Sweet Child of Vine を初めて売った。2011年にミネソタ州で醸造所によるタップルーム営業が認められると、2012年3月にダウンタウンでタップルームを開いた。",
+  "production": "公式サイトによると、2013年に北東ミネアポリスの51,000平方フィートの建物（80バレルの醸造設備）を確保し、ここが事務所・倉庫・品質管理の拠点になった。ダウンタウンの醸造所は、小ロット、実験的なビール、コラボレーション、バレルエイジに使っている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Sweet Child of Vine"
+    },
+    {
+      "key": "style",
+      "value": "ブロンドエール",
+      "product": "The Lonely Blonde"
+    },
+    {
+      "key": "style",
+      "value": "ポーター（Proper Porter）",
+      "product": "A Proper Introduction"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sweet Child of Vine",
+      "note": "Our Story が2009年の初期のレシピの一つとし、IPAと説明する。ビール一覧の「Malt Forward」の欄にも載る"
+    },
+    {
+      "name": "Lonely Blonde",
+      "note": "Our Story が初期のレシピ The Lonely Blonde として挙げるブロンドエール。ビール一覧では Lonely Blonde のシリーズが複数ある"
+    },
+    {
+      "name": "Hop Kingdom 300",
+      "note": "ビール一覧の Hop Kingdom の欄にある"
+    },
+    {
+      "name": "Proper Porter",
+      "note": "ビール一覧の Malt Forward の欄にある。トップページでは「A Proper Introduction (Proper Porter)」と紹介"
+    },
+    {
+      "name": "Collegeville Cream Ale",
+      "note": "ビール一覧の Easy drinking の欄にある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fulton Beer（トップページ）",
+      "publisher": "Fulton Beer 公式サイト",
+      "url": "https://www.fultonbeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Fulton Beer 公式サイト",
+      "url": "https://www.fultonbeer.com/about/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Fulton Beer 公式サイト",
+      "url": "https://www.fultonbeer.com/beer-seltzer/our-beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（21歳以上）が出たが回答せず、本文は取得できた。Our Story と Our Beers は年齢確認なし。ABV・IBUは出典に無し。受賞・順位（Minnesota Craft Brewer's Guild 等）は書かず。THC飲料・ハードセルツァーは載せていない。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "anchorage-distillery",
+  "name": "アンカレッジ・ディスティラリー",
+  "nameEn": "Anchorage Distillery",
+  "kana": "あんかれっじ でぃすてぃらりー",
+  "type": "gin",
+  "country": "us",
+  "area": "アラスカ州アンカレッジ",
+  "maker": "Anchorage Distillery",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトが、スピリッツを造ってきた期間の起点（「since 2015」）とする年"
+  },
+  "abv": {
+    "value": "49%",
+    "product": "Aurora Gin"
+  },
+  "summary": "アラスカ州アンカレッジの蒸溜所。公式サイトによると、アラスカ内陸のデナリ付近で育った大麦とライ麦からウォッカ、ジン、ウイスキーを蒸留し、近くのエクルトナ氷河の水で仕上げている。",
+  "history": "公式サイトによると、2015年からスピリッツを造っており、アラスカの風景から着想を得ている。アラスカ州内の300を超えるバーやレストラン、小売店と、アーカンソー州の一部の小売店で扱われている（取扱店リストは作業中とされる）。",
+  "production": "公式サイトの製造工程ページによると、アラスカ産の穀物を粉状に挽き、水・酵素・熱で糖化して、酵母を加えて約72時間発酵させる。得られたもろみ（約8%）をストリッピング・スチルで蒸留し、ヘッド、ハート、テールに分け、ハートは樽詰めするか、ウォッカやジン用の精留用スチルへ送る。果実やボタニカルの風味は別のエッセンス・スチルで抽出する。ハートは焼いたオーク樽に詰めて熟成させる。",
+  "taste": "公式サイトは Aurora Gin を、ジュニパーの樹脂感と柑橘、焼き菓子のスパイスを感じるなめらかで麦芽感のある味わい、Glacier Vodka を、なめらかでほのかに甘く、少しナッツのような味わいと紹介している。",
+  "publicNote": "ウォッカやウイスキーも造る蒸溜所です。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "デルタ・ジャンクション（アラスカ）産の大麦を原料に、氷河の水で仕上げる",
+      "product": "Aurora Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、カルダモン、コリアンダー、レモン、オレンジ",
+      "product": "Aurora Gin"
+    },
+    {
+      "key": "ingredients",
+      "value": "デルタ・ジャンクション（アラスカ）産の大麦",
+      "product": "Glacier Vodka"
+    },
+    {
+      "key": "still",
+      "value": "ストリッピング・スチル、ウォッカ・ジン用の精留用スチル、風味抽出用のエッセンス・スチル"
+    },
+    {
+      "key": "cask",
+      "value": "ハートを焼いたオーク樽に詰めて熟成"
+    },
+    {
+      "key": "fermentation",
+      "value": "酵母を加えて約72時間発酵。もろみは約8%"
+    }
+  ],
+  "products": [
+    {
+      "name": "Aurora Gin",
+      "abv": "49%",
+      "note": "ジュニパー、カルダモン、コリアンダー、レモン、オレンジを使うジン"
+    },
+    {
+      "name": "Glacier Vodka",
+      "abv": "40%",
+      "note": "デルタ・ジャンクション産の大麦を原料とするウォッカ"
+    },
+    {
+      "name": "Straight Rye",
+      "abv": "45%",
+      "note": "ライ・ウイスキー。商品ページには名称と度数のみ"
+    },
+    {
+      "name": "Bourbon",
+      "abv": "50%",
+      "note": "商品ページには名称と度数のみ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anchorage Distillery（トップページ）",
+      "publisher": "Anchorage Distillery 公式サイト",
+      "url": "https://www.anchoragedistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "abv",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Our Spirits",
+      "publisher": "Anchorage Distillery 公式サイト",
+      "url": "https://www.anchoragedistillery.com/our-spirits",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Grain to Glass Process",
+      "publisher": "Anchorage Distillery 公式サイト",
+      "url": "https://www.anchoragedistillery.com/grain-to-glass-process",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。ジン・ウォッカ・ウイスキーを造るが、トップページの先頭がジンのため type は gin とした。Cinnamon Moonshine（限定）・Small Batch Whiskey（他州産ウイスキーを含むブレンド、限定的）・RTD は載せていない。製造工程ページの数量（1500kg 等）は例示の可能性があり不使用。",
+  "updated": "2026-12-24"
+}

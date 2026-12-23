@@ -1,0 +1,103 @@
+{
+  "id": "channing-daughters-winery",
+  "name": "チャニング・ドーターズ・ワイナリー",
+  "nameEn": "Channing Daughters Winery",
+  "kana": "ちゃにんぐ どーたーず わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ニューヨーク州ブリッジハンプトン（ロングアイランド東部）",
+  "maker": "Channing Daughters Winery",
+  "founded": {
+    "year": 1982,
+    "what": "公式サイトが、ウォルター・チャニングが最初にブドウ（シャルドネ）を植えたとする年"
+  },
+  "summary": "ニューヨーク州ロングアイランド東部のブリッジハンプトンにあるワイナリー。公式サイトによると、小規模な家族経営で、シャルドネやメルロのほかブラウフレンキッシュ、ラグレインの品種も扱い、オレンジワイン、ペティアン・ナチュレル、ヴェルモットも造っている。",
+  "history": "公式サイトによると、1982年にウォルター・チャニングが最初のブドウを植え、実験のように始まった。社名は彼の4人の娘にちなむ。2002年にクリストファー・トレイシー（ワインメーカー）とアリソン・デュビン（COO）が加わった。",
+  "production": "公式サイトによると、畑は28エーカーで、持続可能な方法で栽培し手摘みで収穫する。年間の生産量は4,000〜6,000ケースで、小ロットで発酵させる。ロングアイランドのサステナブル・ワイングローイング認証プログラムの創設メンバーとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "畑の区画にシャルドネ、メルロ、ドルンフェルダー、ラグレイン、ブラウフレンキッシュ、テロルデゴ、ピノ・グリージョ、ピノ・ビアンコ、ムスカット・オットネル、トカイ・フリウラーノ、ソーヴィニヨン・ブラン、ゲヴュルツトラミネール、レフォスコを植える"
+    },
+    {
+      "key": "fermentation",
+      "value": "野生酵母（ambient yeast）で果皮とともに18〜25日共発酵。破砕は足踏み",
+      "product": "Envelope（2017年産）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産とスロベニア産のオーク容器（89%は中古）で34か月熟成",
+      "product": "Meditazione（2018年産）"
+    },
+    {
+      "key": "style",
+      "value": "ピノ・グリージョの「銅色の」辛口ワイン（公式サイトのオレンジワインの区分）",
+      "product": "Ramato（2024年産）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mosaico",
+      "note": "同じ畑の区画（Sylvanus）に混植された白6品種のワイン。2022年産が詳細ページに載っていた"
+    },
+    {
+      "name": "Tocai Friulano",
+      "note": "トカイ・フリウラーノ100%の白。ステンレスタンクで発酵・熟成。2024年産が詳細ページに載っていた"
+    },
+    {
+      "name": "Blaufränkisch",
+      "note": "Sylvanus の畑のブラウフレンキッシュ75%とドルンフェルダー25%の赤。2020年産が詳細ページに載っていた"
+    },
+    {
+      "name": "Ramato",
+      "note": "公式サイトがオレンジワインの区分で紹介するピノ・グリージョのワイン"
+    },
+    {
+      "name": "VerVino",
+      "note": "季節ごとの配合を番号（Variation 1〜6）で区別するヴェルモット"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Channing Daughters Winery（トップページ）",
+      "publisher": "Channing Daughters Winery 公式サイト",
+      "url": "https://channingdaughters.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "founded",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Channing Daughters Winery 公式サイト",
+      "url": "https://channingdaughters.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "About Our Wines",
+      "publisher": "Channing Daughters Winery 公式サイト",
+      "url": "https://channingdaughters.com/about-our-wines",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ヴィンテージ限定のライブラリーリリースは載せていない。品種数はトップページ（2ダース以上）と詳細ページで表現が異なるため数は書かず。年齢確認なし。",
+  "updated": "2026-12-24"
+}

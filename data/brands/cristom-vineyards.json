@@ -1,0 +1,104 @@
+{
+  "id": "cristom-vineyards",
+  "name": "クリストム・ヴィンヤーズ",
+  "nameEn": "Cristom Vineyards",
+  "kana": "くりすとむ ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州ウィラメット・ヴァレーのイオラ・アミティ・ヒルズ（セーラム近郊）",
+  "maker": "Cristom Vineyards",
+  "founded": {
+    "year": 1992,
+    "what": "公式サイトの Winemaking ページが、最初のヴィンテージ（First vintage）とする年"
+  },
+  "summary": "オレゴン州ウィラメット・ヴァレーのイオラ・アミティ・ヒルズにあるワイナリー。公式サイトによると、ピノ・ノワールとシャルドネのワインを造り、自社畑5か所（Eileen、Jessie、Louise、Marjorie、Paul Gerrie）のほか契約畑のブドウも使っている。",
+  "history": "公式サイトによると、最初のヴィンテージは1992年。1993年に Louise Vineyard が開かれてヴィオニエが植えられ、1995年にこの畑から最初の自社シャルドネが造られた。2014年に Paul Gerrie Vineyard が開かれ、2019年にダニエル・エストリンがワインメーカー兼ヴィンヤード・マネージャーとして加わった。",
+  "production": "公式サイトによると、栽培は90エーカーで、ピノ・ノワールが76エーカー超、シャルドネが9エーカー強。畑は2007年からLIVEの持続可能性認証を受け、2017年11月にオーガニックとバイオダイナミックの考え方、アグロエコロジー、パーマカルチャー、総合的病害虫管理を取り入れる方針に改めた。醸造では野生酵母による自然発酵と全房の使用を基本とし、単一畑のピノ・ノワールと Mt. Jefferson Cuvée は全房が40〜50%。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "イオラ・アミティ・ヒルズAVA（ウィラメット・ヴァレー）"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール（76エーカー超）、シャルドネ（9エーカー強）。ほかにヴィオニエ、ピノ・グリ、シラーのワインもある"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母（native yeast）による自然発酵"
+    },
+    {
+      "key": "fermentation",
+      "value": "全房の使用は40〜50%",
+      "product": "単一畑のピノ・ノワール、Mt. Jefferson Cuvée"
+    },
+    {
+      "key": "cask",
+      "value": "樽で自然発酵させたのち、新樽20%のフランス産オークで11か月熟成。マロラクティック発酵は完全に行い、澱とともに熟成",
+      "product": "Eola-Amity Hills Chardonnay"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mt. Jefferson Cuvée Pinot Noir",
+      "note": "公式サイトの Winemaking ページが、全房を40〜50%使うピノ・ノワールとして挙げる"
+    },
+    {
+      "name": "Eola-Amity Hills Chardonnay",
+      "cask": "新樽20%のフランス産オーク",
+      "age": "樽で11か月",
+      "note": "樽で自然発酵"
+    },
+    {
+      "name": "Louise Vineyard Chardonnay",
+      "note": "Dijon クローン95の、0.5エーカーの区画のブドウから"
+    },
+    {
+      "name": "Eola-Amity Hills Rosé",
+      "note": "軽く圧搾し、ステンレスタンクで野生酵母により自然発酵"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cristom Vineyards（トップページ）",
+      "publisher": "Cristom Vineyards 公式サイト",
+      "url": "https://cristomvineyards.com",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Cristom Vineyards 公式サイト",
+      "url": "https://cristomvineyards.com/winemaking/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Cristom Vineyards 公式サイト",
+      "url": "https://cristomvineyards.com/vineyards",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "年齢確認なし（クッキー同意のみ）。受賞（Accolades）は書かず。「3つの畑」とする記述がページ内の自社畑5か所の記述と合わないため畑の数は書かず。Steve Doerner の経歴は現在の役職が出典で不明なため書かず。限定・ライブラリー品は載せていない。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "zero-gravity-craft-brewery",
+  "name": "ゼロ・グラビティ・クラフト・ブルワリー",
+  "nameEn": "Zero Gravity Craft Brewery",
+  "kana": "ぜろ ぐらびてぃ くらふと ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ヴァーモント州バーリントン",
+  "maker": "Zero Gravity Craft Brewery",
+  "founded": {
+    "year": 2004,
+    "what": "公式サイトの Our Story が、バーリントンのダウンタウンの American Flatbread で営業を始めた（2004年春）とする年"
+  },
+  "abv": {
+    "value": "4.9%",
+    "product": "Green State Lager"
+  },
+  "summary": "ヴァーモント州バーリントンのクラフトビール醸造所。公式サイトによると、Pine Street にビアホールがあり、ビール一覧の通年（year-round core）の欄には Green State Lager、Green State Lager Light、Conehead IPA、Conehead Haze、Madonna、Duck Duck Juice が載っている。",
+  "history": "公式サイトの Our Story によると、2004年の春にバーリントンのダウンタウンにある American Flatbread の中で営業を始め、その後はヴァーモントやその外にビールを届けている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Green State Lager"
+    },
+    {
+      "key": "style",
+      "value": "ライトラガー",
+      "product": "Green State Lager Light"
+    },
+    {
+      "key": "style",
+      "value": "インディア・ペールエール",
+      "product": "Conehead IPA"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジーIPA",
+      "product": "Conehead Haze"
+    },
+    {
+      "key": "style",
+      "value": "ダブルIPA",
+      "product": "Madonna"
+    }
+  ],
+  "products": [
+    {
+      "name": "Green State Lager",
+      "abv": "4.9%",
+      "note": "ピルスナー。公式サイトの通年（year-round core）の欄にある"
+    },
+    {
+      "name": "Green State Lager Light",
+      "abv": "4.0%",
+      "note": "ライトラガー"
+    },
+    {
+      "name": "Conehead IPA",
+      "abv": "5.7%",
+      "note": "インディア・ペールエール"
+    },
+    {
+      "name": "Conehead Haze",
+      "abv": "6.3%",
+      "note": "ヘイジーIPA"
+    },
+    {
+      "name": "Madonna",
+      "abv": "8.0%",
+      "note": "ダブルIPA"
+    },
+    {
+      "name": "Duck Duck Juice",
+      "abv": "7.0%",
+      "note": "公式サイトが「Juicy India Pale Ale」とするIPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zero Gravity Craft Brewery（トップページ）",
+      "publisher": "Zero Gravity Craft Brewery 公式サイト",
+      "url": "https://zerogravitybeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Zero Gravity Craft Brewery 公式サイト",
+      "url": "https://zerogravitybeer.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Zero Gravity Craft Brewery 公式サイト",
+      "url": "https://zerogravitybeer.com/beer",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "summary"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。醸造方法・原料の説明は出典に無いため production は null。季節・限定（Powder Jones、Oktoberfest 等）とノンアルコールは載せていない。受賞・順位は書かず。所有の変化は出典に無し。",
+  "updated": "2026-12-24"
+}

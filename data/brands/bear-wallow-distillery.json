@@ -1,0 +1,120 @@
+{
+  "id": "bear-wallow-distillery",
+  "name": "ベア・ウォロー蒸溜所",
+  "nameEn": "Bear Wallow Distillery",
+  "kana": "べあ うぉろー じょうりゅうしょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "インディアナ州ブラウン郡（グノーボーン、ナッシュビル）",
+  "maker": "The Old Copper Still Distilling Company, LLC",
+  "founded": {
+    "year": 2012,
+    "what": "公式サイトが、Bear Wallow Distillery が設立（formed）されたとする年（3月）。一般公開は2014年8月1日"
+  },
+  "abv": {
+    "value": "100 proof（50%）",
+    "product": "Gnaw Bone Straight Bourbon Whiskey"
+  },
+  "summary": "インディアナ州ブラウン郡にあるクラフト蒸溜所。公式サイトによると、地元インディアナの穀物を銅のポットスチルで蒸留してウイスキーを造っており、商品ページには Gnaw Bone Straight Bourbon、Liar's Bench Straight Rye、Wolf Creek Four Grain Whiskey が載っている。",
+  "history": "公式サイトによると、2012年3月に Bear Wallow Distillery が設立され、インディアナ州の法律改正に関わる活動を経て、2013年7月に法律が成立した。2014年5月に製造を始め、2014年8月1日にインディアナ州ナッシュビルで一般公開した。",
+  "production": "公式サイトによると、穀物は地元インディアナの農家から調達する「100% Indiana Grown」で、煮た穀物を発酵させ、1回目の蒸留のあと、スコティッシュ・グースネックの銅のポットスチル（ケンタッキー州ルイビル製）で2回目の蒸留を行う。熟成の大半は、同じくルイビルで造られた新品の焼いたアメリカン・ホワイトオーク樽で行う。",
+  "taste": "公式サイトは Gnaw Bone Straight Bourbon を「very smooth」で、キャラメルとバニラの香りがあると説明し、Liar's Bench Straight Rye は一般的なライより口当たりがなめらかで、ほのかな胡椒の余韻があると紹介している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "コーン65%、小麦25%、大麦麦芽10%",
+      "product": "Gnaw Bone Straight Bourbon Whiskey"
+    },
+    {
+      "key": "mashbill",
+      "value": "ライ麦55%、コーン35%、大麦麦芽10%",
+      "product": "Liar's Bench Straight Rye Whiskey"
+    },
+    {
+      "key": "mashbill",
+      "value": "コーン40%、小麦40%、ライ麦10%、大麦麦芽10%",
+      "product": "Wolf Creek Four Grain Whiskey"
+    },
+    {
+      "key": "still",
+      "value": "スコティッシュ・グースネックの銅のポットスチル（ケンタッキー州ルイビル製）"
+    },
+    {
+      "key": "distillation",
+      "value": "1回目の蒸留のあと、ポットスチルで2回目の蒸留"
+    },
+    {
+      "key": "cask",
+      "value": "新品の焼いたアメリカン・ホワイトオーク樽",
+      "product": "Gnaw Bone Straight Bourbon Whiskey"
+    },
+    {
+      "key": "cask",
+      "value": "Gnaw Bone Bourbon で使った樽（2回目の使用）",
+      "product": "Wolf Creek Four Grain Whiskey"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gnaw Bone Straight Bourbon Whiskey",
+      "abv": "100 proof（50%）",
+      "cask": "新品の焼いたアメリカン・ホワイトオーク樽",
+      "note": "コーン65%、小麦25%、大麦麦芽10%"
+    },
+    {
+      "name": "Liar's Bench Straight Rye Whiskey",
+      "abv": "100 proof（50%）",
+      "cask": "新品の焼いたアメリカン・ホワイトオーク樽",
+      "note": "ライ麦55%、コーン35%、大麦麦芽10%"
+    },
+    {
+      "name": "Wolf Creek Four Grain Whiskey",
+      "abv": "100 proof（50%）",
+      "cask": "Gnaw Bone Bourbon で使った樽",
+      "note": "コーン40%、小麦40%、ライ麦10%、大麦麦芽10%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bear Wallow Distillery（トップページ）",
+      "publisher": "Bear Wallow Distillery 公式サイト",
+      "url": "https://bearwallowdistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Bear Wallow Distillery 公式サイト",
+      "url": "https://www.bearwallowdistillery.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area",
+        "spec.still",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Aged Whiskeys",
+      "publisher": "Bear Wallow Distillery 公式サイト",
+      "url": "https://www.bearwallowdistillery.com/bourbon",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.mashbill",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認なし。ABVは proof 表記のみで、50%は 100 proof からの換算。Single Barrel Limited Editions は載せていない。受賞・認定（Indiana Artisan 等）や「州で最初」の主張は書かず。年齢は出典に無し。",
+  "updated": "2026-12-24"
+}

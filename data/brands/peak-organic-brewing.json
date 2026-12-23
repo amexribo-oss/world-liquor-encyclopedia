@@ -1,0 +1,82 @@
+{
+  "id": "peak-organic-brewing",
+  "name": "ピーク・オーガニック・ブルーイング",
+  "nameEn": "Peak Organic Brewing",
+  "kana": "ぴーく おーがにっく ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "メイン州ポートランド",
+  "summary": "メイン州ポートランドで醸造するブルワリー。公式サイトによると、ホップ、大麦、小麦を農場から直接調達し、ビアスタイルの現代的な解釈や実験的な味のビールを造っている。",
+  "history": "公式サイトによると、ジョン・カドゥーが1990年代にホームブルーイングと持続可能性への関心を結びつけたところに始まる。2009年には、メイン州の農家が商業用のホップを育てるのを支援し、そのホップは有機栽培だったと記している。",
+  "production": "公式サイトによると、ホップ、大麦、小麦を農場から直接調達し、北東部の農家と協力している。ビアスタイルの現代的な解釈と、実験的な味のビールを造るとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ホップ、大麦、小麦を農場から直接調達（公式サイトは有機栽培の農場との協力を説明）"
+    },
+    {
+      "key": "hops",
+      "value": "2009年にメイン州の農家が育てた有機栽培の商業用ホップ（公式サイトの沿革の記述）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Peak Organic IPA",
+      "note": "トップページのビール一覧に載る"
+    },
+    {
+      "name": "Fresh Cut Pilsner",
+      "note": "トップページのビール一覧に載る"
+    },
+    {
+      "name": "Slim Hazy",
+      "note": "ビール一覧に載る"
+    },
+    {
+      "name": "Happy Hour Pilsner",
+      "note": "トップページのビール一覧に載る"
+    },
+    {
+      "name": "Nut Brown Ale",
+      "note": "ビール一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Peak Organic（トップページ）",
+      "publisher": "Peak Organic 公式サイト",
+      "url": "https://www.peakbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About Peak",
+      "publisher": "Peak Organic 公式サイト",
+      "url": "https://www.peakbrewing.com/about-peak-1",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Peak Organic 公式サイト",
+      "url": "https://www.peakbrewing.com/brews",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "情報が薄い銘柄（ABV・スタイル・創業年なし）。ブルワリーの正式名称・運営会社名はページ本文に無いため maker は null、nameEn は商品名・サイト名からの表記。農薬削減量・有機ホップ農場数の主張は書かず。",
+  "updated": "2026-12-24"
+}

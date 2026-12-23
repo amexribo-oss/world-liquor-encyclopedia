@@ -1,0 +1,83 @@
+{
+  "id": "minhas-craft-brewery",
+  "name": "ミンハス・クラフト・ブルワリー",
+  "nameEn": "Minhas Craft Brewery",
+  "kana": "みんはす くらふと ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ウィスコンシン州モンロー",
+  "maker": "Minhas Craft Brewery",
+  "abv": {
+    "value": "5.5%",
+    "product": "Mountain Crest Lager"
+  },
+  "summary": "ウィスコンシン州モンローのブルワリー。公式サイトによると、ブルワリーの向かいにマイクロ蒸溜所があり、Mountain Crest Lager と Huber Bock のビールが載っている。",
+  "history": "公式サイトによると、2006年にミンハス家がジョセフ・フーバー・ブルーイング・カンパニーを購入し、ミンハス・クラフト・ブルワリーに改称した。",
+  "production": "公式サイトによると、モンローにはブルワリーと、道を挟んで向かいにあるマイクロ蒸溜所があり、蒸溜所は築100年の建物にある。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Mountain Crest Lager"
+    },
+    {
+      "key": "style",
+      "value": "ボック",
+      "product": "Huber Bock"
+    },
+    {
+      "key": "owner",
+      "value": "ミンハス家（2006年にジョセフ・フーバー・ブルーイング・カンパニーを購入）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mountain Crest Lager",
+      "abv": "5.5%",
+      "note": "公式サイトの About ページに「Lager」として載る"
+    },
+    {
+      "name": "Huber Bock",
+      "note": "公式サイトの About ページにボック・スタイルとして載る。度数の記載なし"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2006,
+      "what": "ミンハス家がジョセフ・フーバー・ブルーイング・カンパニーを購入し、ミンハス・クラフト・ブルワリーに改称した（公式サイトの About Us の記載。別ページには購入年の別の記述もある）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Minhas Craft Brewery 公式サイト",
+      "url": "https://minhasbrewery.com/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "history",
+        "production",
+        "products",
+        "owners",
+        "spec.style",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Brew History & Tours",
+      "publisher": "Minhas Craft Brewery 公式サイト",
+      "url": "https://www.minhasbrewery.com/brew-history-tours",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "owners",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "About ページと Brew History ページで創業・早期の年（2002/2003 等）が食い違うため、一致する2006年の買収だけを書いた。「アメリカ最古」などの主張・Dragon's Den・生産量は書かず。Berghoff 系・スピリッツは載せていない。情報が薄い。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,130 @@
+{
+  "id": "avery-brewing",
+  "name": "エイブリー・ブルーイング",
+  "nameEn": "Avery Brewing",
+  "kana": "えいぶりー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "コロラド州ボルダー",
+  "maker": "Avery Brewing Co.",
+  "abv": {
+    "value": "5.6%",
+    "product": "White Rascal"
+  },
+  "summary": "コロラド州ボルダーのブルワリー。公式サイトによると、30種以上のタップを備えたタップルームがあり、ベルジャン・ホワイトの White Rascal を造っている。",
+  "history": "公式サイトのストーリーによると、アダム・エイブリーはロースクールへの合格後にホームブルーイングに没頭し、進学せずに父ラリーに退職資金の一部でブルワリーを開こうと持ちかけた。約20年を小さな倉庫での醸造に費やしたのち、人が集まる場として大きなブルワリーを建てたと説明している。",
+  "production": "公式サイトの醸造解説によると、二条大麦麦芽を使い、水の成分は醸造地域に合わせて調整できる。酵母は低温保存の酵母バンクで単一細胞から育てた5株を使い、発酵タンクは27基（120〜720バレル）。バレルエイジングは2003年に始まり、2009年に樽熟成ビールが瓶詰めされたと記している。",
+  "taste": "公式サイトの商品一覧は、Avery IPA を「Floral, Resinous, Crisp」、White Rascal を「Refreshing, Orange Peel, Coriander」、Ellie's Brown Ale を「Mellow, Friendly, Chocolatey」の語で紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ベルジャン・スタイル・ホワイト・エール（Belgian-Style White Ale）",
+      "product": "White Rascal"
+    },
+    {
+      "key": "ingredients",
+      "value": "オレンジピールとコリアンダーを加える",
+      "product": "White Rascal"
+    },
+    {
+      "key": "malt",
+      "value": "二条大麦麦芽"
+    },
+    {
+      "key": "yeast",
+      "value": "低温保存の酵母バンクで単一細胞から育てた5株"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵タンク27基（120〜720バレル）、発酵期間は6〜28日"
+    },
+    {
+      "key": "cask",
+      "value": "バレルエイジド・シリーズ（ワイン、スピリッツ、ポートやマデイラのような酒精強化ワインが入っていた樽で熟成）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Avery IPA",
+      "abv": "6.5%",
+      "note": "公式サイトの商品一覧で「Colorado India Pale Ale」とされる"
+    },
+    {
+      "name": "White Rascal",
+      "abv": "5.6%",
+      "note": "ベルジャン・スタイル・ホワイト・エール。公式サイトはオレンジピールとコリアンダーで風味づけたとする"
+    },
+    {
+      "name": "Ellie's Brown Ale",
+      "abv": "5.5%",
+      "note": "アメリカン・ブラウン・エール"
+    },
+    {
+      "name": "The Reverend",
+      "abv": "10%",
+      "note": "ベルジャン・スタイルのクアドルペル"
+    },
+    {
+      "name": "Maharaja IPA",
+      "abv": "10%",
+      "note": "インペリアルIPA"
+    },
+    {
+      "name": "Stampede",
+      "abv": "4.5%",
+      "note": "公式サイトが「Colorado Gold Light Lager」とするライトラガー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Avery Brewing Co.（トップページ）",
+      "publisher": "Avery Brewing 公式サイト",
+      "url": "https://www.averybrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Avery Brewing 公式サイト",
+      "url": "https://www.averybrewing.com/about/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Brews",
+      "publisher": "Avery Brewing 公式サイト",
+      "url": "https://www.averybrewing.com/brews",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "How We Brew",
+      "publisher": "Avery Brewing 公式サイト",
+      "url": "https://www.averybrewing.com/about/brewscience",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認なし。創業年はOur Storyに見出しの年月らしきものがあるが開業を明言していないため founded は null。所有関係は出典に無く書かず。ホップ・IBUは出典に無し。",
+  "updated": "2026-12-24"
+}

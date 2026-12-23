@@ -1,0 +1,138 @@
+{
+  "id": "mad-river-distillers",
+  "name": "マッド・リバー・ディスティラーズ",
+  "nameEn": "Mad River Distillers",
+  "kana": "まっど りばー でぃすてぃらーず",
+  "type": "whisky",
+  "country": "us",
+  "area": "ヴァーモント州ウォーレン（マッド・リバー・ヴァレー、コールド・スプリング・ファーム）",
+  "maker": "Mad River Distillers",
+  "founded": {
+    "year": 2013,
+    "what": "公式サイトの Origins ページが、最初のスピリット Mad River First Run Rum を造ったとする年（5月）。計画は2011年に始まったと記す"
+  },
+  "summary": "ヴァーモント州ウォーレンの蒸溜所。公式サイトによると、ウイスキー、ラム、アップル・ブランデーを造り、仕込み、発酵、蒸留、熟成を同じ場所で行っている。",
+  "history": "公式サイトによると、2011年にモーラ・コノリーが夫のジョンや友人のブレット・リトルと蒸溜所の構想を固め、ウォーレン出身のアレックス・ヒルトンが古い馬小屋を蒸溜所に改装した。2013年5月に最初のスピリットとして Mad River First Run Rum を造った。",
+  "production": "公式サイトによると、ドイツ製の Mueller のスチルで「ハーツ（中間留分）だけ」を取る。発酵に使う水は農場の150年の歴史を持つ天然の泉から引いている。トップページは、ラムはモラセスではなく100%デメララ糖から造ると説明している。",
+  "publicNote": "ウイスキーのほか、ラムやアップル・ブランデーも造る蒸溜所です。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ドイツ製の Mueller のスチル（ブランデー、ラム、ウイスキーに使い、各回の「ハーツだけ」を取る）"
+    },
+    {
+      "key": "water",
+      "value": "農場の150年の歴史を持つ天然の泉の水（発酵に使用）"
+    },
+    {
+      "key": "mashbill",
+      "value": "ローカルのオーガニックのライ麦とチョコレート・ライ麦麦芽",
+      "product": "Revolution Rye"
+    },
+    {
+      "key": "mashbill",
+      "value": "バーボンのマッシュに、メープルの木で燻した大麦を使う",
+      "product": "Burnt Rock Bourbon"
+    },
+    {
+      "key": "ingredients",
+      "value": "100%デメララ糖",
+      "product": "Maple Cask Rum"
+    },
+    {
+      "key": "cask",
+      "value": "メープルシロップの熟成に使った樽（Wood's Vermont Syrup Co.）",
+      "product": "Maple Cask Rum"
+    },
+    {
+      "key": "cask",
+      "value": "トーストして焼いた樽で熟成したのち、ペドロ・ヒメネス（PX）シェリー樽",
+      "product": "PX Rum"
+    },
+    {
+      "key": "ingredients",
+      "value": "100%ヴァーモント産リンゴ",
+      "product": "Mad Apple"
+    }
+  ],
+  "products": [
+    {
+      "name": "Revolution Rye",
+      "note": "ライ麦ウイスキー。ローカルのオーガニックのライ麦とチョコレート・ライ麦麦芽を使う"
+    },
+    {
+      "name": "Burnt Rock Bourbon",
+      "note": "メープルの木で燻した大麦を使ったバーボン"
+    },
+    {
+      "name": "Maple Cask Rum",
+      "cask": "メープルシロップの熟成に使った樽",
+      "note": "100%デメララ糖のラム"
+    },
+    {
+      "name": "First Run Rum",
+      "cask": "新しく焼いたアメリカンオーク樽",
+      "note": "熟成ラム"
+    },
+    {
+      "name": "PX Rum",
+      "cask": "焼いた樽のあと PX シェリー樽",
+      "note": "デメララ糖ベースのラム"
+    },
+    {
+      "name": "Mad Apple",
+      "note": "100%ヴァーモント産リンゴのアップル・ブランデー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mad River Distillers（トップページ）",
+      "publisher": "Mad River Distillers 公式サイト",
+      "url": "https://www.madriverdistillers.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "All Spirits",
+      "publisher": "Mad River Distillers 公式サイト",
+      "url": "https://www.madriverdistillers.com/all-spirits-artisanal-spirits-with-a-sense-of-place/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.mashbill",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Mad River Distillers 公式サイト",
+      "url": "https://www.madriverdistillers.com/equipment/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Origins",
+      "publisher": "Mad River Distillers 公式サイト",
+      "url": "https://www.madriverdistillers.com/origins/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。ABV・熟成年数は出典に無し。Founders Reserve Rye・Summit Single Malt・Hopscotch・Silver Oak 樽フィニッシュなど限定・売り切れ品は載せていない。受賞（Double Gold 等）や「Most awarded」は書かず。種類は主力のウイスキーを優先して whisky としたが、ラム・ブランデーも造る蒸溜所。現在の所有者は出典に無し。",
+  "updated": "2026-12-24"
+}
