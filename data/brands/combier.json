@@ -1,0 +1,110 @@
+{
+  "id": "combier",
+  "name": "コンビエ",
+  "nameEn": "Combier",
+  "nameLocal": "Distillerie Combier",
+  "kana": "こんびえ",
+  "type": "liqueur",
+  "country": "fr",
+  "area": "フランス、ロワール渓谷（Val de Loire）のソーミュール（Saumur）",
+  "maker": "Distillerie Combier",
+  "founded": {
+    "year": 1834,
+    "what": "公式サイトが、ディスティルリー・コンビエが創業した（founded）とする年（ジャン＝バティスト・コンビエがソーミュールでトリプルセックを生み出した年）"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "L'Original Combier – Triple Sec"
+  },
+  "summary": "フランス・ソーミュールで1834年に創業したと公式サイトが記す蒸留所のリキュール。公式サイトは、ジャン＝バティスト・コンビエがトリプルセックを生み出した蒸留所で、歴史的な銅製の蒸留器を今も使っていると説明している。",
+  "history": "公式の沿革によると、1834年にジャン＝バティスト・コンビエがソーミュールで菓子店を開き、その奥の部屋の蒸留器でトリプルセックを生み出した。1848年に蒸留所を建て、1920年にはトリプルセック、エリクシール・コンビエ、コニャックをブレンドしたロワイヤル・コンビエを生み出した。2000年にフランク・ショワーヌが蒸留所を買い取り、2016年には Entreprise du Patrimoine Vivant の認定を受けたと記す。",
+  "production": "公式サイトによると、蒸留所には歴史的な蒸留器（alambic）が10基あり、今も使っている。トリプルセックは、ハイチから輸入したスイートオレンジとビターオレンジの皮を手でむいて使い、香料を加えずに銅製の蒸留器で蒸留し、レシピは誕生以来変わっていないと説明している。",
+  "taste": "公式の商品ページは、L'Original Combier – Triple Sec を、ビターオレンジの皮のフレッシュさとスイートオレンジのやわらかな甘さを感じる味わいと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ハイチから輸入したスイートオレンジとビターオレンジの皮を手でむいて使用。香料は加えない（公式の商品ページの説明）",
+      "product": "L'Original Combier – Triple Sec"
+    },
+    {
+      "key": "still",
+      "value": "歴史的な銅製の蒸留器。蒸留所には10基の蒸留器（alambics）があると公式サイトは記す"
+    }
+  ],
+  "products": [
+    {
+      "name": "L'Original Combier – Triple Sec",
+      "abv": "40%",
+      "note": "公式サイトの表示は「Degré : 40」。5cl・35cl・70cl"
+    },
+    {
+      "name": "Royal Combier",
+      "note": "公式の沿革は、トリプルセック、エリクシール・コンビエ、コニャックをブレンドしたものと説明"
+    },
+    {
+      "name": "Guignolet d'Anjou"
+    },
+    {
+      "name": "Gin Meridor",
+      "note": "ジン"
+    },
+    {
+      "name": "Absinthe Jade 1901",
+      "note": "アブサン"
+    },
+    {
+      "name": "Liqueur de Mandarine"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2000,
+      "what": "フランク・ショワーヌ（Franck Choisne）が蒸留所を買い取る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Distillerie Combier 公式サイト",
+      "url": "http://www.combier.fr/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production",
+        "products",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "L'histoire de Combier（沿革）",
+      "publisher": "Distillerie Combier 公式サイト",
+      "url": "https://www.combier.fr/lhistoire-de-combier/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "owners",
+        "products"
+      ]
+    },
+    {
+      "title": "L'Original Combier – Triple Sec（商品ページ）",
+      "publisher": "Distillerie Combier 公式サイト",
+      "url": "https://www.combier.fr/produit/loriginal-combier/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（WebFetch の要約経由。トップページに年齢確認の表示があるが本文は読めた）。度数は商品ページが「Degré : 40」と表示（% の記号は無い）。トップページの商品は価格のみで他の商品の度数は未確認。ジャン＝バティスト・コンビエの投獄、1866年以降の家族史、アブサンの禁止と解禁、2016年の認定以外の受賞は載せていない。トリプルセックの誕生年（1834年）は沿革と商品ページの両方に記載。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "goesser-beer",
+  "name": "ゲッサー",
+  "nameEn": "Gösser",
+  "nameLocal": "Gösser",
+  "kana": "げっさー",
+  "type": "beer",
+  "country": "at",
+  "area": "オーストリア、レオーベン（Leoben）のゲス（Göss）。住所は Brauhausgasse 1, 8700 Göss/Leoben",
+  "maker": "Gösser Brauerei",
+  "founded": {
+    "year": 1860,
+    "what": "公式サイトの沿革が、醸造家で企業家のマックス・コーバー（Max Kober）が修道院の一部を買い取り、修道院の醸造所を再開させたとする年。この年は今もラベルに記されているという"
+  },
+  "summary": "オーストリアのゲスにある醸造所のビールブランド。公式サイトは、1860年にマックス・コーバーが修道院の醸造所を再開させたと記し、仕込み水・大麦・ホップはオーストリアの農家のものを使うと説明している。",
+  "history": "公式サイトの沿革によると、1000年ごろにアドゥラ伯爵夫人（Gräfin Adula）がムール川の両岸の農地に修道院を創設した。1495年の文書にはビール醸造人（Pierprewer）レンハルト・ニューマイスター（Lenhart Newmaister）の名が見え、修道院は1782年に廃止された。1860年にマックス・コーバーが修道院の一部を買い取って醸造所を再開させ、1893年には株式会社を設立したと記す。",
+  "production": "公式サイトによると、醸造にはオーストリアの農家の仕込み水、大麦、ホップを使い、レシピは醸造所独自のものだと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "仕込み水・大麦・ホップはオーストリアの農家のもの（公式サイトの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gösser Märzen"
+    },
+    {
+      "name": "Gösser Helles"
+    },
+    {
+      "name": "Gösser NaturGold"
+    },
+    {
+      "name": "Gösser Biostoff"
+    },
+    {
+      "name": "Gösser NaturRadler 0,0% alkoholfrei Zitrone",
+      "abv": "0.0%",
+      "note": "公式の表示は alkoholfrei（ノンアルコール）"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Gösser 公式サイト",
+      "url": "https://www.goesser.at/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Geschichte（沿革）",
+      "publisher": "Gösser 公式サイト",
+      "url": "https://www.goesser.at/geschichte/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（WebFetch の要約経由。トップページにはビール購入の年齢確認（16歳以上）の表示があるが本文は読めた）。トップページの「1,000年以上の歴史」の自称は載せていない。度数は商品一覧に書かれておらず（ノンアルコールの NaturRadler 0,0% のみ表示）abv は null。ブラウ・ウニオン、ハイネケンとの関係は沿革ページに書かれておらず owners は入れていない。1893年の株式会社設立の主体（コーバー）は沿革ページの記述。",
+  "updated": "2026-12-23"
+}

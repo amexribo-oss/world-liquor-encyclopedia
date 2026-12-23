@@ -1,0 +1,119 @@
+{
+  "id": "glenallachie",
+  "name": "ザ・グレンアラヒー",
+  "nameEn": "The GlenAllachie",
+  "kana": "ざ ぐれんあらひー",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド、スペイサイド（Speyside）。公式サイトは、蒸留所をスペイサイドの蒸留所と記し、水はベン・リネスの北東側の貯水池から引くと説明している",
+  "founded": {
+    "year": 1967,
+    "what": "公式サイトの歴史ページが、ウィリアム・デルメ＝エヴァンス（William Delmé-Evans）が設計し、Mackinlay McPherson が建てたとする年（最初の生産は1968年）"
+  },
+  "abv": {
+    "value": "59.8%",
+    "product": "The GlenAllachie 10 Year Old Cask Strength Batch 13"
+  },
+  "summary": "スコットランドのスペイサイドにある蒸留所のシングルモルト。公式サイトの歴史ページは、1967年にウィリアム・デルメ＝エヴァンスの設計で建てられ、2017年にビリー・ウォーカーらが Chivas Brothers から取得したと記している。",
+  "history": "公式サイトの歴史ページによると、1967年にウィリアム・デルメ＝エヴァンスが設計し、スコティッシュ・アンド・ニューカッスル社の蒸留部門 Mackinlay McPherson が建てた。最初の生産は1968年に始まった。2017年にビリー・ウォーカー、トリシャ・サヴェージ、グラハム・スティーブンソンが Chivas Brothers から蒸留所を取得し、2018年に最初の定番シングルモルトを発売した。",
+  "production": "公式サイトの製法ページによると、水はベン・リネス北東側の貯水池から引き、麦芽は伝統的にノンピートで、モレイ湾沿岸の生産者から仕入れる。9.4トンのセミラウター式の糖化槽で4回の水を使い、ステンレス製の発酵槽（ウォッシュバック）8基で160時間発酵させ、2回蒸留する。",
+  "specs": [
+    {
+      "key": "peat",
+      "value": "伝統的にノンピート（公式の表現: traditionally unpeated）"
+    },
+    {
+      "key": "water",
+      "value": "ベン・リネス北東側の貯水池（Henshead dam から糖化の水、Blackstank dam から冷却水）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレス製ウォッシュバック8基、160時間（公式の説明）"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留（公式の表現: double distillation regime）"
+    },
+    {
+      "key": "cask",
+      "value": "ミズナラの新樽（Mizunara virgin oak）を使用",
+      "product": "The GlenAllachie 1990 35 Year Old Cask Strength"
+    },
+    {
+      "key": "cask",
+      "value": "エクスソレラ・シェリー樽",
+      "product": "The GlenAllachie 19 Year Old Ex-Solera Sherry Cask Matured"
+    }
+  ],
+  "products": [
+    {
+      "name": "The GlenAllachie 10 Year Old Cask Strength Batch 13",
+      "abv": "59.8%",
+      "age": "10年",
+      "note": "バッチ13（公式サイトのトップページの表示）"
+    },
+    {
+      "name": "The GlenAllachie 15 Year Old",
+      "age": "15年"
+    },
+    {
+      "name": "The GlenAllachie 19 Year Old Ex-Solera Sherry Cask Matured",
+      "age": "19年",
+      "cask": "エクスソレラ・シェリー樽"
+    },
+    {
+      "name": "The GlenAllachie 1990 35 Year Old Cask Strength",
+      "age": "35年",
+      "cask": "ミズナラの新樽を使用",
+      "note": "トップページに掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2017,
+      "what": "ビリー・ウォーカー（Billy Walker）、トリシャ・サヴェージ（Trisha Savage）、グラハム・スティーブンソン（Graham Stevenson）が、Chivas Brothers から蒸留所を取得する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "The GlenAllachie 公式サイト",
+      "url": "https://www.theglenallachie.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "abv",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our History（歴史）",
+      "publisher": "The GlenAllachie 公式サイト",
+      "url": "https://theglenallachie.com/our-story/our-history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our Process（製法）",
+      "publisher": "The GlenAllachie 公式サイト",
+      "url": "https://theglenallachie.com/our-story/our-process/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "production",
+        "spec.peat",
+        "spec.water",
+        "spec.fermentation",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（WebFetch の要約経由。トップページには年齢確認の表示があるが本文は読めた）。蒸留器の基数・種類、樽の割合、蒸留所の町名（アベラワー）は書かれておらず載せていない。トップページの商品表は時点つき（バッチ・限定品を含む）のため、products は年数表記と主な樽のみ。賞（World's Best Single Malt 等）、韓国限定の Gonryongpo Edition、MacNair's などの他ブランドは載せていない。maker は本文に明記が無く null。",
+  "updated": "2026-12-23"
+}

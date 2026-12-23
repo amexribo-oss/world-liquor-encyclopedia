@@ -1,0 +1,107 @@
+{
+  "id": "staropramen",
+  "name": "スタロプラメン",
+  "nameEn": "Staropramen",
+  "nameLocal": "Staropramen",
+  "kana": "すたろぷらめん",
+  "type": "beer",
+  "country": "cz",
+  "area": "チェコ、プラハのスミーホフ（Smíchov）地区。住所は Nádražní 84, 150 00 Praha 5",
+  "maker": "Pivovary Staropramen s.r.o.",
+  "founded": {
+    "year": 1869,
+    "what": "ブランド公式サイトが、プラハのスミーホフ地区で先人たち（Naši předci）が醸造所を創業した（founded）とする年"
+  },
+  "summary": "チェコのプラハ・スミーホフ地区のビールブランド。ブランド公式サイトは、醸造所が1869年に前身の会社によって創業されたと説明し、チェコ産麦芽を使うラガーを紹介している。",
+  "history": "公式の醸造所ページによると、1889年に生産量が10万ヘクトリットルを超え、1946年には国営企業として国有化された。スタロプラメンのラガーの東欧への輸出が始まり、1960年には生産量が100万ヘクトリットルに達した。のちに民営化されて Pražské pivovary となり、Pivovary Staropramen に改称して、現在は Molson Coors Beverage Company に属すると記している。",
+  "production": "公式の醸造所ページは、ビールの材料を水、麦芽、ホップだと記している。ブランド公式サイトは、チェコ産の麦芽を使うビールがあり、一部のビールにはジャテツ（Žatec）産のホップを使うと説明している。",
+  "taste": "ブランド公式サイトは、Desítka をモルトの香りと心地よいホップの後味をもつラガー、Dvanáctka を、モルトの厚みとおだやかな苦みをもつチェコのラガーと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "チェコ産麦芽を使うビールがある。Granát は色の由来がカラメル麦芽、Nefiltr は小麦麦芽を使用（ブランド公式サイトの説明）"
+    },
+    {
+      "key": "hops",
+      "value": "一部のビールにジャテツ（Žatec）産ホップを使用（ブランド公式サイトの説明）"
+    },
+    {
+      "key": "style",
+      "value": "ラガー（Desítka、Jedenáctka、Dvanáctka、Granát、Nefiltr など）。Nefiltr は無濾過"
+    }
+  ],
+  "products": [
+    {
+      "name": "Staropramen Desítka（10）",
+      "note": "ブランド公式サイトの説明: モルトの香りと心地よいホップの後味をもつラガー"
+    },
+    {
+      "name": "Staropramen Jedenáctka（11）",
+      "note": "公式の説明: 3種類の麦芽（カラメル麦芽を含む）を使う、金色がかった琥珀色のラガー"
+    },
+    {
+      "name": "Staropramen Dvanáctka（12）",
+      "note": "公式の説明: モルトの厚みとおだやかな苦みをもち、チェコ産麦芽を使うチェコのラガー"
+    },
+    {
+      "name": "Staropramen Granát",
+      "note": "公式の説明: カラメル麦芽によるガーネット色の半黒ラガー"
+    },
+    {
+      "name": "Staropramen Nefiltr",
+      "note": "公式の説明: 小麦麦芽とコリアンダーを少し使う無濾過のラガー"
+    },
+    {
+      "name": "Staropramen Extra Chmel",
+      "note": "公式の説明: チェコ産麦芽とジャテツ産ホップを使うラガー"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1946,
+      "what": "醸造所が国有化され、国営企業になる（公式の醸造所ページ）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Staropramen 公式サイト",
+      "url": "https://www.staropramen.cz/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "taste",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Pivovar（醸造所の歴史）",
+      "publisher": "Pivovary Staropramen 公式サイト",
+      "url": "https://www.pivovary-staropramen.cz/pivovar",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "トップページ（会社）",
+      "publisher": "Pivovary Staropramen 公式サイト",
+      "url": "https://pivovary-staropramen.cz/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（WebFetch の要約経由。いずれも年齢確認の表示があるが本文は読めた）。度数は商品ページに書かれておらず abv は null。10・11・12の数字の意味はページに説明が無く載せていない。創業年の主体は「前身の会社」（ブランドサイトの表現）で、醸造所ページの創業の決定日（4月21日）の年は取得結果に年がなく採用していない。民営化・改称・Molson Coors の時期は出典に年が無く、年は書いていない。ほかのブランド（Ostravar・Braník・Pernštejn 等）は載せていない。",
+  "updated": "2026-12-23"
+}

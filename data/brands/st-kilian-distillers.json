@@ -1,0 +1,89 @@
+{
+  "id": "st-kilian-distillers",
+  "name": "ザンクト・キリアン蒸留所",
+  "nameEn": "St. Kilian Distillers",
+  "nameLocal": "St. Kilian Distillers",
+  "kana": "ざんくと きりあん じょうりゅうじょ",
+  "type": "whisky",
+  "country": "de",
+  "area": "ドイツ、リューデナウ（Rüdenau）。住所は Hauptstraße 1-5, 63924 Rüdenau。公式サイトは、オーデンヴァルト（Odenwald）地方のミルテンベルク・アム・マイン（Miltenberg am Main）の近くと記す",
+  "maker": "St. Kilian Distillers",
+  "founded": {
+    "year": 2012,
+    "what": "公式サイトが、アンドレアス・テュムラー（Andreas Thümmler）とデイヴィッド・F・ハインズ（David F. Hynes）が蒸留所の構想と計画を立てたとする年（トップページは「EST 2012」と表示）"
+  },
+  "summary": "ドイツのリューデナウにある蒸留所のシングルモルト・ウイスキー。公式サイトは、純粋な大麦麦芽から銅製のポットスチルで造ると説明し、2012年に構想と計画が始まったと記している。",
+  "history": "公式サイトによると、2012年にアンドレアス・テュムラーとデイヴィッド・F・ハインズが蒸留所の構想と計画を立てた。4年の建設を経て、2016年にリューデナウの容量6,000リットルの銅製ポットスチル2基から最初の蒸留液が出た。2019年5月には最初の3年熟成のシングルモルト「First Kilian」を発表したと記している。",
+  "production": "公式サイトによると、純粋な大麦麦芽からシングルモルト・ウイスキーを造り、銅製のポットスチルで蒸留する。蒸留所には容量6,000リットルの銅製ポットスチル2基があると説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "純粋な大麦麦芽（公式トップページの説明）"
+    },
+    {
+      "key": "still",
+      "value": "容量6,000リットルの銅製ポットスチル2基（公式の沿革ページの説明）"
+    },
+    {
+      "key": "peat",
+      "value": "135 PPM",
+      "product": "Ultra Heavily Peated"
+    },
+    {
+      "key": "cask",
+      "value": "エクスバーボン（Ex Bourbon）",
+      "product": "Ultra Heavily Peated"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ultra Heavily Peated",
+      "cask": "エクスバーボン",
+      "note": "公式トップページの表示は135 PPM、0.5L。公式トップページは特別瓶詰め（Sonderabfüllung／Sonderedition）と表示"
+    },
+    {
+      "name": "Spencer Hill World（My Name Is Nobody）",
+      "note": "公式トップページの表示は0.7L。公式トップページは特別瓶詰め（Sonderabfüllung／Sonderedition）と表示"
+    },
+    {
+      "name": "Terence Hill Renegade",
+      "note": "公式トップページの表示は0.7L。公式トップページは特別瓶詰め（Sonderabfüllung／Sonderedition）と表示"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "St. Kilian Distillers 公式サイト",
+      "url": "https://www.stkiliandistillers.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.peat",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Unsere Story（沿革）",
+      "publisher": "St. Kilian Distillers 公式サイト",
+      "url": "https://www.stkiliandistillers.com/pages/unsere-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（WebFetch の要約経由。トップページに年齢確認の表示があるが本文は読めた）。商品コレクションページは429で取得できず、度数・熟成年数は未確認で abv は null。Spencer Hill・Terence Hill は公式の商品名（特別な企画品の可能性があり note に表示のみ記載）。伝説（7世紀の修道士キリアンなど）、「ドイツ最大のウイスキー蒸留所」の構想の記述、価格は載せていない。バイエルン州とは書かれていないため州名は書いていない。",
+  "updated": "2026-12-23"
+}

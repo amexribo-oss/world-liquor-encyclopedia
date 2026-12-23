@@ -1,0 +1,95 @@
+{
+  "id": "bimber-distillery",
+  "name": "ビンバー蒸溜所",
+  "nameEn": "Bimber Distillery",
+  "kana": "びんばー じょうりゅうじょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "イングランド、ロンドン。公式サイトは、独立系でロンドンに拠点を置くクラフト蒸留所（independent, London-based craft distillery）と記す",
+  "founded": {
+    "year": 2016,
+    "what": "公式サイトが、最初の樽を詰めた（laid down）とする年（5月26日）。創業年は書かれていない"
+  },
+  "abv": {
+    "value": "52.2%",
+    "product": "Ex-Bourbon Oak Cask batch no. 2"
+  },
+  "summary": "イングランドのロンドンに拠点を置く、独立系のクラフト蒸留所のウイスキー。公式サイトは、大麦を1つの農場から仕入れ、伝統的なフロアモルティングで麦芽にし、直火のポットスチルで蒸留すると説明している。",
+  "history": "公式サイトによると、最初の樽を詰めたのは2016年5月26日で、2019年9月には最初のシングルモルト「The First」を、手番号入りの1,000本の限定品として発売し、3時間で売り切れたと記している。",
+  "production": "公式サイトによると、大麦は1つの農場でとれた地元産のイングランド産で、伝統的なフロアモルティングで麦芽にし、ゆっくりした発酵を行い、銅製のポットスチルで直火蒸留する。蒸留所内に樽工房（cooperage）を持つとも記している。",
+  "taste": "公式の商品ページは、Ex-Bourbon Oak Cask batch no. 2 を、熟したリンゴ、アプリコット、ピーチ・メルバの香りをもち、フルーツの風味が前に出てシロップのような口当たりだと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "1つの農場でとれた地元産のイングランド産大麦（公式の表現: Single farm locally grown English barley）"
+    },
+    {
+      "key": "malt",
+      "value": "伝統的なフロアモルティング（公式の表現: Traditional floor malting）"
+    },
+    {
+      "key": "still",
+      "value": "銅製のポットスチル、直火蒸留（公式の表現: Direct fire distillation）"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンホワイトオークの樽を組み合わせる",
+      "product": "Ex-Bourbon Oak Cask batch no. 2"
+    }
+  ],
+  "products": [
+    {
+      "name": "The First",
+      "note": "2019年9月に発売した最初のシングルモルト。手番号入りの1,000本の限定品だった"
+    },
+    {
+      "name": "Ex-Bourbon Oak Cask batch no. 2",
+      "abv": "52.2%",
+      "cask": "アメリカンホワイトオーク",
+      "note": "公式の商品ページの表示は Small Batch release、2,950本。ページ見出しは The First だが本文は第2バッチと記す"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "The Story",
+      "publisher": "Bimber Distillery 公式サイト",
+      "url": "https://www.bimberdistillery.co.uk/the-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Craft",
+      "publisher": "Bimber Distillery 公式サイト",
+      "url": "https://www.bimberdistillery.co.uk/our-craft",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Ex-Bourbon Oak Cask batch no. 2（商品ページ）",
+      "publisher": "Bimber Distillery 公式サイト",
+      "url": "https://www.bimberdistillery.co.uk/whiskycollection/ex-bourbon-oak-cask-batch-no.-2",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（WebFetch の要約経由）。ページ間で取得結果に食い違い（the-story は「発酵7日・小型のポットスチル・敷地内で瓶詰め」、our-craft は「small・瓶詰め」の記述なし）があったため、両方に共通して確認できた語（銅製ポットスチル・直火・フロアモルティング・単一農場の大麦・樽工房）のみ採用。創業年（2015年とされる）・創業者名はページに無く載せていない。熟成年数・樽の種類の全体像は書かれておらず商品ページの樽のみ。「The First」は2019年発売の限定品。maker は本文に法人名が無く null。",
+  "updated": "2026-12-23"
+}

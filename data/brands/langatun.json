@@ -1,0 +1,115 @@
+{
+  "id": "langatun",
+  "name": "ラングタン",
+  "nameEn": "Langatun",
+  "kana": "らんがたん",
+  "type": "whisky",
+  "country": "ch",
+  "area": "スイス、アールヴァンゲン（Aarwangen）。住所は Eyhalde 10, 4912 Aarwangen。公式サイトは、1616年に建てられた穀物倉庫（Kornhaus）に蒸留所があると記す",
+  "maker": "Langatun Distillery AG",
+  "founded": {
+    "year": 2005,
+    "what": "公式サイトの沿革が、ハンス・バウムベルガー3世（Hans Baumberger III）が手作りのラングタン・シングルモルトの生産を始めたとする年"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Langatun Old Deer Single Malt Whisky（70cl）"
+  },
+  "summary": "スイスのアールヴァンゲンにある蒸留所のシングルモルト・ウイスキーのブランド。公式サイトの沿革は、1857年にヤーコプ・バウムベルガーが蒸留所を設け、2005年にハンス・バウムベルガー3世がシングルモルトの生産を始めたと記している。",
+  "history": "公式サイトの沿革によると、1857年にヤーコプ・バウムベルガー（Jakob Baumberger）が父の農場で蒸留所を始めた。2005年にハンス・バウムベルガー3世がシングルモルトの生産を始め、2014年にはランゲンタールから、歴史的建造物のアールヴァンゲンの Kornhaus へウイスキーの生産を移した。2021年にはその Kornhaus にビジターセンターが開いた。",
+  "production": "公式サイトの製法ページは、蒸留を銅製のポットスチル（Pot-Still）で行い、同社では2回蒸留が通例だと説明し、ラングタンのウイスキーに使う大麦は海外から輸入していると記す。トップページは、ウイスキーを各種のワイン樽で熟成・仕上げると説明している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "2回蒸留が通例（公式の表現: Bei uns ist die zweifache Destillation üblich）"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦（海外から輸入。公式の表現: importieren wir die Gerste）"
+    },
+    {
+      "key": "classification",
+      "value": "シングルモルト・ウイスキー（公式サイトの商品名の表示）",
+      "product": "Old Deer / Jacob's Dram / Cigar Malt"
+    }
+  ],
+  "products": [
+    {
+      "name": "Langatun Old Deer Single Malt Whisky",
+      "abv": "40%",
+      "note": "公式の表示は70cl（50cl・ミニチュア5clも掲載。ミニチュアは46%）"
+    },
+    {
+      "name": "Langatun Jacob's Dram Single Malt Whisky",
+      "abv": "49.12%",
+      "note": "公式の表示は50cl"
+    },
+    {
+      "name": "Langatun Cigar Malt Single Malt Whisky",
+      "abv": "45.6%",
+      "note": "公式の表示は50cl"
+    },
+    {
+      "name": "Langatun Gold Bee Single Malt Liqueur",
+      "abv": "28%",
+      "note": "シングルモルトのリキュール。公式の表示は70cl"
+    },
+    {
+      "name": "Langatun Gold Cream Single Malt Liqueur",
+      "abv": "18%",
+      "note": "シングルモルトのリキュール。公式の表示は50cl"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1983,
+      "what": "ハンス・バウムベルガー3世が家業の会社を醸造会社ヒュルリマン（Hürlimann）に売却する。のちにフェルトシュレスヒェン（Feldschlösschen）、カールスバーグ（Carlsberg）が所有者になったと公式サイトは記す"
+    },
+    {
+      "year": 2018,
+      "what": "クリスティアン・ラウパー（Christian Lauper）とドルフ・シュトックハウゼン博士（Dr. Dolf Stockhausen）が会社を引き継ぎ、High Spirits Holding AG が設立されて Langatun Distillery AG がその傘下に入る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Langatun 公式サイト",
+      "url": "https://www.langatun.ch/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "abv",
+        "products",
+        "production",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Geschichte（沿革）",
+      "publisher": "Langatun 公式サイト",
+      "url": "https://www.langatun.ch/de/content/6-geschichte",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Der Prozess（製法）",
+      "publisher": "Langatun 公式サイト",
+      "url": "https://www.langatun.ch/de/content/17-der-prozess",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.distillation",
+        "spec.still",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（WebFetch の要約経由）。製法ページは一般的なウイスキーの作り方の解説を含み、「Bei uns」「Für die Herstellung unseres Langatun Whiskys」の文だけを銘柄の製法として使用（銅製ポットスチルは同ページの記述）。蒸留器の基数・樽の種類・熟成年数は書かれておらず載せていない。1999年のスイスの穀物蒸留解禁、2008年以降の発売年、受賞、「スイス最大のウイスキー蒸留所」の自称は載せていない。ミニチュア（5cl）の度数は46%でボトルと異なる。所有の変遷は沿革ページの記述（年は1983年と2018年のみ）。",
+  "updated": "2026-12-23"
+}

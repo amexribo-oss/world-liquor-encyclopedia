@@ -1,0 +1,103 @@
+{
+  "id": "xoriguer",
+  "name": "ショリゲール",
+  "nameEn": "Xoriguer",
+  "nameLocal": "Gin Xoriguer",
+  "kana": "しょりげーる",
+  "type": "gin",
+  "country": "es",
+  "area": "スペイン、メノルカ島（Menorca）のマオン（Mahón）の港。公式サイトは、家族経営の蒸留所がマオンの港にあると記す",
+  "maker": "Destilerías Xoriguer",
+  "founded": {
+    "year": 1945,
+    "what": "公式サイトが、会社がミゲル・ポンス・フスト（Miguel Pons Justo）によって生まれたとする年（同年にジンをシウタデリャの聖ヨハネ祭で披露したと記す）"
+  },
+  "summary": "スペイン・メノルカ島のマオンの港にある家族経営の蒸留所 Destilerías Xoriguer のジン。公式サイトは、薪で熱する銅製の蒸留器で蒸留すると説明している。",
+  "history": "公式サイトによると、会社は1945年にミゲル・ポンス・フストによって生まれた。同年にジンをシウタデリャの聖ヨハネ祭で披露し、その後マオンの港に落ち着いて、今もそこで蒸留している。ジンの誕生は1940年代半ばとし、ボトルの形（caneca、持ち手つきの緑色の瓶）は、船でジンとラム酒がマオンに着いて量り売りされていた18世紀にさかのぼると説明している。",
+  "production": "公式サイトによると、蒸留は1回で行い、築200年を超える銅製の蒸留器を、島の森の薪で熱する。原料は上質なワイン由来のアルコール（alcohol vínico）、ジュニパーベリー、井戸水で、ジュニパーベリーは手で選び、2年間寝かせる。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製の蒸留器（築200年を超えるもの）。島の森の薪で熱する（公式の説明）"
+    },
+    {
+      "key": "distillation",
+      "value": "1回の蒸留（公式の表現: método one-shot）"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー（手で選び、2年間寝かせる）。公式は産地をピレネー産が望ましい（preferentemente del Pirineo）と記す"
+    },
+    {
+      "key": "ingredients",
+      "value": "上質なワイン由来のアルコール、ジュニパーベリー、井戸水（公式の説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Xoriguer（ジン）",
+      "note": "公式サイトの商品一覧の表示は50cl・70cl"
+    },
+    {
+      "name": "Xoriguer Caneca"
+    },
+    {
+      "name": "Xoriguer Canet",
+      "note": "公式サイトの商品一覧の表示は50cl・70cl"
+    },
+    {
+      "name": "Saffron Island",
+      "note": "公式サイトの商品一覧に Gin の表示"
+    },
+    {
+      "name": "Palo Xoriguer"
+    },
+    {
+      "name": "Pomada Xoriguer",
+      "note": "公式サイトの商品一覧の表示は25cl・50cl・100cl"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Destilerías Xoriguer 公式サイト",
+      "url": "https://xoriguer.es/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Historia（歴史）",
+      "publisher": "Destilerías Xoriguer 公式サイト",
+      "url": "https://xoriguer.es/historia/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.still",
+        "spec.distillation",
+        "spec.botanicals",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Productos（商品一覧）",
+      "publisher": "Destilerías Xoriguer 公式サイト",
+      "url": "https://xoriguer.es/productos/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（WebFetch の要約経由）。度数はページ間で取得結果が食い違い（トップページは38%、商品一覧は度数の表示なし）、abv は null。ほかに ginxoriguer.es（小売サイト風）が「農産物由来のエチルアルコール」と記すが公式かどうか不明で使用していない。歴史ページに地理的表示（Gin de Mahón）の記述は無く、トップページ要約と食い違うため載せていない。「最古のジン」の控えめな自称、リキュール12種の度数、価格は載せていない。",
+  "updated": "2026-12-23"
+}

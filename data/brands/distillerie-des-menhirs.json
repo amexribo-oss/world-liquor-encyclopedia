@@ -1,0 +1,123 @@
+{
+  "id": "distillerie-des-menhirs",
+  "name": "ディスティルリー・デ・マンヒル（エッドゥ）",
+  "nameEn": "Distillerie des Menhirs",
+  "nameLocal": "Distillerie des Menhirs",
+  "kana": "でぃすてぃりー で まんひる えっどぅ",
+  "type": "whisky",
+  "country": "fr",
+  "area": "フランス、ブルターニュ（Brittany）。公式サイトは、リンゴとそばに力を入れるブルターニュの蒸留所と記す",
+  "maker": "Distillerie des Menhirs",
+  "founded": {
+    "year": 1986,
+    "what": "公式サイトの沿革が、ギ・ル・レ（Guy Le Lay）が数学教師をやめて職業としての蒸留者になり、同じクリスマスに最初のポモー・ド・ブルターニュを出したとする年"
+  },
+  "summary": "フランス・ブルターニュの蒸留所で、そば（blé noir）を主原料にしたウイスキー「EDDU」で知られる。公式サイトは、家族経営でリンゴとそばに力を入れていると説明している。",
+  "history": "公式の沿革によると、1921年にル・レ家が中古の蒸留器を買い、シードルからリンゴの蒸留酒ランビグ（lambig）を造り始めた。1986年にギ・ル・レが職業としての蒸留者になり、1996年からそばのウイスキーの開発に取り組んで、2002年に EDDU Silver を発売した。2008年以降は3人の息子が引き継ぎ、2015年にはウイスキー・ブルトン（Whisky Breton）の地理的表示の創設に関わったと記す。",
+  "production": "公式の製法ページによると、原料はそばで、発酵させたそばのもろみを、各25hlの伝統的な蒸留器2基で、直火により2回の加熱で蒸留する。再留では心臓部だけを取り、70%volの透明で香りのよい蒸留液を得る。樽はコニャックの入っていたリムーザンのフレンチオーク、ブルターニュ産の新樽、ポートやブルゴーニュのワインの樽などを使う。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "そば（blé noir）が原料。Grey Rock は大麦70%・そば30%、Ed Gwenn は大麦のみ（公式トップページの説明）"
+    },
+    {
+      "key": "still",
+      "value": "各25hlの伝統的な蒸留器2基。直火（chauffe à feu nu）で加熱（公式の製法ページ）"
+    },
+    {
+      "key": "distillation",
+      "value": "2回の加熱（deux chauffes successives）。再留の蒸留液は70%vol（公式の製法ページ）"
+    },
+    {
+      "key": "appellation",
+      "value": "Whisky Breton（地理的表示。公式の沿革ページは、2015年にその創設に関わったと記す）"
+    },
+    {
+      "key": "cask",
+      "value": "コニャックが入っていたフレンチオークで5年熟成",
+      "product": "Eddu Silver"
+    },
+    {
+      "key": "cask",
+      "value": "リムーザンオークで5年のあと、ブロセリアンドの森の新樽で仕上げる",
+      "product": "Eddu Brocéliande"
+    },
+    {
+      "key": "cask",
+      "value": "リムーザンオークで3年のあと、スコッチのピート樽だった樽で2年",
+      "product": "Eddu Tourbé"
+    }
+  ],
+  "products": [
+    {
+      "name": "Eddu Silver",
+      "age": "5年",
+      "cask": "コニャックの入っていたフレンチオーク"
+    },
+    {
+      "name": "Eddu Brocéliande",
+      "age": "5年",
+      "cask": "リムーザンオーク、ブロセリアンドの森の新樽で仕上げ"
+    },
+    {
+      "name": "Eddu Tourbé",
+      "cask": "リムーザンオーク3年、スコッチのピート樽だった樽で2年"
+    },
+    {
+      "name": "Ed Gwenn",
+      "cask": "フレンチオークとアメリカンオークで4年を超える熟成",
+      "note": "公式の説明: 大麦だけから造る"
+    },
+    {
+      "name": "Eddu Dorn Ha Dorn",
+      "note": "公式の説明: 二段階の熟成で、ピノー・デ・シャラントの樽で仕上げる"
+    },
+    {
+      "name": "Eddu 15 ans",
+      "age": "15年",
+      "note": "公式サイトの表示は限定品（limited edition）"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Distillerie des Menhirs 公式サイト",
+      "url": "https://www.distillerie.bzh/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Histoire（沿革）",
+      "publisher": "Distillerie des Menhirs 公式サイト",
+      "url": "https://www.distillerie.bzh/la-distillerie/histoire/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Savoir-faire（製法）",
+      "publisher": "Distillerie des Menhirs 公式サイト",
+      "url": "https://www.distillerie.bzh/la-distillerie/savoir-faire/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（WebFetch の要約経由。トップページに年齢確認の表示があるが本文は読めた）。度数はページに書かれておらず abv は null。製法ページは「IGP」の語を含まず（メニューの Whisky breton のみ）、地理的表示の記述は沿革ページの記述による。ウイスキーとリンゴの蒸留酒（ポモー・ド・ブルターニュ、ランビグ）、ウイスキーのクリームも造るが、type は whisky とした。会社の所在地（市町村）は取得結果では確認できず載せていない。Eddu Graal n°2（21年10か月の単一樽）や2026年の Eddu Héritage は限定品のため載せていない。「約100年の伝統」の自称、受賞は載せていない。",
+  "updated": "2026-12-23"
+}

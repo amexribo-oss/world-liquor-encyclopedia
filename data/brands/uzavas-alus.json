@@ -1,0 +1,101 @@
+{
+  "id": "uzavas-alus",
+  "name": "ウザヴァス・アルス",
+  "nameEn": "Užavas alus",
+  "nameLocal": "Užavas alus",
+  "kana": "うざう゛ぁす あるす",
+  "type": "beer",
+  "country": "lv",
+  "area": "ラトビア、ウザヴァ（Užava）。公式サイトは、水質のよさを理由に醸造所の場所をウザヴァに決めたと記す",
+  "maker": "Užavas alus",
+  "founded": {
+    "year": 1994,
+    "what": "公式サイトが、Užavas alus が単独オーナーの会社として設立された（dibināts）とする年"
+  },
+  "abv": {
+    "value": "4.6%",
+    "product": "Gaišais alus（淡色ビール）"
+  },
+  "summary": "ラトビアのウザヴァにある醸造所のビール。公式サイトは、1994年にラトビアの独立回復の後に設立されたと記し、敷地内の井戸の水と、オーストリア産の麦芽などで造ると説明している。",
+  "history": "公式サイトによると、1994年に単独オーナーの会社として設立された。創業者は水質のよさからウザヴァを選び、自宅の一部に醸造室を設けた。1999年に2つ目の醸造室の礎石を置き、2000年に稼働を始め、2008年には3つ目の醸造室を開いたと記している。",
+  "production": "公式サイトによると、水は敷地内の深さ82mと89mの自噴井戸から取り、使う原料は水、大麦麦芽、酵母、ホップの4つ。ラトビアの気候では地元産の麦芽が十分でないため、麦芽はオーストリア産を使い、ホップと酵母も輸入している。ドイツ製のステンレス製設備で、昔ながらの方法で醸造すると説明している。",
+  "taste": "公式の商品ページは、Gaišais alus（淡色）を穏やかなホップの風味、Tumšais alus（濃色）を心地よい麦芽の風味と説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "敷地内の自噴井戸の水（深さ82mと89m。公式の説明）"
+    },
+    {
+      "key": "malt",
+      "value": "オーストリア産の大麦麦芽（ラトビアの気候では地元産の麦芽が十分でないため。公式の説明）"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、酵母、ホップ（公式の説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gaišais alus（淡色）",
+      "abv": "4.6%",
+      "note": "公式の説明: 穏やかなホップの風味"
+    },
+    {
+      "name": "Tumšais alus（濃色）",
+      "abv": "4.9%",
+      "note": "公式の説明: 心地よい麦芽の風味"
+    },
+    {
+      "name": "Nefiltrētais gaišais alus（無濾過の淡色）",
+      "abv": "4.9%"
+    },
+    {
+      "name": "Nefiltrētais tumšais alus（無濾過の濃色）",
+      "abv": "4.6%"
+    },
+    {
+      "name": "Rūgtais alus",
+      "abv": "4.6%",
+      "note": "公式の説明: はっきりしたホップの風味"
+    },
+    {
+      "name": "Puskrēslas alus",
+      "abv": "4.7%",
+      "note": "公式の説明: 穏やかなホップとローストした麦芽"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Par mums（会社について）",
+      "publisher": "Užavas alus 公式サイト",
+      "url": "https://uzavasalus.eu/par-mums/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.water",
+        "spec.malt",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Produkcija（商品）",
+      "publisher": "Užavas alus 公式サイト",
+      "url": "https://uzavasalus.eu/produkcija/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（WebFetch の要約経由。ラトビア語。トップページと商品ページで商品一覧が一部異なる）。商品ページ（Produkcija）の度数表示を使用。創業者名（取得結果では会社概要ページに記載なし）、ヴェンツピルス地方との関係、販売量・賞は載せていない。クワス・サイダーなどビール以外は載せていない。ラトビア語の商品名は公式の表示で、日本語の補足は説明用。",
+  "updated": "2026-12-23"
+}

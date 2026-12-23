@@ -1,0 +1,87 @@
+{
+  "id": "birra-messina",
+  "name": "ビッラ・メッシーナ",
+  "nameEn": "Birra Messina",
+  "nameLocal": "Birra Messina",
+  "kana": "びっら めっしーな",
+  "type": "beer",
+  "country": "it",
+  "area": "イタリア、シチリア島のメッシーナ（Messina）が発祥。公式サイトは、1999年に生産をプーリア州のマッサフラ（Massafra）の工場へ移したと記す",
+  "founded": {
+    "year": 1923,
+    "what": "公式サイトが、Birra Messina の歴史がメッシーナで始まったとする年（スローガンは「Dal 1923」）"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "Ricetta Classica"
+  },
+  "summary": "イタリアのシチリア島メッシーナで、1923年に歴史が始まったと公式サイトが記すビールのブランド。公式サイトは、1908年の地震後の復興期に生まれたと説明している。",
+  "history": "公式サイトによると、1923年に、1908年の地震後の復興が進むメッシーナで歴史が始まった。最初は市の中心の古い醸造所で「Birra Trinacria」として考案され、のちに市の名にちなんで改称した。1999年に生産をマッサフラの工場へ移し、2007年には瓶詰めもそこへ移して、現在もそこで造っていると記す。2013年にはシチリア人15人の組合 Cooperativa Birrificio Messina が醸造所を稼働し、契約により Cristalli di Sale がメッシーナに戻ったと説明している。",
+  "production": "公式の商品ページは、Ricetta Classica の原料を醸造長たちが選んだものと説明している。麦芽やホップの品種は書かれておらず、原料の一覧は別のPDFにあるが確認していない。",
+  "taste": "公式の商品ページは、Ricetta Classica を、爽やかで後味は辛口、バランスのとれた苦みがあり、香りは麦芽とホップを感じさせ、色は輝く金色だと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー（公式の表示: STILE: LAGER）",
+      "product": "Ricetta Classica"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ricetta Classica",
+      "abv": "4.7%",
+      "note": "ラガー"
+    },
+    {
+      "name": "Cristalli di Sale"
+    },
+    {
+      "name": "Vivace"
+    },
+    {
+      "name": "Note di Melograno",
+      "note": "公式の説明: ザクロ果汁を使うアペリティーフ向けのビール"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Birra Messina 公式サイト",
+      "url": "https://www.birramessina.it/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "La nostra storia（歴史）",
+      "publisher": "Birra Messina 公式サイト",
+      "url": "https://www.birramessina.it/la-nostra-storia/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Ricetta Classica（商品ページ）",
+      "publisher": "Birra Messina 公式サイト",
+      "url": "https://www.birramessina.it/ricetta-classica/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（WebFetch の要約経由）。フッターに Heineken Italia S.p.A. の著作権表示があるが、所有関係は著作権表示を根拠にしないため owners と maker には入れていない。Ricetta Classica の醸造場所は商品ページに書かれていない（歴史ページはマッサフラで造ると記す）。他の3商品の度数は書かれておらず未確認。シチリアの文化キャンペーンの記述は載せていない。「最良の原料」という評価語は載せていない。",
+  "updated": "2026-12-23"
+}

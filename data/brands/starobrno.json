@@ -1,0 +1,85 @@
+{
+  "id": "starobrno",
+  "name": "スタロブルノ",
+  "nameEn": "Starobrno",
+  "nameLocal": "Starobrno",
+  "kana": "すたろぶるの",
+  "type": "beer",
+  "country": "cz",
+  "area": "チェコ、ブルノ（Brno）。住所は Hlinky 160/12, Brno 661 47。公式サイトは、醸造所が市の中心にあると記す",
+  "maker": "Pivovar Starobrno",
+  "founded": {
+    "year": 1872,
+    "what": "公式サイトの歴史ページが、近代的な醸造所が成立したとする年（それ以前の名前は Starobrněnské。黄色い丘のふもとの旧煉瓦工場の場所で今も醸造している）"
+  },
+  "summary": "チェコ・ブルノの市の中心にある醸造所のビールブランド。公式サイトの歴史ページは、1872年に近代的な醸造所ができ、現在はハイネケン（HEINEKEN）が所有者だと記している。",
+  "history": "公式の歴史ページによると、1872年に近代的な醸造所ができ、1873年2月7日にヨゼフ・マンドルとヘルマン・ハイェクが共同の醸造会社を登録した。1960年には国営企業 Jihomoravské pivovary の一部になり、1990年に分離して、1992年のクーポン式民営化で株式会社になった。2012年には膜式のマイクロフィルターを導入し、加熱殺菌しない樽ビールや瓶ビールも造れるようになったと記している。",
+  "production": "公式サイトによると、チェコ産のホップを使い、伝統的な方法でビールを造る。歴史ページは、2008年に新しい仕込み釜を設け、昔ながらの確かな手順で醸造していると説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "3種類のチェコ産ホップを使い、4回に分けてホップを加える（歴史ページの説明）",
+      "product": "Bitr"
+    },
+    {
+      "key": "filtration",
+      "value": "2012年から膜式のマイクロフィルターを使い、加熱殺菌しない樽・瓶ビールも造れる（歴史ページの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Starobrno Štatl 12",
+      "note": "公式サイトの表示は Štatl、歴史ページは2025年に発売した、チェコ産ホップだけを使う12度のビールと説明"
+    },
+    {
+      "name": "Starobrno Bitr",
+      "note": "歴史ページの説明: 2022年に出した、チェコ産原料の4回ホップを加えるラガーで、歴史ある地下貯蔵庫で熟成させる"
+    },
+    {
+      "name": "Starobrno Aréna 10",
+      "note": "公式サイトの表示は Starobrno Aréna 10。歴史ページは2026年に T-Aréna Brno の開館に合わせて作ったと記す"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1992,
+      "what": "オーストリアのグループ BBAG が醸造所の所有者になり、設備の近代化を始める"
+    },
+    {
+      "year": 2003,
+      "what": "多国籍企業のハイネケン（HEINEKEN）が醸造所を買収し、現在も所有者だと公式サイトは記す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Starobrno 公式サイト",
+      "url": "https://www.starobrno.cz/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Historie（歴史と所有者）",
+      "publisher": "Starobrno 公式サイト",
+      "url": "https://www.starobrno.cz/historie",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "owners",
+        "spec.hops",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（WebFetch の要約経由。年齢確認の表示があるが本文は読めた）。度数はどのページにも書かれておらず abv は null。maker は住所表記が「Pivovar Starobrno」のためその名称（法人名は取得結果に無い）。「Pivovar roku 1998」などの受賞、市場シェア・順位、100万hl超の記録は載せていない。Štatl は歴史ページの「Štatl 12 (2025)」とトップページの Štatl（Prémiová dvanáctka）の名称、Aréna 10 は特別な機会向けの可能性があり限定品の可能性を note に記載。水の取得先（ピサールキの浄水場）は時点が不明なため載せていない。",
+  "updated": "2026-12-23"
+}

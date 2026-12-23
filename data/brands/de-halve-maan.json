@@ -1,0 +1,75 @@
+{
+  "id": "de-halve-maan",
+  "name": "デ・ハルヴェ・マーン醸造所",
+  "nameEn": "Brouwerij De Halve Maan",
+  "nameLocal": "Brouwerij De Halve Maan",
+  "kana": "で はるう゛ぇ まーん じょうぞうじょ",
+  "type": "beer",
+  "country": "be",
+  "area": "ベルギー、ブルージュ（Bruges）中心部のヴァルプレイン（Walplein）。公式サイトは、すべてのビールをヴァルプレインで醸造すると記す",
+  "maker": "Brouwerij De Halve Maan",
+  "founded": {
+    "year": 1856,
+    "what": "公式サイトが、ブルージュ中心部のヴァルプレインでアンリ・マース（Henri Maes）が醸造を始めたとする年（歴史ページは同年にレオン・マース＝アンリ1世が所有者になったと記す）"
+  },
+  "summary": "ベルギー・ブルージュの中心部にある家族経営の醸造所。公式サイトは、1856年にアンリ・マースが醸造を始め、6世代にわたって受け継がれてきたと記し、Brugse Zot や Straffe Hendrik を造っている。",
+  "history": "公式の歴史ページによると、1856年にレオン・マース（アンリ1世）が所有者になり、1919年にアンリ3世が引き継いで下面発酵のビールも造れるようになった。1981年にヴェロニク・マースがアンリ4世と Straffe Hendrik を発売し、2005年に Brugse Zot を発売した。2016年には醸造所から町外れの瓶詰め工場まで、全長3.3kmのビール専用の地下パイプラインを造り、ビールは今もヴァルプレインで醸造していると記す。",
+  "production": "公式サイトによると、昔ながらの方法と製品への敬意を保ちながら革新も進め、持続可能性を中心に据えている。歴史ページは、醸造所から瓶詰め工場へビールを送る地下パイプラインがあり、ビールはすべて旧市街のヴァルプレインで醸造していると記す。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Brugse Zot は Blond・Dubbel・Bok、Straffe Hendrik は Tripel・Quadrupel・Wild・Heritage・X-Mas Blend（公式トップページの商品表示）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Brugse Zot",
+      "note": "公式トップページの表示は Blond、Dubbel、Bok。2005年に発売"
+    },
+    {
+      "name": "Straffe Hendrik",
+      "note": "公式トップページの表示は Tripel、Quadrupel、Wild、Heritage、X-Mas Blend。1981年に発売"
+    },
+    {
+      "name": "Sportzot",
+      "note": "公式の説明: ノンアルコールの特別なビール。2018年6月に発売"
+    },
+    {
+      "name": "Blanche De Bruges"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "De Halve Maan 公式サイト",
+      "url": "https://www.halvemaan.be/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Geschiedenis（歴史）",
+      "publisher": "De Halve Maan 公式サイト",
+      "url": "https://www.halvemaan.be/nl/brouwerij/geschiedenis",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（WebFetch の要約経由。トップページに年齢確認の表示があるが本文は読めた）。度数・原料はどのページにも書かれておらず abv は null（Brugse Zot の商品ページにも度数の記載なし）。トップページの「1856年にアンリ・マースが醸造を始めた」と歴史ページの「レオン・マース（アンリ1世）が所有者になった」は人名の表記が異なる（同一人物とは明記されていない）ため両方を併記。「5世紀にわたる醸造」の記述は年の根拠が無く載せていない。商品は公式トップページの時点の一覧で、季節品（X-Mas Blend）は specs 内でのみ表示。",
+  "updated": "2026-12-23"
+}
