@@ -1,0 +1,100 @@
+{
+  "id": "flecha-azul",
+  "name": "フレチャ・アスール",
+  "nameEn": "Flecha Azul",
+  "kana": "ふれちゃ あするー",
+  "type": "tequila",
+  "country": "mx",
+  "area": "ハリスコ州テキーラ・バレー",
+  "abv": {
+    "value": "40%",
+    "product": "Flecha Azul Tequila（公式サイトの表示。商品別の表示ではない）"
+  },
+  "summary": "ハリスコ州のテキーラ・バレーで育てたアガベから造るテキーラ。公式サイトのラインアップは、ブランコ、レポサド、アネホ、クリスタリーノ、エクストラ・アネホ。",
+  "history": "公式サイトは「Since 1926」と掲げ、独自の酵母株を1926年から培養していると説明している。瓶は米国テキサス州ダラスの Wes Brands Flecha のために蒸留・瓶詰めされたものだと表示している。",
+  "production": "公式サイトによると、アガベは6〜8年かけて育ち、ヒマドール（収穫職人）が手で収穫する。ピニャは石積みのオーブンで48時間（加熱24時間・冷却24時間）かけて調理し、屋外の開放槽で発酵、アランビック方式で銅のポットスチルにより2回蒸留する。",
+  "specs": [
+    {
+      "key": "cooking",
+      "value": "石積みのオーブンで48時間（加熱24時間・冷却24時間）"
+    },
+    {
+      "key": "yeast",
+      "value": "1926年から培養されているという独自の酵母株"
+    },
+    {
+      "key": "fermentation",
+      "value": "屋外の開放槽"
+    },
+    {
+      "key": "distillation",
+      "value": "アランビック方式、銅のポットスチルで2回蒸留"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン熟成に使った米国産オークの樽（レポサド、アネホ、クリスタリーノ、エクストラ・アネホ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Blanco",
+      "note": "公式サイトは「柑橘とアガベ」の味わいと説明"
+    },
+    {
+      "name": "Reposado",
+      "note": "公式サイトは「オーク、バニラ、スパイス」の味わいと説明"
+    },
+    {
+      "name": "Añejo",
+      "note": "公式サイトは「キャラメル、ドライフルーツ、温かみ」の味わいと説明"
+    },
+    {
+      "name": "Cristalino",
+      "note": "店頭のみの取り扱い"
+    },
+    {
+      "name": "Extra Añejo",
+      "note": "店頭のみの取り扱い"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Flecha Azul Tequila（トップページ）",
+      "publisher": "Flecha Azul 公式サイト",
+      "url": "https://flechatequila.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "abv",
+        "products",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Flecha Azul 公式サイト",
+      "url": "https://www.flechatequila.com/pages/our-process",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "history",
+        "production",
+        "abv",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（トップはリダイレクト元 flechaazultequila.com から flechatequila.com）。年齢確認が出たが回答せず本文は取得できた。製造元（蒸溜所）は出典に無く maker は null。商品ページは429で読めず。アガベ品種・NOM番号は出典に無し。受賞・順位は書かず。",
+  "updated": "2026-12-23"
+}

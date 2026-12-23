@@ -1,0 +1,132 @@
+{
+  "id": "dos-hombres",
+  "name": "ドス・オンブレス",
+  "nameEn": "Dos Hombres",
+  "kana": "どす おんぶれす",
+  "type": "mezcal",
+  "country": "mx",
+  "area": "オアハカ州サン・ルイス・デル・リオ（メスカル）、ハリスコ州アマティタン（テキーラ）",
+  "summary": "アーロン・ポールとブライアン・クランストンによるブランドと公式サイトが表示する、メスカルとテキーラのブランド。メスカルはオアハカ、テキーラはハリスコで造ると説明している。",
+  "history": "公式サイトは、このブランドを「アーロン・ポールとブライアン・クランストンによる」ものとして紹介し、メスカルはオアハカ州の小さな村サン・ルイス・デル・リオの第3世代のマエストロ・メスカレロ、グレゴリオ・ベラスコが、テキーラはマエストロ・テキレロのフリオ・コバが造ると説明している。",
+  "production": "公式サイトによると、メスカルはアガベを4分割して焼き石を敷いた土の穴で4日間焼き、石臼で潰し、木桶で山の湧き水とともに7〜10日発酵させ、銅製の蒸溜器で約2日かけて蒸溜する。テキーラはブルー・ウェーバー・アガベ100%で、ピニャをオートクレーブ75%・レンガ窯25%で加熱し、ステンレスの開放槽で野生酵母により72〜96時間発酵させ、ステンレスと銅の蒸溜器で2回蒸溜する。",
+  "taste": "公式サイトは、エスパディン・メスカルを「なめらかでフルーティーな煙」、トバラ・メスカルを「大胆で希少な野生アガベ、花とチョコレートの気配」と説明している。",
+  "publicNote": "公式サイトは、このブランドでメスカルとテキーラの両方を扱っている。",
+  "specs": [
+    {
+      "key": "agave",
+      "value": "エスパディン（Espadín）。収穫までに少なくとも6年育てると説明",
+      "product": "Espadín Mezcal"
+    },
+    {
+      "key": "cooking",
+      "value": "4分割したアガベを焼き石を敷いた土の穴で4日間焼く",
+      "product": "メスカル"
+    },
+    {
+      "key": "fermentation",
+      "value": "木桶で山の湧き水とともに7〜10日発酵（テパチェ）",
+      "product": "メスカル"
+    },
+    {
+      "key": "distillation",
+      "value": "銅製の蒸溜器で約2日かけて蒸溜",
+      "product": "メスカル"
+    },
+    {
+      "key": "agave",
+      "value": "ブルー・ウェーバー・アガベ100%（平均6年育てる）",
+      "product": "Blanco / Reposado（テキーラ）"
+    },
+    {
+      "key": "cooking",
+      "value": "オートクレーブ75%・レンガ窯25%",
+      "product": "Blanco / Reposado（テキーラ）"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母（ステンレスの開放槽で72〜96時間）",
+      "product": "Blanco / Reposado（テキーラ）"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜（1回目はステンレス、2回目は銅の蒸溜器）",
+      "product": "Blanco / Reposado（テキーラ）"
+    },
+    {
+      "key": "cask",
+      "value": "ファーストフィルのアメリカンオークで3か月休ませ、その後さらに30日休ませてから瓶詰め",
+      "product": "Reposado（テキーラ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Espadín Mezcal",
+      "note": "エスパディン種のメスカル"
+    },
+    {
+      "name": "Blanco（テキーラ）",
+      "abv": "40%",
+      "note": "非熟成。蒸溜後に30日休ませると説明"
+    },
+    {
+      "name": "Reposado（テキーラ）",
+      "abv": "40%",
+      "age": "3か月",
+      "cask": "ファーストフィルのアメリカンオーク"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dos Hombres（トップページ）",
+      "publisher": "Dos Hombres 公式サイト",
+      "url": "https://www.doshombres.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "taste",
+        "products",
+        "publicNote",
+        "spec.agave"
+      ]
+    },
+    {
+      "title": "The Mezcal",
+      "publisher": "Dos Hombres 公式サイト",
+      "url": "https://www.doshombres.com/pages/the-mezcal",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "taste",
+        "spec.agave",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "The Tequila",
+      "publisher": "Dos Hombres 公式サイト",
+      "url": "https://www.doshombres.com/pages/the-tequila",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "products",
+        "spec.agave",
+        "spec.cooking",
+        "spec.yeast",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認が出たが回答せず本文は取得できた。ページ下部の『42% Alc./Vol.』は対象商品が不明（テキーラの商品表示は40%）で食い違うためブランド全体のabvは null。蒸溜所名・所在地住所は出典に無く maker は null。アネホは2027年発売予定と表示（載せず）。受賞ロゴは書かず。テキーラも扱うが分類は先頭のメスカルとした。",
+  "updated": "2026-12-23"
+}

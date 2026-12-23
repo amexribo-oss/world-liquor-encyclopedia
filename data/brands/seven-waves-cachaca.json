@@ -1,0 +1,123 @@
+{
+  "id": "seven-waves-cachaca",
+  "name": "セブン・ウェーブス",
+  "nameEn": "Seven Waves",
+  "kana": "せぶん うぇーぶす",
+  "type": "cachaca",
+  "country": "br",
+  "abv": {
+    "value": "40%",
+    "product": "Oak"
+  },
+  "summary": "ロサンゼルスを拠点とする二人が手がけるオーガニックのカシャーサ。公式サイトのラインアップはOak、Silver、Umburanaの3種で、いずれも40%と表示されている。",
+  "history": "公式サイトによると、ブラジルのサントス出身のアンドレア・デ・オリベイラとロサンゼルス出身のリセット・エヴァンスが、2021年に隣人となり、オーガニックのカシャーサを米国に紹介する計画を始めた。ブランド名は、大みそかの真夜中すぎに七つの波を跳ぶ習慣に由来するとしている。",
+  "production": "公式サイトによると、サトウキビは農薬や添加物なしで有機栽培し、熟したものを手で収穫して搾り、畑の野生酵母で約24時間発酵させる。この「ケーン・ワイン」を銅のアランビック（公式サイトの表現は traditional copper alembic）で蒸溜し、木の樽で休ませる。法定の最短は90日だが、それより長く熟成するとしている。",
+  "taste": "公式サイトは、Oakを「ベルベットのような木の感触で、バニラとアーモンドの香り」、Silverを「バランスの良い味わいと穏やかなスパイス感」、Umburanaを「シナモン、バニラ、スパイス」と説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "畑の野生酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "約24時間（搾り汁・水・有機物を発酵させて「ケーン・ワイン」にする）"
+    },
+    {
+      "key": "distillation",
+      "value": "銅のアランビックで蒸溜（公式サイトの表現は traditional）"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオーク樽",
+      "product": "Oak"
+    },
+    {
+      "key": "cask",
+      "value": "ステンレスの樽",
+      "product": "Silver"
+    },
+    {
+      "key": "cask",
+      "value": "ウンブラーナ（umburana）材の樽",
+      "product": "Umburana"
+    },
+    {
+      "key": "age",
+      "value": "3年（36か月）",
+      "product": "Oak"
+    },
+    {
+      "key": "age",
+      "value": "18か月",
+      "product": "Silver"
+    },
+    {
+      "key": "age",
+      "value": "3年（36か月）",
+      "product": "Umburana"
+    }
+  ],
+  "products": [
+    {
+      "name": "Oak",
+      "abv": "40%",
+      "age": "3年（36か月）",
+      "cask": "アメリカンオーク樽",
+      "note": "公式サイトは甘く木の風味のあるタイプと説明"
+    },
+    {
+      "name": "Silver",
+      "abv": "40%",
+      "age": "18か月",
+      "cask": "ステンレスの樽",
+      "note": "公式サイトはクラシックなカイピリーニャ向けと説明"
+    },
+    {
+      "name": "Umburana",
+      "abv": "40%",
+      "age": "3年（36か月）",
+      "cask": "ウンブラーナ材の樽",
+      "note": "公式サイトは淡い金色で、ウンブラーナ材が酸を和らげると説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Seven Waves（トップページ）",
+      "publisher": "Seven Waves 公式サイト",
+      "url": "http://sevenwaves.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Seven Waves 公式サイト",
+      "url": "http://sevenwaves.com/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Our Cachaça",
+      "publisher": "Seven Waves 公式サイト",
+      "url": "http://sevenwaves.com/our-cachaca",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。製造地・蒸溜所・州名は出典に無く area と maker は null（創業者の拠点がロサンゼルスであることのみ記載）。オーガニック認証名（Produto Orgânico Brasil、IBD、SES）は載せなかった。カシャーサの分類（type）は cachaca。",
+  "updated": "2026-12-23"
+}

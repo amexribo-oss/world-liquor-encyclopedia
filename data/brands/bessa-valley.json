@@ -1,0 +1,124 @@
+{
+  "id": "bessa-valley",
+  "name": "ベッサ・ヴァレー",
+  "nameEn": "Domaine Bessa Valley",
+  "kana": "べっさ ゔぁれー",
+  "type": "wine",
+  "country": "bg",
+  "area": "オグニャノヴォ村（公式サイトはソフィアの南東約150km、プロヴディフ近くと説明）",
+  "maker": "Domaine Bessa Valley",
+  "abv": {
+    "value": "14.5%",
+    "product": "Enira Reserva 2020"
+  },
+  "summary": "ブルガリアのオグニャノヴォ村にあるワイナリー。公式サイトによると、ロドピ山脈とマリツァ川のあいだの粘土石灰質の土壌でメルローを中心に赤ワイン用品種を育て、区画と品種ごとに別々に醸造する。",
+  "history": "公式サイトの歴史ページは、谷の名前が古代トラキアのベッシ族に由来すると説明し、トラキアでのブドウ栽培は数千年前に遡るとしている。畑については「慎重な区画選びと植樹がこの地所の土台を築いた」と述べるが、年は記していない。",
+  "production": "公式サイトによると、畑はメルロー53%、シラー25%、プティ・ヴェルド12%、カベルネ・ソーヴィニヨン10%で、収穫の時期は区画ごとに決める。品種・区画ごとに別々に醸造し、丘の岩に掘られた自然に断熱されたセラーで、フランス産オークの樽（再利用は限られた回数）を使って熟成する。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "トラキア低地（Thracian Lowlands）。ロドピ山脈とマリツァ川のあいだの粘土石灰質土壌"
+    },
+    {
+      "key": "grapes",
+      "value": "畑の構成はメルロー53%、シラー25%、プティ・ヴェルド12%、カベルネ・ソーヴィニヨン10%。白はマルサンヌ、ルーサンヌ、ヴィオニエも挙げている"
+    },
+    {
+      "key": "grapes",
+      "value": "シラー100%（ラベル表記は Petite Syrah）",
+      "product": "Petite Syrah 2022"
+    },
+    {
+      "key": "grapes",
+      "value": "プティ・ヴェルド100%",
+      "product": "Petit Verdot 2020"
+    },
+    {
+      "key": "grapes",
+      "value": "プティ・ヴェルド32%、メルロー28%、シラー22%、カベルネ・ソーヴィニヨン18%",
+      "product": "Enira Reserva 2020"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽で12か月（新樽50%）",
+      "product": "Petite Syrah 2022"
+    },
+    {
+      "key": "cask",
+      "value": "新品のオーク樽（Surtep Petra）で18か月",
+      "product": "Petit Verdot 2020"
+    },
+    {
+      "key": "cask",
+      "value": "18か月（新樽47%、1回使用樽53%）",
+      "product": "Enira Reserva 2020"
+    }
+  ],
+  "products": [
+    {
+      "name": "Petite Syrah 2022",
+      "abv": "14.5%",
+      "age": "12か月",
+      "cask": "フランス産オーク樽（新樽50%）",
+      "note": "シラー100%。公式サイトは年約4,200本と記載"
+    },
+    {
+      "name": "Petit Verdot 2020",
+      "abv": "14.5%",
+      "age": "18か月",
+      "cask": "新品のオーク樽（Surtep Petra）",
+      "note": "プティ・ヴェルド100%。公式サイトは約2,400本の限定と記載"
+    },
+    {
+      "name": "Enira Reserva 2020",
+      "abv": "14.5%",
+      "age": "18か月",
+      "cask": "新樽47%、1回使用樽53%",
+      "note": "プティ・ヴェルド、メルロー、シラー、カベルネ・ソーヴィニヨンのブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine Bessa Valley（トップページ）",
+      "publisher": "Domaine Bessa Valley 公式サイト",
+      "url": "https://www.bessavalley.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "products",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Domaine Bessa Valley 公式サイト",
+      "url": "https://bessavalley.com/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Domaine Bessa Valley 公式サイト",
+      "url": "https://bessavalley.com/wine-making/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上）が出たが回答せず本文は取得できた。所有者（ネイペルク伯爵など）は公式ページに所有者としての記載が無く書かず、owners なし。創業年も公式ページに無し（25周年の記事は2001–2026とあるが書かず）。『ブルガリア最高の赤ワイン』等の評価は書かず。畑の面積は出典に無し。製造年次つき商品はヴィンテージ名を付けた。",
+  "updated": "2026-12-23"
+}

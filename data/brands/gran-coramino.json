@@ -1,0 +1,123 @@
+{
+  "id": "gran-coramino",
+  "name": "グラン・コラミノ",
+  "nameEn": "Gran Coramino",
+  "kana": "ぐらん こらみの",
+  "type": "tequila",
+  "country": "mx",
+  "area": "ハリスコ州テキーラ",
+  "abv": {
+    "value": "40%",
+    "product": "Gran Coramino のテキーラ（公式サイトの共通表示。商品別の表示ではない）"
+  },
+  "summary": "ケヴィン・ハートとフアン・ドミンゴ・ベックマンが「創設した」と公式サイトが説明するテキーラのブランド。ブランコ、レポサド、クリスタリーノ、アネホをそろえている。",
+  "history": "公式サイトによると、ブランドはケヴィン・ハートと、11代目のテキーラ職人だというフアン・ドミンゴ・ベックマンの2人が創設した。創設年は出典に記されていない。",
+  "production": "公式サイトのプロセスページによると、蒸溜所はハリスコ州テキーラにあり、アガベは自社の畑と、原産地呼称の範囲内の選ばれた契約農家から調達する。ピニャは手で切り、レンガ造りのオーブン（公式サイトの表現は traditional masonry brick ovens）で36〜40時間蒸し焼きにし、ローラーミルで搾り、閉じたステンレスタンクで発酵させ、銅のポットスチルで2回蒸溜する。",
+  "specs": [
+    {
+      "key": "agave",
+      "value": "ブルー・ウェーバー。通常6〜8年育ててから収穫"
+    },
+    {
+      "key": "cooking",
+      "value": "レンガ造りのオーブンで36〜40時間蒸し焼き"
+    },
+    {
+      "key": "water",
+      "value": "地元のテキーラの帯水層の、保護された井戸水"
+    },
+    {
+      "key": "fermentation",
+      "value": "閉じたステンレスタンクで40〜50時間（プロセスページの記載。同ページはレポサドについて55〜60時間とも記す）"
+    },
+    {
+      "key": "yeast",
+      "value": "独自に増殖させた酵母（proprietary propagated yeast）"
+    },
+    {
+      "key": "distillation",
+      "value": "銅のポットスチルで2回蒸溜"
+    },
+    {
+      "key": "cask",
+      "value": "中程度に焼いた新しいアメリカンオーク樽で約2〜4か月",
+      "product": "Reposado"
+    },
+    {
+      "key": "cask",
+      "value": "中程度に焼いた新しいアメリカンオーク樽で約12〜16か月",
+      "product": "Añejo"
+    },
+    {
+      "key": "cask",
+      "value": "中程度に焼いた新しい東欧産オーク樽で約2〜4か月熟成し、カリフォルニア産カベルネ・ソーヴィニヨンの樽で仕上げ、独自の炭ろ過を行う",
+      "product": "Cristalino"
+    }
+  ],
+  "products": [
+    {
+      "name": "Blanco",
+      "note": "公式トップページで新商品として紹介"
+    },
+    {
+      "name": "Reposado",
+      "age": "約2〜4か月",
+      "cask": "新しいアメリカンオーク樽"
+    },
+    {
+      "name": "Cristalino",
+      "age": "約2〜4か月",
+      "cask": "新しい東欧産オーク樽、仕上げにカリフォルニア産カベルネ・ソーヴィニヨンの樽"
+    },
+    {
+      "name": "Añejo",
+      "age": "約12〜16か月",
+      "cask": "新しいアメリカンオーク樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gran Coramino（トップページ）",
+      "publisher": "Gran Coramino 公式サイト",
+      "url": "https://grancoramino.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Tequila Process",
+      "publisher": "Gran Coramino 公式サイト",
+      "url": "https://grancoramino.com/our-tequila-process/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "abv",
+        "production",
+        "products",
+        "spec.agave",
+        "spec.cooking",
+        "spec.water",
+        "spec.fermentation",
+        "spec.yeast",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Gran Coramino 公式サイト",
+      "url": "https://grancoramino.com/our-story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "abv"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認が出たが回答せず本文は取得できた。会社所在地（ニュージャージー州ジャージーシティ）は製造地ではないため書かず、製造元（蒸溜所名）は出典に無く maker は null。『テキーラのカテゴリーを作った』『250年』などベックマン家の主張、受賞ロゴは書かず。エクストラ・アネホの樽の記載は同ページ内で不整合のため書かず。",
+  "updated": "2026-12-23"
+}

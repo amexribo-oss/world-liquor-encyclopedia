@@ -1,0 +1,60 @@
+{
+  "id": "blue-mountain-winery",
+  "name": "ブルー・マウンテン",
+  "nameEn": "Blue Mountain Winery",
+  "kana": "ぶるー まうんてん",
+  "type": "wine",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州オカナガン・フォールズ（サウス・オカナガン）",
+  "maker": "Blue Mountain",
+  "founded": {
+    "year": 1991,
+    "what": "イアンとジェーン・メイヴティが最初のヴィンテージを仕込んだ（cellared）と公式サイトが記す年"
+  },
+  "summary": "ブリティッシュコロンビア州オカナガン・フォールズのワイナリー。公式サイトによると、メイヴティ家が営み、スパークリング、白、赤のワインを自社畑のブドウだけで造っている。",
+  "history": "公式サイトによると、1991年にイアンとジェーン・メイヴティが最初のヴィンテージを仕込んだ。創立時のワインメーカーはイアン・メイヴティ、現在のワインメーカーはマット・メイヴティ。",
+  "production": "公式サイトによると、すべてのワインは一続きの敷地にある自社畑のブドウから造り、区画ごとに微気候が異なる。畑では被覆作物やたい肥を使い、低介入のワイン造りを掲げる。ブドウは手摘みして選別し、樽から樽へ重力で移す（racked）と説明している。",
+  "taste": "公式サイトは、サウス・オカナガンの微気候が、ミネラル感と酸、果実の新鮮さを備えた冷涼気候のワインに向くと、ファミリーの一員の言葉として紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "オカナガン・ヴァレー（サウス・オカナガン）"
+    },
+    {
+      "key": "ingredients",
+      "value": "自社畑のブドウのみ（estate-grown）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blue Mountain（トップページ）",
+      "publisher": "Blue Mountain 公式サイト",
+      "url": "http://www.bluemountainwinery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "maker",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Blue Mountain 公式サイト",
+      "url": "http://www.bluemountainwinery.com/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "taste",
+        "spec.appellation",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。品種名・ワイン名・ABVは出典に無し。家族の管理年数は『almost 50 years』と『45 years』で食い違うため書かず。",
+  "updated": "2026-12-23"
+}

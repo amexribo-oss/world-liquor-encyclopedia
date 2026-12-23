@@ -1,0 +1,114 @@
+{
+  "id": "viu-manent",
+  "name": "ヴィウ・マネント",
+  "nameEn": "Viu Manent",
+  "kana": "ゔぃう まねんと",
+  "type": "wine",
+  "country": "cl",
+  "area": "コルチャグア・ヴァレー（クナコ）",
+  "maker": "Viu Manent",
+  "founded": {
+    "year": 1935,
+    "what": "公式サイトが「1935年創業（Fundada en 1935）」とする年。当初はサンティアゴでボデガス・ビウとして始まったと記す"
+  },
+  "summary": "チリのコルチャグア・ヴァレー、クナコにあるワイナリー。公式サイトによると、ビウ家が営む家族経営で、マルベックを「象徴的な品種」と位置づけている。",
+  "history": "公式サイトによると、1935年にカタルーニャからの移民ミゲル・ビウ・ガルシアが、息子のアグスティンとミゲル・ビウ・マネントとともにサンティアゴでボデガス・ビウを始め、当初は「ビノス・ビウ」の名で地元向けにワインを取引・瓶詰めしていた。",
+  "production": "公式サイトによると、254ヘクタールの畑を所有し、サン・カルロス（サンタ・クルス地区）、ラ・カピージャとエル・オリバール（ペラリージョ地区）の畑がある。セクレト（Secreto）の各ワインは、主品種のほかに最大15%の「秘密のブレンド」を加えると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "コルチャグア・ヴァレー（公式サイトは「ラペル・ヴァレーの最も南の部分」と説明）"
+    },
+    {
+      "key": "grapes",
+      "value": "マルベック",
+      "product": "Viu 1"
+    },
+    {
+      "key": "grapes",
+      "value": "カルメネール",
+      "product": "El Incidente"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン",
+      "product": "Viu Infinito"
+    },
+    {
+      "key": "grapes",
+      "value": "セミヨン（貴腐ブドウを選んだ甘口ワイン）",
+      "product": "Semillón Noble 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、マルベック、カルメネール、シラー、ソーヴィニヨン・ブラン、ピノ・ノワール、ヴィオニエ（ロゼもある）",
+      "product": "Secreto"
+    }
+  ],
+  "products": [
+    {
+      "name": "Viu 1",
+      "note": "マルベックのワイン。公式サイトの商品ページが「ビウ・マネントのマルベックにおける経験と専門性を表す」と説明するアイコンワイン"
+    },
+    {
+      "name": "El Incidente",
+      "note": "カルメネールのワイン（Gran Carménère）"
+    },
+    {
+      "name": "Viu Infinito",
+      "note": "カベルネ・ソーヴィニヨンのワイン（トップページの説明）"
+    },
+    {
+      "name": "Secreto",
+      "note": "公式サイトが「モダンでフレッシュなスタイル」の品種別ワインとする。ヴィーガン認証"
+    },
+    {
+      "name": "Rayuela",
+      "note": "Winemaker's Selection、Gran Reserva、Reserva がある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Viu Manent（トップページ）",
+      "publisher": "Viña Viu Manent 公式サイト",
+      "url": "https://viumanent.cl/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Quiénes somos",
+      "publisher": "Viña Viu Manent 公式サイト",
+      "url": "https://viumanent.cl/quienes-somos/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "maker",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our wines",
+      "publisher": "Viña Viu Manent 公式サイト",
+      "url": "https://viumanent.cl/our-wines/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは主にスペイン語（メニューの一部は英語）。トップページに年齢確認が出たが回答せず本文は取得できた。ワイン一覧ページでは度数・熟成の情報なし。50 Best Vineyards 等の順位は書かず。",
+  "updated": "2026-12-23"
+}

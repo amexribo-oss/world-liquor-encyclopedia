@@ -1,0 +1,117 @@
+{
+  "id": "stratus-vineyards",
+  "name": "ストラタス・ヴィンヤーズ",
+  "nameEn": "Stratus Vineyards",
+  "kana": "すとらたす ゔぃんやーず",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州ナイアガラ・オン・ザ・レイク",
+  "maker": "Stratus Vineyards",
+  "summary": "オンタリオ州ナイアガラ・オン・ザ・レイクのワイナリー。公式サイトによると、ポンプを使わない重力式の醸造所で、複数のワインを組み合わせるアサンブラージュを重んじ、シグネチャーのブレンドとして Stratus Red と Stratus White がある。",
+  "history": "公式サイトの紹介ページによると、創立時のワインメーカーはJ-L（ジャン＝ローラン）・グルーで、現在のワインメーカーはディーン・ストイカ。グルーはブルゴーニュとボルドーの畑で学んだとされ、ストイカは精密なブドウ栽培と持続可能な取り組みを引き継いでいると説明している。",
+  "production": "公式サイトによると、畑は55エーカーで、赤10・白6の計16品種を植え、44の区画に分けて管理している。土壌は氷河堆積物に由来するミネラルに富むもので、手作業で世話をし、収量を抑えて量より質を重んじると説明している。醸造所は「ワインをポンプで送らない」重力式で、タンクを4階分の高さに持ち上げ、透明な配管でワインを下の熟成容器へ流す。",
+  "taste": "公式サイトは、力強い香り、まるみのある口当たり、複雑さ、長い余韻を特徴に挙げ、少なくとも7〜10年の熟成に耐えるワインに仕上げると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ナイアガラ・レイクショア（サブアペラシオンの南東寄りに畑がある）"
+    },
+    {
+      "key": "grapes",
+      "value": "畑に16品種（赤10・白6）。紹介ページが単一品種のワインとして挙げるのはカベルネ・フラン、ガメイ、シャルドネ、ソーヴィニヨン・ブラン"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークの樽、または粘土のアンフォラ"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンクまたはオーク製の発酵槽（ワインはポンプで送らず重力で移す）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Stratus Red",
+      "note": "公式サイトがシグネチャーのブレンドとする赤。トップページには2022年産が載っていた"
+    },
+    {
+      "name": "Stratus White",
+      "note": "公式サイトがシグネチャーのブレンドとする白"
+    },
+    {
+      "name": "Stratus Cabernet Franc 'Decant'",
+      "note": "トップページに2022年産が載っていた"
+    },
+    {
+      "name": "Stratus Syrah",
+      "note": "トップページに2023年産が載っていた"
+    },
+    {
+      "name": "Stratus White Label Cabernet Sauvignon",
+      "note": "トップページに2022年産が新発売として載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stratus Vineyards（トップページ）",
+      "publisher": "Stratus Vineyards 公式サイト",
+      "url": "https://stratuswines.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Stratus Vineyards 公式サイト",
+      "url": "https://stratuswines.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "taste",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Stratus Vineyards 公式サイト",
+      "url": "https://stratuswines.com/pages/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "taste",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "Stratus Vineyards 公式サイト",
+      "url": "https://stratuswines.com/pages/vineyard",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Winery",
+      "publisher": "Stratus Vineyards 公式サイト",
+      "url": "https://stratuswines.com/pages/winery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（19歳以上）が出たが回答せず、本文は取得できた。創業年・開業年は出典に無く書かず。LEED認証は紹介ページにはあるが醸造所ページには無く、書かず。『世界初のLEED認証ワイナリー』『95点』等の評価は書かず。ABVは出典に無し。",
+  "updated": "2026-12-23"
+}
