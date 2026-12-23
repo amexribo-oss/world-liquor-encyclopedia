@@ -1,0 +1,129 @@
+{
+  "id": "hatzidakis-winery",
+  "name": "ハツィダキス・ワイナリー",
+  "nameEn": "Hatzidakis Winery",
+  "nameLocal": "Οινοποιείο Χατζηδάκη",
+  "kana": "はつぃだきす わいなりー",
+  "type": "wine",
+  "country": "gr",
+  "area": "サントリーニ島ピルゴス・カリスティス",
+  "maker": "Hatzidakis Winery（Οινοποιείο Χατζηδάκη）",
+  "founded": {
+    "year": 1997,
+    "what": "公式サイトが、ハリディモス・ハツィダキスとコンスタンティナ・フリスーがワイナリーを設立したとする年"
+  },
+  "summary": "サントリーニ島のピルゴス・カリスティスにある家族経営の地下のワイナリー。公式サイトによると、島に在来のブドウ品種を有機栽培し、限られた量のワインを造っている。",
+  "history": "公式サイトによると、1997年にハリディモス・ハツィダキスとコンスタンティナ・フリスーが設立した。2人は以前、島のブタリのワイナリーで働き、彼が主任醸造家、彼女が接客の責任者だった。1956年から耕作されていなかった標高330mの家族の畑と、そこにあった洞窟を小さなワイナリーにしたのが出発点で、2000年にさらに大きな洞窟のある畑を買い、2016年にピルゴスとエンポリオを結ぶ道路沿いへ移ったと記している。",
+  "production": "公式サイトによると、畑は主にピルゴス・カリスティス村の周辺、標高100〜300mで南から南東向きにあり、1997年以降に植える畑はすべて有機栽培とし、古い畑も有機栽培へ切り替えている。土壌は砂質でフィロキセラを避けられるため自根の樹を使い、畑は植え付けのときを除いて灌漑をしない。ワインは在来酵母を使い、清澄剤を使わず、ろ過せずに瓶詰めすると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "アシルティコ",
+      "product": "Santorini Familia"
+    },
+    {
+      "key": "grapes",
+      "value": "アシルティコ",
+      "product": "Assyrtiko de Louros"
+    },
+    {
+      "key": "grapes",
+      "value": "アイダニ",
+      "product": "Aidani（Αηδάνι）"
+    },
+    {
+      "key": "grapes",
+      "value": "マヴロトラガノ",
+      "product": "Mavrotragano（Μαυροτράγανο）"
+    },
+    {
+      "key": "grapes",
+      "value": "マンディラリア",
+      "product": "Rosette"
+    },
+    {
+      "key": "yeast",
+      "value": "在来酵母（γηγενείς ζύμες）"
+    },
+    {
+      "key": "filtration",
+      "value": "清澄剤を使わず、ろ過せずに瓶詰め"
+    }
+  ],
+  "products": [
+    {
+      "name": "Santorini Familia",
+      "note": "公式サイトのワイン一覧で白、アシルティコ"
+    },
+    {
+      "name": "Assyrtiko de Louros",
+      "note": "公式サイトのワイン一覧で白、アシルティコ"
+    },
+    {
+      "name": "Nychteri",
+      "note": "公式サイトのワイン一覧で白、アシルティコ"
+    },
+    {
+      "name": "Mavrotragano",
+      "note": "公式サイトのワイン一覧で赤"
+    },
+    {
+      "name": "Rosette",
+      "note": "公式サイトのワイン一覧でロゼ、マンディラリア"
+    },
+    {
+      "name": "Vinsanto",
+      "note": "公式サイトのワイン一覧で甘口。2013年が載っている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Οινοποιείο Χατζηδάκη（トップページ）",
+      "publisher": "Hatzidakis Winery 公式サイト",
+      "url": "https://www.hatzidakiswines.gr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Ταυτότητα",
+      "publisher": "Hatzidakis Winery 公式サイト",
+      "url": "https://www.hatzidakiswines.gr/to-oinopoieio/taytotita",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Βιολογικοί Αμπελώνες",
+      "publisher": "Hatzidakis Winery 公式サイト",
+      "url": "https://www.hatzidakiswines.gr/to-oinopoieio/biologikoi-ampelones",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Τα κρασιά μας",
+      "publisher": "Hatzidakis Winery 公式サイト",
+      "url": "https://www.hatzidakiswines.gr/ta-krasia-mas",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "summary",
+        "spec.grapes",
+        "spec.yeast",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なし。ABV・熟成の記載は出典に無く書かず。ヴィンサントのヴィンテージ表記がメニューで2013年、ラベルで16とずれるため品名のみ。サイト本文の創業前の経歴（ブタリ勤務）は公式ページの記述。ブドウ栽培面積（100ストレンマ）は書かず。受賞・ヴィーガン認証は書かず。",
+  "updated": "2026-12-24"
+}

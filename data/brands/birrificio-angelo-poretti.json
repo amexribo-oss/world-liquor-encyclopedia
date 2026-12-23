@@ -1,0 +1,99 @@
+{
+  "id": "birrificio-angelo-poretti",
+  "name": "ビッリフィーチョ・アンジェロ・ポレッティ",
+  "nameEn": "Birrificio Angelo Poretti",
+  "kana": "びっりふぃーちょ あんじぇろ ぽれってぃ",
+  "type": "beer",
+  "country": "it",
+  "area": "ヴァルガンナ",
+  "maker": "Birrificio Angelo Poretti",
+  "founded": {
+    "year": 1877,
+    "what": "公式サイトが「Nel 1877 apre il suo birrificio in Valganna」とする、アンジェロ・ポレッティが醸造所を開いた年"
+  },
+  "summary": "イタリアのビール醸造所。公式サイトは、「4 Luppoli」「9 Luppoli IPA」「7 Luppoli Blanche」などのビールを紹介している。",
+  "history": "公式サイトによると、アンジェロ・ポレッティはオーストリア、ボヘミア、バイエルンを旅して醸造職人に出会い、1877年にヴァルガンナで自分の醸造所を開いた。1881年にはミラノ国民博覧会に招かれ、2015年のミラノ万博ではイタリア館の公式ビールに選ばれたと記している。",
+  "production": "公式サイトによると、1908年に建てられた醸造室（sala di cottura）が今も会社の中心にあり、建物は20世紀初めにシュトゥットガルトの建築事務所が拡張に関わったユーゲントシュティール（リバティ）様式。ヴァルガンナの水源を土地の特徴として挙げている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ドッピオ・マルト（ダブルモルト）のキアラ（淡色）",
+      "product": "5 Luppoli Doppio Malto Chiara"
+    },
+    {
+      "key": "style",
+      "value": "ドッピオ・マルト（ダブルモルト）のロッサ（赤色）",
+      "product": "6 Luppoli Doppio Malto Rossa"
+    }
+  ],
+  "products": [
+    {
+      "name": "4 Luppoli l'Originale",
+      "note": "4種目のホップはイタリアで栽培したものと公式サイトが記す"
+    },
+    {
+      "name": "9 Luppoli IPA",
+      "note": "公式サイトの名称は「9 Luppoli IPA con Luppoli Agrumati」"
+    },
+    {
+      "name": "7 Luppoli Blanche",
+      "note": "公式サイトの名称は「7 Luppoli Blanche con Luppoli Floreali」"
+    },
+    {
+      "name": "5 Luppoli Doppio Malto Chiara"
+    },
+    {
+      "name": "6 Luppoli Doppio Malto Rossa"
+    },
+    {
+      "name": "4 Luppoli Non Filtrata"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Birrificio Angelo Poretti（トップページ）",
+      "publisher": "Birrificio Angelo Poretti 公式サイト",
+      "url": "http://birrificioangeloporetti.it/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "La storia di Angelo Poretti",
+      "publisher": "Birrificio Angelo Poretti 公式サイト",
+      "url": "https://www.birrificioangeloporetti.it/it/content/la-storia-di-angelo-poretti",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Birrificio Angelo Poretti, un museo liberty vivente",
+      "publisher": "Birrificio Angelo Poretti 公式サイト",
+      "url": "https://www.birrificioangeloporetti.it/it/content/birrificio-angelo-poretti-un-museo-liberty-vivente",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Le birre",
+      "publisher": "Birrificio Angelo Poretti 公式サイト",
+      "url": "https://www.birrificioangeloporetti.it/it/birre",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.hops",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上、SI/NO）が出たが回答せず、本文は取得できた。フッターにカールスバーグ・イタリアの著作権表記があるが、所有関係は©だけを根拠にしないため owners・maker には書かず。ABVは出典に無し。『Da oltre 144 anni』は1877年との整合が取れず書かず。製造工程ページは一般的なビールの工程の説明で銘柄固有でないため使わず。DraughtMasterなど販売方式の記載は書かず。",
+  "updated": "2026-12-24"
+}

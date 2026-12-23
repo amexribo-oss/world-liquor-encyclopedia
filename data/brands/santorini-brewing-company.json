@@ -1,0 +1,132 @@
+{
+  "id": "santorini-brewing-company",
+  "name": "サントリーニ・ブルーイング・カンパニー（イエロー・ドンキー）",
+  "nameEn": "Santorini Brewing Company (Yellow Donkey)",
+  "nameLocal": "ΖΥΘΟΠΟΪΙΑ ΣΑΝΤΟΡΙΝΗΣ",
+  "kana": "さんとりーに ぶるーいんぐ かんぱにー いえろー どんきー",
+  "type": "beer",
+  "country": "gr",
+  "area": "サントリーニ島メサ・ゴニア（キクラデス諸島）",
+  "maker": "Santorini Brewing Company Ltd.",
+  "founded": {
+    "year": 2011,
+    "what": "公式サイトのOur Storyが、Santorini Brewing Companyが結成された年とする年。トップページは「2014年から醸造している」と記す"
+  },
+  "abv": {
+    "value": "5.0〜5.2%",
+    "product": "Yellow Donkey"
+  },
+  "summary": "サントリーニ島のメサ・ゴニア村にある小さな醸造所。公式サイトによると、ブランドは「Yellow Donkey（イエロー・ドンキー）」で、ろ過せずに仕上げたビールを造っている。",
+  "history": "公式サイトによると、2011年にセルビア出身の醸造家ボバン・クルニッチ、アメリカ人のマイダ・アンダーソン、ギリシャ人のワイン醸造家ヤニス・パラスケヴォプーロス、英国のワイン輸入業者スティーブ・ダニエルが会社を結成した。島の住民と訪問者に新しいものを届けたいと、ギリシャ各地で増えていたマイクロブルワリーの流れに加わった。トップページは2014年から醸造していると記している。",
+  "production": "公式サイトによると、麦芽を粉砕して糖化し、麦汁を煮沸して香りと苦味のためのホップを加える。一次発酵のあと、加圧タンクで二次発酵を行い、糖やCO₂は加えず、炭酸は圧力のもとで自然に生じるという。ビールはろ過せず、低温殺菌も保存料もなしで、冷蔵が必要だと説明している。",
+  "taste": "Yellow Donkeyについて、公式サイトは柑橘が前面に出る軽い苦味のペールエールと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽、ホップ、酵母、水（どのレシピも4つの材料）"
+    },
+    {
+      "key": "malt",
+      "value": "ドイツとオーストリア産の麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "オーロラ、スティリアン・ゴールディング（スロベニア）、カスケード、シトラ（太平洋岸北西部）",
+      "product": "Yellow Donkey"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Yellow Donkey"
+    },
+    {
+      "key": "style",
+      "value": "アンバーエール",
+      "product": "Red Donkey"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Lazy Ass"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過せず、低温殺菌なし、保存料なし"
+    },
+    {
+      "key": "fermentation",
+      "value": "二次発酵は加圧タンクで行い、糖やCO₂は加えない"
+    }
+  ],
+  "products": [
+    {
+      "name": "Yellow Donkey",
+      "abv": "5.0〜5.2%",
+      "note": "ペールエール。公式サイトが「Santorini Pale Ale」とする"
+    },
+    {
+      "name": "Red Donkey",
+      "abv": "5.5〜5.7%",
+      "note": "アンバーエール。焙煎麦芽を使い、公式サイトは果実味があってフルボディと説明している"
+    },
+    {
+      "name": "Lazy Ass",
+      "abv": "5.0%",
+      "note": "ラガー。公式サイトは夏向けのビールとして紹介している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Santorini Brewing Company（トップページ）",
+      "publisher": "Santorini Brewing Company 公式サイト",
+      "url": "http://santorinibrewingcompany.gr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Santorini Brewing Company 公式サイト",
+      "url": "https://www.santorinibrewingcompany.gr/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "The Brewery",
+      "publisher": "Santorini Brewing Company 公式サイト",
+      "url": "https://www.santorinibrewingcompany.gr/the-brewery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.filtration",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Santorini Brewing Company 公式サイト",
+      "url": "https://www.santorinibrewingcompany.gr/beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。年齢確認は出ず。Crazy Donkey（限定生産）、White Donkey（季節）、Slow Donkey（醸造所のみの限定）、2022〜2024年の特別品は載せず。「キクラデス地方初のマイクロブルワリー」「ギリシャ初のIPA」は書かず。1つ前の「結成2011年」と「醸造2014年」の違いについて出典に説明が無く、両方併記した。",
+  "updated": "2026-12-24"
+}
