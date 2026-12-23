@@ -1,0 +1,142 @@
+{
+  "id": "noto-shochu-nihon-hakko-kasei",
+  "name": "能登焼酎（日本醗酵化成）",
+  "nameEn": "Noto Shochu (Nihon Hakko Kasei)",
+  "kana": "のとしょうちゅう にほんはっこうかせい とらのなみだ",
+  "type": "shochu",
+  "country": "jp",
+  "area": "石川県珠洲市",
+  "maker": "日本醗酵化成株式会社",
+  "founded": {
+    "year": 1947,
+    "what": "公式サイトが日本醗酵化成株式会社の設立とする年（昭和22年）"
+  },
+  "abv": {
+    "value": "31度",
+    "product": "虎の涙"
+  },
+  "summary": "石川県珠洲市の日本醗酵化成が「能登焼酎」として造る本格焼酎（焼酎乙類）。公式サイトの商品紹介には、麦焼酎の能登ちょんがりぶしや、樫樽で貯蔵した虎の涙などが並ぶ。",
+  "history": "公式サイトの「蔵の歴史」によると、藤野公平が1947年（昭和22年）にアルコール醸造を業とする日本醗酵化成株式会社を立ち上げた。1950年（昭和25年）頃には全身鉄骨製のポットスチルが工場の中央に据えられたと、蒸留器の視点で綴っている。",
+  "production": "公式サイトによると、国産大麦100%と白麹（河内菌白麹）を使い、全工程で能登半島の山々、黒峰連峰の伏流水を用いる。単式真空蒸留機による減圧蒸留で原酒を取り出し、ホーロータンクや樫樽で貯蔵・熟成させると説明している。",
+  "taste": "公式サイトは、能登ちょんがりぶし20°をクセがなくさわやかな飲み口で麦の風味をやわらかく仕上げたと、虎の涙を深いコクやキレ、まろやかさと樽香の余韻が長いと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "国産大麦100%（麦、麦麹）"
+    },
+    {
+      "key": "koji",
+      "value": "白麹（河内菌白麹）"
+    },
+    {
+      "key": "water",
+      "value": "能登半島国定公園の山々、黒峰連峯の伏流水"
+    },
+    {
+      "key": "distillation",
+      "value": "単式真空蒸留機による減圧蒸留"
+    },
+    {
+      "key": "cask",
+      "value": "ホーロータンクまたは樫樽で貯蔵・熟成"
+    },
+    {
+      "key": "age",
+      "value": "12年熟成の樫樽貯蔵酒100%",
+      "product": "虎の涙"
+    }
+  ],
+  "products": [
+    {
+      "name": "能登ちょんがりぶし20°",
+      "abv": "20度",
+      "note": "原料は麦、麦麹。水割り・お湯割りが勧められている"
+    },
+    {
+      "name": "能登ちょんがりぶし25°",
+      "abv": "25度",
+      "note": "国産大麦100%、ホーロータンクで熟成"
+    },
+    {
+      "name": "虎の涙",
+      "abv": "31度",
+      "age": "12年",
+      "cask": "樫樽",
+      "note": "熟成もろみを通常の倍の時間をかけて蒸留すると公式サイトは説明"
+    },
+    {
+      "name": "富士乃華",
+      "abv": "25度",
+      "note": "長期熟成酒と樫樽熟成の原酒をブレンド"
+    },
+    {
+      "name": "能登千年 -希-",
+      "abv": "35度",
+      "age": "15年",
+      "note": "樽貯蔵"
+    }
+  ],
+  "sources": [
+    {
+      "title": "日本醗酵化成（トップページ）",
+      "publisher": "日本醗酵化成 公式サイト（能登焼酎）",
+      "url": "http://www.noto-shochu.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "日本醗酵化成 公式サイト（能登焼酎）",
+      "url": "http://www.noto-shochu.com/company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "こだわりの焼酎作り",
+      "publisher": "日本醗酵化成 公式サイト（能登焼酎）",
+      "url": "http://www.noto-shochu.com/commitment/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.water",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "本格焼酎を味わう",
+      "publisher": "日本醗酵化成 公式サイト（能登焼酎）",
+      "url": "http://www.noto-shochu.com/authentic/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "summary",
+        "products",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "蔵の歴史",
+      "publisher": "日本醗酵化成 公式サイト（能登焼酎）",
+      "url": "http://www.noto-shochu.com/history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    }
+  ],
+  "note": "トップに商品名「雪国 本格麦焼酎」の表記あり（商品紹介ページには無く載せず）。月映の醒・朝凪の醒（約40年熟成）は載せず。製造工程の説明は公式サイト内の一般的な記述で、全商品に当てはまるとは限らない。能登半島地震に関する記述は載せず。",
+  "updated": "2026-12-24"
+}
