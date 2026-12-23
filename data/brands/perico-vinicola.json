@@ -1,0 +1,78 @@
+{
+  "id": "perico-vinicola",
+  "name": "ヴィニコラ・ペリコ",
+  "nameEn": "Vinícola Pericó",
+  "kana": "ゔぃにこら ぺりこ",
+  "type": "wine",
+  "country": "br",
+  "area": "サンタカタリーナ州サン・ジョアキン（ペリコ谷）",
+  "founded": {
+    "year": 2002,
+    "what": "公式サイトの歴史ページが「サン・ジョアキンで2002年に設立」と記す年"
+  },
+  "summary": "ブラジル南部、サンタカタリーナ州サン・ジョアキンのワイナリー。公式サイトによると、標高約1,300メートルのペリコ谷の単一の畑でフランス系の品種を育て、スパークリングワインと赤・白・ロゼの非発泡ワインを造っている。",
+  "history": "公式サイトの歴史ページによると、2002年にサン・ジョアキンで設立され、「大きな個人的な夢」と、サンタカタリーナの高地で造るワインの可能性への賭けから生まれたと説明している。",
+  "production": "公式サイトによると、畑はペリコ谷の約1,300メートルにあり、日中は日が当たり夜は冷える。玄武岩の土壌がミネラル感をもたらし、ブドウはゆっくり熟すと説明している。品種はフランス系（castas francesas）としているが、品種名は挙げていない。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ペリコ谷（サン・ジョアキン、サンタカタリーナ州）。畑は標高約1,300m、玄武岩の土壌"
+    },
+    {
+      "key": "grapes",
+      "value": "フランス系品種（公式サイトは「castas francesas」とのみ記し、品種名は挙げない）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Champenoise Nature Branco",
+      "note": "スパークリング。公式サイトの製品名にシャンパーニュ方式（Champenoise）と付く"
+    },
+    {
+      "name": "Doradus Champenoise Sur Lie",
+      "note": "スパークリング"
+    },
+    {
+      "name": "Pericó Cave Brut",
+      "note": "スパークリング。Caveラインは製品名にシャルマ方式（Charmat）と付く"
+    },
+    {
+      "name": "Basalto",
+      "note": "辛口の赤ワイン（公式サイトの一覧による）"
+    },
+    {
+      "name": "Altitude",
+      "note": "公式サイトは、酒精強化（licoroso）のワインとして記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vinícola Pericó（トップページ）",
+      "publisher": "Vinícola Pericó 公式サイト",
+      "url": "http://www.vinicolaperico.com.br/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "História",
+      "publisher": "Vinícola Pericó 公式サイト",
+      "url": "https://www.vinicolaperico.com.br/historia",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。年齢確認の表示が出たが回答せず本文は取得できた。ブドウ品種名・畑の面積・度数は出典に無し。受賞の記載（賞のページ）は書かず。製品名のChampenoise／Charmatは製品名からの記述で、醸造法の説明ページは無し。maker は社名の記載が無く null。",
+  "updated": "2026-12-24"
+}

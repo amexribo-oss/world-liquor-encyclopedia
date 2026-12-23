@@ -1,0 +1,121 @@
+{
+  "id": "monymusk-rum",
+  "name": "モニーマスク・プランテーション・ラム",
+  "nameEn": "Monymusk Plantation Rums",
+  "kana": "もにーます く ぷらんてーしょん らむ",
+  "type": "rum",
+  "country": "jm",
+  "area": "ジャマイカ、クラレンドン（モニーマスク、ライオネル・タウン）",
+  "maker": "National Rums of Jamaica Limited",
+  "summary": "ジャマイカのクラレンドンにあるモニーマスクの砂糖農園の名を冠したラム。公式サイトによると、ナショナル・ラムズ・オブ・ジャマイカが蒸溜・ブレンドしている。",
+  "history": "公式サイトによると、名前はラムと砂糖を造ったモニーマスクの砂糖農園に由来する。クラレンドン蒸溜所のあるモニーマスクの製糖工場は1901年に稼働を始めた。ジャマイカ砂糖公社が1980年にラム事業から手を引き、ナショナル・ラムズが引き継いだと記している。",
+  "production": "公式サイトによると、クラレンドン蒸溜所はクラレンドンのモニーマスク（ライオネル・タウン）にあり、敷地は6エーカー。ナショナル・ラムズは、ロング・ポンド・ディスティラーズ社とインズウッドの施設を全額所有し、クラレンドン・ディスティラーズ社の73%を持つと説明している。",
+  "taste": "公式サイトは、Special Goldを「ゴールドの色、なめらかでリッチ、絹のような口当たり」、Classic Goldを「木の香りがあり、独特のなめらかさ」と説明している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "焼いたアメリカンオークで2年以上",
+      "product": "Special Gold"
+    },
+    {
+      "key": "cask",
+      "value": "焼いたアメリカンオークで5年以上",
+      "product": "Classic Gold"
+    },
+    {
+      "key": "cask",
+      "value": "焼いたアメリカンオークで10年以上",
+      "product": "Special Reserve"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸溜。ポットスチルとカラムスチルのラムのブレンド",
+      "product": "Overproof White"
+    },
+    {
+      "key": "filtration",
+      "value": "焼いたアメリカンオークで2年以上熟成したのち、天然のココナッツのフィルターでろ過して無色にする",
+      "product": "Platinum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Overproof White",
+      "abv": "63%",
+      "note": "公式サイトは無色で、純度のために3回蒸溜と説明"
+    },
+    {
+      "name": "Special Gold",
+      "abv": "40%",
+      "age": "2年以上",
+      "cask": "焼いたアメリカンオーク"
+    },
+    {
+      "name": "Platinum",
+      "abv": "40%",
+      "age": "2年以上",
+      "cask": "焼いたアメリカンオーク",
+      "note": "天然のココナッツのフィルターでろ過して無色にする"
+    },
+    {
+      "name": "Classic Gold",
+      "abv": "40%",
+      "age": "5年以上",
+      "cask": "焼いたアメリカンオーク"
+    },
+    {
+      "name": "Special Reserve",
+      "abv": "40%",
+      "age": "10年以上",
+      "cask": "焼いたアメリカンオーク",
+      "note": "公式サイトはストレートやオンザロックで飲むラムとして紹介"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1980,
+      "what": "ジャマイカ砂糖公社がラム事業から手を引き、ナショナル・ラムズ・オブ・ジャマイカが引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Monymusk Plantation Rums（トップページ）",
+      "publisher": "Monymusk Plantation Rums 公式サイト",
+      "url": "https://monymuskrums.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Monymusk Plantation Rums 公式サイト",
+      "url": "https://monymuskrums.com/history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our Brands",
+      "publisher": "Monymusk Plantation Rums 公式サイト",
+      "url": "https://monymuskrums.com/our-brands/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.distillation",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認は出ず。トップページは本文が少なく、履歴・商品ページから採用。同ブランドのココナッツ風味リキュール（Whispering Breeze）はラムではないため載せず。受賞の主張は書かず。度数は商品ページの表示（商品別）。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "santera-tequila",
+  "name": "サンテラ",
+  "nameEn": "Santera Tequila",
+  "kana": "さんてら",
+  "type": "tequila",
+  "country": "mx",
+  "area": "ハリスコ州テキーラ",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトが「Est. 2015」と記し、aboutページが「2015年から販売されている」とする年"
+  },
+  "summary": "ハリスコ州テキーラで造られるテキーラのブランド。公式サイトによると、100%ブルー・ウェーバー・アガベを使い、ラインアップはブランコ、レポサド、アネホ。",
+  "history": "公式サイトのaboutページによると、サンテラは2015年から販売されている。マスター・ディスティラーとして、アウグスティン・サンチェス（Augustín Sánchez）の名を挙げている。",
+  "production": "公式サイトによると、アガベはハリスコの火山性の高地にある、ミネラルに富んだ赤土の畑で育つ自社畑のもの。手で収穫したピニャを伝統的な石のオーブンでゆっくり焼き、長い発酵のあと、銅の蒸溜器で小ロットの単一バッチ蒸溜を行う。",
+  "specs": [
+    {
+      "key": "agave",
+      "value": "ブルー・ウェーバー・アガベ100%（公式サイトは自社畑・完熟で収穫と説明）"
+    },
+    {
+      "key": "cooking",
+      "value": "伝統的な石のオーブンでゆっくり焼く"
+    },
+    {
+      "key": "distillation",
+      "value": "銅の蒸溜器での小ロット・単一バッチ蒸溜"
+    }
+  ],
+  "products": [
+    {
+      "name": "Blanco",
+      "note": "公式サイトは熟成しないタイプと説明"
+    },
+    {
+      "name": "Reposado",
+      "age": "最長7か月",
+      "cask": "アメリカンオーク"
+    },
+    {
+      "name": "Añejo",
+      "age": "最長16か月",
+      "cask": "アメリカンオーク",
+      "note": "公式サイトは、少量のエクストラ・アネホをブレンドすると説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Santera Tequila（トップページ）",
+      "publisher": "Santera Tequila 公式サイト",
+      "url": "http://www.santeratequila.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production",
+        "products",
+        "spec.agave",
+        "spec.cooking",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Santera Tequila 公式サイト",
+      "url": "https://santeratequila.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.agave",
+        "spec.filtration",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。年齢確認（21歳以上）の表示が出たが回答せず本文は取得できた。蒸溜所名・度数・NOMは出典に無し。販売会社（著作権表示のみ）は書かず。アネホの「エクストラ・アネホのブレンド」の説明はトップページの表記による。",
+  "updated": "2026-12-24"
+}

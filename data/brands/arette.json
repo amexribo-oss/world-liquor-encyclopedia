@@ -1,0 +1,82 @@
+{
+  "id": "arette",
+  "name": "アレッテ",
+  "nameEn": "Arette",
+  "kana": "あれって",
+  "type": "tequila",
+  "country": "mx",
+  "area": "ハリスコ州テキーラ（エル・リャノ蒸溜所）",
+  "founded": {
+    "year": 1986,
+    "what": "公式サイトが、エドゥアルド・オレンダインとハイメ・オレンダインがエル・リャノでアレッテを発売したとする年"
+  },
+  "summary": "ハリスコ州テキーラの町にあるエル・リャノ蒸溜所で造られるテキーラ。公式サイトによると、ラインにはアレッテ・アルテサナルとアレッテ・クラシコがある。",
+  "history": "公式サイトによると、アレッテは1986年にエドゥアルドとハイメのオレンダイン兄弟がエル・リャノで発売した。エル・リャノ蒸溜所は1900年に創業したとし、2人は第4世代にあたるマスター・ディスティラーだと説明している。名前はオリンピックで金メダルを取った馬「アレテ」にちなむ。",
+  "production": "公式サイトによると、アルテサナルは石・レンガのオーブンで48時間かけて蒸し、屋外のコンクリートタンクで発酵させる。クラシコはオートクレーブで蒸し、屋外のステンレスタンクで発酵させる。どちらも銅のコイル付きポットスチルで2回蒸溜する。",
+  "specs": [
+    {
+      "key": "cooking",
+      "value": "石・レンガのオーブンで48時間",
+      "product": "Arette Artesanal"
+    },
+    {
+      "key": "cooking",
+      "value": "オートクレーブ（公式サイトは時間を15時間と48時間の2通りに記すため書かない）",
+      "product": "Arette Clásico"
+    },
+    {
+      "key": "fermentation",
+      "value": "屋外のコンクリートタンクで発酵",
+      "product": "Arette Artesanal"
+    },
+    {
+      "key": "fermentation",
+      "value": "屋外のステンレスタンクで発酵",
+      "product": "Arette Clásico"
+    },
+    {
+      "key": "distillation",
+      "value": "銅のコイル付きポットスチルで2回蒸溜（どちらのラインも）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Arette Artesanal",
+      "note": "公式サイトのライン。石・レンガのオーブンで蒸す"
+    },
+    {
+      "name": "Arette Clásico",
+      "note": "公式サイトのライン。オートクレーブで蒸す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tequila Arette（トップページ）",
+      "publisher": "Tequila Arette 公式サイト",
+      "url": "https://www.tequilaarette.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Book Your Visit",
+      "publisher": "Tequila Arette 公式サイト",
+      "url": "https://www.tequilaarette.com/book-your-visit",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。年齢確認が出たが回答せず本文は取得できた。アガベの種類・度数・NOM番号は出典に無し。個別の商品名（Blanco、Reposado など）は画像のファイル名にしか出ないため載せず。「5世代」「第4世代」の記載が揺れており世代数は第4世代の記述のみ採用。maker は著作権表示の社名のみで本文に無く null。",
+  "updated": "2026-12-24"
+}
