@@ -1,0 +1,66 @@
+{
+  "id": "aviation-gin",
+  "name": "アヴィエーション・ジン",
+  "nameEn": "Aviation American Gin",
+  "kana": "あう゛ぃえーしょん じん",
+  "type": "gin",
+  "country": "us",
+  "area": "オレゴン州ポートランド",
+  "abv": {
+    "value": "42%（84 proof）",
+    "product": "Aviation American Gin"
+  },
+  "summary": "オレゴン州ポートランドで造られるアメリカン・ジン。公式サイトは、カルダモンやフレンチ・ラベンダーなどを合わせた配合だと紹介している。",
+  "production": "公式サイトによると、独自の浸漬（マセレーション）のレシピで造る。ボタニカルを穀物由来の中性スピリットに18時間浸し、蒸気ジャケットで加熱して蒸溜し、ヘッドを除いて「ハート」を取る。その後、水を加えて84プルーフ（42%）にして瓶詰めする。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "カルダモン、コリアンダー、フレンチ・ラベンダー、アニスシード、サルサパリラ、ジュニパー、2種のオレンジピール"
+    },
+    {
+      "key": "ingredients",
+      "value": "穀物由来の中性スピリット（100%）"
+    },
+    {
+      "key": "distillation",
+      "value": "ボタニカルを18時間浸漬したのち、蒸気ジャケットで加熱して蒸溜。ヘッドを除きハートを取る"
+    }
+  ],
+  "products": [
+    {
+      "name": "Aviation American Gin",
+      "abv": "42%（84 proof）",
+      "note": "公式サイトは、穀物由来の中性スピリット100%と記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aviation American Gin（公式サイト）",
+      "publisher": "Aviation Gin 公式サイト",
+      "url": "https://www.aviationgin.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "abv",
+        "products",
+        "spec.botanicals",
+        "spec.ingredients",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Aviation Gin（ブランド紹介ページ）",
+      "publisher": "The Bar（Diageo のブランド紹介サイト）",
+      "url": "https://www.thebar.com/en-us/brands/aviation-gin",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "公式サイト（aviationgin.com）と Diageo のブランド紹介サイト（thebar.com）の2ページ。創業年・歴史は記載なしで history は null。製造元は本文に明記が無く null。共同所有者の話・『最高』の発言・受賞は書かず。2ページとも年齢確認の画面は出なかった。",
+  "updated": "2026-12-23"
+}

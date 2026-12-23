@@ -1,0 +1,69 @@
+{
+  "id": "roe-and-co",
+  "name": "ロウ・アンド・コー",
+  "nameEn": "Roe & Co",
+  "kana": "ろう あんど こー",
+  "type": "whisky",
+  "country": "ie",
+  "area": "アイルランド、ダブリン（ジェームズ・ストリート）",
+  "summary": "アイルランドのダブリンを拠点とするブレンデッド・ウイスキーのブランド。公式サイトは、ダブリンの旧ロウ蒸溜所に着想を得た、19世紀の遺産から生まれた現代的なブレンドだと説明している。",
+  "history": "公式サイトによると、ジョージ・ロウの蒸溜所は1926年に閉鎖され、その歴史は長く忘れられてきた。セント・ジェームズ・ゲート醸造所の向かいに、風車塔と梨の木が残っている。",
+  "production": "公式サイトによると、「Signature Blend」は、Roe & Co Distillery で蒸溜した麦芽ウイスキーを、グレーン・ウイスキーと組み合わせたブレンド。「106」はバーボン樽で熟成し、「Single Malt: Solera」は3回蒸溜と紹介されている。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "バーボン樽で熟成",
+      "product": "Roe & Co 106 Premium Blended Whiskey"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸溜（テイスティングノートの記載）",
+      "product": "Roe & Co Single Malt: Solera"
+    }
+  ],
+  "products": [
+    {
+      "name": "Roe & Co Signature Blend",
+      "note": "グレーン・ウイスキーとRoe & Co Distillery産の麦芽ウイスキーのブレンド"
+    },
+    {
+      "name": "Roe & Co 106 Premium Blended Whiskey",
+      "cask": "バーボン樽"
+    },
+    {
+      "name": "Roe & Co Single Grain: Flor",
+      "note": "スペイン・ヘレス地方の酒精強化ワインの生物学的熟成に着想を得た商品と紹介"
+    },
+    {
+      "name": "Roe & Co Single Malt: Solera",
+      "note": "3回蒸溜と紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Roe & Co 公式サイト",
+      "url": "https://www.roeandcowhiskey.com/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Whiskey",
+      "publisher": "Roe & Co 公式サイト",
+      "url": "https://www.roeandcowhiskey.com/our-whiskey",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.cask",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（本文は一部切れた）。ABVは『商品ごとに40%/46%』と『全体で45%』の記載が食い違うため書かず。所有会社は本文に無く maker null。創業年・ブランド開始年は記載なし。年齢確認は出なかった。",
+  "updated": "2026-12-23"
+}

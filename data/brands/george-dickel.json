@@ -1,0 +1,80 @@
+{
+  "id": "george-dickel",
+  "name": "ジョージ・ディッケル",
+  "nameEn": "George Dickel",
+  "kana": "じょーじ でぃっける",
+  "type": "whisky",
+  "country": "us",
+  "area": "テネシー州タラホーマ（カスケード・ホロウ）",
+  "summary": "テネシー州のカスケード・ホロウで造られるテネシー・ウイスキー。Diageo運営のブランド紹介サイトは、サトウカエデの炭でろ過する「チャコール・メローイング」を特徴に挙げている。",
+  "history": "紹介ページによると、ジョージ・ディッケルはナッシュビルの商人で、スコッチに並ぶウイスキーを造ろうとした人物とされる。創業年は紹介ページに書かれていない。",
+  "production": "紹介ページは「charcoal mellowing」を特徴とし、蒸溜所の案内ページでは、サトウカエデの炭でろ過したウイスキーを試飲でき、熟成は平屋の倉庫で行うと紹介している。ウイスキーはライ麦・トウモロコシ・大麦から造ると書かれている。",
+  "taste": "ブランドの紹介ページは、味わいを「力強いスパイス、キャラメル、オーク」と表現している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "テネシー・ウイスキー"
+    },
+    {
+      "key": "filtration",
+      "value": "サトウカエデの炭によるろ過（チャコール・メローイング）"
+    },
+    {
+      "key": "age",
+      "value": "15年（単一樽）",
+      "product": "George Dickel 15 Year Old Single Barrel"
+    }
+  ],
+  "products": [
+    {
+      "name": "George Dickel Signature Recipe Tennessee Whisky"
+    },
+    {
+      "name": "George Dickel Barrel Select"
+    },
+    {
+      "name": "George Dickel Rye Whisky",
+      "note": "紹介ページに chill filtered と書かれた商品"
+    },
+    {
+      "name": "George Dickel 15 Year Old Single Barrel",
+      "age": "15年"
+    },
+    {
+      "name": "George Dickel Bourbon Whisky Aged 8 Years",
+      "age": "8年"
+    }
+  ],
+  "sources": [
+    {
+      "title": "George Dickel（ブランド紹介ページ）",
+      "publisher": "The Bar（Diageo のブランド紹介サイト）",
+      "url": "https://www.thebar.com/en-us/brands/george-dickel",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "abv",
+        "products",
+        "spec.style",
+        "spec.filtration",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "George Dickel Distillery（蒸溜所の案内ページ）",
+      "publisher": "The Bar（Diageo のブランド紹介サイト）",
+      "url": "https://www.thebar.com/en-us/brands/george-dickel/george-dickel-distillery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "production",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式ブランドサイト（thebar.com は Diageo の運営）2ページ。georgedickel.com は thebar.com へ転送された。創業年・製造元（maker）・所有関係は本文に明記が無く書かず（© 表記のみ）。年齢確認の画面は出ず、本文は取得できた。",
+  "updated": "2026-12-23"
+}

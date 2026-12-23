@@ -1,0 +1,62 @@
+{
+  "id": "waterford-distillery",
+  "name": "ウォーターフォード蒸溜所",
+  "nameEn": "Waterford Distillery",
+  "kana": "うぉーたーふぉーど じょうりゅうじょ",
+  "type": "whisky",
+  "country": "ie",
+  "area": "アイルランド、ウォーターフォード市（グラタン・キー、スー川のほとり）",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトの年表にある、この敷地でスピリッツが蒸溜された日（12月9日）"
+  },
+  "summary": "アイルランド南東部のウォーターフォード市、スー川沿いのグラタン・キーにある蒸溜所のアイリッシュ・ウイスキー。公式サイトは、ガラス屋根の下に銅製のポットスチルが並ぶと紹介している。",
+  "history": "公式サイトの年表によると、この敷地では1792年にウィリアム・ストレンジマンがビール醸造所を始め、1955年にギネスが「チェリーズ・ブルワリー」として再開し、2002年に閉じた。蒸溜については、2015年12月9日にこの敷地でスピリッツが蒸溜されたと記されている。",
+  "production": "公式サイトによると、穀物と水を糖化し、酵母で発酵させ、銅製のポットスチルで蒸溜し、オーク樽で熟成する。これらの工程はすべてウォーターフォードで行うと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ポットスチル（銅製、ガラス屋根の蒸溜棟）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Waterford Irish Whiskey（トップページ）",
+      "publisher": "Waterford Distillery 公式サイト",
+      "url": "https://waterfordwhiskey.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Whiskey",
+      "publisher": "Waterford Distillery 公式サイト",
+      "url": "https://waterfordwhiskey.com/whiskey/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Waterford Distillery 公式サイト",
+      "url": "https://waterfordwhiskey.com/about/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（waterfordwhisky.com は waterfordwhiskey.com へ転送された）。3ページとも18歳以上の確認画面があったが答えず、本文は取得できた。フッターに『owned by Tennessee Distilling Group』とあるが © 表記のみのため所有関係は書かず。商品名・ABVは新サイトに記載が無く products は null。『200年ぶり』の表現は書かず。",
+  "updated": "2026-12-23"
+}

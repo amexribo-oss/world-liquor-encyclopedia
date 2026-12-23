@@ -1,0 +1,120 @@
+{
+  "id": "hudson-whiskey",
+  "name": "ハドソン・ウイスキー（タットヒルタウン蒸溜所）",
+  "nameEn": "Hudson Whiskey (Tuthilltown Spirits)",
+  "kana": "はどそん ういすきー たっとひるたうん",
+  "type": "whisky",
+  "country": "us",
+  "area": "ニューヨーク州ガーディナー（ハドソン・バレー）",
+  "maker": "Tuthilltown Spirits",
+  "founded": {
+    "year": 1788,
+    "what": "セラ・タットヒルによるタットヒルタウンの製粉所（Tuthilltown Gristmill）の建設。蒸溜所の前身となる施設の話"
+  },
+  "abv": {
+    "value": "46%",
+    "product": "Hudson Whiskey の掲載商品（公式トップページは全商品を46%と表示）"
+  },
+  "summary": "ニューヨーク州ガーディナーのタットヒルタウン蒸溜所で造られるウイスキーのブランド。公式サイトは、ストレート・バーボン、ストレート・ライ、樽仕上げのウイスキーなどを紹介している。",
+  "history": "公式サイトによると、蒸溜所の物語は230年以上前、1788年にセラ・タットヒルが穀物を小麦粉にする製粉所を建てたことに始まる。製粉所は1982年に国家歴史登録財に登録され、のちにラルフ・エレンゾがここでウイスキーを造った。",
+  "production": "公式サイトの商品紹介では、ニューヨーク産のストレート・バーボンやストレート・ライを、メープルシロップ樽やピーテッド・スコッチ樽、カルヴァドス樽で仕上げた商品もある。5年熟成のバーボンは新品のアメリカンオークの樽で熟成させたと書かれている。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "トウモロコシ95%・麦芽大麦5%",
+      "product": "New York Straight Bourbon 5YO"
+    },
+    {
+      "key": "age",
+      "value": "5年",
+      "product": "New York Straight Bourbon 5YO"
+    },
+    {
+      "key": "cask",
+      "value": "新品のアメリカンオーク樽",
+      "product": "New York Straight Bourbon 5YO"
+    },
+    {
+      "key": "cask",
+      "value": "メープルシロップ樽での仕上げ",
+      "product": "Short Stack"
+    },
+    {
+      "key": "cask",
+      "value": "ピーテッド・スコッチ樽での仕上げ",
+      "product": "Back Room Deal"
+    },
+    {
+      "key": "owner",
+      "value": "William Grant & Sons（公式サイトに「Fully owned by William Grant & Sons」とある）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bright Lights, Big Bourbon",
+      "abv": "46%",
+      "note": "ニューヨーク産ストレート・バーボン"
+    },
+    {
+      "name": "Do The Rye Thing",
+      "abv": "46%",
+      "note": "ニューヨーク産ストレート・ライ"
+    },
+    {
+      "name": "Short Stack",
+      "abv": "46%",
+      "cask": "メープルシロップ樽",
+      "note": "ストレート・ライの樽仕上げ"
+    },
+    {
+      "name": "Back Room Deal",
+      "abv": "46%",
+      "cask": "ピーテッド・スコッチ樽",
+      "note": "ストレート・ライの樽仕上げ"
+    },
+    {
+      "name": "Four Part Harmony",
+      "abv": "46%",
+      "age": "最低7年",
+      "note": "4種の穀物のバーボン"
+    },
+    {
+      "name": "New York Straight Bourbon 5YO",
+      "abv": "46%",
+      "age": "5年"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hudson Distillery（蒸溜所の紹介ページ）",
+      "publisher": "Hudson Whiskey 公式サイト",
+      "url": "https://www.hudsonwhiskey.com/en-US/distillery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "history",
+        "founded",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Hudson Whiskey（トップページ）",
+      "publisher": "Hudson Whiskey 公式サイト",
+      "url": "https://www.hudsonwhiskey.com/en-US/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "abv",
+        "production",
+        "products",
+        "spec.mashbill",
+        "spec.age",
+        "spec.cask",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。2ページとも生年月日の年齢確認画面があったが答えず、本文は取得できた。ウイスキー造りの開始年は出典に無く書かず（1788年は製粉所の建設）。「ニューヨーク州で禁酒法後初」の主張は書かず。",
+  "updated": "2026-12-23"
+}

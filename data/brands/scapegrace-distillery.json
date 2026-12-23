@@ -1,0 +1,92 @@
+{
+  "id": "scapegrace-distillery",
+  "name": "スケープグレース",
+  "nameEn": "Scapegrace",
+  "kana": "すけーぷぐれーす",
+  "type": "gin",
+  "country": "nz",
+  "area": "ニュージーランド、セントラル・オタゴ（ダンスタン湖畔）",
+  "maker": "Scapegrace Distillery",
+  "founded": {
+    "year": 2024,
+    "what": "セントラル・オタゴの新蒸溜所の稼働開始（公式サイトの年表「Distillery operational June 2024」）"
+  },
+  "summary": "ニュージーランドのセントラル・オタゴ、ダンスタン湖畔に新しい蒸溜所を構えるスピリッツのブランド。公式サイトは、ジン、シングルモルト・ウイスキー、ウォッカを紹介している。",
+  "history": "公式サイトの年表によると、2020年にオークランドのグレイ・リンの拠点を閉じて移転し、2021年にダンスタン湖を見下ろす高台で着工、2022年に樽の貯蔵庫や事務所などの第1段階が完成し、2024年6月に蒸溜所が稼働した。",
+  "production": "公式サイトは、工程をモルト、マッシュ、発酵、蒸溜、熟成、瓶詰めの6段階で紹介している。大麦はカンタベリー平野の地元産、水はクルーサ川から、サザンアルプスの氷河の流出水を引くと説明している。夏の暑さと冬の寒さが、シングルモルトの熟成に欠かせないとも書かれている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "カンタベリー平野の地元産の大麦"
+    },
+    {
+      "key": "water",
+      "value": "クルーサ川の水（サザンアルプスの氷河の流出水）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Scapegrace Classic",
+      "note": "ジン"
+    },
+    {
+      "name": "Scapegrace Black",
+      "note": "ジン"
+    },
+    {
+      "name": "Scapegrace Single Malt – Vanguard",
+      "note": "シングルモルト・ウイスキー"
+    },
+    {
+      "name": "Scapegrace Vodka",
+      "note": "ウォッカ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scapegrace Distillery（トップページ）",
+      "publisher": "Scapegrace 公式サイト",
+      "url": "https://scapegracedistillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Scapegrace Distillery",
+      "publisher": "Scapegrace 公式サイト",
+      "url": "https://scapegracedistillery.com/pages/scapegrace-distillery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Grain to Glass",
+      "publisher": "Scapegrace 公式サイト",
+      "url": "https://scapegracedistillery.com/pages/grain-to-glass-1",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Journey",
+      "publisher": "Scapegrace 公式サイト",
+      "url": "https://scapegracedistillery.com/pages/journey",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。トップページに『Are You Over 18?』の表示があったが答えず、本文は取得できた。『ニュージーランド最大』の蒸溜所という主張は書かず。商品ページは429で取得できず、ABVは書かず。蒸溜器の種類・数は出典に無い。分類はジンを軸にした（ウイスキー・ウォッカも造る）。",
+  "updated": "2026-12-23"
+}

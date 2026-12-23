@@ -1,0 +1,111 @@
+{
+  "id": "slane-irish-whiskey",
+  "name": "スレーン",
+  "nameEn": "Slane Irish Whiskey",
+  "kana": "すれーん",
+  "type": "whisky",
+  "country": "ie",
+  "area": "アイルランド、スレーン村（ボイン・バレー）",
+  "abv": {
+    "value": "40%",
+    "product": "Slane Triple Casked Blend"
+  },
+  "summary": "アイルランドのボイン・バレー、スレーン村のコニンガム家の敷地で生まれたブレンデッド・アイリッシュ・ウイスキー。公式サイトは、3種類の樽で熟成した「トリプル・カスクト」を特徴にしている。",
+  "history": "公式サイトによると、このウイスキーはコニンガム家の歴史ある敷地で生まれ、ケンタッキーのブラウン家の樽熟成とウイスキー造りの技術を組み合わせたもの。公式サイトは二つの歴史ある家系を結びつけるブランドだと説明している。創業年は書かれていない。",
+  "production": "公式サイトによると、ボイン川の岸辺の軟水を使い、木製のウォッシュバックで発酵させ、モルトとポットスチルのウイスキーを手作りの銅製の蒸溜器で3回蒸溜する。熟成は新品のオーク樽、シーズニングしたテネシー・ウイスキーの樽、オロロソ・シェリー樽の3種で行い、ブレンドして瓶詰めする。",
+  "taste": "公式サイトは樽ごとの特徴として、新品のオーク樽はトーストしたオークとバニラ、シーズニング樽はキャラメル、プラム、バナナ、バタースコッチ、シェリー樽はレーズンとスパイスをもたらすと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ブレンデッド・アイリッシュ・ウイスキー"
+    },
+    {
+      "key": "distillation",
+      "value": "モルトとポットスチルのウイスキーを3回蒸溜"
+    },
+    {
+      "key": "still",
+      "value": "手作りの銅製の蒸溜器（copper stills）"
+    },
+    {
+      "key": "water",
+      "value": "ボイン川岸の軟水"
+    },
+    {
+      "key": "fermentation",
+      "value": "木製のウォッシュバック"
+    },
+    {
+      "key": "cask",
+      "value": "新品のオーク樽、シーズニングしたテネシー・ウイスキー樽、オロロソ・シェリー樽の3種"
+    }
+  ],
+  "products": [
+    {
+      "name": "Slane Triple Casked Blend",
+      "abv": "40%",
+      "cask": "新品のオーク樽・シーズニング樽・オロロソ・シェリー樽"
+    },
+    {
+      "name": "Slane Batch Strength"
+    },
+    {
+      "name": "Slane Extra Sherry Wood"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slane Irish Whiskey（トップページ）",
+      "publisher": "Slane Irish Whiskey 公式サイト",
+      "url": "https://www.slaneirishwhiskey.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "abv",
+        "products",
+        "spec.style",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Process",
+      "publisher": "Slane Irish Whiskey 公式サイト",
+      "url": "https://www.slaneirishwhiskey.com/whiskey/process/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "spec.distillation",
+        "spec.still",
+        "spec.water",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Provenance",
+      "publisher": "Slane Irish Whiskey 公式サイト",
+      "url": "https://www.slaneirishwhiskey.com/who-we-are/provenance/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "area",
+        "abv"
+      ]
+    },
+    {
+      "title": "Distillery",
+      "publisher": "Slane Irish Whiskey 公式サイト",
+      "url": "https://www.slaneirishwhiskey.com/distillery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "abv"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。生年月日の年齢確認フォームが出たが入力せず、本文は取得できた。製造元は本文に明記が無く null（輸入元は Brown-Forman Beverages、© は Slane Castle Irish Whiskey Limited）。process ページには『100%地元産の大麦』と『一部は購入』の記述が併存するため大麦は書かず。限定品（Special Edition）は載せず。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "tipperary-boutique-distillery",
+  "name": "ティペラリー・ブティック・ディスティラリー",
+  "nameEn": "Tipperary Boutique Distillery",
+  "kana": "てぃぺらりー ぶてぃっく でぃすてぃらりー",
+  "type": "whisky",
+  "country": "ie",
+  "maker": "Tipperary Boutique Distillery",
+  "summary": "アイルランドのクラフト蒸溜所。公式サイトは、アイリッシュ・シングルモルト、シングル・ポットスチル・ウイスキー、ジンやポチーンなどの白いスピリッツを造り、太陽光発電で稼働すると紹介している。",
+  "history": "公式サイトの商品ページは、自家農場（Ballindoney farm）で育てた大麦から蒸溜した「Our Homegrown Single Malt」を紹介している。創業年は書かれていない。",
+  "production": "公式サイトによると、自家栽培の大麦を蒸溜し、蒸溜所は太陽光発電で動く。Knockmealdowns は、Ballindoney Farm の水で瓶詰め度数に調整する小ロットの番号付きウイスキーと紹介されている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自家栽培の大麦（Ballindoney farm）"
+    },
+    {
+      "key": "water",
+      "value": "Ballindoney Farm の水で瓶詰め度数に調整",
+      "product": "Knockmealdowns"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽仕上げ",
+      "product": "Homegrown 8 Year Old Sherry Cask Finish Single Malt"
+    },
+    {
+      "key": "age",
+      "value": "8年",
+      "product": "Homegrown 8 Year Old Sherry Cask Finish Single Malt"
+    }
+  ],
+  "products": [
+    {
+      "name": "Watershed Single Malt Irish Whiskey",
+      "note": "シングルモルト"
+    },
+    {
+      "name": "Homegrown 8 Year Old Sherry Cask Finish Single Malt",
+      "age": "8年",
+      "cask": "シェリー樽仕上げ"
+    },
+    {
+      "name": "Knockmealdowns",
+      "note": "小ロットの番号付きウイスキー"
+    },
+    {
+      "name": "Farmhouse Gin",
+      "note": "バッチごとに異なると紹介"
+    },
+    {
+      "name": "'The 80' Irish Apple Brandy",
+      "note": "アイリッシュ・アップル・ブランデー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Distillery",
+      "publisher": "Tipperary Boutique Distillery 公式サイト",
+      "url": "https://www.tipperarydistillery.ie/our-distillery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "The Whiskey",
+      "publisher": "Tipperary Boutique Distillery 公式サイト",
+      "url": "https://www.tipperarydistillery.ie/the-whiskey",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.water",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。蒸溜所の所在地・創業年は本文に記載なし（area null）。年齢確認（成人確認＋Cookie同意）の画面があったが操作せず、本文は取得できた。『アイルランド初の太陽光発電の蒸溜所』『最優秀』などの主張・受賞は書かず。ABVの記載なし。",
+  "updated": "2026-12-23"
+}

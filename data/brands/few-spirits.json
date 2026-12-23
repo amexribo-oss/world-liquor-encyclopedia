@@ -1,0 +1,95 @@
+{
+  "id": "few-spirits",
+  "name": "FEW スピリッツ",
+  "nameEn": "FEW Spirits",
+  "kana": "ふゅー すぴりっつ",
+  "type": "whisky",
+  "country": "us",
+  "area": "イリノイ州エバンストン",
+  "maker": "FEW Spirits",
+  "founded": {
+    "year": 2011,
+    "what": "FEW Spirits の蒸溜所（公式サイトの「grain-to-glass distillery since 2011」）"
+  },
+  "abv": {
+    "value": "50%",
+    "product": "FEW Bottled in Bond Rye"
+  },
+  "summary": "シカゴ郊外イリノイ州エバンストンの蒸溜所。公式サイトは「grain-to-glass」の蒸溜所として、バーボンとライ・ウイスキー、ジンなどを造ると紹介している。",
+  "history": "公式サイトによると、2011年に創業者で蒸溜家のポール・ヘルトコ（Paul Hletko）が、ケンタッキーのものに並ぶ都会のウイスキーを造ろうと始めた。拠点は、エバンストンの路地裏にある古い建物だと書かれている。",
+  "production": "公式サイトは「grain-to-glass」の生産と説明し、バーボンは焦がしたオーク樽、ライはエアドライしたオーク樽を使うと紹介している。シングルモルトは麦芽大麦100%で、ピートではなくチェリーウッドで燻している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "3種の穀物のレシピ（ライ麦の香辛料と少量の麦芽）",
+      "product": "FEW Straight Bourbon Whiskey"
+    },
+    {
+      "key": "cask",
+      "value": "焦がしたオーク樽（スモールバッチ）",
+      "product": "FEW Straight Bourbon Whiskey"
+    },
+    {
+      "key": "cask",
+      "value": "エアドライしたオーク樽",
+      "product": "FEW Straight Rye Whiskey"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽大麦100%（チェリーウッドで燻製）",
+      "product": "FEW Single Malt Whisky"
+    }
+  ],
+  "products": [
+    {
+      "name": "FEW Straight Bourbon Whiskey",
+      "note": "3種の穀物。焦がしたオーク樽"
+    },
+    {
+      "name": "FEW Straight Rye Whiskey",
+      "cask": "エアドライしたオーク樽"
+    },
+    {
+      "name": "FEW Single Malt Whisky",
+      "note": "麦芽大麦100%、チェリーウッドで燻製。公式ページは年500〜600本の限定的な出荷と記載"
+    },
+    {
+      "name": "FEW Bottled in Bond Rye",
+      "abv": "50%",
+      "age": "最低4年"
+    }
+  ],
+  "sources": [
+    {
+      "title": "STORY",
+      "publisher": "FEW Spirits 公式サイト",
+      "url": "https://fewspirits.com/story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "PRODUCTS",
+      "publisher": "FEW Spirits 公式サイト",
+      "url": "https://fewspirits.com/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "abv",
+        "production",
+        "products",
+        "spec.mashbill",
+        "spec.cask",
+        "spec.malt",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。年齢確認の画面は出なかった。maker は『FEW Spirits』の名称のみ。限定品・ロック・バンドとのコラボ（Icons of Rock、Brainville など）は載せず。",
+  "updated": "2026-12-23"
+}

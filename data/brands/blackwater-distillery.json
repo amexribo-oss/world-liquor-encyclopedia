@@ -1,0 +1,99 @@
+{
+  "id": "blackwater-distillery",
+  "name": "ブラックウォーター蒸溜所",
+  "nameEn": "Blackwater Distillery",
+  "kana": "ぶらっくうぉーたー じょうりゅうじょ",
+  "type": "whisky",
+  "country": "ie",
+  "area": "アイルランド、ウォーターフォード州西部のバリーダフ・アッパー（ブラックウォーター川沿い）",
+  "maker": "Blackwater Distillery",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトのAbout Usにある「Established in 2014」の表記"
+  },
+  "abv": {
+    "value": "47%",
+    "product": "Clashmore 1824"
+  },
+  "summary": "ウォーターフォード州西部、ブラックウォーター川沿いのバリーダフ・アッパーにある蒸溜所。公式サイトは、ジン、ウォッカ、伝統的なポットスチル・アイリッシュ・ウイスキー、ポチーンなどを紹介している。",
+  "history": "公式サイトのAbout Usは「Established in 2014」と記している。拠点は、1950年代の金物店を改装した建物だと紹介されている。",
+  "production": "公式サイトのウイスキーのページによると、発酵は「長くゆっくり」で100時間以上かかることがあり、蒸溜は2回、ニューメイクは約71%で取る。ニューメイクはウェックスフォードに運んで最低3年熟成させると書かれている。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "麦芽50%、麦芽化オーツ24%、大麦12%、ピート（泥炭）燻製麦芽5%、ライ麦5%、ピーテッド・オーツ4%",
+      "product": "Oaty McOatFace"
+    },
+    {
+      "key": "mashbill",
+      "value": "大麦51%、オーツ24%、麦芽20%、ピート（泥炭）燻製麦芽5%",
+      "product": "Clashmore 1824"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽のみ",
+      "product": "Clashmore 1824"
+    },
+    {
+      "key": "still",
+      "value": "「ヘリテージ・ポットスチル」と紹介",
+      "product": "Clashmore 1824"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜、約71%で取り出す"
+    }
+  ],
+  "products": [
+    {
+      "name": "Oaty McOatFace",
+      "abv": "47.2%",
+      "cask": "ダブル・カスクト（樽の種類は記載なし）",
+      "note": "公式サイトのウイスキーのページに載る"
+    },
+    {
+      "name": "Clashmore 1824",
+      "abv": "47%",
+      "cask": "シェリー樽",
+      "note": "公式サイトのウイスキーのページに載る"
+    },
+    {
+      "name": "Return of the Dragon (PMD II)",
+      "abv": "59.2%",
+      "age": "5年",
+      "note": "ピート燻製のシングルモルト。毎年1樽のみ出すと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Blackwater Distillery 公式サイト",
+      "url": "https://blackwaterdistillery.ie/about-us/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Whiskey",
+      "publisher": "Blackwater Distillery 公式サイト",
+      "url": "https://blackwaterdistillery.ie/our-spirits/whiskey/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.mashbill",
+        "spec.cask",
+        "spec.still",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。年齢確認は出なかった。ウイスキーの3商品は『STRICTLY LIMITED EDITIONS | SINGLE BARREL/SMALL BATCH』とされ限定品なので、products に限定である旨を付け、定番のようには書かず。『Blackwater初の年齢表示』などの主張は書かず。ジンの詳細は未取得。",
+  "updated": "2026-12-23"
+}
