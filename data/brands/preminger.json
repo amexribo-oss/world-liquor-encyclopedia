@@ -1,0 +1,110 @@
+{
+  "id": "preminger",
+  "name": "プレミンゲル（ビハチ醸造所）",
+  "nameEn": "Preminger (Bihaćka pivovara)",
+  "nameLocal": "Bihaćka pivovara",
+  "kana": "ぷれみんげる びはち じょうぞうじょ",
+  "type": "beer",
+  "country": "ba",
+  "area": "ビハチ（ボスニア・ヘルツェゴビナ）",
+  "maker": "Bihaćka pivovara d.d.",
+  "founded": {
+    "year": 1990,
+    "what": "公式サイトの沿革が「Bihaćka pivovara d.d. は1990年に設立された」とする年"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Preminger"
+  },
+  "summary": "ボスニア・ヘルツェゴビナのビハチにあるビハチ醸造所（Bihaćka pivovara）のビール銘柄。公式サイトによると、主力の Preminger のほか Unski Biser、Magnum、Radler を扱う。",
+  "history": "公式サイトの沿革によると、Bihaćka pivovara d.d. は1990年に設立され、チェコの専門家の監督のもと、ライセンスでラガーを造ったと記す。所在地はビハチで、サラエヴォ、ゼニツァ、トゥズラに営業拠点があるという。",
+  "production": "公式サイトによると、Preminger は現代的な技術とチェコ由来のフラヴァーチェク（Hlaváček）発酵法で造り、60日間熟成させる。水は「Lipa voda」の泉から工場へ直接引いていると説明している。",
+  "taste": "メーカーは Preminger を、金黄色の「ラガー」ビールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ビール用大麦麦芽・ビール酵母・アロマホップ・水",
+      "product": "Preminger"
+    },
+    {
+      "key": "fermentation",
+      "value": "チェコのフラヴァーチェク（Hlaváček）発酵法",
+      "product": "Preminger"
+    },
+    {
+      "key": "age",
+      "value": "60日間",
+      "product": "Preminger"
+    },
+    {
+      "key": "water",
+      "value": "「Lipa voda」の泉の水（工場へ直接引く）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Preminger",
+      "abv": "4.8%",
+      "note": "金黄色のラガー。原麦汁エキス11.4%、低温殺菌。ガラス瓶（0.33L・0.5L）、缶（0.5L）、PET（2L）がある"
+    },
+    {
+      "name": "Unski Biser",
+      "note": "公式サイトのトップページに名称が載るビール"
+    },
+    {
+      "name": "Magnum",
+      "note": "公式サイトの「その他の製品」にある"
+    },
+    {
+      "name": "Radler",
+      "note": "公式サイトの「その他の製品」にある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Preminger（トップページ）",
+      "publisher": "Bihaćka pivovara 公式サイト",
+      "url": "https://www.preminger.ba/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Bihaćka pivovara（Istorijat）",
+      "publisher": "Bihaćka pivovara 公式サイト",
+      "url": "https://www.preminger.ba/bihacka-pivovara",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "products",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Preminger",
+      "publisher": "Bihaćka pivovara 公式サイト",
+      "url": "https://www.preminger.ba/preminger",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトはボスニア語。トップページに年齢確認（ボタン）が出るが回答せず、サブページは年齢確認なしで本文を取得できた。受賞歴・ISO認証・設備能力は載せていない。Unski Biser の詳細（伝統的との説明など）は載せていない。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "roatan-island-brewing",
+  "name": "ロアタン・アイランド・ブルーイング",
+  "nameEn": "Roatan Island Brewing",
+  "kana": "ろあたん あいらんど ぶるーいんぐ",
+  "type": "beer",
+  "country": "hn",
+  "area": "ロアタン島パルメット・ベイ（ベイ諸島県）",
+  "maker": "Roatan Island Brewing",
+  "abv": {
+    "value": "5.1%",
+    "product": "Latin Lager"
+  },
+  "summary": "ホンジュラスのロアタン島にあるクラフトビール醸造所。公式サイトによると、パルメット・ベイの森の中に建ち、「Caribbean Crafted Ales」を掲げて島の水と熱帯のホップなどでエールを造る。",
+  "history": "公式サイトのストーリーによると、イリアス・マイヤー（Ilias Maier）はバンクーバーから2003年に、キャッサンドラ（キャス）・ウィリアムズ（Cassondra Williams）はシカゴから2006年にロアタンへ移った。2014年までに台所のコンロで5ガロンのバッチを仕込み、2016年に家族の支えを受けて島の北岸で醸造所の建設を始めたという。",
+  "production": "公式サイトによると、島の水と熱帯のホップを使い、マンゴー、カカオ、柑橘などの実際の果物も用いる。低温殺菌はせず、ビールは「生きている」と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "メキシカン・ラガー",
+      "product": "Latin Lager"
+    },
+    {
+      "key": "style",
+      "value": "ヘーフェヴァイツェン（本物のパイナップルを使用）",
+      "product": "Pineapple Hefeweizen"
+    },
+    {
+      "key": "style",
+      "value": "インディア・ペールエール",
+      "product": "Citrus IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "11",
+      "product": "Latin Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "69",
+      "product": "Citrus IPA"
+    },
+    {
+      "key": "water",
+      "value": "ロアタン島の水"
+    }
+  ],
+  "products": [
+    {
+      "name": "Latin Lager",
+      "abv": "5.1%",
+      "note": "メキシカン・ラガー。公式サイトは淡い黄金色で、柔らかな麦芽感と辛口の後味と紹介"
+    },
+    {
+      "name": "Pineapple Hefeweizen",
+      "abv": "5.2%",
+      "note": "本物のパイナップルを使うヘーフェヴァイツェン。濁りがあり、軽いクローブの後味と紹介"
+    },
+    {
+      "name": "Citrus IPA",
+      "abv": "7.5%",
+      "note": "柑橘の皮の香りと樹脂のような後味のIPAと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Roatan Island Brewing（トップページ）",
+      "publisher": "Roatan Island Brewing 公式サイト",
+      "url": "https://www.roatanislandbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Roatan Island Brewing 公式サイト",
+      "url": "https://www.roatanislandbrewing.com/story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "production",
+        "maker",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "公式サイトは英語。年齢確認なしで読めた。創業年の記載は無く founded は null。ローテーションのビール・季節イベント・評価点は載せていない。Cold Brew Vanilla Nitro Porter はトップページに載るが入れ替わりの可能性があるため省略。",
+  "updated": "2026-12-24"
+}

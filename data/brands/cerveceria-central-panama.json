@@ -1,0 +1,126 @@
+{
+  "id": "cerveceria-central-panama",
+  "name": "セルベセリア・セントラル",
+  "nameEn": "Cervecería Central",
+  "kana": "せるべせりあ せんとらる",
+  "type": "beer",
+  "country": "pa",
+  "area": "パナマ",
+  "maker": "Cervecería Central",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトのトップページが「EST. 2015」と記す年"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "River Down（ブロンドエール）"
+  },
+  "summary": "パナマのクラフトビール醸造所。公式サイトに「EST. 2015」とあり、ブロンドエールの River Down やIPAの India Dormida などを紹介している。",
+  "history": "公式サイトの沿革によると、2014年に隣人どうしのホアキンとカルロスの会話からCervecería Centralの構想が生まれた。最初はホアキンの自宅のリビングで、20リットルの鍋などを使って仕込み、1作目のブロンドエールが後の River Down、2作目のIPAが後の India Dormida になったという。",
+  "taste": "公式サイトは River Down を、柑橘と花の香りで苦味が低く、後味がすっきりしたブロンドエールと紹介している。India Dormida については、グレープフルーツや熱帯果実の強い香りと、中程度の苦味を挙げている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ブロンドエール",
+      "product": "River Down"
+    },
+    {
+      "key": "style",
+      "value": "インディア・ペールエール",
+      "product": "India Dormida"
+    },
+    {
+      "key": "style",
+      "value": "ヴィットビア",
+      "product": "Veranera"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦とコリアンダー",
+      "product": "Veranera"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "River Down"
+    },
+    {
+      "key": "ibu",
+      "value": "55",
+      "product": "India Dormida"
+    }
+  ],
+  "products": [
+    {
+      "name": "River Down",
+      "abv": "5.0%",
+      "note": "ブロンドエール。公式サイトは同醸造所の最初のビールで、醸造所のある地区の名にちなむと説明"
+    },
+    {
+      "name": "India Dormida",
+      "abv": "6.0%",
+      "note": "インディア・ペールエール"
+    },
+    {
+      "name": "Veranera",
+      "abv": "4.5%",
+      "note": "ヴィットビア。小麦とコリアンダーで造る"
+    },
+    {
+      "name": "Guachimán",
+      "abv": "5.4%",
+      "note": "ペールエール"
+    },
+    {
+      "name": "Lagertija",
+      "abv": "4.8%",
+      "note": "ヘレス・エクスポート"
+    },
+    {
+      "name": "Mangose",
+      "abv": "4.2%",
+      "note": "マンゴーと塩の風味のフルーツビール（ゴーゼ）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cervecería Central（トップページ）",
+      "publisher": "Cervecería Central 公式サイト",
+      "url": "https://www.cerveceriacentral.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Nuestra Historia",
+      "publisher": "Cervecería Central 公式サイト",
+      "url": "https://www.cerveceriacentral.com/historia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Cervezas",
+      "publisher": "Cervecería Central 公式サイト",
+      "url": "https://www.cerveceriacentral.com/cervezas/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイトはスペイン語。年齢確認なしで読めた。醸造設備・所在地の詳細は出典に無いため production は null、area は「パナマ」まで。Bocas Town（ポーター）などは省略。創業年は公式の「EST. 2015」とし、沿革の2014年（構想の始まり）とは別に扱った。",
+  "updated": "2026-12-24"
+}

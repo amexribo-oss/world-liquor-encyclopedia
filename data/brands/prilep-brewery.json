@@ -1,0 +1,135 @@
+{
+  "id": "prilep-brewery",
+  "name": "プリレプ醸造所（プリレプスカ・ピヴァルニツァ）",
+  "nameEn": "Prilep Brewery",
+  "nameLocal": "Прилепска пиварница",
+  "kana": "ぷりれっぷ じょうぞうじょ ぷりれぷすか ぴゔぁるにつぁ",
+  "type": "beer",
+  "country": "mk",
+  "area": "プリレプ",
+  "maker": "Прилепска Пиварница（Prilep Brewery）",
+  "founded": {
+    "year": 1924,
+    "what": "公式サイトの沿革が「Основана е Прилепска Пиварница（プリレプ醸造所が設立された）」とする年。同じ年にプリレプで最初の工業施設の建設が始まったと記す"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Zlaten Dab（ズラテン・ダブ）"
+  },
+  "summary": "北マケドニアのプリレプにある醸造会社。公式サイトによると1924年に設立され、ビールとして Zlaten Dab（ズラテン・ダブ）や Krali Marko（クラリ・マルコ）などを造っている。",
+  "history": "公式サイトの沿革によると、1924年に設立され、プリレプで最初の工業施設の建設が始まった。1946年に没収に関する法律により操業を停止し、1952年に再稼働、1955年に別会社として独立した。2000年にビール Zlaten Dab を発売し、100%民間資本の株式会社になったと記している。",
+  "production": "公式サイトの技術のページによると、ビールは大麦麦芽・麦芽化していない穀物・ホップ・水から造る麦汁を発酵させて造る。酵母は自社で増殖させ、発酵はシリンドロコニカルタンク、追加発酵は別の横型タンクで行い、低温での膜ろ過を使い珪藻土は使わないと説明している。",
+  "taste": "公式サイトは Zlaten Dab を「金黄色で、心地よい苦味ときれいな味わいのビール」、Krali Marko を「淡色のビール」と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水・麦芽・ホップ・ビール酵母（麦汁濃度11%）",
+      "product": "Zlaten Dab"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽・麦芽化していない穀物・ホップ・水（技術のページの説明）"
+    },
+    {
+      "key": "yeast",
+      "value": "自社で実験室・工業規模で増殖させたビール酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵はシリンドロコニカルタンク、追加発酵は別の横型タンク"
+    },
+    {
+      "key": "filtration",
+      "value": "低温での膜ろ過と高速遠心分離。珪藻土は使わない"
+    },
+    {
+      "key": "style",
+      "value": "淡色ビール",
+      "product": "Krali Marko"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zlaten Dab（ズラテン・ダブ）",
+      "abv": "4.5%",
+      "note": "金黄色のビール。公式サイトは「心地よい苦味ときれいな味わい」と説明"
+    },
+    {
+      "name": "Zlaten Dab Dark",
+      "note": "黒ビール。公式トップページはカラメル・コーヒー・チョコレートの風味と紹介"
+    },
+    {
+      "name": "Zlaten Dab Amber",
+      "note": "アンバー色のラガー（トップページの説明）"
+    },
+    {
+      "name": "Krali Marko（クラリ・マルコ）",
+      "abv": "4.5%",
+      "note": "淡色ビールと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Прилепска пиварница（トップページ）",
+      "publisher": "Прилепска Пиварница 公式サイト",
+      "url": "http://prilepskapivarnica.com.mk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "maker",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Историја",
+      "publisher": "Прилепска Пиварница 公式サイト",
+      "url": "http://prilepskapivarnica.com.mk/istorija/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Технологија",
+      "publisher": "Прилепска Пиварница 公式サイト",
+      "url": "http://prilepskapivarnica.com.mk/tehnologija/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Златен Даб",
+      "publisher": "Прилепска Пиварница 公式サイト",
+      "url": "http://prilepskapivarnica.com.mk/zlaten-dab/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Крали Марко",
+      "publisher": "Прилепска Пиварница 公式サイト",
+      "url": "http://prilepskapivarnica.com.mk/krali-marko/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトはマケドニア語。年間醸造能力はページにより550,000hlと582,000hlで食い違うため載せていない。ペプシ等の清涼飲料のライセンス生産は省略。出典はHTTPのみのサイト（証明書警告は出ていない）。",
+  "updated": "2026-12-24"
+}

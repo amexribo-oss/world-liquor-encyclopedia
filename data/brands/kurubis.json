@@ -1,0 +1,126 @@
+{
+  "id": "kurubis",
+  "name": "クルビス",
+  "nameEn": "Kurubis",
+  "kana": "くるびす",
+  "type": "wine",
+  "country": "tn",
+  "area": "コルバ（チュニジア、ボン岬半島）",
+  "maker": "Kurubis",
+  "founded": {
+    "year": 2004,
+    "what": "公式サイトの沿革で、創業者2人が出会い会社の物語が始まった年。最初の主力ワインは2005年に造られたと記す"
+  },
+  "summary": "チュニジアのコルバに醸造所を構えるワイナリー。公式サイトによると、地主のラシェド・ラガと、フランス人醸造家ディディエ・コルニヨンが始めた。",
+  "history": "公式サイトの沿革によると、物語は2004年、創業者2人の出会いの後に始まる。コルバの地主ラシェド・ラガ（Rached Lagha）は家のブドウ栽培の遺産を広めたいと考え、フランス人醸造家ディディエ・コルニヨンとともに取り組んだ。2005年に Kurubis の赤・白、Soltane、スパークリングのKが造られ、2021年にジャレル・スイシ（Jalel Souissi）が加わり新しいセラーや設備の整備が進み、2022年には亜硫酸塩を加えない Nature が登場したと記す。",
+  "production": "公式サイトによると、収穫は通常8月で、ブドウは木箱に摘み、選別・除梗・軽い破砕の後すぐに冷却する。赤は温度管理のできるステンレスまたは卵形のタンクで発酵し、白とロゼは空気圧式の圧搾機にかけ、熟成はステンレスタンクで澱とともに行うほか、オーク樽でも行うと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シラー（Zango区画）"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロー（Bouargoubの砂岩質土壌）"
+    },
+    {
+      "key": "grapes",
+      "value": "ミュスカ（Hammamet）"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ（Grombalia）"
+    },
+    {
+      "key": "grapes",
+      "value": "シラーのロゼ",
+      "product": "Crazy"
+    },
+    {
+      "key": "cask",
+      "value": "熟成はステンレスタンク（澱とともに）、またはオーク樽"
+    },
+    {
+      "key": "fermentation",
+      "value": "赤は温度管理ステンレスまたは卵形タンクで、長く温度を管理した発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kurubis（赤・白）",
+      "note": "公式サイトの沿革が2005年に造った主力ワインとして挙げる赤と白"
+    },
+    {
+      "name": "Soltane",
+      "note": "赤・白・ロゼがある"
+    },
+    {
+      "name": "K",
+      "note": "スパークリングワイン"
+    },
+    {
+      "name": "Kiss",
+      "note": "スパークリングの白とロゼ（沿革ページの記述）"
+    },
+    {
+      "name": "Nature",
+      "note": "亜硫酸塩無添加のワイン。2022年に登場したと記す"
+    },
+    {
+      "name": "Crazy",
+      "note": "シラーのロゼ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kurubis（トップページ）",
+      "publisher": "Kurubis 公式サイト",
+      "url": "https://kurubis.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Naissance de Kurubis",
+      "publisher": "Kurubis 公式サイト",
+      "url": "https://kurubis.com/naissance-du-kurubis-2/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Notre terroir",
+      "publisher": "Kurubis 公式サイト",
+      "url": "https://kurubis.com/notre-terroir-2/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Le savoir-faire",
+      "publisher": "Kurubis 公式サイト",
+      "url": "https://kurubis.com/le-savoir-faire/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "ワインごとの度数・品種を示す商品ページ・一覧は取得できなかったため abv は null。ニュース欄にはLorem ipsumの仮文があったので使っていない。Wine Shot は限定品のため載せていない。トップページの「2004年に創業」はページ要約による。インスタグラム欄の「Depuis 2005」とは年が異なる。",
+  "updated": "2026-12-24"
+}

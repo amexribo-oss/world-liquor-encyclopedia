@@ -1,0 +1,102 @@
+{
+  "id": "bofferding",
+  "name": "ボファーディング",
+  "nameEn": "Bofferding",
+  "kana": "ぼふぁーでぃんぐ",
+  "type": "beer",
+  "country": "lu",
+  "area": "バシャラージュ（ルクセンブルク）",
+  "maker": "Brasserie Nationale（国立醸造所）",
+  "abv": {
+    "value": "4.8%",
+    "product": "Bofferding Pils Tradition"
+  },
+  "summary": "ルクセンブルクのビール銘柄。公式サイトによると、バシャラージュのブラスリー・ナシオナル（Brasserie Nationale）で醸造され、純麦芽・純ホップで添加物・保存料を使わないとしている。",
+  "history": "公式サイトの企業紹介は、250年来の家族経営の企業（Entreprise familiale depuis 250 ans）で、ノウハウが10世代にわたって受け継がれていると記している。創業年そのものは書かれていない。",
+  "production": "公式サイトによると、ビールはバシャラージュのブラスリー・ナシオナルで醸造される。水は自社の水源から地下300メートルでくみ上げ、大麦は周辺地域（grande région）の生産者から、ホップはバイエルンのハラタウ地方から調達し、酵母は1回の仕込みにのみ使うと説明している。年間165,000ヘクトリットルを生産すると記す。",
+  "taste": "メーカーは Pils Tradition を、ごく淡い黄色でホップの花の繊細な香りがあり、発泡感があり、軽さと繊細さを備えたビールと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "純麦芽・純ホップ、添加物・保存料なし（公式サイトの表記）"
+    },
+    {
+      "key": "hops",
+      "value": "バイエルンのハラタウ地方産"
+    },
+    {
+      "key": "water",
+      "value": "自社の水源から地下300メートルでくみ上げた水"
+    },
+    {
+      "key": "yeast",
+      "value": "酵母は1回の仕込みにのみ使う"
+    },
+    {
+      "key": "ibu",
+      "value": "21",
+      "product": "Bofferding Pils Tradition"
+    },
+    {
+      "key": "ibu",
+      "value": "18",
+      "product": "Bofferding Sans Alcool"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bofferding Pils Tradition",
+      "abv": "4.8%",
+      "note": "ピルスナー（ラガー）。公式サイトはホップの繊細な香りのラガーと説明"
+    },
+    {
+      "name": "Bofferding Sans Alcool",
+      "abv": "0.4%未満",
+      "note": "ノンアルコールのビール。純麦芽・純ホップ、糖類無添加（公式サイトの表記）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bofferding（トップページ）",
+      "publisher": "Bofferding 公式サイト",
+      "url": "https://www.bofferding.lu/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "L'Entreprise",
+      "publisher": "Bofferding 公式サイト",
+      "url": "https://www.bofferding.lu/entreprise/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.hops",
+        "spec.water",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Nos bières",
+      "publisher": "Bofferding 公式サイト",
+      "url": "https://www.bofferding.lu/nos-bieres/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "summary",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "トップページ・企業紹介・銘柄ページとも年齢確認の注意書きはあったが本文は取得できた。クリスマス限定（Bofferding Christmas）は季節品の可能性があるため載せていない。創業年は出典に無いため null。",
+  "updated": "2026-12-24"
+}
