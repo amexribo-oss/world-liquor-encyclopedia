@@ -1,0 +1,132 @@
+{
+  "id": "hakugakusen-yasumoto",
+  "name": "白岳仙（安本酒造）",
+  "nameEn": "Hakugakusen (Yasumoto Shuzo)",
+  "kana": "はくがくせん やすもとしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "福井県福井市安原町",
+  "maker": "安本酒造有限会社",
+  "founded": {
+    "year": 1853,
+    "what": "安本家が両替商から造り酒屋へ転身した年（嘉永6年）"
+  },
+  "summary": "福井県福井市の安本酒造が造る日本酒の銘柄。公式サイトは、白岳仙を純米酒のみを醸す銘柄として紹介している。",
+  "history": "公式サイトの歴史ページによると、安本家は嘉永6年（1853年）に両替商から造り酒屋へ転身し、越前松平藩から銘柄「国府司」の藩直轄の酒造りを任された。トップページは、2001年に現当主の安本岳史氏が自ら杜氏となり、酒造りを見直して白岳仙を立ち上げたと紹介している。",
+  "production": "公式サイトによると、福井県内の指定栽培地区で作られた酒造好適米「五百万石」と「吟のさと」を使い、純米酒のみを醸している。仕込み水は蔵内の井戸で地下100mから汲み上げる白山水脈の伏流水の中硬水で、白岳仙のために作ったオリジナル酵母「HGS-01」「HGS-02」を蔵内で管理していると説明している。",
+  "taste": "メーカーは、白岳仙を料理を引き立てる食中酒を目指す酒とし、香りの高い酸味「Dancing Sourness」が特徴と紹介している。酵母については、HGS-01はバナナのような香りとふくよかな旨み、HGS-02はマスカットのような香りと透明感のあるキレの良さが特徴としている。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "福井県内の指定栽培地区で作られた酒造好適米「五百万石」「吟のさと」"
+    },
+    {
+      "key": "water",
+      "value": "白山水脈の伏流水（中硬水）。蔵内の井戸で地下100mから汲み上げ"
+    },
+    {
+      "key": "yeast",
+      "value": "白岳仙のオリジナル酵母「HGS-01」「HGS-02」"
+    },
+    {
+      "key": "classification",
+      "value": "純米酒のみを醸造"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "純米大吟醸 濡烏"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "純米吟醸 白練"
+    },
+    {
+      "key": "classification",
+      "value": "辛口純米",
+      "product": "辛口純米 真紅"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸 濡烏"
+    },
+    {
+      "name": "純米大吟醸 黒鉄"
+    },
+    {
+      "name": "純米大吟醸 アッサンブラージュ 路考"
+    },
+    {
+      "name": "純米吟醸 白練"
+    },
+    {
+      "name": "辛口純米 真紅"
+    }
+  ],
+  "sources": [
+    {
+      "title": "白岳仙 公式サイト トップページ",
+      "publisher": "安本酒造",
+      "url": "https://www.hakugakusen.jp",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "spec.rice",
+        "spec.water",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "安本家の歴史",
+      "publisher": "安本酒造",
+      "url": "https://www.hakugakusen.jp/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "酵母",
+      "publisher": "安本酒造",
+      "url": "https://www.hakugakusen.jp/features-03",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "原料米",
+      "publisher": "安本酒造",
+      "url": "https://www.hakugakusen.jp/features-01",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "商品",
+      "publisher": "安本酒造",
+      "url": "https://www.hakugakusen.jp/products",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。トップページの『since 1853』は創業年と明記されているか不明のため、歴史ページの『1853年（嘉永6年）に両替商から造り酒屋へ転身』を founded に使用。商品ページは商品名のみ（通年品か限定品かの区別が読み取れず、products は名前のみ）。精米歩合・度数の記載なし。受賞等は載せていない。",
+  "updated": "2026-12-23"
+}

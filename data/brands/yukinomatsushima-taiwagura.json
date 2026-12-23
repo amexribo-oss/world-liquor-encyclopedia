@@ -1,0 +1,132 @@
+{
+  "id": "yukinomatsushima-taiwagura",
+  "name": "雪の松島（大和蔵酒造）",
+  "nameEn": "Yuki no Matsushima (Taiwagura Shuzo)",
+  "kana": "ゆきのまつしま たいわぐらしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "宮城県黒川郡大和町松坂平",
+  "maker": "大和蔵酒造株式会社",
+  "summary": "宮城県大和町の大和蔵酒造が造る日本酒の銘柄。公式サイトは、「雪の松島」と、伊達政宗の「伊達な陣羽織」をモチーフにした「伊達之都」を紹介している。",
+  "production": "公式サイトによると、蔵は宮城県のほぼ中央、船形山系の澄んだ水に恵まれた大和町にあり、麹造りを重視している。工程の大部分を機械化しつつ、最終的には人の技術が重要だとしている。",
+  "taste": "メーカーは、雪の松島 大吟醸を熟した果実の香りと芳醇ながらスッキリした味わいの酒、雪の松島 山田錦の酒 純米吟醸を甘みと酸味が程よく調和した酒と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "船形山系の澄んだ水"
+    },
+    {
+      "key": "classification",
+      "value": "大吟醸",
+      "product": "雪の松島 大吟醸"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+2",
+      "product": "雪の松島 大吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "雪の松島 山田錦の酒 純米吟醸"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+2",
+      "product": "雪の松島 山田錦の酒 純米吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "雪の松島 蔵の華 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "宮城の酒米「蔵の華」",
+      "product": "雪の松島 蔵の華 純米吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "本醸造",
+      "product": "雪の松島 本醸造 入魂超辛+20"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+20",
+      "product": "雪の松島 本醸造 入魂超辛+20"
+    },
+    {
+      "key": "rice",
+      "value": "地元大和町産ひとめぼれ",
+      "product": "雪の松島 KAI ひとめぼれ 純米原酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "雪の松島 大吟醸",
+      "note": "日本酒度+2。"
+    },
+    {
+      "name": "雪の松島 純米大吟醸 木箱入り",
+      "note": "メーカーは、南部杜氏伝統の技で醸した濃醇辛口の純米大吟醸と紹介している。日本酒度+2。"
+    },
+    {
+      "name": "雪の松島 山田錦の酒 純米吟醸",
+      "note": "日本酒度+2。"
+    },
+    {
+      "name": "雪の松島 蔵の華 純米吟醸",
+      "note": "宮城の酒米「蔵の華」で仕込み、メーカーは柔らかな甘みが特徴と紹介している。"
+    },
+    {
+      "name": "雪の松島 本醸造 入魂超辛+20",
+      "note": "日本酒度+20。"
+    },
+    {
+      "name": "雪の松島 KAI Air 純米原酒",
+      "abv": "12%",
+      "note": "アルコール分を12度と低めにしたと説明されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大和蔵酒造 公式サイト トップページ",
+      "publisher": "大和蔵酒造",
+      "url": "https://taiwagura.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "summary",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "大和蔵酒造",
+      "url": "https://taiwagura.co.jp/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品情報",
+      "publisher": "大和蔵酒造",
+      "url": "https://taiwagura.co.jp/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.sakeMeter",
+        "spec.rice"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。創業・設立年は会社概要・トップページとも掲載なし（founded は null、history も null）。商品情報ページに精米歩合・度数（KAI Air の12度を除く）・酸度・酵母の記載なし。季節限定品・KAIシリーズの大半は products に入れていない。受賞の告知は載せていない。",
+  "updated": "2026-12-23"
+}

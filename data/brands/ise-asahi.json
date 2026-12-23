@@ -1,0 +1,143 @@
+{
+  "id": "ise-asahi",
+  "name": "伊勢旭（旭酒造）",
+  "nameEn": "Ise Asahi (Asahi Shuzo)",
+  "kana": "いせあさひ あさひしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "三重県多気郡明和町山大淀",
+  "maker": "旭酒造株式会社",
+  "founded": {
+    "year": 1875,
+    "what": "旭酒造の創業（明治8年）"
+  },
+  "summary": "三重県明和町の旭酒造が造る清酒の銘柄。公式サイトは、伊勢旭を「美し国伊勢志摩の地酒」と紹介している。",
+  "history": "公式サイトの会社案内によると、明治8年（1875年）に三重県多気郡明和町山大淀で、初代の西山利平治が開業した。現在の当主は六代目で、創業から130年以上にわたり地酒を造り続けていると記している。",
+  "production": "公式サイトによると、仕込み水には櫛田川の伏流水を使い、山田錦の麹で長期低温発酵させ、伝統技術で造り上げるという。原料米には三重県産の酒造好適米「神の穂」を使うと説明している。",
+  "taste": "メーカーは、大吟醸「伊勢旭」を淡麗ながら芳醇でフルーティーな香りが特徴の酒と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "櫛田川の伏流水"
+    },
+    {
+      "key": "koji",
+      "value": "山田錦の麹"
+    },
+    {
+      "key": "fermentation",
+      "value": "長期低温発酵"
+    },
+    {
+      "key": "rice",
+      "value": "三重県産の酒造好適米「神の穂」"
+    },
+    {
+      "key": "rice",
+      "value": "酒蔵横の自家水田で栽培する酒造好適米「北錦」"
+    },
+    {
+      "key": "classification",
+      "value": "大吟醸",
+      "product": "大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦、神の穂",
+      "product": "大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "大吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米酒",
+      "product": "純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "大吟醸",
+      "note": "山田錦、神の穂を精米歩合50%で使う。"
+    },
+    {
+      "name": "純米酒",
+      "note": "精米歩合50%。"
+    },
+    {
+      "name": "上撰 伊勢旭"
+    },
+    {
+      "name": "しぼりたて原酒"
+    },
+    {
+      "name": "にごり原酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "旭酒造 公式サイト トップページ",
+      "publisher": "旭酒造",
+      "url": "https://asahisyuzou.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "旭酒造",
+      "url": "https://asahisyuzou.jp/aboutus/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "spec.water",
+        "spec.koji",
+        "spec.fermentation",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "旭酒造",
+      "url": "https://asahisyuzou.jp/product/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "こだわり",
+      "publisher": "旭酒造",
+      "url": "https://asahisyuzou.jp/obsession/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.koji",
+        "spec.fermentation",
+        "spec.rice"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。商品紹介ページに度数の記載はあるが大吟醸は15%と18%の2種があるため abv は null。原料米の記述がページにより異なる（会社案内は神の穂、こだわりページは自家水田の北錦）ため両方を spec.rice に記載。受賞の記述は載せていない。",
+  "updated": "2026-12-23"
+}

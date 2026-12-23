@@ -1,0 +1,146 @@
+{
+  "id": "hakutaka",
+  "name": "白鷹（白鷹株式会社）",
+  "nameEn": "Hakutaka (Hakutaka Co., Ltd.)",
+  "kana": "はくたか はくたかかぶしきがいしゃ",
+  "type": "sake",
+  "country": "jp",
+  "area": "兵庫県西宮市浜町",
+  "maker": "白鷹株式会社",
+  "founded": {
+    "year": 1862,
+    "what": "白鷹株式会社の創業（文久2年）"
+  },
+  "summary": "兵庫県西宮市の白鷹株式会社が造る清酒の銘柄。公式サイトは、灘五郷の蔵元として、自家醸造100%の「清酒白鷹」を紹介している。",
+  "history": "公式サイトの沿革によると、文久2年（1862年）に初代辰馬悦蔵が辰馬本家から分家して酒造業を始めた。大正13年（1924年）に伊勢神宮の大御饌に清酒が採用され、白鷹が御料酒に選ばれたと記している。昭和4年（1929年）に株式会社辰馬悦蔵商店となり、平成4年（1992年）に白鷹株式会社へ社名を変更した。",
+  "production": "公式サイトによると、仕込み水は西宮市南部に湧く宮水で、自社が所有する8本の井戸のものを使う。兵庫県の山田錦を契約栽培の農家から入れ、伝統技法の生酛造りを続けている。灘の伝統である寒造り（一季醸造）を行い、自社の蔵で造った酒にのみラベルを貼ると説明している。",
+  "taste": "メーカーは、極上白鷹を生酛造りらしいふくらみのある旨味と絶妙なキレの酒、超特撰白鷹をコクと深みのある純米吟醸と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "宮水（自社所有の8本の井戸）"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦（兵庫県の契約栽培）"
+    },
+    {
+      "key": "style",
+      "value": "生酛造り"
+    },
+    {
+      "key": "classification",
+      "value": "大吟醸純米（生酛造り）",
+      "product": "極上白鷹"
+    },
+    {
+      "key": "classification",
+      "value": "吟醸純米（生酛造り）",
+      "product": "超特撰白鷹"
+    },
+    {
+      "key": "classification",
+      "value": "特別純米（生酛造り）",
+      "product": "金松白鷹"
+    },
+    {
+      "key": "classification",
+      "value": "大吟醸古酒",
+      "product": "大吟醸古酒白鷹長期熟成十五年"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "大吟醸古酒白鷹長期熟成十五年"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県吉川町産山田錦",
+      "product": "大吟醸古酒白鷹長期熟成十五年"
+    },
+    {
+      "key": "age",
+      "value": "15年以上熟成",
+      "product": "大吟醸古酒白鷹長期熟成十五年"
+    }
+  ],
+  "products": [
+    {
+      "name": "極上白鷹",
+      "note": "メーカーは、生酛造りらしいふくらみのある旨味と絶妙なキレの酒と紹介している。"
+    },
+    {
+      "name": "超特撰白鷹",
+      "note": "メーカーは、コクと深みのある純米吟醸と紹介している。"
+    },
+    {
+      "name": "金松白鷹",
+      "note": "特別純米（生酛造り）として掲載されている。"
+    },
+    {
+      "name": "大吟醸古酒白鷹長期熟成十五年",
+      "note": "兵庫県吉川町産山田錦、精米歩合35%。15年以上熟成している。"
+    },
+    {
+      "name": "黒松白鷹",
+      "note": "本醸造（特撰）（生酛造り）として掲載されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "白鷹 公式サイト トップページ",
+      "publisher": "白鷹",
+      "url": "https://hakutaka.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "products",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "白鷹",
+      "url": "https://hakutaka.jp/company.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "白鷹の酒",
+      "publisher": "白鷹",
+      "url": "https://hakutaka.jp/about.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water",
+        "spec.rice",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "白鷹",
+      "url": "https://hakutaka.jp/item.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing",
+        "spec.age",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認（about ページは言い換え要約）。商品一覧に度数・日本酒度・酸度の記載なし。伊勢神宮御料酒の『唯一』などの評価、受賞・売上は載せていない。「兵庫県の山田錦を契約栽培」は about ページの『同地域の農家と契約栽培』の記述による。",
+  "updated": "2026-12-23"
+}

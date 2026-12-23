@@ -1,0 +1,168 @@
+{
+  "id": "ruka-tousen-matsuya",
+  "name": "流輝・當選（松屋酒造）",
+  "nameEn": "Ruka / Tousen (Matsuya Sake Brewery)",
+  "kana": "るか とうせん まつやしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "群馬県藤岡市藤岡乙",
+  "maker": "松屋酒造株式会社",
+  "founded": {
+    "year": 1951,
+    "what": "松屋酒造の設立"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "本醸造 當選"
+  },
+  "summary": "群馬県藤岡市の松屋酒造が造る日本酒の銘柄。公式サイトは、同社の銘柄として「流輝（RUKA）」と「當選（TOUSEN）」を紹介している。",
+  "history": "公式サイトの会社情報によると、松屋酒造株式会社の設立は1951年。商品ページによると、「當選」は古くから縁起物として親しまれた名で、昭和10年に先々代社長が命名したとされる。",
+  "production": "公式サイトによると、神流川と鮎川の地下水を井戸から採取して仕込水にしている。小仕込みで昔ながらの機械を使って丁寧に醸し、麹は50時間以上かけて造る。醪は最高品温を12℃に抑えて約30日かけて管理し、昭和48年製のヤエガキ式槽で時間をかけて搾ると説明している。",
+  "taste": "メーカーは、流輝を果実のような味わいと紹介し、流輝 純米吟醸 無ろ過生 山田錦を果実味、甘味、透明感のバランスが良い酒としている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "神流川と鮎川の地下水（マグネシウムを多く含む中硬水）"
+    },
+    {
+      "key": "rice",
+      "value": "全国から集めた酒造好適米。主に山田錦、五百万石、玉栄"
+    },
+    {
+      "key": "style",
+      "value": "小仕込み"
+    },
+    {
+      "key": "koji",
+      "value": "50時間以上かけて造る麹"
+    },
+    {
+      "key": "fermentation",
+      "value": "醪の最高品温を12℃に抑え、約30日かけて管理"
+    },
+    {
+      "key": "classification",
+      "value": "純米酒（火入れ）",
+      "product": "流輝 純米DRY 火入れ"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "流輝 純米吟醸 無ろ過生 山田錦"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過生",
+      "product": "流輝 純米吟醸 無ろ過生 山田錦"
+    },
+    {
+      "key": "classification",
+      "value": "本醸造",
+      "product": "本醸造 當選"
+    },
+    {
+      "key": "rice",
+      "value": "五百万石",
+      "product": "本醸造 當選"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "本醸造 當選"
+    },
+    {
+      "key": "yeast",
+      "value": "協会9号",
+      "product": "本醸造 當選"
+    }
+  ],
+  "products": [
+    {
+      "name": "流輝 純米DRY 火入れ",
+      "note": "発酵をしっかり進めて糖分を少なくし、アルコールをしっかり出したのち加水して仕上げていると説明されている。"
+    },
+    {
+      "name": "流輝 純米吟醸 無ろ過生 五百万石",
+      "note": "無ろ過生。メーカーは、山田錦より「キレイでシャープ」な味わいと説明している。"
+    },
+    {
+      "name": "流輝 純米吟醸 無ろ過生 山田錦",
+      "note": "無ろ過生。メーカーは、果実味、甘味、透明感のバランスが良いと紹介している。"
+    },
+    {
+      "name": "本醸造 當選",
+      "abv": "15%",
+      "note": "五百万石、精米歩合60%、協会9号酵母。常温でもお燗でも楽しめると案内されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "松屋酒造 公式サイト トップページ",
+      "publisher": "松屋酒造",
+      "url": "https://matsuya-sakebrewery.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "summary",
+        "taste",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "松屋酒造",
+      "url": "https://matsuya-sakebrewery.jp/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "酒づくり",
+      "publisher": "松屋酒造",
+      "url": "https://matsuya-sakebrewery.jp/brewing/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.rice",
+        "spec.koji",
+        "spec.fermentation",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "商品一覧（定番）",
+      "publisher": "松屋酒造",
+      "url": "https://matsuya-sakebrewery.jp/product_category/regular/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "本醸造 當選",
+      "publisher": "松屋酒造",
+      "url": "https://matsuya-sakebrewery.jp/product/tousen/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "history",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認（会社情報の『設立』は1951年のみ、創業の記載なし。トップページの内容は2021年時点とのツール注記あり）。受賞（全国新酒鑑評会）の告知は載せていない。流輝の商品ページには精米歩合・度数の記載なし。spec.still は昭和48年製ヤエガキ式槽の記述に対応するが spec には入れていない（槽は搾り機のため）。",
+  "updated": "2026-12-23"
+}

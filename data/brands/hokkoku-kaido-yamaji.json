@@ -1,0 +1,92 @@
+{
+  "id": "hokkoku-kaido-yamaji",
+  "name": "北国街道（山路酒造）",
+  "nameEn": "Hokkoku Kaido (Yamaji Shuzo)",
+  "kana": "ほっこくかいどう やまじしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "滋賀県長浜市木之本町木之本",
+  "maker": "山路酒造有限会社",
+  "founded": {
+    "year": 1532,
+    "what": "山路酒造の創業（天文元年）"
+  },
+  "summary": "滋賀県長浜市の山路酒造が造る日本酒の銘柄。公式サイトは、北国街道シリーズの日本酒と、桑酒を紹介している。",
+  "history": "公式サイトによると、山路酒造は天文元年（1532年）に近江国で創業した。江戸前期から後期には彦根藩の井伊氏のもとで酒造りを行い、現在は長浜市木之本町の北国街道沿いで酒造りを営んでいるという。",
+  "production": "公式サイトによると、酒米は減農薬で栽培し、滋賀県の「環境こだわり農産物」に認定された「玉栄」や、地元米原で栽培された山田錦を使う。麹は3日かけて作り、醪は初添・仲添・留添の三段仕込みで、4日間かけて仕込むと説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "滋賀県の「環境こだわり農産物」に認定された「玉栄」、地元米原で栽培された山田錦"
+    },
+    {
+      "key": "koji",
+      "value": "3日かけて作る麹"
+    },
+    {
+      "key": "style",
+      "value": "三段仕込み（初添・仲添・留添、4日間）"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "北国街道 純米大吟醸「翔」"
+    }
+  ],
+  "products": [
+    {
+      "name": "北国街道 純米酒"
+    },
+    {
+      "name": "北国街道 純米吟醸"
+    },
+    {
+      "name": "北国街道 大吟醸"
+    },
+    {
+      "name": "北国街道 純米大吟醸「翔」"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山路酒造 公式サイト トップページ",
+      "publisher": "山路酒造",
+      "url": "https://hokkokukaidou.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "summary",
+        "products",
+        "spec.rice",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "山路酒造とは",
+      "publisher": "山路酒造",
+      "url": "https://www.hokkokukaidou.com/%E5%B1%B1%E8%B7%AF%E9%85%92%E9%80%A0%E3%81%A8%E3%81%AF",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.rice",
+        "spec.koji",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "オンラインショップ",
+      "publisher": "山路酒造",
+      "url": "https://www.hokkokukaidou.com/%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認（公式サイトは Wix 製で、各ページは要約のみ）。オンラインショップの商品詳細・精米歩合・度数は取得できず、products は商品名のみ。『国内でも古い酒蔵（諸説あり）』などの評価は載せていない。トップページの精米歩合60%は季節限定の無濾過生酒などの記述のため spec には入れていない。",
+  "updated": "2026-12-23"
+}
