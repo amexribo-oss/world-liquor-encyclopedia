@@ -1,0 +1,121 @@
+{
+  "id": "maisels-weisse",
+  "name": "マイゼルス・ヴァイセ",
+  "nameEn": "Maisel's Weisse",
+  "nameLocal": "Brauerei Gebr. Maisel",
+  "kana": "まいぜるす う゛ぁいせ",
+  "type": "beer",
+  "country": "de",
+  "area": "バイエルン バイロイト（Bayreuth）",
+  "maker": "Brauerei Gebr. Maisel",
+  "founded": {
+    "year": 1887,
+    "what": "公式サイトが、ハンス・マイゼルとエーバーハルト（エーバーハルト）・マイゼルが醸造所を設立したとする年"
+  },
+  "abv": {
+    "value": "5.1%",
+    "product": "Maisel's Weisse Original"
+  },
+  "summary": "バイエルンのバイロイトにある醸造所ブラウエライ・ゲブリューダー・マイゼルの小麦ビール（ヴァイスビア）のブランド。公式サイトによると、醸造所は1887年に設立され、現在は4代目の家族経営。",
+  "history": "公式の沿革によると、醸造所は1887年にハンスとエーバーハルト・マイゼルが設立した。1955年にはオスカーとハンスの兄弟が、透明な小麦ビールを初めは「シャンパーニュ・ヴァイツェン」の名で世に出した。1975年に無ろ過で自然に濁るヘーフェヴァイツェンが加わり、1991年に「ヴァイセ・ライヒト」、1995年に「ヴァイセ・ドゥンケル」、2000年に「ヴァイセ・アルコホールフライ」が登場した。2012年にはイェフ・マイゼルがクラフトビールのレーベル「マイゼル＆フレンズ」の共同設立者となった。",
+  "production": "公式サイトによると、ヴァイセ・オリジナルは小麦麦芽と大麦麦芽、酵母、ホップとフィヒテル山地の水で造る。「バイエリッシェ・エーデルライフング（Bayerische Edelreifung）」の品質シールを付けたビールは、1次発酵のあとに新しい酵母と麦汁を加えて2次熟成をさせ、瓶または樽で最長3週間置く。詰める際には低温殺菌をしないと説明している。",
+  "taste": "公式の商品ページは、ヴァイセ・オリジナルを、赤みを帯びて輝くアンバー色で、麦芽・果実・クローブの香りによるまろやかなスパイス感と、ほのかなナツメグの風味があると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "フィヒテル山地の水、小麦麦芽、大麦麦芽、酵母、ホップ",
+      "product": "Maisel's Weisse Original"
+    },
+    {
+      "key": "ibu",
+      "value": "12",
+      "product": "Maisel's Weisse Original"
+    },
+    {
+      "key": "ingredients",
+      "value": "フィヒテル山地の水、小麦麦芽、大麦麦芽、大麦の焙煎麦芽ビール、酵母、ホップ",
+      "product": "Maisel's Weisse Dunkel"
+    },
+    {
+      "key": "fermentation",
+      "value": "1次発酵のあとに新しい酵母と麦汁を加えて2次熟成（Bayerische Edelreifung）。低温殺菌はしない（品質シールを付けたビールについての説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Maisel's Weisse Original",
+      "abv": "5.1%",
+      "note": "無ろ過のヘーフェヴァイツェン。IBU 12"
+    },
+    {
+      "name": "Maisel's Weisse Dunkel",
+      "abv": "5.1%",
+      "note": "公式の表示はマホガニー色のヴァイスビア"
+    },
+    {
+      "name": "Maisel's Weisse Kristall",
+      "note": "公式の説明は、輝く黄色の透明なヴァイスビア。度数5.0%"
+    },
+    {
+      "name": "Maisel's Weisse Leicht",
+      "note": "公式の説明は、オリジナルよりアルコールが38%少ない"
+    },
+    {
+      "name": "Maisel's Weisse Alkoholfrei",
+      "note": "ノンアルコール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maisel（トップページ）",
+      "publisher": "Brauerei Gebr. Maisel 公式サイト",
+      "url": "http://www.maisel.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Brautradition（醸造の伝統・沿革）",
+      "publisher": "Brauerei Gebr. Maisel 公式サイト",
+      "url": "https://www.maisel.com/familie-maisel/brautradition/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Maisel's Weisse Original（商品ページ）",
+      "publisher": "Brauerei Gebr. Maisel 公式サイト",
+      "url": "https://www.maisel.com/maisels-weisse/maisels-weisse-original/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Maisel's Weisse Dunkel（商品ページ）",
+      "publisher": "Brauerei Gebr. Maisel 公式サイト",
+      "url": "https://www.maisel.com/maisels-weisse/maisels-weisse-dunkel/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。『Brauerei des Jahres』『世界最高の小麦ビール』などの受賞表記は載せていない。Edelreifung の説明は同シールを使う他社（Schneider Weisse、Erdinger）も含む共通の説明のため、マイゼルの製法としては『品質シールを付けたビール』に限定して書いた。Leicht の数値はアルコール減の比率のみで度数は不明。",
+  "updated": "2026-12-23"
+}

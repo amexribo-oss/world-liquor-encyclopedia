@@ -1,0 +1,129 @@
+{
+  "id": "zipfer",
+  "name": "ツィプファー",
+  "nameEn": "Zipfer",
+  "nameLocal": "Brauerei Zipf",
+  "kana": "つぃぷふぁー",
+  "type": "beer",
+  "country": "at",
+  "area": "オーバーエスターライヒ州 ハウスルックフィアテル ツィプフ（Zipf）",
+  "maker": "Brauerei Zipf",
+  "founded": {
+    "year": 1858,
+    "what": "公式サイトが、ウィーンの銀行家フランツ・シャウプがツィプフに小さな私営の醸造所を設立したとする年"
+  },
+  "abv": {
+    "value": "5.4%",
+    "product": "Zipfer Urtyp"
+  },
+  "summary": "オーストリアのツィプフにあるビールのブランド。公式サイトは「1858年から」ツィプフの小さな村で醸造していると記し、水は醸造所自前の泉、ホップはミュールフィアテル産の天然ホップを使うと説明している。",
+  "history": "公式サイトによると、1858年にウィーンの銀行家フランツ・シャウプが小さな私営の醸造所を設立し、1863年に蒸気機関を導入して年産を1,543hlから14,206hlに増やした。1921年には株式会社となり、1967年に「ウルティプ（Urtyp）」を発売した。1970年にオーストリア・ブラウ・アクティエンゲゼルシャフトと合併し、2003年にはオーストリア・ブラウ・ウニオンがハイネケン社と合併したと記されている。",
+  "production": "公式サイトによると、水は醸造所自前の泉の水、ホップは当時からミュールフィアテル産の天然ホップを使い、ウルティプは4種類の厳選したミュールフィアテル産天然ホップで醸造される。商品ページにはウルティプの原料として、水、大麦麦芽、ホップ（マグナム、ペルレ、テットナンガー、シュパルター・セレクト）が挙がる。",
+  "taste": "公式の商品一覧は、ウルティプを、バランスのとれた果実味と繊細なホップの苦み、控えめな麦芽の風味があると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "醸造所自前の泉の水"
+    },
+    {
+      "key": "hops",
+      "value": "マグナム、ペルレ、テットナンガー、シュパルター・セレクト（ミュールフィアテル産の天然ホップ4種類と説明）",
+      "product": "Zipfer Urtyp"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ",
+      "product": "Zipfer Urtyp"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ（マグナム、ペルレ）",
+      "product": "Zipfer Märzen"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zipfer Urtyp",
+      "abv": "5.4%",
+      "note": "公式の商品一覧では、水、大麦麦芽、ホップ4種類"
+    },
+    {
+      "name": "Zipfer Märzen",
+      "abv": "5.0%"
+    },
+    {
+      "name": "Zipfer Kellerbier",
+      "abv": "5.0%"
+    },
+    {
+      "name": "Zipfer Naturhopfen-Pils",
+      "abv": "5.2%"
+    },
+    {
+      "name": "Zipfer Drei",
+      "abv": "3.0%",
+      "note": "公式サイトの沿革は、1997年に低アルコールのビールの需要に応えた「ツィプファー・メディウム（のちのドライ）」として記す"
+    },
+    {
+      "name": "Zipfer 0.0",
+      "abv": "0.0%",
+      "note": "ノンアルコールのビール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1970,
+      "what": "ツィプフの醸造所がオーストリア・ブラウ・アクティエンゲゼルシャフトと合併する"
+    },
+    {
+      "year": 2003,
+      "what": "オーストリア・ブラウ・ウニオン（Österreichische Brau Union）がハイネケン社と合併する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zipfer（トップページ）",
+      "publisher": "Zipfer 公式サイト",
+      "url": "https://www.zipfer.at/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Über uns（沿革）",
+      "publisher": "Zipfer 公式サイト",
+      "url": "https://www.zipfer.at/ueber-uns/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "owners",
+        "spec.water",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Unser Bier（ビール一覧）",
+      "publisher": "Zipfer 公式サイト",
+      "url": "https://www.zipfer.at/unser-bier/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。各ページに16歳以上の確認（Bist du schon über 16?）が表示されたが回答していない（本文は読めた）。ビールの種類名（スタイル）は商品名からの推測になるため載せていない。季節の Bock・Doppelgold（一部の店のみ）は載せていない。1921年の株式会社化は所有の変化の記述が曖昧なため owners には入れていない。",
+  "updated": "2026-12-23"
+}

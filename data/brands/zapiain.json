@@ -1,0 +1,130 @@
+{
+  "id": "zapiain",
+  "name": "サピアイン",
+  "nameEn": "Zapiain",
+  "nameLocal": "Zapiain Sagardoa",
+  "kana": "さぴあいん",
+  "type": "cider",
+  "country": "es",
+  "area": "バスク地方 ギプスコア県 アスティガラガ（Astigarraga）",
+  "maker": "Zapiain Sagardoa",
+  "abv": {
+    "value": "約6%",
+    "product": "Zapiain の天然シードル（Gorenak、Ekologikoa、Joanes de Zapiain、Euskal Sagardoa、Premium の商品ページに共通の「alrededor de 6%」の表示）"
+  },
+  "summary": "スペイン・バスク地方のアスティガラガにあるシードル醸造所（サガルドテギ）。公式サイトは、数世紀にわたる歴史と知識を受け継ぐとし、沿革ページは1542年の証書から家名とシードルの結びつきをたどる。",
+  "history": "公式の沿革ページによると、1542年6月3日の証書で、ホアネス・デ・サピアインがアスティガラガのリンゴの木の区画を買った記録がある。1591年にはサン・セバスティアン市議会が、条例に反して大量のシードルを町へ持ち込んで売ったとしてフアン・デ・サピアインを訴え、1595年の文書がそれを再確認した。公式サイトは、醸造所の貯蔵庫は1961年から1964年にかけてNicolás Roxario Zapiain Agirregabiriaが建てたと記す。",
+  "production": "公式サイトによると、リンゴは自社の果樹園と地元の供給者から集め、山や丘の急斜面のため機械が使えず栽培も収穫も手作業で行う。収穫は初秋で、リンゴは水と重力で運び、手選別してから圧搾する。シードルは保存料を使わず、無ろ過・無清澄で、発酵による自然な炭酸を含み、亜硫酸塩は添加しないとされる。",
+  "taste": "公式の商品ページは、天然シードルを、爽やかで飲み口が長く、はっきりした酸味があると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "公式サイトが挙げるバスクの在来品種：モコ（Moko）、ゲサミナ（Gezamina）、ウルテビ・アウンディ（Urtebi Haundi）、ウルテビ・チキ（Urtebi Txiki）、パツォルア（Patzolua）、ウルディン・サガラ（Urdin Sagarra）、マントニ（Manttoni）"
+    },
+    {
+      "key": "appellation",
+      "value": "Euskal Sagardoa（バスク地方の原産地呼称。公式サイトによると115の在来品種が認められる）",
+      "product": "Zapiain Euskal Sagardoa"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過・無清澄。保存料なし、亜硫酸塩の添加なし。炭酸は発酵由来",
+      "product": "Zapiain の天然シードル（商品ページに共通の説明）"
+    },
+    {
+      "key": "cask",
+      "value": "主要な貯蔵庫に容量15,000リットルのクペラ（大樽）22基。のちに33,000リットルの槽6基の第2貯蔵庫が加わった（2001年には温度管理のステンレスタンクも導入）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zapiain Gorenak",
+      "abv": "約6%",
+      "note": "天然シードル。公式サイトの商品ページに掲載"
+    },
+    {
+      "name": "Zapiain Euskal Sagardoa",
+      "abv": "約6%",
+      "note": "公式の表示は、バスク地方の原産地呼称（Euskal Sagardoa）"
+    },
+    {
+      "name": "Zapiain Ekologikoa",
+      "abv": "約6%",
+      "note": "公式サイトの天然シードルのページに掲載（有機）"
+    },
+    {
+      "name": "Joanes de Zapiain",
+      "abv": "約6%",
+      "note": "公式サイトの天然シードルのページに掲載"
+    },
+    {
+      "name": "Zapiain Premium",
+      "abv": "約6%",
+      "note": "公式サイトの天然シードルのページに掲載"
+    },
+    {
+      "name": "Zapiain Bizi-Goxo",
+      "note": "公式サイトの商品一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zapiain Sagardoa（トップページ）",
+      "publisher": "Zapiain 公式サイト",
+      "url": "https://zapiain.eus/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Historia（沿革）",
+      "publisher": "Zapiain 公式サイト",
+      "url": "https://www.zapiain.eus/nuestra-historia/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Sidra natural（天然シードル）",
+      "publisher": "Zapiain 公式サイト",
+      "url": "https://www.zapiain.eus/sidra-natural/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.appellation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Nuestras manzanas（私たちのリンゴ）",
+      "publisher": "Zapiain 公式サイト",
+      "url": "https://www.zapiain.eus/nuestras-manzanas/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Nuestra bodega（私たちの醸造所）",
+      "publisher": "Zapiain 公式サイト",
+      "url": "https://www.zapiain.eus/nuestra-bodega/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに年齢確認（¿Eres mayor de edad?）が表示されるが回答していない（本文は読めた）。創業年は公式ページに無く founded は null。『品質マーク』や受賞の記述、1571〜1713年のテラノバ（漁業）の記述は載せていない。度数はサイト共通の「約6%」で、Bizi-Goxo などの度数は不明。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "birra-moretti",
+  "name": "ビッラ・モレッティ",
+  "nameEn": "Birra Moretti",
+  "kana": "びっらもれってぃ",
+  "type": "beer",
+  "country": "it",
+  "area": "ウーディネ（Udine、フリウリ）",
+  "founded": {
+    "year": 1859,
+    "what": "公式の商品ページが、ルイジ・モレッティがウーディネでビールと氷の工場として設立したとする年"
+  },
+  "abv": {
+    "value": "4.6%",
+    "product": "Birra Moretti Ricetta Originale"
+  },
+  "summary": "イタリアのビールブランド。公式サイトは「1859年から」と記し、沿革ページはルイジ・モレッティがウーディネで「ビールと氷の工場」を開いたところから語り始める。",
+  "history": "公式の沿革ページによると、ルイジ・モレッティがオーストリア＝ハンガリー帝国領だったフリウリのウーディネでビールと氷の工場（Fabbrica di Birra e Ghiaccio）を開き、1年にわたる試行のあとに最初の瓶ができた。20世紀初頭にはフリウリの人々のビールとなり、地域の外でも知られるようになった。2015年から2018年にかけて Le Regionali、La Bianca、IPA がラインナップに加わり、2021年には「フィルトラータ・ア・フレッド」が発売された。",
+  "production": "公式の商品ページによると、リチェッタ・オリジナーレは下面発酵のラガーで、原料は水、大麦麦芽、トウモロコシ、ホップ。冷却ろ過のフィルトラータ・ア・フレッドは、ビールを−1℃まで冷やしてろ過する工程を使うとされる。",
+  "taste": "公式の商品ページは、リチェッタ・オリジナーレを、麦芽の香りを爽やかで花のような香りが整え、麦芽の風味で始まり繊細な苦みで終わる麦わら色のビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー（下面発酵）",
+      "product": "Birra Moretti Ricetta Originale"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、トウモロコシ、ホップ",
+      "product": "Birra Moretti Ricetta Originale"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ",
+      "product": "Birra Moretti Baffo d'Oro"
+    },
+    {
+      "key": "style",
+      "value": "ボック（下面発酵）。公式の表示は、淡色・焙煎した色・焙煎の3種類の麦芽を使う「トレ・マルティ」",
+      "product": "Birra Moretti La Rossa"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却ろ過（−1℃まで冷やす）",
+      "product": "Birra Moretti Filtrata a Freddo"
+    }
+  ],
+  "products": [
+    {
+      "name": "Birra Moretti Ricetta Originale",
+      "abv": "4.6%",
+      "note": "公式の表示は下面発酵のラガー"
+    },
+    {
+      "name": "Birra Moretti Filtrata a Freddo",
+      "abv": "4.3%",
+      "note": "公式の表示は下面発酵のラガー。2021年発売と沿革ページに記される"
+    },
+    {
+      "name": "Birra Moretti Baffo d'Oro",
+      "abv": "4.8%",
+      "note": "公式の表示は下面発酵のラガー（大麦麦芽のみ使用と説明）"
+    },
+    {
+      "name": "Birra Moretti La Rossa",
+      "abv": "7.2%",
+      "note": "公式の表示はボック"
+    },
+    {
+      "name": "Birra Moretti IPA",
+      "note": "公式サイトの一覧に掲載"
+    },
+    {
+      "name": "Birra Moretti La Bianca",
+      "note": "公式サイトの一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Birra Moretti（トップページ）",
+      "publisher": "Birra Moretti 公式サイト",
+      "url": "http://www.birramoretti.it/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Storia（沿革）",
+      "publisher": "Birra Moretti 公式サイト",
+      "url": "https://www.birramoretti.it/storia/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "products",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Ricetta Originale（商品ページ）",
+      "publisher": "Birra Moretti 公式サイト",
+      "url": "https://www.birramoretti.it/le-birre/ricetta-originale/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "founded",
+        "area",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Filtrata a Freddo（商品ページ）",
+      "publisher": "Birra Moretti 公式サイト",
+      "url": "https://www.birramoretti.it/le-birre/filtrata-a-freddo/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Baffo d'Oro（商品ページ）",
+      "publisher": "Birra Moretti 公式サイト",
+      "url": "https://www.birramoretti.it/le-birre/baffo-doro/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "La Rossa（商品ページ）",
+      "publisher": "Birra Moretti 公式サイト",
+      "url": "https://www.birramoretti.it/le-birre/la-rossa/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。メーカー名はフッター（©・法人表記）にしかなく maker は null、owners も無し。『イタリアで最も売れているラガー』『メダル』『唯一の口ひげ』などの評価・主張は載せていない。『Come facciamo la birra』のページは本文が空で使っていない。沿革ページの年は年の記載のある2015〜2018年・2021年のみ載せた。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "giffard",
+  "name": "ジファール",
+  "nameEn": "Giffard",
+  "kana": "じふぁーる",
+  "type": "liqueur",
+  "country": "fr",
+  "area": "ロワール アンジェ（Angers）",
+  "maker": "Giffard",
+  "founded": {
+    "year": 1885,
+    "what": "公式サイトが、エミール・ジファールが蒸留所（distillerie）を設立したとする年（公式サイトは「1885年のメント・パスティーユの誕生から」とも記す）"
+  },
+  "summary": "フランス、アンジェのリキュールとシロップのメーカー。公式サイトによると、薬剤師エミール・ジファールが1885年に白いミントのリキュールを作ったのが始まりで、現在は5世代にわたる家族経営。",
+  "history": "公式サイトによると、アンジェの薬剤師エミール・ジファールは1885年、ひどく暑い夏に隣のグラン・ホテルの客に試してもらいながら白いミントのリキュールを作った。その後、薬局を蒸留所に変え、当時人気のミントのパスティーユにちなんで「メント・パスティーユ」と名づけた。5世代にわたり、現在も家族経営で、ブルーノとエディット・ジファールが率いている。",
+  "production": "公式サイトによると、メント・パスティーユはアンジュー産の「ミッチャム種」のペパーミントを使い、レシピは秘密とされる。果実や植物は主に地元の地域から買い、カシスは100%がアンジュー産、果実と植物の購入の65%がフランスの生産者からだという。果実はアルコールに24時間から3か月浸漬し、瓶詰めの前に1ロットごとに味を確かめる。",
+  "taste": "公式の商品ページは、メント・パスティーユを、澄んで爽やかで、氷の上でそのまま、または炭酸水で割って飲む、シャーベットのような冷たい余韻のリキュールと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "アンジュー産のミッチャム種ペパーミント",
+      "product": "Menthe-Pastille"
+    },
+    {
+      "key": "ingredients",
+      "value": "アンジュー産カシス",
+      "product": "Crème de Cassis d'Anjou"
+    },
+    {
+      "key": "botanicals",
+      "value": "果実、花、根、樹皮（公式サイトの、リキュール全般についての説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Menthe-Pastille",
+      "note": "公式サイトによると、1885年に作られたリキュール。ミッチャム種のペパーミント"
+    },
+    {
+      "name": "Crème de Cassis d'Anjou",
+      "note": "公式サイトのクレーム・ド・フリュイの区分"
+    },
+    {
+      "name": "Liqueur Curaçao Triple Sec",
+      "note": "公式サイトのプレミアムの区分"
+    },
+    {
+      "name": "Liqueur Abricot du Roussillon",
+      "note": "公式サイトのプレミアムの区分"
+    },
+    {
+      "name": "Crème de Pamplemousse Rose",
+      "note": "公式サイトのクレーム・ド・フリュイの区分"
+    },
+    {
+      "name": "Liqueur Fleur de Sureau Sauvage",
+      "note": "公式サイトのプレミアムの区分"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Giffard（トップページ）",
+      "publisher": "Giffard 公式サイト",
+      "url": "http://www.giffard.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Maison Giffard（沿革）",
+      "publisher": "Giffard 公式サイト",
+      "url": "https://www.giffard.com/fr/maison-giffard",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Menthe-Pastille（商品ページ）",
+      "publisher": "Giffard 公式サイト",
+      "url": "https://www.giffard.com/fr/menthe-pastille",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Liqueurs（リキュール一覧）",
+      "publisher": "Giffard 公式サイト",
+      "url": "https://www.giffard.com/fr/4-liqueurs",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。各ページの冒頭に年齢確認（生まれた年を入力する形式）が表示されたが入力していない（本文は読めた）。度数はページに無く abv は null。『世界の一流バーで採用』などの主張は載せていない。所有の変遷の記載は無し。",
+  "updated": "2026-12-23"
+}

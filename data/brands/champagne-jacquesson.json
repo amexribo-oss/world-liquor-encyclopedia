@@ -1,0 +1,130 @@
+{
+  "id": "champagne-jacquesson",
+  "name": "シャンパーニュ・ジャクソン",
+  "nameEn": "Champagne Jacquesson",
+  "kana": "しゃんぱーにゅ じゃくそん",
+  "type": "wine",
+  "country": "fr",
+  "area": "シャンパーニュ ディジー（Dizy）",
+  "maker": "Champagne Jacquesson",
+  "founded": {
+    "year": 1798,
+    "what": "公式サイトが、クロード・ジャクソンとメミー・ジャクソンがシャロン＝シュル＝マルヌで設立（fondée）したとする年"
+  },
+  "abv": {
+    "value": "11.00%",
+    "product": "Avize, Champ Caïn 2014"
+  },
+  "summary": "シャンパーニュのメゾン。公式サイトによると、1798年にシャロン＝シュル＝マルヌでクロードとメミー・ジャクソンが設立し、1974年にシケ家が引き継いだときにディジーへ移った。",
+  "history": "公式サイトによると、メゾンは1798年にシャロン＝シュル＝マルヌで設立され、アドルフ・ジャクソンのもとで発展し、1844年にはミュズレ（コルク栓を留める針金の留め具）の特許を取った。1924年にはド・タシニー家が取得し、1974年にシケ家が引き継いでドメーヌをディジーに移した。2022年末にはピノー家とアンリオ・ラ・ルジエール家が所有するアルテミス・ドメーヌに加わったと記されている。",
+  "production": "公式サイトによると、自社畑は36ヘクタールで、アヴィーズ、アイ、ディジー、オワリ、シャンピヨン、オートヴィレールの各村にあり、2010年から有機認証を受けている。圧搾は垂直式プレスで穏やかに行い、一番搾りの果汁のみを使い、大樽（フードル）で醸造・熟成して、清澄も濾過もしないとされる。また、熟成は長く、ドザージュは少ない。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "大樽（オークのフードル）で醸造・熟成。清澄・濾過なし"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ（アヴィーズの区画 Champ Caïn。1962年に1.30ヘクタールへ植樹）",
+      "product": "Avize, Champ Caïn 2014"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール（ディジーの区画 Terres Rouges。1993年に1.33ヘクタールへ植樹）",
+      "product": "Dizy, Terres Rouges 2014"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ（ディジーの区画 Corne Bautray。1960年に1ヘクタールへ植樹）",
+      "product": "Dizy, Corne Bautray 2014"
+    },
+    {
+      "key": "age",
+      "value": "ベースは2015年（アッサンブラージュの60%）、澱とともに89か月、コルク栓で熟成（2024年3月デゴルジュマン）",
+      "product": "Cuvée n°743 Dégorgement Tardif"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cuvée n°748",
+      "note": "ベースのヴィンテージは2020年。ドザージュ2g/L。フードルで醸造・熟成し、清澄・濾過なし"
+    },
+    {
+      "name": "Cuvée n°743 Dégorgement Tardif",
+      "note": "ベースのヴィンテージは2015年。ドザージュ0g/L。2024年3月デゴルジュマン"
+    },
+    {
+      "name": "Dizy, Terres Rouges 2014",
+      "abv": "10.90%",
+      "note": "ピノ・ノワール。ドザージュ0g/L。2023年3月デゴルジュマン"
+    },
+    {
+      "name": "Avize, Champ Caïn 2014",
+      "abv": "11.00%",
+      "note": "シャルドネ。ドザージュ0g/L。2024年1月デゴルジュマン"
+    },
+    {
+      "name": "Dizy, Corne Bautray 2014",
+      "abv": "12.30%",
+      "note": "シャルドネ。ドザージュ0.5g/L。2024年2月デゴルジュマン"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1924,
+      "what": "ド・タシニー家がメゾンを取得する"
+    },
+    {
+      "year": 1974,
+      "what": "シケ（Chiquet）家が引き継ぎ、ドメーヌをディジーに移す"
+    },
+    {
+      "year": 2022,
+      "what": "年末に、ピノー家とアンリオ・ラ・ルジエール家が所有するアルテミス・ドメーヌに加わる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Champagne Jacquesson（トップページ）",
+      "publisher": "Champagne Jacquesson 公式サイト",
+      "url": "http://www.champagnejacquesson.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Le Domaine（ドメーヌ）",
+      "publisher": "Champagne Jacquesson 公式サイト",
+      "url": "https://champagnejacquesson.com/domaine",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Œnothèque / Programme 2025（今年のワイン）",
+      "publisher": "Champagne Jacquesson 公式サイト",
+      "url": "https://champagnejacquesson.com/oenotheque/2025",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに年齢確認の表示（Entrer ボタン）があったが回答していない（本文は読めた）。ナポレオンの逸話は『噂』として載せていない。マニフェスト（700）ページは使っていない。ブドウ品種の比率はNo.748・743のページに無く載せていない。『最良のアサンブラージュ』などの標語は載せていない。",
+  "updated": "2026-12-23"
+}

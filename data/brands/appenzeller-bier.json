@@ -1,0 +1,141 @@
+{
+  "id": "appenzeller-bier",
+  "name": "アッペンツェラー・ビール",
+  "nameEn": "Appenzeller Bier",
+  "nameLocal": "Brauerei Locher",
+  "kana": "あっぺんつぇらー びーる",
+  "type": "beer",
+  "country": "ch",
+  "area": "アッペンツェル（Appenzell、CH-9050）",
+  "maker": "Brauerei Locher AG",
+  "founded": {
+    "year": 1886,
+    "what": "公式サイトが、ロッヘル家がアッペンツェラー・ビールを醸造してきた起点とする年（沿革ページは、競売にかけられたアッペンツェルの醸造所をヨハン・クリストフ・ロッヘルが取得した年とする）"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Quöllfrisch Hell"
+  },
+  "summary": "スイスのアッペンツェルで、ロッヘル家が醸造するビールのブランド。公式サイトは、1886年からロッヘル家が5代にわたってアッペンツェラー・ビールを造ってきたと記す。",
+  "history": "公式の沿革ページによると、1886年にアッペンツェルの醸造所が競売にかけられ、ヨハン・クリストフ・ロッヘルが取得した。1908年にカールと弟のオスカルが「ゲブリューダー・ロッヘル」を設立し、1963年に株式会社「ブラウエライ・K・ロッヘルAG」となった。1992年には、ビールのカルテルが終わったあとに「クェルフリッシュ（Quöllfrisch）」が生まれ、1996年にはスイスでの醸造用大麦の栽培を再開、2005年にアッペンツェルの村はずれに新しい醸造施設ができた。",
+  "production": "公式サイトによると、基本の原料はクェルフリッシュ（quellfrisch）の水、大麦麦芽、ホップ、酵母。1996年から、50軒を超える山の農家と標高1,200〜1,700mで大麦を栽培し、年間最大400トンを納めるとされる。",
+  "taste": "公式の商品ページは、クェルフリッシュ・ヘルを、口当たりがしっかりして、爽やかで果実味があり、酵母の風味が強いと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Quöllfrisch Hell"
+    },
+    {
+      "key": "ingredients",
+      "value": "湧き水、大麦麦芽、ホップ",
+      "product": "Quöllfrisch Hell"
+    },
+    {
+      "key": "style",
+      "value": "スペシャルビール（公式の表示は、ほんのり甘い樫の木の香り。熟成期間の記載は無し）",
+      "product": "Holzfass Bier"
+    },
+    {
+      "key": "ingredients",
+      "value": "湧き水、大麦麦芽、ホップ、酵母",
+      "product": "Holzfass Bier"
+    }
+  ],
+  "products": [
+    {
+      "name": "Quöllfrisch Hell",
+      "abv": "4.8%",
+      "note": "公式の表示はラガー。飲む温度は4〜6℃"
+    },
+    {
+      "name": "Holzfass Bier",
+      "abv": "5.2%",
+      "note": "公式の表示はスペシャルビール"
+    },
+    {
+      "name": "Quöllfrisch Leicht",
+      "abv": "2.6%"
+    },
+    {
+      "name": "Quöllfrisch Dunkel",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Quöllfrisch Naturtrüb",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "IPA - India Pale Ale",
+      "note": "公式の表示はIPA"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1886,
+      "what": "競売にかけられたアッペンツェルの醸造所を、ヨハン・クリストフ・ロッヘルが取得する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Familienunternehmen（家族経営）",
+      "publisher": "Appenzeller Bier（Brauerei Locher）公式サイト",
+      "url": "https://www.appenzellerbier.ch/de/brauerei/familienunternehmen.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Geschichte（沿革）",
+      "publisher": "Appenzeller Bier（Brauerei Locher）公式サイト",
+      "url": "https://appenzellerbier.ch/de/geschichte",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "Quöllfrisch（ビール一覧）",
+      "publisher": "Appenzeller Bier（Brauerei Locher）公式サイト",
+      "url": "https://appenzellerbier.ch/de/quoellfrisch",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Quöllfrisch Hell（商品ページ）",
+      "publisher": "Appenzeller Bier（Brauerei Locher）公式サイト",
+      "url": "https://appenzellerbier.ch/de/bierspezialitaeten/app-bier-qu%C3%B6llfrisch-hell",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Holzfass Bier（商品ページ）",
+      "publisher": "Appenzeller Bier（Brauerei Locher）公式サイト",
+      "url": "https://appenzellerbier.ch/de/bierspezialitaeten/app-bier-holzfassbier",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。1886年は『ロッヘル家の起点』（沿革ページは『創業』の語を使っていない）。World Beer Awards などの受賞、『スイスの醸造所初のオンライン』の主張は載せていない。同じ会社のウイスキー（ゼンティス・モルト）は既存の別ページ。水の出所はページに記載が無い。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "argiolas",
+  "name": "アルジオラス",
+  "nameEn": "Argiolas",
+  "kana": "あるじおらす",
+  "type": "wine",
+  "country": "it",
+  "area": "サルデーニャ州 セルディアーナ（Serdiana、カリアリ県）",
+  "summary": "イタリアのサルデーニャ島のワイナリー。公式サイトによると、拠点はセルディアーナのパルテオッラにある伝統的な家屋で、物語は20世紀初めに始まり、いまは孫の世代が会社を率いている。",
+  "history": "公式サイトによると、アントニオ・アルジオラスは父から受け継いだセルディアーナの3ヘクタールの地所に最初のブドウ畑を植えた。1979年にアルゼンチンとカリフォルニアを訪れたあと、より大きく機械化された農園へ向かい、セレガスのサ・タンカとシシニの地所を取得した。息子のフランコとジュゼッペが志を継ぎ、現在は孫のヴァレンティーナ、フランチェスカ、アントニオが会社を率いている。",
+  "production": "公式サイトによると、畑はセルディアーナ、サルシス地方のイス・ソリナス（カリニャーノ）、セレガスのヴィーニェ・ヴェッキエ、トレクセンタの丘のサ・タンカ（赤ワイン用のブドウ）とシシニ（ヴェルメンティーノのような白ブドウ）にある。この会社は革新に賭け、地元のブドウ品種を守りながら、持続可能性にも投資すると説明している。トゥッリガは、フランスのオークのバリックで18〜24か月、その後瓶で12〜14か月熟成させる。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ヴェルメンティーノ・ディ・サルデーニャ DOC",
+      "product": "Costamolino"
+    },
+    {
+      "key": "appellation",
+      "value": "カンノナウ・ディ・サルデーニャ DOC",
+      "product": "Costera"
+    },
+    {
+      "key": "appellation",
+      "value": "ヴィーノ・ロッソ IGT イゾラ・デイ・ヌラーゲ",
+      "product": "Turriga"
+    },
+    {
+      "key": "cask",
+      "value": "フランスのオークのバリックで18〜24か月、その後瓶で12〜14か月熟成",
+      "product": "Turriga"
+    },
+    {
+      "key": "fermentation",
+      "value": "最上の果汁（モスト・フィオーレ）のみを10〜12℃で自然に静置し、16〜18℃で約20日発酵させる",
+      "product": "Costamolino"
+    },
+    {
+      "key": "fermentation",
+      "value": "28〜30℃の温度管理で約10〜12日間の発酵・マセラシオン。マロラクティック発酵は釉薬コンクリートタンクで行う",
+      "product": "Costera"
+    }
+  ],
+  "products": [
+    {
+      "name": "Turriga",
+      "note": "ヴィーノ・ロッソ IGT イゾラ・デイ・ヌラーゲ。公式サイトによると最初の収穫は1988年で、1991年に通（intenditori）向けに出された"
+    },
+    {
+      "name": "Costamolino",
+      "note": "ヴェルメンティーノ・ディ・サルデーニャ DOC。公式の説明は、わずかに緑がかった麦わら色で、さわやかな辛口"
+    },
+    {
+      "name": "Costera",
+      "note": "カンノナウ・ディ・サルデーニャ DOC"
+    },
+    {
+      "name": "Perdera",
+      "note": "モニカ・ディ・サルデーニャ DOC"
+    },
+    {
+      "name": "Korem",
+      "note": "IGT ボヴァーレ・イゾラ・デイ・ヌラーゲ"
+    },
+    {
+      "name": "Antonio 100",
+      "note": "カンノナウ・ディ・サルデーニャ DOC パッシート"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Argiolas（トップページ）",
+      "publisher": "Argiolas 公式サイト",
+      "url": "http://www.argiolas.it/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Argiolas（会社紹介）",
+      "publisher": "Argiolas 公式サイト",
+      "url": "https://www.argiolas.it/argiolas/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "I nostri vini（ワイン一覧）",
+      "publisher": "Argiolas 公式サイト",
+      "url": "https://www.argiolas.it/i-nostri-vini/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Turriga（商品ページ）",
+      "publisher": "Argiolas 公式サイト",
+      "url": "https://www.argiolas.it/turriga/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Costamolino（商品ページ）",
+      "publisher": "Argiolas 公式サイト",
+      "url": "https://www.argiolas.it/prodotto/costamolino/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.appellation",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Costera（商品ページ）",
+      "publisher": "Argiolas 公式サイト",
+      "url": "https://www.argiolas.it/prodotto/costera/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.appellation",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページは『Dal 1938』の記載があるが、会社紹介ページは『20世紀初めに始まる』とあり食い違い（創業の言葉でもない）ため founded は null。度数・ブドウの比率はページに無く載せていない。メーカー名の記載は読んだページに無く maker は null。蒸留酒（グランジン、グラッパ等）は載せていない。",
+  "updated": "2026-12-23"
+}

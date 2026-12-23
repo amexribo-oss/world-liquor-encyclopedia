@@ -1,0 +1,111 @@
+{
+  "id": "tasca-dalmerita",
+  "name": "タスカ・ダルメリータ",
+  "nameEn": "Tasca d'Almerita",
+  "kana": "たすか だるめりーた",
+  "type": "wine",
+  "country": "it",
+  "area": "シチリア島中部 レガレアーリ（Regaleali）",
+  "summary": "イタリア・シチリア島のワイナリー。公式サイトによると、レガレアーリを1830年から所有する一族が、レガレアーリ、サリーナ島のカポファーロ、エトナのタスカンテ、モツィア島のトゥナータ・ウィテカー、モンレアーレのサリエ・ド・ラ・トゥールの5つの地所を手がける。",
+  "history": "公式サイトの年表によると、1830年にルチオとカルメロのマストロジョヴァンニ・タスカ兄弟がレガレアーリの1,200ヘクタールを購入した。1960年に「レガレアーリ・ビアンコ」が、1970年に「レガレアーリ・リゼルヴァ・デル・コンテ」の最初のヴィンテージが出た。1979年にはカベルネ・ソーヴィニヨン、シャルドネ、ピノ・ノワール、ソーヴィニヨン・ブランを植え、2006年にエトナで「タスカンテ」計画が始まった。",
+  "production": "公式サイトは、在来品種と、ブドウ栽培の潜在力が最も高い土地を生かすことを目標に掲げている。アルメリータ・ブリュットは瓶内二次発酵（クラシック方式）で澱とともに24か月、コンテッサ・フランカは澱とともに60か月置くと記される。畑はオリーブ、穀物、アーモンドと並んで耕作されているという。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "インツォリアとソーヴィニヨン・タスカ（在来品種）",
+      "product": "Nozze d'Oro"
+    },
+    {
+      "key": "grapes",
+      "value": "インツォリア、カタラット、グレガニコ（1960年に登場したとき）",
+      "product": "Regaleali Bianco"
+    },
+    {
+      "key": "appellation",
+      "value": "DOC コンテア・ディ・スクラファーニ",
+      "product": "Riserva del Conte"
+    },
+    {
+      "key": "appellation",
+      "value": "DOC シチリア",
+      "product": "Regaleali Nero d'Avola"
+    },
+    {
+      "key": "age",
+      "value": "澱とともに60か月（2010年ヴィンテージのエクストラ・ブリュット）",
+      "product": "Contessa Franca"
+    },
+    {
+      "key": "age",
+      "value": "クラシック方式で澱とともに24か月",
+      "product": "Almerita Brut"
+    }
+  ],
+  "products": [
+    {
+      "name": "Riserva del Conte",
+      "note": "DOC コンテア・ディ・スクラファーニ。最初のヴィンテージは1970年"
+    },
+    {
+      "name": "Nozze d'Oro",
+      "note": "DOC シチリア。インツォリアとソーヴィニヨン・タスカの白ワイン"
+    },
+    {
+      "name": "Regaleali Bianco",
+      "note": "DOC シチリア。1960年に登場したときの品種はインツォリア、カタラット、グレガニコ"
+    },
+    {
+      "name": "Regaleali Nero d'Avola",
+      "note": "DOC シチリア"
+    },
+    {
+      "name": "Almerita Brut",
+      "note": "DOC シチリア。クラシック方式で澱とともに24か月"
+    },
+    {
+      "name": "Contessa Franca",
+      "note": "2010年ヴィンテージのエクストラ・ブリュット。澱とともに60か月"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our story（沿革）",
+      "publisher": "Tasca d'Almerita 公式サイト",
+      "url": "https://www.tascadalmerita.it/en/our-story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "spec.grapes",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Tasca d'Almerita（地所）",
+      "publisher": "Tasca d'Almerita 公式サイト",
+      "url": "https://www.tascadalmerita.it/en/tasca/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Regaleali（ワイン一覧）",
+      "publisher": "Tasca d'Almerita 公式サイト",
+      "url": "https://tascadalmerita.it/en/wines/regaleali",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。レガレアーリの面積がページにより550・500ヘクタールと食い違うため載せていない（1830年の1,200ヘクタールの購入のみ）。度数・味わいはページに無い。Gambero Rosso・Wine Enthusiast・パーカー等の受賞・認証、『8世代』の記述は載せていない。メーカー（法人名）の記載は読んだページに無く maker は null。創業年は無く founded は null。",
+  "updated": "2026-12-23"
+}

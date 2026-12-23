@@ -1,0 +1,107 @@
+{
+  "id": "tono-monogatari-umeshu",
+  "name": "遠野ものがたり 梅酒（上閉伊酒造）",
+  "nameEn": "Tono Monogatari Umeshu (Kamihei Shuzo)",
+  "kana": "とおのものがたり うめしゅ かみへいしゅぞう",
+  "type": "liqueur",
+  "country": "jp",
+  "area": "岩手県遠野市青笹町糠前31-19-7",
+  "maker": "上閉伊酒造株式会社",
+  "founded": {
+    "year": 1789,
+    "what": "上閉伊酒造の創業（寛政元年、前身は建屋酒造）"
+  },
+  "abv": {
+    "value": "13%",
+    "product": "遠野ものがたり 梅酒（720ml）"
+  },
+  "summary": "岩手県遠野市の上閉伊酒造が造る梅酒のシリーズ。公式サイトの商品欄には、梅酒、梅酒スパークリング、にごり梅酒、ゆず酒が並んでいる。",
+  "history": "公式サイトによると、上閉伊酒造は1789年（寛政元年）に「建屋酒造」を前身として創業し、上閉伊酒造株式会社の設立は1944年9月とされている。",
+  "production": "公式サイトの商品ページによると、梅酒は岩手県産の梅（品種は南高梅）に醸造アルコール、糖類、国内製造の日本酒を使う。にごり梅酒は蔵で仕込んだにごり酒に岩手県産の南高梅を漬け込み、保存料や着色料は使っていないという。",
+  "taste": "メーカーは、梅酒を梅の爽やかな風味と後味のやさしい甘さ、にごり梅酒を梅の酸味とにごり酒の甘みが調和した味わいと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "梅（岩手県産・品種は南高梅）、醸造アルコール、糖類、日本酒（国内製造）",
+      "product": "遠野ものがたり 梅酒"
+    },
+    {
+      "key": "ingredients",
+      "value": "日本酒（国内製造）、梅（岩手県産・品種は南高梅）、糖類",
+      "product": "遠野ものがたり にごり梅酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "遠野ものがたり 梅酒",
+      "abv": "13%",
+      "note": "720ml。"
+    },
+    {
+      "name": "遠野ものがたり にごり梅酒",
+      "abv": "11%",
+      "note": "720ml。蔵で仕込んだにごり酒に梅を漬け込む。"
+    },
+    {
+      "name": "遠野ものがたり 梅酒スパークリング",
+      "note": "公式サイトの商品欄に名前がある。"
+    },
+    {
+      "name": "遠野ものがたり ゆず酒",
+      "note": "公式サイトの商品欄に名前がある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "遠野ものがたり 梅酒",
+      "publisher": "上閉伊酒造株式会社",
+      "url": "https://kamihei-shuzo.jp/product/tonomonogatari_umeshu/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "遠野ものがたり にごり梅酒",
+      "publisher": "上閉伊酒造株式会社",
+      "url": "https://kamihei-shuzo.jp/product/tonomonogatari_nigoriumeshu/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "上閉伊酒造（トップページ）",
+      "publisher": "上閉伊酒造株式会社",
+      "url": "https://kamihei-shuzo.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "上閉伊酒造について",
+      "publisher": "上閉伊酒造株式会社",
+      "url": "https://kamihei-shuzo.jp/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。about ページには梅酒の記述なし（梅酒は商品ページ・トップで確認）。梅酒スパークリング・ゆず酒は名前のみ（商品ページ未読）。ビール事業（遠野麦酒ZUMONA）は別ジャンルなので載せていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "sugii-saisuke-shochu",
+  "name": "才助（杉井酒造の静岡焼酎）",
+  "nameEn": "Saisuke Shizuoka Shochu (Sugii Shuzo)",
+  "kana": "さいすけ すぎいしゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "静岡県藤枝市小石川町4丁目6番4号",
+  "maker": "杉井酒造",
+  "founded": {
+    "year": 2001,
+    "what": "杉井酒造が芋や米を原料とするもろみ取りの焼酎の製造を再開（平成13年）"
+  },
+  "summary": "静岡県藤枝市の杉井酒造が造る焼酎。公式サイトは、芋焼酎と米焼酎の「才助」を静岡焼酎として紹介している。",
+  "history": "杉井酒造は公式サイトの沿革で、かつては粕取り焼酎を造っていたが昭和50年頃から休造し、平成13年に芋や米を原料とするもろみ取りの焼酎の製造を再開したとしている。",
+  "production": "公式サイトによると、芋焼酎の才助はさつまいも・米麹・米を、米焼酎の才助は米と米麹を原料に、どちらも黄麹で仕込んで常圧蒸留する。芋焼酎の蒸留は蛇管で加熱すると書かれている。",
+  "taste": "公式サイトは、芋焼酎を「芋の香りと、軽快な後味」で少しドライな味わい、米焼酎を「米の穏やかな香りと、まろやかな甘み」と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつまいも、米麹、米",
+      "product": "静岡芋焼酎 才助"
+    },
+    {
+      "key": "ingredients",
+      "value": "米、米麹",
+      "product": "静岡米焼酎 才助"
+    },
+    {
+      "key": "koji",
+      "value": "黄麹",
+      "product": "静岡芋焼酎 才助"
+    },
+    {
+      "key": "koji",
+      "value": "黄麹",
+      "product": "静岡米焼酎 才助"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留（蛇管で加熱）",
+      "product": "静岡芋焼酎 才助"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "静岡米焼酎 才助"
+    }
+  ],
+  "products": [
+    {
+      "name": "静岡芋焼酎 才助",
+      "note": "720ml。さつまいも・米麹・米が原料。"
+    },
+    {
+      "name": "静岡米焼酎 才助",
+      "note": "720ml。米・米麹が原料。"
+    },
+    {
+      "name": "歩（あゆみ）",
+      "note": "裾野で育ったさつまいもが原料。公式サイトの「地域とともにつくる焼酎」の見出しにある商品。"
+    },
+    {
+      "name": "かけがわ栗焼酎「自ら」",
+      "note": "掛川の栗が原料。公式サイトの「地域とともにつくる焼酎」の見出しにある商品。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "焼酎（静岡焼酎「才助」）",
+      "publisher": "杉井酒造",
+      "url": "https://suginishiki.com/shochu",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "会社概要・沿革",
+      "publisher": "杉井酒造",
+      "url": "https://suginishiki.com/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。度数・貯蔵・水の記載なし。地域限定の焼酎（むかごのめぐり・みさくぼの恵み・蔵の宵）は製法・容量の記載が薄いので products には歩と栗焼酎のみ載せた。受賞は書かない。",
+  "updated": "2026-12-23"
+}

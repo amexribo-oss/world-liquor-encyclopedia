@@ -1,0 +1,119 @@
+{
+  "id": "nikolaihof",
+  "name": "ニコライホーフ",
+  "nameEn": "Nikolaihof Wachau",
+  "nameLocal": "Weingut Nikolaihof",
+  "kana": "にこらいほーふ",
+  "type": "wine",
+  "country": "at",
+  "area": "ヴァッハウ マウテルン（Mautern、ニコライガッセ3番地）",
+  "maker": "Nikolaihof Wachau（ザース家）",
+  "abv": {
+    "value": "13%",
+    "product": "Ried Vom Stein Riesling Smaragd（2023年ヴィンテージ）"
+  },
+  "summary": "オーストリアのヴァッハウ、マウテルンにあるワイナリー。公式サイトによると、ザース家が営み、22ヘクタールの畑をデメターのビオディナミ基準で栽培し、主にリースリングとグリューナー・フェルトリーナーを造る。",
+  "history": "公式サイトの年表によると、777年にクレムスミュンスター修道院がニコライホーフを寄進として受け、1803年に修道院が世俗化された。1894年にアントンとアンナのザース夫妻が地所を取得し、1971年にビオディナミ農法が始まり、2005年にニコラウス・ザース・ジュニアの世代に引き継がれた。",
+  "production": "公式サイトによると、畑は22ヘクタールで、デメターの厳格なビオディナミの基準に従い、除草剤・農薬・化学肥料・合成の散布剤は使わない。ワインは自前の酵母で発酵し、大きな古いオーク樽で、最長20年熟成させるとされ、歴史あるローマ時代のワイン貯蔵庫で熟成させるという。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "主にリースリングとグリューナー・フェルトリーナー"
+    },
+    {
+      "key": "yeast",
+      "value": "自前の酵母で発酵"
+    },
+    {
+      "key": "cask",
+      "value": "大きな古いオーク樽で3年半（2023年ヴィンテージ）",
+      "product": "Ried Vom Stein Riesling Smaragd"
+    },
+    {
+      "key": "cask",
+      "value": "3,500リットルの木樽で16年（2008年ヴィンテージ、2024年4月に瓶詰め）",
+      "product": "Vinothek Riesling"
+    },
+    {
+      "key": "cask",
+      "value": "大きな木樽で4年半（2021年ヴィンテージ）",
+      "product": "Ried Im Weingebirge Grüner Veltliner Smaragd"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ried Vom Stein Riesling Smaragd",
+      "abv": "13%",
+      "note": "2023年ヴィンテージ。大きな古い木樽で3年半"
+    },
+    {
+      "name": "Ried Steiner Hund Riesling",
+      "abv": "12.5%",
+      "note": "2019年ヴィンテージ（クレムスタール）。大きな古い木樽で4年半"
+    },
+    {
+      "name": "Vinothek Riesling",
+      "abv": "12.5%",
+      "note": "2008年ヴィンテージ。3,500リットルの木樽で16年"
+    },
+    {
+      "name": "Ried Im Weingebirge Grüner Veltliner Smaragd",
+      "abv": "13%",
+      "note": "2021年ヴィンテージ。大きな木樽で4年半"
+    },
+    {
+      "name": "Zwickl Grüner Veltliner",
+      "abv": "12.5%",
+      "note": "2024年ヴィンテージ。2025年7月に瓶詰め"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1894,
+      "what": "アントンとアンナのザース夫妻が地所を取得する"
+    },
+    {
+      "year": 2005,
+      "what": "ニコラウス・ザース・ジュニアの世代に引き継がれる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nikolaihof Wachau（トップページ）",
+      "publisher": "Nikolaihof Wachau 公式サイト",
+      "url": "https://www.nikolaihof.at/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.grapes",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Geschichte（沿革）",
+      "publisher": "Nikolaihof Wachau 公式サイト",
+      "url": "https://www.nikolaihof.at/weingut/geschichte/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Wein-Sortiment（ワイン一覧）",
+      "publisher": "Nikolaihof Wachau 公式サイト",
+      "url": "https://www.nikolaihof.at/weingut/wein-sortiment/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。『オーストリア最古のワイナリー』『2,000年の歴史』の記述は自己評価・歴史の主張のため載せていない（年表の古い年代も777年以降のみ）。ワイン一覧には説明と貯蔵期間・瓶詰め年が食い違う商品があり、それらは載せていない。創業年は無く founded は null。",
+  "updated": "2026-12-23"
+}

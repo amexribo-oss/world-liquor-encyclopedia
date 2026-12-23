@@ -1,0 +1,127 @@
+{
+  "id": "luis-pato",
+  "name": "ルイス・パト",
+  "nameEn": "Luís Pato",
+  "kana": "るいす ぱと",
+  "type": "wine",
+  "country": "pt",
+  "area": "バイラーダ アモレイラ・ダ・ガンダラ（Amoreira da Gândara）",
+  "maker": "Luís Pato",
+  "summary": "ポルトガルのバイラーダのワイナリー。公式サイトによると、一族は55ヘクタールの畑をバイラーダ地方に持ち、ポルトガルの品種だけを育てており、バガ、トゥーリガ・ナシオナル、マリア・ゴメス、ビカル、セルシアル、セルシアリーニョを栽培している。",
+  "history": "公式サイトの年表によると、ルイス・パトは1980年に最初のワイン（バガ単一品種）を造り、1985年には赤ブドウの除梗と新しいフランス産オーク樽での熟成を始めた。1988年にはバガを接ぎ木なしの自根（ペ・フランコ）で植え、1995年に単一畑のワイン（ヴィーニャ・パン、ヴィーニャ・バロザ、キンタ・ド・リベイリーニョ・ペ・フランコ）を出した。1998年にヴィーニャ・フォルマルを取得し、1999年には自らの選択で原産地呼称（DOC）を離れ、ワインを「リージョナル・ベイラス」の表示にしたとされる。",
+  "production": "公式サイトによると、畑は55ヘクタールで、育てるのはポルトガルの品種のみ。ヴィーニャ・バロザは粘土石灰質の土壌の窪地にある畑のバガで、無ろ過のため、熟成中に澱が出ることがある。キンタ・ド・リベイリーニョ・ペ・フランコは、1988年に1ヘクタール植えた砂質土壌の畑のバガを、接ぎ木をしない自根のまま育てているとされる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "バガ",
+      "product": "Vinha Barrosa（2019年ヴィンテージ）"
+    },
+    {
+      "key": "grapes",
+      "value": "バガ（接ぎ木なしの自根、1988年に植樹）",
+      "product": "Quinta do Ribeirinho Pé Franco（2017年ヴィンテージ）"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過（熟成中に澱が出ることがある）",
+      "product": "Vinha Barrosa（2019年ヴィンテージ）"
+    },
+    {
+      "key": "grapes",
+      "value": "公式サイトが挙げる栽培品種：バガ、トゥーリガ・ナシオナル、マリア・ゴメス、ビカル、セルシアル、セルシアリーニョ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Quinta do Ribeirinho Pé Franco",
+      "note": "2017年ヴィンテージ。バガ。接ぎ木なしの自根のブドウ"
+    },
+    {
+      "name": "Vinha Barrosa",
+      "note": "2019年ヴィンテージ。バガ。無ろ過"
+    },
+    {
+      "name": "Vinha Pan",
+      "note": "2017年ヴィンテージ。公式サイトの赤ワインの一覧に掲載"
+    },
+    {
+      "name": "Vinha Formal",
+      "note": "2020年ヴィンテージ。公式サイトの一覧に掲載"
+    },
+    {
+      "name": "Vinhas Velhas Branco",
+      "note": "2021年ヴィンテージ。白ワイン"
+    },
+    {
+      "name": "Espumante Pé Franco",
+      "note": "2018年ヴィンテージ。スパークリング"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Luís Pato（トップページ）",
+      "publisher": "Luís Pato 公式サイト",
+      "url": "http://www.luispato.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Sobre nós（会社について）",
+      "publisher": "Luís Pato 公式サイト",
+      "url": "https://luispato.com/sobre-nos/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Os vinhos（ワイン一覧）",
+      "publisher": "Luís Pato 公式サイト",
+      "url": "https://luispato.com/os-vinhos/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Vinha Barrosa（商品ページ）",
+      "publisher": "Luís Pato 公式サイト",
+      "url": "https://luispato.com/vinho/vinha-barrosa/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Quinta do Ribeirinho Pé Franco（商品ページ）",
+      "publisher": "Luís Pato 公式サイト",
+      "url": "https://luispato.com/vinho/quinta-do-ribeirinho-pe-franco/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Castas（ブドウ品種）",
+      "publisher": "Luís Pato 公式サイト",
+      "url": "https://luispato.com/castas-3/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。度数・指定（DOC／Vinho Regional）の詳細・熟成は商品ページに無く載せていない。『バイラーダ最良の品種』などの評価、『国内初』などの主張、受賞・審査員の記述は載せていない。創業年の記載は無く founded は null。",
+  "updated": "2026-12-23"
+}
