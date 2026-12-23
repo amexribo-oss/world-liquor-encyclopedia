@@ -1,0 +1,99 @@
+{
+  "id": "bayou-rum",
+  "name": "バイユー・ラム",
+  "nameEn": "Bayou Rum",
+  "kana": "ばいゆー らむ",
+  "type": "rum",
+  "country": "us",
+  "area": "ルイジアナ州ラカシーン（Frontage Rd）",
+  "maker": "Bayou Rum Distillery",
+  "founded": {
+    "year": 2013,
+    "what": "公式サイトが、Bayou Rum Distillery がラカシーンで開業（opened its doors）したとする年"
+  },
+  "summary": "米国ルイジアナ州ラカシーンのラム蒸溜所。公式サイトによると、地元産のサトウキビを原料に、銅製ポットスチルで蒸留し、熟成から瓶詰めまで自社で手がけている。",
+  "history": "公式サイトによると、3人の幼なじみが2011年にチャンスを見いだし、地元のサトウキビで世界水準のラムを造ると誓った。蒸溜所は2013年にルイジアナ州ラカシーンで開業した。",
+  "production": "公式サイトによると、原料は南ルイジアナで育ったサトウキビで、糖蜜は家族経営の製糖工場のものを使う。すべてのバッチを銅製ポットスチルで蒸留し、熟成は主にバーボン樽で行い、瓶詰めも自社で行うと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "南ルイジアナ産のサトウキビ（糖蜜は家族経営の製糖工場のもの。工場名の記載なし）"
+    },
+    {
+      "key": "still",
+      "value": "銅製ポットスチル（基数・大きさの記載なし）"
+    },
+    {
+      "key": "cask",
+      "value": "主にバーボン樽で熟成"
+    },
+    {
+      "key": "cask",
+      "value": "ウェットなバーボン樽でソレラ方式、最長4年",
+      "product": "Bayou Reserve"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽で最長5年、その後ペドロ・ヒメネスのシェリー樽でさらに1年",
+      "product": "Bayou XO Mardi Gras"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bayou White",
+      "note": "地元の水を3回ろ過して加水。最長40日寝かせる。樽熟成の記載なし"
+    },
+    {
+      "name": "Bayou Spiced",
+      "note": "ケイジャン風のスパイス（バニラ、シナモン、イチジクなど）と、最長30日の漬け込み"
+    },
+    {
+      "name": "Bayou Reserve",
+      "note": "ウェットなバーボン樽でソレラ方式、最長4年。オーク、バニラ、シナモンの風味と説明"
+    },
+    {
+      "name": "Bayou XO Mardi Gras",
+      "note": "バーボン樽で最長5年、その後ペドロ・ヒメネスのシェリー樽で1年"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Bayou Rum 公式サイト",
+      "url": "https://bayourum.com/our-story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Distillery（蒸溜所と製造）",
+      "publisher": "Bayou Rum 公式サイト",
+      "url": "https://bayourum.com/distillery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Rums（商品一覧）",
+      "publisher": "Bayou Rum 公式サイト",
+      "url": "https://bayourum.com/our-rums/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。年齢確認の表示なし（本文取得可）。度数の記載がなく abv は null。「#1 Craft Rum in America」の自称、限定品（Single Batch / Single Barrel）、ルイジアナ州限定の Pink は載せていない。製糖工場の「oldest」という形容は載せていない。所有関係の記載なし。",
+  "updated": "2026-12-23"
+}

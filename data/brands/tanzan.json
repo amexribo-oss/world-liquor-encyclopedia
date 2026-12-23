@@ -1,0 +1,155 @@
+{
+  "id": "tanzan",
+  "name": "談山（西内酒造）",
+  "nameEn": "Tanzan",
+  "kana": "たんざん にしうちしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "奈良県桜井市",
+  "maker": "西内酒造",
+  "founded": {
+    "year": 1877,
+    "what": "西内酒造の創業（明治10年）"
+  },
+  "abv": {
+    "value": "15度",
+    "product": "六瓢"
+  },
+  "summary": "奈良県桜井市の西内酒造が醸す清酒の銘柄。公式サイトの会社概要は銘柄を「談山（タンザン）」とし、商品には大名庄屋酒、貴醸酒、累醸酒、純米大吟醸、卑弥呼の里などが並ぶ。",
+  "history": "公式サイトの会社概要によると、西内酒造の創業は明治10年。サイトは、談山の地がかつて僧坊酒造の地で、妙楽寺で醸された多武峰酒が評判だったと紹介している。",
+  "production": "公式サイトは、奈良県産の米を使い、現在も多武峰が良質な井戸水を提供していると説明している。貴醸酒は仕込み水の代わりに日本酒で仕込む酒、累醸酒は仕込み水の代わりに貴醸酒を使う酒とされている。",
+  "taste": "メーカーは、大名庄屋酒を「酒蔵の香り高い、酵素・酵母の活きたフレッシュな、にごり酒」、聖人を「味わいが穏やかで、爽やかで、やわらかい香りの特別純米酒」と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "奈良県産の米"
+    },
+    {
+      "key": "water",
+      "value": "多武峰の井戸水"
+    },
+    {
+      "key": "classification",
+      "value": "特別純米",
+      "product": "聖人"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "純米大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦100%",
+      "product": "純米大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "麹米：五百万石、掛米：露葉風",
+      "product": "六瓢"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "六瓢"
+    },
+    {
+      "key": "rice",
+      "value": "麹米：五百万石（富山県産）、掛米：露葉風・奈々露（奈良県産）",
+      "product": "奈良うるはし（談山）"
+    },
+    {
+      "key": "style",
+      "value": "酵素・酵母の活きたにごり酒",
+      "product": "大名庄屋酒"
+    },
+    {
+      "key": "style",
+      "value": "仕込み水の代わりに日本酒で仕込む貴醸酒",
+      "product": "貴醸酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "大名庄屋酒",
+      "note": "酵素・酵母の活きたにごり酒とメーカーは説明している。"
+    },
+    {
+      "name": "貴醸酒",
+      "note": "お酒で造ったお酒とメーカーは説明している。"
+    },
+    {
+      "name": "聖人",
+      "note": "特別純米酒。"
+    },
+    {
+      "name": "純米大吟醸",
+      "note": "山田錦100%使用。"
+    },
+    {
+      "name": "六瓢",
+      "abv": "15度",
+      "note": "精米歩合60%。麹米は五百万石、掛米は露葉風。"
+    },
+    {
+      "name": "卑弥呼の里",
+      "note": "古代米を使用したほんのり桜色の純米酒とメーカーは説明している。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社情報",
+      "publisher": "西内酒造",
+      "url": "https://nara-tanzan.com/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "西内酒造のこだわり",
+      "publisher": "西内酒造",
+      "url": "https://nara-tanzan.com/quality",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "spec.rice",
+        "spec.water",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "西内酒造",
+      "url": "https://nara-tanzan.com/archives/product",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "西内酒造（トップページ）",
+      "publisher": "西内酒造",
+      "url": "https://nara-tanzan.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページは「明治初期創業」、会社情報は「明治10年」、JSA の蔵情報は1878年（設立年欄）で表記が違う。会社情報の記載を採用し、JSA の年は使っていない。貴醸酒・累醸酒の説明にある IWC の受賞歴は載せていない。商品ページでアルコール度は六瓢のみ記載。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "hiran",
+  "name": "飛鸞（森酒造場）",
+  "nameEn": "Hiran",
+  "kana": "ひらん もりしゅぞうじょう",
+  "type": "sake",
+  "country": "jp",
+  "area": "長崎県平戸市新町",
+  "maker": "有限会社森酒造場",
+  "founded": {
+    "year": 1895,
+    "what": "森酒造場の創業（明治28年、森幸吉が「小松屋」の屋号で）"
+  },
+  "summary": "長崎県平戸市の森酒造場が造る清酒の銘柄。公式サイトは「飛鸞」を同社のメインブランドとしており、飛鸞シリーズとして純米生酛の酒などを紹介している。",
+  "history": "公式サイトの会社概要によると、明治28年に森幸吉氏が平戸で「小松屋」の屋号により創業した。創業当初は清酒「菊の露」と焼酎「仙滴」で親しまれ、昭和30年代に法人化して屋号を有限会社森酒造場に改めた。ブランドは「菊の露」から「豊年」を経て、現在のメインブランド「飛鸞」になったという。",
+  "production": "公式サイトは、「最教寺のふもとから湧き出づる名水」を使い、地元の米を原料としていると説明している。飛鸞シリーズには、生酛製法や純米生酛の商品が並ぶ。",
+  "taste": "メーカーは、HIRAN Heaven を爽やかな酸味とフレッシュさが特徴の酒、HIRAN 彩道を香りは控えめで酸味を通じて風味が膨らむ酒と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "最教寺のふもとから湧き出づる名水"
+    },
+    {
+      "key": "classification",
+      "value": "純米生酛・無濾過生",
+      "product": "HIRAN Heaven"
+    },
+    {
+      "key": "classification",
+      "value": "純米生酛",
+      "product": "HIRAN 彩道"
+    },
+    {
+      "key": "yeast",
+      "value": "協会12号酵母",
+      "product": "HIRAN 輪廻転生"
+    }
+  ],
+  "products": [
+    {
+      "name": "HIRAN Heaven",
+      "abv": "13度",
+      "note": "純米生酛・無濾過生。アルコール度はロットにより異なる場合があるとページにある。"
+    },
+    {
+      "name": "HIRAN 彩道",
+      "abv": "14度",
+      "note": "純米生酛。アルコール度はロットにより異なる場合があるとページにある。"
+    },
+    {
+      "name": "HIRAN 輪廻転生",
+      "abv": "14度",
+      "note": "毎年変わる12種類の米と協会12号酵母を使うとメーカーは説明している。アルコール度はロットにより異なる場合がある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要・沿革",
+      "publisher": "有限会社森酒造場",
+      "url": "https://mori-shuzou.jp/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.water",
+        "summary"
+      ]
+    },
+    {
+      "title": "飛鸞シリーズ（日本酒）",
+      "publisher": "有限会社森酒造場",
+      "url": "https://mori-shuzou.jp/nihonshu_cat/%e9%a3%9b%e9%b8%9e/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "飛鸞シリーズのページは限定的な商品が多く（輪廻転生・Victoria・？など）、日本酒度・酸度の記載なし。Victoria は精米歩合の表記が不自然なため載せていない。abv は銘柄全体の値にせず null。個別商品ページURLは確認できなかった。",
+  "updated": "2026-12-23"
+}

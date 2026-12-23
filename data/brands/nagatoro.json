@@ -1,0 +1,128 @@
+{
+  "id": "nagatoro",
+  "name": "長瀞（藤﨑摠兵衛商店・長瀞蔵）",
+  "nameEn": "Nagatoro",
+  "kana": "ながとろ ふじさきそうべえしょうてん",
+  "type": "sake",
+  "country": "jp",
+  "area": "埼玉県秩父郡長瀞町長瀞",
+  "maker": "藤﨑摠兵衛商店（長瀞蔵）",
+  "founded": {
+    "year": 1728,
+    "what": "藤﨑摠兵衛商店の設立（享保13年、初代宗兵衛が屋号「十一屋」を掲げて）"
+  },
+  "summary": "埼玉県長瀞町の長瀞蔵（藤﨑摠兵衛商店）が造る清酒の銘柄。公式サイトの商品ページには、長瀞 純米大吟醸、純米吟醸、純米酒が載っている。",
+  "history": "公式サイトによると、創業者は近江国日野地方出身の藤﨑宗兵衛光重で、初代宗兵衛は屋号「十一屋」を掲げ、享保十三年（1728年）に「藤﨑摠兵衛商店」を設立した。以来、醸造と行商を続けてきたという。",
+  "production": "公式サイトは、原料米は「さけ武蔵」など埼玉県産の酒米のみで、仕込み水は名水百選に選ばれた長瀞町風布地区に湧く湧水だと説明している。米・仕込み水・蔵人がすべて埼玉県産・埼玉県民という「オール埼玉」の酒造りを掲げている。",
+  "taste": "メーカーは、長瀞 純米大吟醸を「雑味のないスッキリとした味わい、果実のようなフルーティーで華やかな香りと甘味」、長瀞 純米酒を「酸味が特徴的でスッキリとした滑らかな口当たり」と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "さけ武蔵など埼玉県産の酒米"
+    },
+    {
+      "key": "water",
+      "value": "長瀞町風布地区に湧く湧水（名水百選）"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "長瀞 純米大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "埼玉県産さけ武蔵",
+      "product": "長瀞 純米大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "長瀞 純米大吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "長瀞 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "埼玉県産さけ武蔵",
+      "product": "長瀞 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "長瀞 純米吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米酒",
+      "product": "長瀞 純米酒"
+    },
+    {
+      "key": "rice",
+      "value": "埼玉県産さけ武蔵",
+      "product": "長瀞 純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "長瀞 純米酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "長瀞 純米大吟醸",
+      "note": "埼玉県産さけ武蔵、精米歩合40%。"
+    },
+    {
+      "name": "長瀞 純米吟醸",
+      "note": "埼玉県産さけ武蔵、精米歩合60%。"
+    },
+    {
+      "name": "長瀞 純米酒",
+      "note": "埼玉県産さけ武蔵、精米歩合70%。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "長瀞蔵について",
+      "publisher": "藤﨑摠兵衛商店・長瀞蔵",
+      "url": "https://nagatorogura.co.jp/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.rice",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "長瀞蔵（トップページ）",
+      "publisher": "藤﨑摠兵衛商店・長瀞蔵",
+      "url": "https://nagatorogura.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "藤﨑摠兵衛商店・長瀞蔵",
+      "url": "https://nagatorogura.co.jp/sake/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "アルコール度・日本酒度・酸度は商品ページに無く abv は null。受賞歴は載せていない。会社名（法人名）の記載は公式サイトに無いので maker は「藤﨑摠兵衛商店（長瀞蔵）」とした。プライバシーポリシーのリンクが別ドメイン（浜田酒造）だったが、そのページは開いていない。",
+  "updated": "2026-12-23"
+}

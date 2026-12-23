@@ -1,0 +1,90 @@
+{
+  "id": "wigle-whiskey",
+  "name": "ウィグル・ウイスキー",
+  "nameEn": "Wigle Whiskey",
+  "kana": "うぃぐる ういすきー",
+  "type": "whisky",
+  "country": "us",
+  "area": "ペンシルベニア州ピッツバーグのストリップ・ディストリクト",
+  "maker": "Wigle Whiskey",
+  "summary": "米国ペンシルベニア州ピッツバーグのストリップ・ディストリクトにある蒸溜所。公式サイトによると、地元の穀物を自社で製粉して蒸留する「グレイン・トゥ・グラス」の造り手で、少量生産のウイスキーを造っている。",
+  "history": "公式サイトによると、社名は1790年代に徴税官に抵抗してウイスキー暴動のきっかけの一つとなった、ペンシルベニアの蒸留業者 Phillip Wigle にちなむ。西ペンシルベニアは1700〜1800年代のアメリカのウイスキー生産の中心で、モノンガヒラ・ライの伝統を復活させることを目指していると説明している。",
+  "production": "公式サイトによると、穀物は地元の農家から調達した100%地元産のものを自社で製粉し、発酵させ、銅製ポットスチル1基で蒸留する。1本1本を手で仕上げる「グレイン・トゥ・グラス」の造り手だと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "地元の農家から調達した100%地元産の穀物（自社で製粉）"
+    },
+    {
+      "key": "still",
+      "value": "銅製ポットスチル1基"
+    },
+    {
+      "key": "age",
+      "value": "4年",
+      "product": "Pennsylvania Straight Bourbon"
+    },
+    {
+      "key": "age",
+      "value": "6年",
+      "product": "Pennsylvania Straight Rye"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pennsylvania Straight Bourbon",
+      "age": "4年"
+    },
+    {
+      "name": "Pennsylvania Straight Rye",
+      "age": "6年"
+    },
+    {
+      "name": "Single Barrel Bourbon",
+      "note": "シングルバレル"
+    },
+    {
+      "name": "Cask Strength Bourbon",
+      "note": "カスクストレングス"
+    },
+    {
+      "name": "Cask Strength Rye",
+      "note": "カスクストレングス"
+    },
+    {
+      "name": "8 Year Rye",
+      "age": "8年",
+      "note": "シングルバレル。モノンガヒラ・ライの復活と公式サイトが説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ（蒸溜所と商品）",
+      "publisher": "Wigle Whiskey 公式サイト",
+      "url": "https://wiglewhiskey.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "History of Wigle（会社の紹介）",
+      "publisher": "Wigle Whiskey 公式サイト",
+      "url": "https://wiglewhiskey.com/about-us/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。創業年・創業者の記載なし（founded は null）。商品の度数は商品ページ未取得で abv は null。受賞・「最も受賞した」「禁酒法以降初」などの自称、価格は載せていない。4年・6年・8年はトップページの商品説明の表記。",
+  "updated": "2026-12-23"
+}

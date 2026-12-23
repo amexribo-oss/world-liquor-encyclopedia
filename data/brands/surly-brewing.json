@@ -1,0 +1,102 @@
+{
+  "id": "surly-brewing",
+  "name": "サーリー・ブルーイング",
+  "nameEn": "Surly Brewing Co.",
+  "kana": "さーりー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ミネソタ州ミネアポリス（Malcolm Ave SE）",
+  "maker": "Surly Brewing Co.",
+  "founded": {
+    "year": 2006,
+    "what": "公式サイトが、Omar Ansari がブルックリン・センターの両親の小さな工場の一角で Surly Brewing Co. を founded したとする年"
+  },
+  "summary": "米国ミネソタ州ミネアポリスのビール醸造所。公式サイトによると、ビアホール＆ガーデンを併設し、ミネソタをはじめ複数の州にビールを出荷している。",
+  "history": "公式サイトによると、Omar Ansari が2006年にミネソタ州ブルックリン・センターにある両親の小さな研磨剤工場の一角で創業した。法律を変えることに成功したあと、2014年12月19日にミネアポリスの醸造所が開業した。",
+  "production": "公式サイトのビール一覧は、通年品、樽熟成、限定リリース、スモールバッチ、ビアホール限定に分かれている。通年品にはラガー、IPA、ドライ・アイリッシュ・スタウトなどが並び、樽熟成には Darkness（インペリアル・スタウト）などがある。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Furious"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジーIPA",
+      "product": "Mosh Pit Hazy"
+    },
+    {
+      "key": "style",
+      "value": "ドライ・アイリッシュ・スタウト",
+      "product": "Dry Irish Stout"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Hell"
+    }
+  ],
+  "products": [
+    {
+      "name": "Furious",
+      "note": "IPA。通年品"
+    },
+    {
+      "name": "Mosh Pit Hazy",
+      "note": "ヘイジーIPA。通年品"
+    },
+    {
+      "name": "Axe Man",
+      "note": "IPA。通年品"
+    },
+    {
+      "name": "Xtra-Citra",
+      "note": "シトラのペールエール。通年品"
+    },
+    {
+      "name": "Hell",
+      "note": "ラガー。通年品"
+    },
+    {
+      "name": "Dry Irish Stout",
+      "note": "通年品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Surly Brewing 公式サイト",
+      "url": "https://surlybrewing.com/our-story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Beers（ビール一覧）",
+      "publisher": "Surly Brewing 公式サイト",
+      "url": "https://surlybrewing.com/beers-bev/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Surly Brewing 公式サイト",
+      "url": "http://surlybrewing.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。年齢確認の表示は無し（本文取得可）。度数・IBU・ホップの記載はビール一覧になく abv は null。販売州の数（13州）は時点が不明なため書いていない。限定品・ビアホール限定品は載せていない。所有関係の記載なし。",
+  "updated": "2026-12-23"
+}

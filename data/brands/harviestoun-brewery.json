@@ -1,0 +1,88 @@
+{
+  "id": "harviestoun-brewery",
+  "name": "ハービストン",
+  "nameEn": "Harviestoun Brewery",
+  "kana": "はーびすとん",
+  "type": "beer",
+  "country": "gb",
+  "area": "スコットランド、アルヴァ（オーキル・ヒルズのふもと）",
+  "maker": "Harviestoun",
+  "abv": {
+    "value": "4.8%",
+    "product": "Schiehallion Lager"
+  },
+  "summary": "スコットランドのアルヴァにあるクラフトビールの醸造所。公式サイトによると、オーキル・ヒルズのふもとにあり、地元の素材とスコットランドの清らかな水でビールを造っている。",
+  "history": "公式サイトは「brewing brilliant innovative beers for nearly 40 years」と説明している（創業年の記載はない）。樽熟成のシリーズ Ola Dubh は、ハイランドパーク・ウイスキーとの協働で造ったと紹介している。",
+  "production": "公式サイトによると、ホップは世界各地のものを使い、麦芽の約80%は醸造所から8マイル以内の地元の農場から調達する。仕込みで出た麦芽かすは地元の農家に家畜の飼料として渡している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽の約80%は醸造所から8マイル以内の地元の農場産、ホップは世界各地のもの"
+    },
+    {
+      "key": "water",
+      "value": "スコットランドの清らかな水"
+    }
+  ],
+  "products": [
+    {
+      "name": "Schiehallion Lager",
+      "abv": "4.8%",
+      "note": "ラガー"
+    },
+    {
+      "name": "Bitter & Twisted Golden Ale",
+      "abv": "3.8%",
+      "note": "ゴールデンエール"
+    },
+    {
+      "name": "The Ridge Pale Ale",
+      "abv": "5%",
+      "note": "ペールエール"
+    },
+    {
+      "name": "Old Engine Oil Craft Stout",
+      "abv": "6%",
+      "note": "スタウト"
+    },
+    {
+      "name": "Ola Dubh 12 year old",
+      "abv": "8%",
+      "note": "樽熟成のスタウト。ハイランドパーク・ウイスキーとの協働と公式サイトが紹介"
+    },
+    {
+      "name": "Ola Dubh 18 year old",
+      "abv": "8%",
+      "note": "樽熟成のスタウト。ハイランドパーク・ウイスキーとの協働と公式サイトが紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About us",
+      "publisher": "Harviestoun 公式サイト",
+      "url": "https://harviestoun.com/pages/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "トップページ（ビール一覧）",
+      "publisher": "Harviestoun 公式サイト",
+      "url": "https://harviestoun.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（Shopify）。創業年・創業者の記載がなく founded は null（「nearly 40 years」は時点不明のため年に換算していない）。Ola Dubh の樽の種類・熟成の詳細は記載なし。「Award Winning」などの自称は載せていない。住所は Alva Industrial Estate（Hillfoots Business Village）。",
+  "updated": "2026-12-23"
+}

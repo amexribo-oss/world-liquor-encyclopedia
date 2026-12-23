@@ -1,0 +1,102 @@
+{
+  "id": "stone-and-wood",
+  "name": "ストーン・アンド・ウッド",
+  "nameEn": "Stone & Wood",
+  "kana": "すとーん あんど うっど",
+  "type": "beer",
+  "country": "au",
+  "area": "ニュー・サウス・ウェールズ州バイロン・ベイ（ノーザン・リバーズ）、マーウィランバ、クイーンズランド州ブリスベンの各醸造所",
+  "maker": "Stone & Wood",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトが「Established in Byron Bay ... in 2008」とする年"
+  },
+  "summary": "オーストラリアのニュー・サウス・ウェールズ州バイロン・ベイで2008年に設立されたビール醸造所。公式サイトによると、バイロン・ベイとマーウィランバに醸造所があり、ノーザン・リバーズを会社の中心としている。",
+  "history": "公式サイトの沿革によると、2008年の初めに Ross、Brad、Jamie の3人が CUB を辞め、バイロンの工業団地にあった古い清涼飲料の工場を手に入れた。2008年11月に最初のドラフト・エールがバイロンの醸造所から地元のパブへ届けられ、2010年11月に看板の Pacific Ale が生まれた。2014年7月にマーウィランバで2つ目の醸造所を開き、2019年10月にはブリスベンのフォーティテュード・ヴァレーに醸造所を開いた。",
+  "production": "公式サイトの沿革によると、2009年9月に最初の Stone Beer を仕込み、熱した岩（burning hot rocks）をケトルに入れて沸騰を促した。",
+  "taste": "公式サイトは、Pacific Ale についてパッションフルーツ、柑橘、トロピカルフルーツの香りがあると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "フルストレングス（コア）",
+      "product": "Pacific Ale"
+    },
+    {
+      "key": "style",
+      "value": "ミッドストレングス（コア）",
+      "product": "Easy Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "ラガー（コア）",
+      "product": "Northern Rivers Lager"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pacific Ale",
+      "note": "コア。フルストレングス。パッションフルーツ、柑橘、トロピカルフルーツの香りと説明"
+    },
+    {
+      "name": "Easy Pale Ale",
+      "note": "コア。ミッドストレングス。マンゴー、グアバ、マンダリンの香りで軽い口当たりと説明"
+    },
+    {
+      "name": "Northern Rivers Lager",
+      "note": "コア。麦芽の風味は控えめで、苦味が低く、すっきりした後味と説明"
+    },
+    {
+      "name": "Citrus Radler",
+      "note": "コア。オレンジ、グレープフルーツ、レモンの風味と説明"
+    },
+    {
+      "name": "Hazy Pale Ale",
+      "note": "コア。フルストレングス"
+    },
+    {
+      "name": "Big Pale Ale",
+      "note": "コア。フルストレングス"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ（ビール一覧）",
+      "publisher": "Stone & Wood 公式サイト",
+      "url": "http://www.stoneandwood.com.au/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "History（沿革）",
+      "publisher": "Stone & Wood 公式サイト",
+      "url": "https://stoneandwood.com.au/pages/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "Company（Who We Are）",
+      "publisher": "Stone & Wood 公式サイト",
+      "url": "https://stoneandwood.com.au/pages/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。年齢確認なし。度数・ホップ・IBUの記載はトップページになく abv は null。Fermentum と Stone & Wood の関係は沿革ページに説明がなく、記載どおり「Fermentum が Lion Beverages グループに加わった」としか書いていない。Stone Beer は2026年の限定品（トップページでは別枠）のため products に入れていないが、2009年の最初の仕込みの記述は history/production の根拠として使用。B Corp などの認証・寄付の記載は載せていない。",
+  "updated": "2026-12-23"
+}

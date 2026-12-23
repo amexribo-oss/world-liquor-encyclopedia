@@ -1,0 +1,144 @@
+{
+  "id": "kanoizumi",
+  "name": "香の泉（竹内酒造）",
+  "nameEn": "Kanoizumi",
+  "kana": "かのいずみ たけうちしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "滋賀県湖南市石部中央",
+  "maker": "竹内酒造株式会社",
+  "founded": {
+    "year": 1872,
+    "what": "竹内酒造の創業（明治5年）"
+  },
+  "summary": "滋賀県湖南市の竹内酒造が造る清酒の銘柄。公式サイトの商品ページには、「香の泉」の名を冠した本醸造やレギュラー酒のほか、唯醸・唯々シリーズなどの純米酒、大吟醸が並ぶ。",
+  "history": "公式サイトによると、竹内酒造の創業は明治5年、会社設立は昭和25年。サイトは、石部が江戸時代に宿場町として栄え、旅人に美酒として知られたと紹介している。",
+  "production": "公式サイトは、地元の農家と稲作契約を結び、特別契約栽培米を育ててもらっていると説明している。契約篤農家米特別純米酒には、近江八幡市の契約栽培の酒造好適米「玉栄」を使い、60%まで磨いたという。",
+  "taste": "メーカーは、香の泉【極上辛口】を「極上の旨さが香り、極上のキレが冴える本格辛口」、唯々 特別純米を「やわらかさと奥深さがあり食事を引き立てる」酒と紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "特別純米",
+      "product": "契約篤農家米特別純米酒"
+    },
+    {
+      "key": "rice",
+      "value": "玉栄（近江八幡市の契約栽培）",
+      "product": "契約篤農家米特別純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "契約篤農家米特別純米酒"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "唯々 純米大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県特A地区の山田錦",
+      "product": "唯々 純米大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "45%",
+      "product": "唯々 純米大吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "唯々 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "滋賀県産吟吹雪",
+      "product": "唯々 純米吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "特別純米",
+      "product": "唯々 特別純米"
+    },
+    {
+      "key": "rice",
+      "value": "滋賀県産玉栄",
+      "product": "唯々 特別純米"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦100%",
+      "product": "唯醸（純米大吟醸）"
+    }
+  ],
+  "products": [
+    {
+      "name": "契約篤農家米特別純米酒",
+      "note": "近江八幡市の契約栽培の玉栄を60%まで磨いた特別純米酒。"
+    },
+    {
+      "name": "唯醸",
+      "note": "山田錦100%の純米大吟醸。冷やして飲むことを前提にした酒とメーカーは説明している。"
+    },
+    {
+      "name": "唯々 純米大吟醸",
+      "note": "兵庫県特A地区の山田錦、精米歩合45%。"
+    },
+    {
+      "name": "唯々 純米吟醸",
+      "note": "滋賀県産の吟吹雪を使用。"
+    },
+    {
+      "name": "唯々 特別純米",
+      "note": "滋賀県産の玉栄を使用。"
+    },
+    {
+      "name": "香の泉【極上辛口】",
+      "note": "本醸造。メーカーは本格辛口の酒と紹介している。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "竹内酒造（トップページ）",
+      "publisher": "竹内酒造株式会社",
+      "url": "https://takeuchishuzo.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "滋賀で酒造なら（コンセプト）",
+      "publisher": "竹内酒造株式会社",
+      "url": "https://takeuchishuzo.co.jp/concept/shiga/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "竹内酒造株式会社",
+      "url": "https://takeuchishuzo.co.jp/item/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "商品ページ（makeshopの別ドメイン）は404や記載なしが多く、度数・日本酒度・酸度は確認できなかったため abv は null。会社名と「創業」「会社設立」は出典どおり別に扱った。水（鈴鹿山麓の伏流水）は石部周辺の地理の説明で仕込み水と明記されていないため載せていない。受賞・限定品・リキュールは載せていない。",
+  "updated": "2026-12-23"
+}

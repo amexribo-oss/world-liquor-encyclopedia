@@ -1,0 +1,102 @@
+{
+  "id": "ncnean",
+  "name": "ヌクニーン",
+  "nameEn": "Nc'nean",
+  "kana": "ぬくにーん",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド西海岸、モーヴァン半島のドリムニン村",
+  "maker": "Nc'nean",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトが、有機ウイスキーの蒸留を始めたとする年（創業年の記載ではない）"
+  },
+  "summary": "スコットランド西海岸のモーヴァン半島にあるドリムニン村の小さな蒸溜所。公式サイトによると、銅製のポットスチルを100%再生可能エネルギーで動かし、有機のスコットランド産大麦だけを使ってウイスキーを造っている。",
+  "history": "公式サイトによると、Annabel（姓の記載なし）が2013年にロンドンの仕事を辞め、4年かけて資金を集めて蒸溜所を一から建てた。2017年に有機ウイスキーの蒸留を始め、2020年に最初のボトルが生まれた。",
+  "production": "公式サイトによると、原料は100%有機でピートを焚いていないスコットランド産大麦で、発酵は68〜114時間（一般的なスコッチは60時間と説明）と長く、酵母は2種類を使う。ハウススタイルの樽はバーボン樽、STR赤ワイン樽、オロロソ・シェリー樽としている。",
+  "taste": "公式サイトは、Organic Single Malt（公式サイトがフラッグシップと紹介）について、柑橘、桃、アプリコット、スパイスの風味を挙げている。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "100%有機のピートなしスコットランド産大麦"
+    },
+    {
+      "key": "peat",
+      "value": "ピートなし（大麦は焚き込まない）"
+    },
+    {
+      "key": "fermentation",
+      "value": "68〜114時間（一般的なスコッチは60時間と説明）"
+    },
+    {
+      "key": "yeast",
+      "value": "ハウススタイルでは2種類の酵母を使う"
+    },
+    {
+      "key": "still",
+      "value": "銅製のポットスチル（基数・大きさの記載なし）"
+    },
+    {
+      "key": "cask",
+      "value": "ハウススタイルの樽はバーボン樽、STR赤ワイン樽、オロロソ・シェリー樽"
+    }
+  ],
+  "products": [
+    {
+      "name": "Organic Single Malt",
+      "note": "公式サイトがフラッグシップ（flagship）として紹介。ピートなしで、柑橘、桃、アプリコット、スパイスの風味と説明"
+    },
+    {
+      "name": "Cask Strength Organic Single Malt",
+      "note": "同じレシピの樽出し強度版。ライ麦パン、桃、レモンの風味と説明"
+    },
+    {
+      "name": "Organic Botanical Spirit",
+      "note": "熟成していない麦芽の蒸留液から造る、ジンに似た酒。野草、ジュニパー、柑橘の風味と説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ（蒸溜所と商品）",
+      "publisher": "Nc'nean 公式サイト",
+      "url": "https://ncnean.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "taste",
+        "products",
+        "spec.still",
+        "spec.malt",
+        "spec.peat"
+      ]
+    },
+    {
+      "title": "Our Story（Why do we exist）",
+      "publisher": "Nc'nean 公式サイト",
+      "url": "https://ncnean.com/pages/why-do-we-exist",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Our Distillery（製造）",
+      "publisher": "Nc'nean 公式サイト",
+      "url": "https://ncnean.com/pages/whisky-production",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.peat",
+        "spec.fermentation",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。年齢確認なし。ショップ（collections/all-spirits）は429で取得できず、度数・熟成年は不明で abv は null。創業者は名のみ（Annabel）で姓の記載なし。B Corp、「net zero」の認証、限定品（Quiet Rebels など）、価格は載せていない。ブランド名の読みは公式に表記なし（Neachneohain に由来と説明）のため kana は便宜上。",
+  "updated": "2026-12-23"
+}

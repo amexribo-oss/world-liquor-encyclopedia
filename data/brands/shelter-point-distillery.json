@@ -1,0 +1,117 @@
+{
+  "id": "shelter-point-distillery",
+  "name": "シェルター・ポイント蒸溜所",
+  "nameEn": "Shelter Point Distillery",
+  "kana": "しぇるたー ぽいんと じょうりゅうじょ",
+  "type": "whisky",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州キャンベル・リヴァー（バンクーバー島北部の海岸）",
+  "maker": "Shelter Point Distillery",
+  "founded": {
+    "year": 2011,
+    "what": "公式サイトが、Patrick Evans が農場で育てた大麦の商業的な用途として Shelter Point Distillery を founded した年"
+  },
+  "abv": {
+    "value": "46%",
+    "product": "Shelter Point Classic Single Malt"
+  },
+  "summary": "カナダ、バンクーバー島北部の海岸にある蒸溜所。公式サイトによると、農場で育てた大麦を原料にするシングルモルトを造り、所在地はキャンベル・リヴァーのリージェント・ロードにある。",
+  "history": "公式サイトによると、Patrick Evans は2005年にバンクーバー島北部の海岸で380エーカーの農地を購入し、2011年に農場の大麦の商業的な用途として蒸溜所を創業した。蒸溜所は2011年に建てられ、現在は Nelson Investments の所有だと説明している。",
+  "production": "公式サイトによると、ブリティッシュコロンビア州産のカナダ産二条大麦を麦芽にし、ゆっくりした発酵と2回蒸留を行う。蒸留器は Forsyths 製の銅製ポットスチル（初留・再留）で、糖化槽とステンレスの発酵槽はバンクーバー島の職人が作った。熟成は世界各地から選んだ木材の樽で行うと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ブリティッシュコロンビア州産のカナダ産二条大麦（Estate Whisky は Shelter Point Farm の大麦）"
+    },
+    {
+      "key": "still",
+      "value": "Forsyths 製の銅製ポットスチル（初留・再留）"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留（公式サイトは「double-distillation」と説明）"
+    },
+    {
+      "key": "owner",
+      "value": "Nelson Investments（公式サイトの About ページの記載）"
+    },
+    {
+      "key": "cask",
+      "value": "Ripple Rock は焦がしの強い（alligator charred）新樽のアメリカン・オークとバーボン樽で熟成",
+      "product": "Ripple Rock Single Malt"
+    }
+  ],
+  "products": [
+    {
+      "name": "Classic Single Malt",
+      "abv": "46%",
+      "note": "小規模なバッチ、ポットスチル蒸留、帯水層の水で造ると説明。熟成は「different select casks」"
+    },
+    {
+      "name": "Ripple Rock Single Malt",
+      "cask": "アリゲーター・チャーのバージン・アメリカンオーク樽とバーボン樽"
+    },
+    {
+      "name": "Estate Whisky",
+      "age": "10年",
+      "note": "Shelter Point Farm で育てた大麦を原料とする"
+    },
+    {
+      "name": "Cask Strength Single Malt",
+      "note": "Classic Single Malt の樽出し強度版と説明"
+    },
+    {
+      "name": "12 Year Single Malt",
+      "age": "12年"
+    },
+    {
+      "name": "Smoke Point",
+      "note": "海岸の流木と地元の木で燻した樽で熟成する、独自のヴァッティングと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ（ウイスキー一覧）",
+      "publisher": "Shelter Point Distillery 公式サイト",
+      "url": "https://shelterpoint.ca/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products",
+        "spec.malt",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Shelter Point Distillery 公式サイト",
+      "url": "https://shelterpoint.ca/about-us/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.malt",
+        "spec.still",
+        "spec.distillation",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Classic Single Malt（商品ページ）",
+      "publisher": "Shelter Point Distillery 公式ショップ",
+      "url": "https://shelter-point-distillery.shoplightspeed.com/single-malt-whisky.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトと公式ショップ。年齢確認なし。Classic Single Malt 以外の度数は未取得。Nelson Investments への所有変更の年は記載なしで owners には入れていない。限定品（Evans Family Reserve PX Sherry Cask Finish）は載せていない。ショップ（shoplightspeed.com）は公式サイトのナビからリンクされているもの。受賞の記載は載せていない。",
+  "updated": "2026-12-23"
+}

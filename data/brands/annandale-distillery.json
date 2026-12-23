@@ -1,0 +1,122 @@
+{
+  "id": "annandale-distillery",
+  "name": "アナンデール蒸溜所",
+  "nameEn": "Annandale Distillery",
+  "kana": "あなんでーる じょうりゅうじょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド",
+  "maker": "Annandale Distillery",
+  "founded": {
+    "year": 1836,
+    "what": "公式サイトが「Founded in 1836」とし、1830〜1836年に George Donald が建てたとする年"
+  },
+  "abv": {
+    "value": "46%",
+    "product": "Man O'Sword – Fresh Bourbon 2018 | Single Cask 1084"
+  },
+  "summary": "スコットランドにあるウイスキー蒸溜所。公式サイトによると、ピートを使った Man O'Sword とピートなしの Man O'Words の2系統のシングルモルトを造り、樽ごとのシングルカスクで出している。",
+  "history": "公式サイトによると、1836年に創業し、1893年に Johnnie Walker & Sons が買い取った。1918年に生産が止まり、90年の空白（hiatus）があった。2007年に Professor David Thomson と Teresa Church が敷地を買って稼働する蒸溜所に戻し、改修は2009年に始まり、2014年11月9日に最初の蒸留を行い、2015年9月10日にビジターセンターを開いた。",
+  "production": "公式サイトによると、蒸留器は Dr Jim Swan の設計による2基の銅製スピリット・スチルで、硫黄化合物の大半を取り除くと説明している。大麦は Crisp から調達し、樽は世界各地から選んだ単一の樽を、ブレンドせず1樽ずつ瓶詰めする。",
+  "taste": "公式サイトは、Man O'Sword を「smoulderingly smoky」、Man O'Words を「smooth and mellow」と紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "Dr Jim Swan の設計による銅製のスピリット・スチル2基"
+    },
+    {
+      "key": "malt",
+      "value": "大麦は Crisp から調達"
+    },
+    {
+      "key": "peat",
+      "value": "ピートあり",
+      "product": "Man O'Sword"
+    },
+    {
+      "key": "peat",
+      "value": "ピートなし",
+      "product": "Man O'Words"
+    },
+    {
+      "key": "cask",
+      "value": "世界各地から選んだ単一の樽。ブレンドせず1樽ずつ瓶詰め"
+    }
+  ],
+  "products": [
+    {
+      "name": "Man O'Sword",
+      "note": "ピートありのシングルモルト"
+    },
+    {
+      "name": "Man O'Words",
+      "note": "ピートなしのシングルモルト"
+    },
+    {
+      "name": "Man O'Sword – Fresh Bourbon 2018 | Single Cask 1084",
+      "abv": "46%",
+      "cask": "フレッシュ・バーボン樽"
+    },
+    {
+      "name": "Man O'Words – Fresh Bourbon 2018 | Single Cask 1126",
+      "abv": "46%",
+      "cask": "フレッシュ・バーボン樽"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1893,
+      "what": "Johnnie Walker & Sons が蒸溜所を買い取った（公式サイトの記載）"
+    },
+    {
+      "year": 2007,
+      "what": "Professor David Thomson と Teresa Church が敷地を買った（公式サイトの記載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ（商品）",
+      "publisher": "Annandale Distillery 公式サイト",
+      "url": "https://www.annandaledistillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "taste",
+        "production",
+        "spec.still",
+        "spec.malt",
+        "spec.peat",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Annandale Distillery 公式サイト",
+      "url": "https://annandaledistillery.com/about-us/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.still",
+        "spec.peat",
+        "area"
+      ]
+    },
+    {
+      "title": "Core Range（商品一覧）",
+      "publisher": "Annandale Distillery 公式サイト",
+      "url": "https://annandaledistillery.com/our-whisky/core-range/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。年齢確認なし。所在の町名は公式ページ本文に記載がなく area は国のみ（地域名は載せていない）。会社の正式名は「Annandale Distillery Company Limited」とSNSリンクにあるが本文の記載ではないため maker は短い名にした。シングルカスクは1樽ごとの限定品で、度数は2樽のみ記載があり abv はその product を明記。ウォーターソース・発酵の記載なし。「one of Scotland's earliest legal whisky producers」の自称は載せていない。",
+  "updated": "2026-12-23"
+}

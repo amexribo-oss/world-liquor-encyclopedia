@@ -1,0 +1,114 @@
+{
+  "id": "great-divide-brewing",
+  "name": "グレート・ディバイド・ブルーイング",
+  "nameEn": "Great Divide Brewing Company",
+  "kana": "ぐれーと でぃばいど ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "コロラド州デンバー（バルパーク地区）",
+  "maker": "Great Divide Brewing Company",
+  "founded": {
+    "year": 1994,
+    "what": "公式サイトが「Founded in 1994」とし、商業醸造の夢が現実になったとする年"
+  },
+  "abv": {
+    "value": "7.1%",
+    "product": "Titan IPA（India Pale Ale）"
+  },
+  "summary": "米国コロラド州デンバーのビール醸造所。公式サイトによると、コロラド州内にテイストルームを5か所構え、IPA、インペリアル・スタウト、ジャパニーズ・ラガーなどを造っている。",
+  "history": "公式サイトによると、Brian Dunn が1993年に創業の準備に取りかかり、1994年に商業醸造の夢が実現した。それ以前の Dunn は、5年間海外の開発途上国で農場作りに携わったあとコロラドに戻り、ホームブルーを始めていた。開業資金は家族、友人、デンバー市からの融資でまかなった。",
+  "production": "公式サイトのビール一覧は、通年のコア、季節限定、スペシャルティ・イエティ、樽熟成、トール・ボーイ、限定リリースに分かれている。コアにはIPA、インペリアル・スタウト、ジャパニーズ・ラガー、ファームハウス・エールなどが並ぶ。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "インディア・ペールエール",
+      "product": "Titan"
+    },
+    {
+      "key": "style",
+      "value": "インペリアル・スタウト",
+      "product": "Yeti"
+    },
+    {
+      "key": "style",
+      "value": "ジャパニーズ・ラガー",
+      "product": "Samurai"
+    },
+    {
+      "key": "style",
+      "value": "ファームハウス・エール",
+      "product": "Colette"
+    }
+  ],
+  "products": [
+    {
+      "name": "Titan",
+      "abv": "7.1%",
+      "note": "インディア・ペールエール。コア"
+    },
+    {
+      "name": "Hazy",
+      "abv": "6.2%",
+      "note": "インディア・ペールエール。コア"
+    },
+    {
+      "name": "Yeti",
+      "abv": "9.5%",
+      "note": "インペリアル・スタウト。コア"
+    },
+    {
+      "name": "Samurai",
+      "abv": "5.0%",
+      "note": "ジャパニーズ・ラガー。コア"
+    },
+    {
+      "name": "Denver Pale Ale",
+      "abv": "5.0%",
+      "note": "アメリカン・ペールエール。コア"
+    },
+    {
+      "name": "Colette",
+      "abv": "6.5%",
+      "note": "ファームハウス・エール。コア"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About（What We're About）",
+      "publisher": "Great Divide 公式サイト",
+      "url": "https://greatdivide.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Beers（ビール一覧）",
+      "publisher": "Great Divide 公式サイト",
+      "url": "https://greatdivide.com/beers/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Great Divide 公式サイト",
+      "url": "http://www.greatdivide.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。年齢確認なし。ホップ・IBU・麦芽の記載はビール一覧になく、abv はコアの Titan の値。「Denver's oldest and largest」や受賞メダルの数、Beer Advocate の順位は載せていない。フッターに Wilding Brands の「Proud Member」とあるが所有関係の説明ではないため書いていない。季節限定・スペシャルティ・樽熟成品は載せていない。",
+  "updated": "2026-12-23"
+}

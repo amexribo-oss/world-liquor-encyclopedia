@@ -1,0 +1,107 @@
+{
+  "id": "bonny-doon-vineyard",
+  "name": "ボニー・ドゥーン・ヴィンヤード",
+  "nameEn": "Bonny Doon Vineyard",
+  "kana": "ぼにー どぅーん ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州（サンタクルーズ山地のボニー・ドゥーンで創業。公式サイトの所在地はサンタ・マルガリータ）",
+  "maker": "Bonny Doon Vineyard",
+  "summary": "米国カリフォルニア州のワイナリー。公式サイトによると、サンタクルーズ山地で Randall Grahm が創業し、ローヌ系の品種を中心に、セントラル・コーストなどのブドウでワインを造っている。",
+  "history": "公式サイトによると、Randall Grahm（1953年ロサンゼルス生まれ）は家族の助けを得てサンタクルーズ山地のボニー・ドゥーンに土地を買い、ブルゴーニュをカリフォルニアで再現しようとしたことから始まった。シャトーヌフ・デュ・パプへのオマージュとして、Le Cigare Volant の最初のヴィンテージは1984年で、1986年に発売された。2010年にはサン・フアン・バウティスタ近くの400エーカーの土地「Popelouchum」を買っている。",
+  "production": "公式サイトによると、アルコール度数を抑えたワインを目指し、新樽はなるべく使わず、可能なときは野生酵母を使う。赤は除梗するが破砕せず、果皮と長く接触させ、500リットルのパンチョンと1万リットルのタンクで熟成し、清澄とろ過はほとんど行わない。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ヴェルメンティーノ 73%、グルナッシュ・ブラン 23%、クレーレット・ブランシュ 4%",
+      "product": "Le Cigare Blanc"
+    },
+    {
+      "key": "grapes",
+      "value": "ピクプール・ブラン 100%（モントレー AVA のスウィートウォーター・ヴィンヤード）",
+      "product": "BDV Picpoul"
+    },
+    {
+      "key": "yeast",
+      "value": "可能なときは野生酵母を使う"
+    },
+    {
+      "key": "cask",
+      "value": "500リットルのパンチョンと1万リットルのタンクで熟成（赤）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Le Cigare Volant",
+      "note": "最初のヴィンテージは1984年（発売は1986年）。公式サイトはシャトーヌフ・デュ・パプへのオマージュと説明。5ガロンのガラス瓶で澱とともに熟成する"
+    },
+    {
+      "name": "Le Cigare Blanc",
+      "abv": "14.1%",
+      "note": "ヴェルメンティーノ主体の白。ステンレスタンクで発酵"
+    },
+    {
+      "name": "Vin Gris de Cigare",
+      "abv": "13%",
+      "note": "グルナッシュ、ムールヴェードル、サンソーのロゼ"
+    },
+    {
+      "name": "BDV Picpoul",
+      "abv": "11%",
+      "note": "ピクプール・ブラン100%"
+    },
+    {
+      "name": "Le Cigare Orange",
+      "abv": "11.5%",
+      "note": "白ブドウ品種を使ったオレンジワイン。回転式とステンレスの密閉タンクで醸し"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2006,
+      "what": "Grahm が Big House と Cardinal Zin のブランドを売却した（公式サイトの記載）"
+    },
+    {
+      "year": 2010,
+      "what": "Grahm が Pacific Rim のブランドを売却した（公式サイトの記載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Bonny Doon Vineyard 公式サイト",
+      "url": "https://www.bonnydoonvineyard.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About / Our Story",
+      "publisher": "Bonny Doon Vineyard 公式サイト",
+      "url": "https://www.bonnydoonvineyard.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "owners",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Wines（ワイン一覧）",
+      "publisher": "Bonny Doon Vineyard 公式サイト",
+      "url": "https://www.bonnydoonvineyard.com/wines/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。ページ下部に年齢確認（21歳以上）の表示があったが回答せず、本文のみ使用。創業年の記載なし（founded は null）。公式の「the original Rhône Ranger」「the first to ...」などの最初の主張、「28th largest」の順位、受賞は載せていない。ワイン一覧の Le Cigare Volant と Take Me To Your Liter は配合比率の表示が同一で疑わしいため、配合・度数を載せていない（abv は null）。所有者は記載なし。",
+  "updated": "2026-12-23"
+}
