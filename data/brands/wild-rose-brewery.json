@@ -1,0 +1,95 @@
+{
+  "id": "wild-rose-brewery",
+  "name": "ワイルド・ローズ・ブルワリー",
+  "nameEn": "Wild Rose Brewery",
+  "kana": "わいるど ろーず ぶるわりー",
+  "type": "beer",
+  "country": "ca",
+  "area": "アルバータ州カルガリー",
+  "maker": "Wild Rose Brewery",
+  "founded": {
+    "year": 1996,
+    "what": "公式サイトの About が、2人の起業家によって始まったとする年（began in 1996）"
+  },
+  "summary": "アルバータ州カルガリーの醸造所。公式サイトによると、1996年に「退屈なビールの圧政」からアルバータの人々を解放しようと、2人の起業家が始めた。",
+  "history": "公式サイトの About によると、創業者はマイクとアランの2人で、ブロックパーティーやアドベンチャースポーツのイベントを通じてファンを増やし、旧空軍の格納庫で開いたイベントもあった。",
+  "production": "公式サイトによると、ビールはアルバータで醸造し、品質管理・イノベーション用のラボですべてのビールを基準に照らして確認している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "トロピカル・ペールエール",
+      "product": "Alberta Slammer"
+    },
+    {
+      "key": "style",
+      "value": "ニューイングランドIPA",
+      "product": "Horns in the Haze"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Industrial Park Ale"
+    },
+    {
+      "key": "style",
+      "value": "インディア・セッション・エール",
+      "product": "Sun Scout"
+    }
+  ],
+  "products": [
+    {
+      "name": "Alberta Slammer",
+      "note": "公式サイトの表記ではトロピカル・ペールエール"
+    },
+    {
+      "name": "Horns in the Haze",
+      "note": "公式サイトの表記ではニューイングランドIPA"
+    },
+    {
+      "name": "Industrial Park Ale",
+      "note": "公式サイトの表記ではIPA"
+    },
+    {
+      "name": "Sun Scout",
+      "note": "公式サイトの表記ではインディア・セッション・エール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Wild Rose Brewery 公式サイト",
+      "url": "http://www.wildrosebrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Wild Rose Brewery 公式サイト",
+      "url": "https://www.wildrosebrewery.com/pages/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "The Herd（ビール一覧）",
+      "publisher": "Wild Rose Brewery 公式サイト",
+      "url": "https://www.wildrosebrewery.com/pages/beers/the-herd",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "年齢確認の表示なし（タップルームは19時まで未成年可の記載のみ）。ABV・IBU・原料は出典に無し。Cherry Porter など季節品は載せず。",
+  "updated": "2026-12-24"
+}

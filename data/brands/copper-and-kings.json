@@ -1,0 +1,92 @@
+{
+  "id": "copper-and-kings",
+  "name": "カッパー＆キングス",
+  "nameEn": "Copper & Kings",
+  "kana": "かっぱー あんど きんぐす",
+  "type": "brandy",
+  "country": "us",
+  "area": "ケンタッキー州ルイビル",
+  "maker": "Copper & Kings",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトの Our Story が「Established in 2014」と記す年"
+  },
+  "summary": "ケンタッキー州ルイビルのブランデー蒸溜所。公式サイトによると、新鮮な果実とアメリカ産ワインを銅製のポットスチルで蒸溜し、バーボン樽で熟成している。",
+  "history": "公式サイトの Our Story に「Established in 2014」とあり、所在地はルイビルの E. Washington St.。ケンタッキーのバーボン産地にある蒸溜所だと説明している。",
+  "production": "公式サイトによると、ブランデーは新鮮な果実とアメリカ産のワインを原料に、伝統的な銅製のポットスチルで蒸溜し、バーボン樽で熟成する。トップページでは、バーボン樽での熟成は意図的なものだと述べている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "新鮮な果実とアメリカ産ワイン"
+    },
+    {
+      "key": "still",
+      "value": "銅製のポットスチル"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽で熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Revival American Brandy (V.S.O.P.)",
+      "cask": "バーボン樽",
+      "note": "公式サイトの商品一覧に定番として掲載"
+    },
+    {
+      "name": "American Apple Brandy",
+      "age": "6年",
+      "note": "公式サイトは Bottled in Bond と記す（2本セットの表示）"
+    },
+    {
+      "name": "King's Proof Bourbon",
+      "age": "5年",
+      "cask": "ブランデー樽で仕上げ",
+      "note": "ストレート・バーボンのブレンドをブランデー樽で仕上げたもの（公式の説明）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Copper & Kings 公式サイト",
+      "url": "https://www.copperandkings.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Copper & Kings 公式サイト",
+      "url": "https://www.copperandkings.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "production",
+        "spec.ingredients",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Spirits",
+      "publisher": "Copper & Kings 公式サイト",
+      "url": "https://www.copperandkings.com/our-spirits",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "年齢確認（法定年齢の確認）が出たが回答せず、本文は取得できた。Distillery Exclusive 表示の商品（Hazmat、Heritage Cider 等）は限定品として載せず。Revival の熟成年数は8年と6年の記載が混在するため書かず。ABV は定番品に記載なし。「アメリカ最初の蒸溜酒」等の記述・受賞は書かず。",
+  "updated": "2026-12-24"
+}

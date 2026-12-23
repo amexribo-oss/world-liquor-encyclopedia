@@ -1,0 +1,100 @@
+{
+  "id": "distillerie-du-st-laurent",
+  "name": "ディスティルリー・デュ・サン・ローラン",
+  "nameEn": "Distillerie du St. Laurent",
+  "kana": "でぃすてぃりー でゅ さん ろーらん",
+  "type": "gin",
+  "country": "ca",
+  "area": "リムースキ（公式サイトの住所は 327-A Rivard, Rimouski）",
+  "maker": "Distillerie du St. Laurent",
+  "summary": "リムースキにある蒸溜所。公式サイトは、昆布（ラミナリア）を使った「海のジン」と、3種の穀物で造るウイスキーなどを紹介している。",
+  "history": "公式サイトのトップページには、標語「Fier. Obstiné. Indépendant」と、所在地、商品の一覧が出るが、創業年や沿革は書かれていない。",
+  "production": "公式サイトによると、Gin St. Laurent は小ロットでリムースキで蒸溜し、芳香素材を特殊なバスケットで蒸気に当てて香りを移したあと、ローワー・セントローレンス地域で手摘みした昆布で緩やかに浸漬する。Whisky 3 Grains は2回蒸溜で、スコットランド型の銅製アランビックを使う。",
+  "taste": "公式サイトは Whisky 3 Grains を、穀物とバニラの風味に黒糖、ドライフルーツ、オレンジピール、ライ麦のスパイスがある酒と説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー、コリアンダーシード、アンジェリカの根、カッシア樹皮、リコリス根、レモンピール、ビターオレンジピール、グレインズ・オブ・パラダイス、クベバ、昆布（ラミナリア）",
+      "product": "Gin St. Laurent"
+    },
+    {
+      "key": "mashbill",
+      "value": "コーン75%・ライ麦15%・麦芽化した大麦10%（コーンはモンテレジー産、ライ麦と麦芽化した大麦はバ＝サン＝ローラン産）",
+      "product": "Whisky 3 Grains"
+    },
+    {
+      "key": "age",
+      "value": "3年",
+      "product": "Whisky 3 Grains"
+    },
+    {
+      "key": "cask",
+      "value": "新しい焦がしオーク樽（アメリカンウイスキー式）",
+      "product": "Whisky 3 Grains"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜（スコットランド型の銅製アランビック）",
+      "product": "Whisky 3 Grains"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gin St. Laurent",
+      "note": "公式サイトが「maritime gin（海のジン）」と紹介"
+    },
+    {
+      "name": "Whisky 3 Grains",
+      "age": "3年",
+      "cask": "新しい焦がしオーク樽"
+    },
+    {
+      "name": "Whisky Rye",
+      "note": "公式サイトの商品一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Distillerie du St. Laurent 公式サイト",
+      "url": "https://distilleriedustlaurent.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Gin",
+      "publisher": "Distillerie du St. Laurent 公式サイト",
+      "url": "https://distilleriedustlaurent.com/gin",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Whisky 3 Grains 3 ans",
+      "publisher": "Distillerie du St. Laurent 公式サイト",
+      "url": "https://distilleriedustlaurent.com/whisky3grains3ans",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "production",
+        "products",
+        "spec.mashbill",
+        "spec.age",
+        "spec.cask",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。フランス語ページを読んで要約。創業年・ABV は出典に無く null。ジンの一次情報（本体ページ）を種類の根拠にした。州名はページに無く area に書かず。他の商品（Gin Citrus、Borea、Vieux、Acerum）はページ未確認のため名前を載せず。",
+  "updated": "2026-12-24"
+}

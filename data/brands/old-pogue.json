@@ -1,0 +1,93 @@
+{
+  "id": "old-pogue",
+  "name": "オールド・ポーグ",
+  "nameEn": "Old Pogue",
+  "kana": "おーるど ぽーぐ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ケンタッキー州メイズビル",
+  "maker": "The Old Pogue Distillery",
+  "abv": {
+    "value": "45.5%",
+    "product": "Old Pogue Master's Select"
+  },
+  "summary": "ケンタッキー州メイズビルのポーグ家の蒸溜所。公式サイトによると、かつての H.E. Pogue Distillery の跡地に立ち、小規模バッチのバーボンとライを造っている。",
+  "history": "公式サイトによると、1876年にポーグ家の最初の蒸溜所が設立され、その少し後にHenry Edgar PogueがOld Time Distilleryを買い取った。1935年に3代目のPogue IIIが蒸溜所をシカゴのローズ（Rose）に売却し、約18年を経て生産が再開された。現在は5代目・6代目のポーグ家が運営している。",
+  "production": "公式サイトによると、家族の以前のレシピの配合や方法を使い、小規模バッチのライとバーボンを造っている。地元産の穀物を使い、穀物の貯蔵と樽の貯蔵を敷地内で行う。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "ライ麦麦芽100%",
+      "product": "Old Maysville Club (Bottled in Bond)"
+    },
+    {
+      "key": "cask",
+      "value": "53ガロンの新しい焦がしアメリカンホワイトオーク樽",
+      "product": "Old Maysville Club (Bottled in Bond)"
+    },
+    {
+      "key": "owner",
+      "value": "ポーグ家（公式サイトが現在もポーグ家の所有と記す）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Old Pogue Master's Select",
+      "abv": "45.5%",
+      "note": "小規模バッチのケンタッキー・ストレート・バーボン（公式の説明）。入手できる州は限られると記載"
+    },
+    {
+      "name": "Old Maysville Club (Bottled in Bond)",
+      "abv": "50%",
+      "cask": "53ガロンの新しい焦がしアメリカンホワイトオーク樽",
+      "note": "ケンタッキー・ストレート・ライ麦芽ウイスキー（公式の説明）。入手できる州は限られると記載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1935,
+      "what": "Pogue III が蒸溜所をシカゴのローズ（Rose of Chicago）に売却"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "The Old Pogue Distillery 公式サイト",
+      "url": "https://www.oldpogue.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "The Old Pogue Distillery 公式サイト",
+      "url": "https://www.oldpogue.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Spirits",
+      "publisher": "The Old Pogue Distillery 公式サイト",
+      "url": "https://www.oldpogue.com/spirits",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.mashbill",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。1821年の広告・「bourbon」の名の初出に関する記述、1900年の生産量は書かず。2商品とも『限定（in stock at the gift shop、一部の州で入手可）』の表示があり、限定リリースか入手地域の限定かは出典から判別できないため、商品の note に『入手できる州は限られる』とのみ記載。1935年以降に所有が再びポーグ家に戻った経緯は出典に無く、書かず。",
+  "updated": "2026-12-24"
+}

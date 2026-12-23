@@ -1,0 +1,120 @@
+{
+  "id": "lairds-applejack",
+  "name": "レアード・アンド・カンパニー",
+  "nameEn": "Laird & Company",
+  "kana": "れあーど あんど かんぱにー",
+  "type": "brandy",
+  "country": "us",
+  "area": "ニュージャージー州スコビービル（Scobeyville、本拠）、バージニア州ノース・ガーデン（蒸溜）",
+  "maker": "Laird & Company",
+  "founded": {
+    "year": 1698,
+    "what": "公式サイトが、ウィリアム・レアードがニュージャージー州モンマス郡に定住し、蒸溜の事業を正式に始めたとする年"
+  },
+  "abv": {
+    "value": "86プルーフ",
+    "product": "Laird's Straight Applejack 86"
+  },
+  "summary": "アップルジャック（リンゴの蒸溜酒）とアップルブランデーを造る蒸溜所。公式サイトによると、ニュージャージー州のレアード家が10世代にわたって経営を続けている。",
+  "history": "公式サイトによると、スコットランド出身の蒸溜家ウィリアム・レアードが1678年に渡米し、1698年にモンマス郡に定住した。1849年の火災の後、ロバート・レアードがスコビービルで再建し、1851年に商業生産を再開。1933年に再開許可を得て、1976年に蒸溜をすべてバージニア州ノース・ガーデンに移した。",
+  "production": "公式サイトによると、穀物の代わりにリンゴを発酵・蒸溜して造る。Straight Applejack 86 は1本あたり17ポンドのリンゴを使い、Blended Applejack はアップルブランデー35%と中性スピリッツ65%の配合。いくつかの商品は焦がしたオーク樽で熟成する。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "リンゴ（1本あたり17ポンドのリンゴ）",
+      "product": "Laird's Straight Applejack 86"
+    },
+    {
+      "key": "ingredients",
+      "value": "アップルブランデー35%・中性スピリッツ65%",
+      "product": "Laird's Blended Applejack"
+    },
+    {
+      "key": "cask",
+      "value": "焦がしたオーク樽（いくつかの商品）"
+    },
+    {
+      "key": "age",
+      "value": "7年半",
+      "product": "Laird's 7½ Year Old Apple Brandy"
+    },
+    {
+      "key": "age",
+      "value": "4年（Bottled in Bond）",
+      "product": "Laird's Straight Apple Brandy Bottled in Bond"
+    },
+    {
+      "key": "owner",
+      "value": "レアード家の家族経営（公式サイトは「still family-owned」「ten generations」と記す）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Laird's Straight Applejack 86",
+      "abv": "86プルーフ"
+    },
+    {
+      "name": "Laird's Blended Applejack",
+      "note": "アップルブランデーと中性スピリッツのブレンド（公式の説明）"
+    },
+    {
+      "name": "Laird's 7½ Year Old Apple Brandy",
+      "abv": "80プルーフ",
+      "age": "7年半"
+    },
+    {
+      "name": "Laird's Straight Apple Brandy Bottled in Bond",
+      "abv": "100プルーフ",
+      "age": "4年"
+    },
+    {
+      "name": "Laird's Jersey Lightning Unaged Apple Brandy",
+      "abv": "100プルーフ",
+      "age": "熟成なし"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Laird & Company 公式サイト",
+      "url": "https://lairdandcompany.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Laird & Company 公式サイト",
+      "url": "https://lairdandcompany.com/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Our Products",
+      "publisher": "Laird & Company 公式サイト",
+      "url": "https://lairdandcompany.com/our-products",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認なし。トップページの商品表に仮文（lorem ipsum）が混在していたため、数値は商品名・表の値のみ使用。ABV は公式がプルーフで表示するものをそのまま書いた。12 Year Old Rare・Single Cask・250周年限定は限定扱いとして載せず。受賞・「最古」「アメリカ初」の記述は書かず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "laws-whiskey-house",
+  "name": "ローズ・ウイスキー・ハウス",
+  "nameEn": "Laws Whiskey House",
+  "kana": "ろーず ういすきー はうす",
+  "type": "whisky",
+  "country": "us",
+  "area": "コロラド州デンバー",
+  "maker": "Laws Whiskey House",
+  "founded": {
+    "year": 2011,
+    "what": "公式サイトが「Al Lawsがデンバーで蒸溜所を創業した（founded the distillery in Denver in 2011）」とする年"
+  },
+  "abv": {
+    "value": "47.5%",
+    "product": "Four Grain Straight Bourbon"
+  },
+  "summary": "コロラド州デンバーのウイスキー蒸溜所。公式サイトによると、コロラドの家族経営の農場で育てた在来品種（ヘアルーム）の穀物を使い、すべてデンバーで蒸溜・熟成・瓶詰めしている。",
+  "history": "公式サイトによると、2011年にアル・ローズ（Al Laws）がデンバーで蒸溜所を創業した。最初の瓶を売り出すまでに3年待ったと説明している。",
+  "production": "公式サイトによると、小麦・大麦・ライ麦はサンルイス・バレーのコーディ家が、コーンは東部平原のオーンマハト家が栽培している。すべてのウイスキーを4年以上熟成させ、Bottled in Bond の商品は最低7年熟成と説明している。",
+  "taste": "公式サイトは Four Grain Straight Bourbon を、オレンジの花と紅茶の香り、バニラカスタードとシナモンの風味と紹介している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "コーン60%・ヘアルーム小麦20%・ヘアルーム・ライ麦10%・ヘアルーム麦芽化大麦10%",
+      "product": "Four Grain Straight Bourbon"
+    },
+    {
+      "key": "mashbill",
+      "value": "ヘアルーム・ライ麦100%",
+      "product": "San Luis Valley Straight Rye"
+    },
+    {
+      "key": "age",
+      "value": "すべてのウイスキーを4年以上熟成（Bottled in Bond の商品は最低7年）"
+    },
+    {
+      "key": "cask",
+      "value": "53ガロンの新樽（焼き入れのオーク）",
+      "product": "Four Grain Straight Bourbon"
+    },
+    {
+      "key": "ingredients",
+      "value": "コロラドの家族経営の農場で育てたヘアルーム（在来品種）の穀物"
+    }
+  ],
+  "products": [
+    {
+      "name": "Four Grain Straight Bourbon",
+      "abv": "47.5%",
+      "age": "4年以上",
+      "cask": "53ガロンの焼き入れ新樽"
+    },
+    {
+      "name": "Four Grain Bottled in Bond Bourbon",
+      "abv": "50%",
+      "cask": "53ガロンの焼き入れ新樽"
+    },
+    {
+      "name": "Founder's Select Colorado Straight Bourbon",
+      "abv": "45%",
+      "age": "4年以上"
+    },
+    {
+      "name": "San Luis Valley Straight Rye",
+      "abv": "47.5%",
+      "age": "4年以上",
+      "note": "ヘアルーム・ライ麦100%"
+    },
+    {
+      "name": "San Luis Valley Bottled in Bond Rye",
+      "abv": "50%",
+      "note": "ライ麦95%・大麦5%（公式の表記）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Laws Whiskey House 公式サイト",
+      "url": "https://lawswhiskeyhouse.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Laws Whiskey House 公式サイト",
+      "url": "https://lawswhiskeyhouse.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.age",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Whiskeys",
+      "publisher": "Laws Whiskey House 公式サイト",
+      "url": "https://lawswhiskeyhouse.com/our-whiskeys/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.mashbill",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "年齢確認（21歳）が出たが回答せず、本文は取得できた。Special Release（季節・限定）の商品は載せず。San Luis Valley Bottled in Bond Rye は熟成年数の表記が揃っていないため年数は書かず。「コロラド初のボンデッド」等の「初」の主張は書かず。",
+  "updated": "2026-12-24"
+}

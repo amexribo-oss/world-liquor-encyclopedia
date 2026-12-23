@@ -1,0 +1,116 @@
+{
+  "id": "dillons-small-batch-distillers",
+  "name": "ディロンズ・スモール・バッチ・ディスティラーズ",
+  "nameEn": "Dillon's Small Batch Distillers",
+  "kana": "でぃろんず すもーる ばっち でぃすてぃらーず",
+  "type": "gin",
+  "country": "ca",
+  "area": "オンタリオ州リンカーン（ナイアガラ半島）",
+  "maker": "Dillon's Small Batch Distillers",
+  "founded": {
+    "year": 2012,
+    "what": "公式サイトの About が、事業を始めた（began）とする年"
+  },
+  "summary": "オンタリオ州ナイアガラのワイン産地にある蒸溜所。公式サイトによると、銅製のポットスチルを使い、地元の果実・ブドウ・穀物・ボタニカルで、1バッチずつジンやライ・ウイスキーなどを造っている。",
+  "history": "公式サイトによると、2012年に始まり、正直さと高品質なスピリッツを目標にしてきた。2022年にはジン、続いてウォッカをベースにしたレディ・トゥ・ドリンクのカクテルを発売している。",
+  "production": "公式サイトによると、ナイアガラ半島で蒸溜し、地元の農家と組んで果実や穀物を調達し、ボタニカルには蒸溜所の庭で育てたものも多いと説明している。Dry Gin 7 はオンタリオ産のライ麦100%を原料にした蒸気蒸溜のジン。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製のポットスチル"
+    },
+    {
+      "key": "ingredients",
+      "value": "オンタリオ産のライ麦100%",
+      "product": "Dry Gin 7"
+    },
+    {
+      "key": "ingredients",
+      "value": "地元産ワイン用ブドウ100%、22種のボタニカル",
+      "product": "Unfiltered Gin 22"
+    },
+    {
+      "key": "ingredients",
+      "value": "カナダ産ライ麦100%",
+      "product": "Rye Whisky"
+    },
+    {
+      "key": "age",
+      "value": "4年",
+      "product": "Rye Whisky"
+    },
+    {
+      "key": "cask",
+      "value": "オンタリオ産の新樽、アメリカ産の新樽、ファーストフィルのバーボン樽",
+      "product": "Rye Whisky"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dry Gin 7",
+      "note": "オンタリオ産ライ麦100%が原料の蒸気蒸溜のジン（公式の説明）"
+    },
+    {
+      "name": "Unfiltered Gin 22",
+      "note": "地元産ワイン用ブドウ100%が原料、22種のボタニカル（公式の説明）"
+    },
+    {
+      "name": "Rye Whisky",
+      "age": "4年",
+      "cask": "オンタリオ産の新樽、アメリカ産の新樽、ファーストフィルのバーボン樽",
+      "note": "カナダ産ライ麦100%（公式の説明）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Dillon's Small Batch Distillers 公式サイト",
+      "url": "https://www.dillons.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.still",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Dillon's Small Batch Distillers 公式サイト",
+      "url": "https://www.dillons.ca/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Gin",
+      "publisher": "Dillon's Small Batch Distillers 公式ショップ",
+      "url": "https://shop.dillons.ca/spirits/gin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Rye Whisky",
+      "publisher": "Dillon's Small Batch Distillers 公式ショップ",
+      "url": "https://shop.dillons.ca/spirits/rye-whisky/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.ingredients",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページは年齢確認（19歳）が出たが回答せず、本文は取得できた。ショップのページ（shop.dillons.ca）も公式の運営。ABV は出典に無し。Rye 1・Cranberry・Niagara Gin などの限定・季節品、RTD は載せず。ジンとライ・ウイスキーの両方を造るためジンを主な種類にした。",
+  "updated": "2026-12-24"
+}

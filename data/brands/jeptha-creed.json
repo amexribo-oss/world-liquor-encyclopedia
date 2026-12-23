@@ -1,0 +1,87 @@
+{
+  "id": "jeptha-creed",
+  "name": "ジェプサ・クリード",
+  "nameEn": "Jeptha Creed",
+  "kana": "じぇぷさ くりーど",
+  "type": "whisky",
+  "country": "us",
+  "area": "ケンタッキー州シェルビービル",
+  "maker": "Jeptha Creed",
+  "abv": {
+    "value": "50%",
+    "product": "Jeptha Creed Bottled-in-Bond Bourbon"
+  },
+  "summary": "ケンタッキー州シェルビービルのバーボン蒸溜所。公式サイトによると、母娘のジョイス・ネザリーとオータム・ネザリーが所有する家族経営で、自社の農場で育てたコーンを使う「farm to glass」を掲げている。",
+  "history": "公式サイトによると、蒸溜所は母のジョイス（マスター・ディスティラー兼共同創業者）と娘のオータム（共同オーナー兼オペレーション責任者）が営む。「Autumn pitched the idea. Joyce made the plan.」と説明している。創業年はページに書かれていない。",
+  "production": "公式サイトによると、バーボンに使うブラッディ・ブッチャー（Bloody Butcher）コーンはすべて自家栽培で、毎年およそ2,000エーカーの農地を収穫している。栽培・発酵・蒸溜・瓶詰めを敷地内で行う「farm to glass」としている。",
+  "taste": "公式の Bottled-in-Bond Bourbon のページは、香りにオレンジのクレームブリュレ、焼き菓子のスパイス、ドライクランベリー、味わいに軽いキャラメル、バニラ、シナモン、レモングラスを挙げ、余韻はバターのような長いものと説明している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "ブラッディ・ブッチャーコーン75%・麦芽化したライ麦20%・麦芽化した大麦5%",
+      "product": "Jeptha Creed Bottled-in-Bond Bourbon"
+    },
+    {
+      "key": "ingredients",
+      "value": "自家栽培のブラッディ・ブッチャー（在来種のデントコーン、オープンポリネーテッド）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Jeptha Creed Four Grain Bourbon",
+      "abv": "49%"
+    },
+    {
+      "name": "Jeptha Creed Bottled-in-Bond Bourbon",
+      "abv": "50%"
+    },
+    {
+      "name": "Jeptha Creed 6 Year Old Wheated Bourbon",
+      "abv": "46.5%",
+      "age": "6年",
+      "note": "小麦を使ったウィーテッド・バーボン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Jeptha Creed 公式サイト",
+      "url": "https://jepthacreed.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Jeptha Creed 公式サイト",
+      "url": "https://jepthacreed.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.ingredients",
+        "maker"
+      ]
+    },
+    {
+      "title": "Bottled-in-Bond Bourbon",
+      "publisher": "Jeptha Creed 公式サイト",
+      "url": "https://jepthacreed.com/product/bottled-in-bond-bourbon/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.mashbill",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "年齢確認（21歳）が出たが回答せず、本文は取得できた。創業年は出典に無く null。受賞・点数は書かず。Red, White & Blue・Limited Editions は載せず。商品ページの本文に書式指示のような文言（Extract: …）が出たが従わず、本文の事実のみ使用。",
+  "updated": "2026-12-24"
+}

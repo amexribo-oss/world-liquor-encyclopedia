@@ -1,0 +1,115 @@
+{
+  "id": "uncle-nearest",
+  "name": "アンクル・ニアレスト",
+  "nameEn": "Uncle Nearest",
+  "kana": "あんくる にあれすと",
+  "type": "whisky",
+  "country": "us",
+  "area": "テネシー州シェルビービル（Nearest Green Distillery）",
+  "maker": "Uncle Nearest, Inc.",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトがブランドの発売（launched in 2017）とする年"
+  },
+  "abv": {
+    "value": "100プルーフ",
+    "product": "Uncle Nearest 1856 Premium Aged Whiskey"
+  },
+  "summary": "テネシー州シェルビービルのウイスキーブランド。公式サイトによると、ネイサン・「ニアレスト」・グリーンに敬意を表したブランドで、Uncle Nearest, Inc. が単独・独立で所有している。",
+  "history": "公式サイトの歴史ページによると、ネイサン・グリーンは南北戦争後もリンカーン郡のコール牧師の農場に留まり、自由の身として蒸溜責任者を務めた。ブランドは2017年の発売とされ、ウェブサイトは「We date Back to 1856」と掲げている。",
+  "production": "公式サイトによると、1884 Small Batch は Uncle Nearest が蒸溜・熟成・瓶詰めまで自社で行うと説明している。歴史ページは、グリーンがリンカーン・カウンティ・プロセス（サトウカエデの木炭でろ過してから焦がしたオーク樽で熟成する方法）を完成させたかもしれないと述べる。",
+  "taste": "公式の1884 Small Batch のページは、香りにハチミツと温かい黒砂糖、シダー、オレンジピール、味わいにキャラメルとスパイシーなウッドタンニン、ベーキングチョコレートを挙げている。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "公式が Uncle Nearest による蒸溜・熟成・瓶詰めと説明",
+      "product": "Uncle Nearest 1884 Small Batch Whiskey"
+    },
+    {
+      "key": "filtration",
+      "value": "歴史ページが説明するリンカーン・カウンティ・プロセス：サトウカエデの木炭でろ過し、焦がしたオーク樽で熟成"
+    },
+    {
+      "key": "owner",
+      "value": "Uncle Nearest, Inc.（公式サイトは wholly and independently owned とする）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Uncle Nearest 1856 Premium Aged Whiskey",
+      "abv": "100プルーフ"
+    },
+    {
+      "name": "Uncle Nearest 1884 Small Batch Whiskey",
+      "abv": "93プルーフ"
+    },
+    {
+      "name": "Uncle Nearest Master Blend Whiskey"
+    },
+    {
+      "name": "Uncle Nearest Straight Rye Whiskey"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Uncle Nearest 公式サイト",
+      "url": "https://unclenearest.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "products",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Uncle Nearest 公式サイト",
+      "url": "https://unclenearest.com/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Distillery",
+      "publisher": "Uncle Nearest 公式サイト",
+      "url": "https://unclenearest.com/distillery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Uncle Nearest 1856 Premium Aged Whiskey",
+      "publisher": "Uncle Nearest 公式サイト",
+      "url": "https://unclenearest.com/premium-aged-whiskey/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Uncle Nearest 1884 Small Batch Whiskey",
+      "publisher": "Uncle Nearest 公式サイト",
+      "url": "https://unclenearest.com/1884-small-batch-whiskey/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "production",
+        "products",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "年齢確認（Yes/No）が出たが回答せず、本文は取得できた。トップページは受賞数・売上等を多数掲載しているが書かず。限定の Toasted Single Barrel・Single Barrel・Uncut/Unfiltered は載せず。熟成年数・マッシュビルは出典に無し。歴史ページの 1856 の由来は本文に説明が無い。蒸溜棟について distillery ページに『Still House currently under construction』とあり、蒸溜設備の記述は書かず。",
+  "updated": "2026-12-24"
+}
