@@ -1,0 +1,94 @@
+{
+  "id": "hokusetsu-sado",
+  "name": "北雪（北雪酒造）",
+  "nameEn": "Hokusetsu",
+  "kana": "ほくせつ ほくせつしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "新潟県佐渡市徳和",
+  "maker": "株式会社北雪酒造",
+  "founded": {
+    "year": 1872,
+    "what": "北雪酒造の創業（明治5年。個人商店として創業）"
+  },
+  "summary": "新潟県佐渡市の北雪酒造が醸す清酒の銘柄。公式サイトは、佐渡で生まれた「攻める酒蔵」を掲げ、遠心分離機を使った酒づくりなども紹介している。",
+  "history": "公式サイトの会社概要によると、北雪酒造は明治5年（1872年）に個人商店として創業した。昭和23年12月に有限会社羽豆酒造場を設立し、平成5年に株式会社北雪酒造に社名変更している。",
+  "production": "公式サイトは、契約農家が棚田で酒米の越淡麗と五百万石を栽培し、農薬や化学肥料に頼らない農法を徹底していると説明している。この米は、佐渡で「朱鷺と暮らす郷づくり認証米」として認定されているという。また、伝統の技に加え、音楽の演奏、超音波振動、遠心分離機などの新しい手法を取り入れているとしている。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "越淡麗、五百万石（契約農家が棚田で栽培。佐渡の朱鷺認証米）"
+    },
+    {
+      "key": "fermentation",
+      "value": "醪づくりは添仕込、踊り、仲仕込、留仕込の工程"
+    },
+    {
+      "key": "filtration",
+      "value": "遠心分離（「北雪 純米大吟醸 越淡麗 光」は遠心分離酒）",
+      "product": "北雪 純米大吟醸 越淡麗 光"
+    }
+  ],
+  "products": [
+    {
+      "name": "北雪 純米大吟醸 越淡麗 光",
+      "note": "公式トップページで遠心分離酒として紹介されている。数値の記載は確認できなかった。"
+    },
+    {
+      "name": "北雪 大吟醸 YK35",
+      "note": "公式トップページで紹介されている。数値の記載は確認できなかった。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "北雪酒造 トップページ",
+      "publisher": "北雪酒造",
+      "url": "https://sake-hokusetsu.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "summary",
+        "founded",
+        "products",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "北雪とは",
+      "publisher": "北雪酒造",
+      "url": "https://sake-hokusetsu.com/hokusetsu/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "酒づくりについて",
+      "publisher": "北雪酒造",
+      "url": "https://sake-hokusetsu.com/brewing/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "北雪酒造",
+      "url": "https://sake-hokusetsu.com/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトのオンラインストア（shop.sake-hokusetsu.com）は文字化けで読めず、商品の数値は確認できなかった。公式サイトに味わいの説明が見当たらず taste は null。トップページの商品は限定かどうか不明なため2件のみ。取得ツールの英語要約を使った箇所があり、赤泊の記述などは載せていない。",
+  "updated": "2026-12-23"
+}

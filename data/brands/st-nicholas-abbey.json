@@ -1,0 +1,118 @@
+{
+  "id": "st-nicholas-abbey",
+  "name": "セント・ニコラス・アビー",
+  "nameEn": "St. Nicholas Abbey",
+  "kana": "せんと にこらす あびー",
+  "type": "rum",
+  "country": "bb",
+  "area": "バルバドス、セント・ピーター教区のチェリー・ツリー・ヒル",
+  "maker": "St. Nicholas Abbey",
+  "summary": "バルバドスのセント・ピーター教区にある歴史的な農園で、敷地内の蒸留所でラムを造る。公式サイトによると、蒸留所はバルバドスにある4つの蒸留所の一つ。",
+  "history": "公式サイトの年表によると、1746年にJoseph Dottinが土地を娘Christianと夫Sir John Gay Alleyneに贈った。1750年代にはより洗練された蒸留法が導入され、1947年に操業を止めて設備はスクラップとして売られたが、2006年に現在のオーナーが製糖用のミルを修復して再稼働させた。",
+  "production": "公式サイトによると、白ラムはサトウキビのシロップから造り、シロップを貯蔵して通年の生産に対応している。蒸留は「Annabelle」と名づけたポットスチルとカラムを組み合わせた蒸留器で行い、熟成には使用済みのアメリカンオーク製バーボン樽を使うと説明している。",
+  "taste": "公式サイトは、白ラム（Bajan See-Through）の香りを、マシュマロやバニラアイスのような甘い香りに、新鮮な草の香りとバナナが加わると説明している。",
+  "publicNote": "8年・20年の熟成ラムは糖蜜ベースと公式ページにあり、白ラムのケーンシロップとは原料が異なる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "サトウキビのシロップ（白ラム）。熟成8年・20年の商品は糖蜜ベースと公式ページにある"
+    },
+    {
+      "key": "still",
+      "value": "ポットスチルとカラムを組み合わせた蒸留器「Annabelle」"
+    },
+    {
+      "key": "cask",
+      "value": "使用済みのアメリカンオーク製バーボン樽"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却ろ過をしない（寒い土地では少し濁ることがある）",
+      "product": "White Rum (Bajan See-Through)"
+    }
+  ],
+  "products": [
+    {
+      "name": "White Rum (Bajan See-Through)",
+      "age": "熟成なし（瓶詰め前にステンレスタンクで3か月休ませる）",
+      "note": "ケーンシロップをポットスチルとカラムの蒸留器「Annabelle」で蒸留"
+    },
+    {
+      "name": "5 Year Old Rum",
+      "age": "5年",
+      "cask": "元バーボン樽",
+      "note": "白ラムを、長期熟成の糖蜜ラムが入っていた元バーボン樽で熟成"
+    },
+    {
+      "name": "8 Year Old Rum",
+      "age": "8年",
+      "cask": "元バーボンのホワイトオーク樽",
+      "note": "糖蜜ベースのラムをボトル強度で熟成"
+    },
+    {
+      "name": "20 Year Old Rum",
+      "age": "20年",
+      "cask": "元バーボンのホワイトオーク樽",
+      "note": "糖蜜ベースのラムをボトル強度で熟成"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1746,
+      "what": "農園（当時の Dottin Plantation）を Joseph Dottin が娘 Christian と夫 Sir John Gay Alleyne に贈る（公式サイトの年表）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Distillery（蒸留所）",
+      "publisher": "St. Nicholas Abbey 公式サイト",
+      "url": "https://stnicholasabbey.com/plantation/distillery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.ingredients",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Method（製法）",
+      "publisher": "St. Nicholas Abbey 公式サイト",
+      "url": "https://stnicholasabbey.com/rum/our-method",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Rum Heritage（ラムの歴史）",
+      "publisher": "St. Nicholas Abbey 公式サイト",
+      "url": "https://stnicholasabbey.com/rum/rum-heritage",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our Rums（商品）",
+      "publisher": "St. Nicholas Abbey 公式サイト",
+      "url": "https://stnicholasabbey.com/Rum/Our-Rums/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.filtration",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。商品ページに度数の表示が無いので abv は無し。「バルバドスで唯一ケーンシロップから造る」という公式の主張と、蒸留所創設年（ページ題の1658年表記）は、評価・主語が不明確なため書いていない。25年は限定の単一樽なので載せていない。「4つの蒸留所の一つ」は蒸留所ページの記述。",
+  "updated": "2026-12-23"
+}

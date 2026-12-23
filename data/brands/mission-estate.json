@@ -1,0 +1,101 @@
+{
+  "id": "mission-estate",
+  "name": "ミッション・エステート",
+  "nameEn": "Mission Estate Winery",
+  "kana": "みっしょん えすてーと",
+  "type": "wine",
+  "country": "nz",
+  "area": "ホークス・ベイのタラデール、ギンブレット・グラヴェル、マールボロのアワテレ・ヴァレー（ニュージーランド）",
+  "maker": "Mission Estate Winery",
+  "founded": {
+    "year": 1851,
+    "what": "公式サイトの沿革が、フランス人宣教師がホークス・ベイにブドウを持ち込み、自給の伝道所とブドウ畑を作ったとする年"
+  },
+  "summary": "ニュージーランドのホークス・ベイのタラデールにあるワイナリー。公式サイトによると、ホークス・ベイのタラデールとギンブレット・グラヴェル、マールボロのアワテレ・ヴァレー（ケーブル・ステーション・ヴィンヤード）に畑をもつ。",
+  "history": "公式サイトの沿革によると、1851年にフランス人宣教師がブドウをホークス・ベイに持ち込み、自給の伝道所とブドウ畑を作った。1871年に Brother Cyprien Huchet が Meeanee に来て畑を広げ、1910年末には母屋を洪水の起こりやすい土地からタラデールへ11に分けて移した。",
+  "production": "公式サイトの沿革によると、1960年代に Brother Joseph Lamb が農業省と台木の研究を始め、1983年には全房をプレスして樽発酵させたシャルドネを造った。1990年代にはサステナブル・ワイングローイング・ニュージーランドの創設メンバーとなり、ISO 14001 の認証も受けたと書かれている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ホークス・ベイ：シャルドネ、シラー、メルロー、カベルネ・ソーヴィニヨン（ほかにセミヨンとカベルネ・フランを少し植えている）"
+    },
+    {
+      "key": "grapes",
+      "value": "ケーブル・ステーション・ヴィンヤード（マールボロ）：ソーヴィニヨン・ブラン、ピノ・ノワール、ピノ・グリ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Estate Cabernet Sauvignon",
+      "note": "公式サイトのワイン一覧に掲載されている"
+    },
+    {
+      "name": "Estate Merlot",
+      "note": "公式サイトのワイン一覧に掲載されている"
+    },
+    {
+      "name": "Estate Pinot Gris",
+      "note": "公式サイトのワイン一覧に掲載されている"
+    },
+    {
+      "name": "Estate Sauvignon Blanc",
+      "note": "公式サイトのワイン一覧に掲載されている"
+    },
+    {
+      "name": "Jewelstone",
+      "note": "公式サイトのワインの紹介に別系統として名が出る"
+    },
+    {
+      "name": "Huchet",
+      "note": "公式サイトのワインの紹介に別系統として名が出る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mission Estate Winery（紹介ページ）",
+      "publisher": "Mission Estate Winery 公式サイト",
+      "url": "https://missionestate.co.nz/mission-estate-winery-the-birthplace-of-nz-wine/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.grapes",
+        "products"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Mission Estate Winery 公式サイト",
+      "url": "https://missionestate.co.nz/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded"
+      ]
+    },
+    {
+      "title": "Our History（沿革）",
+      "publisher": "Mission Estate Winery 公式サイト",
+      "url": "https://www.missionestate.co.nz/pages/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Vineyards（畑）",
+      "publisher": "Mission Estate Winery 公式サイト",
+      "url": "https://www.missionestate.co.nz/pages/our-vineyards",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトの複数ページ。年齢確認（18歳以上か）の表示があったが回答せず、本文のみ使用。「New Zealand's oldest winery」などの自己評価・「first」の表現、受賞は載せていない。度数の表示は無し。",
+  "updated": "2026-12-23"
+}

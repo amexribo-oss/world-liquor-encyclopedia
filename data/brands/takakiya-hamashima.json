@@ -1,0 +1,69 @@
+{
+  "id": "takakiya-hamashima",
+  "name": "鷹来屋（浜嶋酒造）",
+  "nameEn": "Takakiya",
+  "kana": "たかきや はましましゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "大分県豊後大野市緒方町下自在",
+  "maker": "浜嶋酒造合資会社",
+  "founded": {
+    "year": 1889,
+    "what": "浜嶋酒造の創業（明治22年。初代・浜嶋百太郎が緒方町下自在で造り酒屋を創業）"
+  },
+  "summary": "大分県豊後大野市緒方町の浜嶋酒造が醸す清酒の銘柄。公式サイトは、目指す酒質を「キレと旨みを兼ね備えた酒」としている。",
+  "history": "公式サイトによると、明治22年（1889年）に初代・浜嶋百太郎が緒方町下自在で造り酒屋を創業した。屋号の「鷹来屋」は、棟上げ時に鷹が屋根にとまったことに由来するとされる。平成9年（1997年）には、蔵元五代目の浜嶋弘文が、新たに造るこだわりの酒に「鷹来屋」の名を付けた。",
+  "production": "公式サイトによると、仕込み水は久住山系の伏流水で、水質は軟水。麹は全て10kg盛りの箱麹で造り、仕込みは1,000kgまでの小仕込みで、搾りは全量を昔ながらの槽で行うという。米作りも自ら行うとしている。",
+  "taste": "メーカーは、甘・酸・辛・苦・渋の五味のバランスを重視し、料理を引き立てる食中酒を目指していると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "久住山系の伏流水（軟水）"
+    },
+    {
+      "key": "koji",
+      "value": "全て10kg盛りの箱麹"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "鷹来屋 トップページ",
+      "publisher": "浜嶋酒造",
+      "url": "http://www.takakiya.co.jp/index.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "蔵元紹介",
+      "publisher": "浜嶋酒造",
+      "url": "http://www.takakiya.co.jp/about.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "酒造りのこだわり",
+      "publisher": "浜嶋酒造",
+      "url": "http://www.takakiya.co.jp/kodawari.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "spec.koji"
+      ]
+    }
+  ],
+  "note": "商品紹介ページ（product.php）は動的読み込みで商品の中身が取得できず、productsは空。「完全手造り」の記述は載せていない。鷹来屋の旧銘柄「金鷹」の由来は載せていない。",
+  "updated": "2026-12-23"
+}

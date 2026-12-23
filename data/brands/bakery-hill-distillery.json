@@ -1,0 +1,83 @@
+{
+  "id": "bakery-hill-distillery",
+  "name": "ベーカリー・ヒル",
+  "nameEn": "Bakery Hill Distillery",
+  "kana": "べーかりー ひる",
+  "type": "whisky",
+  "country": "au",
+  "area": "メルボルンのケンジントン（411 Macaulay Rd）",
+  "maker": "Bakery Hill Distillery",
+  "summary": "オーストラリアのメルボルンで蒸留するシングルモルト・ウイスキーの蒸留所。公式サイトによると、ケンジントンの新しい本拠は、メルボルンの中心部（CBD）から約3kmにある。",
+  "history": "公式サイトによると、David Baker は元化学教師で、スコットランド以外でも優れたウイスキーが造れることを示したいと考えた。蒸留所は1999年に David Baker が創設したとし、シグネチャー・レンジは David Baker が1999年から磨いてきたシングルモルトだと説明している。",
+  "production": "公式サイトのウイスキーのページによると、シグネチャー・レンジは約6〜8年、アメリカンオークの元バーボン樽で熟成し、原料は麦芽にした大麦、酵母、水だけとしている。ほかに季節限定のシリーズと、1回かぎりのレア・リリースがある。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽にした大麦、酵母、水（公式サイトのシグネチャー・レンジの説明）",
+      "product": "Signature Range"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークの元バーボン樽で約6〜8年",
+      "product": "Signature Range"
+    }
+  ],
+  "products": [
+    {
+      "name": "Double Wood",
+      "note": "公式サイトのトップページに掲載（度数の表示なし）"
+    },
+    {
+      "name": "Double Wood Cask Strength",
+      "note": "公式サイトのトップページに掲載（度数の表示なし）"
+    },
+    {
+      "name": "The Founders Five",
+      "note": "公式サイトのトップページに掲載（度数の表示なし）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Bakery Hill 公式サイト",
+      "url": "https://www.bakeryhill.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About（蒸留所）",
+      "publisher": "Bakery Hill 公式サイト",
+      "url": "https://www.bakeryhill.com/pages/distillery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "Range（ウイスキーの種類）",
+      "publisher": "Bakery Hill 公式サイト",
+      "url": "https://www.bakeryhill.com/pages/whisky",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.cask",
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。設立年は明記がないため founded は null（「since 1999」は David Baker がシングルモルトを磨いてきた起点としてのみ記述）。蒸留器・度数・商品ごとの詳細はページに無し。Jim Murray's Whisky Bible の受賞記述は載せていない。",
+  "updated": "2026-12-23",
+  "founded": {
+    "year": 1999,
+    "what": "公式サイトが、David Baker が Bakery Hill 蒸留所を創設したとする年"
+  }
+}

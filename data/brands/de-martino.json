@@ -1,0 +1,123 @@
+{
+  "id": "de-martino",
+  "name": "デ・マルティーノ",
+  "nameEn": "De Martino",
+  "nameLocal": "Viña De Martino",
+  "kana": "で まるてぃーの",
+  "type": "wine",
+  "country": "cl",
+  "area": "イスラ・デ・マイポ（マイポ・ヴァレー）、イタタ・ヴァレー（チリ）",
+  "maker": "Viña De Martino",
+  "founded": {
+    "year": 1934,
+    "what": "公式サイトが「Desde 1934」とする、家族のワイン造りの起点の年"
+  },
+  "summary": "チリのイスラ・デ・マイポに拠点をもつ家族のワイナリー。公式サイトは、1934年から4世代にわたってワインを造っていると説明し、イタタ・ヴァレーの古い畑や、接ぎ木をしていない樹のワインを紹介している。",
+  "history": "公式サイトによると、Pietro De Martino が1934年にイタリアからチリへ来て、以来、家族が4世代にわたってワインを造っている。現在は第3世代の Pietro、Marco、Remo と、第4世代の Marco Antonio、Sebastián が、醸造家の Nicolás Pérez とともに蔵のプロジェクトを率いている。",
+  "production": "公式サイトによると、持続可能な農業を行い、醸造は「vinificaciones tradicionales」と説明し、畑の個性を映すワインを目指している。イタタ・ヴァレーには古い畑（centenarios）があり、旧来の乾地栽培の畑のワインや、フィロキセラ以前の接ぎ木なしの樹のワイン（Ungrafted）を造り、醸造での介入は最小限だと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "コリント（Corinto）、モスカテル・デ・アレハンドリア（イタタ・ヴァレー、公式の2024年産表記）",
+      "product": "Gallardía Blanco"
+    },
+    {
+      "key": "grapes",
+      "value": "サンソー（Cinsault）（イタタ・ヴァレー、公式の2024年産表記）",
+      "product": "Viejas Tinajas Tinto"
+    },
+    {
+      "key": "grapes",
+      "value": "モスカテル（イタタ・ヴァレー、公式の2022年産表記）",
+      "product": "Viejas Tinajas Blanco"
+    },
+    {
+      "key": "grapes",
+      "value": "カルメネール（マイポ・ヴァレー、公式の2023年産表記）",
+      "product": "Ungrafted Carmenere"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン（マイポ・ヴァレー、公式の2023年産表記）",
+      "product": "Ungrafted Cabernet Sauvignon"
+    },
+    {
+      "key": "grapes",
+      "value": "マルベック（マイポ・ヴァレー、公式の2023年産表記）",
+      "product": "Ungrafted Malbec"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gallardía Blanco",
+      "note": "イタタ・ヴァレー。公式の品種表記はコリントとモスカテル・デ・アレハンドリア"
+    },
+    {
+      "name": "Gallardía Cinsault",
+      "note": "イタタ・ヴァレー。公式の品種表記はサンソー（2023年産）"
+    },
+    {
+      "name": "Viejas Tinajas Tinto",
+      "note": "イタタ・ヴァレー。公式の品種表記はサンソー（2024年産）"
+    },
+    {
+      "name": "Ungrafted Carmenere",
+      "note": "マイポ・ヴァレー。公式の2023年産表記"
+    },
+    {
+      "name": "Ungrafted Cabernet Sauvignon",
+      "note": "マイポ・ヴァレー。公式の2023年産表記"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Viña De Martino 公式サイト",
+      "url": "https://demartino.cl/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Nosotros（私たちについて）",
+      "publisher": "Viña De Martino 公式サイト",
+      "url": "https://demartino.cl/nosotros/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Itata Series（歴史的な畑のワイン）",
+      "publisher": "Viña De Martino 公式サイト",
+      "url": "https://demartino.cl/vinos/itata-series/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "products"
+      ]
+    },
+    {
+      "title": "Ungrafted（接ぎ木なしの樹のワイン）",
+      "publisher": "Viña De Martino 公式サイト",
+      "url": "https://demartino.cl/vinos/ungrafted/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（スペイン語）。受賞（Mejor Viña del Año 等）と「チリ初のカルメネール」の記述は載せていない。ページに醸造の詳細・度数は無し。Ungrafted Semillón–Sauvignon Blanc は年号表記が2026年産となっていたため products に入れていない。「Minimal intervention」はトップページの英語表記。",
+  "updated": "2026-12-23"
+}

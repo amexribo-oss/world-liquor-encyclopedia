@@ -1,0 +1,133 @@
+{
+  "id": "neisson",
+  "name": "ネッソン",
+  "nameEn": "Neisson",
+  "kana": "ねっそん",
+  "type": "rum",
+  "country": "mq",
+  "area": "ル・カルベのティユベール地所（マルティニーク）",
+  "maker": "Distillerie Neisson",
+  "founded": {
+    "year": 1931,
+    "what": "公式サイトが「Depuis 1931」とする年（家族の歴史の起点）"
+  },
+  "abv": {
+    "value": "50%",
+    "product": "Le Rhum Blanc Neisson"
+  },
+  "summary": "マルティニークのル・カルベにあるラム・アグリコールの蒸留所。公式サイトは、白ラム、熟成ラム、オーガニック、ミレジム、コレクターの各シリーズと、サトウキビから瓶詰めまでの工程を紹介している。",
+  "history": "公式サイトの「La Distillerie」ページは、ル・カルベの「propriété Thieubert」にあるとし、「Depuis 1931」から続く家族の歴史だと説明している。製造のページによると、1952年から全銅製のサヴァル式蒸留塔を使っている。",
+  "production": "公式の製造ページによると、AOCの規定で収穫は毎年1月1日から8月31日の間に行え、蒸留所では主に2〜6月に収穫する。発酵は72〜120時間で、蒸留所自前の酵母を使い、蒸留には全銅製のサヴァル式蒸留塔（15段の épuisement プレートと5段の concentration プレート）を用いる。",
+  "taste": "公式サイトは、50%の白ラム（Le Rhum Blanc Neisson）について、並外れた丸みがあり、口当たりはなめらかで豊か、香りも十分と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "サトウキビ"
+    },
+    {
+      "key": "fermentation",
+      "value": "72〜120時間（最大120時間）。蒸留所自前の酵母を使う"
+    },
+    {
+      "key": "still",
+      "value": "全銅製のサヴァル式蒸留塔（15段の épuisement プレートと5段の concentration プレート）。1952年から使用"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチ・アメリカンオーク樽で3〜5年",
+      "product": "Le Rhum Vieux par Neisson"
+    },
+    {
+      "key": "cask",
+      "value": "リムーザン・ケンタッキーのオーク樽で6年超",
+      "product": "Le XO par Neisson"
+    }
+  ],
+  "products": [
+    {
+      "name": "Le Rhum Blanc Neisson",
+      "abv": "50%",
+      "note": "公式サイトの白ラムのページに52.5%の同名表記の商品もある"
+    },
+    {
+      "name": "Le Rhum Vieux par Neisson",
+      "abv": "45%",
+      "age": "3〜5年",
+      "cask": "フレンチ・アメリカンオーク樽"
+    },
+    {
+      "name": "Le XO par Neisson",
+      "abv": "48.5%",
+      "age": "6年超",
+      "cask": "リムーザン・ケンタッキーのオーク樽"
+    },
+    {
+      "name": "L'Esprit Bio 70°",
+      "abv": "70%"
+    },
+    {
+      "name": "Le Rhum Profil 105",
+      "abv": "54.2%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Distillerie Neisson 公式サイト",
+      "url": "https://www.neisson.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "La Distillerie",
+      "publisher": "Distillerie Neisson 公式サイト",
+      "url": "https://neisson.com/la-distillerie/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "De la canne à la bouteille（サトウキビから瓶まで）",
+      "publisher": "Distillerie Neisson 公式サイト",
+      "url": "https://neisson.com/de-la-canne-a-la-bouteille/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Rhums blancs（白ラム）",
+      "publisher": "Distillerie Neisson 公式サイト",
+      "url": "https://neisson.com/nos-rhums/nos-rhums-blancs/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Rhums vieux（熟成ラム）",
+      "publisher": "Distillerie Neisson 公式サイト",
+      "url": "https://neisson.com/nos-rhums/nos-rhums-vieux/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト（neisson.com）のみ。創業者名・設立者は公式ページに無いので書いていない。マルティニークの地名はサイト本文の「climat martiniquais」等と所在地の記述から。AOC表記は製造ページの「Selon l'AOC」のみ。",
+  "updated": "2026-12-23"
+}

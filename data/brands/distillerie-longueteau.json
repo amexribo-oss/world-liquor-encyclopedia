@@ -1,0 +1,117 @@
+{
+  "id": "distillerie-longueteau",
+  "name": "ロンゲトー",
+  "nameEn": "Distillerie Longueteau",
+  "kana": "ろんげとー",
+  "type": "rum",
+  "country": "gp",
+  "area": "グアドループ、カペスターレ＝ベル＝ゾー（ドメーヌ・デュ・マルキザ・ド・サント＝マリー）",
+  "maker": "Distillerie Longueteau",
+  "founded": {
+    "year": 1895,
+    "what": "公式サイトが「Depuis 1895」とする年（Henri Louis Philippe Longueteau が小さな製糖所をラム・アグリコールの蒸留所に転換）"
+  },
+  "abv": {
+    "value": "62%",
+    "product": "Rhum Blanc 62° Intemporel"
+  },
+  "summary": "グアドループのカペスターレ＝ベル＝ゾーにあるラム・アグリコールの蒸留所。公式サイトは、サトウキビの栽培から瓶詰めまでを敷地内で行うと説明している。",
+  "history": "公式サイトの沿革によると、1895年に Henri Louis Philippe Longueteau が小さな製糖所を蒸留所に転換し、1968年に Henri Adolphe Emmanuel が水車から蒸気機関に切り替えた。1988年に Paul Henri が領地と蒸留所の所有者になり、2005年に François が運営を引き継いで領地を観光に開き、2013年には Nicolas が加わった。",
+  "production": "公式サイトによると、栽培地は70ヘクタールで、刈り取りから5時間以内に搾る。蒸留は1980年代にサヴァル式の設計図をもとに造ったクレオール塔で行い、蒸留液は72〜78%で回収し、熟成にはフランスとアメリカのオーク樽を選んで使う。公式サイトは、グアドループの熟成は温帯より最大3倍速いと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "クレオール塔（1980年代にサヴァル式の蒸留塔の設計図をもとに建設）"
+    },
+    {
+      "key": "distillation",
+      "value": "蒸留液は72〜78%vol で回収"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産とアメリカ産のオーク樽を選んで使用"
+    },
+    {
+      "key": "cask",
+      "value": "ステンレスタンクで約2年。自然な度数のまま瓶詰め（加水なし）",
+      "product": "Génesis（brut de colonne）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rhum Blanc 62° Intemporel",
+      "abv": "62%",
+      "note": "公式サイトは Les Essentiels の一つとして紹介"
+    },
+    {
+      "name": "Rhum Vieux 3 ans Tradition",
+      "age": "3年",
+      "note": "公式サイトは Les Essentiels の一つとして紹介"
+    },
+    {
+      "name": "Génesis（brut de colonne）",
+      "age": "約2年",
+      "note": "ステンレスタンクで熟成し、加水せず自然な度数で瓶詰め"
+    },
+    {
+      "name": "Collection Classique",
+      "note": "ステンレスタンクでの熟成と還元（6〜9か月）と公式サイトにある"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1988,
+      "what": "Paul Henri Longueteau が領地と蒸留所の所有者になる（公式サイトの沿革）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Distillerie Longueteau 公式サイト",
+      "url": "https://distillerielongueteau.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Notre histoire（沿革）",
+      "publisher": "Distillerie Longueteau 公式サイト",
+      "url": "https://distillerielongueteau.com/fr/histoire",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Notre savoir-faire（製法）",
+      "publisher": "Distillerie Longueteau 公式サイト",
+      "url": "https://distillerielongueteau.com/fr/savoir-faire",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Nos Rhums（商品）",
+      "publisher": "Distillerie Longueteau 公式サイト",
+      "url": "https://distillerielongueteau.com/fr/rhums",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（フランス語）。rhumlongueteau.fr は distillerielongueteau.com へ転送されたため転送先を使用。IWSC 98/100 などの受賞は載せていない。トップページには「Rhum blanc à 55°」とあるが、商品ページは Rhum Blanc 62° Intemporel なので abv は商品名つきで62%とした。銅の使用は書かれていないので書いていない。",
+  "updated": "2026-12-23"
+}

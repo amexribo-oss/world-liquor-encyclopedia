@@ -1,0 +1,124 @@
+{
+  "id": "distillerie-montebello",
+  "name": "モンテベロ",
+  "nameEn": "Distillerie Montebello",
+  "kana": "もんてべろ",
+  "type": "rum",
+  "country": "gp",
+  "area": "グアドループ、プティ＝ブールのカレール地区（Lieu-dit Carrère）",
+  "maker": "Distillerie Montebello",
+  "founded": {
+    "year": 1930,
+    "what": "公式サイトが「Fondée en 1930」とする年（Auguste Clément Dolomie がカレール地区に蒸留所を設けた年）"
+  },
+  "abv": {
+    "value": "50%",
+    "product": "Rhum Blanc Agricole 50°"
+  },
+  "summary": "グアドループのプティ＝ブールにあるラム・アグリコールの蒸留所。公式サイトは「Rhum Agricole de Guadeloupe depuis 1930」と紹介している。",
+  "history": "公式サイトによると、1930年にラ・デジラード出身の商人 Auguste Clément Dolomie がカレール地区に蒸留所を設けた。その後 Jean Marsolle が蒸留所を買い取り、1974年に息子の Alain Marsolle が後を継いだ。2012年初めに Grégory Marsolle が運営を引き継ぎ、2020年の90周年には兄弟が若い地元のチームでブランドを立て直した。",
+  "production": "公式サイトの製法のページによると、サトウキビは自社で選び地元の栽培者と育て、搾汁前に2回細断して2回圧搾する。発酵は pied de cuve で始めて48〜52時間、発酵後のもろみは5〜6%に達し、連続式のカラムで蒸留して出口で74〜80%になる。熟成は主にアメリカンのバーボン樽で、コニャック樽やワイン樽も一部使う。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "サトウキビの搾り汁（vesou）"
+    },
+    {
+      "key": "fermentation",
+      "value": "pied de cuve で開始し48〜52時間。終了時のもろみは5〜6%"
+    },
+    {
+      "key": "distillation",
+      "value": "連続式のカラム蒸留。カラムの出口で74〜80%"
+    },
+    {
+      "key": "cask",
+      "value": "主にアメリカンのバーボン樽。コニャック樽、ワイン樽も一部（仕上げ用）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rhum Blanc Agricole 40°",
+      "abv": "40%"
+    },
+    {
+      "name": "Rhum Blanc Agricole 50°",
+      "abv": "50%"
+    },
+    {
+      "name": "Rhum Blanc Agricole 55°",
+      "abv": "55%"
+    },
+    {
+      "name": "Rhum vieux agricole 3 ans",
+      "age": "3年"
+    },
+    {
+      "name": "Rhum vieux agricole 6 ans",
+      "age": "6年"
+    },
+    {
+      "name": "Rhum vieux agricole 8 ans",
+      "age": "8年"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Distillerie Montebello 公式サイト",
+      "url": "https://distillerie-montebello.fr/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Notre histoire（沿革）",
+      "publisher": "Distillerie Montebello 公式サイト",
+      "url": "https://distillerie-montebello.fr/notre-histoire/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Savoir-Faire（製法）",
+      "publisher": "Distillerie Montebello 公式サイト",
+      "url": "https://distillerie-montebello.fr/savoir-faire/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Rhums Blancs（白ラム）",
+      "publisher": "Distillerie Montebello 公式サイト",
+      "url": "https://distillerie-montebello.fr/nos-creations/rhums-blancs/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Rhums Vieux（熟成ラム）",
+      "publisher": "Distillerie Montebello 公式サイト",
+      "url": "https://distillerie-montebello.fr/nos-creations/rhums-vieux/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（フランス語）。度数は商品名の表記（40°/50°/55°）で、商品ページ本文での確認ではない。白ラムの度数「50%」を銘柄の代表値にしているが、商品はそれぞれ度数が異なる。カラムの材質は書かれていないので書いていない。SARL設立の年・樽を買った年は日付なし。",
+  "updated": "2026-12-23"
+}
