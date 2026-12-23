@@ -1,0 +1,96 @@
+{
+  "id": "thwaites",
+  "name": "スウェイツ",
+  "nameEn": "Thwaites",
+  "kana": "すうぇいつ",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、リブル・バレーの醸造所（ランカシャーに起源をもつ）",
+  "maker": "Daniel Thwaites",
+  "founded": {
+    "year": 1807,
+    "what": "公式サイトの沿革が、ダニエル・スウェイツがブラックバーンの小さな醸造所の経営パートナーになったとする年"
+  },
+  "abv": {
+    "value": "3.4%",
+    "product": "Original"
+  },
+  "summary": "ランカシャーに起源をもち、パブ・宿・ホテルも運営する家族経営の会社。公式サイトによると、リブル・バレーの醸造所で、自社のパブ・宿・ホテルのためにエールを醸造している。",
+  "history": "公式サイトの沿革によると、1807年にマターデール出身の農家の息子ダニエル・スウェイツがブラックバーンのイーナムにある小さな醸造所の経営パートナーになった。1897年に有限会社となり、2018年にはスター醸造所を閉じて卸売のビール事業を売却し、リブル・バレーに新しいクラフト醸造所を開いた。",
+  "production": "公式サイトは、リブル・バレーの醸造所で自社のパブ・宿・ホテルのためだけにクラフトエールを少量ずつ醸造し、醸造家は機械ではなく感覚に頼ると説明している。ビールは「穀物から樽・キーグまで」手がけると述べる。",
+  "taste": "公式サイトは、Original を甘みと苦みのバランスをもつ琥珀色のビター、IPA を柑橘とトロピカルフルーツの風味をもつ淡い琥珀色のイングリッシュIPAと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ビター（公式サイトは「Our Best Bitter」の見出しで紹介）",
+      "product": "Original"
+    },
+    {
+      "key": "style",
+      "value": "イングリッシュ IPA",
+      "product": "IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Original",
+      "abv": "3.4%",
+      "note": "公式サイトは、甘みと苦みのバランスをもつ琥珀色のビターと紹介"
+    },
+    {
+      "name": "IPA",
+      "abv": "4.0%",
+      "note": "公式サイトは、柑橘とトロピカルフルーツの風味をもつイングリッシュIPAと紹介"
+    },
+    {
+      "name": "Gold",
+      "abv": "4.1%",
+      "note": "公式サイトは、レモンと柑橘の風味と紹介"
+    },
+    {
+      "name": "Amber",
+      "abv": "4.4%",
+      "note": "公式サイトの見出しは「Rich and Chestnutty」"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thwaites（トップページ）",
+      "publisher": "Thwaites 公式サイト",
+      "url": "https://www.thwaites.co.uk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Thwaites 公式サイト",
+      "url": "https://www.thwaites.co.uk/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Thwaites 公式サイト",
+      "url": "https://www.thwaites.co.uk/beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "production",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文取得可。ビール一覧ページは取得結果が Amber までで途切れており、他の定番がある可能性あり。季節品は一覧に表示なし。トップページの『第6世代』などの記述は書かず。2018年の卸売事業の売却先は出典に無く書かず。『Tory MP』等の個人史は書かず。",
+  "updated": "2026-12-24"
+}

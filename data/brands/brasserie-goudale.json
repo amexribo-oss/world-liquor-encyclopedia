@@ -1,0 +1,105 @@
+{
+  "id": "brasserie-goudale",
+  "name": "ブラスリー・グーダル",
+  "nameEn": "Brasserie Goudale",
+  "kana": "ぶらすりー ぐーだる",
+  "type": "beer",
+  "country": "fr",
+  "area": "フランス、アルク（公式サイトの住所の記載）",
+  "maker": "Brasserie Goudale",
+  "founded": {
+    "year": 1919,
+    "what": "公式サイトが、ドゥエの小さな醸造所の合併で生まれたとする年"
+  },
+  "summary": "フランスの醸造所。公式サイトは自社を「フランスの、家族経営で独立した醸造所」と紹介し、La Goudale や La Raoul などの特産ビールを造っている。",
+  "history": "公式サイトによると、醸造所は1919年にドゥエの小さな醸造所の合併で生まれ、当初のビールは半径2km圏で売られていた。2010年にアンドレ・ペクールが醸造所を引き継いだ。",
+  "production": "公式サイトは、水・穀物・ホップ・酵母の4つを原料とし、原料は「加工していないもの」と説明している。マスターブルワーが毎年ホップを選び、小規模な醸造設備で新しいレシピも試作する。",
+  "taste": "公式サイトは、La Raoul をフランドル産のホップで醸造したブロンドのビール、Kingwood を金色の色合いと果実の風味をもつブロンドのビールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、穀物、ホップ、酵母"
+    },
+    {
+      "key": "hops",
+      "value": "フランドル産ホップ",
+      "product": "La Raoul"
+    },
+    {
+      "key": "style",
+      "value": "ブロンド",
+      "product": "La Raoul"
+    },
+    {
+      "key": "style",
+      "value": "ブロンド",
+      "product": "Kingwood"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Goudale",
+      "note": "公式サイトは、14世紀には良いビールが Goudale と呼ばれたと説明"
+    },
+    {
+      "name": "Triple Secret des Moines",
+      "note": "公式サイトは、数世紀前に修道院の伝統から作られたレシピと説明"
+    },
+    {
+      "name": "La Raoul",
+      "note": "公式サイトは、フランドル産のホップで醸造したブロンドと説明"
+    },
+    {
+      "name": "Kingwood",
+      "note": "公式サイトは、金色の色合いと果実の風味をもつブロンドと説明"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2010,
+      "what": "アンドレ・ペクールが醸造所を引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie Goudale（トップページ）",
+      "publisher": "Brasserie Goudale 公式サイト",
+      "url": "http://www.brasserie-goudale.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "La brasserie",
+      "publisher": "Brasserie Goudale 公式サイト",
+      "url": "https://brasserie-goudale.com/la-brasserie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners",
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Nos bières",
+      "publisher": "Brasserie Goudale 公式サイト",
+      "url": "https://brasserie-goudale.com/nos-bieres/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（成人であることの証明の表示）が出たが回答せず、本文は取得できた。ABVは取得したページに記載なし。『フランスで最初の強いビール』『世界で最も強いビールのひとつ』等の自己評価（La Bière du Démon）と、Belzebuth・Saint-Landelin・La Limo は載せず。Kingwood の『トラピストの伝統を受け継ぐ』という説明は、トラピスト認定とは別のため書かず。",
+  "updated": "2026-12-24"
+}

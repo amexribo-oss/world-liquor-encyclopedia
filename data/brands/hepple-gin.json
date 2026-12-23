@@ -1,0 +1,72 @@
+{
+  "id": "hepple-gin",
+  "name": "ヘプル",
+  "nameEn": "Hepple Gin",
+  "kana": "へっぷる",
+  "type": "gin",
+  "country": "gb",
+  "area": "イングランド、ノーサンバーランド（ヘプル・エステート）",
+  "maker": "Hepple Spirits Company",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトが Hepple Spirits Company の創業年とする年"
+  },
+  "summary": "ノーサンバーランドのヘプル・エステートでつくられるジンとウオッカのブランド。公式サイトは、地所に生えるジュニパーなどを素材にした、地所の風景に着想を得たスピリッツと紹介している。",
+  "history": "公式サイトによると、2014年に地所の所有者ウォルター・リデル、ヴァレンタイン・ウォーナー、ニック・ストレンジウェイ、クリス・ガーデンが創業した。2020年にはハニ・ファルシが会長に就いた。",
+  "production": "公式サイトは、伝統的な銅のポット蒸留、低温で行う真空蒸留、超臨界抽出を組み合わせ、チームがブレンドしたうえで蒸溜所で瓶詰めと仕上げをすると説明している。地所の水を使うとも記している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "銅のポット蒸留（伝統的な方式）、低温での真空蒸留、超臨界抽出を組み合わせる"
+    },
+    {
+      "key": "water",
+      "value": "地所（ヘプル・エステート）の水"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、ダグラスファー、ラベージ、ボグマートル、ブラックカラントの葉（ジン・ギルドの蒸溜所紹介が Hepple Gin の素材として挙げるもの）",
+      "product": "Hepple Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hepple Wild Juniper Gin",
+      "note": "公式サイトのトップページに載るジン。アルコール度数は同ページに記載なし"
+    },
+    {
+      "name": "Hepple Moorland Vodka",
+      "note": "公式サイトのトップページに載るウオッカ。アルコール度数は同ページに記載なし"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hepple Spirits（トップページ）",
+      "publisher": "Hepple Spirits Company 公式サイト",
+      "url": "https://hepplespirits.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.distillation",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Hepple Spirits Distillery",
+      "publisher": "The Gin Guild（ジンの業界団体）",
+      "url": "https://www.theginguild.com/ginopedia/gin-distillery/moorland-spirit-company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の文言（18歳以上の確認）が出たが回答せず、トップページ本文は取得できた。サブページ（#/story など）は取得不可のためトップページのみ。受賞歴・MARGO（マティーニ割り材）・Douglas Fir Vodka（実験的シリーズ）・Sloe and Hawthorn は載せず。2つの出典で素材の列挙が異なる（公式は地所の素材を総称、Gin Guild は Hepple Gin の素材）ため素材は出典名を明記。ABV は出典に無し。",
+  "updated": "2026-12-24"
+}

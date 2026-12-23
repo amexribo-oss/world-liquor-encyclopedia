@@ -1,0 +1,132 @@
+{
+  "id": "walsh-whiskey",
+  "name": "ウォルシュ・ウイスキー（ライターズ・ティアーズ）",
+  "nameEn": "Walsh Whiskey (Writers' Tears / The Irishman)",
+  "kana": "うぉるしゅ うぃすきー らいたーず てぃあーず",
+  "type": "whisky",
+  "country": "ie",
+  "area": "アイルランド、カーロウ",
+  "maker": "Walsh Whiskey",
+  "founded": {
+    "year": 1999,
+    "what": "公式サイトが、バーナードとロスマリーのウォルシュ夫妻がウォルシュ・ウイスキーを設立したとする年"
+  },
+  "summary": "カーロウに拠点を置く家族経営のアイリッシュ・ウイスキー会社。公式サイトによると、Writers' Tears と The Irishman の2ブランドを手がけ、19世紀のアイリッシュ・ウイスキーの配合に着想を得ている。",
+  "history": "公式サイトによると、1999年にバーナードとロスマリーのウォルシュ夫妻がウォルシュ・ウイスキーを設立した。会社はかつて自社の蒸溜所を運営していたが、のちに手放したと記している。",
+  "production": "公式サイトは、現在は「慎重に選んだ複数のパートナー」と協力し、穀物、ウイスキーのスタイル、木材が味に与える影響を探っていると説明している。商品ごとの製法は商品ページに示され、Writers' Tears の Copper Pot は大麦（麦芽と未発芽）だけを原料に、3回蒸留でノンピートとある。",
+  "taste": "公式サイトは、Writers' Tears の Copper Pot を、香りはリンゴとバニラ、味わいは穏やかなスパイスとジンジャー、果樹園の果実、余韻は長くエレガントでダークチョコレートを感じるものと紹介している。",
+  "publicNote": "公式サイトによると、この会社はかつて自社の蒸溜所を運営していましたが、のちに手放しています。現在の製造元は公式サイトに書かれていないため、載せていません。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "シングルポットスチルとシングルモルトのアイリッシュ・ウイスキーを組み合わせたもの（公式サイトの説明）",
+      "product": "Writers' Tears Copper Pot"
+    },
+    {
+      "key": "mashbill",
+      "value": "大麦のみ（麦芽と未発芽）。ポットスチル／モルトの比率はページに記載なし",
+      "product": "Writers' Tears Copper Pot"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸留",
+      "product": "Writers' Tears Copper Pot"
+    },
+    {
+      "key": "peat",
+      "value": "ノンピート",
+      "product": "Writers' Tears Copper Pot"
+    },
+    {
+      "key": "cask",
+      "value": "フレイムチャーしたアメリカンオークのバーボン樽",
+      "product": "Writers' Tears Copper Pot"
+    }
+  ],
+  "products": [
+    {
+      "name": "Writers' Tears Copper Pot",
+      "cask": "フレイムチャーしたアメリカンオークのバーボン樽",
+      "note": "公式サイトは、シングルポットスチルとシングルモルトを組み合わせたアイリッシュ・ウイスキーと説明。度数は同ページに記載なし"
+    },
+    {
+      "name": "Writers' Tears Single Pot Still",
+      "note": "公式サイトのブランドページに名称が載る。商品ごとの詳細は同ページに記載なし"
+    },
+    {
+      "name": "Writers' Tears Double Oak",
+      "note": "公式サイトのブランドページに名称が載る。商品ごとの詳細は同ページに記載なし"
+    },
+    {
+      "name": "The Irishman The Harvest",
+      "note": "公式サイトのトップページに名称が載る"
+    },
+    {
+      "name": "The Irishman Single Malt 12-Year-Old",
+      "age": "12年",
+      "note": "公式サイトのトップページに名称が載る"
+    },
+    {
+      "name": "The Irishman Single Malt 17-Year-Old",
+      "age": "17年",
+      "note": "公式サイトのトップページに名称が載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Walsh Whiskey（トップページ）",
+      "publisher": "Walsh Whiskey 公式サイト",
+      "url": "https://www.walshwhiskey.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "The Walsh Story",
+      "publisher": "Walsh Whiskey 公式サイト",
+      "url": "https://www.walshwhiskey.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "maker",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Writers' Tears",
+      "publisher": "Walsh Whiskey 公式サイト",
+      "url": "https://www.walshwhiskey.com/our-whiskeys/our-whiskeys-writers-tears/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Writers' Tears Copper Pot",
+      "publisher": "Walsh Whiskey 公式サイト",
+      "url": "https://www.walshwhiskey.com/whiskey/copper-pot/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.mashbill",
+        "spec.distillation",
+        "spec.peat",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文取得可。Our Story は『自社の蒸溜所を手放した』と書くが、現在の製造元・売却先・時期は出典に無く書かず（検索結果の第三者記事にあるロイヤルオーク蒸溜所や所有者の話は公式出典でないため不使用）。『世界初』『最大の手動式蒸溜所』『受賞』『批評家の評価』『101 Whiskeys』等は書かず。限定・特別カスク（Marsala、Japanese、Inniskillin Icewine、Vintage Cask）は載せず。ABVは取得したページに記載なし。蒸溜所そのものではなく会社・ブランド単位の項目。",
+  "updated": "2026-12-24"
+}

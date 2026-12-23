@@ -1,0 +1,129 @@
+{
+  "id": "boann-distillery",
+  "name": "ボーン蒸溜所",
+  "nameEn": "Boann Distillery",
+  "kana": "ぼーん じょうりゅうしょ",
+  "type": "whisky",
+  "country": "ie",
+  "area": "アイルランド、ミース州ドロヘダ（ボイン・バレー）",
+  "maker": "Boann Distillery",
+  "founded": {
+    "year": 2019,
+    "what": "公式サイトのAboutが、クーニー家の夢（ボイン・バレーでシングル・ポットスチル・アイリッシュ・ウイスキーを造ること）が実現したとする年"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "The Whistler Triple Oak"
+  },
+  "summary": "ミース州ドロヘダ近郊、ボイン・バレーにある独立した家族経営のアイリッシュ・ウイスキー蒸溜所。公式サイトによると、シングル・ポットスチル・ウイスキーの復活を掲げ、ウイスキーのほかジンも造っている。",
+  "history": "公式サイトによると、クーニー家はボイン・バレーで200年以上暮らし働いてきたとし、この地で本物のシングル・ポットスチル・アイリッシュ・ウイスキーを造る夢が2019年に実現したと説明している。名前は、伝説でボイン川をつくったとされるアイルランドの女神ボアンに由来する。",
+  "production": "公式サイトによると、シングル・ポットスチルのウイスキーはオーツ麦・小麦・ライ麦を使う歴史的なマッシュビルの復活を掲げ、水は蒸溜所のボイン・バレーの井戸から引き、大麦は地元産とする。ジンの Silks は、500リットルの特注の銅製ポットスチルで少量ずつ造ると説明している。",
+  "taste": "公式サイトは、The Whistler の Triple Oak を「三回蒸留による、持ち味のなめらかさ」と説明している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "オーツ麦・小麦・ライ麦を使う歴史的なマッシュビルの復活を掲げる（公式サイトのトップページ）"
+    },
+    {
+      "key": "water",
+      "value": "蒸溜所のボイン・バレーの井戸"
+    },
+    {
+      "key": "style",
+      "value": "シングル・ポットスチル・アイリッシュ・ウイスキー（Boann Whiskey Range）"
+    },
+    {
+      "key": "still",
+      "value": "500リットルの特注の銅製ポットスチル",
+      "product": "Silks Irish Dry Gin"
+    },
+    {
+      "key": "distillation",
+      "value": "三回蒸留",
+      "product": "The Whistler Triple Oak"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークで熟成後、ボルドーのワイン樽（N.E.O.C プルミエ・グラン・クリュ・クラッセ）で仕上げ",
+      "product": "The Whistler 10 Year Old French Oak Finish"
+    },
+    {
+      "key": "age",
+      "value": "10年",
+      "product": "The Whistler 10 Year Old French Oak Finish"
+    }
+  ],
+  "products": [
+    {
+      "name": "The Whistler Triple Oak",
+      "abv": "40%",
+      "note": "公式サイトは三回蒸留のブレンドと説明"
+    },
+    {
+      "name": "The Whistler 10 Year Old French Oak Finish",
+      "age": "10年",
+      "cask": "アメリカンオーク熟成後、ボルドーのワイン樽で仕上げ",
+      "note": "公式サイトはシングルモルトと説明"
+    },
+    {
+      "name": "The Whistler 16 Year Old Palo Cortado Finish 'El Misterioso'",
+      "age": "16年",
+      "cask": "パロ・コルタド・シェリー樽で仕上げ",
+      "note": "公式サイトはシングルモルトと説明"
+    },
+    {
+      "name": "Silks Irish Dry Gin",
+      "note": "公式サイトのトップページに載るジン。少量ずつ造ると説明"
+    },
+    {
+      "name": "Copper Cloud Irish Dry Gin",
+      "note": "公式サイトのトップページに載るジン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boann Distillery（トップページ）",
+      "publisher": "Boann Distillery 公式サイト",
+      "url": "https://boanndistillery.ie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.mashbill",
+        "spec.water",
+        "spec.still",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Boann Distillery 公式サイト",
+      "url": "https://www.boanndistillery.ie/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "The Whistler Range",
+      "publisher": "Boann Distillery 公式サイト",
+      "url": "https://www.boanndistillery.ie/our-spirits/the-whistler-range/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.distillation",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文取得可。21年マデイラ（コラボの特別ボトル）・インペリアルスタウト樽（番号つきバッチ・コラボ）・カルヴァドス樽（コラボ）・Mosaic Marsala（スモールバッチ）・Boann Legacy・Summer Solstice・シングルカスクは限定／コラボ扱いのため載せず。Whistler の各ボトルのABVは Triple Oak 以外ページに記載なし。founded は同社 About の「2019年に実現」を基にした（公式の創業年表記ではない）。検索結果には創業年が資料により2015年・2019年とあり不一致のため、年は公式 About の記述のみ採用。ジン商品ページ（Silks, Copper Cloud）の本文は未取得。",
+  "updated": "2026-12-24"
+}

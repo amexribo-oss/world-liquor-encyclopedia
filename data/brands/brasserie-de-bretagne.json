@@ -1,0 +1,116 @@
+{
+  "id": "brasserie-de-bretagne",
+  "name": "ブラスリー・ド・ブルターニュ",
+  "nameEn": "Brasserie de Bretagne",
+  "kana": "ぶらすりー ど ぶるたーにゅ",
+  "type": "beer",
+  "country": "fr",
+  "area": "フランス、ブルターニュ、フィニステール県コンカルノー",
+  "maker": "Brasserie de Bretagne",
+  "founded": {
+    "year": 1998,
+    "what": "公式サイトが、トレギュンクで最初の仕込みをしたとする年"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "Britt Blonde"
+  },
+  "summary": "フィニステール県コンカルノーの醸造所。公式サイトによると、Britt、Sant Erwann、Dremmwel、Ar-Men の4つのブランドのビールを造り、できるだけブルターニュの原料を使うことを大切にしている。",
+  "history": "公式サイトによると、1998年にトレギュンクで最初の仕込みを行い、もとの「Brasserie BRITT」を引き継いで「ブラスリー・ド・ブルターニュ」の名になった。2020年には数km離れたコンカルノーの8,500平方メートルの敷地へ移った。",
+  "production": "公式サイトによると、地元の製麦業者が麦芽にしたビオ（有機）大麦を使い、麦汁を水、香辛料、ホップとともに煮沸する。上面発酵を18〜25℃で行い、タンクで7日間熟成させたのち、瓶内で自然に再発酵させる。",
+  "taste": "公式サイトは、Britt の Blonde をバランスがよく丸みがあり、柑橘と白い果実の香りをもつビール、Amber Ale を軽やかで赤みを帯び、焙煎した穀物と木、そばの風味があるビールと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "地元の製麦業者が麦芽にしたビオ（有機）大麦（公式サイトの説明）"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵（18〜25℃）、タンクで7日間熟成、瓶内で自然に再発酵"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦と小麦の麦芽、そば、ホップ、砂糖、酵母",
+      "product": "Britt Blonde"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦の麦芽、オーツ麦、そば、砂糖、ホップ、酵母",
+      "product": "Britt Amber Ale"
+    },
+    {
+      "key": "style",
+      "value": "ブロンド",
+      "product": "Britt Blonde"
+    },
+    {
+      "key": "style",
+      "value": "アンバーエール（上面発酵の琥珀色のビール）",
+      "product": "Britt Amber Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Britt Blonde",
+      "abv": "5.5%",
+      "note": "公式サイトは、バランスがよく丸みのあるブロンドと説明"
+    },
+    {
+      "name": "Britt Blanche",
+      "abv": "4.8%",
+      "note": "公式サイトは、自然に濁った色合いで、オレンジの皮とコリアンダーを使う白ビールと説明"
+    },
+    {
+      "name": "Britt Amber Ale",
+      "abv": "5%",
+      "note": "公式サイトは、軽やかで赤みを帯び、そばの風味があると説明"
+    },
+    {
+      "name": "Britt Session IPA",
+      "abv": "3.5%",
+      "note": "公式サイトは、軽やかで香り高く、柑橘の風味があるセッションIPAと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie de Bretagne（トップページ）",
+      "publisher": "Brasserie de Bretagne 公式サイト",
+      "url": "https://www.brasserie-bretagne.fr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "La brasserie",
+      "publisher": "Brasserie de Bretagne 公式サイト",
+      "url": "https://www.brasserie-bretagne.fr/la-brasserie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.malt",
+        "spec.fermentation",
+        "area"
+      ]
+    },
+    {
+      "title": "Britt",
+      "publisher": "Brasserie de Bretagne 公式サイト",
+      "url": "https://www.brasserie-bretagne.fr/britt/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上の確認）が出たが回答せず、本文は取得できた。Britt の商品ページのみ取得（Sant Erwann・Dremmwel・Ar-Men は未取得）。Summer IPA は夏向けのため載せず。生産量・従業員数・『27種』と『20余りのレシピ』の食い違う記載は書かず。トップページの『20年以上』は年が明示されないため、創業年は沿革ページの1998年のみ。ビオ（有機）は大麦の記述のみ採用し、ビールが有機かは商品ページに記載なし。",
+  "updated": "2026-12-24"
+}

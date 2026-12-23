@@ -1,0 +1,112 @@
+{
+  "id": "arkells",
+  "name": "アーケルズ醸造所",
+  "nameEn": "Arkell's Brewery",
+  "kana": "あーけるず じょうぞうしょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、ウィルトシャー州スウィンドン（ストラットン）",
+  "maker": "Arkell's Brewery Limited",
+  "founded": {
+    "year": 1843,
+    "what": "公式サイトが「1843年創業」とする年。沿革ではジョン・アーケルが醸造所を創業したと記す"
+  },
+  "abv": {
+    "value": "4.0%",
+    "product": "3B"
+  },
+  "summary": "ウィルトシャー州スウィンドンの醸造所。公式サイトは自社を「1843年から続く家族の醸造家」と紹介し、3B や Wiltshire Gold などのエールとラガーを造っている。",
+  "history": "公式サイトの沿革によると、1843年にジョン・アーケルが醸造所を創業した。1927年に有限会社となり、株式はすべて家族が持つと説明している。2023年には創業180周年を迎えた。",
+  "production": "公式サイトは、同社のビールを「すべて天然の原料を使った手づくり」と説明している。醸造所はスウィンドンのストラットンにあり、見学ツアーも案内されている。",
+  "taste": "公式サイトは、3B を銅色で果実とモルトの心地よい香りをもつエール、Wiltshire Gold を満足感のある甘いモルトの風味をもつ淡い金色のエールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "天然の原料のみを使った手づくり（公式サイトの説明）"
+    },
+    {
+      "key": "style",
+      "value": "エール（もとの名称は Arkell's Best Bitter Beer）",
+      "product": "3B"
+    },
+    {
+      "key": "style",
+      "value": "ペール・エール",
+      "product": "Voyager"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Malthouse Craft Lager"
+    }
+  ],
+  "products": [
+    {
+      "name": "3B",
+      "abv": "4.0%",
+      "note": "公式サイトによると1910年に初めて醸造された、銅色のエール"
+    },
+    {
+      "name": "Moonlight",
+      "abv": "4.1%",
+      "note": "公式サイトは、銅色でレモンのような風味とダークフルーツの風味をもつと説明"
+    },
+    {
+      "name": "Wiltshire Gold",
+      "abv": "3.7%",
+      "note": "公式サイトは、甘いモルトの風味をもつ淡い金色のエールと説明"
+    },
+    {
+      "name": "Malthouse Craft Lager",
+      "abv": "4.2%",
+      "note": "公式サイトはラガーと説明"
+    },
+    {
+      "name": "Voyager",
+      "abv": "5%",
+      "note": "アメリカ産ホップによる果実味があるペール・エール（公式サイトの説明）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Arkell's Brewery（トップページ）",
+      "publisher": "Arkell's Brewery 公式サイト",
+      "url": "https://www.arkells.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Arkell's Brewery 公式サイト",
+      "url": "https://www.arkells.com/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Arkell's Brewery 公式サイト",
+      "url": "https://www.arkells.com/beer",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文取得可。ホップ・ドロップ、レガシーは「NEW」表示のため products に載せず。Sir Noel Ale はクリスマス季節品のため除外。Malthouse の受賞表記は書かず。トップページの「over 90 pubs」と本文の「over 80」が食い違うためパブ数は書かず。",
+  "updated": "2026-12-24"
+}

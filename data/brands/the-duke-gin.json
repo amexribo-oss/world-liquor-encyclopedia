@@ -1,0 +1,96 @@
+{
+  "id": "the-duke-gin",
+  "name": "ザ・デューク",
+  "nameEn": "The Duke (Munich Dry Gin)",
+  "kana": "ざ でゅーく",
+  "type": "gin",
+  "country": "de",
+  "area": "ドイツ、ミュンヘン近郊のアシュハイム",
+  "maker": "THE DUKE Destillerie",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトが「創業（founding）」とする年。ミュンヘン・ドライ・ジンの製造開始も同年と記す"
+  },
+  "abv": {
+    "value": "45%",
+    "product": "The Duke Munich Dry Gin"
+  },
+  "summary": "ミュンヘン近郊のアシュハイムにある蒸溜所のジン。公式サイトによると、有機栽培のボタニカルを使い、バイエルン産のホップの花と麦芽をすべてのミュンヘン・ドライ・ジンに加える。",
+  "history": "公式サイトによると、2007年秋に創業者のマックスとダニエルが始め、約1年の開発を経てミュンヘン・ドライ・ジンが生まれた。製造は2008年に始まり、蒸溜所は2016年にアシュハイムの元ポテト蒸溜所に開いた。",
+  "production": "公式サイトによると、ボタニカルは有機栽培のものを使い、小麦とライ麦由来のエタノールに一晩浸す。手づくりの銅の蒸留器で2回蒸留し、2回ろ過したのち水で度数を整え、セラーで4〜6週間休ませる。",
+  "taste": "公式サイトは、香りをスパイシー、フローラル、フレッシュでジュニパーが主導する均整のとれたものと紹介し、味わいは甘い花の風味を伴う複雑さ、長く続く古典的なジュニパー、なめらかな余韻だと説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、コリアンダー、レモンの皮、アンジェリカの根、ジンジャー、ラベンダーの花、キューベブペッパー、オレンジの花、ホップ、麦芽（ページは13種と記すが、挙げているのは10種）",
+      "product": "The Duke Munich Dry Gin"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦・ライ麦由来のエタノールに、有機栽培のボタニカルを浸す"
+    },
+    {
+      "key": "still",
+      "value": "手づくりの銅の蒸留器（最初の1基の名は「Carl」。現在はより大きな銅の蒸留器も使う）"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留（公式サイトは「rough rim fine brandy process」と呼ぶ）"
+    },
+    {
+      "key": "filtration",
+      "value": "蒸留後に2回ろ過する"
+    }
+  ],
+  "products": [
+    {
+      "name": "The Duke Munich Dry Gin",
+      "abv": "45%",
+      "note": "公式サイトの商品ページ（0.7L）。ジュニパーを主役にしたクラシックなスタイルと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "THE DUKE Distillery",
+      "publisher": "THE DUKE Destillerie 公式サイト",
+      "url": "https://theduke-gin.de/en/pages/destillerie",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Herstellung (How THE DUKE Gin Is Made)",
+      "publisher": "THE DUKE Destillerie 公式サイト",
+      "url": "https://theduke-gin.de/en/pages/herstellung",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.still",
+        "spec.distillation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "THE DUKE Munich Dry Gin",
+      "publisher": "THE DUKE Destillerie 公式サイト",
+      "url": "https://theduke-gin.de/en/pages/munich-dry-gin-landing-page",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "公式サイトに年齢確認（18歳未満を弾く表示）が出たが回答せず、本文は取得できた。創業を2008年とする一方、物語は2007年秋に始まると記す。最初の拠点を「学生アパート」と「裏庭」の2通りに書いているため拠点は書かず。商品ページには Aperitivo・ノンアルコール・ウォッカのカテゴリ名だけで商品名なし。ボタニカル数（13種）と列挙（10種）の差は specs に明記。有機認証（DE-ÖKO-007）は載せず。",
+  "updated": "2026-12-24"
+}

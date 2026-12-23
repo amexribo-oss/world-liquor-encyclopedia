@@ -1,0 +1,113 @@
+{
+  "id": "exmoor-ales",
+  "name": "エクスムア・エールズ",
+  "nameEn": "Exmoor Ales (Exmoor Brewery)",
+  "kana": "えくすむあ えーるず",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、サマセット州ウィヴェリスコム（エクスムアの縁）",
+  "maker": "Exmoor Drinks Ltd",
+  "founded": {
+    "year": 1979,
+    "what": "公式サイトのAboutが、エクスムア・エールズがウィヴェリスコムで創業したとする年"
+  },
+  "abv": {
+    "value": "3.8%",
+    "product": "Exmoor Ale"
+  },
+  "summary": "サマセット州ウィヴェリスコムの醸造所。公式サイトによると、1979年にエクスムアの縁で創業し、Exmoor Ale、Exmoor Gold、Exmoor Stag などを通年のコア・レンジとして造っている。",
+  "history": "公式サイトによると、1979年にウィヴェリスコムで創業し、1986年に Exmoor Gold を、1990年にはサマセット・カウンティ・クリケット・クラブの100周年記念エールとして Exmoor Stag を造った。2015年には新しい専用の醸造所に移ったが、現在もウィヴェリスコムで操業している。",
+  "production": "公式サイトによると、醸造所はウィヴェリスコムのフォード・ロードにある。コア・レンジは通年で提供され、少量ずつ造る「Pathfinder」のシリーズや季節のビールも出している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "クラシック・ビター",
+      "product": "Exmoor Ale"
+    },
+    {
+      "key": "style",
+      "value": "ゴールデンエール",
+      "product": "Exmoor Gold"
+    },
+    {
+      "key": "style",
+      "value": "ストロング・ビター",
+      "product": "Exmoor Stag"
+    },
+    {
+      "key": "style",
+      "value": "ダーク・ポーター",
+      "product": "Exmoor Beast"
+    }
+  ],
+  "products": [
+    {
+      "name": "Exmoor Ale",
+      "abv": "3.8%",
+      "note": "公式サイトのコア・レンジ。クラシック・ビター"
+    },
+    {
+      "name": "Exmoor Gold",
+      "abv": "4.5%",
+      "note": "公式サイトのコア・レンジ。ゴールデンエール"
+    },
+    {
+      "name": "Exmoor Stag",
+      "abv": "4.8%",
+      "note": "公式サイトのコア・レンジ。ストロング・ビター。1990年にサマセット・カウンティ・クリケット・クラブの100周年記念エールとして初めて造られた"
+    },
+    {
+      "name": "Exmoor Beast",
+      "abv": "6.6%",
+      "note": "公式サイトのコア・レンジ。ダーク・ポーター"
+    },
+    {
+      "name": "Exmoor Fox",
+      "abv": "4.2%",
+      "note": "公式サイトのコア・レンジ。ディープ・ゴールド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Exmoor Ales（トップページ）",
+      "publisher": "Exmoor Ales 公式サイト",
+      "url": "http://www.exmoorales.co.uk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Exmoor Ales 公式サイト",
+      "url": "https://www.exmoorales.co.uk/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Core Range",
+      "publisher": "Exmoor Ales 公式サイト",
+      "url": "https://www.exmoorales.co.uk/classic/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "production",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の文言が出たが回答せず、本文は取得できた。『世界初のシングルモルト・ゴールデンエール』『チャンピオン・ベスト・ビター』等の評価・受賞は書かず。Wicked Wolf（ジンと同名のビール）・サイダー・ジンは載せず。醸造方法・水の出典は無し。公式サイトのトップページの見出しは『Famous Beers from Exmoor Since 1979』。",
+  "updated": "2026-12-24"
+}

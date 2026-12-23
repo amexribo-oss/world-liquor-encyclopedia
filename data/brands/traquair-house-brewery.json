@@ -1,0 +1,85 @@
+{
+  "id": "traquair-house-brewery",
+  "name": "トラクエア・ハウス醸造所",
+  "nameEn": "Traquair House Brewery",
+  "kana": "とらくえあ はうす じょうぞうしょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "スコットランド、ボーダーズ地方インナーレイゼン（トラクエア・ハウス内）",
+  "maker": "Traquair House Brewery",
+  "abv": {
+    "value": "7.2%",
+    "product": "House Ale"
+  },
+  "summary": "スコットランド・ボーダーズのインナーレイゼンにある、トラクエア・ハウスの敷地内の醸造所。公式サイトによると、古いオーク桶で発酵させるビールを、ハウス・エール、ジャコバイト・エール、ベア・エールの3種類で造っている。",
+  "history": "公式サイトによると、トラクエアでは1694年に建てた棟に18世紀初めまでに醸造所が設けられ、1738年に200ガロンの釜を購入した。醸造所は1800年代初めに閉じたが解体されず、1965年に当時の領主ピーター・マクスウェル・スチュアートが設備を無傷のまま見つけ、ベルヘイヴン醸造所のサンディ・ハンターと資料を調べて伝統的なスコットランド・エールの配合を作った。最初の醸造分はベルヘイヴンで瓶詰めされた。",
+  "production": "公式サイトによると、麦芽を自然の泉の水で糖化し、1738年の釜でイースト・ケント・ゴールディングスのリーフホップとともに約2時間煮沸する。冷却後は、200年以上たつものもあるオーク桶に移し、酵母を加えて3〜5日発酵させる。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "イースト・ケント・ゴールディングス（リーフホップ）"
+    },
+    {
+      "key": "water",
+      "value": "自然の泉の水"
+    },
+    {
+      "key": "fermentation",
+      "value": "オーク桶で3〜5日（公式サイトの説明）"
+    },
+    {
+      "key": "ingredients",
+      "value": "コリアンダーで香りづけ（18世紀のレシピに基づくとされる）",
+      "product": "Jacobite Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "House Ale",
+      "abv": "7.2%",
+      "note": "公式サイトが元祖のエールとする"
+    },
+    {
+      "name": "Jacobite Ale",
+      "abv": "8%",
+      "note": "コリアンダーで香りづけ。公式サイトは18世紀のレシピに基づくと説明"
+    },
+    {
+      "name": "Bear Ale",
+      "abv": "5%",
+      "note": "公式サイトは、レンジのなかで最も軽いと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Traquair House（トップページ）",
+      "publisher": "Traquair House 公式サイト",
+      "url": "https://www.traquair.co.uk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Brewery",
+      "publisher": "Traquair House 公式サイト",
+      "url": "https://www.traquair.co.uk/brewery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "abv",
+        "products",
+        "spec.hops",
+        "spec.water",
+        "spec.fermentation",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文取得可。「唯一のオーク桶発酵の英国醸造所」「パイオニア」等の自己評価・輸出割合（本文内で60%と50%が食い違う）・年産量は書かず。記念醸造（100th brew 等）は載せず。ハウスの休業告知（2026シーズン休業）は醸造とは無関係のため書かず。味わいの記述が無いため taste は null。maker は本文に会社名の記載が無く「Traquair House Brewery」（公式サイトの呼称）とした。",
+  "updated": "2026-12-24"
+}

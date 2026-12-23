@@ -1,0 +1,130 @@
+{
+  "id": "hydes-brewery",
+  "name": "ハイズ醸造所",
+  "nameEn": "Hydes Brewery",
+  "kana": "はいず じょうぞうしょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド北西部、ソルフォード（メディアシティUK付近）",
+  "maker": "Hydes Brewery",
+  "founded": {
+    "year": 1863,
+    "what": "公式サイトが「1863年」とする年。沿革では、ハイド兄弟が祖父から小さな醸造業を引き継ぎ、ハイズの醸造を始めたと記す"
+  },
+  "abv": {
+    "value": "3.8%",
+    "product": "Hydes Original"
+  },
+  "summary": "イングランド北西部ソルフォードの醸造会社で、パブも運営している。公式サイトは自社を「独立した家族経営のパブ運営・醸造会社」と呼び、Hydes Original などのキャスクエールを造っている。",
+  "history": "公式サイトの沿革によると、1863年にアルフレッドとラルフのハイド兄弟が祖父トーマス・ショーから小さな醸造業を引き継ぎ、ハイズの醸造を始めた。1899年にウィリアム・ハイドが経営を握り、マンチェスターのクイーンズ醸造所の敷地へ移ってパブを買い始め、2012年12月にはソルフォードのメディアシティUK近くの「ザ・ビア・スタジオ」へ移った。",
+  "production": "公式サイトは、醸造所がエネルギー管理と持続可能性に力を入れていると説明している。沿革では、2021年に新しいキーグ詰めの設備が稼働してキーグのラガーとクラフトエールを造り始め、定番のキャスクエールに加えて季節のキャスクエールも醸造していると記す。",
+  "taste": "公式サイトは、Hydes Original を琥珀色のセッションエール、Dark Ruby を濃いルビー色でトフィーの余韻があるエール、Hopster を Citra ホップを多く使った爽やかなブロンドエールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アンバー（琥珀色）のセッションエール",
+      "product": "Hydes Original"
+    },
+    {
+      "key": "style",
+      "value": "ブロンドエール",
+      "product": "Hopster"
+    },
+    {
+      "key": "style",
+      "value": "ゴールデンエール",
+      "product": "Lowry"
+    },
+    {
+      "key": "style",
+      "value": "ヘレス・ラガー（キーグ）",
+      "product": "Helles Lager"
+    },
+    {
+      "key": "hops",
+      "value": "Citra",
+      "product": "Hopster"
+    },
+    {
+      "key": "hops",
+      "value": "Citra、Chinook",
+      "product": "Lowry"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hydes Original",
+      "abv": "3.8%",
+      "note": "キャスクの定番。公式サイトは琥珀色のセッションエールと説明"
+    },
+    {
+      "name": "1863",
+      "abv": "3.4%",
+      "note": "キャスクの定番。公式サイトはアンバーのエールと説明"
+    },
+    {
+      "name": "Dark Ruby",
+      "abv": "3.4%",
+      "note": "キャスクの定番。濃いルビー色でトフィーの余韻があると説明"
+    },
+    {
+      "name": "Hopster",
+      "abv": "3.8%",
+      "note": "キャスクの定番。Citra ホップを使ったブロンドエール"
+    },
+    {
+      "name": "Lowry",
+      "abv": "4.7%",
+      "note": "キャスクの定番。Citra と Chinook を使ったゴールデンエール"
+    },
+    {
+      "name": "Helles Lager",
+      "abv": "3.4%",
+      "note": "公式サイトがキーグビールとして載せるヘレス・ラガー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hydes Brewery（トップページ）",
+      "publisher": "Hydes Brewery 公式サイト",
+      "url": "https://www.hydesbrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Hydes Brewery 公式サイト",
+      "url": "https://www.hydesbrewery.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Hydes Brewery 公式サイト",
+      "url": "https://www.hydesbrewery.com/our-beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "production",
+        "spec.style",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文取得可。月替わりの季節エールは載せず、Core Range のみ。Grand Central IPA（クラフト）は容器不明のため除外。『最大の売れ筋』等の自己評価は書かず。フッターの著作権表示が2010-2023と古いが本文は2026年の記載あり。",
+  "updated": "2026-12-24"
+}
