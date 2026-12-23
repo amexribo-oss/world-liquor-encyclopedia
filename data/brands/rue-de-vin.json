@@ -1,0 +1,102 @@
+{
+  "id": "rue-de-vin",
+  "name": "リュードヴァン",
+  "nameEn": "Rue de Vin",
+  "kana": "りゅーどう゛ぁん",
+  "type": "wine",
+  "country": "jp",
+  "area": "長野県東御市祢津405",
+  "maker": "株式会社リュードヴァン",
+  "founded": {
+    "year": 2008,
+    "what": "株式会社リュードヴァンの設立"
+  },
+  "summary": "長野県東御市にあるワイナリー。公式サイトでは、かつて林檎農園だった土地を再生したぶどう畑の自社農園産ぶどうでワインを造ると紹介している。",
+  "history": "公式サイトの会社概要では、株式会社リュードヴァンの設立は2008年。かつては林檎農園が広がっていたが、担い手の減少で雑木林になっていた農地を再生してぶどう畑にしたと説明している。",
+  "production": "公式サイトによると、過度な農薬や肥料を使わずに健全なぶどうを育てることを重視している。栽培面積は2018年現在5.7haで、主要品種はシャルドネ、ソーヴィニヨン・ブラン、ピノ・ノワール、メルロ、カベルネ・ソーヴィニヨンとされる。",
+  "taste": "公式サイトでは、Chardonnay Colline d'Or を、リンゴ、白桃、蜂蜜の香りに樽由来のバニラのようなニュアンスが加わる辛口白ワインと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "主要品種：シャルドネ、ソーヴィニヨン・ブラン、ピノ・ノワール、メルロ、カベルネ・ソーヴィニヨン／補助・試験品種：ピノ・グリ、ゲヴュルツトラミネール、ガメ、カベルネ・フラン"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "Chardonnay Colline d'Or"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオークの小樽（発酵と熟成）",
+      "product": "Chardonnay Colline d'Or"
+    },
+    {
+      "key": "fermentation",
+      "value": "マロラクティック発酵を経る",
+      "product": "Chardonnay Colline d'Or"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン",
+      "product": "Sauvignon Blanc"
+    }
+  ],
+  "products": [
+    {
+      "name": "Chardonnay",
+      "note": "白・辛口。公式サイトでは自社農園100%のシャルドネと説明されている。"
+    },
+    {
+      "name": "Chardonnay Colline d'Or",
+      "note": "白・辛口。フレンチオークの小樽で発酵・熟成し、マロラクティック発酵を経る。"
+    },
+    {
+      "name": "Vin doux \"koco\"",
+      "note": "白・極甘口。シャルドネ。2017年収穫期に一部の区画が灰色カビに覆われた房を選果して造った貴腐ワインと説明されている。"
+    },
+    {
+      "name": "Sauvignon Blanc",
+      "note": "白・辛口。ソーヴィニヨン・ブラン。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "リュードヴァン トップページ",
+      "publisher": "株式会社リュードヴァン",
+      "url": "https://www.ruedevin.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "株式会社リュードヴァン",
+      "url": "https://ruedevin.jp/aboutus/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "White wine",
+      "publisher": "株式会社リュードヴァン",
+      "url": "https://ruedevin.jp/whitewine",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "白ワインページのみ確認（赤・ロゼ・スパークリングは未読）。度数・ヴィンテージの記載なし。",
+  "updated": "2026-12-23"
+}

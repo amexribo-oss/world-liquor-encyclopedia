@@ -1,0 +1,89 @@
+{
+  "id": "crafters-gin",
+  "name": "クラフターズ",
+  "nameEn": "Crafter's",
+  "kana": "くらふたーず",
+  "type": "gin",
+  "country": "ee",
+  "area": "エストニア（Liviko のジン。Liviko の本社住所はタリン）",
+  "maker": "Liviko",
+  "founded": {
+    "year": 2015,
+    "what": "Liviko の沿革が、Crafter's London Dry Gin（Crafter's ラインの最初のジン）を蒸留したとする年"
+  },
+  "summary": "エストニアの酒類メーカー Liviko のジンのブランド。公式サイトによると、同社の「ビバレッジ・アーキテクト」ハンナ・カウル（Hanna Kaur）が生み出し、ボタニカルを一つずつ蒸留する。",
+  "history": "Liviko の沿革は、2015年に Crafter's ラインの最初のジン London Dry Gin を蒸留し、2022年に Crafter's Wild Forest を発売したと記している。ブランドページは、この蒸留法が同社で前世紀の初めから使われてきたと説明し、ジンは同社のハンナ・カウルが生み出したとする。",
+  "production": "公式サイトによると、ボタニカルを一つずつ蒸留し、液体の蒸留と蒸気の蒸留の両方を使い、蒸留の速度や沸騰の強さを変えて仕上げる。London Dry はエストニアの野で摘むヴェロニカ（veronica）、Aromatic Flower は12種のハーブを銅のポットスチルで蒸留、Wild Forest はジュニパーベリー、トウヒの針葉、松の芽などを使う。",
+  "taste": "公式サイトは、London Dry を、ジュニパーの芽、ライム、グレープフルーツの皮、クミン、フェンネルの香りをもつ、ややペッパー風で爽やかな味わいと説明している。Aromatic Flower は果実味があり丸く、やや苦みがあるとし、Wild Forest は森のような土の風味とスモーキーさがあると表現している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ヴェロニカ（veronica）。エストニアの野で摘むハーブ。コリアンダーもわずかに加わる（公式の説明）",
+      "product": "Crafter's London Dry Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "12種のハーブ。ローズヒップの花とメドウスイートが中心（公式の表現: dominated by）",
+      "product": "Crafter's Aromatic Flower Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー、トウヒの針葉、松の芽、ヘザーの花、ブルーベリーの芽、ジンジャー、ナツメグ、オリスルート",
+      "product": "Crafter's Wild Forest Gin"
+    },
+    {
+      "key": "still",
+      "value": "銅のポットスチル",
+      "product": "Crafter's Aromatic Flower Gin"
+    },
+    {
+      "key": "distillation",
+      "value": "ボタニカルを一つずつ蒸留し、液体の蒸留と蒸気の蒸留の両方を使う（公式の説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Crafter's London Dry Gin"
+    },
+    {
+      "name": "Crafter's Aromatic Flower Gin",
+      "note": "公式の説明: トニックを加えると色が変わるジン"
+    },
+    {
+      "name": "Crafter's Wild Forest Gin"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crafter's（ブランドページ）",
+      "publisher": "Liviko 公式サイト",
+      "url": "https://liviko.eu/en/liviko-distillery/crafters/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "history",
+        "production",
+        "taste",
+        "products",
+        "spec.botanicals",
+        "spec.still",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "History（会社の沿革）",
+      "publisher": "Liviko 公式サイト",
+      "url": "https://liviko.eu/en/company-culture/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "history",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（WebFetch の要約経由。どちらも年齢確認の表示があるが本文は読めた）。度数は書かれておらず abv は null。2022年以降の免税店限定品（Infinite Citrus 等）、受賞、リサイクル資材の記述は載せていない。area は本文に蒸留所の所在地の明記が無く、Liviko の本社住所（沿革ページ: タリン）による。",
+  "updated": "2026-12-23"
+}

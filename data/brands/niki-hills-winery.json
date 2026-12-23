@@ -1,0 +1,130 @@
+{
+  "id": "niki-hills-winery",
+  "name": "NIKI Hills Winery",
+  "nameEn": "NIKI Hills Winery",
+  "kana": "にきひるずわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "北海道余市郡仁木町旭台148-1",
+  "maker": "株式会社NIKI Hillsヴィレッジ",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトのワイナリー紹介にある創業（2014年）"
+  },
+  "summary": "北海道余市郡仁木町にあるワイナリー。公式サイトによると、耕作放棄地を整備したワイン用ぶどう畑でぶどうを育て、ワインを造っている。",
+  "history": "公式サイトのワイナリー紹介では、2014年に創業し、2015年10月に醸造所が完成して余市の契約農家から仕入れたぶどうで醸造を始めた。2016年に自社畑へ苗を植え、自社畑のぶどうは2019年から使っているとされる。",
+  "production": "公式サイトによると、仁木町の耕作放棄地を整備してワイン用ぶどう畑とした。ブドウ本来の香りを引き出し、きれいな酸と糖のバランスを持つワインを目指すと説明している。",
+  "taste": "公式サイトのワイン一覧では、フラッグシップの HATSUYUKI（ケルナー100%）を、キリッとした北海道らしい酸が特徴の辛口白ワインと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ケルナー100%",
+      "product": "HATSUYUKI 2025"
+    },
+    {
+      "key": "fermentation",
+      "value": "12℃での低温発酵（ケルナーの香りを最大限に出すため）",
+      "product": "HATSUYUKI 2025"
+    },
+    {
+      "key": "grapes",
+      "value": "バッカス100%（余市町の樹齢約40年のバッカス）",
+      "product": "NEIRO 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール100%（自社畑）",
+      "product": "Pinot Noir 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロー100%（自社畑）",
+      "product": "Merlot 2024"
+    },
+    {
+      "key": "age",
+      "value": "1年の樽熟成",
+      "product": "Merlot 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "ケルナー、ピノ・ノワール、ツヴァイゲルトレーベ",
+      "product": "PROPOSE ROSE Sparkling（NV）"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶内二次発酵",
+      "product": "HATSUYUKI Sparkling（NV）"
+    }
+  ],
+  "products": [
+    {
+      "name": "HATSUYUKI 2025",
+      "note": "公式サイトでフラッグシップとされる白・辛口。ケルナー100%。"
+    },
+    {
+      "name": "NEIRO 2024",
+      "note": "白・セミドライ。バッカス100%。"
+    },
+    {
+      "name": "Pinot Noir 2024",
+      "note": "赤・ミディアム。ピノ・ノワール100%（自社畑）。"
+    },
+    {
+      "name": "Merlot 2024",
+      "note": "赤・ミディアム。メルロー100%（自社畑）、1年の樽熟成。"
+    },
+    {
+      "name": "PROPOSE ROSE Sparkling（NV）",
+      "note": "ロゼのスパークリング。ケルナー、ピノ・ノワール、ツヴァイゲルトレーベ。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIKI Hills Winery トップページ",
+      "publisher": "NIKI Hills ヴィレッジ・ファーム",
+      "url": "https://nikihills.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "NIKI Hills ヴィレッジ・ファーム",
+      "url": "https://nikihills.co.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker"
+      ]
+    },
+    {
+      "title": "Winery（ワイナリーについて）",
+      "publisher": "NIKI Hills ヴィレッジ・ファーム",
+      "url": "https://nikihills.co.jp/winery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Wine（ワイン一覧）",
+      "publisher": "NIKI Hills ヴィレッジ・ファーム",
+      "url": "https://nikihills.co.jp/wine/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ワイン一覧ページは販売状況・受賞表示を含むが採用していない。完売表示の商品は products に入れていない。公式ページの要約は WebFetch 経由。",
+  "updated": "2026-12-23"
+}

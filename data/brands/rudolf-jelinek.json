@@ -1,0 +1,119 @@
+{
+  "id": "rudolf-jelinek",
+  "name": "ルドルフ・イェリネク",
+  "nameEn": "Rudolf Jelínek",
+  "nameLocal": "Rudolf Jelínek",
+  "kana": "るどるふ いぇりねく",
+  "type": "brandy",
+  "country": "cz",
+  "area": "チェコ、ヴィゾヴィツェ（Vizovice）",
+  "maker": "RUDOLF JELÍNEK a.s.",
+  "founded": {
+    "year": 1891,
+    "what": "公式サイトの沿革が、ジクムント・イェリネク（Zikmund Jelínek）が自分の蒸留所を設立したとする年"
+  },
+  "summary": "チェコ東部のヴィゾヴィツェで、プラムの蒸留酒スリヴォヴィッツなどの果実の蒸留酒を造る蒸留所のブランド。公式サイトの沿革は、ヴィゾヴィツェの領地台帳に蒸留所の最初の記録が1585年にあると記している。",
+  "history": "公式サイトによると、1882年に蒸留所の所有者アーロン・アイヒェン（Aron Eichen）がヤクブ・イェリネクに賃貸し、息子のジクムントが任された。1891年にジクムントが自分の蒸留所を設立し、1926年には兄弟の対立のあとルドルフが社名を自分の名前に変えた。会社は1948年4月28日に国有化され、1998年末にパヴェル・ドヴォジャーチェク（Pavel Dvořáček）率いる株主グループが参入して経営を立て直した。",
+  "production": "公式サイトによると、スリヴォヴィッツは3回蒸留し、複数回の蒸留で得た70〜75%の蒸留液を瓶詰め前に希釈する。ゴールド・スリヴォヴィッツはオーク樽で3年熟成させ、これが金色の色合いになると説明している。",
+  "taste": "公式の商品一覧は、スリヴォヴィッツの香りにプラムの種の甘い香りがあり、ゴールド・スリヴォヴィッツにはコニャックを思わせる香りがあると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "スリヴォヴィッツ（プラムの蒸留酒）ほか、洋梨・アプリコット・チェリー・リンゴなどの果実の蒸留酒"
+    },
+    {
+      "key": "distillation",
+      "value": "スリヴォヴィッツは3回蒸留（公式の Q&A の表現: Three times）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で3年熟成",
+      "product": "R. JELÍNEK SLIVOVITZ GOLD"
+    },
+    {
+      "key": "cask",
+      "value": "蒸留後にオーク樽へ入れる。原料はモラヴィア産リンゴの品種 Moravská jadernička",
+      "product": "R. JELÍNEK APPLE BRANDY"
+    }
+  ],
+  "products": [
+    {
+      "name": "R. JELÍNEK SLIVOVITZ",
+      "note": "公式の説明: 香りにプラムの種の甘い香り"
+    },
+    {
+      "name": "R. JELÍNEK SLIVOVITZ GOLD",
+      "age": "3年",
+      "cask": "オーク樽",
+      "note": "公式の説明: コニャックを思わせる香り"
+    },
+    {
+      "name": "R. JELÍNEK PEAR BRANDY",
+      "note": "公式の説明: 洋梨の繊細な果実味をもつ透明な蒸留酒"
+    },
+    {
+      "name": "R. JELÍNEK APRICOT BRANDY",
+      "note": "公式の説明: 甘いアプリコットの香りと、種のかすかな香り"
+    },
+    {
+      "name": "R. JELÍNEK APPLE BRANDY",
+      "cask": "オーク樽",
+      "note": "Moravská jadernička 種のリンゴから造る"
+    },
+    {
+      "name": "R. JELÍNEK BOHEMIA HONEY",
+      "note": "公式の説明: 金色で甘い、スリヴォヴィッツにはちみつを合わせたもの"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1948,
+      "what": "会社が国有化される（4月28日）。生産はブルノの国営企業に組み込まれた"
+    },
+    {
+      "year": 1998,
+      "what": "パヴェル・ドヴォジャーチェク率いる株主グループが参入し、経営の悪化を立て直す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History（沿革）",
+      "publisher": "Rudolf Jelínek 公式サイト",
+      "url": "https://rudolfjelinek.com/our-story/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Production（製造）",
+      "publisher": "Rudolf Jelínek 公式サイト",
+      "url": "https://rudolfjelinek.com/our-story/production/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Fruit Spirits and Liquors（果実の蒸留酒・リキュール）",
+      "publisher": "Rudolf Jelínek 公式サイト",
+      "url": "https://rudolfjelinek.com/our-portfolio/fruit-spirits-and-liquors/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。商品一覧に度数の記載は無く abv は null。ゴールドのスリヴォヴィッツの3年熟成は製造ページの記述。「400年の伝統」の自称、コーシャ製品、戦争中の記述、子会社一覧は載せていない。チェコのプラム蒸留酒のため type は brandy（果実のブランデー）。",
+  "updated": "2026-12-23"
+}

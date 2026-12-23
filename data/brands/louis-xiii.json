@@ -1,0 +1,88 @@
+{
+  "id": "louis-xiii",
+  "name": "ルイ13世",
+  "nameEn": "Louis XIII",
+  "nameLocal": "LOUIS XIII",
+  "kana": "るいじゅうさんせい",
+  "type": "brandy",
+  "country": "fr",
+  "area": "フランス。公式サイトは、グランド・シャンパーニュ（Grande Champagne）で育ったブドウを使うと説明している",
+  "founded": {
+    "year": 1874,
+    "what": "公式サイトが、LOUIS XIII は1874年に生み出された（Created in 1874）とする年"
+  },
+  "summary": "公式サイトが1874年に生み出されたと記すコニャックのブランド。グランド・シャンパーニュで育ったブドウを使い、長い熟成とブレンドを経て、専用のデカンターに収められる。",
+  "history": "公式サイトは、LOUIS XIII は1874年に生み出されたもので、何世代ものセラーマスター（貯蔵庫の責任者）が人生をかけて受け継いできた成果だと説明している。セラーマスターの代々のつながりを「王朝（dynasty）」と表現している。",
+  "production": "公式サイトによると、グランド・シャンパーニュで育ったブドウを使い、複数のオー・ド・ヴィのブレンドから造る。搾汁の際にブドウの種はすべて取り除き、蒸留は常に澱（lees）とともに2回行い、2回目の蒸留で度数70度ほどの若い蒸留酒が出てくる。その後は数十年にわたる熟成とブレンドを経る。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "グランド・シャンパーニュ（Grande Champagne）で育ったブドウを使用（公式サイトの表現）"
+    },
+    {
+      "key": "distillation",
+      "value": "常に澱（lees）とともに2回蒸留。2回目の蒸留で70度の若い蒸留酒（公式の表現: at 70 degrees alcohol）"
+    },
+    {
+      "key": "age",
+      "value": "数十年にわたる熟成とブレンド（公式の表現: Decades of ageing and blending）"
+    }
+  ],
+  "products": [
+    {
+      "name": "The Miniature",
+      "note": "公式サイトの表示は5cl"
+    },
+    {
+      "name": "The Classic Decanter",
+      "note": "公式サイトの表示は70cl"
+    },
+    {
+      "name": "The Magnum",
+      "note": "公式サイトの表示は1.5L"
+    },
+    {
+      "name": "The Jeroboam",
+      "note": "公式サイトの表示は3L"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "LOUIS XIII 公式サイト",
+      "url": "https://www.louisxiii-cognac.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Master of Time（歴史・セラーマスター）",
+      "publisher": "LOUIS XIII 公式サイト",
+      "url": "https://www.louisxiii-cognac.com/pages/master-of-time",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "The Distillation（蒸留）",
+      "publisher": "LOUIS XIII 公式サイト",
+      "url": "https://www.louisxiii-cognac.com/pages/the-distillation",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.distillation",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（WebFetch の要約経由）。サイトに Liquid のテンプレートエラー表示があるが本文は読めた。度数・熟成年数・味わいの記載は無く abv と taste は null。Rare Cask、Black Pearl、Time Collection 等の限定品、価格、「最高級」などの形容は載せていない。Rémy Martin（既存 remy-martin）とは別項目。",
+  "updated": "2026-12-23"
+}

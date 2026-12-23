@@ -1,0 +1,70 @@
+{
+  "id": "frangelico",
+  "name": "フランジェリコ",
+  "nameEn": "Frangelico",
+  "kana": "ふらんじぇりこ",
+  "type": "liqueur",
+  "country": "it",
+  "area": "イタリア。公式サイトは、イタリア産のヘーゼルナッツを使うと説明し、起源の言い伝えの舞台をイタリア北部ピエモンテの丘陵地帯とする",
+  "abv": {
+    "value": "20%",
+    "product": "Frangelico Liqueur"
+  },
+  "summary": "イタリア産ヘーゼルナッツから造るリキュール。公式サイトは、ヘーゼルナッツを蒸留して得た蒸留液に、コーヒー、カカオ、バニラの蒸留液やエキスを合わせると説明している。",
+  "history": "公式サイトは、起源が300年以上前にピエモンテの丘陵地帯に暮らしたキリスト教の修道士にさかのぼるという言い伝えを紹介している。名前も、18世紀にその丘陵に住んでいたと考えられている隠者の修道士フラ・アンジェリコ（Fra' Angelico）の短縮形だという同じ伝説に由来するとし、正確な創業年は書かれていない。",
+  "production": "公式サイトによると、イタリア産のヘーゼルナッツを収穫して殻をむき、ローストして砕き、アルコールと水の溶液に浸す。この浸出液を蒸留してヘーゼルナッツの蒸留液を得て、純アルコール、砂糖、水とブレンドして瓶詰めの度数に整え、槽で6〜8週間寝かせてなじませる。",
+  "taste": "公式サイトは、澄んだ淡い金色で、ヘーゼルナッツの香りが強く、バニラとダークチョコレートの気配のある、なめらかで長い余韻の味わいと表現している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "イタリア産ヘーゼルナッツ、コーヒー・カカオ・バニラの蒸留液とエキス（公式サイトの説明）"
+    },
+    {
+      "key": "cooking",
+      "value": "ヘーゼルナッツを収穫・殻むきのあと、ローストして砕く（公式サイトの説明）"
+    },
+    {
+      "key": "distillation",
+      "value": "ヘーゼルナッツをアルコールと水の溶液に浸し、その浸出液を蒸留してヘーゼルナッツの蒸留液を得る（公式サイトの説明）"
+    },
+    {
+      "key": "age",
+      "value": "ブレンド後、槽で6〜8週間寝かせてなじませる（公式サイトの説明）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Frangelico 公式サイト",
+      "url": "https://frangelico.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "summary",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About（由来・製法）",
+      "publisher": "Frangelico 公式サイト",
+      "url": "https://frangelico.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "taste",
+        "abv",
+        "spec.ingredients",
+        "spec.cooking",
+        "spec.distillation",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（WebFetch の要約経由）。maker・創業年は本文に無く null。商品は Frangelico Liqueur のみで products は空。由来は「伝説（legend）」として書いており史実としては扱っていない。「surprising golden sweetness」等の宣伝文句や、ヘーゼルナッツが大粒だとする記述は載せていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "hobe-vodka",
+  "name": "ホベ",
+  "nameEn": "Hõbe",
+  "nameLocal": "Hõbe Vodka",
+  "kana": "ほべ",
+  "type": "vodka",
+  "country": "ee",
+  "area": "エストニア（Liviko のウォッカ。Liviko の本社住所はタリン）",
+  "maker": "Liviko",
+  "abv": {
+    "value": "39.2%",
+    "product": "Hõbe Vodka"
+  },
+  "summary": "エストニアの Liviko が造るウォッカのブランド。公式サイトによると、厳選した穀物から造り、銀のフィルター29基を通す。",
+  "production": "公式サイトによると、Liviko の職人が開発したレシピに従い、厳選した穀物を使ってゆっくりとしたカスケード・ろ過で造る。ウォッカはまず29基の銀のフィルターのシステムを通り、最後の仕上げに磨き用のフィルターを通す。",
+  "taste": "公式サイトは、Hõbe Mild を、アイリスの根の蒸留液でまろやかにした、ドライハーブと焼き菓子のスパイスのかすかな香りをもつ滑らかなウォッカと説明している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "29基の銀のフィルターのシステムを通し、最後に磨き用のフィルターで仕上げる（公式の説明）"
+    },
+    {
+      "key": "ingredients",
+      "value": "有機認証を受けた穀物だけを使用",
+      "product": "Hõbe Organic Vodka"
+    },
+    {
+      "key": "ingredients",
+      "value": "アイリスの根の蒸留液を加え、アルコール由来の鋭い刺激をやわらげる",
+      "product": "Hõbe Mild Vodka"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hõbe Vodka",
+      "abv": "39.2%"
+    },
+    {
+      "name": "Hõbe Organic Vodka",
+      "abv": "39.2%",
+      "note": "有機認証を受けた穀物だけを使用"
+    },
+    {
+      "name": "Hõbe Mild Vodka",
+      "note": "アイリスの根の蒸留液を加えたもの"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hõbe（ブランドページ）",
+      "publisher": "Liviko 公式サイト",
+      "url": "https://liviko.eu/en/liviko-distillery/hobe/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "production",
+        "taste",
+        "abv",
+        "products",
+        "spec.filtration",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "History（会社の沿革）",
+      "publisher": "Liviko 公式サイト",
+      "url": "https://liviko.eu/en/company-culture/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "情報が薄め（ブランドページ1ページが主、会社の沿革ページは所在地・社名のみ）。ページ下部に年齢確認の表示があるが本文は読めた。創業年・歴史はページに無く null。受賞（SIP Awards 2016、2015年のエストニア最高の酒類）の記述は載せていない。カナ表記「ホベ」はエストニア語の読みからの当て字で、日本での定着した表記ではない。商品の Hõbe Mahe（有機）は Organic と別の記載があり重複の可能性があるため載せていない。",
+  "updated": "2026-12-23"
+}

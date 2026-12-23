@@ -1,0 +1,73 @@
+{
+  "id": "copenhagen-distillery",
+  "name": "コペンハーゲン・ディスティラリー",
+  "nameEn": "Copenhagen Distillery",
+  "kana": "こぺんはーげん でぃすてぃらりー",
+  "type": "whisky",
+  "country": "dk",
+  "area": "デンマーク、コペンハーゲン（Kløvermarksvej 70 D, 2300 Copenhagen）",
+  "summary": "デンマークのコペンハーゲンにある蒸溜所で、ウイスキー、ジン、アクアビットを扱う。公式サイトによると、デンマーク産の有機大麦100%を使い、冷燻の手法を用いる。",
+  "production": "公式サイトによると、デンマーク産の有機大麦100%を使い、穏やかな粉砕と、デンマークの料理の伝統に着想を得た独自のコールドスモーク（冷燻）の手法を用いる。蒸留は Müller のハイブリッド式蒸留器（a Müller hybrid still）で行い、ハンガリー産オーク樽で温度管理した環境で熟成させるとしている。",
+  "taste": "公式サイトは、ジンについて、すっきりとバランスのよい味わいを狙うと説明している。ウイスキーは、時間と気候が形づくる複雑な風味と表現している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "デンマーク産の有機大麦100%（公式の表現: 100% organic Danish barley）"
+    },
+    {
+      "key": "still",
+      "value": "Müller のハイブリッド式蒸留器（a Müller hybrid still）"
+    },
+    {
+      "key": "cask",
+      "value": "ハンガリー産オーク樽（温度管理した環境）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Single Malt RAW Expression",
+      "note": "ウイスキー"
+    },
+    {
+      "name": "RARE 4",
+      "note": "公式の表示は Single Grain Excellence。ウイスキー"
+    },
+    {
+      "name": "Dill Anise Aquavit",
+      "note": "アクアビット"
+    },
+    {
+      "name": "Nordic Dry Gin",
+      "note": "ジン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Copenhagen Distillery 公式サイト",
+      "url": "https://copenhagendistillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Copenhagen Distillery 公式サイト",
+      "url": "https://www.copenhagendistillery.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "情報が薄い（創業年・歴史・度数がページに無い）。公式サイト2ページ（WebFetch の要約経由）。アクアビット・ジンも造るが、about ページの製法の記述が大麦・樽中心のため type は whisky とした。受賞歴、「Copenhagen's only working distillery」「パイオニアの一つ」といった自称は載せていない。maker は本文に明記が無く null。",
+  "updated": "2026-12-23"
+}

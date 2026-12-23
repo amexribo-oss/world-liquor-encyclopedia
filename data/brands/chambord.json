@@ -1,0 +1,52 @@
+{
+  "id": "chambord",
+  "name": "シャンボール",
+  "nameEn": "Chambord",
+  "kana": "しゃんぼーる",
+  "type": "liqueur",
+  "country": "fr",
+  "area": "フランス、ロワール渓谷（Loire Valley）。公式サイトは、ロワール渓谷を Chambord liqueur の本拠（the home）と記す",
+  "abv": {
+    "value": "16.5%",
+    "product": "Chambord Black Raspberry Liqueur"
+  },
+  "summary": "フランスのロワール渓谷を本拠とするブラックラズベリーのリキュール。公式サイトは、ブラックベリー・ラズベリー・カシスの果汁をフランス産スピリッツと合わせて浸漬し、バニラやはちみつなどを加えて仕上げると説明している。",
+  "production": "公式サイトによると、まずブラックベリー、ラズベリー、カシスから果汁を取り出し、フランス産のスピリッツと混ぜて4週間浸漬する。計6週間の二重浸漬のあとで果実を軽く圧搾し、マダガスカル産バニラ、モロッコ産の柑橘の皮、はちみつを組み合わせて仕上げる。",
+  "taste": "公式サイトは、このリキュールをブラックラズベリー、柑橘、バニラ、はちみつの風味をもつ、ベルベットのようになめらかな味わいと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ブラックベリー、ラズベリー、カシス（ブラックカラント）の果汁、フランス産スピリッツ、マダガスカル産バニラ、モロッコ産の柑橘の皮、はちみつ（公式サイトの説明）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Magnifique Process（製法）",
+      "publisher": "Chambord 公式サイト",
+      "url": "https://www.chambordliqueur.com/our-magnifique-process/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "abv",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Ingredients（原料）",
+      "publisher": "Chambord 公式サイト",
+      "url": "https://www.chambordliqueur.com/our-ingredients/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "taste",
+        "abv",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページのみ（WebFetch の要約経由）。サイトのフッターに Imported by Brown-Forman, Louisville, KY とあり米国向けの表記。歴史（創業年・城など）は2ページに書かれておらず history・founded・maker は null、owners も入れていない。spec の abv key は定義外のため取り込み時に無視される可能性あり（abv 欄に同じ値を入れている）。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "ferrand-cognac",
+  "name": "フェラン（コニャック）",
+  "nameEn": "Ferrand Cognac",
+  "kana": "ふぇらん こにゃっく",
+  "type": "brandy",
+  "country": "fr",
+  "area": "フランス、コニャック地方。公式サイトは産地をグランド・シャンパーニュ（Grande Champagne）とし、事業の中心はアール（Ars）のシャトー・ド・ボンボネ（Château de Bonbonnet）と記す",
+  "maker": "Maison Ferrand",
+  "founded": {
+    "year": 1989,
+    "what": "公式サイトが、アレクサンドル・ガブリエル（Alexandre Gabriel）がコニャック地方で Maison Ferrand を創業した（founded）とする年"
+  },
+  "summary": "フランス・コニャック地方のグランド・シャンパーニュを産地とするコニャックのブランド。公式サイトによると、造り手の Maison Ferrand は1989年に創業し、グランド・シャンパーニュに自社のブドウ畑を持つ。",
+  "history": "公式サイトによると、1989年にアレクサンドル・ガブリエルがフェラン・コニャックを復活させようと動き出し、コニャック地方で会社を創業した。事業の中心はアールのシャトー・ド・ボンボネで、近くには19世紀に建てられたフェラン家の邸宅も維持している。時とともにグランド・シャンパーニュに自社のブドウ畑を手に入れたとも説明している。",
+  "production": "公式のブランドページによると、ブドウはユニ・ブラン（Ugni Blanc）に加え、希少品種として Colombard と Folle Blanche を使い、銅の蒸留器で二重蒸留する。熟成はまずフランスの伝統的なオーク樽で行い、次にシェリー、ポート、バニュルス、ソーテルヌなどワインベースの酒が入っていたオーク樽に移すと説明している。",
+  "taste": "公式ブランドページは、Double Cask を「luscious rancio」と表現している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "グランド・シャンパーニュ（Grande Champagne）。公式サイトは「premier cru de Cognac」と表記"
+    },
+    {
+      "key": "grapes",
+      "value": "ユニ・ブラン（Ugni Blanc）、希少品種の Colombard と Folle Blanche"
+    },
+    {
+      "key": "distillation",
+      "value": "銅の蒸留器で二重蒸留（公式ページの説明）"
+    },
+    {
+      "key": "cask",
+      "value": "まずフランスの伝統的なオーク樽、次にシェリー・ポート・バニュルス・ソーテルヌなどワインベースの酒が入っていたオーク樽（公式ページの説明）"
+    },
+    {
+      "key": "cask",
+      "value": "栗材（chestnut wood）の樽などを使う（公式は例の一つとして挙げる）",
+      "product": "Renegades"
+    }
+  ],
+  "products": [
+    {
+      "name": "1840 Original Formula"
+    },
+    {
+      "name": "Double Cask",
+      "note": "公式ページは「luscious rancio」と表現"
+    },
+    {
+      "name": "Renegades",
+      "cask": "栗材の樽など"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ferrand cognac（ブランドページ）",
+      "publisher": "Maison Ferrand 公式サイト",
+      "url": "https://maisonferrand.com/brand/ferrand-cognac/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "taste",
+        "products",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Who we are（会社の紹介）",
+      "publisher": "Maison Ferrand 公式サイト",
+      "url": "https://maisonferrand.com/about/who-we-are/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。ferrandcognac.com は maisonferrand.com のブランドページへ転送された（同じ会社のサイト）。ブランドページの度数・熟成年数の記載は無く abv は null。蒸留・樽の記述はブランドページの要約を日本語にしたもの。受賞数・評価・Wondrich の協力・Selection des Anges（レビュー引用中のみ）は載せていない。ブランド名は公式表記の Ferrand cognac（ページ上は Pierre Ferrand とは別の見出し）。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "fary-lochan",
+  "name": "ファリー・ロカン",
+  "nameEn": "Fary Lochan",
+  "kana": "ふぁりー ろかん",
+  "type": "whisky",
+  "country": "dk",
+  "area": "デンマーク、ファレ（Farre）。住所は Ågade 41, 7323 Give",
+  "maker": "Fary Lochan Destilleri A/S",
+  "founded": {
+    "year": 2009,
+    "what": "公式サイトが、最初の樽を詰めて地下の貯蔵庫に寝かせたとする年（2009年12月31日）。会社の設立年は書かれていない"
+  },
+  "abv": {
+    "value": "47%",
+    "product": "Sæson 1"
+  },
+  "summary": "デンマークのファレにある家族経営のウイスキー蒸溜所。公式サイトは、麦芽にした大麦を、森で摘んだイラクサの上で燻していると紹介している。",
+  "history": "公式サイトによると、フュン島で育ったイェンス＝エーリク・ヨーアンセン（Jens-Erik Jørgensen）が、強くてオイリーな味のウイスキーを試し始め、ファレの森で集めたイラクサの上で麦芽を燻した。最初の樽は2009年12月31日に詰めて貯蔵庫に寝かせた。現在は3人のきょうだいとその母が蒸溜所を運営している。",
+  "production": "公式サイトによると、麦芽にした大麦をイラクサの上で燻し、蒸留器はスコットランドで特注設計したものを使い、すべてスコットランドの伝統に沿って手作りしている。樽は蒸溜所の地下のトンネルで貯蔵し、ウイスキーは年ごとの少量のバッチで造る。",
+  "taste": "公式の商品ページは Sæson 1 について、香りはトフィー、塩、甘草とやわらかなシェリーのニュアンス、味は果実味と軽いバニラ、英国風の甘草、塩を挙げている。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "麦芽にした大麦をイラクサの上で燻す（公式サイトの説明）"
+    },
+    {
+      "key": "malt",
+      "value": "ノンスモークのデンマーク産大麦麦芽（公式の表示は「Røg: Nej」）",
+      "product": "Sæson 1"
+    },
+    {
+      "key": "still",
+      "value": "スコットランドで特注設計した蒸留器（公式の表現: Kedlerne er specialdesignet i Skotland）"
+    },
+    {
+      "key": "cask",
+      "value": "セカンドフィルのバーボン樽（200L）3本と、シーズンドの PX シェリー・ホグスヘッド（250L）1本",
+      "product": "Sæson 1"
+    },
+    {
+      "key": "age",
+      "value": "NAS（年数表示なし）",
+      "product": "Sæson 1"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sæson 1",
+      "abv": "47%",
+      "age": "NAS（年数表示なし）",
+      "cask": "セカンドフィルのバーボン樽3本＋PXシェリーのホグスヘッド1本",
+      "note": "70cl。公式の表示はバッチ Sæson 01 – Batch #03"
+    },
+    {
+      "name": "Sæson 2"
+    },
+    {
+      "name": "Sæson 3"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Fary Lochan 公式サイト",
+      "url": "https://www.farylochan.dk/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Om destilleriet（蒸溜所について）",
+      "publisher": "Fary Lochan 公式サイト",
+      "url": "https://farylochan.dk/om-destilleriet/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.malt",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Sæson 1 – 70 cl（商品ページ）",
+      "publisher": "Fary Lochan 公式サイト",
+      "url": "https://farylochan.dk/shop/whisky/saeson-1-70-cl/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。取得ツールが要約時に『ページ内に日本語の指示がある』と報告したが、内容は私の依頼文そのものと一致するため、ツールの誤報告と判断して使用した。Sæson 2・3 の度数は未確認。ジン・スナップス・リキュールの詳細、価格、2023年の人気賞、ビール、「唯一の」というイラクサ収穫の自称は載せていない。",
+  "updated": "2026-12-23"
+}

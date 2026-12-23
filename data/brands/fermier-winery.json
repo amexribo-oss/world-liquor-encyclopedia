@@ -1,0 +1,65 @@
+{
+  "id": "fermier-winery",
+  "name": "ワイナリー&レストラン フェルミエ",
+  "nameEn": "Winery & Restaurant Fermier",
+  "kana": "ふぇるみえ わいなりーあんどれすとらん",
+  "type": "wine",
+  "country": "jp",
+  "area": "新潟県新潟市西蒲区越前浜4501番地",
+  "maker": "ワイナリー&レストラン フェルミエ（HONDA VINEYARDS WINERY）",
+  "founded": {
+    "year": 2006,
+    "what": "新潟でワイン造りを始めた年（公式サイトの記載）"
+  },
+  "summary": "新潟県新潟市西蒲区越前浜にあるワイナリー＆レストラン。公式サイトでは、日本海にほど近い海岸砂丘に位置すると紹介している。",
+  "history": "公式サイトによると、東京から家族とともに新潟へ移り、脱サラしてワイン造りを始めた。2006年がワイン造りを始めた年として記されている。",
+  "production": "公式サイトのワイン造りの説明では、自社畑で除草剤と化学肥料を使わず、必要な場合に限って化学農薬を最小限使うとしている。発酵は野生酵母による自然発酵で、赤ワインではバスケットプレスを使い、全房で発酵させることもあるという。",
+  "taste": "公式サイトのワイン紹介では、越前浜の砂質土壌で育ったぶどうから造るワインを、香りがエレガントで味わいは繊細かつ優しく、余韻が長いと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "自社畑（新潟市西蒲区越前浜・角田浜、垣根栽培）：アルバリーニョ、カベルネ・フラン、ピノ・ノワール、カベルネ・ソーヴィニヨン、メルロー、ピノ・グリ、プティ・ヴェルド／自社畑（新潟市南区新飯田、棚栽培）：アルバリーニョ"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母による自然発酵"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ワイナリー & レストラン フェルミエ トップページ",
+      "publisher": "Winery & Restaurant Fermier",
+      "url": "https://fermier.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "ぶどう栽培・ワイン造りについて",
+      "publisher": "Winery & Restaurant Fermier",
+      "url": "https://fermier.jp/pages/wine-making/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "ワイン",
+      "publisher": "Winery & Restaurant Fermier",
+      "url": "https://fermier.jp/pages/wine/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste"
+      ]
+    }
+  ],
+  "note": "ショップ（collections/all）は429のため商品情報は取得できず products なし。他のサブページは429を受けて開かなかった。maker は会社名の記載がなくサイト表記のまま。",
+  "updated": "2026-12-23"
+}

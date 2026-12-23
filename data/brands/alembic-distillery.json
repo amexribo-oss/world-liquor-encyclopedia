@@ -1,0 +1,126 @@
+{
+  "id": "alembic-distillery",
+  "name": "Alembic大野蒸留所",
+  "nameEn": "Alembic Distillery",
+  "kana": "あれんびっく おおのじょうりゅうじょ",
+  "type": "gin",
+  "country": "jp",
+  "area": "石川県金沢市大野町4丁目ハ17",
+  "maker": "株式会社Alembic",
+  "abv": {
+    "value": "47%",
+    "product": "ALEMBIC GIN HACHIBAN"
+  },
+  "summary": "石川県金沢市大野町のクラフトジン蒸溜所。公式サイトでは、食に寄り添い、食を引き立てるジンを目指す小規模な蒸溜所と紹介している。",
+  "production": "公式サイトの会社概要では、白山の伏流水を使い、ボタニカルには日本固有種の香木と日本産の減農薬のオレンジ・レモンを使うと説明している。",
+  "taste": "公式サイトの商品ページは、ALEMBIC GIN HACHIBAN を、ジュニパーベリーを通常より多く使い、グレープフルーツのようなフレッシュな柑橘の風味がシャープに調和する味わいと説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー、コリアンダーシード、カカオニブ、レモンピール（広島産）、オレンジピール、クロモジ、アンジェリカルート、カシア",
+      "product": "ALEMBIC GIN HACHIBAN"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー、コリアンダーシード、カカオニブ、レモンピール、オレンジピール、クロモジ、アンジェリカルート、カシア",
+      "product": "ALEMBIC CASK RESTED GIN"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー、コリアンダーシード、カカオニブ、レモンピール、オレンジピール、クロモジ、アンジェリカルート、カシア（8種類）",
+      "product": "ALEMBIC GIN GUNJO STRENGTH"
+    },
+    {
+      "key": "water",
+      "value": "霊峰白山の伏流水（仕込み水と割水の両方）",
+      "product": "ALEMBIC GIN HACHIBAN"
+    },
+    {
+      "key": "cask",
+      "value": "ポルトガル産マデイラワイン樽（フレンチオーク材）。ワイン熟成に4〜5年使用した後、甘口マデイラワインの熟成に2年間使用した樽",
+      "product": "ALEMBIC CASK RESTED GIN"
+    },
+    {
+      "key": "distillation",
+      "value": "柑橘類の果皮は水蒸気蒸留、果実は浸漬蒸留を同時に行い、香味成分を抽出",
+      "product": "ALEMBIC GIN GUNJO STRENGTH"
+    }
+  ],
+  "products": [
+    {
+      "name": "ALEMBIC GIN HACHIBAN",
+      "abv": "47%",
+      "note": "500ml。公式サイトでスタンダードと位置づけられている原酒。"
+    },
+    {
+      "name": "ALEMBIC CASK RESTED GIN",
+      "abv": "50%",
+      "cask": "ポルトガル産マデイラワイン樽（フレンチオーク材）",
+      "note": "500ml。原酒は ALEMBIC GIN HACHIBAN。"
+    },
+    {
+      "name": "ALEMBIC GIN GUNJO STRENGTH",
+      "abv": "57%",
+      "note": "500ml。ボタニカルの使用量を約30％引き上げたと説明されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alembic Distillery トップページ",
+      "publisher": "Alembic Distillery",
+      "url": "https://www.alembic.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "Alembic Distillery",
+      "url": "https://www.alembic.jp/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "ALEMBIC GIN HACHIBAN",
+      "publisher": "Alembic Distillery",
+      "url": "https://www.alembic.jp/hachiban",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "abv",
+        "products",
+        "spec.botanicals",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "ALEMBIC CASK RESTED GIN",
+      "publisher": "Alembic Distillery",
+      "url": "https://www.alembic.jp/cask",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.botanicals",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "ALEMBIC GIN GUNJO STRENGTH",
+      "publisher": "Alembic Distillery",
+      "url": "https://www.alembic.jp/products/gunjo",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.botanicals",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "設立・創業年の記載なし。会社概要の郵便番号（920-0856）とトップのフッター（920-0331）が食い違う。クロモジに付く※の説明は原文に無い。受賞（ニュース欄）は採用していない。",
+  "updated": "2026-12-23"
+}

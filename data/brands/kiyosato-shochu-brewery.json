@@ -1,0 +1,115 @@
+{
+  "id": "kiyosato-shochu-brewery",
+  "name": "清里焼酎醸造所（北海道 清里）",
+  "nameEn": "Kiyosato Shochu Brewery",
+  "kana": "きよさとしょうちゅうじょうぞうじょ ほっかいどう きよさと",
+  "type": "shochu",
+  "country": "jp",
+  "area": "北海道斜里郡清里町羽衣町62番地",
+  "maker": "清里町（清里焼酎醸造所）",
+  "founded": {
+    "year": 1975,
+    "what": "清里焼酎醸造所の設立・創業（昭和50年）"
+  },
+  "summary": "北海道斜里郡清里町が運営する清里焼酎醸造所のじゃがいも焼酎。公式サイトでは、清里町産のじゃがいもを主原料に、単式蒸留器で一度だけ蒸留する本格焼酎と説明している。",
+  "history": "公式サイトの組織概要では、運営は北海道清里町で、1975年に特産品プロジェクトが始まり職員を国立醸造試験所へ派遣した。1976年に清里町馬鈴しょ醸造試験所を建造して試験醸造を始め、1979年にじゃがいも焼酎「きよさと」を発売、2014年にブランドをリニューアルして「北海道 清里」を発表したとある。",
+  "production": "公式サイトの製造工程ページでは、もろみ用の主原料に清里町産のデンプン加工用じゃがいも、麹の原料に北海道産の二条大麦を使うと説明している。蒸留後は銘柄ごとに度数を調整して貯蔵し、銘柄によってはホワイトオーク樽で熟成させるという。",
+  "taste": "公式サイトでは、じゃがいも由来のやわらかな風味と甘さが特徴で、一般的なさつまいも焼酎とは味わいが異なると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "清里町産のデンプン加工用じゃがいも（もろみ）、北海道産の二条大麦（麹）"
+    },
+    {
+      "key": "koji",
+      "value": "北海道産二条大麦の麦麹"
+    },
+    {
+      "key": "distillation",
+      "value": "単式蒸留器による単式蒸留（乙類焼酎・本格焼酎）"
+    },
+    {
+      "key": "cask",
+      "value": "銘柄によりホワイトオーク樽で熟成"
+    },
+    {
+      "key": "filtration",
+      "value": "冬期に氷点下で冷やして固形化した油性成分を濾過・清澄"
+    },
+    {
+      "key": "water",
+      "value": "斜里岳山麓の湧水と斜里川の水"
+    }
+  ],
+  "products": [
+    {
+      "name": "北海道 清里",
+      "note": "公式オンラインショップのトップページに掲載。"
+    },
+    {
+      "name": "北海道 清里〈樽〉",
+      "cask": "樽",
+      "note": "公式オンラインショップのトップページに掲載。"
+    },
+    {
+      "name": "北海道 清里〈原酒〉",
+      "note": "公式オンラインショップのトップページに掲載。"
+    },
+    {
+      "name": "北海道 清里 原酒18年",
+      "age": "18年",
+      "note": "公式オンラインショップのトップページに掲載。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "清里焼酎醸造所 公式オンラインショップ",
+      "publisher": "清里焼酎醸造所",
+      "url": "https://kiyosato-shochu.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "清里焼酎とは",
+      "publisher": "清里焼酎醸造所",
+      "url": "https://kiyosato-shochu.com/pages/kiyosato-shochu-history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "taste",
+        "spec.distillation",
+        "spec.water",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "清里焼酎が出来るまで",
+      "publisher": "清里焼酎醸造所",
+      "url": "https://kiyosato-shochu.com/pages/kiyosato-shochu-production-process",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "組織概要",
+      "publisher": "清里焼酎醸造所",
+      "url": "https://kiyosato-shochu.com/pages/kiyosato-shochu-organization-overview",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "ショップの商品一覧(collections)が429のため度数・商品説明は取得できず、products は商品名のみ。年表は昭和年号表記と西暦表記で食い違う項目（醸造所の新設年）があったため載せていない。「日本初」の記述・グッドデザイン賞は採用していない。製造工程ページの熟成期間の記述に内部矛盾があったため熟成年数は載せていない。馬追蒸溜所(maoidistillery.com)は取得結果に不審な記述があり使っていない。",
+  "updated": "2026-12-23"
+}

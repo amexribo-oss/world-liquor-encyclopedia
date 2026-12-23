@@ -1,0 +1,80 @@
+{
+  "id": "kusunoki-winery",
+  "name": "楠わいなりー",
+  "nameEn": "Kusunoki Winery",
+  "kana": "くすのきわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "長野県須坂市亀倉123-1",
+  "maker": "楠わいなりー株式会社",
+  "summary": "長野県須坂市の楠わいなりー株式会社が運営するワイナリー。公式サイトでは、日滝原と呼ばれる扇状地でワイン用ぶどうを栽培し、自社でワインを醸造していると紹介している。",
+  "history": "公式サイトのプロフィールによると、非農家の出身で、故郷の須坂市で新規就農し、休耕地の開墾からワイン用ぶどう栽培を始めた。初期は近隣のワイナリーに醸造を委託し、のちに会社を設立して自社醸造を始め、スパークリングワイン醸造棟も完成したとされる。",
+  "production": "公式サイトの栽培ページでは、仕立ては主にスマートダイソンで、不耕起・草生栽培で除草剤は使わず、有機栽培ではなく合成農薬も使うと説明している。醸造ページでは、赤ワインは除梗・破砕して乾燥ワイン酵母で発酵させ、全量を樽詰めして約1年熟成させるとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ、ピノ・ノワール、メルロー、カベルネ・ソーヴィニヨン、セミヨン、ヴィオニエ、シラー"
+    },
+    {
+      "key": "yeast",
+      "value": "乾燥ワイン酵母"
+    },
+    {
+      "key": "cask",
+      "value": "赤ワインは全量を樽詰め",
+      "product": "赤ワイン（全般）"
+    },
+    {
+      "key": "age",
+      "value": "約1年（樽熟成）",
+      "product": "赤ワイン（全般）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "楠わいなりー トップページ",
+      "publisher": "楠わいなりー株式会社",
+      "url": "https://www.kusunoki-winery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "プロフィール",
+      "publisher": "楠わいなりー株式会社",
+      "url": "https://www.kusunoki-winery.com/profile.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "栽培について",
+      "publisher": "楠わいなりー株式会社",
+      "url": "https://www.kusunoki-winery.com/viticulture.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "醸造について",
+      "publisher": "楠わいなりー株式会社",
+      "url": "https://www.kusunoki-winery.com/oenology.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "創業・設立の年はどのページにも見当たらず founded なし。トップページに載る商品は過去のヴィンテージ（2009〜2014）のため products は付けていない。",
+  "updated": "2026-12-23"
+}
