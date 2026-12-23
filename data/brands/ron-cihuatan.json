@@ -1,0 +1,137 @@
+{
+  "id": "ron-cihuatan",
+  "name": "ロン・シワタン",
+  "nameEn": "Ron Cihuatán",
+  "kana": "ろん しわたん",
+  "type": "rum",
+  "country": "sv",
+  "area": "シワタン渓谷（エルサルバドル）",
+  "abv": {
+    "value": "40%",
+    "product": "Cihuatán Indigo"
+  },
+  "summary": "エルサルバドルのラム。公式サイトによると、製品はすべてシワタン渓谷で熟成させ、「Ron de El Salvador」の原産地呼称の表示を掲げている。",
+  "history": "公式サイトは、2004年からラムを通じてマヤの遺産にまつわる伝説を伝えてきたと述べている。各ラムを「伝説の解釈」と位置づけ、新しい製品ごとの課題には女性の熟成責任者（マエストラ・ロネラ）が取り組むと紹介している。",
+  "production": "公式サイトによると、すべての製品はエルサルバドルのシワタン渓谷で熟成させ、マエストラ・ロネラのガブリエラ・アヤラの監督のもと、サトウキビの種から瓶詰めまでサルバドル人の手で作られるという。樽を使った実験や、さまざまな熟成方法の探究も行うと説明している。",
+  "taste": "公式サイトは Cihuatán Indigo について、8年の熟成を経てバニラ、ダークチョコレート、ヘーゼルナッツの風味があると説明し、その熟成を熱帯での熟成と結びつけている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Ron de El Salvador（原産地呼称。公式サイトは同呼称の使用許可を受けていると記載）"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンホワイトオークの元バーボン樽",
+      "product": "Cihuatán Jade"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンホワイトオークの元バーボン樽",
+      "product": "Cihuatán Indigo"
+    },
+    {
+      "key": "age",
+      "value": "4年",
+      "product": "Cihuatán Jade"
+    },
+    {
+      "key": "age",
+      "value": "8年",
+      "product": "Cihuatán Indigo"
+    },
+    {
+      "key": "filtration",
+      "value": "活性炭でろ過",
+      "product": "Cihuatán Jade"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cihuatán Jade",
+      "age": "4年",
+      "cask": "アメリカンホワイトオークの元バーボン樽",
+      "note": "公式サイトは、マヤの芸術と創造の女神チャク・チェルにちなむ名で、活性炭でろ過して透明に仕上げると説明している"
+    },
+    {
+      "name": "Cihuatán Indigo",
+      "abv": "40%",
+      "age": "8年",
+      "cask": "アメリカンホワイトオークの元バーボン樽",
+      "note": "公式サイトによると、雨の神トラロクにちなむ名"
+    },
+    {
+      "name": "Cihuatán Artesano",
+      "age": "10年"
+    },
+    {
+      "name": "Cihuatán Cinabrio",
+      "age": "12年"
+    },
+    {
+      "name": "Cihuatán Xaman XO",
+      "age": "16年"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ron Cihuatán（トップページ）",
+      "publisher": "Ron Cihuatán 公式サイト",
+      "url": "https://www.roncihuatan.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Nuestra tierra",
+      "publisher": "Ron Cihuatán 公式サイト",
+      "url": "https://www.roncihuatan.com/nuestra-tierra",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Nuestra herencia",
+      "publisher": "Ron Cihuatán 公式サイト",
+      "url": "https://www.roncihuatan.com/nuestra-herencia",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Cihuatán Jade",
+      "publisher": "Ron Cihuatán 公式サイト",
+      "url": "https://www.roncihuatan.com/rones/cihuatan-jade",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.cask",
+        "spec.age",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Cihuatán Indigo",
+      "publisher": "Ron Cihuatán 公式サイト",
+      "url": "https://www.roncihuatan.com/rones/cihuatan-indigo",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（21歳以上）が出たが回答せず、本文は取得できた。創業年・運営会社は出典に無く書かず（フッターの Powered by Licorera Cihuatan は maker の根拠にしない）。Jade は度数欄が空欄。「最初の原産地呼称使用許可ブランド」という主張は書かず。Obsidiana（11〜14年）・Alux・Suerte は載せず。Artesano・Cinabrio・Xaman XO の年数はトップページの一覧による。",
+  "updated": "2026-12-24"
+}
