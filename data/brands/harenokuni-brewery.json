@@ -1,0 +1,141 @@
+{
+  "id": "harenokuni-brewery",
+  "name": "晴れの国ブルワリー",
+  "nameEn": "Harenokuni Brewery",
+  "kana": "はれのくにぶるわりー",
+  "type": "beer",
+  "country": "jp",
+  "area": "岡山県和気郡和気町福富636-4",
+  "maker": "合同会社晴れの国ブルワリー",
+  "founded": {
+    "year": 2025,
+    "what": "合同会社晴れの国ブルワリーの創業（公式サイトは2025年4月と記載）"
+  },
+  "abv": {
+    "value": "7.5%",
+    "product": "ICHIGEKI（一撃）"
+  },
+  "summary": "岡山県和気町にある合同会社晴れの国ブルワリーのクラフトビール。ウエストコーストIPAのICHIGEKIなどを定番（YEAR-ROUND）として造っている。",
+  "history": "公式サイトによると、岡山県和気町生まれの醸造家とその妻が営むマイクロブルワリーで、2025年4月に創業した。和気の日照に合うドライでキレのある飲み口をめざし、旅や修行で出会ったビールの記憶をもとにした海外のビアスタイルを和気で造ることも掲げている。",
+  "production": "公式サイトのビール紹介は、ICHIGEKIにCitra・Mosaic・Simcoe・Azaccaのホップを使い、WEIZEN ZOMBIEには小麦とヴァイツェン酵母、POLEPOLE BLUEBERRYには岡山県産ブルーベリーと野生酵母を使うと書いている。BLACKOUTはアメリカンオークチップで香りづけしたダークラガーとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ウエストコーストIPA",
+      "product": "ICHIGEKI（一撃）"
+    },
+    {
+      "key": "style",
+      "value": "アメリカンペールエール",
+      "product": "ENTRY PALE ALE"
+    },
+    {
+      "key": "style",
+      "value": "ヴァイツェン",
+      "product": "WEIZEN ZOMBIE"
+    },
+    {
+      "key": "style",
+      "value": "フルーツビール／サワー",
+      "product": "POLEPOLE BLUEBERRY"
+    },
+    {
+      "key": "style",
+      "value": "ダークラガー with オーク",
+      "product": "BLACKOUT"
+    },
+    {
+      "key": "ibu",
+      "value": "75",
+      "product": "ICHIGEKI（一撃）"
+    },
+    {
+      "key": "ibu",
+      "value": "35",
+      "product": "ENTRY PALE ALE"
+    },
+    {
+      "key": "hops",
+      "value": "Citra, Mosaic, Simcoe, Azacca",
+      "product": "ICHIGEKI（一撃）"
+    },
+    {
+      "key": "yeast",
+      "value": "ヴァイツェン酵母",
+      "product": "WEIZEN ZOMBIE"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母",
+      "product": "POLEPOLE BLUEBERRY"
+    }
+  ],
+  "products": [
+    {
+      "name": "ICHIGEKI（一撃）",
+      "abv": "7.5%",
+      "note": "ウエストコーストIPA。IBU 75。定番（YEAR-ROUND）"
+    },
+    {
+      "name": "ENTRY PALE ALE",
+      "abv": "5.5%",
+      "note": "アメリカンペールエール。IBU 35。定番（YEAR-ROUND）"
+    },
+    {
+      "name": "WEIZEN ZOMBIE",
+      "abv": "4.5%",
+      "note": "ヴァイツェン。IBU 6。定番（YEAR-ROUND）"
+    },
+    {
+      "name": "POLEPOLE BLUEBERRY",
+      "abv": "3.0%",
+      "note": "フルーツビール／サワー。IBU 6。岡山県産ブルーベリーを使う。定番（YEAR-ROUND）"
+    },
+    {
+      "name": "BLACKOUT",
+      "abv": "7.5%",
+      "note": "ダークラガー with オーク。IBU 19。定番（YEAR-ROUND）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BEER",
+      "publisher": "晴れの国ブルワリー 公式サイト",
+      "url": "https://harenokunibrewery.com/beer-2/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "ABOUT US",
+      "publisher": "晴れの国ブルワリー 公式サイト",
+      "url": "https://harenokunibrewery.com/about-us/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "晴れの国ブルワリー（トップページ）",
+      "publisher": "晴れの国ブルワリー 公式サイト",
+      "url": "https://harenokunibrewery.com",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "限定醸造・OEM品は products に載せていない。トップページは設立を2025年4月と記載、about-us は創業と記載（年は一致）。",
+  "updated": "2026-12-23"
+}

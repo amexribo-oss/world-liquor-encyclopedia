@@ -1,0 +1,117 @@
+{
+  "id": "helios-craft-beer",
+  "name": "ヘリオス酒造のクラフトビール（ゴーヤーDRY・青い空と海のビール）",
+  "nameEn": "Helios Craft Beer",
+  "kana": "へりおすしゅぞうのくらふとびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "沖縄県名護市字許田405",
+  "maker": "ヘリオス酒造株式会社",
+  "founded": {
+    "year": 1961,
+    "what": "ヘリオス酒造の創業・設立（会社概要の記載）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "ゴーヤーDRY"
+  },
+  "summary": "沖縄県名護市のヘリオス酒造が造るクラフトビール。沖縄産ゴーヤーを使った発泡酒「ゴーヤーDRY」や、小麦ビールの「青い空と海のビール」などがある。",
+  "history": "公式サイトの会社概要は、ヘリオス酒造の創業・設立を1961年とし、泡盛、スピリッツ、ウイスキー、リキュール、ビール、発泡酒の6種類の製造免許を持つ総合酒類メーカーと説明している。",
+  "production": "公式サイトによると、ゴーヤーDRYはホップと沖縄産ゴーヤーの果汁を使った発泡酒で、ゴーヤーは農家から直接仕入れた100%純沖縄産だという。シークヮーサーホワイトエールは小麦麦芽と沖縄産のシークヮーサーを使うと紹介されている。",
+  "taste": "公式サイトは、ゴーヤーDRYについてホップの苦味が先に来て消え、そのあとゴーヤーの風味が爽やかな後味として現れると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ホップ、沖縄産ゴーヤー果汁",
+      "product": "ゴーヤーDRY"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦麦芽、沖縄産シークヮーサー",
+      "product": "シークヮーサーホワイトエール"
+    },
+    {
+      "key": "style",
+      "value": "南ドイツスタイルの小麦ビール",
+      "product": "青い空と海のビール"
+    },
+    {
+      "key": "style",
+      "value": "ホワイトエール",
+      "product": "シークヮーサーホワイトエール"
+    },
+    {
+      "key": "style",
+      "value": "18世紀ロンドンで生まれた濃色系エールビール",
+      "product": "星空のポーター"
+    }
+  ],
+  "products": [
+    {
+      "name": "ゴーヤーDRY",
+      "abv": "5%",
+      "note": "発泡酒。350ml缶・330ml瓶"
+    },
+    {
+      "name": "青い空と海のビール",
+      "abv": "5%",
+      "note": "南ドイツスタイルの小麦ビール。350ml缶・330ml瓶"
+    },
+    {
+      "name": "シークヮーサーホワイトエール",
+      "abv": "5%",
+      "note": "小麦麦芽と沖縄産シークヮーサーを使用。350ml缶・330ml瓶"
+    },
+    {
+      "name": "星空のポーター",
+      "abv": "5%",
+      "note": "18世紀ロンドンで生まれた濃色系エールビール。350ml缶・330ml瓶"
+    },
+    {
+      "name": "天使のレッドエール",
+      "abv": "5%",
+      "note": "季節限定醸造のレッドエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "商品一覧（ビール）",
+      "publisher": "ヘリオス酒造 公式サイト",
+      "url": "https://www.helios-syuzo.co.jp/products?id=beer",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "summary"
+      ]
+    },
+    {
+      "title": "ゴーヤーDRY",
+      "publisher": "ヘリオス酒造 公式サイト",
+      "url": "https://www.helios-syuzo.co.jp/product/goyadry/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "ヘリオス酒造 公式サイト",
+      "url": "https://www.helios-syuzo.co.jp/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "「島ビール」の個別ページ（/product/shimabeer/）は読めたが、ビール一覧には載っていなかったため products に入れていない。ヘリオス酒造のウイスキーは別銘柄（helios-whisky）。受賞の記載は載せていない。",
+  "updated": "2026-12-23"
+}

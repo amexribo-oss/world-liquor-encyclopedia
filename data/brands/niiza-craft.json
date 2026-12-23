@@ -1,0 +1,151 @@
+{
+  "id": "niiza-craft",
+  "name": "新座クラフト",
+  "nameEn": "Niiza Craft",
+  "kana": "にいざくらふと",
+  "type": "beer",
+  "country": "jp",
+  "area": "埼玉県新座市大和田3-4-50",
+  "maker": "株式会社システムアドバンス",
+  "founded": {
+    "year": 2021,
+    "what": "新座クラフトの始まり（公式サイトのトップページに「2021年7月に生まれました」と記載）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "NAKAJI'S PALE ALE"
+  },
+  "summary": "埼玉県新座市のクラフトビール。新座の街を盛り上げたいという思いから生まれ、出荷時に間引かれるにんじんの葉を使うビールがある。",
+  "history": "公式サイトによると、運営母体はフォトマスクの設計・製造メーカーで、新座で40年以上事業を続けてきた地元への恩返しとして始めた。2023年5月に工場が完成し、現在はそこで醸造している。",
+  "production": "公式サイトによると、工場横の畑でホップを栽培しており、将来的にはすべての原材料を新座産にする「新座100%」を目標にしている。一部のビールには、出荷時に間引かれるにんじんの葉をハーブのように使う。",
+  "taste": "公式サイトのビール一覧は、NAKAJI'S WEIZENをバナナのようなフルーティーな香りで苦味が少ない、NAKAJI'S PALE ALEを4種のホップによる花のような香りと穏やかな苦味と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Weizen",
+      "product": "NAKAJI'S WEIZEN"
+    },
+    {
+      "key": "style",
+      "value": "Helles",
+      "product": "NAKAJI'S HELLES"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "NAKAJI'S IPA"
+    },
+    {
+      "key": "style",
+      "value": "Pale Ale",
+      "product": "NAKAJI'S PALE ALE"
+    },
+    {
+      "key": "ibu",
+      "value": "10",
+      "product": "NAKAJI'S WEIZEN"
+    },
+    {
+      "key": "ibu",
+      "value": "10",
+      "product": "NAKAJI'S HELLES"
+    },
+    {
+      "key": "ibu",
+      "value": "39",
+      "product": "NAKAJI'S IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "26",
+      "product": "NAKAJI'S PALE ALE"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦麦芽50%",
+      "product": "NAKAJI'S WEIZEN"
+    },
+    {
+      "key": "ingredients",
+      "value": "SMaSH（麦芽1種・ホップ1種）",
+      "product": "NAKAJI'S HELLES"
+    },
+    {
+      "key": "hops",
+      "value": "アメリカンアロマホップ4種",
+      "product": "NAKAJI'S PALE ALE"
+    }
+  ],
+  "products": [
+    {
+      "name": "NAKAJI'S WEIZEN",
+      "abv": "4.5%",
+      "note": "Weizen。IBU 10。小麦麦芽50%"
+    },
+    {
+      "name": "NAKAJI'S HELLES",
+      "abv": "5.0%",
+      "note": "Helles。IBU 10。SMaSH（麦芽1種・ホップ1種）"
+    },
+    {
+      "name": "NAKAJI'S IPA",
+      "abv": "5.0%",
+      "note": "IPA。IBU 39"
+    },
+    {
+      "name": "NAKAJI'S PALE ALE",
+      "abv": "5.0%",
+      "note": "Pale Ale。IBU 26。アメリカンアロマホップ4種"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ビール一覧",
+      "publisher": "新座クラフト 公式サイト",
+      "url": "https://niiza-craft.jp/beers.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "新座クラフトとは",
+      "publisher": "新座クラフト 公式サイト",
+      "url": "https://niiza-craft.jp/about.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "新座クラフト 公式サイト",
+      "url": "https://niiza-craft.jp/overview.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "新座クラフト（トップページ）",
+      "publisher": "新座クラフト 公式サイト",
+      "url": "https://niiza-craft.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "area"
+      ]
+    }
+  ],
+  "note": "トップページの「2021年7月」の主語は新座クラフトと解釈（原文の前後は未確認）。造り手の会社名は overview の記載。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "weingut-nigl",
+  "name": "ニグル",
+  "nameEn": "Weingut Nigl",
+  "kana": "にぐる",
+  "type": "wine",
+  "country": "at",
+  "area": "クレムスタール センフテンベルク（Senftenberg、Kirchenberg 1）",
+  "maker": "Weingut Nigl",
+  "summary": "オーストリア、クレムスタールのセンフテンベルクにあるワイナリー。公式サイトによると、一家は1990年からワイン造りに専念し、テラスのある急斜面でグリューナー・フェルトリーナーとリースリングを育てる。",
+  "history": "公式サイトによると、一家は何世紀もブドウ栽培を営んできたが、1990年までは農業と一体で、1990年からワイン造りに専念した。マルティン・ニグルは、急斜面ではトップの品質でなければ生き残れないと考え、センフテンベルクのピリで放棄されていたテラスに再び植えた。1995年にはスターヘムベルク（Starhemberg）家のワイナリーの大部分を引き継ぎ、12世紀の「レーゼホーフ」は現在ワインハウスになっている。1999年にはレーバーグの畑ゴールドベルクとツヴェトルが加わり、2003〜2004年には傷んだ建物を直してホテルと小さなレストランができた。",
+  "production": "公式サイトによると、畑はテラスのある急斜面で、持続可能な方法で栽培している。畑ごとに、ハーホイカーとゴールドベルクはリースリング100%、ペリンゲン、ツヴェトル、キルヒェンベルクはグリューナー・フェルトリーナー100%と示し、土壌は雲母片岩（Glimmerschiefer）とアンフィボル岩（Amphibolit）と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Ried Hochäcker（センフテンベルク、Erste Lage）：リースリング100%。雲母片岩の土壌"
+    },
+    {
+      "key": "grapes",
+      "value": "Ried Pellingen（センフテンベルク、Erste Lage）：グリューナー・フェルトリーナー100%。雲母片岩の上に植えた35〜45年の樹",
+      "product": "Pellingen Privat 1ÖTW"
+    },
+    {
+      "key": "grapes",
+      "value": "Ried Goldberg（レーバーグ）：リースリング100%。アンフィボル岩の円錐状の土壌"
+    },
+    {
+      "key": "grapes",
+      "value": "Ried Zwetl（レーバーグ）：グリューナー・フェルトリーナー100%。アンフィボル岩の上に1〜1.5メートルほどのレス（黄土）の層"
+    },
+    {
+      "key": "grapes",
+      "value": "Ried Kirchenberg（センフテンベルク）：グリューナー・フェルトリーナー100%。雲母片岩の土壌"
+    }
+  ],
+  "products": [
+    {
+      "name": "Alte Reben Grüner Veltliner",
+      "note": "公式サイトのショップに2025年ヴィンテージが掲載"
+    },
+    {
+      "name": "Pellingen Privat 1ÖTW Grüner Veltliner",
+      "note": "公式サイトのショップに2025年ヴィンテージが掲載"
+    },
+    {
+      "name": "Hommage Josef Nigl Grüner Veltliner",
+      "note": "公式サイトのショップに2021年ヴィンテージが掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1995,
+      "what": "スターヘムベルク（Starhemberg）家のワイナリーの大部分を引き継ぐ"
+    },
+    {
+      "year": 1999,
+      "what": "レーバーグの畑ゴールドベルクとツヴェトルが加わる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Nigl（トップページ）",
+      "publisher": "Weingut Nigl 公式サイト",
+      "url": "https://www.weingutnigl.at/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Geschichte（沿革）",
+      "publisher": "Weingut Nigl 公式サイト",
+      "url": "https://www.weingutnigl.at/de/weingut/geschichte.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Lagen（畑）",
+      "publisher": "Weingut Nigl 公式サイト",
+      "url": "https://www.weingutnigl.at/de/weingut/lagen.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。度数・畑の面積はページに無く載せていない。トップページに記された受賞（Decanter、A la Carte など）と点数は載せていない。創業年は無く founded は null。沿革頁は「Starhemberg'schen」を一箇所「starnbergschen」と綴る誤記がある（スターヘムベルクと読んだ）。トップページの商品の価格は載せていない。",
+  "updated": "2026-12-23"
+}

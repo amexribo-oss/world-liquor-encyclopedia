@@ -1,0 +1,119 @@
+{
+  "id": "korta-katarina",
+  "name": "コルタ・カタリナ",
+  "nameEn": "Korta Katarina",
+  "kana": "こるた かたりな",
+  "type": "wine",
+  "country": "hr",
+  "area": "ダルマチア ペリェシャツ半島 オレビッチ（Orebić）",
+  "maker": "Korta Katarina Winery",
+  "abv": {
+    "value": "14.5%",
+    "product": "Reuben's Private Reserve（2013年ヴィンテージ）"
+  },
+  "summary": "クロアチア、ペリェシャツ半島のオレビッチにあるワイナリー。公式サイトによると、リー・アンダーソンとペニー・アンダーソンが設立し、ポシップ、プラヴァツ・マリ、ジンファンデルのワインを出している。",
+  "history": "公式サイトによると、リーとペニー・アンダーソンが設立した。2人は2001年に人道支援団体とともに戦後のクロアチアを訪れた。名前は、クロアチア語の「コルタ（庭）」と娘のカタリナの名前を合わせたものと説明している。",
+  "production": "公式サイトによると、プラヴァツ・マリとポシップは自社の畑で育てている。サビオン（Sabion）はシャンパーニュ方式（classic champagne method）で造る。ワインごとに、ディンガチとポストゥプ（ペリェシャツ半島）、チャラ（コルチュラ島）という産地が示される。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "プラヴァツ・マリ",
+      "product": "Reuben's Private Reserve"
+    },
+    {
+      "key": "appellation",
+      "value": "ディンガチ（Dingač）とポストゥプ（Postup）、ペリェシャツ半島",
+      "product": "Reuben's Private Reserve"
+    },
+    {
+      "key": "grapes",
+      "value": "ババィチ（ポストゥプ、ペリェシャツ半島）",
+      "product": "Babić"
+    },
+    {
+      "key": "grapes",
+      "value": "ポシップ（チャラ、コルチュラ島）",
+      "product": "Pošip"
+    },
+    {
+      "key": "style",
+      "value": "発泡性ワイン。シャンパーニュ方式（classic champagne method）で造る",
+      "product": "Sabion"
+    }
+  ],
+  "products": [
+    {
+      "name": "Reuben's Private Reserve",
+      "abv": "14.5%",
+      "note": "プラヴァツ・マリ。ディンガチとポストゥプ。2013年ヴィンテージ"
+    },
+    {
+      "name": "Winemaker's Selection",
+      "abv": "14.5%",
+      "note": "プラヴァツ・マリ。ディンガチとポストゥプ。2011年ヴィンテージ"
+    },
+    {
+      "name": "Plavac Mali",
+      "abv": "14.5%",
+      "note": "ディンガチとポストゥプ。2016年ヴィンテージ"
+    },
+    {
+      "name": "Babić",
+      "abv": "15.0%",
+      "note": "ポストゥプ。2023年ヴィンテージ"
+    },
+    {
+      "name": "Pošip",
+      "abv": "13.5%",
+      "note": "チャラ（コルチュラ島）。2022年ヴィンテージ"
+    },
+    {
+      "name": "Sabion",
+      "abv": "13.0%",
+      "note": "発泡性ワイン。2015年ヴィンテージ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Korta Katarina（トップページ）",
+      "publisher": "Korta Katarina 公式サイト",
+      "url": "https://kortakatarina.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Korta Katarina Winery（ワイナリーのトップページ）",
+      "publisher": "Korta Katarina Winery 公式サイト",
+      "url": "http://www.kortakatarinawinery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Wines（ワイン一覧）",
+      "publisher": "Korta Katarina Winery 公式サイト",
+      "url": "http://www.kortakatarinawinery.com/wines",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.appellation",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページ（kortakatarina.com）は宿泊施設・ヨットの案内が中心で、ワイナリーの情報は kortakatarinawinery.com の頁によった。設立年・畑の面積はページに無く founded は null。ワイン一覧の頁は The American・Zinfandel のヴィンテージが画像名・URLと食い違うため載せていない。サビオンの品種はトップページがポシップ、一覧がルカツィテリ（Rukatac）と食い違うため載せていない。ホテル・ヨット・ミシュランなどの記述、「受賞歴のある」の形容は載せていない。",
+  "updated": "2026-12-23"
+}

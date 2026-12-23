@@ -1,0 +1,116 @@
+{
+  "id": "yamaguchi-jibeer",
+  "name": "山口地ビール",
+  "nameEn": "Yamaguchi Jibeer",
+  "kana": "やまぐちじびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "山口県山口市下小鯖1360-4",
+  "maker": "山口地ビール株式会社",
+  "founded": {
+    "year": 1997,
+    "what": "山口地ビール株式会社の設立（会社情報の記載は1997年9月1日。創業年の記載は無い）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "山口の麦"
+  },
+  "summary": "山口県山口市の山口地ビールが造るクラフトビール。鳴滝の銘水を使い、麦芽・ホップ・酵母だけで仕上げると公式サイトは紹介している。",
+  "history": "公式サイトの会社情報は、山口地ビール株式会社の設立を1997年9月1日と記している。店舗は鳴滝の山の麓にあるという。",
+  "production": "公式サイトによると、水は地下100mから汲み上げた鳴滝の天然水を100%使い、小規模ブルワリーで出来たての鮮度を重視して醸造する。麦芽とホップは世界各地から選んでおり、山口県産の麦芽や国産ホップを使う商品もある。",
+  "taste": "公式サイトのクラフトビールのページは、ペールエールをホップ由来の柑橘系で華やかな香り、スタウトをローストによるコーヒーのような香りとナッツのような余韻と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "地下100mから汲み上げた鳴滝の天然水"
+    },
+    {
+      "key": "malt",
+      "value": "山口県産のビール用大麦「サチホゴールデン」",
+      "product": "山口の麦"
+    },
+    {
+      "key": "hops",
+      "value": "国産ホップ「IBUKI」",
+      "product": "山口の麦"
+    },
+    {
+      "key": "ingredients",
+      "value": "萩市産ゆず",
+      "product": "萩ゆずエール"
+    }
+  ],
+  "products": [
+    {
+      "name": "山口の麦",
+      "abv": "5%",
+      "note": "定番。山口県産のビール用大麦「サチホゴールデン」と国産ホップ「IBUKI」のみ使用"
+    },
+    {
+      "name": "ペールエール",
+      "abv": "5%",
+      "note": "定番。ホップ由来の柑橘系で華やかな香り"
+    },
+    {
+      "name": "スタウト",
+      "abv": "5%",
+      "note": "定番。ローストによるコーヒーのような香り"
+    },
+    {
+      "name": "ヴァイツェン",
+      "abv": "5%",
+      "note": "定番。小麦由来でまろやか。ホップの苦味はほぼ無い"
+    },
+    {
+      "name": "萩ゆずエール",
+      "abv": "5%",
+      "note": "定番。ペールエールに萩市産ゆずで香り付け"
+    },
+    {
+      "name": "IPA",
+      "abv": "7%",
+      "note": "定番。ドライホッピングを実施、アメリカンホップを使用"
+    }
+  ],
+  "sources": [
+    {
+      "title": "クラフトビール",
+      "publisher": "山口地ビール 公式サイト",
+      "url": "https://www.yamaguchi-jibeer.com/craftbeer/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.water",
+        "spec.malt",
+        "spec.hops",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "山口地ビール 公式サイト",
+      "url": "https://www.yamaguchi-jibeer.com/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "山口地ビール（トップページ）",
+      "publisher": "山口地ビール 公式サイト",
+      "url": "http://www.yamaguchi-jibeer.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "季節限定（大内ブルーベリーエール等）は products に載せていない。山田錦ラガーは原料の記述が曖昧なため省略。",
+  "updated": "2026-12-23"
+}

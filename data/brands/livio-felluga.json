@@ -1,0 +1,80 @@
+{
+  "id": "livio-felluga",
+  "name": "リヴィオ・フェッルーガ",
+  "nameEn": "Livio Felluga",
+  "kana": "りう゛ぃお ふぇっるーが",
+  "type": "wine",
+  "country": "it",
+  "area": "フリウリの丘 ロザッツォ（Rosazzo）、ロザッツォ修道院（Abbazia di Rosazzo）",
+  "summary": "イタリア、フリウリの丘のロザッツォを拠点とするワイナリー。公式サイトによると、242ヘクタールの地所のうち187ヘクタールがブドウ畑で、14種類のブドウ品種を扱う。",
+  "history": "公式サイトによると、リヴィオ・フェッルーガは第二次世界大戦を生き延びたのち、由緒ある地域で最初の畑を立て直した。1956年には「カルタ・ジェオグラフィカ（地図）」を構想した。ロザッツォ修道院には13世紀にさかのぼる歴史的な貯蔵庫があり、2025年5月には修道院の中に、受け入れと試飲のためのスペースを開いた。",
+  "production": "公式サイトによると、地所は242ヘクタールで、そのうち187ヘクタールがブドウ畑。300を超える区画に分かれ、森やオリーブ畑もある。14種類のブドウ品種を扱い、一部は古い「マッサル選抜」に由来すると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "フリウラーノ、ピノ・ビアンコ、ソーヴィニヨン（ロザッツォの歴史的なテッレ・アルテの畑のブドウ）",
+      "product": "Terre Alte"
+    },
+    {
+      "key": "grapes",
+      "value": "フリウラーノ、ソーヴィニヨン、ピノ・ビアンコ、マルヴァジア・イストリアーナ、リボッラ・ジャッラの白のブレンド（修道院の歴史的な畑のブドウ）",
+      "product": "Abbazia di Rosazzo"
+    }
+  ],
+  "products": [
+    {
+      "name": "Terre Alte",
+      "note": "公式サイトによると、1981年に登場。フリウラーノ、ピノ・ビアンコ、ソーヴィニヨン"
+    },
+    {
+      "name": "Abbazia di Rosazzo",
+      "note": "白のブレンド。公式サイトの「イコニック」の区分に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Livio Felluga（トップページ）",
+      "publisher": "Livio Felluga 公式サイト",
+      "url": "https://www.liviofelluga.it/?lang=en",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Roots（成り立ち）",
+      "publisher": "Livio Felluga 公式サイト",
+      "url": "https://www.liviofelluga.it/roots",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Rosazzo Abbey（ロザッツォ修道院）",
+      "publisher": "Livio Felluga 公式サイト",
+      "url": "https://www.liviofelluga.it/rosazzo-abbey",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Iconic（イコニックの区分）",
+      "publisher": "Livio Felluga 公式サイト",
+      "url": "https://www.liviofelluga.it/collections/iconic",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。創業・設立の年は無く founded は null（1956年は地図の構想の年）。度数・DOC表記・熟成はページに無い。『フリウリのブドウ栽培の家長』『最も古い熟成庫』などの評価・最上級の表現、9世紀の隠者の伝説は載せていない。maker は記載が無く null。",
+  "updated": "2026-12-23"
+}

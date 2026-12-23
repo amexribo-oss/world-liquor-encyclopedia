@@ -1,0 +1,72 @@
+{
+  "id": "weingut-peter-jakob-kuehn",
+  "name": "ペーター・ヤコブ・キューン",
+  "nameEn": "Weingut Peter Jakob Kühn",
+  "kana": "ぺーたー やこぶ きゅーん",
+  "type": "wine",
+  "country": "de",
+  "area": "ラインガウ中部 オーストリヒ＝ヴィンケル（Oestrich-Winkel、Mühlstraße 70）",
+  "maker": "Weingut Peter Jakob Kühn",
+  "summary": "ドイツ、ラインガウ中部のオーストリヒ＝ヴィンケルにあるワイナリー。公式サイトによると、一家は230年以上ブドウ栽培を営み、2004年からビオディナミの原則で畑を耕している。",
+  "history": "公式サイトによると、一家は230年以上にわたってブドウ栽培を営み、畑の知識は10世代以上にわたって受け継がれてきた。小さな樽売りの経営から、品質を重視するワイナリーへ歩んだ経緯が紹介されている。",
+  "production": "公式サイトによると、畑は2004年からビオディナミ（biologisch-dynamische）の原則で耕し、土壌はフィリット片岩（Phyllitschiefer）とタウヌス珪岩（Taunusquarzit）に特徴づけられる。公式サイトが挙げる畑は、ハルガルテナー・ヘンデルベルク、エーストリヒャー・クロスターベルク、エーストリヒ・レンヒェン、ミッテルハイム・ザンクト・ニコラウス、エーストリヒ・ドースベルク、ハルガルテナー・フリューエルンベルクの6つ。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "リースリング（主要な品種。ほとんどは辛口で、甘口や貴腐のプレディカーツヴァインも）、シュペートブルグンダー（量は少なめ）"
+    },
+    {
+      "key": "appellation",
+      "value": "VDP.グローセ・ラーゲ：Oestrich Lenchen、Mittelheim Sankt Nikolaus、Oestrich Doosberg。VDP.エアステ・ラーゲ：Hallgartener Hendelberg、Oestricher Klosterberg、Hallgartener Frühernberg"
+    }
+  ],
+  "products": [
+    {
+      "name": "Riesling Schlehdorn",
+      "note": "公式サイトは、ミッテルハイム・ザンクト・ニコラウス（60年を超える樹）の畑のリースリングと説明"
+    },
+    {
+      "name": "Riesling Landgeflecht",
+      "note": "公式サイトは、エーストリヒ・ドースベルクの畑のリースリングと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Start（トップページ）",
+      "publisher": "Weingut Peter Jakob Kühn 公式サイト",
+      "url": "https://www.weingutpjkuehn.de/start/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Weingut（ワイナリー）",
+      "publisher": "Weingut Peter Jakob Kühn 公式サイト",
+      "url": "https://www.weingutpjkuehn.de/weingut/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Lagen（畑）",
+      "publisher": "Weingut Peter Jakob Kühn 公式サイト",
+      "url": "https://www.weingutpjkuehn.de/lagen/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。度数・畑の面積・個別のワインの詳細はページに無く載せていない（ショップは読んでいない）。創業年は無く founded は null（230年以上は「一家のブドウ栽培」の話）。Demeter・VDP などのロゴは本文に説明が無く、ビオディナミの年は Weingut 頁の記述による。「Im Keller」「Biodynamie」頁は読んでいない。",
+  "updated": "2026-12-23"
+}

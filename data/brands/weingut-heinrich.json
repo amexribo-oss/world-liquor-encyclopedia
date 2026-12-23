@@ -1,0 +1,94 @@
+{
+  "id": "weingut-heinrich",
+  "name": "ハインリッヒ",
+  "nameEn": "Weingut Heinrich",
+  "kana": "はいんりっひ",
+  "type": "wine",
+  "country": "at",
+  "area": "ゴルス（Gols、ノイジードラー湖畔、Baumgarten 60）",
+  "maker": "Weingut Heinrich",
+  "summary": "オーストリア、ノイジードラー湖畔のゴルスにあるワイナリー。公式サイトによると、2000年代初めからブドウ畑をビオディナミで耕している。",
+  "history": "公式サイトによると、2000年代初めからビオディナミで畑を耕している。アルター・ベルクの畑は2006年に購入され、そのとき耕作地の3分の2以上が放棄されていたと記す。畑はアルター・ベルク（ヴィンデン・アム・ゼー）、エーデルグラーベン（ブライテンブルン）、ガバリンツァとザルツベルク（ゴルス）。",
+  "production": "公式サイトによると、2000年代初めからビオディナミで畑を耕し、「自然とともに、自然に逆らわずに働く」と述べている。ガバリンツァは氷河期の赤い段丘砂利と砂まじりの粘土質の堆積土、ザルツベルクは砂質の粘土と石灰質の堆積土と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Alter Berg（ヴィンデン・アム・ゼー）：ブラウフレンキッシュ、シャルドネ、ゲルバー・トラミーナー、ヴァイスブルグンダー"
+    },
+    {
+      "key": "grapes",
+      "value": "Edelgraben（ブライテンブルン）：ブラウフレンキッシュ、ピノ・ノワール、シャルドネ、ヴァイスブルグンダー。フルミントとヴェルシュリースリングも植えた"
+    },
+    {
+      "key": "grapes",
+      "value": "Gabarinza・Salzberg（ゴルス）：ブラウフレンキッシュ、メルロ、ツヴァイゲルト"
+    }
+  ],
+  "products": [
+    {
+      "name": "Salzberg Raritäten",
+      "note": "公式サイトのショップに、木箱入りの2013・2015・2021年ヴィンテージが掲載"
+    },
+    {
+      "name": "Golser Toplagen",
+      "note": "公式サイトのショップに2020・2021年ヴィンテージが掲載"
+    },
+    {
+      "name": "Pet Nat - Oh When the Saints",
+      "note": "公式サイトのショップに2025年ヴィンテージが掲載"
+    },
+    {
+      "name": "Pet Nat - Kind of Blue",
+      "note": "公式サイトのショップに2022年ヴィンテージが掲載"
+    },
+    {
+      "name": "Naked White",
+      "note": "公式サイトのショップに2024年ヴィンテージが掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2006,
+      "what": "アルター・ベルクの畑が購入される（購入者は出典に明記が無い）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Heinrich（トップページ）",
+      "publisher": "Weingut Heinrich 公式サイト",
+      "url": "https://www.heinrich.at/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Über uns（ワイナリーについて）",
+      "publisher": "Weingut Heinrich 公式サイト",
+      "url": "https://www.heinrich.at/de/ueber-uns",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Lagen（畑）",
+      "publisher": "Weingut Heinrich 公式サイト",
+      "url": "https://www.heinrich.at/de/lagen",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "owners",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。度数・畑の面積・創業年はページに無く載せていない（abv は null、founded は null）。ショップの価格は載せていない。Demeter などのロゴは本文に説明が無く、ビオディナミの記述は Über uns・トップの本文による。ペット・ナットの区分名は公式の名称のまま。人名（頁の写真の説明にだけ登場）は載せていない。",
+  "updated": "2026-12-23"
+}

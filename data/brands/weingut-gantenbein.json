@@ -1,0 +1,102 @@
+{
+  "id": "weingut-gantenbein",
+  "name": "ガンテンバイン",
+  "nameEn": "Weingut Gantenbein",
+  "nameLocal": "Weingut Gantenbein AG",
+  "kana": "がんてんばいん",
+  "type": "wine",
+  "country": "ch",
+  "area": "グラウビュンデン州 フレッシュ（Fläsch、ビュンドナー・ラインタール）",
+  "maker": "Weingut Gantenbein AG",
+  "founded": {
+    "year": 1982,
+    "what": "公式サイトが、マルタとダニエル・ガンテンバインがここでワインを造り始めたとする年（「seit 1982」）"
+  },
+  "summary": "スイス、グラウビュンデン州のフレッシュにあるワイナリー。公式サイトによると、マルタとダニエル・ガンテンバインが1982年からワインを造り、ピノ・ノワール5ヘクタール、シャルドネ1ヘクタール、リースリング20アールを手がける。",
+  "history": "公式サイトによると、マルタとダニエル・ガンテンバインは1982年からここでワインを造り、2024年からはウルリケとアンドレアス・ヒュトヴォールとともに経営している。ブルゴーニュのクローンを植えた。2008年の増築はヴァレンティン・ベアルト、アンドレア・デプラーゼス、ダニエル・ラドナーの設計で、れんが造りの外壁、地下に出荷ホール、地上階に醸造所、上階にゲストルームがある。",
+  "production": "公式サイトによると、ブドウと果汁は重力で動かし、ポンプでくみ上げることもろ過もしない。自社の蒸留所では、搾りかす、酵母のおり、ワインをそれぞれ別に蒸留し、15年オークで熟成させたのち合わせる「ヴィユー・マール」を造る。ワインは世界各地のワイン商を通じてだけ売っている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール（ブルゴーニュのクローン。畑は5ヘクタールで、一番広い）",
+      "product": "Pinot Noir"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ（畑は1ヘクタール）",
+      "product": "Chardonnay"
+    },
+    {
+      "key": "grapes",
+      "value": "リースリング（畑は20アール）",
+      "product": "Riesling"
+    },
+    {
+      "key": "filtration",
+      "value": "ポンプで送らず、ろ過もしない（重力で動かす）"
+    },
+    {
+      "key": "distillation",
+      "value": "搾りかす、酵母のおり、ワインをそれぞれ別に蒸留してから合わせる",
+      "product": "Vieux Marc"
+    },
+    {
+      "key": "cask",
+      "value": "オークで15年熟成してから合わせる",
+      "product": "Vieux Marc"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pinot Noir",
+      "note": "公式サイトのワイン一覧に掲載"
+    },
+    {
+      "name": "Chardonnay",
+      "note": "公式サイトのワイン一覧に掲載"
+    },
+    {
+      "name": "Riesling",
+      "note": "公式サイトのワイン一覧に掲載"
+    },
+    {
+      "name": "Vieux Marc",
+      "note": "自社の蒸留所で造る、ブドウかすの蒸留酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Gantenbein（トップページ）",
+      "publisher": "Weingut Gantenbein 公式サイト",
+      "url": "https://gantenbeinwein.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Weine（ワイン）",
+      "publisher": "Weingut Gantenbein 公式サイト",
+      "url": "https://gantenbeinwein.com/weine",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.filtration",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。度数・ヴィンテージ・熟成はページに無く載せていない。販売の状況（新規の顧客を受け付けていない等）と訪問の可否は載せていない。蒸留酒（Vieux Marc）は同じ蒸留所のためワインと同じ銘柄の商品として載せたが、type は wine。",
+  "updated": "2026-12-23"
+}

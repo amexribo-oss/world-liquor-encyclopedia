@@ -1,0 +1,85 @@
+{
+  "id": "weingut-wittmann",
+  "name": "ヴィットマン",
+  "nameEn": "Weingut Wittmann",
+  "kana": "う゛ぃっとまん",
+  "type": "wine",
+  "country": "de",
+  "area": "ラインヘッセン ヴェストホーフェン（Westhofen）",
+  "maker": "Weingut Wittmann",
+  "summary": "ドイツ、ラインヘッセンのヴェストホーフェンにあるワイナリー。公式サイトによると、ヴィットマン家は1990年にすべての畑を有機栽培に切り替え、2004年からビオディナミを行っている。",
+  "history": "公式サイトによると、1990年にヴィットマン家はすべての畑を有機栽培に切り替え、2004年からビオディナミの農法をとっている。ヴォールト（丸天井）の貯蔵庫は1829年に建てられた。",
+  "production": "公式サイトによると、収穫は段階的に選びながら手で行い、果汁は重力で貯蔵庫へ流れる。発酵は自然酵母のみで行い、ワインは地下6メートルの貯蔵庫で、80個の木樽（うち一番古いものは1890年製）で熟成する。樽ごとに1つの畑の区画の収穫が入る。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "自然酵母のみで発酵"
+    },
+    {
+      "key": "cask",
+      "value": "80個の木樽（うち一番古いものは1890年製）。樽ごとに1つの畑の区画の収穫を入れる"
+    },
+    {
+      "key": "appellation",
+      "value": "VDP.グローセ・ラーゲ：Aulerde、Kirchspiel、Brunnenhäuschen、Morstein、Höllenbrand。VDP.エアステ・ラーゲ：Gundersheim、Westhofen、Nierstein、Westhofener Steingrube"
+    }
+  ],
+  "products": [
+    {
+      "name": "VDP.Grosse Lage",
+      "note": "公式サイトのワイン区分。Aulerde、Kirchspiel、Brunnenhäuschen、Morstein、Höllenbrand の5つの畑"
+    },
+    {
+      "name": "VDP.Erste Lage",
+      "note": "公式サイトのワイン区分。Gundersheim、Westhofen、Nierstein、Westhofener Steingrube"
+    },
+    {
+      "name": "VDP.Ortswein",
+      "note": "公式サイトのワイン区分"
+    },
+    {
+      "name": "Réserve Weine",
+      "note": "公式サイトのワイン区分"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Wittmann（トップページ）",
+      "publisher": "Weingut Wittmann 公式サイト",
+      "url": "https://www.weingutwittmann.de/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "products",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Weingut（ワイナリー）",
+      "publisher": "Weingut Wittmann 公式サイト",
+      "url": "https://www.weingutwittmann.de/weingut/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Lagen（畑）",
+      "publisher": "Weingut Wittmann 公式サイト",
+      "url": "https://www.weingutwittmann.de/lagen/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに18歳以上の確認が表示されたが回答していない（本文は読めた）。度数・ブドウ品種・畑の面積はページに無く載せていない。「ドイツのビオの先駆者」の自己評価は載せていない。グループ内の他のワイナリー（Gutshof Valentin、Ansgar Clüsserath、Moselhaus）は別のサイトのため載せていない。創業年はページに無く founded は null。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "weingut-polz",
+  "name": "ポルツ",
+  "nameEn": "Weingut Polz",
+  "kana": "ぽるつ",
+  "type": "wine",
+  "country": "at",
+  "area": "南シュタイアーマルク ストラス・イン・シュタイアーマルク（Straß in Steiermark、Grassnitzberg）",
+  "maker": "Weingut Polz",
+  "founded": {
+    "year": 1912,
+    "what": "公式サイトが、曽祖父のヨハン・ポルツがグラスニッツベルクでワイナリーの礎を築いたとする年（「Familienweingut seit 1912」）"
+  },
+  "summary": "オーストリア、南シュタイアーマルクのワイナリー。公式サイトによると、1912年に曽祖父のヨハン・ポルツがグラスニッツベルクで礎を築き、現在は4代目のエーリヒ・ポルツ・ジュニアが率いる。",
+  "history": "公式サイトによると、1945年に祖父のラインホルト・ポルツが、兄弟のうち唯一の生き残りとして家業を引き継いだ。1957年に結婚し、家業はブドウ栽培に重心を移した。1980年代末には焦点が品種から産地へ移り、ワイナリーは「rund 100 Hektar」（およそ100ヘクタール）に広がった。2020年春には4代目のエーリヒ・ポルツ・ジュニアが経営を率い、弟のクリストフとともに貯蔵庫と醸造を担当している。",
+  "production": "公式サイトによると、急斜面のブドウは選びながら手で摘み、やさしい剪定を10年以上続け、殺虫剤はまったく使わない。すべての畑を有機栽培に転換している途中で、2019年8月から持続可能性の認証「NACHHALTIG AUSTRIA」を使っている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン、モリヨン、ヴェルシュリースリング、ゲルバー・ムスカテラー、ヴァイスブルグンダー、グラウブルグンダー、トラミーナー（公式サイトの品種の区分。ほかに赤とロゼのワインがある）"
+    },
+    {
+      "key": "appellation",
+      "value": "ズュートシュタイアーマルク DAC（Südsteiermark DAC）",
+      "product": "Sauvignon Blanc 2025"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sauvignon Blanc 2025 Südsteiermark DAC",
+      "note": "公式サイトのショップに掲載"
+    },
+    {
+      "name": "Gelber Muskateller 2025 Südsteiermark DAC",
+      "note": "公式サイトのショップに掲載"
+    },
+    {
+      "name": "Morillon 2025 Südsteiermark DAC",
+      "note": "公式サイトのショップに掲載"
+    },
+    {
+      "name": "Ried Theresienhöhe Sauvignon Blanc THERESE 2024",
+      "note": "公式サイトのショップに掲載"
+    },
+    {
+      "name": "Welschriesling 2025 Südsteiermark DAC",
+      "note": "公式サイトのショップに掲載"
+    },
+    {
+      "name": "Weissburgunder 2025 Südsteiermark DAC",
+      "note": "公式サイトのショップに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Polz（トップページ）",
+      "publisher": "Weingut Polz 公式サイト",
+      "url": "https://weingutpolz.at/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Über uns（ワイナリーについて）",
+      "publisher": "Weingut Polz 公式サイト",
+      "url": "https://weingutpolz.at/pages/uber-uns",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページに18歳以上の確認（JA／NEIN）が表示されたが回答していない（本文は読めた）。polz.co.at は weingutpolz.at へ転送されるため後者を出典にした。度数はページに無く、価格は載せていない。ロゴ（STK など）は意味が本文に無く載せていない。",
+  "updated": "2026-12-23"
+}

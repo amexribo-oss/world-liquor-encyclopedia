@@ -1,0 +1,94 @@
+{
+  "id": "blade-factory-brewing",
+  "name": "BLADE FACTORY BREWING",
+  "nameEn": "BLADE FACTORY BREWING",
+  "kana": "ぶれーどふぁくとりーぶるーいんぐ",
+  "type": "beer",
+  "country": "jp",
+  "area": "岐阜県関市川間町5-7",
+  "maker": "BLADE FACTORY BREWING",
+  "founded": {
+    "year": 2024,
+    "what": "ブルワリーの始まり（公式サイトのトップページは2024年7月と記載）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "KUROGANE"
+  },
+  "summary": "岐阜県関市の包丁工場に隣接するブルワリー。「ビール×包丁」をコンセプトに、ビールの名前やラベルを通して刃物文化を伝えたいとしている。",
+  "history": "公式サイトによると、創業者は夫の勤める刃物販売会社が関市に製造拠点を新設したのを機に、工場の一室を借りてブルワリーの開業を決めた。2024年6月に醸造所が完成し、翌月に免許を取得して「BLADE FACTORY BREWING」を始めたという。",
+  "production": "公式サイトによると、レシピは「パイントで美味しく飲めるか」を軸に考えている。ホップを生かしたアメリカンスタイルを造る一方で、幅広いジャンルへの挑戦も目指しているという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Yuzu Cacao Stout",
+      "product": "KUROGANE"
+    },
+    {
+      "key": "style",
+      "value": "Tangier West Coast IPA",
+      "product": "SHINOGI"
+    },
+    {
+      "key": "style",
+      "value": "Tart Cherry Sour Hazy IPA",
+      "product": "CHERRY CUTOUT"
+    },
+    {
+      "key": "style",
+      "value": "Hazy IPA",
+      "product": "HOP KATANA #3"
+    }
+  ],
+  "products": [
+    {
+      "name": "KUROGANE",
+      "abv": "5.0%",
+      "note": "Yuzu Cacao Stout"
+    },
+    {
+      "name": "SHINOGI",
+      "abv": "6.0%",
+      "note": "Tangier West Coast IPA"
+    },
+    {
+      "name": "CHERRY CUTOUT",
+      "abv": "5.5%",
+      "note": "Tart Cherry Sour Hazy IPA"
+    },
+    {
+      "name": "HOP KATANA #3",
+      "abv": "6.0%",
+      "note": "Hazy IPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BLADE FACTORY BREWING（トップページ）",
+      "publisher": "BLADE FACTORY BREWING 公式サイト",
+      "url": "https://bladefactorybrewing.com",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "founded",
+        "area",
+        "maker",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "BFBについて（Our Story）",
+      "publisher": "BLADE FACTORY BREWING 公式サイト",
+      "url": "https://bladefactorybrewing.com/pages/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "ビール一覧ページ（/collections/beers）は429で読めず、商品はトップページの一覧のみ。トップページの「2024年7月」と our-story の「2024年6月に醸造所が完成し翌月に免許」は矛盾しない。maker は公式サイトの表記（法人格の記載は未確認）。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "dotonbori-beer",
+  "name": "道頓堀ビール（道頓堀麦酒醸造）",
+  "nameEn": "Dotonbori Beer",
+  "kana": "どうとんぼりびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "大阪府大阪市中央区道頓堀1-9-19 大阪松竹座地下2階",
+  "maker": "道頓堀麦酒醸造株式会社",
+  "founded": {
+    "year": 1996,
+    "what": "道頓堀麦酒醸造株式会社の設立（会社情報の記載は1996年10月4日）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "道頓堀ビール「大阪ケルシュ」"
+  },
+  "summary": "大阪・道頓堀の大阪松竹座の地下にある道頓堀麦酒醸造のビール。和食に合う生ビールをコンセプトに、麦芽100%で造ると公式サイトは説明している。",
+  "history": "会社情報によると、道頓堀麦酒醸造株式会社の設立は1996年10月4日で、ビール製造免許の取得は1997年2月7日。創業者の大垣政彦氏が1996年に道頓堀の大阪松竹座内にブルワリーを設立したと書かれている。",
+  "production": "公式サイトは、副原料を使わず麦芽100%で造り、炭酸ガスは自然発酵によるものだけを使うと説明している。ブルワーが原材料の選定とすべての製造工程を管理するという。",
+  "taste": "公式サイトの商品案内は、大阪ケルシュを淡色でフルーティーな香り、大阪アルトを濃いルビー色で麦芽の甘みとホップの軽い苦みが特徴と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽100%（副原料なし）"
+    },
+    {
+      "key": "style",
+      "value": "ケルシュ",
+      "product": "道頓堀ビール「大阪ケルシュ」"
+    },
+    {
+      "key": "style",
+      "value": "アルト",
+      "product": "道頓堀ビール「大阪アルト」"
+    },
+    {
+      "key": "style",
+      "value": "ポーター（黒ビール）",
+      "product": "道頓堀ビール「大阪ポーター」"
+    },
+    {
+      "key": "style",
+      "value": "インディアペールエール",
+      "product": "「大阪IPA」"
+    }
+  ],
+  "products": [
+    {
+      "name": "道頓堀ビール「大阪ケルシュ」",
+      "abv": "5.0%",
+      "note": "ケルシュ。定番。ケルン地方の製法、低温熟成"
+    },
+    {
+      "name": "道頓堀ビール「大阪アルト」",
+      "abv": "5.0%",
+      "note": "アルト。定番。デュッセルドルフ地方の製法"
+    },
+    {
+      "name": "道頓堀ビール「大阪ポーター」",
+      "abv": "5.5%",
+      "note": "ポーター（黒ビール）。定番。上面発酵"
+    },
+    {
+      "name": "「大阪IPA」",
+      "abv": "5.3%",
+      "note": "季節限定品（不定期製造）。インディアペールエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "商品案内",
+      "publisher": "道頓堀麦酒醸造 公式サイト",
+      "url": "http://www.dotonboribeer.co.jp/goods.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "道頓堀ビールとは",
+      "publisher": "道頓堀麦酒醸造 公式サイト",
+      "url": "http://www.dotonboribeer.co.jp/about.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "道頓堀麦酒醸造 公式サイト",
+      "url": "http://www.dotonboribeer.co.jp/company.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "工場オリジナル品（度数記載なし）や他の季節限定品は products に載せていない。",
+  "updated": "2026-12-23"
+}

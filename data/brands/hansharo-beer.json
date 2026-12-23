@@ -1,0 +1,137 @@
+{
+  "id": "hansharo-beer",
+  "name": "反射炉ビヤ（蔵屋鳴沢）",
+  "nameEn": "Hansharo Beer",
+  "kana": "はんしゃろびや",
+  "type": "beer",
+  "country": "jp",
+  "area": "静岡県伊豆の国市中272-1",
+  "maker": "株式会社蔵屋鳴沢",
+  "founded": {
+    "year": 1996,
+    "what": "株式会社蔵屋鳴沢の設立（公式サイト会社概要の記載）"
+  },
+  "summary": "静岡県伊豆の国市の蔵屋鳴沢が造るクラフトビール。韮山反射炉の目の前にある醸造所で造られ、同じ場所の店でも味わえる。",
+  "history": "公式サイトによると、蔵屋鳴沢は反射炉の前で製茶業を営み、明治時代には湧き水を使った日本酒造りも行っていた。酒税法の改定で小規模業者もビール市場に参入できるようになったことを受けて、反射炉ビヤが創設されたと説明している。",
+  "production": "公式サイトによると、20〜30種類のモルトを組み合わせ、無ろ過・非加熱で仕上げて酵母が生きた味わいを残す。醸造に使う水は、かつて酒造りに用いられた豊富な湧き水だという。",
+  "publicNote": "公式サイトのトップページは反射炉ビヤの創設を1997年としており、ここに示す1996年は運営会社の設立年。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "20〜30種類のモルトを組み合わせる"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過・非加熱"
+    },
+    {
+      "key": "water",
+      "value": "かつて酒造りに用いられた湧き水"
+    },
+    {
+      "key": "style",
+      "value": "イングリッシュペールエール",
+      "product": "太郎左衛門"
+    },
+    {
+      "key": "style",
+      "value": "アメリカンペールエール",
+      "product": "早雲"
+    },
+    {
+      "key": "style",
+      "value": "ブラウンポーター",
+      "product": "頼朝"
+    },
+    {
+      "key": "style",
+      "value": "Kölsch Style",
+      "product": "New World Kölsch"
+    },
+    {
+      "key": "style",
+      "value": "Belgian IPA",
+      "product": "お酒マンIPA"
+    },
+    {
+      "key": "style",
+      "value": "カリフォルニアコモン",
+      "product": "農兵スチーム"
+    }
+  ],
+  "products": [
+    {
+      "name": "太郎左衛門",
+      "note": "イングリッシュペールエール。公式サイトのビールのページに載る銘柄"
+    },
+    {
+      "name": "早雲",
+      "note": "アメリカンペールエール。公式サイトのビールのページに載る銘柄"
+    },
+    {
+      "name": "頼朝",
+      "note": "ブラウンポーター。公式サイトのビールのページに載る銘柄"
+    },
+    {
+      "name": "New World Kölsch",
+      "note": "Kölsch Style（公式サイトのビール一覧の表記）"
+    },
+    {
+      "name": "お酒マンIPA",
+      "note": "Belgian IPA（公式サイトのビール一覧の表記）"
+    },
+    {
+      "name": "農兵スチーム",
+      "note": "カリフォルニアコモン。公式サイトは準定番として紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "反射炉ビヤ ABOUT",
+      "publisher": "反射炉ビヤ（蔵屋鳴沢）公式サイト",
+      "url": "https://kuraya-narusawa.co.jp/brewing/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.malt",
+        "spec.filtration",
+        "spec.water",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "反射炉ビヤ Beer",
+      "publisher": "反射炉ビヤ（蔵屋鳴沢）公式サイト",
+      "url": "https://kuraya-narusawa.co.jp/brewing/beer/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "反射炉ビヤ Company",
+      "publisher": "反射炉ビヤ（蔵屋鳴沢）公式サイト",
+      "url": "https://kuraya-narusawa.co.jp/brewing/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "反射炉ビヤ（トップページ）",
+      "publisher": "反射炉ビヤ（蔵屋鳴沢）公式サイト",
+      "url": "https://kuraya-narusawa.co.jp/brewing/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイト内の創設年が about では1994年、トップでは1997年。founded には会社概要の設立(1996)を採用。限定ビールは多数あるため products には載せていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "kirishima-beer",
+  "name": "霧島ビール（霧島酒造）",
+  "nameEn": "Kirishima Beer",
+  "kana": "きりしまびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "宮崎県都城市",
+  "maker": "霧島酒造株式会社",
+  "founded": {
+    "year": 1916,
+    "what": "霧島酒造の創業（会社概要は大正5年5月と記載）"
+  },
+  "summary": "宮崎県の霧島酒造が「霧の蔵ブルワリー」で造るビール。原料は麦芽・ホップ・水だけと公式サイトは説明している。",
+  "history": "公式サイトの会社概要は、霧島酒造の創業を大正5年5月と記している。ビールのページには、霧島山の麓にある「霧の蔵ブルワリー」で造ると書かれている。",
+  "production": "公式サイトによると、外国産の麦芽とホップを選び、砕いた麦芽をオーストリア製の釜で仕込み、麦汁をろ過してホップを加えて煮沸する。冷ました麦汁に酵母を加えて発酵させ、貯蔵タンクで熟成させる。水は霧島山の雨が都城のシラス台地でろ過されて生まれた地下水「霧島裂罅水」を使うという。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽、ホップ、水"
+    },
+    {
+      "key": "water",
+      "value": "霧島裂罅水（霧島山の雨が都城のシラス台地でろ過されて生まれた地下水）"
+    },
+    {
+      "key": "style",
+      "value": "ホップの苦みを効かせたジャーマンスタイル",
+      "product": "PILSNER"
+    },
+    {
+      "key": "style",
+      "value": "アロマホップを多く使ったアメリカンスタイル",
+      "product": "PALE ALE"
+    },
+    {
+      "key": "style",
+      "value": "琥珀色のラガー",
+      "product": "AMBER"
+    },
+    {
+      "key": "style",
+      "value": "ロースト麦芽の黒ビール",
+      "product": "STOUT"
+    },
+    {
+      "key": "style",
+      "value": "フルーツビールスタイルの発泡酒",
+      "product": "日向夏"
+    }
+  ],
+  "products": [
+    {
+      "name": "PILSNER",
+      "note": "ホップの苦みを効かせたジャーマンスタイル"
+    },
+    {
+      "name": "PALE ALE",
+      "note": "アロマホップを多く使ったアメリカンスタイル。柑橘系の香り"
+    },
+    {
+      "name": "AMBER",
+      "note": "数種類の麦芽とホップを合わせた琥珀色のラガー"
+    },
+    {
+      "name": "STOUT",
+      "note": "ロースト麦芽の風味が豊かな黒ビール"
+    },
+    {
+      "name": "日向夏",
+      "note": "宮崎県産の日向夏を使ったフルーツビールスタイルの発泡酒"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2015,
+      "what": "霧島ホールディングス株式会社の完全子会社となる（会社概要は平成27年4月1日と記載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "霧島ビール",
+      "publisher": "霧島酒造 公式サイト",
+      "url": "https://www.kirishima.co.jp/brand/beer/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.water",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "霧島酒造 公式サイト",
+      "url": "https://www.kirishima.co.jp/company/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "owners"
+      ]
+    }
+  ],
+  "note": "度数の記載なし。FUN FAN BREWシリーズ（限定品）は載せていない。area は本社所在地（都城市）。ブルワリーの住所はビールページに記載なし。",
+  "updated": "2026-12-23"
+}

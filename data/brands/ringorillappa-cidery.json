@@ -1,0 +1,90 @@
+{
+  "id": "ringorillappa-cidery",
+  "name": "リンゴリらっぱ醸造所",
+  "nameEn": "RINGORILLAPPA",
+  "kana": "りんごりらっぱじょうぞうしょ",
+  "type": "cider",
+  "country": "jp",
+  "area": "山形県新庄市昭和665",
+  "maker": "株式会社日々",
+  "founded": {
+    "year": 2024,
+    "what": "ドメーヌサイダリーの開設（果実酒・甘味果実酒の製造免許を取得した2024年12月。公式サイトの記載）"
+  },
+  "summary": "山形県新庄市の自社農園で有機栽培したりんごを使い、醸造からボトリングまで自社で行うシードル醸造所。",
+  "history": "公式サイトによると、運営する株式会社日々は2020年の設立で、「千年先まで持続可能な農業をめざして」りんごの有機栽培に取り組んでいる。2024年10月に有機加工食品JAS認証を取得し、同年12月に果実酒・甘味果実酒の製造免許を取得して「ドメーヌサイダリー」を開設した。",
+  "production": "公式サイトによると、シードルは自家農園産の有機りんごを丸ごと搾汁し、酵母は添加せずりんごの表面の野生酵母だけで発酵させる。瓶内二次発酵で、亜硫酸は無添加という。",
+  "taste": "公式サイトは、ウホウホサイダーをホップの柑橘系の香りとりんごの香りが特徴のりんご発泡酒と紹介している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "りんご表面の野生酵母のみ（酵母は添加しない）"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶内二次発酵（亜硫酸無添加）"
+    },
+    {
+      "key": "ingredients",
+      "value": "自家農園産の有機りんご",
+      "product": "シードル"
+    },
+    {
+      "key": "botanicals",
+      "value": "ホップ、日本の野草や樹木などのボタニカル",
+      "product": "シードル"
+    }
+  ],
+  "products": [
+    {
+      "name": "シードル",
+      "note": "公式サイトは「シードル・ナチュール」と説明。自家農園産の有機りんごを使用"
+    },
+    {
+      "name": "ウホウホサイダー",
+      "note": "りんご発泡酒。ホップの柑橘系の香りとりんごの香りが特徴と公式サイトは紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CIDERY",
+      "publisher": "リンゴリらっぱ醸造所 公式サイト",
+      "url": "https://www.ringorillappa.jp/cidery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "PRODUCTS",
+      "publisher": "リンゴリらっぱ醸造所 公式サイト",
+      "url": "https://www.ringorillappa.jp/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.fermentation",
+        "spec.ingredients",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "リンゴリらっぱ醸造所 公式サイト",
+      "url": "https://www.ringorillappa.jp/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "history"
+      ]
+    }
+  ],
+  "note": "度数・容量・品種名の記載なし。公式サイトの「国産初」等の表現は載せていない。ジュース・ドライアップルは酒ではないため除外。",
+  "updated": "2026-12-23"
+}

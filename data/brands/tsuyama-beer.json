@@ -1,0 +1,115 @@
+{
+  "id": "tsuyama-beer",
+  "name": "津山ビール（多胡本家酒造場）",
+  "nameEn": "Tsuyama Beer",
+  "kana": "つやまびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "岡山県津山市楢69番地",
+  "maker": "株式会社多胡本家酒造場",
+  "founded": {
+    "year": 1996,
+    "what": "作州津山ビールの製造開始（公式サイトの記載）"
+  },
+  "summary": "岡山県津山市の多胡本家酒造場が造るビール。非加熱・無ろ過で酵母が生きたまま出荷すると公式サイトは説明している。",
+  "history": "公式サイトのトップページは、研究を重ねたビールが1996年に完成したと書いている。ビールのページは、1996年から作州津山ビールの製造を始めたと書いている。",
+  "production": "公式サイトによると、麦芽100%で米やコーンスターチなどの副原料は使わず、ホップはチェコのザーツ産とドイツのハラタウ産のアロマホップを使う。上面発酵酵母を生きたまま残し、水は加茂川の伏流水で、仕込みから約2週間後に濾過や加熱をせずに出荷するという。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "麦芽100%（米やコーンスターチなどの副原料は使わない）"
+    },
+    {
+      "key": "hops",
+      "value": "チェコのザーツ産、ドイツのハラタウ産のアロマホップ"
+    },
+    {
+      "key": "yeast",
+      "value": "上面発酵酵母（生きたまま残す）"
+    },
+    {
+      "key": "water",
+      "value": "加茂川の伏流水（硬度70）"
+    },
+    {
+      "key": "filtration",
+      "value": "濾過・加熱をせずに出荷"
+    },
+    {
+      "key": "style",
+      "value": "ケルシュ",
+      "product": "宇宙ラベルシリーズ ITSUHA"
+    },
+    {
+      "key": "style",
+      "value": "バイツェン",
+      "product": "宇宙ラベルシリーズ MERC"
+    },
+    {
+      "key": "style",
+      "value": "バイツェンアルト",
+      "product": "宇宙ラベルシリーズ ALT"
+    },
+    {
+      "key": "style",
+      "value": "黒ビール",
+      "product": "宇宙ラベルシリーズ STOUT"
+    }
+  ],
+  "products": [
+    {
+      "name": "宇宙ラベルシリーズ ITSUHA",
+      "note": "ケルシュ。公式サイトはシリーズをスタンダードとして紹介"
+    },
+    {
+      "name": "宇宙ラベルシリーズ MERC",
+      "note": "バイツェン"
+    },
+    {
+      "name": "宇宙ラベルシリーズ ALT",
+      "note": "バイツェンアルト"
+    },
+    {
+      "name": "宇宙ラベルシリーズ STOUT",
+      "note": "黒ビール"
+    },
+    {
+      "name": "おかやまのめぐみシリーズ",
+      "note": "県北・津山の果実や野菜、風景から着想した発泡酒のシリーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "津山ビールのこと",
+      "publisher": "多胡本家酒造場 公式サイト",
+      "url": "https://tagobrewery.co.jp/pages/tsuyama-beer",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast",
+        "spec.water",
+        "spec.filtration",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "多胡本家酒造場（トップページ）",
+      "publisher": "多胡本家酒造場 公式サイト",
+      "url": "https://tagobrewery.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "history"
+      ]
+    }
+  ],
+  "note": "度数の記載なし。同じ蔵の清酒「加茂五葉」は別銘柄（data/brands/kamoitsuha.json）。受賞の記載は載せていない。",
+  "updated": "2026-12-23"
+}

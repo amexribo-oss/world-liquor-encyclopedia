@@ -1,0 +1,114 @@
+{
+  "id": "castello-di-ama",
+  "name": "カステッロ・ディ・アマ",
+  "nameEn": "Castello di Ama",
+  "kana": "かすてっろ でぃ あま",
+  "type": "wine",
+  "country": "it",
+  "area": "トスカーナ キャンティ・クラッシコ ガイオーレ・イン・キャンティ（Gaiole in Chianti）のアマ村",
+  "founded": {
+    "year": 1976,
+    "what": "公式サイトが、ローマ出身の4つの家族がカステッロ・ディ・アマを設立（founded）したとする年"
+  },
+  "summary": "イタリア・トスカーナ、ガイオーレ・イン・キャンティにあるワイナリー。公式サイトによると、1976年にローマ出身の4つの家族が設立し、現在はアマ村の周りに約75ヘクタールのブドウ畑を持つ。",
+  "history": "公式サイトによると、1976年にローマ出身の4つの家族が、由緒あるワイン地所の再生をめざして設立した。1982年に若い農学者のマルコ・パッランティが醸造を引き継ぎ、以後ゼネラルマネージャー兼醸造家を務める。1988年には、設立に加わった1人の娘であるロレンツァ・セバスティが入り、CEOとなった。",
+  "production": "公式サイトによると、すべての生産は自社の畑で行い、持続可能な方法で栽培している。植栽密度は1ヘクタールあたり5,500本で、テラスで日当たりを整える。年間の平均生産量は32万本で、大半はキャンティ・クラッシコDOCGと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "サンジョヴェーゼが主体。メルロは、カナイオーロとマルヴァジア・ビアンカの小区画への接ぎ木替えが最初で、その結果がワイン「ラッパリータ」につながったと説明"
+    },
+    {
+      "key": "grapes",
+      "value": "ベッラヴィスタの畑（22.5ヘクタール）はサンジョヴェーゼ（約80%）で、グラン・セレツィオーネ用にマルヴァジア・ネーラを組み合わせる",
+      "product": "Vigneto Bellavista"
+    },
+    {
+      "key": "grapes",
+      "value": "ラッパリータの畑（約3ヘクタール）はメルロ",
+      "product": "L'Apparita"
+    },
+    {
+      "key": "appellation",
+      "value": "キャンティ・クラッシコ グラン・セレツィオーネ DOCG",
+      "product": "Castello di Ama San Lorenzo"
+    },
+    {
+      "key": "appellation",
+      "value": "トスカーナ IGT",
+      "product": "L'Apparita"
+    },
+    {
+      "key": "appellation",
+      "value": "ヴィンサント・デル・キャンティ・クラッシコ DOC",
+      "product": "Vinsanto"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ama",
+      "note": "公式サイトの一覧では Chianti Classico DOCG"
+    },
+    {
+      "name": "Castello di Ama San Lorenzo",
+      "note": "Chianti Classico Gran Selezione DOCG。サン・ロレンツォの畑は16.5ヘクタールで、最初のヴィンテージは1982年とされる"
+    },
+    {
+      "name": "Vigneto Bellavista",
+      "note": "Chianti Classico Gran Selezione DOCG。最初のヴィンテージは1978年とされる"
+    },
+    {
+      "name": "Vigneto La Casuccia",
+      "note": "Chianti Classico Gran Selezione DOCG。最初のヴィンテージは1985年とされる"
+    },
+    {
+      "name": "L'Apparita",
+      "note": "Toscana IGT。メルロの畑から"
+    },
+    {
+      "name": "Il Chiuso",
+      "note": "Pinot Nero di Toscana IGT"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Origin and identity（成り立ち）",
+      "publisher": "Castello di Ama 公式サイト",
+      "url": "http://www.castellodiama.com/en/origin",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our vineyards（畑）",
+      "publisher": "Castello di Ama 公式サイト",
+      "url": "http://www.castellodiama.com/en/our-vineyards",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our wines（ワイン一覧）",
+      "publisher": "Castello di Ama 公式サイト",
+      "url": "http://www.castellodiama.com/en/wines",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページは本文がほぼナビのみ。標高は成り立ちの頁（430〜520m）と畑の頁（420〜527m）で食い違うため載せていない。Montebuoni の面積も合計が合わないため載せていない。個別のワイン頁（ブレンド・度数・熟成）は読んでいない。最初のヴィンテージの年は成り立ちの頁の記述。グラン・セレツィオーネ創設への貢献などの評価的な記述は載せていない。maker は記載が無く null。",
+  "updated": "2026-12-23"
+}

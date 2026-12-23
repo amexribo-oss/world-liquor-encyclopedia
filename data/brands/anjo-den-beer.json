@@ -1,0 +1,137 @@
+{
+  "id": "anjo-den-beer",
+  "name": "安城デンビール",
+  "nameEn": "ANJO DEN BEER",
+  "kana": "あんじょうでんびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "愛知県安城市赤松町梶1番地（安城産業文化公園 デンパーク内）",
+  "maker": "安城デンビール株式会社",
+  "abv": {
+    "value": "5%",
+    "product": "尚、慈悲深い虎の独り言（ヴァイツェン）"
+  },
+  "summary": "愛知県安城市のデンパーク内に醸造施設とレストランを持つ安城デンビールのビール。「安城をビール麦の里にしたい」として、地元産の大麦を使った商品を造っている。",
+  "history": "公式サイトによると、約30年前に安城市で栽培されていたビール用大麦は途絶えたと聞き、安城の農家4人（今の安城ビール麦の会）とともに栽培を再開した。JAあいち中央などの支援を受けて収穫にこぎつけたという。",
+  "production": "公式サイトによると、県内にモルト工場がないため麦の加工は栃木県で行っており、安城でモルトまで造れるようになることを目標にしている。ホップは自社栽培に取り組み、安城農林高等学校が協力している。",
+  "taste": "公式サイトの商品ページは、安城産大麦90%のヴァイツェンを地元産大麦の香りと酵母由来のフルーティーな香りが特徴、アルトビールをキレのある苦味と広がる香りが特徴と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Weizen（ヴァイツェン）",
+      "product": "尚、慈悲深い虎の独り言"
+    },
+    {
+      "key": "style",
+      "value": "Bock（ボック）",
+      "product": "おしゃべり黒豹の浮気心"
+    },
+    {
+      "key": "style",
+      "value": "Altbier（アルトビール）",
+      "product": "泣き虫狼のがま口財布"
+    },
+    {
+      "key": "style",
+      "value": "Ginger Beer（ジンジャービール）",
+      "product": "協調性のない羊の金屏風"
+    },
+    {
+      "key": "style",
+      "value": "Pale Ale（安城ペールエール）",
+      "product": "我が道を行く砂漠のライオンに月光"
+    },
+    {
+      "key": "style",
+      "value": "Pilsner（安城ピルスナー）",
+      "product": "強靭な翼をもったベガサスの故郷"
+    },
+    {
+      "key": "ingredients",
+      "value": "安城産大麦90%",
+      "product": "尚、慈悲深い虎の独り言"
+    },
+    {
+      "key": "ingredients",
+      "value": "安城産大麦100%",
+      "product": "我が道を行く砂漠のライオンに月光"
+    },
+    {
+      "key": "hops",
+      "value": "モザイクホップ",
+      "product": "我が道を行く砂漠のライオンに月光"
+    }
+  ],
+  "products": [
+    {
+      "name": "尚、慈悲深い虎の独り言",
+      "abv": "5%",
+      "note": "Weizen。330ml。安城産大麦90%"
+    },
+    {
+      "name": "おしゃべり黒豹の浮気心",
+      "abv": "6%",
+      "note": "Bock。330ml"
+    },
+    {
+      "name": "泣き虫狼のがま口財布",
+      "abv": "5%",
+      "note": "Altbier。330ml。安城産大麦80%、ホップ3種類"
+    },
+    {
+      "name": "協調性のない羊の金屏風",
+      "abv": "5%",
+      "note": "Ginger Beer。330ml。ヴァイツェンをベースに国産生姜を加える"
+    },
+    {
+      "name": "我が道を行く砂漠のライオンに月光",
+      "abv": "6%",
+      "note": "Pale Ale。330ml。安城産大麦100%、モザイクホップ"
+    },
+    {
+      "name": "強靭な翼をもったベガサスの故郷",
+      "abv": "5%",
+      "note": "Pilsner。330ml。安城産大麦100%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "商品一覧（DEN ZOOLAND）",
+      "publisher": "安城デンビール 公式サイト",
+      "url": "https://den-beer.com/product/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "取り組み",
+      "publisher": "安城デンビール 公式サイト",
+      "url": "https://den-beer.com/initiatives/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "運営会社",
+      "publisher": "安城デンビール 公式サイト",
+      "url": "https://den-beer.com/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "商品名と画像altに食い違い（Ginger Weizen等）があるため見出し表記を採用。フルーツエールは products から省略。設立・創業年は公式に記載なし。",
+  "updated": "2026-12-23"
+}
