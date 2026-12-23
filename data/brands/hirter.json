@@ -1,0 +1,136 @@
+{
+  "id": "hirter",
+  "name": "ヒルター",
+  "nameEn": "Hirter",
+  "kana": "ひるたー",
+  "type": "beer",
+  "country": "at",
+  "area": "ケルンテン、ミヒェルドルフ（Hirt）",
+  "maker": "Privatbrauerei Hirt",
+  "founded": {
+    "year": 1270,
+    "what": "公式サイトの沿革で、司教座聖堂参事会の登録簿にフルデ（Hurde）の居酒屋が最初に文書で記された年（公式サイトはここからの醸造の伝統を「1270年から」とする）"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "Hirter Privat Pils"
+  },
+  "summary": "オーストリア・ケルンテンのミヒェルドルフ（Hirt）にある私営醸造所。公式サイトは、時間を重要な「原料」とするスロー・ブルーイングの醸造所だと説明している。",
+  "history": "公式サイトの沿革によると、1270年に司教座聖堂参事会の登録簿に居酒屋の記載があり、1846年にヤーコプ・マイヤーがヒルト（Hirt）の所領を取得した。1959年にネリー・メラーと娘のアストリッド・マチェット＝クレンが共同で引き継ぎ、2012年からクラウス・メラー博士とニキ・リーグラーが5代目・6代目として運営している。",
+  "production": "公式サイトによると、水は敷地内の24の山の湧き水だけを、処理せずに使う。大麦の多くは自家の畑のもので、アロマホップはミュールフィアテルの有機栽培とバイエルンのハラタウ産。発酵は2つのタンクを使う方式で、品種により5週間〜6か月熟成させる。",
+  "taste": "公式サイトは Hirter Privat Pils を、澄んだ明るい金色で、夏の花畑を思わせるホップの香りがあり、口当たりは柔らかくすっきりとして、後味は調和のとれた穏やかな苦みと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルス（Vollbier）",
+      "product": "Hirter Privat Pils"
+    },
+    {
+      "key": "yeast",
+      "value": "下面発酵酵母",
+      "product": "Hirter Privat Pils"
+    },
+    {
+      "key": "water",
+      "value": "敷地内の24の山の湧き水（処理せずに使用）"
+    },
+    {
+      "key": "hops",
+      "value": "ミュールフィアテルの有機栽培とハラタウ産のアロマホップ（醸造所全体の説明）"
+    },
+    {
+      "key": "fermentation",
+      "value": "2つのタンクによる発酵・熟成。品種により5週間〜6か月"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hirter Privat Pils",
+      "abv": "5.2%",
+      "note": "原初エキス分12.3°P。下面発酵"
+    },
+    {
+      "name": "Hirter Märzen",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Hirter Zwickl",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Hirter Weizen",
+      "note": "公式サイトの商品一覧に掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1846,
+      "what": "ヤーコプ・マイヤー（現オーナーの先祖）がヒルトの所領を取得する"
+    },
+    {
+      "year": 1959,
+      "what": "ネリー・メラーと娘のアストリッド・マチェット＝クレンが共同で醸造所を引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hirter（トップページ）",
+      "publisher": "Privatbrauerei Hirt 公式サイト",
+      "url": "https://www.hirterbier.at/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Privatbrauerei Hirt 公式サイト",
+      "url": "https://www.hirterbier.at/ueber-uns/geschichte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Brauprozess",
+      "publisher": "Privatbrauerei Hirt 公式サイト",
+      "url": "https://www.hirterbier.at/ueber-uns/brauprozess/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Sortiment",
+      "publisher": "Privatbrauerei Hirt 公式サイト",
+      "url": "https://www.hirterbier.at/sortiment/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Hirter Privat Pils",
+      "publisher": "Privatbrauerei Hirt 公式サイト",
+      "url": "https://www.hirterbier.at/produkt/hirter-privat-pils/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "沿革ページの「1493年から家族所有」は1846年の取得と食い違うため書かず。「ケルンテン唯一の中堅私営醸造所」などの自称、受賞は書かず。Rubin Bock・Herbstkult・Beerique Limited Edition は季節・限定のため載せていない。度数は Privat Pils のみ確認。",
+  "updated": "2026-12-24"
+}

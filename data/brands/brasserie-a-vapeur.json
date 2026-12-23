@@ -1,0 +1,116 @@
+{
+  "id": "brasserie-a-vapeur",
+  "name": "ブラスリー・ア・ヴァプール",
+  "nameEn": "Brasserie à Vapeur",
+  "kana": "ぶらすりー あ ゔぁぷーる",
+  "type": "beer",
+  "country": "be",
+  "area": "ピペ（Pipaix、ルーズ＝アン＝エノー）",
+  "maker": "Brasserie à Vapeur",
+  "founded": {
+    "year": 1785,
+    "what": "公式サイトのトップページが「1785: founded」とする年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "La Festiv'ale"
+  },
+  "summary": "ベルギー・ピペにある小さな醸造所。公式サイトによると、蒸気機関と大きな煙突で動き、ビールを「蒸気で」伝統にのっとって醸造している。",
+  "history": "公式サイトによると、1785年創業、1895年に近代化され、1984年に現在のオーナーが引き継いだ。1984年にピペの中心にあったビゼ醸造所が売りに出され、ジャン＝ルイが買い取り、2か月後に醸造が始まったと説明している。",
+  "production": "公式サイトによると、ビールは濾過せず、瓶または樽の中で発酵させる。見学者は公開の仕込みに立ち会うことができる。",
+  "taste": "公式サイトは La saison de Pipaix を、とても辛口でホップは通常程度、わずかに酸味があり、スパイスがよく効いたビールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽と小麦麦芽、ベルギー産ホップ5種、少量のローズマリー",
+      "product": "La Festiv'ale"
+    },
+    {
+      "key": "botanicals",
+      "value": "コショウ、ショウガ、スイートオレンジピール、キュラソー、八角",
+      "product": "La saison de Pipaix"
+    },
+    {
+      "key": "botanicals",
+      "value": "クミン、スイートオレンジピール",
+      "product": "Vapeur en Folie"
+    },
+    {
+      "key": "botanicals",
+      "value": "焙煎チコリ、コリアンダー、スイートオレンジピール",
+      "product": "La Vapeur Cochonne"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過（瓶または樽の中で発酵）"
+    }
+  ],
+  "products": [
+    {
+      "name": "La saison de Pipaix",
+      "note": "公式サイトは1785年から造られている地元のビールと説明。度数の表示は未入力だったため載せない"
+    },
+    {
+      "name": "Vapeur en Folie",
+      "note": "強めのブロンドエール。1986年に誕生と記載"
+    },
+    {
+      "name": "La Vapeur Cochonne",
+      "note": "強めのアンバー色のビール。1992年に誕生と記載"
+    },
+    {
+      "name": "La Festiv'ale",
+      "abv": "5%",
+      "note": "公式サイトは「ホワイト・セゾン」系のビールとして紹介している"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1984,
+      "what": "ピペのビゼ醸造所が売りに出され、ジャン＝ルイが買い取って醸造を再開する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie à Vapeur（トップページ）",
+      "publisher": "Brasserie à Vapeur 公式サイト",
+      "url": "http://www.vapeur.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "La brasserie",
+      "publisher": "Brasserie à Vapeur 公式サイト",
+      "url": "https://vapeur.com/index.php/la-brasserie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Les bières",
+      "publisher": "Brasserie à Vapeur 公式サイト",
+      "url": "https://vapeur.com/index.php/les-bieres/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "「蒸気機関で動く」点は La brasserie ページの記述。3銘柄の度数は表示が 0% の未入力だったため載せていない。Festiv'ale のスタイル表記（White Saison）は取得結果による。",
+  "updated": "2026-12-24"
+}

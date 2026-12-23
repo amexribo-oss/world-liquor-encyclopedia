@@ -1,0 +1,121 @@
+{
+  "id": "brasserie-meteor",
+  "name": "ブラスリー・メテオール",
+  "nameEn": "Brasserie Meteor",
+  "kana": "ぶらすりー めておーる",
+  "type": "beer",
+  "country": "fr",
+  "area": "アルザス地方、オシュフェルデン（Hochfelden）",
+  "maker": "Brasserie Meteor",
+  "founded": {
+    "year": 1640,
+    "what": "公式サイトの沿革で、ジャン・クラインがオシュフェルデンに醸造所を創業した年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Meteor Pils"
+  },
+  "summary": "フランス・アルザス地方のオシュフェルデンにある、家族経営の独立した醸造所。公式サイトによると、ハーグ家が8代目として運営し、ビールはすべて同地の歴史ある敷地で醸造している。",
+  "history": "公式サイトの沿革によると、1640年にジャン・クラインが創業し、1844年にマルタン・メッツガーが買い取った。1898年にマリー＝ルイーズ・メッツガーとルイ・ハーグが結婚して Metzger & Haag となり、1925年に社名を METEOR に改めた。1927年には Meteor Pils が造られたと記している。",
+  "production": "公式サイトによると、大麦麦芽はすべてフランス産で、多くは醸造所から30km圏内のもの。アロマホップの約90%はアルザス産で、Meteor IPA にはアメリカ産ホップも使う。酵母は自社で増殖させ、5〜6回まで再利用すると説明している。",
+  "taste": "公式サイトは Meteor Pils を、澄んだ淡い黄色で、花を思わせるホップの香りが強く、ほどよく効いたホップの苦みがあって、軽く飲みやすいと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルス（下面発酵）",
+      "product": "Meteor Pils"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツ（チェコ産）とストリセルシュパルト（アルザス産）",
+      "product": "Meteor Pils"
+    },
+    {
+      "key": "malt",
+      "value": "大麦麦芽はすべてフランス産で、多くは醸造所から30km圏内（醸造所全体の説明）"
+    },
+    {
+      "key": "yeast",
+      "value": "自社で増殖させた酵母を5〜6回まで再利用（醸造所全体の説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Meteor Pils",
+      "abv": "5%",
+      "note": "26 IBU。公式サイトは1927年からのビールで、下面発酵と記載"
+    },
+    {
+      "name": "Meteor IPA",
+      "note": "公式サイトの商品一覧に掲載。アメリカ産ホップを使うと記載"
+    },
+    {
+      "name": "Meteor Hefeweizen",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Meteor Lager",
+      "note": "公式サイトの商品一覧に掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1844,
+      "what": "マルタン・メッツガーが醸造所を買い取る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie Meteor（トップページ）",
+      "publisher": "Brasserie Meteor 公式サイト",
+      "url": "http://www.brasserie-meteor.fr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "La brasserie",
+      "publisher": "Brasserie Meteor 公式サイト",
+      "url": "https://www.brasserie-meteor.fr/la-brasserie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Nos bières",
+      "publisher": "Brasserie Meteor 公式サイト",
+      "url": "https://www.brasserie-meteor.fr/nos-bieres/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.malt",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Meteor Pils",
+      "publisher": "Brasserie Meteor 公式サイト",
+      "url": "https://www.brasserie-meteor.fr/nos-bieres/meteor-pils/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "history",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "沿革・商品一覧は要約でしか取得できず。沿革ページ内に年の重複・不整合があるため、1925年までと1927年のPilsのみ記載。「フランス最古の家族経営」「フランス初のピルスナー」などの自称は書かず。Noël・Printemps など季節のビールや年2回の限定ビールは載せていない。",
+  "updated": "2026-12-24"
+}

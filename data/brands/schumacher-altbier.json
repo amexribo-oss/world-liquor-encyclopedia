@@ -1,0 +1,158 @@
+{
+  "id": "schumacher-altbier",
+  "name": "シューマッハ",
+  "nameEn": "Schumacher Altbier-Manufaktur",
+  "kana": "しゅーまっはー あるとびあ",
+  "type": "beer",
+  "country": "de",
+  "area": "デュッセルドルフ（オストシュトラーセのシュタムハウス）",
+  "founded": {
+    "year": 1838,
+    "what": "公式サイトの沿革で、ビール醸造者ヨハン・マティアス・シューマッハが醸造所「Im Sonnenaufgang」を購入した年"
+  },
+  "abv": {
+    "value": "4.6%",
+    "product": "Schumacher Alt"
+  },
+  "summary": "ドイツ・デュッセルドルフでアルトビールを造る醸造所。公式サイトによると、オストシュトラーセのシュタムハウスとボルカー通りの「Im Goldenen Kessel」という2つの飲食店を持ち、2018年に「Schumacher Altbier-Manufaktur」へ名称を変えた。",
+  "history": "公式サイトの沿革によると、1838年にヨハン・マティアス・シューマッハがカールシュタットの醸造所「Im Sonnenaufgang」を購入し、1871年にフェルディナントI世が叔父から引き継いでオストシュトラーセへ移した。2013年は175周年にあたり、1838er が生まれた年だと記している。",
+  "production": "公式サイトによると、Schumacher Alt はテットナンガー（Tettnanger）ホップ、複数の麦芽のブレンド、デュッセルドルフの水、自家の Schumacher 酵母で造る上面発酵のビール。醸造工程のページには、主発酵は20℃で3日、貯蔵は約3℃で約4週間と説明がある。",
+  "taste": "公式サイトは Schumacher Alt を、すっきりとして少し麦芽感があり、ホップの個性が際立つ、爽やかで飲みやすいアルトビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アルトビール（上面発酵）"
+    },
+    {
+      "key": "hops",
+      "value": "テットナンガー（Tettnanger）",
+      "product": "Schumacher Alt"
+    },
+    {
+      "key": "malt",
+      "value": "複数の麦芽のブレンド",
+      "product": "Schumacher Alt"
+    },
+    {
+      "key": "yeast",
+      "value": "自家の Schumacher 酵母（上面発酵酵母）"
+    },
+    {
+      "key": "water",
+      "value": "デュッセルドルフの水",
+      "product": "Schumacher Alt"
+    },
+    {
+      "key": "fermentation",
+      "value": "主発酵は20℃で3日。その後約3℃で約4週間貯蔵（醸造工程のページの説明）"
+    },
+    {
+      "key": "malt",
+      "value": "複数の大麦麦芽（Red X 麦芽を含む）",
+      "product": "1838er"
+    },
+    {
+      "key": "hops",
+      "value": "Galaxy（オーストラリア産）と Cascade（アメリカ産）のアロマホップ",
+      "product": "1838er"
+    }
+  ],
+  "products": [
+    {
+      "name": "Schumacher Alt",
+      "abv": "4.6%",
+      "note": "原初エキス分11.6°P、琥珀色。公式サイトの説明は「Erfrischend und süffig」"
+    },
+    {
+      "name": "1838er",
+      "abv": "5.0%",
+      "note": "2013年5月1日、175周年に合わせて登場したアルトビール。原初エキス分12.6°P。公式サイトは通年の商品として掲載"
+    },
+    {
+      "name": "Schumacher Latzen",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Schumacher Alkoholfrei 0,0% \"Ohne Jedöns\"",
+      "abv": "0.0%",
+      "note": "公式サイトの商品一覧に掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1871,
+      "what": "フェルディナントI世・シューマッハが叔父のヨハン・マティアスから醸造所を引き継ぎ、オストシュトラーセへ移す"
+    },
+    {
+      "year": 1955,
+      "what": "フェルディナントII世が甥のブラウマイスター、ハンス・シュニッツラーとその妻テアに売却する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Schumacher Altbier-Manufaktur（トップページ）",
+      "publisher": "Schumacher 公式サイト",
+      "url": "https://www.schumacher-alt.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Schumacher 公式サイト",
+      "url": "https://schumacher-alt.de/geschichte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Brauprozess",
+      "publisher": "Schumacher 公式サイト",
+      "url": "https://schumacher-alt.de/brauerei/brauprozess/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Schumacher Alt",
+      "publisher": "Schumacher 公式サイト",
+      "url": "https://schumacher-alt.de/unser-alt/schumacher-alt/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.water",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "1838er",
+      "publisher": "Schumacher 公式サイト",
+      "url": "https://schumacher-alt.de/unser-alt/1838er/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "Brauprozess ページは要約でしか取得できず、一般的な説明の可能性があるため、発酵・貯蔵の数値は spec.fermentation と production に限定。ホップ産地（ハラタウ）の記述が取得結果で食い違うため書かず。「最古のハウスブラウエライ」の自称は書かず。",
+  "updated": "2026-12-24"
+}

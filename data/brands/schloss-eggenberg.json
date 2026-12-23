@@ -1,0 +1,98 @@
+{
+  "id": "schloss-eggenberg",
+  "name": "シュロス・エッゲンベルク",
+  "nameEn": "Brauerei Schloss Eggenberg",
+  "kana": "しゅろす えっげんべるく",
+  "type": "beer",
+  "country": "at",
+  "area": "フォルヒドルフ（Eggenberg）",
+  "maker": "Stöhr GmbH & Co KG",
+  "founded": {
+    "year": 1681,
+    "what": "公式サイトが「1681年からエッゲンベルクでビールが造られている」とする年（沿革では、ミヒャエル・ヴァイスマンがシュティフト・クレムスミュンスターから醸造所を取得した年）"
+  },
+  "summary": "オーストリア・フォルヒドルフのエッゲンベルクにある私営醸造所。公式サイトによると、歴史的な建物と現代的な醸造設備を組み合わせてビールを造り、シュテール家が8代目として運営している。",
+  "history": "公式サイトの沿革によると、1681年にミヒャエル・ヴァイスマンがシュティフト・クレムスミュンスターから醸造所を取得し、それ以前は自家用の醸造だった。1803年にヨハン・ゲオルク・フォルスティンガーが買い取り、1981年にカール・シュテール博士が引き継ぎ、2011年からフーベルト・シュテールが8代目として運営している。",
+  "production": "公式サイトは、歴史的な建物と現代的な醸造設備・技術を組み合わせて醸造していると説明しているが、具体的な醸造工程や原料は書かれていない。",
+  "taste": "公式サイトは Hopfenkönig を「feinherb-elegant」（繊細な苦みで上品）、Classic Märzen を「natürlich-frisch」、Gold を「ausgewogen-vollmundig」（バランスがよくコクがある）と紹介している。",
+  "products": [
+    {
+      "name": "Hopfenkönig",
+      "note": "公式サイトは「feinherb-elegant」と紹介。「ビアクラシカー」の区分"
+    },
+    {
+      "name": "Classic Märzen",
+      "note": "公式サイトは「natürlich-frisch」と紹介。「ビアクラシカー」の区分"
+    },
+    {
+      "name": "Gold",
+      "note": "公式サイトは「ausgewogen-vollmundig」と紹介。「ビアクラシカー」の区分"
+    },
+    {
+      "name": "Leichtsinn",
+      "note": "アルコール分を抑えたビール（alkoholreduziert）。公式サイトは「spritzig-leicht」と紹介"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1681,
+      "what": "ミヒャエル・ヴァイスマンがシュティフト・クレムスミュンスターから醸造所を取得する"
+    },
+    {
+      "year": 1803,
+      "what": "ヨハン・ゲオルク・フォルスティンガー（現在の所有者一族の先祖）が醸造所を買い取る"
+    },
+    {
+      "year": 1981,
+      "what": "カール・シュテール博士が醸造所を引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei Schloss Eggenberg（トップページ）",
+      "publisher": "Brauerei Schloss Eggenberg 公式サイト",
+      "url": "https://www.schloss-eggenberg.at/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Das Bier zum Salzkammergut",
+      "publisher": "Brauerei Schloss Eggenberg 公式サイト",
+      "url": "https://www.schloss-eggenberg.at/privatbrauerei/das-bier-zum-salzkammergut/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Neues hat Tradition",
+      "publisher": "Brauerei Schloss Eggenberg 公式サイト",
+      "url": "https://www.schloss-eggenberg.at/privatbrauerei/neues-hat-tradition/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "owners",
+        "summary"
+      ]
+    },
+    {
+      "title": "Bierklassiker",
+      "publisher": "Brauerei Schloss Eggenberg 公式サイト",
+      "url": "https://www.schloss-eggenberg.at/biere-category/bierklassiker/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "度数・原料はトップ・一覧ページに無く未確認のため abv は null、specs は空。Samichlaus 各種・Urbock・Goldener Bock・Sommerfrisch など季節・限定の可能性があるものは載せていない。沿革ページは要約でしか取得できず。",
+  "updated": "2026-12-24"
+}

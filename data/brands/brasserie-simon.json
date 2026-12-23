@@ -1,0 +1,133 @@
+{
+  "id": "brasserie-simon",
+  "name": "ブラスリー・シモン",
+  "nameEn": "Brasserie Simon",
+  "kana": "ぶらすりー しもん",
+  "type": "beer",
+  "country": "lu",
+  "area": "ヴィルツ",
+  "maker": "Brasserie Simon",
+  "founded": {
+    "year": 1824,
+    "what": "公式サイトの沿革で、ヴィルツのなめし職人ジョルジュ・ポーリーが川沿いの自分の土地に醸造所を創業した年"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Simon Pils"
+  },
+  "summary": "ルクセンブルクのヴィルツにある、独立した家族経営の醸造所。公式サイトによると、5代続けて同じ一族が営み、Simon、Ourdaller、Okult などのブランドのビールをルクセンブルクで醸造している。",
+  "history": "公式サイトの沿革によると、1824年にジョルジュ・ポーリーが創業した。1891年にシャルル・マチューとジュール・シモンが競売で買い取り、1906年にジュール・シモンが単独の所有者になった。2000年にジャック・フォンテーヌが単独の所有者となり、2017年にベティ・フォンテーヌが一族の持ち分を買い取って唯一の株主になった。",
+  "production": "公式サイトの生産のページによると、発酵は開放槽での主発酵と、その後の密閉槽での熟成の2段階に分ける。ろ過は必須ではないと説明している。",
+  "taste": "公式サイトは Simon Pils を、ホップが効いて意図的に苦みをつけた、フレッシュなブロンドのピルスと紹介している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "主発酵は開放槽、その後に密閉槽で熟成"
+    },
+    {
+      "key": "malt",
+      "value": "大麦麦芽3分の2、麦芽にしていないスペルト小麦3分の1",
+      "product": "Simon Dinkel"
+    },
+    {
+      "key": "ingredients",
+      "value": "スペルト小麦はヴィルツの農家産と記載",
+      "product": "Simon Dinkel"
+    },
+    {
+      "key": "ingredients",
+      "value": "ライ麦と大麦麦芽。ライ麦はアンシェランジュの Ferme Fischbach 産（有機）と記載",
+      "product": "Ourdaller Karel"
+    }
+  ],
+  "products": [
+    {
+      "name": "Simon Pils",
+      "abv": "4.8%",
+      "note": "公式サイトの区分は伝統的なブロンドのピルス"
+    },
+    {
+      "name": "Simon Régal",
+      "abv": "5.5%",
+      "note": "公式サイトの区分はブロンドの「ドルトムンダー」タイプ。ピルスよりホップが穏やかで丸みがあると紹介"
+    },
+    {
+      "name": "Simon Dinkel",
+      "abv": "4.5%",
+      "note": "無濾過。大麦麦芽3分の2、スペルト小麦3分の1と紹介"
+    },
+    {
+      "name": "Ourdaller Karel",
+      "abv": "5.0%",
+      "note": "無濾過のライ麦のスペシャルビール。パンのような香りと味と紹介"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1891,
+      "what": "ポーリー家が醸造所を離れ、シャルル・マチューとジュール・シモンが競売で買い取る"
+    },
+    {
+      "year": 1906,
+      "what": "シャルル・マチューが退き、ジュール・シモンが単独の所有者になる"
+    },
+    {
+      "year": 2000,
+      "what": "ジャック・フォンテーヌが単独の所有者になる"
+    },
+    {
+      "year": 2017,
+      "what": "ベティ・フォンテーヌが一族の持ち分を買い取り、唯一の株主になる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie Simon（トップページ）",
+      "publisher": "Brasserie Simon 公式サイト",
+      "url": "https://www.brasseriesimon.lu/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Historique",
+      "publisher": "Brasserie Simon 公式サイト",
+      "url": "https://www.brasseriesimon.lu/historique.php",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "owners",
+        "summary"
+      ]
+    },
+    {
+      "title": "Production",
+      "publisher": "Brasserie Simon 公式サイト",
+      "url": "https://www.brasseriesimon.lu/production.php",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Gamme",
+      "publisher": "Brasserie Simon 公式サイト",
+      "url": "https://www.brasseriesimon.lu/gamme.php",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "歴史・生産のページは要約でしか取得できず。生産ページの発酵期間は『上面発酵（スペシャルビール）』『下面発酵』の一般的な記述の可能性がある。Ourdaller Wëllen はページ内で度数表記が食い違うため（5.5%と6.0%）載せていない。Simon Noël・Okult Summer は季節・限定のため載せていない。「ルクセンブルクで唯一の開放槽」という自称は書かず。",
+  "updated": "2026-12-24"
+}

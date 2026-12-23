@@ -1,0 +1,124 @@
+{
+  "id": "brasserie-castelain",
+  "name": "ブラスリー・カステラン",
+  "nameEn": "Brasserie Castelain",
+  "kana": "ぶらすりー かすてらん",
+  "type": "beer",
+  "country": "fr",
+  "area": "ベニフォンテーヌ（Bénifontaine）",
+  "maker": "Brasserie Castelain",
+  "founded": {
+    "year": 1926,
+    "what": "公式サイトの沿革で、デロメル三兄弟（セラン、フランソワ、コルニル）がベニフォンテーヌに醸造所を創設した年"
+  },
+  "abv": {
+    "value": "6.8%",
+    "product": "Ch'ti Blonde"
+  },
+  "summary": "フランス北部のベニフォンテーヌにある醸造所。公式サイトによると、北フランスのビールの伝統を重んじて醸造し、Ch'ti、Jade、La Cadette などのビールを造っている。",
+  "history": "公式サイトの沿革によると、1926年にデロメル三兄弟が創設し、1966年にロラン・カステランとマリー＝ルイーズ夫妻が買い取った。その後ロランの息子イヴが経営を継ぎ、2008年にアニック、2018年に甥のニコラへと運営が引き継がれた。",
+  "production": "公式サイトは、北フランスのビールの伝統を最大限に尊重して造ると説明している。Ch'ti Blonde は、醸造と発酵のあと、静かで涼しい貯蔵庫で「長い週」をかけて休ませ、バランスを整えると記している。",
+  "taste": "公式サイトは Ch'ti Blonde を、金色の液色に豊かな白い泡があり、麦芽と花の香りに、穀物とホップの花のような風味、やさしい蜜のような甘み、繊細な苦みがあると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ビエール・ド・ガルド（bière de garde）のブロンド",
+      "product": "Ch'ti Blonde"
+    },
+    {
+      "key": "fermentation",
+      "value": "醸造・発酵のあと、貯蔵庫で長い週をかけて休ませる",
+      "product": "Ch'ti Blonde"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ch'ti Blonde",
+      "abv": "6.8%",
+      "note": "ビエール・ド・ガルド。公式サイトは常時生産（Permanente）と表示。33cl・75cl 瓶、缶、樽がある"
+    },
+    {
+      "name": "Ch'ti Ambrée",
+      "note": "公式サイトの Ch'ti 一覧に掲載。ビエール・ド・ガルド。常時生産と表示"
+    },
+    {
+      "name": "Ch'ti Triple",
+      "note": "公式サイトの Ch'ti 一覧に掲載。ビエール・ド・ガルド。常時生産と表示"
+    },
+    {
+      "name": "Ch'ti IPA",
+      "note": "公式サイトの Ch'ti 一覧に掲載。常時生産と表示"
+    },
+    {
+      "name": "Jade",
+      "note": "公式サイトの商品一覧に掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1966,
+      "what": "ロラン・カステランとマリー＝ルイーズ夫妻が醸造所を買い取る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie Castelain（トップページ）",
+      "publisher": "Brasserie Castelain 公式サイト",
+      "url": "https://brasseriecastelain.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Histoire",
+      "publisher": "Brasserie Castelain 公式サイト",
+      "url": "https://brasseriecastelain.com/histoire",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Savoir-faire",
+      "publisher": "Brasserie Castelain 公式サイト",
+      "url": "https://brasseriecastelain.com/savoir-faire",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Ch'ti",
+      "publisher": "Brasserie Castelain 公式サイト",
+      "url": "https://brasseriecastelain.com/chti",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Ch'ti Blonde",
+      "publisher": "Brasserie Castelain 公式サイト",
+      "url": "https://brasseriecastelain.com/chti/blonde",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトに年齢確認の表示があったが回答せず、本文は取得できた。Ch'ti の創作年は沿革ページで1978年・1979年と揺れるため書かず。Jade の『初のオーガニック』などの自称は書かず。Ch'ti Blonde 以外の度数は未確認。",
+  "updated": "2026-12-24"
+}

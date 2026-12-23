@@ -1,0 +1,100 @@
+{
+  "id": "oud-beersel",
+  "name": "アウド・ベールセル",
+  "nameEn": "Oud Beersel",
+  "kana": "あうど べーるせる",
+  "type": "beer",
+  "country": "be",
+  "area": "ベールセル（ブリュッセルから約10km）",
+  "maker": "Oud Beersel",
+  "founded": {
+    "year": 1882,
+    "what": "公式サイトの沿革で、ヘンリ・ヴァンデルヴェルデがベールセルに醸造所を創業した年（のちに Oud Beersel と改称）"
+  },
+  "summary": "ブリュッセルから約10kmのベールセルにある、ゲーズ（geuze）のブレンダリー。公式サイトによると、小さなチームで、自分たちのビールをブレンド・瓶詰め・提供している。",
+  "history": "公式サイトによると、1882年にヘンリ・ヴァンデルヴェルデが創業し、1953〜54年に息子のヘンリ（醸造技師）が継いで Oud Beersel と改称した。2002年に醸造所とビアハウスは閉鎖されたが、ゲルト・クリスティアーンスが復活させ、新会社を2005年7月に設立、同年11月に再開した。",
+  "production": "公式サイトによると、麦汁は自社の配合で外部の醸造所に造らせ、木製のフーダー（大樽）で発酵・熟成させる。ゲーズは、1年・2年・3年熟成のランビックをブレンドして造り、オウデ・クリーク（Oude Kriek）はランビックでチェリーを発酵させる。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ランビック、ゲーズ（Oude Geuze）、クリーク（Oude Kriek）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ランビックは自然発酵（トップページの説明）。ゲーズは1年・2年・3年熟成のランビックのブレンドで、1年物の糖と酵母で瓶内再発酵させる"
+    },
+    {
+      "key": "cask",
+      "value": "木製のフーダー（foeder）。小さな樽（pipe）から120hlのものまで"
+    }
+  ],
+  "products": [
+    {
+      "name": "Oude Geuze Oud Beersel",
+      "note": "公式サイトのゲーズの一覧に掲載"
+    },
+    {
+      "name": "Oude Kriek Oud Beersel",
+      "note": "公式サイトのクリークの一覧に掲載"
+    },
+    {
+      "name": "Oude Lambiek Oud Beersel",
+      "note": "公式サイトの一覧に3年・4年熟成の表示がある"
+    },
+    {
+      "name": "Bersalis Tripel",
+      "note": "公式サイトの上面発酵ビール（Top fermentation）の一覧に掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1991,
+      "what": "ダニー・ドラプスが引き継ぎ、ランビックの生産の半分を外部委託する"
+    },
+    {
+      "year": 2005,
+      "what": "2002年の閉鎖後、ゲルト・クリスティアーンスが醸造所を復活させ、新会社を7月に設立（11月に再開）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Oud Beersel（トップページ）",
+      "publisher": "Oud Beersel 公式サイト",
+      "url": "https://oudbeersel.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.style",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Brewery",
+      "publisher": "Oud Beersel 公式サイト",
+      "url": "https://oudbeersel.com/brewery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our beers",
+      "publisher": "Oud Beersel 公式サイト",
+      "url": "https://oudbeersel.com/our-beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "ビール一覧のページに度数の表示が無く abv は null。限定・終売の商品（Barrel Selection 各種、Previous editions）は載せていない。トップページの「ランビックは自然発酵」は一般的な説明の可能性があり、麦汁を外部で醸造する点は沿革ページの記述。",
+  "updated": "2026-12-24"
+}

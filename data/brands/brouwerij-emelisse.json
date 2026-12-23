@@ -1,0 +1,116 @@
+{
+  "id": "brouwerij-emelisse",
+  "name": "エメリッセ",
+  "nameEn": "Brouwerij Emelisse",
+  "kana": "えめりっせ",
+  "type": "beer",
+  "country": "nl",
+  "area": "ゴース",
+  "maker": "Brouwerij Emelisse",
+  "founded": {
+    "year": 2005,
+    "what": "公式サイトが、需要の増加を受けてカンペルラントに自前の醸造所を開いた日（10月29日）の年。公式サイトのトップページも「2005年から」と記す"
+  },
+  "abv": {
+    "value": "8.0%",
+    "product": "Emelisse Tripel"
+  },
+  "summary": "オランダ・ゴースの町の中心部、歴史的建造物の中で醸造するクラフトブルワリー。公式サイトによると、完全に独立した醸造所で、樽熟成を得意としている。",
+  "history": "公式サイトによると、1990年代後半に、ゼーラントのノールト＝ベフェラント自治体を紹介するため、地元産の大麦麦芽によるクラフトビールが企画された。1998年9月に Stichting Emelisse が設立され、2005年10月29日にカンペルラントに自前の醸造所を開いた。2016年末に醸造をゴースの Brouwerij Slot Oostende へ移し、2017年初めに最初のビールが造られた。",
+  "production": "公式サイトによると、水・麦芽・酵母・ホップを基本に、原料は世界各地から調達し、果実やハーブなどの天然の香味を加えるビールもある。醸造所はゴース市中心部の国の記念物の建物にあり、1回の仕込み量は4,000リットルと記している。",
+  "taste": "公式サイトは Tripel を、花のような香りに控えめな甘みが添い、フルーティーな苦みとコクのある甘い口当たりで、心地よい苦みが後に残ると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "トリペル（Tripel）",
+      "product": "Emelisse Tripel"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、麦芽、酵母、ホップを基本とし、果実やハーブなどの天然の香味を加えるビールもある（醸造所全体の説明）"
+    },
+    {
+      "key": "cask",
+      "value": "樽熟成を得意としていると記載（元ウイスキー・バーボン・ラム・コニャックの樽の風味を持つビールの紹介もある）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tripel",
+      "abv": "8.0%",
+      "note": "33cl。花の香りと控えめな甘みと紹介"
+    },
+    {
+      "name": "Blond IPA",
+      "abv": "5.8%",
+      "note": "33cl。ホップが香りと味に出つつ、バランスよく飲みやすいと紹介"
+    },
+    {
+      "name": "Black IPA",
+      "abv": "8.0%",
+      "note": "33cl。濃色の麦芽を使い、苦みと味わいの均衡があると紹介"
+    },
+    {
+      "name": "Espresso Stout",
+      "abv": "9.5%",
+      "note": "33cl"
+    },
+    {
+      "name": "Imperial Stout",
+      "abv": "11.0%",
+      "note": "33cl。焙煎麦芽によるコーヒー、チョコレート、エスプレッソの風味があると紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Emelisse（トップページ）",
+      "publisher": "Brouwerij Emelisse 公式サイト",
+      "url": "https://emelisse.nl/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Brouwerij",
+      "publisher": "Brouwerij Emelisse 公式サイト",
+      "url": "https://emelisse.nl/brouwerij/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Bieren",
+      "publisher": "Brouwerij Emelisse 公式サイト",
+      "url": "https://emelisse.nl/bieren/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Tripel",
+      "publisher": "Brouwerij Emelisse 公式サイト",
+      "url": "https://emelisse.nl/product/tripel/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式ページはどれも要約でしか取得できず。創業年はトップページ（since 2005）と沿革（自前醸造所の開設）に基づく。「国内最古の建物」などの記述は書かず。限定品（Christmas Vintage など）は載せていない。",
+  "updated": "2026-12-24"
+}

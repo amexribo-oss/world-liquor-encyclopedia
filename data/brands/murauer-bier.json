@@ -1,0 +1,116 @@
+{
+  "id": "murauer-bier",
+  "name": "ムラウアー",
+  "nameEn": "Murauer Bier",
+  "kana": "むらうあー",
+  "type": "beer",
+  "country": "at",
+  "area": "ムラウ",
+  "maker": "Brauerei Murau eGen",
+  "founded": {
+    "year": 1910,
+    "what": "公式サイトが「seit 1910」として挙げる、醸造所が協同組合（Genossenschaft）として組織された年"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "Murauer Märzen"
+  },
+  "summary": "オーストリア・ムラウの協同組合形態の醸造所。公式サイトによると、国際的な企業グループには属さず、地域のものだと説明している。",
+  "history": "公式サイトによると、ムラウでは1495年からビールが造られていて、醸造所は1910年から協同組合として組織されている。2010年からムラウは「ビールの町（Bierstadt）」を名乗っている。",
+  "production": "公式サイトは、ムラウの澄んだ水ときれいな空気を立地の強みとして挙げている。Zwickl は無濾過で、自然のままのビールと説明している。",
+  "taste": "公式サイトは Murauer Märzen を、グラスの中で黄金色をした調和のとれた味わいで、細やかな麦芽の風味とバランスのよいホップの苦みがあると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ",
+      "product": "Murauer Märzen"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ（アロマホップを使うと記載）",
+      "product": "Murauer Pils"
+    },
+    {
+      "key": "style",
+      "value": "フォルビア（Vollbier）",
+      "product": "Murauer Märzen"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過（naturbelassen, unfiltriert と記載）",
+      "product": "Murauer Zwickl"
+    }
+  ],
+  "products": [
+    {
+      "name": "Murauer Märzen",
+      "abv": "5.2%",
+      "note": "公式サイトの区分は Vollbier。「Der Klassiker seit 1495」と紹介"
+    },
+    {
+      "name": "Murauer Pils",
+      "abv": "5.1%",
+      "note": "公式サイトの区分は Vollbier。アロマホップによる爽やかですっきりした性格と紹介"
+    },
+    {
+      "name": "Murauer Dunkel",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Murauer Zwickl",
+      "note": "公式サイトは「naturbelassen, unfiltriert」と紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Murauer Bier（トップページ）",
+      "publisher": "Brauerei Murau 公式サイト",
+      "url": "https://www.murauerbier.at/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "products",
+        "spec.filtration",
+        "production"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Brauerei Murau 公式サイト",
+      "url": "https://www.murauerbier.at/home/brauerei/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Murauer Märzen",
+      "publisher": "Brauerei Murau 公式サイト",
+      "url": "https://www.murauerbier.at/produkt/murauer-maerzen/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Murauer Pils",
+      "publisher": "Brauerei Murau 公式サイト",
+      "url": "https://www.murauerbier.at/produkt/murauer-pils/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く、founded は協同組合としての組織の年（seit 1910）。1495年は『ムラウでビールが造られている年』で、創業とは書かれていない。トップページに度数の表示は無く、度数は各商品ページ。「最も人気」「受賞」「EMAS 初認証」などは書かず。Bockbier は季節品のため載せていない。",
+  "updated": "2026-12-24"
+}

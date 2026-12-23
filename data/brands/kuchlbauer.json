@@ -1,0 +1,118 @@
+{
+  "id": "kuchlbauer",
+  "name": "クフルバウアー",
+  "nameEn": "Brauerei zum Kuchlbauer",
+  "kana": "くふるばうあー",
+  "type": "beer",
+  "country": "de",
+  "area": "アーベンスベルク",
+  "maker": "Brauerei zum Kuchlbauer",
+  "abv": {
+    "value": "5.2%",
+    "product": "Kuchlbauer Weisse"
+  },
+  "summary": "ドイツ・アーベンスベルクにある、ヴァイスビア（小麦ビール）の醸造所。公式サイトによると、ホップ産地ハラタウの北の入口に位置し、家族経営で現在は9代目が営んでいる。",
+  "history": "公式サイトによると、アーベンスベルクの本館は1300年ごろにアーベンスベルク伯から醸造権を得た。1751年に当時の当主が「Kuchlpaur」としてレーゲンスブルク司教へ食料を納めたことが名の由来で、1903年に現在の一族が醸造所を取得した。",
+  "production": "公式サイトによると、バイエルンのビール純粋令にのっとり、「Kupferkesseln」（銅の釜）で一仕込みずつ醸造し、自家の酵母株と自前の井戸水、ハラタウのホップを使う。地元の農家5軒が、この醸造所専用の大麦を栽培している。",
+  "taste": "公式サイトは Kuchlbauer Weisse を、バナナと熟したアンズを思わせるフルーティーな香りに、まろやかで丸みのある口当たり、穏やかで繊細なホップの苦みがあると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ヘーフェヴァイツェン（酵母入りの小麦ビール、上面発酵）",
+      "product": "Kuchlbauer Weisse"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、小麦麦芽、大麦麦芽、ホップ、酵母",
+      "product": "Kuchlbauer Weisse"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウのホップ"
+    },
+    {
+      "key": "yeast",
+      "value": "自家の酵母株"
+    },
+    {
+      "key": "water",
+      "value": "自前の井戸水（Brunnenwasser）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kuchlbauer Weisse",
+      "abv": "5.2%",
+      "note": "原初エキス分11.9%（重量パーセント）。上面発酵の酵母入り小麦ビールと紹介"
+    },
+    {
+      "name": "Turmweisse",
+      "note": "公式サイトのヴァイスビア一覧に掲載"
+    },
+    {
+      "name": "Alte Liebe",
+      "note": "公式サイトのヴァイスビア一覧に掲載"
+    },
+    {
+      "name": "Aloysius",
+      "note": "公式サイトのヴァイスビア一覧に掲載"
+    },
+    {
+      "name": "Alkoholfreie Weisse",
+      "note": "公式サイトのヴァイスビア一覧に掲載（ノンアルコール）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei zum Kuchlbauer（トップページ）",
+      "publisher": "Brauerei zum Kuchlbauer 公式サイト",
+      "url": "https://www.kuchlbauer.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Familienbrauerei",
+      "publisher": "Brauerei zum Kuchlbauer 公式サイト",
+      "url": "https://kuchlbauer.de/bier-und-kunst/familienbrauerei/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Weissbiere",
+      "publisher": "Brauerei zum Kuchlbauer 公式サイト",
+      "url": "https://kuchlbauer.de/bier-und-kunst/weissbiere/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.hops",
+        "spec.yeast",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Kuchlbauer Weisse",
+      "publisher": "Brauerei zum Kuchlbauer 公式サイト",
+      "url": "https://kuchlbauer.de/bier-und-kunst/weissbiere/kuchlbauer-weisse/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "founded は出典に創業年が無く null（1300年ごろは醸造権の取得で、創業とは書かれていない）。「世界最古級の醸造権」という自称は書かず。トップページには所在地の記載が無く、所在地はファミリー醸造所のページから。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "brasserie-de-brunehaut",
+  "name": "ブラスリー・ド・ブリュヌオー",
+  "nameEn": "Brasserie de Brunehaut",
+  "kana": "ぶらすりー どぅ ぶりゅぬおー",
+  "type": "beer",
+  "country": "be",
+  "area": "ブリュヌオー（トゥルネー近郊）",
+  "maker": "Brasserie de Brunehaut",
+  "founded": {
+    "year": 1890,
+    "what": "公式サイトが、トゥルネーのサン・マルタン修道院のレシピを復活させて醸造所を創業したとする年"
+  },
+  "abv": {
+    "value": "8%",
+    "product": "Brunehaut Triple"
+  },
+  "summary": "ベルギー・トゥルネー近郊のブリュヌオーにあるクラフト醸造所。公式サイトによると、有機栽培の原料を使ったオーガニックのビールと、グルテンフリーのビールを造っている。",
+  "history": "公式サイトによると、1096年にトゥルネーのサン・マルタン修道院でビールが初めて造られた。フランス革命で修道院と醸造所は壊されたがレシピは残り、1890年にブラスリー・ド・ブリュヌオーの創業でそのレシピが復活した。",
+  "production": "公式サイトによると、伝統的な上面発酵と瓶内発酵を用い、グルテンは自然な方法で取り除く。原料の95%以上が有機栽培で、ホップと大麦は合成の防除剤や化学肥料を使わずに育てたものだと説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "上面発酵と瓶内発酵"
+    },
+    {
+      "key": "ingredients",
+      "value": "原料の95%以上が有機栽培。ホップと大麦は合成の防除剤・化学肥料なしで栽培"
+    }
+  ],
+  "products": [
+    {
+      "name": "Brunehaut Triple",
+      "abv": "8%",
+      "note": "公式サイトの表示はオーガニック、グルテンフリー"
+    },
+    {
+      "name": "Brunehaut Blonde",
+      "abv": "6.5%",
+      "note": "公式サイトの表示はオーガニック、グルテンフリー"
+    },
+    {
+      "name": "Brunehaut Saison",
+      "abv": "4.5%",
+      "note": "公式サイトの表示はオーガニック、グルテンフリー"
+    },
+    {
+      "name": "Brunehaut Blanche de Saison",
+      "abv": "4.2%",
+      "note": "公式サイトの表示はオーガニック、グルテンフリー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie de Brunehaut（トップページ）",
+      "publisher": "Brasserie de Brunehaut 公式サイト",
+      "url": "https://brunehaut.beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.fermentation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Brasserie de Brunehaut 公式サイト",
+      "url": "https://brunehaut.beer/our-beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページは取得結果が要約で、アルコール度数は Our Beers ページ（Brunehaut ライン）から。Cuvée Renaissance・St Martin・Van Bulck の各シリーズは載せていない。B Corp などの自称は書かず。",
+  "updated": "2026-12-24"
+}

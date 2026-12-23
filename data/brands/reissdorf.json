@@ -1,0 +1,102 @@
+{
+  "id": "reissdorf",
+  "name": "ライスドルフ",
+  "nameEn": "Reissdorf",
+  "kana": "らいすどるふ",
+  "type": "beer",
+  "country": "de",
+  "area": "ケルン（ロデンキルヒェン）",
+  "maker": "Privat-Brauerei Heinrich Reissdorf GmbH & Co KG",
+  "founded": {
+    "year": 1894,
+    "what": "公式サイトの沿革で、ゼーフェリン地区に上面発酵の醸造所ハインリヒ・ライスドルフが創業した年"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Reissdorf Kölsch"
+  },
+  "summary": "ドイツ・ケルンのゼーフェリン地区で創業し、現在はロデンキルヒェンに醸造所を置く私営醸造所。公式サイトは、独立した家族経営の私営醸造所だと説明している。",
+  "history": "公式サイトの沿革によると、1894年に上面発酵の醸造所としてゼーフェリン地区で創業した。創業者のゲルトルート・ライスドルフの死後、1908年に息子たちが合名会社（OHG）として引き継ぎ、1923年には下面発酵のピルスなども扱うようになった。1996年にケルン・ロデンキルヒェンへ移った。",
+  "production": "公式サイトによると、Reissdorf Kölsch は大麦麦芽、ホップ、ホップエキスと水で造る上面発酵のビール。醸造所のページは、国内の天然原料を使い、CO₂の回収や、麦芽かす（Treber）と酵母の再利用に取り組むと記している。",
+  "taste": "公式サイトは Reissdorf Kölsch を、フレッシュでバランスがよく、調和のとれた麦芽の香りがあると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ケルシュ（上面発酵）",
+      "product": "Reissdorf Kölsch"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽、ホップ、ホップエキス、水",
+      "product": "Reissdorf Kölsch"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵（obergärig）",
+      "product": "Reissdorf Kölsch"
+    }
+  ],
+  "products": [
+    {
+      "name": "Reissdorf Kölsch",
+      "abv": "4.8%",
+      "note": "公式サイトの商品ページでは上面発酵のビールと表示。0.33l・0.5l の瓶、0.5l 缶、各種樽がある"
+    },
+    {
+      "name": "Reissdorf Alkoholfrei",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Reissdorf Dröppche",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Reissdorf Kölner Radler",
+      "note": "公式サイトの商品一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reissdorf（トップページ）",
+      "publisher": "Reissdorf 公式サイト",
+      "url": "https://www.reissdorf.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Reissdorf 公式サイト",
+      "url": "https://www.reissdorf.de/brauerei",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Reissdorf Kölsch",
+      "publisher": "Reissdorf 公式サイト",
+      "url": "https://www.reissdorf.de/sortiment/reissdorf-koelsch",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトには年齢確認（16歳以上）の表示があったが回答せず、本文は取得できた。Brauerei ページは要約でしか取得できず。ライスドルフ以外の商品（Radler など）は名称のみで詳細未確認。「ドイツ有数のケルシュ」等の自称は書かず。",
+  "updated": "2026-12-24"
+}

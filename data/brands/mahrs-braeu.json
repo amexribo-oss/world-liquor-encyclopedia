@@ -1,0 +1,104 @@
+{
+  "id": "mahrs-braeu",
+  "name": "マールス・ブロイ",
+  "nameEn": "Mahrs Bräu",
+  "kana": "まーるす ぶろい",
+  "type": "beer",
+  "country": "de",
+  "area": "バンベルク（ヴンダーブルク地区）、オーバーフランケン",
+  "maker": "Mahrs Bräu",
+  "founded": {
+    "year": 1670,
+    "what": "公式サイトの沿革で最初に挙げられている年（トップページのタイトルにも「seit 1670」とある）"
+  },
+  "abv": {
+    "value": "4.9%",
+    "product": "Mahrs Bräu Helles"
+  },
+  "summary": "ドイツ・バンベルクのヴンダーブルク地区にある、オーバーフランケンの私営醸造所。公式サイトによると、4代目が続ける家族経営で、バイエルンのビール純粋令（1516年）を拠りどころに醸造している。",
+  "history": "公式サイトの沿革は1670年から始まり、1895年にヨハン・ミヒェル・ジュニアが敷地と醸造所、シュテファンスベルクのフェルゼンケラー（岩窟貯蔵庫）を取得したと記す。1957年にアルベルトとヴィルヘルム・ミヒェルが引き継いで Gebr. Michel OHG を設立し、2016年からシュテファン・ミヒェルが単独の業務執行者を務めている。",
+  "production": "公式サイトによると、原料は中立の機関が管理する栽培のもので、フランケン・ジュラまたはバイエルンの他の産地から調達している。麦芽はバンベルクの麦芽工場（Bamberger Mälzerei）とツィルンドルフのシュタイナッハ麦芽工場（Mälzerei Steinach）だけから仕入れると説明している。",
+  "taste": "公式サイトのビール紹介は、U（ウー）を、まろやかで柔らかな麦芽感に心地よい苦みがあり、炭酸が少ない、酵母で濁った琥珀色の無濾過ビールと説明している。",
+  "publicNote": "公式サイトのページによって E.T.A. のアルコール分の表記が異なるため、ここでは度数を載せていません。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ケラービア（ungespundet・ungefiltert と記載）",
+      "product": "U"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー（Kalt gehopft と記載）",
+      "product": "Pils"
+    },
+    {
+      "key": "malt",
+      "value": "バンベルクの麦芽工場（Bamberger Mälzerei）とツィルンドルフのシュタイナッハ麦芽工場（Mälzerei Steinach）の麦芽だけを使うと記載"
+    }
+  ],
+  "products": [
+    {
+      "name": "U",
+      "abv": "5.2%",
+      "note": "公式サイトの分類は Kellerbier、ungespundet。バンベルクの特産と紹介している"
+    },
+    {
+      "name": "Pils",
+      "abv": "4.9%",
+      "note": "公式サイトの説明は「Kalt gehopft」。ホップの香りが際立ち、軽く辛口と紹介している"
+    },
+    {
+      "name": "Helles",
+      "abv": "4.9%",
+      "note": "公式サイトの分類は Bamberger Vollbier。穏やかで香ばしい味わいと紹介している"
+    },
+    {
+      "name": "E.T.A.",
+      "note": "公式サイトの分類は Dunkles Lager。2008年の記念年「200 Jahre E.T.A. Hoffmann」に際して古い配合で造られ、現在は通常の銘柄になったと説明している。度数はページにより表記が異なるため載せていない"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mahrs Bräu（トップページ）",
+      "publisher": "Mahrs Bräu 公式サイト",
+      "url": "https://www.mahrs.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Mahrs Bräu 公式サイト",
+      "url": "https://www.mahrs.de/brauerei/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Biere",
+      "publisher": "Mahrs Bräu 公式サイト",
+      "url": "https://www.mahrs.de/biere/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "トップページのタイトルは seit 1670、本文は Seit 1895 in Familienbesitz と書き、設立の主体は出典に明記が無いので founded は沿革の年としてのみ記載。E.T.A. の度数はトップ5.2%・ビール紹介5.0%で食い違うため非掲載。限定のボック類は載せていない。",
+  "updated": "2026-12-24"
+}

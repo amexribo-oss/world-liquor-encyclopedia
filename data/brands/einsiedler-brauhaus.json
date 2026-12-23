@@ -1,0 +1,125 @@
+{
+  "id": "einsiedler-brauhaus",
+  "name": "アインズィードラー・ブラウハウス",
+  "nameEn": "Einsiedler Brauhaus",
+  "kana": "あいんずぃーどらー ぶらうはうす",
+  "type": "beer",
+  "country": "de",
+  "area": "ケムニッツ市アインズィーデル地区",
+  "maker": "Einsiedler Brauhaus GmbH",
+  "founded": {
+    "year": 1885,
+    "what": "公式サイトの沿革で、エミール・シュヴァルベが私営醸造所「Einsiedler Brauhaus, E. Schwalbe」を創設した年"
+  },
+  "abv": {
+    "value": "4.9%",
+    "product": "Einsiedler Pilsener"
+  },
+  "summary": "ドイツ・ケムニッツ市アインズィーデル地区の私営醸造所。公式サイトは「Privatbrauerei seit 1885」と名乗り、自然で地域の原料だけを使うと説明している。",
+  "history": "公式サイトの沿革によると、1885年にエミール・シュヴァルベが創設し、1937年にバイエルンのヴィンターリング兄弟に売却された。1972年に国へ強制売却されて VEB BRAUSTOLZ の一部となり、1990年にロイトホイサー夫妻のもとで再民営化されて、ビール純粋令にのっとった醸造に戻った。",
+  "production": "公式サイトによると、1990年の再民営化後はビール純粋令にのっとって醸造している。トップページは、自然で地域の原料だけを使うとしているが、具体的な原料や醸造工程は書かれていない。",
+  "taste": "公式サイトの商品一覧は、Einsiedler Landbier を黄金色から赤金色で、香ばしく、甘みのある麦芽の風味に穏やかなホップの苦みがあると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ランドビア（Landbier）",
+      "product": "Einsiedler Landbier"
+    },
+    {
+      "key": "style",
+      "value": "ツヴィッケルビア（naturbelassen, unfiltriert）",
+      "product": "Einsiedler Zwickelbier"
+    },
+    {
+      "key": "style",
+      "value": "ヴァイスビア（Weißbier / Weizenbier）",
+      "product": "Einsiedler Weißbier"
+    }
+  ],
+  "products": [
+    {
+      "name": "Einsiedler Landbier",
+      "abv": "5.0%",
+      "note": "原初エキス分11.7%。黄金色から赤金色と紹介"
+    },
+    {
+      "name": "Einsiedler Hell",
+      "abv": "5.2%",
+      "note": "原初エキス分11.8%。アロマホップによる穏やかなホップ風味と豊かな麦芽の香りと紹介"
+    },
+    {
+      "name": "Einsiedler Schwarzbier",
+      "abv": "5.0%",
+      "note": "原初エキス分11.7%。ロースト麦芽とチョコレートの風味があると紹介"
+    },
+    {
+      "name": "Einsiedler Zwickelbier",
+      "abv": "5.2%",
+      "note": "原初エキス分11.7%。無濾過で酵母により濁ると紹介"
+    },
+    {
+      "name": "Einsiedler Weißbier",
+      "abv": "5.2%",
+      "note": "原初エキス分12.5%。酵母で濁り、フルーティーで丁子の風味があると紹介"
+    },
+    {
+      "name": "Einsiedler Pilsener",
+      "abv": "4.9%",
+      "note": "原初エキス分11.4%。ホップが際立ち、苦みが強いと紹介"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1937,
+      "what": "バイエルンのヴィンターリング兄弟（Gebrüder Winterling）に売却され、「Einsiedler Brauhaus Winterling & Co.」となる"
+    },
+    {
+      "year": 1972,
+      "what": "国への強制売却により、VEB BRAUSTOLZ（カール＝マルクス＝シュタットの飲料コンビナート）の一部となる"
+    },
+    {
+      "year": 1990,
+      "what": "ロイトホイサー夫妻のもとで再民営化される（公式サイトは、夫人をヴィンターリング家の孫と記す）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Einsiedler Brauhaus（トップページ）",
+      "publisher": "Einsiedler Brauhaus 公式サイト",
+      "url": "http://www.einsiedler.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Unsere Geschichte",
+      "publisher": "Einsiedler Brauhaus 公式サイト",
+      "url": "https://einsiedler.de/unser-brauhaus/unsere-geschichte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "Einsiedler Biere",
+      "publisher": "Einsiedler Brauhaus 公式サイト",
+      "url": "https://einsiedler.de/spezialitaeten/einsiedler-biere/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "沿革ページは要約でしか取得できず。1925年の項は見出しと本文が食い違うため書かず。1990年の再民営化の時期表記が揺れるため月は書かず。Bock・Maibock・Winterbock などの限定・季節ビールは載せていない。",
+  "updated": "2026-12-24"
+}
