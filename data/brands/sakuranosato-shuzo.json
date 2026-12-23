@@ -1,0 +1,150 @@
+{
+  "id": "sakuranosato-shuzo",
+  "name": "櫻の郷酒造（無月・赤魔王）",
+  "nameEn": "Sakuranosato Shuzo",
+  "kana": "さくらのさとしゅぞう むげつ あかまおう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "宮崎県日南市北郷町",
+  "maker": "櫻の郷酒造株式会社",
+  "founded": {
+    "year": 1994,
+    "what": "櫻の郷酒造の設立（公式サイトの沿革は、平成6年に宮崎県北郷町に設立と記す）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "日南海 25度"
+  },
+  "summary": "宮崎県日南市北郷町の焼酎蔵。公式サイトによると、代表銘柄は「無月」「赤魔王」シリーズで、焼酎のほかにリキュールやスピリッツも手がけている。",
+  "history": "公式サイトの沿革によると、1994年（平成6年）に宮崎県北郷町で設立し、2018年（平成30年）にスピリッツ製造免許を取得して商品展開の幅を広げた。併設の手仕込み焼酎蔵「焼酎道場」では、古くから伝わる焼酎づくりの技術を継ぐと説明している。",
+  "production": "公式サイトによると、素焼きの内側をもつ大甕で長期貯蔵する。甕貯蔵庫には約5,500基の大甕があり、「長期貯蔵」をうたう焼酎は最低でも三年、長いものは二十年以上の熟成を経る。仕込み水には「猪八重渓谷」の伏流水を使うと説明している。",
+  "taste": "公式サイトは、「無月」シリーズを、甕で3年以上貯蔵した焼酎を全量使った、まろやかで奥深い味わいと説明している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "大甕（外側に釉薬、内側は素焼き）。甕貯蔵庫に約5,500基"
+    },
+    {
+      "key": "water",
+      "value": "猪八重渓谷の伏流水"
+    },
+    {
+      "key": "age",
+      "value": "甕で3年以上の長期貯蔵の焼酎を全量使用",
+      "product": "無月シリーズ"
+    },
+    {
+      "key": "ingredients",
+      "value": "赤芋「ときまさり」",
+      "product": "無月 赤"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "無月 黒"
+    }
+  ],
+  "products": [
+    {
+      "name": "長期甕貯蔵 無月（シリーズ）",
+      "age": "甕で3年以上",
+      "cask": "甕",
+      "note": "ブランドページが、甕で3年以上貯蔵した焼酎を全量使うと説明するシリーズ"
+    },
+    {
+      "name": "赤魔王",
+      "note": "芋焼酎。公式サイトが代表銘柄のシリーズとして挙げる"
+    },
+    {
+      "name": "日南海 25度",
+      "abv": "25%",
+      "note": "芋焼酎の商品一覧に掲載"
+    },
+    {
+      "name": "蔵の文太 黒麹",
+      "note": "芋焼酎の商品一覧に掲載"
+    },
+    {
+      "name": "体にうれしい梅酒",
+      "note": "リキュールの商品一覧に掲載"
+    },
+    {
+      "name": "日向の夏子（炭酸入）",
+      "note": "リキュールの商品一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "櫻の郷酒造（トップページ）",
+      "publisher": "櫻の郷酒造 公式サイト",
+      "url": "https://www.sakuranosato.co.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "企業情報",
+      "publisher": "櫻の郷酒造 公式サイト",
+      "url": "https://www.sakuranosato.co.jp/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "酒造り",
+      "publisher": "櫻の郷酒造 公式サイト",
+      "url": "https://www.sakuranosato.co.jp/craft/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "無月（ブランドページ）",
+      "publisher": "櫻の郷酒造 公式サイト",
+      "url": "https://www.sakuranosato.co.jp/brand/mugetsu/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.age",
+        "spec.ingredients",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "芋焼酎（商品一覧）",
+      "publisher": "櫻の郷酒造 公式サイト",
+      "url": "https://www.sakuranosato.co.jp/products/imoshochu/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "abv"
+      ]
+    },
+    {
+      "title": "リキュール（商品一覧）",
+      "publisher": "櫻の郷酒造 公式サイト",
+      "url": "https://www.sakuranosato.co.jp/products/liqueur/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "『日本最大の約5,500基』の『日本最大』は書かず。トップページの要約にあった井上酒造との関連・ISO認証・他の沿革年は about ページの沿革と食い違うため使わず。『むげつ まるみ 蔵人厳選』は年1回の限定品なので載せず。蒸留方式・麹の全般説明は出典に無し。",
+  "updated": "2026-12-24"
+}

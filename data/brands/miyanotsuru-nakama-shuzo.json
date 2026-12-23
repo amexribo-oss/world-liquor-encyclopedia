@@ -1,0 +1,95 @@
+{
+  "id": "miyanotsuru-nakama-shuzo",
+  "name": "宮之鶴（仲間酒造）",
+  "nameEn": "Miyanotsuru (Nakama Shuzo)",
+  "kana": "みやのつる なかましゅぞう",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県石垣市宮良",
+  "maker": "仲間酒造株式会社",
+  "founded": {
+    "year": 1948,
+    "what": "石垣島の宮良地区で酒造りを始めた年（公式サイトの記述。沖縄県酒造組合は創業を1948年とする）"
+  },
+  "summary": "沖縄県石垣島の宮良にある仲間酒造の泡盛。公式サイトによると、銘柄は「宮之鶴」の1種類で、家族経営の小さな酒蔵であり、生産量は多くない。",
+  "history": "公式サイトは、戦後間もない1948年（昭和23年）から石垣島の宮良地区で酒造りを始め、七十余年になると記す。沖縄県酒造組合の紹介記事は、石垣市宮良の住宅地にある家族経営の蔵で、島内への出荷が9割を占めると伝える。",
+  "production": "公式サイトによると、仕込みには「石垣島・於茂登岳水系の水」を使い、井戸から汲み上げた地下水をタンクにかけて冷却して発酵温度を保つ。麹は床麹法で、蒸留には地釜式蒸留機を使う。組合の紹介記事は、米麹を昔ながらの木製の棚でつくり、直火で加熱する伝統的な地釜蒸留器を使うと紹介している。",
+  "taste": "公式サイトは、清涼な香りと優しい甘み、芯のある味わいが楽しめ、他の泡盛よりしっかりとした芳香があると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "石垣島・於茂登岳水系の水（井戸から汲み上げた地下水）"
+    },
+    {
+      "key": "koji",
+      "value": "床麹法（米麹は木製の棚でつくると組合の記事が紹介）"
+    },
+    {
+      "key": "still",
+      "value": "地釜式蒸留機（直火で加熱する伝統的な地釜蒸留器）"
+    }
+  ],
+  "products": [
+    {
+      "name": "宮之鶴",
+      "note": "公式サイトによると、同社の銘柄はこの1種類のみ（度数は公式サイトのページに記載なし）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "宮之鶴・仲間酒造所の紹介",
+      "publisher": "仲間酒造 公式サイト",
+      "url": "https://miyanotsuru.com/aboutus/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "maker",
+        "area",
+        "products",
+        "spec.water",
+        "spec.koji",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "仲間酒造（トップページ）",
+      "publisher": "仲間酒造 公式サイト",
+      "url": "https://miyanotsuru.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "仲間酒造株式会社（酒造所紹介）",
+      "publisher": "沖縄県酒造組合",
+      "url": "https://okinawa-awamori.or.jp/distilleries/nakama/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "仲間酒造・宮之鶴（ストーリー）",
+      "publisher": "沖縄県酒造組合",
+      "url": "https://okinawa-awamori.or.jp/stories/4895/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.koji",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "公式サイトの『沖縄県で最も小さい酒蔵』『県内最少』は最上級表現のため書かず。度数・原料米・貯蔵は出典に無く null。商品1件のみのため products は1件。公式サイトのトップは本文が短く、aboutus と組合の2ページを主な根拠にした。",
+  "updated": "2026-12-24"
+}

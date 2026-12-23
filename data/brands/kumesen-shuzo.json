@@ -1,0 +1,138 @@
+{
+  "id": "kumesen-shuzo",
+  "name": "久米仙（久米仙酒造）",
+  "nameEn": "Kumesen Shuzo",
+  "kana": "くめせん くめせんしゅぞう",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県那覇市（字仲井真）",
+  "maker": "久米仙酒造株式会社",
+  "founded": {
+    "year": 1952,
+    "what": "久米仙酒造の設立（公式サイトの会社概要は設立日を1952年11月19日とする）"
+  },
+  "summary": "沖縄県那覇市の泡盛メーカー、久米仙酒造。公式サイトによると、泡盛のほかにウイスキー「沖縄 ISLAND BLUE」なども製造・販売している。",
+  "history": "公式サイトの会社概要は、設立を1952年11月19日と記す。沖縄県酒造組合の紹介ページは、久米島出身の創業者が1952年に創業し、代表銘柄「久米仙」の販売を始めたと説明している。",
+  "production": "公式サイトによると、原料米は食用の良質なインディカ種の米（丸米）で、水は上水をろ過して使い、原料米はすべて黒麹で麹にする全麹づくりをとる。沖縄県酒造組合の紹介記事は、伝統の工法を踏まえつつ、減圧蒸留と低温長期熟成を採り入れていると記す。",
+  "taste": "沖縄県酒造組合の紹介記事によると、同社は飲み口はあっさり、香りはフルーティーで、クセが少ないことにこだわっている。",
+  "publicNote": "製品欄の倭穀・サンセットリザーブ・沖縄 ISLAND BLUE は、同社のウイスキーです。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "インディカ種の米（丸米）。以前は砕米を使っていたが、現在は食用の良質なインディカ種の米を用いると公式サイトが説明"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹（原料米をすべて黒麹で麹にする全麹づくり）"
+    },
+    {
+      "key": "water",
+      "value": "上水をろ過して使用（公式サイトは、那覇地域の水を硬度60以下の軟水と説明）"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧蒸留（沖縄県酒造組合の紹介記事による、同社の泡盛づくりの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "久米仙",
+      "note": "沖縄県酒造組合の紹介ページが代表銘柄とする泡盛"
+    },
+    {
+      "name": "奴樽蔵",
+      "note": "沖縄県酒造組合の紹介ページが、オーク樽を使った樫樽貯蔵の古酒として挙げる泡盛"
+    },
+    {
+      "name": "倭穀",
+      "abv": "58%",
+      "cask": "スパニッシュオーク樽",
+      "note": "公式サイトの商品ページが日本米ウイスキーとする製品。泡盛ではなくウイスキー"
+    },
+    {
+      "name": "サンセットリザーブ",
+      "abv": "50%",
+      "cask": "バーボン樽とスパニッシュオーク樽",
+      "note": "公式サイトがブレンデッドウイスキー（グレーン・モルト）とする製品。泡盛ではなくウイスキー"
+    },
+    {
+      "name": "沖縄 ISLAND BLUE",
+      "note": "公式サイトが同社のウイスキーとして紹介するシリーズ。泡盛ではなくウイスキー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "久米仙酒造株式会社（トップページ）",
+      "publisher": "久米仙酒造 公式サイト",
+      "url": "https://kumesen.co.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "久米仙酒造について",
+      "publisher": "久米仙酒造 公式サイト",
+      "url": "https://kumesen.co.jp/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "products",
+        "spec.rice",
+        "spec.koji",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "倭穀（商品ページ）",
+      "publisher": "久米仙酒造 公式サイト",
+      "url": "https://kumesen.co.jp/product/wakoku",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "サンセットリザーブ（商品ページ）",
+      "publisher": "久米仙酒造 公式サイト",
+      "url": "https://kumesen.co.jp/product/sunsetreserve",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "久米仙酒造株式会社（酒造所紹介）",
+      "publisher": "沖縄県酒造組合",
+      "url": "https://okinawa-awamori.or.jp/distilleries/kumesen/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "久米仙酒造（ストーリー）",
+      "publisher": "沖縄県酒造組合",
+      "url": "https://okinawa-awamori.or.jp/stories/5252/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "同名に近い既存ページ『久米島の久米仙（米島酒造）』とは別会社（久米仙酒造は那覇市）。泡盛の度数は出典に無く abv は null。限定品（秘蔵七年古酒 即売会限定）は載せず。『泡盛初のグリーンボトル』等の『初』表現、受賞歴は書かず。ISLAND BLUE の度数は組合せ表記が曖昧で書かず。",
+  "updated": "2026-12-24"
+}
