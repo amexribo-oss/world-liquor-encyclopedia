@@ -1,0 +1,100 @@
+{
+  "id": "saint-clair-family-estate",
+  "name": "セント・クレア・ファミリー・エステート",
+  "nameEn": "Saint Clair Family Estate",
+  "kana": "せんと くれあ ふぁみりー えすてーと",
+  "type": "wine",
+  "country": "nz",
+  "area": "マールボロ地方",
+  "maker": "Saint Clair Family Estate",
+  "founded": {
+    "year": 1994,
+    "what": "セント・クレア・ファミリー・エステートの創業（公式サイトの表記は founding of Saint Clair Family Estate in 1994）"
+  },
+  "summary": "ニュージーランドのマールボロ地方のワイナリー。ニールとジュディのイボットソン夫妻が所有し、公式サイトによるとワイラウ、アワテレ、ウレの各渓谷と、ホークスベイのギムレット・グラベルズ地区に畑がある。",
+  "history": "公式サイトによると、イボットソン夫妻は1978年にマールボロでぶどう栽培を始め、ジュディが最初の畑を植えた。ぶどうを地元のワイン会社に売っていたが、完成したワインで品質を示したいと考え、1994年にセント・クレア・ファミリー・エステートを創業した。ブランド名は、この土地にかつて入植していたシンクレア家に由来し、のちに名前が Saint Clair に戻ったことによると説明している。",
+  "production": "公式サイトによると、契約栽培のぶどうと自社畑のぶどうを使い、品種に合う小地区ごとに畑を使い分けている。2001年から毎年、畑ごとのワインのバッチを10点満点で採点する仕組みを持ち、畑の管理や栽培家への支払いの参考にしている。畑では農薬散布を最小限にし、樹冠を開いて葉の間引きや摘房を行う。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "マールボロ（ワイラウ、アワテレ、ウレの各渓谷）。ホークスベイのギムレット・グラベルズ地区にも1つの畑"
+    },
+    {
+      "key": "grapes",
+      "value": "畑の説明に出てくる品種はソーヴィニヨン・ブラン、シャルドネ、ピノ・ノワール、リースリング、ピノ・グリ"
+    },
+    {
+      "key": "grapes",
+      "value": "ヴィンヤード・キッチン・ブロックのシャルドネ（クローン95）とソーヴィニヨン・ブランから供給される",
+      "product": "Dawn Méthode Traditionnelle"
+    }
+  ],
+  "products": [
+    {
+      "name": "Reserve",
+      "note": "公式サイトのワインレンジのひとつ"
+    },
+    {
+      "name": "Pioneer Block",
+      "note": "公式サイトのワインレンジのひとつ"
+    },
+    {
+      "name": "James Sinclair",
+      "note": "公式サイトのワインレンジのひとつ"
+    },
+    {
+      "name": "Dawn Méthode Traditionnelle",
+      "note": "公式サイトのワインレンジのひとつ（発泡性ワイン）"
+    },
+    {
+      "name": "Origin",
+      "note": "公式サイトのワインレンジのひとつ"
+    },
+    {
+      "name": "Vicar's Choice",
+      "note": "公式サイトのワインレンジのひとつ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Saint Clair Family Estate 公式サイト",
+      "url": "https://saintclair.co.nz/about_us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Saint Clair Family Estate 公式サイト",
+      "url": "https://saintclair.co.nz/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Saint Clair Family Estate 公式サイト",
+      "url": "https://saintclair.co.nz/pages/vineyards",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "pages/vineyards のあと /collections/pinot-noir で 429 が出たため再試行せず中止。ABV・味わいの記述は取得できず null。蔵の所在地の町名は出典に明記が無く area はマールボロ地方まで。受賞歴は書かず。サイトは年齢確認のオーバーレイが出るが回答せず、本文は取得できた。",
+  "updated": "2026-12-24"
+}

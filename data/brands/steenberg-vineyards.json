@@ -1,0 +1,88 @@
+{
+  "id": "steenberg-vineyards",
+  "name": "スティーンバーグ",
+  "nameEn": "Steenberg Vineyards",
+  "kana": "すてぃーんばーぐ",
+  "type": "wine",
+  "country": "za",
+  "area": "ケープタウン、コンスタンシア・ヴァレー",
+  "maker": "Steenberg Farm",
+  "founded": {
+    "year": 1682,
+    "what": "カタリーナ・ラスがコンスタンシア・ヴァレーの土地を確保し、のちにスティーンバーグとなる農場を築いた年（公式サイトのOur Storyによる）"
+  },
+  "summary": "ケープタウンのテーブルマウンテンの麓、コンスタンシア・ヴァレーにあるワイン・エステート。公式サイトによると、ホテル、スパ、レストラン、ゴルフコースも備え、冷涼なコンスタンシアの畑のワインを造っている。",
+  "history": "公式サイトのOur Storyによると、創設者のカタリーナ（トリン）・ラスは1662年にドイツのリューベックからケープへ渡り、リースベーク川沿いに住んだあと、1682年にコンスタンシア・ヴァレーの土地を確保して、のちにスティーンバーグとなる農場を築いた。",
+  "production": "公式サイトによると、畑は55ヘクタールで7品種を45区画に植え、ソーヴィニヨン・ブランが3分の2弱を占め、セミヨン、メルロー、シラーズ、カベルネ・ソーヴィニヨン、ネッビオーロ、マルベックが続く。土壌は21種類で、主に分解した花崗岩、フリント、テーブルマウンテン砂岩。セラーでは低介入の方針をとり、スパークリングは瓶内二次発酵のトラディショナル方式で、手動のルミュアージュを行う。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "コンスタンシア・ヴァレー（ケープタウン）"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン（3分の2弱）、セミヨン、メルロー、シラーズ、カベルネ・ソーヴィニヨン、ネッビオーロ、マルベック（7品種、55ヘクタール、45区画）"
+    },
+    {
+      "key": "style",
+      "value": "瓶内二次発酵のトラディショナル方式、手動のルミュアージュ",
+      "product": "Sparkling"
+    }
+  ],
+  "products": [
+    {
+      "name": "Flagship",
+      "note": "公式サイトのワインコレクションのひとつ。テロワールの表現を目指すと説明"
+    },
+    {
+      "name": "Canvas",
+      "note": "公式サイトのワインコレクションのひとつ。あまり知られていない品種や醸造法を試すレンジと説明"
+    },
+    {
+      "name": "Classic",
+      "note": "公式サイトのワインコレクションのひとつ。エステートのブレンド"
+    },
+    {
+      "name": "Sparkling",
+      "note": "公式サイトのワインコレクションのひとつ。トラディショナル方式の瓶内発酵"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Steenberg Farm 公式サイト",
+      "url": "https://www.steenbergfarm.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Steenberg Farm 公式サイト",
+      "url": "https://steenbergfarm.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Wine Collections",
+      "publisher": "Steenberg Farm 公式サイト",
+      "url": "https://steenbergfarm.com/wine-collections/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.style",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "『ケープ最初の農場』『最初の女性の土地所有者』『受賞』等は書かず。ライオンの伝説も除外。Icon レンジは限定リリースのため products に載せず。ABV・味わいは出典に無し。",
+  "updated": "2026-12-24"
+}

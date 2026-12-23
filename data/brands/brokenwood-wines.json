@@ -1,0 +1,114 @@
+{
+  "id": "brokenwood-wines",
+  "name": "ブロークンウッド",
+  "nameEn": "Brokenwood Wines",
+  "kana": "ぶろーくんうっど",
+  "type": "wine",
+  "country": "au",
+  "area": "ニューサウスウェールズ州ハンター・バレー（ポコルビン）",
+  "maker": "Brokenwood Wines",
+  "founded": {
+    "year": 1970,
+    "what": "ブロークンウッドの創業（公式サイトの表記は founded in 1970）"
+  },
+  "summary": "ニューサウスウェールズ州ハンター・バレーのポコルビンにあるワイナリー。公式サイトによると1970年の創業で、ハンター・バレーの畑のほか、ビクトリア州ビーチワースのインディゴ・ヴィンヤードのワインも出している。",
+  "history": "公式サイトの歴史ページによると、1970年にシドニーの弁護士トニー・アルバート、ジョン・ビーストン、ジェームズ・ハリデーがポコルビンの10エーカーの区画を購入し、翌1971年にシラーズとカベルネ・ソーヴィニヨンを植えた。1982年にイアン・リッグスが最初の従業員としてチーフ・ワインメーカー兼マネージング・ディレクターになり、ハンター・セミヨンに焦点を当てた白ワインの計画を始めた。2021年にはポコルビンのオーキー・クリーク・ヴィンヤードを購入している。",
+  "production": "公式サイトの地域・畑のページによると、グレイヴヤード・ヴィンヤードは1968年植栽の15ヘクタールのシラーズ畑で、重い粘土質の土壌から収量が少なく味の濃いシラーズができ、11の区画に分かれている。ILRリザーブ・セミヨンはオークを使わない白ワインとして紹介され、スクリューキャップに切り替えた2003年以降は瓶熟6年で出荷されているという。",
+  "taste": "公式サイトはILRリザーブ・セミヨンについて、香りにも味わいにも「草のような果実味の立ち上がり」があると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シラーズ（グレイヴヤード・ヴィンヤード、15ヘクタール、1968年植栽）",
+      "product": "Graveyard Vineyard Shiraz"
+    },
+    {
+      "key": "grapes",
+      "value": "セミヨン（ハンター・バレー）",
+      "product": "ILR Reserve Semillon"
+    },
+    {
+      "key": "grapes",
+      "value": "シラーズ（通常はハンター・バレー産とマクラーレン・ヴェイル産）",
+      "product": "HBA Shiraz"
+    },
+    {
+      "key": "cask",
+      "value": "オークは使わない",
+      "product": "ILR Reserve Semillon"
+    }
+  ],
+  "products": [
+    {
+      "name": "Graveyard Vineyard Shiraz",
+      "note": "公式サイトが旗艦ワインとして紹介する、グレイヴヤード・ヴィンヤードのシラーズ"
+    },
+    {
+      "name": "ILR Reserve Semillon",
+      "note": "公式サイトが旗艦ワインとして紹介するセミヨン。オークは使わない"
+    },
+    {
+      "name": "HBA Shiraz",
+      "note": "公式サイトによると、通常はハンター・バレー産とマクラーレン・ヴェイル産のシラーズのブレンド"
+    },
+    {
+      "name": "Cricket Pitch",
+      "note": "公式サイトのトップページで紹介されているレンジ名"
+    },
+    {
+      "name": "Indigo Vineyard Chardonnay",
+      "note": "ビクトリア州ビーチワースのインディゴ・ヴィンヤードのシャルドネ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Brokenwood Wines 公式サイト",
+      "url": "https://www.brokenwood.com.au/About-Us/History",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Brokenwood Wines 公式サイト",
+      "url": "https://www.brokenwood.com.au/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Regions & Vineyards",
+      "publisher": "Brokenwood Wines 公式サイト",
+      "url": "https://www.brokenwood.com.au/regions/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "summary"
+      ]
+    },
+    {
+      "title": "Flagship Wines",
+      "publisher": "Brokenwood Wines 公式サイト",
+      "url": "https://www.brokenwood.com.au/flagship-wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "ABVはどのページにも無く null。インスタグラム埋め込みの文は使わず。受賞・評価は書かず。HBA Shiraz のブレンド比率は出典に無し。",
+  "updated": "2026-12-24"
+}

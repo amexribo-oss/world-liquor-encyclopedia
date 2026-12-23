@@ -1,0 +1,103 @@
+{
+  "id": "amisfield",
+  "name": "アミスフィールド",
+  "nameEn": "Amisfield",
+  "kana": "あみすふぃーるど",
+  "type": "wine",
+  "country": "nz",
+  "area": "セントラル・オタゴ（マウント・ピサの麓）",
+  "maker": "Amisfield",
+  "founded": {
+    "year": 1988,
+    "what": "ジョン・ダービーが家族経営のぶどう園として創業した年（公式サイトのOur Storyによる）"
+  },
+  "summary": "ニュージーランド、セントラル・オタゴのマウント・ピサの麓にあるワイナリー。公式サイトによると、ピノ・ノワールとアロマティックな白ワインを専門とし、単一畑のぶどう園でBioGro New Zealandのオーガニック認証を受けている。",
+  "history": "公式サイトのOur Storyによると、1988年にジョン・ダービーが家族経営のぶどう園として創業した。造園設計の経歴を持つダービーは、セントラル・オタゴのワイン産業がまだ若い時期に始め、現在はワインとダイニングのブランドに成長している。",
+  "production": "公式サイトは、手を加えすぎない姿勢で土地の個性を表すワイン造りを目指し、純度、強さ、活き活きとした印象のワインを狙うと説明している。風味にはマウント・ピサの気象パターンが影響するとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "セントラル・オタゴ"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール",
+      "product": "Breakneck Pinot Noir"
+    },
+    {
+      "key": "grapes",
+      "value": "リースリング",
+      "product": "Lowburn Terrace Riesling"
+    },
+    {
+      "key": "ingredients",
+      "value": "BioGro New Zealandのオーガニック認証を受けた単一畑のぶどう（公式サイトによる）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Breakneck Pinot Noir",
+      "note": "公式サイトのショップに載るピノ・ノワール"
+    },
+    {
+      "name": "RKV Pinot Noir",
+      "note": "公式サイトのショップに載るピノ・ノワール"
+    },
+    {
+      "name": "Lowburn Terrace Riesling",
+      "note": "公式サイトのショップに載るリースリング"
+    },
+    {
+      "name": "Dry Riesling",
+      "note": "公式サイトのショップに載るリースリング"
+    },
+    {
+      "name": "Pinot Gris",
+      "note": "公式サイトのショップに載るピノ・グリ"
+    },
+    {
+      "name": "Méthode Traditionnelle Brut",
+      "note": "公式サイトのショップに載るスパークリング"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Amisfield 公式サイト",
+      "url": "https://amisfield.co.nz/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "maker",
+        "spec.ingredients",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Collections（ショップ）",
+      "publisher": "Amisfield 公式サイト",
+      "url": "https://amisfield.co.nz/collections",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Amisfield 公式サイト",
+      "url": "https://www.amisfield.co.nz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "畑の面積は公式サイトが93ヘクタール、NZ Winegrowers の紹介ページが92ヘクタールと食い違うため書かず。ABV・味わいは出典に無し。ショップは全品『Sold Out』表示で在庫は不明、Chardonnay は会員限定表示のため載せず。『パイオニア』的な表現は書かず。",
+  "updated": "2026-12-24"
+}

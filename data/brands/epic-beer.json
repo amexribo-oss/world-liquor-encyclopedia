@@ -1,0 +1,76 @@
+{
+  "id": "epic-beer",
+  "name": "エピック",
+  "nameEn": "Epic Beer",
+  "kana": "えぴっく",
+  "type": "beer",
+  "country": "nz",
+  "area": "オークランド（オネフンガのタップルーム）",
+  "maker": "Epic Beer",
+  "abv": {
+    "value": "4.8%",
+    "product": "Epic Blue"
+  },
+  "summary": "ニュージーランド、オークランドの中心部にあるクラフトビールの醸造所。公式サイトによると、ルーク・ニコラスが創業し、ホップを強く効かせたビールと安定した品質で知られると説明している。",
+  "history": "公式サイトの2022年8月のインタビュー記事によると、ルーク・ニコラスは25年醸造に携わっていて、祖父は第二次世界大戦後に醸造を始めた。1990年代にカリフォルニアで趣味として醸造し、帰国後に地元のブルーパブに仕事を頼んでこの道に進んだ。2010年にはディスカバリーチャンネルの番組『Brew Masters』で、アメリカのドッグフィッシュ・ヘッドとの共同醸造が取り上げられた。",
+  "production": "公式サイトのインタビューによると、アメリカ産のホップを多く使い、トロピカルフルーツや柑橘の特徴を生かしている。ニコラスは10年以上、収穫期にアメリカのホップ農家を訪れていると語る。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "アメリカ産のホップを多く使う（トロピカルフルーツや柑橘の特徴が理由とされる）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Armageddon IPA",
+      "note": "公式サイトのコレクションに載る銘柄"
+    },
+    {
+      "name": "Hop Zombie",
+      "note": "公式サイトのコレクションに載る銘柄"
+    },
+    {
+      "name": "Epic Blue",
+      "abv": "4.8%",
+      "note": "公式サイトのインタビュー記事の商品欄に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Epic Beer 公式サイト",
+      "url": "https://epicbeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Meet the Brewer: Luke Nicholas",
+      "publisher": "Epic Beer 公式サイト",
+      "url": "https://epicbeer.com/blogs/epic-beer-1/meet-the-brewer-luke-nicholas-epic-beer",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "abv",
+        "products",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Collections",
+      "publisher": "Epic Beer 公式サイト",
+      "url": "https://epicbeer.com/collections",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null。『アメリカンIPAを最初に醸造した』『3度の最優秀』等の主張は書かず。出所に所有者の変更の記述が公式サイトに無く owners は書かず。/collections/armageddon-ipa は429のため再試行せず（ABVはEpic Blueのみ確認）。ABVの値は記事の商品欄にあるもの。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "tokara-wine-estate",
+  "name": "トカラ",
+  "nameEn": "Tokara Wine Estate",
+  "kana": "とから わいん えすてーと",
+  "type": "wine",
+  "country": "za",
+  "area": "ステレンボッシュ（シモンスバーグ山の斜面）",
+  "maker": "Tokara",
+  "summary": "南アフリカ、ステレンボッシュのシモンスバーグ山の斜面にある家族所有のワイン・エステート。公式サイトは、カベルネ・ソーヴィニヨンとソーヴィニヨン・ブランに力を入れていると紹介している。",
+  "history": "公式サイトによると、トカラの名は創業者の子どものトーマスとカラに由来する。アン＝マリー・フェレイラがエステートにトスカーナ系のオリーブ品種を植え、ワインに加えてエクストラバージン・オリーブオイルも造っている。",
+  "production": "公式サイトによると、畑はステレンボッシュ側のバンフク・ヴァレー、標高350〜550mにあり、土壌は風化した砂岩と分解花崗岩。エルギンのハイランズ畑はテーブルマウンテン砂岩の上にある。醸造家はスチュアート・ボタで、ぶどうは屋上の階で手選別・破砕され、下に吊るされたタンクで発酵し、重力で地下のヴォールト状セラーへ送られて熟成する。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ステレンボッシュ（バンフク・ヴァレー側のシモンスバーグの麓）。ハイランズ畑はエルギン"
+    },
+    {
+      "key": "grapes",
+      "value": "公式サイトが力を入れる品種はカベルネ・ソーヴィニヨンとソーヴィニヨン・ブラン"
+    },
+    {
+      "key": "grapes",
+      "value": "単一畑のソーヴィニヨン・ブラン、シャルドネ、カベルネ・ソーヴィニヨン、シラー",
+      "product": "Tokara Reserve Collection"
+    },
+    {
+      "key": "fermentation",
+      "value": "屋上階で破砕したぶどうを、下に吊るしたタンクで発酵し、重力で地下のセラーへ送る"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tokara Premium Collection",
+      "note": "公式サイトによると、複数の畑の区画をブレンドしたレンジ"
+    },
+    {
+      "name": "Tokara Reserve Collection",
+      "note": "公式サイトによると、単一畑のワインのレンジ"
+    },
+    {
+      "name": "Tokara Directors Reserve",
+      "note": "公式サイトによると、ボルドー・スタイルのブレンドのレンジ"
+    },
+    {
+      "name": "Tokara Cabernet Sauvignon",
+      "note": "公式サイトのトップページに載るカベルネ・ソーヴィニヨン（ヴィンテージは入れ替わる）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Tokara 公式サイト",
+      "url": "https://www.tokara.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Tokara wine",
+      "publisher": "Tokara 公式サイト",
+      "url": "https://www.tokara.com/tokara-wine-estate/tokara-wine/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く（最初のカベルネ植栽の年は『90年代半ば』と1996年の記載が混在）書かず。同ページの品種記述にも版による食い違い（Chardonnay/Sauvignon Blanc等）があり、Reserve の4品種のみ採用。ABV・味わいは出典に無く null。価格・Telos・限定のギフトコレクションは書かず。",
+  "updated": "2026-12-24"
+}
