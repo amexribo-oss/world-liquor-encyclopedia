@@ -1,0 +1,68 @@
+{
+  "id": "stokerij-van-damme",
+  "name": "ストケライ・ファン・ダンメ",
+  "nameEn": "Stokerij Van Damme",
+  "kana": "すとけらい ふぁん だんめ",
+  "type": "genever",
+  "country": "be",
+  "area": "バレヘム（イセヘム）",
+  "maker": "Stokerij Van Damme",
+  "founded": {
+    "year": 1862,
+    "what": "農夫ヘンリクス・デ・バッカーがイセヘムの農家に入った年（公式の沿革ページ）"
+  },
+  "summary": "ベルギーのイセヘムにある農家の蒸溜所。公式サイトによると、自家の畑の穀物でバレヘムのジェネヴァ（Balegemse jenever）をつくり、7世代にわたり家族が営んでいる。",
+  "history": "公式の沿革ページによると、1862年にヘンリクス・デ・バッカーがイセヘムの農家に入り、1864年12月に蒸溜の許可を得た。1898年にヘンリ・ファン・ダンメが蒸気式の蒸溜設備を入れ、その部品の大半は今も動く。1997年に「Balegemse graanjenever」が地理的表示となり、2010年に蒸溜所と農場は保護遺産に指定された。",
+  "production": "公式サイトによると、穀物は自前の畑で育て、ジェネヴァは農場内で蒸溜する。トップページは、蒸溜後の残りは牛に与え、牛の堆肥が畑の肥料になると説明している。1947年に設置した石炭焚きの蒸気ボイラーは今も毎日使われている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Balegemse graanjenever（地理的表示。沿革ページは1997年に保護されたと記す）"
+    },
+    {
+      "key": "ingredients",
+      "value": "自家の畑の穀物（トップページは「100% eigen graan」と記す）"
+    },
+    {
+      "key": "still",
+      "value": "1898年設置の蒸気式蒸溜設備（部品の大半は今も動く）と、1947年設置の石炭焚き蒸気ボイラー"
+    }
+  ],
+  "products": [
+    {
+      "name": "Balegemse jenever",
+      "note": "トップページが挙げる主な商品。度数の記載は無い"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stokerij Van Damme（トップページ）",
+      "publisher": "Stokerij Van Damme 公式サイト",
+      "url": "http://www.stokerijvandamme.be/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Ons verhaal（私たちの物語）",
+      "publisher": "Stokerij Van Damme 公式サイト",
+      "url": "https://stokerijvandamme.be/ons-verhaal/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.appellation",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上）が出たが回答せず、本文は取得できた。『オランダ・ベルギー・ルクセンブルクで最後の農業蒸溜所』という公式の自称は評価にあたるため書かず。度数は出典に無し。",
+  "updated": "2026-12-24"
+}

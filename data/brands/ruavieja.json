@@ -1,0 +1,89 @@
+{
+  "id": "ruavieja",
+  "name": "ルアビエハ",
+  "nameEn": "Ruavieja",
+  "kana": "るあびえは",
+  "type": "liqueur",
+  "country": "es",
+  "area": "サンティアゴ・デ・コンポステーラ",
+  "maker": "Ruavieja",
+  "founded": {
+    "year": 1889,
+    "what": "Ruavieja の創設（公式の沿革ページは「サンティアゴ・デ・コンポステーラでの Ruavieja の創設」と記す）"
+  },
+  "summary": "ガリシア産のオルホ（ブドウの搾りかす）を使ったアグアルディエンテと、ハーブ、コーヒー、パチャランのリキュールを手がけるスペインのブランド。",
+  "history": "公式の沿革ページによると、Ruavieja の歴史は1889年に遡り、同ページはロドリゲス・オバリェ家（ブドウ栽培者と説明）が、4世代にわたり守った秘密に触れている。1969年にハーブのリキュール、1994年にコーヒーのリキュール、2006年にクリーム、2011年にパチャランを発売した。",
+  "production": "公式ページによると、選んだガリシア産のオルホを使い、リキュールとアグアルディエンテをつくっている。Licor de Hierbas は選んだ自然のハーブをアグアルディエンテに漬けてつくる。",
+  "taste": "Licor de Hierbas について公式ページは、鮮やかな黄色で、甘い口当たりで、ミントとメントールの香りにカミツレ（マンサニージャ）の下地があると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "選んだ自然のハーブをアグアルディエンテに漬ける",
+      "product": "Licor de Hierbas"
+    },
+    {
+      "key": "ingredients",
+      "value": "エンドリナス（endrinas）とアニス",
+      "product": "Pacharán"
+    },
+    {
+      "key": "ingredients",
+      "value": "選んだオルホ（ブドウの搾りかす）を蒸溜",
+      "product": "Aguardiente de Orujo"
+    }
+  ],
+  "products": [
+    {
+      "name": "Licor de Hierbas",
+      "note": "ハーブをアグアルディエンテに漬けたリキュール。公式ページは1969年の発売と記す"
+    },
+    {
+      "name": "Licor de Café",
+      "note": "コーヒーと Ruavieja のアグアルディエンテでつくると公式ページは説明"
+    },
+    {
+      "name": "Pacharán",
+      "note": "エンドリナスとアニスを漬ける浸出。公式ページは2011年の発売と記す"
+    },
+    {
+      "name": "Aguardiente de Orujo",
+      "note": "選んだオルホを蒸溜したものと公式ページは説明"
+    },
+    {
+      "name": "Crema",
+      "note": "公式ページはココア、キャラメル、焙煎コーヒーの香りと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Historia（沿革）",
+      "publisher": "Ruavieja 公式サイト",
+      "url": "https://ruavieja.es/historia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "Nuestra familia（商品）",
+      "publisher": "Ruavieja 公式サイト",
+      "url": "https://ruavieja.es/nuestra-familia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトの各商品ページは年齢確認なしで読めた。度数は下部の『42º』しか無く対象商品が不明のため abv は null。スペインでの流通は Pernod Ricard España と記載されるが、製造元は本文に明記が無いため maker は Ruavieja とし、所有は書かず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "salers-gentiane",
+  "name": "サレール（ジャンシアン・リキュール）",
+  "nameEn": "Salers",
+  "kana": "される じゃんしあん りきゅーる",
+  "type": "liqueur",
+  "country": "fr",
+  "area": "トゥレンヌ（ブリーヴ＝ラ＝ガイヤルド近く。現在の製造地）",
+  "maker": "Groupe Vedrenne",
+  "founded": {
+    "year": 1885,
+    "what": "Salers が（蒸溜家アルフレッド・ラブヌーによって）創られた年"
+  },
+  "abv": {
+    "value": "16%",
+    "product": "Liqueur de Gentiane Salers"
+  },
+  "summary": "フランスのリンドウ（ジャンシアン）の根を使うリキュール。公式ページによると、オーヴェルニュ産のリンドウだけを使い、アルコール度数は版によって16%・20%・25%がある。",
+  "history": "公式ページによると、Salers は1885年に蒸溜家アルフレッド・ラブヌーがオーヴェルニュ産の黄色いリンドウから創り、オーヴェルニュとリムーザンで広まった。起源はコレーズ県にあり、現在の製造はトゥレンヌで行われる。2006年に蒸溜所が家族経営の Vedrenne グループに加わった。",
+  "production": "公式ページによると、根を洗って砕き、アルコールに数週間漬けて浸出させる。浸出液を抜いたあと、根は銅製のアランビック（湯煎）で蒸溜し、その蒸溜液を浸出液とスパイス・香草の調合と合わせる。リムーザン産オークの大樽で3年を超えて熟成させ、水・中性アルコール・砂糖で味を整える。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "オーヴェルニュ産のリンドウ（ジャンシアン）の根のみ（そのほかスパイスと香草の調合を加える）"
+    },
+    {
+      "key": "distillation",
+      "value": "浸出後の根を銅製のアランビックで湯煎により蒸溜"
+    },
+    {
+      "key": "cask",
+      "value": "リムーザン産オークの大樽（foudres）で3年を超える熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Liqueur de Gentiane Salers",
+      "abv": "16%",
+      "note": "ブランドページが挙げる商品。同ページは版によって16%・20%・25%があると記す"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2006,
+      "what": "Salers の蒸溜所が、家族経営の Vedrenne グループに加わる（ブランドページの記述）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Salers（ブランドページ）",
+      "publisher": "Vedrenne 公式サイト",
+      "url": "https://vedrenne.com/fr/salers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "abv",
+        "products",
+        "owners",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Vedrenne（トップページ・商品一覧）",
+      "publisher": "Vedrenne 公式サイト",
+      "url": "https://vedrenne.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上）が出たが回答せず、本文は取得できた。トップページの別カードが「創業1885」と「コレーズ」と書く点は一致。『最古のリンドウ系アペリティフ』などの評価は書かず。味わいの記述は無く taste は null。",
+  "updated": "2026-12-24"
+}
