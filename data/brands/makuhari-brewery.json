@@ -1,0 +1,100 @@
+{
+  "id": "makuhari-brewery",
+  "name": "幕張ブルワリー",
+  "nameEn": "Makuhari Brewery",
+  "kana": "まくはり ぶるわりー",
+  "type": "beer",
+  "country": "jp",
+  "area": "千葉県千葉市美浜区若葉",
+  "maker": "幕張ブルワリー株式会社",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトの会社概要が「創業 2017年6月1日」と記す年（幕張ブルワリー株式会社）"
+  },
+  "summary": "千葉県千葉市美浜区にある、幕張ブルワリー株式会社のクラフトビール醸造所。公式サイトは、ポートランドを彷彿とさせるブリューパブと説明している。",
+  "history": "公式サイトの会社概要によると、幕張ブルワリー株式会社の創業は2017年6月1日で、事業内容はクラフトビールの製造・販売とレストラン事業。",
+  "production": "公式サイトによると、米ポートランド製の醸造設備を導入し、米国の醸造家から醸造を学んでいる。幕張IPA #2はセンテニアル、モザイク、カスケードの3種のホップを使い、ベイサイドダブルIPAはノルウェーのイースト Kveik で醸造すると説明している。",
+  "taste": "公式サイトは、幕張ブロンドエールを「モルトを抑え、ホップがほのかに香るフルーティで飲みやすいエール」、幕張ペールエールを「柑橘系ホップのアロマとモルトの味わいのバランスが取れた爽やかなエール」と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ウエストコーストIPA",
+      "product": "幕張IPA #2"
+    },
+    {
+      "key": "hops",
+      "value": "センテニアル、モザイク、カスケード",
+      "product": "幕張IPA #2"
+    },
+    {
+      "key": "yeast",
+      "value": "ノルウェーのイースト Kveik",
+      "product": "ベイサイドダブルIPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "幕張ブロンドエール",
+      "note": "公式サイトのオリジナルビール一覧に載るブロンドエール"
+    },
+    {
+      "name": "幕張ペールエール",
+      "note": "公式サイトのオリジナルビール一覧に載るペールエール"
+    },
+    {
+      "name": "幕張IPA #2",
+      "note": "ウエストコーストIPA。センテニアル、モザイク、カスケードのホップを使うと説明"
+    },
+    {
+      "name": "ベイサイドダブルIPA",
+      "note": "ダブルIPA。ノルウェーのイースト Kveik で醸造すると説明"
+    },
+    {
+      "name": "コーヒースタウト",
+      "note": "オリジナルビール一覧に載るスタウト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MAKUHARI BREWERY（トップページ）",
+      "publisher": "幕張ブルワリー 公式サイト",
+      "url": "https://makuharibrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "About（会社概要）",
+      "publisher": "幕張ブルワリー 公式サイト",
+      "url": "https://makuharibrewery.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Original Beer",
+      "publisher": "幕張ブルワリー 公式サイト",
+      "url": "https://makuharibrewery.com/originalbeer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "ABVはどのビールにも記載なし。公式の「千葉市初」の語は載せていない。住所は会社概要(若葉3-1-40 DOCK)とトップ(3-1-21 POD)で番地が違うため町名までにした。",
+  "updated": "2026-12-24"
+}

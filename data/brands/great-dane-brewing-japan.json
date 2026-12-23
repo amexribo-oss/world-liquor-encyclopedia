@@ -1,0 +1,124 @@
+{
+  "id": "great-dane-brewing-japan",
+  "name": "グレートデーンブリューイング",
+  "nameEn": "Great Dane Brewing Japan",
+  "kana": "ぐれーとでーん ぶりゅーいんぐ",
+  "type": "beer",
+  "country": "jp",
+  "area": "宮城県仙台市秋保",
+  "maker": "Great Dane Brewing KK",
+  "abv": {
+    "value": "5%",
+    "product": "Great Lager"
+  },
+  "summary": "宮城県仙台市の秋保にあるクラフトビールのブルワリー。公式サイトは「Wisconsin Born. Sendai Brewed.」を掲げている。",
+  "history": "公式サイトのAboutは、1994年に米ウィスコンシン州マディソンでGREAT DANE BREWINGが創業したと記し、代表取締役社長兼ブリューマスターはロブ・ロブレグリオ、醸造部門統括責任者は清沢哲也としている。",
+  "production": "公式サイトは、伝統的なスタイルと現代的な技術を組み合わせ、厳選した原材料を使うと説明している。Great Lagerはウィスコンシン州のモルトのみを使い、Scotch Aleは7種類のモルトを使うとしている。",
+  "taste": "公式サイトは、Great Lagerをほのかな甘みのあるラガー、Everyday IPAを「毎日でも飲みたくなる飽きのこないIPA」と紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "アメリカとヨーロッパのホップのブレンド",
+      "product": "Great Lager"
+    },
+    {
+      "key": "malt",
+      "value": "ウィスコンシン州のモルトのみ",
+      "product": "Great Lager"
+    },
+    {
+      "key": "hops",
+      "value": "シトラ、エルドラド（ドライホップ）",
+      "product": "Everyday IPA"
+    },
+    {
+      "key": "malt",
+      "value": "7種類のモルト",
+      "product": "Scotch Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Great Lager",
+      "abv": "5%",
+      "note": "ラガー。公式サイトの「定番ビール（ALWAYS AVAILABLE）」に載る"
+    },
+    {
+      "name": "Everyday IPA",
+      "abv": "5%",
+      "note": "IPA。シトラとエルドラドをドライホップに使う。「定番ビール」に載る"
+    },
+    {
+      "name": "Scotch Ale",
+      "abv": "7%",
+      "note": "エール。7種類のモルトを使う。「定番ビール」に載る"
+    },
+    {
+      "name": "Akiu Pilsner",
+      "note": "「定番ビール」に名前が載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About",
+      "publisher": "Great Dane Brewing Japan 公式サイト",
+      "url": "https://greatdanebrewing.jp/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "maker",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Great Dane Brewing Japan 公式サイト",
+      "url": "https://greatdanebrewing.jp/beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Great Lager",
+      "publisher": "Great Dane Brewing Japan 公式サイト",
+      "url": "https://greatdanebrewing.jp/beer/great-lager/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Everyday IPA",
+      "publisher": "Great Dane Brewing Japan 公式サイト",
+      "url": "https://greatdanebrewing.jp/beer/everyday-ipa/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Scotch Ale",
+      "publisher": "Great Dane Brewing Japan 公式サイト",
+      "url": "https://greatdanebrewing.jp/beer/scotch-ale/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "秋保の醸造所の開業時期は、公式の記述(2024年1月)と他ページ(2023年10月とする記述の報告)で食い違いの可能性があり、founded は null。English版の住所の番地が日本語版と違うと報告されたため area は秋保までにした。季節限定・リザーブのビールは載せていない。",
+  "updated": "2026-12-24"
+}

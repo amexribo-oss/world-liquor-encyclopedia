@@ -1,0 +1,153 @@
+{
+  "id": "dd4d-brewing",
+  "name": "DD4D BREWING",
+  "nameEn": "DD4D Brewing",
+  "kana": "でぃーでぃーふぉーでぃー ぶるーいんぐ",
+  "type": "beer",
+  "country": "jp",
+  "area": "愛媛県松山市",
+  "maker": "JAPANDEMIC COMPANY CO., LTD.",
+  "founded": {
+    "year": 2019,
+    "what": "公式サイトが、2019年5月に松山市中心部の洋服店の中で醸造所が開業したと記す年"
+  },
+  "abv": {
+    "value": "7.0%",
+    "product": "DD4D IPA"
+  },
+  "summary": "愛媛県松山市のクラフトビールブルワリー。公式サイトによると、洋服店の店内で醸造を始めたブランドで、ハラペーニョやイヨカンなどの副原料を使ったビールも造っている。",
+  "history": "公式サイトによると、ブランドは1998年に松山市の洋服店1店舗から始まり、2019年5月に洋服店の中で醸造所を開いた。運営会社の事業内容は、クラフトビールの醸造、醸造コンサルティング、飲食店の運営と記されている。",
+  "production": "公式サイトによると、副原料にイヨカン、ハラペーニョ、柚子、大豆粉、黒糖などを使う。Don Jalapeñoでは、ハラペーニョを煮沸中と発酵タンクの2回に分けて加えると説明している。",
+  "taste": "公式サイトは、DD4D IPAをかんきつ系のホップの香りと心地よい苦みを持つウエストコーストIPA、Don Jalapeñoをハラペーニョのうまみと麦芽の甘み、ほろ苦さのバランスを持つビールで、意外に辛くないと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ウエストコーストIPA",
+      "product": "DD4D IPA"
+    },
+    {
+      "key": "hops",
+      "value": "センテニアル、コロンバス、シトラほか",
+      "product": "DD4D IPA"
+    },
+    {
+      "key": "malt",
+      "value": "ピルゼン、カラピルス",
+      "product": "DD4D IPA"
+    },
+    {
+      "key": "yeast",
+      "value": "アメリカンエール酵母",
+      "product": "DD4D IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "50",
+      "product": "DD4D IPA"
+    },
+    {
+      "key": "hops",
+      "value": "カスケード、センテニアルほか",
+      "product": "Don Jalapeño"
+    },
+    {
+      "key": "malt",
+      "value": "ピルゼン、小麦、キャラメルモルト",
+      "product": "Don Jalapeño"
+    },
+    {
+      "key": "ibu",
+      "value": "50",
+      "product": "Don Jalapeño"
+    }
+  ],
+  "products": [
+    {
+      "name": "DD4D IPA",
+      "abv": "7.0%",
+      "note": "ウエストコーストIPA。IBU 50"
+    },
+    {
+      "name": "Don Jalapeño",
+      "abv": "6%",
+      "note": "ハラペーニョを使ったIPA。IBU 50"
+    },
+    {
+      "name": "4o'clock let's call it a day",
+      "note": "公式ショップのビール一覧に載る"
+    },
+    {
+      "name": "DAILYDOSE",
+      "note": "イヨカンを使ったサワーエール（公式ショップのビール一覧の表記）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "DD4D BREWING & CLOTHING STORE（ショップ）",
+      "publisher": "JAPANDEMIC COMPANY CO., LTD.（DD4D BREWING 公式サイト）",
+      "url": "https://japandemic.co.jp/en/shop",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "history"
+      ]
+    },
+    {
+      "title": "DD4D Story（Beer Philosophy）",
+      "publisher": "JAPANDEMIC COMPANY CO., LTD.（DD4D BREWING 公式サイト）",
+      "url": "https://japandemic.co.jp/en/pages/beer-philosophy",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Company Profile",
+      "publisher": "JAPANDEMIC COMPANY CO., LTD.（DD4D BREWING 公式サイト）",
+      "url": "https://japandemic.co.jp/en/pages/aboutus",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "DD4D IPA",
+      "publisher": "JAPANDEMIC COMPANY CO., LTD.（DD4D BREWING 公式サイト）",
+      "url": "https://japandemic.co.jp/en/pages/dd4d-ipa",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt",
+        "spec.yeast",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Don Jalapeño",
+      "publisher": "JAPANDEMIC COMPANY CO., LTD.（DD4D BREWING 公式サイト）",
+      "url": "https://japandemic.co.jp/en/pages/donjalapeno",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "production",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "ページは英語・日本語混在。maker は運営会社名（英語表記のまま）。設立年は会社概要に無い。限定品（T.S.B.、Takanoko no HAZY 等）は載せていない。4o'clock と DAILYDOSE はスペック未確認で名前のみ。",
+  "updated": "2026-12-24"
+}

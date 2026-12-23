@@ -1,0 +1,94 @@
+{
+  "id": "black-tide-brewing",
+  "name": "ブラックタイドブリューイング",
+  "nameEn": "Black Tide Brewing",
+  "kana": "ぶらっくたいど ぶりゅーいんぐ",
+  "type": "beer",
+  "country": "jp",
+  "area": "宮城県気仙沼市",
+  "maker": "BLACK TIDE BREWING",
+  "abv": {
+    "value": "6.5%",
+    "product": "KESENNUMA PRIDE"
+  },
+  "summary": "宮城県気仙沼市のクラフトビールのブルワリー。公式サイトは、気仙沼の人々と共にクラフトビールを造り、国内外へ届けることを掲げている。",
+  "history": "公式サイトのトップページは、2011年3月11日の東日本大震災に触れたうえで、気仙沼の人々と共にクラフトビールを造るという趣旨を説明している。創業年はページに書かれていない。",
+  "production": "公式サイトによると、FROM THE DEEP…（強めのラガー）はホップにパール、麦芽にピルスナー、ミュンヘン、ライ麦、メラノイジンを使う。",
+  "taste": "公式サイトは、FROM THE DEEP…を深い銅色で、麦芽の風味と甘みが豊かなストロングラガーと紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "シトラ、シトラ（クライオ）、チヌーク",
+      "product": "KESENNUMA PRIDE"
+    },
+    {
+      "key": "hops",
+      "value": "パール",
+      "product": "FROM THE DEEP…"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー、ミュンヘン、ライ麦、メラノイジン",
+      "product": "FROM THE DEEP…"
+    }
+  ],
+  "products": [
+    {
+      "name": "KESENNUMA PRIDE",
+      "abv": "6.5%",
+      "note": "IPA。ホップはシトラ、シトラ（クライオ）、チヌーク。公式サイトが旗艦と位置づけるIPA"
+    },
+    {
+      "name": "DAYS OVER",
+      "abv": "5.5%",
+      "note": "ラガー。ホップはネルソンソーヴィン、モトエカ。公式サイトは準定番と表記"
+    },
+    {
+      "name": "FROM THE DEEP…",
+      "abv": "8.5%",
+      "note": "ストロングラガー。第5バッチ。ホップはパール"
+    },
+    {
+      "name": "AFTER THE STORM",
+      "abv": "5.5%",
+      "note": "ラガー。ホップはパシフィカ、ロリエン"
+    },
+    {
+      "name": "LONELY STAR",
+      "abv": "6.5%",
+      "note": "IPA。ホップはシトラ、モザイク、アイダホ7、ウォリアー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BLACK TIDE BREWING（トップページ）",
+      "publisher": "BLACK TIDE BREWING 公式サイト",
+      "url": "http://blacktidebrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "abv",
+        "products",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "FROM THE DEEP…",
+      "publisher": "BLACK TIDE BREWING 公式サイト",
+      "url": "https://blacktidebrewing.com/beers/from-the-deep/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "創業年は公式に無し(©2020のみ)で null。バッチ製造のビールが多く、通年定番かは不明なので products の note に出典の表記のみ記載。季節限定(TSUTSUJI, DAWN BREAKER)・コラボ・寄付ビールは載せていない。",
+  "updated": "2026-12-24"
+}

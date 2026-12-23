@@ -1,0 +1,124 @@
+{
+  "id": "kirali-brewery",
+  "name": "キラリブルワリー",
+  "nameEn": "Kirali Brewery",
+  "kana": "きらり ぶるわりー",
+  "type": "beer",
+  "country": "jp",
+  "area": "熊本県山鹿市",
+  "maker": "プロセスデザイン株式会社",
+  "abv": {
+    "value": "5.5%",
+    "product": "ペールエール"
+  },
+  "summary": "熊本県山鹿市のクラフトビール醸造所。公式サイトによると、プロセスデザイン株式会社が運営し、ビール酵母で発酵させたビールを造っている。",
+  "history": "公式サイトによると、構想から3年を経て立ち上げた醸造所で、運営者は醸造の技術を大分県で学んだ。創業年はページに書かれていない。",
+  "production": "公式サイトによると、1回の仕込みは約100リットル。ペールエールとインディアペールエールは、商品ページの原材料表示に山鹿市産のシルクを挙げている。",
+  "taste": "公式サイトは、ペールエールを「定番のエールビール」とし、カスケードホップのピリッとしたグレープフルーツの香りを楽しめると紹介している。インディアペールエールは、豊かなモルトの味わいと3種類のホップの香りが特徴と説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "カスケード",
+      "product": "ペールエール"
+    },
+    {
+      "key": "malt",
+      "value": "イギリス製造の麦芽",
+      "product": "ペールエール"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽、ホップ、シルク（山鹿市産）、炭酸ガス",
+      "product": "ペールエール"
+    },
+    {
+      "key": "hops",
+      "value": "3種類（ドライホップはアマリロ）",
+      "product": "インディアペールエール"
+    },
+    {
+      "key": "malt",
+      "value": "イギリス・ドイツ産の麦芽",
+      "product": "インディアペールエール"
+    },
+    {
+      "key": "fermentation",
+      "value": "ビール酵母による発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "ペールエール",
+      "abv": "5.5%",
+      "note": "公式サイトが「定番」とするエール。330ml"
+    },
+    {
+      "name": "インディアペールエール",
+      "abv": "6.5%",
+      "note": "IPA。330ml"
+    },
+    {
+      "name": "ヴァイツェン",
+      "note": "公式サイトの商品一覧に載る"
+    },
+    {
+      "name": "コーヒースタウト",
+      "note": "公式サイトの商品一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "キラリブルワリーについて",
+      "publisher": "キラリブルワリー 公式サイト",
+      "url": "https://kirali.jp/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "クラフトビール醸造所 キラリブルワリー（トップページ）",
+      "publisher": "キラリブルワリー 公式サイト",
+      "url": "https://kirali.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "ペールエール",
+      "publisher": "キラリブルワリー 公式サイト",
+      "url": "https://kirali.jp/products/paleale",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "インディアペールエール",
+      "publisher": "キラリブルワリー 公式サイト",
+      "url": "https://kirali.jp/products/ipa",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "production",
+        "products",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "創業年は公式に無く null。公式の「山鹿市初」の語は載せていない。シルク使用のため発泡酒扱いの可能性があるが出典に表示は無く、type は beer のまま。岳間茶IPA・酒粕Hazy・和栗浪漫エール等の季節・限定品は載せていない。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,158 @@
+{
+  "id": "kashiwa-komainu-brewery",
+  "name": "こまいぬブルワリー 柏ビール",
+  "nameEn": "Kashiwa Komainu Brewery",
+  "kana": "こまいぬ ぶるわりー かしわびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "千葉県柏市",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトのOUR STORYが「2017年12月に醸造を開始」と記す年（トップページには「Since 2017」とある）"
+  },
+  "abv": {
+    "value": "6.5%",
+    "product": "はじめ -HAJIME-"
+  },
+  "summary": "千葉県柏市のこまいぬブルワリー（柏ビール）が造るクラフトビール。公式サイトによると、家族4人で営む小さなブルワリーで、さまざまなスタイルのビールを造っている。",
+  "history": "公式サイトのOUR STORYによると、2017年12月に醸造を開始した。ヨーロッパで学んだ三男が醸造長を務め、父が60歳でビール造りを始めたと紹介している。",
+  "production": "公式サイトは、多くのスタイルや素材を使い、香りと味わいをはっきりさせることを重視すると説明している。",
+  "taste": "公式サイトは、はじめ（IPA）を「コク・香り・苦味の3拍子」で「芳醇でクラシカル」、柏太陽（Hazy IPA）を「トロピカル＆フルーティー」、將門麦酒を「力強いコクと飲み応え」と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "はじめ -HAJIME-"
+    },
+    {
+      "key": "ibu",
+      "value": "62",
+      "product": "はじめ -HAJIME-"
+    },
+    {
+      "key": "style",
+      "value": "Hazy IPA",
+      "product": "柏太陽"
+    },
+    {
+      "key": "ibu",
+      "value": "24",
+      "product": "柏太陽"
+    },
+    {
+      "key": "style",
+      "value": "Belgian Dark",
+      "product": "將門麦酒"
+    },
+    {
+      "key": "ibu",
+      "value": "24",
+      "product": "將門麦酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "はじめ -HAJIME-",
+      "abv": "6.5%",
+      "note": "IPA。IBU 62。公式のビール一覧ではREGULAR BEER LINEUPに載る"
+    },
+    {
+      "name": "柏太陽",
+      "abv": "6.5%",
+      "note": "Hazy IPA。IBU 24。REGULAR BEER LINEUPに載る"
+    },
+    {
+      "name": "將門麦酒",
+      "abv": "7.5%",
+      "note": "Belgian Dark。IBU 24。REGULAR BEER LINEUPに載る"
+    },
+    {
+      "name": "こまいぬ",
+      "note": "Golden Ale。REGULAR BEER LINEUPに載る"
+    },
+    {
+      "name": "カシワニエール",
+      "note": "Pale Ale。REGULAR BEER LINEUPに載る"
+    },
+    {
+      "name": "手賀・黒",
+      "note": "Porter。REGULAR BEER LINEUPに載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "KASHIWA KOMAINU BREWERY（トップページ）",
+      "publisher": "こまいぬブルワリー 公式サイト",
+      "url": "https://kashiwa.beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "OUR STORY",
+      "publisher": "こまいぬブルワリー 公式サイト",
+      "url": "https://kashiwa.beer/?page_id=2",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "BEER LIST",
+      "publisher": "こまいぬブルワリー 公式サイト",
+      "url": "https://kashiwa.beer/beer-list/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "はじめ -HAJIME-",
+      "publisher": "こまいぬブルワリー 公式サイト",
+      "url": "https://kashiwa.beer/hajime/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "柏太陽 -Hazy IPA-",
+      "publisher": "こまいぬブルワリー 公式サイト",
+      "url": "https://kashiwa.beer/kashiwataiyou/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "將門麦酒 -BELGIAN DARK-",
+      "publisher": "こまいぬブルワリー 公式サイト",
+      "url": "https://kashiwa.beer/masakadobeer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "運営会社名は公式サイトに無く、maker はブルワリー名。はじめ・柏太陽・將門麦酒のページで確認したABV/IBUのみ記載。他の定番ビールは名前とスタイルのみ。限定ビール（まるかしビール等・春限定のいちごエール）は載せていない。",
+  "updated": "2026-12-24"
+}
