@@ -1,0 +1,129 @@
+{
+  "id": "ki-one",
+  "name": "キウォン（기원）",
+  "nameEn": "Ki One",
+  "nameLocal": "기원",
+  "kana": "きうぉん",
+  "type": "whisky",
+  "country": "kr",
+  "area": "南楊州市（白峰山の斜面）",
+  "maker": "Ki One Whisky Distillery",
+  "founded": {
+    "year": 2020,
+    "what": "南楊州でのキウォン蒸溜所の創業（公式ストーリーページの Founded in Namyangju in 2020）"
+  },
+  "summary": "南楊州市の白峰山の斜面にある、シングルモルトウイスキーの蒸溜所。公式サイトによると、2020年に創業し、スコットランド出身のマスター・ディスティラーが関わっている。",
+  "history": "公式サイトのストーリーページによると、キウォンの蒸溜所は2020年に南楊州で創業した。韓国系アメリカ人の創業者と、スコットランド出身のマスター・ディスティラー、アンドリュー・シャンドが関わっている。",
+  "production": "公式サイトの工程ページによると、蒸溜所の井戸から汲む南楊州の地下水だけで蒸溜する。30,000リットルの糖化槽でモルト2トンに65℃・75℃・85℃の三つの湯を使い、ステンレスの発酵槽で2段階・100〜150時間発酵させ、銅製のポットスチル（初留5,000リットル、再留3,500リットル）で2回蒸溜する。熟成庫は白峰山の北向きの斜面にあり、気温は冬の−25℃から夏の35℃超まで変わる。",
+  "taste": "公式サイトはコア・レンジの味わいを、Tigerは「Sweet & Fruity」、Eagleは「Bold & Classic」、Unicornは「Smoky & Earthy」、Signatureは「Rich & Complex」と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "南楊州の地下水（蒸溜所の敷地の井戸）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスの発酵槽、2段階で100〜150時間"
+    },
+    {
+      "key": "still",
+      "value": "銅製ポットスチル（初留5,000リットル・再留3,500リットル）"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽とワイン樽",
+      "product": "Tiger"
+    },
+    {
+      "key": "cask",
+      "value": "ニューオーク樽とバーボン樽",
+      "product": "Eagle"
+    },
+    {
+      "key": "malt",
+      "value": "ピーテッドモルト",
+      "product": "Unicorn"
+    },
+    {
+      "key": "cask",
+      "value": "ヨーロッパ産の樽（カスクストレングス）",
+      "product": "Signature"
+    },
+    {
+      "key": "filtration",
+      "value": "コア・レンジ4種はノンチルフィルター、無着色"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tiger",
+      "abv": "46%",
+      "cask": "シェリー樽とワイン樽",
+      "note": "メーカーの紹介は「Sweet & Fruity」"
+    },
+    {
+      "name": "Eagle",
+      "abv": "43%",
+      "cask": "ニューオーク樽とバーボン樽",
+      "note": "メーカーの紹介は「Bold & Classic」"
+    },
+    {
+      "name": "Unicorn",
+      "abv": "46%",
+      "note": "ピーテッドモルト。メーカーの紹介は「Smoky & Earthy」"
+    },
+    {
+      "name": "Signature",
+      "cask": "ヨーロッパ産の樽",
+      "note": "カスクストレングス。メーカーの紹介は「Rich & Complex」"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Ki One Whisky Distillery",
+      "url": "http://kione.co.kr/distillery-story.php",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Ki One Whisky Distillery",
+      "url": "http://kione.co.kr/distillery-process.php",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "production",
+        "spec.water",
+        "spec.fermentation",
+        "spec.still",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Core Range",
+      "publisher": "Ki One Whisky Distillery",
+      "url": "http://kione.co.kr/collection-core.php",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.malt",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "コア・レンジ表のUnicornの樽欄は『Peated Malt』と表示。年齢表記なし。限定・旅行者限定・ジンのコレクションは載せていない。",
+  "updated": "2026-12-24"
+}

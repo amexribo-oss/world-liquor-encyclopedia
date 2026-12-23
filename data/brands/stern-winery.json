@@ -1,0 +1,93 @@
+{
+  "id": "stern-winery",
+  "name": "スターン・ワイナリー",
+  "nameEn": "Stern Winery",
+  "nameLocal": "יקב שטרן",
+  "kana": "すたーん わいなりー",
+  "type": "wine",
+  "country": "il",
+  "area": "上ガリラヤのキブツ・トゥヴァル",
+  "maker": "Stern Winery",
+  "founded": {
+    "year": 2004,
+    "what": "ジョニー・シュテルンによるワイナリーの設立"
+  },
+  "summary": "イスラエル北部、キブツ・トゥヴァルにあるワイナリー。公式サイトによると、ゴラン高原と上ガリラヤの3つの畑のブドウからワインを造っている。",
+  "history": "公式サイトの紹介ページによると、ワイナリーは2004年にジョニー・シュテルンが設立し、ロニ・ランダウが支えた。自宅でのワイン造りから始まり、キブツ・ガドットを経てキブツ・トゥヴァルに移った。当初は年約1,200本で、現在は年約30,000本を造るという。",
+  "production": "公式サイトによると、畑は3つあり、ゴラン高原のキドマト・ツヴィ（玄武岩の土壌、標高約540m）、上ガリラヤのトゥヴァル（硬い石灰岩の上のテラロッサ、標高約450m）、同じく上ガリラヤのラモット・ナフタリ（石灰質の土壌）。トップページはシラーをトゥヴァル、カベルネ・フランをラモット・ナフタリ、ソーヴィニヨン・ブランをキドマト・ツヴィの畑のものとして紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "紹介ページが挙げる品種はカベルネ・ソーヴィニヨン、メルロー、プティ・ヴェルド、カベルネ・フラン、シラー"
+    },
+    {
+      "key": "grapes",
+      "value": "シラー100%（トゥヴァルの畑）",
+      "product": "Sira"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・フラン100%（ラモット・ナフタリの畑）",
+      "product": "Cabernet Franc"
+    },
+    {
+      "key": "grapes",
+      "value": "プティ・ヴェルド100%（トゥヴァルの畑）",
+      "product": "Petit Verdot"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sira",
+      "note": "シラー100%。トップページではトゥヴァルの畑のブドウと紹介"
+    },
+    {
+      "name": "Cabernet Franc",
+      "note": "カベルネ・フラン100%。ラモット・ナフタリの畑"
+    },
+    {
+      "name": "Petit Verdot",
+      "note": "プティ・ヴェルド100%。トゥヴァルの畑"
+    },
+    {
+      "name": "Sauvignon Blanc Or",
+      "note": "ソーヴィニヨン・ブランの白。キドマト・ツヴィ（ゴラン高原）の畑"
+    },
+    {
+      "name": "Maayan Rosé",
+      "note": "シラーのロゼ。トゥヴァルの畑"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stern Winery（トップページ・ヘブライ語）",
+      "publisher": "Stern Winery",
+      "url": "https://stern-winery.co.il/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "production",
+        "founded",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "אודות（紹介ページ・ヘブライ語）",
+      "publisher": "Stern Winery",
+      "url": "https://stern-winery.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "maker",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "商品は年産つきで掲載されているため年産・ABVは載せていない。ABVは年産ごと。英語ページは中身なし。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "tilisma-winery",
+  "name": "ティリスマ・ワイナリー",
+  "nameEn": "Tilisma Winery",
+  "kana": "てぃりすま わいなりー",
+  "type": "wine",
+  "country": "ge",
+  "area": "カヘティ地方グルジャアニ市ムクザニ（ヴェリスツィヘ）",
+  "maker": "Tilisma Winery",
+  "founded": {
+    "year": 2012,
+    "what": "オーナーがブドウ畑にする土地を購入（公式ページの記述。ワイナリー設立の年とは書かれていない）"
+  },
+  "summary": "ジョージア東部カヘティ地方のクヴェヴリのワイナリー。公式サイトによると、低介入の自然なワインを造ることと、環境に配慮したブドウ栽培を広めることを掲げている。",
+  "history": "公式サイトの紹介ページによると、2012年にオーナーのケテヴァン・アコラシヴィリとクリスチャン・ユベールがブドウ畑の土地を買い、2013年にケテヴァンの父から古い畑のある区画を譲られた。2018年に実家の古いクヴェヴリを修復して最初のサペラヴィのクヴェヴリ赤を300本造り、2019年に新しいクヴェヴリ30個を注文して、畑の近くに伝統的なマラニの建設を始めた。",
+  "production": "公式サイトによると、畑は新旧合わせて12ヘクタール。約40個のクヴェヴリ（容量100〜2,000リットル）があり、力強い赤とアンバーのワインはカヘティの伝統に沿ってクヴェヴリで発酵・熟成する。欧州風のワインはステンレス容器かガラスのデミジョンで発酵させてからクヴェヴリで熟成し、フレッシュで果実味のあるワインはセミ・カルボニック、ペティアン・ナチュレルはメトード・アンセストラルで造る。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "サペラヴィ",
+      "product": "Saperavi Qvevri"
+    },
+    {
+      "key": "grapes",
+      "value": "ルカツィテリ",
+      "product": "Rkatsiteli Qvevri"
+    },
+    {
+      "key": "grapes",
+      "value": "サペラヴィ",
+      "product": "Carbonic Saperavi"
+    },
+    {
+      "key": "fermentation",
+      "value": "強い赤とアンバーはクヴェヴリで発酵。欧州風のワインはステンレス容器かガラスのデミジョンで発酵後クヴェヴリで熟成。フレッシュで果実味のあるワインはセミ・カルボニック"
+    },
+    {
+      "key": "style",
+      "value": "ペティアン・ナチュレルはメトード・アンセストラル（瓶内で二次発酵）",
+      "product": "Les Noctam'Bulles"
+    }
+  ],
+  "products": [
+    {
+      "name": "Saperavi Qvevri",
+      "note": "サペラヴィのクヴェヴリ仕込みの赤。公式サイトでは年産別に掲載"
+    },
+    {
+      "name": "Rkatsiteli Qvevri",
+      "note": "ルカツィテリのクヴェヴリ仕込みの辛口白。公式サイトでは年産別に掲載"
+    },
+    {
+      "name": "Carbonic Saperavi",
+      "note": "サペラヴィの辛口赤。公式サイトでは年産別に掲載"
+    },
+    {
+      "name": "Les Noctam'Bulles",
+      "note": "メトード・アンセストラルのペティアン・ナチュレル。カフーリ・ムツヴァネのものが載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About us",
+      "publisher": "Tilisma Winery",
+      "url": "https://tilismawinery.ge/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "The Cellar",
+      "publisher": "Tilisma Winery",
+      "url": "https://tilismawinery.ge/the-cellar",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Tilisma Winery",
+      "url": "https://tilismawinery.ge/our-wines",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "商品ページは年産別（2018・2022）の掲載で、ABVの記載なし。年産固有の熟成期間・味わいは載せていない。",
+  "updated": "2026-12-24"
+}

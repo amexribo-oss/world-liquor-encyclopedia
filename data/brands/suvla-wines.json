@@ -1,0 +1,94 @@
+{
+  "id": "suvla-wines",
+  "name": "スヴラ・ワインズ",
+  "nameEn": "Suvla Wines",
+  "kana": "すぶら わいんず",
+  "type": "wine",
+  "country": "tr",
+  "area": "エジェアバト（ガリポリ半島）",
+  "maker": "Suvla Wines",
+  "founded": {
+    "year": 2009,
+    "what": "近代的なワイナリー施設の設立（醸造所紹介ページの established in 2009）"
+  },
+  "summary": "トルコ、ガリポリ半島のエジェアバトにあるワイナリー。公式サイトによると、家族の畑ボゾクバーの有機栽培のブドウと、半島在来品種、トルコ各地の畑のブドウを使う。",
+  "history": "公式サイトによると、ワインの元になる家族の畑ボゾクバーは、ピナル・エリアルトゥとセリム・エリアルトゥが2003年にエジェアバトで設立した。名は息子ボゾクにちなむ。ワイナリー自体は2009年設立と紹介されている。",
+  "production": "公式サイトによると、畑では冬の剪定、グリーンハーベスト、葉かきを行い、収穫は手作業。夜明けに摘んだブドウをすぐ冷却室に移す。温度管理できる発酵設備があり、選ばれた上位のワインはフランス産オーク樽で熟成する。",
+  "taste": "公式サイトのブドウ畑のページは、密度があり個性の豊かなワインで、上品な余韻を持つことを目指すと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "家族の畑の白はシャルドネ、ソーヴィニヨン・ブラン、ルーサンヌ、マルサンヌ。赤はカラサクズ、カベルネ・ソーヴィニヨン、マルベック、メルロー、シラー、カベルネ・フラン、グルナッシュ・ノワール、プティ・ヴェルド、ピノ・ノワール"
+    },
+    {
+      "key": "cask",
+      "value": "選ばれた上位のワインはフランス産オーク樽で熟成"
+    },
+    {
+      "key": "fermentation",
+      "value": "温度管理のできる発酵設備を使う"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kabatepe",
+      "note": "白・ブラッシュ・赤。オーク熟成も瓶熟成もしない若飲みのワインとして紹介"
+    },
+    {
+      "name": "Suvla",
+      "note": "一部オーク熟成、瓶熟成なしの若飲みのワインとして紹介"
+    },
+    {
+      "name": "Sur",
+      "age": "オーク熟成3〜12か月"
+    },
+    {
+      "name": "Reserve",
+      "age": "オーク熟成3〜12か月、瓶熟成3〜6か月"
+    },
+    {
+      "name": "Grand Reserve",
+      "age": "オーク熟成6〜18か月、瓶熟成6〜24か月"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Suvla Wines – Vineyards",
+      "publisher": "Suvla Wines",
+      "url": "https://www.suvla.com.tr/vinyards.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "production",
+        "taste",
+        "spec.grapes",
+        "maker"
+      ]
+    },
+    {
+      "title": "Suvla Wines – Winery",
+      "publisher": "Suvla Wines",
+      "url": "https://www.suvla.com.tr/winery.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "production",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Suvla Wines – Wines",
+      "publisher": "Suvla Wines",
+      "url": "https://www.suvla.com.tr/wines.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "ブドウ畑ページの『1000 hectares』は不自然なため使っていない。ABVの記載なし。発泡・甘口は年産限定のため載せていない。ワイン一覧ページに品種の記載はほぼ無い。",
+  "updated": "2026-12-24"
+}

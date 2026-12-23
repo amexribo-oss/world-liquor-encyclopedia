@@ -1,0 +1,114 @@
+{
+  "id": "barkan-winery",
+  "name": "バルカン・ワイナリー",
+  "nameEn": "Barkan Winery",
+  "nameLocal": "יקב ברקן",
+  "kana": "ばるかん わいなりー ばるかん",
+  "type": "wine",
+  "country": "il",
+  "area": "ユダヤ低地（シェフェラ）のキブツ・フルダ（ホルダ）",
+  "maker": "Barkan Winery",
+  "summary": "イスラエルのワイナリー。公式サイトによると、2000年に新しい醸造所をキブツ・フルダに建て、国内各地の畑のブドウから、シリーズ別にワインを造っている。",
+  "history": "公式サイトのヘブライ語版の紹介ページは、ワイナリーの誕生を「19世紀の終わり」としており、設立年の記載はない。同じページによると、創業期からブドウの質を重んじ、世界各地から品種を取り寄せて国内の畑に植えてきた。",
+  "production": "公式サイトによると、ワイナリーは数十の品種を、1万ドゥナム超の畑で育て、品種ごとに適した産地に合わせている。醸造所には大型タンク群や5,000個超のオーク樽があり、発酵方法も複数使うと説明している。",
+  "taste": "公式サイトはSuperieurシリーズのカベルネ・ソーヴィニヨンについて、味わいの深さと幾重もの複雑さ、洗練と抑制を挙げ、瓶の中でさらによくなりうるとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン100%",
+      "product": "Superieur Cabernet Sauvignon"
+    },
+    {
+      "key": "appellation",
+      "value": "上ガリラヤにあるバルカンの畑（4区画）",
+      "product": "Superieur Cabernet Sauvignon"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産の樽で21か月熟成",
+      "product": "Superieur Cabernet Sauvignon"
+    },
+    {
+      "key": "owner",
+      "value": "Tempo（公式サイトが親会社として記載）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Almon",
+      "note": "公式サイトの Assemblage シリーズの白ワイン"
+    },
+    {
+      "name": "Assemblage Eitan",
+      "note": "公式サイトの Assemblage シリーズの辛口赤ワイン"
+    },
+    {
+      "name": "Superieur Cabernet Sauvignon",
+      "cask": "フランス産の樽で21か月熟成",
+      "note": "上ガリラヤの畑のカベルネ・ソーヴィニヨン100%"
+    },
+    {
+      "name": "Superieur Merlot",
+      "note": "Superieur シリーズ"
+    },
+    {
+      "name": "Special Reserve Shiraz",
+      "note": "Special Reserve シリーズ"
+    },
+    {
+      "name": "Classic Chardonnay",
+      "note": "Classic シリーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ברקן – יקב（トップページ・ヘブライ語）",
+      "publisher": "Barkan Winery",
+      "url": "http://www.barkan-winery.co.il/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "production"
+      ]
+    },
+    {
+      "title": "אודות היקב（ヘブライ語の紹介ページ）",
+      "publisher": "Barkan Winery",
+      "url": "https://www.barkan-winery.co.il/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Barkan Winery（英語版）",
+      "publisher": "Barkan Winery",
+      "url": "https://www.barkan-winery.co.il/en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "area"
+      ]
+    },
+    {
+      "title": "Superieur Cabernet Sauvignon（商品ページ）",
+      "publisher": "Barkan Winery",
+      "url": "https://www.barkan-winery.co.il/wines/superieur-series/superier-cabernet-sauvignon",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.appellation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "founded は『19世紀の終わりに誕生』としか書かれず年がないため null。英語版は創業年なし。ABVは商品ページに無し。",
+  "updated": "2026-12-24"
+}
