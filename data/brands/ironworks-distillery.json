@@ -1,0 +1,87 @@
+{
+  "id": "ironworks-distillery",
+  "name": "アイアンワークス蒸溜所",
+  "nameEn": "Ironworks Distillery",
+  "kana": "あいあんわーくす じょうりゅうじょ",
+  "type": "rum",
+  "country": "ca",
+  "area": "ノバスコシア州ルーネンバーグ（サウスショア）",
+  "maker": "Ironworks Distillery",
+  "founded": {
+    "year": 2009,
+    "what": "創業者の2人が、ルーネンバーグの旧鍛冶屋の建物に入り、蒸溜所の拠点と決めた年（6月）"
+  },
+  "summary": "ノバスコシア州ルーネンバーグの旧港にある小さな蒸溜所。ラム、ジン、ウイスキーなどを造り、名前は1893年の建物（かつての船舶用鉄工品の鍛冶場）に由来する。",
+  "history": "公式サイトによると、ピエール・ゲヴルモンとリン・マッケイが創業した。2人は2008年に雑誌の記事をきっかけにクラフト蒸溜の道に入り、2009年6月にルーネンバーグの19世紀後半の鍛冶場に入って蒸溜所の拠点と決め、夏に改装して約3か月後に最初のウォッカの仕込みを行った。",
+  "production": "公式サイトによると、リンゴ、ナシ、糖蜜を年間を通じて発酵させ、ラム、ブランデー、ウォッカにする。麦芽はハート・アイアン・ウイスキーに使う。蒸留器は店内にあり、発酵は一般的な蒸溜所より長く、風味が豊かになるとしている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ドイツ製の蒸留器（店内に設置）"
+    },
+    {
+      "key": "ingredients",
+      "value": "ラムは、グアテマラから輸入しニューブランズウィック州で加工した糖蜜を使う（ノバスコシア州ではサトウキビが育たないため）",
+      "product": "ラム"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽（モルテッド・バーリー）を使用",
+      "product": "Heart Iron Whisky"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵タンク容量30,000リットル。発酵は一般的な蒸溜所より長いと説明"
+    }
+  ],
+  "products": [
+    {
+      "name": "Heart Iron Whisky",
+      "note": "公式サイトによると原料は麦芽"
+    },
+    {
+      "name": "ラム",
+      "note": "糖蜜から造る。グアテマラ産の糖蜜をニューブランズウィック州で加工したものを使うと説明"
+    },
+    {
+      "name": "ジン",
+      "note": "地元産のジュニパーのほか、ローズヒップなど地域のボタニカルを使うと説明"
+    },
+    {
+      "name": "ウォッカ",
+      "note": "ノバスコシア産のリンゴから造ると説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ironworks Distillery（トップページ）",
+      "publisher": "Ironworks Distillery 公式サイト",
+      "url": "https://www.ironworksdistillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Company",
+      "publisher": "Ironworks Distillery 公式サイト",
+      "url": "https://ironworksdistillery.com/pages/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "maker",
+        "products",
+        "spec.still",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップ（年齢確認の文言が出るが回答せず本文のみ）と Company ページ。商品ページ（collections/rum）は429で取得できず、abv・個別商品の度数は無し。創業年は出典に『2009年6月に店舗を引き継いだ』とあるのみなので founded の what にそう書いた。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "brasserie-thiriez",
+  "name": "ブラスリー・ティリエ",
+  "nameEn": "Brasserie Thiriez",
+  "kana": "ぶらすりー てぃりえ",
+  "type": "beer",
+  "country": "fr",
+  "area": "エスケルベック（Esquelbecq、ノール県）",
+  "maker": "Brasserie Thiriez",
+  "founded": {
+    "year": 1996,
+    "what": "公式サイトが、ダニエル・ティリエが醸造所を創業したとする年"
+  },
+  "abv": {
+    "value": "6.5%",
+    "product": "La Blonde d'Esquelbecq"
+  },
+  "summary": "フランス北部、ノール県のエスケルベックにある家族経営の醸造所。公式サイトは、ダニエル・ティリエが1996年に旧フランドル農家で創業したと記している。",
+  "history": "公式サイトによると、ダニエル・ティリエが1996年にエスケルベックの旧農場で醸造所を創業した。現在はクララとヤンらが、この家族の技を受け継いでいるという。",
+  "production": "公式サイトは、自家酵母を選び、瓶内で再発酵させる「生きたビール」を、農場醸造所の精神に沿って造っていると説明している。ビールは大きく4つの系統（クラシック・スペシャル・オーガニック・限定）に分けて紹介されている。",
+  "taste": "公式の商品ページは、ラ・ブロンド・デスケルベックを、丸みがあり、自家酵母でわずかにスパイシー、ホップが繊細に効いたビールと紹介している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "自家酵母（levures maison）"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶内再発酵"
+    },
+    {
+      "key": "style",
+      "value": "小麦（froment）を使うブロンドビール",
+      "product": "Les Québécoises"
+    },
+    {
+      "key": "style",
+      "value": "ambrée épicée（スパイスを使う琥珀色のビール）",
+      "product": "La Rouge Flamande"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Blonde d'Esquelbecq",
+      "abv": "6.5%"
+    },
+    {
+      "name": "Les Québécoises",
+      "abv": "5.5%",
+      "note": "公式の表示は小麦を使うブロンドビール"
+    },
+    {
+      "name": "La Rouge Flamande",
+      "abv": "5.8%",
+      "note": "公式の表示は ambrée épicée"
+    },
+    {
+      "name": "La Dalva",
+      "abv": "8.5%"
+    },
+    {
+      "name": "L'Ambrée d'Esquelbecq",
+      "abv": "5.8%",
+      "note": "公式サイトのオーガニック（Les Bios）の系統"
+    },
+    {
+      "name": "La Thiriez Triple Bio",
+      "abv": "8.5%",
+      "note": "公式サイトのオーガニック（Les Bios）の系統"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie Thiriez（トップページ）",
+      "publisher": "Brasserie Thiriez 公式サイト",
+      "url": "https://brasseriethiriez.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "La brasserie（醸造所について）",
+      "publisher": "Brasserie Thiriez 公式サイト",
+      "url": "https://www.brasseriethiriez.com/brasserie/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Les Classiques（定番ビール）",
+      "publisher": "Brasserie Thiriez 公式サイト",
+      "url": "https://www.brasseriethiriez.com/les-classiques/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認が出るが本文は取得できた。出典の取得先はすべて公式サイト。",
+  "updated": "2026-12-23"
+}

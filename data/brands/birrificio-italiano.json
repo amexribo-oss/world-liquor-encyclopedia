@@ -1,0 +1,113 @@
+{
+  "id": "birrificio-italiano",
+  "name": "ビッリフィーチョ・イタリアーノ",
+  "nameEn": "Birrificio Italiano",
+  "kana": "びっりふぃーちょ いたりあーの",
+  "type": "beer",
+  "country": "it",
+  "area": "リミド・コマスコ（Limido Comasco、登記上の所在地）",
+  "maker": "Nuovo Birrificio Italiano srl",
+  "founded": {
+    "year": 1996,
+    "what": "公式サイトが、ブルーパブとして生まれたとする年（ブルーパブはルラーゴ・マリノーネ）"
+  },
+  "summary": "イタリア北部コモ県リミド・コマスコに登記上の所在地を置くクラフトビールの醸造所。公式サイトは、1996年にブルーパブとして生まれたと記し、ピルスからIPA、サワーまで多様なビールを並べている。",
+  "history": "公式サイトによると、1996年にブルーパブとして生まれ、そのブルーパブはルラーゴ・マリノーネにあった。2017年秋にはミラノ中心部に店を開き、公式サイトは醸造所の30周年に触れている。",
+  "production": "公式サイトは、ビールを殺菌せず、ろ過もせず、添加物も使わない職人のビールと説明し、年間の生産量を7,000ヘクトリットルに抑えているとしている。レシピは「Officina Alchemica」と呼ぶ場所で磨かれるという。",
+  "taste": "公式の商品ページは、ニグレドを、濃い色で焦がしたような風味に富むダーク・ホッピー・ラガーと、ハクスリーを、トロピカルフルーツの香り、ドライなボディ、苦い余韻のコールドIPAと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Pils（イタリアン・スタイルのピルス）",
+      "product": "TipoPils Timeless"
+    },
+    {
+      "key": "style",
+      "value": "Dark Hoppy Lager",
+      "product": "Nigredo"
+    },
+    {
+      "key": "style",
+      "value": "Cold IPA",
+      "product": "Huxley"
+    },
+    {
+      "key": "style",
+      "value": "Wild Bock",
+      "product": "Bibock"
+    },
+    {
+      "key": "hops",
+      "value": "収穫後24時間以内の生ホップを使い、年に1度、9月に造る",
+      "product": "TipoPils Harvest"
+    }
+  ],
+  "products": [
+    {
+      "name": "TipoPils Timeless",
+      "note": "公式の表示は Pils"
+    },
+    {
+      "name": "Asteroid 56013",
+      "note": "公式の表示は Classic IPA"
+    },
+    {
+      "name": "Nigredo",
+      "note": "公式の表示は Dark Hoppy Lager"
+    },
+    {
+      "name": "Huxley",
+      "note": "公式の表示は Cold IPA"
+    },
+    {
+      "name": "Bibock",
+      "note": "公式の表示は Wild Bock"
+    },
+    {
+      "name": "Amber Shock",
+      "note": "公式の表示は Deep Malt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Birrificio Italiano（トップページ）",
+      "publisher": "Birrificio Italiano 公式サイト",
+      "url": "https://www.birrificio.it/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Il Birrificio（醸造所について）",
+      "publisher": "Birrificio Italiano 公式サイト",
+      "url": "https://www.birrificio.it/it/il-birrificio",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Le nostre birre（ビール一覧）",
+      "publisher": "Birrificio Italiano 公式サイト",
+      "url": "https://www.birrificio.it/it/le-nostre-birre",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（はい／いいえ）が出るが回答せず、本文は取得できた。ビール一覧に度数の記載があるのは ZEA（限定・一回限りのコラボ枠）のみのため abv は null。『ロンバルディア初のマイクロブルワリー』『イタリア最初期』などの記述は載せていない。『30周年に触れている』はニュース欄の記述（日付なし）。Nigredo の説明にある balsamica は意味が確定できないため訳に含めていない。",
+  "updated": "2026-12-23"
+}

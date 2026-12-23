@@ -1,0 +1,50 @@
+{
+  "id": "heidrun-meadery",
+  "name": "ハイドルーン・ミーダリー",
+  "nameEn": "Heidrun Meadery",
+  "kana": "はいどるーん みーだりー",
+  "type": "mead",
+  "country": "us",
+  "area": "カリフォルニア州ポイント・レイズ・ステーション",
+  "maker": "Heidrun Meadery",
+  "summary": "カリフォルニア州ポイント・レイズ・ステーションのミード醸造所。蜂蜜から造るスパークリングのミードを、伝統的な méthode champenoise で造っているとしている。",
+  "history": "公式サイトによると、地質学者から醸造家になったゴードン・ハルが1995年に蜂蜜からスパークリングワインを造ってみたことが、ハイドルーン・ミーダリーの始まりになった。15年間はカリフォルニア州アルカタの小さな軽工業用倉庫で一人で営み、2012年に300マイル南の旧酪農場（ポイント・レイズ・ステーション）へ移った。",
+  "production": "公式サイトは、蜂蜜のもつ風味がそのままミードに表れるべきだという考えを示している。ワイルドフラワー系は北カリフォルニアの各地の生態系に置いた自社の巣箱の蜂蜜、単一花の蜂蜜は米国や世界各地の養蜂家から直接仕入れたものを使う。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "蜂蜜（ワイルドフラワー系は自社の巣箱の蜂蜜、単一花のものは各地の養蜂家から直接仕入れた蜂蜜）"
+    },
+    {
+      "key": "style",
+      "value": "スパークリング・ミード（méthode champenoise）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Heidrun Meadery（トップページ）",
+      "publisher": "Heidrun Meadery 公式サイト",
+      "url": "https://www.heidrunmeadery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Heidrun Meadery 公式サイト",
+      "url": "https://heidrunmeadery.com/about-us/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップと About のみ（商品ページは一覧が動的で商品名・度数が読めなかったため products・abv は無し）。創業年は出典に明記が無く（『1995年に試作』のみ）founded は null。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "calvados-pierre-huet",
+  "name": "カルヴァドス・ピエール・ユエ",
+  "nameEn": "Calvados Pierre Huet",
+  "kana": "かるばどす ぴえーる ゆえ",
+  "type": "brandy",
+  "country": "fr",
+  "area": "カンブルメール（Cambremer）",
+  "maker": "Calvados Pierre Huet SARL",
+  "founded": {
+    "year": 1865,
+    "what": "公式サイトが、家族の伝統が始まったとする年（「Distillerie familiale depuis 1865」）"
+  },
+  "summary": "フランスのカンブルメールにある家族経営の蒸溜所。公式サイトは1865年から続く家族の伝統とし、カルヴァドス、シードル、ポモー・ド・ノルマンディ、ペリー（洋ナシ酒）を造ると紹介している。",
+  "history": "公式サイトの沿革によると、家族の伝統は1865年に始まった。フランソワ・ユエ（1859〜1925）はカルヴァドスを造って貯蔵したが販売はせず、ピエール・ユエ（1890〜1975）は料理店への供給で家の名を広めた。2005年には5代目のフランソワ＝グザヴィエ・ユエがフィリップ・ユエのもとに加わった。",
+  "production": "公式サイトによると、AOCペイ・ドージュのカルヴァドスは銅製のアランビック（alambic à repasse）で2回蒸溜し、AOCカルヴァドスは連続式のカラム蒸溜機で1回蒸溜する。蒸溜用のシードルは、オーク製の大樽（foudre）かタンクで、自然に完全発酵させるという。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "AOC Pays d'Auge",
+      "product": "Fine / Vieux / Vieille Réserve 8 ans / Hors d'Age 12 ans"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜（銅製のアランビック・ア・ルパッス）",
+      "product": "AOC Pays d'Auge のカルヴァドス"
+    },
+    {
+      "key": "distillation",
+      "value": "連続式のカラム蒸溜機で1回蒸溜",
+      "product": "AOC カルヴァドス"
+    },
+    {
+      "key": "cask",
+      "value": "販売までに少なくとも2年のオーク樽熟成が必要（公式サイトの記述）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Fine",
+      "note": "公式サイトの表示は AOC Pays d'Auge"
+    },
+    {
+      "name": "Vieux",
+      "note": "公式サイトの表示は AOC Pays d'Auge"
+    },
+    {
+      "name": "Vieille Réserve 8 ans",
+      "age": "8年",
+      "note": "公式サイトの表示は AOC Pays d'Auge"
+    },
+    {
+      "name": "Hors d'Age 12 ans",
+      "age": "12年",
+      "note": "公式サイトの表示は AOC Pays d'Auge"
+    },
+    {
+      "name": "Tradition 15 ans",
+      "age": "15年"
+    },
+    {
+      "name": "Cordon Argent +20 ans"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Calvados Pierre Huet（トップページ）",
+      "publisher": "Calvados Pierre Huet 公式サイト",
+      "url": "https://www.calvados-huet.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Historique（沿革）",
+      "publisher": "Calvados Pierre Huet 公式サイト",
+      "url": "https://www.calvados-huet.com/fr/content/6-historique",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Distillation des cidres（蒸溜）",
+      "publisher": "Calvados Pierre Huet 公式サイト",
+      "url": "https://www.calvados-huet.com/fr/content/14-distillation-des-cidres",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Calvados（商品一覧）",
+      "publisher": "Calvados Pierre Huet 公式サイト",
+      "url": "https://www.calvados-huet.com/fr/7-calvados",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "商品一覧のページに度数の表示はなく、abv は null。ピエール・ユエの項は『有名レストランに供給』という原文から『有名』を落として書いた。",
+  "updated": "2026-12-23"
+}

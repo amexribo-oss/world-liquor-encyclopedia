@@ -1,0 +1,94 @@
+{
+  "id": "musashino-distillery-togedama",
+  "name": "武蔵野蒸留所（棘玉）",
+  "nameEn": "Musashino Distillery (Togedama)",
+  "kana": "むさしのじょうりゅうじょ とげだま",
+  "type": "gin",
+  "country": "jp",
+  "area": "埼玉県川越市中福547番地",
+  "maker": "株式会社マツザキ",
+  "founded": {
+    "year": 2020,
+    "what": "武蔵野蒸留所での製造開始（2020年より）"
+  },
+  "summary": "埼玉県川越市にある、酒販店の株式会社マツザキが運営するクラフトジンの蒸留所。オリジナルのクラフトジン「棘玉」と、その派生の「SIDE EPISODE 01」を造っている。",
+  "history": "公式サイトによると、酒屋としての経験を生かして国内の酒蔵や蒸留所を訪ね、風味や香りの研究を重ねたという。製造は2020年に始まった。運営する株式会社マツザキは、コーポレートサイトで1887年に創業したと記している。",
+  "production": "公式サイトは、国産のオリジナル蒸留機を使い、武蔵野蒸留所独自の抽出方法で造ると説明している。棘玉にはジュニパーベリーと山椒を使い、製造用の水は秩父古生層の適切な深さから汲み上げているという。",
+  "taste": "公式サイトは、棘玉スタンダードを複雑で華やかな香りと、力強く爽快な味わいが特徴のジンとして紹介している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー、山椒",
+      "product": "棘玉"
+    },
+    {
+      "key": "water",
+      "value": "秩父古生層の適切な深さから汲み上げた水"
+    },
+    {
+      "key": "still",
+      "value": "国産のオリジナル蒸留機"
+    }
+  ],
+  "products": [
+    {
+      "name": "棘玉 クラフトジン スタンダード",
+      "note": "ジュニパーベリーと山椒を使うクラフトジン"
+    },
+    {
+      "name": "SIDE EPISODE 01",
+      "note": "「棘玉」を更新し続けるために生まれたクラフトジン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "武蔵野蒸留所（トップページ）",
+      "publisher": "武蔵野蒸留所 公式サイト",
+      "url": "https://musashino-distillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "maker",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "武蔵野蒸留所",
+      "publisher": "武蔵野蒸留所 公式サイト",
+      "url": "https://musashino-distillery.com/distillery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "製品（棘玉）",
+      "publisher": "武蔵野蒸留所 公式サイト",
+      "url": "https://musashino-distillery.com/product/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.botanicals",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "株式会社マツザキ（トップページ）",
+      "publisher": "株式会社マツザキ 公式サイト",
+      "url": "https://www.1887.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "maker"
+      ]
+    }
+  ],
+  "note": "ABV は標準品の記載が無いため null（カスクシリーズの63度・47%は限定品なので載せていない）。公式トップは「蒸留所横の里山でボタニカルを栽培」、製品ページは「自社産を含む」と表現が揺れるため栽培の話は載せていない。「埼玉県初」「世界ジンアワード」などの主張・受賞表示は載せていない。蒸留機の種類・ベース原酒は記載なし。",
+  "updated": "2026-12-23"
+}

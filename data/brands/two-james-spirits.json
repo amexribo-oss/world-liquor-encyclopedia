@@ -1,0 +1,110 @@
+{
+  "id": "two-james-spirits",
+  "name": "トゥー・ジェームズ・スピリッツ",
+  "nameEn": "Two James Spirits",
+  "kana": "とぅー じぇーむず すぴりっつ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ミシガン州デトロイト（コークタウン）",
+  "maker": "Two James Spirits",
+  "abv": {
+    "value": "49.4%",
+    "product": "Catcher's Rye Whiskey"
+  },
+  "summary": "ミシガン州デトロイトのコークタウンにある蒸溜所。ライ・ウイスキー、バーボン、ジン、ウォッカ、ラムなどを造り、地元の農産物を使った小ロットの酒を「グレイン・トゥ・ボトル」で造るとしている。",
+  "history": "公式サイトによると、創業者はメトロ・デトロイト出身のデヴィッド・ランドラム。ワインと食の仕事を約14年経験した人物で、社名は彼の父（画家）と祖父のジェームズの名にちなむ。",
+  "production": "公式サイトは、小ロットの酒を原料から瓶詰めまで一貫して地元の材料で造ると説明している。ライ麦とトウモロコシは、アナーバー近郊のミシガン州デクスターにあるウィング・ファームズから仕入れている。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "ライ麦100%（100% rye mash bill）",
+      "product": "Catcher's Rye Whiskey"
+    },
+    {
+      "key": "age",
+      "value": "新品のアメリカン・オーク樽で最低4年",
+      "product": "Catcher's Rye Whiskey"
+    },
+    {
+      "key": "cask",
+      "value": "新品のアメリカン・オーク樽",
+      "product": "Catcher's Rye Whiskey"
+    },
+    {
+      "key": "ingredients",
+      "value": "ミシガン産のライ麦とトウモロコシ（デクスターのウィング・ファームズから）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Catcher's Rye Whiskey",
+      "abv": "49.4%",
+      "age": "最低4年",
+      "cask": "新品のアメリカン・オーク樽",
+      "note": "ライ麦100%のマッシュビル"
+    },
+    {
+      "name": "Old Cockney Gin"
+    },
+    {
+      "name": "Doctor Bird Jamaican Rum"
+    },
+    {
+      "name": "28 Island Vodka"
+    },
+    {
+      "name": "Nain Rouge Absinthe"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Two James Spirits（トップページ）",
+      "publisher": "Two James Spirits 公式サイト",
+      "url": "https://www.twojames.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Two James Spirits 公式サイト",
+      "url": "https://twojames.com/about-us/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Spirits",
+      "publisher": "Two James Spirits 公式サイト",
+      "url": "https://twojames.com/our-spirits/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Catcher's Rye Whiskey",
+      "publisher": "Two James Spirits 公式サイト",
+      "url": "https://twojames.com/our-spirits/catchers-rye-whiskey/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.mashbill",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。創業年は出典に無いため founded は null。『Detroit's first licensed distillery since Prohibition』および受賞歴は書かず。our-spirits ページは商品名のみで、商品名の一部は『Catcher's Rye』と『Catcher Rye 6 Year』など表記が揺れるため、他の商品は代表名のみ載せた。type は主力の記載（ライ・ウイスキー）が最初に来るため whisky。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "estrella-damm",
+  "name": "エストレージャ・ダム",
+  "nameEn": "Estrella Damm",
+  "kana": "えすとれーじゃ だむ",
+  "type": "beer",
+  "country": "es",
+  "area": "バルセロナ",
+  "founded": {
+    "year": 1876,
+    "what": "公式サイトが、ダム夫妻が自分の醸造所を開いたとする年"
+  },
+  "abv": {
+    "value": "5.4%",
+    "product": "Estrella Damm"
+  },
+  "summary": "バルセロナで醸造されるラガービール。公式サイトは、1876年に自分たちの醸造所を開いたダム夫妻が地中海の気候に合う軽いビールを造ったのが始まりと説明し、「地中海ラガー」と呼んでいる。",
+  "history": "公式サイトによると、アルザス出身の若い醸造家アウグスト・クンツマン・ダムは、妻のメラニーとともにフランス・プロイセン戦争を逃れて地中海沿岸に移った。1876年に自分たちの醸造所を開き、寒い地方向けの中央ヨーロッパのビールより軽いビールを造り、以来1876年のオリジナルレシピに従っていると説明している。",
+  "production": "公式サイトは、原料は大麦麦芽、米、ホップで、大麦は地元の地中海の農家から調達し、自社の製麦工場で麦芽にすると説明している。酵母は代々保ってきた同じ株で、ビールは発酵タンクで1週間、熟成タンクで2週間過ごすという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "地中海ラガー（Mediterranean lager）",
+      "product": "Estrella Damm"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽、米、ホップ",
+      "product": "Estrella Damm"
+    },
+    {
+      "key": "yeast",
+      "value": "代々保ってきた同じ酵母株"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵タンクで1週間、熟成タンクで2週間",
+      "product": "Estrella Damm"
+    },
+    {
+      "key": "ibu",
+      "value": "26 IBU",
+      "product": "Estrella Damm"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Estrella Damm（トップページ）",
+      "publisher": "Estrella Damm 公式サイト",
+      "url": "https://www.estrelladamm.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "abv",
+        "production",
+        "spec.style",
+        "spec.ingredients",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "The Beer / How do we make it（ビールと造り方）",
+      "publisher": "Estrella Damm 公式サイト",
+      "url": "https://www.estrelladamm.com/en/mediterranean-beer",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の画面が出る（Enter ボタンのみで生年月日は求めない）が、本文は取得できた。年齢確認には応答していない。製造会社名は本文に記載がなく maker は null（フッターに damm.es へのリンクはあるが所有関係は不記載）。画像のみの情報は使っていない。『Mediterranean lager』はサイトの表現。",
+  "updated": "2026-12-23"
+}

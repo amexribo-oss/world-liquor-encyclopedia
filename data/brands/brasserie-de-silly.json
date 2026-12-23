@@ -1,0 +1,135 @@
+{
+  "id": "brasserie-de-silly",
+  "name": "ブラスリー・ド・シリー",
+  "nameEn": "Brasserie de Silly",
+  "kana": "ぶらすりー ど しりー",
+  "type": "beer",
+  "country": "be",
+  "area": "シリー（Silly）",
+  "maker": "Brasserie de Silly",
+  "founded": {
+    "year": 1850,
+    "what": "公式サイトが、マルスラン・イポリット・マインブルゲンが「Cense de la Tour」の醸造所を設立したとする年"
+  },
+  "abv": {
+    "value": "8%",
+    "product": "Triple Swaf"
+  },
+  "summary": "ベルギーのシリーにある醸造所。公式サイトは1850年から6世代にわたって醸造の技を受け継いできたと記し、「さまざまなベルギービール」を造るとし、サゾン、スコッチ、IPA、フルーツビールを紹介している。",
+  "history": "公式サイトによると、1850年にマルスラン・イポリット・マインブルゲンが醸造所を設立し、1947年には醸造の仕事が農場の仕事より優先されるようになった。1950年にはピルス（下面発酵）の生産を始め、1975年にはアンギャンの醸造所の取得でダブル・アンギャン系のビールが加わった。2025年には創業175周年を迎え、6代目はいとこのリオネルとベルトランが率いている。",
+  "production": "公式サイトは、ビールは水・ホップ・麦芽・酵母で造り、酵母は独自のもので、その秘密を知るのは醸造長だけと説明している。1947年より前は上面発酵のビール（グリゼット、サゾン、スコッチ）を造っていて、2025年末には仕込み室が設置された。",
+  "taste": "公式の商品ページは、シリー・スコッチを、口当たりが豊かで厚みがあり、ほとんどリキュールのようで、蜂蜜とキャラメルを思わせると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ブロンドビール（コリアンダー入り、瓶内再発酵）",
+      "product": "Triple Swaf"
+    },
+    {
+      "key": "style",
+      "value": "上面発酵のスコッチ・スタイルのエール",
+      "product": "Silly Scotch"
+    },
+    {
+      "key": "style",
+      "value": "上面発酵のセゾン",
+      "product": "Silly Saison"
+    },
+    {
+      "key": "style",
+      "value": "有機原料の下面発酵ピルスナー",
+      "product": "Silly Bio"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽、小麦、ピンクグレープフルーツ",
+      "product": "Pink Killer"
+    },
+    {
+      "key": "hops",
+      "value": "シトラ",
+      "product": "Silly Session IPA"
+    },
+    {
+      "key": "yeast",
+      "value": "独自の酵母（種類は非公開で、醸造長だけが秘密を知る）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Triple Swaf",
+      "abv": "8%",
+      "note": "公式の表示はコリアンダー入りのブロンドビール、瓶内再発酵"
+    },
+    {
+      "name": "Silly Saison",
+      "note": "公式の表示は上面発酵のセゾン"
+    },
+    {
+      "name": "Silly Scotch",
+      "note": "公式の表示は上面発酵のスコッチ・スタイル"
+    },
+    {
+      "name": "Silly Session IPA",
+      "note": "公式の表示は上面発酵のセッションIPA"
+    },
+    {
+      "name": "Pink Killer",
+      "note": "公式の表示は上面発酵のフルーツビール"
+    },
+    {
+      "name": "Silly Rouge",
+      "note": "公式の表示はチェリー果汁入りのブラウンビール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1975,
+      "what": "アンギャンの Brasserie Tennstedt Decroes が取得され、ダブル・アンギャン系のビールが加わったと公式サイトが記す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie de Silly（トップページ）",
+      "publisher": "Brasserie de Silly 公式サイト",
+      "url": "https://www.silly-beer.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Notre brasserie（醸造所について）",
+      "publisher": "Brasserie de Silly 公式サイト",
+      "url": "https://silly-beer.com/notre-brasserie/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Nos bières（ビール一覧）",
+      "publisher": "Brasserie de Silly 公式サイト",
+      "url": "https://silly-beer.com/nosbieres/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトの『1900年のパリ万博の銀メダル』は受賞のため載せていない。ビール一覧のほとんどは度数の記載なし（Triple Swaf のみ 8% vol.）。トップページのビール一覧は画像のみのため、商品名は一覧ページに基づく。『Pink Killer』の原料はグレープフルーツ。",
+  "updated": "2026-12-23"
+}

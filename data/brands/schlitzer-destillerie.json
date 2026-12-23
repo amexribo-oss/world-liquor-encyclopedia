@@ -1,0 +1,131 @@
+{
+  "id": "schlitzer-destillerie",
+  "name": "シュリッツァー蒸溜所",
+  "nameEn": "Schlitzer Destillerie",
+  "kana": "しゅりっつぁー じょうりゅうじょ",
+  "type": "brandy",
+  "country": "de",
+  "area": "シュリッツ（Schlitz）",
+  "maker": "Schlitzer Korn- & Edelobstbrennerei GmbH",
+  "founded": {
+    "year": 1585,
+    "what": "公式サイトが、エウスタッハ・フォン・シュリッツ伯がザントロフスでビール醸造と小麦のコルン蒸溜を始めたとする年"
+  },
+  "abv": {
+    "value": "48%",
+    "product": "Single Malt Whisky Blanc Réserve（Edition 2025）"
+  },
+  "summary": "ドイツのシュリッツにある蒸溜所。公式サイトは「Seit 1585 in Schlitz」と掲げ、ウイスキー、アペリティフ、果実の蒸溜酒、リキュールを造ると紹介している。",
+  "history": "公式サイトによると、1585年にエウスタッハ・フォン・シュリッツ伯がザントロフスでビールの醸造と小麦のコルン蒸溜を始めた。1969年にコルンの蒸溜所はヘッセン州の手に渡り、2006年にシュリッツとヒュンフェルトが共同で現在の運営会社を設立した。果実の蒸溜は1996年からとされている。",
+  "production": "公式サイトは、穀物のコルンを地元の小麦から、47段のカラム式蒸溜設備（Kolonnenanlage mit 47 Böden）で造るとしている。果実は品種ごとに小さなロットで加工し、古くからのレシピと並んで真空蒸溜も行うという。",
+  "publicNote": "ウイスキーや穀物の蒸溜酒、リキュールも造る蒸溜所です。このサイトでは果実の蒸溜酒を造る蒸溜所としてブランデーに分類しています。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "47段のカラム式蒸溜設備",
+      "product": "コルン（穀物の蒸溜酒）"
+    },
+    {
+      "key": "ingredients",
+      "value": "地元の小麦",
+      "product": "コルン（穀物の蒸溜酒）"
+    },
+    {
+      "key": "age",
+      "value": "8年",
+      "product": "Single Malt Whisky Blanc Réserve（Edition 2025）"
+    },
+    {
+      "key": "cask",
+      "value": "白ワイン樽",
+      "product": "Single Malt Whisky Blanc Réserve（Edition 2025）"
+    },
+    {
+      "key": "cask",
+      "value": "赤ワイン樽・ラム樽・バーボン樽",
+      "product": "Signature Blend Whisky（Edition 2026）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Single Malt Whisky Blanc Réserve",
+      "abv": "48%",
+      "age": "8年",
+      "cask": "白ワイン樽",
+      "note": "公式サイトの表示は Edition 2025（限定）"
+    },
+    {
+      "name": "Signature Blend Whisky",
+      "abv": "57%",
+      "cask": "赤ワイン樽・ラム樽・バーボン樽",
+      "note": "公式サイトの表示は Edition 2026（限定）"
+    },
+    {
+      "name": "Alter Kornbrand"
+    },
+    {
+      "name": "Williams-Christ-Birnenbrand"
+    },
+    {
+      "name": "Milde Himbeere",
+      "note": "公式サイトの「Feine Milde」系統の商品名"
+    },
+    {
+      "name": "Burgen Kümmel Likör"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1969,
+      "what": "コルンの蒸溜所がヘッセン州の手に渡ったと公式サイトが記す"
+    },
+    {
+      "year": 2006,
+      "what": "シュリッツとヒュンフェルトが共同で、Schlitzer Korn- & Edelobstbrennerei GmbH を設立したと公式サイトが記す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Schlitzer Destillerie（トップページ）",
+      "publisher": "Schlitzer Destillerie 公式サイト",
+      "url": "http://schlitzer-destillerie.de/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "abv",
+        "products",
+        "spec.age",
+        "spec.cask",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Über uns（会社について）",
+      "publisher": "Schlitzer Destillerie 公式サイト",
+      "url": "https://schlitzer-destillerie.de/unternehmen/ueber-uns/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.still",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Obstbrände & Spirituosen（果実の蒸溜酒ほか）",
+      "publisher": "Schlitzer Destillerie 公式サイト",
+      "url": "https://schlitzer-destillerie.de/obstbraende/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認のウィンドウが出るが本文は読めた。ページ内に AI への指示は無し（確認済み）。ウイスキー・コルン・果実の蒸溜酒・リキュールを造る蒸溜所で、種類は brandy（果実の蒸溜酒）としたが分類は編集判断。ABV は商品ページ上の表示（限定エディション）。Barrel Stories の個別商品は未確認。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "brasserie-3-monts",
+  "name": "ブラスリー・トロワ・モン（3 Monts）",
+  "nameEn": "Brasserie 3 Monts",
+  "kana": "ぶらすりー とろわ もん さんもん",
+  "type": "beer",
+  "country": "fr",
+  "area": "サン＝シルヴェストル＝カペル（Saint-Sylvestre-Cappel、ノール県）",
+  "maker": "Brasserie 3 Monts",
+  "founded": {
+    "year": 1920,
+    "what": "公式サイトが、家族経営の会社が独立してきたとする起点の年（レミ・リクールが醸造所を買った）"
+  },
+  "abv": {
+    "value": "8.5%",
+    "product": "3 Monts Blonde"
+  },
+  "summary": "フランス・フランドルのサン＝シルヴェストル＝カペルにある家族経営の醸造所。公式サイトは、1920年から家族経営の会社として独立していると説明している。",
+  "history": "公式サイトの沿革によると、レミ・リクールが妻のマリー・サヴァージュと醸造所を買い取った。のちにピエール・リクールが息子のフランソワとセルジュと「3 Monts」を開発し、フランソワとセルジュが醸造所を「ブラスリー・ド・サン・シルヴェストル」と改称した。2019年からは現在の名「ブラスリー・3・モン」を名乗っている。",
+  "production": "公式サイトは、ビールの基本の原料を水・麦芽・ホップ・酵母の4つとし、ほとんどのレシピを同社の上面発酵酵母（levure de fermentation haute exclusive）で発酵させると説明している。発酵のあとには、酵母が沈むのを待つ熟成（maturation）の期間を置く。",
+  "taste": "公式の商品ページは、3 Monts Blonde を金色で澄み、明るく、なめらかな泡をもつ「味わうためのブロンド」と、3 Monts Ambrée をローストした麦芽、褐色のキャラメル、ドライフルーツの風味にやさしい苦味が添うと紹介している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "ほとんどのレシピで上面発酵酵母（公式の表記は levure de fermentation haute exclusive）"
+    },
+    {
+      "key": "hops",
+      "value": "Callista、Sabro",
+      "product": "3 Monts IPA"
+    },
+    {
+      "key": "style",
+      "value": "bière blonde de dégustation（味わうためのブロンド）",
+      "product": "3 Monts Blonde"
+    },
+    {
+      "key": "style",
+      "value": "bière blonde de style abbaye（アビイ・スタイルのブロンド）",
+      "product": "3 Monts Chapelle"
+    }
+  ],
+  "products": [
+    {
+      "name": "3 Monts Blonde",
+      "abv": "8.5%",
+      "note": "公式の商品ページは、レシピが1984年から変わっていないと記す"
+    },
+    {
+      "name": "3 Monts Triple",
+      "abv": "9.5%"
+    },
+    {
+      "name": "3 Monts Ambrée",
+      "abv": "7.5%"
+    },
+    {
+      "name": "3 Monts Saison",
+      "abv": "6.5%"
+    },
+    {
+      "name": "3 Monts Chapelle",
+      "abv": "6.5%"
+    },
+    {
+      "name": "3 Monts IPA",
+      "abv": "5.6%",
+      "note": "ホップは Callista と Sabro"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie 3 Monts（トップページ）",
+      "publisher": "Brasserie 3 Monts 公式サイト",
+      "url": "https://3monts.fr/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Depuis 1920（沿革）",
+      "publisher": "Brasserie 3 Monts 公式サイト",
+      "url": "https://www.3monts.fr/depuis-1920/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Fabrication de la bière（醸造の秘密）",
+      "publisher": "Brasserie 3 Monts 公式サイト",
+      "url": "https://www.3monts.fr/fabrication-biere/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "3 Monts（ブランドページ）",
+      "publisher": "Brasserie 3 Monts 公式サイト",
+      "url": "https://www.3monts.fr/marques/3-monts/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認が出るが本文は取得できた。history の「改称」は『ブラスリー・ド・サン・シルヴェストルという新しい名前を与えた』の記述。ブランド名「3 Monts」と社名が同じなので summary は社名側で書いた。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "goelles",
+  "name": "ゲレス",
+  "nameEn": "Gölles",
+  "nameLocal": "Gölles Manufaktur für Essig und Brand",
+  "kana": "げれす ごーれす",
+  "type": "brandy",
+  "country": "at",
+  "area": "リーゲルスブルク（Riegersburg、シュタイアーマルク州）",
+  "maker": "Gölles",
+  "summary": "オーストリア・シュタイアーマルク州のリーゲルスブルクにある、果実の蒸溜酒（Edelbrand）と酢の製造所。公式サイトは、果樹の栽培から3世代かけて酢と蒸溜酒の製造所になったと説明している。",
+  "history": "公式サイトの家族の紹介によると、アロイス・ゲレスの父が1950年代末に地域でも早く果樹を植えた。アロイスは果実をまず蒸溜酒、のちに酢に加工し、1984年にリンゴのバルサミコ酢を造った。2025年3月からはダーヴィト・ゲレスとカタリーナ・フレックが製造所を引き継いでいる。",
+  "production": "公式サイトは、どの蒸溜酒も2回蒸溜し、初留・後留を除いた中心部分だけを使うと説明している。蒸溜所に入れるのは新鮮な果実だけでピューレや半加工品は使わず、18〜20℃で数日発酵させる。透明な蒸溜酒は1〜4年、ガラス瓶やスチールタンクで休ませ、樽熟成のものはオーク樽で長い年月を過ごす。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "新鮮な果実のみ（ピューレや半加工品は使わない）"
+    },
+    {
+      "key": "fermentation",
+      "value": "18〜20℃で数日間"
+    },
+    {
+      "key": "distillation",
+      "value": "すべて2回蒸溜（初留・後留を除き中心部分を使う）"
+    },
+    {
+      "key": "cask",
+      "value": "透明な蒸溜酒は1〜4年、ガラスのバルーンまたはスチールタンクで休ませる。樽熟成のものはオーク樽"
+    }
+  ],
+  "products": [
+    {
+      "name": "Edelbrand Klar",
+      "note": "公式サイトの区分（透明な蒸溜酒）"
+    },
+    {
+      "name": "Edelbrand Fassgereift",
+      "note": "公式サイトの区分（樽熟成）"
+    },
+    {
+      "name": "XA Raritäten",
+      "note": "公式サイトの区分"
+    },
+    {
+      "name": "Bitter | Likör | Wermut",
+      "note": "公式サイトの区分"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gölles（トップページ・英語）",
+      "publisher": "Gölles 公式サイト",
+      "url": "https://www.goelles.at/en/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Familie Gölles（家族の歴史）",
+      "publisher": "Gölles 公式サイト",
+      "url": "https://goelles.at/de-at/pages/familie-geschichte",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Wie wir brennen（蒸溜の方法）",
+      "publisher": "Gölles 公式サイト",
+      "url": "https://goelles.at/de-at/pages/wie-wir-brennen",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "蒸溜酒の個別商品ページ（brand-klar）は 429 だったため再試行せず、商品は公式の区分名のみ。設立年は出典に無く null（家族ページのタイトルに「seit 1979」とあるが本文に説明がない）。1984年の酢の『世界初』は書かない。蒸溜器は画像キャプションのみのため不記載。",
+  "updated": "2026-12-23"
+}

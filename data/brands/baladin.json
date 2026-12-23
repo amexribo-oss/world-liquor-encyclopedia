@@ -1,0 +1,114 @@
+{
+  "id": "baladin",
+  "name": "バラディン",
+  "nameEn": "Baladin",
+  "kana": "ばらでぃん",
+  "type": "beer",
+  "country": "it",
+  "area": "ピオッツォ（Piozzo、クーネオ県）",
+  "maker": "Birrificio Baladin Società Agricola",
+  "founded": {
+    "year": 1986,
+    "what": "公式の沿革が、テオ・ムッソがピオッツォでパブ「Le Baladin」を開いたとする年"
+  },
+  "summary": "イタリア・ピオッツォ発のクラフトビール。公式の沿革は、1986年にテオ・ムッソがパブ「Le Baladin」を開き、1996年にそこをブルーパブにしたと記している。",
+  "history": "公式の沿革によると、1986年2月にテオ・ムッソがピオッツォでパブを開き、1996年7月にブルーパブとなってブロンドとアンブレを樽で出した。1997年にはスーパーを瓶で出し、イサークの生産も始まり、2012年1月に会社はビリフィーチョ・バラディン・ソチエタ・アグリコーラとなった。",
+  "production": "公式サイトは、ピュア・モルト系のビールを水・麦芽・ホップ・酵母で造ると紹介し、スパイスド系では風変わりな穀物やスパイスの調合を使うとしている。沿革には、2007年にピオッツォ近郊で大麦の試験栽培を始めたとの記述がある。",
+  "taste": "公式の商品ページは、イサークを柑橘の爽やかな香りで、穀物と柑橘のバランスに繊細な花とスパイスの性格が加わり、後味はわずかにハーブ的で、かすかなペッパーのような風味があると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ヴィットビア（ブランシュ）",
+      "product": "Isaac"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、小麦麦芽、小麦、スパイスと柑橘の皮の調合、ホップ、砂糖、酵母",
+      "product": "Isaac"
+    },
+    {
+      "key": "style",
+      "value": "サゾン（saison）",
+      "product": "Wayan"
+    },
+    {
+      "key": "style",
+      "value": "アンバー（ambrata）",
+      "product": "Super"
+    },
+    {
+      "key": "style",
+      "value": "アメリカン・ペール・エール",
+      "product": "Rock'n'roll"
+    }
+  ],
+  "products": [
+    {
+      "name": "Isaac",
+      "note": "公式サイトの区分はスパイスド系。表示はブランシュ（白ビール）"
+    },
+    {
+      "name": "Wayan",
+      "note": "公式サイトの区分はスパイスド系。表示はサゾン"
+    },
+    {
+      "name": "Nora",
+      "note": "公式サイトの区分はスパイスド系。表示は「エジプトのビール」"
+    },
+    {
+      "name": "Super",
+      "note": "公式サイトの区分はピュア・モルト系。表示はアンバー"
+    },
+    {
+      "name": "Leön",
+      "note": "公式サイトの区分はピュア・モルト系。表示はブラウン（bruna）"
+    },
+    {
+      "name": "Rock'n'roll",
+      "note": "公式サイトの区分はホッピー系。表示はアメリカン・ペール・エール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Baladin（トップページ）",
+      "publisher": "Baladin 公式サイト",
+      "url": "https://www.baladin.it/en/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "History（沿革）",
+      "publisher": "Baladin 公式サイト",
+      "url": "https://www.baladin.it/en/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "maker",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Isaac（商品ページ）",
+      "publisher": "Baladin 公式サイト",
+      "url": "https://www.baladin.it/en/isaac",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "spec.style",
+        "spec.ingredients",
+        "products"
+      ]
+    }
+  ],
+  "note": "度数はテキストでは確認できず（画像の表のみ）null。公式の History ページは約10万字で、末尾3,500字は未読（2025年以降の記述）。Isaac を『イタリア初のブランシュ』などとする評価の記述は載せていない。",
+  "updated": "2026-12-23"
+}

@@ -11,8 +11,14 @@
     "year": 1920,
     "what": "Fábrica de Licores y Alcoholes de Antioquia の設立（1920年1月1日）"
   },
-  "summary": "アンティオキア県の公営企業FLAが造る、コロンビアのアグアルディエンテ。",
+  "abv": {
+    "value": "29%（商品名の『29º』）",
+    "product": "Aguardiente Antioqueño Sin Azúcar 29º"
+  },
+  "summary": "アンティオキア県の公営企業FLAが造る、アニスの香りをつけたコロンビアのアグアルディエンテ。",
   "history": "FLAの公式サイトによると、同社は1920年1月1日に設立され、アンティオキア県が蒸留酒の製造・販売の専売を引き継いだ。最初の工場はメデジンのラ・アメリカ地区に『サカティン』の名で建てられ、現在の工場は1970年に開業した。2024年には『アグアルディエンテ・アンティオケーニョ 24° シン・アスーカル』が南米の酒で初めてカーボンニュートラルの認証を受けたとしている。",
+  "production": "公式サイトによると、伝統的な商品はエクストラ・ニュートラルのアルコール、天然のアニスのエッセンス、精製糖、炭で濾過した水を混ぜて造る。『シン・アスーカル 29º』は砂糖を加えず、アルコール、アニスのエッセンス、水で造るとしている。",
+  "taste": "メーカーは『シン・アスーカル 29º』について、無色透明で、サトウキビの甘い香りとアニスの香りがあり、甘くスパイシーなアニスの味わいと紹介している。",
   "image": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Aguardiente_Antioque%C3%B1o_botellas.jpg/960px-Aguardiente_Antioque%C3%B1o_botellas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page": "https://commons.wikimedia.org/wiki/File:Aguardiente_Antioque%C3%B1o_botellas.jpg",
@@ -41,6 +47,18 @@
       "supports": [
         "maker",
         "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Aguardientes（Portafolio）",
+      "publisher": "Aguardiente Antioqueño（aguardienteantioqueno.com）",
+      "url": "https://www.aguardienteantioqueno.com/portafolio/",
+      "accessed": "2026-12-16",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
         "summary"
       ]
     }

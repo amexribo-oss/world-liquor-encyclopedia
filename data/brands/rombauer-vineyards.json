@@ -1,0 +1,61 @@
+{
+  "id": "rombauer-vineyards",
+  "name": "ロンバウアー・ヴィンヤーズ",
+  "nameEn": "Rombauer Vineyards",
+  "kana": "ろんばうあー う゛ぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州ナパ・ヴァレー（セント・ヘレナ）",
+  "maker": "Rombauer Vineyards",
+  "founded": {
+    "year": 1980,
+    "what": "公式サイトが、コーナー&ジョーン・ロンバウアー夫妻による Rombauer Vineyards の創業年とする年"
+  },
+  "summary": "カリフォルニア州ナパ・ヴァレーのセント・ヘレナに本拠を置くワイナリー。ナパのほか、シエラ・フットヒルズ、ソノマなどのブドウ畑を持つ。",
+  "history": "公式サイトによると、コーナーとジョーンのロンバウアー夫妻が1980年に創業し、同年にスタッグス・リープ地区のカベルネ・ソーヴィニヨンを初めて収穫した。1982年にセント・ヘレナで自社ワイナリーの建設を始めてシャルドネを仕込み、1984年にロンバウアーのワインが発売された。2019年にシエラ・フットヒルズの拠点を加えた。",
+  "production": "公式サイトによると、光学選別機を使いながら、赤ワインの樽発酵などの伝統的な手法も用いている。カーネロスのシャルドネは、1990年にこの地域のブドウを初めて購入して以来、サンジャコモ家との協力で造っている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "パトリオッツ・ヴィンヤード（ソノマのカーネロス、173エーカー）：シャルドネ"
+    },
+    {
+      "key": "grapes",
+      "value": "エル・ドラード・ヴィンヤード（シエラ・フットヒルズ）：ジンファンデル"
+    },
+    {
+      "key": "fermentation",
+      "value": "赤ワインの樽発酵などの伝統的な手法を、光学選別機と併用"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rombauer Vineyards（トップページ）",
+      "publisher": "Rombauer Vineyards 公式サイト",
+      "url": "https://www.rombauer.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About（Our Story）",
+      "publisher": "Rombauer Vineyards 公式サイト",
+      "url": "https://www.rombauer.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "area",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップと About のみ使用。Winemaking ページは、取得ツールが『ページ内に指示文がある』と報告したため使わなかった（自分の依頼文の言い換えの可能性もあるが、迷うので不使用）。商品ページ未確認のため abv・products は無し。",
+  "updated": "2026-12-23"
+}

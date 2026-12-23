@@ -1,0 +1,109 @@
+{
+  "id": "hertog-jan",
+  "name": "ヘルトッフ・ヤン",
+  "nameEn": "Hertog Jan",
+  "kana": "へるとっふ やん",
+  "type": "beer",
+  "country": "nl",
+  "area": "アルセン（Arcen）",
+  "founded": {
+    "year": 1915,
+    "what": "公式の醸造所ページが、4人の友人の小さな醸造家が蒸気式のビール醸造所を一緒に造ると決めた年として記す年"
+  },
+  "abv": {
+    "value": "10%",
+    "product": "Hertog Jan Grand Prestige"
+  },
+  "summary": "オランダのアルセンにある醸造所のビールのブランド。公式の醸造所ページは、1915年に4人の小さな醸造家が近代的な蒸気式のビール醸造所を造ると決めたところから歴史が始まったと記している。",
+  "history": "公式の醸造所ページによると、ブランドの歴史は1915年に友人どうしの小さな醸造家4人が近代的な蒸気式のビール醸造所を一緒に造ると決めたことに始まり、醸造所はアルセンのすぐ外れに建てられた。浮き沈みを経て、今は白い建物の醸造所がブランドの中心にあるという。",
+  "production": "公式の醸造所ページは、醸造所に銅製の醸造釜があり、見学で醸造の全工程を見られると紹介している。看板ビールのグラン・プレスティージュは4種類の麦芽で造る上面発酵のバーレーワインで、瓶詰めから約2年たつとポートのような複雑な風味になるよう設計されているという。",
+  "taste": "公式の商品ページは、グラン・プレスティージュを、満ちて熟した味わいで甘みと苦みがはっきり区別でき、アロマは果実味があると説明している。醸造家は、ローストした麦芽、ひとさじのキャラメル、スパイスが移ろう味わいと表現している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "上面発酵のバーレーワイン（Gerstewijn van hoge gisting）",
+      "product": "Hertog Jan Grand Prestige"
+    },
+    {
+      "key": "malt",
+      "value": "4種類の麦芽",
+      "product": "Hertog Jan Grand Prestige"
+    },
+    {
+      "key": "style",
+      "value": "下面発酵のピルスナー",
+      "product": "Hertog Jan Pilsener"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hertog Jan Pilsener",
+      "abv": "5.1%",
+      "note": "公式の表示は下面発酵のピルスナー"
+    },
+    {
+      "name": "Hertog Jan Grand Prestige",
+      "abv": "10%",
+      "note": "公式の表示は上面発酵のバーレーワイン"
+    },
+    {
+      "name": "Hertog Jan Weizener"
+    },
+    {
+      "name": "Hertog Jan Tripel"
+    },
+    {
+      "name": "Hertog Jan Karakter"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brouwerij Hertog Jan（醸造所）",
+      "publisher": "Hertog Jan 公式サイト",
+      "url": "https://brouwerij.hertogjan.nl",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Bieren（ビール一覧）",
+      "publisher": "Hertog Jan 公式サイト",
+      "url": "https://www.hertogjan.nl/bieren/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Grand Prestige（商品ページ）",
+      "publisher": "Hertog Jan 公式サイト",
+      "url": "https://www.hertogjan.nl/bieren/grand-prestige/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Pilsener（商品ページ）",
+      "publisher": "Hertog Jan 公式サイト",
+      "url": "https://www.hertogjan.nl/bieren/pilsener/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "所有者・製造会社は公式ページに記載が無く maker はブランド名のみ。『ブランドの歴史は〜から始まる』と『醸造所は〜アルセンのすぐ外れ』は brouwerij.hertogjan.nl の記述。ビール一覧の『最初のオランダのボックビール』などの標語は載せていない。",
+  "updated": "2026-12-23"
+}

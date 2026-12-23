@@ -1,0 +1,132 @@
+{
+  "id": "saint-arnold-brewing",
+  "name": "セント・アーノルド・ブルーイング",
+  "nameEn": "Saint Arnold Brewing Company",
+  "kana": "せんと あーのるど ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "テキサス州ヒューストン",
+  "maker": "Saint Arnold Brewing Company",
+  "founded": {
+    "year": 1994,
+    "what": "公式サイトが最初のビール樽（keg）を出荷したとする年（6月9日）"
+  },
+  "abv": {
+    "value": "6.2%",
+    "product": "Amber Ale"
+  },
+  "summary": "テキサス州ヒューストンのブルワリー。通年のビールのほか、季節限定や特別なビールも造り、敷地にはビア・ガーデンがある。",
+  "history": "公式サイトによると、ブロック・ワグナーとケビン・バートルが創業した。最初の樽は1994年6月9日に出荷された。ヒューストンを選んだ理由は、当時、米国の大都市でマイクロブルワリーがない最大の都市だったからと説明している。",
+  "production": "公式サイトは、少人数のチームがブルワリーでの作業を担うと説明している。ビールはテキサス州とルイジアナ州のバー、レストラン、各種小売店で販売されている。",
+  "taste": "メーカーはアンバー・エールを「麦芽の風味が豊かで、スペシャルティ麦芽（カラヴィエンヌ）由来のキャラメルの風味がある」と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アンバー・エール",
+      "product": "Amber Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "33",
+      "product": "Amber Ale"
+    },
+    {
+      "key": "malt",
+      "value": "北部大平原（ミネソタ州・ウィスコンシン州）産の二条大麦麦芽と、ベルギーから輸入したカラヴィエンヌ麦芽",
+      "product": "Amber Ale"
+    },
+    {
+      "key": "hops",
+      "value": "カスケード、リバティ",
+      "product": "Amber Ale"
+    },
+    {
+      "key": "style",
+      "value": "伝統的なインディア・ペールエール（Traditional India Pale Ale）",
+      "product": "Elissa IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "51",
+      "product": "Elissa IPA"
+    },
+    {
+      "key": "malt",
+      "value": "英国産麦芽（ベースはマリス・オッター、ミディアム・クリスタルを少量）",
+      "product": "Elissa IPA"
+    },
+    {
+      "key": "hops",
+      "value": "カスケードのみ（煮沸で3回に分けて添加し、発酵槽でドライホップ）",
+      "product": "Elissa IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Amber Ale",
+      "abv": "6.2%",
+      "note": "通年販売。IBU 33"
+    },
+    {
+      "name": "Elissa IPA",
+      "abv": "7.1%",
+      "note": "通年販売。IBU 51"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Saint Arnold Brewing Company（トップページ）",
+      "publisher": "Saint Arnold Brewing Company 公式サイト",
+      "url": "https://www.saintarnold.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Saint Arnold Brewing Company 公式サイト",
+      "url": "https://www.saintarnold.com/about-us/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Amber Ale",
+      "publisher": "Saint Arnold Brewing Company 公式サイト",
+      "url": "https://www.saintarnold.com/beers-more/amber-ale/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Elissa IPA",
+      "publisher": "Saint Arnold Brewing Company 公式サイト",
+      "url": "https://www.saintarnold.com/beers-more/elissa-ipa/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。『Texas' Oldest Craft Brewery』の自称は書かず。ビール一覧ページ（beers-more）は日付と名前のみで、度数は個別ページ（Amber Ale・Elissa IPA）から。通年ビールのみ載せた。",
+  "updated": "2026-12-23"
+}

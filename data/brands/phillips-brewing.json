@@ -1,0 +1,136 @@
+{
+  "id": "phillips-brewing",
+  "name": "フィリップス・ブルーイング",
+  "nameEn": "Phillips Brewing & Malting Co.",
+  "kana": "ふぃりっぷす ぶるーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州ヴィクトリア",
+  "maker": "Phillips Brewing & Malting Co.",
+  "founded": {
+    "year": 2001,
+    "what": "公式サイトの沿革が、ブリティッシュコロンビア州エスクワイモルトで創業したとする年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Blue Buck"
+  },
+  "summary": "ブリティッシュコロンビア州ヴィクトリアのブルワリー。ビールのほか、自社での製麦と蒸溜も手がけるとしている。",
+  "history": "公式サイトの沿革によると、2001年にエスクワイモルトで始まり、2004年の移転を経て、現在はヴィクトリアのガバメント通りにある。2014年に蒸溜所を開き、2015年にモルト工場（Maltworks）を開いたと書かれている。",
+  "production": "公式サイトによると、バンクーバー島で育てた大麦を地元の農家が収穫し、自社のモルト工場で麦芽にしている。大麦は洗浄・浸麦・発芽・乾燥の工程を経て麦芽になり、自社で製麦する理由として、地元農家の支援、輸送による排出の削減、品質とレシピの自由度を挙げている。",
+  "taste": "メーカーはブルーバックを「麦芽の風味が主体のしっかりした味わいで、北西部らしいホップが締める」と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦、ホップ、酵母",
+      "product": "Blue Buck"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦、トウモロコシ、ホップ、酵母",
+      "product": "Tilt Lager"
+    },
+    {
+      "key": "style",
+      "value": "エール",
+      "product": "Blue Buck"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Tilt Lager"
+    },
+    {
+      "key": "malt",
+      "value": "バンクーバー島産の大麦を自社のモルト工場で製麦"
+    }
+  ],
+  "products": [
+    {
+      "name": "Blue Buck",
+      "abv": "5%",
+      "note": "公式サイトの表記はエール。麦芽の風味が主体としている"
+    },
+    {
+      "name": "Tilt Lager",
+      "abv": "5%",
+      "note": "公式サイトの表記はラガー"
+    },
+    {
+      "name": "Longboat Chocolate Porter"
+    },
+    {
+      "name": "Reverb West Coast IPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phillips Brewing（トップページ）",
+      "publisher": "Phillips Brewing & Malting Co. 公式サイト",
+      "url": "https://www.phillipsbeer.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Phillips Brewing & Malting Co. 公式サイト",
+      "url": "https://www.phillipsbeer.com/our-history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Maltworks",
+      "publisher": "Phillips Brewing & Malting Co. 公式サイト",
+      "url": "https://www.phillipsbeer.com/maltworks",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Blue Buck",
+      "publisher": "Phillips Brewing & Malting Co. 公式サイト",
+      "url": "https://www.phillipsbeer.com/the-beers/bluebuck",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Tilt Lager",
+      "publisher": "Phillips Brewing & Malting Co. 公式サイト",
+      "url": "https://www.phillipsbeer.com/the-beers/tilt",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Meet Our Beers",
+      "publisher": "Phillips Brewing & Malting Co. 公式サイト",
+      "url": "https://www.phillipsbeer.com/the-beers",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト6ページ。沿革は韻文で書かれているため要約。ブランド所在地（エスクワイモルト→ヴィクトリア）は沿革ページのまま。ビール一覧は名前のみで季節・限定の区別が無いため載せた4件のうち度数があるのは Blue Buck と Tilt のみ。",
+  "updated": "2026-12-23"
+}

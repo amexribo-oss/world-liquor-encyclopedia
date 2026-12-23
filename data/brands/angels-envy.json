@@ -1,0 +1,92 @@
+{
+  "id": "angels-envy",
+  "name": "エンジェルズ・エンヴィ",
+  "nameEn": "Angel's Envy",
+  "kana": "えんじぇるず えんう゛ぃ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ケンタッキー州ルイビル",
+  "maker": "Angel's Envy",
+  "summary": "ケンタッキー州ルイビルの蒸溜所で造られるバーボンとライ・ウイスキーのブランド。熟成した原酒を別の樽に移して仕上げる「フィニッシュ」を特徴とする。",
+  "history": "公式サイトによると、バーボンの殿堂入りをしたマスター・ディスティラーのリンカーン・ヘンダーソンがこのブランドを創業した。同サイトは、2016年にルイビルのウイスキー・ロウで蒸溜所を開いたと説明している。",
+  "production": "公式サイトは、焼いたオーク樽で熟成させたウイスキーを、さらに別のフィニッシュ用の樽に移す手法を自社の特徴として挙げている。熟成中に年約5%の原酒が蒸発して失われる「エンジェルズ・シェア」についても触れている。",
+  "taste": "公式サイトはポート樽フィニッシュのバーボンを、バニラ、トーストしたオーク、ダークフルーツの層のある香味と紹介している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "新品のアメリカン・ホワイトオーク樽で熟成後、ポートワイン樽でフィニッシュ",
+      "product": "Port-finished Bourbon"
+    },
+    {
+      "key": "cask",
+      "value": "新品のアメリカン・ホワイトオーク樽で熟成後、カリブ海のラム樽でフィニッシュ",
+      "product": "Rum-finished Rye"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチ、チンカピン、ハンガリアンの3種のオーク樽でダブルエイジ",
+      "product": "Triple Oak Bourbon"
+    },
+    {
+      "key": "style",
+      "value": "ケンタッキー・ストレート・バーボン",
+      "product": "Triple Oak Bourbon"
+    }
+  ],
+  "products": [
+    {
+      "name": "Port-finished Bourbon",
+      "cask": "新品のアメリカン・ホワイトオーク樽で熟成後、ポートワイン樽でフィニッシュ",
+      "note": "公式サイトのシグネチャー・シリーズの一つ"
+    },
+    {
+      "name": "Rum-finished Rye",
+      "cask": "新品のアメリカン・ホワイトオーク樽で熟成後、カリブ海のラム樽でフィニッシュ",
+      "note": "公式サイトのシグネチャー・シリーズの一つ"
+    },
+    {
+      "name": "Triple Oak Bourbon",
+      "cask": "フレンチ、チンカピン、ハンガリアンのオーク樽",
+      "note": "公式サイトのシグネチャー・シリーズの一つ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Angel's Envy 公式サイト",
+      "url": "https://www.angelsenvy.com/us/en/our-story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Signature Series",
+      "publisher": "Angel's Envy 公式サイト",
+      "url": "https://www.angelsenvy.com/us/en/whiskeys/signature-series/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Angel's Envy（トップページ）",
+      "publisher": "Angel's Envy 公式サイト",
+      "url": "https://www.angelsenvy.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（Our Story・Signature Series・トップ）。度数・熟成年数は商品ページに無く abv は無し。創業年は出典に無いため founded は null。所有者（フッターの会社名・Bacardi へのリンク）は著作権表示・リンクのみで書かず。",
+  "updated": "2026-12-23"
+}

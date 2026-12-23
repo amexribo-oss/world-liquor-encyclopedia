@@ -1,0 +1,64 @@
+{
+  "id": "rutte",
+  "name": "ルッテ",
+  "nameEn": "Rutte",
+  "kana": "るって",
+  "type": "genever",
+  "country": "nl",
+  "area": "ドルドレヒト（Dordrecht）",
+  "maker": "Rutte",
+  "founded": {
+    "year": 1872,
+    "what": "公式サイトが、シモン・ルッテがドルドレヒトで自分の蒸溜所を創業したとする年"
+  },
+  "summary": "オランダのドルドレヒトにある蒸溜所。公式サイトは、1872年にシモン・ルッテが創業したと記し、ジンとウォッカ、ジェネヴァとコルンウェイン、リキュールを扱っている。",
+  "history": "公式サイトによると、1872年にシモン・ルッテがドルドレヒトで、買ったカフェの奥に自分の蒸溜所を構えた。1992年には当時の経営者ジョンが蒸溜所を株主のグループに売却し、2003年にミリアム・ヘンドリクスが加わった。",
+  "production": "公式サイトは、銅製のポットスチルにアルコールとハーブや果実を入れて熱し、蒸気を冷やして無色の蒸溜液にすると説明している。香料や着色料は使わず、ジェネヴァは当初から樽で熟成してきたとしている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製のポットスチル（初代のポットスチル Vulkaan 1 が蒸溜所に残る）"
+    },
+    {
+      "key": "cask",
+      "value": "ワイン樽（ボルドー、シェリー、ポートの樽）でジェネヴァを熟成"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1992,
+      "what": "当時の経営者ジョン・ルッテが、蒸溜所を株主のグループに売却したと公式サイトが記す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rutte（トップページ）",
+      "publisher": "Rutte 公式サイト",
+      "url": "https://www.rutte.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "About us / Over ons（会社について）",
+      "publisher": "Rutte 公式サイト",
+      "url": "https://www.rutte.com/pages/over-ons",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認が出るが本文は取得できた。ジェネヴァの商品ページ（collections/genevers）は 429 のため再試行せず、商品・度数は未確認。トップページの商品は『Sold Out』表示だったため載せていない。history の『買ったカフェ』は『Simon ran the distillery behind a café he had bought』に基づく要約。",
+  "updated": "2026-12-23"
+}

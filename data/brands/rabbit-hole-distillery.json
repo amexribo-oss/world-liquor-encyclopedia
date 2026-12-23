@@ -1,0 +1,109 @@
+{
+  "id": "rabbit-hole-distillery",
+  "name": "ラビット・ホール",
+  "nameEn": "Rabbit Hole Distillery",
+  "kana": "らびっと ほーる",
+  "type": "whisky",
+  "country": "us",
+  "area": "ケンタッキー州ルイビル（NuLu地区）",
+  "maker": "Rabbit Hole Spirits, LLC",
+  "summary": "ケンタッキー州ルイビルのNuLu地区にあるバーボン・ウイスキーの蒸溜所。公式サイトは、個性的な穀物の配合、低い樽詰め度数、焼いた新樽、最大15樽までの小さなバッチを特徴に挙げている。",
+  "history": "公式サイトのファウンダー紹介によると、創業者のカヴェ・ザマニアンの物語はテヘランに始まるとされ、1979年に家族とともにイランを離れた。20年以上学者・精神分析家として働いたあと、2012年に診療所を閉じてバーボンの道に進んだ。蒸溜所の開業年は書かれていない。",
+  "production": "公式サイトによると、穀物は料理のような発想で特殊な穀物を選ぶとし、樽詰めは常に低い度数で行う。樽はルイビルのケルビン・クーパレッジ製の新品のアメリカン・オークで、薪の炉で内側を焼く。1回のバッチは15樽以下に限る。ヴェンドーム社が設計した24インチの銅製コラム式蒸留器が蒸溜の中心にある。",
+  "taste": "メーカーはハイゴールドを、焼いた麦芽の甘い香りで、ブタースコッチと柑橘が広がり、ペッパーの辛みで終わると紹介している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "トウモロコシ70%、ライ麦麦芽25%、大麦麦芽5%",
+      "product": "Heigold"
+    },
+    {
+      "key": "style",
+      "value": "ケンタッキー・ストレート・バーボン・ウイスキー（ライ麦の割合が高い）",
+      "product": "Heigold"
+    },
+    {
+      "key": "still",
+      "value": "ヴェンドーム社設計の24インチの銅製コラム式蒸留器（custom 24-inch copper column still）"
+    },
+    {
+      "key": "cask",
+      "value": "新品のアメリカン・ホワイトオーク樽（ケルビン・クーパレッジ製、薪の炉でトーストと焼きを行う）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Heigold",
+      "note": "95プルーフ。ケンタッキー・ストレート・バーボン"
+    },
+    {
+      "name": "CaveHILL",
+      "note": "トウモロコシを主体に、麦芽を加えた配合"
+    },
+    {
+      "name": "Dareringer"
+    },
+    {
+      "name": "Boxergrail"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rabbit Hole Distillery（トップページ）",
+      "publisher": "Rabbit Hole Distillery 公式サイト",
+      "url": "https://www.rabbitholedistillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Craft",
+      "publisher": "Rabbit Hole Distillery 公式サイト",
+      "url": "https://www.rabbitholedistillery.com/pages/our-craft",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Founder's Story",
+      "publisher": "Rabbit Hole Distillery 公式サイト",
+      "url": "https://www.rabbitholedistillery.com/pages/founders-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Heigold",
+      "publisher": "Rabbit Hole Distillery 公式サイト",
+      "url": "https://www.rabbitholedistillery.com/pages/heigold",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.mashbill",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "CaveHILL",
+      "publisher": "Rabbit Hole Distillery 公式サイト",
+      "url": "https://www.rabbitholedistillery.com/pages/cavehill",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト（年齢確認の表示は回答せず本文のみ使用）。創業者名は、トップページとファウンダーの文章では Kaveh、見出しは Veh と表記が違うため、トップページ・本文の『カヴェ』を採用（見出しの表記ゆれあり）。CaveHILL の配合は図の表記とラベルが食い違う可能性があるため配合は載せず、products の note は商品ページの穀物の記述（トウモロコシ主体）のみ。創業年・開業年は出典に無し。",
+  "updated": "2026-12-23"
+}

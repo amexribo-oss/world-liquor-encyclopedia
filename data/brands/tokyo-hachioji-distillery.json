@@ -1,0 +1,131 @@
+{
+  "id": "tokyo-hachioji-distillery",
+  "name": "東京八王子蒸溜所（トーキョーハチオウジン）",
+  "nameEn": "Tokyo Hachioji Distillery",
+  "kana": "とうきょうはちおうじじょうりゅうじょ とーきょーはちおうじん",
+  "type": "gin",
+  "country": "jp",
+  "area": "東京都八王子市椚田町1213-5",
+  "maker": "株式会社大信",
+  "abv": {
+    "value": "45%",
+    "product": "トーキョーハチオウジン CLASSIC"
+  },
+  "summary": "東京都八王子市にあるクラフトジンの蒸溜所。公式サイトでは、ロンドンドライジンの CLASSIC、ELDER FLOWER、SPICE が紹介されている。",
+  "history": "公式サイトの沿革ページでは、出張で立ち寄った北海道のバーで出会った一杯のジンが転機になったと語っている。その後、シカゴのKOVAL社のCEO、Robert Birnecker氏から直接スピリッツづくりのノウハウを学んだという。",
+  "production": "公式サイトによると、300リットルの蒸溜器とオートメーションシステム方式を採用している。コンセプトのページでは、こだわりのKothe社の蒸溜器を採用したとしている。",
+  "taste": "公式サイトは、CLASSIC を「フローラルな風味」を楽しめるジン、ELDER FLOWER を甘い香り豊かなクラフトジンと紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "Kothe社の蒸溜器"
+    },
+    {
+      "key": "distillation",
+      "value": "300リットルの蒸溜器とオートメーションシステム方式"
+    },
+    {
+      "key": "style",
+      "value": "ロンドンドライジン",
+      "product": "トーキョーハチオウジン CLASSIC"
+    },
+    {
+      "key": "botanicals",
+      "value": "和柑橘のレモンと甘夏のピール、カモミール、エルダーフラワー",
+      "product": "トーキョーハチオウジン CLASSIC"
+    },
+    {
+      "key": "botanicals",
+      "value": "マリーゴールド、クローブ、シナモン、カルダモン、ジンジャー、胡椒",
+      "product": "トーキョースパイスジン"
+    }
+  ],
+  "products": [
+    {
+      "name": "トーキョーハチオウジン CLASSIC",
+      "abv": "45%",
+      "note": "ロンドンドライジン。500ml"
+    },
+    {
+      "name": "トーキョーハチオウジン ELDER FLOWER",
+      "abv": "40%",
+      "note": "ロンドンドライジン。500ml。伝統的なボタニカルに甘夏とエルダーフラワーを加える"
+    },
+    {
+      "name": "トーキョースパイスジン",
+      "abv": "41%",
+      "note": "ロンドンドライジン。700ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "八王子蒸溜所（トップページ）",
+      "publisher": "八王子蒸溜所 公式サイト",
+      "url": "https://www.hachioji-distillery.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "CONCEPT",
+      "publisher": "八王子蒸溜所 公式サイト",
+      "url": "https://www.hachioji-distillery.jp/concept/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "HISTORY",
+      "publisher": "八王子蒸溜所 公式サイト",
+      "url": "https://www.hachioji-distillery.jp/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "maker",
+        "area",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "トーキョーハチオウジン CLASSIC",
+      "publisher": "八王子蒸溜所 公式サイト",
+      "url": "https://www.hachioji-distillery.jp/product/classic/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "taste",
+        "spec.style",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "トーキョーハチオウジン ELDER FLOWER",
+      "publisher": "八王子蒸溜所 公式サイト",
+      "url": "https://www.hachioji-distillery.jp/product/elderflower/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "taste"
+      ]
+    },
+    {
+      "title": "トーキョースパイスジン",
+      "publisher": "八王子蒸溜所 公式サイト",
+      "url": "https://www.hachioji-distillery.jp/product/spice/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "蒸溜所の開所年は公式サイトに記載が無いため founded は null。history ページの「1958年」などは大信工業の写真キャプションで、蒸溜所の創業年ではない。サイトに表示される年齢確認（はい／いいえ）には答えていない（ページ本文は取得できた）。ベーススピリッツ・ボタニカルの詳細は一部商品のみ。季節限定（ORIENTAL・JAPONESQUE）は載せていない。「日本初」の主張は載せていない。",
+  "updated": "2026-12-23"
+}

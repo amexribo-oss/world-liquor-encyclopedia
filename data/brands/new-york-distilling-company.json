@@ -1,0 +1,78 @@
+{
+  "id": "new-york-distilling-company",
+  "name": "ニューヨーク・ディスティリング・カンパニー",
+  "nameEn": "New York Distilling Company",
+  "kana": "にゅーよーく でぃすてぃりんぐ かんぱにー",
+  "type": "gin",
+  "country": "us",
+  "area": "ニューヨーク州ブルックリン（ブッシュウィック）",
+  "maker": "New York Distilling Company",
+  "summary": "ブルックリンのブッシュウィックにある蒸溜所。ジンとライ・ウイスキーを造り、カクテルで映えるように設計した酒だと説明している。",
+  "history": "公式サイトによると、スピリッツの専門家アレン・カッツとブルックリン・ブルワリー共同創業者のトム・ポッターが共同で創業した。創業の目的を、ニューヨークらしい視点をもつ、これまでにない酒を造ることと説明し、ジンとライ・ウイスキーをニューヨークに取り戻す志から始まったとしている。",
+  "production": "公式サイトによると、ブッシュウィックの蒸溜所の銅製の蒸留器が中心で、ライ・ウイスキーはオーク樽で熟成させる。ライの物語は、ほとんど忘れられたニューヨークの穀物のわずか10粒の種から始まるホートン・ヘアルーム・ライにさかのぼると紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製の蒸留器（copper still）"
+    },
+    {
+      "key": "cask",
+      "value": "ライ・ウイスキーはオーク樽で熟成",
+      "product": "ライ・ウイスキー"
+    }
+  ],
+  "products": [
+    {
+      "name": "Jaywalk Rye"
+    },
+    {
+      "name": "Dorothy Parker Gin"
+    },
+    {
+      "name": "Perry's Tot Navy Strength Gin"
+    },
+    {
+      "name": "Mister Katz's Rock & Rye"
+    }
+  ],
+  "sources": [
+    {
+      "title": "New York Distilling Company（トップページ）",
+      "publisher": "New York Distilling Company 公式サイト",
+      "url": "https://www.nydistilling.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "New York Distilling Company 公式サイト",
+      "url": "https://nydistilling.com/pages/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "The Distillery",
+      "publisher": "New York Distilling Company 公式サイト",
+      "url": "https://nydistilling.com/pages/the-distillery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年は出典に無く（フッターの©のみ）founded は null。gin ページ（collections/gin）は429で取得できず、度数・ボタニカルは無し。10年熟成のバーテンド・ライ（蒸溜所限定）は載せていない。種類は gin（ドロシー・パーカー・ジンなど）とライ・ウイスキーの両方を造る。",
+  "updated": "2026-12-23"
+}

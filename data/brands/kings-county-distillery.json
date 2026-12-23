@@ -1,0 +1,52 @@
+{
+  "id": "kings-county-distillery",
+  "name": "キングス・カウンティ蒸溜所",
+  "nameEn": "Kings County Distillery",
+  "kana": "きんぐす かうんてぃ じょうりゅうじょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ニューヨーク州ブルックリン（ブルックリン海軍造船所）",
+  "maker": "Kings County Distillery",
+  "founded": {
+    "year": 2010,
+    "what": "公式サイトが蒸溜所の創業（founded）とする年"
+  },
+  "summary": "ニューヨーク市ブルックリンの海軍造船所（ペイマスター・ビル）にある蒸溜所。バーボンとライ・ウイスキーを手がける。",
+  "history": "公式サイトによると、コリン・スポエルマンとデヴィッド・ハスケルが2010年にイースト・ウィリアムズバーグの325平方フィートの部屋で始めた。のちにブルックリン海軍造船所のペイマスター・ビルに移った。",
+  "production": "公式サイトによると、ウイスキーはブルックリンの現地で糖化・発酵・蒸留・熟成まですべて行い、他社が造ったウイスキーは売らないと説明している。穀物は地元産を使うとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "地元産の穀物（local grains）。具体的な穀物名や供給元は出典に記載なし"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kings County Distillery（トップページ）",
+      "publisher": "Kings County Distillery 公式サイト",
+      "url": "https://www.kingscountydistillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Kings County Distillery 公式サイト",
+      "url": "https://www.kingscountydistillery.com/pages/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップと About。年齢確認のオーバーレイには回答せず本文のみ使用。ブルックリン海軍造船所への移転年は、本文の沿革（2012年）と写真キャプション（2016年）が食い違うため年を書いていない。『New York City's oldest...』などの自称は書かず。商品ページ（collections/whiskey）は429で取得できず、products・abv は無し。",
+  "updated": "2026-12-23"
+}

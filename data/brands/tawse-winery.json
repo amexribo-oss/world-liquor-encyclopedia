@@ -1,0 +1,54 @@
+{
+  "id": "tawse-winery",
+  "name": "トース・ワイナリー",
+  "nameEn": "Tawse Winery",
+  "kana": "とーす わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州ヴァインランド（ナイアガラ・エスカープメント）",
+  "maker": "Tawse Winery",
+  "founded": {
+    "year": 2001,
+    "what": "公式サイトが、モーレイ・トースによる Tawse Winery の創業（Founded）とする年"
+  },
+  "summary": "オンタリオ州ヴァインランドにあるワイナリー。ナイアガラ・エスカープメントのワインを、有機栽培と介入を抑えた醸造で造るとしている。",
+  "history": "公式サイトによると、モーレイ・トースが2001年に創業した。トップページには、同年にワイナリーが開業したとも書かれている。",
+  "production": "公式サイトは、有機栽培と、介入を最小限にしたワイン造りに力を入れていると説明している。栽培責任者が、トースとレッドストーンの両エステートのブドウ栽培を統括している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "公式サイトが取り上げる品種：シャルドネ、ピノ・ノワール、リースリング、カベルネ・フラン（ほかに伝統的方法のスパークリングワイン）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tawse Winery（トップページ）",
+      "publisher": "Tawse Winery 公式サイト",
+      "url": "https://www.tawsewinery.ca/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Heritage",
+      "publisher": "Tawse Winery 公式サイト",
+      "url": "https://tawsewinery.ca/heritage/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップと Heritage の2ページのみ。商品一覧ページは個別のワインが読めず products・abv は無し。『Winery of the Year』などの受賞は書かず。スパークリングは出典の『traditional method』を『伝統的方法』と訳した。",
+  "updated": "2026-12-23"
+}

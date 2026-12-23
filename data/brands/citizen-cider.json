@@ -1,0 +1,88 @@
+{
+  "id": "citizen-cider",
+  "name": "シチズン・サイダー",
+  "nameEn": "Citizen Cider",
+  "kana": "しちずん さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "バーモント州バーリントン",
+  "maker": "Citizen Cider",
+  "abv": {
+    "value": "5.2%",
+    "product": "Unified Press"
+  },
+  "summary": "バーモント州バーリントンのサイダー醸造所。ヴァーモント州とニューヨーク州で採れた地元産のリンゴを使い、定番から実験的なものまで造っているとしている。",
+  "history": "公式サイトによると、事業は「思いつきで（on a whim）」始まり、特別な人ではなく一般の人のためのサイダーを造ることを目指した。のちにノンアルコールの発泡サイダー、ハードセルツァー、サイダーのカクテル缶、ライトビールにも広げている。",
+  "production": "公式サイトは、すべてのサイダーが地元産のリンゴから始まり、バーリントンで搾ると説明している。ヴァーモント州とニューヨーク州の生産者や果樹園と近い関係を築き、「果樹園から缶まで」手がけるとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ヴァーモント州とニューヨーク州産のリンゴ（バーリントンで搾る）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Unified Press",
+      "abv": "5.2%",
+      "note": "公式サイトの表記は「Original semi-dry cider」"
+    },
+    {
+      "name": "The Dirty Mayor",
+      "abv": "5.2%",
+      "note": "ジンジャーを漬け込んだサイダー"
+    },
+    {
+      "name": "Wit's Up",
+      "abv": "6.2%",
+      "note": "公式サイトの表記は「Unfiltered dry cider」"
+    },
+    {
+      "name": "Juicy Haze",
+      "abv": "8%",
+      "note": "公式サイトの表記は「Unfiltered imperial cider」"
+    },
+    {
+      "name": "Mimosa Crush",
+      "abv": "4.8%",
+      "note": "パイナップルとオレンジを使ったサイダー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Citizen Cider（トップページ）",
+      "publisher": "Citizen Cider 公式サイト",
+      "url": "https://www.citizencider.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Citizen at its core",
+      "publisher": "Citizen Cider 公式サイト",
+      "url": "https://www.citizencider.com/citizen-cider-at-its-core",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Lineup",
+      "publisher": "Citizen Cider 公式サイト",
+      "url": "https://www.citizencider.com/products",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年は出典に無い（「12年」とあるが基準年が無いので書かず）ため founded は null。商品は Core Ciders の5件のみ（季節・限定シリーズは載せていない）。",
+  "updated": "2026-12-23"
+}
