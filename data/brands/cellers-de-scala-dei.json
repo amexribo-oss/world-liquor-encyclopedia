@@ -1,0 +1,79 @@
+{
+  "id": "cellers-de-scala-dei",
+  "name": "セリェース・デ・スカラ・デイ",
+  "nameEn": "Cellers de Scala Dei",
+  "kana": "せりぇーす で すからでい",
+  "type": "wine",
+  "country": "es",
+  "area": "カタルーニャ州プリオラート、エスカラデイ",
+  "maker": "Cellers de Scala Dei",
+  "founded": {
+    "year": 1974,
+    "what": "Cellers de Scala Dei の再創業（公式サイトの沿革）"
+  },
+  "summary": "カタルーニャのプリオラート地方エスカラデイにあるワイナリー。公式サイトはスカラ・デイのカルトゥジオ会修道院に始まる「1194年からのプリオラートのワイナリー」と名乗り、モンサン山地のふもとの高地の畑でガルナッチャ（グルナッシュ）を中心に栽培している。",
+  "history": "公式サイトの沿革によると、カルトゥジオ会のスカラ・デイ修道院は1194年に創設され、1263年に最初のワインが造られた。1835年に修道士が去った後、1844年に5家族が修道院の土地を取得してSociedad Agrícola La Uniónを設立し、これがワイナリーの起源にあたる。1974年にワイナリーが再創業され、最初の「現代的な」プリオラートのワインを出した。",
+  "production": "公式サイトによると、モンサン山地のふもとに41区画・約70ヘクタールの畑があり、約70%がガルナッチャ。畑は有機栽培で、収穫は20kgの箱を使い全て手作業で行い、畑ごとに別々に発酵させる。ワインは今も修道士が使っていた17世紀の貯蔵庫で熟成させている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "畑の約70%がガルナッチャ"
+    },
+    {
+      "key": "appellation",
+      "value": "プリオラート（公式サイトに DOQ Priorat のロゴが表示されている）"
+    },
+    {
+      "key": "fermentation",
+      "value": "畑（区画）ごとに別々に発酵、発酵中に外来の添加物は加えない"
+    }
+  ],
+  "products": [
+    {
+      "name": "Reserva del Celler 2016",
+      "note": "公式サイトのショップに「2016 Reserva del Celler」のコレクションとして載る（個別の商品情報は取得できず）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our History",
+      "publisher": "Cellers de Scala Dei 公式サイト",
+      "url": "https://cellersdescaladei.com/en/pages/historia",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Cellers de Scala Dei 公式サイト",
+      "url": "https://cellersdescaladei.com/en/pages/elaboration",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Cellers de Scala Dei（トップページ）",
+      "publisher": "Cellers de Scala Dei 公式サイト",
+      "url": "https://cellersdescaladei.com/en",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "ショップのコレクションページは 429 で取得できず（再試行せず）。ワイナリーが現在の所有者を明記していないため owners は無し。『世界で最初のプリオラートのボトル』等の自己主張は書かず。ABV・品種比率・個別ワインの説明は出典に無し。",
+  "updated": "2026-12-23"
+}

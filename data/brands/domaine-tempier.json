@@ -1,0 +1,77 @@
+{
+  "id": "domaine-tempier",
+  "name": "ドメーヌ・タンピエ",
+  "nameEn": "Domaine Tempier",
+  "kana": "どめーぬ たんぴえ",
+  "type": "wine",
+  "country": "fr",
+  "area": "ヴァール県ル・プラン・デュ・カステレ（バンドール）",
+  "maker": "Domaine Tempier",
+  "summary": "バンドールのル・プラン・デュ・カステレにあるドメーヌで、公式サイトによるとペイロー家が営み、赤・ロゼ・白を少量ずつ造っている。ラ・トゥルティーヌ、カバソー、ラ・ミグワの3つのテロワールを持つ。",
+  "history": "公式サイトの沿革によると、1834年にバスティード（領主館）が建てられ、1940年にリュシー（リュリュ）とリュシアン・ペイローが移り住んだ。1943年にムールヴェードル、サンソー、グルナッシュの植え替えを始めて最初のロゼを瓶詰めし、1951年にドメーヌで最初のバンドールの赤を造った。",
+  "production": "公式サイトによると、畑は丘とレスタンク（段々畑）の円形劇場状の地形に広がり、ラ・トゥルティーヌ（5.5ヘクタール）、カバソー（1.5ヘクタール、樹齢60年以上のムールヴェードルとシラー）、ラ・ミグワ（11ヘクタール、標高300m近く）に分かれる。1960年代にジャン＝マリーとフランソワが、これらの区画を別々に醸造し始め、区画ごとのキュヴェにつながったとしている。",
+  "taste": "公式サイトは、ワインの目指すところとして「力強さと繊細さ」を挙げている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "AOC バンドール（1941年11月11日の政令で認定されたとサイトが説明）"
+    },
+    {
+      "key": "grapes",
+      "value": "樹齢60年以上のムールヴェードルとシラー",
+      "product": "Cabassaou"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Tourtine",
+      "note": "南向きの斜面でムールヴェードルに適した区画（5.5ヘクタール）のキュヴェ"
+    },
+    {
+      "name": "Cabassaou",
+      "note": "1.5ヘクタール、樹齢60年以上のムールヴェードルとシラー"
+    },
+    {
+      "name": "La Migoua",
+      "note": "標高300m近いボーセ・ヴュー山塊の区画（11ヘクタール）から選んだキュヴェ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine Tempier（トップページ）",
+      "publisher": "Domaine Tempier 公式サイト",
+      "url": "https://www.domainetempier.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "taste"
+      ]
+    },
+    {
+      "title": "Les terroirs",
+      "publisher": "Domaine Tempier 公式サイト",
+      "url": "https://www.domainetempier.com/les-terroirs/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "L'histoire Tempier",
+      "publisher": "Domaine Tempier 公式サイト",
+      "url": "https://www.domainetempier.com/lhistoire-tempier/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く（1834年はバスティードの建築）founded は null。栽培方法・品種構成・ABVは出典に無し。ブドウ以外の創業者伝説などは書かず。『Domaine Tempier』の名の由来は書かず。",
+  "updated": "2026-12-23"
+}

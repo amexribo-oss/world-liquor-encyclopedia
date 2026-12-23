@@ -1,0 +1,115 @@
+{
+  "id": "domaine-marcel-deiss",
+  "name": "ドメーヌ・マルセル・ダイス",
+  "nameEn": "Domaine Marcel Deiss",
+  "kana": "どめーぬ まるせる だいす",
+  "type": "wine",
+  "country": "fr",
+  "area": "アルザス地方ベルグハイム",
+  "maker": "Domaine Marcel Deiss",
+  "founded": {
+    "year": 1947,
+    "what": "ドメーヌ・マルセル・ダイスの創業（公式サイトの紹介ページ）"
+  },
+  "summary": "アルザスのベルグハイムにあるドメーヌ。公式サイトによると、複数の品種を同じ畑に混植し、一緒に収穫・圧搾する「コンプランタシオン」を実践し、畑全体をビオディナミ農法で管理している。",
+  "history": "公式サイトによると、ドメーヌは1947年に創業し、現在はマチュー・ダイスと父ジャン＝ミッシェルが運営している。品種を重視するのが現代的とされた40年以上前に、場所を重視する「テロワールの栽培」を選んだと説明している。",
+  "production": "公式サイトによると、畑には13のアルザス品種を植え、栽培・収穫・圧搾を一緒に行う。ビオディナミで、合成の肥料や除草剤は使わず、醸造は天然酵母のみを使い、補糖・酸の添加・減酸もしないと説明している。ワインは品種名ではなく、アルテンベルグ・ド・ベルグハイムなど畑の名前で出している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "13のアルザス品種を混植し、栽培・収穫・圧搾を一緒に行う（コンプランタシオン）"
+    },
+    {
+      "key": "yeast",
+      "value": "各ブドウと畑の天然酵母のみ（合成酵母は使わない）"
+    },
+    {
+      "key": "appellation",
+      "value": "アルザス・グラン・クリュ（アルテンベルグ・ド・ベルグハイム、マンブール、シェーネンブール）、プルミエ・クリュ、村名、アルザス"
+    }
+  ],
+  "products": [
+    {
+      "name": "Altenberg de Bergheim",
+      "note": "公式サイトのワイン一覧でグラン・クリュ・ダルザス"
+    },
+    {
+      "name": "Mambourg",
+      "note": "グラン・クリュ・ダルザス。辛口と表示"
+    },
+    {
+      "name": "Schoenenbourg",
+      "note": "グラン・クリュ・ダルザス"
+    },
+    {
+      "name": "Engelgarten",
+      "note": "プルミエ・クリュ。辛口と表示（「天使の庭」）"
+    },
+    {
+      "name": "Burlenberg",
+      "note": "プルミエ・クリュの赤ワイン（「焼けた丘」）"
+    },
+    {
+      "name": "Alsace Complantation",
+      "note": "アルザス地域名称の辛口の白ワインとして一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine Marcel Deiss（トップページ）",
+      "publisher": "Domaine Marcel Deiss 公式サイト",
+      "url": "http://www.marceldeiss.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Le Domaine（紹介）",
+      "publisher": "Domaine Marcel Deiss 公式サイト",
+      "url": "http://www.marceldeiss.com/fr/cms/1-presentation-domaine",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Complantation",
+      "publisher": "Domaine Marcel Deiss 公式サイト",
+      "url": "http://www.marceldeiss.com/fr/cms/2-complantation",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Biodynamie",
+      "publisher": "Domaine Marcel Deiss 公式サイト",
+      "url": "http://www.marceldeiss.com/fr/cms/3-biodynamie",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Vins d'Alsace（ワイン一覧）",
+      "publisher": "Domaine Marcel Deiss 公式サイト",
+      "url": "http://www.marceldeiss.com/fr/3-vins-alsace",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "畑の面積は紹介ページ38ヘクタールとトップページ32ヘクタールで食い違うため書かず。年齢確認のフォームは無し（未成年への販売禁止の表記のみ）。日本からの注文不可の表示あり。ABV・品種名は出典に無し。『アルザス初の完全混植』等の自己主張は書かず。",
+  "updated": "2026-12-23"
+}

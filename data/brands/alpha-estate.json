@@ -1,0 +1,90 @@
+{
+  "id": "alpha-estate",
+  "name": "アルファ・エステート",
+  "nameEn": "Alpha Estate",
+  "kana": "あるふぁ えすてーと",
+  "type": "wine",
+  "country": "gr",
+  "area": "ギリシャ北西部フロリナ地方アミンデオ",
+  "maker": "Alpha Estate",
+  "founded": {
+    "year": 1997,
+    "what": "栽培家マキス・マヴリディスと化学者・醸造家アンゲロス・イアトリディスによるアルファ・エステートの創業（公式サイト）"
+  },
+  "summary": "ギリシャ北西部、フロリナ地方アミンデオのワイナリー。公式サイトによると、自社所有の220ヘクタールの畑の中に醸造所があり、クシノマヴロなどの赤とマラグジア、ソーヴィニヨン・ブランなどの白を造っている。",
+  "history": "公式サイトによると、1997年に栽培家のマキス・マヴリディスと化学者・醸造家のアンゲロス・イアトリディスが創業した。2人はギリシャ国内外での経験を経て、アミンデオを選んだという。現在は次の世代のアンゲリキ・イアトリドゥとエモルフィリ・マヴリドゥが受け継いでいる。",
+  "production": "公式サイトによると、畑は標高620〜710mの高原で、傾斜は5〜15%、北西向き。土壌は砂質粘土ローム、下層は石灰質で、ブドウは垂直仕立て（VSP）で1ヘクタールあたり5,900本を植える。醸造所は重力を利用する設計で、収穫は涼しい時間に行い、ブドウは冷蔵車で短距離を運ぶ。ワインは地下のセラーでオーク樽で熟成する。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "PDO アミンデオ（クシノマヴロやロゼなど）、PGI フロリナ（白や一部の赤など）"
+    },
+    {
+      "key": "grapes",
+      "value": "クシノマヴロ、シラー、メルロー、ピノ・ノワール、タナ、マラグジア、ソーヴィニヨン・ブラン、シャルドネ、ゲヴュルツトラミネール、アシルティコ"
+    },
+    {
+      "key": "cask",
+      "value": "地下のセラーでオーク樽熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Xinomavro Single Vineyard \"Hedgehog\"",
+      "note": "PDO アミンデオの赤"
+    },
+    {
+      "name": "Alpha Estate Rosé",
+      "note": "PDO アミンデオのロゼ"
+    },
+    {
+      "name": "Malagouzia Single Vineyard \"Turtles\"",
+      "note": "PGI フロリナの白"
+    },
+    {
+      "name": "Axia Red",
+      "note": "PGI フロリナの赤"
+    },
+    {
+      "name": "Syrah Single Vineyard \"Turtles\"",
+      "note": "PGI フロリナの赤"
+    },
+    {
+      "name": "Omega Sweet White",
+      "note": "PGI フロリナの甘口の白"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alpha Estate（トップページ）",
+      "publisher": "Alpha Estate 公式サイト",
+      "url": "https://www.alpha-estate.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "products",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Alpha Estate（ワイナリーの紹介）",
+      "publisher": "Alpha Estate 公式サイト",
+      "url": "https://alpha-estate.com/alpha-estate/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（法定年齢の確認）が出たが回答せず、本文は取得できた。ABVは出典に無し。ISO認証・理念の引用文は書かず。『プロトタイプ』等の自己評価は書かず。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "azienda-agricola-cos",
+  "name": "COS（アジィエンダ・アグリコーラ・コス）",
+  "nameEn": "Azienda Agricola COS",
+  "kana": "こす あじぃえんだ あぐりこーら",
+  "type": "wine",
+  "country": "it",
+  "area": "シチリア州ラグーザ県ヴィットーリア",
+  "maker": "Azienda Agricola COS",
+  "founded": {
+    "year": 1980,
+    "what": "3人の友人によるCOSの創業（公式サイトの沿革）"
+  },
+  "summary": "シチリア南東部、ラグーザ県ヴィットーリアのワイナリー。公式サイトによると、名前は創業者3人の姓の頭文字に由来し、ビオディナミ農法の畑で、アンフォラ（ピトス）を使ったワインも造っている。",
+  "history": "公式サイトの沿革によると、1980年にジャンバッティスタ・チーリア、チリーノ・ストラーノ、ジュスト・オッキピンティの友人3人が創業し、最初の収穫は同年10月5日、1,470本だった。2000年にアンフォラで発酵・熟成させるチェラスオーロ「ピトス」を発売し、2005年にチェラスオーロ・ディ・ヴィットーリアがDOCGになったとしている。",
+  "production": "公式サイトによると、畑は有機栽培で、ルドルフ・シュタイナーの教えに基づくビオディナミ農法を採る。発酵は多くが自然発酵で、在来酵母を使う。容器はテラコッタのアンフォラ、コンクリートタンク、スラヴォニア産のオーク樽などをワインごとに使い分ける。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "チェラスオーロ・ディ・ヴィットーリア DOCG（Classico、Classico delle Fontane）",
+      "product": "Cerasuolo di Vittoria"
+    },
+    {
+      "key": "grapes",
+      "value": "フラッパート40%・ネロ・ダーヴォラ60%",
+      "product": "Cerasuolo di Vittoria Classico"
+    },
+    {
+      "key": "grapes",
+      "value": "グレカニコ100%",
+      "product": "Pithos Bianco"
+    },
+    {
+      "key": "cask",
+      "value": "スラヴォニア産オークの樽と瓶",
+      "product": "Cerasuolo di Vittoria Classico"
+    },
+    {
+      "key": "fermentation",
+      "value": "テラコッタのアンフォラで発酵・熟成",
+      "product": "Pithos"
+    },
+    {
+      "key": "yeast",
+      "value": "多くが在来酵母による自然発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cerasuolo di Vittoria Classico",
+      "note": "公式サイトの一覧ではDOCG。フラッパート40%・ネロ・ダーヴォラ60%で、スラヴォニア産オークの樽と瓶で熟成"
+    },
+    {
+      "name": "Pithos Bianco",
+      "note": "グレカニコ100%。アンフォラと瓶で熟成。公式サイトの一覧ではDOC"
+    },
+    {
+      "name": "Pithos Rosso",
+      "note": "ネロ・ダーヴォラ100%（バストナカ）。アンフォラと瓶で熟成"
+    },
+    {
+      "name": "Ramì",
+      "note": "グリッロ50%・インツォリア50%。コンクリートタンクと瓶"
+    },
+    {
+      "name": "Maldafrica",
+      "note": "メルロー50%・カベルネ・ソーヴィニヨン50%。アンフォラ、スラヴォニア産の樽、瓶の順"
+    }
+  ],
+  "sources": [
+    {
+      "title": "COS（トップ／ワイン一覧、英語版）",
+      "publisher": "Azienda Agricola COS 公式サイト",
+      "url": "https://www.cosvittoria.it/en/?p=1019",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.cask",
+        "spec.fermentation",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Cerasuolo di Vittoria and Pithos",
+      "publisher": "Azienda Agricola COS 公式サイト",
+      "url": "https://www.cosvittoria.it/en/?p=1038",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "spec.appellation",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "ページ中のアンフォラ・樽に関する記述に食い違い（2007年に樽をやめアンフォラのみと書かれる一方、チェラスオーロはスラヴォニア産の樽と一覧にある）があるため、2007年の記述は採用せず。ABVは出典に無し。味わいの記述は無く taste は null。",
+  "updated": "2026-12-23"
+}
