@@ -1,0 +1,103 @@
+{
+  "id": "winery-konohana",
+  "name": "ワイナリーこのはな",
+  "nameEn": "Winery Konohana",
+  "kana": "わいなりーこのはな",
+  "type": "wine",
+  "country": "jp",
+  "area": "秋田県鹿角市",
+  "maker": "株式会社MKpaso",
+  "founded": {
+    "year": 2010,
+    "what": "公式サイトの沿革が、果実酒免許を取得し醸造所「ワイナリーこのはな」を設立したとする年"
+  },
+  "summary": "秋田県鹿角市のワイナリー。公式サイトによると、小坂町産のぶどうを原料に、木樽を使わずステンレスタンクで醸造・熟成している。",
+  "history": "公式サイトの沿革によると、1988年に小坂町で葡萄栽培振興事業が始まり、2003年に有限会社十和田湖樹海農園を設立した。2010年に果実酒免許を取得して醸造所「ワイナリーこのはな」を設立し、2013年4月にはワイン用の自社畑として約0.5ヘクタールを借り受けた。",
+  "production": "公式サイトによると、原料は秋田県鹿角郡小坂町産のぶどうで、山葡萄交配種が品種として挙げられている。木樽を一切使わずステンレスタンクで醸造・熟成し、タンク室はガラス張りで工場見学を随時受け付けている。",
+  "taste": "公式の商品ページは、鴇ヤマ・ソービニオンを赤辛口のミディアムボディで、樽を使わずブドウ本来の香りと味わいを楽しめるワインと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "山ブドウ交配種（秋田県鹿角郡小坂町産）"
+    },
+    {
+      "key": "grapes",
+      "value": "ヤマ・ソービニオン",
+      "product": "鴇ヤマ・ソービニオン"
+    },
+    {
+      "key": "grapes",
+      "value": "山ブドウ交配種3種のブレンド",
+      "product": "彌-Amaneshi-（アマネシ）"
+    },
+    {
+      "key": "cask",
+      "value": "木樽は一切使わず、ステンレスタンクで醸造・熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "鴇ヤマ・ソービニオン",
+      "note": "ヤマ・ソービニオンの赤辛口。ミディアムボディ"
+    },
+    {
+      "name": "彌-Amaneshi-（アマネシ）",
+      "note": "山ブドウ交配種3種のブレンドの赤辛口。ライトボディ"
+    },
+    {
+      "name": "シャンペトルヤマ・ソービニオン 無濾過生詰",
+      "note": "中口・微発泡"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ワイナリーこのはな（トップページ）",
+      "publisher": "MKpaso 公式サイト",
+      "url": "https://www.mkpaso.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "maker",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "沿革",
+      "publisher": "MKpaso 公式サイト",
+      "url": "https://www.mkpaso.jp/history.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "日本ワイン（商品一覧）",
+      "publisher": "MKpaso 公式サイト",
+      "url": "https://www.mkpaso.jp/category/2/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "日本ワイナリー協会 会員一覧（株式会社 MKpaso/ワイナリーこのはな）",
+      "publisher": "日本ワイナリー協会",
+      "url": "https://www.winery.or.jp/winery-map/2572/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "度数は商品一覧に無く null。商品名に年産が付くもの（鴇小公子など）や在庫切れ・完売は入れず。受賞の記載は書かず。醸造所の詳細住所は本文に無く、area は市まで。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "tateyama-winery-matthews",
+  "name": "館山ワイナリー（マシューズワイン）",
+  "nameEn": "Tateyama Winery (Matthews Wine)",
+  "kana": "たてやまわいなりー ましゅーずわいん",
+  "type": "wine",
+  "country": "jp",
+  "area": "千葉県館山市",
+  "maker": "マシューズワイン株式会社",
+  "founded": {
+    "year": 2022,
+    "what": "公式サイトの会社概要に、マシューズワイン株式会社を設立したとある年（2022年11月1日）"
+  },
+  "abv": {
+    "value": "13.5%",
+    "product": "Southern Grace White (Chardonnay)（商品ページに2025年産が載っていた）"
+  },
+  "summary": "千葉県館山市のワイナリー。公式サイトによると、館山の2か所の畑でぶどうを栽培し、山梨県産の甲州や、友人を通じて調達した南オーストラリア産のぶどうも使ってワインを造っている。",
+  "history": "公式サイトの年表には、2019年に栽培と醸造を本格的に学び始め、2020年に日向圃場でぶどうを定植、2022年に頼朝圃場を整備して定植、2022年11月1日にマシューズワイン株式会社を設立、2024年末に頼朝圃場の一角にワイナリーが完成したと記されている。",
+  "production": "公式サイトによると、海から約1キロの場所に約0.8haの畑が2か所あり、那古山の南側の日向圃場ではアルバリーニョ、甲州、トレビアーノを、北側の頼朝圃場ではシャルドネ、ピノグリ、シュナンブラン、シラーズを栽培している。醸造にはタンクごとに温度調節ができるステンレス製のタンクを使う。",
+  "taste": "公式サイトは、白ワインでは清潔さ、低温管理、迅速な作業を重視し、スキンコンタクト、シュールリー、樽熟成には過度に頼らず、フレッシュでフルーティな白ワインを中心に造ると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "日向圃場：アルバリーニョ、甲州、トレビアーノ。頼朝圃場：シャルドネ、ピノグリ、シュナンブラン、シラーズ"
+    },
+    {
+      "key": "grapes",
+      "value": "甲州（山梨県産）",
+      "product": "房醸 甲州"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ（オーストラリア・アデレードヒルズ産に館山産をアッサンブラージュ）",
+      "product": "Southern Grace White (Chardonnay)"
+    },
+    {
+      "key": "grapes",
+      "value": "シラーズ（オーストラリア・バロッサヴァレー産に館山産をアッサンブラージュ）",
+      "product": "Southern Grace Red (Shiraz)"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレス製の発酵・貯蔵タンク（タンクごとに温度調節が可能）"
+    }
+  ],
+  "products": [
+    {
+      "name": "房醸 甲州",
+      "abv": "11%",
+      "note": "山梨県産の甲州を館山で房ごとに仕込む。商品ページには2025年産が載っていた"
+    },
+    {
+      "name": "Southern Grace White (Chardonnay)",
+      "abv": "13.5%",
+      "note": "オーストラリア産シャルドネに館山産をアッサンブラージュ。商品ページには2025年産が載っていた"
+    },
+    {
+      "name": "Southern Grace Red (Shiraz)",
+      "abv": "15%",
+      "note": "オーストラリア産シラーズに館山産をアッサンブラージュ。商品ページには2025年産が載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ABOUT US",
+      "publisher": "マシューズワイン 公式サイト",
+      "url": "https://matthewswine.net/aboutus",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "founded",
+        "area",
+        "maker",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "WINE",
+      "publisher": "マシューズワイン 公式サイト",
+      "url": "https://matthewswine.net/wine",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "summary",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "マシューズワイン（トップページ）",
+      "publisher": "マシューズワイン 公式サイト",
+      "url": "https://matthewswine.net/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "日本ワイナリー協会 会員一覧（マシューズワイン 株式会社/館山ワイナリー）",
+      "publisher": "日本ワイナリー協会",
+      "url": "https://www.winery.or.jp/winery-map/16870/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "限定・完売の商品（Generoso Verde、房醸 甲州 ピノグリ、Trois Arbres 等）は入れず。『創業』の年は本文に無く、設立年のみ。",
+  "updated": "2026-12-24"
+}

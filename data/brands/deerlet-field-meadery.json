@@ -1,0 +1,109 @@
+{
+  "id": "deerlet-field-meadery",
+  "name": "ディアレットフィールド醸造所",
+  "nameEn": "Deerlet Field Brewery (MEADERY)",
+  "kana": "でぃあれっとふぃーるどじょうぞうしょ",
+  "type": "mead",
+  "country": "jp",
+  "area": "秩父・小鹿野",
+  "maker": "ディアレットフィールド醸造所",
+  "summary": "秩父・小鹿野にあるミード（蜂蜜酒）の専門醸造所。公式サイトによると、秩父産の蜂蜜と海外の蜂蜜を使い、ゆっくり発酵させて造っている。",
+  "production": "公式サイトのアバウトページによると、秩父で採れた蜂蜜を発酵させて造り、「秩父百花」をはじめ国内外のさまざまな蜂蜜を使う。醸造所の裏で養蜂を行っているとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "蜂蜜（秩父産と海外の蜂蜜）。550〜600Lの仕込みに約220kg、全体の約40%"
+    },
+    {
+      "key": "ingredients",
+      "value": "秩父で採れた蜂蜜",
+      "product": "ミード 秩父百花"
+    },
+    {
+      "key": "ingredients",
+      "value": "オレンジ花の蜂蜜",
+      "product": "ミード 秩父陽花"
+    },
+    {
+      "key": "ingredients",
+      "value": "ライチ花の蜂蜜",
+      "product": "ミード 秩父月花"
+    },
+    {
+      "key": "ingredients",
+      "value": "林檎花の蜂蜜",
+      "product": "ミード 秩父星花"
+    }
+  ],
+  "products": [
+    {
+      "name": "ミード 秩父百花",
+      "note": "国産の蜂蜜酒"
+    },
+    {
+      "name": "ミード 秩父陽花",
+      "note": "オレンジ花の蜂蜜酒"
+    },
+    {
+      "name": "ミード 秩父月花",
+      "note": "ライチ花の蜂蜜酒"
+    },
+    {
+      "name": "ミード 秩父星花",
+      "note": "林檎花の蜂蜜酒"
+    },
+    {
+      "name": "ミード トロピカル",
+      "note": "無濾過の蜂蜜酒"
+    },
+    {
+      "name": "ミード シトラス",
+      "note": "無濾過の蜂蜜酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ディアレットフィールド醸造所（トップページ）",
+      "publisher": "ディアレットフィールド醸造所 公式サイト",
+      "url": "https://meadery.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "アバウト",
+      "publisher": "ディアレットフィールド醸造所 公式サイト",
+      "url": "https://meadery.jp/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "ディアレットフィールド醸造所 公式サイト",
+      "url": "https://meadery.jp/items/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "ディアレットフィールド醸造所 公式サイト",
+      "url": "https://meadery.jp/guide/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker"
+      ]
+    }
+  ],
+  "note": "トップページは英語表記を Deerlet Field Brewery、会社概要ページは Dialett Field Brewery としており表記が揺れる。住所・設立年は公式サイトに無く、書かず（埼玉県の資料に設立等の記載があるとの検索結果は未確認）。『2周年記念』『クトゥルフ ハスター』『ギフトボックス』は入れず。年産つき（ビンテージ）の旨はあるが特定の年産は載っていない。",
+  "updated": "2026-12-24"
+}

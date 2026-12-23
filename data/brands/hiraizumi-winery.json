@@ -1,0 +1,105 @@
+{
+  "id": "hiraizumi-winery",
+  "name": "平泉ワイナリー",
+  "nameEn": "Hiraizumi Winery",
+  "kana": "ひらいずみわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "岩手県西磐井郡平泉町",
+  "maker": "農事組合法人アグリ平泉",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトが、アグリ平泉が「農家の造る手造りワイン」をコンセプトに平泉ワイナリーを設立したとする年"
+  },
+  "summary": "岩手県平泉町のワイナリー。公式サイトによると、地元農家が立ち上げ、アグリ平泉が運営する小さなワイナリーで、ワインとシードルを醸造している。",
+  "history": "公式サイトによると、アグリ平泉は2006年4月に農事組合法人として設立され、2017年に「農家の造る手造りワイン」をコンセプトに平泉ワイナリーを設立した。当初は近隣から買い付けたぶどうで醸造し、2021年からは自農園で栽培したぶどうのみを使っている。",
+  "production": "公式サイトによると、束稲山のふもとで、ぶどうづくりから醸造まで農家が手がけている。品種はキャンベル、ナイアガラ、デラウエア、山ブドウで、シードルには束稲山に広がる「大文字りんご」を使う。",
+  "taste": "公式サイトは、Ora キャンベルを赤いすももやザクロのような甘酸っぱさ、Ora ナイアガラをハーブやライムのような華やかな香りと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "キャンベル、ナイアガラ、デラウエア、山ブドウ"
+    },
+    {
+      "key": "style",
+      "value": "辛口のオレンジワイン（デラウエアの果皮から色を抽出）",
+      "product": "Ora デラウエア"
+    },
+    {
+      "key": "ingredients",
+      "value": "束稲山に広がる「大文字りんご」",
+      "product": "束稲山麓シードル"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ora キャンベル",
+      "note": "辛口の赤"
+    },
+    {
+      "name": "Ora ナイアガラ",
+      "note": "辛口の白"
+    },
+    {
+      "name": "Ora デラウエア",
+      "note": "辛口のオレンジワイン"
+    },
+    {
+      "name": "Ora 山ブドウ",
+      "note": "辛口の赤"
+    },
+    {
+      "name": "束稲山麓シードル",
+      "note": "辛口のシードル"
+    }
+  ],
+  "sources": [
+    {
+      "title": "平泉ワイナリー",
+      "publisher": "アグリ平泉 公式サイト",
+      "url": "https://agri-hiraizumi.com/winery.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "アグリ平泉について",
+      "publisher": "アグリ平泉 公式サイト",
+      "url": "https://agri-hiraizumi.com/about.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "アグリ平泉（トップページ）",
+      "publisher": "アグリ平泉 公式サイト",
+      "url": "https://agri-hiraizumi.com",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "日本ワイナリー協会 会員一覧（農事組合法人アグリ平泉/平泉ワイナリー）",
+      "publisher": "日本ワイナリー協会",
+      "url": "https://www.winery.or.jp/winery-map/9955/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "度数は記載なし。シードルも造るがワイナリーとして type は wine。商品は定番の掲載のみ（年産・限定表示は無し）。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,131 @@
+{
+  "id": "fukuyama-wine-kobo",
+  "name": "福山わいん工房",
+  "nameEn": "Vin de Fukuyama (Fukuyama Wine Kobo)",
+  "kana": "ふくやまわいんこうぼう",
+  "type": "wine",
+  "country": "jp",
+  "area": "広島県福山市",
+  "maker": "株式会社enivrant",
+  "founded": {
+    "year": 2016,
+    "what": "公式サイトが、夫婦2人で醸造を開始したとする年"
+  },
+  "summary": "広島県福山市のワイナリー。公式サイトによると、「自然との共存」を基本にブドウへの負担が少ない栽培とブドウの個性を生かす醸造を行い、スパークリングワインを中心に造っている。",
+  "history": "公式サイトによると、自社畑では2014年からぶどうを栽培し、2016年に夫婦2人で醸造を始めた。2025年の移転・新設を機に、スティルワインも拡充している。",
+  "production": "公式サイトによると、自社畑は約0.7ヘクタールで、マスカット・ベーリーAをはじめ、品種を少しずつ増やしている。福山市内のぶどう農家などから仕入れたぶどうも使い、果実ワインには福山市産の生食用ぶどう、庄原市産のりんご、尾道市瀬戸田町産のみかんを使う。",
+  "taste": "公式サイトは、燎 kagaribi を、樽由来のバニラ、トースト、クローブの香りと、マスカット・ベーリーAのいちごのような甘い風味が特徴と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "マスカット・ベーリーAをはじめ、品種を少しずつ増やしている（自社畑、約0.7ヘクタール）"
+    },
+    {
+      "key": "grapes",
+      "value": "マスカット・ベーリーA",
+      "product": "燎 kagaribi"
+    },
+    {
+      "key": "cask",
+      "value": "新樽（年により古樽）で2か月以上熟成してから瓶詰め",
+      "product": "燎 kagaribi"
+    },
+    {
+      "key": "fermentation",
+      "value": "15℃以下の低温発酵（フリーランとプレスランに分け、フリーラン2/3とプレスラン1/3をブレンド）",
+      "product": "燎 kagaribi"
+    },
+    {
+      "key": "ingredients",
+      "value": "庄原市産のフジりんご。瓶詰め時に糖と酵母を加えて瓶内二次発酵、澱を残したまま出荷",
+      "product": "L'Écume de Pomme"
+    }
+  ],
+  "products": [
+    {
+      "name": "L'Écume de Pomme",
+      "note": "リンゴのペティアン。庄原市産のフジりんご"
+    },
+    {
+      "name": "L'Écume de Mikan",
+      "note": "ミカンのペティアン"
+    },
+    {
+      "name": "L'Écume de Pomme au Citron",
+      "note": "リンゴとレモンのペティアン"
+    },
+    {
+      "name": "L'Écume de Mikan au Citron",
+      "note": "ミカンとレモンのペティアン"
+    },
+    {
+      "name": "燎 kagaribi",
+      "note": "マスカット・ベーリーAのロゼ。樽熟成。商品ページには、ワイナリー移転の際に最後にリリースしたワインと書かれている"
+    },
+    {
+      "name": "綺 aya",
+      "note": "マスカット・ベーリーAのロゼ。セニエ製法"
+    }
+  ],
+  "sources": [
+    {
+      "title": "福山わいん工房（トップページ）",
+      "publisher": "福山わいん工房（enivrant）公式サイト",
+      "url": "http://www.enivrant.co.jp/vindefukuyama/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "ワイン一覧",
+      "publisher": "福山わいん工房（enivrant）公式サイト",
+      "url": "http://www.enivrant.co.jp/vindefukuyama/wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "燎 kagaribi",
+      "publisher": "福山わいん工房（enivrant）公式サイト",
+      "url": "http://www.enivrant.co.jp/vindefukuyama/wines/kagaribi/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "L'Écume de Pomme",
+      "publisher": "福山わいん工房（enivrant）公式サイト",
+      "url": "http://www.enivrant.co.jp/vindefukuyama/wines/l-ecume-de-pomme/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "日本ワイナリー協会 会員一覧（株式会社 enivrant/福山わいん工房）",
+      "publisher": "日本ワイナリー協会",
+      "url": "https://www.winery.or.jp/winery-map/11348/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "度数・年産は商品ページに無く null。牡丹・若苗は別の生産者（Rocto）のワインで入れず。燎は商品ページに『ワイナリー移転の際に最後にリリース』とあり、現行の定番か不明なため、その旨を products の note に書いた。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "gassan-wine",
+  "name": "月山ワイン（月山ワイン山ぶどう研究所）",
+  "nameEn": "Gassan Wine (Gassan Wine Yamabudo Research Institute)",
+  "kana": "げっさんわいん",
+  "type": "wine",
+  "country": "jp",
+  "area": "山形県鶴岡市",
+  "maker": "庄内たがわ農業協同組合",
+  "founded": {
+    "year": 1979,
+    "what": "公式サイトの歴史ページに「昭和54年に製造を開始」とある年（西暦に換算）。旧朝日村の農協が音頭をとったと記す"
+  },
+  "summary": "山形県鶴岡市の月山ワイン山ぶどう研究所が造るワイン。公式サイトによると、山ぶどうのワイン造りから始まり、山ぶどう、ヤマ・ソービニオン、甲州、セイベル9110を使っている。",
+  "history": "公式サイトの歴史ページによると、旧朝日村では昔、地元の人々や修験者が野生の山ぶどうからどぶろくを作っていた。昭和40年代後半に北海道で山ぶどうのワインが造られたと聞いて村でも作ることになり、農協が音頭をとって昭和54年に製造を開始、翌年に3,000本のロゼを皮切りに販売が始まった。",
+  "production": "公式サイトによると、山ぶどうは朝日地区で多く生産され、山から採った穂木の系統を選抜しながら40年以上栽培している。ヤマ・ソービニオンは1997年頃から栽培し、甲州は櫛引地区西荒屋、セイベル9110は朝日地区と袖浦地区で栽培していると紹介している。",
+  "taste": "公式の商品ページは、豊穣神話 -甲州- を「キレのある酸味が特徴のリッチなタイプ」、月山ワイン山ぶどう酒を「昔なつかしい味」の低アルコールの甘口と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "山ぶどう、ヤマ・ソービニオン、甲州、セイベル9110（公式サイトが挙げる品種）"
+    },
+    {
+      "key": "grapes",
+      "value": "山形県鶴岡市産の甲州100%",
+      "product": "豊穣神話 -甲州-"
+    },
+    {
+      "key": "grapes",
+      "value": "山ぶどう100%",
+      "product": "月山ワイン山ぶどう酒"
+    },
+    {
+      "key": "fermentation",
+      "value": "スキンコンタクトを行って醸造",
+      "product": "豊穣神話 -甲州-"
+    },
+    {
+      "key": "cask",
+      "value": "熟成はタンクまたは木樽（通常1〜2年で熟成を終えて瓶詰め）"
+    }
+  ],
+  "products": [
+    {
+      "name": "豊穣神話 -甲州-",
+      "note": "鶴岡市産の甲州100%。スキンコンタクトを行って醸造"
+    },
+    {
+      "name": "豊穣神話 -白-"
+    },
+    {
+      "name": "豊穣神話 -赤-"
+    },
+    {
+      "name": "月山ワイン -オリジナル赤-"
+    },
+    {
+      "name": "月山ワイン山ぶどう酒",
+      "note": "山ぶどう100%の低アルコールの甘口"
+    }
+  ],
+  "sources": [
+    {
+      "title": "月山ワイン山ぶどう研究所（トップページ）",
+      "publisher": "月山ワイン山ぶどう研究所 公式サイト",
+      "url": "https://www.gassan-wine.com",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "月山ワインの歴史",
+      "publisher": "月山ワイン山ぶどう研究所 公式サイト",
+      "url": "https://gassan-wine.com/?page_id=72",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "ぶどうの品種",
+      "publisher": "月山ワイン山ぶどう研究所 公式サイト",
+      "url": "https://gassan-wine.com/?page_id=74",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "ワインの製造工程",
+      "publisher": "月山ワイン山ぶどう研究所 公式サイト",
+      "url": "https://gassan-wine.com/?page_id=76",
+      "accessed": "2026-12-24",
+      "supports": [
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "豊穣神話 -甲州-",
+      "publisher": "月山ワイン山ぶどう研究所 公式サイト",
+      "url": "https://gassan-wine.com/?p=52",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "月山ワイン山ぶどう酒",
+      "publisher": "月山ワイン山ぶどう研究所 公式サイト",
+      "url": "https://gassan-wine.com/?p=36",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "日本ワイナリー協会 会員一覧（庄内たがわ農業協同組合/月山ワイン山ぶどう研究所）",
+      "publisher": "日本ワイナリー協会",
+      "url": "https://www.winery.or.jp/winery-map/5101/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "別の会社の月山トラヤワイナリー（虎屋、既存の gassan-toraya-winery）とは別銘柄。度数は商品ページに無く null。研究所の開設年は本文に無く、founded は製造開始年。熟成の記述（spec.cask）は製造工程ページの一般的な説明で、商品ごとの値ではない。",
+  "updated": "2026-12-24"
+}

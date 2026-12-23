@@ -1,0 +1,121 @@
+{
+  "id": "tokoname-winery-neighborhood",
+  "name": "常滑ワイナリー ネイバーフッド",
+  "nameEn": "Tokoname Winery Neighborhood",
+  "kana": "とこなめわいなりー ねいばーふっど",
+  "type": "wine",
+  "country": "jp",
+  "area": "愛知県常滑市",
+  "abv": {
+    "value": "12%",
+    "product": "常滑ピノ・ノワール（ラインナップ表に2021年産が載っていた）"
+  },
+  "summary": "愛知県常滑市のワイナリー。公式サイトによると、米国オレゴンのワイン造りやカルチャーを受け継いでいるとされ、フレッシュで飲みやすいワインをコンセプトにしている。",
+  "history": "公式サイトによると、「オレゴンの美しき光景を愛知県に再現したい」という思いから始まった。醸造家は馬場憲之と紹介されている。",
+  "production": "公式サイトによると、常滑市金山上白田の周辺にぶどう畑があり、醸造所を構えている。ラインナップのうち、常滑ピノ・ノワールアンフォラは常滑焼のアンフォラで寝かせるとされる。",
+  "taste": "公式サイトは、常滑焼で知られる常滑の土で造るワインは酸味が強く旨味も十分と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール",
+      "product": "常滑ピノ・ノワール"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "常滑シャルドネ"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ブラン",
+      "product": "常滑ピノブラン"
+    },
+    {
+      "key": "grapes",
+      "value": "アルバリーニョ",
+      "product": "常滑アルバリーニョ"
+    },
+    {
+      "key": "cask",
+      "value": "常滑焼のアンフォラで寝かせる",
+      "product": "常滑ピノ・ノワールアンフォラ"
+    }
+  ],
+  "products": [
+    {
+      "name": "常滑ピノ・ノワール",
+      "abv": "12%",
+      "note": "赤・辛口。750ml。ラインナップ表には2021年産が載っていた"
+    },
+    {
+      "name": "常滑ピノ・ノワールアンフォラ",
+      "abv": "12%",
+      "note": "赤・辛口。常滑焼のアンフォラで寝かせたもの。750ml。2021年産が載っていた"
+    },
+    {
+      "name": "常滑シャルドネ",
+      "abv": "11%",
+      "note": "白・辛口。750ml。2021年産が載っていた"
+    },
+    {
+      "name": "常滑ピノブラン",
+      "abv": "11%",
+      "note": "白・辛口。750ml。2021年産が載っていた"
+    },
+    {
+      "name": "常滑アルバリーニョ",
+      "abv": "12%",
+      "note": "白・辛口。750ml。2021年産が載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ワイナリーについて",
+      "publisher": "常滑ワイナリー 公式サイト",
+      "url": "https://www.tokonamewinery.jp/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "area"
+      ]
+    },
+    {
+      "title": "ラインナップ",
+      "publisher": "常滑ワイナリー 公式サイト",
+      "url": "https://www.tokonamewinery.jp/lineup/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "常滑ワイナリー ネイバーフッド（トップページ）",
+      "publisher": "常滑ワイナリー 公式サイト",
+      "url": "https://www.tokonamewinery.jp/index.php",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "日本ワイナリー協会 会員一覧（株式会社 ヴェレゾン/常滑ワイナリー ネイバーフット）",
+      "publisher": "日本ワイナリー協会",
+      "url": "https://www.winery.or.jp/winery-map/11968/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文には運営会社名が無く（トップのグループ一覧に株式会社ブルーチップ）、maker は日本ワイナリー協会の会員名簿（株式会社 ヴェレゾン）による。設立・開業年は公式に無し。ラインナップのもう一つのブランド『デリバリング・ハピネス』（他県産ぶどう）は入れず。",
+  "updated": "2026-12-24"
+}
