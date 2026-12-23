@@ -1,0 +1,122 @@
+{
+  "id": "bodegas-baigorri",
+  "name": "ボデガス・バイゴリ",
+  "nameEn": "Bodegas Baigorri",
+  "kana": "ぼでがす ばいごり",
+  "type": "wine",
+  "country": "es",
+  "area": "アラバ県サマニエゴ（リオハ・アラベサ）",
+  "maker": "Bodegas Baigorri, S.A.U.",
+  "summary": "スペイン・アラバ県サマニエゴ（リオハ・アラベサ）のワイナリー。公式サイトによると、建築家イニャキ・アスピアスーが設計した建物で、ブドウもワインもポンプを使わず重力で動かして造る。",
+  "history": "公式サイトによると、ワイナリーの建物は建築家イニャキ・アスピアスーが設計・施工した。ワインの造り方（重力式）に合わせて設計された現代建築として紹介され、主な材料は打ち放しコンクリート、ガラス、鋼鉄だと説明している。",
+  "production": "公式サイトによると、ブドウの受け入れ用ホッパーもポンプも使わず、すべての工程を重力で行い、選果台を用いる。畑はリオハ・アラベサとソンシエラにあり、粘土石灰質の土壌で、手作業で世話をすると書いている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "リオハ・アラベサ（公式サイトの所在地表記）"
+    },
+    {
+      "key": "grapes",
+      "value": "畑の品種として、テンプラニーリョ、ビウラ、ガルナッチャ、マルバジア、グラシアノ、マトゥラナを挙げている"
+    },
+    {
+      "key": "grapes",
+      "value": "テンプラニーリョ90%・ガルナッチャ5%・その他5%",
+      "product": "Crianza"
+    },
+    {
+      "key": "grapes",
+      "value": "テンプラニーリョ100%",
+      "product": "Reserva"
+    },
+    {
+      "key": "grapes",
+      "value": "ガルナッチャ100%",
+      "product": "Garnacha"
+    },
+    {
+      "key": "grapes",
+      "value": "マトゥラナ100%",
+      "product": "Maturana"
+    },
+    {
+      "key": "cask",
+      "value": "14か月（フランス産オーク90%・アメリカ産オーク10%）",
+      "product": "Crianza"
+    },
+    {
+      "key": "cask",
+      "value": "18か月（フランス産の新樽）",
+      "product": "Reserva"
+    },
+    {
+      "key": "cask",
+      "value": "14か月（フランス産の新樽）",
+      "product": "Maturana"
+    },
+    {
+      "key": "fermentation",
+      "value": "ポンプを使わない重力式"
+    }
+  ],
+  "products": [
+    {
+      "name": "Baigorri Negu",
+      "cask": "フランス産オーク4か月",
+      "note": "テンプラニーリョ"
+    },
+    {
+      "name": "Baigorri Crianza",
+      "cask": "14か月"
+    },
+    {
+      "name": "Baigorri Reserva",
+      "cask": "18か月（フランス産の新樽）"
+    },
+    {
+      "name": "Baigorri Garnacha",
+      "cask": "14か月"
+    },
+    {
+      "name": "Baigorri Maturana",
+      "cask": "14か月（フランス産の新樽）"
+    },
+    {
+      "name": "Baigorri Blanco Fermentado en Barrica",
+      "cask": "8か月",
+      "note": "ビウラ90%・マルバジア10%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bodegas Baigorri（トップページ）",
+      "publisher": "Bodegas Baigorri 公式サイト",
+      "url": "https://bodegasbaigorri.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Arquitectura",
+      "publisher": "Bodegas Baigorri 公式サイト",
+      "url": "https://bodegasbaigorri.com/arquitectura",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null（建築ページに2002年の表記があるが何の年か不明確のため不使用）。度数は商品情報に無し。Belus は品種表記に矛盾があるため載せず。Granbazán との関係の記述は所有関係として扱わず。",
+  "updated": "2026-12-24"
+}

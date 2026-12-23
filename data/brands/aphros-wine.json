@@ -1,0 +1,100 @@
+{
+  "id": "aphros-wine",
+  "name": "アフロス・ワイン",
+  "nameEn": "Aphros Wine",
+  "kana": "あふろす わいん",
+  "type": "wine",
+  "country": "pt",
+  "area": "リマ渓谷（ポンテ・デ・リマ近郊）",
+  "maker": "Aphros Wine",
+  "summary": "ポルトガル北部、リマ渓谷のポンテ・デ・リマ近郊のワイン生産者。公式サイトによると、ヴァスコ・クロフトが率いるナチュラルワインのプロジェクトで、バイオダイナミック農法とワインづくりに取り組んでいる。",
+  "history": "公式サイトによると、始まりはリマ渓谷の伝統的なキンタ、カザル・ド・パソで、2004年にヴァスコ・クロフトがほぼ放棄されていた農園を持続可能なエコロジカルなプロジェクトとして立て直す仕事を引き受けた。のちに隣接するカーザ・ノヴァ（購入）とヴァルフロレス（長期賃借）の2つのキンタが加わり、既存の6ヘクタールに14ヘクタールが加わった。",
+  "production": "公式サイトによると、畑にはクリ林、カバークロップ、動物、バイオダイナミック調剤を取り入れ、湿気の管理にはアルコールを使った植物抽出液を開発して銅の使用を最小限にしている。2015年に3つの畑のブドウを処理する新しい醸造所を建て、古い醸造所は電気機器を使わない前産業時代のワインづくりのための「中世のセラー」にしたと書いている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ヴィーニョ・ヴェルデ地方（ヴィーニョ・ヴェルデ委員会サイトの加盟事業者一覧に掲載）"
+    },
+    {
+      "key": "grapes",
+      "value": "ロウレイロ、ヴィニャン、アルヴァレリャォン（公式サイトのブドウ品種ページが取り上げる品種）。アルヴァリーニョはロウレイロと組になる品種として言及されている"
+    },
+    {
+      "key": "style",
+      "value": "ナチュラルワインのプロジェクト（公式サイトの表現）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Aphros Loureiro",
+      "note": "白"
+    },
+    {
+      "name": "Aphros Daphne",
+      "note": "白"
+    },
+    {
+      "name": "Aphros Vinhão",
+      "note": "赤"
+    },
+    {
+      "name": "Aphros Ouranos",
+      "note": "赤"
+    },
+    {
+      "name": "Phaunus Palhete",
+      "note": "赤"
+    },
+    {
+      "name": "Phaunus Pet Nat",
+      "note": "スパークリング"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aphros Wine（トップページ）",
+      "publisher": "Aphros Wine 公式サイト",
+      "url": "http://aphros-wine.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "products",
+        "summary"
+      ]
+    },
+    {
+      "title": "Project",
+      "publisher": "Aphros Wine 公式サイト",
+      "url": "https://aphros-wine.com/en/project/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Grape varieties",
+      "publisher": "Aphros Wine 公式サイト",
+      "url": "https://aphros-wine.com/en/project/grape-varieties/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Aphros Wine（加盟事業者）",
+      "publisher": "Comissão de Viticultura da Região dos Vinhos Verdes（vinhoverde.pt）",
+      "url": "https://www.vinhoverde.pt/pt/aderentes/aphros-wine/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null。商品はヴィンテージ別に並ぶため名前のみ（度数・比率は商品一覧に無し）。公式サイトは「パイオニア」等の自己評価があるが載せず。ヴィーニョ・ヴェルデとの関係は委員会サイトの一覧掲載による。",
+  "updated": "2026-12-24"
+}

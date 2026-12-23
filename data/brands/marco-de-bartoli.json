@@ -1,0 +1,107 @@
+{
+  "id": "marco-de-bartoli",
+  "name": "マルコ・デ・バルトリ",
+  "nameEn": "Marco De Bartoli",
+  "kana": "まるこ で ばるとり",
+  "type": "wine",
+  "country": "it",
+  "area": "シチリア州マルサラ（テヌータ・サンペーリ）とパンテッレリーア島（テヌータ・ブッカラム）",
+  "maker": "Società Agricola De Bartoli S.R.L.",
+  "founded": {
+    "year": 1978,
+    "what": "公式サイトが「Fondazione ufficiale della cantina Marco De Bartoli」（醸造所の公式な設立）とする年"
+  },
+  "summary": "シチリアのマルサラとパンテッレリーア島にワイナリーを持つ生産者。公式サイトによると、グリッロから造るヴェッキオ・サンペーリと、ジビッボから造るブッカラムの名を持つワインが載っている。",
+  "history": "公式サイトによると、1970年代に創業者のマルコ・デ・バルトリがマルサラの工業的な生産から離れて自分の事業を始め、1980年にヴェッキオ・サンペーリを造った。酒精強化をしていないため、当時の規則では「マルサラ」と表示できなかったという。1980年代にはパンテッレリーア島のブッカラムの地所を取得し、2011年3月18日の没後は子のレナート、セバスティアーノ、ジュゼッピーナが引き継いでいる。",
+  "production": "公式サイトのテヌータ・サンペーリの技術資料によると、畑は12ヘクタールで石灰質の砂質土壌、小箱で手収穫し、手作業の選果、ソフトプレス、自然沈殿ののち、オークと栗の樽で常温発酵する。熟成も同じ樽で行い、毎年5%の若いワインを足すペルペトゥオ方式（永久熟成法）を用いると書いている（どのワインの値かは技術資料に明記されていない）。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "グリッロ100%",
+      "product": "Vecchio Samperi"
+    },
+    {
+      "key": "grapes",
+      "value": "ジビッボ100%",
+      "product": "Pietranera"
+    },
+    {
+      "key": "grapes",
+      "value": "カタラット・ルチド100%",
+      "product": "Lucido"
+    },
+    {
+      "key": "grapes",
+      "value": "ジビッボ100%",
+      "product": "Bukkuram Sole d'Agosto"
+    },
+    {
+      "key": "cask",
+      "value": "オークと栗の樽で熟成。酸化熟成のワインは416リットルのマルサラ・パイプで熟成させると記載"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vecchio Samperi",
+      "note": "グリッロ100%。ペルペトゥオ方式"
+    },
+    {
+      "name": "Pietranera",
+      "note": "ジビッボ100%"
+    },
+    {
+      "name": "Lucido",
+      "note": "カタラット・ルチド100%"
+    },
+    {
+      "name": "Bukkuram Padre della Vigna",
+      "note": "ジビッボ100%"
+    },
+    {
+      "name": "Bukkuram Sole d'Agosto",
+      "note": "ジビッボ100%"
+    },
+    {
+      "name": "Grappa Bukkuram",
+      "note": "ジビッボ"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2011,
+      "what": "創業者の没後、子のレナート、セバスティアーノ、ジュゼッピーナが会社を引き継ぐ（公式サイトの記載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marco De Bartoli（トップページ）",
+      "publisher": "Marco De Bartoli 公式サイト",
+      "url": "https://marcodebartoli.it/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "owners",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Tenuta di Samperi, Marsala",
+      "publisher": "Marco De Bartoli 公式サイト",
+      "url": "https://marcodebartoli.it/tenuta-samperi-marsala/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.cask",
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページは www.marcodebartoli.com から marcodebartoli.it へ301転送されたので転送先を取得。度数は無し。ヴィンテージ指定の商品（Marsala Oro Superiore Riserva 2009、Joséphine Rouge 2019 など）は載せず。type はワイン（マルサラ等の酒精強化ワインも造るが、出典の区分に従い wine）。",
+  "updated": "2026-12-24"
+}

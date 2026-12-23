@@ -1,0 +1,67 @@
+{
+  "id": "weingut-dr-wehrheim",
+  "name": "ヴァイングート・ドクター・ヴェーアハイム",
+  "nameEn": "Weingut Dr. Wehrheim",
+  "kana": "ゔぁいんぐーと どくたー ゔぇーあはいむ",
+  "type": "wine",
+  "country": "de",
+  "area": "プファルツ（ズュートプファルツ）、ビルクヴァイラー",
+  "maker": "Weingut Dr. Wehrheim",
+  "founded": {
+    "year": 1920,
+    "what": "公式サイトのトップページに「seit 1920」（1920年から）とある年"
+  },
+  "summary": "ドイツ・プファルツ南部、ビルクヴァイラーのワイナリー。公式サイトによると、17ヘクタールを有機栽培で管理し、リースリング、ヴァイスブルグンダー、シュペートブルグンダーを主な品種としている。",
+  "history": "公式サイトによると、一家は4世代にわたってプファルツでワインに取り組み、歴史あるユーゲントシュティール様式の地所のセラーで醸造している。1999年にカール＝ハインツ・ヴェーアハイムが「terroirrein」（畑ごとの特徴を出す）ワインの瓶詰めを始め、現在は息子のフランツが父とともに醸造を担当している。",
+  "production": "公式サイトによると、有機栽培はすべての品種で2010年産から認証を受け、2017年からは Respekt（ビオダイナミック団体）の認証を受けている。除草剤を使わず、手摘みで選別収穫し、穏やかな発酵のあと、ステンレスタンクまたは木樽で熟成させる。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "プファルツ（ズュートプファルツ）"
+    },
+    {
+      "key": "classification",
+      "value": "VDP.グーツヴァイン、VDP.オルツヴァイン、VDP.エアステ・ラーゲ、VDP.グローセ・ラーゲ（グローセ・ラーゲの辛口は VDP.グローセス・ゲヴェクス）"
+    },
+    {
+      "key": "grapes",
+      "value": "白はリースリングとヴァイスブルグンダーが主で、グラウブルグンダー、シャルドネも。赤はシュペートブルグンダー"
+    },
+    {
+      "key": "cask",
+      "value": "ステンレスタンクまたは木樽（ワインの種類による）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Dr. Wehrheim（トップページ）",
+      "publisher": "Weingut Dr. Wehrheim 公式サイト",
+      "url": "http://www.weingut-wehrheim.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "spec.appellation",
+        "spec.classification",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Herkunft & Heimat",
+      "publisher": "Weingut Dr. Wehrheim 公式サイト",
+      "url": "https://weingut-wehrheim.de/pages/herkunft-heimat",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "ショップ（collections/alle-weine）が429で取得できず、商品名は載せず（products は null）。有機・ビオダイナミックの開始年がページ内で2006年と2007年と食い違うため開始年は載せず。トップページのパッケージ名（Genusskiste 2026 等）は商品として載せず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "birrificio-del-ducato",
+  "name": "ビッリフィーチョ・デル・ドゥカート",
+  "nameEn": "Birrificio del Ducato",
+  "kana": "びっりふぃーちょ でる どぅかーと",
+  "type": "beer",
+  "country": "it",
+  "area": "エミリア地方（パルマ周辺のロンコレ・ヴェルディとソラーニャ）",
+  "maker": "Birrificio del Ducato S.R.L.",
+  "founded": {
+    "year": 2007,
+    "what": "公式サイトの沿革に、ロンコレ・ヴェルディ（パルマ周辺）で醸造所が設立されたとある年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Viaemilia"
+  },
+  "summary": "イタリア・エミリア地方の醸造所。公式サイトによると、世界各地のビアスタイルを探り再解釈する Ducato のラインを造り、ベルギーの Duvel Moortgat グループの一員として Chouffe と Duvel をイタリアで扱っている。",
+  "history": "公式サイトの沿革によると、2007年にパルマ周辺のロンコレ・ヴェルディで設立され、2015年9月4日にソラーニャの工場が稼働して醸造の拠点になった。2016年にベルギーの Duvel Moortgat グループに加わり、2017〜2024年の間に同グループが株式の100%を取得したと書いている。",
+  "production": "公式サイトによると、Ducato のビールはイタリアで造られ、無濾過・無殺菌で、Viaemilia はグルテンフリーでSGSの認証を受けている。ロンコレ・ヴェルディはサワービールの醸造に充てられていると説明している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "Ducato のビールは無濾過・無殺菌"
+    },
+    {
+      "key": "style",
+      "value": "イタリアン・ピルスナー",
+      "product": "Viaemilia"
+    },
+    {
+      "key": "style",
+      "value": "ウエストコースト IPA",
+      "product": "Freeride"
+    },
+    {
+      "key": "style",
+      "value": "ダブル IPA",
+      "product": "Machete"
+    },
+    {
+      "key": "style",
+      "value": "インペリアル・スタウト",
+      "product": "Verdi"
+    }
+  ],
+  "products": [
+    {
+      "name": "Viaemilia",
+      "abv": "5%",
+      "note": "Italian Pilsner"
+    },
+    {
+      "name": "Freeride",
+      "abv": "5.2%",
+      "note": "West Coast IPA"
+    },
+    {
+      "name": "Machete",
+      "abv": "7.6%",
+      "note": "Double IPA"
+    },
+    {
+      "name": "Onirika",
+      "abv": "4.7%",
+      "note": "Helles"
+    },
+    {
+      "name": "Paradox",
+      "abv": "8%",
+      "note": "Belgian Tripel"
+    },
+    {
+      "name": "Verdi",
+      "abv": "8.2%",
+      "note": "Imperial Stout"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2016,
+      "what": "ベルギーの Duvel Moortgat グループに加わる（公式サイトの記載。2017〜2024年の間に同グループが株式の100%を取得したとも記載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Birrificio del Ducato（トップページ）",
+      "publisher": "Birrificio del Ducato 公式サイト",
+      "url": "https://www.birrificiodelducato.it/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Storia",
+      "publisher": "Birrificio del Ducato 公式サイト",
+      "url": "https://www.birrificiodelducato.it/storia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "founded",
+        "history",
+        "owners",
+        "production"
+      ]
+    },
+    {
+      "title": "Le birre",
+      "publisher": "Birrificio del Ducato 公式サイト",
+      "url": "https://www.birrificiodelducato.it/birre/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "既存の duvel / la-chouffe（ベルギー）とは別のイタリアの醸造所。ただし Duvel Moortgat グループ傘下なので重複判断に注意。受賞・「最も受賞したイタリアの醸造所」等の自己評価は載せず。限定の Montezuma Chocolate Stout は載せず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "bodegas-casajus",
+  "name": "ボデガス・カサフス",
+  "nameEn": "Bodegas Casajús",
+  "kana": "ぼでがす かさふす",
+  "type": "wine",
+  "country": "es",
+  "area": "ブルゴス県キンタナ・デル・ピディオ（リベラ・デル・ドゥエロ）",
+  "maker": "Bodegas J.A. Calvo Casajús S.L.",
+  "founded": {
+    "year": 1993,
+    "what": "ホセ・アルベルト・カルボ・カサフスが妻レオノールとともに Bodegas J. A. Calvo Casajús を創業した年（公式サイトの記載）"
+  },
+  "summary": "スペイン・ブルゴス県キンタナ・デル・ピディオにある家族経営のワイナリー。公式サイトによると、リベラ・デル・ドゥエロにあり、自社畑のブドウでワインを造っている。",
+  "history": "公式サイトによると、キンタナ・デル・ピディオ生まれのホセ・アルベルト・カルボ・カサフスが、妻のレオノールとともに1993年に Bodegas J. A. Calvo Casajús を創業した。カルボ家とカサフス家は、代々、地下の貯蔵庫で自家用のワインを造っていたと説明している。",
+  "production": "公式サイトによると、自社畑は20ヘクタールで、多くはティンタ・デル・パイス（テンプラニーリョ）で、その樹齢は70年を超える。仕立ては伝統的な株仕立て（en vaso）で、スプレンドーレ以外のワインは由来の異なる樽で休ませると書いている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "リベラ・デル・ドゥエロ（公式サイトの地域紹介ページの記載）"
+    },
+    {
+      "key": "grapes",
+      "value": "ティンタ・デル・パイス（テンプラニーリョ）。公式サイトはカサフスのワインの基本となる品種としている"
+    },
+    {
+      "key": "cask",
+      "value": "9か月",
+      "product": "Casajús Barrica"
+    }
+  ],
+  "products": [
+    {
+      "name": "Casajús Barrica",
+      "cask": "9か月",
+      "note": "赤"
+    },
+    {
+      "name": "Casajús Crianza"
+    },
+    {
+      "name": "Casajús Reserva"
+    },
+    {
+      "name": "Casajús Splendore",
+      "note": "ロゼ。若くフレッシュに楽しむワインとして造ると記載"
+    },
+    {
+      "name": "Casajús Finca Doña Len"
+    },
+    {
+      "name": "Casajús Blanco"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bodegas Casajús（トップページ）",
+      "publisher": "Bodegas Casajús 公式サイト",
+      "url": "http://www.bodegascasajus.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Región",
+      "publisher": "Bodegas Casajús 公式サイト",
+      "url": "https://bodegascasajus.com/region/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vinos",
+      "publisher": "Bodegas Casajús 公式サイト",
+      "url": "https://bodegascasajus.com/vinos/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "度数・品種比率・DOの記載は商品ページに無く、品種と原産地呼称は地域紹介ページの記述から。取得ツールが「日本語の依頼文が含まれる」と報告したが、こちらのプロンプトの言語を指したもので、ページ側の指示ではない。",
+  "updated": "2026-12-24"
+}

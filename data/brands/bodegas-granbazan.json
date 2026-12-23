@@ -1,0 +1,109 @@
+{
+  "id": "bodegas-granbazan",
+  "name": "ボデガス・グランバサン",
+  "nameEn": "Bodegas Granbazán",
+  "kana": "ぼでがす ぐらんばさん",
+  "type": "wine",
+  "country": "es",
+  "area": "ガリシア州ビラノバ・デ・アロウサ（リアス・バイシャス、サルネス渓谷）",
+  "maker": "Bodegas Granbazán",
+  "founded": {
+    "year": 1981,
+    "what": "公式サイトの紹介記事に「設立年は1981年」とある（ワイナリーの設立）"
+  },
+  "summary": "スペイン・ガリシア州、リアス・バイシャスのサルネス渓谷にあるワイナリー。公式サイトの紹介記事によると、ブドウ品種として言及しているのはアルバリーニョで、スパークリングやゴデーリョのワインも商品に載せている。",
+  "history": "公式サイトの紹介記事によると、設立は1981年で、ガリシア州リアス・バイシャスのサルネス渓谷にある。建物は新古典主義様式で青いタイルに覆われ、古いアルバリーニョの棚仕立て（parrales）の畑に囲まれていると説明している。",
+  "production": "公式サイトの紹介記事は、地域の微気候を映したワインを目指すとし、大西洋の影響（穏やかな気温、適度な降雨、塩気を含んだ海風）が複雑さやミネラル感に寄与するとしている。トレモエド農園ではテクセル種の羊を区画で放牧していると書いている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "リアス・バイシャス（サルネス渓谷）"
+    },
+    {
+      "key": "grapes",
+      "value": "アルバリーニョ（紹介記事が言及する品種）"
+    },
+    {
+      "key": "grapes",
+      "value": "ゴデーリョ",
+      "product": "Quinta do Sil Godello"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽で熟成",
+      "product": "Granbazán Limousin Albariño"
+    },
+    {
+      "key": "age",
+      "value": "瓶内で最低24か月熟成後にデゴルジュマン",
+      "product": "Granbazán Extra Brut"
+    }
+  ],
+  "products": [
+    {
+      "name": "Contrapunto Albariño",
+      "note": "若くフレッシュなワインと説明されている"
+    },
+    {
+      "name": "Granbazán Etiqueta Verde"
+    },
+    {
+      "name": "Granbazán Etiqueta Ámbar",
+      "note": "公式サイトは mostos flor（フリーラン果汁）のみで造ると記載"
+    },
+    {
+      "name": "Granbazán Limousin Albariño",
+      "cask": "フランス産オーク樽"
+    },
+    {
+      "name": "Granbazán Extra Brut",
+      "age": "瓶内で最低24か月"
+    },
+    {
+      "name": "Quinta do Sil Godello",
+      "note": "ゴデーリョ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bodegas Granbazán（トップページ）",
+      "publisher": "Bodegas Granbazán 公式サイト",
+      "url": "https://www.bodegasgranbazan.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Bodegas（紹介記事）",
+      "publisher": "Bodegas Granbazán 公式サイト",
+      "url": "https://www.bodegasgranbazan.com/bodegas/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "area",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vinos",
+      "publisher": "Bodegas Granbazán 公式サイト",
+      "url": "https://www.bodegasgranbazan.com/vinos/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "度数・品種比率は無し。D. Álvaro de Bazán（最良のヴィンテージのみ）、Veigalobos、Santalla 2024（ヴィンテージ指定）は載せず。受賞・「初の〜」の記載は載せず。社名は SNS 表示に Agro de Bazán S.A. とあるが maker には使わず。",
+  "updated": "2026-12-24"
+}

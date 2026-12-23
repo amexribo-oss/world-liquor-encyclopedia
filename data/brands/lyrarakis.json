@@ -1,0 +1,91 @@
+{
+  "id": "lyrarakis",
+  "name": "リララキス",
+  "nameEn": "Lyrarakis Winery",
+  "kana": "りららきす",
+  "type": "wine",
+  "country": "gr",
+  "area": "クレタ島イラクリオン（アラニ）",
+  "maker": "Lyrarakis Winery",
+  "founded": {
+    "year": 1966,
+    "what": "兄弟のマノリスとソティリス・リララキスがクレタ島でワイナリーを設立した年（公式サイトの記載）"
+  },
+  "summary": "ギリシャ・クレタ島イラクリオンのワイナリー。公式サイトによると、11を超える土着品種を扱い、そのうち3品種は絶滅の危機から救ったものだという。",
+  "history": "公式サイトによると、1966年にマノリスとソティリスのリララキス兄弟がクレタ島で設立し、現在は第2世代の一家が運営している。ダフニとプリトは1992年に家族の畑「プサラデス」に植えられ、メリサキは2010年に畑「ゲロ・デティ」に植えられたと書いている。",
+  "production": "公式サイトによると、2020年に有機栽培へ移り、耕起をやめ、台所や醸造、近くの搾油所の有機廃棄物から作った自前の肥料を使っている。気候変動への対応として、より標高の高い畑へ移り、リラ式（lyre）の仕立てに切り替えたと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ヴィディアノ100%",
+      "product": "Vidiano Queen"
+    },
+    {
+      "key": "grapes",
+      "value": "絶滅の危機から救ったクレタ島の品種に取り組み、ダフニ、プリト、メリサキが公式サイトに挙がる"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vidiano Queen",
+      "note": "ヴィディアノ100%の白の辛口。土着品種シリーズ「Queens」に属する"
+    },
+    {
+      "name": "Vilana",
+      "note": "「Queens」シリーズ"
+    },
+    {
+      "name": "Muscat of Spina",
+      "note": "「Queens」シリーズ"
+    },
+    {
+      "name": "Kotsifali",
+      "note": "「Queens」シリーズ"
+    },
+    {
+      "name": "Liatiko",
+      "note": "「Queens」シリーズ"
+    },
+    {
+      "name": "Mandilari",
+      "note": "「Queens」シリーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lyrarakis Winery（トップページ）",
+      "publisher": "Lyrarakis 公式サイト",
+      "url": "https://www.lyrarakis.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Lyrarakis 公式サイト",
+      "url": "https://www.lyrarakis.com/en/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Queens（Native Grape Varieties）",
+      "publisher": "Lyrarakis 公式サイト",
+      "url": "https://www.lyrarakis.com/en/wines-queens",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "Queens ページの Vidiano 以外のワインは名前のみ（ナビゲーション）。ヴィンテージ別の受賞・点数は載せず。度数・原産地呼称は無し。",
+  "updated": "2026-12-24"
+}

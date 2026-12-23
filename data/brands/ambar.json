@@ -1,0 +1,119 @@
+{
+  "id": "ambar",
+  "name": "アンバル",
+  "nameEn": "Ambar",
+  "kana": "あんばる",
+  "type": "beer",
+  "country": "es",
+  "area": "サラゴサ（サン・ホセ地区）",
+  "maker": "La Zaragozana",
+  "founded": {
+    "year": 1900,
+    "what": "友人たちの発案で、醸造所 La Zaragozana が設立されたとされる年（公式サイトの沿革）"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "Ambar Especial"
+  },
+  "summary": "スペイン・サラゴサの醸造所 La Zaragozana が造るビールのブランド。公式サイトには、ラガーの Especial のほか、Export、Morena、IPA、ノンアルコールの Triple Zero などが載っている。",
+  "history": "公式サイトの沿革によると、アラゴン産の良質な大麦を生かそうとした友人たちの発案で、1900年に醸造所 La Zaragozana が設立された。サラゴサのサン・ホセ地区にある工場は、1900年に煉瓦が積まれたと工場紹介のページが説明している。",
+  "production": "公式サイトの工場紹介によると、製麦所は1930年代のもので4階建て、20世紀初頭の木製の機械が今も動いている。発酵は開放式の発酵槽の部屋か密閉した縦型タンクで行い、貯蔵庫では0℃の暗所で約1か月寝かせると説明している。",
+  "taste": "公式サイトは Ambar Especial について、バランスと完成度、まるみのある口当たりとフレッシュさ、特徴的な香りがあり、炭酸のバランスがよく爽快だと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Ambar Especial"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、麦芽、トウモロコシ、大麦、ホップ",
+      "product": "Ambar Especial"
+    },
+    {
+      "key": "malt",
+      "value": "2条大麦の選抜品種を使い、中程度に焙煎した麦芽",
+      "product": "Ambar Especial"
+    },
+    {
+      "key": "fermentation",
+      "value": "低温でゆっくり発酵させ、1℃で充填する（メーカーの説明）",
+      "product": "Ambar Especial"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ambar Especial",
+      "abv": "5.2%",
+      "note": "公式サイトの区分は Lager。エキス分13.0ºP"
+    },
+    {
+      "name": "Ambar Export"
+    },
+    {
+      "name": "Ambar Morena"
+    },
+    {
+      "name": "Ambar 1900 Sin Filtrar"
+    },
+    {
+      "name": "Ambar IPA"
+    },
+    {
+      "name": "Ambar Triple Zero",
+      "abv": "0.0%",
+      "note": "公式サイトに「0,0 alcohol」と表示"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ambar（トップページ）",
+      "publisher": "Ambar（La Zaragozana）公式サイト",
+      "url": "https://ambar.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Ambar（La Zaragozana）公式サイト",
+      "url": "https://ambar.com/historia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Fábrica de cerveza",
+      "publisher": "Ambar（La Zaragozana）公式サイト",
+      "url": "https://ambar.com/fabrica-cerveza/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Ambar Especial",
+      "publisher": "Ambar（La Zaragozana）公式サイト",
+      "url": "https://ambar.com/cervezas/especial/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップページに「スペインで最も古い醸造所」等の自己評価・受賞の記載があるが載せず。maker はフッターの著作権表示（La Zaragozana S.A.）と沿革の醸造所名から。度数は Especial のみ商品ページで確認。年齢確認の注記が出たが回答せず。",
+  "updated": "2026-12-24"
+}
