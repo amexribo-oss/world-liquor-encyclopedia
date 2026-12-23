@@ -1,0 +1,91 @@
+{
+  "id": "dyfi-distillery",
+  "name": "ダヴィ蒸溜所",
+  "nameEn": "Dyfi Distillery",
+  "kana": "だゔぃ じょうりゅうじょ だうぃ",
+  "type": "gin",
+  "country": "gb",
+  "area": "ウェールズ、マハンレス近郊コリス（コリス・クラフト・センター内）",
+  "maker": "Dyfi Distillery",
+  "founded": {
+    "year": 2016,
+    "what": "蒸溜所の開業（公式サイトの沿革は2016年3月に開いたと記す）"
+  },
+  "summary": "ウェールズ中部、ユネスコの生物圏保存地域ダヴィ（Dyfi）にあるジンの蒸溜所。公式サイトは、ダヴィ生物圏で採取した「ワイルド・ウェルシュ・ボタニカル」を使うジンを造ると紹介している。",
+  "history": "公式サイトによると、丘陵地の農家で採集家・養蜂家のピート・キャメロンと、ワインと酒類の専門家のダニー・キャメロンの兄弟が、2年間の集中的な調査と試作の後に蒸溜所を開いた。開業は2016年3月とある。",
+  "production": "公式サイトによると、2016年から2019年初めまでは、100リットル蒸溜器2基を改造し、ごく小さなバッチで蒸溜した。2018年初めにドイツ・黒い森の小さな蒸溜器メーカーへ特注の蒸溜器を依頼し、1年の設計と製作を経て設置した。浸漬の温度や蒸溜中の銅との接触を細かく管理する「精密蒸溜」を行うと説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ダヴィ生物圏保存地域で採取する「ワイルド・ウェルシュ・ボタニカル」"
+    },
+    {
+      "key": "still",
+      "value": "2016年〜2019年初め: 100リットルの蒸溜器2基（改造して使用）。その後: ドイツ・黒い森の蒸溜器メーカーに特注した、全体を制御できる蒸溜器"
+    },
+    {
+      "key": "distillation",
+      "value": "浸漬の温度と蒸溜中の銅との接触を細かく管理する「精密蒸溜」"
+    },
+    {
+      "key": "appellation",
+      "value": "PGI（地理的表示）の表示が付く",
+      "product": "Pollination Dovey Native Botanical Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dyfi Original Gin"
+    },
+    {
+      "name": "Pollination Dovey Native Botanical Gin PGI"
+    },
+    {
+      "name": "Hibernation Gin"
+    },
+    {
+      "name": "Navigation Gin"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dyfi Distillery（トップページ）",
+      "publisher": "Dyfi Distillery 公式サイト",
+      "url": "https://www.dyfidistillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.botanicals",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Dyfi Distillery 公式サイト",
+      "url": "https://www.dyfidistillery.com/pages/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.still",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "What is Dyfi?",
+      "publisher": "Dyfi Distillery 公式サイト",
+      "url": "https://www.dyfidistillery.com/pages/what-is-dyfi",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（Enter ボタンのみ）が出たが本文は取得できた。商品コレクションページは 429 で読めず、ABV・ボタニカルの個別名・商品ごとの説明は未確認。受賞・『唯一』『初の』PGI などの評価は書かず。『初めて』系の記述は不使用。同サイトのページを並列で取得した後に1ページが429になったため再試行していない。",
+  "updated": "2026-12-23"
+}

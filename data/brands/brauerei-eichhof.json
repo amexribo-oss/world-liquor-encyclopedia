@@ -1,0 +1,132 @@
+{
+  "id": "brauerei-eichhof",
+  "name": "アイヒホーフ醸造所",
+  "nameEn": "Brauerei Eichhof",
+  "nameLocal": "Brauerei Eichhof",
+  "kana": "あいひほーふ じょうぞうじょ",
+  "type": "beer",
+  "country": "ch",
+  "area": "ルツェルン",
+  "maker": "Brauerei Eichhof",
+  "founded": {
+    "year": 1834,
+    "what": "醸造所の起点（公式の沿革は、1834年10月6日にヨハン・グッゲンビューラーがルツェルンのブラウエライ・ツム・レーヴェンガルテンでビールを醸造したことにさかのぼると記す）"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Eichhof Lager"
+  },
+  "summary": "スイス中部の都市ルツェルンのビール醸造所。公式サイトは「1834年からのブラウクンスト（醸造術）」を掲げ、Lager、Braugold などのビールを紹介している。",
+  "history": "公式の沿革によると、ルツェルンのレーヴェンガルテン醸造所にさかのぼり、1889年にはハインリヒ・エンデマンがランドグート・アイヒホーフに第2の醸造所を設けた。1922年に2つの醸造所が合併して「Vereinigte Luzerner Brauereien」となり、1960年12月3日に現在の社名 Brauerei Eichhof を名乗った。",
+  "production": "公式の沿革によると、古い醸造棟は2003年に取り壊され、その1年後に現在の醸造棟が開いた。1983年には特別なビールへの需要の高まりから Eichhof Braugold を発売した。Eichhof Lager は大麦麦芽、ホップ、ホップエキスを原料に、丁寧に貯蔵して造ると説明している。",
+  "taste": "公式の商品ページは、Eichhof Lager を麦芽の風味が主で飲みやすいビール、Braugold を黄金色でスパイシーな香りのあるコクのあるビールと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大麦麦芽",
+      "product": "Eichhof Lager"
+    },
+    {
+      "key": "hops",
+      "value": "ホップとホップエキス（品種は不明）",
+      "product": "Eichhof Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "23",
+      "product": "Eichhof Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "24",
+      "product": "Braugold"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、ホップエキス",
+      "product": "Braugold"
+    }
+  ],
+  "products": [
+    {
+      "name": "Eichhof Lager",
+      "abv": "4.8%",
+      "note": "公式サイトの分類は「Klassiker」。IBU 23"
+    },
+    {
+      "name": "Eichhof Braugold",
+      "abv": "5.2%",
+      "note": "公式サイトの分類は「Klassiker」。1983年に発売。IBU 24"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1922,
+      "what": "ルツェルンの2つの醸造所（レーヴェンガルテンとバイリッシェス・ブラウハウス）が合併し、「Vereinigte Luzerner Brauereien」となった（公式サイトの沿革）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei Eichhof（トップページ）",
+      "publisher": "Brauerei Eichhof 公式サイト",
+      "url": "https://www.eichhof.ch/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Zur Geschichte der Brauerei Eichhof",
+      "publisher": "Brauerei Eichhof 公式サイト",
+      "url": "https://eichhof.ch/brauerei/zur-geschichte-der-brauerei-eichhof",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "owners"
+      ]
+    },
+    {
+      "title": "Biere",
+      "publisher": "Brauerei Eichhof 公式サイト",
+      "url": "https://eichhof.ch/biere",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Eichhof Lager",
+      "publisher": "Brauerei Eichhof 公式サイト",
+      "url": "https://eichhof.ch/biere/lager",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Braugold",
+      "publisher": "Brauerei Eichhof 公式サイト",
+      "url": "https://eichhof.ch/biere/braugold",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ibu",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上のはい／いいえ）が出たが回答せず、本文は取得できた。所有会社は読んだページに無く書かず（owner spec 無し）。『最大の醸造所』等の記述、2017年 Retro（限定かどうか不明）は書かず。",
+  "updated": "2026-12-23"
+}

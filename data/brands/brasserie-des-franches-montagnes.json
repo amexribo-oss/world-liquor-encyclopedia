@@ -1,0 +1,86 @@
+{
+  "id": "brasserie-des-franches-montagnes",
+  "name": "ブラッスリー・デ・フランシュ＝モンターニュ（BFM）",
+  "nameEn": "Brasserie des Franches-Montagnes (BFM)",
+  "nameLocal": "Brasserie des Franches-Montagnes",
+  "kana": "ぶらっすりー で ふらんしゅ もんたーにゅ びーえふえむ",
+  "type": "beer",
+  "country": "ch",
+  "area": "ジュラ地方のサンニュレジエ（Saignelégier）",
+  "maker": "Brasserie BFM SA",
+  "summary": "スイスのジュラ地方、サンニュレジエにあるクラフトビールの醸造所。公式サイトによると、創業者のジェローム・ルベテはワイン醸造学を学んだ地元出身者で、少量ずつ手で造るビールを、上質なワインに比べられると説明している。",
+  "history": "公式サイトによると、創業者のジェローム・ルベテは、ワイン醸造学を学んでいたころに両親の台所でビールを造り始めた。23歳でワイン醸造学の学士を得て地元に醸造所を開きたいと考え、テレビの企画「Le rêve de vos 20 ans」で優勝し、その賞金でサンニュレジエに醸造所を設立した。設立の年は紹介ページに書かれていない。",
+  "production": "公式サイトによると、素材を厳選し、サラワク・ペッパーやセージなど珍しいスパイスも使い、ビールは少量ずつ手で造る。ワイン醸造学の経験から香りと繊細さを重視すると説明している。特製の L'Abbaye de Saint Bon-Chien はオーク樽で12か月熟成させる。",
+  "taste": "公式サイトは、自社のビールを香りと繊細さを重んじた複雑でコクのあるものとし、上質なワインに比べられると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "サラワク・ペッパーやセージなどのスパイスを使う（紹介ページの記述。使う商品は特定していない）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で12か月熟成",
+      "product": "L'Abbaye de Saint Bon-Chien"
+    },
+    {
+      "key": "style",
+      "value": "樽熟成の強いサワーエール",
+      "product": "L'Abbaye de Saint Bon-Chien"
+    }
+  ],
+  "products": [
+    {
+      "name": "Koalager",
+      "note": "公式サイトの商品一覧ではラガー"
+    },
+    {
+      "name": "La Salamandre",
+      "note": "ブランシュ（白ビール）"
+    },
+    {
+      "name": "La Brouette",
+      "note": "アンバー（ambrée）"
+    },
+    {
+      "name": "La Biscotte",
+      "note": "ウエストコースト IPA"
+    },
+    {
+      "name": "L'Abbaye de Saint Bon-Chien",
+      "cask": "オーク樽",
+      "age": "12か月",
+      "note": "樽熟成の強いサワーエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Brewery",
+      "publisher": "Brasserie des Franches-Montagnes 公式サイト",
+      "url": "https://brasseriebfm.ch/en/pages/the-brewery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "area",
+        "maker",
+        "spec.ingredients",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "Our products",
+      "publisher": "Brasserie des Franches-Montagnes 公式サイト",
+      "url": "https://brasseriebfm.ch/en/products",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上のはい／いいえ）が出たが回答せず、本文は取得できた。設立年はページに無く null（検索結果の要約に1997年とあったが読んだページに無いので書かず）。ABVは商品一覧に無し。『スイスの職人ビールの先駆者』『NYTの言及』等の評価は書かず。",
+  "updated": "2026-12-23"
+}

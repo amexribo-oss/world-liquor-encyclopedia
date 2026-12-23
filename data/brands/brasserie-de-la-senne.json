@@ -1,0 +1,113 @@
+{
+  "id": "brasserie-de-la-senne",
+  "name": "ブラッスリー・ド・ラ・セーヌ",
+  "nameEn": "Brasserie de la Senne",
+  "nameLocal": "Brasserie de la Senne",
+  "kana": "ぶらっすりー ど ら せんぬ ぜんね ぜんぬ",
+  "type": "beer",
+  "country": "be",
+  "area": "ブリュッセル首都圏（モレンベーク＝サン＝ジャンとトゥール・エ・タクシ）",
+  "maker": "Brasserie de la Senne",
+  "founded": {
+    "year": 2003,
+    "what": "プロの醸造家として醸造を始めた年（Sint-Pieter Brouwerij の名でシント＝ピーテルス＝レーウの小さな醸造所で。公式サイトが「創業年」として書いているわけではない）"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Taras Boulba"
+  },
+  "summary": "ブリュッセルのクラフトビール醸造所。公式サイトは、無濾過で添加物を使わない職人のビールを造り、苦味を多くのビールの特徴とすると紹介している。",
+  "history": "公式サイトによると、2002年5月にブリュッセルのパレードで出会ったイヴァン・ド・バーツとベルナール・ルブックが、2003年末にプロの醸造家として始めた。当初は Sint-Pieter Brouwerij の名で、2年後にブリュッセルへの移転を目指して川の名にちなんで改称した。他の醸造所を借りて醸造を続け、ブリュッセル産100%の仕込みを行ったのは2010年12月22日とある。",
+  "production": "公式サイトによると、ビールは上面発酵で、原料は生産者から直接長期の関係で仕入れる。要所は「低い技術強度」で、ろ過せずわずかに濁りが残り、発酵を人為的に早めず、1回の仕込みに最低5週間かかる。現在はブリュッセル首都圏の2か所で醸造している。",
+  "taste": "公式サイトは、苦味を自社のビールの多くの特徴とし、麦芽・ホップ・発酵でバランスをとると説明している。得意とするのは低アルコールのビールで、例として Taras Boulba（4.5%）を挙げる。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "上面発酵（fermentation haute）。1回の仕込みに最低5週間"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過で、わずかに濁りが残る。添加物を使わない"
+    },
+    {
+      "key": "style",
+      "value": "セッション・ビール",
+      "product": "Taras Boulba"
+    },
+    {
+      "key": "style",
+      "value": "ベルジアン・ペールエール",
+      "product": "Zinnebir"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zinnebir",
+      "abv": "5.8%",
+      "note": "ベルジアン・ペールエール"
+    },
+    {
+      "name": "Taras Boulba",
+      "abv": "4.5%",
+      "note": "セッション・ビール"
+    },
+    {
+      "name": "Jambe-de-Bois",
+      "abv": "8%",
+      "note": "ホッピー・トリプル"
+    },
+    {
+      "name": "Zenne Pils",
+      "abv": "4.9%",
+      "note": "無濾過のピルス"
+    },
+    {
+      "name": "Stouterik",
+      "abv": "4.8%",
+      "note": "ベルジアン・ドライ・スタウト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie de la Senne（トップページ）",
+      "publisher": "Brasserie de la Senne 公式サイト",
+      "url": "https://www.brasseriedelasenne.be/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Histoire & Philosophie",
+      "publisher": "Brasserie de la Senne 公式サイト",
+      "url": "https://www.brasseriedelasenne.be/histoire-philosophie",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "taste",
+        "area",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Bières",
+      "publisher": "Brasserie de la Senne 公式サイト",
+      "url": "https://www.brasseriedelasenne.be/bieres",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "summary",
+        "spec.style",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで取得可。公式は『創業年』を明記していないので founded は2003年（プロとして醸造を始めた年）と注記。『ブリュッセルのクラフトビール復興の火付け役』という評価は書かず。ホップ・麦芽の品種は載っておらず省略。",
+  "updated": "2026-12-23"
+}

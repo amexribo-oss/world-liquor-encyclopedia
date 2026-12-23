@@ -1,0 +1,97 @@
+{
+  "id": "det-norske-brenneri",
+  "name": "デット・ノルスケ・ブレネリ",
+  "nameEn": "Det Norske Brenneri",
+  "nameLocal": "Det Norske Brenneri",
+  "kana": "でっと のるすけ ぶれねり",
+  "type": "gin",
+  "country": "no",
+  "area": "グリムスタ（ノルウェー南部のソールラン海岸）",
+  "maker": "Det Norske Brenneri",
+  "summary": "ノルウェー南部のグリムスタにある蒸溜所。公式サイトは、少量生産のクラフト蒸溜所として、ジン、アクアビット、ウイスキーを手がけると紹介している。",
+  "history": "公式サイトによると、以前の名称は Puntervold / Agder Brenneri で、グリムスタで製造と樽の貯蔵を行っている。ウイスキーは2012年に Audny を、2015年11月に後継の Eiktyrne を発売し、ジンの Harahorn は2015年に発売したとある。設立年や創業者は公式サイトに書かれていない。",
+  "production": "公式サイトによると、少量生産で、欧州の生産者から調達した1,000を超えるオーク樽を持つ。Harahorn gin は一度に造るのが300リットルで、品質を細かく管理するためだという。樽熟成では、スペイン産のオロロソ・シェリー樽だけを使うと説明している。",
+  "publicNote": "ジン、アクアビット、ウイスキーのすべてを造る蒸溜所ですが、ここではジンの銘柄として載せています。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパー（フィンマルクとヘムセダール産）、ブルーベリー（ノールマルカ産）、ルバーブ（グリムスタ産）、海藻（スカゲラク産）など、計25を超える草花・植物",
+      "product": "Harahorn Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "ヒースの花、フキタンポポ、エルダーフラワー、シラカバの葉、ロディオラ、アンジェリカ、ノルウェー産ジュニパーなど、33種の草花・香辛料",
+      "product": "Lyng Norwegian Botanical Gin"
+    },
+    {
+      "key": "distillation",
+      "value": "一度に造る量は300リットル",
+      "product": "Harahorn Gin"
+    },
+    {
+      "key": "cask",
+      "value": "スペイン産のオロロソ・シェリー樽だけを使う（樽熟成についての記述）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Harahorn Gin",
+      "note": "ノルウェー産のベリーやハーブを使う小ロットのジン。2015年発売"
+    },
+    {
+      "name": "Lyng Norwegian Botanical Gin",
+      "note": "33種の草花・香辛料を使うジン"
+    },
+    {
+      "name": "Arvesølvet Aquavit",
+      "note": "アクアビット"
+    },
+    {
+      "name": "Eiktyrne",
+      "note": "シングルモルト。ヨーロッパとアメリカのオーク樽で熟成。2015年11月発売"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Det Norske Brenneri（トップページ）",
+      "publisher": "Det Norske Brenneri 公式サイト",
+      "url": "http://detnorskebrenneri.no/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Om oss",
+      "publisher": "Det Norske Brenneri 公式サイト",
+      "url": "http://detnorskebrenneri.no/om-oss",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "area",
+        "production",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Gin",
+      "publisher": "Det Norske Brenneri 公式サイト",
+      "url": "https://detnorskebrenneri.no/gin/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.botanicals",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで取得可。ジン・アクアビット・ウイスキーを造る蒸溜所だが、ジンのページが最も詳しいので type は gin とした。ABV・設立年は無し。『ノルウェー初の民間蒸溜所』『ノルウェー第2位』『受賞』『ノルウェー初のシングルモルト』等の順位・初の主張は書かず。",
+  "updated": "2026-12-23"
+}

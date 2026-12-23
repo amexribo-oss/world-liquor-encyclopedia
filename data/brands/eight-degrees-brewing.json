@@ -1,0 +1,81 @@
+{
+  "id": "eight-degrees-brewing",
+  "name": "エイト・ディグリーズ・ブルーイング",
+  "nameEn": "Eight Degrees Brewing",
+  "kana": "えいと でぃぐりーず ぶるーいんぐ",
+  "type": "beer",
+  "country": "ie",
+  "area": "コーク州ミッチェルズタウン（Coolnanave Industrial Park）",
+  "maker": "Eight Degrees Brewing",
+  "summary": "アイルランド、コーク州ミッチェルズタウンのクラフトビール醸造所。公式サイトは、ガルティー山地のふもとで始まったマイクロブルワリーで、革新と実験を重んじ、自然の原料だけを使うと紹介している。",
+  "history": "公式サイトによると、ニュージーランド出身のスコットとオーストラリア出身のキャムが、アイルランド人の2人の女性に惹かれてアイルランドへ来て始めた。ガルティー山地のふもとで設立され、2018年末にミッチェルズタウンで増設を終え、60HLのカスパー・シュルツ社製の醸造設備を導入した。",
+  "production": "公式サイトは、自社の醸造チームが「自然の原料だけを使った、刺激的で冒険的なビール」を目指すと説明している。2018年末の増設で60HLのカスパー・シュルツ社の醸造設備（brewhouse）を導入したと記している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アイリッシュ・ペールエール",
+      "product": "Howling Gale"
+    },
+    {
+      "key": "style",
+      "value": "シングルモルトIPA",
+      "product": "Full Irish"
+    }
+  ],
+  "products": [
+    {
+      "name": "Howling Gale",
+      "note": "アイリッシュ・ペールエール"
+    },
+    {
+      "name": "Sunburnt",
+      "note": "アイリッシュ・レッドエール"
+    },
+    {
+      "name": "Full Irish",
+      "note": "シングルモルトIPA"
+    },
+    {
+      "name": "Bohemian",
+      "note": "ピルスナー・ラガー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eight Degrees Brewing（トップページ）",
+      "publisher": "Eight Degrees Brewing 公式サイト",
+      "url": "https://www.eightdegrees.ie/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Story",
+      "publisher": "Eight Degrees Brewing 公式サイト",
+      "url": "https://www.eightdegrees.ie/story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Eight Degrees Brewing 公式サイト",
+      "url": "https://www.eightdegrees.ie/beers",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで取得可。創業年・ABV・所有の変遷は公式ページに無く null（検索結果の要約に買収の記述があったが、読んだページに無いので owners は書かず）。『one of the largest craft brewery』『award-winning』は書かず。",
+  "updated": "2026-12-23"
+}

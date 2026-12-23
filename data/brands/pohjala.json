@@ -1,0 +1,140 @@
+{
+  "id": "pohjala",
+  "name": "ポヒャラ醸造所",
+  "nameEn": "Põhjala",
+  "nameLocal": "Põhjala",
+  "kana": "ぽひゃら ぽーやら",
+  "type": "beer",
+  "country": "ee",
+  "area": "タリン（北タリンのノブレスナー地区）",
+  "maker": "Põhjala Brewing AS",
+  "founded": {
+    "year": 2011,
+    "what": "タリンでの創業（公式の沿革は2011年末に4人のエストニア人の友人が創業したと記す）"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "Kosmos（NE IPA）"
+  },
+  "summary": "エストニアの首都タリンにあるクラフトビールの醸造所。公式サイトは、エストニアの伝統や土地の自然、料理にヒントを得たビールを、知られたスタイルに変わった素材や長い樽熟成を加えて造ると紹介している。",
+  "history": "公式の沿革によると、ホームブルーイングを愛する4人の友人が2011年末にタリンで創業した。2014年4月にタリンのノメ地区で生産拠点を開き、2018年に北タリンのノブレスナー地区の旧造船所の跡地へ醸造所を移した。社名は「北の土地」を意味し、フィン・ウゴル系の神話に由来すると説明している。",
+  "production": "公式サイトの商品分類には、通年で醸造するコアレンジのほか、スペシャル、樽熟成のセラー・シリーズ、森で採れる素材を使うフォレスト・シリーズなどがある。醸造所のツアーでは醸造設備の紹介があり、樽熟成のビールを含む3〜4種を試飲する。沿革ページによると、生産の4割近くを30か国以上へ輸出している。",
+  "taste": "公式サイトは Kosmos を「シトラとモザイクをたっぷり使ったIPA」と紹介し、甘いホップの香味が主役で、下に軽い麦芽の土台があると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "NEIPA",
+      "product": "Kosmos"
+    },
+    {
+      "key": "hops",
+      "value": "Mosaic、Citra、El Dorado、Vic Secret",
+      "product": "Kosmos"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー・ゼロ（Pilsner Zero）、フレークウィート、フレークオーツ",
+      "product": "Kosmos"
+    },
+    {
+      "key": "hops",
+      "value": "Magnum、Northern Brewer",
+      "product": "Öö Imperial Baltic Porter"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kosmos",
+      "abv": "5.5%",
+      "note": "NE IPA。公式サイトの「Most Brewed」の一覧に載っている"
+    },
+    {
+      "name": "Öö Imperial Baltic Porter",
+      "abv": "11.5%",
+      "note": "インペリアル・バルティック・ポーター"
+    },
+    {
+      "name": "Põhjala Laager",
+      "note": "ラガー。「Most Brewed」の一覧に載っている"
+    },
+    {
+      "name": "Virmalised IPA",
+      "note": "IPA。「Most Brewed」の一覧に載っている"
+    },
+    {
+      "name": "Orange Gose",
+      "note": "ゴーゼ。「Most Brewed」の一覧に載っている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Põhjala Brewery（トップページ）",
+      "publisher": "Põhjala 公式サイト",
+      "url": "https://pohjalabeer.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "About（Story）",
+      "publisher": "Põhjala 公式サイト",
+      "url": "https://pohjalabeer.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Most Brewed",
+      "publisher": "Põhjala 公式サイト",
+      "url": "https://pohjalabeer.com/beer/most-brewed",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "production"
+      ]
+    },
+    {
+      "title": "Kosmos",
+      "publisher": "Põhjala 公式サイト",
+      "url": "https://pohjalabeer.com/beer/kosmos",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Öö Imperial Baltic Porter",
+      "publisher": "Põhjala 公式サイト",
+      "url": "https://pohjalabeer.com/beer/oo",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Brewery Tours",
+      "publisher": "Põhjala 公式サイト",
+      "url": "https://pohjalabeer.com/visit/tours",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで取得可。『Estonia's most famous craft brewery』等の評価は書かず。Nõmme の表記は出典の英語表記に合わせノメ地区とした。",
+  "updated": "2026-12-23"
+}

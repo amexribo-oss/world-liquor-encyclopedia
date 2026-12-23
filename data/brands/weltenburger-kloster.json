@@ -1,0 +1,92 @@
+{
+  "id": "weltenburger-kloster",
+  "name": "ヴェルテンブルガー・クロスター醸造所",
+  "nameEn": "Klosterbrauerei Weltenburg",
+  "nameLocal": "Klosterbrauerei Weltenburg",
+  "kana": "ゔぇるてんぶるがー くろすたー ゔぇるてんぶるく",
+  "type": "beer",
+  "country": "de",
+  "area": "バイエルン州、ドナウ川の峡谷（Donaudurchbruch）にあるヴェルテンブルク修道院の敷地内",
+  "maker": "Klosterbrauerei Weltenburg GmbH",
+  "summary": "バイエルン州のドナウ川の峡谷にある修道院付属の醸造所。公式サイトは、ベネディクト会ヴェルテンブルク修道院の所有で、Hell、Barock Dunkel、Asam Bock、Anno 1050 などのビールを造ると紹介している。",
+  "history": "公式サイトの醸造所のページは、この地では1050年から確かにビールが造られてきたと記す。修道院のページによると、ヴェルテンブルク修道院は600年ごろにアイルランド・スコットランド系の遍歴修道士エウスタシウスとアギルスが創設し、800年ごろにベネディクト会の戒律を採用した。",
+  "production": "公式サイトによると、原料は昔からつきあいのある地域の取引先からのみ調達し、社内の検査室がすべての原料を加工の前に分析する。品質は醸造の各段階で官能と分析の両方で確認する。ツアーでは醸造所の仕込み室（ズーデハウス）を見学でき、約1時間で、最後に試飲とグラスの記念品がつく。",
+  "taste": "公式サイトのトップページは、Kloster Hell をクラシックなヘレスとして、Märzen を金色でカラメルのような香りのあるビールとして紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "原料は長年の地域の取引先から調達し、社内の検査室が全原料を加工前に分析する"
+    },
+    {
+      "key": "owner",
+      "value": "ベネディクト会ヴェルテンブルク修道院（醸造所は修道院の所有。運営会社は Klosterbrauerei Weltenburg GmbH）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Weltenburger Kloster Barock Dunkel",
+      "note": "公式サイトのビール一覧に載るダークビール"
+    },
+    {
+      "name": "Weltenburger Kloster Asam Bock",
+      "note": "公式サイトのビール一覧に載る"
+    },
+    {
+      "name": "Weltenburger Anno 1050 Märzen",
+      "note": "公式サイトのビール一覧に載る"
+    },
+    {
+      "name": "Weltenburger Hell",
+      "note": "公式サイトのビール一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weltenburger Kloster（トップページ）",
+      "publisher": "Klosterbrauerei Weltenburg 公式サイト",
+      "url": "https://www.weltenburger.de/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "taste",
+        "area"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Klosterbrauerei Weltenburg 公式サイト",
+      "url": "https://www.weltenburger.de/brauerei/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.ingredients",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Biere",
+      "publisher": "Klosterbrauerei Weltenburg 公式サイト",
+      "url": "https://www.weltenburger.de/biere/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Kloster Weltenburg",
+      "publisher": "Klosterbrauerei Weltenburg 公式サイト",
+      "url": "https://www.weltenburger.de/kloster-weltenburg/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで取得可。ABVはページに無く null（Asam Bock の製品データシートPDFは本文を読めなかった）。『世界最古の修道院醸造所』や受賞（World Beer Cup 等）は書かず。醸造所ページの7世紀創設の記述は主語（醸造所か修道院か）が曖昧なので書かず、創業年は null。",
+  "updated": "2026-12-23"
+}

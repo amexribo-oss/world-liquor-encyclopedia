@@ -1,0 +1,132 @@
+{
+  "id": "browar-amber",
+  "name": "ブロヴァル・アンベル（アンバー醸造所）",
+  "nameEn": "Browar Amber",
+  "nameLocal": "Browar Amber",
+  "kana": "ぶろゔぁる あんべる あんばー",
+  "type": "beer",
+  "country": "pl",
+  "area": "ビェルクフコ（Bielkówko）",
+  "maker": "Browar Amber sp. z o.o.",
+  "founded": {
+    "year": 1993,
+    "what": "ビェルクフコでの醸造所の建設開始（公式の沿革は、1993年にそこで建設を始めたと記す）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Amber Pils"
+  },
+  "summary": "ポーランドのビェルクフコにある醸造所。公式サイトは、ポモジェ地方の醸造の伝統を大切にしていると紹介し、Amber Pils、Amber Mocny Red、Pszeniczniak、Piwo Żywe などのビールを造っている。",
+  "history": "公式の沿革によると、1993年にビェルクフコで醸造所の建設を始め、1994年11月24日に Amber Green lager を醸造した。その後も銘柄を増やし、新しい味を探し続けていると説明している。Amber Mocny Red は1995年から途切れずに醸造していると紹介されている。",
+  "production": "公式サイトの商品ページによると、水は醸造所自前の深井戸から、酵母は自社の培養施設の下面発酵酵母を使い、原料は淡色の大麦麦芽とアロマ用・苦味用のホップ。Amber Pils は2013年から醸造され、伝統的な下面発酵だと説明している。",
+  "taste": "公式の商品ページは、Amber Mocny Red を麦芽の風味がはっきりして、繊細な果実の香りと調和した苦味があるビールと、Amber Pils を伝統的でホップを強く効かせたビールと紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "Lubelski、Marynka、Puławski、Sybilla（アロマ用・苦味用）",
+      "product": "Amber Pils"
+    },
+    {
+      "key": "malt",
+      "value": "淡色の大麦麦芽",
+      "product": "Amber Pils"
+    },
+    {
+      "key": "yeast",
+      "value": "自社の培養施設の下面発酵酵母",
+      "product": "Amber Pils"
+    },
+    {
+      "key": "water",
+      "value": "醸造所自前の深井戸の水",
+      "product": "Amber Pils"
+    },
+    {
+      "key": "fermentation",
+      "value": "伝統的な下面発酵",
+      "product": "Amber Pils"
+    },
+    {
+      "key": "style",
+      "value": "強いラガー（mocny lager）。下面発酵",
+      "product": "Amber Mocny Red"
+    }
+  ],
+  "products": [
+    {
+      "name": "Amber Pils",
+      "abv": "5.0%",
+      "note": "ピルス。エキス分11.3%。2013年から醸造"
+    },
+    {
+      "name": "Amber Mocny Red",
+      "abv": "7.0%",
+      "note": "強いラガー。エキス分14.5%。1995年から醸造"
+    },
+    {
+      "name": "Pszeniczniak",
+      "note": "公式サイトの商品一覧に載る"
+    },
+    {
+      "name": "Piwo Żywe",
+      "note": "公式サイトの商品一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Browar Amber（トップページ）",
+      "publisher": "Browar Amber 公式サイト",
+      "url": "http://www.browar-amber.pl/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Browar Amber 公式サイト",
+      "url": "https://www.browar-amber.pl/pl/firma/historia/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Amber Mocny Red",
+      "publisher": "Browar Amber 公式サイト",
+      "url": "https://www.browar-amber.pl/pl/nasze-produkty/amber-mocny-red/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Amber Pils",
+      "publisher": "Browar Amber 公式サイト",
+      "url": "https://www.browar-amber.pl/pl/nasze-produkty/amber-pils/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.yeast",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認のポップアップなし（ニュースレターの同意文のみ）。受賞（European Beer Star 2026 等）は書かず。Amber Mocny Red のホップ品種はページに無い。ビェルクフコの所在（県など）は出典に無く書かず。",
+  "updated": "2026-12-23"
+}

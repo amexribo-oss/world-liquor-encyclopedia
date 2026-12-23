@@ -1,0 +1,120 @@
+{
+  "id": "ardnamurchan-distillery",
+  "name": "アードナマーカン蒸溜所",
+  "nameEn": "Ardnamurchan Distillery",
+  "kana": "あーどなまーかん じょうりゅうじょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド、ハイランド西部のアードナマーカン半島（グレンベッグ）",
+  "maker": "Ardnamurchan Distillery",
+  "founded": {
+    "year": 2014,
+    "what": "蒸溜所の設立（公式サイトは established in 2014 と記載）"
+  },
+  "summary": "スコットランド西ハイランドのアードナマーカン半島にある蒸溜所。公式サイトによると、伝統的な二回蒸溜にブロックチェーン技術を組み合わせ、半島で造り熟成させている。",
+  "history": "公式サイトによると、蒸溜所は2014年にアードナマーカン半島で設立された。オリジナルのシングルモルトは2020年に発売されたとある。ラベルには、1849年から船を導いてきたアードナマーカン灯台の座標が入っている。",
+  "production": "公式サイトによると、電力と熱はすべて地元の再生可能エネルギーでまかない、糖化の湯は地元の林業の木材チップを燃やすバイオマスボイラーで温める。発酵槽は木製4基（オーク1、オレゴンパイン3）とステンレス3基。初留釜は10,000リットル、再留釜は6,000リットルで、ボイルボールを備える。ニューメイクは約75%でカットし、グレンモアの湧き水で63.5%に加水して樽詰めする。",
+  "taste": "公式サイトは AD/ Single Malt を、果樹園の果実、牡蠣殻、はちみつ、マジパンの香りと紹介し、AD/ Cask Strength Release は海辺の泥炭の煙、バニラ、温かい黒こしょうのスパイスと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "初留釜10,000リットル、再留釜6,000リットル（再留釜にボイルボール付き）"
+    },
+    {
+      "key": "distillation",
+      "value": "二回蒸溜（伝統的な二回蒸溜とブロックチェーン技術を併用）"
+    },
+    {
+      "key": "fermentation",
+      "value": "木製発酵槽4基（オーク1・オレゴンパイン3）とステンレス発酵槽3基"
+    },
+    {
+      "key": "water",
+      "value": "ニューメイクを約75%でカットし、グレンモアの湧き水で63.5%に加水して樽詰め"
+    },
+    {
+      "key": "peat",
+      "value": "ピートを焚いた麦芽は30 PPM（80 PPM の重くピートを効かせたスピリットは樽で熟成中）"
+    },
+    {
+      "key": "cask",
+      "value": "主にアメリカンオークとヨーロピアンオーク（シェリーやバーボンの空き樽）。ソーテルヌ、マデイラ、メスカルの空き樽も試している"
+    },
+    {
+      "key": "malt",
+      "value": "モルト70%、シェリー樽の存在感が大きい",
+      "product": "Maclean's Nose"
+    }
+  ],
+  "products": [
+    {
+      "name": "AD/ Single Malt",
+      "note": "公式サイトは、果樹園の果実、牡蠣殻、はちみつ、マジパンの香りと紹介している"
+    },
+    {
+      "name": "AD/ Cask Strength Release",
+      "note": "公式サイトは、海辺の泥炭の煙、バニラ、黒こしょうのスパイスと紹介している"
+    },
+    {
+      "name": "AD/ Sherry Cask Release",
+      "cask": "シェリー樽"
+    },
+    {
+      "name": "Maclean's Nose",
+      "abv": "46%",
+      "note": "ブレンデッド・スコッチ。モルト70%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ardnamurchan Distillery（トップページ）",
+      "publisher": "Ardnamurchan Distillery 公式サイト",
+      "url": "https://ardnamurchandistillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "taste",
+        "products",
+        "spec.peat",
+        "spec.cask",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Our Distillery",
+      "publisher": "Ardnamurchan Distillery 公式サイト",
+      "url": "https://ardnamurchandistillery.com/distillery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "area",
+        "spec.still",
+        "spec.fermentation",
+        "spec.water",
+        "spec.cask",
+        "spec.peat"
+      ]
+    },
+    {
+      "title": "Our Whisky",
+      "publisher": "Ardnamurchan Distillery 公式サイト",
+      "url": "https://ardnamurchandistillery.com/our-whiskies",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "history",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.peat",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイトは生年月日の年齢確認が出たが入力せず、本文は取得できた。ホームページの二回蒸溜の記述は『traditional double distillation alongside blockchain technology』。受賞・サステナビリティのバッジ類は書かず。創業年はホームページの established in 2014 による。",
+  "updated": "2026-12-23"
+}

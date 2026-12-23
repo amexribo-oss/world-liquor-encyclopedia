@@ -1,0 +1,108 @@
+{
+  "id": "loch-lomond-distillery",
+  "name": "ロッホ・ローモンド蒸溜所",
+  "nameEn": "Loch Lomond Distillery",
+  "kana": "ろっほ ろーもんど じょうりゅうじょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド、アレクサンドリア（ローモンド・エステート）",
+  "maker": "Loch Lomond Group",
+  "abv": {
+    "value": "46%",
+    "product": "Loch Lomond 18 Year Old Single Malt（70cl）"
+  },
+  "summary": "スコットランドのローモンド湖の近く、アレクサンドリアにある蒸溜所。公式サイトによると、ストレートネックとスワンネックの2種類のポットスチル、ピートありとなしの麦芽の組み合わせで、シングルモルトの複数のスタイルを造り、グレーン蒸溜所も併設している。",
+  "history": "公式サイトの沿革は、ローモンド湖の北西端の近くに蒸溜所があったという記録が1814年に最初に現れると記す。現在の蒸溜所は、リトルミルの元の経営者らが1960年代に設けたもので、1966年にリトルミル蒸溜会社が現在の場所で開業したとある。1985年にブロック家が蒸溜所を買収し、2014年にロッホ・ローモンド・グループが引き継いだ。",
+  "production": "公式サイトによると、2種類のモルトスチル（ストレートネックとスワンネックのポットスチル）と、蒸溜のカット点の違い、ピートありとなしの麦芽を組み合わせて、8つのシングルモルトのスタイルを造る。発酵は92時間の長い発酵で、蒸溜法は発酵由来の果実味を残すという。グレーン蒸溜所は小麦90%・麦芽大麦10%の配合で、敷地内に樽工房もあり、年間約30,000樽の大きな補修を行うと説明している。",
+  "taste": "公式サイトのトップページは、自社のシングルモルトのスタイルを、果実味があり、はちみつのようで、ほのかに煙を感じるものと紹介している。",
+  "publicNote": "公式サイトは現在の蒸溜所の創設を1965年とも1966年とも書いているため、開業年は載せていません。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ストレートネック・ポットスチルとスワンネック・ポットスチルの2種類のモルトスチル"
+    },
+    {
+      "key": "malt",
+      "value": "ピート麦芽とノンピート麦芽の両方を使う"
+    },
+    {
+      "key": "fermentation",
+      "value": "92時間の長い発酵"
+    },
+    {
+      "key": "mashbill",
+      "value": "小麦90%・麦芽大麦10%",
+      "product": "グレーン蒸溜所（グレーン原酒）"
+    },
+    {
+      "key": "distillation",
+      "value": "2017年に3組目のストレートネックスチルを設置し、麦芽蒸溜の能力は年500万リットル（2017年時点）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Loch Lomond 18 Year Old Single Malt",
+      "abv": "46%",
+      "age": "18年",
+      "note": "70cl"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1985,
+      "what": "ブロック家が蒸溜所を買収した（公式サイトの沿革）"
+    },
+    {
+      "year": 2014,
+      "what": "ロッホ・ローモンド・グループが蒸溜所を引き継いだ（公式サイトの沿革）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Loch Lomond Whiskies（トップページ）",
+      "publisher": "Loch Lomond Whiskies 公式サイト",
+      "url": "https://www.lochlomondwhiskies.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "taste",
+        "abv",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Loch Lomond Whiskies 公式サイト",
+      "url": "https://www.lochlomondwhiskies.com/pages/our-history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "owners",
+        "publicNote",
+        "spec.distillation",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Distillery",
+      "publisher": "Loch Lomond Whiskies 公式サイト",
+      "url": "https://www.lochlomondwhiskies.com/pages/distillery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.still",
+        "spec.malt",
+        "spec.fermentation",
+        "spec.mashbill",
+        "history",
+        "owners"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なし（国選択のみ）。沿革ページは現在の蒸溜所の創設を序文で1965年、年表で1966年と二通りに書くので founded は null。商品一覧ページは 429 で読めず、18年以外のABVは未確認。『スコットランド唯一のモルト・グレーン両方の蒸溜所』『最古の免許蒸溜所』『受賞』は書かず。同サイトの3ページを並列で取得したため1ページが429になった。",
+  "updated": "2026-12-23"
+}
