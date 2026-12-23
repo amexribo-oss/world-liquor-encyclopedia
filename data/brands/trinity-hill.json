@@ -1,0 +1,79 @@
+{
+  "id": "trinity-hill",
+  "name": "トリニティ・ヒル",
+  "nameEn": "Trinity Hill",
+  "kana": "とりにてぃ ひる",
+  "type": "wine",
+  "country": "nz",
+  "area": "ホークス・ベイ（ヘイスティングス、ギンブレット・グラヴェルズ地区）",
+  "maker": "Trinity Hill",
+  "founded": {
+    "year": 1993,
+    "what": "ギンブレット・グラヴェルズ地区の不毛な区画にブドウを植え始めた（公式の沿革ページの記述）"
+  },
+  "summary": "ニュージーランド、ホークス・ベイのギンブレット・グラヴェルズ地区に畑を持つワイナリー。公式サイトは、シラーの「Homage」をアイコンワインとしている。",
+  "history": "公式の沿革ページによると、1993年にホークス・ベイのギンブレット・グラヴェルズ地区の可能性を認め、不毛な区画にブドウを植えた。チーフワインメーカーのウォーレン・ギブソンは1997年からワインづくりと畑のチームを率いている。",
+  "production": "公式サイトによると、ギンブレット・グラヴェルズは800ヘクタールの地区で、かつてのンガルロロ川（Ngaruroro）が残した砂利質の土壌によって範囲が決まる。同社の畑は、10ヘクタールの 125 Gimblett、Gimblett Stones、18ヘクタールの Gimblett Estate の3か所で、地区外の契約栽培者の畑も使う。ワインづくりでは「量より質」を掲げ、収量を抑えると説明し、契約栽培者の畑のワインは最小限の介入で仕込むとしている。",
+  "taste": "公式サイトは、狙いを「エレガンスとパワーを備え、各畑の個性を映すワイン」と説明し、収量を抑えることで風味の凝縮感とエレガントなスタイルが得られるとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ギンブレット・グラヴェルズ（ホークス・ベイ）"
+    },
+    {
+      "key": "grapes",
+      "value": "畑ごとの植栽品種（公式サイト記載）: 125 Gimblett はカベルネ・フラン、シラー、メルロ、マルサンヌ、カベルネ・ソーヴィニヨンと、大半を占めるシャルドネ。Gimblett Stones はマルベック、タナ、メルロ、プティ・ヴェルド、カベルネ・フラン、テンプラニーリョ、カベルネ・ソーヴィニヨン"
+    }
+  ],
+  "products": [
+    {
+      "name": "Homage",
+      "note": "公式の沿革ページがアイコンワインとするシラー"
+    },
+    {
+      "name": "125 Gimblett Chardonnay",
+      "note": "公式サイトが 125 Gimblett の畑にあるシングルヴィンヤードのシャルドネとして紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Trinity Hill 公式サイト",
+      "url": "https://trinityhill.com/history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Trinity Hill 公式サイト",
+      "url": "https://trinityhill.com/history/vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Trinity Hill 公式サイト",
+      "url": "https://trinityhill.com/history/winemaking/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "production",
+        "taste"
+      ]
+    }
+  ],
+  "note": "ページに Lorem ipsum とPHP警告が残っていたが本文は読めた。年齢確認なし。設立者・設立年は出典に無く書かず（1993年は沿革の文のまま）。ワイナリー建物（1997年収穫）、受賞歴、「世界的にベンチマーク」等の評価、「ニュージーランドで最初期のシラー」は書かず。商品ページ（/wines/）は一覧が出ず、商品は2件のみ。ABVは出典に無し。",
+  "updated": "2026-12-24"
+}

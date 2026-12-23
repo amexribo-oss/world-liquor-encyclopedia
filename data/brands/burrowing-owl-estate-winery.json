@@ -1,0 +1,66 @@
+{
+  "id": "burrowing-owl-estate-winery",
+  "name": "バローイング・オウル・エステート・ワイナリー",
+  "nameEn": "Burrowing Owl Estate Winery",
+  "kana": "ばろーいんぐ おうる えすてーと わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州サウス・オカナガン（オリバー）",
+  "maker": "Burrowing Owl Estate Winery",
+  "founded": {
+    "year": 1993,
+    "what": "ジム・ワイズ（Jim Wyse）がブドウ畑の植え直しを始めた（公式サイトの記述）"
+  },
+  "summary": "ブリティッシュコロンビア州サウス・オカナガン地方の町オリバーにあるワイナリー。公式サイトによると、VQAワインをつくり、敷地にはワインショップ、ファインダイニングのレストラン、11室のゲストハウスがある。",
+  "history": "公式サイトによると、ジム・ワイズが1993年にブドウ畑の植え直しを始め、1997年にワイナリーのライセンスを取得した。建物は1998年初めに着工し、同年の収穫の直前に完成した。トップページには「Family Owned Since 1993」とある。",
+  "production": "公式サイトによると、畑はオカナガン・ヴァレー東側のオソイヨス〜オリバーの間にあり、Black Sage（元の145エーカー）、Osoyoos（54エーカー）、シミルカミーン・ヴァレーの Keremeos（ソーヴィニヨン・ブラン11エーカー）の3か所で、計210エーカー、16品種を栽培する。ワイナリーはすべての畑を自社で所有・管理するとしている。醸造所は重力式でブドウをやさしく扱い、地下の広い貯蔵庫で樽熟成を行うと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "VQA Okanagan Valley（公式トップページの表記）"
+    },
+    {
+      "key": "grapes",
+      "value": "16品種を栽培。公式の畑のページが挙げる品種はカベルネ・ソーヴィニヨン、メルロ、シャルドネ、ピノ・グリ、カベルネ・フラン、ピノ・ノワール、シラー、ソーヴィニヨン・ブラン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Burrowing Owl Estate Winery（トップページ）",
+      "publisher": "Burrowing Owl Estate Winery 公式サイト",
+      "url": "https://www.burrowingowlwine.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "About the Winery",
+      "publisher": "Burrowing Owl Estate Winery 公式サイト",
+      "url": "https://www.burrowingowlwine.ca/winery/about-the-winery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "The Vineyards",
+      "publisher": "Burrowing Owl Estate Winery 公式サイト",
+      "url": "https://www.burrowingowlwine.ca/winery/the-vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "年齢確認（19歳以上）が出たが回答せず本文は取得できた。サイトは保守中の表示（September 13th までに復旧）で、/the-wine/ に商品一覧が無く商品・度数・味わいは書けず（products は空）。ワインショップ・レストラン・ゲストハウス以外の『高級』等の形容、受賞は書かず。",
+  "updated": "2026-12-24"
+}

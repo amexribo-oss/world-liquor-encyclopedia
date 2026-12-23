@@ -1,0 +1,83 @@
+{
+  "id": "voyager-estate",
+  "name": "ヴォイジャー・エステート",
+  "nameEn": "Voyager Estate",
+  "kana": "ゔぉいじゃー えすてーと",
+  "type": "wine",
+  "country": "au",
+  "area": "西オーストラリア州マーガレット・リヴァー（南部のスティーブンス・ヴァレー）",
+  "maker": "Voyager Estate",
+  "founded": {
+    "year": 1978,
+    "what": "ブドウ畑が設立された年（公式サイトの表記は a vineyard established in 1978）"
+  },
+  "summary": "西オーストラリア州マーガレット・リヴァー南部、スティーブンス・ヴァレーのワイナリー。公式サイトによると、畑とワイナリーは認証オーガニックで、カベルネ・ソーヴィニヨン、シャルドネ、シュナン・ブランなどを扱う。",
+  "history": "公式サイトによると、1978年に設立されたブドウ畑を土台とし、マイケル・ライトが1991年に古い砂利質の土地に目を留めた。ライト家は1991年から所有・運営しており、セラードアは1998年に開いた。娘のアレクサンドラ・バートが2005年に経営を引き継ぎ、2018年に単独のオーナーになったと説明している。",
+  "production": "公式サイトによると、畑はスティーブンス・ヴァレーの単一の区画で、シャルドネとカベルネ・ソーヴィニヨンは中心的な品種とされる。畑とワイナリーは Certified Organic で、列の下の雑草は土を動かさずに管理し、列間にはカバークロップを植え、ブドウの搾りかすなどから認証オーガニックのコンポストをつくる。電力の35%は自家の太陽光パネルでまかなうとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "マーガレット・リヴァー（西オーストラリア州）"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、シャルドネ、シュナン・ブラン（公式サイトのワイン分類に挙がる品種。ほかに「その他の品種」の分類がある）"
+    },
+    {
+      "key": "classification",
+      "value": "Certified Organic（畑とワイナリー）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1991,
+      "what": "ライト家がVoyager Estateを所有・運営するようになった（公式サイトの表記は owned and operated since 1991）"
+    },
+    {
+      "year": 2018,
+      "what": "アレクサンドラ・バートがVoyagerの単独のオーナーになった"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Voyager Estate（トップページ）",
+      "publisher": "Voyager Estate 公式サイト",
+      "url": "https://www.voyagerestate.com.au/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Voyager Estate 公式サイト",
+      "url": "https://www.voyagerestate.com.au/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "founded",
+        "owners",
+        "production"
+      ]
+    },
+    {
+      "title": "Sustainability",
+      "publisher": "Voyager Estate 公式サイト",
+      "url": "https://www.voyagerestate.com.au/pages/sustainability",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "全ページで年齢確認が出たが回答せず本文は取得できた。ワイン一覧（/collections/wines）は429のため再試行せず、商品・度数・味わいは書けず（products 無し）。レストランの受賞等は書かず。「maverick outsider」等の形容は書かず。",
+  "updated": "2026-12-24"
+}

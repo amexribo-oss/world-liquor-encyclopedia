@@ -1,0 +1,135 @@
+{
+  "id": "yering-station",
+  "name": "イェリング・ステーション",
+  "nameEn": "Yering Station",
+  "kana": "いぇりんぐ すてーしょん",
+  "type": "wine",
+  "country": "au",
+  "area": "ヴィクトリア州ヤラ・ヴァレー（イェリング、ヤラ・グレンとコールドストリーム）",
+  "maker": "Yering Station",
+  "founded": {
+    "year": 1838,
+    "what": "ライリー兄弟によりブドウが植えられた（公式の沿革ページの記述）"
+  },
+  "summary": "ヴィクトリア州ヤラ・ヴァレーのワイナリー。公式サイトによると、ヤラ・グレンとコールドストリームの5つの畑でシャルドネやピノ・ノワールなど12品種を育て、スパークリングの Yarrabank を手がけ、Scarlett をフラッグシップのワインとしている。",
+  "history": "公式の沿革ページによると、1838年にスコットランド生まれのライリー兄弟がブドウを植えて土地を「Yering」と名付け、1850年にはポール・ド・カステラが取得した。1859年に建てた旧醸造所の建物は、現在セラードアになっている。1996年にラスボーン家が購入し、同じ1996年にフランスのシャンパーニュ・ハウス Devaux と組んでスパークリングの Yarrabank を始めた。",
+  "production": "公式サイトによると、畑は Yering Station、Laura Barnes、Carr、Muirs、Spring Lane の5か所で、ヤラ・グレンとコールドストリームにある。醸造は「less is more（少ないほど豊か）」の考え方で、野生酵母による発酵、ハンド・プランジングを行い、熟成にはフランス産オークだけを使うと説明している。Yarrabank はメトード・トラディショネルのキュヴェを中心にしている。",
+  "taste": "公式サイトは、スタイルを「精密さ、個性、丁寧さを備えたクラシックな冷涼気候のワイン」と紹介し、醸造では果実の純粋さと表現の明快さを目指すとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ヤラ・ヴァレー（ヴィクトリア州）"
+    },
+    {
+      "key": "grapes",
+      "value": "12品種を栽培。シャルドネとピノ・ノワールなどヤラ・ヴァレーのクラシックな品種に加え、ネッビオーロなども育てる（公式の畑のページ）"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母による発酵（wild yeast fermentation）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ハンド・プランジング（hand plunging）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークだけ（exclusively French oak）"
+    },
+    {
+      "key": "style",
+      "value": "Yarrabank はメトード・トラディショネル（méthode traditionnelle）のキュヴェが中心"
+    },
+    {
+      "key": "owner",
+      "value": "Rathbone Family Wines（Mount Langi Ghiran、Xanadu とともに所有と公式サイトが説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Yering Station Pinot Noir",
+      "note": "公式トップページに2025年産が載っていた"
+    },
+    {
+      "name": "Yering Station Viognier Roussanne Marsanne",
+      "note": "公式トップページに2025年産が載っていた"
+    },
+    {
+      "name": "Village Rosé",
+      "note": "公式トップページに2025年産が載っていた"
+    },
+    {
+      "name": "Yarrabank Cuvée",
+      "note": "公式のワインづくりのページが、メトード・トラディショネルのキュヴェとして Yarrabank の中心に挙げている"
+    },
+    {
+      "name": "Scarlett",
+      "note": "公式の畑のページがフラッグシップのワインとしている"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1996,
+      "what": "ラスボーン家が Yering Station を購入（公式の沿革ページ。現在は Rathbone Family Wines が所有と説明）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yering Station（トップページ）",
+      "publisher": "Yering Station 公式サイト",
+      "url": "https://www.yering.com/?p=1153",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "taste",
+        "products",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Yering Station 公式サイト",
+      "url": "https://www.yering.com/pages/about-us-our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Viticulture",
+      "publisher": "Yering Station 公式サイト",
+      "url": "https://www.yering.com/pages/about-us-viticulture",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Yering Station 公式サイト",
+      "url": "https://www.yering.com/pages/about-us-winemaking",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "年齢確認なしで本文取得。『ヴィクトリア州最初のブドウ畑』『受賞』『99点』等の評価・順位は書かず。Argus Gold Cup・パリ万博等の受賞は書かず。ABVは出典に無し。",
+  "updated": "2026-12-24"
+}

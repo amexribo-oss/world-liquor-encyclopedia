@@ -1,0 +1,84 @@
+{
+  "id": "abacela",
+  "name": "アバセラ",
+  "nameEn": "Abacela",
+  "kana": "あばせら",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州ローズバーグ（南オレゴンのアンプクア・ヴァレー）",
+  "maker": "Abacela",
+  "founded": {
+    "year": 1995,
+    "what": "公式トップページの表記は Established in 1995"
+  },
+  "summary": "オレゴン州南部、アンプクア・ヴァレーのローズバーグにあるワイナリー。公式サイトによると、ジョーンズ家がテンプラニーリョに適した気候を調べ、南オレゴンの谷を選んでワイナリーを築いた。",
+  "history": "公式サイトによると、ヒルダとアール・ジョーンズは1989年に、アメリカにテンプラニーリョがないという謎の解明に本格的に取り組み始めた。気候を重視した調査の結果、南オレゴンの西側の谷が条件に合うと結論した。アールは1996年から2008年まで初代のワインメーカーを務め、その後はアンドリュー・ウェンズルが担っている。",
+  "production": "公式サイトによると、畑は1995年に設立され、自社の76エーカーに広がる。Cox's Rock（1995年植栽）、Cobblestone Hill（2000年に開始）、Chaotic Ridge（2004〜2005年）、The Middles（2009年植栽）などの区画があり、土壌は5種類を挙げている。醸造では、1トンの小ロットを重力式（Gravity Flow）で扱い、発酵前に4〜7日のコールドソークを行うことがあり、新樽は控えめに使い、ろ過は必要なときだけとする。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "アンプクア・ヴァレー（南オレゴン）（公式トップページの表記）"
+    },
+    {
+      "key": "fermentation",
+      "value": "1トンの小ロットを重力式（Gravity Flow）で処理。全房、全粒、部分破砕、完全破砕、またはその組み合わせで発酵できる。発酵前に4〜7日のコールドソークも実施できると紹介している"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成（elevage）し、新樽は控えめに使う"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過は必要なときだけ行う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Abacela（トップページ）",
+      "publisher": "Abacela 公式サイト",
+      "url": "https://www.abacela.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "The Project",
+      "publisher": "Abacela 公式サイト",
+      "url": "https://www.abacela.com/the-abacela-story/the-project/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "The Vineyards",
+      "publisher": "Abacela 公式サイト",
+      "url": "https://www.abacela.com/the-abacela-story/the-vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Abacela 公式サイト",
+      "url": "https://www.abacela.com/the-abacela-story/winemaking/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。ワイン一覧（current-releases）が取得できず、商品・度数・味わいは書けず（products 無し）。栽培品種は畑のページに無く grapes は書かず。ジョーンズ家の研究の細部、受賞（Recognitions）は書かず。",
+  "updated": "2026-12-24"
+}

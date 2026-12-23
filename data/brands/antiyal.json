@@ -1,0 +1,122 @@
+{
+  "id": "antiyal",
+  "name": "アンティヤル",
+  "nameEn": "Antiyal",
+  "kana": "あんてぃやる",
+  "type": "wine",
+  "country": "cl",
+  "area": "首都州パイネ（マイポ・ヴァレー）",
+  "maker": "Antiyal",
+  "founded": {
+    "year": 1996,
+    "what": "公式トップページに Founded 1996 とある"
+  },
+  "summary": "チリのマイポ・ヴァレー、パイネにあるワイナリー。公式サイトによると、アルバロ・エスピノーサと家族が所有・運営し、ビオディナミのブドウだけを使って、少量のワインを低介入でつくっている。",
+  "history": "公式サイトによると、アルバロ・エスピノーサは1986年に Undurraga で業界に入り、ボルドーでワインづくりを学んだ。1996年にはマイポの自宅の周りに家族で2エーカーのブドウを植えたとあり、2003年には岩の多い火山性・玄武岩質の土壌のアンデスのふもと、標高500メートルに El Escorial の畑を植えたと説明している。",
+  "production": "公式サイトによると、畑は「ひとつの有機体」として扱い、栽培作業は月の暦に合わせ、合成肥料は使わず、堆肥を用い、畑には水以外を散布しない。接ぎ木をしない樹で、収量は低い。収穫は早朝に行い、実は手で選別し、タンクは重力で扱う。発酵は土着酵母で行い、亜硫酸はわずかに使う。年に5万本を手づくりしているという。",
+  "taste": "公式サイトは、ワインを「明るく、バランスがよく、ピュアで表現力がある」と紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "マイポ・ヴァレー（チリ）"
+    },
+    {
+      "key": "yeast",
+      "value": "土着酵母（indigenous yeast）、酵母は添加しない"
+    },
+    {
+      "key": "grapes",
+      "value": "Carmenere",
+      "product": "Pura Fe Carmenere"
+    },
+    {
+      "key": "grapes",
+      "value": "Garnacha と Syrah（Syrah は約30%）",
+      "product": "Pura Fe Garnacha Syrah"
+    },
+    {
+      "key": "grapes",
+      "value": "Syrah、Cabernet Sauvignon、Carmenere、Petit Verdot",
+      "product": "Kuyen Blend"
+    },
+    {
+      "key": "grapes",
+      "value": "Carmenere、Cabernet Sauvignon、Syrah",
+      "product": "Antiyal Blend"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pura Fe Carmenere",
+      "note": "公式のワイン一覧のカルメネール"
+    },
+    {
+      "name": "Pura Fe Cabernet Sauvignon",
+      "note": "公式のワイン一覧のカベルネ・ソーヴィニヨン"
+    },
+    {
+      "name": "Pura Fe Garnacha Syrah",
+      "note": "公式のワイン一覧のガルナッチャとシラーのワイン"
+    },
+    {
+      "name": "Kuyen Blend",
+      "note": "公式のワイン一覧に載るシラー、カベルネ・ソーヴィニヨン、カルメネール、プティ・ヴェルドのブレンド"
+    },
+    {
+      "name": "Antiyal Blend",
+      "note": "公式のワイン一覧に載るカルメネール、カベルネ・ソーヴィニヨン、シラーのブレンド"
+    },
+    {
+      "name": "Antiyal Viñedo Escorial Carmenere",
+      "note": "公式のワイン一覧に載るカルメネール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Antiyal（トップページ）",
+      "publisher": "Antiyal 公式サイト",
+      "url": "https://antiyal.com/?lang=en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "taste",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Alvaro Espinoza",
+      "publisher": "Antiyal 公式サイト",
+      "url": "https://antiyal.com/wine-maker",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Biodynamics",
+      "publisher": "Antiyal 公式サイト",
+      "url": "https://antiyal.com/biodynamics",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Antiyal 公式サイト",
+      "url": "https://antiyal.com/wines",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（ENTER ボタン）が出たが押さず、本文は取得できた。トップページの Founded 1996 と、Espinoza のページの『1996年に自宅周辺に2エーカー植樹』は同年だが、同ページは『1996が創業年』とは書いていない。Forbes・Decanter の評価、『南米のビオディナミ導入』『最初期』等は書かず。Demeter 等の認証は出典に無し。",
+  "updated": "2026-12-24"
+}

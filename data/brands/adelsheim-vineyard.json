@@ -1,0 +1,66 @@
+{
+  "id": "adelsheim-vineyard",
+  "name": "アデルスハイム・ヴィンヤード",
+  "nameEn": "Adelsheim Vineyard",
+  "kana": "あでるすはいむ ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州ニューバーグ（ウィラメット・ヴァレー北部、チェハレム・マウンテンズ）",
+  "maker": "Adelsheim Vineyard",
+  "founded": {
+    "year": 1971,
+    "what": "デイヴィッドとジニー・アデルスハイムがニューバーグ郊外で最初の19エーカーを購入した（公式サイトの沿革ページの記述。トップページには Established 1971 とある）"
+  },
+  "summary": "オレゴン州のウィラメット・ヴァレー北部、チェハレム・マウンテンズにあるワイナリー。公式サイトによると、自社畑のほか、契約栽培者の畑のブドウも使い、ピノ・ノワールとシャルドネなどを手がける。",
+  "history": "公式サイトの沿革ページによると、デイヴィッドとジニー・アデルスハイムが1971年にニューバーグ郊外で最初の19エーカーを購入し、クォーター・マイル・レーン沿いにピノ・ノワールの最初の列を植えた。畑のページは、2人が火山性の南向き斜面を探していたと説明している。",
+  "production": "公式サイトによると、368エーカーの土地を所有し、そのうち169.5エーカーに畑がある。自社畑は Quarter Mile Lane、Bryan Creek、Calkins Lane、Ribbon Springs、Boulder Bluff、Laurel Leaf の6か所で、土壌は火山性、海成堆積岩、ローレルウッドなど畑ごとに異なる。ほかに契約栽培者の Winderlea、Grand Oak / Nicholas、Hollis の畑のブドウも使うとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "チェハレム・マウンテンズ（自社畑の多く）。Ribbon Springs はサブAVAのリボン・リッジ、契約栽培者の Winderlea はダンディー・ヒルズ"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、シャルドネ、シラー（Calkins Lane）、ピノ・ブラン（公式の畑のページが挙げる品種。Bryan Creek にはスパークリング用の区画もある）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adelsheim Vineyard（トップページ）",
+      "publisher": "Adelsheim Vineyard 公式サイト",
+      "url": "https://www.adelsheim.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "The First 50 Years",
+      "publisher": "Adelsheim Vineyard 公式サイト",
+      "url": "https://www.adelsheim.com/first-50",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Adelsheim Vineyard 公式サイト",
+      "url": "https://www.adelsheim.com/vineyards",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.appellation",
+        "spec.grapes",
+        "history"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。/wines の商品一覧は動的で取得できず、商品・度数は書けず（products 無し）。沿革ページは1978年に醸造所設立とするが畑のページは醸造所・畑を1972年とし食い違うため醸造所設立年は書かず。『Chehalem Mountains 初の醸造所』『Wine & Spirits Top 100』等の評価・順位、LIVE認証は書かず。B Corp はトップページのロゴのみで本文説明なし。",
+  "updated": "2026-12-24"
+}
