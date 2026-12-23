@@ -1,0 +1,152 @@
+{
+  "id": "nihon-izumi",
+  "name": "日本泉（日本泉酒造）",
+  "nameEn": "Nihon Izumi",
+  "kana": "にほんいずみ",
+  "type": "sake",
+  "country": "jp",
+  "area": "岐阜県岐阜市加納清水町",
+  "maker": "日本泉酒造株式会社",
+  "founded": {
+    "year": 1948,
+    "what": "日本泉酒造株式会社の設立"
+  },
+  "summary": "岐阜県岐阜市、岐阜駅そばのビルの地下にある日本泉酒造の日本酒。公式サイトによると、地下の安定した気温を生かして一年を通じて醸造する四季醸造を行い、生酒の「ふなくちとり」や戦国武将にちなんだ名前の酒を出している。",
+  "history": "会社概要によると、江戸末期に美濃国厚見郡茶屋新田（現・岐阜市茶屋新田）で創業し、1877年（明治10年）に現在地の岐阜市加納清水町へ移った。1945年（昭和20年）の岐阜空襲で全焼し、1948年（昭和23年）に日本泉酒造株式会社を設立、2002年（平成14年）には都市再開発に伴って新社屋と地下貯蔵を設けたと記されている。",
+  "production": "公式サイトによると、蔵が地下にあるため年間を通じて気温が安定しており、タンクの周りに冷却水を流してもろみを管理し、四季醸造を行う。酒母に麹・蒸米・水を3回に分けて加える三段仕込みで、搾りには効率より品質を優先して昔ながらの木槽（きふね）を使う。",
+  "taste": "公式サイトは、無濾過生原酒「ふなくちとり」を上品でフルーティーな吟醸香と芳醇な味わいと紹介し、純米大吟醸 織田信長は端麗辛口のフレッシュな味わいと説明している。",
+  "publicNote": "創業は公式サイトで「江戸末期」とされ、年は示されていません。1948年は会社の設立の年です。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "長良川の伏流水"
+    },
+    {
+      "key": "fermentation",
+      "value": "三段仕込み（酒母に麹・蒸米・水を3回に分けて加える）。地下の蔵で四季醸造"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "純米大吟醸 無濾過生原酒 ふなくちとり 50％精白"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米大吟醸 無濾過生原酒 ふなくちとり 50％精白"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "大吟醸 織田信長"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "大吟醸 織田信長"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "純米大吟醸 濃姫"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米大吟醸 織田信長"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸 無濾過生原酒 ふなくちとり 50％精白",
+      "note": "山田錦100%使用、精米歩合50%。公式サイトは大吟醸のすっきり感と純米酒らしい幅のある味わいと説明"
+    },
+    {
+      "name": "純米吟醸無濾過生原酒 ふなくちとり",
+      "note": "公式サイトは、長良川の伏流水で低温仕込みしたもろみを木槽で搾った無濾過生原酒と説明"
+    },
+    {
+      "name": "純米吟醸 豊臣秀吉",
+      "note": "戦国武将シリーズ。公式サイトは純米吟醸特有の芳醇な味わいと説明"
+    },
+    {
+      "name": "純米大吟醸 織田信長",
+      "note": "戦国武将シリーズ。山田錦、50％まで精白と記載"
+    },
+    {
+      "name": "大吟醸 織田信長（木箱入り）",
+      "note": "戦国武将シリーズ。山田錦、35％まで精白と記載"
+    },
+    {
+      "name": "純米大吟醸 濃姫（木箱入り）",
+      "note": "戦国武将シリーズ。40％まで精白と記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "日本泉酒造（トップページ）",
+      "publisher": "日本泉酒造 公式サイト",
+      "url": "https://nihonizumi.co.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "日本泉酒造 公式サイト",
+      "url": "https://nihonizumi.co.jp/company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "日本泉酒造のこだわり",
+      "publisher": "日本泉酒造 公式サイト",
+      "url": "https://nihonizumi.co.jp/characteristic/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "spec.fermentation",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "生酒シリーズ",
+      "publisher": "日本泉酒造 公式サイト",
+      "url": "https://nihonizumi.co.jp/lineup/namazake/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "taste",
+        "spec.rice",
+        "spec.polishing",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "戦国武将シリーズ",
+      "publisher": "日本泉酒造 公式サイト",
+      "url": "https://nihonizumi.co.jp/lineup/sengokuwarlord/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "taste",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "WebFetchで公式5ページを順に読んだ。アルコール度数・日本酒度・酸度はどの商品にも記載なしのためabvはnull。創業は「江戸末期」で年の記載なし。商品ページの価格・数量限定品（ひやおろし等）は載せず。",
+  "updated": "2026-12-24"
+}

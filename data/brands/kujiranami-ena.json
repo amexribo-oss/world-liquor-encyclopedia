@@ -1,0 +1,119 @@
+{
+  "id": "kujiranami-ena",
+  "name": "鯨波（恵那醸造）",
+  "nameEn": "Kujiranami",
+  "kana": "くじらなみ",
+  "type": "sake",
+  "country": "jp",
+  "area": "岐阜県中津川市福岡",
+  "maker": "恵那醸造株式会社",
+  "founded": {
+    "year": 1818,
+    "what": "酒蔵の創業（公式サイトに「創業1818年(文政元年）」）"
+  },
+  "summary": "岐阜県中津川市福岡の恵那醸造が造る日本酒「鯨波」。公式サイトによると、酒蔵は二ッ森山の中間部、標高600メートル付近にある。",
+  "history": "公式サイトによると、創業は1818年（文政元年）で、農業を営んでいた長瀬家の幸右衛門が、棚田で収穫される米と湧き出る水に着目して酒造業を始めた。杜氏は越後杜氏、南部杜氏と続き、現在は蔵元が杜氏を務めるとしている。",
+  "production": "公式サイトによると、仕込みには裏山の二ッ森山から湧き出る硬度4の軟水を使う。商品案内では、純米吟醸と純米にひだほまれ、大吟醸に山田錦を使うと記している。",
+  "taste": "商品案内では、純米吟醸 鯨波を「香り高く味深し」、本醸造 鯨波を「すっきりしてキレがよく」と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "裏山（二ッ森山）より湧き出る硬度4の軟水"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "大吟醸 鯨波"
+    },
+    {
+      "key": "polishing",
+      "value": "40％",
+      "product": "大吟醸 鯨波"
+    },
+    {
+      "key": "rice",
+      "value": "ひだほまれ",
+      "product": "純米吟醸 鯨波"
+    },
+    {
+      "key": "polishing",
+      "value": "55％",
+      "product": "純米吟醸 鯨波"
+    },
+    {
+      "key": "rice",
+      "value": "ひだほまれ",
+      "product": "純米 鯨波"
+    },
+    {
+      "key": "polishing",
+      "value": "65％",
+      "product": "純米 鯨波"
+    },
+    {
+      "key": "polishing",
+      "value": "65％",
+      "product": "本醸造 鯨波"
+    }
+  ],
+  "products": [
+    {
+      "name": "大吟醸 鯨波",
+      "note": "山田錦、精米歩合40％"
+    },
+    {
+      "name": "純米吟醸 鯨波",
+      "note": "ひだほまれ、精米歩合55％"
+    },
+    {
+      "name": "純米 鯨波",
+      "note": "ひだほまれ、精米歩合65％"
+    },
+    {
+      "name": "本醸造 鯨波",
+      "note": "精米歩合65％"
+    }
+  ],
+  "sources": [
+    {
+      "title": "鯨波 トップページ",
+      "publisher": "恵那醸造株式会社",
+      "url": "https://kujiranami.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "about（酒蔵の紹介）",
+      "publisher": "恵那醸造株式会社",
+      "url": "https://kujiranami.jp/about.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "goods（商品紹介）",
+      "publisher": "恵那醸造株式会社",
+      "url": "https://kujiranami.jp/goods.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "ページ内に『現在は11代目、酒造りを始めてから7代目』とあり代数の表記が紛らわしい（不使用）。度数は商品ページに記載なし。founded は創業のみ。社名は恵那醸造、トップに設立年なし。",
+  "updated": "2026-12-24"
+}
