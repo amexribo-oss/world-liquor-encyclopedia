@@ -1,0 +1,106 @@
+{
+  "id": "kaganoi-itoigawa",
+  "name": "加賀の井",
+  "nameEn": "Kaganoi",
+  "kana": "かがのい",
+  "type": "sake",
+  "country": "jp",
+  "area": "新潟県糸魚川市大町",
+  "maker": "加賀の井酒造株式会社",
+  "founded": {
+    "year": 1650,
+    "what": "公式サイトの沿革が「1650年（慶安3年）当地で創業」とする年（加賀の井酒造の創業）"
+  },
+  "summary": "新潟県糸魚川市の加賀の井酒造が造る日本酒の銘柄。公式サイトによると、ヒスイ峡付近の伏流水（中硬水）を仕込みに使い、酒銘は加賀前田家3代目の前田利常公が命名したという。",
+  "history": "公式サイトの沿革によると、1650年（慶安3年）に当地で創業し、1652年（承応元年）には蔵内に加賀藩前田家が参勤交代で使う糸魚川本陣が置かれた。2016年12月の糸魚川大火で酒蔵が全焼し、2018年春に新蔵が稼働したと記している。",
+  "production": "公式サイトによると、仕込み水は1697年（元禄10年）に現在の水脈を掘り当てたとされるヒスイ峡付近の伏流水で、硬度130ppmの中硬水。酒米は主に五百万石を使い、たかね錦、山田錦、越淡麗も用いると説明している。",
+  "taste": "公式サイトは、中硬水の仕込水を活かして芯のある旨味と後味のキレのバランスを追求し、糸魚川の地質を活かした淡麗ながら旨口の酒を醸すと説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ヒスイ峡付近の伏流水（硬度130ppmの中硬水）"
+    },
+    {
+      "key": "rice",
+      "value": "五百万石（主）、たかね錦、山田錦、越淡麗"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "加賀の井 純米吟醸しぼりたて生（季節限定商品）"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+2",
+      "product": "加賀の井 純米吟醸しぼりたて生（季節限定商品）"
+    },
+    {
+      "key": "acidity",
+      "value": "1.7",
+      "product": "加賀の井 純米吟醸しぼりたて生（季節限定商品）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "加賀の井酒造（トップページ）",
+      "publisher": "加賀の井酒造 公式サイト",
+      "url": "https://kaganoi.co.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "加賀の井のこだわり",
+      "publisher": "加賀の井酒造 公式サイト",
+      "url": "https://kaganoi.co.jp/quality/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "加賀の井の酒造り",
+      "publisher": "加賀の井酒造 公式サイト",
+      "url": "https://kaganoi.co.jp/brewing/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "加賀の井酒造 公式サイト",
+      "url": "https://kaganoi.co.jp/company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "taste"
+      ]
+    },
+    {
+      "title": "商品の紹介",
+      "publisher": "加賀の井酒造 公式サイト",
+      "url": "https://kaganoi.co.jp/products/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "spec.polishing",
+        "spec.sakeMeter",
+        "spec.acidity"
+      ]
+    }
+  ],
+  "note": "取得ツールが本文を要約して返したため文言は言い換え。商品ページで詳細が載るのは季節限定の「純米吟醸しぼりたて生」1品のみで、他は分類名のみのため products は null とし、スペックは商品名に季節限定と明記して記載。創業年は公式サイトの沿革（1650年）で、組合の蔵情報の設立年と一致。酒銘の由来（前田利常公の命名）は沿革ページの記述。限定品・季節品・グッズは products に載せていない。",
+  "updated": "2026-12-24"
+}

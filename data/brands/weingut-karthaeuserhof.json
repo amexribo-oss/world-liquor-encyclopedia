@@ -1,0 +1,102 @@
+{
+  "id": "weingut-karthaeuserhof",
+  "name": "カルトホイザーホーフ",
+  "nameEn": "Weingut Karthäuserhof",
+  "nameLocal": "Karthäuserhof",
+  "kana": "かるとほいざーほーふ",
+  "type": "wine",
+  "country": "de",
+  "area": "ルーヴァータール（アイテルスバッハ）",
+  "maker": "Karthäuserhof",
+  "founded": {
+    "year": 1335,
+    "what": "公式サイトが創設の年として挙げる年（カルトゥジオ会が選帝侯から農場と土地を贈られた）"
+  },
+  "summary": "ドイツ西部ルーヴァータールにあるワイナリー。公式サイトによると畑のカルトホイザーホーフベルクのふもとにあり、商品名にはリースリングが並ぶ。",
+  "history": "公式サイトによると、1335年にバルドゥイン選帝侯がカルトゥジオ会へ農場と土地を贈り、同会が世俗化まで約10人の修道士で運営した。ナポレオン軍による接収と世俗化の後、1811年にヴァランタン・レオナルディがフランス国家から競り落とし、現在は一族が7代目として運営している。",
+  "production": "公式サイトによると、畑では除草剤を使わず、ブドウは手摘みして選別する。発酵には畑に存在する天然酵母だけを使ってゆっくり発酵させ、熟成のための木樽は成熟の可能性を見てワインごとに選ぶという。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "リースリング（公式サイトの商品名に Riesling と表記）"
+    },
+    {
+      "key": "classification",
+      "value": "Großes Gewächs（Karthäuserhofberg Riesling Großes Gewächs）",
+      "product": "Karthäuserhofberg Riesling Großes Gewächs"
+    },
+    {
+      "key": "yeast",
+      "value": "畑に存在する天然酵母のみ"
+    },
+    {
+      "key": "cask",
+      "value": "ワインごとに選ぶ木樽（成熟の可能性に応じて選択）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Schieferkristall Riesling"
+    },
+    {
+      "name": "Eitelsbacher Riesling Alte Reben"
+    },
+    {
+      "name": "Karthäuserhofberg Riesling Kabinett"
+    },
+    {
+      "name": "Karthäuserhofberg Riesling Großes Gewächs"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1811,
+      "what": "ヴァランタン・レオナルディがフランス国家から競り落として取得（以後は一族が継承）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Karthäuserhof（トップページ）",
+      "publisher": "Weingut Karthäuserhof 公式サイト",
+      "url": "https://www.karthaeuserhof.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "owners",
+        "products",
+        "spec.grapes",
+        "spec.classification",
+        "maker"
+      ]
+    },
+    {
+      "title": "Die Geschichte",
+      "publisher": "Weingut Karthäuserhof 公式サイト",
+      "url": "https://karthaeuserhof.com/pages/geschichte",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Das Handwerk（wie wir Weine machen）",
+      "publisher": "Weingut Karthäuserhof 公式サイト",
+      "url": "https://karthaeuserhof.com/pages/wie-wir-weine-machen",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上）が出たが回答せず、本文は取得できた。商品ページは429で取得せず（再試行せず）。年表の年は取得ツールが並び順で対応づけた可能性があり、1335・1811以外の年は書かず。サイトにある『世界で8番目に古い』等の順位の主張、受賞は書かず。ABVは出典に無し。商品名の年（ヴィンテージ）は落とした。",
+  "updated": "2026-12-24"
+}

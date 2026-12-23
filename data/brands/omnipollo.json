@@ -1,0 +1,48 @@
+{
+  "id": "omnipollo",
+  "name": "オムニポロ",
+  "nameEn": "Omnipollo",
+  "kana": "おむにぽろ",
+  "type": "beer",
+  "country": "se",
+  "area": "スンドビュベリ（タップルーム）",
+  "maker": "Omnipollo",
+  "founded": {
+    "year": 2010,
+    "what": "醸造家ヘノク・フェンティエとアーティストのカール・グランディンによる創業"
+  },
+  "summary": "スウェーデンの醸造ブランド。公式サイトによると、醸造家とグラフィックアーティストが対等なパートナーとして2010年に創業し、世界各地の提携醸造所でも醸造している。",
+  "history": "公式サイトによると、2010年にヘノク・フェンティエ（醸造家）とカール・グランディン（アーティスト）が創業した。2人は対等なパートナーで、「ビールの見方を変える」ことを目標に掲げている。",
+  "production": "公式サイトによると、さまざまなスタイルのビールを手がけ、醸造家とグラフィックアーティストが音楽スタジオのように共同で作業する。ビールは共同作業の産物で、世界各地の提携醸造所で醸造されると説明している。",
+  "specs": [],
+  "sources": [
+    {
+      "title": "Omnipollo（トップページ）",
+      "publisher": "Omnipollo 公式サイト",
+      "url": "https://omnipollo.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Omnipollo 公式サイト",
+      "url": "https://omnipollo.com/pages/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイトは飲酒可能年齢の確認が出たが回答せず、本文は取得できた。ビール一覧ページは429で取得せず（再試行せず）、商品・度数は載せず。情報は2ページのみで薄い。",
+  "updated": "2026-12-24"
+}

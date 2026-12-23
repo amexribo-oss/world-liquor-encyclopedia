@@ -1,0 +1,92 @@
+{
+  "id": "james-boag",
+  "name": "ジェームズ・ボーグ",
+  "nameEn": "James Boag",
+  "kana": "じぇーむず ぼーぐ",
+  "type": "beer",
+  "country": "au",
+  "area": "タスマニア州ローンセストン（エスク川沿い）",
+  "founded": {
+    "year": 1881,
+    "what": "ジェームズ・ボーグによる醸造所の創設"
+  },
+  "summary": "タスマニアのビールブランド。公式サイトによると、1881年にジェームズ・ボーグがローンセストンのエスク川沿いで創設した醸造所に始まる。",
+  "history": "公式サイトによると、ジェームズ・ボーグは160年以上前にスコットランドからタスマニアへ渡り、エスク川沿いのローンセストンで醸造を始め、1881年に醸造所を設立した。",
+  "production": "公式サイトによると、創業時の狙いは地元の原料でビールを造ることで、いまもホップと大麦を使い続けていると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "エール",
+      "product": "XXX Ale"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Premium"
+    },
+    {
+      "key": "ingredients",
+      "value": "ホップ、大麦"
+    }
+  ],
+  "products": [
+    {
+      "name": "Premium",
+      "note": "ラガー"
+    },
+    {
+      "name": "Premium Light",
+      "note": "ラガー"
+    },
+    {
+      "name": "St George",
+      "note": "ラガー"
+    },
+    {
+      "name": "XXX Ale",
+      "note": "エール"
+    },
+    {
+      "name": "Draught"
+    }
+  ],
+  "sources": [
+    {
+      "title": "James Boag（トップページ）",
+      "publisher": "James Boag 公式サイト",
+      "url": "https://www.jamesboag.com.au/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "James Boag 公式サイト",
+      "url": "https://www.jamesboag.com.au/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Beverages",
+      "publisher": "James Boag 公式サイト",
+      "url": "https://www.jamesboag.com.au/beverages/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "年齢確認は無し（生年月日つきの登録フォームのみ）。ページ内のRTD欄はlorem ipsumで使わず。ABV・味わいの記載は無し（商品一覧の『XX』は意味不明で不使用）。フッターのLion表記は©のみのため所有関係は書かず maker は null。『最高のビール』『最上の原料』等の表現は書かず。/brewery/ は404。",
+  "updated": "2026-12-24"
+}

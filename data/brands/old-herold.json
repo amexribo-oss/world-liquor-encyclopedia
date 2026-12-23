@@ -1,0 +1,76 @@
+{
+  "id": "old-herold",
+  "name": "オールド・ヘロルド",
+  "nameEn": "Old Herold",
+  "nameLocal": "OLD HEROLD",
+  "kana": "おーるど へろるど",
+  "type": "gin",
+  "country": "sk",
+  "area": "トレンチーン",
+  "maker": "OLD HEROLD, s.r.o.",
+  "summary": "スロバキアのトレンチーンにある蒸溜酒メーカー。公式サイトによると、ジュニパーの蒸溜酒ボロヴィチカ、プラムの蒸溜酒ボシャーツカ・スリヴォヴィツァ、ラム風味のスペシャルなどを手がける。",
+  "history": "公式サイトによると、ボロヴィチカの Juniperus は1905年にはすでにトレンチーンで造られていたといい、100年以上造られていると説明している。Koniferum は約100年前から造られているとしている。",
+  "production": "公式サイトによると、Juniperus は手摘みしたジュニパーベリーから二度蒸溜した蒸溜液に、上質な中性スピリッツを合わせて風味を整える。Koniferum は発酵させたジュニパーの実の蒸溜液に、上質なスピリッツと軟水を合わせて造ると説明している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "手摘みのジュニパーベリーを二度蒸溜した蒸溜液（Juniperus Borovička）",
+      "product": "Juniperus Borovička"
+    },
+    {
+      "key": "ingredients",
+      "value": "発酵させたジュニパーの実の蒸溜液に、上質なスピリッツと軟水を合わせる",
+      "product": "Koniferum Borovička"
+    }
+  ],
+  "products": [
+    {
+      "name": "Juniperus Borovička",
+      "note": "ジュニパーの蒸溜酒（ボロヴィチカ）"
+    },
+    {
+      "name": "Koniferum Borovička",
+      "note": "ボロヴィチカ。公式サイトは軽さと爽やかさを特徴に挙げる"
+    },
+    {
+      "name": "Bošácka slivovica",
+      "note": "プラムの蒸溜酒"
+    },
+    {
+      "name": "Riava Tuzemský špeciál",
+      "note": "サトウキビのラムと国産スピリッツ、香料を合わせるタイプのスペシャル"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spoločnosť（会社）",
+      "publisher": "OLD HEROLD 公式サイト",
+      "url": "https://www.oldherold.sk/spolocnost/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "products",
+        "spec.distillation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Sortiment（商品）",
+      "publisher": "OLD HEROLD 公式サイト",
+      "url": "https://www.oldherold.sk/sortiment/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "ABVは商品ページに無し（受賞記事内の度数は特定商品の受賞品で使わず）。公式サイトのトップは本文が薄く、会社ページ・商品ページを使用。『最古のスロバキア産ボロヴィチカ』『最高品質』、受賞は書かず。限定版（Koniferum ICE等）は載せず。type は brandy（スリヴォヴィツァを念頭）だがボロヴィチカが主力のため、編集で gin 等に変える可能性あり。",
+  "updated": "2026-12-24"
+}

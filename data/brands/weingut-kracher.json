@@ -1,0 +1,75 @@
+{
+  "id": "weingut-kracher",
+  "name": "クラッハー",
+  "nameEn": "Weingut Kracher",
+  "kana": "くらっはー",
+  "type": "wine",
+  "country": "at",
+  "area": "ブルゲンラント州イルミッツ（ゼーヴィンケル）",
+  "maker": "Kracher Fine Wine GmbH",
+  "summary": "ブルゲンラント州ゼーヴィンケルのイルミッツにあるワイナリー。公式サイトによると、ノイジードラー湖畔の畑で貴腐ブドウによる甘口ワインを中心に手がける家族経営の造り手。",
+  "history": "公式サイトによると、祖父のアロイス・クラッハー（シニア、1928–2010）が貴腐ブドウから甘口ワインを造り、父アロイス（ジュニア、1959–2007）は果実味と繊細さ、バランスを重んじるデザートワインのスタイルを築いた。1981年生まれのゲルハルト・クラッハーが2007年から運営し、",
+  "production": "公式サイトによると、畑はイルミッツとノイジードラー湖畔の間にあり、ヴェルシュリースリング、シャルドネ、トラミーナー、ショイレーベ、ムスカ・オットネルなど（まれにツヴァイゲルト）を栽培する。湖の湿気と霧による貴腐菌がベーレンアウスレーゼやトロッケンベーレンアウスレーゼの基になるといい、「Zwischen den Seen」は大樽かステンレスタンク、「Nouvelle Vague」は新しいバリックで醸造する。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ヴェルシュリースリング、シャルドネ、トラミーナー、ショイレーベ、ムスカ・オットネル、まれにツヴァイゲルト"
+    },
+    {
+      "key": "style",
+      "value": "貴腐（Botrytis cinerea）によるベーレンアウスレーゼ、トロッケンベーレンアウスレーゼなどの甘口。ほかにアウスレーゼ、アイスヴァイン、少量の辛口の白・赤"
+    },
+    {
+      "key": "cask",
+      "value": "「Zwischen den Seen」は大樽またはステンレスタンク、「Nouvelle Vague」は新しいバリック",
+      "product": "Zwischen den Seen / Nouvelle Vague"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zwischen den Seen（ラインの名称）",
+      "note": "大樽またはステンレスタンクで醸造し、地域の古典的なスタイルに沿うと説明されている"
+    },
+    {
+      "name": "Nouvelle Vague（ラインの名称）",
+      "note": "新しいバリックで醸造し、深みとスパイス感を狙うと説明されている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Kracher（トップページ）",
+      "publisher": "Weingut Kracher 公式サイト",
+      "url": "http://www.kracher.at/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Weingut Kracher 公式サイト",
+      "url": "http://www.kracher.at/ueber_uns/geschichte_1",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Weingut",
+      "publisher": "Weingut Kracher 公式サイト",
+      "url": "http://www.kracher.at/ueber_uns/weingut",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.style",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトに創業年は無く founded は null。評価・受賞（パーカーポイント等）、ヴィンテージ別コレクションは書かず。ゲルハルトの『3代目』は『seit drei Generationen』から。",
+  "updated": "2026-12-24"
+}

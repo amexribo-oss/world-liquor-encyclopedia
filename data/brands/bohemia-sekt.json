@@ -1,0 +1,89 @@
+{
+  "id": "bohemia-sekt",
+  "name": "ボヘミア・セクト",
+  "nameEn": "Bohemia Sekt",
+  "kana": "ぼへみあ せくと",
+  "type": "wine",
+  "country": "cz",
+  "area": "スタリー・プルゼネツ（Starý Plzenec）",
+  "maker": "BOHEMIA SEKT, s.r.o.",
+  "summary": "チェコのスパークリングワイン（セクト）の生産者。公式サイトによると、スタリー・プルゼネツで、瓶内二次発酵の伝統的方式とタンク内発酵のシャルマ方式の2つの方法で造っている。",
+  "history": "公式サイトは、ブランドが「半世紀以上」にわたって存在してきたと述べているが、会社の設立年や年表は示していない。",
+  "production": "公式サイトによると、伝統的方式は複数のワインを混ぜたキュヴェに糖分入りのリキュールと酵母を加えて瓶内で二次発酵させ、澱とともに最低9か月、多くは12〜15か月寝かせる。シャルマ方式は大型の圧力タンクで発酵させ、全工程に最低6か月かかるという。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "伝統的方式（瓶内二次発酵）はPrestige、Château Radyně など、シャルマ方式（タンク内発酵）は Bohemia Sekt"
+    },
+    {
+      "key": "age",
+      "value": "伝統的方式は澱とともに最低9か月、多くは12〜15か月、ときに36か月以上"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネのみ（ブラン・ド・ブラン）",
+      "product": "Bohemia Sekt Chardonnay"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bohemia Sekt demi sec",
+      "note": "シャルマ方式、セミドライ"
+    },
+    {
+      "name": "Bohemia Sekt Prestige brut",
+      "note": "伝統的方式、澱とともに15〜18か月熟成"
+    },
+    {
+      "name": "Bohemia Sekt Chardonnay",
+      "note": "シャルドネのみのブラン・ド・ブラン、ブリュット"
+    },
+    {
+      "name": "Château Radyně",
+      "note": "伝統的方式、エクストラ・ブリュット"
+    },
+    {
+      "name": "Bohemia Momento",
+      "note": "スクリューキャップの発泡ワイン（セクトとは別区分）。公式サイトは、軽い果実味と細かい泡の発泡ワインとして紹介している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bohemia Sekt（トップページ）",
+      "publisher": "BOHEMIA SEKT 公式サイト",
+      "url": "https://www.bohemiasekt.cz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "O sektu（シャンパンの泡の物語）",
+      "publisher": "BOHEMIA SEKT 公式サイト",
+      "url": "https://www.bohemiasekt.cz/o-sektu/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Naše produkty",
+      "publisher": "BOHEMIA SEKT 公式サイト",
+      "url": "https://www.bohemiasekt.cz/nase-produkty/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは18歳以上の確認（Ano/Ne）が出たが回答せず、本文は取得できた。限定品（Prestige Limited Edition）・年産ヴィンテージ（Louis Girardot）・ノンアルコール飲料は載せず。『最も人気』『メダル』『エリザベス女王』等の主張は書かず。ABVは出典に無し。",
+  "updated": "2026-12-24"
+}

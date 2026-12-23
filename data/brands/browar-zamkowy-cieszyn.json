@@ -1,0 +1,122 @@
+{
+  "id": "browar-zamkowy-cieszyn",
+  "name": "チェシン城醸造所",
+  "nameEn": "Arcyksiążęcy Browar Zamkowy Cieszyn",
+  "nameLocal": "Arcyksiążęcy Browar Zamkowy Cieszyn",
+  "kana": "ちぇしんじょうじょうぞうしょ",
+  "type": "beer",
+  "country": "pl",
+  "area": "チェシン（城の丘）",
+  "maker": "Arcyksiążęcy Browar Zamkowy Cieszyn",
+  "founded": {
+    "year": 1846,
+    "what": "カール・ルートヴィヒ・ハプスブルク大公による醸造所の創設"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Cieszyn Pilsner"
+  },
+  "summary": "ポーランドのチェシンの城の丘にある醸造所。公式サイトによると、1846年にハプスブルク家の大公が創設し、以来中断なく醸造を続け、開放式の容器で発酵させると説明している。",
+  "history": "公式サイトによると、1846年にカール・ルートヴィヒ大公がチェシンの城の丘に創設した。第一次世界大戦後はポーランド国庫に移り、1924年に株式会社 Zamkowe Zakłady Przemysłowe w Cieszynie の一部となった。",
+  "production": "公式サイトによると、創設時は下面発酵のピルスナータイプのビールを想定し、水はオルザ川、大麦はモラヴィア、ホップはボヘミアのものを使い、岩を掘った冷涼な地下室で長く熟成させた。現在は伝統的な醸造で、開放式の容器で発酵させると説明している。",
+  "taste": "公式サイトは、Cieszyn Pilsner を「古典的な淡色のビールで、軽く、充実している」、Cieszyn Koźlak を「銅色から琥珀色の充実した下面発酵ビール」と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Cieszyn Pilsner"
+    },
+    {
+      "key": "style",
+      "value": "バルティック・ポーター",
+      "product": "Cieszyn Porter"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放式の容器で発酵（公式サイトトップの説明）"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（大麦）、水、ホップ（公式サイトは「自然な原料のみ」と記載）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cieszyn Pilsner",
+      "abv": "4.8%",
+      "note": "ピルスナー"
+    },
+    {
+      "name": "Cieszyn Lager",
+      "abv": "5.0%"
+    },
+    {
+      "name": "Cieszyn Pszeniczne",
+      "abv": "5.4%",
+      "note": "小麦ビール"
+    },
+    {
+      "name": "Cieszyn Herbowe",
+      "abv": "5.6%",
+      "note": "Jasne Pełne（淡色のしっかりしたビール）"
+    },
+    {
+      "name": "Cieszyn Koźlak",
+      "abv": "6.5%"
+    },
+    {
+      "name": "Cieszyn Porter",
+      "abv": "9.8%",
+      "note": "バルティック・ポーター"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1924,
+      "what": "株式会社 Zamkowe Zakłady Przemysłowe w Cieszynie の一部となる（第一次世界大戦後にポーランド国庫へ移った後）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Arcyksiążęcy Browar Zamkowy Cieszyn（トップページ）",
+      "publisher": "Arcyksiążęcy Browar Zamkowy Cieszyn 公式サイト",
+      "url": "https://www.browarcieszyn.pl/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Historia browaru",
+      "publisher": "Arcyksiążęcy Browar Zamkowy Cieszyn 公式サイト",
+      "url": "https://www.browarcieszyn.pl/historia-browaru/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "production"
+      ]
+    },
+    {
+      "title": "Nasze piwa",
+      "publisher": "Arcyksiążęcy Browar Zamkowy Cieszyn 公式サイト",
+      "url": "https://www.browarcieszyn.pl/nasze-piwa/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは18歳以上の確認ポップアップが出たが回答せず、本文は取得できた。履歴ページは1938年ごろまでで切れていた。限定品・季節品は載せず（Double IPA等は掲載せず）。ホップ・麦芽の記述は取得ツールの要約。",
+  "updated": "2026-12-24"
+}

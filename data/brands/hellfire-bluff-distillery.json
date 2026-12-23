@@ -1,0 +1,77 @@
+{
+  "id": "hellfire-bluff-distillery",
+  "name": "ヘルファイア・ブラフ蒸溜所",
+  "nameEn": "Hellfire Bluff Distillery",
+  "kana": "へるふぁいあ ぶらふ じょうりゅうしょ",
+  "type": "gin",
+  "country": "au",
+  "area": "タスマニア州ブーマー・ベイ（マリオン湾を望む農場）",
+  "maker": "Hellfire Bluff Distillery",
+  "summary": "タスマニア南東部のブーマー・ベイ、マリオン湾を望む農場にある蒸溜所。公式サイトによると、ジンやウォッカ、リキュールを小ロットで造っている。",
+  "history": "公式サイトによると、ダリー家は30年以上前にこの農場で最初のジャガイモを手で植えた。ジャガイモに付加価値をつけようと、調査を重ねてポテトウォッカからヘルファイア蒸溜所を始めたという。",
+  "production": "公式サイトによると、蒸溜酒は小ロットのクラフト製で、原料は可能な限り地元で調達する。ウォッカは農場で育てたジャガイモから「畑から瓶まで」造り、水には地元の雨水を使うと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "農場で育てたジャガイモ（ウォッカ）",
+      "product": "Potato Vodka"
+    },
+    {
+      "key": "water",
+      "value": "地元の雨水"
+    },
+    {
+      "key": "botanicals",
+      "value": "リーザーウッド・ハニー、マウンテン・ペッパー",
+      "product": "Summer Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Summer Gin"
+    },
+    {
+      "name": "Piquant Gin"
+    },
+    {
+      "name": "London Dry Gin"
+    },
+    {
+      "name": "Sloe Gin",
+      "note": "スロー（リンボク）の実を使用"
+    },
+    {
+      "name": "Potato Vodka"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hellfire Bluff Distillery（トップページ）",
+      "publisher": "Hellfire Bluff Distillery 公式サイト",
+      "url": "https://hellfirebluff.com.au/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.water",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Hellfire Bluff Distillery 公式サイト",
+      "url": "https://hellfirebluff.com.au/pages/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "公式サイトは「Are you over 18?」の生年月日プロンプトが出たが回答せず、本文は取得できた。ジンの商品ページは429で取得せず（再試行せず）、ABV・ボタニカル全体は確認できていない。受賞（World Vodka Awards、World Gin Awards、SFWSC、Farmer of the Year）は書かず。",
+  "updated": "2026-12-24"
+}

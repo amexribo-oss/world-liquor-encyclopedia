@@ -1,0 +1,82 @@
+{
+  "id": "weingut-wieninger",
+  "name": "ヴィーニンガー",
+  "nameEn": "Weingut Wieninger",
+  "kana": "ゔぃーにんがー",
+  "type": "wine",
+  "country": "at",
+  "area": "ウィーン（シュタマースドルフ）",
+  "maker": "Weingut Wieninger",
+  "summary": "ウィーン北部シュタマースドルフにあるビオディナミのワイナリー。公式サイトによると、ビスアンベルクやヌスベルクの畑を持ち、ウィーン産のゲミシュター・ザッツを造る。",
+  "history": "公式サイトによると、フリッツとリッシーのヴィーニンガー夫妻が運営し、一家は何世代にもわたりウィーン・シュタマースドルフでワイン商、ホイリゲ経営、ブドウ栽培に携わってきた。2006年に5ヘクタールを試験的にビオディナミへ転換し、2008年に全面積へ広げた。",
+  "production": "公式サイトによると、ビオディナミで栽培し、respekt-BIODYN の認証とEUオーガニックのロゴを掲げる。ビスアンベルクは軽い砂質のレス土壌で下層は石灰が豊富、ヌスベルクは貝殻石灰岩などの風化土壌で、ウルム畑には1960年に植えられたゲミシュター・ザッツの古木がある。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ゲミシュター・ザッツ、リースリング、グリューナー・ヴェルトリーナー、トラミーナー、シャルドネ、ピノ・ノワール（畑ごとの適性として公式サイトが挙げるもの）"
+    },
+    {
+      "key": "appellation",
+      "value": "Wiener Gemischter Satz DAC",
+      "product": "Wiener Gemischter Satz DAC"
+    },
+    {
+      "key": "classification",
+      "value": "respekt-BIODYN 認証、EUオーガニック"
+    }
+  ],
+  "products": [
+    {
+      "name": "Wiener Gemischter Satz DAC"
+    },
+    {
+      "name": "Bisamberg Wiener Gemischter Satz DAC"
+    },
+    {
+      "name": "Wiener Trilogie"
+    },
+    {
+      "name": "Cuvée Katharina Rosé Sekt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Wieninger（トップページ）",
+      "publisher": "Weingut Wieninger 公式サイト",
+      "url": "https://www.wieninger.at/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.appellation",
+        "spec.classification",
+        "maker"
+      ]
+    },
+    {
+      "title": "Weingut",
+      "publisher": "Weingut Wieninger 公式サイト",
+      "url": "https://www.wieninger.at/weingut/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Herkunft",
+      "publisher": "Weingut Wieninger 公式サイト",
+      "url": "https://wieninger.at/herkunft/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは18歳以上の確認が出たが回答せず、本文は取得できた。受賞・点数（Gault Millau等）、価格、イベントは書かず。創業年は出典に無く null。",
+  "updated": "2026-12-24"
+}

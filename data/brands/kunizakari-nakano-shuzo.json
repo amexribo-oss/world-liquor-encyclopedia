@@ -1,0 +1,116 @@
+{
+  "id": "kunizakari-nakano-shuzo",
+  "name": "國盛（中埜酒造）",
+  "nameEn": "Kunizakari (Nakano Shuzo)",
+  "kana": "くにざかり",
+  "type": "sake",
+  "country": "jp",
+  "area": "愛知県半田市東本町",
+  "maker": "中埜酒造株式会社",
+  "founded": {
+    "year": 1844,
+    "what": "公式サイトの年表が「弘化元年（1844）、初代・小栗冨次郎が國盛を創業」とする年"
+  },
+  "summary": "愛知県半田市の中埜酒造が造る清酒の銘柄。公式サイトによると、1844年に創業した國盛が出発点で、「半田郷」「彩華」「我逢人」などのシリーズがある。",
+  "history": "公式サイトの年表によると、1844年（弘化元年）に初代・小栗冨次郎が國盛を創業した。1909年（明治42年）に丸中酒造合資会社として設立され、1990年（平成2年）に現在の中埜酒造株式会社へ社名を変更している。酒名には、国の繁栄とともに自分たちの酒も盛んになることを願う思いが込められているという。",
+  "production": "公式サイトは、伝統の技に加えて早くから最新設備を導入し、機械化できる部分は品質を細かく調整・管理しつつ、人の五感が欠かせない工程に職人の技を集中させると説明している。半田郷シリーズには愛知の農家が育てた酒造好適米「若水」を使うとしている。",
+  "taste": "公式サイトは、國盛の日本酒を、香りがふくよかで、上品で深いコクとキレのある「芳醇麗酒」と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "若水（愛知の農家が栽培と紹介）",
+      "product": "半田郷シリーズ"
+    },
+    {
+      "key": "rice",
+      "value": "吟風（北海道産の酒造好適米）",
+      "product": "彩華シリーズ"
+    }
+  ],
+  "products": [
+    {
+      "name": "超特撰國盛 純米大吟醸 中埜",
+      "note": "公式サイトの日本酒一覧に通常品として掲載"
+    },
+    {
+      "name": "超特撰國盛 大吟醸",
+      "note": "公式サイトの日本酒一覧に通常品として掲載"
+    },
+    {
+      "name": "上撰國盛 本醸造",
+      "note": "公式サイトの日本酒一覧に通常品として掲載"
+    },
+    {
+      "name": "國盛 にごり酒",
+      "note": "公式サイトの日本酒一覧に通常品として掲載"
+    },
+    {
+      "name": "特撰國盛 純米吟醸 半田郷",
+      "note": "半田郷シリーズ。公式サイトの日本酒一覧に通常品として掲載"
+    },
+    {
+      "name": "特撰國盛 彩華 大吟醸",
+      "note": "彩華シリーズ。公式サイトの日本酒一覧に通常品として掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "中埜酒造（トップページ）",
+      "publisher": "中埜酒造 公式サイト",
+      "url": "https://nakanoshuzou.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "國盛について",
+      "publisher": "中埜酒造 公式サイト",
+      "url": "https://nakanoshuzou.jp/product/kunizakari.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "日本酒一覧",
+      "publisher": "中埜酒造 公式サイト",
+      "url": "https://nakanoshuzou.jp/product/sake.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "中埜酒造のあゆみ",
+      "publisher": "中埜酒造 公式サイト",
+      "url": "https://nakanoshuzou.jp/progress/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "中埜酒造 公式サイト",
+      "url": "https://nakanoshuzou.jp/corporate/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "同じ会社の梅酒は別ページ（kunizakari-umeshu、liqueur）で既存。こちらは清酒の國盛。取得ツールが本文を要約して返したため文言は言い換え。精米歩合・度数は日本酒一覧に記載なし。限定酒（金賞受賞限定酒・元旦一番生原酒）・季節品（彩華の春夏秋冬）・パック酒は載せていない。売上高・受賞歴・「業界初」等は載せていない。関係会社の記載は所有変化ではないため owners に入れず。",
+  "updated": "2026-12-24"
+}
