@@ -1,0 +1,86 @@
+{
+  "id": "vertere-brewery",
+  "name": "VERTERE（バテレ）",
+  "nameEn": "VERTERE",
+  "kana": "ばてれ",
+  "type": "beer",
+  "country": "jp",
+  "area": "東京都西多摩郡奥多摩町",
+  "summary": "東京都西多摩郡奥多摩町の醸造所。公式サイトは、東京の西端、奥多摩にある醸造所だと自己紹介している。",
+  "production": "公式サイトによると、都心のスピード感に流されることなく自分たちのペースでビールを作るために奥多摩を拠点にしたとし、この場所には豊かな緑、澄んだ空気、綺麗な水があると説明している。醸造は現在、1仕込み2,000Lと4,000Lの2つの設備で行っている。",
+  "publicNote": "公式サイトに法人名・創業年・度数が載っていないため、これらは記載していません。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "NZIPA",
+      "product": "Acca"
+    },
+    {
+      "key": "style",
+      "value": "Hazy IPA",
+      "product": "Australis"
+    }
+  ],
+  "products": [
+    {
+      "name": "Acca",
+      "note": "NZIPA"
+    },
+    {
+      "name": "Stewartia",
+      "note": "Session Hazy"
+    },
+    {
+      "name": "Albizia",
+      "note": "DIPA"
+    },
+    {
+      "name": "Anthocharis",
+      "note": "Sour IPA"
+    },
+    {
+      "name": "Australis",
+      "note": "Hazy IPA"
+    },
+    {
+      "name": "Ambrax",
+      "note": "Blueberry Sour"
+    }
+  ],
+  "sources": [
+    {
+      "title": "VERTERE（トップページ）",
+      "publisher": "VERTERE 公式サイト",
+      "url": "http://verterebrew.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "VERTERE STORY",
+      "publisher": "VERTERE 公式サイト",
+      "url": "https://verterebrew.com/story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "BREWERY & PRODUCT",
+      "publisher": "VERTERE 公式サイト",
+      "url": "https://verterebrew.com/brewery-beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読める。年齢確認なし。法人名・創業年・度数・原料は公式サイトの確認範囲に無く maker/founded/abv は null。ラインナップは2026年12月24日時点の掲載（6件）。商品ページの『SEE MORE』以降は未確認。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "shirotengu-kumazawa-gin",
+  "name": "白天狗（熊澤酒造のジン）",
+  "nameEn": "Shirotengu Craft Gin (Kumazawa Brewing)",
+  "kana": "しろてんぐ くまざわしゅぞうのじん",
+  "type": "gin",
+  "country": "jp",
+  "area": "神奈川県茅ヶ崎市",
+  "maker": "熊澤酒造株式会社",
+  "founded": {
+    "year": 1872,
+    "what": "熊澤酒造の酒造りの開始（公式サイトの沿革記事の「1872年（明治5年）」）"
+  },
+  "summary": "神奈川県茅ヶ崎市の熊澤酒造が造るジン「白天狗」。公式サイトのジンのページによると、ボタニカルはジュニパーベリーのみで、完成までに3回の蒸留工程を経る。",
+  "history": "熊澤酒造の公式サイトの沿革記事によると、同社は1872年（明治5年）に、熊澤家の水田で獲れた米と地下水と蔵に浮遊する酵母で酒造りを始め、1996年に「湘南ビール」が誕生した。",
+  "production": "公式サイトによると、吟醸粕を再発酵させて造った粕取り焼酎をベースにライススピリッツを作り、そこにジュニパーベリーのみを漬け込んで蒸留する。完成までに3回の蒸留工程を経るとしている。",
+  "publicNote": "公式サイトのジンのページに度数や蒸留器の記載がないため、これらは記載していません。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリーのみ"
+    },
+    {
+      "key": "distillation",
+      "value": "完成までに3回の蒸留工程"
+    },
+    {
+      "key": "ingredients",
+      "value": "吟醸粕を再発酵させて造った粕取り焼酎をベースにしたライススピリッツ"
+    }
+  ],
+  "products": [
+    {
+      "name": "白天狗",
+      "note": "ジンのページに掲載。度数・容量は同ページの確認範囲では記載なし"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ジン",
+      "publisher": "熊澤酒造 公式サイト",
+      "url": "https://kumazawa.jp/sake-beer/gin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.botanicals",
+        "spec.distillation",
+        "spec.ingredients",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "日本酒・ビール・蒸留酒",
+      "publisher": "熊澤酒造 公式サイト",
+      "url": "https://kumazawa.jp/sake-beer/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "熊澤酒造 公式サイト",
+      "url": "https://kumazawa.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "熊澤酒造150周年記念特集 -これまでの歩み-",
+      "publisher": "熊澤酒造 公式サイト（熊澤通信 Vol.05）",
+      "url": "https://kumazawa.jp/kumazawa-tsushin/post-20230617-28/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読める。年齢確認なし。ジンのページに度数・蒸留器は無く書いていない。『100年振りの復活！』とあるが出典に経緯の説明が無く書かず。価格は書かず。ウイスキー（赤天狗）は限定のシングルカスクで別ページが準備中のため扱わず。会社概要ページの『設立 明治5年』と沿革記事の『酒造りを始めた』が同じ年で、founded は沿革記事の語に合わせた。湘南ビールは既存のID shonan-beer があるため別銘柄。",
+  "updated": "2026-12-24"
+}

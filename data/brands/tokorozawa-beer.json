@@ -1,0 +1,125 @@
+{
+  "id": "tokorozawa-beer",
+  "name": "所沢ビール",
+  "nameEn": "Tokorozawa Beer",
+  "kana": "ところざわびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "埼玉県所沢市",
+  "maker": "所沢ビール株式会社",
+  "founded": {
+    "year": 2012,
+    "what": "所沢ビール株式会社の誕生（公式サイトの会社概要の記述）"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Offpeat（オフピート）"
+  },
+  "summary": "埼玉県所沢市のビール醸造会社。公式サイトによると、麦芽を自社で燻製した「自社燻製麦芽」を使うスモークビールを造り、通常のスタイルのビールもラインナップにある。",
+  "history": "公式サイトによると、所沢ビール株式会社は2012年に代表の緒方聡によって埼玉県所沢市で誕生した。沿革には、2013年に自社燻製ビール「Pharaoh（ファラオ）」の開発に着手したと書かれている。",
+  "production": "公式サイトによると、スモークビールには自社燻製麦芽を使い、燻製にはブナのほかブドウの古木や鬼グルミの樹も用いる。2023年からは独自に開発した装置で酵母を活性化させる「音楽醸造」という取り組みを始めたとしている。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "自社燻製麦芽（スモークビールに使用）"
+    },
+    {
+      "key": "style",
+      "value": "Smoked Porter",
+      "product": "ファラオ（Pharaoh）"
+    },
+    {
+      "key": "ibu",
+      "value": "32",
+      "product": "ファラオ（Pharaoh）"
+    },
+    {
+      "key": "style",
+      "value": "Smoked Peat Ale（埼玉県産ピートで原料を乾燥・燻製）",
+      "product": "オフピート（Offpeat）"
+    }
+  ],
+  "products": [
+    {
+      "name": "オフピート（Offpeat）",
+      "abv": "4.5%",
+      "note": "Smoked Peat Ale。IBU 18"
+    },
+    {
+      "name": "ソラ（SORA）",
+      "abv": "3.5%",
+      "note": "Session Smoked Ale。IBU 8"
+    },
+    {
+      "name": "ファラオ（Pharaoh）",
+      "abv": "5.5%",
+      "note": "Smoked Porter。IBU 32"
+    },
+    {
+      "name": "スモークレモン（Smoked Lemon）",
+      "abv": "5.0%",
+      "note": "Smoked Lemon Ale。国産有機レモンを使用"
+    },
+    {
+      "name": "ビッチェズブリュー（Bitches Brew）",
+      "abv": "5.0%",
+      "note": "Pale Ale。IBU 25"
+    },
+    {
+      "name": "キャノンボールIPA（The Cannonball）",
+      "abv": "6.5%",
+      "note": "IPA。IBU 50"
+    }
+  ],
+  "sources": [
+    {
+      "title": "所沢ビール（トップページ）",
+      "publisher": "所沢ビール株式会社 公式サイト",
+      "url": "http://www.tokorozawabeer.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "会社概要（ABOUT US）",
+      "publisher": "所沢ビール株式会社 公式サイト",
+      "url": "https://tokorozawabeer.com/about-us/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "ビールラインナップ",
+      "publisher": "所沢ビール株式会社 公式サイト",
+      "url": "https://tokorozawabeer.com/beers/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "スモーククラフト",
+      "publisher": "所沢ビール株式会社 公式サイト",
+      "url": "https://tokorozawabeer.com/smoke_craft/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は読める。年齢確認なし。創業の語は使わず『誕生』と書かれた文に合わせた。『日本初』『初のビール製造会社』『世界一』や受賞歴は書かず。",
+  "updated": "2026-12-23"
+}
