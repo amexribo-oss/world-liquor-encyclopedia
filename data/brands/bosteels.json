@@ -1,0 +1,119 @@
+{
+  "id": "bosteels",
+  "name": "ボステールス醸造所",
+  "nameEn": "Bosteels Brewery",
+  "nameLocal": "Brouwerij Bosteels",
+  "kana": "ぼすてーるす じょうぞうじょ",
+  "type": "beer",
+  "country": "be",
+  "area": "ブッヘンハウト（Buggenhout）",
+  "maker": "Bosteels Brewery",
+  "founded": {
+    "year": 1791,
+    "what": "公式サイトが、ジャン＝バプティスト・ボステールスが醸造所を設立したとする年"
+  },
+  "abv": {
+    "value": "8.4%",
+    "product": "Tripel Karmeliet"
+  },
+  "summary": "ベルギーのブッヘンハウトにある家族経営の醸造所。公式サイトは、1791年にジャン＝バプティスト・ボステールスが設立し、7世代にわたりボステールス家が醸造してきたと記す。",
+  "history": "公式サイトによると、醸造所は1791年に設立され、2度の世界大戦のときも醸造を止めなかった。1930年代には5代目のアントワーヌが事業を広げ、1980年代には息子のイヴォがクワック（Kwak）のビールを市場に戻した。1990年には7代目のアントワーヌが、強めのブロンドビールの可能性を見いだしたとされ、トリペル・カルメリートとデウスの生みの親とされている。",
+  "production": "公式サイトは、水、穀物、ホップ、酵母から職人技で醸造するとしている。トリペル・カルメリートは大麦、オーツ麦、小麦の3種の穀物を使うと商品ページに記されている。",
+  "taste": "公式の商品ページは、トリペル・カルメリートを、バニラにハーブと柑橘が混ざる複雑で洗練された香りで、レモンケーキのやわらかな甘みにコリアンダーシードと干し草の風味が加わり、キニーネのような乾いた余韻で終わると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ゴールデンのベルギー・トリペル（3種の穀物）",
+      "product": "Tripel Karmeliet"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦、オーツ麦、小麦",
+      "product": "Tripel Karmeliet"
+    },
+    {
+      "key": "style",
+      "value": "伝統的な濃いアンバーのベルギーエール",
+      "product": "Kwak（Kwak Amber）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tripel Karmeliet",
+      "abv": "8.4%",
+      "note": "公式の表示はゴールデンのベルギー・トリペル。大麦、オーツ麦、小麦の3種の穀物"
+    },
+    {
+      "name": "Kwak Amber",
+      "abv": "8.4%",
+      "note": "公式の表示は伝統的な濃いアンバーのベルギーエール"
+    },
+    {
+      "name": "Kwak Blonde",
+      "abv": "7.4%"
+    },
+    {
+      "name": "Kwak Rouge",
+      "abv": "8%"
+    },
+    {
+      "name": "DeuS Brut des Flandres",
+      "note": "公式サイトのビール一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bosteels Brewery（トップページ）",
+      "publisher": "Bosteels Brewery 公式サイト",
+      "url": "https://bosteelsbrewery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "The history of Bosteels（沿革）",
+      "publisher": "Bosteels Brewery 公式サイト",
+      "url": "https://www.bosteelsbrewery.com/the-history-of-bosteels",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Tripel Karmeliet（商品ページ）",
+      "publisher": "Bosteels Brewery 公式サイト",
+      "url": "https://www.bosteelsbrewery.com/tripel-karmeliet",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Kwak（商品ページ）",
+      "publisher": "Bosteels Brewery 公式サイト",
+      "url": "https://www.bosteelsbrewery.com/kwak",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。フッターに Anheuser-Busch InBev の表記があるが所有の根拠は©のみのため owners は無し。DeuS の商品ページは読んでいない。『世界最高』等の評価は載せていない。クワックのグラスの逸話は載せていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "bali-hai-beer",
+  "name": "バリハイ",
+  "nameEn": "Bali Hai Beer",
+  "nameLocal": "Bali Hai Brewery Indonesia",
+  "kana": "ばりはい",
+  "type": "beer",
+  "country": "id",
+  "area": "ブカシ県タンブン（Jl. Raya Tambun Bekasi）",
+  "maker": "Bali Hai Brewery Indonesia",
+  "founded": {
+    "year": 1975,
+    "what": "公式サイトの沿革が「Bali Hai Brewery Indonesia was established」とする年"
+  },
+  "abv": {
+    "value": "4.9%",
+    "product": "Bali Hai Premium"
+  },
+  "summary": "インドネシアのビール会社 Bali Hai Brewery Indonesia のビール。公式サイトによると、ブカシのタンブンにブルワリーがあり、Bali Hai Premium、Draft Beer、El Diablo IPA、Panther Black Beer などを造っている。",
+  "history": "公式サイトの沿革によると、1975年に Bali Hai Brewery Indonesia が設立された。1988年に最初の Draft Beer（ペールラガー）を造り、1993年に Bali Hai Premium を発売し、1995年にマレーシア、シンガポール、日本へ最初の輸出をした。2018年に Panther Stout を、ミュンヘナー・デュンケル・ラガー系の Panther Black として出し直し、2024年に El Diablo IPA を発売した。",
+  "production": "公式サイトのブルワリーのページによると、麦芽とホップはヨーロッパから輸入し、麦芽、水、ホップ、酵母の4つの原料で造る。酵母は冷ました麦汁に加え、発酵には21〜28日かかると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ミュンヘン・ラガー",
+      "product": "Bali Hai Premium"
+    },
+    {
+      "key": "ibu",
+      "value": "16",
+      "product": "Bali Hai Premium"
+    },
+    {
+      "key": "malt",
+      "value": "ヨーロッパ産の二条大麦麦芽（two-row European malt）",
+      "product": "Bali Hai Premium"
+    },
+    {
+      "key": "hops",
+      "value": "ノーブルホップのハラタウアー（Hallertauer）",
+      "product": "Bali Hai Premium"
+    },
+    {
+      "key": "hops",
+      "value": "マンダリーナ、カスケード、ヘラクレス",
+      "product": "El Diablo IPA"
+    },
+    {
+      "key": "fermentation",
+      "value": "21〜28日"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bali Hai Premium",
+      "abv": "4.9%",
+      "note": "ミュンヘン・ラガー。IBU 16。缶320ml、瓶330ml・620ml、樽20L・30L"
+    },
+    {
+      "name": "Draft Beer",
+      "note": "ペールラガー。沿革ページは「simple and easy-to-drink pale lager」と説明"
+    },
+    {
+      "name": "Panther Black Beer",
+      "note": "ミュンヘナー・デュンケル・ラガー系。2018年に Panther Stout から出し直し"
+    },
+    {
+      "name": "El Diablo IPA",
+      "note": "2024年発売。マンダリーナ、カスケード、ヘラクレスのホップを使うsessionable IPA と説明"
+    },
+    {
+      "name": "Bali Hai Day Lager"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Company（会社の沿革）",
+      "publisher": "Bali Hai Brewery Indonesia 公式サイト",
+      "url": "https://balihaibeer.com/our-company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "products",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "The Brewery",
+      "publisher": "Bali Hai Brewery Indonesia 公式サイト",
+      "url": "https://balihaibeer.com/the-brewery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Bali Hai Premium（商品ページ）",
+      "publisher": "Bali Hai Brewery Indonesia 公式サイト",
+      "url": "https://balihaibeer.com/product/bali-hai-premium/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Bali Hai Brewery Indonesia 公式サイト",
+      "url": "http://balihaibeer.com/home/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。トップページに年齢確認（21歳以上か）の表示があったが回答せず、本文のみ使用。取得ツールの要約をもとに確認。受賞（World Beer Awards など）、「インドネシア初」「リーディング・ブルワリー」などの自称は載せていない。Draft Beer などの度数は未取得。商品ページは Bali Hai Premium のみ確認。",
+  "updated": "2026-12-23"
+}

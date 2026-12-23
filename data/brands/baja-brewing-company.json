@@ -1,0 +1,90 @@
+{
+  "id": "baja-brewing-company",
+  "name": "バハ・ブルーイング・カンパニー",
+  "nameEn": "Baja Brewing Company",
+  "kana": "ばは ぶるーいんぐ かんぱにー",
+  "type": "beer",
+  "country": "mx",
+  "area": "バハ・カリフォルニア・スル州サン・ホセ・デル・カボ（醸造所と最初のブルーパブ）、ティファナにも施設",
+  "maker": "Baja Brewing Company",
+  "founded": {
+    "year": 2007,
+    "what": "公式サイトが、12月5日にサン・ホセ・デル・カボの歴史地区のダウンタウンで founded されたとする年"
+  },
+  "summary": "メキシコのバハ・カリフォルニア半島のクラフトブルワリー。公式サイトによると、サン・ホセ・デル・カボのダウンタウンに始まり、ブルーパブ（カンティーナ）を併設し、ティファナにも新しい施設がある。",
+  "history": "公式サイトによると、2007年12月5日にサン・ホセ・デル・カボの歴史地区のダウンタウンで始まった。創業者はコロラド出身の Jordan、その父 Charlie、大学時代の友人 Rob と書かれている。最初の醸造所はサン・ホセ・デル・カボにあり、新しい施設がティファナにあると説明している。",
+  "production": "公式サイトによると、ビールは大麦、精製水、ホップ、酵母の4つの原料だけで造る。ほとんどの銘柄に米国・カナダ・欧州産の麦芽（100%）を使い、ホップは米国のヤキマ・ヴァレー、欧州、ニュージーランド、南アフリカから選ぶと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦、精製水、ホップ、酵母の4つの原料"
+    },
+    {
+      "key": "malt",
+      "value": "ほとんどの銘柄で100%の麦芽。米国・カナダ・欧州産"
+    },
+    {
+      "key": "hops",
+      "value": "ヤキマ・ヴァレー（米国）、欧州、ニュージーランド、南アフリカから選ぶ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cabotella",
+      "note": "ブロンド・エール。通年品"
+    },
+    {
+      "name": "Por Favor IPA",
+      "note": "通年品"
+    },
+    {
+      "name": "Escorpion Negro",
+      "note": "ブラック・エール。通年品"
+    },
+    {
+      "name": "La Surfa",
+      "note": "バハ・ラガー。通年品"
+    },
+    {
+      "name": "Suculenta",
+      "abv": "6.3%",
+      "note": "セゾン。春の季節品。公式は「marked dryness with subtle notes of orange」と説明"
+    },
+    {
+      "name": "Mango Wheat",
+      "abv": "5.0%",
+      "note": "フルーツビール。夏の季節品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Baja Brewing Company 公式サイト",
+      "url": "https://www.bajabrewingcompany.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Beers（ビール一覧）",
+      "publisher": "Baja Brewing Company 公式サイト",
+      "url": "https://www.bajabrewingcompany.com/beers",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。年齢確認なし。通年品の度数は載っていないため abv は null。季節品の度数は季節を明記して載せた。「Baja California Sur 初のブルワリー」、2021年のメダル、ミッション・ビジョン、ロバ保護施設などは載せていない。トップページのビール名（Blonde Ale など）と /beers の名称（Cabotella など）が異なり、/beers の表記に従った。",
+  "updated": "2026-12-23"
+}

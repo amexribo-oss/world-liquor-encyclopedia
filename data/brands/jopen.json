@@ -1,0 +1,78 @@
+{
+  "id": "jopen",
+  "name": "ヨーペン",
+  "nameEn": "Jopen",
+  "nameLocal": "Jopen B.V.",
+  "kana": "よーぺん",
+  "type": "beer",
+  "country": "nl",
+  "area": "ハールレム（Haarlem）",
+  "maker": "Jopen B.V.",
+  "founded": {
+    "year": 1994,
+    "what": "公式の沿革が、ハールレム市の750周年に1501年のホッペンビールとともにハールレムのビールを再導入し、ヨーペン醸造所が設立されたとする年（11月11日）"
+  },
+  "summary": "オランダのハールレムのクラフトビール醸造所。公式サイトによると、1994年のハールレム750周年にハールレムのビールを再び世に出して始まった。",
+  "history": "公式の沿革によると、1994年11月11日、ハールレム750周年に1501年のホッペンビールでハールレムのビールが再導入され、ヨーペン醸造所が設立された。2010年には、旧ヤコブス教会を使った「ヨーペンケルク」に拠点を置き、2015年にはハールレムのワールデルポルダーに第2の醸造所が開き、蒸溜も始めた。2018年には最初の低アルコールのクラフトビール「NONnetje」（IPA、0.3%）を醸造した。",
+  "production": "公式サイトは、どんな発想や味、香り、原料、醸造法も試すに値するという姿勢を示し、ホップの効いたIPAや、キャラメル・シーソルト・ブラウニー・スタウトを例に挙げている。2015年からはワールデルポルダーの現代的な醸造所を使い、ヨーペンケルクでは旧教会が醸造所とグランカフェ、レストランを兼ねるという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "IPA（アルコール0.3%）",
+      "product": "NONnetje（2018年に醸造された低アルコールのクラフトビール）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mooie Nel",
+      "note": "公式サイトの表示はIPA（缶）"
+    },
+    {
+      "name": "Non IPA",
+      "note": "公式サイトの表示は低アルコールのIPA"
+    },
+    {
+      "name": "Blurred Lines",
+      "note": "公式サイトの缶ビールの一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jopen（トップページ）",
+      "publisher": "Jopen 公式サイト",
+      "url": "https://www.jopenbier.nl/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Onze historie（沿革）",
+      "publisher": "Jopen 公式サイト",
+      "url": "https://www.jopenbier.nl/over-jopen/onze-historie/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Ons verhaal（私たちの物語）",
+      "publisher": "Jopen 公式サイト",
+      "url": "https://www.jopenbier.nl/over-jopen/ons-verhaal/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。度数は商品ごとに違い、読んだページで確認できた特定商品の値は NONnetje（0.3%）のみのため abv は null。『オランダ初のクラフトの自社瓶』などの『初』の主張、限定品（Meesterstuk、Witte Kerst 等）は載せていない。トップページの『© 1994』は設立年の補強にしていない。",
+  "updated": "2026-12-23"
+}

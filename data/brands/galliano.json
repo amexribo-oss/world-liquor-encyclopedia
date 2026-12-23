@@ -1,0 +1,104 @@
+{
+  "id": "galliano",
+  "name": "ガリアーノ",
+  "nameEn": "Galliano",
+  "kana": "がりあーの",
+  "type": "liqueur",
+  "country": "it",
+  "area": "キエーリ（Chieri、トリノのすぐ外）",
+  "founded": {
+    "year": 1896,
+    "what": "公式サイトが、アルトゥーロ・ヴァッカーリがキエーリでこのリキュールを最初に造ったとする年"
+  },
+  "abv": {
+    "value": "42.3%",
+    "product": "Galliano L'Autentico"
+  },
+  "summary": "イタリアのハーブ系リキュールのブランド。公式サイトによると、アルトゥーロ・ヴァッカーリが1896年にキエーリで最初に造った。",
+  "history": "公式サイトによると、ヴァッカーリは1896年にキエーリでこのリキュールを最初に造り、製造は1888年にトリノで設立された会社フラテッリ・マラスキに託した。この会社は現在マラスキ＆クイリーチの名で、トリノのすぐ外のキエーリにある。名前は、国民的な戦争の英雄にちなむと記されている。",
+  "production": "公式サイトによると、ガリアーノは、この銘柄のためだけに使う容量100リットル未満の伝統的な銅製ポットスチル2基で蒸溜される。レシピは、ハーブ、植物、根、樹皮、香辛料、花の種子からなる中世のエリクシールとされ、使う薬草や香辛料の多くはキエーリ周辺に自生するという。",
+  "taste": "公式の商品ページは、ガリアーノ・アウテンティコでは舌の上でアニスとペパーミントが最も際立つと説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー、キャラウェイ、クローブ、カルダモン、サンダルウッド、スターアニス、シナモン、セージ、タイム、ミント、ラベンダー、マダガスカル産バニラ（公式の商品ページの記載）",
+      "product": "Galliano L'Autentico"
+    },
+    {
+      "key": "still",
+      "value": "容量100リットル未満の銅製ポットスチル2基（この銘柄専用）"
+    },
+    {
+      "key": "distillation",
+      "value": "複数回の浸漬と蒸溜で造り、9つの構成要素をブレンドする",
+      "product": "Galliano L'Autentico"
+    }
+  ],
+  "products": [
+    {
+      "name": "Galliano L'Autentico",
+      "abv": "42.3%",
+      "note": "公式の説明は、地中海とエキゾチックな植物を自然な形で使った調合"
+    },
+    {
+      "name": "Galliano Sambuca White",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Galliano Sambuca Black",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Galliano L'Aperitivo",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Galliano Amaretto",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Galliano Vanilla",
+      "note": "公式サイトの表示はゴールデン色のバニラリキュール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Galliano（トップページ）",
+      "publisher": "Galliano 公式サイト",
+      "url": "http://www.galliano.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Heritage（沿革）",
+      "publisher": "Galliano 公式サイト",
+      "url": "https://galliano.com/heritage/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Galliano L'Autentico（商品ページ）",
+      "publisher": "Galliano 公式サイト",
+      "url": "https://galliano.com/product/galliano-lautentico/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.botanicals",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。メーカー（製造元）は公式ページに『製造を託した会社』の記述しかなく maker は null。所有の変遷はページに無く owners は無し。商品ページに『お住まいの地域では販売していない』の表示があるが販売状況は載せていない。『レシピは秘密』などの標語は載せていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,131 @@
+{
+  "id": "birra-ichnusa",
+  "name": "イクヌーサ",
+  "nameEn": "Birra Ichnusa",
+  "kana": "いくぬーさ",
+  "type": "beer",
+  "country": "it",
+  "area": "サルデーニャ アッセミーニ（Assemini、カリアリ近郊の工場）",
+  "maker": "Birra Ichnusa",
+  "founded": {
+    "year": 1912,
+    "what": "公式の沿革が、アムシコラ・カプラがカリアリの工場を取得し、醸造所とイクヌーサの銘柄を立て直した年とするもの"
+  },
+  "abv": {
+    "value": "4.9%",
+    "product": "Ichnusa Cruda"
+  },
+  "summary": "イタリアのサルデーニャ島で造られるビール。公式サイトによると、島で100年以上造られてきた銘柄で、現在は約50年前からアッセミーニの醸造所で造っている。",
+  "history": "公式の沿革によると、1912年にアムシコラ・カプラがカリアリの工場を取得し、醸造所とイクヌーサの銘柄を立て直した。1945年に生産が再開し、1967年にアッセミーニの新しい醸造所が開いた。2012年には100周年に合わせて、無殺菌のラガー「イクヌーサ・クルーダ」が発売された。アッセミーニの醸造所は、現在もこの銘柄の唯一の製造拠点とされる。",
+  "production": "公式サイトは、下面発酵は約7日間で7〜12℃、上面発酵は約3日間で18〜25℃と、発酵の一般的な違いを説明している。ホップは煮沸の間に加えて苦味と香りを出すとも記す。商品ページでは、クルーダは下面発酵で、微細ろ過（microfiltrata）をしたラガーとされている。",
+  "taste": "公式の商品ページは、クルーダを軽く、ほどよく苦いと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Ichnusa Cruda"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵",
+      "product": "Ichnusa Cruda"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、トウモロコシ、ホップ",
+      "product": "Ichnusa Cruda"
+    },
+    {
+      "key": "filtration",
+      "value": "微細ろ過（microfiltrata）",
+      "product": "Ichnusa Cruda"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ichnusa Cruda",
+      "abv": "4.9%",
+      "note": "公式の表示はラガー。2012年に発売された無殺菌のラガーと沿革に記される"
+    },
+    {
+      "name": "Ichnusa Non Filtrata",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Ichnusa Metodo Lento",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Ichnusa Anima Sarda",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Ichnusa Limone",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Ichnusa Ambra Limpida",
+      "note": "公式サイトのビール一覧に掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1912,
+      "what": "アムシコラ・カプラがカリアリの工場を取得する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Birra Ichnusa（トップページ）",
+      "publisher": "Birra Ichnusa 公式サイト",
+      "url": "https://www.birraichnusa.it/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "La nostra storia（沿革）",
+      "publisher": "Birra Ichnusa 公式サイト",
+      "url": "https://www.birraichnusa.it/la-nostra-storia/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "history",
+        "owners",
+        "products"
+      ]
+    },
+    {
+      "title": "Le birre（ビール一覧）",
+      "publisher": "Birra Ichnusa 公式サイト",
+      "url": "https://www.birraichnusa.it/le-birre/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Ichnusa Cruda（商品ページ）",
+      "publisher": "Birra Ichnusa 公式サイト",
+      "url": "https://www.birraichnusa.it/birra-ichnusa-cruda/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.fermentation",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。トップページのフッターに Heineken Italia の表記があるが、沿革ページに Heineken への所有移転の記述が無く所有の根拠にしていない（owners は1912年のみ）。1967年の『イタリア初の縦型タンク』という『初』の主張は載せていない。ビール一覧ページの発酵の説明は一般論で、特定商品の製法ではない。",
+  "updated": "2026-12-23"
+}

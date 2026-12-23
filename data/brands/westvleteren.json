@@ -1,0 +1,94 @@
+{
+  "id": "westvleteren",
+  "name": "ウェストフレテレン",
+  "nameEn": "Trappist Westvleteren",
+  "nameLocal": "Sint-Sixtusabdij van Westvleteren",
+  "kana": "うぇすとふれてれん",
+  "type": "beer",
+  "country": "be",
+  "area": "ウェストフレテレン（Westvleteren、サン・シクストゥス修道院）",
+  "maker": "Abdij Sint-Sixtus VZW（サン・シクストゥス修道院）",
+  "founded": {
+    "year": 1839,
+    "what": "公式の沿革が、国王レオポルド1世が署名した醸造免許を修道院が受けた年とするもの（同年6月に最初の公式な醸造が行われたとも記す）"
+  },
+  "summary": "ベルギーのウェストフレテレンにあるサン・シクストゥス修道院で造られるトラピストビール。公式サイトによると、醸造の目的は修道院の運営と慈善活動の資金で、修道士が敷地内で醸造している。",
+  "history": "公式の沿革によると、1814年にヤン＝バプティスト・ヴィクトールが隠者としてウェストフレテレンの森に住み、1831年にフランスのモン・デ・キャ修道院の修道士が加わって、サン・シクストゥス修道院の歴史が始まった。醸造免許は1839年に受け、同年6月に最初の公式な醸造が行われた。1990年に現在の醸造所が稼働し、1999年にはダークの「ウェストフレテレン6」に替えて「ウェストフレテレン・ブロンド」が登場した。",
+  "production": "公式サイトによると、醸造は自然な原料だけを使う伝統的な浸出法で行う。1次発酵は約7日で、そのあと2次発酵を経て、熟成は種類により5〜12週間。ろ過せずに瓶詰めし、新しい酵母と糖を加えて瓶内で発酵させる（約2週間、加温した倉庫で再発酵）。ビールはすべて無ろ過・無殺菌で、瓶内で2次発酵させると説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "1次発酵は約7日、続けて2次発酵。ろ過せずに瓶詰めし、酵母と糖を加えて瓶内で再発酵（約2週間）"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過・無殺菌（公式サイトはすべてのビールについてこう説明）"
+    },
+    {
+      "key": "age",
+      "value": "熟成は種類により5〜12週間"
+    }
+  ],
+  "products": [
+    {
+      "name": "Trappist Westvleteren Blond",
+      "note": "公式サイトの3種類のうちの1つ。度数の記載は読んだページに無し"
+    },
+    {
+      "name": "Trappist Westvleteren 8",
+      "note": "公式サイトの3種類のうちの1つ。度数の記載は読んだページに無し"
+    },
+    {
+      "name": "Trappist Westvleteren 12",
+      "note": "公式サイトの3種類のうちの1つ。度数の記載は読んだページに無し"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Trappist Westvleteren（トップページ）",
+      "publisher": "Abdij Sint-Sixtus 公式サイト",
+      "url": "https://www.trappistwestvleteren.be/en",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "History（沿革）",
+      "publisher": "Abdij Sint-Sixtus 公式サイト",
+      "url": "https://www.trappistwestvleteren.be/en/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "The Brewing Process（醸造）",
+      "publisher": "Abdij Sint-Sixtus 公式サイト",
+      "url": "https://www.trappistwestvleteren.be/en/the-brewing-process",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Our beers（ビール）",
+      "publisher": "Abdij Sint-Sixtus 公式サイト",
+      "url": "https://www.trappistwestvleteren.be/en/our-beers",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。度数・味わいは読んだページに無く abv は null。販売方法（ウェブショップのみ等）・評価は載せていない。『トラピスト』の呼称条件は公式ページの文を要約したが載せていない。",
+  "updated": "2026-12-23"
+}

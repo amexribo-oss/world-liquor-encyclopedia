@@ -1,0 +1,122 @@
+{
+  "id": "domaine-weinbach",
+  "name": "ドメーヌ・ヴァインバック",
+  "nameEn": "Domaine Weinbach",
+  "kana": "どめーぬ う゛ぁいんばっく",
+  "type": "wine",
+  "country": "fr",
+  "area": "アルザス（シュロスベルクの丘のふもと）",
+  "maker": "Domaine Weinbach",
+  "founded": {
+    "year": 1612,
+    "what": "公式サイトが、カプチン会の修道士がドメーヌを建てたとする年"
+  },
+  "summary": "アルザスでワインを造るドメーヌ。公式サイトによると、シュロスベルクの丘のふもとにあり、1612年にカプチン会の修道士が建て、1898年にファレール兄弟が取得した。",
+  "history": "公式サイトによると、ドメーヌは1612年にカプチン会の修道士が建て、フランス革命のときに国有財産として売られた。1898年にファレール兄弟が取得し、息子で甥のテオに引き継いだ。2016年からはカトリーヌ・ファレールが息子のエディとテオとともに運営している。",
+  "production": "公式サイトによると、ビオディナミは1998年に8ヘクタールで始め、2005年のヴィンテージからは全畑の38ヘクタールをビオディナミで栽培している。ワインにはエコセール（有機）とデメター（ビオディナミ）の認証があるとしている。醸造は穏やかで段階的な圧搾のあと、古いオークの大樽（フードル）で、土着酵母だけによる長い発酵を行う。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "土着酵母のみ（公式サイトの表記は levures indigènes）"
+    },
+    {
+      "key": "fermentation",
+      "value": "古いオークの大樽（フードル）での長い発酵"
+    },
+    {
+      "key": "cask",
+      "value": "古いオークの大樽（フードル）で発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cuvée Théo",
+      "note": "公式サイトの区分は「キュヴェ、テロワール、グラン・クリュ」"
+    },
+    {
+      "name": "Cuvée Colette",
+      "note": "公式サイトの区分は「キュヴェ、テロワール、グラン・クリュ」"
+    },
+    {
+      "name": "Clos des Capucins",
+      "note": "テロワール名のワイン。区画ごとの選別（sélections parcellaires）"
+    },
+    {
+      "name": "Grand Cru Schlossberg",
+      "note": "公式サイトのワイン名"
+    },
+    {
+      "name": "Grand Cru Furstentum",
+      "note": "公式サイトのワイン名"
+    },
+    {
+      "name": "Grand Cru Marckrain",
+      "note": "公式サイトのワイン名"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1898,
+      "what": "ファレール兄弟がドメーヌを取得する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine Weinbach（トップページ）",
+      "publisher": "Domaine Weinbach 公式サイト",
+      "url": "https://www.domaineweinbach.com/en/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Le Domaine Weinbach（ドメーヌ）",
+      "publisher": "Domaine Weinbach 公式サイト",
+      "url": "https://www.domaineweinbach.com/fr/le-domaine",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Biodynamie",
+      "publisher": "Domaine Weinbach 公式サイト",
+      "url": "https://www.domaineweinbach.com/fr/biodynamie",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "La cave（醸造）",
+      "publisher": "Domaine Weinbach 公式サイト",
+      "url": "https://www.domaineweinbach.com/fr/vinification",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Cuvées, Terroirs et Grands Crus",
+      "publisher": "Domaine Weinbach 公式サイト",
+      "url": "https://www.domaineweinbach.com/fr/les-vins/cuvees-terroirs-grandscrus",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。公式ページにコミューン名が無く area は『シュロスベルクのふもと』まで（外部サイトにはカイゼルスベルクとあるが出典にしていない）。ブドウ品種・アペラシオン・度数はページに無く載せていない。マリア・トゥーンなどの一般論は載せていない。",
+  "updated": "2026-12-23"
+}

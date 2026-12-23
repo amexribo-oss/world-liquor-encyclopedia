@@ -1,0 +1,112 @@
+{
+  "id": "rhum-damoiseau",
+  "name": "ダモワゾー",
+  "nameEn": "Damoiseau",
+  "nameLocal": "Les Rhums Damoiseau",
+  "kana": "だもわぞー",
+  "type": "rum",
+  "country": "gp",
+  "area": "グアドループのグランド＝テール島（ベルヴュー農園）",
+  "maker": "Les Rhums Damoiseau",
+  "summary": "フランス領グアドループのグランド＝テール島で、ラムの蒸溜所。公式サイトは、ベルヴュー農園を拠点とし、日当たりのよい微気候と石灰質の土壌がサトウキビに向くと説明している。",
+  "history": "公式サイトによると、1942年に技師の Roger Damoiseau（父）が荒れたベルヴュー農園を買い、砂糖・菓子・ジャムの製造を再開した後、ラムが主力になった。1968年に息子の Roger が引き継ぎ、1978年に Jean-Luc Damoiseau が蒸留責任者（マスターディスティラー）となった。1989年のハリケーン「ユーゴ」で操業が止まり、家族が資材を再利用して再建したと書かれている。1995年には Hervé Damoiseau が会長を引き継いだ。",
+  "production": "公式サイトの歴史ページによると、サトウキビは2台のシュレッダーと自動化された4台のローラーミルで処理する。製法のページでは、発酵は3つの種付け方法のうち主に「ボトム・オブ・ザ・タンク」方式を使い、蒸留は省エネの二重効用方式を用いると説明している。歴史ページのインタビューでは、蒸留塔は3基で、最も新しい塔はサーモサイフォン方式で蒸気を節約すると語られている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "サトウキビ（ベルヴュー農園の石灰質の土壌で栽培すると説明）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ボトム・オブ・ザ・タンク方式の種付けを主に使う"
+    },
+    {
+      "key": "distillation",
+      "value": "二重効用方式の蒸留"
+    },
+    {
+      "key": "still",
+      "value": "蒸留塔3基（インタビューでの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "White 40%",
+      "abv": "40%",
+      "note": "クラシック・ラム（ホワイト）"
+    },
+    {
+      "name": "White 50%",
+      "abv": "50%",
+      "note": "クラシック・ラム（ホワイト）"
+    },
+    {
+      "name": "White 55%",
+      "abv": "55%",
+      "note": "クラシック・ラム（ホワイト）"
+    },
+    {
+      "name": "Amber 40%",
+      "abv": "40%",
+      "note": "クラシック・ラム（アンバー）"
+    },
+    {
+      "name": "ESB 40%",
+      "abv": "40%",
+      "note": "クラシック・ラム（アンバー）"
+    },
+    {
+      "name": "Dark Woody 40%",
+      "abv": "40%",
+      "note": "クラシック・ラム（アンバー）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our history",
+      "publisher": "Les Rhums Damoiseau 公式サイト（英語版）",
+      "url": "https://rhum-damoiseau.com/en/our-history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Expertise（製法）",
+      "publisher": "Les Rhums Damoiseau 公式サイト（英語版）",
+      "url": "https://rhum-damoiseau.com/en/expertise/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Classic rums",
+      "publisher": "Les Rhums Damoiseau 公式サイト（英語版）",
+      "url": "https://rhum-damoiseau.com/en/classic-rums/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "トップページ（英語版）",
+      "publisher": "Les Rhums Damoiseau 公式サイト",
+      "url": "https://rhum-damoiseau.com/en/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（英語版）。年齢確認なし。創業年の明記が無く（1942年は農園を購入した年）founded は null。歴史ページの内部で購入した場所が Bellevue 農園と Rue Achille René Boisneuf とで食い違うため、場所は書いていない。「Grande-Terre で唯一の蒸溜所」などの記述・受賞は載せていない。Expertise ページは一般論の部分が多く、Damoiseau 自身の記述（ボトム・オブ・ザ・タンク、二重効用）だけを使った。熟成商品の度数は未取得。",
+  "updated": "2026-12-23"
+}

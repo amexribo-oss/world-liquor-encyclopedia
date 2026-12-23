@@ -1,0 +1,95 @@
+{
+  "id": "gambrinus",
+  "name": "ガンブリヌス",
+  "nameEn": "Gambrinus",
+  "kana": "がんぶりぬす",
+  "type": "beer",
+  "country": "cz",
+  "area": "プルゼニ（Plzeň）",
+  "summary": "チェコのビール銘柄。公式サイトは、150年以上ビールを造っていると記し、原料に麦芽・ホップ・水を挙げている。",
+  "production": "公式サイトは、近道をせず正直に造り、実験はしないと説明し、原料に挙げるのは麦芽、ホップ、水の3つ。商品ページでは、ガンブリヌス12は3種類の麦芽で作った「プルゼニの3回ホップを加えたラガー」で、ホップはシュラーデク（Sládek）1品種を最終段階でも加えるとされている。",
+  "taste": "公式の商品ページは、ガンブリヌス10を、さわやかだがしっかりした味わいに心地よい苦みの組み合わせと説明している。ガンブリヌス11については、バランスのよい苦みと、単一品種のホップによる強いホップの香りを挙げている。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "3種類の麦芽",
+      "product": "Gambrinus 12"
+    },
+    {
+      "key": "hops",
+      "value": "シュラーデク（Sládek）1品種。最終段階でも加える",
+      "product": "Gambrinus 12"
+    },
+    {
+      "key": "style",
+      "value": "3回ホップを加えたラガー（公式の表記は 3x chmelený ležák z Plzně）",
+      "product": "Gambrinus 12"
+    },
+    {
+      "key": "style",
+      "value": "無ろ過のラガー（ネフィルトロヴァニー・レジャーク）",
+      "product": "Gambrinus Nefiltrovaný ležák"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gambrinus 10",
+      "note": "公式サイトのビール一覧に掲載。度数の記載は読んだページに無し"
+    },
+    {
+      "name": "Gambrinus 11",
+      "note": "公式サイトのビール一覧に掲載。ホップはシュラーデク1品種"
+    },
+    {
+      "name": "Gambrinus 12",
+      "note": "公式の表記は3回ホップを加えたラガー。3種類の麦芽"
+    },
+    {
+      "name": "Gambrinus Nefiltrovaný ležák",
+      "note": "公式の表示は無ろ過のラガー。ビール酵母が含まれる"
+    },
+    {
+      "name": "Gambrinus Dry",
+      "note": "公式サイトの説明は、発酵度が高く糖分が少ないとするもの"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gambrinus（トップページ）",
+      "publisher": "Gambrinus 公式サイト",
+      "url": "https://www.gambrinus.cz/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "O nás（会社について）",
+      "publisher": "Gambrinus 公式サイト",
+      "url": "https://www.gambrinus.cz/cs/o-nas",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Portfolio（ビール一覧）",
+      "publisher": "Gambrinus 公式サイト",
+      "url": "https://www.gambrinus.cz/cs/portfolio",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。創業年・度数・メーカー名はページに無く null（フッターに Asahi の表記があるが所有の根拠にしていない）。『150年以上』は『ビールを造って』の主語がブランドか会社か不明な書き方のためそのまま記載。FC ヴィクトリア・プルゼニの支援の記述は載せていない。",
+  "updated": "2026-12-23"
+}

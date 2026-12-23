@@ -1,0 +1,108 @@
+{
+  "id": "koestritzer",
+  "name": "ケストリッツァー",
+  "nameEn": "Köstritzer",
+  "nameLocal": "Köstritzer Schwarzbier",
+  "kana": "けすとりっつぁー",
+  "type": "beer",
+  "country": "de",
+  "area": "テューリンゲン州 バート・ケストリッツ（Bad Köstritz）",
+  "maker": "Köstritzer Schwarzbierbrauerei GmbH",
+  "founded": {
+    "year": 1543,
+    "what": "公式の沿革が、「ケストリッツァー・エルプシェンケ（Köstritzer Erbschenke）」が文書に記録された年とするもの（創業年とは明記されていない）"
+  },
+  "summary": "テューリンゲン州のバート・ケストリッツにあるシュヴァルツビア（黒ビール）の醸造所。公式サイトのビール一覧には、シュヴァルツビアのほかケラービア、ペールエール、ピルスなどが並ぶ。",
+  "history": "公式の沿革によると、1696年にロイス伯爵家が領主の醸造所を引き継ぎ、宮廷醸造所として続けた。1948年にテューリンゲン州が接収して国有となり、1991年にビットブルガー醸造所（Bitburger Brauerei Th. Simon GmbH）が引き継いだ。1875年にはルドルフ・ツェルシュが黒ビール醸造所を借り受けたとも記されている。",
+  "production": "公式の商品ページは、シュヴァルツビアでは麦芽が決め手の原料だと述べる。麦芽は醸造用大麦を強く焙煎した焙煎麦芽（Röstmalz）で、これが麦芽の香りと濃い色を生むという。下面発酵（untergärig）のビールとされる。",
+  "taste": "公式の商品ページは、シュヴァルツビアを、独特の麦芽の香りとさわやかな味わいが特徴の下面発酵の黒ビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "下面発酵のシュヴァルツビア（黒ビール）",
+      "product": "Köstritzer Schwarzbier"
+    },
+    {
+      "key": "malt",
+      "value": "醸造用大麦を強く焙煎した焙煎麦芽（Röstmalz）",
+      "product": "Köstritzer Schwarzbier"
+    }
+  ],
+  "products": [
+    {
+      "name": "Köstritzer Schwarzbier",
+      "note": "公式の表示はシュヴァルツビア（下面発酵の黒ビール）"
+    },
+    {
+      "name": "Köstritzer Kellerbier",
+      "note": "公式サイトの一覧では「特別なビール（Spezialitäten）」の区分"
+    },
+    {
+      "name": "Köstritzer Pale Ale",
+      "note": "公式サイトの一覧では「特別なビール（Spezialitäten）」の区分"
+    },
+    {
+      "name": "Köstritzer Edel Pils",
+      "note": "公式サイトの一覧ではピルスの区分"
+    },
+    {
+      "name": "Köstritzer Spezial Pils",
+      "note": "公式サイトの一覧ではピルスの区分"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1696,
+      "what": "ロイス伯爵家（Grafen Reuß）が領主の醸造所を引き継ぎ、宮廷醸造所として続ける"
+    },
+    {
+      "year": 1948,
+      "what": "テューリンゲン州に接収され、国有（Volkseigentum）となる"
+    },
+    {
+      "year": 1991,
+      "what": "ビットブルガー醸造所（Bitburger Brauerei Th. Simon GmbH）が引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Köstritzer（トップページ）",
+      "publisher": "Köstritzer 公式サイト",
+      "url": "http://www.koestritzer.de/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Historie（沿革）",
+      "publisher": "Köstritzer 公式サイト",
+      "url": "https://www.koestritzer.de/brauerei/historie/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Schwarzbier（商品ページ）",
+      "publisher": "Köstritzer 公式サイト",
+      "url": "https://www.koestritzer.de/biere/spezialitaeten/schwarzbier/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。商品ページに度数の記載が無く abv は null。トップページは Bitburger Braugruppe へのリンクがあるが所有の根拠は沿革の1991年の記述のみ。『市場リーダー』『最も人気』などの順位の主張、ゲーテ・ビスマルクの逸話は載せていない。",
+  "updated": "2026-12-23"
+}

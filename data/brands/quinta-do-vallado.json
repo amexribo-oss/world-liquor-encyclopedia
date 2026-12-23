@@ -1,0 +1,107 @@
+{
+  "id": "quinta-do-vallado",
+  "name": "キンタ・ド・ヴァラード",
+  "nameEn": "Quinta do Vallado",
+  "kana": "きんた ど う゛ぁらーど",
+  "type": "wine",
+  "country": "pt",
+  "area": "ドウロ渓谷 ペゾ・ダ・レグア近郊、ドウロ川の支流コルゴ川の岸",
+  "maker": "Quinta do Vallado",
+  "founded": {
+    "year": 1716,
+    "what": "公式サイトが、キンタ（農園）が設立された（established）とする年"
+  },
+  "summary": "ポルトガルのドウロ渓谷にあるキンタ（ワイン農園）。公式サイトによると、1716年に設立され、ドウロ川の支流コルゴ川の岸、ペゾ・ダ・レグアの町の近くにある。",
+  "history": "公式の沿革によると、農園は1818年にアントニオ・ベルナルド・フェレイラが取得し、主な事業は一族のポートワイン商会カーザ・フェレイラを通じたポートワインだった。1987年にカーザ・フェレイラが売却され、1993年からは自社名のワインの生産・瓶詰め・販売に乗り出した。現在は、ドナ・アントニア・アデライデ・フェレイラの子孫が運営に当たっている。",
+  "production": "公式サイトによると、2009年に建てた新しい醸造所で辛口ワインとポートを造り、一部のワインでは花崗岩のラガール（石の槽）での伝統的な足踏みも続けている。同じ年に完成した地下の熟成庫は1,000樽分の容量で、タウニー・ポートは世代を超えて受け継がれた大きな木の樽（トネイス）で長く熟成させる。1993年以降の植え替えでは、新しい区画を1品種ずつ植えたとされる。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "タウニー・ポートは大きな木の樽（トネイス）で長期熟成。地下の熟成庫は1,000樽分の容量",
+      "product": "タウニー・ポート"
+    },
+    {
+      "key": "fermentation",
+      "value": "一部のワインは花崗岩のラガールで伝統的な足踏みを行う"
+    }
+  ],
+  "products": [
+    {
+      "name": "Touriga Nacional",
+      "note": "公式サイトの赤ワイン一覧に掲載（品種名と同じ名称。詳細の記載は無し）"
+    },
+    {
+      "name": "Reserva Vinhas Velhas",
+      "note": "公式サイトの赤ワイン一覧に掲載"
+    },
+    {
+      "name": "Vinha da Granja",
+      "note": "公式サイトの赤ワイン一覧に掲載。公式の沿革は、Vinha da Granja が1929年に植えられた古い畑と記す"
+    },
+    {
+      "name": "Vinha da Coroa",
+      "note": "公式サイトの赤ワイン一覧に掲載。公式の沿革は、Vinha da Coroa が1958年に植えられた古い畑と記す"
+    },
+    {
+      "name": "Adelaide",
+      "note": "公式サイトの一覧に掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1818,
+      "what": "アントニオ・ベルナルド・フェレイラが農園を取得する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Quinta do Vallado（トップページ）",
+      "publisher": "Quinta do Vallado 公式サイト",
+      "url": "https://quintadovallado.com/en/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "History（沿革）",
+      "publisher": "Quinta do Vallado 公式サイト",
+      "url": "https://quintadovallado.com/en/vallado/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "products"
+      ]
+    },
+    {
+      "title": "Wine（ワイン一覧）",
+      "publisher": "Quinta do Vallado 公式サイト",
+      "url": "https://www.quintadovallado.com/en/wines/wine/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Winery and Cellar（醸造所と熟成庫）",
+      "publisher": "Quinta do Vallado 公式サイト",
+      "url": "https://www.quintadovallado.com/en/wines/winery-and-cellar/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。度数・品種・個別ワインの詳細はページに無く載せていない（ワイン一覧は名称のみ。Touriga Nacional 等が品種を示すかはページに記載が無い）。1987年の Casa Ferreira の売却は買い手が出典に無く owners に入れていない。2023年の出資の話など外部報道は出典にしていない。",
+  "updated": "2026-12-23"
+}

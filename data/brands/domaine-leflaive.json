@@ -1,0 +1,95 @@
+{
+  "id": "domaine-leflaive",
+  "name": "ドメーヌ・ルフレーヴ",
+  "nameEn": "Domaine Leflaive",
+  "kana": "どめーぬ るふれーう゛",
+  "type": "wine",
+  "country": "fr",
+  "area": "ブルゴーニュ プリニー＝モンラッシェ（Puligny-Montrachet）",
+  "maker": "Domaine Leflaive",
+  "founded": {
+    "year": 1717,
+    "what": "公式サイトのページタイトルが「depuis 1717（1717年から）」と記す年（何の年かは明記されていない）"
+  },
+  "summary": "ブルゴーニュのプリニー＝モンラッシェにあるワイン生産者。公式サイトによると、モンラッシェをはじめとするグラン・クリュ、プルミエ・クリュ、村名、地方名の各クラスのワインを造る。",
+  "history": "公式サイトによると、2012年から醸造所と貯蔵庫の全面的な改修に取り組んでいる。同じ2012年に建てた「卵の貯蔵庫（cave de l'œuf）」は、ドメーヌの姿勢を形にした最初のものとされる。ヴィンテージの一部を保管庫に残す取り組みは2014年のヴィンテージから始まったと記されている。",
+  "production": "公式サイトによると、収穫は必ず手摘みで、選果台で選別し、ゆっくり圧搾して低温で静置する。熟成は樽で約1年、そのあとステンレスタンクで6か月で、2度目の冬にタンクで同じアペラシオンの原酒を1つのキュヴェに合わせる。瓶詰めまでは約18か月で、タンクはステンレスやコンクリート、卵形のコンクリート容器、大樽を使うとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "グラン・クリュ（モンラッシェを含む4つ）、プルミエ・クリュ（5つ）、村名、ブルゴーニュ地方名の各クラス"
+    },
+    {
+      "key": "age",
+      "value": "樽で約1年、続いてステンレスタンクで6か月。瓶詰めまで約18か月"
+    },
+    {
+      "key": "cask",
+      "value": "樽、大樽（フードル）、ステンレスまたはコンクリートのタンク、卵形のコンクリート容器"
+    }
+  ],
+  "products": [
+    {
+      "name": "Montrachet",
+      "note": "グラン・クリュ。公式サイトは年産300本と記す"
+    },
+    {
+      "name": "Meursault Premier Cru Sous le Dos d'Âne",
+      "note": "プルミエ・クリュ"
+    },
+    {
+      "name": "Chassagne-Montrachet Premier Cru La Maltroie",
+      "note": "プルミエ・クリュ"
+    },
+    {
+      "name": "Mâcon-Verzé Les Chênes",
+      "note": "村名クラスの区画ごとのキュヴェ"
+    },
+    {
+      "name": "Mâcon-Verzé Le Monté",
+      "note": "村名クラスの区画ごとのキュヴェ"
+    },
+    {
+      "name": "Pouilly-Fuissé En Vigneraie",
+      "note": "公式サイトは2020年のヴィンテージからプルミエ・クリュとする"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine Leflaive（トップページ）",
+      "publisher": "Domaine Leflaive 公式サイト",
+      "url": "http://www.leflaive.fr/en/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "L'œuvre du temps（時の営み）",
+      "publisher": "Domaine Leflaive 公式サイト",
+      "url": "https://www.leflaive.fr/fr_FR/l-oeuvre-du-temps",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "spec.age",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "La famille des vins Leflaive（ワインの系列）",
+      "publisher": "Domaine Leflaive 公式サイト",
+      "url": "https://www.leflaive.fr/fr_FR/la-famille-des-vins-leflaive",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。1717年はページタイトルの表記のみで、創業か家系の起点かは不明のため what に明記。農法（ビオディナミ等）の記述はページに無く載せていない。ブドウ品種は各ワインに結びつけた記述が無く grapes は無し。度数は無し。",
+  "updated": "2026-12-23"
+}

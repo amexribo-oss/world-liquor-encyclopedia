@@ -1,0 +1,68 @@
+{
+  "id": "procera-gin",
+  "name": "プロセラ・ジン",
+  "nameEn": "Procera Gin",
+  "kana": "ぷろせら じん",
+  "type": "gin",
+  "country": "ke",
+  "area": "ナイロビ（ケニア）",
+  "maker": "Procera",
+  "summary": "ケニアのジン。公式サイトによると、ケニアの高地の森に自生するジュニペルス・プロセラの、乾燥させていない生の実を使い、ナイロビで蒸留している。",
+  "history": "公式サイトによると、友人たちのグループが「ジンの世界を変えたい」という思いで始めた。ナイロビ近くで自生するジュニペルス・プロセラの森を知り、生のジュニパーの実でジンを造るという発想が出発点になった。故人となったマスターディスティラーの Roger Jorgensen が、ボタニカルを「ピローケース」に入れる最初の方法を考案したという。",
+  "production": "公式サイトによると、ジュニパーの実は標高2,000m以上の野生の森で、地元の人々が手摘みしたものを、乾燥させずに使う。ほかのボタニカルもアフリカ産で、ボタニカルを入れた「ピローケース」をベースのスピリッツに浸し、40℃で浸出させる。蒸留器は230リットルの Müller Aromat ポットスチルで、蒸留中は有機物を直接ポットに入れない。各ボトルには、ボタニカルを乾燥して挽き、ザンジバルのインド洋の海塩と合わせた塩が付くと説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニペルス・プロセラの生の実（標高2,000m以上の野生の森で手摘み）を軸に、アフリカ各地産のボタニカル"
+    },
+    {
+      "key": "still",
+      "value": "230リットルの Müller Aromat ポットスチル"
+    },
+    {
+      "key": "distillation",
+      "value": "ボタニカルを入れた「ピローケース」をスピリッツに浸し、40℃で浸出。蒸留中は有機物を直接ポットに入れない"
+    }
+  ],
+  "products": [
+    {
+      "name": "Blue Dot"
+    },
+    {
+      "name": "Green Dot"
+    },
+    {
+      "name": "Red Dot"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Story",
+      "publisher": "Procera Gin 公式サイト",
+      "url": "https://proceragin.com/pages/story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.botanicals",
+        "spec.still",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Procera Gin 公式サイト",
+      "url": "https://proceragin.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト（Shopify）のみ。トップページに年齢確認（Yes/No）の表示があったが回答せず本文のみ使用。商品ページは429で取得できず、度数・各商品の説明は無し。設立年・創業者名の記載なし。「Kenya's first craft distillery」などの最初の主張・受賞・B Corp の表示は載せていない。トップページの国別表示に米国向けの Procera USA の表記があるが、事業の所有関係は不明のため maker は Procera のみ。",
+  "updated": "2026-12-23"
+}

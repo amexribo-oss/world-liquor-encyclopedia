@@ -1,0 +1,118 @@
+{
+  "id": "champion-breweries",
+  "name": "チャンピオン・ブルワリーズ",
+  "nameEn": "Champion Breweries",
+  "kana": "ちゃんぴおん ぶるわりーず",
+  "type": "beer",
+  "country": "ng",
+  "maker": "Champion Breweries Plc",
+  "founded": {
+    "year": 1974,
+    "what": "公式サイトの歴史ページが、Champion Breweries Plc が7月に登記（incorporated）されたとする年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Champion Lager Beer"
+  },
+  "summary": "ナイジェリアのビール会社。公式サイトによると、ラガーの Champion Lager Beer のほか、Champ Malta など麦芽を使う飲料のシリーズを扱っている。",
+  "history": "公式サイトの歴史ページによると、1974年7月に登記され、1976年に銘柄と事業が始まった（のちに Cross River Breweries Ltd と改称）。1987年に Akwa Ibom 州政府が単独の所有者となり、1992年9月1日に公開有限会社となって Champion Breweries Plc に改称した。1999年に SONA グループが57%を持つ筆頭株主となり、2010年に Heineken NV がその57%を取得した。",
+  "production": "公式サイトの商品ページによると、Champion Lager Beer の原料は水、麦芽（malted barley）、ソルガム、ショ糖、カラメル、ホップで、1976年に発売され、その後何度かリローンチされたと書かれている。",
+  "taste": "公式の商品ページは、Champion Lager Beer を、魅力的な香りをもつ黄金色の飲み物と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、麦芽（malted barley）、ソルガム、ショ糖、カラメル、ホップ",
+      "product": "Champion Lager Beer"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Champion Lager Beer"
+    }
+  ],
+  "products": [
+    {
+      "name": "Champion Lager Beer",
+      "abv": "5%",
+      "note": "ラガー。1976年に発売"
+    },
+    {
+      "name": "Champion Lager Beer with Ginger Extract",
+      "note": "ジンジャーエキスを使うバージョン（公式の商品名）"
+    },
+    {
+      "name": "Champ Malta",
+      "note": "Champ Malta のシリーズ"
+    },
+    {
+      "name": "Champ Malt with Butter Cookies Flavour",
+      "note": "バタークッキー風味の商品名"
+    },
+    {
+      "name": "Champ Malt with Tiger nut",
+      "note": "タイガーナッツを使う商品名"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1987,
+      "what": "Akwa Ibom 州政府が単独の所有者となった（公式の歴史ページの記載。1992年9月まで運営）"
+    },
+    {
+      "year": 1999,
+      "what": "SONA グループが57%を持つ筆頭株主となった"
+    },
+    {
+      "year": 2010,
+      "what": "Heineken NV が SONA の57%を取得した（その持ち分は Consolidated Breweries Plc に移された）"
+    },
+    {
+      "year": 2021,
+      "what": "Heineken の持ち株が85%に増えた"
+    },
+    {
+      "year": 2024,
+      "what": "2月に Heineken NV が持ち分を EnjoyCorp に移す SPA（売買契約）に署名した。ページは完了したかを書いていない"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our History",
+      "publisher": "Champion Breweries 公式サイト",
+      "url": "https://championbreweries.com/our-history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Champion Lager Beer（商品ページ）",
+      "publisher": "Champion Breweries 公式サイト",
+      "url": "https://championbreweries.com/champion-lager-beer/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Champion Breweries 公式サイト",
+      "url": "https://championbreweries.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。年齢確認なし。本社・工場の所在地は公式ページに記載なく area は null。商品ページの『Year Launched』欄は0と表示されており使っていない（1976年は歴史ページと商品本文）。歴史ページ内に社名の変遷（Cross River Breweries）の説明が混在するため、社名の年代は書いていない。2022年の公開買付けなどは載せていない。Champ Malta 系の商品の種類・度数は記載なし。",
+  "updated": "2026-12-23"
+}

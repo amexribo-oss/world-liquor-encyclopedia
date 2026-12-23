@@ -1,0 +1,110 @@
+{
+  "id": "los-muertos-brewing",
+  "name": "ロス・ムエルトス・ブルーイング",
+  "nameEn": "Los Muertos Brewing",
+  "kana": "ろす むえるとす ぶるーいんぐ",
+  "type": "beer",
+  "country": "mx",
+  "area": "ハリスコ州プエルト・バジャルタ（ソナ・ロマンティカとフランシスコ・ビジャ通りの2店）",
+  "maker": "Los Muertos Brewing",
+  "founded": {
+    "year": 2012,
+    "what": "公式サイトが、11月2日（死者の日）にブルワリー（パブ）を開いたとする年"
+  },
+  "summary": "メキシコのプエルト・バジャルタにあるブルワリー併設のパブ。公式サイトによると、ソナ・ロマンティカとフランシスコ・ビジャ通りの2店で、薪窯のピザなどとともにクラフトビールを出している。",
+  "history": "公式サイトによると、ブルワリーは2012年11月2日（死者の日）に開き、最初のビールは同年12月15日に注がれた。ヘッドブルワーは15年以上のホームブルーの経験をもち、米国コロラド州フォートコリンズの Coopersmith's で修業したあと、創業者たちがプエルト・バジャルタに移り住んで、クラフトブルワリーを作ろうとしたと説明している。",
+  "production": "公式サイトによると、メキシコの気候は麦芽やホップの栽培に向かないため、原料は米国とドイツから輸入している。最も難しい工程は冷却で、地下水が北の地域のように冷たくないため、煮沸した麦汁を発酵温度まで冷やすのに苦労すると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "原料は米国とドイツから輸入"
+    },
+    {
+      "key": "malt",
+      "value": "ドイツ産の麦芽、メイズ（トウモロコシ）、ローストした大麦",
+      "product": "Old Town Bock"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー麦芽とウィーン麦芽",
+      "product": "Capitán Kolsch"
+    },
+    {
+      "key": "hops",
+      "value": "ドイツのノーブルホップをマイルドに",
+      "product": "Capitán Kolsch"
+    }
+  ],
+  "products": [
+    {
+      "name": "Old Town Bock",
+      "abv": "5.4%",
+      "note": "ボック"
+    },
+    {
+      "name": "Capitán Kolsch",
+      "abv": "5.0%",
+      "note": "ケルシュ"
+    },
+    {
+      "name": "Agave Maria",
+      "abv": "5.4%",
+      "note": "アンバー・エール"
+    },
+    {
+      "name": "Revenge",
+      "abv": "7.6%",
+      "note": "IPA（ウェストコースト・スタイルと説明）。ドライホップにカスケードを多量に使うと説明"
+    },
+    {
+      "name": "Chachalaca",
+      "abv": "6.5%",
+      "note": "グレープフルーツIPA"
+    },
+    {
+      "name": "El Duderino",
+      "abv": "7.2%",
+      "note": "ヴァニラ・ジャヴァ・ポーター"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Los Muertos Brewing 公式サイト",
+      "url": "https://losmuertosbrewing.com/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Beer（ビール一覧）",
+      "publisher": "Los Muertos Brewing 公式サイト",
+      "url": "https://losmuertosbrewing.com/beer",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Los Muertos Brewing 公式サイト",
+      "url": "https://losmuertosbrewing.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。年齢確認なし。ビール一覧の掲載は現在のタップ（入れ替わる）の表示とみられ、季節品を含む。創業者・オーナーの名は書かれていない。「プエルト・バジャルタ初のクラフトブルワリー」の自称は載せていない。トップページはパブの開店日、Our Story はブルワリーの開店日として2012年11月2日を書いており、同じ日付のため founded に使用。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "gulpener",
+  "name": "ギュルペナー",
+  "nameEn": "Gulpener",
+  "kana": "ぎゅるぺなー",
+  "type": "beer",
+  "country": "nl",
+  "area": "ヒュルペン（Gulpen）",
+  "maker": "Gulpener",
+  "abv": {
+    "value": "6%",
+    "product": "Gulpener Biologisch IPA"
+  },
+  "summary": "オランダのヒュルペン（Gulpen）にあるビール醸造所。公式サイトは、200年以上にわたり醸造に取り組んできたと説明している。",
+  "history": "公式サイトによると、1996年に穀物を世界市場から買うのをやめ、30軒の農家による協同組合トリリグラン（Triligran）を設立した。1997年からは、ヒュルペン近郊のレイメルストク（Reijmerstok）の農家がホップを育てている。2020年にはベルギーのムーラ社と設計した新しい醸造設備を開いた。",
+  "production": "公式サイトによると、大麦などの穀物はトリリグランを通じ、醸造所の近くの農家から調達し、その一部の農家には有機栽培へ切り替える時間を与えたという。水は自社の水源のもので、ホップは近隣のレイメルストクで栽培され、毎年ボランティアと収穫する。新しい醸造設備は、地元の古い品種の穀物も扱えるとしている。",
+  "taste": "公式の商品ページは、ビオロギッシュ IPA（Biologisch IPA）を、ホップの香りが強く、すっきりと苦く、グレープフルーツに少し似た心地よい後味のあるビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "IPA（有機の表示あり）",
+      "product": "Biologisch IPA"
+    },
+    {
+      "key": "hops",
+      "value": "4種類のホップ（レイメルストクの生産者ロジャー・ウータースのホップ）",
+      "product": "Biologisch IPA"
+    },
+    {
+      "key": "water",
+      "value": "自社の水源の水"
+    }
+  ],
+  "products": [
+    {
+      "name": "Biologisch IPA",
+      "abv": "6%",
+      "note": "公式の表示はビオロギッシュ（有機）IPA"
+    },
+    {
+      "name": "Herfstbock",
+      "note": "公式サイトの表示はボック"
+    },
+    {
+      "name": "Lentebock",
+      "note": "公式サイトの表示はボック"
+    },
+    {
+      "name": "Radler",
+      "note": "公式サイトの一覧に0.0%のラドラーがある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gulpener（トップページ）",
+      "publisher": "Gulpener 公式サイト",
+      "url": "http://www.gulpener.nl/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Over ons（会社について）",
+      "publisher": "Gulpener 公式サイト",
+      "url": "https://www.gulpener.nl/over-ons/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Biologisch IPA（商品ページ）",
+      "publisher": "Gulpener 公式サイト",
+      "url": "https://www.gulpener.nl/products/biologisch-ipa/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（本文は WebFetch の要約経由）。創業年・創業者は読んだページに無く founded は null。B Corp 認証の年がページにより2023年・2024年と食い違うため載せていない。Grolsch との協業・省エネの試算・2030年の目標は載せていない。",
+  "updated": "2026-12-23"
+}

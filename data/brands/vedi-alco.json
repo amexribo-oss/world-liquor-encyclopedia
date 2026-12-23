@@ -1,0 +1,121 @@
+{
+  "id": "vedi-alco",
+  "name": "ヴェディ・アルコ",
+  "nameEn": "Vedi Alco",
+  "kana": "ゔぇでぃ あるこ",
+  "type": "wine",
+  "country": "am",
+  "area": "ヴァヨツ・ゾル地方とアララト谷の畑（本社はエレバン、アルメニア）",
+  "maker": "Vedi Alco",
+  "founded": {
+    "year": 1938,
+    "what": "公式サイトが、会社を構成する2つの工場のうち Getap Wine Factory が設立された年（もう1つの Vedi's Wine Factory は1956年）"
+  },
+  "abv": {
+    "value": "13%",
+    "product": "Areni（赤・辛口）"
+  },
+  "summary": "アルメニアのワイン会社。公式サイトによると、ヴァヨツ・ゾルとアララト谷の畑のブドウでワインを造り、コニャックやウォッカなども手がける。本社はエレバンにある。",
+  "history": "公式サイトによると、会社は Getap Wine Factory（1938年設立）と Vedi's Wine Factory（1956年設立）の2つの工場からなり、アルメニアのワイン造りの長い経験を受け継ぐと説明している。畑は2000年から整備・開発してきたとされ、近年はブドウ加工や瓶詰めの設備も新しくしたという。",
+  "production": "公式サイトの畑のページによると、畑はヴァヨツ・ゾルとアララト谷の山麓の丘陵地にあり、標高は800〜1600mで、主に山からの地下水で灌漑している。主力の品種は在来のアレニで、Areni と Getap Vernashen はアレニから造ると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "アレニ（Areni）",
+      "product": "Areni、Getap Vernashen"
+    },
+    {
+      "key": "grapes",
+      "value": "ヴォスケハト（Voskehat）",
+      "product": "Kharji"
+    },
+    {
+      "key": "grapes",
+      "value": "房の上で干したアレニ",
+      "product": "Areni Gold"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で少なくとも2年",
+      "product": "Areni Gold"
+    }
+  ],
+  "products": [
+    {
+      "name": "Areni",
+      "abv": "13%",
+      "note": "赤・辛口。アレニ種"
+    },
+    {
+      "name": "Getap Vernashen",
+      "abv": "12%",
+      "note": "赤・やや甘口。アレニ種"
+    },
+    {
+      "name": "Kharji",
+      "abv": "13%",
+      "note": "白・辛口。ヴォスケハト種"
+    },
+    {
+      "name": "Areni Gold",
+      "abv": "12.5%",
+      "cask": "オーク樽（少なくとも2年）",
+      "note": "赤・辛口のアソート。房の上で干したアレニを使い、公式の商品ページは2010年収穫の販売と表示"
+    },
+    {
+      "name": "Khoran",
+      "abv": "13%",
+      "note": "赤・辛口のアソート。ヴァヨツ・ゾルの在来アレニ。2001年から造られていると説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Company history",
+      "publisher": "Vedi Alco 公式サイト",
+      "url": "http://vedi-alco.am/en/company-history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Our vineyard",
+      "publisher": "Vedi Alco 公式サイト",
+      "url": "http://vedi-alco.am/en/our-vineyard",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Wine（ワイン一覧）",
+      "publisher": "Vedi Alco 公式サイト",
+      "url": "http://vedi-alco.am/en/wine",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Vedi Alco 公式サイト",
+      "url": "http://vedi-alco.am/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（英語版）。年齢確認なし。ワイン一覧には40件ほどの重複を含む表示があり、度数・品種はその表示のとおり。Hayq（1984年収穫）など限定・収集向けの商品の度数は載せていない。畑の広さは本文に数値がなくタイトルの「150 hectare」のみのため載せていない。受賞（金メダル90個以上）・「100種類以上」の自称は載せていない。",
+  "updated": "2026-12-23"
+}

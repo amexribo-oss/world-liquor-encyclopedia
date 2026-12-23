@@ -1,0 +1,119 @@
+{
+  "id": "rhum-bielle",
+  "name": "ビエル",
+  "nameEn": "Rhum Bielle",
+  "nameLocal": "Distillerie Bielle",
+  "kana": "びえる",
+  "type": "rum",
+  "country": "gp",
+  "area": "マリー＝ガラント島",
+  "maker": "Distillerie Bielle",
+  "founded": {
+    "year": 1910,
+    "what": "公式サイトの歴史ページが「la distillerie Bielle est officiellement créée」とする年"
+  },
+  "abv": {
+    "value": "54.5%",
+    "product": "Rhum Vieux 2014（Carafe 2014、brut de fût。70cl）"
+  },
+  "summary": "マリー＝ガラント島にある蒸溜所。公式サイトによると、地元産のサトウキビの搾り汁だけから、島で収穫・蒸留したアグリコール・ラムを造っている。",
+  "history": "公式サイトの歴史ページによると、1769年に Bielle 家がこの島でコーヒー農園を持ち、1826年に Nicolas Bielle が兄弟の Maximilien とともに製糖工場へ転換した。1910年に蒸溜所が正式に作られ、1955年に蒸溜所と農園が Paul Rameaux に売られた。1975年に Dominique Thiery が引き継ぎ、蒸溜所の運営会社 SEDB を設立し、2024年には Philippine Thiéry が父に代わって総責任者（general director）となった。",
+  "production": "公式サイトの製法のページによると、ラムは地元産のサトウキビの搾り汁だけで造り、収穫は大部分が手作業で、搾った後の繊維（バガス）はボイラーの燃料に使う。発酵は約48時間で、ステンレス製の蒸留塔で蒸留し、通常は59%に加水する。熟成のオーク樽にはバーボンやコニャックの古樽が多く、木材風味やカラメルは加えないと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "地元産サトウキビの搾り汁のみ（島で収穫・蒸留）。単一品種のキュヴェもあり、canne grise、genou cassé、baltazia が挙げられている"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵槽で約48時間。できる醪は約5%のアルコール"
+    },
+    {
+      "key": "still",
+      "value": "ステンレス製の蒸留塔"
+    },
+    {
+      "key": "cask",
+      "value": "熟成はオーク樽で、バーボンやコニャックの古樽が多い"
+    },
+    {
+      "key": "filtration",
+      "value": "熟成は「100%自然、木材風味やカラメルの添加なし」と説明"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rhum Vieux 2014（Carafe 2014）",
+      "abv": "54.5%",
+      "age": "12年",
+      "note": "brut de fût（樽出し）の rhum vieux。Gamme Prestige"
+    },
+    {
+      "name": "Bielle 2009 Premium",
+      "age": "12年",
+      "note": "rhum vieux"
+    },
+    {
+      "name": "Bielle 2019",
+      "age": "4年",
+      "note": "rhum vieux。2019年ヴィンテージ"
+    },
+    {
+      "name": "Blanc Canne Bleue",
+      "note": "rhum blanc"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1955,
+      "what": "蒸溜所と農園が Paul Rameaux に売られた（公式の歴史ページの記載）"
+    },
+    {
+      "year": 1975,
+      "what": "Dominique Thiery が引き継ぎ、蒸溜所の運営会社 SEDB（société d'exploitation de la Distillerie Bielle）を設立した（公式の歴史ページの記載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Notre histoire",
+      "publisher": "Distillerie Bielle 公式サイト",
+      "url": "https://www.rhumbielle.com/notre-histoire/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Savoir-faire",
+      "publisher": "Distillerie Bielle 公式サイト",
+      "url": "https://www.rhumbielle.com/savoir-faire/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.still",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Distillerie Bielle 公式サイト",
+      "url": "https://www.rhumbielle.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（フランス語）。トップページに年齢確認（生年の入力）の表示があったが回答せず、本文のみ使用。取得ツールの英訳をもとに確認（固有名詞・語句は原文）。「世界チャンピオン」などの受賞、会社の「Où acheter」記事などは載せていない。公式の歴史ページに『1882–1955年は複数の所有者』という記述があるが年の意味が不明確なため載せていない。サイトはグアドループの一部としてマリー＝ガラント島を扱っているが、本文に明記はないため area は島名のみ。",
+  "updated": "2026-12-23"
+}
