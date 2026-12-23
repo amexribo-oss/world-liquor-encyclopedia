@@ -1,0 +1,133 @@
+{
+  "id": "hansa-borg",
+  "name": "ハンサ・ボルグ",
+  "nameEn": "Hansa Borg Bryggerier",
+  "kana": "はんさ ぼるぐ",
+  "type": "beer",
+  "country": "no",
+  "area": "ノルウェー",
+  "maker": "Hansa Borg & Solera Norge",
+  "founded": {
+    "year": 1997,
+    "what": "公式サイトが、Hansa が家族経営の Borg Bryggeri と合併して Hansa Borg Bryggerier ができたとする年"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "Hansa Pils"
+  },
+  "summary": "ノルウェーの醸造会社。公式サイトによると、Hansa が、サルプスボルグの家族経営の Borg Bryggeri と1997年に合併して生まれた。",
+  "history": "公式サイトによると、1997年に Hansa が、サルプスボルグの家族経営の Borg Bryggeri と合併して、Hansa Borg Bryggerier になった。1999年に Christianssands Bryggeri（CB）を取得し、2002年にコクスタの新しい醸造所が稼働してカルファレットでの醸造を終えた。2022年には Royal Unibrew が単独オーナーになり、社名が Hansa Borg & Solera Norge になった。",
+  "production": "公式サイトの商品ページによると、Hansa Pils の原料は水、麦芽、ホップ。Hansa Spesial IPA はアメリカ産のアロマホップで醸す上面発酵のエールで、Hansa Spesial IPA Extra は、ホップの香りを残すため殺菌をしていない。",
+  "taste": "公式サイトは、Hansa Pils を、特徴があり、香りが良く、苦味がよく整った淡色のビールと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、麦芽、ホップ",
+      "product": "Hansa Pils"
+    },
+    {
+      "key": "hops",
+      "value": "アメリカ産のアロマホップ",
+      "product": "Hansa Spesial IPA"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵",
+      "product": "Hansa Spesial IPA"
+    },
+    {
+      "key": "filtration",
+      "value": "殺菌をしない（ホップの香りを残すため）",
+      "product": "Hansa Spesial IPA Extra"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hansa Pils",
+      "abv": "4.7%",
+      "note": "淡色のビール。原料は水、麦芽、ホップ"
+    },
+    {
+      "name": "Hansa Spesial IPA",
+      "abv": "4.7%",
+      "note": "上面発酵のエール。アメリカ産のアロマホップで醸す"
+    },
+    {
+      "name": "Hansa Spesial IPA Extra",
+      "abv": "6.0%",
+      "note": "上面発酵のエール。殺菌をしていない"
+    },
+    {
+      "name": "Hansa Spesial Porter",
+      "abv": "4.7%",
+      "note": "上面発酵の濃色のビール"
+    },
+    {
+      "name": "Hansa Spesial Sterkøl",
+      "abv": "6.5%",
+      "note": "下面発酵の淡色ビール"
+    },
+    {
+      "name": "Hansa Spesial Bayer",
+      "abv": "4.7%",
+      "note": "商品ページは、濃い金色と説明。外食向けの樽のみの扱いと表示されている"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1997,
+      "what": "Hansa が Borg Bryggeri と合併して Hansa Borg Bryggerier になる"
+    },
+    {
+      "year": 1999,
+      "what": "Christianssands Bryggeri（CB）を取得する"
+    },
+    {
+      "year": 2022,
+      "what": "Royal Unibrew が残りの75%を買い、Hansa Borg Bryggerier の単独オーナーになる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Historie（沿革）",
+      "publisher": "Hansa Borg Bryggerier 公式サイト",
+      "url": "https://www.hansaborg.no/om-hansa-borg/historie/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Produkter / Øl（ビールの区分）",
+      "publisher": "Hansa Borg Bryggerier 公式サイト",
+      "url": "https://www.hansaborg.no/produkter/ol/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Hansa（商品一覧）",
+      "publisher": "Hansa Borg Bryggerier 公式サイト",
+      "url": "https://www.hansaborg.no/produkter/ol/hansa/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.hops",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。商品ページ（Hansa）にビアスタイルの明示は無く、記述からの判断のため style は載せていない。クリスマス・季節商品は載せていない。Nøgne Ø 株式の取得・売却（2013〜2020年）は別銘柄の話のため owners に入れていない。",
+  "updated": "2026-12-23"
+}

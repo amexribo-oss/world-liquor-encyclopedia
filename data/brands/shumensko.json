@@ -1,0 +1,115 @@
+{
+  "id": "shumensko",
+  "name": "シュメンスコ",
+  "nameEn": "Shumensko",
+  "nameLocal": "Шуменско",
+  "kana": "しゅめんすこ",
+  "type": "beer",
+  "country": "bg",
+  "area": "シュメン（ブルガリア）",
+  "maker": "Шуменско пиво（Shumensko Pivo）",
+  "founded": {
+    "year": 1882,
+    "what": "公式サイトの沿革が、10月26日に6人の創業者がシュメンでビール会社を設立したとする年"
+  },
+  "abv": {
+    "value": "5.3%",
+    "product": "Shumensko Special（Шуменско специално）"
+  },
+  "summary": "ブルガリアのシュメンで造られているビールのブランド。公式サイトの沿革は、1882年に6人の創業者がシュメンでビール会社を設立したところから始まる。",
+  "history": "公式サイトの沿革によると、1882年10月26日に6人の創業者がシュメンでビール会社を設立し、1883年に醸造所の建物が完成して1,000ヘクトリットルのビールが造られた。1966年に「Shumensko Special」（愛称 Bombichkata）の生産が始まり、2022年の140周年には「Shumensko 100% Malt」が通常の商品に加わった。",
+  "production": "公式サイトによると、「Shumensko 100% Malt」の原料はホップ、水、酵母、麦芽の4つだけで、「Shumensko Svetlo」は2種類のホップを組み合わせている。「Shumensko Special」はシュメンの醸造所だけで造られていると商品ページにある。",
+  "taste": "公式サイトは、「Shumensko Special」を、Shumensko Svetlo よりアルコール度が高く、コクがあって苦味がはっきり感じられるラガーと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Shumensko Special"
+    },
+    {
+      "key": "style",
+      "value": "ラガー（麦芽100%）",
+      "product": "Shumensko 100% Malt"
+    },
+    {
+      "key": "hops",
+      "value": "2種類のホップの組み合わせ",
+      "product": "Shumensko Svetlo"
+    },
+    {
+      "key": "ingredients",
+      "value": "ホップ、水、酵母、麦芽（麦芽100%）",
+      "product": "Shumensko 100% Malt"
+    }
+  ],
+  "products": [
+    {
+      "name": "Shumensko Svetlo（Шуменско светло）",
+      "abv": "4.8%",
+      "note": "軽い淡色ビール。2種類のホップを組み合わせる"
+    },
+    {
+      "name": "Shumensko 100% Malt（Шуменско 100% малц）",
+      "abv": "5%",
+      "note": "ラガー。原料はホップ、水、酵母、麦芽"
+    },
+    {
+      "name": "Shumensko Special（Шуменско специално）",
+      "abv": "5.3%",
+      "note": "愛称 Bombichkata。1966年に生産が始まったと沿革にある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "История（沿革）",
+      "publisher": "Шуменско 公式サイト",
+      "url": "http://www.shumensko.bg/bg/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Шуменско светло（商品ページ）",
+      "publisher": "Шуменско 公式サイト",
+      "url": "http://www.shumensko.bg/bg/products/product/1",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Шуменско 100% малц（商品ページ）",
+      "publisher": "Шуменско 公式サイト",
+      "url": "http://www.shumensko.bg/bg/products/product/2",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Шуменско специално（商品ページ）",
+      "publisher": "Шуменско 公式サイト",
+      "url": "http://www.shumensko.bg/bg/products/product/3",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "maker",
+        "production",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。トップページのフッターが Carlsberg Group の法務ページへリンクしているが、所有関係は沿革に記載が無いため載せていない。商品ページの賞・評価的な表現は採用していない。",
+  "updated": "2026-12-23"
+}

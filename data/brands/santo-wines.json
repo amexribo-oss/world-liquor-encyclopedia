@@ -1,0 +1,115 @@
+{
+  "id": "santo-wines",
+  "name": "サント・ワインズ",
+  "nameEn": "Santo Wines",
+  "nameLocal": "Union of Santorini Cooperatives",
+  "kana": "さんと わいんず",
+  "type": "wine",
+  "country": "gr",
+  "area": "サントリーニ島 ピルゴス（ギリシャ）",
+  "maker": "Union of Santorini Cooperatives（サントリーニ島の生産者組合）",
+  "founded": {
+    "year": 1911,
+    "what": "公式サイトが、のちに Union of Santorini Cooperatives（Santo Wines）となる Santorini Vine & Wine Protection Fund の始まりとする年"
+  },
+  "summary": "サントリーニ島のピルゴスに拠点を置く、島の生産者による組合 Union of Santorini Cooperatives のワインと食品のブランド。公式サイトは、島のブドウ栽培者のための組織だと説明している。",
+  "history": "公式サイトの年表によると、前身の Santorini Vine & Wine Protection Fund は1911年に始まり、1947年に Union of Santorini Cooperatives（Santo Wines）へ改組された。1971年にアシルティコとニクテリがサントリーニのPDOを受け、1985年には「Santo Wines」のブランドでPDOサントリーニ・ワインが瓶詰めされた。2002年にはヴィンサントもPDOを受けている。",
+  "production": "公式サイトによると、ピルゴス村のワイナリーは、ポンプの代わりに重力を使って、ブドウの受け入れから瓶詰めまでの間にもろみやワインを移動させている。商品ページには、アシルティコを主体とするPDOサントリーニのワインや、アシルティコとアイダニから造るヴィンサントが並ぶ。",
+  "taste": "商品ページは、「Santorini Assyrtiko」を、口当たりはドライで、きりっとした酸があり、ミネラル感と柑橘のような果実味があると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "PDO サントリーニ（アシルティコとニクテリは1971年、ヴィンサントは2002年にPDOを受けたと年表にある）"
+    },
+    {
+      "key": "grapes",
+      "value": "アシルティコ100%",
+      "product": "Santorini Assyrtiko"
+    },
+    {
+      "key": "grapes",
+      "value": "アシルティコ85%・アテリ10%・アイダニ5%",
+      "product": "Santorini Nykteri"
+    },
+    {
+      "key": "grapes",
+      "value": "アシルティコ85%・アイダニ15%",
+      "product": "Vinsanto"
+    }
+  ],
+  "products": [
+    {
+      "name": "Santorini Assyrtiko",
+      "note": "アシルティコ100%。商品ページは、ドライで酸がきりっとしていると説明"
+    },
+    {
+      "name": "Santorini Nykteri",
+      "note": "アシルティコ85%・アテリ10%・アイダニ5%"
+    },
+    {
+      "name": "Santorini Assyrtiko Grande Reserve",
+      "note": "アシルティコ100%。商品ページは、金色でフルボディと説明"
+    },
+    {
+      "name": "Santorini Thira Kori",
+      "note": "ティラシア島（Thirasia）産のアシルティコ100%"
+    },
+    {
+      "name": "Vinsanto",
+      "note": "アシルティコ85%・アイダニ15%"
+    },
+    {
+      "name": "Vinsanto 12 Years",
+      "age": "12年",
+      "note": "アシルティコ85%・アイダニ15%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our story / About us（会社の紹介）",
+      "publisher": "Santo Wines 公式サイト",
+      "url": "https://santowines.gr/our-story/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our story / Milestones（年表）",
+      "publisher": "Santo Wines 公式サイト",
+      "url": "https://santowines.gr/our-story/milestones",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our story / Facilities（施設）",
+      "publisher": "Santo Wines 公式サイト",
+      "url": "https://santowines.gr/our-story/facilities",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Wines / Santorini PDO（商品一覧）",
+      "publisher": "Santo Wines 公式サイト",
+      "url": "https://santowines.gr/wines/santorini-pdo",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。ページに年齢確認（YES/NO）の表示があったが回答せず、取得できた本文のみを使用。度数は商品ページに記載なし。ワイナリーの開設年は年表（1993年）と施設ページ（1992年）で食い違うため年は載せていない。",
+  "updated": "2026-12-23"
+}

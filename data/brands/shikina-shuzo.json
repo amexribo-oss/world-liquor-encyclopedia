@@ -1,0 +1,128 @@
+{
+  "id": "shikina-shuzo",
+  "name": "識名酒造（時雨）",
+  "nameEn": "Shikina Shuzo (Shigure)",
+  "kana": "しきなしゅぞう しぐれ",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県那覇市首里赤田町2丁目48",
+  "maker": "有限会社識名酒造",
+  "founded": {
+    "year": 1918,
+    "what": "識名酒造の創業（大正7年、首里の赤田町）"
+  },
+  "abv": {
+    "value": "42度",
+    "product": "時雨 熟成7年古酒（720ml）"
+  },
+  "summary": "沖縄県那覇市首里の識名酒造が造る泡盛。公式サイトは、「時雨」の古酒や甕貯蔵の商品を紹介している。",
+  "history": "識名酒造は公式サイトの会社概要で、大正7年（1918年）に首里の城下、赤田町で創業したとしている。沖縄県酒造組合のページも、1918年に首里城のふもとの赤田町で創業したと紹介している。",
+  "production": "公式サイトの「泡盛ができるまで」は、蒸米に黒麹菌を種付けして約2日間寝かせて米麹を造り、酵母と水を加えて約2週間発酵させてもろみにすると説明している。もろみは単式蒸留器で蒸溜し、原酒を貯蔵タンクやカメ（甕）で熟成させるという。",
+  "specs": [
+    {
+      "key": "koji",
+      "value": "黒麹菌（米麹は蒸米に種付けして約2日間寝かせて造る）"
+    },
+    {
+      "key": "fermentation",
+      "value": "米麹に酵母と水を加え、約2週間アルコール発酵"
+    },
+    {
+      "key": "distillation",
+      "value": "単式蒸留器による蒸溜"
+    },
+    {
+      "key": "cask",
+      "value": "貯蔵タンクやカメ（甕）で熟成"
+    },
+    {
+      "key": "cask",
+      "value": "甕貯蔵",
+      "product": "時雨 甕貯蔵"
+    },
+    {
+      "key": "age",
+      "value": "熟成7年",
+      "product": "時雨 熟成7年古酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "時雨 熟成7年古酒",
+      "abv": "42度",
+      "age": "熟成7年",
+      "note": "720ml。"
+    },
+    {
+      "name": "秘蔵古酒15年 時雨",
+      "abv": "41度",
+      "note": "600ml。"
+    },
+    {
+      "name": "時雨 甕貯蔵",
+      "abv": "25度",
+      "cask": "甕",
+      "note": "720ml。"
+    },
+    {
+      "name": "和尊（4社共同開発）",
+      "abv": "40度",
+      "note": "720ml。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "識名酒造（トップページ）",
+      "publisher": "有限会社識名酒造",
+      "url": "http://www.shikinashuzo.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "area",
+        "maker",
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "識名酒造について（会社概要・沿革）",
+      "publisher": "有限会社識名酒造",
+      "url": "https://www.shikinashuzo.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "識名酒造のこだわり（泡盛ができるまで）",
+      "publisher": "有限会社識名酒造",
+      "url": "https://www.shikinashuzo.com/policy/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.koji",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "識名酒造（酒造所紹介）",
+      "publisher": "沖縄県酒造組合",
+      "url": "https://okinawa-awamori.or.jp/distilleries/shikina/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。会社概要は『設立 大正7年』と『創業 大正7年』の両方が同ページにあり同年。受賞歴・『最古』は書いていない。『泡盛ができるまで』ページは一般的な泡盛の説明と会社の工程が混在するので、工程の事実のみ。原料米・水の記載は書いていない。",
+  "updated": "2026-12-23"
+}

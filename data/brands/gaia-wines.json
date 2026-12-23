@@ -1,0 +1,108 @@
+{
+  "id": "gaia-wines",
+  "name": "ガイア・ワインズ",
+  "nameEn": "Gaia Wines",
+  "kana": "がいあ わいんず",
+  "type": "wine",
+  "country": "gr",
+  "area": "ネメア（コウツィ、ペロポネソス半島）とサントリーニ島",
+  "maker": "Gaia Wines",
+  "founded": {
+    "year": 1994,
+    "what": "公式サイトが、Gaia Wines の設立とする年（創業者はヤニス・パラスケヴォプロスとレオン・カラツァロス）"
+  },
+  "summary": "ギリシャのネメアとサントリーニ島に拠点を持つワイナリー。公式サイトによると、ネメアはアギオルギティコ、サントリーニ島はアシルティコの産地だと説明している。",
+  "history": "公式サイトによると、1994年にヤニス・パラスケヴォプロス（ボルドー第3大学の醸造学の博士）とレオン・カラツァロスが設立し、同じ年にサントリーニの白ワイン「Thalassitis」が登場した。1997年にネメアのコウツィに自社畑と醸造所が加わった。沿革には、2009年に Thalassitis の瓶を海に沈めて熟成させたことと、2014年に2009年産の海中熟成のものが現れたことも記されている。",
+  "production": "公式サイトによると、ネメアの畑は急な斜面で標高450〜550メートル、浅い粘土層（70〜80センチ）がある。「Gaia Estate」はアギオルギティコで、発酵後の長い浸漬を行い、新品の225リットルのフレンチオーク樽で最低12か月熟成させ、冷却もろ過もせずに樽から直接瓶詰めする。",
+  "taste": "公式サイトは、「Gaia Estate」を、深い赤黒色で、果実、樽、バニラ、カーネーションの香りがあり、フルボディで構成がしっかりしていて余韻が長いと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "PDO ネメア",
+      "product": "Gaia Estate"
+    },
+    {
+      "key": "grapes",
+      "value": "アギオルギティコ",
+      "product": "Gaia Estate"
+    },
+    {
+      "key": "cask",
+      "value": "新品の225リットルのフレンチオーク樽で最低12か月",
+      "product": "Gaia Estate"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却もろ過もせず、樽から直接瓶詰め",
+      "product": "Gaia Estate"
+    },
+    {
+      "key": "grapes",
+      "value": "アギオルギティコとシラーのブレンド",
+      "product": "Gaia S"
+    },
+    {
+      "key": "grapes",
+      "value": "アギオルギティコとヴェルツァミのブレンド",
+      "product": "Optimus"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gaia Estate",
+      "cask": "新品の225リットルのフレンチオーク樽",
+      "age": "最低12か月",
+      "note": "ネメアのPDO。アギオルギティコ"
+    },
+    {
+      "name": "Thalassitis",
+      "note": "サントリーニの白ワイン。沿革では1994年に登場したとされる"
+    },
+    {
+      "name": "Gaia S",
+      "note": "アギオルギティコとシラーのブレンド。沿革では2006年に登場"
+    },
+    {
+      "name": "Optimus",
+      "note": "アギオルギティコとヴェルツァミのブレンド。沿革では2024年に登場"
+    },
+    {
+      "name": "Assyrtiko by Gaia, Wild Ferment",
+      "note": "沿革では2008年に登場"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About us（会社について）",
+      "publisher": "Gaia Wines 公式サイト",
+      "url": "https://gaiawines.gr/en/about-en/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Gaia Estate（商品ページ）",
+      "publisher": "Gaia Wines 公式サイト",
+      "url": "https://gaiawines.gr/en/ktima-gaias-en/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。年齢確認の表示（18歳以上）があったが操作せず、取得できた本文のみを使用。度数は読んだページに記載なし。サントリーニの醸造所の所在は資料により食い違うため載せていない。受賞歴は載せていない。",
+  "updated": "2026-12-23"
+}

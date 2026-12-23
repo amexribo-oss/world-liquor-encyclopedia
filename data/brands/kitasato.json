@@ -1,0 +1,147 @@
+{
+  "id": "kitasato",
+  "name": "喜多里（札幌酒精工業）",
+  "nameEn": "Kitasato (Sapporo Shusei)",
+  "kana": "きたさと",
+  "type": "shochu",
+  "country": "jp",
+  "area": "北海道檜山郡厚沢部町（札幌酒精工業の厚沢部工場）",
+  "maker": "札幌酒精工業株式会社",
+  "founded": {
+    "year": 2004,
+    "what": "本格焼酎「喜多里」の発売"
+  },
+  "abv": {
+    "value": "25度",
+    "product": "本格芋焼酎 喜多里（720ml）"
+  },
+  "summary": "札幌酒精工業が北海道の厚沢部町の自社工場で造る本格焼酎のシリーズ。公式サイトは、さつまいも・じゃがいも・昆布・麦の焼酎を紹介している。",
+  "history": "札幌酒精工業は公式サイトの企業情報で、1933年に札幌で焼酎メーカーとして創立したとしている。本格焼酎「喜多里」は2004年に発売し、厚沢部工場は2006年に完成したと沿革に書かれている。",
+  "production": "公式サイトの「喜多里ストーリー」は、芋焼酎の主原料を北海道厚沢部町で育った黄金千貫とし、二次もろみは2〜4週間で発酵が完了すると説明している。蒸留はポットスチル（単式蒸留機）で行い、原酒を貯蔵タンクで熟成させたのち、地下室で甕貯蔵すると書かれている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつまいも（北海道産）、米こうじ（北海道産米）",
+      "product": "本格芋焼酎 喜多里"
+    },
+    {
+      "key": "ingredients",
+      "value": "じゃがいも（北海道産）、米こうじ（北海道産米）",
+      "product": "本格じゃがいも焼酎 喜多里"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦（北海道産）、昆布（北海道産）",
+      "product": "本格昆布焼酎 喜多里"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦（北海道産）、大麦こうじ",
+      "product": "本格麦焼酎 喜多里"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧蒸留と常圧蒸留のブレンド",
+      "product": "本格芋焼酎 喜多里"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧蒸留",
+      "product": "本格じゃがいも焼酎 喜多里"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧蒸留",
+      "product": "本格昆布焼酎 喜多里"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧蒸留",
+      "product": "本格麦焼酎 喜多里"
+    },
+    {
+      "key": "still",
+      "value": "ポットスチル（単式蒸留機）",
+      "product": "本格芋焼酎 喜多里"
+    },
+    {
+      "key": "fermentation",
+      "value": "二次もろみは2〜4週間で発酵が完了",
+      "product": "本格芋焼酎 喜多里"
+    }
+  ],
+  "products": [
+    {
+      "name": "本格芋焼酎 喜多里",
+      "abv": "25度",
+      "note": "720ml。黄金千貫（北海道厚沢部町の契約農場で栽培）を使うと書かれている。"
+    },
+    {
+      "name": "本格じゃがいも焼酎 喜多里",
+      "abv": "25度",
+      "note": "720ml。北海道厚沢部町で栽培されたメークインを使うと書かれている。"
+    },
+    {
+      "name": "本格昆布焼酎 喜多里",
+      "abv": "25度",
+      "note": "720ml。白口浜真昆布を使うと書かれている。"
+    },
+    {
+      "name": "本格麦焼酎 喜多里",
+      "abv": "25度",
+      "note": "720ml。北海道の道南地域で契約栽培された二条大麦を使うと書かれている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "札幌酒精工業株式会社（トップページ）",
+      "publisher": "札幌酒精工業株式会社",
+      "url": "https://www.sapporo-shusei.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "本格焼酎 喜多里",
+      "publisher": "札幌酒精工業株式会社",
+      "url": "https://www.sapporo-shusei.jp/kitasato/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.ingredients",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "喜多里ストーリー",
+      "publisher": "札幌酒精工業株式会社",
+      "url": "https://www.sapporo-shusei.jp/story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.fermentation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "企業情報",
+      "publisher": "札幌酒精工業株式会社",
+      "url": "https://www.sapporo-shusei.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "企業情報ページは WebFetch が英語で要約。年表は発売2004年・厚沢部工場2006年。喜多里ストーリーは芋焼酎（黄金千貫）の工程。手作業は書かない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "dansk-mjod",
+  "name": "ダンスク・ミョズ",
+  "nameEn": "Dansk Mjød",
+  "kana": "だんすく みょず",
+  "type": "mead",
+  "country": "dk",
+  "area": "ビルン（ユトランド半島中部、デンマーク）",
+  "maker": "Dansk Mjød",
+  "founded": {
+    "year": 1994,
+    "what": "公式サイトが、このブルワリーでミードが造られてきた期間の起点とする年（会社の設立年とは記載されていない）"
+  },
+  "summary": "デンマーク中部ユトランドのビルン（Billund）にある、家族経営の小さなミード醸造所。公式サイトは、天然の素材と伝統的なレシピで造っていると説明している。",
+  "history": "公式サイトによると、このブルワリーでは1994年からミード（mjød）が造られている。家族経営の小さな会社で、オーナーで醸造責任者のMichael Brogaardが運営し、少人数のスタッフが製造と販売を担う。",
+  "production": "公式サイトによると、天然の素材と伝統的なレシピでミードを造っている。自社で開発した醸造設備を使うため、同じレシピと設備でなければ再現できないと説明している。",
+  "taste": "公式サイトの商品ページは、「Vikinge Runer」を酸味のあるサクランボ、タスマニアン・ペッパー、温かみのあるスパイス入り、「Odin's Skull」を酸味のあるリンゴとほのかなシナモン入りと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "24種のハーブ",
+      "product": "Jyde Mjød"
+    },
+    {
+      "key": "style",
+      "value": "香り高く、甘口で、セミドライ（商品ページの表現）",
+      "product": "Gl. Dansk Mjød"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vikinge Runer",
+      "note": "酸味のあるサクランボ、タスマニアン・ペッパー、温かみのあるスパイス入り"
+    },
+    {
+      "name": "Odin's Skull",
+      "note": "酸味のあるリンゴとほのかなシナモン入り"
+    },
+    {
+      "name": "Viking Blod",
+      "note": "ハイビスカス由来の、甘く花のような風味と商品ページにある"
+    },
+    {
+      "name": "Gl. Dansk Mjød",
+      "note": "商品ページは、香り高く、甘口でセミドライと紹介"
+    },
+    {
+      "name": "Skjalde Mjød",
+      "note": "商品ページは、まろやかでアーモンドをほのかに感じると紹介"
+    },
+    {
+      "name": "Jyde Mjød",
+      "note": "24種のハーブ入り"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dansk Mjød（トップページ）",
+      "publisher": "Dansk Mjød 公式サイト",
+      "url": "http://mjod.dk/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Om Dansk Mjød（会社について）",
+      "publisher": "Dansk Mjød 公式サイト",
+      "url": "http://mjod.dk/om-dansk-mjoed",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Vores produkter（商品一覧）",
+      "publisher": "Dansk Mjød 公式サイト",
+      "url": "http://mjod.dk/vores-produkter",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。度数・蜂蜜の調達・発酵や樽熟成の詳細は読んだページに無く abv は null。公式サイトに18歳以上の年齢確認表示があったが操作せず、取得できた本文のみを使用。",
+  "updated": "2026-12-23"
+}

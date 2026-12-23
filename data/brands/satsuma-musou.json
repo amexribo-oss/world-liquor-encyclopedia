@@ -1,0 +1,128 @@
+{
+  "id": "satsuma-musou",
+  "name": "さつま無双",
+  "nameEn": "Satsuma Musou",
+  "kana": "さつまむそう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県鹿児島市七ツ島1丁目1番17",
+  "maker": "さつま無双株式会社",
+  "founded": {
+    "year": 1966,
+    "what": "さつま無双株式会社の創業（昭和41年、鹿児島県酒造協業組合の統一銘柄として発足）"
+  },
+  "abv": {
+    "value": "25度",
+    "product": "さつま無双 -黒無双- 1800ml"
+  },
+  "summary": "鹿児島市のさつま無双株式会社が造る本格焼酎の銘柄。公式サイトは、赤ラベルや黒無双などの芋焼酎を紹介している。",
+  "history": "公式サイトの会社概要によると、昭和41年に鹿児島県酒造協業組合の統一銘柄として発足し、昭和45年10月にさつま無双株式会社に組織変更した。平成16年5月には三和酒造株式会社と事業提携したと沿革に書かれている。",
+  "production": "公式サイトの「こだわり」には、原料のさつまいもは品種ごとに味わいが変わり、黄金千貫、白豊芋、紅さつま、安納芋を紹介している。割り水には七窪水源地の湧水を使うと説明している。原料一覧のページは、さつまいもは全て鹿児島県産としている。",
+  "taste": "公式サイトの商品ページは、赤ラベルをさつまいもの自然な風味がしっかり味わえるすっきりした飲み口、黒無双を黒麹のコクと香ばしさを引き立て、キレのある後味と芳醇な香りを実現した味わいと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつまいも（鹿児島県産）"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "さつま無双 赤ラベル"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "さつま無双 -黒無双-"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "さつま無双 赤ラベル"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "さつま無双 -黒無双-"
+    },
+    {
+      "key": "water",
+      "value": "七窪水源地の湧水（割り水として使用）"
+    }
+  ],
+  "products": [
+    {
+      "name": "さつま無双 赤ラベル",
+      "abv": "25度",
+      "note": "1800ml。原材料はさつまいも、白麹、常圧蒸留。"
+    },
+    {
+      "name": "さつま無双 -黒無双-",
+      "abv": "25度",
+      "note": "1800ml。原材料はさつまいも、黒麹、常圧蒸留。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要・沿革",
+      "publisher": "さつま無双株式会社",
+      "url": "https://satsumamusou.co.jp/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "さつま無双 こだわり",
+      "publisher": "さつま無双株式会社",
+      "url": "https://satsumamusou.co.jp/detail",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "さつま無双商品 原料一覧表",
+      "publisher": "さつま無双株式会社",
+      "url": "https://satsumamusou.co.jp/ingredients",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "さつま無双 -黒無双- 1800ml",
+      "publisher": "さつま無双株式会社",
+      "url": "https://satsumamusou.co.jp/products/sm_kuro_1800ml/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "taste",
+        "products",
+        "spec.koji",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "さつま無双 赤ラベル 1800ml",
+      "publisher": "さつま無双株式会社",
+      "url": "https://satsumamusou.co.jp/products/sm_aka_1800ml/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.koji",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。『こだわり』ページの貯蔵（甕・樽・タンク）の説明は一般論が混ざるため使っていない。商品一覧は度数等が一覧に無く、個別ページを確認できた2商品のみ。",
+  "updated": "2026-12-23"
+}

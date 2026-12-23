@@ -1,0 +1,119 @@
+{
+  "id": "sakimoto-shuzosho-yonaguni",
+  "name": "崎元酒造所（花酒 与那国・与那国）",
+  "nameEn": "Sakimoto Shuzosho (Yonaguni)",
+  "kana": "さきもとしゅぞうしょ よなぐに",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県八重山郡与那国町字与那国2329番地",
+  "maker": "崎元酒造所",
+  "founded": {
+    "year": 1927,
+    "what": "農業を本業とする17人の出資者による共同の酒造所の設立（昭和2年）。昭和46年に崎元酒造所として独立"
+  },
+  "abv": {
+    "value": "43度",
+    "product": "与那国（720ml）"
+  },
+  "summary": "沖縄県与那国町の崎元酒造所が造る泡盛と花酒。公式サイトは、泡盛を昔ながらの直火加熱式の単式蒸留機で蒸留していると説明している。",
+  "history": "公式サイトによると、昭和2年に農業を本業とする17人の出資者が共同の酒造所を設立し、昭和46年に先代の崎元初氏が崎元酒造所として独立した。平成18年4月にはティンダハナタの頂上付近へ移転したと書かれている。",
+  "production": "公式サイトの製造工程では、タイ由来のインディカ米を使い、蒸米に種麹を植えて約2日間かけて麹を造り、水と米麹に泡盛酵母を加えて19日間かけてもろみを発酵させる。熟成したもろみは単式蒸留機で蒸留し、蒸留の初めに出てくる酒を「花酒」と呼ぶと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "タイ由来のインディカ米"
+    },
+    {
+      "key": "koji",
+      "value": "蒸米に種麹を植え付け、約2日間かけて麹を造る"
+    },
+    {
+      "key": "yeast",
+      "value": "泡盛酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "水と米麹に泡盛酵母を加え、19日間かけて発酵"
+    },
+    {
+      "key": "distillation",
+      "value": "単式蒸留機による蒸留（直火加熱式）"
+    },
+    {
+      "key": "age",
+      "value": "ろ過後、貯蔵タンクで熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "花酒 与那国",
+      "abv": "60度",
+      "note": "1,800ml。"
+    },
+    {
+      "name": "花織酒",
+      "abv": "60度",
+      "note": "500ml。"
+    },
+    {
+      "name": "華五水",
+      "abv": "60度",
+      "note": "300ml。"
+    },
+    {
+      "name": "与那国",
+      "abv": "43度",
+      "note": "720ml。"
+    },
+    {
+      "name": "海波（かいは）",
+      "abv": "30度",
+      "note": "にごり泡盛。1,800ml。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "崎元酒造所（トップページ）",
+      "publisher": "崎元酒造所",
+      "url": "https://www.sakimotoshuzo.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "製造工程",
+      "publisher": "崎元酒造所",
+      "url": "https://www.sakimotoshuzo.com/process",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "花酒について",
+      "publisher": "崎元酒造所",
+      "url": "https://www.sakimotoshuzo.com/hanazake",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。昭和2年=1927年に換算。花酒の『与那国島でのみ』などの一般説明は使っていない。黒麹・水の記載なし。手作業は書かない。",
+  "updated": "2026-12-23"
+}

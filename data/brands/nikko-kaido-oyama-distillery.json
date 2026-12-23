@@ -1,0 +1,121 @@
+{
+  "id": "nikko-kaido-oyama-distillery",
+  "name": "日光街道 小山蒸溜所（哲／TETSU）",
+  "nameEn": "Nikko Kaido Oyama Distillery (TETSU)",
+  "kana": "にっこうかいどうおやまじょうりゅうしょ てつ",
+  "type": "whisky",
+  "country": "jp",
+  "area": "栃木県小山市大字粟宮1452",
+  "maker": "西堀酒造株式会社",
+  "founded": {
+    "year": 2022,
+    "what": "日光街道 小山蒸溜所の開設（西堀酒造の敷地内）"
+  },
+  "summary": "栃木県小山市の西堀酒造の敷地内にある蒸溜所で、ウイスキー「哲／TETSU」を造っている。清酒酵母で仕込む点を公式サイトが紹介している。",
+  "history": "西堀酒造は公式サイトの会社概要で、創業を明治5年（1872年）としている。日光街道 小山蒸溜所は2022年に同社の敷地内に開設され、ウイスキー「哲／TETSU」は2025年10月に発売された。",
+  "production": "公式サイトによると、蒸溜所では日光山系の伏流水を仕込みに使い、純国産の清酒酵母で発酵させる。蒸留器は内部に銅板を貼った国産のステンレス製で、常圧と減圧を組み合わせた蒸留ができる。シングルモルトは麦芽100%、シングルグレーンは麦芽と米粉を原料にすると説明している。",
+  "taste": "ブランドサイトは、哲／TETSU REFINE【錬】をマーマレードを思わせる柑橘感と和菓子のような甘さがあり余韻は軽やかな味わいと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "日光山系の自然伏流水（敷地内の井戸）"
+    },
+    {
+      "key": "yeast",
+      "value": "純国産の清酒酵母"
+    },
+    {
+      "key": "still",
+      "value": "内部に銅板を貼った国産ステンレス製蒸留器（常圧と減圧を組み合わせたハイブリッド蒸留が可能）"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽100%",
+      "product": "シングルモルトウイスキー"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽と米粉",
+      "product": "シングルグレーンウイスキー"
+    },
+    {
+      "key": "ingredients",
+      "value": "吟醸酒造の精米工程で生まれる米粉",
+      "product": "哲/TETSU REFINE【錬】"
+    },
+    {
+      "key": "cask",
+      "value": "日光東照宮御神木杉から仕立てた和樽で追熟",
+      "product": "哲/TETSU NIKKO Edition 2026"
+    },
+    {
+      "key": "cask",
+      "value": "フランス・ボルドーのワイン樽で追熟",
+      "product": "哲/TETSU OYAMA Edition 2026"
+    }
+  ],
+  "products": [
+    {
+      "name": "哲/TETSU OYAMA Edition 2026",
+      "cask": "ボルドーのワイン樽で追熟",
+      "note": "シングルモルト。2026年版。"
+    },
+    {
+      "name": "哲/TETSU NIKKO Edition 2026",
+      "cask": "日光東照宮御神木杉の和樽で追熟",
+      "note": "ブレンデッド。2026年版。"
+    },
+    {
+      "name": "哲/TETSU REFINE【錬】",
+      "note": "シングルグレーン。吟醸酒造の精米工程で生まれる米粉を原料にする。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "日光街道 小山蒸溜所",
+      "publisher": "西堀酒造株式会社",
+      "url": "https://nishiborisyuzo.com/nikko-kaido-oyama-distillery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.water",
+        "spec.yeast",
+        "spec.still",
+        "spec.malt",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "西堀酒造株式会社",
+      "url": "https://nishiborisyuzo.com/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "哲／TETSU（ブランドサイト）",
+      "publisher": "西堀酒造株式会社",
+      "url": "https://tetsuwhisky.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。度数・内容量の記載なし（abv null）。年版（2026）の限定的な商品なので product に年版を明記。『栃木県初』は書いていない。",
+  "updated": "2026-12-23"
+}

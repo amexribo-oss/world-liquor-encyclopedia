@@ -1,0 +1,133 @@
+{
+  "id": "kozlovic",
+  "name": "コズロヴィッチ",
+  "nameEn": "Kozlović",
+  "nameLocal": "Vinarija Kozlović",
+  "kana": "こずろゔぃっち",
+  "type": "wine",
+  "country": "hr",
+  "area": "イストラ半島北西部 ヴァレ（Vale、モムヤン、ブイェ）",
+  "maker": "Vinarija Kozlović",
+  "founded": {
+    "year": 1904,
+    "what": "公式サイトが、一家がヴァレに根を下ろして以来とする年（イストラ観光局の紹介では、この年にアントニオ・コズロヴィッチがヴァレの谷に家と1ヘクタールのブドウ畑を買った）"
+  },
+  "abv": {
+    "value": "13.0%",
+    "product": "Malvazija 2025（Fresh）"
+  },
+  "summary": "イストラ半島北西部のヴァレにあるワイナリー。公式サイトは、一家が4世代にわたり、イストラの土着品種を守ることを目標にしてきたと説明している。",
+  "history": "公式サイトによると、一家は1904年からヴァレにあり、4世代を通じて土着品種の保存、畑と醸造の技術の向上、家名のもとでの品質の保証を目標にしてきた。イストラ観光局の紹介では、1904年にアントニオ・コズロヴィッチが家と1ヘクタールのブドウ畑を買い、1990年代初めにジャンフランコが父アルマンドから事業を引き継いだ。",
+  "production": "公式サイトは、畑の名としてヴァレ（Valle）とサンタ・ルチア（Santa Lucia）を挙げ、土着品種のマルヴァジア・イストリアーナ、テラン、ムシュカット・モムヤンスキを扱っている。商品ページによると、Fresh系の「Malvazija 2025」はステンレスタンクで醸造し、「Selekcija Teran 2022」は大きな木樽で12か月熟成させる。",
+  "taste": "商品ページは、Fresh系の「Malvazija」を、品種の特徴がはっきりした爽やかなマルヴァジアと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "マルヴァジア・イストリアーナ（Malvazija istarska）80%、ソーヴィニヨン・ブラン20%",
+      "product": "Valle 2026"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロー50%、カベルネ・ソーヴィニヨン30%、テラン20%",
+      "product": "Santa Lucia Noir 2017"
+    },
+    {
+      "key": "grapes",
+      "value": "テラン100%",
+      "product": "Santa Lucia Teran 2018"
+    },
+    {
+      "key": "cask",
+      "value": "大きな木樽で12か月熟成",
+      "product": "Selekcija Teran 2022"
+    },
+    {
+      "key": "cask",
+      "value": "アカシア材のバリック樽で熟成",
+      "product": "Santa Lucia Akacia 2017"
+    },
+    {
+      "key": "appellation",
+      "value": "ZOI（原産地呼称、商品ページの表示）",
+      "product": "Muškat momjanski poluslatki 2026"
+    }
+  ],
+  "products": [
+    {
+      "name": "Malvazija 2025",
+      "abv": "13.0%",
+      "note": "Fresh系。マルヴァジア・イストリアーナ。ステンレスで醸造"
+    },
+    {
+      "name": "Valle 2026",
+      "abv": "12.5%",
+      "note": "Fresh系。マルヴァジア・イストリアーナ80%、ソーヴィニヨン・ブラン20%"
+    },
+    {
+      "name": "Teran 2025",
+      "abv": "13.5%",
+      "note": "Fresh系。テラン。商品ページは、若いイストラのテランと説明"
+    },
+    {
+      "name": "Selekcija Teran 2022",
+      "abv": "15.0%",
+      "cask": "大きな木樽",
+      "age": "12か月",
+      "note": "Selekcija系。テラン"
+    },
+    {
+      "name": "Santa Lucia Noir 2017",
+      "abv": "14.0%",
+      "note": "Santa Lucia系。メルロー50%、カベルネ・ソーヴィニヨン30%、テラン20%"
+    },
+    {
+      "name": "Lacrime",
+      "abv": "43.0%",
+      "note": "Destilati系。ムシュカット・モムヤンスキの搾りかすから造るコモヴィツァ（ラキヤ）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vinarija Kozlović（トップページ）",
+      "publisher": "Vinarija Kozlović 公式サイト",
+      "url": "https://www.kozlovic.hr/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Naša ponuda（商品一覧）",
+      "publisher": "Vinarija Kozlović 公式サイト",
+      "url": "https://www.kozlovic.hr/nasa-ponuda/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Kozlović（ワイナリー紹介）",
+      "publisher": "イストラ観光局（istra.hr）",
+      "url": "https://www.istra.hr/en/gourmet/wine/wine-makers/kozlovic",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト（WebFetch の要約経由）とイストラ観光局の紹介。ブドウ畑の面積は資料で食い違う（観光局は約32ヘクタール）ため載せていない。商品ページの商品はヴィンテージ・在庫が入れ替わる（Svinjon 2022 などは在庫なし表示）ので、掲載はヴィンテージ名のまま。",
+  "updated": "2026-12-23"
+}

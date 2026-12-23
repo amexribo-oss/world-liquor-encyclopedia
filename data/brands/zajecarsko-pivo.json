@@ -1,0 +1,110 @@
+{
+  "id": "zajecarsko-pivo",
+  "name": "ザイェチャルスコ・ピーヴォ",
+  "nameEn": "Zaječarsko Pivo",
+  "nameLocal": "Зајечарско пиво",
+  "kana": "ざいぇちゃるすこ ぴーゔぉ",
+  "type": "beer",
+  "country": "rs",
+  "area": "ザイェチャル（ティモク地方、セルビア東部）",
+  "maker": "Heineken Srbija d.o.o.（公式サイトの沿革による社名）",
+  "founded": {
+    "year": 1895,
+    "what": "公式サイトが、ザイェチャルの出資者が株式会社「7. septembar」を設立し、工業的なビール生産の公式な始まりとする年"
+  },
+  "summary": "セルビア東部のザイェチャルで造られるビールのブランド。公式サイトは、赤いラベル、キリル文字、レトロな瓶が特徴で、ティモク地方と東セルビアの象徴だと説明している。",
+  "history": "公式サイトによると、ザイェチャルのビール生産を伝える1875年の郡長の報告書があり、1895年に地元の出資者が株式会社「7. septembar」を設立して工業生産の公式な始まりとした。1944年9月に生産が止まったが1945年6月に通常の稼働に戻り、2004年にAnadolu Efesグループに加わって「Efes Zaječar Pivara」となり、その4年後にHeinekenグループに加わった。",
+  "production": "公式サイトによると、原料は大麦麦芽、ホップ、水、ビール酵母で、水は化学処理をしていない自然のものだと説明している。発酵槽で約1週間発酵させ、タンクで0℃に保って約2週間熟成させ、ろ過したビールは低温殺菌して瓶などに詰める。",
+  "taste": "公式サイトは、淡色の「Zaječarsko svetlo pivo」を、爽やかな味で、金色の色合いとはっきりした苦味があると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽、ホップ、水、ビール酵母",
+      "product": "Zaječarsko svetlo pivo"
+    },
+    {
+      "key": "water",
+      "value": "化学処理をしていない自然の水と公式サイトは説明"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵槽で約1週間"
+    },
+    {
+      "key": "age",
+      "value": "タンクで0℃に保って約2週間"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過後に低温殺菌して詰める"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zaječarsko svetlo pivo",
+      "note": "淡色ビール。大麦麦芽、ホップ、水、ビール酵母。公式サイトは1895年に造り始められたと説明"
+    },
+    {
+      "name": "Zaječarsko crno",
+      "note": "黒ビール。公式サイトの商品一覧に名前が載る"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2004,
+      "what": "Anadolu Efes グループに加わり、社名が「Efes Zaječar Pivara」になる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Историја（歴史）",
+      "publisher": "Zaječarsko pivo 公式サイト",
+      "url": "https://zajecarskopivo.com/istorija/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Производња（製造）",
+      "publisher": "Zaječarsko pivo 公式サイト",
+      "url": "https://zajecarskopivo.com/proizvodnja/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.fermentation",
+        "spec.age",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Производи（商品一覧）",
+      "publisher": "Zaječarsko pivo 公式サイト",
+      "url": "https://zajecarskopivo.com/proizvodi/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Зајечарско светло пиво（商品ページ）",
+      "publisher": "Zaječarsko pivo 公式サイト",
+      "url": "https://zajecarskopivo.com/зајечарско-светло-пиво/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。度数は読んだページに記載なし。Heineken グループ加入の年は「4年後」の相対表記のため年は載せていない。ページ上に18歳以上の注意表示があるが本文は閲覧可能で、年齢確認フォームは操作していない。",
+  "updated": "2026-12-23"
+}

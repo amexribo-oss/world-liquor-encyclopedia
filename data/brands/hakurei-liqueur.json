@@ -1,0 +1,110 @@
+{
+  "id": "hakurei-liqueur",
+  "name": "ハクレイ酒造のリキュール（京梅酒・柚子たん）",
+  "nameEn": "Hakurei Brewing Liqueurs (Kyo Umeshu)",
+  "kana": "はくれいしゅぞうのりきゅーる きょううめしゅ",
+  "type": "liqueur",
+  "country": "jp",
+  "area": "京都府宮津市字由良949番地",
+  "maker": "ハクレイ酒造株式会社",
+  "founded": {
+    "year": 1832,
+    "what": "ハクレイ酒造の創業（会社概要の記載は1832年10月1日）"
+  },
+  "abv": {
+    "value": "12度",
+    "product": "京梅酒"
+  },
+  "summary": "京都府宮津市のハクレイ酒造が造るリキュールのシリーズ。公式サイトは、京都府産の梅の実を使った京梅酒や、柚子たん、苺や柚子のスパークリングを紹介している。",
+  "history": "ハクレイ酒造は公式サイトの企業情報で、創業を1832年10月1日、設立を1950年10月31日としている。トップページでは天保3年（1832年）に京都・丹後由良で創業したと紹介している。",
+  "production": "公式サイトのリキュールのページは、地元の素材をふんだんに使い、こだわって造ったと説明している。京梅酒は京都府産の梅の実、苺のスパークリングは京都府宮津産のイチゴ、柚子たんと柚子のスパークリングは天然の柚子果汁を使うと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "京都府産の梅の実",
+      "product": "京梅酒"
+    },
+    {
+      "key": "ingredients",
+      "value": "京都府産の梅の実",
+      "product": "完熟にごり 京梅酒"
+    },
+    {
+      "key": "ingredients",
+      "value": "天然の柚子果汁",
+      "product": "柚子たん"
+    },
+    {
+      "key": "ingredients",
+      "value": "京都府宮津産のイチゴ",
+      "product": "苺のスパークリング"
+    }
+  ],
+  "products": [
+    {
+      "name": "京梅酒",
+      "abv": "12度",
+      "note": "1800ml・500ml・180ml。原材料は京都府産の梅の実。"
+    },
+    {
+      "name": "完熟にごり 京梅酒",
+      "abv": "12度",
+      "note": "1800mlと500ml。原材料は京都府産の梅の実。"
+    },
+    {
+      "name": "柚子たん",
+      "abv": "8度",
+      "note": "1800mlと500ml。原材料は天然の柚子果汁。"
+    },
+    {
+      "name": "苺のスパークリング",
+      "abv": "5度",
+      "note": "250ml。原材料は京都府宮津産のイチゴ。"
+    },
+    {
+      "name": "柚子のスパークリング",
+      "abv": "6度",
+      "note": "250ml。天然の柚子果汁を使うと書かれている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ハクレイ酒造株式会社（トップページ）",
+      "publisher": "ハクレイ酒造株式会社",
+      "url": "https://www.hakurei.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "企業情報",
+      "publisher": "ハクレイ酒造株式会社",
+      "url": "https://www.hakurei.co.jp/about/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "リキュール",
+      "publisher": "ハクレイ酒造株式会社",
+      "url": "https://www.hakurei.co.jp/products/liqueur/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。企業情報ページは英語で要約。製法（漬け込み期間・ベース酒）は記載なし。日本酒スパークリングは除外。",
+  "updated": "2026-12-23"
+}

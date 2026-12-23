@@ -1,0 +1,111 @@
+{
+  "id": "smogen-whisky",
+  "name": "スモーゲン・ウイスキー",
+  "nameEn": "Smögen Whisky",
+  "kana": "すもーげん ういすきー",
+  "type": "whisky",
+  "country": "se",
+  "area": "ブーヒュスレーン地方の西海岸（ストーレロード農場、スウェーデン）",
+  "maker": "Smögen Whisky AB",
+  "founded": {
+    "year": 2009,
+    "what": "公式サイトが、Smögen Whisky AB の創業とする年（2009年の夏）"
+  },
+  "summary": "スウェーデン西海岸にある、小規模なモルトウイスキーの蒸溜所。公式サイトによると、ピートを強く効かせた「Smögen」と、古い品種の大麦を使う「Askeim」を造っている。",
+  "history": "公式サイトによると、Smögen Whisky AB は2009年の夏にスウェーデン西海岸のブーヒュスレーンで創業した。2020年からは、主にスウェーデン産でピートを強く効かせたフロアモルティングの大麦を使っている。",
+  "production": "公式サイトによると、製造はすべて手動で、ごく少量のバッチで行い、1製造日に造る新酒は約115リットル。初留釜は900リットルで電気ヒーターで加熱し、再留釜は最大640リットルを入れられる。樽は主にファーストフィルで、一部に新樽も使うと説明している。",
+  "taste": "公式サイトは、味わいの中心は麦芽の風味で、ピートの香りがはっきりと感じられ、樽の特徴がそれを補うと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "主にスウェーデン産のピートを強く効かせたフロアモルティング大麦（2020年から）。スコットランドまたはスウェーデンの麦芽業者から麦芽を購入"
+    },
+    {
+      "key": "fermentation",
+      "value": "ディスティラーズ酵母を添加し、通常6〜7日"
+    },
+    {
+      "key": "still",
+      "value": "初留釜900リットル（電気加熱）、再留釜は最大640リットル"
+    },
+    {
+      "key": "distillation",
+      "value": "初留（ウォッシュ約8〜8.5%）の後に再留。再留の第1・第2のカットは約75%と約62%、新酒は約71%"
+    },
+    {
+      "key": "cask",
+      "value": "主にファーストフィル（一部は新樽）。バーボン、シェリー、ソーテルヌ、マデイラ、コニャック、ラムの樽を使い、容量は50リットルのオクターヴから600リットルのゴルダまで"
+    },
+    {
+      "key": "age",
+      "value": "法定の最低は3年だが、ほとんどのウイスキーは少なくともその2倍の期間熟成させると公式サイトは記す"
+    }
+  ],
+  "products": [
+    {
+      "name": "Smögen Single Cask Bottlings",
+      "note": "公式サイトは、カスクストレングスで、冷却ろ過も着色もしないと説明"
+    },
+    {
+      "name": "Smögen Batch Bottlings",
+      "note": "公式サイトは、複数の樽を合わせたヴァッティングと説明"
+    },
+    {
+      "name": "Askeim Bottlings",
+      "note": "古い品種（ヘリテージ）の大麦を使うウイスキー「Askeim」のボトリング。ピートは軽いか無し"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Smögen Whisky（トップページ）",
+      "publisher": "Smögen Whisky AB 公式サイト",
+      "url": "http://www.smogenwhisky.se/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "taste",
+        "production"
+      ]
+    },
+    {
+      "title": "Our whisky（ウイスキーについて）",
+      "publisher": "Smögen Whisky AB 公式サイト",
+      "url": "http://www.smogenwhisky.se/our-whisky/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.fermentation",
+        "spec.still",
+        "spec.distillation",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "About（Askeim について）",
+      "publisher": "Smögen Whisky AB 公式サイト",
+      "url": "http://www.smogenwhisky.se/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Bottling（ボトリング）",
+      "publisher": "Smögen Whisky AB 公式サイト",
+      "url": "http://www.smogenwhisky.se/bottling/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。度数・熟成年数のある個別商品は読んだページに無く abv は null。蒸溜所の所在は「ストーレロード農場（Hunnebostrand 南東、Smögen 島の北）」で、area は農場名とブーヒュスレーンのみ記載。",
+  "updated": "2026-12-23"
+}

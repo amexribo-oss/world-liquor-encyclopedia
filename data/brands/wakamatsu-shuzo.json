@@ -1,0 +1,123 @@
+{
+  "id": "wakamatsu-shuzo",
+  "name": "若松酒造の焼酎（薩摩一・薩州麦・わか松・白銀）",
+  "nameEn": "Wakamatsu Shuzo",
+  "kana": "わかまつしゅぞう さつまいち",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県いちき串木野市湊町1丁目182番地",
+  "maker": "若松酒造株式会社",
+  "founded": {
+    "year": 1719,
+    "what": "若松酒造の創業（享保四年、初代若松弥右衛門が「湊の酒屋」の屋号で創業）"
+  },
+  "abv": {
+    "value": "25度",
+    "product": "薩摩一（720ml瓶ほか）"
+  },
+  "summary": "鹿児島県いちき串木野市の若松酒造が造る焼酎の銘柄群。公式サイトは、芋焼酎の薩摩一・わか松、麦焼酎の薩州麦、米焼酎の白銀を紹介している。",
+  "history": "公式サイトによると、若松酒造は享保四年（1719年）に初代若松弥右衛門が「湊の酒屋」の屋号で創業し、酒類製造免許は明治十三年（1880年）に取得した。",
+  "production": "公式サイトの商品ページには、薩摩一は鹿児島県産のさつまいもと国産米の米麹を原材料とし、黒麹で仕込む商品があると書かれている。白銀は国産米と米麹だけを使う純米焼酎で、白麹で仕込むと説明している。",
+  "taste": "公式サイトの商品ページは、薩摩一を深いコクがありながらキレのある飲み口、薩州麦を呑み飽きしないキレと深いコクが特徴、白銀をふくよかな米の香りと旨味のあるまろやかな味わいと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつまいも（鹿児島県産）、米麹（国産米）",
+      "product": "薩摩一"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦、麦麹",
+      "product": "薩州麦"
+    },
+    {
+      "key": "ingredients",
+      "value": "さつまいも（鹿児島県産）、米麹（国産米）",
+      "product": "わか松"
+    },
+    {
+      "key": "ingredients",
+      "value": "米（国産米）、米麹（国産米）",
+      "product": "白銀"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "薩摩一"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "薩州麦"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "白薩州麦"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "白銀"
+    }
+  ],
+  "products": [
+    {
+      "name": "薩摩一",
+      "abv": "25度",
+      "note": "本格芋焼酎。720ml瓶や1800mlパックがある。"
+    },
+    {
+      "name": "薩州麦",
+      "abv": "25度",
+      "note": "本格麦焼酎。900ml瓶や1800mlパックがある。"
+    },
+    {
+      "name": "白薩州麦",
+      "abv": "25度",
+      "note": "白麹仕込みの麦焼酎。1800mlパック。"
+    },
+    {
+      "name": "わか松",
+      "abv": "25度",
+      "note": "本格芋焼酎。ページでは原料の芋に黄金千貫を挙げている。"
+    },
+    {
+      "name": "白銀",
+      "abv": "25度",
+      "note": "純米焼酎。1800mlパック。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "若松酒造株式会社（トップページ）",
+      "publisher": "若松酒造株式会社",
+      "url": "https://www.wakamatsusyuzo.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "若松酒造株式会社",
+      "url": "https://www.wakamatsusyuzo.co.jp/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.koji"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。蒸留方法・貯蔵・水の記載なし。受賞（鑑評会）は書いていない。度数は商品名表記の25度。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "kokubu-shuzo",
+  "name": "国分酒造の芋焼酎（いも麹 芋・蔓無源氏）",
+  "nameEn": "Kokubu Shuzo",
+  "kana": "こくぶしゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県霧島市国分川原1750",
+  "maker": "国分酒造株式会社",
+  "founded": {
+    "year": 1986,
+    "what": "国分酒造協業組合の設立（焼酎造りを開始）"
+  },
+  "abv": {
+    "value": "37%",
+    "product": "薩摩国分"
+  },
+  "summary": "鹿児島県霧島市の国分酒造が造る芋焼酎。公式サイトでは、さつまいも100%で造る「いも麹 芋」や、復活させた芋「蔓無源氏」を使った焼酎を紹介している。",
+  "history": "公式サイトの沿革によると、1986年に6社が「国分酒造協業組合」を設立して焼酎造りを始め、1997年には米麹を使わずさつまいも100%で造る芋焼酎に取り組んだ。2006年に芋焼酎「蔓無源氏」を発売し、現在の体制は2015年4月の組織変更によるものと書かれている。",
+  "production": "公式サイトによると、原料の芋は鹿児島・宮崎県産のさつまいもだけを使い、仕込み水には地下約100mから汲み上げた霧島山系・川原渓谷の伏流水を用いる。二次もろみは約10日間かけて発酵させると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "鹿児島・宮崎県産のさつまいも"
+    },
+    {
+      "key": "ingredients",
+      "value": "さつまいも100%",
+      "product": "いも麹 芋"
+    },
+    {
+      "key": "water",
+      "value": "地下約100mから汲み上げた霧島山系・川原渓谷の伏流水"
+    },
+    {
+      "key": "fermentation",
+      "value": "二次もろみは約10日間かけてアルコール発酵"
+    },
+    {
+      "key": "cask",
+      "value": "樫樽貯蔵",
+      "product": "がらるっど・たまがっど"
+    }
+  ],
+  "products": [
+    {
+      "name": "いも麹 芋",
+      "note": "さつまいも100%の芋焼酎と紹介されている。"
+    },
+    {
+      "name": "薩摩国分",
+      "abv": "37%"
+    },
+    {
+      "name": "かめ壺熟成5年",
+      "abv": "36%"
+    },
+    {
+      "name": "がらるっど・たまがっど",
+      "cask": "樫樽",
+      "note": "樫樽貯蔵の焼酎。"
+    },
+    {
+      "name": "蔓無源氏",
+      "note": "2006年に発売した芋焼酎。大正〜昭和初期の芋を復活させたと沿革に書かれている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "国分酒造株式会社（トップページ）",
+      "publisher": "国分酒造株式会社",
+      "url": "https://kokubu-imo.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "maker",
+        "area",
+        "products",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "国分酒造株式会社（会社概要・沿革・製法）",
+      "publisher": "国分酒造株式会社",
+      "url": "https://kokubu-imo.com/pg/baseinfo.htm?nid=1",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "products",
+        "area",
+        "maker",
+        "spec.ingredients",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。創業年はページに無く、『協業組合設立1986年』を founded にした。蒸留方式・貯蔵は記載なし。『手作業』『受賞』は書いていない。",
+  "updated": "2026-12-23"
+}

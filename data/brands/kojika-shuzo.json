@@ -1,0 +1,136 @@
+{
+  "id": "kojika-shuzo",
+  "name": "小鹿（小鹿酒造）",
+  "nameEn": "Kojika (Kojika Shuzo)",
+  "kana": "こじか",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県鹿屋市吾平町上名7312番地",
+  "maker": "小鹿酒造株式会社",
+  "founded": {
+    "year": 1971,
+    "what": "小鹿酒造の創業（昭和46年、協業組合として）"
+  },
+  "abv": {
+    "value": "25度",
+    "product": "小鹿（1800ml）"
+  },
+  "summary": "鹿児島県鹿屋市吾平町の小鹿酒造が造る芋焼酎の銘柄。公式サイトは、さつまいもを自社の農業法人や契約農家で栽培していると紹介している。",
+  "history": "公式サイトによると、小鹿酒造は昭和46年（1971年）に協業組合として創業した。1971年11月に鹿児島焼酎「小鹿」の販売を開始し、1994年に農業法人の小鹿農業生産組合を設立、2007年9月に協業組合から株式会社へ組織変更したと沿革に書かれている。",
+  "production": "公式サイトの「小鹿のこだわり」によると、仕込みには鹿屋市吾平町の玉泉寺公園の地下100メートルから汲み上げた水を使う。原料のさつまいもは直営農場が約50ha、契約農家の農場が約100haで栽培していると書かれている。",
+  "taste": "公式オンラインストアの商品ページは、小鹿を雑味のないすっきりした甘みで後味すっきり、小鹿 黒を黒麹が醸す重厚なコクとさつまいもの甘みが調和した味わいと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつまいも（鹿児島県産）、米麹（国産米）",
+      "product": "小鹿"
+    },
+    {
+      "key": "ingredients",
+      "value": "さつまいも（鹿児島県産）、米麹（国産米）",
+      "product": "小鹿 黒"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "小鹿"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "小鹿 黒"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "小鹿"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "小鹿 黒"
+    },
+    {
+      "key": "water",
+      "value": "玉泉寺公園の地下100メートルから汲み上げた水"
+    }
+  ],
+  "products": [
+    {
+      "name": "小鹿",
+      "abv": "25度",
+      "note": "芋焼酎。白麹、常圧蒸留。1800mlの商品ページによる。"
+    },
+    {
+      "name": "小鹿 黒",
+      "abv": "25度",
+      "note": "芋焼酎。黒麹、常圧蒸留。1800mlの商品ページによる。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "小鹿酒造株式会社（トップページ）",
+      "publisher": "小鹿酒造株式会社",
+      "url": "https://shochu-kojika.jp",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "小鹿酒造について（会社概要・会社沿革）",
+      "publisher": "小鹿酒造株式会社",
+      "url": "https://shochu-kojika.jp/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "小鹿のこだわり",
+      "publisher": "小鹿酒造株式会社",
+      "url": "https://shochu-kojika.jp/formality",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "小鹿 1800ml（商品ページ）",
+      "publisher": "小鹿酒造株式会社（公式オンラインストア）",
+      "url": "https://shop.shochu-kojika.jp/products/detail/6",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "小鹿 黒 1800ml（商品ページ）",
+      "publisher": "小鹿酒造株式会社（公式オンラインストア）",
+      "url": "https://shop.shochu-kojika.jp/products/detail/10",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "WebFetch要約経由。会社概要ページは設立1971年8月、トップは創業昭和46年（同年）。商品名のみの本にごり・紅とんぼは画像由来のため載せていない。杜氏・手作りなどは書かない。",
+  "updated": "2026-12-23"
+}
