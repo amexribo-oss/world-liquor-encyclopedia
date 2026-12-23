@@ -1,0 +1,124 @@
+{
+  "id": "outsider-brewing-kofu",
+  "name": "アウトサイダーブルーイング",
+  "nameEn": "OUTSIDER Brewing",
+  "kana": "あうとさいだーぶるーいんぐ",
+  "type": "beer",
+  "country": "jp",
+  "area": "山梨県甲府市中央1丁目",
+  "maker": "Outsider合同会社",
+  "summary": "山梨県甲府市のクラフトビール醸造所。公式サイトによると、1階の工場で発酵・熟成させたビールを、2階の直営ブルーパブ Hops & Herbs で提供している。",
+  "history": "公式サイトのABOUTによると、日本のクラフトビール界で知られたブルワーの丹羽智さんを迎えて開業し、現在は小林桃子さんが工場長を務める。丹羽さんから醸造の基礎や独自のこだわりを引き継ぎ、技術を磨いているという。",
+  "production": "公式サイトによると、丹羽さんの時代から、野生酵母を使ったビールやハイアルコールのビールを得意としてきた。レシピには、受け継いだ技術に独自の改良を加えているとしている。",
+  "publicNote": "公式サイトのABOUTには「2012年に丹羽智さんを迎えて開業」、COMPANYには会社の「設立年月日 2015年7月1日」と書かれており、年が指す出来事が異なるため、創業年は載せていない。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "野生酵母を使ったビールを得意としてきたと説明"
+    },
+    {
+      "key": "style",
+      "value": "Belgian Wit",
+      "product": "BOUQUET"
+    },
+    {
+      "key": "style",
+      "value": "Helles",
+      "product": "HELLES BELLS"
+    },
+    {
+      "key": "style",
+      "value": "English Pale Ale",
+      "product": "THE COUNTIES"
+    },
+    {
+      "key": "style",
+      "value": "American IPA",
+      "product": "SASQUATCH"
+    },
+    {
+      "key": "style",
+      "value": "Belgian Tripel",
+      "product": "DRUNK MONK"
+    },
+    {
+      "key": "style",
+      "value": "Imperial Stout",
+      "product": "THE SITH"
+    }
+  ],
+  "products": [
+    {
+      "name": "BOUQUET",
+      "note": "Belgian Wit。Hops & Herbs の定番"
+    },
+    {
+      "name": "HELLES BELLS",
+      "note": "Helles。Hops & Herbs の定番"
+    },
+    {
+      "name": "THE COUNTIES",
+      "note": "English Pale Ale。Hops & Herbs の定番"
+    },
+    {
+      "name": "SASQUATCH",
+      "note": "American IPA。Hops & Herbs の定番"
+    },
+    {
+      "name": "DRUNK MONK",
+      "note": "Belgian Tripel。Hops & Herbs の定番"
+    },
+    {
+      "name": "THE SITH",
+      "note": "Imperial Stout。Hops & Herbs の定番"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OUTSIDER Brewing（トップページ）",
+      "publisher": "OUTSIDER Brewing 公式サイト",
+      "url": "https://outsiderbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "ABOUT",
+      "publisher": "OUTSIDER Brewing 公式サイト",
+      "url": "https://outsiderbrewing.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.yeast",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "BEER",
+      "publisher": "OUTSIDER Brewing 公式サイト",
+      "url": "https://outsiderbrewing.com/beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "COMPANY",
+      "publisher": "OUTSIDER Brewing 公式サイト",
+      "url": "https://outsiderbrewing.com/company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで読めた。ABOUTは『2012年に…丹羽智さんを迎えて開業』、COMPANYは『設立年月日 2015年7月1日』で、主体・出来事が揃わないため founded は null にして publicNote に書いた。受賞歴・ビアワングランプリ3連覇は書かず。BEERページの『限定（Seasonal）』と The Vault 扱いの2銘柄は載せず、Hops & Herbs の定番6銘柄のみ。度数は出典に無し。",
+  "updated": "2026-12-24"
+}

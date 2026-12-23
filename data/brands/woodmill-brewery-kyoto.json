@@ -1,0 +1,106 @@
+{
+  "id": "woodmill-brewery-kyoto",
+  "name": "ウッドミルブルワリー・京都",
+  "nameEn": "Woodmill Brewery Kyoto",
+  "kana": "うっどみるぶるわりー きょうと",
+  "type": "beer",
+  "country": "jp",
+  "area": "京都府京都市上京区挽木町",
+  "maker": "ウッドミルブルワリー・京都",
+  "abv": {
+    "value": "5%",
+    "product": "ペールエール"
+  },
+  "summary": "京都市上京区にあるマイクロブルワリー。公式サイトによると、製造卸業を主とする少人数の醸造所で、REGULAR BEERSとしてはっさくホワイト、ペールエール、ゴールデンエール、和らぎIPAを紹介している。",
+  "production": "公式サイトによると、はっさくホワイトは小麦を使って八朔を丸ごと使ったホワイトビール、ペールエールは英国産のマリスオッター麦芽を使う。ゴールデンエールは通常より低温でじっくり発酵・熟成させる。瓶には生きた酵母が入っていて、沈殿することがあると説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "イギリス産麦芽「マリスオッター」",
+      "product": "ペールエール"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦、八朔（丸ごと使用）",
+      "product": "はっさくホワイト"
+    },
+    {
+      "key": "fermentation",
+      "value": "通常より低温でじっくり発酵・熟成",
+      "product": "ゴールデンエール"
+    },
+    {
+      "key": "ibu",
+      "value": "10",
+      "product": "はっさくホワイト"
+    },
+    {
+      "key": "ibu",
+      "value": "27",
+      "product": "ペールエール"
+    },
+    {
+      "key": "ibu",
+      "value": "20",
+      "product": "ゴールデンエール"
+    },
+    {
+      "key": "ibu",
+      "value": "55",
+      "product": "和らぎIPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "はっさくホワイト",
+      "abv": "5%",
+      "note": "小麦を使ったホワイトビール。八朔を丸ごと使う。IBU 10"
+    },
+    {
+      "name": "ペールエール",
+      "abv": "5%",
+      "note": "英国産のマリスオッター麦芽を使う。IBU 27"
+    },
+    {
+      "name": "ゴールデンエール",
+      "abv": "5%",
+      "note": "通常より低温でじっくり発酵・熟成。IBU 20"
+    },
+    {
+      "name": "和らぎIPA",
+      "abv": "5%",
+      "note": "ホップの香りを活かし、食事に合わせやすく仕上げたIPA。IBU 55"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ウッドミルブルワリー・京都（公式サイト）",
+      "publisher": "ウッドミルブルワリー・京都",
+      "url": "https://woodmill-brewery.kyoto/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "JBA会員（関西エリア）",
+      "publisher": "全国地ビール醸造者協議会",
+      "url": "https://beer.or.jp/list/area07/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで読めた。法人名はサイトに無く maker はブランド名。創業年はサイトの周年表記から推測できるが明記が無いので書かず。REGULAR BEERS の4銘柄のみ。MAJOZO ALE、COFFEE STOUT、KASAGIハニーエール等の限定・特集は載せず。ふるさと納税の検索リンクは参照せず。",
+  "updated": "2026-12-24"
+}

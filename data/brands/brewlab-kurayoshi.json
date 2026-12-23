@@ -1,0 +1,82 @@
+{
+  "id": "brewlab-kurayoshi",
+  "name": "Brew Lab KURAYOSHI（倉吉ビール）",
+  "nameEn": "Brew Lab KURAYOSHI",
+  "kana": "ぶるーらぼ くらよし くらよしびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "鳥取県倉吉市東仲町",
+  "maker": "倉吉ビール株式会社",
+  "founded": {
+    "year": 2019,
+    "what": "倉吉ビール株式会社の設立日（公式サイトの会社概要は2019年5月30日）"
+  },
+  "abv": {
+    "value": "6%",
+    "product": "黒ビール（スタウト）"
+  },
+  "summary": "鳥取県倉吉市のクラフトビール醸造所で、運営は倉吉ビール株式会社。公式サイトは、IPA、ゴールデンエール、ペールエール、黒ビール（スタウト）を定番ビールとして紹介している。",
+  "history": "公式サイトの会社概要によると、倉吉ビール株式会社の設立日は2019年5月30日で、ブランド名はBrew Lab KURAYOSHIとされている。",
+  "production": "公式サイトによると、定番のIPAはウエストコーストスタイルでドライホップを行い、黒ビール（スタウト）にはブラックモルトを使う。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ウエストコーストスタイル（ドライホップを行う）",
+      "product": "IPA"
+    },
+    {
+      "key": "malt",
+      "value": "ブラックモルト",
+      "product": "黒ビール（スタウト）"
+    }
+  ],
+  "products": [
+    {
+      "name": "IPA",
+      "note": "ウエストコーストスタイルで、ドライホップを行う"
+    },
+    {
+      "name": "ゴールデンエール（GOLDEN ALE）"
+    },
+    {
+      "name": "ペールエール（PALE ALE）"
+    },
+    {
+      "name": "黒ビール（スタウト）",
+      "abv": "6%",
+      "note": "ブラックモルトを使う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brew Lab KURAYOSHI（公式サイト）",
+      "publisher": "倉吉ビール株式会社",
+      "url": "https://brewlab-kurayoshi.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "JBA会員（中国エリア）",
+      "publisher": "全国地ビール醸造者協議会",
+      "url": "https://beer.or.jp/list/area08/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトは1ページ完結の構成で、年齢確認なしで読めた。『定番ビール』の見出しの4銘柄のみ載せ、新着の梨ブリュー・フレッシュホップ・梅BREW・酒粕系・星空エールは載せず。黒ビールの画像説明欄に『SAKEKASU BREW』という誤記らしき表記があったが本文の黒ビールの記述のみ採用。水の説明は無し。",
+  "updated": "2026-12-24"
+}

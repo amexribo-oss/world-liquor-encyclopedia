@@ -1,0 +1,153 @@
+{
+  "id": "zao-brewery",
+  "name": "蔵王ブルワリー（ZAO BREWERY）",
+  "nameEn": "ZAO BREWERY",
+  "kana": "ざおぶるわりー ざおぶりゅわりー",
+  "type": "beer",
+  "country": "jp",
+  "area": "山形県山形市蔵王上野",
+  "maker": "山里菜有限会社",
+  "abv": {
+    "value": "7%",
+    "product": "ZAO CLASSIC IPA"
+  },
+  "summary": "山形市の蔵王地区にある、醸造所併設のレストランで造るクラフトビール。公式サイトによると、蔵王の湧水と山形の特産物を組み合わせたビールを造っている。",
+  "history": "公式サイトによると、運営会社の山里菜有限会社は蔵王地区で食品卸売業を営んできた会社で、山形と蔵王の魅力を発信するためにクラフトビール事業としてZAO BREWERYを立ち上げた。",
+  "production": "公式サイトによると、仕込み水には蔵王の湧水を使う。ビールの主原料の約9割は水なので水質が味わいを大きく左右する、と説明している。SNOW MONSTERとYAMAGATA さくらんぼ ALEのホップはザーツ、ZAO CLASSIC IPAのホップはシトラとされる。",
+  "taste": "公式サイトは、SNOW MONSTERを苦味を抑えたすっきりした味わい、YAMAGATA さくらんぼ ALEをフルーティーでライトな味わい、ZAO CLASSIC IPAを芳醇な香りと苦味が楽しめるIPAと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "蔵王の湧水"
+    },
+    {
+      "key": "style",
+      "value": "ホワイトエール",
+      "product": "SNOW MONSTER"
+    },
+    {
+      "key": "style",
+      "value": "フルーツエール",
+      "product": "YAMAGATA さくらんぼ ALE"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "ZAO CLASSIC IPA"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツ",
+      "product": "SNOW MONSTER"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツ",
+      "product": "YAMAGATA さくらんぼ ALE"
+    },
+    {
+      "key": "hops",
+      "value": "シトラ（Citra）",
+      "product": "ZAO CLASSIC IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "SNOW MONSTER",
+      "abv": "4%",
+      "note": "ホワイトエール。蔵王の樹氷をイメージしたビールで、ほのかな甘みがあるとされる"
+    },
+    {
+      "name": "YAMAGATA さくらんぼ ALE",
+      "abv": "4%",
+      "note": "フルーツエール。さくらんぼを使ったビール"
+    },
+    {
+      "name": "ZAO CLASSIC IPA",
+      "abv": "7%",
+      "note": "IPA。夜の蔵王温泉をイメージしたビール"
+    },
+    {
+      "name": "MATSUNOMORI ALE ～Re-fresh～",
+      "note": "蔵王の松と杜をイメージしたビール"
+    },
+    {
+      "name": "ZAO駒草ALE",
+      "note": "高山植物の駒草をモチーフにしたビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "蔵王ブルワリー ZAO BREWERY（トップページ）",
+      "publisher": "ZAO BREWERY 公式サイト",
+      "url": "https://www.zao-brewery.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "BREWERY（醸造所の紹介）",
+      "publisher": "ZAO BREWERY 公式サイト",
+      "url": "https://www.zao-brewery.jp/brewery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "ORIGINAL CRAFTBEER（定番商品）",
+      "publisher": "ZAO BREWERY 公式サイト",
+      "url": "https://www.zao-brewery.jp/original-craftbeer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "SNOW MONSTER",
+      "publisher": "ZAO BREWERY 公式サイト",
+      "url": "https://www.zao-brewery.jp/craftbeer/snow-monster/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "YAMAGATA さくらんぼ ALE",
+      "publisher": "ZAO BREWERY 公式サイト",
+      "url": "https://www.zao-brewery.jp/craftbeer/yamagata-sakuranbo-ale/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "ZAO CLASSIC IPA",
+      "publisher": "ZAO BREWERY 公式サイト",
+      "url": "https://www.zao-brewery.jp/craftbeer/zao-classic-ipa/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の表示なしで読めた。創業年・設立年は出典に無く書かず。『日本初』『山形市初』などの語句、受賞・順位は書かず。SNOW MONSTER・さくらんぼ・IPAの度数は各商品ページ。定番商品の見出しで掲載の銘柄のみ記載（期間限定のZAO BLACK、ラ・フランスALEは載せず）。湯巡りLAGERは現地限定のため載せず。",
+  "updated": "2026-12-24"
+}
