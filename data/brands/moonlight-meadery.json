@@ -1,0 +1,64 @@
+{
+  "id": "moonlight-meadery",
+  "name": "ムーンライト・ミードリー",
+  "nameEn": "Moonlight Meadery",
+  "kana": "むーんらいと みーどりー",
+  "type": "mead",
+  "country": "us",
+  "area": "ニューハンプシャー州ピッツフィールド（Over the Moon Farmstead）",
+  "maker": "Moonlight Meadery",
+  "founded": {
+    "year": 2010,
+    "what": "公式サイトが、Michael Fairbrother が Moonlight Meadery を創業した年（フルタイムの仕事を辞めてミード造りに専念した年）"
+  },
+  "summary": "米国ニューハンプシャー州のミード（はちみつ酒）の醸造所。公式サイトによると、現在は Over the Moon Farmstead（ピッツフィールド）がただ一つの所在地で、ミードのほか、16タップのクラフトビールを出す小さな醸造所も併設している。",
+  "history": "公式サイトによると、Michael Fairbrother は1995年に「Brew or Die」というホームブルーの集まりで、リンゴとはちみつのミードであるサイザーを初めて飲んだ。のちに「New England's best mead maker」と3年続けて呼ばれ、2010年にフルタイムの仕事を辞めてミード造りに専念し、Moonlight Meadery を創業した。",
+  "production": "公式サイトによると、はちみつは True Source Certified か有機認証のものだけを使い、有機のはちみつは主にブラジルのアマゾン地域産で、一部はザンビアの森林産という。果実は可能な限り地元で持続可能な形で調達し、できれば丸ごとの果実を使う。酵母はFairbrother 氏が使い続けてきた白ワイン用の Lalvin 71B で、亜硫酸塩・ソルビン酸塩・人工香料は加えず、はちみつを加熱殺菌しないと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "True Source Certified または有機認証のはちみつ、地元産を優先する果実（丸ごとの果実、なければピューレや果汁）、持続可能な形で採取された香辛料"
+    },
+    {
+      "key": "yeast",
+      "value": "Lalvin 71B（白ワイン用酵母）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About（創業者と方針）",
+      "publisher": "Moonlight Meadery 公式サイト",
+      "url": "https://www.moonlightmeadery.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "The Process（原料）",
+      "publisher": "Moonlight Meadery 公式サイト",
+      "url": "https://www.moonlightmeadery.com/about/the-process/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Moonlight Meadery 公式サイト",
+      "url": "https://moonlightmeadery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。ショップは外部（vinoshipper）で商品名・度数を取得できず products と abv は無し。年齢確認ゲートは無し。酵母を使い続けた年数の記述は時点が不明なので載せていない。",
+  "updated": "2026-12-23"
+}

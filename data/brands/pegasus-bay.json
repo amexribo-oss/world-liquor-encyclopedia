@@ -1,0 +1,84 @@
+{
+  "id": "pegasus-bay",
+  "name": "ペガサス・ベイ",
+  "nameEn": "Pegasus Bay",
+  "kana": "ぺがさす べい",
+  "type": "wine",
+  "country": "nz",
+  "area": "ワイパラ・ヴァレー、ノース・カンタベリー（ニュージーランド）",
+  "maker": "Donaldson Family Limited（Pegasus Bay Winery）",
+  "founded": {
+    "year": 1985,
+    "what": "公式サイトが、Pegasus Bay のブドウ畑を植えたとする年（創業年の記載ではない）"
+  },
+  "summary": "ニュージーランド南島、ノース・カンタベリーのワイパラ・ヴァレーにあるワイナリー。公式サイトによると、Donaldson 家の経営で、自社畑のブドウからワインを造っている。",
+  "history": "公式サイトによると、Donaldson 家は1970年代初めからワインに関わってきた。Ivan Donaldson は週末の趣味としてワイン造りを始め、1980年代半ばまでに、妻の Chris とともに、カンタベリーにワイン造りの将来があると考えて Pegasus Bay を4人の息子の手を借りて植えた。畑は1985年に植えられたと説明している。",
+  "production": "公式サイトによると、畑はほとんどが接ぎ木をしていない樹で、1樹あたりの収量が非常に低く、房がゆるく、粒が小さい。ワイン造りは最小限の介入を方針とし、収量を抑え、果実の扱いや圧搾は穏やかにして、マロラクティック発酵は自然に任せ、清澄剤を使わず澱を沈めて澄ませる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Estate レンジに、ソーヴィニヨン・ブラン、ソーヴィニヨン・セミヨン、リースリング、ゲヴュルツトラミネール、ミュスカ、シャルドネ、ピノ・ノワール、カベルネ・フラン、メルロー・カベルネ、マルベックのワインがある（ワイン名より）"
+    },
+    {
+      "key": "owner",
+      "value": "Donaldson Family Limited（Pegasus Bay Winery の名で事業を営む）。公式サイトは、会社は完全に家族の所有だと説明"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pegasus Bay Riesling",
+      "note": "Estate レンジ"
+    },
+    {
+      "name": "Pegasus Bay Pinot Noir",
+      "note": "Estate レンジ"
+    },
+    {
+      "name": "Pegasus Bay Chardonnay",
+      "note": "Estate レンジ"
+    },
+    {
+      "name": "Vergence White",
+      "note": "Vergence シリーズ"
+    },
+    {
+      "name": "Vergence Red",
+      "note": "Vergence シリーズ"
+    },
+    {
+      "name": "Main Divide",
+      "note": "公式ショップに載るレンジ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About us",
+      "publisher": "Pegasus Bay 公式サイト",
+      "url": "https://www.pegasusbay.com/pages/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "トップページ（ワインとショップ）",
+      "publisher": "Pegasus Bay 公式サイト",
+      "url": "https://www.pegasusbay.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "products",
+        "spec.grapes",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（Shopify）。トップページに年齢確認（18歳以上か）の表示があったが回答せず、本文のみ使用。個別のワインの度数・配合は取得していない。Robert Parker 等の評価の記述は載せていない。About ページは品種名を挙げておらず、品種は Estate レンジのワイン名から。",
+  "updated": "2026-12-23"
+}

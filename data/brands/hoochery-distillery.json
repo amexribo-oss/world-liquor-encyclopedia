@@ -1,0 +1,114 @@
+{
+  "id": "hoochery-distillery",
+  "name": "フーチェリー・ディスティラリー",
+  "nameEn": "Hoochery Distillery",
+  "kana": "ふーちぇりー でぃすてぃらりー",
+  "type": "rum",
+  "country": "au",
+  "area": "ウェスタン・オーストラリア州キンバリー地域のクヌヌラ（デッサート家の農場）",
+  "maker": "Ord River Distillery Pty Ltd（Hoochery Distillery）",
+  "founded": {
+    "year": 1993,
+    "what": "公式サイトに「Est 1993」とある年"
+  },
+  "summary": "オーストラリア北西部のキンバリー地域、クヌヌラの近くにある、デッサート家の農場に建つ蒸溜所。公式サイトによると、オーストラリア産のサトウキビと雨水、酵母でラムを造っている。",
+  "history": "公式サイトによると、Raymond「Spike」Dessert III が1972年にキンバリーへ来て種子の事業を始め、のちにこの地を拠点にした。蒸溜所は手作りの小さなポットスチルで蒸留し、サイトの表記は「Est 1993」。ライセンス上の事業者は Ord River Distillery Pty Ltd。",
+  "production": "公式サイトによると、オーストラリア産のサトウキビ（輸入品は使わないと説明）、キンバリーの雨水、オーストラリア産の糖蜜、酵母を5日間かけてゆっくり発酵させ、手作りのダブル・ポットスチルで蒸留する。樽は自前で組み直して焦がしたもので熟成させ、熟成期間は2〜15年。ブレンドしたラムは、雨期の雨水で割り、ボトル詰めは手で行うと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "オーストラリア産のサトウキビ・糖蜜、キンバリーの雨水、酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "5日間かけてゆっくり発酵"
+    },
+    {
+      "key": "still",
+      "value": "手作りのダブル・ポットスチル"
+    },
+    {
+      "key": "cask",
+      "value": "自前で組み直し、焦がした樽。Our Story のページは300リットルのオーク樽と説明"
+    },
+    {
+      "key": "age",
+      "value": "2〜15年"
+    },
+    {
+      "key": "water",
+      "value": "ブレンド後のラムは雨期の雨水で割る"
+    }
+  ],
+  "products": [
+    {
+      "name": "Premium Ord River Rum",
+      "abv": "40%"
+    },
+    {
+      "name": "5 Rivers Tropical Spiced Rum",
+      "abv": "38%"
+    },
+    {
+      "name": "Overproof Ord River Rum",
+      "abv": "56.4%"
+    },
+    {
+      "name": "Kimberley Moon White Rum"
+    },
+    {
+      "name": "Cane Royale Chocolate & Coffee Rum Liqueur",
+      "abv": "28%",
+      "note": "ラム・リキュール。700mL"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ（商品一覧）",
+      "publisher": "Hoochery Distillery 公式サイト",
+      "url": "https://www.hoochery.com.au/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Hoochery Distillery 公式サイト",
+      "url": "https://www.hoochery.com.au/about/our-story-western-australian-rum",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Rum Made Our Way（製法）",
+      "publisher": "Hoochery Distillery 公式サイト",
+      "url": "https://www.hoochery.com.au/about/our-process-australian-rum-producers",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.still",
+        "spec.cask",
+        "spec.age",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。トップページに年齢確認の表示があったが回答せず、本文のみ使用。Our Story ページには1995年に蒸溜所のアイデアを得たという記述があり「Est 1993」と食い違うため、設立年の説明にはその年を使っていない。公式サイトの「国内で最も古い合法の蒸留器」という自称は載せていない。All the Rivers（24年）など限定・記念品の度数は載せていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,131 @@
+{
+  "id": "yoshidaya-bansho",
+  "name": "萬勝（吉田屋）",
+  "nameEn": "Bansho (Yoshidaya)",
+  "kana": "ばんしょう よしだや",
+  "type": "sake",
+  "country": "jp",
+  "area": "長崎県南島原市有家町山川",
+  "maker": "合資会社吉田屋",
+  "founded": {
+    "year": 1917,
+    "what": "公式サイトの会社案内にある「酒造 吉田屋」の創業（大正6年）"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "純米酒 はね木搾り 萬勝"
+  },
+  "summary": "長崎県南島原市の吉田屋が造る清酒の銘柄。公式サイトの商品ページには、「はね木搾り 萬勝」の純米酒や純米吟醸酒、純米大吟醸酒「清泉石上流」、特別純米酒「普賢の夢」、「BANG」シリーズなどが載っている。",
+  "history": "公式サイトの会社案内によると、吉田屋は大正6年に「酒造 吉田屋」として創業した。大正11年には、「千代菊」が登録済みだったため、銘柄を「萬勝」に変更して商標登録したと沿革に書かれている。",
+  "production": "公式サイトは、自家井戸の雲仙の伏流水を仕込み水とし、東京農大花酵母研究会の花酵母で醪を仕込むと紹介している。搾りは、撥ね木（約8m）を使い、てこの原理で圧搾する「はねぎ搾り」だと説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "雲仙の伏流水（自家井戸）"
+    },
+    {
+      "key": "yeast",
+      "value": "東京農大花酵母研究会の花酵母"
+    },
+    {
+      "key": "style",
+      "value": "はねぎ搾り（撥ね木を使い、てこの原理で圧搾）"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "清泉石上流"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦（長崎県産）",
+      "product": "清泉石上流"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "清泉石上流"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米酒 はね木搾り 萬勝",
+      "abv": "15%",
+      "note": "商品ページによると、14%から15%に変更されたリニューアル品。"
+    },
+    {
+      "name": "純米吟醸酒 はね木搾り 萬勝",
+      "abv": "15%",
+      "note": "商品ページによると、14%から15%に変更されたリニューアル品。"
+    },
+    {
+      "name": "純米大吟醸酒 清泉石上流",
+      "note": "長崎県産の山田錦、精米歩合40%。"
+    },
+    {
+      "name": "特別純米酒 普賢の夢",
+      "note": "商品ページによるとリニューアル品。"
+    },
+    {
+      "name": "純米吟醸酒 BANG",
+      "note": "BANGは純米大吟醸酒・純米吟醸酒・純米酒の3種が載っている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "吉田屋（トップページ）",
+      "publisher": "合資会社吉田屋",
+      "url": "https://www.bansho.info/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "production",
+        "spec.style",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "合資会社吉田屋",
+      "url": "https://www.bansho.info/corporate.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.water",
+        "spec.yeast",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "はねぎ搾り",
+      "publisher": "合資会社吉田屋",
+      "url": "https://www.bansho.info/hanegi.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "合資会社吉田屋",
+      "url": "https://www.bansho.info/product.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約を介した読み取り。商品ページの味わい文は要約が言い換えを含むため taste は null にした。会社案内の沿革は1917年創業、設立も1917年と記載。「手作業」の記述は不使用。",
+  "updated": "2026-12-23"
+}

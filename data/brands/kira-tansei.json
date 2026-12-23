@@ -1,0 +1,171 @@
+{
+  "id": "kira-tansei",
+  "name": "丹誠（吉良酒造）",
+  "nameEn": "Tansei (Kira Shuzo)",
+  "kana": "たんせい きらしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "大分県豊後大野市緒方町下自在",
+  "maker": "吉良酒造合資会社",
+  "founded": {
+    "year": 1871,
+    "what": "公式サイトの「明治4年創業」の記載（吉良宝蔵が酒造りをはじめた年）"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "特別本醸造 別撰"
+  },
+  "summary": "大分県豊後大野市の吉良酒造が造る清酒の銘柄。公式サイトの丹誠のページには、純米大吟醸や純米吟醸の「凛」、特別純米の「禮」、特別本醸造、にごり酒などが載っている。",
+  "history": "公式サイトによると、吉良酒造は明治4年に初代当主の吉良宝蔵が酒造りをはじめたとされる。現在は5代目が麹を室で仕込む手造りにこだわっていると紹介されている。",
+  "production": "公式サイトは、日本百名山から湧き出る水と地元の米を使い、米の水分量や温度の管理を厳密に行うと紹介している。商品ページには、五百万石、山田錦、ヒノヒカリなど商品ごとに違う米が載っている。",
+  "taste": "メーカーは、凛 純米吟醸を「上品な吟醸香が薫る、バランスのとれた切れのある純米吟醸酒」、特別本醸造 別撰を「熱感のある旨口の本醸造酒」と説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "日本百名山から湧き出る水"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "純米大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "五百万石（富山県産）",
+      "product": "純米大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "45%",
+      "product": "純米大吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "凛 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦（麹米）・ヒノヒカリ（掛米）",
+      "product": "凛 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%（麹米・掛米とも）",
+      "product": "凛 純米吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "特別本醸造",
+      "product": "特別本醸造 別撰"
+    },
+    {
+      "key": "rice",
+      "value": "ヒノヒカリ",
+      "product": "特別本醸造 別撰"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "特別本醸造 別撰"
+    },
+    {
+      "key": "classification",
+      "value": "純米酒",
+      "product": "ゆすらもも"
+    },
+    {
+      "key": "rice",
+      "value": "ヒノヒカリ",
+      "product": "ゆすらもも"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "ゆすらもも"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸",
+      "abv": "17度以上18度未満",
+      "note": "富山県産五百万石、精米歩合45%。「濃厚な旨味」とメーカーは説明している。"
+    },
+    {
+      "name": "凛 純米吟醸",
+      "abv": "16%",
+      "note": "麹米は山田錦、掛米はヒノヒカリ、精米歩合は両米とも50%。"
+    },
+    {
+      "name": "禮 特別純米",
+      "abv": "15%",
+      "note": "麹米は山田錦、掛米はヒノヒカリ。「淡麗ですっきりとした味わい」とメーカーは説明している。"
+    },
+    {
+      "name": "特別本醸造 別撰",
+      "abv": "15%",
+      "note": "ヒノヒカリ、精米歩合60%。"
+    },
+    {
+      "name": "ゆすらもも",
+      "abv": "8%",
+      "note": "純米酒。ヒノヒカリ、精米歩合65%。ワインのような酸味をメーカーは紹介している。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "吉良酒造（トップページ）",
+      "publisher": "吉良酒造",
+      "url": "https://kirashuzo.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "蔵元紹介",
+      "publisher": "吉良酒造",
+      "url": "https://kirashuzo.com/kuramoto/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "丹誠",
+      "publisher": "吉良酒造",
+      "url": "https://kirashuzo.com/tansei/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "ゆすらもも",
+      "publisher": "吉良酒造",
+      "url": "https://kirashuzo.com/yusuramomo/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約を介した読み取り。トップページの「手仕事」の語は使わず、蔵元紹介にある範囲のみ記載。ゆすらももは8度と低アルコールで季節品かは不明。",
+  "updated": "2026-12-23"
+}

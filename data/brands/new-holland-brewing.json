@@ -1,0 +1,124 @@
+{
+  "id": "new-holland-brewing",
+  "name": "ニュー・ホランド・ブルーイング",
+  "nameEn": "New Holland Brewing Company",
+  "kana": "にゅー ほらんど ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ミシガン州ホランド（ミシガン湖の近く）",
+  "maker": "New Holland Brewing Company",
+  "founded": {
+    "year": 1997,
+    "what": "公式サイトが「It all started for us in 1997」とし、New Holland Brewing Company として founded とする年"
+  },
+  "abv": {
+    "value": "11.0%",
+    "product": "Dragon's Milk"
+  },
+  "summary": "米国ミシガン州ホランドに拠点を置くブルワリー兼蒸溜所。公式サイトによると、ホランド、グランドラピッズ、バトルクリークにブルーパブがあり、蒸溜部門の New Holland Distilling Co. はテイスティングルームを3か所に構えている。",
+  "history": "公式サイトによると、1997年に Brett VanderKamp が地元とビール業界を変えようと考えたことが始まりで、ミシガン州ホランドで New Holland Brewing Company として創業した（founded）。Brett VanderKamp は CEO 兼 founder として紹介されている。",
+  "production": "公式サイトによると、ビールは Dragon's Milk のシリーズ、通年品、季節品、ノンアルコールに分かれ、Dragon's Milk はバーボン樽で熟成するスタウトと説明している。蒸溜部門ではバーボン、ウイスキー、ジンなどを造る。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "バーボン樽熟成のスタウト",
+      "product": "Dragon's Milk"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽で熟成",
+      "product": "Dragon's Milk"
+    },
+    {
+      "key": "hops",
+      "value": "ギャラクシー、シトラ",
+      "product": "Tangerine Space Machine"
+    },
+    {
+      "key": "hops",
+      "value": "センテニアル、シトラ、モザイク",
+      "product": "Mad Hatter"
+    },
+    {
+      "key": "style",
+      "value": "オートミール・スタウト（オーツ使用）",
+      "product": "The Poet"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dragon's Milk",
+      "abv": "11.0%",
+      "cask": "バーボン樽",
+      "note": "バーボン樽熟成のスタウト。通年品"
+    },
+    {
+      "name": "Tangerine Space Machine",
+      "abv": "6.8%",
+      "note": "ヘイジーIPA。タンジェリンを使い、ホップはギャラクシーとシトラ。通年品"
+    },
+    {
+      "name": "Mad Hatter",
+      "abv": "7%",
+      "note": "ミッドウェスト・スタイルのIPA。ホップはセンテニアル、シトラ、モザイクで、濁りはない。通年品"
+    },
+    {
+      "name": "The Poet",
+      "abv": "5.8%",
+      "note": "オートミール・スタウト。通年品"
+    },
+    {
+      "name": "Ichabod",
+      "abv": "4.5%",
+      "note": "パンプキン・エール。秋の季節品"
+    },
+    {
+      "name": "Cabin Fever",
+      "abv": "6.5%",
+      "note": "ブラウン・エール。冬の季節品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Journey",
+      "publisher": "New Holland Brewing 公式サイト",
+      "url": "https://newhollandbrew.com/our-journey/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Beer（ビール一覧）",
+      "publisher": "New Holland Brewing 公式サイト",
+      "url": "https://newhollandbrew.com/beer/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "spec.cask",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "New Holland Brewing 公式サイト",
+      "url": "http://newhollandbrew.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。ページ上部に年齢確認の表示があったが回答せず、本文のみ使用。Dragon's Milk の限定品（Triple Mash 18% など）は度数が大きく違うため載せていない。公式の「craft brewing and distilling の innovator」という自称も載せていない。ビールの度数は Beer ページの表示。",
+  "updated": "2026-12-23"
+}

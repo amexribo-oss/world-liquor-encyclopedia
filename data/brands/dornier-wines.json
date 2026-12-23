@@ -1,0 +1,63 @@
+{
+  "id": "dornier-wines",
+  "name": "ドルニエ・ワインズ",
+  "nameEn": "Dornier Wines",
+  "kana": "どるにえ わいんず",
+  "type": "wine",
+  "country": "za",
+  "area": "ブラウクリップ・ヴァレー上部、ステレンボッシュ（南アフリカ）",
+  "maker": "Dornier",
+  "founded": {
+    "year": 1995,
+    "what": "公式サイトが、Christoph Dornier が現在の Dornier を構成する農場の最初の1つを購入したとする年"
+  },
+  "summary": "南アフリカ、ステレンボッシュのブラウクリップ・ヴァレー上部にあるワイナリー。公式サイトによると、180ヘクタールの敷地のうち40ヘクタールにブドウを植えている。",
+  "history": "公式サイトによると、1995年に Christoph Dornier が現在の Dornier を構成する農場の最初の1つを購入し、果樹や牛の農場をブドウ畑に変えた。14年の取り組みを経て、2002年に最初の Dornier のワインが発売された。2020年12月に Mr Jan Rupert and Sons が Dornier を取得した。",
+  "production": "公式サイトによると、土壌は古い花崗岩の風化土、Tukulu（黄色）と Oakleaf（赤）の土、テーブルマウンテン砂岩などで、畑は標高100〜200mにある。品種とクローンは区画ごとに選び、ワイン造りは「minimal intervention（最小限の介入）」を掲げ、セラーは500トンの容量だと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シュナン・ブラン、カベルネ・ソーヴィニヨン、メルロー、プティ・ヴェルド、マルベック、カベルネ・フラン、シラー（公式サイトの About ページが挙げる栽培品種）"
+    },
+    {
+      "key": "owner",
+      "value": "Mr Jan Rupert and Sons（2020年12月に取得）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2020,
+      "what": "2020年12月、Mr Jan Rupert and Sons が Dornier を取得した（公式サイトの記載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About us（歴史・畑・ワイン造り）",
+      "publisher": "Dornier 公式サイト",
+      "url": "https://dornier.co.za/about-us/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.grapes",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Dornier 公式サイト",
+      "url": "http://www.dornier.co.za/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。ショップページ・商品ページに商品名の記載が取れなかったため products と abv は無し。About ページは農場の数が「3」と「4」で食い違う（序文と1995年の項）ため、農場の数は書いていない。1694年や1964年の項目は年の意味が不明確なため載せていない。WIETA/IPW の評価などの記述は載せていない。",
+  "updated": "2026-12-23"
+}

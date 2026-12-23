@@ -1,0 +1,87 @@
+{
+  "id": "melbourne-gin-company",
+  "name": "メルボルン・ジン・カンパニー",
+  "nameEn": "The Melbourne Gin Company",
+  "kana": "めるぼるん じん かんぱにー",
+  "type": "gin",
+  "country": "au",
+  "area": "ヤラ・バレーのジェムブルック・ヒル・ヴィンヤード（Gembrook Hill Vineyard）（メルボルンから南東へ1時間）",
+  "maker": "The Melbourne Gin Company (MGC)",
+  "founded": {
+    "year": 2012,
+    "what": "公式サイトが「Established in 2012」とする年"
+  },
+  "summary": "オーストラリアのヤラ・バレーにあるジェムブルック・ヒル・ヴィンヤード（Gembrook Hill Vineyard）で、ジンを蒸留している蒸溜所。公式サイトは、独立した蒸溜所で、職人的なやり方を取っていると説明している。",
+  "history": "公式サイトによると、2012年に設立され、1年の商品開発を経て、最初のジンであるMelbourne Dry Ginを2013年に発売した。Andrew Marks（ヤラ・バレーのワインメーカーで、コリングウッド在住だった）が founder として紹介されている。2017年には、ボタニカルを一緒に蒸留する方法が生まれ、さらに1年かけて磨いて Single Shot になった。",
+  "production": "公式サイトによると、蒸留は水ジャケットで中央のボタニカル室を囲む「パフューム・スチル」で行い、穏やかで均一な熱で繊細な成分を抽出する。Melbourne Dry Gin はボタニカルを一種類ずつ別々に蒸留してからブレンドし、蒸留後の酒は地元の雨水で割る。ジンはハンドクラフトのバッチ蒸留で、ノンチルフィルターだと説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、柑橘、オリスルート、アンジェリカルート、さらにサンダルウッド、ハニーマートル、レザーウッド・ハニー、マカダミアナッツなどの地元産・自生の素材（公式の About ページによる）"
+    },
+    {
+      "key": "still",
+      "value": "パフューム・スチル（水ジャケットが中央のボタニカル室を囲む構造）"
+    },
+    {
+      "key": "distillation",
+      "value": "バッチ蒸留。Melbourne Dry Gin はボタニカルを一種類ずつ別々に蒸留してブレンド",
+      "product": "Melbourne Dry Gin"
+    },
+    {
+      "key": "water",
+      "value": "地元の雨水で蒸留後の酒を割る"
+    },
+    {
+      "key": "filtration",
+      "value": "ノンチルフィルター"
+    }
+  ],
+  "products": [
+    {
+      "name": "Melbourne Dry Gin",
+      "note": "2013年に最初に発売したジン。公式の商品ページは、ロンドン・ドライ・ジンへのオマージュと説明"
+    },
+    {
+      "name": "Single Shot Gin",
+      "note": "ボタニカルを一緒に蒸留する方法で造る。商品ページは、ジュニパーの味を感じてほしいと説明"
+    },
+    {
+      "name": "MGC x Petrina Blooms Gin",
+      "abv": "42%",
+      "note": "限定リリース。Petrina の庭で育てた花（バラ、ジャスミン、椿、ボケ、ポピー）を使うと商品ページにある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About（会社と蒸留の紹介）",
+      "publisher": "The Melbourne Gin Company 公式サイト",
+      "url": "https://melbournegincompany.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.botanicals",
+        "spec.still",
+        "spec.distillation",
+        "spec.water",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Buy（商品一覧）",
+      "publisher": "The Melbourne Gin Company 公式サイト",
+      "url": "https://melbournegincompany.com/buy/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのAbout・Buyの2ページのみ。Melbourne Dry Gin と Single Shot の度数は商品一覧に記載なしのため abv は null。2つの公式ページはいずれも本文あり（メーリングリストの18歳以上確認のみで、年齢確認には回答していない）。現在の所有関係は記載なし。",
+  "updated": "2026-12-23"
+}

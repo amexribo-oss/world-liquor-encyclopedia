@@ -1,0 +1,130 @@
+{
+  "id": "eiko-shusen",
+  "name": "酒仙栄光（栄光酒造）",
+  "nameEn": "Shusen Eiko (Eiko Shuzo)",
+  "kana": "しゅせんえいこう えいこうしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "愛媛県松山市溝辺町",
+  "maker": "栄光酒造株式会社",
+  "founded": {
+    "year": 1897,
+    "what": "公式サイトの会社概要にある創業（日野酒造として酒造業を創業）"
+  },
+  "summary": "愛媛県松山市の栄光酒造が造る清酒の銘柄。公式サイトの商品ページには、山田錦の大吟醸「栄光」のほか、松山三井を使う純米吟醸などが載っている。",
+  "history": "公式サイトの沿革によると、栄光酒造は1897年に日野酒造として創業した。1968年に酒類卸売業の酒館株式会社と資本提携して栄光酒造株式会社に社名を変え、本社工場を現在地へ移して「酒仙栄光」の販売を始めた。",
+  "production": "公式サイトは、高縄山系の「湧ケ淵」の名水を使い、米は松山三井、山田錦、しずく媛を精米して使うと紹介している。仕込みから出荷まで手造りで行うとしている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "高縄山系の「湧ケ淵」の名水"
+    },
+    {
+      "key": "rice",
+      "value": "松山三井・山田錦・しずく媛"
+    },
+    {
+      "key": "classification",
+      "value": "大吟醸",
+      "product": "大吟醸 栄光"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "大吟醸 栄光"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "大吟醸 栄光"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+4.0",
+      "product": "大吟醸 栄光"
+    },
+    {
+      "key": "acidity",
+      "value": "1.5",
+      "product": "大吟醸 栄光"
+    }
+  ],
+  "products": [
+    {
+      "name": "大吟醸 栄光（酒仙栄光）",
+      "note": "山田錦、精米歩合35%、日本酒度+4.0、酸度1.5。商品ページは、毎年新酒鑑評会に出品する特別な酒を、ごく少量発売したものと説明している。"
+    },
+    {
+      "name": "純米大吟醸 夢月夜",
+      "note": "商品ページに名称が載っている。"
+    },
+    {
+      "name": "純米吟醸 松山三井",
+      "note": "商品ページに名称が載っている。"
+    },
+    {
+      "name": "純米吟醸 松山三井 無濾過生",
+      "note": "商品ページに名称が載っている。"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1968,
+      "what": "酒類卸売業の酒館株式会社と資本提携し、社名を栄光酒造株式会社に変更した（会社の話）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "栄光酒造（トップページ）",
+      "publisher": "栄光酒造株式会社",
+      "url": "https://eikoo.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "栄光酒造株式会社",
+      "url": "https://eikoo.com/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "栄光酒造のこだわり",
+      "publisher": "栄光酒造株式会社",
+      "url": "https://eikoo.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "日本酒",
+      "publisher": "栄光酒造株式会社",
+      "url": "https://eikoo.com/products/sake/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter",
+        "spec.acidity"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約を介した読み取り。商品ページは大吟醸 栄光のみ仕様の記載あり、ほかは名称のみ。aboutページの「最大35%まで精米」等の一般的な説明、杜氏の紹介、受賞歴は不使用。度数の記載なし。",
+  "updated": "2026-12-23"
+}

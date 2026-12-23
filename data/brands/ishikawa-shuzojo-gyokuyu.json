@@ -1,0 +1,130 @@
+{
+  "id": "ishikawa-shuzojo-gyokuyu",
+  "name": "石川酒造場（玉友・甕仕込）",
+  "nameEn": "Ishikawa Shuzojo (Gyokuyu / Kamejikomi)",
+  "kana": "いしかわしゅぞうじょう たまゆう かめじこみ",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県中頭郡西原町字小那覇1438番地1",
+  "maker": "株式会社石川酒造場",
+  "founded": {
+    "year": 1949,
+    "what": "創業（1949年5月、那覇市首里寒川）"
+  },
+  "abv": {
+    "value": "30%",
+    "product": "玉友"
+  },
+  "summary": "沖縄県西原町にある泡盛蔵。玉友や甕仕込の古酒を造り、公式サイトでもろみの発酵や新酒の貯蔵に甕を使うことを説明している。",
+  "history": "公式サイトの沿革によると、1949年に石川政次郎が那覇市首里寒川で創業し、1959年に合資会社石川酒造場を設立した。1990年に工場拡張のため西原町字小那覇へ移転し、1993年に株式会社石川酒造場へ商号を変更している。",
+  "production": "公式サイトによると、1回の仕込みで一石甕（約180L）を20本使い、黒麹の米麹を甕に加える。蒸留直後の新酒は甕に2〜3か月置いてから、ステンレスタンクに移して貯蔵するという。",
+  "taste": "公式サイトは、玉友44を口当たりがまろやかで、古酒と間違う甘い香りがあると紹介し、島風は香りを抑えた、ほんのり甘く飲みやすい泡盛だと説明している。",
+  "specs": [
+    {
+      "key": "koji",
+      "value": "黒麹（米麹）",
+      "product": "玉友"
+    },
+    {
+      "key": "rice",
+      "value": "タイ産米",
+      "product": "玉友44"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "玉友"
+    },
+    {
+      "key": "age",
+      "value": "5年",
+      "product": "甕仕込 5年古酒"
+    },
+    {
+      "key": "fermentation",
+      "value": "一石甕（約180L）を1回の仕込みで20本使用"
+    }
+  ],
+  "products": [
+    {
+      "name": "玉友",
+      "abv": "30%",
+      "note": "泡盛一般酒。600mlと1800ml"
+    },
+    {
+      "name": "玉友44",
+      "abv": "44%",
+      "note": "泡盛一般酒。600ml・1800ml・4500ml"
+    },
+    {
+      "name": "甕仕込 5年古酒",
+      "abv": "25%・30%・43%",
+      "age": "5年",
+      "note": "720mlと1800ml"
+    },
+    {
+      "name": "玉友 甕仕込 10年古酒",
+      "abv": "35%",
+      "age": "10年",
+      "note": "720ml"
+    },
+    {
+      "name": "島風",
+      "abv": "30%",
+      "note": "タンクで仕込む泡盛一般酒。720mlと1800ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "株式会社石川酒造場（トップページ）",
+      "publisher": "石川酒造場 公式サイト",
+      "url": "http://www.kamejikomi.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "石川酒造場 公式サイト",
+      "url": "http://www.kamejikomi.com/about.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "石川酒造場 公式サイト",
+      "url": "http://www.kamejikomi.com/product.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.koji",
+        "spec.rice",
+        "spec.distillation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "甕仕込みへのこだわり",
+      "publisher": "石川酒造場 公式サイト",
+      "url": "http://www.kamejikomi.com/bottle.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "summary",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトは www.kamejikomi.com。トップに Orion グループのポリシーへのリンクがあるが所有関係は載せていない。80度の商品（蔵のみ販売）は載せていない。",
+  "updated": "2026-12-23"
+}

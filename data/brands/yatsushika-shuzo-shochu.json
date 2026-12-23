@@ -1,0 +1,140 @@
+{
+  "id": "yatsushika-shuzo-shochu",
+  "name": "八鹿酒造の焼酎（銀座のすずめ・なしか！）",
+  "nameEn": "Yatsushika Shuzo (Ginza no Suzume / Nashika!)",
+  "kana": "やつしかしゅぞうのしょうちゅう ぎんざのすずめ なしか",
+  "type": "shochu",
+  "country": "jp",
+  "area": "大分県玖珠郡九重町大字右田3364番地",
+  "maker": "八鹿酒造株式会社",
+  "founded": {
+    "year": 1864,
+    "what": "創業（元治元年）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "銀座のすずめ 琥珀"
+  },
+  "summary": "大分県九重町の八鹿酒造が造る焼酎。清酒・焼酎・リキュールを造る蔵で、麦焼酎の「銀座のすずめ」「なしか！」「夢鹿」の銘柄がある。",
+  "history": "公式サイトの沿革によると、八鹿酒造は元治元年（1864年）の創業で、1967年に八鹿酒造株式会社に組織変更した。麦焼酎の「むぎっ娘」は1983年、「なしか！」は1995年に発売され、2017年に大分麦焼酎「夢鹿」が発売された。",
+  "production": "公式サイトは、銀座のすずめ ガスライトに二条大麦100%と清酒の仕込水でもあるくじゅう連山の伏流水を使い、仕次方式で貯蔵すると説明している。銀座のすずめ 琥珀は、バーボンを詰めていたケンタッキーの蒸留所の樫樽で貯蔵するという。",
+  "taste": "公式サイトは、銀座のすずめ 琥珀をなめらかな舌触りでスモーキーな風味、ガスライトをまろやかで上品な口当たりの麦焼酎と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦（オーストラリア産と国産）、麦麹",
+      "product": "銀座のすずめ 琥珀"
+    },
+    {
+      "key": "ingredients",
+      "value": "二条大麦100%",
+      "product": "銀座のすずめ ガスライト"
+    },
+    {
+      "key": "water",
+      "value": "くじゅう連山の伏流水",
+      "product": "銀座のすずめ ガスライト"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "銀座のすずめ 白麹"
+    },
+    {
+      "key": "cask",
+      "value": "ケンタッキーの蒸留所のオーク樽（バーボン樽）",
+      "product": "銀座のすずめ 琥珀"
+    },
+    {
+      "key": "age",
+      "value": "7年（バーボン樽）",
+      "product": "銀座のすずめ aged7years"
+    },
+    {
+      "key": "ingredients",
+      "value": "清酒粕、清酒",
+      "product": "鹿の子"
+    }
+  ],
+  "products": [
+    {
+      "name": "銀座のすずめ 琥珀",
+      "abv": "25%",
+      "cask": "ケンタッキーの蒸留所のオーク樽",
+      "note": "麦焼酎"
+    },
+    {
+      "name": "銀座のすずめ 白麹",
+      "abv": "25%",
+      "note": "白麹を使い、複数の原酒をブレンドした麦焼酎"
+    },
+    {
+      "name": "銀座のすずめ ガスライト",
+      "abv": "35%",
+      "note": "二条大麦100%、仕次方式で貯蔵"
+    },
+    {
+      "name": "銀座のすずめ aged7years",
+      "abv": "33%",
+      "age": "7年",
+      "cask": "バーボン樽",
+      "note": "旧国鉄のトンネル貯蔵庫で熟成"
+    },
+    {
+      "name": "麦焼酎 なしか！ 25度",
+      "abv": "25%",
+      "note": "全麹仕込の原酒をブレンドした大分麦焼酎。20度もある"
+    },
+    {
+      "name": "夢鹿ムジカ",
+      "abv": "25%",
+      "note": "大分県オリジナルの大麦「トヨノホシ」100%を使い、全麹仕込み"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要・沿革",
+      "publisher": "八鹿酒造 公式サイト",
+      "url": "http://www.yatsushika.com/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "焼酎の商品一覧",
+      "publisher": "八鹿酒造 公式サイト",
+      "url": "http://www.yatsushika.com/catalog/shochu/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "summary",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "銀座のすずめ",
+      "publisher": "八鹿酒造 公式サイト",
+      "url": "http://www.yatsushika.com/ginzanosuzume/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "spec.water",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは http のみ。粕取り焼酎（鹿の子）の spec のみ載せ、商品欄には載せていない。ハート・コーヒー等の限定・派生品は載せていない。",
+  "updated": "2026-12-23"
+}

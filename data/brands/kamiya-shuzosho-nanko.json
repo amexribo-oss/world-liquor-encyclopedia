@@ -1,0 +1,126 @@
+{
+  "id": "kamiya-shuzosho-nanko",
+  "name": "神谷酒造所（南光）",
+  "nameEn": "Kamiya Shuzosho (Nanko)",
+  "kana": "かみやしゅぞうしょ なんこう",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県島尻郡八重瀬町字世名城510-3",
+  "maker": "神谷酒造所",
+  "founded": {
+    "year": 1949,
+    "what": "創業（昭和24年）"
+  },
+  "abv": {
+    "value": "30%",
+    "product": "南光"
+  },
+  "summary": "沖縄県八重瀬町にある泡盛蔵。公式サイトは代表銘柄を「南光」としており、甕で貯蔵した泡盛を造っている。",
+  "history": "公式サイトによると、昭和24年（1949年）に創業し、代表銘柄の「南光」は終戦直後の混乱期に南部の希望の光になるよう命名された。沖縄県酒造組合の紹介では、東風平で創業し、2004年に現在の場所へ移転したとされている。",
+  "production": "公式サイトは、縦型の蒸気吹き込み式の蒸留機で優しい味わいの古酒向けの泡盛を、間接加熱の蒸留機でコクのある新酒を造り分け、どちらも最低1年は甕で貯蔵すると説明している。",
+  "taste": "公式サイトは、甕で最低1年貯蔵するため、まろやかで甘みのある泡盛になると説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "縦型の蒸気吹き込み式蒸留機（古酒向け）と、間接加熱の蒸留機（新酒向け）を使い分ける"
+    },
+    {
+      "key": "cask",
+      "value": "甕で最低1年貯蔵"
+    },
+    {
+      "key": "age",
+      "value": "3年",
+      "product": "神谷 三年古酒"
+    },
+    {
+      "key": "age",
+      "value": "10年",
+      "product": "琉球泡盛 K 10年古酒"
+    },
+    {
+      "key": "yeast",
+      "value": "ハイビスカス酵母",
+      "product": "はなはな ハイビスカス酵母仕込"
+    }
+  ],
+  "products": [
+    {
+      "name": "南光",
+      "abv": "30%",
+      "note": "720mlと1800ml"
+    },
+    {
+      "name": "南光 原酒",
+      "abv": "50%",
+      "note": "720mlと1800ml"
+    },
+    {
+      "name": "熟成古酒 南光",
+      "abv": "40%",
+      "note": "720mlと1800ml。熟成年数の記載なし"
+    },
+    {
+      "name": "神谷 三年古酒",
+      "abv": "25%",
+      "age": "3年",
+      "note": "720mlと1800ml"
+    },
+    {
+      "name": "琉球泡盛 K 10年古酒",
+      "abv": "43%",
+      "age": "10年",
+      "note": "720ml"
+    },
+    {
+      "name": "はなはな ハイビスカス酵母仕込",
+      "abv": "27%",
+      "note": "500mlと1800ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "神谷酒造所（トップページ）",
+      "publisher": "神谷酒造所 公式サイト",
+      "url": "https://www.kamiya-shuzo.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.age",
+        "spec.yeast",
+        "summary"
+      ]
+    },
+    {
+      "title": "神谷酒造所について",
+      "publisher": "神谷酒造所 公式サイト",
+      "url": "https://www.kamiya-shuzo.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "area",
+        "maker",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "神谷酒造所",
+      "publisher": "沖縄県酒造組合",
+      "url": "https://okinawa-awamori.or.jp/distilleries/kamiya/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    }
+  ],
+  "note": "原料（米・麹）は公式サイトに記載なし。会社の法人格は不明のため maker は屋号のみ。",
+  "updated": "2026-12-23"
+}

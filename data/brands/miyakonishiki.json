@@ -1,0 +1,153 @@
+{
+  "id": "miyakonishiki",
+  "name": "都錦（都錦酒造）",
+  "nameEn": "Miyakonishiki",
+  "kana": "みやこにしき みやこにしきしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "島根県江津市嘉久志町",
+  "maker": "都錦酒造株式会社",
+  "founded": {
+    "year": 1884,
+    "what": "日本酒造組合中央会の蔵情報に載る都錦酒造の設立年"
+  },
+  "abv": {
+    "value": "16%",
+    "product": "農酵酒 交響（sign50）"
+  },
+  "summary": "島根県江津市の都錦酒造が造る清酒の銘柄。公式サイトには、純米酒の「農酵酒」シリーズ、純米料理酒の「御厨」、「秘境奥島根弥栄」、「都錦のもと」などが載っている。",
+  "history": "日本酒造組合中央会の蔵情報には、都錦酒造の設立年が1884年と載っている。公式サイトには創業・設立の年の記載がない。",
+  "production": "公式サイトは、「農酵酒」を環境保全型農業による特別栽培米100%の純米酒だと紹介している。「都錦のもと」の説明では、原則としてブレンドや炭素ろ過などの調整をしない造りで、発酵は数十日にわたるとしている。",
+  "taste": "メーカーは、農酵酒の交響を「スイート、リッチ、花や果実のニュアンス」、諧和を「ドライ、草木や風のニュアンス」と説明している。",
+  "publicNote": "公式サイトには創業・設立の年の記載がなく、設立年は日本酒造組合中央会の蔵情報による。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米酒",
+      "product": "農酵酒 諧和（sign70）"
+    },
+    {
+      "key": "rice",
+      "value": "島根県産米（環境保全型農業による特別栽培米）",
+      "product": "農酵酒 諧和（sign70）"
+    },
+    {
+      "key": "polishing",
+      "value": "70%（麹米・掛米とも）",
+      "product": "農酵酒 諧和（sign70）"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸酒",
+      "product": "農酵酒 交響（sign50）"
+    },
+    {
+      "key": "rice",
+      "value": "島根県産米（環境保全型農業による特別栽培米）",
+      "product": "農酵酒 交響（sign50）"
+    },
+    {
+      "key": "polishing",
+      "value": "50%（麹米・掛米とも）",
+      "product": "農酵酒 交響（sign50）"
+    },
+    {
+      "key": "classification",
+      "value": "純米酒",
+      "product": "農酵酒 八十八（sign88）"
+    },
+    {
+      "key": "polishing",
+      "value": "88%（麹米・掛米とも）",
+      "product": "農酵酒 八十八（sign88）"
+    }
+  ],
+  "products": [
+    {
+      "name": "農酵酒 八十八（sign88）",
+      "abv": "16%",
+      "note": "純米酒、精米歩合88%。エクストラドライとメーカーは説明している。"
+    },
+    {
+      "name": "農酵酒 諧和（sign70）",
+      "abv": "16%",
+      "note": "純米酒、精米歩合70%。ドライとメーカーは説明している。"
+    },
+    {
+      "name": "農酵酒 交響（sign50）",
+      "abv": "16%",
+      "note": "純米吟醸酒、精米歩合50%。スイート、リッチとメーカーは説明している。"
+    },
+    {
+      "name": "御厨（みくり）",
+      "abv": "16%",
+      "note": "純米料理酒。精米歩合88%。島根県産の慣行農法米を使うとメーカーは説明している。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "都錦酒造（トップページ）",
+      "publisher": "都錦酒造株式会社",
+      "url": "https://miyakonishiki.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "production",
+        "products",
+        "publicNote",
+        "history"
+      ]
+    },
+    {
+      "title": "農酵酒",
+      "publisher": "都錦酒造株式会社",
+      "url": "https://miyakonishiki.jp/nokosyu/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "production",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "御厨（純米料理酒）",
+      "publisher": "都錦酒造株式会社",
+      "url": "https://miyakonishiki.jp/mikuri/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "都錦のもと",
+      "publisher": "都錦酒造株式会社",
+      "url": "https://miyakonishiki.jp/miyakonishikinomoto/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "都錦酒造（島根県）蔵情報",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/shimane/miyakonishiki-shuzou/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約を介した読み取り。農酵酒のページは各商品の仕様欄が重複・不一致の箇所があり、商品名に対応する1つ目の欄のみ採用。公式サイトに創業・設立年の記載なし（組合の蔵情報の設立年を使用）。水の記載なし。「秘境奥島根弥栄」「都錦のもと」の詳細は未確認。",
+  "updated": "2026-12-23"
+}

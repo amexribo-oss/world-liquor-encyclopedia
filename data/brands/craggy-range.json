@@ -1,0 +1,77 @@
+{
+  "id": "craggy-range",
+  "name": "クラギー・レンジ",
+  "nameEn": "Craggy Range",
+  "kana": "くらぎー れんじ",
+  "type": "wine",
+  "country": "nz",
+  "area": "ホークス・ベイ（ハヴロック・ノース）とマーティンバラ（ニュージーランド）",
+  "maker": "Craggy Range",
+  "founded": {
+    "year": 1998,
+    "what": "公式サイトが「Founded in 1998」とする年"
+  },
+  "summary": "ニュージーランド北島のホークス・ベイとマーティンバラに自社畑をもつワイナリー。公式サイトによると、本拠はハヴロック・ノースのワイマラマ・ロードにある。",
+  "history": "公式サイトによると、Terry と Mary Peabody が1993年にこのプロジェクトを始め、1998年に Craggy Range を創業した（「Founded in 1998」）。畑のうちギンブレット・グラベルズは1998年に購入・初植樹、テ・ムナ・ロードは1999年に購入・初植樹と畑のページに書かれている。",
+  "production": "公式サイトの畑のページによると、ギンブレット・グラベルズの畑は85haで、高密度植栽で狭い畝に植え、収量を抑えて小粒で凝縮した果実を得るとしている。テ・ムナ・ロードの畑は250haで、3段の川の段丘にまたがり、上の古い段丘にピノ・ノワール、下の段丘にソーヴィニヨン・ブランを植えている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ギンブレット・グラベルズの畑（85ha）の品種：シラー、シャルドネ、メルロー、カベルネ・ソーヴィニヨン、カベルネ・フラン、プティ・ヴェルド"
+    },
+    {
+      "key": "grapes",
+      "value": "テ・ムナ・ロードの畑（250ha）の品種：ソーヴィニヨン・ブラン、ピノ・ノワール、リースリング、ピノ・グリ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story（創業・歴史）",
+      "publisher": "Craggy Range 公式サイト",
+      "url": "https://craggyrange.com/pages/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Estate Vineyards（畑の概要）",
+      "publisher": "Craggy Range 公式サイト",
+      "url": "https://craggyrange.com/pages/vineyards",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Gimblett Gravels（畑）",
+      "publisher": "Craggy Range 公式サイト",
+      "url": "https://craggyrange.com/pages/gimblett-gravels",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Te Muna Road（畑）",
+      "publisher": "Craggy Range 公式サイト",
+      "url": "https://craggyrange.com/pages/te-muna-road",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（Shopify）。年齢確認の表示があったが回答せず、本文のみを使用。商品一覧ページ（collections/all）は429で取得できなかったため products と abv は無し。商品ページがないので taste も無し。Terry Peabody 氏らを「創業者」とは出典にないため書いていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "yatir-winery",
+  "name": "ヤティール・ワイナリー",
+  "nameEn": "Yatir Winery",
+  "nameLocal": "יקב יתיר",
+  "kana": "やてぃーる わいなりー",
+  "type": "wine",
+  "country": "il",
+  "area": "テル・アラド（ユダヤ丘陵南部のヤティールの森にある畑）（イスラエル）",
+  "maker": "Yatir Winery",
+  "founded": {
+    "year": 2000,
+    "what": "公式サイトが、地元の栽培者と栽培者協会の共同事業としてワイナリーが設立（established）されたとする年"
+  },
+  "summary": "イスラエル南部、テル・アラドにあるワイナリー。公式サイトによると、畑はユダヤ丘陵南部のヤティールの森に点在し、標高は900mまでに及ぶ。",
+  "history": "公式サイトによると、ワイナリーは2000年に、地元の栽培者と栽培者協会の共同事業として設立された。この地域には2500年以上前の王国時代のワインプレスが残ると説明し、ヤティールの森は、ベン＝グリオンがネゲブを緑化しようとして造られた森だとしている。",
+  "production": "公式サイトによると、畑は標高900mまでの森の中に点在し、土壌は石灰質で石灰と粘土に富み水はけがよい。区画ごとに土壌・傾斜・向きが違い、70を超える区画を、生産の過程でも別々に扱っている。畑のまわりにはエルサレム松、糸杉、オリーブ、イナゴマメ、テレビンノキなどが植えられている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨンとプティ・ヴェルドが主体のブレンド（配合比率の記載なし）",
+      "product": "יער יתיר（Yatir Forest）"
+    },
+    {
+      "key": "grapes",
+      "value": "プティ・ヴェルド単一品種",
+      "product": "יתיר פטי ורדו（Yatir Petit Verdot）"
+    },
+    {
+      "key": "grapes",
+      "value": "グルナッシュ・ノワールとテンプラニーリョ",
+      "product": "הר עמשא רוזה（Har Amasha Rosé）"
+    },
+    {
+      "key": "fermentation",
+      "value": "コンクリートのアンフォラ、オーク樽、ステンレスタンクで発酵し、8か月間澱とともに熟成",
+      "product": "נחל יתיר לבן（Nahal Yatir White）"
+    }
+  ],
+  "products": [
+    {
+      "name": "יער יתיר（Yatir Forest）",
+      "note": "カベルネ・ソーヴィニヨンとプティ・ヴェルドが主体のブレンド"
+    },
+    {
+      "name": "נחל יתיר לבן（Nahal Yatir White）",
+      "note": "ヤティールの森の畑の白ブドウのブレンド。コンクリートのアンフォラ、オーク樽、ステンレスタンクで発酵・熟成"
+    },
+    {
+      "name": "הר עמשא רוזה（Har Amasha Rosé）",
+      "note": "グルナッシュ・ノワールとテンプラニーリョ。辛口でクリスプなロゼと説明"
+    },
+    {
+      "name": "יתיר פטי ורדו（Yatir Petit Verdot）",
+      "note": "単一品種のプティ・ヴェルド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About（ワイナリーと畑）",
+      "publisher": "Yatir Winery 公式サイト",
+      "url": "https://yatirwinery.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Wines（ワイン一覧）",
+      "publisher": "Yatir Winery 公式サイト",
+      "url": "https://yatirwinery.com/wines/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Yatir Winery 公式サイト",
+      "url": "http://yatirwinery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト（ヘブライ語）のみ。トップページに年齢確認（18歳以上か）の表示があったが回答せず、本文のみ使用。ページはヘブライ語で、取得ツールの英訳をもとに確認（固有名詞は原文）。度数の記載なし。連絡先のメールドメインが Carmel Wines のものだが、所有関係の記載はないため書いていない。「最大の森」などの記述は載せていない。",
+  "updated": "2026-12-23"
+}
