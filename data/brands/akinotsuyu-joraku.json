@@ -1,0 +1,157 @@
+{
+  "id": "akinotsuyu-joraku",
+  "name": "秋の露（常楽酒造）",
+  "nameEn": "Akinotsuyu (Joraku Shuzo)",
+  "kana": "あきのつゆ じょうらくしゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "熊本県球磨郡錦町一武",
+  "maker": "常楽酒造株式会社",
+  "founded": {
+    "year": 1912,
+    "what": "常楽酒造の創業（大正元年）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "秋の露 純米"
+  },
+  "summary": "熊本県球磨郡錦町の常楽酒造が造る焼酎の銘柄。公式サイトでは、米焼酎の「秋の露」シリーズと「常楽 ワイン酵母仕込」を紹介している。",
+  "history": "公式サイトの会社概要によると、創業は大正元年（1912年）。",
+  "production": "公式サイトは、水に球磨川の天然水を使い、原料には熊本県産原料を中心に選んだ国産原料を使うと説明している。大量生産ではなく、昔ながらの作り方を守るとしている。",
+  "taste": "メーカーは、秋の露 純米を透明感がありすっきりとした米の甘みと旨み、秋の露 樽を琥珀色で香り豊かなバニラのような甘みのある樽焼酎と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "球磨川の天然水"
+    },
+    {
+      "key": "ingredients",
+      "value": "熊本県産原料を中心に選んだ国産原料"
+    },
+    {
+      "key": "ingredients",
+      "value": "米・米麹（国産米）",
+      "product": "秋の露 純米"
+    },
+    {
+      "key": "koji",
+      "value": "黄麹",
+      "product": "秋の露 純米"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧蒸留",
+      "product": "秋の露 純米"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "秋の露 樽"
+    },
+    {
+      "key": "cask",
+      "value": "樫樽",
+      "product": "秋の露 樽"
+    },
+    {
+      "key": "koji",
+      "value": "黄麹・白麹",
+      "product": "秋の露 全麹 古酒"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "秋の露 全麹 古酒"
+    },
+    {
+      "key": "age",
+      "value": "毎年1月に寒仕込みし、7〜8年熟成",
+      "product": "秋の露 全麹 古酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "秋の露 純米",
+      "abv": "25%",
+      "note": "米・米麹（国産米）、黄麹、減圧蒸留。メーカーは、透明感があり、すっきりとした米の甘みと旨みが特徴と紹介している。"
+    },
+    {
+      "name": "秋の露 樽",
+      "abv": "25%",
+      "cask": "樫樽",
+      "note": "米・米麹（国産米）、白麹、減圧蒸留。メーカーは、琥珀色で、バニラのような甘みがあると紹介している。"
+    },
+    {
+      "name": "秋の露 樽 原酒",
+      "abv": "41%",
+      "cask": "リムザンオーク樽とシェリー樽",
+      "age": "3年以上",
+      "note": "米・米麹（国産米）、白麹、減圧蒸留。"
+    },
+    {
+      "name": "秋の露 全麹 古酒",
+      "abv": "37%",
+      "age": "7〜8年",
+      "note": "米麹（国産米）のみ、常圧蒸留。毎年1月に寒仕込みする。"
+    },
+    {
+      "name": "常楽 ワイン酵母仕込",
+      "abv": "28%",
+      "note": "米（人吉球磨産）、白麹、減圧蒸留。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "常楽酒造 公式サイト トップページ",
+      "publisher": "常楽酒造",
+      "url": "https://joraku.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "常楽酒造",
+      "url": "https://joraku.co.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "常楽のこだわり",
+      "publisher": "常楽酒造",
+      "url": "https://joraku.co.jp/quality/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "商品の紹介",
+      "publisher": "常楽酒造",
+      "url": "https://joraku.co.jp/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "商品ページは米焼酎・麦焼酎のみで芋焼酎は載っていない。常楽（麦）・水穂はセット内の掲載のみ。受賞の記述は載せていない。取得ツールの要約を介して読んでいる。",
+  "updated": "2026-12-23"
+}

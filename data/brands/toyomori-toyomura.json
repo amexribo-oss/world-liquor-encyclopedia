@@ -1,0 +1,154 @@
+{
+  "id": "toyomori-toyomura",
+  "name": "豊盛（豊村酒造）",
+  "nameEn": "Toyomori (Toyomura Shuzo)",
+  "kana": "とよもり とよむらしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "福岡県福津市津屋崎",
+  "maker": "豊村酒造有限会社",
+  "founded": {
+    "year": 1874,
+    "what": "豊村酒造の創業（明治7年）"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "豊盛 純米吟醸"
+  },
+  "summary": "福岡県福津市の豊村酒造が造る清酒の銘柄。公式サイトには、建物を「国重要文化財指定 豊村酒造旧醸造場施設」として紹介するリンクがある。",
+  "history": "公式サイトの会社概要によると、創業は1874年（明治7年）、設立は1952年（昭和27年）。",
+  "production": "公式サイトのトップページは、「厳選された米と清らかな水」を使うと述べている。商品一覧では、豊盛 純米吟醸と純米大吟醸に糸島産の山田錦を使い、豊盛 原酒は加水せずタンクから直接瓶詰めすると記している。",
+  "taste": "メーカーは、豊盛 純米吟醸を吟醸香がゆっくり広がり米の甘みと旨みが感じられるフルーティーでキレのある酒、豊盛 純米酒を含み香が豊かでまろやかな喉越しの酒と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "山田錦（糸島産）",
+      "product": "豊盛 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "豊盛 純米吟醸"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+2.0",
+      "product": "豊盛 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦（糸島産100%）",
+      "product": "豊盛 純米大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "豊盛 純米大吟醸"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+1.5",
+      "product": "豊盛 純米大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "ひのひかり",
+      "product": "豊盛 原酒"
+    },
+    {
+      "key": "polishing",
+      "value": "68%",
+      "product": "豊盛 原酒"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+8",
+      "product": "豊盛 原酒"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "豊盛 純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "豊盛 純米酒"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+9",
+      "product": "豊盛 純米酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "豊盛 原酒",
+      "abv": "19%",
+      "note": "ひのひかり、精米歩合68%、日本酒度+8。加水せずタンクから直接瓶詰めする。"
+    },
+    {
+      "name": "豊盛 純米吟醸",
+      "abv": "15%",
+      "note": "山田錦（糸島産）、精米歩合60%、日本酒度+2.0。"
+    },
+    {
+      "name": "豊盛 純米大吟醸",
+      "abv": "15%",
+      "note": "山田錦（糸島産100%）、精米歩合50%、日本酒度+1.5。"
+    },
+    {
+      "name": "豊盛 純米酒",
+      "abv": "15%",
+      "note": "山田錦、精米歩合60%、日本酒度+9。"
+    },
+    {
+      "name": "豊盛 にごり酒",
+      "abv": "15%",
+      "note": "冬季限定。夢一献、精米歩合68%、日本酒度-5。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "豊村酒造 公式サイト トップページ",
+      "publisher": "豊村酒造",
+      "url": "https://toyomurashuzou.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "豊村酒造",
+      "url": "https://toyomurashuzou.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "豊村酒造",
+      "url": "https://toyomurashuzou.jp/%E5%95%86%E5%93%81%E4%B8%80%E8%A6%A7/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter"
+      ]
+    }
+  ],
+  "note": "商品一覧の「区分」欄は取得ツールの表記が不確かなため spec.classification は入れていない。会社概要ページに沿革の記述なし。創業と設立は別の年。取得ツールの要約を介して読んでいる。",
+  "updated": "2026-12-23"
+}

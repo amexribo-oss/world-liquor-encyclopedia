@@ -1,0 +1,92 @@
+{
+  "id": "chiebijin-nakano",
+  "name": "智恵美人（中野酒造）",
+  "nameEn": "Chiebijin (Nakano Shuzo)",
+  "kana": "ちえびじん なかのしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "大分県杵築市南杵築",
+  "maker": "有限会社中野酒造",
+  "founded": {
+    "year": 1874,
+    "what": "中野酒造の明治7年（トップページは「創業」、会社概要は「設立」と記載）"
+  },
+  "summary": "大分県杵築市の中野酒造が造る日本酒の銘柄。公式サイトでは、日本酒のほか、焼酎、リキュール、酒粕の商品も紹介している。",
+  "history": "公式サイトのトップページに「明治7年創業」とあり、会社概要では設立を明治7年と記している。",
+  "production": "公式サイトは、大分県杵築市の自然の中で育まれた日本酒と紹介している。酒粕化粧品の説明では、清酒造りに醸造アルコール、糖類、添加物は使用していないと記している。",
+  "publicNote": "公式サイトでは、明治7年がトップページで「創業」、会社概要で「設立」と書かれているため、どちらの年かを創業年として確定していない。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "智恵美人 純米吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米酒",
+      "product": "智恵美人 純米酒"
+    },
+    {
+      "key": "classification",
+      "value": "貴醸酒",
+      "product": "智恵美人 貴醸酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "智恵美人 純米吟醸"
+    },
+    {
+      "name": "智恵美人 純米酒"
+    },
+    {
+      "name": "智恵美人 貴醸酒"
+    },
+    {
+      "name": "智恵美人 純米大吟醸 紫光",
+      "note": "商品名に「数量限定品」と明記されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "中野酒造 公式サイト トップページ",
+      "publisher": "中野酒造",
+      "url": "https://chiebijin.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "中野酒造",
+      "url": "https://chiebijin.com/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "日本酒",
+      "publisher": "中野酒造",
+      "url": "https://chiebijin.com/category/sake/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.classification",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "商品ページは商品名と区分のみ。米・水・度数の記載なし（トップに水の紹介文があるが受賞表記を含むため載せていない）。季節限定酒は products に入れていない。住所の番地は取得ツール要約で未確認のため area は市・町名まで。取得ツールの要約を介して読んでいる。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,145 @@
+{
+  "id": "hatsuyukihai-kyowa",
+  "name": "初雪盃（協和酒造）",
+  "nameEn": "Hatsuyukihai (Kyowa Shuzo)",
+  "kana": "はつゆきはい きょうわしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "愛媛県伊予郡砥部町大南",
+  "maker": "協和酒造株式会社",
+  "founded": {
+    "year": 1887,
+    "what": "協和酒造の創業（明治20年。会社概要の記載）"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "初雪盃 純米吟醸"
+  },
+  "summary": "愛媛県砥部町の協和酒造が造る清酒の銘柄。公式サイトには、蔵元の直売店や酒蔵カフェの案内もある。",
+  "history": "公式サイトによると、創業は明治20年（1887年）で、創業時は「三谷酒造店」として酒造りをしていたが、昭和18年に企業整備法で廃止工場となった。昭和30年に酒造家4社が合同で協和酒造株式会社を設立し、合同銘柄だった「黒松 初雪」は商標登録の不備で販売を停止、昭和46年に「初雪盃」として商標登録した。",
+  "production": "公式サイトは、槽しぼりや袋しぼりといった昔ながらの搾り方にこだわり、旨味や飲み応えのある酒質を目指すと説明している。商品一覧では、純米酒にさくらひめ酵母ES-2を使うと記している。",
+  "taste": "メーカーは、50％純米大吟醸を香り高くすっきりした旨味で酸味とのバランスがよい酒、特別純米を酸味のあるやや辛口ですっきりした味わいと紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "35％純米大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦（兵庫県産）",
+      "product": "35％純米大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "35％純米大吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "麹米：山田錦（愛媛県産）、掛米：松山三井（愛媛県産）",
+      "product": "純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "特別純米",
+      "product": "特別純米"
+    },
+    {
+      "key": "rice",
+      "value": "媛育71号（愛媛県産）",
+      "product": "特別純米"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "特別純米"
+    },
+    {
+      "key": "yeast",
+      "value": "さくらひめ酵母ES-2",
+      "product": "純米酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "35％純米大吟醸",
+      "abv": "15%",
+      "note": "山田錦（兵庫県産）、精米歩合35%。"
+    },
+    {
+      "name": "50％純米大吟醸",
+      "abv": "16%",
+      "note": "山田錦（兵庫県産）、精米歩合50%。メーカーは、香り高くすっきりした旨味で酸味とのバランスがよいと紹介している。"
+    },
+    {
+      "name": "純米吟醸",
+      "abv": "15%",
+      "note": "麹米は山田錦（愛媛県産）、掛米は松山三井（愛媛県産）、精米歩合50%。"
+    },
+    {
+      "name": "特別純米",
+      "abv": "15%",
+      "note": "媛育71号（愛媛県産）、精米歩合60%。メーカーは、酸味のあるやや辛口ですっきりした味わいと紹介している。"
+    },
+    {
+      "name": "純米酒",
+      "abv": "15%",
+      "note": "媛育71号（愛媛県産）、精米歩合70%。さくらひめ酵母ES-2を使うと記載。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "協和酒造 公式サイト トップページ",
+      "publisher": "協和酒造",
+      "url": "https://hatsuyukihai.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "蔵について",
+      "publisher": "協和酒造",
+      "url": "https://www.hatsuyukihai.jp/ourbrewery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "初雪盃 商品LINEUP",
+      "publisher": "協和酒造",
+      "url": "https://www.hatsuyukihai.jp/sake",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.yeast",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "商品ページは限定酒・リキュールも載るが、定番品のみ products に採用。会社設立は昭和30年（1955年）で創業と別。日本酒度・酸度は多くの商品で記載なし。ourbrewery の所在地表記は「大南400番地400」、トップは「400番地」。取得ツールの要約を介して読んでいる。",
+  "updated": "2026-12-23"
+}

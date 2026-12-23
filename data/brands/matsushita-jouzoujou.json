@@ -1,0 +1,92 @@
+{
+  "id": "matsushita-jouzoujou",
+  "name": "松下醸造場の焼酎（最古蔵・さくら魯山・kohaku次兵衛）",
+  "nameEn": "Matsushita Jozojo (Saikogura, Sakura Rozan, kohaku Jihei)",
+  "kana": "まつしたじょうぞうじょう さいこぐら さくらろざん こはくじへえ",
+  "type": "shochu",
+  "country": "jp",
+  "area": "熊本県球磨郡水上村岩野",
+  "maker": "有限会社松下醸造場",
+  "founded": {
+    "year": 1804,
+    "what": "初代の次兵衛が相良藩の岩野村で焼酎造りを始めた年"
+  },
+  "summary": "熊本県水上村の松下醸造場が造る焼酎。公式サイトは、1804年に相良藩の岩野村で初代の次兵衛が焼酎造りを始め、14代にわたって造り続けていると紹介している。",
+  "history": "公式サイトによると、1804年に初代の次兵衛が相良藩の岩野村で焼酎造りを始め、以来14代にわたって先祖から受け継いだ焼酎を造り続けている。現当主は松下直揮氏で、会社案内では、焼酎は人と一緒に飲むことで歴史や文化を後世に伝えるものだという考えを述べている。",
+  "production": "公式サイトの商品一覧によると、さくら魯山は熊本県産の大麦を使って4年熟成させ、kohaku次兵衛はアメリカンオーク樽で貯蔵する。麹室を改装して温度調節をしながら貯蔵するという。",
+  "taste": "メーカーは、最古蔵を米の華やかな香りとスッキリした味わい、さくら魯山を4年熟成によるチョコレートのような甘い香りと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "熊本県産の大麦",
+      "product": "さくら魯山"
+    },
+    {
+      "key": "age",
+      "value": "4年熟成",
+      "product": "さくら魯山"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオーク樽",
+      "product": "kohaku次兵衛"
+    }
+  ],
+  "products": [
+    {
+      "name": "最古蔵",
+      "note": "メーカーは、米の華やかな香りとスッキリした味わいと紹介している。"
+    },
+    {
+      "name": "さくら魯山",
+      "age": "4年",
+      "note": "熊本県産の大麦を使う。メーカーは、4年熟成によるチョコレートのような甘い香りと紹介している。"
+    },
+    {
+      "name": "kohaku次兵衛",
+      "cask": "アメリカンオーク樽",
+      "note": "メーカーは、樽から出る甘い香りと紹介している。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "松下醸造場 公式サイト トップページ",
+      "publisher": "松下醸造場",
+      "url": "https://www.matsushitashuzo.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "松下醸造場",
+      "url": "https://www.matsushitashuzo.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "松下醸造場",
+      "url": "https://www.matsushitashuzo.com/%E5%95%86%E5%93%81%E4%B8%80%E8%A6%A7",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページ・会社案内にある「球磨焼酎で最も古い」等の最上級表現は載せていない。商品一覧に度数・蒸留方式の記載なし。商品名は公式の表記（kohaku次兵衛）。取得ツールの要約を介して読んでいる。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "sarduri-wines",
+  "name": "サルドゥリ・ワインズ",
+  "nameEn": "Sarduri Wines",
+  "kana": "さるどぅり わいんず",
+  "type": "wine",
+  "country": "am",
+  "area": "アラガツォトン州アグツク村",
+  "maker": "Wine House LLC",
+  "founded": {
+    "year": 2011,
+    "what": "公式サイトが、Wine House LLC をガルシュ・サムヴェリャン（Garush Samvelyan）が設立した（established）とする年"
+  },
+  "abv": {
+    "value": "12.7%",
+    "product": "SARDURI white（2013年6月充填の表記）"
+  },
+  "summary": "アルメニアのアラガツォトン州アグツク村にあるワインのブランド。公式サイトによると、主に自社のブドウでワインを造っている。",
+  "history": "公式サイトによると、Wine House LLC は2011年にガルシュ・サムヴェリャンが設立した。サイトは、紀元前764〜735年に在位したウラルトゥ王国の王サルドゥリの治世に、アルメニアのワイン造りが大きく発展したと説明している。",
+  "production": "公式サイトによると、ブドウ畑はアグツク村の10ヘクタールの区画にあり、ワインは主に自社のブドウで造る。サイトは、古くからの土着品種と新しい品種のアルメニア産ブドウを扱うとしている。",
+  "taste": "公式サイトは SARDURI white を、麦わら色で、青リンゴ、柑橘、花の香りにかすかなバニラがあり、口当たりはフレッシュでやわらかく、心地よい酸があると紹介している。",
+  "publicNote": "公式サイトの商品情報は2013年に充填されたワインの記載で、現在の商品とは異なる可能性がある。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ヴォスケハト（Voskehat）",
+      "product": "SARDURI white"
+    },
+    {
+      "key": "grapes",
+      "value": "カヘト（Kakhet）、ハフタナク（Hakhtanak。ページ内に Akhtanak の表記もある）",
+      "product": "SARDURI red dry"
+    },
+    {
+      "key": "cask",
+      "value": "アルメニア産オーク樽で少なくとも3か月、その後6か月瓶熟成",
+      "product": "SARDURI white"
+    },
+    {
+      "key": "cask",
+      "value": "アルメニア産オーク樽で少なくとも6か月、その後4か月瓶熟成",
+      "product": "SARDURI red dry"
+    }
+  ],
+  "products": [
+    {
+      "name": "SARDURI white",
+      "abv": "12.7%",
+      "cask": "アルメニア産オーク樽で少なくとも3か月",
+      "note": "品種はヴォスケハト。2013年6月充填の表記"
+    },
+    {
+      "name": "SARDURI red dry",
+      "abv": "13.3%",
+      "cask": "アルメニア産オーク樽で少なくとも6か月",
+      "note": "品種はカヘトとハフタナク。2013年11月充填の表記"
+    },
+    {
+      "name": "SARDURI Muscat Sweet",
+      "note": "公式サイトのワイン一覧に名前のみ掲載"
+    },
+    {
+      "name": "OLD VINE red dry",
+      "note": "公式サイトのワイン一覧に名前のみ掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sarduri Wines（トップページ）",
+      "publisher": "Sarduri Wines 公式サイト",
+      "url": "https://www.sarduriwines.com/?lang=en",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "history"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Sarduri Wines 公式サイト",
+      "url": "https://www.sarduriwines.com/about-us?lang=en",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Sarduri Wines 公式サイト",
+      "url": "https://www.sarduriwines.com/wines?lang=en",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページを読み、3ページを出典にした（Winemaking ページは創業者の経歴のみで製法の記載が無く不使用）。サイトの著作権表示が2016年で、ワインの充填が2013年の表記のため、度数・熟成は『その充填ロットの表記』として product に書き、現行品かは不明。Muscat Sweet と OLD VINE red dry は名前のみ。他社（既存の am の銘柄）との所有関係は出典に無い。",
+  "updated": "2026-12-23"
+}

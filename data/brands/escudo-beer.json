@@ -1,0 +1,118 @@
+{
+  "id": "escudo-beer",
+  "name": "エスクード",
+  "nameEn": "Escudo",
+  "kana": "えすくーど",
+  "type": "beer",
+  "country": "cl",
+  "area": "チリ",
+  "maker": "CCU（Compañía Cervecerías Unidas S.A.）",
+  "founded": {
+    "year": 1942,
+    "what": "CCU の沿革ページが、エスクードの項目に付けている年（当時の伝統的なビールより intensa（濃厚）な選択肢として生まれたと説明）"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "Escudo Lager"
+  },
+  "summary": "チリのビールのブランド。CCU の公式サイトは、ラガー、シルバー、無濾過（Sin Filtrar）、黒ビール（Negra）の各タイプを載せている。",
+  "history": "CCU の沿革ページは、1942年の項目で、エスクードを当時の伝統的なビールよりも intensa（濃厚）な選択肢として生まれたビールと説明している。",
+  "production": "公式サイトは、黒ビールのエスクード・ネグラ（Escudo Negra）について「100% con malta（麦芽100%）」と説明している。ほかのタイプには原料の記載がない。",
+  "taste": "公式サイトはラガーを、ボディが非常にしっかりして、色は深い黄金色、味は強く際立つと紹介している。ネグラはコーヒーと焙煎した穀物の香りがあり、バランスのとれた苦味とクリーミーで安定した泡があるとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Escudo Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "19",
+      "product": "Escudo Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "10",
+      "product": "Escudo Silver"
+    },
+    {
+      "key": "ibu",
+      "value": "19",
+      "product": "Escudo Sin Filtrar"
+    },
+    {
+      "key": "style",
+      "value": "ネグラ（黒ビール）",
+      "product": "Escudo Negra"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽100%（100% con malta）",
+      "product": "Escudo Negra"
+    }
+  ],
+  "products": [
+    {
+      "name": "Escudo Lager",
+      "abv": "5.5%",
+      "note": "公式サイトの表記はラガー。苦味は19 IBU"
+    },
+    {
+      "name": "Escudo Silver",
+      "abv": "5%",
+      "note": "公式サイトは「新しい品種（nueva variedad）」と表示。苦味は10 IBU"
+    },
+    {
+      "name": "Escudo Sin Filtrar",
+      "abv": "5.5%",
+      "note": "公式サイトの表記はラガー（無濾過）。苦味は19 IBU"
+    },
+    {
+      "name": "Escudo Negra",
+      "abv": "5.7%",
+      "note": "公式サイトの表記はネグラ（黒ビール）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Escudo",
+      "publisher": "CCU 公式サイト",
+      "url": "https://www.ccu.cl/marcas-productos/escudo/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Nuestra historia",
+      "publisher": "CCU 公式サイト",
+      "url": "https://www.ccu.cl/nuestra-historia/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Nuestras marcas",
+      "publisher": "CCU 公式サイト",
+      "url": "https://www.ccu.cl/nuestras-marcas/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    }
+  ],
+  "note": "CCU 公式サイト3ページ。1942年は沿革ページの『1942』の製品欄にエスクードが載っていることに基づく（年と出来事の対応が『創業』か『発売』かは書かれていないため founded.what は『項目に付けている年』と表現）。沿革ページの『pionera（先駆）』の語は書かず。マークの商標・著作権の話も書かず。ラガー・シルバー・無濾過・ネグラの4タイプを公式サイトの表示のまま載せた。",
+  "updated": "2026-12-23"
+}

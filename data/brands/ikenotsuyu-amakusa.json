@@ -1,0 +1,93 @@
+{
+  "id": "ikenotsuyu-amakusa",
+  "name": "池の露（天草酒造）",
+  "nameEn": "Ikenotsuyu (Amakusa Shuzo)",
+  "kana": "いけのつゆ あまくさしゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "熊本県天草市新和町小宮地",
+  "maker": "合名会社天草酒造",
+  "founded": {
+    "year": 1899,
+    "what": "天草酒造の明治32年（会社概要は「設立」、商品ページは「創業」と記載）"
+  },
+  "summary": "熊本県天草市の天草酒造が造る焼酎の銘柄。公式サイトでは、池の露、天草、立車屋の各ブランドと限定酒を紹介している。",
+  "history": "公式サイトの商品ページによると、池の露は、明治32年の創業から昭和55年まで造られていた焼酎を、平成18年に4代目蔵元・杜氏の平下豊が復活させたもの。会社概要では、明治32年（1899年）を設立の年としている。",
+  "production": "公式サイトは、池の露を、創業時から保管されていた甕と甑を使って造ると説明している。限定酒には、島原半島と天草諸島の中間にある湯島でのみ生産される湯島芋を使うとしている。",
+  "taste": "メーカーは、池の露を原料の芋と麹の風味が生きた仕上がり、限定酒を湯島芋ならではの濃厚な甘みで、芋焼酎でありながら日本酒のような吟醸感があると紹介している。",
+  "publicNote": "公式サイトでは、明治32年が会社概要で「設立」、商品ページで「創業」と書かれている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "芋",
+      "product": "池の露"
+    },
+    {
+      "key": "ingredients",
+      "value": "米（純米焼酎）、麦（本格麦焼酎）",
+      "product": "天草"
+    },
+    {
+      "key": "ingredients",
+      "value": "湯島芋（島原半島と天草諸島の中間にある湯島でのみ生産される芋）",
+      "product": "限定酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "池の露",
+      "note": "本格芋焼酎。創業時から保管されていた甕と甑を使う。"
+    },
+    {
+      "name": "天草",
+      "note": "純米焼酎と本格麦焼酎がある。"
+    },
+    {
+      "name": "限定酒",
+      "note": "限定品。湯島芋を使うものがある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "天草酒造 公式サイト トップページ",
+      "publisher": "天草酒造",
+      "url": "https://ikenotsuyu.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "天草酒造",
+      "url": "https://ikenotsuyu.com/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "天草酒造",
+      "url": "https://ikenotsuyu.com/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "商品ページは度数・蒸留方式の記載なし。立車屋は説明なしのため products に入れていない。取得ツールの要約を介して読んでいる。",
+  "updated": "2026-12-23"
+}

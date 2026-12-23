@@ -1,0 +1,119 @@
+{
+  "id": "jufuku-hitoyoshi",
+  "name": "寿福酒造場の焼酎（武者返し・寿福絹子）",
+  "nameEn": "Jufuku Shuzojo (Mushagaeshi, Jufuku Kinuko)",
+  "kana": "じゅふくしゅぞうじょう むしゃがえし じゅふくきぬこ",
+  "type": "shochu",
+  "country": "jp",
+  "area": "熊本県人吉市田町",
+  "maker": "寿福酒造場",
+  "founded": {
+    "year": 1890,
+    "what": "寿福酒造場の創業（明治23年）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "武者返し 25度"
+  },
+  "summary": "熊本県人吉市の寿福酒造場が造る焼酎。公式サイトは、球磨焼酎を造り、常圧蒸留を一筋に守っていると紹介している。",
+  "history": "公式サイトによると、創業は明治23年（1890年）で、創業から100年以上続き、現在は四代目が蔵を継いでいる。",
+  "production": "公式サイトによると、球磨焼酎を造り、常圧蒸留を一筋に守っている。仕込みの間は蔵に泊まり込んで見守り、原料は地元産の米と麦だという。",
+  "taste": "メーカーは、武者返し 25度を優しくふくよかな味わいで炊きたてのご飯のような甘い香り、寿福絹子 25度を麦由来の香ばしさと力強い甘みと旨味の焼酎と紹介している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "常圧蒸留"
+    },
+    {
+      "key": "ingredients",
+      "value": "米（熊本県産新米）",
+      "product": "武者返し 25度"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "武者返し 25度"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦",
+      "product": "寿福絹子 25度"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "寿福絹子 25度"
+    },
+    {
+      "key": "cask",
+      "value": "ホーロー",
+      "product": "武者返し 43度"
+    }
+  ],
+  "products": [
+    {
+      "name": "武者返し 25度",
+      "abv": "25%",
+      "note": "米（熊本県産新米）、白麹、常圧蒸留。"
+    },
+    {
+      "name": "寿福絹子 25度",
+      "abv": "25%",
+      "note": "麦、白麹、常圧蒸留。"
+    },
+    {
+      "name": "杜氏きぬ子 初垂れ",
+      "abv": "44%",
+      "note": "熊本県産の米、白麹、常圧蒸留。蒸留初期の度数が高い部分のみを瓶詰めしたと説明されている。500ml。"
+    },
+    {
+      "name": "武者返し 43度",
+      "abv": "43%",
+      "cask": "ホーロー",
+      "age": "3年以上",
+      "note": "米、白麹、常圧蒸留。割水が少なくほぼ原酒と説明されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "寿福酒造場 公式サイト",
+      "publisher": "寿福酒造場",
+      "url": "https://www.jufukushuzo.jp",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "寿福のこと",
+      "publisher": "寿福酒造場",
+      "url": "https://www.jufukushuzo.jp/about-jufuku",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "商品たち",
+      "publisher": "寿福酒造場",
+      "url": "https://www.jufukushuzo.jp/our-products",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "商品ページの古酒（1999・1985 麦古酒）は限定品で products に入れていない。「全工程手作業」の記述は載せていない。法人格は出典に明記が無いため maker は「寿福酒造場」。取得ツールの要約を介して読んでいる。",
+  "updated": "2026-12-23"
+}

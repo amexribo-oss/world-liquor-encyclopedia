@@ -1,0 +1,61 @@
+{
+  "id": "spice-route-winery",
+  "name": "スパイス・ルート",
+  "nameEn": "Spice Route",
+  "kana": "すぱいす るーと",
+  "type": "wine",
+  "country": "za",
+  "area": "スワートランド地方（マルムズベリー近く。テイスティングルームはパールの Spice Route Destination）",
+  "maker": "Spice Route",
+  "summary": "南アフリカのスワートランド地方、マルムズベリー近くにセラーを持つワイナリー。テイスティングルームはパールの Spice Route Destination にある。",
+  "history": "公式サイトによると、チャールズ・バック（Charles Back）がスワートランドのブドウ栽培の可能性を実現しようとして、ワイン造りの旅を始めた。始めたとき農場にセラーはなく、古いタバコ乾燥小屋を発酵・熟成用のセラーに改装した。このセラーを通った最初の収穫は1998年。名前は、15世紀に「嵐の岬」を航海して東方の香辛料を西欧と取引した船乗りを思い起こさせると書かれている。",
+  "production": "公式サイトは、ワインを熟した果実に丁寧なオーク使いを加えた、豊かで複雑なものと説明している。初期のヴィンテージでは毎年2〜3月に400〜500トンの果実がセラーに入った。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン、シュナン・ブラン（ほかにロゼ）",
+      "product": "The Spice Route Journey Range"
+    }
+  ],
+  "products": [
+    {
+      "name": "The Spice Route Journey Range Sauvignon Blanc",
+      "note": "公式サイトのトップに掲載。2026年ヴィンテージのリンクがある"
+    },
+    {
+      "name": "The Spice Route Journey Range Chenin Blanc",
+      "note": "公式サイトのトップに掲載"
+    },
+    {
+      "name": "The Spice Route Journey Range Rosé",
+      "note": "公式サイトのトップに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spice Route（トップページ）",
+      "publisher": "Spice Route 公式サイト",
+      "url": "https://www.spiceroutewines.co.za/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Spice Route 公式サイト",
+      "url": "https://www.spiceroutewines.co.za/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（トップと Our Story）。設立年は出典に無いため founded は null（『最初の収穫は1998年』のみ）。Our Story には品種名が無く、ブドウ品種はトップの Journey Range の商品名のみ。ロゼの品種は不明。ワイン一覧・度数は商品ページ（別サイト fairviewmarketplace）に移るため読んでいない。所有関係は出典に無く書かず。『pioneering』などの語は書かず。",
+  "updated": "2026-12-23"
+}

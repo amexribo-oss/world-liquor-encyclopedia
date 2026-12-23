@@ -1,0 +1,94 @@
+{
+  "id": "azumatsuru-shuzo",
+  "name": "東鶴酒造の清酒（結晴・純米吟醸・純米酒）",
+  "nameEn": "Azumatsuru Shuzo (Yuisei, Junmai Ginjo, Junmai)",
+  "kana": "あずまつるしゅぞう ゆいせい",
+  "type": "sake",
+  "country": "jp",
+  "area": "佐賀県多久市東多久町大字別府",
+  "maker": "東鶴酒造株式会社",
+  "summary": "佐賀県多久市の東鶴酒造が造る清酒。公式サイトでは、「結晴」、「実のり 生酛つくり」のほか、レギュラー商品の純米吟醸酒と純米酒を紹介している。",
+  "history": "公式サイトの会社概要によると、江戸末期に創業し、平成元年を境に休業していた。平成21年から蔵元自身が杜氏を務めて酒造りを行い、現在は家族で経営している。",
+  "production": "公式サイトによると、多久の山々から流れ込む伏流水（柔らかくすっきりした軟水）を使い、蔵に残っていた古い道具と現代の道具の両方を仕込みに使う。純米吟醸酒は、地元産の山田錦を丁寧に磨き、低温でじっくり時間をかけて発酵させたと説明している。",
+  "taste": "メーカーは、純米吟醸酒を上品な香りと繊細な旨みの酒、純米酒を米の持ち味を引き立てつつ飲み終わりのすっきり感にもこだわった酒と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "多久の山々から流れ込む伏流水（軟水）"
+    },
+    {
+      "key": "rice",
+      "value": "地元産の山田錦",
+      "product": "純米吟醸酒"
+    },
+    {
+      "key": "fermentation",
+      "value": "低温でじっくり時間をかけて発酵",
+      "product": "純米吟醸酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米吟醸酒",
+      "note": "レギュラー商品。地元産の山田錦を使い、低温でじっくり発酵させたと説明されている。"
+    },
+    {
+      "name": "純米酒",
+      "note": "レギュラー商品。メーカーは、米の持ち味を引き立てつつ飲み終わりのすっきり感にもこだわったと紹介している。"
+    },
+    {
+      "name": "結晴",
+      "note": "公式サイトの商品名として掲載されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "東鶴酒造 公式サイト トップページ",
+      "publisher": "東鶴酒造",
+      "url": "http://azumatsuru.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "東鶴酒造",
+      "url": "https://azumatsuru.com/?page_id=7",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "純米吟醸酒",
+      "publisher": "東鶴酒造",
+      "url": "https://azumatsuru.com/?p=229",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "純米酒",
+      "publisher": "東鶴酒造",
+      "url": "https://azumatsuru.com/?p=221",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "会社概要に創業年の記載なし（江戸末期とのみ）のため founded は null。銘柄名としての「東鶴」は公式本文に明記が無く、社名と蔵名でページを立てている。度数・精米歩合・酸度の記載なし。シーズン品・コラボ品は載せていない。取得ツールの要約を介して読んでいる。",
+  "updated": "2026-12-23"
+}

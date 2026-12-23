@@ -1,0 +1,112 @@
+{
+  "id": "toppai-minami",
+  "name": "とっぱい（南酒造）",
+  "nameEn": "Toppai (Minami Shuzo)",
+  "kana": "とっぱい みなみしゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "大分県国東市安岐町下山口",
+  "maker": "有限会社南酒造",
+  "abv": {
+    "value": "25%",
+    "product": "とっぱい 麦 25度"
+  },
+  "summary": "大分県国東市の南酒造が造る麦焼酎の銘柄。公式サイトの商品カテゴリには、関の舌、とっぱい、喜納屋が並ぶ。",
+  "production": "公式サイトの製造過程のページによると、酒母用と掛け用の2種類の大麦を蒸し、酒母用には白麹をつけて製麹する。酒母は水と酵母を加えて7日間発酵させ、掛け用の蒸した大麦を2回加える三段仕込みを基本とし、仕込みが終わったもろみを14日間寝かせる。蒸留には高さ10mの縦型蒸留機を使い、最後の和水（水を加える工程）にも名水が多い国東の地下水を使うという。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦（酒母用と掛け用の2種類）"
+    },
+    {
+      "key": "koji",
+      "value": "白麹（酒母用）"
+    },
+    {
+      "key": "fermentation",
+      "value": "酒母は7日間発酵、三段仕込み、仕込みが終わったもろみを14日間寝かせる"
+    },
+    {
+      "key": "still",
+      "value": "高さ10mの縦型蒸留機"
+    },
+    {
+      "key": "water",
+      "value": "国東の地下水（名水）（仕上げの加水）"
+    }
+  ],
+  "products": [
+    {
+      "name": "とっぱい 麦 25度",
+      "abv": "25%",
+      "note": "900mlと1.8Lがある。"
+    },
+    {
+      "name": "とっぱい 麦 20度",
+      "abv": "20%",
+      "note": "500ml、900ml、1.8Lがある。"
+    },
+    {
+      "name": "関の舌 麦25度",
+      "abv": "25%",
+      "note": "500mlと1.8Lがある。"
+    },
+    {
+      "name": "限定とっぱい8年熟成古酒42度",
+      "abv": "42%",
+      "age": "8年",
+      "note": "限定品として掲載されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "南酒造 公式サイト トップページ",
+      "publisher": "南酒造",
+      "url": "https://toppai.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "南酒造",
+      "url": "https://toppai.co.jp/user_data/company.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "製造過程",
+      "publisher": "南酒造",
+      "url": "https://toppai.co.jp/user_data/process.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.koji",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.still",
+        "spec.water",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "南酒造",
+      "url": "https://toppai.co.jp/products/list.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "会社概要ページに創業・設立の記載なし（沿革は画像）。商品一覧は商品名・容量・度数・価格（価格は載せていない）のみで味わいの記載なし。「日本で南酒造だけ」などの唯一性の記述は載せていない。取得ツールの要約を介して読んでいる。",
+  "updated": "2026-12-23"
+}

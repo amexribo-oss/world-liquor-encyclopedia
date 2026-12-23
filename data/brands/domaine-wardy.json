@@ -1,0 +1,65 @@
+{
+  "id": "domaine-wardy",
+  "name": "ドメーヌ・ワルディ",
+  "nameEn": "Domaine Wardy",
+  "kana": "どめーぬ わるでぃ",
+  "type": "wine",
+  "country": "lb",
+  "area": "ザフレ（レバノン）",
+  "maker": "Domaine Wardy",
+  "summary": "レバノンのザフレを拠点とするワルディ家のワインとアラクの事業。公式サイトは、ワインを「ドメーヌ・ワルディ」、アラクを「アラク・ワルディ」の名で造っているとしている。",
+  "history": "公式サイトによると、1971年にジョージ・ワルディと兄のアジズがアラク「ガントゥース&アブー・ラード」のアブー・ラード家の持ち分を買い、ガントゥース家とSolifed, SARLを設立した。1996年にガントゥース家の持ち分を買い取り、「ドメーヌ・ワルディ」の名でワインを、「アラク・ワルディ」の名でアラクを造り始めた。2017年には、ジョージとマルレーヌの子どもたちが Solifed と「ガントゥース&アブー・ラード」の持ち分をすべて買い取った。",
+  "publicNote": "公式サイトの沿革は、ワインよりもワルディ家と、アラク「ガントゥース&アブー・ラード」を含む家業の歴史が中心になっている。",
+  "products": [
+    {
+      "name": "Domaine Wardy（ワイン）",
+      "note": "公式サイトの商品分類は赤・ロゼ・白・ミュージアム・ストック。度数・品種はページ本文に無い"
+    },
+    {
+      "name": "Arak Wardy",
+      "note": "公式サイトの商品分類（アラク）。度数はページ本文に無い"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1971,
+      "what": "ジョージ・ワルディと兄アジズが、アラク「ガントゥース&アブー・ラード」のアブー・ラード家の持ち分を購入し、ガントゥース家と Solifed, SARL を設立"
+    },
+    {
+      "year": 1996,
+      "what": "ワルディ家がガントゥース家の持ち分を購入"
+    },
+    {
+      "year": 2017,
+      "what": "ジョージとマルレーヌの子どもたちが、Solifed と「ガントゥース&アブー・ラード」の全持ち分を購入"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Products of a Winery",
+      "publisher": "Domaine Wardy 公式サイト",
+      "url": "https://www.domainewardy.com/pages/the-wardys-product-of-a-winery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "owners",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Domaine Wardy（Our Stories）",
+      "publisher": "Domaine Wardy 公式サイト",
+      "url": "https://www.domainewardy.com/pages/domaine-wardy",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（Products of a Winery が主。Domaine Wardy ページは年齢確認の表示と見出し・メニューのみで商品分類にだけ使用）。年齢確認の表示には回答せず本文のみ使用。ブドウ畑・品種・醸造の記載が本文に無く production は null。商品ページ（collections/wine）は429で取得できず、度数・品種は無し。創業年は出典により1881年とも1873年とも書かれるため書かず。既存の arak-gantous-abou-raad（別ブランド）とは別項目で、所有関係の記述は会社（Solifed）の話として書いた。",
+  "updated": "2026-12-23"
+}
