@@ -1,0 +1,139 @@
+{
+  "id": "wollersheim-winery",
+  "name": "ウォラーシャイム・ワイナリー",
+  "nameEn": "Wollersheim Winery",
+  "kana": "うぉらーしゃいむ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ウィスコンシン州プレーリー・デュ・サック",
+  "maker": "Wollersheim Winery",
+  "founded": {
+    "year": 1972,
+    "what": "公式サイトの沿革で、ロバートとジョアン・ウォラーシャイム夫妻が農場を購入し、丘にブドウを植えた年（敷地では1840年代からブドウ栽培が始まったと記す）"
+  },
+  "abv": {
+    "value": "10%",
+    "product": "Prairie Fumé"
+  },
+  "summary": "ウィスコンシン州プレーリー・デュ・サックのワイナリー。公式サイトによると、ウィスコンシン川を挟んでプレーリー・デュ・サックの対岸にある丘の斜面にあり、蒸留所とビストロも併設している。",
+  "history": "公式サイトの沿革によると、1840年代にハンガリー出身のアゴストン・ハラシーが斜面にブドウを植え、のちにドイツ移民のピーター・ケールが引き継いだ。1899年に醸造をやめて農場となり、1972年にロバートとジョアン・ウォラーシャイム夫妻が農場を買ってブドウを植え、石灰岩の貯蔵庫にオーク樽を入れた。2015年には蒸留所の建物が加わった。",
+  "production": "公式サイトの沿革によると、丘の斜面のブドウ畑と、オーク樽を置く石灰岩の貯蔵庫がある。Domaine du Sac はマレシャル・フォッシュ90%とミヨ10%で造る辛口の赤で、フレンチオークとアメリカンオークで5〜7か月熟成させると説明している。",
+  "taste": "公式サイトは Prairie Fumé について、柑橘とトロピカルな風味にわずかな甘みのある白ワインと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "セイベル・ブラン100%（ニューヨーク州で契約栽培）",
+      "product": "Prairie Fumé"
+    },
+    {
+      "key": "grapes",
+      "value": "マレシャル・フォッシュ90%、ミヨ10%",
+      "product": "Domaine du Sac"
+    },
+    {
+      "key": "appellation",
+      "value": "レイク・ウィスコンシン・ヴィティカルチュラル・エリア（自社畑）",
+      "product": "Domaine du Sac"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオークとアメリカンオークで5〜7か月",
+      "product": "Domaine du Sac"
+    },
+    {
+      "key": "grapes",
+      "value": "セント・ペパン100%（ウィスコンシン産）",
+      "product": "St. Pepin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Prairie Fumé",
+      "abv": "10%",
+      "note": "セミドライの白。沿革ページは1989年に導入されたと記す"
+    },
+    {
+      "name": "Domaine du Sac",
+      "abv": "13%",
+      "note": "辛口の赤。ブラックラズベリーとチェリーの風味と説明"
+    },
+    {
+      "name": "St. Pepin",
+      "abv": "13.4%",
+      "note": "辛口の白。白亜質の土壌と核果の風味と説明"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1972,
+      "what": "ロバートとジョアン・ウォラーシャイム夫妻が農場を購入"
+    },
+    {
+      "year": 1990,
+      "what": "ウォラーシャイム側がウィスコンシン州シダーバーグの Cedar Creek Winery を購入し、姉妹ワイナリーとして別ブランドのまま運営"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wollersheim Winery（トップページ）",
+      "publisher": "Wollersheim Winery 公式サイト",
+      "url": "https://www.wollersheim.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Estate History",
+      "publisher": "Wollersheim Winery 公式サイト",
+      "url": "https://www.wollersheim.com/about-us/estate-history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "owners",
+        "products"
+      ]
+    },
+    {
+      "title": "Prairie Fumé",
+      "publisher": "Wollersheim Winery 公式サイト",
+      "url": "https://www.wollersheim.com/product/prairie-fume/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Domaine du Sac",
+      "publisher": "Wollersheim Winery 公式サイト",
+      "url": "https://www.wollersheim.com/product/domaine-du-sac/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.appellation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "St. Pepin",
+      "publisher": "Wollersheim Winery 公式サイト",
+      "url": "https://www.wollersheim.com/product/st-pepin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "トップページは『1840年代に創設（Created in the 1840s）』とのみ。製品ページの味わい文は商品別。受賞歴は書かず。Prairie Fumé の1989年は沿革ページの『introduced』。",
+  "updated": "2026-12-24"
+}

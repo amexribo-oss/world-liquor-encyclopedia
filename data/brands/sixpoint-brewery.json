@@ -1,0 +1,111 @@
+{
+  "id": "sixpoint-brewery",
+  "name": "シックスポイント・ブルワリー",
+  "nameEn": "Sixpoint Brewery",
+  "kana": "しっくすぽいんと ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ニューヨーク州ブルックリン",
+  "maker": "Sixpoint Brewery",
+  "founded": {
+    "year": 2004,
+    "what": "公式サイトが、ブルックリンのレッドフックで創業したとする年"
+  },
+  "abv": {
+    "value": "9.1%",
+    "product": "Resin"
+  },
+  "summary": "ニューヨーク市ブルックリンのブルワリー。公式サイトによると、ブルックリンのヴァン・ダイク通りの住所にビアガーデンがあり、通年品の Resin、The Crisp、Bengali、Stooper などを出している。",
+  "history": "公式サイトによると、2004年にブルックリンのレッドフックで創業し、当初は樽詰め（ドラフト）のみだった。2010年に缶入りのビールを出し始め、2017年5月からはすべてのエールを無濾過（ロー）で出している。",
+  "production": "公式サイトによると、2017年5月からすべてのエールを「ロー・アンフィルタード」で出し、数年かけて調達した新しい原料を使い始めた。Resin はシヌークとセンテニアルを含む多種類のホップを使うと説明している。",
+  "taste": "公式サイトは Resin について、無濾過のホップの強い風味があり、最初はホップのキャンディのようだが、度数の割にすっきり飲めると説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "Chinook、Centennial を含む多種類のホップ",
+      "product": "Resin"
+    },
+    {
+      "key": "ibu",
+      "value": "103",
+      "product": "Resin"
+    },
+    {
+      "key": "filtration",
+      "value": "2017年5月からすべてのエールを無濾過（ロー）で出している"
+    }
+  ],
+  "products": [
+    {
+      "name": "Resin",
+      "abv": "9.1%",
+      "note": "IBU 103。公式サイトの通年品の欄に載る"
+    },
+    {
+      "name": "The Crisp",
+      "abv": "5.4%",
+      "note": "IBU 44。通年品の欄に載る"
+    },
+    {
+      "name": "Bengali",
+      "abv": "6.6%",
+      "note": "IBU 66。通年品の欄に載る"
+    },
+    {
+      "name": "Stooper",
+      "abv": "6.4%",
+      "note": "IBU 34。通年品の欄に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sixpoint Brewery（トップページ）",
+      "publisher": "Sixpoint Brewery 公式サイト",
+      "url": "http://www.sixpoint.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Sixpoint Brewery 公式サイト",
+      "url": "https://sixpoint.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.filtration",
+        "area"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Sixpoint Brewery 公式サイト",
+      "url": "https://sixpoint.com/beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "summary",
+        "products",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Resin",
+      "publisher": "Sixpoint Brewery 公式サイト",
+      "url": "https://sixpoint.com/beers/resin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "Resin の個別ページには度数・IBUが載っておらず、一覧ページの値を使用。『カルト的ブルワリー』は評価なので書かず。季節品・スモールバッチ・THCシルツァーは載せず。",
+  "updated": "2026-12-24"
+}

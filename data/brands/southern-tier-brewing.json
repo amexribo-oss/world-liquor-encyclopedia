@@ -1,0 +1,134 @@
+{
+  "id": "southern-tier-brewing",
+  "name": "サザン・ティア・ブルーイング",
+  "nameEn": "Southern Tier Brewing Company",
+  "kana": "さざん てぃあ ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ニューヨーク州レイクウッド",
+  "maker": "Southern Tier Brewing Company",
+  "founded": {
+    "year": 2002,
+    "what": "公式サイトの沿革で、創業者がレイクウッド郊外の森で生産を始めたとする年（2003年4月7日にグランドオープン）"
+  },
+  "abv": {
+    "value": "8.2%",
+    "product": "2XIPA"
+  },
+  "summary": "ニューヨーク州レイクウッドを拠点とするブルワリー。公式サイトによると、レイクウッド、バッファロー、ピッツバーグ、クリーブランド、シャーロットにタップルームがある。",
+  "history": "公式サイトの沿革によると、フィン・デミンク、サラ・デミンク、アレン・ヤーンの3人が、マサチューセッツ州ピッツフィールドの Old Saddleback Brewing Co. の設備を使って2002年に始めた。2003年4月7日のグランドオープン時はIPA、ピルスナー、マイルド、ポーターの4種だった。",
+  "production": "公式サイトの沿革によると、2012年にドイツ製の110バレルのシュタイネッカー醸造設備の設置が始まった。2XIPA は Simcoe、Cascade、Citra で強くドライホップするとしている。",
+  "taste": "公式サイトは 2XIPA について、強いホップの風味にグレープフルーツとレモンの香りがあり、そのあとにダンクなホップの苦みが来て、バランスが良いと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ダブル・インディア・ペールエール",
+      "product": "2XIPA"
+    },
+    {
+      "key": "malt",
+      "value": "2-Row Pale、Superior Pale、Wheat",
+      "product": "2XIPA"
+    },
+    {
+      "key": "hops",
+      "value": "Citra、Simcoe、CTZ、Cascade、Centennial",
+      "product": "2XIPA"
+    },
+    {
+      "key": "ibu",
+      "value": "80",
+      "product": "2XIPA"
+    },
+    {
+      "key": "style",
+      "value": "アメリカン・IPA",
+      "product": "Lake Shore Fog"
+    },
+    {
+      "key": "hops",
+      "value": "Mosaic、Citra、Amarillo",
+      "product": "Lake Shore Fog"
+    },
+    {
+      "key": "ibu",
+      "value": "20",
+      "product": "Lake Shore Fog"
+    }
+  ],
+  "products": [
+    {
+      "name": "2XIPA",
+      "abv": "8.2%",
+      "note": "IBU 80。公式サイトの通年品の欄に載る"
+    },
+    {
+      "name": "Lake Shore Fog",
+      "abv": "6.5%",
+      "note": "IBU 20。公式サイトの通年品の欄に載り、4日に分けてドライホップすると説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Southern Tier Brewing（トップページ）",
+      "publisher": "Southern Tier Brewing Company 公式サイト",
+      "url": "https://stbcbeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Southern Tier Brewing Company 公式サイト",
+      "url": "https://stbcbeer.com/story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Southern Tier Brewing Company 公式サイト",
+      "url": "https://stbcbeer.com/beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "2XIPA",
+      "publisher": "Southern Tier Brewing Company 公式サイト",
+      "url": "https://stbcbeer.com/beers/2xipa/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Lake Shore Fog",
+      "publisher": "Southern Tier Brewing Company 公式サイト",
+      "url": "https://stbcbeer.com/beers/lake-shore-fog/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "『トップクラフトの一つ』『デザートスタウトの先駆け』など評価・先駆け主張は書かず。2016年の Victory Brewing との提携は所有関係が不明のため owners に入れず。季節品・限定品・デザートラインは載せず。",
+  "updated": "2026-12-24"
+}

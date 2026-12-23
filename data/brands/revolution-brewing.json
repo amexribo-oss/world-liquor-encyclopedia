@@ -1,0 +1,147 @@
+{
+  "id": "revolution-brewing",
+  "name": "レボリューション・ブルーイング",
+  "nameEn": "Revolution Brewing",
+  "kana": "れぼりゅーしょん ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "イリノイ州シカゴ",
+  "maker": "Revolution Brewing",
+  "founded": {
+    "year": 2010,
+    "what": "公式サイトが、Revolution Brewing が開業したとする年（2月）"
+  },
+  "abv": {
+    "value": "6.7%",
+    "product": "Anti-Hero IPA"
+  },
+  "summary": "イリノイ州シカゴのブルワリー。公式サイトによると、ケッジー・アベニューにタップルーム併設の醸造所があり、Anti-Hero などの Hero シリーズのIPAのほか、ピルスナーやラガーも出している。",
+  "history": "公式サイトによると、創業者のジョシュ・デスは1995年にゴールデン・プレイリー・ブルーイングで働き始め、グースアイランドで醸造に携わる中で Revolution の構想を得た。2003年に妻らと Handlebar を開き、2010年2月に Revolution Brewing が開業、2012年春に醸造所とタップルームが開業した。",
+  "production": "公式サイトによると、醸造所には800バレルの発酵タンクが8基ある。Anti-Hero は5種類のアメリカ産の定番ホップを組み合わせ、Rev Pils はすべてドイツ産の原料で、ノーブルホップの後味があると説明している。",
+  "taste": "公式サイトは Anti-Hero について、柑橘、花、松の香りに、グレープフルーツ、レモンキャンディ、オレンジマーマレードの風味があり、強い苦みが次の一口をリセットすると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "インディア・ペールエール",
+      "product": "Anti-Hero IPA"
+    },
+    {
+      "key": "hops",
+      "value": "5種類のアメリカ産ホップ（品種名の記載なし）",
+      "product": "Anti-Hero IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "65",
+      "product": "Anti-Hero IPA"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジーIPA",
+      "product": "Hazy-Hero"
+    },
+    {
+      "key": "ibu",
+      "value": "35",
+      "product": "Hazy-Hero"
+    },
+    {
+      "key": "style",
+      "value": "シカゴ・ピルスナー",
+      "product": "Rev Pils"
+    },
+    {
+      "key": "ibu",
+      "value": "45",
+      "product": "Rev Pils"
+    },
+    {
+      "key": "ingredients",
+      "value": "すべてドイツ産の原料",
+      "product": "Rev Pils"
+    }
+  ],
+  "products": [
+    {
+      "name": "Anti-Hero IPA",
+      "abv": "6.7%",
+      "note": "IBU 65。公式サイトは通年販売と記す"
+    },
+    {
+      "name": "Hazy-Hero",
+      "abv": "7.3%",
+      "note": "ヘイジーIPA、IBU 35。通年販売と記す"
+    },
+    {
+      "name": "Rev Pils",
+      "abv": "5.5%",
+      "note": "シカゴ・ピルスナー、IBU 45。通年販売で、シカゴでのみ醸造すると記す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Revolution Brewing（トップページ）",
+      "publisher": "Revolution Brewing 公式サイト",
+      "url": "https://revbrew.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Revolution Brewing 公式サイト",
+      "url": "https://revbrew.com/about/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Anti-Hero IPA",
+      "publisher": "Revolution Brewing 公式サイト",
+      "url": "https://revbrew.com/beer/hero-ipas/anti-hero-ipa",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Hazy-Hero",
+      "publisher": "Revolution Brewing 公式サイト",
+      "url": "https://revbrew.com/beer/hero-ipas/hazy-hero",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Rev Pils",
+      "publisher": "Revolution Brewing 公式サイト",
+      "url": "https://revbrew.com/beer/city/rev-pils",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "『イリノイ最大の独立系』『イリノイで売上1位のIPA』は順位・評価の主張なので書かず。2022年のケッジー醸造所の購入は不動産の話で owners には入れず。限定品・季節品・Deep Wood シリーズは載せず。",
+  "updated": "2026-12-24"
+}

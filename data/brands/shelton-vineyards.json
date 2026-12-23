@@ -1,0 +1,67 @@
+{
+  "id": "shelton-vineyards",
+  "name": "シェルトン・ヴィンヤーズ",
+  "nameEn": "Shelton Vineyards",
+  "kana": "しぇるとん ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ノースカロライナ州ドブソン（ヤドキン・ヴァレー）",
+  "maker": "Shelton Vineyards",
+  "summary": "ノースカロライナ州ドブソンのワイナリー。公式サイトによると、ヤドキン・ヴァレーAVAにあり、シェルトン家の第二世代が営んでいる。",
+  "history": "公式サイトによると、現在はシェルトン家の第二世代が経営している。創業年は出典に記載がない。",
+  "production": "公式サイトによると、敷地は83エーカーで、ヴィティス・ヴィニフェラ10品種を栽培する。ブドウはアメリカ原産の台木に接ぎ木したもので、収穫は通常8月下旬に始まって6〜8週間続く。ワインはフレンチ、アメリカン、ハンガリアンのオークの樽で熟成させ、一部が地下にある温度管理された3つの樽熟成室を備える。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ヤドキン・ヴァレーAVA"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・フラン、カベルネ・ソーヴィニヨン、シャルドネ、メルロー、マルベック、タナ、プティ・ヴェルド、リースリング、ソーヴィニヨン・ブラン、プティ・マンサン（10品種）"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチ、アメリカン、ハンガリアンのオーク樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shelton Vineyards（トップページ）",
+      "publisher": "Shelton Vineyards 公式サイト",
+      "url": "http://www.sheltonvineyards.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Shelton Vineyards 公式サイト",
+      "url": "https://www.sheltonvineyards.com/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Craft to Cork",
+      "publisher": "Shelton Vineyards 公式サイト",
+      "url": "https://www.sheltonvineyards.com/craft-to-cork/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのワイン一覧は商品名・詳細が取得できず、商品は載せていない。創業年は出典に無し。『受賞歴あり』等の評価は書かず。Craft to Cork は受託醸造サービスのページで、83エーカーと10品種の記載のみ使用。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "schlafly-beer",
+  "name": "シュラフリー・ビール",
+  "nameEn": "Schlafly Beer",
+  "kana": "しゅらふりー びーる",
+  "type": "beer",
+  "country": "us",
+  "area": "ミズーリ州セントルイス",
+  "maker": "Schlafly",
+  "founded": {
+    "year": 1991,
+    "what": "公式サイトによると、タップルームが開業した年（12月26日）"
+  },
+  "abv": {
+    "value": "4.4%",
+    "product": "Pale Ale"
+  },
+  "summary": "ミズーリ州セントルイスのブルワリー。公式サイトによると、独立資本で地元に根ざした会社で、タップルームとボトルワークスなどのブルーパブを運営している。",
+  "history": "公式サイトによると、弁護士のトム・シュラフリーは英国で飲んだリアルエールをセントルイスに持ち込むことに関心を持った。1991年の州法改正後にマイクロブルワリーの免許を受け、同年12月26日にタップルームが開業した。2003年にはメイプルウッドでボトルワークスが開業した。",
+  "production": "公式サイトによると、ケルンのガッフェル醸造所との縁で伝統的なケルシュ酵母がセントルイスに送られ、Schlafly Kölsch にだけ使っている。Pale Ale は「クラシック・イングリッシュ」の工程で仕込むと説明している。",
+  "taste": "公式サイトは Kölsch について、やや辛口で控えめな麦芽の風味があり、エールの繊細な香りとラガーのすっきりした後味をあわせ持つと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールエール（公式サイトは英国に着想を得た定番と説明）",
+      "product": "Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "ケルシュ",
+      "product": "Kölsch"
+    },
+    {
+      "key": "yeast",
+      "value": "ケルンのガッフェル醸造所との縁で送られた伝統的なケルシュ酵母（Schlafly Kölsch だけに使用）",
+      "product": "Kölsch"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "Pale Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pale Ale",
+      "abv": "4.4%",
+      "note": "IBU 25。公式サイトは英国に着想を得た定番と説明"
+    },
+    {
+      "name": "Kölsch",
+      "abv": "4.8%",
+      "note": "IBU 25"
+    },
+    {
+      "name": "Just A Bit Hazy IPA",
+      "abv": "5%",
+      "note": "IBU 25"
+    },
+    {
+      "name": "Oatmeal Stout",
+      "abv": "5.7%",
+      "note": "IBU 40。公式サイトはローストコーヒー、ココア、レーズンの香りと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Schlafly Beer（トップページ）",
+      "publisher": "Schlafly 公式サイト",
+      "url": "https://www.schlafly.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Schlafly 公式サイト",
+      "url": "https://www.schlafly.com/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Year-Round Beers",
+      "publisher": "Schlafly 公式サイト",
+      "url": "https://www.schlafly.com/year-round-beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "ボトルワークス開業は『メイプルウッド』の記載のみ。『ミズーリ初の免許』『禁酒法後初』『World Beer Cup金賞』は評価・初出主張なので書かず。Raspberry Hefeweizen は詳細なしで外した。",
+  "updated": "2026-12-24"
+}

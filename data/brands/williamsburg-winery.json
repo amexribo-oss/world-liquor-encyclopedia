@@ -1,0 +1,64 @@
+{
+  "id": "williamsburg-winery",
+  "name": "ウィリアムズバーグ・ワイナリー",
+  "nameEn": "Williamsburg Winery",
+  "kana": "うぃりあむずばーぐ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "バージニア州ウィリアムズバーグ（ウェセックス・ハンドレッド）",
+  "maker": "Williamsburg Winery",
+  "founded": {
+    "year": 1985,
+    "what": "公式サイトが、最初のブドウ（シャルドネ）を植えたとする年。創業年そのものの記載はない"
+  },
+  "summary": "バージニア州ウィリアムズバーグ、ウェセックス・ハンドレッドにあるワイナリー。公式サイトによると、ジェームズ川を望む農場にブドウ畑があり、レストランやホテル、ワインバーも運営している。",
+  "history": "公式サイトによると、創業者のパトリック・G・デュフェラー夫妻は52の農場を見たうえでこの農場を選んだ。1985年にブドウを植え、1988年に最初のワインを出した。",
+  "production": "公式サイトによると、畑は50エーカー超で、ペティ・ヴェルド、シャルドネ、タナ、ヴィオニエ、ヴィダル・ブラン、カベルネ・フラン、メルロー、アルバリーニョ、シラー、ミュスカを植えている。このほか、バージニア州内の小さな農家からもブドウを調達し、Virginia Appellation シリーズに使う。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "自社畑はペティ・ヴェルド11.6、シャルドネ6.1、タナ5.6、ヴィオニエ5.5、ヴィダル・ブラン5.4、カベルネ・フラン5.2、メルロー4.4、アルバリーニョ3.8、シラー2.2、ミュスカ1.5（単位エーカー）"
+    },
+    {
+      "key": "appellation",
+      "value": "バージニア・ペニンシュラAVA（公式サイトが亜熱帯性の気候、長い生育期間、堆積土壌と説明）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Williamsburg Winery（トップページ）",
+      "publisher": "Williamsburg Winery 公式サイト",
+      "url": "https://www.williamsburgwinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Williamsburg Winery 公式サイト",
+      "url": "https://www.williamsburgwinery.com/discover/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Williamsburg Winery 公式サイト",
+      "url": "https://www.williamsburgwinery.com/discover/our-vineyards",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "ワイン個別ページが取得できず（カテゴリ名のみ）、商品は載せていない。農場の広さはトップページ（400エーカー）と Our Story（300エーカー）で食い違うため書かず。受賞・『最も由緒ある』等の評価は書かず。",
+  "updated": "2026-12-24"
+}

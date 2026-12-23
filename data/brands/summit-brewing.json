@@ -1,0 +1,139 @@
+{
+  "id": "summit-brewing",
+  "name": "サミット・ブルーイング",
+  "nameEn": "Summit Brewing Company",
+  "kana": "さみっと ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ミネソタ州セントポール",
+  "maker": "Summit Brewing Company",
+  "founded": {
+    "year": 1986,
+    "what": "公式サイトが「1986年に設立」とする年（創業者マーク・ストルッド）"
+  },
+  "abv": {
+    "value": "5.1%",
+    "product": "Extra Pale Ale"
+  },
+  "summary": "ミネソタ州セントポールのブルワリー。公式サイトによると、独立資本で運営され、旧世界の醸造の伝統に着想を得たクラフトビールをつくっている。",
+  "history": "公式サイトによると、1986年に創業者で社長のマーク・ストルッドがセントポールで設立した。看板の Extra Pale Ale（EPA）は同社の最初の醸造で、すべてのビールを自然炭酸で仕上げている。",
+  "production": "公式サイトによると、麦芽の多くはミネソタ州シャコピーの Rahr Malting 社から、特殊麦芽は英国・ドイツ・ベルギーから調達し、セントポール市の水で仕込む。麦汁はドイツ製の銅製ケトルで煮沸し、すべてのビールを酵母による自然炭酸で仕上げる。",
+  "taste": "公式サイトは Extra Pale Ale について、カラメルとビスケットの麦芽に、ジューシーな柑橘のホップの苦みが釣り合うと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "2-Row Pale、Crystal",
+      "product": "Extra Pale Ale"
+    },
+    {
+      "key": "hops",
+      "value": "UK Golding、Fuggle、Cascade、Pilgrim",
+      "product": "Extra Pale Ale"
+    },
+    {
+      "key": "yeast",
+      "value": "エール酵母",
+      "product": "Extra Pale Ale"
+    },
+    {
+      "key": "water",
+      "value": "セントポール市の水"
+    },
+    {
+      "key": "ibu",
+      "value": "32",
+      "product": "Oatmeal Stout"
+    }
+  ],
+  "products": [
+    {
+      "name": "Extra Pale Ale",
+      "abv": "5.1%",
+      "note": "公式サイトが「最初の醸造」とする同社の看板ビール"
+    },
+    {
+      "name": "Oatmeal Stout",
+      "abv": "5.0%",
+      "note": "公式サイトはヘーゼルナッツ、カラメル、チョコレートの香りと説明"
+    },
+    {
+      "name": "Summit Lager"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Summit Brewing（トップページ）",
+      "publisher": "Summit Brewing Company 公式サイト",
+      "url": "https://www.summitbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Summit Brewing Company 公式サイト",
+      "url": "https://www.summitbrewing.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Extra Pale Ale",
+      "publisher": "Summit Brewing Company 公式サイト",
+      "url": "https://www.summitbrewing.com/brews/extra-pale-ale/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "history",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Oatmeal Stout",
+      "publisher": "Summit Brewing Company 公式サイト",
+      "url": "https://www.summitbrewing.com/brews/oatmeal-stout",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Summit Lager",
+      "publisher": "Summit Brewing Company 公式サイト",
+      "url": "https://www.summitbrewing.com/brews/lager",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Summit beer lifetime（醸造工程の解説）",
+      "publisher": "Summit Brewing Company 公式サイト",
+      "url": "https://www.summitbrewing.com/summit-beer-lifetime/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "Extra Pale Ale のIBUはページ内で45と49の両方が出るため載せず。ブリューズ一覧ページには度数なし。受賞歴・「最初の」等は書かず。",
+  "updated": "2026-12-24"
+}

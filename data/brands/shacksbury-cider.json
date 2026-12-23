@@ -1,0 +1,93 @@
+{
+  "id": "shacksbury-cider",
+  "name": "シャックスベリー・サイダー",
+  "nameEn": "Shacksbury Cider",
+  "kana": "しゃっくすべりー さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "バーモント州ヴァージェンズ（シャンプレーン・バレー）",
+  "maker": "Shacksbury",
+  "abv": {
+    "value": "5.2%",
+    "product": "Classic"
+  },
+  "summary": "バーモント州シャンプレーン・バレーのシードル醸造所。公式サイトによると、有機のシードルを造り、住所はヴァージェンズのメイン通りにある。",
+  "history": "公式サイトによると、社名は、1840年にはすでにシードルを搾っていたバーモントの忘れられた集落に由来する。2020年に大きな製造施設へ移り、それに伴いテイスティングルームの営業をやめた。",
+  "production": "公式サイトによると、シードルは有機で、複雑な味わいを目指していると説明している。",
+  "taste": "公式サイトは Classic について、金色でバランスがよく、すっきりした辛口と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "有機のリンゴ",
+      "product": "Classic"
+    },
+    {
+      "key": "ingredients",
+      "value": "有機のリンゴとワイン用ブドウ",
+      "product": "Rosé"
+    },
+    {
+      "key": "ingredients",
+      "value": "リンゴのシードル、柚子、生姜",
+      "product": "Yuzu Ginger"
+    }
+  ],
+  "products": [
+    {
+      "name": "Classic",
+      "abv": "5.2%",
+      "note": "公式サイトの「Organic Core」の1つ。金色で辛口と説明"
+    },
+    {
+      "name": "Rosé",
+      "abv": "5.5%",
+      "note": "公式サイトの「Organic Core」の1つ。ロゼワインのスタイルで、ワイルドベリーの香りと説明"
+    },
+    {
+      "name": "Yuzu Ginger",
+      "abv": "5.5%",
+      "note": "公式サイトの「Organic Core」の1つ。柑橘とスパイスの風味と説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shacksbury（トップページ）",
+      "publisher": "Shacksbury 公式サイト",
+      "url": "https://www.shacksbury.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Shacksbury 公式サイト",
+      "url": "https://www.shacksbury.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Ciders",
+      "publisher": "Shacksbury 公式サイト",
+      "url": "https://www.shacksbury.com/ciders",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年・創業者・リンゴの品種は出典に無し。Specialty（The Shake, Arlo, Vermonter）、Deer Snacks、Cellar Releases は通年か限定か不明または限定のため載せず。Yuzu Ginger は『新ラインナップ』とあるが定番欄に載るため含めた。アルコール分は一覧ページの表示。",
+  "updated": "2026-12-24"
+}

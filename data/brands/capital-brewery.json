@@ -1,0 +1,139 @@
+{
+  "id": "capital-brewery",
+  "name": "キャピタル・ブルワリー",
+  "nameEn": "Capital Brewery",
+  "kana": "きゃぴたる ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ウィスコンシン州ミドルトン",
+  "maker": "Capital Brewery",
+  "founded": {
+    "year": 1984,
+    "what": "公式サイトが「設立（founded）」とする年。醸造開始は1986年と記す"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "Wisconsin Amber"
+  },
+  "summary": "ウィスコンシン州ミドルトンのブルワリー。公式サイトによると、ドイツ式のラガーをアメリカで造るために設立され、現在はアメリカ式のエールや樽熟成ビールなども手がける。",
+  "history": "公式サイトによると、1984年に設立され、1986年にドイツ・ヘクスターのクレケラー醸造所の銅製ケトルで醸造を始めた。このケトルは今も使われている。",
+  "production": "公式サイトによると、ミッドセンチュリーのドイツ製醸造設備のほか、新しいレシピを試す7バレルのパイロット設備を備える。使用済みの穀物は近くの農場で牛の飼料になり、2014年からソーラーパネルを使っている。",
+  "taste": "公式サイトは Munich Dark について、色は濃い茶色だが軽い口当たりで、なめらかな辛口の後味と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アンバーラガー",
+      "product": "Wisconsin Amber"
+    },
+    {
+      "key": "hops",
+      "value": "Mt. Hood、Cascade",
+      "product": "Wisconsin Amber"
+    },
+    {
+      "key": "malt",
+      "value": "Brewers、Caramel、Aromatic、Special",
+      "product": "Wisconsin Amber"
+    },
+    {
+      "key": "hops",
+      "value": "Mount Hood",
+      "product": "Munich Dark"
+    },
+    {
+      "key": "malt",
+      "value": "Black、Brewers、Munich & Caramel",
+      "product": "Munich Dark"
+    },
+    {
+      "key": "hops",
+      "value": "Sazz、Northern Brewer",
+      "product": "Pilsner"
+    },
+    {
+      "key": "ibu",
+      "value": "28",
+      "product": "Wisconsin Amber"
+    }
+  ],
+  "products": [
+    {
+      "name": "Wisconsin Amber",
+      "abv": "5.2%",
+      "note": "IBU 28。公式サイトは1995年から醸造と記す"
+    },
+    {
+      "name": "Munich Dark",
+      "abv": "5.4%",
+      "note": "IBU 28。伝統的な欧州のデュンケルに倣ったラガー"
+    },
+    {
+      "name": "Pilsner",
+      "abv": "4.7%",
+      "note": "IBU 32。欧州から輸入した麦芽とホップで仕込むドイツ式のピルス"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Capital Brewery（トップページ）",
+      "publisher": "Capital Brewery 公式サイト",
+      "url": "https://www.capitalbrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Beers（一覧）",
+      "publisher": "Capital Brewery 公式サイト",
+      "url": "https://www.capitalbrewery.com/portfolio-item/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Wisconsin Amber",
+      "publisher": "Capital Brewery 公式サイト",
+      "url": "https://www.capitalbrewery.com/portfolio-item/wisconsin-amber/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Munich Dark",
+      "publisher": "Capital Brewery 公式サイト",
+      "url": "https://www.capitalbrewery.com/portfolio-item/munich-dark/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Pilsner",
+      "publisher": "Capital Brewery 公式サイト",
+      "url": "https://www.capitalbrewery.com/portfolio-item/pilsner/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "トップページの『最も売れているのは Capital Amber』はページ名の表記ゆれと売上主張のため書かず。受賞歴・Bockfestなどは書かず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "uinta-brewing",
+  "name": "ウインタ・ブルーイング",
+  "nameEn": "Uinta Brewing Company",
+  "kana": "ういんた ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ユタ州ソルトレイクシティ",
+  "maker": "Uinta Brewing Company",
+  "founded": {
+    "year": 1993,
+    "what": "公式サイトが「創業（founded）」とする年。ソルトレイクシティの古い整備工場で醸造を始めたと記す"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Cutthroat"
+  },
+  "summary": "ユタ州ソルトレイクシティのブルワリー。公式サイトによると、パブ＆ジェネラルストアを構え、Cutthroat、801、Was Angeles などのビールを通年で出している。",
+  "history": "公式サイトによると、1993年に創業し、ソルトレイクシティの古い整備工場で醸造を始めた。現在は5エーカーの敷地で操業し、「Earth, Wind and Beer」を指針に掲げている。",
+  "production": "公式サイトによると、Cutthroat はカラメル麦芽と松のような香りのアメリカ産ホップで仕込み、Was Angeles は山の水と地元産の大麦、選んだホップで仕込む。",
+  "taste": "公式サイトは 801 について、柑橘の皮と切り花のような穏やかなホップの香りを、すっきりした苦みが支えると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカン・ペールエール",
+      "product": "Cutthroat"
+    },
+    {
+      "key": "malt",
+      "value": "カラメル麦芽",
+      "product": "Cutthroat"
+    },
+    {
+      "key": "ibu",
+      "value": "45.7",
+      "product": "Cutthroat"
+    },
+    {
+      "key": "ibu",
+      "value": "37.0",
+      "product": "801"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cutthroat",
+      "abv": "5.0%",
+      "note": "IBU 45.7。公式サイトは同社の看板ビールとし、通年販売と記す"
+    },
+    {
+      "name": "801",
+      "abv": "5.0%",
+      "note": "IBU 37.0。公式サイトがクラフト・ピルスナーとするビールで、通年販売と記す"
+    },
+    {
+      "name": "Was Angeles",
+      "abv": "5.0%",
+      "note": "IBU 13.0。通年販売と記す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Uinta Brewing（トップページ）",
+      "publisher": "Uinta Brewing Company 公式サイト",
+      "url": "https://www.uintabrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Craft, Quality & Sustainability",
+      "publisher": "Uinta Brewing Company 公式サイト",
+      "url": "https://www.uintabrewing.com/craft-quality-sustainability",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Cutthroat",
+      "publisher": "Uinta Brewing Company 公式サイト",
+      "url": "https://www.uintabrewing.com/beers/cutthroat",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "801",
+      "publisher": "Uinta Brewing Company 公式サイト",
+      "url": "https://www.uintabrewing.com/beers/801",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Was Angeles",
+      "publisher": "Uinta Brewing Company 公式サイト",
+      "url": "https://www.uintabrewing.com/beers/was-angeles",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認が出たが回答せず、本文は取得できた。トップページの『ユタ初の再エネ100%企業』は別ページの『目標』と矛盾するため、受賞歴とともに書かず。",
+  "updated": "2026-12-24"
+}
