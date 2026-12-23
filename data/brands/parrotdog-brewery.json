@@ -1,0 +1,92 @@
+{
+  "id": "parrotdog-brewery",
+  "name": "パロットドッグ",
+  "nameEn": "Parrotdog",
+  "kana": "ぱろっとどっぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "ウェリントン（リャル・ベイ）",
+  "maker": "Parrotdog",
+  "founded": {
+    "year": 2011,
+    "what": "ブルワリーが正式に始動した年。公式サイトは同年7月に正式に立ち上がり、「2011年に3人のマットが着想した」と説明している"
+  },
+  "abv": {
+    "value": "5.8%",
+    "product": "Birdseye（ヘイジーIPA）"
+  },
+  "summary": "ニュージーランドの首都ウェリントンのクラフトブルワリー。公式サイトによると、2011年に3人のマットが立ち上げ、現在はリャル・ベイの醸造所（60–66 Kingsford Smith Street）を拠点にしている。",
+  "history": "公式サイトによると、2009年末にマット・クリストフスキーが家庭用キットで醸造を始め、2011年7月にブルワリーが正式に始動した。同月、看板のIPA Bitterbitch がウェリントンのバー Hashigo Zake で供された。2012年7月にウェリントン中心部のヴィヴィアン・ストリートに自前の醸造所を構え、2017年4月にはリャル・ベイの新しい醸造所で醸造を始めた。",
+  "production": "公式サイトによると、始動当初の2011年はタラナキの醸造所で委託醸造をしていた。リャル・ベイの新醸造所では、コアレンジに集中しつつ限定品も出す方針だと説明されている。Birdseye（5.8%のヘイジーIPA）は2020年に発売したと書かれている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ヘイジーIPA",
+      "product": "Birdseye"
+    },
+    {
+      "key": "style",
+      "value": "アメリカン・ペールエール",
+      "product": "Raptor"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Sundog Pilsner"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bitterbitch IPA",
+      "note": "2011年から出している同社のIPA。公式サイトのトップページにも載っていた"
+    },
+    {
+      "name": "Birdseye Hazy IPA",
+      "abv": "5.8%",
+      "note": "2020年に発売。ロックダウン中に出したと書かれている"
+    },
+    {
+      "name": "Raptor APA",
+      "note": "公式サイトのトップページに載っていた"
+    },
+    {
+      "name": "Sundog Pilsner",
+      "note": "公式サイトのトップページに載っていた"
+    },
+    {
+      "name": "Thunderbird Bright IPA",
+      "note": "公式サイトのトップページに載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Parrotdog（トップページ）",
+      "publisher": "Parrotdog 公式サイト",
+      "url": "http://www.parrotdog.co.nz/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Parrotdog 公式サイト",
+      "url": "https://parrotdog.co.nz/pages/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "abv",
+        "products",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページを読んだ（トップに18歳確認が出たが回答せず、本文は取得できた）。ABV は Our Story に書かれた Birdseye の 5.8% のみ。クラウドファンディングの額・時期は所有ではなく資金調達のため owners に入れず。『大手』等の評価は書かず。",
+  "updated": "2026-12-23"
+}

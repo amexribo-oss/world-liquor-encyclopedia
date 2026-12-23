@@ -1,0 +1,85 @@
+{
+  "id": "springfield-estate",
+  "name": "スプリングフィールド・エステート",
+  "nameEn": "Springfield Estate",
+  "kana": "すぷりんぐふぃーるど えすてーと",
+  "type": "wine",
+  "country": "za",
+  "area": "西ケープ州ロバートソン・ヴァレー",
+  "maker": "Springfield Estate",
+  "founded": {
+    "year": 1898,
+    "what": "公式サイトが、農場が一族のものになった年として記す。創業年ではない"
+  },
+  "summary": "南アフリカ、西ケープ州ロバートソン・ヴァレーのワイン農場。公式サイトによると、ブルーワー家が営む家族経営で、「最小限の介入」のワイン造りを掲げ、モットーは「Made on Honour」。",
+  "history": "公式サイトによると、一族の祖先は1688年にロワール地方からブドウ樹を携えて南アフリカへ渡ったフランスのユグノーで、現在の所有者はその9代目にあたる。農場は1898年から一族のもので、セラーは1902年にさかのぼると書かれている。",
+  "production": "公式サイトによると、畑は岩が多く石英を多く含む土地、石灰分の多い土壌、ブリーデ川沿いの砂質ローム土壌など多様で、品種とスタイルごとに区画を植え分けている。ほとんどのワインは果皮に付く天然の野生酵母で発酵させ、赤ワイン用のブドウはポンプ・破砕機・圧搾機を使わず、重力で移して仕込むとされる。可能な限り無ろ過・無清澄で瓶詰めする。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "ほとんどのワインで、果皮に自然に付く野生酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "地下のコンクリートタンクで6〜9か月発酵（無樽）",
+      "product": "Wild Yeast Chardonnay"
+    },
+    {
+      "key": "filtration",
+      "value": "可能な限り無ろ過・無清澄で瓶詰め"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ、ソーヴィニヨン・ブラン、カベルネ・フラン（トップページが名指しした品種）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Wild Yeast Chardonnay",
+      "note": "公式サイトによると無樽で、地下のコンクリートタンクで発酵させる"
+    },
+    {
+      "name": "Life from Stone",
+      "note": "トップページに2026年ヴィンテージが載っていた"
+    },
+    {
+      "name": "Special Cuvée Sauvignon Blanc",
+      "note": "トップページに2026年ヴィンテージが載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Springfield Estate（トップページ）",
+      "publisher": "Springfield Estate 公式サイト",
+      "url": "https://springfieldestate.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Springfield Estate 公式サイト",
+      "url": "https://springfieldestate.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "production",
+        "spec.yeast",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページを読んだ（年齢確認なし）。創業年は出典に無く、founded は農場が一族のものになった年。熟成期間（樽2年・瓶4年）は対象のワインが不明のため書かず。ABV は出典に無し。洪水被害など時点つきの出来事は載せず。ブルーワー家の個人名は出典に無く書かず。",
+  "updated": "2026-12-23"
+}

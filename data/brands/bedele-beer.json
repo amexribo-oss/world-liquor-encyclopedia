@@ -1,0 +1,110 @@
+{
+  "id": "bedele-beer",
+  "name": "ベデレ（ビール）",
+  "nameEn": "Bedele",
+  "kana": "べでれ びーる",
+  "type": "beer",
+  "country": "et",
+  "area": "ベデレ町（アディスアベバの約400km、ベデレ醸造所）",
+  "maker": "Bedele Brewery（HEINEKEN Ethiopia）",
+  "founded": {
+    "year": 1993,
+    "what": "ベデレ醸造所の設立年。公式サイトは、国有の醸造所として1993年に設立されたと記す（ビールの発売年ではない）"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "Bedele Special"
+  },
+  "summary": "エチオピアのベデレ醸造所の名を冠したビール。HEINEKEN Ethiopia の公式サイトは、Bedele Regular と Bedele Special を紹介している。",
+  "history": "公式サイトによると、ベデレ醸造所は1993年に国有の醸造所として設立され、2011年に HEINEKEN が取得した。同年、HEINEKEN はハラルとベデレの2つの醸造所の取得でエチオピアのビール市場に参入したと書かれている。",
+  "production": "公式サイトによると、ベデレ醸造所はアディスアベバから約400kmのベデレ町にあり、排水の100%を処理している。アディスアベバ近郊のキリント醸造所でもベデレを醸造していると書かれている。原材料は、Bedele Regular が水・麦芽・穀物・ホップエキス、Bedele Special はこれにホップを加えたものが挙げられている。",
+  "taste": "Bedele Special の紹介ページは、独特の風味の理由を「2種類のホップと100%天然の原料」だと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、麦芽、穀物、ホップエキス",
+      "product": "Bedele Regular"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、麦芽、穀物、ホップエキス、ホップ",
+      "product": "Bedele Special"
+    },
+    {
+      "key": "hops",
+      "value": "2種類のホップ（公式サイトの説明）",
+      "product": "Bedele Special"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bedele Regular",
+      "note": "公式サイトのブランドページ。ABVは掲載なし"
+    },
+    {
+      "name": "Bedele Special",
+      "abv": "5.5%",
+      "note": "公式サイトのブランドページに ABV 5.5% の表示がある"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2011,
+      "what": "HEINEKEN がベデレ醸造所とハラル醸造所を取得した（売り手は出典に書かれていない）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bedele Special",
+      "publisher": "HEINEKEN Ethiopia 公式サイト",
+      "url": "https://www.heinekenethiopia.com/our-brands/bedele-special-beer/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.hops",
+        "summary"
+      ]
+    },
+    {
+      "title": "Bedele",
+      "publisher": "HEINEKEN Ethiopia 公式サイト",
+      "url": "https://www.heinekenethiopia.com/our-brands/bedele/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.ingredients",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Breweries",
+      "publisher": "HEINEKEN Ethiopia 公式サイト",
+      "url": "https://www.heinekenethiopia.com/our-story/our-breweries/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "HEINEKEN Ethiopia 公式サイト",
+      "url": "https://www.heinekenethiopia.com/our-story/our-history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    }
+  ],
+  "note": "HEINEKEN Ethiopia の公式サイトを読んだ（年齢確認なし）。ABV は Bedele Special のページのみ。Regular の ABV は無し。『輸出品質』等の形容は書かず。",
+  "updated": "2026-12-23"
+}

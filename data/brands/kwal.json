@@ -1,0 +1,101 @@
+{
+  "id": "kwal",
+  "name": "ケニア・ワイン・エージェンシーズ（KWAL）",
+  "nameEn": "Kenya Wine Agencies Limited (KWAL)",
+  "kana": "けにあ わいん えーじぇんしーず くわる",
+  "type": "wine",
+  "country": "ke",
+  "maker": "Kenya Wine Agencies Limited",
+  "founded": {
+    "year": 1969,
+    "what": "KWAL の法人設立。公式サイトは、ワインと蒸留酒の輸入・流通の窓口として1969年に設立されたと説明している"
+  },
+  "summary": "ケニアの飲料会社 KWAL。公式サイトによると、アルコール飲料と非アルコール飲料を製造・輸入・流通・販売・輸出しており、ワイン、ブランデー、ウイスキー、ウォッカ、サイダーなど多くのブランドを並べている。",
+  "history": "公式サイトによると、1969年にワインと蒸留酒の輸入・流通のための政府機関として設立され、ケニア人がこの分野に参加するのを後押しする目的も掲げた。その後、南アフリカの Distell との提携を経て、Distell が26%の株式を取得した。2014年12月には民間会社になった。",
+  "production": "公式サイトによると、ワインを同社の旗印となる商品と位置づけ、グレープジュースやシロップなどの非アルコール飲料も造っている。ブランド一覧には、ブランデーの Viceroy 10（二回蒸留・フレンチオーク樽で熟成）のように製法が書かれた商品もある。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "二回蒸留",
+      "product": "Viceroy 10"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオーク樽で熟成",
+      "product": "Viceroy 10"
+    },
+    {
+      "key": "grapes",
+      "value": "モナストレル種のブドウ（ページの表記は monstrell）",
+      "product": "Caprice Red"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hunter's Choice",
+      "note": "公式ブランド一覧でウイスキーとして並ぶ蒸留酒（Spirits に分類）"
+    },
+    {
+      "name": "Viceroy Brandy",
+      "note": "公式ブランド一覧で Spirits に分類されるブランデー"
+    },
+    {
+      "name": "Viceroy 10",
+      "note": "公式ブランド一覧によると、二回蒸留してフレンチオーク樽で熟成"
+    },
+    {
+      "name": "Kibao Vodka",
+      "note": "公式ブランド一覧で Spirits に分類されるウォッカ"
+    },
+    {
+      "name": "Caprice Wine",
+      "note": "公式ブランド一覧のワイン。赤はモナストレル種のブドウから造ると書かれている"
+    },
+    {
+      "name": "Savanna Dry",
+      "note": "公式ブランド一覧でサイダー・RTD に分類。ケニア全土で入手できると書かれている"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Kenya Wine Agencies Limited 公式サイト",
+      "url": "https://www.kwal.co.ke/our-story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "Brands",
+      "publisher": "Kenya Wine Agencies Limited 公式サイト",
+      "url": "https://www.kwal.co.ke/brands/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.distillation",
+        "spec.cask",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "KWAL（トップページ）",
+      "publisher": "Kenya Wine Agencies Limited 公式サイト",
+      "url": "https://www.kwal.co.ke/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイトは3ページ読んだ（年齢確認なし、Cookie 同意のみ）。本社所在地は出典に無く area は null。『ケニア最古のワインメーカー』『国内初の商業ワイナリー』等の主張、Distell の現在の持株比率は時点が不明のため書かず。ブランド一覧の説明文は途中で切れており、Hunter's Choice 等の製造元は不明。ABV は出典に無し。",
+  "updated": "2026-12-23"
+}

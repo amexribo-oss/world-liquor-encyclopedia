@@ -1,0 +1,115 @@
+{
+  "id": "orlando-wines",
+  "name": "オーランド",
+  "nameEn": "Orlando Wines",
+  "kana": "おーらんど わいんず",
+  "type": "wine",
+  "country": "au",
+  "area": "南オーストラリア州（バロッサ、エデン・ヴァレー、アデレード・ヒルズ、パダウェイ、クナワラ）",
+  "maker": "Orlando Wines",
+  "founded": {
+    "year": 1874,
+    "what": "公式サイトの沿革の起点。Orlando はバロッサ・ヴァレーのローランド・フラットにあったグラム家のブドウ畑の名前で、1874年と結びつけて書かれている"
+  },
+  "summary": "南オーストラリアのワイナリー。公式サイトによると、アデレード・ヒルズ、バロッサ、エデン・ヴァレー、パダウェイ、クナワラなどの産地ごとに、土地の物語を伝えるワインを造っている。",
+  "history": "公式サイトによると、Orlando は1874年にバロッサ・ヴァレーのローランド・フラットでグラム家が持っていたブドウ畑の名前で、グスタフ・グラムが結婚の祝いに父から受け継いだ。1912年に Orlando の商標が現れ、1962年にはダイナマイトで岩場を切り拓いてスタインガルテンの畑がつくられた。",
+  "production": "公式サイトによると、各地の産地を映すワインを造り、新しい技法も取り入れるとしている。例として、バロッサの古木（Cellar 13）、控えめな樽使い（Hilary）、樽ごとのテイスティングからブレンドする Printz Shed などが挙げられている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "Hilary"
+    },
+    {
+      "key": "grapes",
+      "value": "グルナッシュ",
+      "product": "Cellar 13"
+    },
+    {
+      "key": "grapes",
+      "value": "シラーズ",
+      "product": "Printz Shed"
+    },
+    {
+      "key": "grapes",
+      "value": "リースリング",
+      "product": "Steingarten"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン",
+      "product": "Jacaranda Ridge"
+    },
+    {
+      "key": "appellation",
+      "value": "エデン・ヴァレー",
+      "product": "Steingarten"
+    },
+    {
+      "key": "appellation",
+      "value": "クナワラ",
+      "product": "Jacaranda Ridge"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hilary",
+      "abv": "13%",
+      "note": "アデレード・ヒルズのシャルドネ"
+    },
+    {
+      "name": "Cellar 13",
+      "abv": "14.5%",
+      "note": "バロッサのグルナッシュ。古木を使うと紹介されている"
+    },
+    {
+      "name": "Printz Shed",
+      "abv": "14%",
+      "note": "北バロッサのシラーズ。樽ごとのテイスティングからブレンドすると書かれている"
+    },
+    {
+      "name": "Steingarten",
+      "abv": "11%",
+      "note": "エデン・ヴァレーのリースリング"
+    },
+    {
+      "name": "Jacaranda Ridge",
+      "abv": "14.5%",
+      "note": "クナワラのカベルネ・ソーヴィニヨン"
+    },
+    {
+      "name": "Centenary Hill",
+      "abv": "14.7%",
+      "note": "バロッサのシラーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Orlando Wines（トップページ）",
+      "publisher": "Orlando Wines 公式サイト",
+      "url": "http://www.orlandowines.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.appellation",
+        "maker"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Orlando Wines 公式サイト",
+      "url": "https://orlandowines.com/pages/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページを読んだ（年齢確認の注意書きのみ、回答せず）。商品ページ・一覧ページは 429 のため取得せず（再試行していない）。『開拓者』『1000以上のトロフィー』『最高のリースリング』等の評価・受賞は書かず。所有会社は出典に無く書かず。ABV はトップページの商品表の値（750mL）。",
+  "updated": "2026-12-23"
+}

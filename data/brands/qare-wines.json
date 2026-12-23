@@ -1,0 +1,57 @@
+{
+  "id": "qare-wines",
+  "name": "QARÉ（カレ）ワインズ",
+  "nameEn": "QARÉ Wines",
+  "kana": "かれ わいんず",
+  "type": "wine",
+  "country": "am",
+  "area": "アラタシェン村（アララト平原、ヴァガルシャパトの西）",
+  "maker": "QARÉ Wines",
+  "summary": "アルメニアのアララト平原にあるアラタシェン村のワイナリー。公式サイトによると、名前の QARÉ はアルメニア語で「石」を意味し、深い火山性の石の多い土壌に畑を持つ。",
+  "production": "公式サイトによると、畑は3ヘクタールで、深く石の多い火山性の土壌は、ミネラルが豊富で水分が少なく、石が日光の熱を蓄えるとされる。植えているのはカベルネ・ソーヴィニヨン、メルロー、カベルネ・フラン、プティ・ヴェルドで、一本一本の樹を手で世話し、「最小限の介入」で栽培していると説明している。少量生産を掲げている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、カベルネ・フラン、プティ・ヴェルド（赤）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "QARÉ Wines（トップページ）",
+      "publisher": "QARÉ Wines 公式サイト",
+      "url": "https://qarewines.am/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "QARÉ Wines 公式サイト",
+      "url": "https://qarewines.am/our-story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "The Estate",
+      "publisher": "QARÉ Wines 公式サイト",
+      "url": "https://qarewines.am/the-estate/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページを読んだ（ホームに18歳確認が出たが回答せず）。創業年・創業者・所有は出典に無い（『旅の始まりにいる』とのみ）。醸造所は『Coming Soon』表記。受賞（Frankfurt International Trophy など）は書かず。ABV・ヴィンテージ別の商品情報は出典に無く products なし。",
+  "updated": "2026-12-23"
+}
