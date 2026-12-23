@@ -1,0 +1,89 @@
+{
+  "id": "kikusui-iida-cidre",
+  "name": "Kikusui Cidre（喜久水酒造）",
+  "nameEn": "Kikusui Cidre",
+  "kana": "きくすいしーどる",
+  "type": "cider",
+  "country": "jp",
+  "area": "長野県飯田市鼎切石4293",
+  "maker": "喜久水酒造株式会社",
+  "founded": {
+    "year": 1944,
+    "what": "下伊那酒造株式会社の設立（1944年7月26日。1951年に喜久水酒造株式会社へ社名変更）"
+  },
+  "abv": {
+    "value": "6%",
+    "product": "Kikusui Cidre スタンダード"
+  },
+  "summary": "長野県飯田市の喜久水酒造が造るシードル。公式サイトでは、南信州の象徴ともいえるリンゴを100%使用したシードルと紹介している。",
+  "history": "公式サイトの沿革によると、1944年7月に飯伊地域の37の酒造業者が企業合同して下伊那酒造株式会社を設立し、1951年7月に喜久水酒造株式会社へ社名を改称した。",
+  "production": "公式サイトの商品ページには、南信州産のりんごを100%使用した発泡性の酒との記載があるが、醸造や発泡の具体的な工程は記載されていない。",
+  "taste": "公式サイトの商品ページでは、「Kikusui Cidre スタンダード」をすっきりとしていて、ほのかな甘みがあると説明している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "果実酒（発泡性）",
+      "product": "Kikusui Cidre スタンダード"
+    },
+    {
+      "key": "ingredients",
+      "value": "りんご（南信州産）、酸化防止剤（亜硫酸塩）、炭酸ガス含有",
+      "product": "Kikusui Cidre スタンダード"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kikusui Cidre スタンダード",
+      "abv": "6%",
+      "note": "720mlと275ml。ふじ、シナノゴールド、紅玉、秋映、シナノスイートなどのりんごを使用すると記載されている。"
+    },
+    {
+      "name": "Kikusui Cidre ドライ",
+      "note": "公式サイトの商品一覧に掲載。詳細は取得していない。"
+    },
+    {
+      "name": "Kikusui Cidre スイート",
+      "note": "公式サイトの商品一覧に掲載。詳細は取得していない。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "リキュール・シードル 商品一覧",
+      "publisher": "喜久水酒造株式会社",
+      "url": "https://kikusuisake.co.jp/prd_ctg/liqueur-cider/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Kikusui Cidre スタンダード",
+      "publisher": "喜久水酒造株式会社",
+      "url": "https://kikusuisake.co.jp/post_prd/cidre04/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "喜久水酒造株式会社",
+      "url": "https://kikusuisake.co.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "founded は会社の設立年で、シードルの発売年ではない（会社概要に「創業」の記載なし）。シードルの醸造場所は未確認のため area は本社所在地。限定のヌーボー・N35 テロワール系は products に含めていない。リキュール類は対象外。",
+  "updated": "2026-12-23"
+}

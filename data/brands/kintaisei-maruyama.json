@@ -1,0 +1,98 @@
+{
+  "id": "kintaisei-maruyama",
+  "name": "金大星正宗（丸山酒造）",
+  "nameEn": "Kintaisei Masamune (Maruyama Shuzo)",
+  "kana": "きんたいせいまさむね まるやましゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "埼玉県深谷市横瀬",
+  "maker": "丸山酒造株式会社",
+  "founded": {
+    "year": 1873,
+    "what": "丸山酒造の創業（明治6年。初代和吉が群馬県赤岩村で「嶋崎屋」として独立）"
+  },
+  "summary": "埼玉県深谷市の丸山酒造が造る日本酒の銘柄。公式サイトは、「金大星正宗」「織星」「瞬喜道」の名で日本酒を紹介している。",
+  "history": "公式サイトの酒蔵の歴史によると、初代和吉が明治6年1月に群馬県赤岩村で「嶋崎屋」として独立して創業し、明治9年に現在の熊谷市下奈良で酒蔵を借りて酒造業を始めた。酒名「金大星」は、大相撲の金星にちなんで名付けられた。明治16年に横瀬村の酒蔵を借り受け、その後買い取って現在に至るという。",
+  "production": "公式サイトによると、仕込水は利根川水系の神流川の伏流水（井戸水）で、ミネラル分の多い中硬水。地元の深谷産米を使い、レンガ造りの麹室で麹を造る。平成10年からは、社員が酒造りを担っているという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "利根川水系の神流川の伏流水（井戸水）。ミネラル分の多い中硬水"
+    },
+    {
+      "key": "rice",
+      "value": "地元の深谷産米"
+    },
+    {
+      "key": "rice",
+      "value": "深谷産米「彩のかがやき」",
+      "product": "金大星正宗（一部の商品）"
+    },
+    {
+      "key": "koji",
+      "value": "レンガ造りの麹室で造る"
+    },
+    {
+      "key": "style",
+      "value": "三段仕込み"
+    },
+    {
+      "key": "yeast",
+      "value": "速醸系酒母など"
+    }
+  ],
+  "products": [
+    {
+      "name": "金大星正宗 レギュラー酒"
+    },
+    {
+      "name": "手造り純米大吟醸"
+    },
+    {
+      "name": "瞬喜道 特別純米酒",
+      "note": "地元深谷産米を使うと紹介されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "丸山酒造 公式サイト トップページ",
+      "publisher": "丸山酒造",
+      "url": "https://maruyamasz.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "summary",
+        "products",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "酒蔵の歴史",
+      "publisher": "丸山酒造",
+      "url": "https://www.maruyamasz.com/company/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "酒造り",
+      "publisher": "丸山酒造",
+      "url": "https://www.maruyamasz.com/brewing/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.rice",
+        "spec.koji",
+        "spec.style",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。創業は群馬県での独立（嶋崎屋）で、酒造業の開始は明治9年。酒蔵の買い取りの年は記載なし（owners に入れていない）。商品はトップページの掲載（商品名のみ）。『埼玉県の近代化遺産に指定』（平成6年）などは載せていない。『彩のかがやき』は金大星正宗の一部商品という注記つき。",
+  "updated": "2026-12-23"
+}

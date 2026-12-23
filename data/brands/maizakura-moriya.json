@@ -1,0 +1,154 @@
+{
+  "id": "maizakura-moriya",
+  "name": "舞桜（守屋酒造）",
+  "nameEn": "Maizakura (Moriya Shuzo)",
+  "kana": "まいざくら もりやしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "千葉県山武市蓮沼",
+  "maker": "守屋酒造株式会社",
+  "founded": {
+    "year": 1893,
+    "what": "守屋酒造の創業（明治26年）"
+  },
+  "abv": {
+    "value": "17.5度",
+    "product": "舞桜 辛口純米"
+  },
+  "summary": "千葉県山武市の守屋酒造が造る日本酒の銘柄。公式サイトは、日本酒「舞桜」のほか、焼酎「守正」、リキュール「舞桜」を紹介している。",
+  "history": "公式サイトによると、守屋酒造は1893年（明治26年）に創業し、1992年から酒蔵コンサートを続けている。蔵主は五代目の守屋雅博氏と紹介されている。",
+  "production": "公式サイトによると、「舞桜」は千葉県産米を100%使い、江戸時代から伝わる伝統製法の「生酛造り」を受け継いでいる。火入れや加水を行わない生原酒（「百年の雫」など）も醸していると説明している。",
+  "taste": "メーカーは、辛口純米を飲みやすくすっきりして米の甘みも感じられる酒、こだわり純米を口当たりが良くまろやかな酒と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "千葉県産米100%",
+      "product": "舞桜"
+    },
+    {
+      "key": "style",
+      "value": "江戸時代から伝わる伝統製法「生酛造り」を受け継ぐ"
+    },
+    {
+      "key": "classification",
+      "value": "純米",
+      "product": "舞桜 辛口純米"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "舞桜 辛口純米"
+    },
+    {
+      "key": "classification",
+      "value": "純米",
+      "product": "舞桜 こだわり純米"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "舞桜 こだわり純米"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "舞桜 純米大吟醸 しだれ桜"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "舞桜 純米大吟醸 しだれ桜"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "舞桜 酒翁 しだれ桜"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "舞桜 酒翁 しだれ桜"
+    }
+  ],
+  "products": [
+    {
+      "name": "舞桜 辛口純米",
+      "abv": "17.5度",
+      "note": "精米歩合60%。"
+    },
+    {
+      "name": "舞桜 こだわり純米",
+      "abv": "15.5度",
+      "note": "精米歩合60%。"
+    },
+    {
+      "name": "舞桜 純米大吟醸 しだれ桜",
+      "abv": "17.5度",
+      "note": "精米歩合50%。"
+    },
+    {
+      "name": "舞桜 酒翁 しだれ桜",
+      "abv": "17.5度",
+      "note": "純米大吟醸、精米歩合40%。"
+    },
+    {
+      "name": "舞桜 百年の雫",
+      "abv": "19.5度",
+      "note": "生原酒。火入れ・加水なし、精米歩合60%、醸造アルコール使用と案内されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "守屋酒造 公式サイト トップページ",
+      "publisher": "守屋酒造",
+      "url": "http://maizakura.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "summary",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "酒蔵紹介",
+      "publisher": "守屋酒造",
+      "url": "https://maizakura.com/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.rice",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "地酒「舞桜」",
+      "publisher": "守屋酒造",
+      "url": "https://maizakura.com/product/sake",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.rice",
+        "spec.classification",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "蔵元情報 守屋酒造株式会社",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/chiba/moriya-shuzou/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。公式サイトに住所の記載がないため area は日本酒造組合中央会の蔵元ページ（山武市蓮沼ハ2929）による。商品表の特定名称は商品名・本文から判断された箇所を含む（辛口純米・こだわり純米は『純米』と表示）。純米生酛・にごり・どぶろく系の限定・季節品は products に入れていない。『県内最大級の冷蔵設備』などの評価は載せていない。",
+  "updated": "2026-12-23"
+}

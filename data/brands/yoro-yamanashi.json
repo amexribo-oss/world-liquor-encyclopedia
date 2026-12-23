@@ -1,0 +1,107 @@
+{
+  "id": "yoro-yamanashi",
+  "name": "養老（養老酒造）",
+  "nameEn": "Yoro (Yoro Shuzo)",
+  "kana": "ようろう ようろうしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "山梨県山梨市北",
+  "maker": "養老酒造株式会社",
+  "summary": "山梨県山梨市の養老酒造が造る日本酒の銘柄。公式サイトは、「養老」「567（みろく）」「櫂 本醸造生原酒」「玉笹 純米大吟醸生原酒」を紹介している。",
+  "production": "公式サイトの蔵見学の手引きによると、仕込み期間は12月から3月上旬で、大きな機械やコンピューター、デジタル表示の装置はなく、昔ながらの方法で仕込みを続けている。「養老」は昔ながらの舟形を使い、丸2日かけて搾ると説明している。",
+  "taste": "メーカーは、養老を辛口でキレのある酒、567を軽快さと控えめなフルーティーさが特徴の酒と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "567（みろく）"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "567（みろく）"
+    },
+    {
+      "key": "classification",
+      "value": "本醸造、生原酒",
+      "product": "櫂 本醸造生原酒"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸、生原酒",
+      "product": "玉笹 純米大吟醸生原酒"
+    },
+    {
+      "key": "fermentation",
+      "value": "低温でゆっくり醗酵",
+      "product": "玉笹 純米大吟醸生原酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "養老",
+      "note": "昔ながらの舟形で丸2日かけて搾る。"
+    },
+    {
+      "name": "567（みろく）",
+      "note": "山田錦、精米歩合50%。"
+    },
+    {
+      "name": "櫂 本醸造生原酒",
+      "note": "本醸造、生原酒。"
+    },
+    {
+      "name": "玉笹 純米大吟醸生原酒",
+      "note": "純米大吟醸、生原酒。低温でゆっくり醗酵させる。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "養老酒造・酒蔵櫂 公式サイト トップページ",
+      "publisher": "養老酒造",
+      "url": "https://www.sakagura-kai.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "お酒のご案内",
+      "publisher": "養老酒造",
+      "url": "https://www.sakagura-kai.jp/osake",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.classification",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "酒蔵見学の手引き",
+      "publisher": "養老酒造",
+      "url": "https://www.sakagura-kai.jp/kengaku",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "蔵元情報 養老酒造株式会社",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/yamanashi/yourou-shuzou/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。公式サイト（sakagura-kai.jp）は中央会の旧HP欄のページ（fruits.jp 配下）に『移転』と案内されていたもの。創業・設立・沿革の記載なし（併設カフェ建物の築年数のみ）のため founded・history は null。トップページの『築200年』は併設カフェの建物の話で使っていない。原料米・精米歩合・度数は567以外記載なし。",
+  "updated": "2026-12-23"
+}

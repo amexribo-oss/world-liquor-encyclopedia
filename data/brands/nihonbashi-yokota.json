@@ -1,0 +1,100 @@
+{
+  "id": "nihonbashi-yokota",
+  "name": "日本橋（横田酒造）",
+  "nameEn": "Nihonbashi (Yokota Shuzo)",
+  "kana": "にほんばし よこたしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "埼玉県行田市桜町",
+  "maker": "横田酒造株式会社",
+  "founded": {
+    "year": 1805,
+    "what": "横田酒造の創業（文化2年）"
+  },
+  "summary": "埼玉県行田市の横田酒造が造る日本酒の銘柄。公式サイトは、「日本橋」と「浮城」の2つの銘柄を紹介している。",
+  "history": "公式サイトによると、文化2年（1805年）に近江商人の横田庄右衛門が良い水を求めて現在の地に造り酒屋を開いたのが始まりで、初代は滋賀県の出身。昭和25年12月5日に法人として設立された。銘柄「日本橋」は、庄右衛門が若い頃に修行した江戸・日本橋の酒問屋にちなむという。",
+  "production": "公式サイトによると、水は敷地内の自家井戸「福寿泉」から汲み上げる弱軟水で、秩父を源流とする荒川水系の伏流水。米は兵庫の「山田錦」や長野の「美山錦」などの酒造好適米に加え、埼玉県産の「朝の光」「若水」を玄米で仕入れ、全量を自家精米していると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "自家井戸「福寿泉」の弱軟水（秩父を源流とする荒川水系の伏流水）"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫の山田錦、長野の美山錦などの酒造好適米、埼玉県産の朝の光・若水（玄米で仕入れ、全量を自家精米）"
+    },
+    {
+      "key": "polishing",
+      "value": "大吟醸用の山田錦は元の米の40％以下まで磨く",
+      "product": "大吟醸"
+    }
+  ],
+  "products": [
+    {
+      "name": "日本橋 大吟醸"
+    },
+    {
+      "name": "日本橋 純米大吟醸"
+    },
+    {
+      "name": "日本橋 純米酒"
+    },
+    {
+      "name": "日本橋 本醸造"
+    },
+    {
+      "name": "浮城 純米吟醸"
+    }
+  ],
+  "sources": [
+    {
+      "title": "横田酒造 公式サイト トップページ",
+      "publisher": "横田酒造",
+      "url": "https://yokota-shuzou.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "summary",
+        "history",
+        "products",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "横田酒造",
+      "url": "https://yokota-shuzou.co.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "横田酒造の酒造り",
+      "publisher": "横田酒造",
+      "url": "https://yokota-shuzou.co.jp/production/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "蔵元情報 横田酒造株式会社",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/saitama/yokota-shuzou/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。商品名はトップページの掲載による（精米歩合・度数・味わいの個別記載は未確認のため products は商品名のみ）。トップページの『金賞受賞酒』は載せていない。酒造りページの工程説明の大半は一般的な解説のため、水・米・精米に関する銘柄固有の記述のみ使用。",
+  "updated": "2026-12-23"
+}

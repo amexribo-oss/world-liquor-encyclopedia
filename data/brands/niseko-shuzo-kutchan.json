@@ -1,0 +1,77 @@
+{
+  "id": "niseko-shuzo-kutchan",
+  "name": "二世古（二世古酒造）",
+  "nameEn": "Niseko (Niseko Shuzo)",
+  "kana": "にせこ にせこしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "北海道虻田郡倶知安町字旭",
+  "maker": "有限会社二世古酒造",
+  "founded": {
+    "year": 1916,
+    "what": "二世古酒造の誕生（大正5年。個人営業で酒造りを始めた）"
+  },
+  "summary": "北海道倶知安町の二世古酒造が造る日本酒の銘柄。公式サイトは、豪雪を断熱材とする「かまくら構造」による低温発酵、加水しない原酒、北海道産酒米へのこだわりを紹介している。",
+  "history": "公式サイトの沿革によると、1916年（大正5年）に二世古酒造が誕生し、個人営業で酒造りを始めた。1948年に有限会社田中酒造店を設立し、1971年に社名を有限会社二世古酒造に変更した。2015年には、生産するすべての米を北海道産米に切り替えたと記している。",
+  "production": "公式サイトによると、豪雪を断熱材として利用する「かまくら構造」で低温発酵を行い、加水しない「原酒」にこだわるとしている。原料米はすべて北海道産の彗星、吟風、きたしずくで、仕込み水はニセコワイス山系の雪清水と羊蹄山の吹き出し湧水を酒質に合わせて使い分けるという。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "すべて北海道産（彗星、吟風、きたしずく）"
+    },
+    {
+      "key": "water",
+      "value": "ニセコワイス山系の雪清水と羊蹄山の吹き出し湧水（酒質に合わせて使い分け）"
+    },
+    {
+      "key": "fermentation",
+      "value": "豪雪を断熱材として利用する「かまくら構造」による低温発酵"
+    },
+    {
+      "key": "style",
+      "value": "加水しない原酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "二世古酒造 公式サイト トップページ",
+      "publisher": "二世古酒造",
+      "url": "https://niseko-shuzo.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "production",
+        "spec.fermentation",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "会社概要・沿革",
+      "publisher": "二世古酒造",
+      "url": "https://niseko-shuzo.com/about_us/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "二世古酒造",
+      "url": "https://niseko-shuzo.com/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。商品ページは Instagram 投稿由来の商品名しか確認できず、商品名・精米歩合・度数・味わいは載せていない（products なし）。沿革の受賞・飲食店展開などは載せていない。",
+  "updated": "2026-12-23"
+}

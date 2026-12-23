@@ -1,0 +1,101 @@
+{
+  "id": "shirakami-hirosaki",
+  "name": "白神（白神酒造）",
+  "nameEn": "Shirakami (Shirakami Shuzo)",
+  "kana": "しらかみ しらかみしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "青森県弘前市米ケ袋",
+  "maker": "白神酒造株式会社",
+  "founded": {
+    "year": 1988,
+    "what": "白神酒造株式会社の設立（昭和63年6月）"
+  },
+  "summary": "青森県弘前市の白神酒造が造る日本酒の銘柄。公式サイトは、白神山地からの伏流水をくむ井戸水を使い、「山廃」の仕込みにこだわる酒蔵として紹介している。",
+  "history": "公式サイトの会社案内によると、白神酒造の設立は昭和63年6月で、以前の西澤酒造店（澤泉）から社名と銘柄を白神酒造株式会社（白神）へ一新した。現社長は造り酒屋として5代目にあたるという。こだわりのページは、2015年1月30日に漏電による火災で全焼したと記している。",
+  "production": "公式サイトによると、仕込み水は白神山地からの伏流水をくむ深さ5mほどの浅い井戸水で、軟水でやや甘みがあると説明している。世界自然遺産に登録された白神山地の自然を生かすため、何も添加しない「山廃」の仕込みにこだわるという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "白神山地からの伏流水をくむ深さ5mほどの浅い井戸水（軟水）"
+    },
+    {
+      "key": "style",
+      "value": "何も添加しない「山廃」の仕込み"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "白神 純米吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "「白神」純米大吟醸 華想い40％"
+    }
+  ],
+  "products": [
+    {
+      "name": "白神 純米吟醸"
+    },
+    {
+      "name": "白神の恵 純米吟醸"
+    },
+    {
+      "name": "白神 大吟醸 華想い40％"
+    },
+    {
+      "name": "「白神」純米大吟醸 華想い40％"
+    }
+  ],
+  "sources": [
+    {
+      "title": "白神酒造 公式サイト トップページ",
+      "publisher": "白神酒造",
+      "url": "https://www.sirakami-sake.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "白神酒造",
+      "url": "https://www.sirakami-sake.co.jp/company.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "白神酒造のこだわり",
+      "publisher": "白神酒造",
+      "url": "https://www.sirakami-sake.co.jp/concept.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.water",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "商品カテゴリ",
+      "publisher": "白神酒造",
+      "url": "http://www.sirakami-sake.co.jp/category/1/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。会社案内の住所表記は『弘前市米ケ袋字村元22』と挨拶文の『東屋目（弘前市飛地）』で食い違いがあり、会社概要表の住所を採用。『華想い40％』は商品名の一部で精米歩合と明記されていないため spec.polishing には入れていない。商品は商品名のみ（在庫切れ表示のページ）。創業年の記載なし。火災後の設備状況・売上の記述は載せていない。",
+  "updated": "2026-12-23"
+}

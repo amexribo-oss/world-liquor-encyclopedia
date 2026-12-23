@@ -1,0 +1,96 @@
+{
+  "id": "kamoshika-cidre",
+  "name": "カモシカシードル醸造所",
+  "nameEn": "Kamoshika Cidre Brewery",
+  "kana": "かもしかしーどるじょうぞうしょ",
+  "type": "cider",
+  "country": "jp",
+  "area": "長野県伊那市横山10955-14",
+  "maker": "有限会社グルップボエンデ（カモシカシードル醸造所の運営）",
+  "founded": {
+    "year": 2016,
+    "what": "果樹園の隣接地に醸造所を建て、シードルの醸造を始めた年（公式サイトの記載。リンゴ果樹園を開いたのは2014年）"
+  },
+  "summary": "長野県伊那市の標高900mの高原にあるシードル醸造所。公式サイトによると、リンゴの生産から醸造、販売、観光まで一貫して行い、シードルのほか蒸留所やブランデー熟成庫、カフェも備えている。",
+  "history": "公式サイトによると、2014年に長野県伊那市の標高900mの高原でリンゴ果樹園を開き、2016年に隣接地に醸造所を建ててシードルの醸造を始めた。その後、蒸留所、ブランデー熟成庫、カフェ、屋外トイレ棟を増設したという。",
+  "production": "公式サイトの製品案内では、リンゴ・酵母・醸造工程の組み合わせを重視し、樽ごとの個性を大切にする「理論に裏打ちされたクラフトマンシップ」で醸造すると説明している。また、水や空気、土壌など風土を大切にし、大規模な工業生産ではなく職人の仕事を目指すとしている。",
+  "taste": "公式サイトの製品案内では、定番の「La 1ère saison Brut」を夏の青りんごに由来する香草や柑橘のような香りであっさりした味わい、「La 3ème saison Brut」をふじの香りとグラニースミスの新芽のような爽やかさ、まろやかな酸味と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "シナノリップ、シナノレッド、グリーンスリーブス、祝（リンゴ）",
+      "product": "La 1ère saison"
+    },
+    {
+      "key": "ingredients",
+      "value": "紅玉、シナノスイート（リンゴ）",
+      "product": "La 2ème saison"
+    },
+    {
+      "key": "ingredients",
+      "value": "ふじ、グラニースミス（リンゴ）",
+      "product": "La 3ème saison"
+    }
+  ],
+  "products": [
+    {
+      "name": "La 1ère saison（辛口 Brut／甘口 Doux）",
+      "note": "750mlと375ml。シナノリップ、シナノレッド、グリーンスリーブス、祝を使用。"
+    },
+    {
+      "name": "La 2ème saison（辛口 Brut／甘口 Doux）",
+      "note": "750mlと375ml。紅玉、シナノスイートを使用。"
+    },
+    {
+      "name": "La 3ème saison（辛口 Brut／甘口 Doux）",
+      "note": "750mlと375ml。ふじ、グラニースミスを使用。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "カモシカシードル トップページ",
+      "publisher": "カモシカシードル醸造所",
+      "url": "https://kamoshikacidre.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "カモシカシードルについて",
+      "publisher": "カモシカシードル醸造所",
+      "url": "https://kamoshikacidre.jp/propos/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "製品案内",
+      "publisher": "カモシカシードル醸造所",
+      "url": "https://kamoshikacidre.jp/produits/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "カモシカシードル醸造所",
+      "url": "https://kamoshikacidre.jp/profil/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "製品案内にアルコール度数の記載なし。限定品（Président、Cuvée d'Or など）・ポワレ・イチゴワイン・ジュースは products に入れていない。トップページの受賞表示は採用していない。蒸留所・ブランデーの商品情報は取得ページに無い。会社（グルップボエンデ）は東京都杉並区所在・設立は平成14年7月19日と会社概要にあるが、醸造所の founded とは別。",
+  "updated": "2026-12-23"
+}

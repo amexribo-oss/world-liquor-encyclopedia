@@ -1,0 +1,102 @@
+{
+  "id": "inasato-isokura",
+  "name": "稲里（磯蔵酒造）",
+  "nameEn": "Inasato (Isokura Shuzo)",
+  "kana": "いなさと いそくらしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "茨城県笠間市稲田",
+  "maker": "磯蔵酒造有限会社",
+  "founded": {
+    "year": 1868,
+    "what": "磯蔵酒造の創業（明治元年）"
+  },
+  "summary": "茨城県笠間市の磯蔵酒造が造る日本酒の銘柄。公式サイトは、同蔵の日本酒として「稲里」を紹介している。",
+  "history": "公式サイトによると、磯蔵酒造の創業は明治元年で、初代の磯良右衛門が江戸末期に酒造りを始めたとも記している。蔵の内部は150年以上変わらない姿を保っているという。",
+  "production": "公式サイトによると、仕込み水は御影石から湧き出た地下水「石透水」で、地元農家と「本物の地酒（酒米）をつくる会」を結成して育てた米を使う。和釜による甑で米を蒸し、「伝統的 寒仕込」で酒を造るという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "御影石から湧き出た地下水「石透水」"
+    },
+    {
+      "key": "rice",
+      "value": "地元農家と「本物の地酒（酒米）をつくる会」を結成して育てた米"
+    },
+    {
+      "key": "cooking",
+      "value": "和釜による甑で蒸す"
+    },
+    {
+      "key": "yeast",
+      "value": "純粋培養酵母（当蔵独自の酵母や小川酵母などから選ぶ）"
+    },
+    {
+      "key": "style",
+      "value": "伝統的 寒仕込"
+    }
+  ],
+  "products": [
+    {
+      "name": "稲里 純米"
+    },
+    {
+      "name": "純米大吟醸 日々是好日"
+    },
+    {
+      "name": "純米大吟醸 天壌無窮"
+    },
+    {
+      "name": "純米 山田錦"
+    },
+    {
+      "name": "大吟醸 五百万石"
+    }
+  ],
+  "sources": [
+    {
+      "title": "磯蔵酒造 公式サイト トップページ",
+      "publisher": "磯蔵酒造",
+      "url": "https://isokura.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.water",
+        "spec.rice",
+        "spec.cooking",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "酒蔵見学",
+      "publisher": "磯蔵酒造",
+      "url": "https://isokura.jp/tour.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "日本酒文化長屋 磯蔵",
+      "publisher": "磯蔵酒造",
+      "url": "https://isokura.jp/nagaya/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。商品の詳細（精米歩合・度数・味わい）は公式サイトのショップ（共用ショップのサブドメイン）にしかなく使っていないため、products は商品名のみ。『登記上の社名』の表記は公式トップページの記述による。トップページの『創業150年を超えた』は年数が時点つきのため載せていない。",
+  "updated": "2026-12-23"
+}
