@@ -1,0 +1,144 @@
+{
+  "id": "nishide-shuzo-komatsu",
+  "name": "春心・裕恒（西出酒造）",
+  "nameEn": "Harugokoro / Hirohisa (Nishide Shuzo)",
+  "kana": "はるごころ ひろひさ にしでしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "石川県小松市",
+  "maker": "合同会社西出酒造",
+  "founded": {
+    "year": 1913,
+    "what": "米肥商から清酒製造業に転業して創業（大正2年）"
+  },
+  "summary": "石川県小松市の西出酒造が造る日本酒の銘柄群。公式サイトは、生酛や山廃で造る蔵の酒「春心」と、個の酒「裕恒」の二つを軸に紹介している。",
+  "history": "公式サイトの沿革によると、大正2年に米肥商から清酒製造業に転業して創業した。昭和30年に合資会社西出酒造場として登記し、平成8年に合資会社金紋酒造へ変更、平成26年に合同会社西出酒造になったと記されている。",
+  "production": "公式サイトの酒造りのページは、「裕恒」では酵母を純粋培養して発酵を制御し、「春心」では自然の力を借りて酵母を増やし自然な流れで発酵させると、造りを分けて説明している。搾りは全工程を、槽と呼ぶ昔ながらの搾り機で手作業により行うという。",
+  "taste": "公式サイトは、「春心 純米酒」を温めても常温でも飲める酒、「裕恒 純米吟醸」を食中酒や家庭料理にも合う酒と紹介している（商品ごとの説明）。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米酒",
+      "product": "春心 純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "春心 純米酒"
+    },
+    {
+      "key": "style",
+      "value": "生酛製法（百年前の製法と説明）、原料はすべて石川県産",
+      "product": "春心 純米酒"
+    },
+    {
+      "key": "classification",
+      "value": "本醸造",
+      "product": "春心 本醸造 山廃つくり"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "春心 本醸造 山廃つくり"
+    },
+    {
+      "key": "style",
+      "value": "山廃製法、原料はすべて石川県産",
+      "product": "春心 本醸造 山廃つくり"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "裕恒 純米大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "裕恒 純米大吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "裕恒 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "裕恒 純米吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "大吟醸",
+      "product": "裕恒 大吟醸 鑑 KAGAMI"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "裕恒 大吟醸 鑑 KAGAMI"
+    }
+  ],
+  "products": [
+    {
+      "name": "春心 純米酒",
+      "note": "生酛製法、精米歩合70%、原料はすべて石川県産と公式サイトが説明"
+    },
+    {
+      "name": "春心 本醸造 山廃つくり",
+      "note": "山廃製法、精米歩合65%、アルコール添加あり"
+    },
+    {
+      "name": "裕恒 純米大吟醸",
+      "note": "精米歩合35%。真冬に年に一度だけ仕込むと公式サイトが説明"
+    },
+    {
+      "name": "裕恒 純米吟醸",
+      "note": "精米歩合50%"
+    },
+    {
+      "name": "裕恒 大吟醸 鑑 KAGAMI",
+      "note": "精米歩合40%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "西出酒造（公式サイト トップページ）",
+      "publisher": "合同会社西出酒造",
+      "url": "https://nishidesake.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "西出酒造 お酒ラインナップ・会社概要",
+      "publisher": "合同会社西出酒造",
+      "url": "https://nishidesake.com/sake/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "area",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.polishing",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "西出酒造 酒造り",
+      "publisher": "合同会社西出酒造",
+      "url": "https://nishidesake.com/brewing",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "『兼六桜』『シラヤマフウロ』など限定品は標準品でないため products に含めていない。金紋酒造は旧社名で、秋田の金紋秋田酒造とは別。使用米の品種・度数・日本酒度は記載なしのため未記載。",
+  "updated": "2026-12-24"
+}

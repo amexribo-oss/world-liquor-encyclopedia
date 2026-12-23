@@ -1,0 +1,98 @@
+{
+  "id": "kyokujitsu-fujii-honke",
+  "name": "旭日（藤居本家）",
+  "nameEn": "Kyokujitsu (Fujii Honke)",
+  "kana": "きょくじつ ふじいほんけ",
+  "type": "sake",
+  "country": "jp",
+  "area": "滋賀県愛荘町",
+  "maker": "藤居本家",
+  "founded": {
+    "year": 1831,
+    "what": "創業（天保2年）"
+  },
+  "summary": "滋賀県愛荘町で江戸時代から続く造り酒屋、藤居本家の日本酒。公式サイトによると、登録商標は「旭日」で、新嘗祭の「白酒」「黒酒」を謹醸する蔵として紹介されている。",
+  "history": "公式サイトによると、創業は天保2年（1831年）。豊穣を祝う新嘗祭の特別な御神酒「白酒」を全国の神社に奉献し、毎年天皇陛下に献上しているほか、全国の神社の御神酒も醸造していると説明している。",
+  "production": "公式サイトの商品ページは、醸造に滋賀県産酒造好適米の新米のみを使うと説明している。蔵の建物のうち東蔵と書院は国の登録有形文化財とされる。",
+  "taste": "公式サイトの商品ページは、「黒渡」を野生種に近い酒米の力強い味わい、「霄 SORA」を上品な吟醸香が特徴の無濾過の原酒と紹介している（商品ごとの説明）。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "滋賀県産酒造好適米の新米のみ"
+    },
+    {
+      "key": "rice",
+      "value": "滋賀渡船六号",
+      "product": "黒渡"
+    },
+    {
+      "key": "rice",
+      "value": "滋賀渡船二号",
+      "product": "青渡"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "霄 SORA"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "霄 SORA"
+    }
+  ],
+  "products": [
+    {
+      "name": "黒渡（くろわたり）",
+      "note": "使用米は滋賀渡船六号。野生種に近い酒米の力強い味わいと公式サイトが説明"
+    },
+    {
+      "name": "青渡（あおわたり）",
+      "note": "使用米は滋賀渡船二号。山田錦に近いようでまた別の表情と公式サイトが説明"
+    },
+    {
+      "name": "霄 SORA",
+      "note": "山田錦、精米歩合40%。無濾過の原酒と公式サイトが説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "藤居本家（公式サイト トップページ）",
+      "publisher": "藤居本家",
+      "url": "https://www.fujiihonke.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "藤居本家 蔵元紹介",
+      "publisher": "藤居本家",
+      "url": "https://www.fujiihonke.jp/kuramoto.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "藤居本家 製品",
+      "publisher": "藤居本家",
+      "url": "https://www.fujiihonke.jp/product.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "社名は蔵元紹介ページの表記「藤居本家」に従い maker に使用。「琵琶の舞」「杜氏の舞」は名称のみで詳細なく products から除外。度数・酵母・日本酒度は記載なし。水は「良質の水が湧く」との記述のみで水源名なしのため spec 化せず。",
+  "updated": "2026-12-24"
+}

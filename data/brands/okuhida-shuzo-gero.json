@@ -1,0 +1,136 @@
+{
+  "id": "okuhida-shuzo-gero",
+  "name": "奥飛騨・初緑（奥飛騨酒造）",
+  "nameEn": "Okuhida / Hatsumidori (Okuhida Shuzo)",
+  "kana": "おくひだ はつみどり おくひださけぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "岐阜県下呂市金山町",
+  "maker": "奥飛騨酒造株式会社",
+  "founded": {
+    "year": 1720,
+    "what": "吉田屋多吉が飛騨金山の地で酒造業を始めた（享保5年）"
+  },
+  "summary": "岐阜県下呂市金山町の奥飛騨酒造が造る日本酒。公式サイトは「奥飛騨」と「初緑」を代表銘柄とし、飛騨川と馬瀬川の合流地点の伏流水を使うと紹介している。",
+  "history": "公式サイトの会社概要によると、1720年（享保5年）に吉田屋多吉が飛騨金山の地で酒造業を始め、1952年に先々代が高木酒造株式会社を創立した。のちに主力銘柄に合わせて奥飛騨酒造株式会社へ改名し、2020年に創業300年を迎えたという。",
+  "production": "公式サイトによると、飛騨川と馬瀬川の合流地点の伏流水を使い、地元産の酒造好適米「ひだほまれ」を中心に自社の杜氏が醸造している。商品ページでは、「辛口純米」に岐阜県産米100%と協会9号系列のG酵母を使うと説明している。",
+  "taste": "公式サイトの商品ページは、「辛口純米」を青リンゴのような吟醸香でスッキリとキレのある飲み口、「特別本醸造」を飛騨川の伏流水を使ったすっきり辛口の酒と紹介している（商品ごとの説明）。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "飛騨川と馬瀬川の合流地点の伏流水"
+    },
+    {
+      "key": "rice",
+      "value": "地元産の酒造好適米「ひだほまれ」を中心に使用"
+    },
+    {
+      "key": "rice",
+      "value": "ひだほまれ他（岐阜県産米100%）",
+      "product": "辛口純米"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "辛口純米"
+    },
+    {
+      "key": "yeast",
+      "value": "協会9号系列のG酵母",
+      "product": "辛口純米"
+    },
+    {
+      "key": "rice",
+      "value": "ひだほまれ",
+      "product": "特別本醸造"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "特別本醸造"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦100%",
+      "product": "特撰 純米大吟醸 奥飛騨"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "特撰 純米大吟醸 奥飛騨"
+    }
+  ],
+  "products": [
+    {
+      "name": "辛口純米",
+      "abv": "15度",
+      "note": "岐阜県産米100%、精米歩合60%、協会9号系列のG酵母"
+    },
+    {
+      "name": "特別本醸造",
+      "abv": "15度",
+      "note": "ひだほまれ、精米歩合60%、飛騨川の伏流水を使用"
+    },
+    {
+      "name": "特別純米",
+      "abv": "15度",
+      "note": "精米歩合60%。公式サイトは熟成感があり、まろやかと説明"
+    },
+    {
+      "name": "特撰 純米大吟醸 奥飛騨",
+      "abv": "16度",
+      "note": "山田錦100%、精米歩合35%"
+    },
+    {
+      "name": "特撰 大吟醸 奥飛騨",
+      "abv": "16度",
+      "note": "山田錦100%、精米歩合35%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "奥飛騨酒造（公式サイト トップページ）",
+      "publisher": "奥飛騨酒造株式会社",
+      "url": "https://okuhida-sake.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "奥飛騨酒造について",
+      "publisher": "奥飛騨酒造株式会社",
+      "url": "https://www.okuhida-sake.jp/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "maker",
+        "area",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "奥飛騨 商品一覧",
+      "publisher": "奥飛騨酒造株式会社",
+      "url": "https://www.okuhida-sake.jp/products/okuhida/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "鑑評会・コンテスト受賞歴は不採用。季節限定品（極寒しぼり、秋あがり、にごり等）と準備中商品は products から除外。ウォッカ・焼酎・リキュールは対象外。商品ページの度数は「度」表記。",
+  "updated": "2026-12-24"
+}

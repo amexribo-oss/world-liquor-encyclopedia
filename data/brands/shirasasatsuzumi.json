@@ -1,0 +1,96 @@
+{
+  "id": "shirasasatsuzumi",
+  "name": "白笹鼓（金井酒造店）",
+  "nameEn": "Shirasasatsuzumi",
+  "kana": "しらささつづみ かないしゅぞうてん",
+  "type": "sake",
+  "country": "jp",
+  "area": "神奈川県秦野市",
+  "maker": "株式会社金井酒造店",
+  "summary": "神奈川県秦野市の金井酒造店が造る日本酒の銘柄。公式サイトによると、金井酒造店は丹沢の麓にある秦野市の酒蔵で、白笹鼓は兵庫産の山田錦で造る酒として紹介されている。",
+  "history": "公式サイトは、金井酒造店の創業を明治元年とし、創業者は初代蔵元の佐野リキと紹介している。株式会社金井酒造店としての設立は令和3年7月15日と、会社概要に記されている。",
+  "production": "公式サイトによると、酒造りは毎年11月初旬から約半年間行う。現在の蔵がある堀山下では約150mの深さの井戸水を使い、搾りには旧来の機械「船」も使っていて丸2日かかるという。",
+  "taste": "公式サイトの商品紹介では、「ササノメグリ 碧笹」を酸味と米の味わいがあり白ワインのように軽やかな日本酒、「黒笹 Revive 純米吟醸 2026」を果実感とキレのある辛口の純米吟醸としている（いずれも商品ごとの説明）。",
+  "publicNote": "創業の年は、公式サイトでは明治元年、日本酒造組合中央会の蔵情報では1867年と表記が異なるため、年は載せていない。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "兵庫産の山田錦",
+      "product": "白笹鼓"
+    },
+    {
+      "key": "water",
+      "value": "約150mの深さの井戸水（現在の蔵がある堀山下）"
+    }
+  ],
+  "products": [
+    {
+      "name": "白笹鼓 純米大吟醸",
+      "note": "公式サイトのトップページで人気商品として掲載"
+    },
+    {
+      "name": "白笹鼓 大吟醸",
+      "note": "公式サイトのトップページに「はだのブランド認証品」として掲載"
+    },
+    {
+      "name": "ササノメグリ 碧笹",
+      "note": "公式サイトは酸味と米の味わいがあり、白ワインのように軽やかな日本酒と紹介"
+    },
+    {
+      "name": "黒笹 Revive 純米吟醸 2026",
+      "note": "公式サイトは果実感とキレのある辛口の純米吟醸と紹介（商品名に2026とある）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "金井酒造店（公式サイト トップページ）",
+      "publisher": "株式会社金井酒造店",
+      "url": "https://www.kaneishuzo.co.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "taste",
+        "maker",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "金井酒造店 About（会社概要）",
+      "publisher": "株式会社金井酒造店",
+      "url": "https://www.kaneishuzo.co.jp/pages/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "maker",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "秦野の日本酒造り",
+      "publisher": "株式会社金井酒造店",
+      "url": "https://www.kaneishuzo.co.jp/pages/nihonshuzukuri",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.rice",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "（株）金井酒造店（日本酒造組合中央会 蔵情報）",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/kanagawa/kanei-shuzouten/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "商品個別ページは429（Too Many Requests）で読めず、度数・精米歩合は未取得。冬笹などの数量限定品はproductsに入れていない。",
+  "updated": "2026-12-24"
+}

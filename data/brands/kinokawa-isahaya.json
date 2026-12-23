@@ -1,0 +1,158 @@
+{
+  "id": "kinokawa-isahaya",
+  "name": "杵の川",
+  "nameEn": "Kinokawa",
+  "kana": "きのかわ",
+  "type": "sake",
+  "country": "jp",
+  "area": "長崎県諫早市",
+  "maker": "株式会社杵の川",
+  "founded": {
+    "year": 1839,
+    "what": "丁子屋醸造として創業（天保10年）"
+  },
+  "summary": "長崎県諫早市の杵の川が造る日本酒の銘柄。公式サイトによると、地元の料理に合う酒を造り続けるとしており、純米酒づくりを得意とすると紹介している。",
+  "history": "公式サイトの会社概要によると、1839年（天保10年）に丁子屋醸造として創業した。公式サイトの酒づくりのページは、二代目が諫早市土師野尾町で酒造りに適した水を見つけたと記している。",
+  "production": "公式サイトによると、酒米は山田錦やレイホウなどで、主に諫早市の農家との契約栽培米を使う。水は諫早市土師野尾町の地下水で、熊本酵母を使った純米酒づくりを得意とすると説明している。",
+  "taste": "公式サイトの商品ページは、「特別純米 磨き60」を穏やかで落ち着いた香りと滑らかな口あたり、「純米 杵の川」を酸味と甘みのボディーがあってキレの良い純米酒を目指した酒と説明している（商品ごとの説明）。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "山田錦、レイホウなど（主に諫早市の農家との契約栽培米）"
+    },
+    {
+      "key": "water",
+      "value": "諫早市土師野尾町の地下水"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "特別純米酒 杵の川"
+    },
+    {
+      "key": "rice",
+      "value": "五百万石",
+      "product": "特別純米酒 杵の川"
+    },
+    {
+      "key": "yeast",
+      "value": "熊本9号酵母",
+      "product": "特別純米酒 杵の川"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "純米 杵の川"
+    },
+    {
+      "key": "yeast",
+      "value": "協会9号酵母",
+      "product": "純米 杵の川"
+    }
+  ],
+  "products": [
+    {
+      "name": "特別純米酒 杵の川",
+      "abv": "15度",
+      "note": "五百万石、精米歩合55%、熊本9号酵母"
+    },
+    {
+      "name": "純米 杵の川",
+      "abv": "15度",
+      "note": "精米歩合65%、協会9号酵母。原料米は毎年吟味して変えていると記載"
+    },
+    {
+      "name": "吟醸 杵の川",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "純米吟醸 黎明",
+      "note": "公式サイトの商品一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "杵の川（公式サイト トップページ）",
+      "publisher": "株式会社杵の川",
+      "url": "https://www.kinokawa.co.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "杵の川 会社案内",
+      "publisher": "株式会社杵の川",
+      "url": "https://www.kinokawa.co.jp/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "杵の川 酒づくり",
+      "publisher": "株式会社杵の川",
+      "url": "https://www.kinokawa.co.jp/story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.rice",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "杵の川 商品のご紹介",
+      "publisher": "株式会社杵の川",
+      "url": "https://www.kinokawa.co.jp/products/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "特別純米 磨き60",
+      "publisher": "株式会社杵の川",
+      "url": "https://www.kinokawa.co.jp/products/sake/650.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "特別純米酒 杵の川",
+      "publisher": "株式会社杵の川",
+      "url": "https://www.kinokawa.co.jp/products/sake/652.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "純米 杵の川",
+      "publisher": "株式会社杵の川",
+      "url": "https://www.kinokawa.co.jp/products/sake/655.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.polishing",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "杜氏の記述が頁により異なるため杜氏名は載せていない。受賞歴・「軟水」「リラックス効果」の記述は不採用。樽酒など限定性の不明な品は除外。",
+  "updated": "2026-12-24"
+}
