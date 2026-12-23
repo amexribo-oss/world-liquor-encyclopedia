@@ -1,0 +1,85 @@
+{
+  "id": "breckenridge-distillery",
+  "name": "ブレッケンリッジ蒸溜所",
+  "nameEn": "Breckenridge Distillery",
+  "kana": "ぶれっけんりっじ じょうりゅうしょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "コロラド州ブレッケンリッジ",
+  "maker": "Breckenridge Distillery",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトのAboutが挙げる、蒸溜所の稼働開始の年"
+  },
+  "summary": "コロラド州ブレッケンリッジの蒸溜所。公式サイトはブレッケンリッジのバーボン、ウォッカ、ジンを掲げ、ブレッケンリッジにレストラン・バー、蒸溜所の売店、テイスティングルームを構えている。",
+  "history": "公式サイトのAboutによると、蒸溜所は2008年に稼働を始め、最初のウォッカとバーボンはその約3年後の2011年に出た。",
+  "production": "公式サイトによると、スピリッツにはロッキー山脈の雪解け水（ミネラルを含むと説明）を使う。ブレッケンリッジ・バーボンはブレンドしたバーボンで、「ライ麦の多いマッシュ（high-rye mash）のアメリカン・スタイルのウイスキー」と説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ロッキー山脈の雪解け水"
+    },
+    {
+      "key": "mashbill",
+      "value": "ライ麦の多いマッシュ（high-rye mash）",
+      "product": "Breckenridge Bourbon"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bourbon Whiskey",
+      "note": "ブレンドしたライ麦の多いバーボン"
+    },
+    {
+      "name": "Distillers High Proof"
+    },
+    {
+      "name": "Port Cask Finish"
+    },
+    {
+      "name": "Gin"
+    },
+    {
+      "name": "Vodka"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Breckenridge Distillery（ホーム）",
+      "publisher": "Breckenridge Distillery 公式サイト",
+      "url": "https://www.breckenridgedistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary",
+        "spec.water",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Breckenridge Distillery 公式サイト",
+      "url": "https://breckenridgedistillery.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.mashbill",
+        "products"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Breckenridge Distillery 公式サイト",
+      "url": "https://www.breckenridgedistillery.com/products/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "全ページに年齢確認（ENTERボタン）が出たが回答せず、取得結果の本文を使用。『世界で最も高い蒸溜所』の標語、受賞歴、デンバー・ブロンコス等の限定品は書かず。ABV・創業者は出典に無し。",
+  "updated": "2026-12-24"
+}

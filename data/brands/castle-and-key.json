@@ -1,0 +1,91 @@
+{
+  "id": "castle-and-key",
+  "name": "キャッスル＆キー",
+  "nameEn": "Castle & Key",
+  "kana": "きゃっするあんどきー",
+  "type": "whisky",
+  "country": "us",
+  "area": "ケンタッキー州フランクフォート",
+  "maker": "Castle & Key",
+  "founded": {
+    "year": 2016,
+    "what": "旧オールド・テイラー蒸溜所の跡地での再開（公式サイトのFAQの記載）"
+  },
+  "summary": "ケンタッキー州フランクフォートの蒸溜所。旧オールド・テイラー蒸溜所の敷地で、バーボン、ライ・ウイスキー、ジン、ウォッカを敷地内で造っていると公式サイトは説明している。",
+  "history": "公式サイトの歴史ページによると、E.H.テイラー・ジュニア大佐が1887年にオールド・テイラー蒸溜所を設立した。のちに蒸溜所は閉鎖され、2012年に共同創業者のウィル・アーヴィンらが廃墟を見つけ、約4年の修復を経て、FAQでは2016年に再開したと説明している。",
+  "production": "公式サイトによると、トウモロコシ、小麦、ライ麦、麦芽大麦を調達し、ウォールナット・グローブ・ファームズとは白トウモロコシ、黄トウモロコシ、在来種の穀物も育てている。バーボンは歴史的な蒸溜所の設備を再び組み込んだ容器を現代の蒸溜器につなぎ、ジンとウォッカはライ麦を原料にしたスピリッツから造る。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "トウモロコシ、小麦、ライ麦、麦芽大麦"
+    },
+    {
+      "key": "still",
+      "value": "歴史的な蒸溜所の設備を再び組み込んだ容器を、現代の蒸溜器につなぐ",
+      "product": "バーボン"
+    },
+    {
+      "key": "cask",
+      "value": "スペイサイド・クーパレッジ社がアメリカン・ホワイトオークから作る樽（内側を焼いてチャーしたもの）"
+    },
+    {
+      "key": "age",
+      "value": "規定の最低熟成年数に達するまで、歴史的な貯蔵庫のほか、ヴェルサイユとニコラスビルの貯蔵施設で熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Small Batch Bourbon"
+    },
+    {
+      "name": "Small Batch Wheated Bourbon"
+    },
+    {
+      "name": "Roots of Ruin Gin"
+    },
+    {
+      "name": "Sacred Spring Vodka"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Castle & Key（ホーム）",
+      "publisher": "Castle & Key 公式サイト",
+      "url": "https://www.castleandkey.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Castle & Key 公式サイト",
+      "url": "https://castleandkey.com/pages/our-history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Craft",
+      "publisher": "Castle & Key 公式サイト",
+      "url": "https://castleandkey.com/pages/our-craft",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.still",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（州選択と21歳以上の確認）が出たが回答せず、本文は取得できた。商品ページは429で取得できず、度数・熟成年数は書かず。Restoration Rye（年号つき）、Experimental Series（サイト限定）は載せず。『最大の太陽光』『ボーボン・ホスピタリティの先駆者』等の評価・自己主張は書かず。",
+  "updated": "2026-12-24"
+}

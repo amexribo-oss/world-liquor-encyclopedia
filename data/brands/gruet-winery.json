@@ -1,0 +1,104 @@
+{
+  "id": "gruet-winery",
+  "name": "グリュエ・ワイナリー",
+  "nameEn": "Gruet Winery",
+  "kana": "ぐりゅえ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ニューメキシコ州アルバカーキ",
+  "maker": "Gruet Winery",
+  "founded": {
+    "year": 1984,
+    "what": "ジルベール・グリュエがニューメキシコ州エングルに試験的なブドウ畑を植えることを決めた（公式サイトの沿革の記載）"
+  },
+  "summary": "ニューメキシコ州アルバカーキに拠点を置くスパークリングワインの生産者。公式サイトは、フランス・ベトンのジルベール・グリュエのシャンパーニュ・ハウスの系譜を引き、ニューメキシコでメトード・シャンプノワーズ（伝統方式）で造ると紹介している。",
+  "history": "公式サイトの沿革によると、ジルベール・グリュエは1952年にベトンで最初のブドウ畑を手がけ、1983年に南西部でエングルを知り、1984年に同地でシャルドネとピノ・ノワールだけの試験的な畑を植えると決め、子のローランとナタリーがニューメキシコに移った。アルバカーキの施設は1993年に自社の敷地で稼働したと記している。",
+  "production": "公式サイトによると、ニューメキシコ州のエングル畑（75エーカー）とルナ・ロッサ畑（300エーカー）はシャルドネとピノ・ノワールを植えている。ワシントン州などのブドウも組み合わせ、シャンパーニュ方式で造り、ザ・クラシックスの各ワインは澱とともに最低18か月熟成すると説明している。",
+  "taste": "公式サイトは、ブリュットを淡い麦わら色でリンゴの印象があり、きめ細かくなめらかな質感と、わずかな甘みを伴う長い余韻のワインと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ、ピノ・ノワール（ニューメキシコ州のエングル畑とルナ・ロッサ畑）"
+    },
+    {
+      "key": "fermentation",
+      "value": "メトード・シャンプノワーズ（シャンパーニュ方式）"
+    },
+    {
+      "key": "age",
+      "value": "澱とともに最低18か月（sur lie）",
+      "product": "ザ・クラシックス（ノンヴィンテージ）の各ワイン"
+    }
+  ],
+  "products": [
+    {
+      "name": "Brut",
+      "note": "ザ・クラシックス（ノンヴィンテージ）"
+    },
+    {
+      "name": "Brut Rosé",
+      "note": "ザ・クラシックス（ノンヴィンテージ）"
+    },
+    {
+      "name": "Blanc de Noirs",
+      "note": "ザ・クラシックス（ノンヴィンテージ）"
+    },
+    {
+      "name": "Blanc de Blancs",
+      "note": "ザ・クラシックス（ノンヴィンテージ）"
+    },
+    {
+      "name": "Sauvage",
+      "note": "辛口のメトード・シャンプノワーズのスパークリングワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gruet Winery（ホーム）",
+      "publisher": "Gruet Winery 公式サイト",
+      "url": "https://gruetwinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary",
+        "spec.fermentation",
+        "maker"
+      ]
+    },
+    {
+      "title": "Heritage",
+      "publisher": "Gruet Winery 公式サイト",
+      "url": "https://gruetwinery.com/heritage",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Vineyards & Winemaking",
+      "publisher": "Gruet Winery 公式サイト",
+      "url": "https://gruetwinery.com/vineyards-winemaking",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Gruet Winery 公式サイト",
+      "url": "https://gruetwinery.com/our-wines",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ホームに年齢確認の表示があったが回答せず、本文は取得できた。ホームには創業年が無い。グリュエ・エ・フィスの設立年がページ内で1952年と1967年に割れているため書かず。ABV・品種比率は出典に無し。Sweet Jolie・スプリッツ類は載せず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "finger-lakes-distilling",
+  "name": "フィンガー・レイクス・ディスティリング",
+  "nameEn": "Finger Lakes Distilling",
+  "kana": "ふぃんがー れいくす でぃすてぃりんぐ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ニューヨーク州バーデット",
+  "maker": "Finger Lakes Distilling",
+  "founded": {
+    "year": 2007,
+    "what": "Finger Lakes Distilling LLC の設立（3月。公式サイトの沿革の記載）"
+  },
+  "abv": {
+    "value": "50%",
+    "product": "McKenzie Bottled-in-Bond Bourbon"
+  },
+  "summary": "ニューヨーク州バーデットのセネカ湖を望む蒸溜所。公式サイトは「NYS farm distillery」と称し、地元産の果物と穀物から、ウイスキー、ウォッカ、ジン、ブランデー、リキュールを造ると説明している。",
+  "history": "公式サイトの沿革によると、会社は2007年3月に設立され、蒸溜所の建設は2008年4月に始まった。同年12月、ホルシュタイン社のポットスチルを据えて生産を始め、2009年7月にテイスティングルームが一般に開き、2010年5月にマッケンジー・バーボンが発売された。",
+  "production": "公式サイトによると、蒸溜器は2基で、ドイツのホルシュタイン社製の350ガロンのポットスチル（20フィートの精留塔つき）と、ヴェンドーム社製の25フィートの連続式蒸溜器（銅製のサンパー付き、主にクラフトウイスキー用）。地元産のブドウ、ベリー、ライ麦、トウモロコシ、リンゴなどの果物と穀物を使い、ウイスキーはオーク樽で「必要なだけ」寝かせる。",
+  "taste": "公式の商品ページは、McKenzie Straight Bourbon をキャラメルとバニラの風味に、辛口の余韻とライ麦のスパイスがあると紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ホルシュタイン社（ドイツ）製の350ガロンのポットスチル（20フィートの精留塔つき）と、ヴェンドーム社製の25フィートの連続式蒸溜器（銅製のサンパー付き）"
+    },
+    {
+      "key": "ingredients",
+      "value": "地元産のブドウ、ベリー、ライ麦、トウモロコシ、リンゴなどの果物と穀物"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で「必要なだけ」熟成（ウイスキー）"
+    },
+    {
+      "key": "mashbill",
+      "value": "ニューヨーク産の無麦芽の大麦、麦芽大麦、オーツ麦",
+      "product": "McKenzie Pure Pot Still Whiskey"
+    },
+    {
+      "key": "age",
+      "value": "4年以上",
+      "product": "McKenzie Bottled-in-Bond Bourbon"
+    }
+  ],
+  "products": [
+    {
+      "name": "McKenzie Straight Bourbon",
+      "note": "ニューヨーク産の穀物のバーボン"
+    },
+    {
+      "name": "McKenzie Bottled-in-Bond Bourbon",
+      "abv": "50%",
+      "age": "4年以上"
+    },
+    {
+      "name": "McKenzie Bottled-in-Bond Rye（Empire Rye）",
+      "abv": "50%",
+      "note": "ニューヨーク産のライ麦"
+    },
+    {
+      "name": "McKenzie Pure Pot Still Whiskey",
+      "note": "ニューヨーク産の無麦芽の大麦、麦芽大麦、オーツ麦"
+    },
+    {
+      "name": "McKenzie American Straight Malt Whiskey",
+      "age": "10年"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Finger Lakes Distilling（ホーム）",
+      "publisher": "Finger Lakes Distilling 公式サイト",
+      "url": "https://fingerlakesdistilling.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Finger Lakes Distilling 公式サイト",
+      "url": "https://fingerlakesdistilling.com/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.still",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Products",
+      "publisher": "Finger Lakes Distilling 公式サイト",
+      "url": "https://fingerlakesdistilling.com/products/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.mashbill",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ホームに『21歳以上か』のポップアップがあったが回答せず、本文は取得できた。McKenzie Small Batch Bourbon（年1回の限定）は載せず。『この地域初の』『受賞』『最も古い熟成年』等の主張は書かず。創業者・所有者は出典に無し。",
+  "updated": "2026-12-24"
+}

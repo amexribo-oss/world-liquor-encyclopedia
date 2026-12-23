@@ -1,0 +1,71 @@
+{
+  "id": "bardstown-bourbon-company",
+  "name": "バーズタウン・バーボン・カンパニー",
+  "nameEn": "Bardstown Bourbon Company",
+  "kana": "ばーずたうん ばーぼん かんぱにー",
+  "type": "whisky",
+  "country": "us",
+  "area": "ケンタッキー州バーズタウン",
+  "maker": "Bardstown Bourbon Company",
+  "summary": "ケンタッキー州バーズタウンの蒸溜所で、ルイビルにもテイスティングルームがある。公式サイトは、自社蒸溜の6年熟成のウイスキーのほか、他のブランド向けの受託蒸溜も紹介している。",
+  "production": "公式サイトのFAQによると、主な商品は「100%自社蒸溜（estate-distilled）」で、バーボンは6年熟成。コラボレーション・シリーズは、ワイン、ビール、スピリッツの生産者が使った樽でさらに数か月仕上げ、ディスカバリー・シリーズは複数の出どころのウイスキーをブレンドする。",
+  "specs": [
+    {
+      "key": "age",
+      "value": "6年",
+      "product": "主な商品（バーボンとライ）"
+    },
+    {
+      "key": "cask",
+      "value": "ワイン、ビール、スピリッツの生産者が使った樽でさらに数か月仕上げ",
+      "product": "Collaborative Series"
+    }
+  ],
+  "products": [
+    {
+      "name": "Estate Distilled シリーズ",
+      "age": "6年",
+      "note": "公式サイトは「100%自社蒸溜」と説明"
+    },
+    {
+      "name": "Discovery Series",
+      "note": "複数の出どころのウイスキーのブレンド"
+    },
+    {
+      "name": "Collaborative Series",
+      "note": "パートナーの樽での仕上げ"
+    },
+    {
+      "name": "Single Barrel"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bardstown Bourbon Company（ホーム）",
+      "publisher": "Bardstown Bourbon Company 公式サイト",
+      "url": "https://bardstownbourbon.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "Frequently Asked Questions",
+      "publisher": "Bardstown Bourbon Company 公式サイト",
+      "url": "https://bardstownbourbon.com/faq/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "summary",
+        "products",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "ホームに21歳以上の年齢確認の表示があったが回答せず、本文は取得できた。創業年・ABV・所有関係は出典に明記なし（フッターの『A Lofted Spirits Brand』は所有関係として書かず）。65種類のマッシュビルなど数の記述は書かず。Distillery Reserve（限定の実験的リリース）は載せず。出典は公式2ページのみで薄い。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "richland-rum",
+  "name": "リッチランド・ラム",
+  "nameEn": "Richland Rum",
+  "kana": "りっちらんど らむ",
+  "type": "rum",
+  "country": "us",
+  "area": "ジョージア州リッチランド",
+  "maker": "Richland Rum",
+  "founded": {
+    "year": 1999,
+    "what": "小さな農場の蒸溜所として始まった年（公式サイトの記載）"
+  },
+  "abv": {
+    "value": "43%",
+    "product": "Classic Reserve"
+  },
+  "summary": "ジョージア州リッチランドのラム蒸溜所。公式サイトによると、ラムのためだけにサトウキビを自社農場で育てている。",
+  "history": "公式サイトによると、創業者のエリックはオランダの祖父から蒸溜を学び、1999年に自分たちの農場リッチランド・エステートで古い蒸溜設備をいじるところから、小さな農場の蒸溜所として始まった。エリックが自作した蒸溜器からラムを出すまでには、相当な労力がかかったと記している。",
+  "production": "公式サイトによると、サトウキビは1999年に植え始められ、ラムを造る目的のためだけに自社農場で育てている。灌漑の水は、リッチランド周辺の地下を流れるジョージア帯水層から直接引いている。",
+  "taste": "公式の商品ページは、Classic Reserve を「バーボンのように飲むラム」で個性が強いと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社農場で育てたサトウキビ"
+    },
+    {
+      "key": "cask",
+      "value": "新品のアメリカン・ホワイトオーク樽（シングルバレル瓶詰め）",
+      "product": "Classic Reserve"
+    },
+    {
+      "key": "age",
+      "value": "5年以上（最低年数。瓶詰め時期は樽の状態による）",
+      "product": "Classic Reserve"
+    }
+  ],
+  "products": [
+    {
+      "name": "Classic Reserve",
+      "abv": "43%（86 proof）",
+      "age": "5年以上",
+      "cask": "新品のアメリカン・ホワイトオーク樽"
+    },
+    {
+      "name": "Classic Reserve, Cask Strength",
+      "abv": "105〜120 proof",
+      "note": "選んだ樽を加水せず瓶詰め"
+    },
+    {
+      "name": "Virgin Coastal Georgia",
+      "abv": "86 proof",
+      "note": "熟成させず、新品のアメリカン・ホワイトオーク樽で60日間休ませる"
+    },
+    {
+      "name": "Port Cask Exchange",
+      "note": "シャトー・エランのワイナリー（ジョージア州）がポートの熟成に使った樽を用いる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Expressions",
+      "publisher": "Richland Rum 公式サイト",
+      "url": "https://richlandrum.com/the-expressions/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.age",
+        "maker"
+      ]
+    },
+    {
+      "title": "Distilling 101",
+      "publisher": "Richland Rum 公式サイト",
+      "url": "https://richlandrum.com/distilling-101/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Sustainable Farming, Land Stewardship, & Clean Technologies",
+      "publisher": "Richland Rum 公式サイト",
+      "url": "https://richlandrum.com/the-sustainability-of-richland-rum/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "area",
+        "summary",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "ページに年齢確認なし。『Best American Rum』（Forbes）、『オールド・アクティブ』『太陽光蒸溜所の唯一』等の受賞・順位・唯一の主張は書かず。Imperial Brown Ale Cask Exchange（商品名と説明が食い違う）は載せず。蒸溜設備・発酵は出典に無し。所有者・販売元は出典に無し。",
+  "updated": "2026-12-24"
+}
