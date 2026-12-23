@@ -1,0 +1,90 @@
+{
+  "id": "herdade-da-cardeira",
+  "name": "エルダーデ・ダ・カルデイラ",
+  "nameEn": "Herdade da Cardeira",
+  "kana": "えるだーで だ かるでいら",
+  "type": "wine",
+  "country": "pt",
+  "area": "アレンテージョ、ボルバ周辺",
+  "summary": "アレンテージョのボルバ周辺にあるワイナリー。公式サイト（ドイツ語）によると、赤7品種、白3品種の計10品種を栽培している。",
+  "history": "公式サイトによると、2010年にスイス人のエリカ・マイヤーとトーマス・マイヤーがこの地所を引き継いだ。",
+  "production": "公式サイトによると、畑は大理石と石灰岩が筋状に入る土壌で、栽培も収穫もすべて手で行う。ブドウは厳しく選別したのちステンレスタンクで発酵させ、フランス産オークの樽で熟成させる。",
+  "taste": "公式サイトは、赤を果実味のあるフルボディ、白を香り高いワインと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "10品種（赤7・白3）。品種名と比率は読んだページに記載なし"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンク"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークの樽"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cardeira Branco",
+      "note": "公式の製品ページに載る白"
+    },
+    {
+      "name": "Cardeira Tinto",
+      "note": "公式の製品ページに載る赤"
+    },
+    {
+      "name": "Cardeira Tinto Reserva",
+      "note": "公式の製品ページに載る赤"
+    },
+    {
+      "name": "Arinto",
+      "note": "公式の製品ページに載る白"
+    },
+    {
+      "name": "Verdelho",
+      "note": "公式の製品ページに載る白"
+    },
+    {
+      "name": "Tinta Caiada",
+      "note": "公式の製品ページに載る赤"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2010,
+      "what": "スイス人のエリカ・マイヤーとトーマス・マイヤーが地所を引き継ぐ（売り手は記載なし）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut（トップページ・ドイツ語）",
+      "publisher": "Herdade da Cardeira（公式サイト）",
+      "url": "https://cardeira.pt/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "owners",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Produkte（ドイツ語）",
+      "publisher": "Herdade da Cardeira（公式サイト）",
+      "url": "https://cardeira.pt/de/produkte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトはドイツ語。製品ページにはワインの種類・品種・度数・熟成の記載がなく、商品名のみ採用（品種は画像名からの推定なので載せていない）。金メダルなど受賞は載せていない。情報が薄い。",
+  "updated": "2026-12-24"
+}
