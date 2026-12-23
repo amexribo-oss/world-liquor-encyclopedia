@@ -1,0 +1,98 @@
+{
+  "id": "rascals-brewing",
+  "name": "ラスカルズ・ブルーイング",
+  "nameEn": "Rascals Brewing Company",
+  "kana": "らすかるずぶるーいんぐ",
+  "type": "beer",
+  "country": "ie",
+  "area": "ダブリン8区インチコア（Goldenbridge Estate）",
+  "maker": "Rascals Brewing Company",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトの紹介ページで、エマ・デヴリンとカタル・オドノヒューが醸造所を創業した年（Founded in 2014）"
+  },
+  "abv": {
+    "value": "5.3%",
+    "product": "Sidekick IPA"
+  },
+  "summary": "アイルランドのダブリン8区インチコアにある醸造所。公式サイトによると、2014年にエマ・デヴリンとカタル・オドノヒューが創業し、醸造所にレストランと酒販店を併設している。",
+  "history": "公式サイトによると、ニュージーランドで暮らして働くなかでクラフトビールへの関心を深めた2人の共同創業者が、2014年にダブリンで1,000リットルの小さな醸造所を立ち上げた。",
+  "production": "公式サイトによると、現在の醸造所はダブリンのインチコアにあり、35hlの醸造設備と大型の低温貯蔵施設を備える。レストランには自社のビールを出す12本のタップがある。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Sidekick IPA"
+    },
+    {
+      "key": "style",
+      "value": "ヘレス・ラガー",
+      "product": "Jailbreak Helles Lager"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sidekick IPA",
+      "abv": "5.3%",
+      "note": "公式サイトのコアレンジに掲載（商品名に度数が表示）"
+    },
+    {
+      "name": "Rock Shandy Pale Ale",
+      "abv": "4.5%",
+      "note": "公式サイトのコアレンジに掲載（商品名に度数が表示）"
+    },
+    {
+      "name": "Happy Days Session Pale Ale",
+      "abv": "4.1%",
+      "note": "公式サイトのコアレンジに掲載（商品名に度数が表示）"
+    },
+    {
+      "name": "Yankee White IPA",
+      "abv": "5%",
+      "note": "公式サイトのコアレンジに掲載（商品名に度数が表示）"
+    },
+    {
+      "name": "Jailbreak Helles Lager",
+      "abv": "4.2%",
+      "note": "公式サイトのコアレンジに掲載（商品名に度数が表示）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rascals Brewing Company（トップページ）",
+      "publisher": "Rascals Brewing Company 公式サイト",
+      "url": "https://www.rascalsbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Rascals Brewing Company 公式サイト",
+      "url": "https://rascalsbrewing.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Core Range",
+      "publisher": "Rascals Brewing Company 公式サイト（ショップ）",
+      "url": "https://rascalsbrewing.com/product-category/core-range/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで読めた。度数・スタイルは各ビールの名前の表記（ショップのコアレンジ一覧）から。味わい・原料は未確認（null）。限定品・スペシャルズ・樽熟成は載せていない。受賞歴・「ダブリン初のタップルーム」などの主張は書いていない。",
+  "updated": "2026-12-24"
+}

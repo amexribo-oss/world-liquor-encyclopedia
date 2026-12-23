@@ -1,0 +1,139 @@
+{
+  "id": "speyburn",
+  "name": "スペイバーン",
+  "nameEn": "Speyburn",
+  "kana": "すぺいばーん",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド・スペイサイド",
+  "maker": "Speyburn Distillery",
+  "founded": {
+    "year": 1897,
+    "what": "ジョン・ホプキンスが蒸溜所を創設した年（公式サイトの沿革）"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Speyburn 10 Year Old"
+  },
+  "summary": "スコットランドのスペイサイドにあるシングルモルトウイスキーの蒸溜所。公式サイトによると、1897年にジョン・ホプキンスが創設し、仕込み水にはグランティ・バーンの小川の水を使う。",
+  "history": "公式サイトによると、ブランデー商だったジョン・ホプキンスが、自分のウイスキーをつくるため1897年に蒸溜所を創設した。1916年にザ・ディスティラーズ・カンパニー・リミテッドへ売却され、1992年にインバー・ハウス・ディスティラーズへ売却された。",
+  "production": "公式サイトによると、仕込み水は谷間にひっそり流れるグランティ・バーンの水。ステンレス製と木製の2種類のウォッシュバックを使い、初留釜は大型1基、再留釜は小型2基で、いずれもワームタブ式の冷却器を組み合わせる。熟成にはバーボンまたはシェリーが入っていた樽を使い、伝統的なダンネージ式の貯蔵庫に寝かせる。",
+  "taste": "公式サイトは、10 Year Old を、フレッシュなオレンジ、温かなシナモン、赤いリンゴの香りで、トフィーとバタースコッチがアップルパイにかさなり、バニラの長い余韻が続くと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "グランティ・バーン（谷間を流れる小川）"
+    },
+    {
+      "key": "still",
+      "value": "初留釜1基（大型）、再留釜2基（小型）。ワームタブ式の冷却器"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレス製と木製の2種類のウォッシュバック"
+    },
+    {
+      "key": "cask",
+      "value": "バーボンまたはシェリーが入っていた樽"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽",
+      "product": "Speyburn Bourbon Cask"
+    },
+    {
+      "key": "owner",
+      "value": "Inver House Distillers Ltd（International Beverage として事業を行う会社）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Speyburn 10 Year Old",
+      "abv": "40%",
+      "age": "10年",
+      "note": "公式サイトは、淡い金色で、オレンジやシナモン、赤いリンゴの香りと紹介"
+    },
+    {
+      "name": "Speyburn Bourbon Cask",
+      "abv": "40%",
+      "cask": "バーボン樽",
+      "note": "公式サイトは、青リンゴに蜂蜜とレモンの香り、蜂蜜とバニラの味わいと紹介"
+    },
+    {
+      "name": "Speyburn Rum Cask Finish",
+      "note": "公式サイトのトップページにラム樽仕上げとして掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1916,
+      "what": "ジョン・ホプキンスが蒸溜所をザ・ディスティラーズ・カンパニー・リミテッドに売却"
+    },
+    {
+      "year": 1992,
+      "what": "蒸溜所がインバー・ハウス・ディスティラーズに売却される"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Speyburn（トップページ）",
+      "publisher": "Speyburn 公式サイト",
+      "url": "https://www.speyburn.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Heritage",
+      "publisher": "Speyburn 公式サイト",
+      "url": "https://www.speyburn.com/our-distillery/our-heritage",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners",
+        "spec.owner",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Speyburn 公式サイト",
+      "url": "https://www.speyburn.com/our-distillery/our-process",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.still",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Speyburn 10 Year Old",
+      "publisher": "Speyburn 公式サイト（商品ページ）",
+      "url": "https://www.speyburn.com/our-whisky/1-10-year-old",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Speyburn Bourbon Cask",
+      "publisher": "Speyburn 公式サイト（商品ページ）",
+      "url": "https://www.speyburn.com/our-whisky/4-bourbon-cask",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認とクッキー表示があったが回答せず、本文は取得できた。Rum Cask Finish はトップページに名前のみで商品ページは未確認。Travel Retail・Distillery Exclusives・Cask Club は載せていない。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "clonakilty-distillery",
+  "name": "クロナキルティ蒸溜所",
+  "nameEn": "Clonakilty Distillery",
+  "kana": "くろなきるてぃじょうりゅうじょ",
+  "type": "whisky",
+  "country": "ie",
+  "area": "コーク州クロナキルティ（アイルランド南西部の海岸）",
+  "maker": "Clonakilty Distillery",
+  "summary": "アイルランド南西部コーク州の海沿いの町クロナキルティにあるアイリッシュウイスキーの蒸溜所。公式サイトによると、ウイスキーのほかジンとウォッカもつくり、スカリー家が9世代にわたって農業を営んできた土地にある。",
+  "history": "公式サイトによると、スカリー家は同じ土地で9世代にわたり農業を営んでおり、創業者としてマイケル・スカリーらの名が挙がる。ウイスキーづくりは、農家の家族が、自然の力をより持続可能なかたちで使ってアイリッシュウイスキーを良くしようと始めたものと説明している。",
+  "production": "公式サイトによると、長い首のスチルで3回蒸溜し、麦芽にした大麦と麦芽にしていない大麦の両方を使うシングルポットスチルのアイリッシュウイスキーである。発酵は100時間を超え、加水には深い自噴井戸から汲んだ泉の水を使い、大西洋を望む貯蔵庫でオーク樽熟成させ、瓶詰めはすべて自社で行う。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "長い首のスチル"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸溜"
+    },
+    {
+      "key": "mashbill",
+      "value": "麦芽にした大麦と麦芽にしていない大麦の両方（シングルポットスチル）"
+    },
+    {
+      "key": "fermentation",
+      "value": "100時間を超える発酵"
+    },
+    {
+      "key": "water",
+      "value": "深い自噴井戸の泉水（蒸溜した原酒の加水に使う）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽（大西洋を望む貯蔵庫で熟成）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Clonakilty Single Pot Still",
+      "note": "公式サイトのコレクションに70clとして掲載"
+    },
+    {
+      "name": "Double Oak",
+      "note": "公式サイトのコレクションに70clとして掲載"
+    },
+    {
+      "name": "Galley Head Single Malt",
+      "note": "公式サイトのコレクションに70clとして掲載"
+    },
+    {
+      "name": "Port Cask",
+      "note": "公式サイトのコレクションに70clとして掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clonakilty Distillery（トップページ）",
+      "publisher": "Clonakilty Distillery 公式サイト",
+      "url": "https://www.clonakiltydistillery.ie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Clonakilty Distillery 公式サイト",
+      "url": "https://clonakiltydistillery.ie/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.still",
+        "spec.distillation",
+        "spec.mashbill",
+        "spec.fermentation",
+        "spec.water",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Collection",
+      "publisher": "Clonakilty Distillery 公式サイト",
+      "url": "https://clonakiltydistillery.ie/our-collection/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで読めた（トップページに年齢関連の表示あり、回答せず）。ショップの商品ページは 429 が返ったため再試行せず、度数・樽・味わいは未確認（null）。創業年は出典に無く（最初の樽詰めの年はインスタグラム投稿のみ）null。大麦の産地は同ページ内で記述が一貫しないため載せていない。限定品（Lugh Lámhfhada ほか）・受賞歴・ジン／ウォッカは載せていない。",
+  "updated": "2026-12-24"
+}

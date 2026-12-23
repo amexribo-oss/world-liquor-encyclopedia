@@ -1,0 +1,91 @@
+{
+  "id": "williams-bros-brewing",
+  "name": "ウィリアムズ・ブラザーズ・ブルーイング",
+  "nameEn": "Williams Bros. Brewing Co.",
+  "kana": "うぃりあむずぶらざーずぶるーいんぐ",
+  "type": "beer",
+  "country": "gb",
+  "area": "スコットランド・アロア",
+  "maker": "Williams Bros. Brewing Co.",
+  "founded": {
+    "year": 2004,
+    "what": "公式サイトの沿革で、Heather Ale Ltd が Williams Bros. Brewing Co. になった年（アロアのフォース醸造所を引き継いだ年）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Fraoch（ボトル）"
+  },
+  "summary": "スコットランドのアロアに拠点を置く醸造所。公式サイトは自らを「ブリュワーの一家」と称し、1988年に伝わったレシピをもとにしたヘザー（ヒース）を使うエール「Fraoch」をつくり、Joker IPA などのクラフトビールも手がける。",
+  "history": "公式サイトによると、グラスゴーのホームブルー用品店「Glenbrew」に始まり、1988年にゲール系の来訪者が伝えたレシピをブルースが「Fraoch」へと発展させた。兄弟のスコットが加わり、その後2004年にアロアのキリバンクにあるフォース醸造所を引き継いで、Heather Ale Ltd が Williams Bros. Brewing Co. になった。",
+  "production": "公式サイトによると、Fraoch は収穫した日にヘザーを冷凍して、通年での醸造を可能にした。会社はアロアに拠点を置き、他のスコットランドの醸造所向けの受託パッケージングも行うと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ヘザー（収穫した日に冷凍して通年醸造を可能にする）",
+      "product": "Fraoch"
+    },
+    {
+      "key": "style",
+      "value": "ヘザー・エール",
+      "product": "Fraoch"
+    }
+  ],
+  "products": [
+    {
+      "name": "Fraoch（ボトル）",
+      "abv": "5%",
+      "note": "公式サイトがヘザー・エールとして紹介。33cl・50clの表示"
+    },
+    {
+      "name": "Joker IPA（ボトル）",
+      "abv": "5%",
+      "note": "公式サイトのショップに33cl・50clで掲載。缶もある"
+    },
+    {
+      "name": "Seven Giraffes",
+      "abv": "5.1%",
+      "note": "公式サイトのショップに50clで掲載"
+    },
+    {
+      "name": "Birds & Bees",
+      "abv": "4.3%",
+      "note": "公式サイトのショップに33cl・50clで掲載"
+    },
+    {
+      "name": "Talking Head",
+      "abv": "4.4%",
+      "note": "公式サイトのショップに50clで掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Williams Bros. Brewing Co.（トップページ）",
+      "publisher": "Williams Bros. Brewing Co. 公式サイト",
+      "url": "https://www.williamsbrosbrew.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Williams Bros. Brewing Co. 公式サイト",
+      "url": "https://williamsbrosbrew.com/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページと沿革ページは年齢確認なしで読めた。商品ページは 429 が返ったため再試行せず、度数はトップページの一覧に基づく。味わい・原料の詳細は未確認（null）。「スコットランド年間最優秀醸造所」等の受賞、約紀元前2000年の製法の主張、ギネスとの比較などは載せていない。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "black-sheep-brewery",
+  "name": "ブラック・シープ醸造所",
+  "nameEn": "Black Sheep Brewery",
+  "kana": "ぶらっくしーぷじょうぞうじょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド・ヨークシャー・デイルズ、マシャム",
+  "maker": "Black Sheep Brewery",
+  "founded": {
+    "year": 1992,
+    "what": "公式サイトのトップページで、ポール・セアクストンが創業した年（Established in 1992）"
+  },
+  "summary": "イングランドのヨークシャー・デイルズ、マシャムにある醸造所。公式サイトによると、ポール・セアクストンが1992年に創業し、ブラック・シープ（黒い羊）の名は、セアクストン家の事業を離れた彼が「一族の黒い羊」と見られたことにちなむ。",
+  "history": "公式サイトによると、創業者のポールは、5世代にわたる醸造をマシャムから手放すまいとして、セアクストン家の事業を離れ、自分の醸造所を築く道を選んだと記している。最初のBest Bitterの仕込みは1992年9月14日だった。",
+  "production": "公式サイトによると、醸造所はマシャムの旧モルティング（製麦所）の建物にあり、閉鎖された醸造所から集めた設備を組み合わせてつくった最初の醸造設備を今も使っている。ビールのスタイルとして、スタウト、ペールエールとブロンドエール、ホップの効いたIPAなどを挙げている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "スタウト、ペールエールとブロンドエール、IPAなど（公式サイトの紹介）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Black Sheep Premium Amber Ale",
+      "note": "公式サイトのショップに500mlボトルとして掲載"
+    },
+    {
+      "name": "Black Sheep Riggwelter",
+      "note": "公式サイトのショップに500mlボトルとして掲載"
+    },
+    {
+      "name": "Black Sheep Blonde",
+      "note": "公式サイトのショップに500mlボトルとして掲載"
+    },
+    {
+      "name": "Black Sheep Milk Stout",
+      "note": "公式サイトのショップに500mlボトルとして掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Black Sheep Brewery（トップページ）",
+      "publisher": "Black Sheep Brewery 公式サイト",
+      "url": "https://www.blacksheepbrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "founded",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Black Sheep Brewery 公式サイト",
+      "url": "https://www.blacksheepbrewery.com/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで読めた。商品ページは 429 が返ったため再試行せず、商品名はトップページの一覧のみ。度数・原料・味わいは未確認（null）。ジンやサイダー、アドベントカレンダーは載せていない。",
+  "updated": "2026-12-24"
+}

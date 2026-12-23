@@ -1,0 +1,101 @@
+{
+  "id": "old-pulteney",
+  "name": "オールド・プルトニー",
+  "nameEn": "Old Pulteney",
+  "kana": "おーるどぷるとにー",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド・ケイスネス、ウィック",
+  "maker": "Old Pulteney Distillery",
+  "founded": {
+    "year": 1826,
+    "what": "ジェームズ・ヘンダーソンが蒸溜所を創設した年（公式サイトの沿革）"
+  },
+  "summary": "スコットランド北東岸、ケイスネスのウィックにあるシングルモルトウイスキーの蒸溜所。公式サイトによると、1826年にジェームズ・ヘンダーソンが創設し、町のプルトニータウンにちなんで名づけた。",
+  "history": "公式サイトによると、ジェームズ・ヘンダーソンが1826年に蒸溜所を創設し、できたばかりのプルトニータウンにちなんで名づけた。当時のウィックはニシン漁の最盛期にあたり、港では約2,000隻の船が働いていたという。1995年にインバー・ハウス・ディスティラーズが所有者となり、12年は1997年に発売された。",
+  "production": "公式サイトによると、仕込み水はロッホ・ヘンプリッグスからテルフォードが1807年に築いた水路で重力により引き、ピートを使わない大麦を地元の農家から調達する。発酵は容量23,500リットルのステンレス製ウォッシュバック6基で約60時間、蒸溜は銅製の初留釜と再留釜で行い、ワームタブ式の冷却器を通す。熟成はアメリカ産とスペイン産オークの樽を使う。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ロッホ・ヘンプリッグス（水路で重力により引く）"
+    },
+    {
+      "key": "ingredients",
+      "value": "ピートを使わない大麦（地元の農家から調達）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレス製ウォッシュバック6基（各23,500リットル）、約60時間"
+    },
+    {
+      "key": "still",
+      "value": "銅製の初留釜と再留釜が各1基。ワームタブ式の冷却器"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカ産とスペイン産のオーク樽"
+    }
+  ],
+  "products": [
+    {
+      "name": "Old Pulteney 12 Years Old",
+      "age": "12年",
+      "cask": "バーボン樽（公式サイトのトップページの記載）"
+    },
+    {
+      "name": "Old Pulteney 15 Years Old",
+      "age": "15年",
+      "cask": "バーボン樽とスペイン産オーク樽（公式サイトのトップページの記載）"
+    },
+    {
+      "name": "Old Pulteney 18 Years Old",
+      "age": "18年",
+      "cask": "バーボン樽とスペイン産オーク樽（公式サイトのトップページの記載）"
+    },
+    {
+      "name": "Old Pulteney 25 Years Old",
+      "age": "25年",
+      "cask": "バーボン樽とスペイン産オーク樽（公式サイトのトップページの記載）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1995,
+      "what": "インバー・ハウス・ディスティラーズが蒸溜所の所有者となる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Old Pulteney（トップページ）",
+      "publisher": "Old Pulteney 公式サイト",
+      "url": "https://www.oldpulteney.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Craft",
+      "publisher": "Old Pulteney 公式サイト",
+      "url": "https://oldpulteney.com/pages/our-craft",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "maker",
+        "owners",
+        "production",
+        "spec.water",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで読めた（トップページのみ小さな年齢表示）。商品ページは 429 が返ったため再試行せず、商品名・年数・樽はトップページの一覧のみに基づく。度数は未確認（null）、味わいも未確認（null）。限定品・シングルカスク・蒸溜所限定ボトル・200周年記念品は載せていない。",
+  "updated": "2026-12-24"
+}

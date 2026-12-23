@@ -1,0 +1,116 @@
+{
+  "id": "tullibardine",
+  "name": "タリバーディン",
+  "nameEn": "Tullibardine",
+  "kana": "たりばーでぃん",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド・パースシャー、ブラックフォード",
+  "maker": "Tullibardine Distillery",
+  "summary": "スコットランドのパースシャー、ブラックフォードにあるウイスキー蒸溜所。公式サイトは、この地を「スコットランド・ハイランドへの玄関口」と紹介している。",
+  "history": "公式サイトの沿革によると、この場所の醸造・蒸溜の歴史は1488年にさかのぼる。1947年にウィリアム・デルメ＝エヴァンスがこの地を訪れ、醸造所をウイスキー蒸溜所に転換して、近くの中世の礼拝堂にちなみタリバーディンと名づけた。1993年から2003年は操業を止め、2011年にフランスの家族経営のワイン・スピリッツグループ Terroir Distillers に売却されたと記している。",
+  "production": "公式サイトによると、麦芽づくりを除き、シングルモルトウイスキーの製造に関わる工程はすべて敷地内で行われる。蒸溜所には10基のウォッシュバックと4基の銅製ポットスチルがあり、敷地内に樽工場と瓶詰め設備も備える。",
+  "taste": "公式サイトは、シグネチャーレンジの Sovereign を、花を思わせる香りと甘い大麦の香り、ほのかなバニラが感じられ、余韻にファッジ、洋梨のキャンディ、やわらかなスパイスがあるウイスキーと紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製ポットスチル4基"
+    },
+    {
+      "key": "fermentation",
+      "value": "ウォッシュバック10基"
+    },
+    {
+      "key": "cask",
+      "value": "ファーストフィルのバーボン樽",
+      "product": "Sovereign"
+    },
+    {
+      "key": "cask",
+      "value": "ファーストフィルのバーボン樽のあと、225リットルのソーテルヌ樽で仕上げ",
+      "product": "225 Sauternes Cask Finish"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sovereign",
+      "cask": "ファーストフィルのバーボン樽",
+      "note": "公式サイトのシグネチャーレンジの1つ。花のような香り、甘い大麦、ほのかなバニラと紹介"
+    },
+    {
+      "name": "225 Sauternes Cask Finish",
+      "cask": "ファーストフィルのバーボン樽で熟成後、225リットルのソーテルヌ樽で仕上げ",
+      "note": "公式サイトは、ライムのような柑橘の香り、熱帯のパイナップルとオレンジの皮の風味と紹介"
+    },
+    {
+      "name": "228 Burgundy Cask Finish",
+      "cask": "シャサーニュ＝モンラッシェのシャトーのピノ・ノワールが入っていた228リットルのバリック",
+      "note": "公式サイトは、赤いチェリーとバニラ、チョコレートなどの香りと紹介"
+    },
+    {
+      "name": "500 Sherry Cask Finish",
+      "cask": "ファーストフィルのバーボン樽のあと、500リットルのスペイン産シェリー・バットで一定期間熟成",
+      "note": "公式サイトは、トフィーアップルのような香りと、余韻のデーツの甘みと紹介"
+    },
+    {
+      "name": "15 Year Old",
+      "age": "15年",
+      "cask": "ファーストフィルのバーボン樽",
+      "note": "公式サイトは、乾いた干し草とパルマバイオレットの香りと紹介"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2011,
+      "what": "蒸溜所がフランスの家族経営のワイン・スピリッツグループ Terroir Distillers に売却される"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tullibardine（トップページ）",
+      "publisher": "Tullibardine 公式サイト",
+      "url": "https://www.tullibardine.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Tullibardine 公式サイト",
+      "url": "https://www.tullibardine.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Distillery",
+      "publisher": "Tullibardine 公式サイト",
+      "url": "https://www.tullibardine.com/distillery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Signature Range",
+      "publisher": "Tullibardine 公式サイト",
+      "url": "https://www.tullibardine.com/whisky/signature-range",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認の表示があったが回答せず、本文は取得できた。公式の各ページに度数の表示は無いので abv は null。設立年の明記が無いので founded は null。Limited Edition・Marquess・Custodians・US Exclusives は載せていない。",
+  "updated": "2026-12-24"
+}

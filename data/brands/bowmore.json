@@ -1,0 +1,139 @@
+{
+  "id": "bowmore",
+  "name": "ボウモア",
+  "nameEn": "Bowmore",
+  "kana": "ぼうもあ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド・アイラ島",
+  "maker": "Bowmore Distillery",
+  "founded": {
+    "year": 1779,
+    "what": "公式サイトで、ボウモア蒸溜所の名が初めて記録に残ったとされる年"
+  },
+  "summary": "スコットランドのアイラ島にあるウイスキー蒸溜所。公式サイトによると、島の大西洋岸を望む場所にあり、自前のモルティング設備（麦芽づくりの施設）を持つ。",
+  "history": "公式サイトによると、1766年に実業家デイヴィッド・シムソンがこの地の借地権を得て、1779年にボウモア蒸溜所の名が初めて記録に残った。その後、1837年からマター家、1887年からシェリフ家、1892年からロンドンの投資家4人の共同所有、1925年からは再びシェリフ家が所有したと記している。",
+  "production": "公式サイトによると、蒸溜所は自前のモルト・バーン（製麦場）を持ち、昼夜4時間おきに大麦を手で返す。キルンには2つの炉があり、乾燥の段階でピートを焚き込む。マッシュタンは2基の銅製ケトルで加熱し、6基の2階分の高さのオレゴンパイン製ウォッシュバックで発酵させ、蒸溜所には4基のスチルがある。",
+  "taste": "公式サイトは、12年を、レモンとヘザーの蜂蜜のような香りに、ほのかな土のようなスモークが重なり、余韻にやわらかな甘いスモークが残るウイスキーと紹介している。",
+  "specs": [
+    {
+      "key": "peat",
+      "value": "キルンでの麦芽の乾燥の段階でピートを導入（キルンには2つの炉がある）"
+    },
+    {
+      "key": "fermentation",
+      "value": "オレゴンパイン製のウォッシュバック6基（2階分の高さ）"
+    },
+    {
+      "key": "still",
+      "value": "スチル4基"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオーク樽のバーボン樽と、ヨーロピアンオークのオロロソ・シェリー樽",
+      "product": "12-Year Old Single Malt Scotch Whisky"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオーク樽のバーボン樽と、ヨーロピアンオークのオロロソ・シェリー樽",
+      "product": "15-Year Old Single Malt Scotch Whisky"
+    }
+  ],
+  "products": [
+    {
+      "name": "12-Year Old Single Malt Scotch Whisky",
+      "age": "12年",
+      "cask": "アメリカンオークのバーボン樽とヨーロピアンオークのオロロソ・シェリー樽",
+      "note": "公式の商品ページは、レモンと蜂蜜、淡い琥珀色と紹介"
+    },
+    {
+      "name": "15-Year Old Single Malt Scotch Whisky",
+      "age": "15年",
+      "cask": "アメリカンオークのバーボン樽とヨーロピアンオークのオロロソ・シェリー樽",
+      "note": "公式の商品ページは、バニラとトーストしたアーモンドの香り、余韻にかすかなスモークと紹介"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1887,
+      "what": "ジョン・ベル・シェリフがキャンベルタウンから来て蒸溜所を購入し、ボウモア・ディスティラリー・カンパニーと改称（公式サイトの沿革）"
+    },
+    {
+      "year": 1892,
+      "what": "ロンドンの投資家4人の共同所有になる（公式サイトの沿革）"
+    },
+    {
+      "year": 1925,
+      "what": "シェリフ家が蒸溜所を買い戻す（公式サイトの沿革）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bowmore（トップページ）",
+      "publisher": "Bowmore 公式サイト",
+      "url": "https://www.bowmore.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Bowmore 公式サイト",
+      "url": "https://www.bowmore.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Heritage",
+      "publisher": "Bowmore 公式サイト",
+      "url": "https://www.bowmore.com/our-heritage",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Bowmore 公式サイト",
+      "url": "https://www.bowmore.com/our-process",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.peat",
+        "spec.fermentation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "12-Year Old Single Malt Scotch Whisky",
+      "publisher": "Bowmore 公式サイト（商品ページ）",
+      "url": "https://www.bowmore.com/whiskies/12-year-old",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "15-Year Old Single Malt Scotch Whisky",
+      "publisher": "Bowmore 公式サイト（商品ページ）",
+      "url": "https://www.bowmore.com/whiskies/15-year-old",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページに個人情報入力の年齢確認が出たが入力せず、本文は取得できた。公式の各ページに度数の表示は無い（abv は null）。「最古の蒸溜所」「初めて」等の主張・受賞歴・限定品（Vaults Collection、Captivo、トラベル限定）は載せていない。2023年等の最近の出来事は載せていない。",
+  "updated": "2026-12-24"
+}

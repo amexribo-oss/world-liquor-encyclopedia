@@ -1,0 +1,111 @@
+{
+  "id": "haymans-gin",
+  "name": "ヘイマンズ",
+  "nameEn": "Hayman's",
+  "kana": "へいまんず",
+  "type": "gin",
+  "country": "gb",
+  "area": "イングランド・ロンドン南西部バルハム",
+  "maker": "Hayman's Distillery",
+  "founded": {
+    "year": 1863,
+    "what": "ジェームズ・ヘイマンがチェルシー（ロンドン）の小さなジン蒸溜所を買い取った年。公式サイトはこの年から続く歴史があるとしている"
+  },
+  "abv": {
+    "value": "41.2%",
+    "product": "Hayman's London Dry Gin"
+  },
+  "summary": "ロンドン南西部のバルハムにある家族経営のジン蒸溜所のブランド。公式サイトによると、1863年にジェームズ・ヘイマンがチェルシーのジン蒸溜所を買い取ったことに始まる。",
+  "history": "公式サイトによると、薬剤師だったジェームズ・ヘイマン（1835年生まれ）は1862年にロンドンへ戻り、1863年にチェルシーの小さなジン蒸溜所を購入した。現在の蒸溜所はロンドン南西部のバルハムにあり、元のチェルシーの蒸溜所からは約3マイル離れている。現在のジェームズ・ヘイマンとミランダ・ヘイマンは家族の5代目と紹介されている。",
+  "production": "公式サイトによると、ヘイマンズは家族に伝わるレシピに沿って2日かけて蒸溜する。商品ページは、ロンドン・ドライは「160年前から続く家族のレシピ」で蒸溜するとしており、全体のボタニカルの一覧は今回読んだページには載っていなかった。",
+  "taste": "公式の商品ページは、ロンドン・ドライを、ジュニパー、ほのかなエキゾチックなスパイス、元気のよい柑橘の余韻が感じられ、キリッと複雑で、とても爽やかと紹介している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "家族のレシピに沿って2日かけて蒸溜する"
+    },
+    {
+      "key": "ingredients",
+      "value": "野生で摘んだスローベリー（ロンドン・ドライに最長4か月漬け込む）",
+      "product": "Hayman's Sloe Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hayman's London Dry Gin",
+      "abv": "41.2%",
+      "note": "公式サイトは、ジュニパーとほのかなスパイス、柑橘の余韻と紹介"
+    },
+    {
+      "name": "Hayman's Old Tom Gin",
+      "abv": "41.4%",
+      "note": "公式サイトは、ロンドンジンの元の型を、家族のレシピで蒸溜したものと紹介"
+    },
+    {
+      "name": "Hayman's Sloe Gin",
+      "abv": "26.0%",
+      "note": "公式サイトによると、野生で摘んだスローベリーをロンドン・ドライに最長4か月漬け込む（リキュール）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hayman's（トップページ）",
+      "publisher": "Hayman's 公式サイト",
+      "url": "https://www.haymansgin.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "founded",
+        "maker",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Hayman's 公式サイト",
+      "url": "https://www.haymansgin.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Hayman's London Dry Gin",
+      "publisher": "Hayman's 公式サイト（商品ページ）",
+      "url": "https://www.haymansgin.com/product/london-dry-gin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Hayman's Old Tom Gin",
+      "publisher": "Hayman's 公式サイト（商品ページ）",
+      "url": "https://www.haymansgin.com/product/old-tom-gin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Hayman's Sloe Gin",
+      "publisher": "Hayman's 公式サイト（商品ページ）",
+      "url": "https://www.haymansgin.com/product/sloe-gin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認のポップアップが出たが回答せず、本文は取得できた。ボタニカルの一覧は取得したページに無く載せていない。「ロンドンジンの最初のスタイル」「初めて柑橘を使った」「世界最高」などの主張・Vibrant Citrus・London 0%・London Light は載せていない。",
+  "updated": "2026-12-24"
+}

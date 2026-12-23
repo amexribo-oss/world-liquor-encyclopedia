@@ -1,0 +1,125 @@
+{
+  "id": "wicklow-wolf",
+  "name": "ウィックロー・ウルフ",
+  "nameEn": "Wicklow Wolf",
+  "kana": "うぃっくろーうるふ",
+  "type": "beer",
+  "country": "ie",
+  "area": "ウィックロー州ニュータウン・マウント・ケネディ",
+  "maker": "Wicklow Wolf",
+  "abv": {
+    "value": "4.8%",
+    "product": "Elevation Pale Ale"
+  },
+  "summary": "アイルランドのウィックロー州ニュータウン・マウント・ケネディにある醸造所。公式サイトによると、敷地は17,000平方フィートで、35hlのブラウコン社製醸造設備と、自社の包装ラインを備える。",
+  "history": "公式サイトによると、現在の醸造所は目的に合わせて建てられた施設で、2019年末から本拠地としている。2024年9月にBコープの認証を取得したと記している。",
+  "production": "公式サイトによると、醸造設備は35hlのブラウコン社製で、ホップ畑も設備として挙げている。コアレンジの Alpha Pack は10銘柄で、ペールエールからIPA、ラガー、スタウト、サワー、ノンアルコールIPAまで幅がある。",
+  "taste": "公式サイトは、Elevation Pale Ale を、パイナップルとグレープフルーツのジューシーな果実味にあふれた飲みやすいペールエールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Elevation Pale Ale"
+    },
+    {
+      "key": "hops",
+      "value": "モザイク、ストラータ、センテニアル、ヒュエルメロン、タイタン",
+      "product": "Elevation Pale Ale"
+    },
+    {
+      "key": "malt",
+      "value": "ペール、ウィート、ミュニック",
+      "product": "Elevation Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "ウエストコーストIPA",
+      "product": "Mammoth IPA"
+    },
+    {
+      "key": "hops",
+      "value": "ストラータ、シムコー、カスケード、シヌーク、センテニアル、タイタン",
+      "product": "Mammoth IPA"
+    },
+    {
+      "key": "malt",
+      "value": "ペール、キャラモルト",
+      "product": "Mammoth IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Elevation Pale Ale",
+      "abv": "4.8%",
+      "note": "公式サイトのコアレンジ（Alpha Pack）。ペールエール"
+    },
+    {
+      "name": "Mammoth IPA",
+      "abv": "6.2%",
+      "note": "公式サイトのコアレンジ（Alpha Pack）。ウエストコーストIPA"
+    },
+    {
+      "name": "Sugarloaf Juicy IPA",
+      "abv": "4.3%",
+      "note": "公式サイトのコアレンジ（Alpha Pack）。ジューシーIPA"
+    },
+    {
+      "name": "Hideaway Helles Lager",
+      "abv": "4.0%",
+      "note": "公式サイトのコアレンジ（Alpha Pack）。ヘレスラガー"
+    },
+    {
+      "name": "Wildfire Irish Red Ale",
+      "abv": "4.6%",
+      "note": "公式サイトのコアレンジ（Alpha Pack）。ホップを効かせたレッドエール"
+    },
+    {
+      "name": "Apex Oatmeal Stout",
+      "abv": "6.5%",
+      "note": "公式サイトのコアレンジ（Alpha Pack）。オートミールスタウト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wicklow Wolf（トップページ）",
+      "publisher": "Wicklow Wolf 公式サイト",
+      "url": "https://www.wicklowwolf.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Brewery",
+      "publisher": "Wicklow Wolf 公式サイト",
+      "url": "https://wicklowwolf.com/brewery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Alpha Pack（コアレンジ）",
+      "publisher": "Wicklow Wolf 公式サイト",
+      "url": "https://wicklowwolf.com/beers/alpha-pack/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで読めた。創業年・創業者・仕込み水は出典に無く null。Locavore・Endangered Species・Crossbreed・Extinct などの限定シリーズや季節品は載せていない。",
+  "updated": "2026-12-24"
+}

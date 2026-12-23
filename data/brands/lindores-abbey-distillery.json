@@ -1,0 +1,121 @@
+{
+  "id": "lindores-abbey-distillery",
+  "name": "リンドーズ・アビー蒸溜所",
+  "nameEn": "Lindores Abbey Distillery",
+  "kana": "りんどーずあびーじょうりゅうじょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド・ファイフ州ニューバラ（Abbey Road）",
+  "maker": "The Lindores Distilling Co Ltd",
+  "abv": {
+    "value": "46%",
+    "product": "Lindores Single Malt Scotch Whisky MCDXCIV (1494)"
+  },
+  "summary": "スコットランドのファイフ州ニューバラにあるウイスキー蒸溜所。公式サイトによると、リンドーズ修道院の跡地に、現代的なウイスキーづくりを持ち込んだ蒸溜所である。",
+  "history": "公式サイトによると、リンドーズ修道院は1191年にハンティンドン伯デイヴィッドが創設し、フランスのティロン修道会の修道士が迎えられた。公式サイトは、この地で蒸溜が「少なくとも1494年には」行われていたと説明している。運営会社は The Lindores Distilling Co Ltd と記されている。",
+  "production": "公式サイトによると、銅製のポットスチルは3基（大型の初留釜1基と小型の再留釜2基）。麦芽は蒸溜所で自社仕様に挽き、ローレート種の大麦を蒸溜所周辺の農場から使い、仕込み水は蒸溜所近くのボーリング井戸から取り、発酵は木製のウォッシュバックで行うと説明している。",
+  "taste": "公式の商品ページは、1494 シングルモルトを、バニラやキャラメルに果樹園の果実と洋梨のような甘い香りが重なり、口当たりはシルキーでクリーミーと紹介している。",
+  "publicNote": "「1494年」の蒸溜の記録は公式サイトの説明で、ここでは第三者の資料での確認はしていない。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製ポットスチル3基（大型の初留釜1基、小型の再留釜2基）"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽は蒸溜所で自社仕様に挽く"
+    },
+    {
+      "key": "ingredients",
+      "value": "ローレート種の大麦（蒸溜所周辺の農場産）"
+    },
+    {
+      "key": "water",
+      "value": "蒸溜所近くのボーリング井戸"
+    },
+    {
+      "key": "fermentation",
+      "value": "木製のウォッシュバック"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽、ワイン・バリック、シェリー・バット",
+      "product": "Lindores Single Malt Scotch Whisky MCDXCIV (1494)"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lindores Single Malt Scotch Whisky MCDXCIV (1494)",
+      "abv": "46%",
+      "cask": "バーボン樽、ワイン・バリック、シェリー・バット",
+      "note": "公式サイトが看板のシングルモルトとして載せる。自然な色合いでノンチルフィルターと表示"
+    },
+    {
+      "name": "Lindores Aqua Vitae",
+      "note": "公式の商品ページによると、蒸溜所内で、スパイス、ドライフルーツ、地元産のハーブ（ダグラスファー、スイートシセリーなど）を使ってつくる。ポットスチルで蒸溜したあとボタニカルを浸出し、砂糖は加えていないと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lindores Abbey Distillery（トップページ）",
+      "publisher": "Lindores Abbey Distillery 公式サイト",
+      "url": "https://www.lindoresabbeydistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Lindores Abbey Distillery 公式サイト",
+      "url": "https://lindoresabbeydistillery.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "maker",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "The Distillery",
+      "publisher": "Lindores Abbey Distillery 公式サイト",
+      "url": "https://lindoresabbeydistillery.com/the-distillery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.malt",
+        "spec.ingredients",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Lindores Single Malt Scotch Whisky 1494",
+      "publisher": "Lindores Abbey Distillery 公式サイト（商品ページ）",
+      "url": "https://lindoresabbeydistillery.com/shop/lindores-single-malt-scotch-whisky-1494/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Aqua Vitae",
+      "publisher": "Lindores Abbey Distillery 公式サイト（商品ページ）",
+      "url": "https://lindoresabbeydistillery.com/aqua-vitae/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで読めた。創設年（現代の蒸溜所の設立年）は出典に明記が無いので founded は null。限定のCasks of Lindores・Makar's Malt・Distillery Exclusives・Friar John Cor 等は載せていない。",
+  "updated": "2026-12-24"
+}
