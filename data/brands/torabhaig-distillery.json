@@ -1,0 +1,95 @@
+{
+  "id": "torabhaig-distillery",
+  "name": "トラベイグ蒸溜所",
+  "nameEn": "Torabhaig Distillery",
+  "kana": "とらべいぐ じょうりゅうじょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド、スカイ島のスリート半島（Teangue, Sleat）",
+  "maker": "Torabhaig Distillery",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトが、スピリットが流れ始めた（蒸溜を開始した）とする年"
+  },
+  "summary": "スコットランドのスカイ島、スリート半島にあるシングルモルトの蒸溜所。公式サイトは、小さな独立系の蒸溜所で、ピートの風味を探究していると紹介している。",
+  "history": "公式サイトによると、蒸溜所は古い農場の建物を改修したもので、1760年建築の農家と、1820年に建てられた農場の建物（steading）からなる。2002年に計画許可が下り、2014年に改修と建設が始まり、2016年に蒸溜器と発酵槽を設置して試運転、2017年に蒸溜が始まった。「Torabhaig Single Malt」は2021年に誕生したとしている。",
+  "production": "公式サイトによると、ツインの銅製ポットスチルとダグラスファー製の発酵槽をロスズ（Rothes）の Forsyths にこの建物のために特注した。麦芽はキルン（乾燥）でピートを使って乾かし、スピリットは複数の種類の樽（一部は同蒸溜所の仕様で作らせたもの）に詰めてきたと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ツインの銅製ポットスチル（Forsyths of Rothes 製）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ダグラスファー製の発酵槽（ウォッシュバック）"
+    },
+    {
+      "key": "peat",
+      "value": "麦芽の乾燥（キルン）でピートを使用"
+    },
+    {
+      "key": "cask",
+      "value": "複数の種類の樽。一部は蒸溜所の仕様で作らせたもの"
+    }
+  ],
+  "products": [
+    {
+      "name": "Torabhaig Taigh",
+      "note": "公式ショップの商品一覧に掲載"
+    },
+    {
+      "name": "Legacy Series Ch.2: Allt Gleann",
+      "note": "限定版のシリーズ「Legacy Series」の一つ。公式ショップの商品一覧に掲載"
+    },
+    {
+      "name": "Legacy Series Ch.3: Cnoc Na Mòine",
+      "note": "限定版のシリーズ「Legacy Series」の一つ。公式ショップの商品一覧に掲載"
+    },
+    {
+      "name": "Legacy Series Ch.4: Sound of Sleat",
+      "note": "限定版のシリーズ「Legacy Series」の一つ。公式ショップの商品一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Torabhaig（トップページ）",
+      "publisher": "Torabhaig Distillery 公式サイト",
+      "url": "http://torabhaig.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "The Journey（歩み）",
+      "publisher": "Torabhaig Distillery 公式サイト",
+      "url": "https://torabhaig.com/pages/the-journey",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.still",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "The Whisky（ウイスキーについて）",
+      "publisher": "Torabhaig Distillery 公式サイト",
+      "url": "https://torabhaig.com/pages/the-whisky",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.peat",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。トップページに生年月日と国を入力する年齢確認の表示があるが、入力はしていない（本文は読めた）。ピートの強さ（ppm）・樽の種類（バーボン/シェリー）・度数は公式ページに無く載せていない。所有者は The Journey ページに無いため owners は無し（Mossburn は2014年の年表と商品群の名前に出るだけで関係が不明）。商品一覧は価格つきで、限定性は未確認のため定番とは書いていない。",
+  "updated": "2026-12-23"
+}

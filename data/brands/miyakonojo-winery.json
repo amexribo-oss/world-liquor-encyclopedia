@@ -1,0 +1,104 @@
+{
+  "id": "miyakonojo-winery",
+  "name": "都城ワイナリー",
+  "nameEn": "Miyakonojo Winery",
+  "kana": "みやこんじょうわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "宮崎県都城市吉之元町5265-214（醸造所・売店）",
+  "maker": "株式会社都城ワイナリーファーム",
+  "founded": {
+    "year": 2004,
+    "what": "有限会社都城ワイナリーの設立（2004年1月）"
+  },
+  "summary": "宮崎県都城市、霧島山系・高千穂峰の麓のブドウ畑でワインを造るワイナリー。公式サイトは、都城でしか造れないワインを追求すると説明している。",
+  "history": "公式サイトの沿革によると、2004年1月に有限会社都城ワイナリーを設立し、2008年9月に株式会社都城ワイナリーファームを設立した。2010年10月にワイナリー工場棟が完成して自家醸造を始め、同年12月に自社ワイン第一弾の「新酒」を販売した。",
+  "production": "公式サイトによると、霧島山系・高千穂峰の麓の水持ちの悪い火山灰土壌で、山の南斜面を段々畑にしてブドウを育てている。土着品種とヨーロッパ品種の交配にも取り組むという。",
+  "publicNote": "自社畑の開墾年は、公式サイトの2つのページで2004年と2005年と食い違うため、載せていない。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "マスカット・ベーリーA",
+      "product": "Konohanasakuya コノハナサクヤ"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "Tamanooya タマノオヤ"
+    },
+    {
+      "key": "fermentation",
+      "value": "樽発酵、一部乳酸発酵",
+      "product": "Tamanooya タマノオヤ"
+    },
+    {
+      "key": "cask",
+      "value": "樽発酵・樽熟成",
+      "product": "Omoikane オモイカネ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Amenouzume アメノウズメ 2025"
+    },
+    {
+      "name": "Konohanasakuya コノハナサクヤ",
+      "note": "マスカット・ベーリーAのロゼ"
+    },
+    {
+      "name": "Amenokoyane アメノコヤネ 2024",
+      "note": "一部樽発酵・樽熟成"
+    },
+    {
+      "name": "Tamanooya タマノオヤ 2024",
+      "note": "樽発酵のシャルドネ。一部乳酸発酵"
+    },
+    {
+      "name": "Ishikoridome イシコリドメ 2026"
+    },
+    {
+      "name": "Omoikane オモイカネ 2017",
+      "note": "樽発酵・樽熟成"
+    }
+  ],
+  "sources": [
+    {
+      "title": "都城ワイナリー（トップページ）",
+      "publisher": "都城ワイナリー 公式サイト",
+      "url": "https://miyakonojowinery.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "私たちについて",
+      "publisher": "都城ワイナリー 公式サイト",
+      "url": "https://miyakonojowinery.jp/pages/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "都城ワイナリー 公式サイト",
+      "url": "https://miyakonojowinery.jp/pages/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "畑の開墾年は「私たちについて」が2005年、沿革が2004年3月で食い違うため載せない。度数の記載なし。",
+  "updated": "2026-12-23"
+}

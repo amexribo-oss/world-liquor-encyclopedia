@@ -1,0 +1,77 @@
+{
+  "id": "cairngorm-brewery",
+  "name": "ケアンゴーム醸造所",
+  "nameEn": "Cairngorm Brewery",
+  "kana": "けあんごーむ じょうぞうじょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "スコットランド・ハイランド、ケアンゴームズ国立公園内のアヴィモア（Aviemore）村",
+  "maker": "Cairngorm Brewery Company",
+  "founded": {
+    "year": 2001,
+    "what": "公式サイトが、クラフト醸造所の設立（established）とする年"
+  },
+  "summary": "スコットランド・ハイランドのアヴィモアにあるクラフト醸造所。公式サイトによると2001年に設立され、従来のスコットランドのレシピのビールと、より現代的なビールを造っている。",
+  "history": "公式サイトによると、Cairngorm Brewery Company は2001年に設立されたクラフト醸造所で、従来のスコットランドのレシピの Black Gold、Wildcat、Stag は、すでに確立したビール（well established）だと紹介している。",
+  "production": "公式サイトによると、ケアンゴーム山地の水を使い、20バレルの醸造設備で、カスク、キーグ、瓶のビールを造っている。軽い大陸風のビールから、スコットランド風のミルクスタウトまで幅広く手がけると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ケアンゴーム山地の水（公式の表現は crystal clear water from the Cairngorm Mountains）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Black Gold",
+      "note": "公式の説明は従来のスコットランドのレシピのビール"
+    },
+    {
+      "name": "Wildcat",
+      "note": "公式の説明は従来のスコットランドのレシピのビール"
+    },
+    {
+      "name": "Stag",
+      "note": "公式の説明は従来のスコットランドのレシピのビール"
+    },
+    {
+      "name": "Cairngorm Gold",
+      "note": "公式の説明は現代的な醸造のビール"
+    },
+    {
+      "name": "Cairngorm IPA",
+      "note": "公式の説明は現代的な醸造のビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cairngorm Brewery（トップページ）",
+      "publisher": "Cairngorm Brewery 公式サイト",
+      "url": "http://www.cairngormbrewery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "About（会社紹介）",
+      "publisher": "Cairngorm Brewery 公式サイト",
+      "url": "https://cairngormbrewery.com/pages/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。ビール個別の度数・スタイルのページ（コレクション）は 429 で読めず再試行していないため abv は null。トップページの価格・受賞表示と About の受賞（2009年ほか）は載せていない。『Fair Work First』などの雇用方針は割愛。",
+  "updated": "2026-12-23"
+}

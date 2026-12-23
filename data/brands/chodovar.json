@@ -1,0 +1,121 @@
+{
+  "id": "chodovar",
+  "name": "ホドヴァル醸造所",
+  "nameEn": "Chodovar",
+  "nameLocal": "Pivovar Chodovar",
+  "kana": "ほどう゛ぁる じょうぞうじょ",
+  "type": "beer",
+  "country": "cz",
+  "area": "ホドヴァー・プラナー（Chodová Planá、Pivovarská 107）",
+  "founded": {
+    "year": 1573,
+    "what": "公式サイトが、この地の醸造所についての最古の文書記録（nejstarší písemný doklad）とする年"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Zlatá Jedenáctka"
+  },
+  "summary": "チェコのホドヴァー・プラナーの醸造所。公式サイトは、この地の醸造所の最古の文書記録を1573年とし、1992年からプレフコヴァ家が経営していると記す。",
+  "history": "公式サイトの沿革によると、この地の醸造所についての最古の文書記録は1573年のもの。ホドヴァー・プラナーの醸造所は、1992年からプレフコヴァ家（Plevkova）が経営している。",
+  "production": "公式サイトによると、大麦麦芽、ホップ、水から造り、仕込み水は自社の掘り抜き井戸（artesian wells）のもので、麦芽は醸造所内のモルト工場で作る。発酵は開放式の発酵槽で行い、貯蔵は岩盤の貯蔵庫で数か月かけ、瓶詰め前に化学的・熱的な処理は行わず、最終処理には膜ろ過を使うとしている。",
+  "taste": "公式の商品ページは、Zámecké černé を、深い黒色が特徴でキャラメルの香りが豊かなビールと説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "自社の掘り抜き井戸（artesian wells）の水"
+    },
+    {
+      "key": "malt",
+      "value": "醸造所内のモルト工場で製造"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放式の発酵槽で、9℃までの温度で発酵"
+    },
+    {
+      "key": "filtration",
+      "value": "瓶詰め前に化学的・熱的な処理は行わず、最終処理に膜ろ過を使用"
+    },
+    {
+      "key": "style",
+      "value": "下面発酵のラガー",
+      "product": "Zlatá Jedenáctka"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zlatá Jedenáctka",
+      "abv": "4.5%",
+      "note": "公式の表示は下面発酵のラガー"
+    },
+    {
+      "name": "Chodovar Pašerák",
+      "abv": "4.0%",
+      "note": "公式の表示は、爽やかで麦芽の香りがよいビール"
+    },
+    {
+      "name": "Prezident Premium",
+      "abv": "5.0%",
+      "note": "公式の表示はクラシックな淡色のチェコ・ラガー"
+    },
+    {
+      "name": "Skalní ležák",
+      "abv": "5.0%",
+      "note": "公式の表示は下面発酵のセミダークのラガー"
+    },
+    {
+      "name": "Zámecké černé",
+      "abv": "4.2%",
+      "note": "公式の表示は黒ビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chodovar（トップページ）",
+      "publisher": "Chodovar 公式サイト",
+      "url": "http://chodovar.cz/id1001cz-home.htm",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Historie（沿革）",
+      "publisher": "Chodovar 公式サイト",
+      "url": "http://chodovar.cz/id1055cz-historie.htm",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Jak se pivo vaří（ビールの造り方）",
+      "publisher": "Chodovar 公式サイト",
+      "url": "http://chodovar.cz/id1056cz-jak-se-pivo-vari.htm",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.malt",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Sortiment（商品一覧）",
+      "publisher": "Chodovar 公式サイト",
+      "url": "http://chodovar.cz/id1059cz-sortiment.htm",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。http://chodovar.cz/ へ転送された（ウィキペディア記載の公式サイト）。Zámecký ležák Speciál は度数の表示が曖昧なため products に入れていない。『最も人気』などの記述と受賞・認証の記述は載せていない。プレフコヴァ家は『経営（vede）』であり所有の根拠ではないため owners は無し。1322年の城の話は醸造所の沿革の根拠が弱いため載せていない。",
+  "updated": "2026-12-23"
+}

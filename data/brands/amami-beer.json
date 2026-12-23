@@ -1,0 +1,93 @@
+{
+  "id": "amami-beer",
+  "name": "奄美ビール（AMAMI BREWERY）",
+  "nameEn": "AMAMI BEER",
+  "kana": "あまみびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "奄美大島",
+  "maker": "奄美ビール株式会社",
+  "summary": "世界自然遺産の地、奄美大島で、奄美群島の素材を使ったクラフトビールを造る醸造所。醸造所に併設したビアホールもあると公式サイトは説明している。",
+  "production": "公式サイトによると、原料は「奄美の素材」と、とどろきの滝を源泉とした水。ベルギー製10連タワーから生ビールを提供するビアホールを醸造所に併設している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "とどろきの滝を源泉とした水"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジーIPA",
+      "product": "たんかんヘイジーIPA"
+    },
+    {
+      "key": "style",
+      "value": "ヴァイツェン",
+      "product": "島ばななヴァイツェン"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "長命草ペールエール"
+    },
+    {
+      "key": "style",
+      "value": "セゾン",
+      "product": "ジャスミンセゾン"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽（ドイツ製造）、小麦麦芽、ホップ、ジャスミン花、カラギナン",
+      "product": "ジャスミンセゾン"
+    }
+  ],
+  "products": [
+    {
+      "name": "たんかんヘイジーIPA",
+      "note": "奄美のたんかんを使用。「奄美トロピカルアロマ」シリーズ第一弾"
+    },
+    {
+      "name": "島ばななヴァイツェン",
+      "note": "島バナナを使用"
+    },
+    {
+      "name": "長命草ペールエール",
+      "note": "長命草を使用"
+    },
+    {
+      "name": "ジャスミンセゾン",
+      "note": "「奄美トロピカルアロマ」シリーズ第三弾"
+    },
+    {
+      "name": "ソルティーシークニンサワーエール",
+      "note": "徳之島の自生シークニンと奄美大島産海塩を使用"
+    }
+  ],
+  "sources": [
+    {
+      "title": "奄美ビール（トップページ）",
+      "publisher": "奄美ビール 公式サイト",
+      "url": "https://amamibeer.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "maker",
+        "spec.water",
+        "area"
+      ]
+    },
+    {
+      "title": "PRODUCTS",
+      "publisher": "奄美ビール 公式サイト",
+      "url": "https://amamibeer.com/product/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトに所在地・創業年・度数の記載なし（所在地は全国地ビール醸造者協議会の名簿にあるが採用せず奄美大島とした）。",
+  "updated": "2026-12-23"
+}

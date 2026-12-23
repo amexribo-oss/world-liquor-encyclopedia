@@ -1,0 +1,98 @@
+{
+  "id": "pelicon",
+  "name": "ペリツォン醸造所",
+  "nameEn": "Pivovarna Pelicon",
+  "nameLocal": "Pivovarna Pelicon",
+  "kana": "ぺりつぉん じょうぞうじょ",
+  "type": "beer",
+  "country": "si",
+  "area": "ヴィパヴァ渓谷のアイドフシチナ（Ajdovščina）",
+  "maker": "Pivovarna Pelicon",
+  "founded": {
+    "year": 2013,
+    "what": "公式サイトが、ペリツォン醸造所の設立年とする年"
+  },
+  "abv": {
+    "value": "6%",
+    "product": "The 3rd Pill IPA（500 ml）"
+  },
+  "summary": "スロベニアのアイドフシチナにある小規模な独立系醸造所。公式サイトによると、2013年に設立され、ビールはろ過も低温殺菌もしていない。",
+  "history": "公式サイトによると、ペリツォン醸造所は2013年に、ヘッドブリュワーのマテイ・ペリツォン（Matej Pelicon）と、共同設立者のアニタ・ロザル（Anita Lozar）が設立した。最初のビール Pally Pale Ale は2013年11月に発売された。",
+  "production": "公式サイトは、ビールはろ過も低温殺菌もしない（nefiltrirana, nepasterizirana）と説明している。設備はヴィパヴァ渓谷の醸造設備メーカー SK Group のもので、醸造工程全体を遠隔で制御・監視する独自のシステムを開発したという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "The 3rd Pill IPA"
+    },
+    {
+      "key": "style",
+      "value": "コーヒーを使った濃色のビール（公式の表示）",
+      "product": "Imperial Coffee Stout"
+    },
+    {
+      "key": "style",
+      "value": "トリプルIPA",
+      "product": "Veliki IPA"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過も低温殺菌もしない"
+    }
+  ],
+  "products": [
+    {
+      "name": "The 3rd Pill IPA",
+      "abv": "6%",
+      "note": "公式の表示はIPA（500 ml）"
+    },
+    {
+      "name": "Imperial Coffee Stout",
+      "abv": "8%",
+      "note": "公式の表示はコーヒーを使った濃色のビール（500 ml）"
+    },
+    {
+      "name": "Veliki IPA",
+      "abv": "10%",
+      "note": "公式の表示はトリプルIPA（500 ml）"
+    },
+    {
+      "name": "Yes Boss!",
+      "note": "公式の表示はペールエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovarna Pelicon（トップページ）",
+      "publisher": "Pivovarna Pelicon 公式サイト",
+      "url": "https://www.pelicon.beer/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Pivovarna（会社紹介）",
+      "publisher": "Pivovarna Pelicon 公式サイト",
+      "url": "https://www.pelicon.beer/pages/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。年齢確認の表示があるが本文は読めた。受賞（Untappd・各コンペ）と『最初期のクラフト醸造所の一つ』という自己表現は載せていない。製品の度数・スタイルはトップページの表示（500 ml 缶/瓶）。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "norrebro-bryghus",
+  "name": "ノアブロ・ブリュグス",
+  "nameEn": "Nørrebro Bryghus",
+  "kana": "のあぶろ ぶりゅぐす",
+  "type": "beer",
+  "country": "dk",
+  "maker": "Nørrebro Bryghus",
+  "founded": {
+    "year": 2003,
+    "what": "公式サイトが、ノアブロ・ブリュグスが設立された（grundlagt）とする年"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "New York Lager"
+  },
+  "summary": "デンマークのビールブランド。公式サイトは、2003年にブリュワーのアナス・キッスマイヤーが設立し、アメリカの醸造の伝統に北欧らしさを加えたビールで、デンマークのビールの見方を変えることを目指したと説明している。",
+  "history": "公式サイトによると、ノアブロ・ブリュグスは2003年に、ブリュワーのアナス・キッスマイヤー（Anders Kissmeyer）によって設立された。アメリカの醸造の伝統と北欧らしさを組み合わせ、デンマークのビールの見方を変えることを目指して始めたという。公式サイトは、コペンハーゲンをはじめ国内のレストラン、バー、店にビールを供給していると記している。",
+  "production": "公式サイトは、醸造法への敬意と品質を大切にしていると説明している。",
+  "taste": "公式の商品一覧は、King's County を、ナッツ、チョコレート、ドライフルーツの香りと味をもつ、濃色で中程度のボディのフルーティなエールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカ風の下面発酵ビール（禁酒法以前のタイプと説明）",
+      "product": "New York Lager"
+    },
+    {
+      "key": "style",
+      "value": "インディア・ペール・エール",
+      "product": "Bombay IPA"
+    },
+    {
+      "key": "style",
+      "value": "ダークエール",
+      "product": "King's County"
+    },
+    {
+      "key": "style",
+      "value": "辛口（tør）サイダー。リンゴ果汁から造り、フランス系のサイダー用酵母を使うと記載",
+      "product": "Æblecider"
+    }
+  ],
+  "products": [
+    {
+      "name": "New York Lager",
+      "abv": "5.2%",
+      "note": "公式の説明は、禁酒法以前のタイプのアメリカの下面発酵ビール"
+    },
+    {
+      "name": "Bombay IPA",
+      "abv": "6.3%"
+    },
+    {
+      "name": "Nørrebro Pilsner",
+      "abv": "4.6%"
+    },
+    {
+      "name": "King's County",
+      "abv": "5.5%",
+      "note": "公式の表示はダークエール"
+    },
+    {
+      "name": "Æblecider",
+      "abv": "4.9%",
+      "note": "ビールではなくサイダー（公式の表示は辛口）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nørrebro Bryghus（トップページ）",
+      "publisher": "Nørrebro Bryghus 公式サイト",
+      "url": "http://www.noerrebrobryghus.dk/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Øloversigt（ビール一覧）",
+      "publisher": "Nørrebro Bryghus 公式サイト",
+      "url": "https://noerrebrobryghus.dk/oeloversigt",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。トップページには所在地の記載が無く（住所は親会社の表記のみ）、名称からコペンハーゲンを推測せず area は null。フッターの親会社の表記は所有の根拠にしないため owners は無し。『受賞歴のあるブリュワー』の記述と作ったビールの数は載せていない。",
+  "updated": "2026-12-23"
+}

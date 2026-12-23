@@ -1,0 +1,104 @@
+{
+  "id": "to-ol",
+  "name": "トゥ・オル",
+  "nameEn": "To Øl",
+  "kana": "とぅ おる",
+  "type": "beer",
+  "country": "dk",
+  "area": "スヴィニンゲ（Svinninge）。コペンハーゲンにブリューパブ BRUS",
+  "maker": "To Øl",
+  "founded": {
+    "year": 2010,
+    "what": "公式サイトの紹介ページが、To Øl の創業年とする年"
+  },
+  "abv": {
+    "value": "6.2%",
+    "product": "Whirl Domination"
+  },
+  "summary": "デンマークのクラフトビール醸造所。公式サイトは、2010年にコペンハーゲンの学校の台所を原点として創業し、現在はスヴィニンゲに自社の醸造所を持つと紹介している。",
+  "history": "公式サイトによると、To Øl は2010年に創業し、2019年にスヴィニンゲの旧ボーヴェ工場（former Beauvais factory）を引き継ぐまでは自社の施設が無く、他の醸造所でレシピ開発と醸造を行っていた。引き継いだ工場は「To Øl City」として整備され、醸造所・研究室・充填設備・冷蔵保管庫がそろう。コペンハーゲンのノアブロには、旧鋳造所に入ったブリューパブ BRUS がある。",
+  "production": "公式サイトは、各ビールを「どんな味と口当たりにしたいか」という問いから設計し、レシピごとに仕込み水を調整し、温度と発酵を管理していると説明する。研究室でバッチごとに検査し、小さなバッチを頻繁に造って（smaller, more frequent batches）、缶に詰め日を印字し、充填後は出荷まで低温で保管するとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ヘイジー・ニューイングランドIPA",
+      "product": "Whirl Domination"
+    },
+    {
+      "key": "style",
+      "value": "ダブル・ヘイジーIPA",
+      "product": "#DIPA"
+    },
+    {
+      "key": "style",
+      "value": "スロー・ファーメンテッド・デニッシュ・ピルスナー",
+      "product": "45 Days Organic Pilsner"
+    }
+  ],
+  "products": [
+    {
+      "name": "Whirl Domination",
+      "abv": "6.2%",
+      "note": "公式の表示はヘイジー・ニューイングランドIPA"
+    },
+    {
+      "name": "#DIPA",
+      "abv": "8.7%",
+      "note": "公式の表示はダブル・ヘイジーIPA"
+    },
+    {
+      "name": "#SIPA",
+      "abv": "4.7%",
+      "note": "公式の表示はセッション・ヘイジーIPA"
+    },
+    {
+      "name": "45 Days Organic Pilsner",
+      "abv": "4.7%",
+      "note": "公式の表示はスロー・ファーメンテッド・デニッシュ・ピルスナー"
+    },
+    {
+      "name": "Snublejuice",
+      "abv": "4.5%",
+      "note": "公式の表示はグルテンフリーのセッションIPA"
+    },
+    {
+      "name": "Tropical Rumble",
+      "abv": "4.3%",
+      "note": "公式の表示はセッションIPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "To Øl（トップページ）",
+      "publisher": "To Øl 公式サイト",
+      "url": "https://toolbeer.dk/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "history",
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us（会社紹介）",
+      "publisher": "To Øl 公式サイト",
+      "url": "https://toolbeer.dk/pages/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。トップページに年齢確認の表示があるが本文は読めた。トップページは旧工場を ketchup factory と書き、About は Beauvais factory と書くため、工場の名称は About の表記に従った。コレクション一覧ページは 429 で読めなかった（再試行せず）。受賞・順位の記述は載せていない。",
+  "updated": "2026-12-23"
+}

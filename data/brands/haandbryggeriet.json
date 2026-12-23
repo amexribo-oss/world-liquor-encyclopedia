@@ -1,0 +1,82 @@
+{
+  "id": "haandbryggeriet",
+  "name": "ホーンブリュッゲリエット",
+  "nameEn": "Haandbryggeriet",
+  "nameLocal": "Håndbryggeriet",
+  "kana": "ほーんぶりゅっげりえっと",
+  "type": "beer",
+  "country": "no",
+  "area": "ハヴネガータ13番地（Havnegata 13）",
+  "maker": "Haandbryggeriet",
+  "founded": {
+    "year": 2005,
+    "what": "公式サイトが、最初のクラフトビールを醸造した春の年とする年（同サイトは、物語は2000年に趣味の醸造家が結成したクラブ DØL から始まるとも記す）"
+  },
+  "summary": "ノルウェーのクラフトビール醸造所。公式サイトによると、2005年の春に最初のクラフトビールを醸造し、エール、ピルスナー、サワービール、ポーター、セゾン、IPA を造っている。",
+  "history": "公式サイトによると、物語は2000年に趣味の醸造家がクラブ「Drammens Ølbryggelag（DØL）」を作ったことに始まる。靴下工場を閉める予定だった会員が、そこを小さな醸造所にしたいと他の会員3人に話し、4人で計画を始めた。2005年の春に最初のクラフトビールを醸造し、2014年に Rolec Craft の醸造設備を入れてピルスナー系も造れるようになった。2016年に設立メンバー2人が去り、同年にサワービール専用の別の醸造所を開いた。",
+  "production": "公式サイトは、量より質（kvalitet fremfor kvantitet）を重んじ、手法に現代的な革新を取り入れて、さまざまなスタイル、原料、技術を試すと説明している。地元の原料生産者と協力するとも記している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "エール、ピルスナー、サワービール、ポーター、セゾン、IPA（公式の説明する品ぞろえ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sumava",
+      "note": "公式の商品一覧のコアレンジに掲載"
+    },
+    {
+      "name": "Storweiss",
+      "note": "公式の商品一覧のコアレンジに掲載"
+    },
+    {
+      "name": "Haandverkspils",
+      "note": "公式の商品一覧のコアレンジに掲載"
+    },
+    {
+      "name": "Humlesus",
+      "note": "公式の商品一覧のコアレンジに掲載"
+    },
+    {
+      "name": "Dark force",
+      "note": "公式の商品一覧のコアレンジに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Håndbryggeriet（トップページ）",
+      "publisher": "Haandbryggeriet 公式サイト",
+      "url": "http://haandbryggeriet.no/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Om oss（会社紹介）",
+      "publisher": "Haandbryggeriet 公式サイト",
+      "url": "https://haandbryggeriet.no/om-oss/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Vårt utvalg（商品一覧）",
+      "publisher": "Haandbryggeriet 公式サイト",
+      "url": "https://haandbryggeriet.no/se-vart-sortiment/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。町名はページに無いため area は住所のみ（Drammens Ølbryggelag という名前からの推測はしていない）。商品一覧はビール名のみでスタイルと度数は無く、商品ページは読んでいない。『Ølbrygging』ページは一般的な醸造工程の説明のため、この銘柄の製法としては使わなかった。『独立した（uavhengig）マイクロブルワリー』の自己表現と株主の記述は載せていない。",
+  "updated": "2026-12-23"
+}

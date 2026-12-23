@@ -1,0 +1,87 @@
+{
+  "id": "bock-winery",
+  "name": "ボック・ワイナリー",
+  "nameEn": "Bock Winery",
+  "nameLocal": "Bock Pince",
+  "kana": "ぼっく わいなりー",
+  "type": "wine",
+  "country": "hu",
+  "area": "ヴィラーニ（Villány）ワイン産地、ハンガリー南部（7773 Villány, Batthyány u. 15）",
+  "maker": "Bock Pince",
+  "summary": "ハンガリー南部のヴィラーニ産地にある家族経営のワイナリー。公式サイトによると、自社畑が120haあり、おもに赤ワイン用品種を栽培している。",
+  "history": "公式サイトは、ボック家は家族経営（családi vállalkozás）で、ボック・ヨージェフと息子のボック・ヴァレールの2世代が携わっていると記している。1996〜2003年の間に近代的な加工設備を整え、2008〜2009年に加工・貯蔵の設備を増設して容量が2,300hl増えたという。",
+  "production": "公式サイトによると、自社畑120haはヴィラーニ産地の Ördögárok、Jammertál、Fekete-hegy、Bocor、Makár、Kopár-dűlő の各畑にあり、おもに赤ワイン用品種が育つ。ブドウの種からは食用油と微粉末（マイクロパウダー）も作っている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ヴィラーニ（Villány）ワイン産地"
+    },
+    {
+      "key": "grapes",
+      "value": "100% Ördögárok 畑のメルロー",
+      "product": "Magnifico"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン、ハールシュレヴェリュー（フレッシュで香り高い白ワインの品種として記載）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Magnifico",
+      "note": "公式サイトは100% Ördögárok 畑のメルローから造ると記載"
+    },
+    {
+      "name": "Ermitage",
+      "note": "公式サイトは自社畑の赤のブレンドとして記載"
+    },
+    {
+      "name": "Bock'N'Roll",
+      "note": "公式サイトは赤のブレンドとして記載"
+    },
+    {
+      "name": "Capella Cuvée",
+      "note": "公式サイトはプレミアムのブレンドとして記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bock Pince（トップページ）",
+      "publisher": "Bock Pince 公式サイト",
+      "url": "https://pince.bock.hu/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Bock családról（ボック家について）",
+      "publisher": "Bock Pince 公式サイト",
+      "url": "https://pince.bock.hu/bock-csaladrol",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Borászat（ワイン造り）",
+      "publisher": "Bock Pince 公式サイト",
+      "url": "https://pince.bock.hu/boraszat",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。トップページの冒頭は Cookie の同意表示。創業年は公式ページに無く null。『自社畑のほかの integrált 面積』はページによって40haと50haで食い違うため載せていない。受賞の記述と、Magnifico を『最上位（csúcsbor）』とする表現は載せていない。ホテル・ブドウ種子製品の記述は割愛。",
+  "updated": "2026-12-23"
+}

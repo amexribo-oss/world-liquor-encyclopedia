@@ -1,0 +1,102 @@
+{
+  "id": "island-brewery-iki",
+  "name": "ISLAND BREWERY（原田酒造）",
+  "nameEn": "ISLAND BREWERY",
+  "kana": "あいらんどぶるわりー はらだしゅぞう",
+  "type": "beer",
+  "country": "jp",
+  "area": "長崎県壱岐市勝本町勝本浦249",
+  "maker": "原田酒造有限会社",
+  "founded": {
+    "year": 2021,
+    "what": "クラフトビールの醸造を開始（2021年3月）"
+  },
+  "summary": "長崎県壱岐島にあるクラフトビールの醸造所。1887年創業の酒蔵を改修した建物で、壱岐の特産品や麦焼酎に使う材料を取り入れたビールを造っている。",
+  "history": "公式サイトによると、1887年に原田卯八郎が原田酒造を創業し、1955年1月4日に原田酒造有限会社が設立された。2021年3月にクラフトビール造りを始め、同年春に酒蔵を改修して醸造所を立ち上げた。",
+  "production": "公式サイトによると、「魚に合うビールを作りたい」という想いから、壱岐島発祥の麦焼酎に使われる白麹に着目した。白麹由来のクエン酸による柑橘を思わせる酸味と、フルーティーなホップの香りが特徴だという。",
+  "specs": [
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "YUZU-KOJI ALE"
+    },
+    {
+      "key": "ingredients",
+      "value": "壱岐産の柚子果汁・柚子皮、白麹",
+      "product": "YUZU-KOJI ALE"
+    },
+    {
+      "key": "ingredients",
+      "value": "青柚子、唐辛子",
+      "product": "YUZU-GOSHO ALE"
+    },
+    {
+      "key": "ingredients",
+      "value": "アコヤ貝のエキス",
+      "product": "PEARL STOUT"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "IPA"
+    },
+    {
+      "key": "style",
+      "value": "スタウト",
+      "product": "PEARL STOUT"
+    }
+  ],
+  "products": [
+    {
+      "name": "GOLDEN ALE",
+      "note": "エール。「魚に合う」をコンセプトに考案"
+    },
+    {
+      "name": "IPA",
+      "note": "苦味だけでなく香りを楽しめるよう仕上げたと説明"
+    },
+    {
+      "name": "YUZU-KOJI ALE",
+      "note": "エール。壱岐産の柚子果汁・柚子皮と白麹を使用"
+    },
+    {
+      "name": "YUZU-GOSHO ALE",
+      "note": "エール。青柚子と唐辛子を使用"
+    },
+    {
+      "name": "PEARL STOUT",
+      "note": "スタウト。アコヤ貝のエキスを使用"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ISLAND BREWERY（トップページ）",
+      "publisher": "ISLAND BREWERY 公式サイト",
+      "url": "https://iki-island.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.koji",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "ABOUT",
+      "publisher": "ISLAND BREWERY 公式サイト",
+      "url": "https://iki-island.co.jp/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式ページに度数の記載なし。期間限定ビールは載せていない。",
+  "updated": "2026-12-23"
+}

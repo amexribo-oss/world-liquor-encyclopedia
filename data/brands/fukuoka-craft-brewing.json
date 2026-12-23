@@ -1,0 +1,83 @@
+{
+  "id": "fukuoka-craft-brewing",
+  "name": "FUKUOKA CRAFT BREWING",
+  "nameEn": "FUKUOKA CRAFT BREWING",
+  "kana": "ふくおかくらふとぶりゅーいんぐ",
+  "type": "beer",
+  "country": "jp",
+  "area": "福岡県遠賀郡岡垣町",
+  "maker": "株式会社フクオカクラフト",
+  "founded": {
+    "year": 2022,
+    "what": "岡垣町で醸造を開始（2022年10月）"
+  },
+  "summary": "福岡県岡垣町のクラフトビールブランド。アメリカのクラフトビールの発想に福岡・九州の食文化や素材を掛け合わせたビールを目指すと、公式サイトは説明している。",
+  "history": "公式サイトのストーリーによると、2022年10月に岡垣町で醸造を始めた。きっかけは岡垣町との出会いで、「ここでビールを造りたい。」と考えたという。",
+  "production": "公式サイトのブルワリーのページは、厳選したホップとモルトに岡垣町の地下硬水を使うと説明している。すでに造ったスタイルにとどまらず、新しいスタイルへ挑み続けるという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "岡垣町の地下硬水"
+    },
+    {
+      "key": "ingredients",
+      "value": "厳選したホップとモルト"
+    }
+  ],
+  "products": [
+    {
+      "name": "ペールエール",
+      "note": "公式ショップで【定番】と表示"
+    },
+    {
+      "name": "ヘイジーIPA",
+      "note": "公式ショップで【定番】と表示"
+    },
+    {
+      "name": "博多ラガー",
+      "note": "公式ショップで【定番】と表示"
+    },
+    {
+      "name": "にわかラガー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FUKUOKA CRAFT BREWING（トップページ・ショップ）",
+      "publisher": "FUKUOKA CRAFT BREWING 公式サイト",
+      "url": "https://fukuokacraft.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "ストーリー",
+      "publisher": "FUKUOKA CRAFT BREWING 公式サイト",
+      "url": "https://fukuokacraft.com/pages/story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "ブルワリー",
+      "publisher": "FUKUOKA CRAFT BREWING 公式サイト",
+      "url": "https://fukuokacraft.com/pages/brewery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式ページに度数・設立年の記載なし。",
+  "updated": "2026-12-23"
+}

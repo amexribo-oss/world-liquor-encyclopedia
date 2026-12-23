@@ -1,0 +1,84 @@
+{
+  "id": "honey-forest-brewing",
+  "name": "Honey Forest Brewing",
+  "nameEn": "Honey Forest Brewing",
+  "kana": "はにーふぉれすとぶるーいんぐ",
+  "type": "beer",
+  "country": "jp",
+  "area": "鹿児島県肝属郡南大隅町根占川南3788",
+  "maker": "株式会社Honey Forest Brewing",
+  "summary": "鹿児島県南大隅町にある、女性ブルワーが営む小さなクラフトビール工房。南大隅町の特産フルーツを使ったフルーツビール「Sun Sun ALE」を造っている。",
+  "history": "公式サイトによると、代表のブルワー相羽ゆかはこの町で暮らしながら長年管理栄養士として勤め、南大隅の特産フルーツを使ったビールをつくりたいという思いから工房を立ち上げた。最初は一人で始め、地域の人々に支えられて商品化したという。",
+  "production": "公式サイトによると、主原料は南大隅町の特産フルーツで、南大隅町の自然の恵みとつくり手の思いを込めた手づくりのビールとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "フルーツビール",
+      "product": "Sun Sun ALE"
+    },
+    {
+      "key": "style",
+      "value": "フレーバービール",
+      "product": "Sun Sun ALE ルビーレッド・トマト"
+    },
+    {
+      "key": "hops",
+      "value": "2種類のホップ",
+      "product": "Sun Sun ALE フレッシュ小みかん"
+    },
+    {
+      "key": "yeast",
+      "value": "エール酵母",
+      "product": "Sun Sun ALE ルビーレッド・トマト"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sun Sun ALE たんかん",
+      "note": "南大隅町産のたんかんを使ったフルーツビール"
+    },
+    {
+      "name": "Sun Sun ALE 辺塚だいだい",
+      "note": "フルーツビール"
+    },
+    {
+      "name": "Sun Sun ALE フレッシュ小みかん",
+      "note": "フルーツビール"
+    },
+    {
+      "name": "Sun Sun ALE ルビーレッド・トマト",
+      "note": "フレーバービール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Honey Forest Brewing（トップページ）",
+      "publisher": "Honey Forest Brewing 公式サイト",
+      "url": "https://honeyforest-b.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "ABOUT",
+      "publisher": "Honey Forest Brewing 公式サイト",
+      "url": "https://honeyforest-b.jp/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトに創業年・度数の記載なし。ハチミツ商品が載るが原料としての記載は無いので書かない。",
+  "updated": "2026-12-23"
+}

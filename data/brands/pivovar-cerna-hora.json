@@ -1,0 +1,73 @@
+{
+  "id": "pivovar-cerna-hora",
+  "name": "チェルナー・ホラ醸造所",
+  "nameEn": "Pivovar Černá Hora",
+  "nameLocal": "Pivovar Černá Hora",
+  "kana": "ちぇるなー ほら じょうぞうじょ",
+  "type": "beer",
+  "country": "cz",
+  "area": "ブランスコ地方の町チェルナー・ホラ（Černá Hora、nám. U Pivovaru 3）",
+  "maker": "Pivovar Černá Hora, a.s.",
+  "founded": {
+    "year": 1530,
+    "what": "公式サイトが、醸造所についての最初の文書記録（První písemná zmínka）とする年"
+  },
+  "summary": "チェコのブランスコ地方、チェルナー・ホラの町にある醸造所。公式サイトは、醸造所の最初の文書記録を1530年とし、現在は Pivovary Lobkowicz グループに属すると記す。",
+  "history": "公式サイトの沿革によると、醸造所の最初の文書記録は1530年で、1597年に領地と醸造所はリヒテンシュタイン家に移った。1896年に農民たちの株式会社が設立されて醸造所を借り受け、1923年に所有者になった。1948年に国有化され、1996年に民営化されて Pivovar Černá Hora a.s. となり、2010年4月1日に Pivovary Lobkowicz グループの醸造所になった。",
+  "production": "公式サイトは、チェコ産の原料を使い、二回マッシュ（dvourmutový）方式で仕込み、開放式の発酵槽で発酵させたあと、ラガー用タンクで熟成させると説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "開放式の発酵槽（spilky）で発酵し、ラガー用タンクで熟成"
+    },
+    {
+      "key": "cooking",
+      "value": "二回マッシュ（dvourmutový）"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1948,
+      "what": "醸造所が国有化され、Středomoravské pivovary n.p.（ブルノ）に編入される"
+    },
+    {
+      "year": 1996,
+      "what": "民営化され、株式会社 Pivovar Černá Hora a.s. になる"
+    },
+    {
+      "year": 2010,
+      "what": "Pivovary Lobkowicz グループの7番目の醸造所になる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovar Černá Hora（トップページ）",
+      "publisher": "Pivovar Černá Hora 公式サイト",
+      "url": "https://pivo-cernahora.cz/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.fermentation",
+        "spec.cooking"
+      ]
+    },
+    {
+      "title": "Historie pivovaru（醸造所の歴史）",
+      "publisher": "Pivovar Černá Hora 公式サイト",
+      "url": "https://pivo-cernahora.cz/historie-pivovaru/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "owners"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。pivovarcernahora.cz から pivo-cernahora.cz へ転送された（ウィキペディア記載の公式サイト）。トップページに年齢確認の表示があるが本文は読めた。商品名と度数は公式ページで確認できず（ビールの一覧は外部の通販サイトに誘導されるため使わず）、products は空。1298年（テンプル騎士団の儀式のビール）の記述は言い伝え的な表現のため載せていない。",
+  "updated": "2026-12-23"
+}

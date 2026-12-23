@@ -1,0 +1,97 @@
+{
+  "id": "browar-kormoran",
+  "name": "コルモラン醸造所",
+  "nameEn": "Browar Kormoran",
+  "nameLocal": "Browar Kormoran",
+  "kana": "こるもらん じょうぞうじょ",
+  "type": "beer",
+  "country": "pl",
+  "area": "オルシュティン（Olsztyn、al. Gen. Wł. Sikorskiego 2）",
+  "maker": "Browar Kormoran sp. z o.o.",
+  "summary": "ポーランドのオルシュティンにある醸造所。公式サイトは、自然な原料と従来のレシピにもとづくビールを、小規模な生産で造っていると説明している。",
+  "history": "公式サイトは、自然な原料と従来のレシピに基づく醸造所という発想から始まり、クラフトの手法で独自の個性と品ぞろえを築き、今もオルシュティンで醸造を続けていると記している。創業年は同サイトに書かれていない。",
+  "production": "公式サイトによると、ビールには水、麦芽、ホップと選んだ副原料だけを使い、合成の安定剤や風味改良剤は使わない。熟成の時間を与えて生産を急がず、自然な原料と小規模な生産を特色とすると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、麦芽、ホップ、選んだ副原料（合成の安定剤・風味改良剤を使わないと説明）"
+    },
+    {
+      "key": "style",
+      "value": "バルティック・ポーター",
+      "product": "Imperium Prunum"
+    },
+    {
+      "key": "style",
+      "value": "バルティック・ポーター",
+      "product": "Cornus Lupus"
+    },
+    {
+      "key": "style",
+      "value": "ブラゴット（braggot）",
+      "product": "Terra Donum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Porter Warmiński",
+      "note": "公式のビール一覧ではポーターに分類"
+    },
+    {
+      "name": "Imperium Prunum",
+      "note": "公式トップページの表示はバルティック・ポーター"
+    },
+    {
+      "name": "Cornus Lupus",
+      "note": "公式トップページの表示はバルティック・ポーター"
+    },
+    {
+      "name": "Terra Donum",
+      "note": "公式トップページの表示はブラゴット"
+    },
+    {
+      "name": "Barlow Sorbus",
+      "note": "公式トップページの表示はバーレーワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Browar Kormoran（トップページ）",
+      "publisher": "Browar Kormoran 公式サイト",
+      "url": "https://browarkormoran.pl/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "O Browarze（醸造所について）",
+      "publisher": "Browar Kormoran 公式サイト",
+      "url": "https://browarkormoran.pl/o-browarze/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Piwa Browaru Kormoran（ビール一覧）",
+      "publisher": "Browar Kormoran 公式サイト",
+      "url": "https://browarkormoran.pl/piwa-browaru-kormoran/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。トップページに成人確認のポップアップがあるが本文は読めた（入力はしていない）。創業年・度数は公式ページに無く null。受賞のページ（Nagrody）は読んでいない。『最高品質の原料』などの宣伝文句は載せていない。『Jak warzymy』ページは読んでいない。",
+  "updated": "2026-12-23"
+}

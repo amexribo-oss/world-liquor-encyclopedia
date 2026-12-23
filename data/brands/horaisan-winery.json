@@ -1,0 +1,85 @@
+{
+  "id": "horaisan-winery",
+  "name": "ホーライサンワイナリー（やまふじぶどう園）",
+  "nameEn": "Horaisan Winery (Yamafuji Vineyard)",
+  "kana": "ほーらいさんわいなりー やまふじぶどうえん",
+  "type": "wine",
+  "country": "jp",
+  "area": "富山県富山市婦中町みさご谷10",
+  "maker": "ホーライサンワイナリー株式会社",
+  "founded": {
+    "year": 1927,
+    "what": "やまふじぶどう園の開園（公式サイトの沿革）"
+  },
+  "summary": "富山県富山市婦中町のぶどう園「やまふじぶどう園」で、ワインを造るワイナリー。公式サイトは、ワインづくりで「程よい個性」を大切にしていると書いている。",
+  "history": "公式サイトの沿革によると、1927年にやまふじぶどう園が開園し、1933年にワインの醸造免許を取得してワイン醸造を始めた。1955年に観光ぶどう園を始め、1975年にワイン部門を株式会社とした。",
+  "production": "公式サイトによると、自園畑は6haで、ワイン用・生食用の栽培ぶどう品種は約40品種。契約栽培の畑は2haで、ワインの年間生産量は約35キロリットル（約5万本）と記されている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "メルロー",
+      "product": "ときわすれ2023"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロー（ロゼ）",
+      "product": "ゆめうつつ 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・フラン",
+      "product": "べつもの"
+    }
+  ],
+  "products": [
+    {
+      "name": "ときわすれ2023",
+      "note": "赤ワイン。メルロー"
+    },
+    {
+      "name": "ゆめうつつ 2024",
+      "note": "ロゼ。メルローロゼ"
+    },
+    {
+      "name": "べつもの",
+      "note": "赤ワイン。カベルネ・フラン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ホーライサンワイナリー（トップページ）",
+      "publisher": "ホーライサンワイナリー 公式サイト",
+      "url": "https://www.winery.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "やまふじについて",
+      "publisher": "ホーライサンワイナリー 公式サイト",
+      "url": "https://www.winery.co.jp/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "ワイン",
+      "publisher": "ホーライサンワイナリー 公式サイト",
+      "url": "https://www.winery.co.jp/wine/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "「富山でもっとも古い」等の表現は出典間で揺れるため載せていない。受賞の記述も載せていない。度数の記載なし。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "stallhagen",
+  "name": "スタルハーゲン醸造所",
+  "nameEn": "Stallhagen",
+  "nameLocal": "Bryggeri Stallhagen",
+  "kana": "すたるはーげん じょうぞうじょ",
+  "type": "beer",
+  "country": "fi",
+  "area": "オーランド（Åland）、フィンストロム（Finström）、グレルスビー（Grelsby）",
+  "maker": "Stallhagen Ab",
+  "founded": {
+    "year": 2004,
+    "what": "公式サイトが、Stallhagen Ab が「ビール好きのグループ」によって設立されたとする年"
+  },
+  "summary": "フィンランドのオーランド諸島にある醸造所。公式サイトによると、2004年にビール好きのグループが設立し、グレルスビーでビールを造っている。",
+  "history": "公式サイトによると、Stallhagen Ab は2004年にビール好きのグループによって設立された。社名は、グスタフ・ヴァーサ王がグレルスビーの王領地（Grelsby Kungsgård）を拠点にし、その厩舎（stall）と牧草地（hage）があった場所に由来するという。2018年に新しい生産設備が稼働し、公式サイトは年間の能力を250万リットルと記している。同サイトは株主が2,700人いるとも記している。",
+  "production": "公式サイトは、ビールは本来の新鮮な原料で造り、自然な発酵に必要なだけの時間をかけて熟成させると説明している。新しい生産設備は、エネルギーと水の節約にも配慮しているという。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "自然な発酵に必要な時間をかけて熟成（公式の説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Baltic Porter",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Bock",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "IPA Original",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Pale Ale",
+      "note": "公式サイトのビール一覧に掲載"
+    },
+    {
+      "name": "Pommern",
+      "note": "公式サイトのビール一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stallhagen（トップページ）",
+      "publisher": "Stallhagen 公式サイト",
+      "url": "http://www.stallhagen.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "production",
+        "products",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Om Stallhagen（会社紹介）",
+      "publisher": "Stallhagen 公式サイト",
+      "url": "https://www.stallhagen.com/foretaget/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。トップページに18歳の確認表示があるが本文は読めた。度数は公式ページで確認できず null。『Åland で最も古く最大』『フィンランドで5番目に大きい』の自己評価は載せていない。Historien ページはシャンパン・ガレアス号の沈没船の話が中心で、醸造所の沿革には使っていない。オーランドは国IDとして fi を使用。",
+  "updated": "2026-12-23"
+}
