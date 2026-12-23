@@ -1,0 +1,81 @@
+{
+  "id": "straub-brewery",
+  "name": "ストラウブ・ブルワリー",
+  "nameEn": "Straub Brewery",
+  "kana": "すとらうぶ ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ペンシルベニア州セントメアリーズ",
+  "maker": "Straub Brewery",
+  "founded": {
+    "year": 1872,
+    "what": "公式サイトが「Brewing since 1872」として醸造を続けてきたとする年"
+  },
+  "abv": {
+    "value": "4.1%",
+    "product": "Straub Lager"
+  },
+  "summary": "ペンシルベニア州セントメアリーズのブルワリー。公式サイトは1872年から醸造しているとし、ドイツ系アメリカ風のラガーを手造りしていると説明している。",
+  "history": "公式サイトは、1872年から醸造を続けてきたと記し、生産は元の所在地であるセントメアリーズで行われているとしている。同サイトは家族経営のブルワリーとも名乗っている。",
+  "production": "公式サイトによると、ドイツ系アメリカ風のラガーとクラフトビールを手造りしている。",
+  "taste": "公式の商品ページは、Straub Lager を、金色でなめらかなクラシックなラガーの味わいと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "クラシック・アメリカン・ラガー（公式サイトの分類名）",
+      "product": "Straub Lager"
+    }
+  ],
+  "products": [
+    {
+      "name": "Straub Lager",
+      "abv": "4.1%",
+      "note": "公式サイトが元祖のストラウブのビールとして紹介する、金色のラガー。通年の銘柄"
+    },
+    {
+      "name": "Straub Light",
+      "abv": "3.2%",
+      "note": "淡い金色のライト・ビール。通年の銘柄"
+    },
+    {
+      "name": "Straub Brite",
+      "abv": "4.2%",
+      "note": "淡い金色でなめらか。通年の銘柄"
+    },
+    {
+      "name": "Straub Amber",
+      "abv": "4.1%",
+      "note": "濃い琥珀色で、ローストしたキャラメルの風味があると公式サイトが記す。通年の銘柄"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Straub Brewery（トップページ）",
+      "publisher": "Straub Brewery 公式サイト",
+      "url": "https://straubbeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Classic American Lagers",
+      "publisher": "Straub Brewery 公式サイト",
+      "url": "https://straubbeer.com/classic-american-lagers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（21歳以上）の表示があるが回答せず、本文は取得できた。history・production は出典がトップページのみで薄い。創業者・所有者の記載は無し。『one of the oldest』の自称は書かず。Small Batch Limited Release 等は除外。",
+  "updated": "2026-12-24"
+}

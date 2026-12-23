@@ -1,0 +1,119 @@
+{
+  "id": "live-oak-brewing",
+  "name": "ライブ・オーク・ブルーイング",
+  "nameEn": "Live Oak Brewing Company",
+  "kana": "らいぶ おーく ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "テキサス州デル・バレ",
+  "maker": "Live Oak Brewing Company",
+  "founded": {
+    "year": 1997,
+    "what": "公式サイトが「Since 1997」としてラガーとエールの醸造を続けてきたとする年"
+  },
+  "abv": {
+    "value": "5.3%",
+    "product": "HefeWeizen"
+  },
+  "summary": "テキサス州デル・バレのブルワリー。公式サイトによると、1997年からラガーとエールを造り、中央ヨーロッパでは一般的な旧世界式の醸造を行っている。",
+  "history": "公式サイトは、1997年から「おいしいラガーとエール」をテキサス州オースティンとその周辺のビール好きに届けてきたと記している。",
+  "production": "公式サイトによると、アメリカではあまり見られず中央ヨーロッパでは一般的な旧世界式の醸造で、手間のかかるマッシュと二次ラガリングの工程を使い、本物の原料を選んでいるという。",
+  "taste": "公式の商品ページは、HefeWeizen を、濁った麦わら色で、クローブ、バナナ、バニラの香りがあるバイエルン風の小麦ビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "バイエルン・スタイルの小麦ビール",
+      "product": "HefeWeizen"
+    },
+    {
+      "key": "ibu",
+      "value": "10",
+      "product": "HefeWeizen"
+    },
+    {
+      "key": "style",
+      "value": "ボヘミア・スタイルのゴールデン・ピルスナー",
+      "product": "Pilz"
+    },
+    {
+      "key": "malt",
+      "value": "モラヴィア産麦芽",
+      "product": "Pilz"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツ（Saaz）ホップ",
+      "product": "Pilz"
+    },
+    {
+      "key": "ibu",
+      "value": "36",
+      "product": "Pilz"
+    }
+  ],
+  "products": [
+    {
+      "name": "HefeWeizen",
+      "abv": "5.3%",
+      "note": "バイエルン・スタイルの小麦ビール。IBU 10。公式サイトは通年の銘柄とする"
+    },
+    {
+      "name": "Pilz",
+      "abv": "4.7%",
+      "note": "ボヘミア・スタイルのゴールデン・ピルスナー。IBU 36。通年の銘柄"
+    },
+    {
+      "name": "Big Bark Amber Lager",
+      "abv": "4.9%",
+      "note": "ウィーン風のアンバー・ラガー。IBU 25。通年の銘柄"
+    },
+    {
+      "name": "Grodziskie",
+      "abv": "3.0%",
+      "note": "ポーランドの歴史的スタイル。オーク燻製の小麦を使う。IBU 36。通年の銘柄"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Oak Brewing Company（トップページ）",
+      "publisher": "Live Oak Brewing Company 公式サイト",
+      "url": "http://www.liveoakbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Live Oak Brewing Company 公式サイト",
+      "url": "https://liveoakbrewing.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded"
+      ]
+    },
+    {
+      "title": "The Beer",
+      "publisher": "Live Oak Brewing Company 公式サイト",
+      "url": "https://liveoakbrewing.com/the-beer",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "Paste 誌の『50 Best』評価は書かず。季節品（La Sombra、Death Putt Ale、FC Pils、Schwarzer Rauch、Fumigator）は除外。Pre-War Pils は通年だが draft のみのため products からは省略。所有者の記載は無し。",
+  "updated": "2026-12-24"
+}

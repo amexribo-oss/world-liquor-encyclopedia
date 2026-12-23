@@ -1,0 +1,65 @@
+{
+  "id": "becker-vineyards",
+  "name": "ベッカー・ヴィンヤーズ",
+  "nameEn": "Becker Vineyards",
+  "kana": "べっかー ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "テキサス州ヒルカントリー",
+  "maker": "Becker Vineyards",
+  "founded": {
+    "year": 1992,
+    "what": "公式サイトが、ブドウ畑の創設（植え付け）の年として記す"
+  },
+  "summary": "テキサス州ヒルカントリーのワイナリー。公式サイトによると、ベッカー家が営み、19世紀後半のドイツ式の石の納屋をモデルにした醸造所を持つ。",
+  "history": "公式サイトによると、リチャードとバニー・ベッカーは1990年に丸太小屋のある土地を見つけ、1992年にブドウを植え、収穫は1995年だった。当初の構想は1,500ケースのワイナリーだったという。",
+  "production": "公式サイトによると、醸造所は約10,000平方フィートで、3回の増築を経て発酵タンク74基、樽5,500本超、3つのタンク室、地下セラー、5つの樽室を備える。畑では11品種を栽培し、このほかテキサス州内の7〜10の生産者からもブドウを買っているという。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "11品種：カベルネ・ソーヴィニヨン、マルベック、メルロー、カベルネ・フラン、ムールヴェードル、シラー、プティ・シラー、ソーヴィニヨン・ブラン、シャルドネ、グルナッシュ、サンジョヴェーゼ（公式サイトが畑の品種として挙げるもの）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産とアメリカ産のホワイトオーク樽（樽は5,500本超）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Becker Vineyards 公式サイト",
+      "url": "https://beckervineyards.com/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Estate & Winery",
+      "publisher": "Becker Vineyards 公式サイト",
+      "url": "https://beckervineyards.com/pages/estate-winery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "founded",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Becker Vineyards（トップページ）",
+      "publisher": "Becker Vineyards 公式サイト",
+      "url": "https://beckervineyards.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker"
+      ]
+    }
+  ],
+  "note": "畑の面積が our-story では56エーカー、estate-winery では66エーカーと食い違うため面積は書かず（RULES 6）。商品ページ（collection/wines）は本文に商品一覧が出ず products は無し。受賞歴・ホワイトハウス等の記述、『テキサス最大の樽の買い手』『最も広く流通』などの自称は書かず。",
+  "updated": "2026-12-24"
+}

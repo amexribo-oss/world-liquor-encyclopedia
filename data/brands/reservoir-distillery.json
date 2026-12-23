@@ -1,0 +1,92 @@
+{
+  "id": "reservoir-distillery",
+  "name": "リザーバー蒸溜所",
+  "nameEn": "Reservoir Distillery",
+  "kana": "りざーばー じょうりゅうしょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "バージニア州リッチモンド",
+  "maker": "Reservoir Distillery",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトのトップページが「Raising our spirits and yours since 2008」とする年"
+  },
+  "summary": "バージニア州リッチモンドの蒸溜所。公式サイトによると、トウモロコシ、小麦、ライ麦をそれぞれ100%使うウイスキーを、3つの表現として掲げている。",
+  "history": "公式サイトのトップページは「2008年から」と記し、会社概要のページは創設者としてデイブ・カッティーノを挙げている。テイスティングルームはリッチモンドのサミット・アベニューにある。",
+  "production": "公式サイトによると、ウイスキーはバージニアの穀物を育てる農家に形づくられるとし、樽にはバージニアの木を使い、熟成にはバージニアの気候が働くと説明している。",
+  "taste": "公式の商品ページは、ライ・ウイスキーを強烈で鋭いスパイスの風味があり甘すぎない味わい、小麦のウイスキーを3つの表現のうちいちばんやわらかいと説明している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "トウモロコシ100%",
+      "product": "Bourbon"
+    },
+    {
+      "key": "mashbill",
+      "value": "小麦100%",
+      "product": "Wheat Whiskey"
+    },
+    {
+      "key": "mashbill",
+      "value": "ライ麦100%",
+      "product": "Rye Whiskey"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bourbon",
+      "note": "トウモロコシ100%の配合のバーボン・ウイスキー"
+    },
+    {
+      "name": "Wheat Whiskey",
+      "note": "小麦100%の配合。公式サイトは3つの表現のうちいちばんやわらかいとする"
+    },
+    {
+      "name": "Rye Whiskey",
+      "note": "ライ麦100%の配合"
+    },
+    {
+      "name": "Hunter and Scott Bourbon",
+      "note": "同社の単一穀物ウイスキーに、ケンタッキーとインディアナのウイスキーをブレンドしたバーボン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reservoir Distillery（トップページ）",
+      "publisher": "Reservoir Distillery 公式サイト",
+      "url": "https://reservoirdistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Reservoir Distillery 公式サイト",
+      "url": "https://www.reservoirdistillery.com/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Whiskeys",
+      "publisher": "Reservoir Distillery 公式サイト",
+      "url": "https://www.reservoirdistillery.com/our-whiskeys",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.mashbill"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（21歳以上）が出たが回答せず、本文は取得できた。ABV・熟成年数は商品ページに無し。『ケンタッキー以外で3番目』の順位の自称、受賞、Hazmat・Holland's シリーズ・Bacon Bourbon など限定・コラボ品は除外。Virginia Heritage Grain Project は研究計画のため書かず。",
+  "updated": "2026-12-24"
+}

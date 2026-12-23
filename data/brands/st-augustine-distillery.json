@@ -1,0 +1,120 @@
+{
+  "id": "st-augustine-distillery",
+  "name": "セント・オーガスティン蒸溜所",
+  "nameEn": "St. Augustine Distillery",
+  "kana": "せんと おーがすてぃん じょうりゅうしょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "フロリダ州セントオーガスティン",
+  "maker": "St. Augustine Distillery",
+  "abv": {
+    "value": "44%",
+    "product": "Florida Straight Bourbon"
+  },
+  "summary": "フロリダ州セントオーガスティンの蒸溜所。公式サイトによると、1917年にさかのぼる製氷所の建物を使い、バーボン、ラム、ジン、ウォッカを造っている。",
+  "history": "公式サイトによると、蒸溜所は地元の20家族が共通の志をもって設立した。蒸溜所があるのは「1917年にさかのぼる」FPLアイスプラントの建物で、保存・修復して使っている。設立の年は出典に記載がない。",
+  "production": "公式サイトによると、Florida Straight Bourbon は穀物の粉砕、糖化、発酵をすべて敷地内で行い、ヘッドとテールを厳密にカットしてハート部分だけを集める。Pot Distilled Rum はフロリダ産グレードAの糖蜜を原料に、敷地内で発酵・蒸溜・熟成し、同社のバーボンを熟成した樽に詰める。",
+  "taste": "公式の商品ページは、Pot Distilled Rum の香りを、青草のニュアンスからすぐにフルーツ、ココナッツ、バニラ、ブラウンシュガー、キャラメルへ移ると説明し、口に含むと甘く軽やかで、中盤にバニラとトフィーが加わると記している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "トウモロコシ60%、麦芽化大麦22%、小麦18%",
+      "product": "Florida Straight Bourbon"
+    },
+    {
+      "key": "age",
+      "value": "フロリダの海洋性気候で最低4年",
+      "product": "Florida Straight Bourbon"
+    },
+    {
+      "key": "style",
+      "value": "ハイモルト・バーボン",
+      "product": "Florida Straight Bourbon"
+    },
+    {
+      "key": "ingredients",
+      "value": "フロリダ産グレードAの糖蜜",
+      "product": "Pot Distilled Rum"
+    },
+    {
+      "key": "cask",
+      "value": "同社のバーボンを熟成した樽",
+      "product": "Pot Distilled Rum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Florida Straight Bourbon",
+      "abv": "44%",
+      "age": "最低4年",
+      "note": "トウモロコシ60%、麦芽化大麦22%、小麦18%の配合（88プルーフ）"
+    },
+    {
+      "name": "Pot Distilled Rum",
+      "abv": "45%",
+      "note": "フロリダ産の糖蜜から造るラム（90プルーフ）"
+    },
+    {
+      "name": "New World Gin",
+      "note": "公式サイトの商品一覧に載る"
+    },
+    {
+      "name": "Florida Cane Vodka",
+      "note": "公式サイトの商品一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "St. Augustine Distillery（トップページ）",
+      "publisher": "St. Augustine Distillery 公式サイト",
+      "url": "https://staugustinedistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "St. Augustine Distillery 公式サイト",
+      "url": "https://www.staugustinedistillery.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Florida Straight Bourbon",
+      "publisher": "St. Augustine Distillery 公式サイト",
+      "url": "https://www.staugustinedistillery.com/florida-straight-bourbon",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.mashbill",
+        "spec.age",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Pot Distilled Rum",
+      "publisher": "St. Augustine Distillery 公式サイト",
+      "url": "https://staugustinedistillery.com/pot-distilled-rum",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年・開業年は出典に無く founded は null（1917年は建物の年）。『the most visited craft distillery in America』『Florida's oldest ice plant』『award-winning』は自称のため書かず。限定リリース（Reserve Rum、Stone's Throw Rum、D. Rodriguez & Sons など）は除外。Port Finished Bourbon・The Saint Bourbon は個別ページ未確認のため名前も載せず。",
+  "updated": "2026-12-24"
+}

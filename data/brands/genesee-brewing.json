@@ -1,0 +1,120 @@
+{
+  "id": "genesee-brewing",
+  "name": "ジェネシー・ブルーイング",
+  "nameEn": "Genesee Brewing Company",
+  "kana": "じぇねしー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ニューヨーク州ロチェスター",
+  "maker": "The Genesee Brewing Company",
+  "founded": {
+    "year": 1878,
+    "what": "公式サイトが「Founded in 1878」とし、マシアス・コンドルフ（Mathius Kondolf）がライスキー＆スパイズを買収してジェネシー・ブルワリーと改称したとする年"
+  },
+  "summary": "ニューヨーク州ロチェスターのブルワリー。公式サイトは1878年創業とし、Genesee Beer、Genesee Light、Genesee Cream Ale などの銘柄を紹介している。",
+  "history": "公式サイトによると、1878年にマシアス・コンドルフがライスキー＆スパイズを買収してジェネシー・ブルワリーと改称した。禁酒法で閉鎖された後、1932年にルイス・A・ウェールが旧ブルワリーを買い、新しい会社が7月8日に設立登記された。2012年9月9日には、20バレルのパイロット醸造所を備えるジェネシー・ブリューハウスが開業した。",
+  "production": "公式サイトのトップページによると、Genesee Original は二条大麦麦芽、コーン・グリッツ、ヤキマ・バレー産ホップを使う。沿革ページは、1939年にニューヨーク州ソダスで製麦所が開業し、Genesee Cream Ale は1960年に登場したと記す。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "二条大麦麦芽、コーン・グリッツ、ヤキマ・バレー産ホップ",
+      "product": "Genesee Original"
+    },
+    {
+      "key": "malt",
+      "value": "二条大麦麦芽",
+      "product": "Genesee Original"
+    },
+    {
+      "key": "hops",
+      "value": "ヤキマ・バレー産ホップ",
+      "product": "Genesee Original"
+    },
+    {
+      "key": "owner",
+      "value": "ノース・アメリカン・ブルワリーズ（NAB）（公式サイトのフッターの記載）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Genesee Beer",
+      "note": "公式サイトのビール一覧で通年の銘柄に載る（トップページでは Genesee Original と呼ぶ）"
+    },
+    {
+      "name": "Genesee Light",
+      "note": "ライト・ラガー。通年の銘柄として載る"
+    },
+    {
+      "name": "Genesee Cream Ale",
+      "note": "1960年に登場したと公式サイトが記す。通年の銘柄として載る"
+    },
+    {
+      "name": "Honey Brown",
+      "note": "通年の銘柄として載る"
+    },
+    {
+      "name": "Genesee N.A.",
+      "note": "ノンアルコール。トップページによると六条大麦麦芽を使う"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1983,
+      "what": "ジェネシーがニューヨーク州ダンカークのフレッド・コッホ・ブルワリーを取得"
+    },
+    {
+      "year": 2009,
+      "what": "KPSキャピタル・パートナーズがノース・アメリカン・ブルワリーズ（NAB）を設立し、ジェネシーを取得"
+    },
+    {
+      "year": 2012,
+      "what": "FIFCOがNABを購入"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Genesee Brewing Company（トップページ）",
+      "publisher": "Genesee Brewing Company 公式サイト",
+      "url": "https://geneseebeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "founded",
+        "area",
+        "history",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.hops",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Genesee Brewing Company 公式サイト",
+      "url": "https://geneseebeer.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "founded",
+        "maker",
+        "owners",
+        "spec.owner",
+        "products"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Genesee Brewing Company 公式サイト",
+      "url": "https://geneseebeer.com/beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "ビール一覧・個別ページに ABV の表示が無い（Black Lager の個別ページは 0.0% のプレースホルダ）ため abv は null。Black Lager は限定シリーズ、Spring Bock・Summer Brew・Oktoberfest 等は季節品のため除外。『oldest』の自称は書かず。トップページのテキストは長く、取得ツールの上限で後半は未読。",
+  "updated": "2026-12-24"
+}

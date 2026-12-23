@@ -1,0 +1,122 @@
+{
+  "id": "a-smith-bowman-distillery",
+  "name": "A. スミス・ボウマン蒸溜所",
+  "nameEn": "A. Smith Bowman Distillery",
+  "kana": "えー すみす ぼうまん じょうりゅうしょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "バージニア州フレデリックスバーグ",
+  "maker": "A. Smith Bowman Distillery",
+  "founded": {
+    "year": 1934,
+    "what": "公式サイトが、A・スミス・ボウマンが農場の土地に蒸溜所を建てたとする年"
+  },
+  "abv": {
+    "value": "46%",
+    "product": "Isaac Bowman（92プルーフ）"
+  },
+  "summary": "バージニア州フレデリックスバーグにある、バーボンなどを造る蒸溜所。公式サイトは、自らを家族経営の蒸溜所と紹介している。",
+  "history": "公式サイトによると、A・スミス・ボウマンは1927年にフェアファックス郡の7,200エーカーのサンセット・ヒルズ農場を購入し、当初は酪農と穀物の事業を考えていた。余った穀物から蒸溜に進み、1934年に農場の土地に蒸溜所を建て、2人の息子とともにヴァージニア・ジェントルマンを造ったと記す。蒸溜所はその後フレデリックスバーグへ移った。",
+  "production": "公式サイトによると、遺伝子組み換えでないトウモロコシを挽いて煮て糖分を引き出し、独自の酵母株で発酵させて「ウォッシュ」を造る。蒸溜器は「メアリー」と「ジョージ」の2基で、ジョージは500ガロンのハイブリッド・ポット。バーボンはたいてい3回蒸溜され、瓶詰めは社内で行うと説明している。",
+  "taste": "公式の商品ページは、Isaac Bowman の味わいを、ジャムにキャラメルとスパイスのニュアンスが加わった風味と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "遺伝子組み換えでないトウモロコシ（穀物として明記されているのはトウモロコシのみ）"
+    },
+    {
+      "key": "yeast",
+      "value": "独自の酵母株"
+    },
+    {
+      "key": "still",
+      "value": "蒸溜器2基（「メアリー」と、500ガロンのハイブリッド・ポットの「ジョージ」）"
+    },
+    {
+      "key": "distillation",
+      "value": "バーボンはたいてい3回蒸溜"
+    },
+    {
+      "key": "classification",
+      "value": "Virginia Straight Bourbon Whiskey（ポート樽仕上げ）",
+      "product": "Isaac Bowman"
+    },
+    {
+      "key": "cask",
+      "value": "チャーしたホワイトオークの樽で熟成後、ポートワインを寝かせた樽で仕上げ",
+      "product": "Isaac Bowman"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bowman Brothers",
+      "note": "Virginia Straight Bourbon Whiskey、スモールバッチ"
+    },
+    {
+      "name": "Isaac Bowman",
+      "abv": "46%",
+      "note": "Virginia Straight Bourbon Whiskey。ポート樽仕上げ（92プルーフ）"
+    },
+    {
+      "name": "10-Year Cask Strength",
+      "age": "10年",
+      "note": "Virginia Straight Bourbon Whiskey"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distillery",
+      "publisher": "A. Smith Bowman Distillery 公式サイト",
+      "url": "https://asmithbowman.com/distillery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "maker",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.still",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Spirits",
+      "publisher": "A. Smith Bowman Distillery 公式サイト",
+      "url": "https://asmithbowman.com/spirits/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Isaac Bowman",
+      "publisher": "A. Smith Bowman Distillery 公式サイト",
+      "url": "https://asmithbowman.com/isaac-bowman/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "A. Smith Bowman Distillery（トップページ）",
+      "publisher": "A. Smith Bowman Distillery 公式サイト",
+      "url": "https://www.asmithbowman.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.distillation",
+        "spec.still",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップページは取得できたが、年齢確認の表示がある可能性。回答はしていない。創業年は出典に無く、1934年は蒸溜所を建てた年として記載。Sazerac社との関係は出典で所有と明記されず、owners は書かず。『World's Best Bourbon』等の受賞・『ヴァージニア最古』の自称は書かず。コア商品の区分は spirits ページに明示が無いため、限定・実験的リリース（Abraham Bowman、John J. Bowman シングルバレル等）は除外。",
+  "updated": "2026-12-24"
+}

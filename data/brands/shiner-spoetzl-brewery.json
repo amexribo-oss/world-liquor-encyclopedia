@@ -1,0 +1,116 @@
+{
+  "id": "shiner-spoetzl-brewery",
+  "name": "シャイナー（スポエッツル・ブルワリー）",
+  "nameEn": "Shiner (Spoetzl Brewery)",
+  "kana": "しゃいなー すぽえっつる ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "テキサス州シャイナー",
+  "maker": "Spoetzl Brewery",
+  "founded": {
+    "year": 1909,
+    "what": "公式サイトが「Since 1909」とし、ドイツ系・チェコ系の移民が自噴井の上にブリキ小屋のブルワリーを建てたとする年"
+  },
+  "abv": {
+    "value": "4.4%",
+    "product": "Shiner Bock"
+  },
+  "summary": "テキサス州シャイナーのブルワリー。公式サイトによると、1909年に始まり、Shiner Bock、Shiner Light、Shiner Premium などを造っている。",
+  "history": "公式サイトによると、1909年にシャイナーのドイツ系・チェコ系の移民が、故郷の味を求めて2階建てのブリキ小屋のブルワリーを自噴井の上に建てた。1914年にドイツ出身のブルワー、コスモス・スポエッツルを迎え、1950年に彼の娘セシル（愛称ミス・セリー）が所有者となった。2023年には新しい蒸溜所を開き、スピリッツも造り始めた。",
+  "production": "公式サイトによると、ブルワリーはもともと自噴井の水を使ったビールから始まり、スピリッツにもビールと同じ麦芽と自噴井の水を使っている。公式サイトが挙げる Shiner Bock の原料は、ローストした大麦麦芽とドイツのスペシャルティ・ホップ。",
+  "taste": "公式の商品ページは、Shiner Bock をローストした麦芽の風味のアンバー・ラガーで、すいすい飲める味わいと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカン・スタイルのアンバー・ラガー",
+      "product": "Shiner Bock"
+    },
+    {
+      "key": "ibu",
+      "value": "13",
+      "product": "Shiner Bock"
+    },
+    {
+      "key": "malt",
+      "value": "ローストした大麦麦芽",
+      "product": "Shiner Bock"
+    },
+    {
+      "key": "hops",
+      "value": "ドイツのスペシャルティ・ホップ",
+      "product": "Shiner Bock"
+    },
+    {
+      "key": "water",
+      "value": "自噴井（アーテジアン・ウェル）の水"
+    }
+  ],
+  "products": [
+    {
+      "name": "Shiner Bock",
+      "abv": "4.4%",
+      "note": "アメリカン・スタイルのアンバー・ラガー。IBU 13。もとは季節品で、1973年から通年で求められるようになったと公式サイトが記す"
+    },
+    {
+      "name": "Shiner Light",
+      "abv": "4.2%",
+      "note": "ライトで軽快なラガー。IBU 9"
+    },
+    {
+      "name": "Shiner Premium",
+      "abv": "4.4%",
+      "note": "1909年の原型のレシピに着想を得たゴールデン・ラガー。IBU 13"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1950,
+      "what": "コスモス・スポエッツルの死後、娘のセシル（愛称ミス・セリー）が所有者となり、1960年代後半まで経営した"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shiner（トップページ）",
+      "publisher": "Spoetzl Brewery（Shiner）公式サイト",
+      "url": "http://www.shiner.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Brewery",
+      "publisher": "Spoetzl Brewery（Shiner）公式サイト",
+      "url": "https://shiner.com/brewery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "founded",
+        "owners",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Mainstays",
+      "publisher": "Spoetzl Brewery（Shiner）公式サイト",
+      "url": "https://shiner.com/beer-category/mainstays/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（21歳以上）が出たが回答せず、本文は取得できた。『テキサス最古の独立系ブルワリー』『100年以上』などの自称、受賞（Trophy Room）、禁酒法時代の『伝説』は書かず。フレーバー系・季節品（Ruby Redbird、Prickly Pear、Oktoberfest など）は products から省略。Gambrinus 社との関係は出典で所有と明記されず owners に書かず。",
+  "updated": "2026-12-24"
+}

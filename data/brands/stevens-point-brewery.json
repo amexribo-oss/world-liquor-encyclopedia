@@ -1,0 +1,163 @@
+{
+  "id": "stevens-point-brewery",
+  "name": "スティーブンス・ポイント・ブルワリー",
+  "nameEn": "Stevens Point Brewery",
+  "kana": "すてぃーぶんす ぽいんと ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ウィスコンシン州スティーブンスポイント",
+  "maker": "Stevens Point Brewery",
+  "founded": {
+    "year": 1857,
+    "what": "公式サイトの沿革が、フランク・ウェールとジョージ・ルーダーによるスティーブンス・ポイント・ブルワリーの設立を記す年"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Point Special Lager"
+  },
+  "summary": "ウィスコンシン州スティーブンスポイントのブルワリー。公式サイトは「1857年から」とし、Point Special Lager を1857年からのフラッグシップと紹介している。",
+  "history": "公式サイトの沿革によると、1857年にフランク・ウェールとジョージ・ルーダーがスティーブンス・ポイント・ブルワリーを設立した。1908年に機械式冷却を導入し、1986年にはケン・シビルスキーが支配持分を購入。2002年にはシカゴのバートン・ビアーズが売却し、ウィスコンシン州の所有に戻ったと記す。",
+  "production": "公式サイトの沿革によると、2012年に発酵タンク9基などの増設で年間12万バレルの能力となり、2013年に2基目の仕込み釜、ユニタンク16基、穀物の自動搬送装置、新しい缶充填機などで15万バレルになった。2023年5月には「ジェームズ＆スージー・ウィーチマン・ブリューハウス」が開業した。",
+  "taste": "公式の商品ページは、Point Special Lager をバランスのよいフルボディの、クラシックなアメリカン・スタイルのラガーで、ホップの香りがあると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "クラシック・アメリカン・スタイル・ラガー",
+      "product": "Point Special Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "9",
+      "product": "Point Special Lager"
+    },
+    {
+      "key": "style",
+      "value": "アンバー・ラガー",
+      "product": "Amber Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "14",
+      "product": "Amber Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "8",
+      "product": "Point Light"
+    }
+  ],
+  "products": [
+    {
+      "name": "Point Special Lager",
+      "abv": "4.8%",
+      "note": "クラシック・アメリカン・スタイル・ラガー。公式サイトは通年の銘柄とし、IBU 9"
+    },
+    {
+      "name": "Amber Lager",
+      "abv": "4.9%",
+      "note": "アンバー・ラガー。IBU 14"
+    },
+    {
+      "name": "Point Light",
+      "abv": "4%",
+      "note": "ライト・ビール。IBU 8"
+    },
+    {
+      "name": "Cream Ale",
+      "note": "公式サイトのトップページが通年の銘柄として載せる"
+    },
+    {
+      "name": "Drop Dead Blonde",
+      "note": "ブロンド・エール。トップページが通年の銘柄として載せる"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1986,
+      "what": "ケン・シビルスキーが支配持分を購入"
+    },
+    {
+      "year": 1992,
+      "what": "ケン・シビルスキーがブルワリーを売却（1995年7月1日まで社長として移行期を務めた）"
+    },
+    {
+      "year": 2002,
+      "what": "シカゴのバートン・ビアーズが売却し、ウィスコンシン州の所有に戻る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Stevens Point Brewery 公式サイト",
+      "url": "https://www.pointbeer.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "founded",
+        "area",
+        "maker",
+        "owners"
+      ]
+    },
+    {
+      "title": "Stevens Point Brewery（トップページ）",
+      "publisher": "Stevens Point Brewery 公式サイト",
+      "url": "https://www.pointbeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Stevens Point Brewery 公式サイト",
+      "url": "https://www.pointbeer.com/beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Point Special Lager",
+      "publisher": "Stevens Point Brewery 公式サイト",
+      "url": "https://www.pointbeer.com/beer/point-special-lager/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "summary",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Amber Lager",
+      "publisher": "Stevens Point Brewery 公式サイト",
+      "url": "https://www.pointbeer.com/beer/amber-lager/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Point Light",
+      "publisher": "Stevens Point Brewery 公式サイト",
+      "url": "https://www.pointbeer.com/beer/point-light/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "『26 Awards』『Original Wisconsin Ten Pointer』等の評価・愛称、ソーダやノンアルコール、季節ビールは載せず。ビール一覧ページに年間・季節の区別は無く、トップページの Year-Round 欄と Point Special の個別ページで通年と確認できたものだけ products に入れた。",
+  "updated": "2026-12-24"
+}

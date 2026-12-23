@@ -1,0 +1,125 @@
+{
+  "id": "tamworth-distilling",
+  "name": "タムワース・ディスティリング",
+  "nameEn": "Tamworth Distilling",
+  "kana": "たむわーす でぃすてぃりんぐ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ニューハンプシャー州タムワース",
+  "maker": "Tamworth Distilling",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトが、スティーブン・グラッセが Tamworth Distilling & Mercantile をタムワース村で立ち上げたとする年"
+  },
+  "abv": {
+    "value": "46%",
+    "product": "Old Hampshire White Mountain Single Malt Whiskey"
+  },
+  "summary": "ニューハンプシャー州タムワース村の蒸溜所。公式サイトは、スクラッチから造るスピリッツと地元の食材にこだわるとし、敷地の庭で育てたボタニカルも使うと説明している。",
+  "history": "公式サイトによると、スティーブン・グラッセが2015年にニューハンプシャー州タムワース村で Tamworth Distilling & Mercantile を立ち上げた。グラッセは、この地域の超越主義の歴史と農業の伝統に着想を得たという。",
+  "production": "公式サイトによると、穀物は敷地内で挽いてから蒸溜する。ケンタッキー州のヴァンドーム製の250ガロンのカスタム蒸溜器は、ブランデー用ヘルメット、ウイスキー用カラム、ジン用バスケット、精留カラムを備える。水はオシピー層状帯水層から引き、熟成はケンタッキーのケルヴィン・クーパレッジの樽や一部のワイン樽で保税倉庫に置き、瓶詰めはタムワースで手作業で行うとしている。",
+  "taste": "公式の商品ページは、Apiary Gin を、ポプラの芽に由来する甘く熟した松の風味とハチミツのような質感があり、鋭さや辛さのない常緑樹の風味と説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ヴァンドーム製の250ガロンのカスタム蒸溜器（ブランデー用ヘルメット、ウイスキー用カラム、ジン用バスケット、精留カラム付き）"
+    },
+    {
+      "key": "water",
+      "value": "オシピー層状帯水層の水"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー、バルサムポプラの芽、パインロジン、レッドクローバー",
+      "product": "Apiary Gin"
+    },
+    {
+      "key": "malt",
+      "value": "ニューハンプシャー州ペナクックのモリル農場産の大麦を、マサチューセッツ州ハドリーのバレー・モルトで製麦",
+      "product": "Old Hampshire White Mountain Single Malt Whiskey"
+    },
+    {
+      "key": "cask",
+      "value": "アップルブランデー樽で一部を熟成し、6年のChocorua Rye の樽とオロロソ・シェリーのバットで仕上げ",
+      "product": "Old Hampshire White Mountain Single Malt Whiskey"
+    },
+    {
+      "key": "age",
+      "value": "4年以上のウイスキーのブレンド",
+      "product": "Old Hampshire White Mountain Single Malt Whiskey"
+    }
+  ],
+  "products": [
+    {
+      "name": "Apiary Gin",
+      "abv": "46%",
+      "note": "ジン。ボタニカルはジュニパーベリー、バルサムポプラの芽、パインロジン、レッドクローバー（92プルーフ）"
+    },
+    {
+      "name": "Old Hampshire White Mountain Single Malt Whiskey",
+      "abv": "46%",
+      "age": "4年以上",
+      "note": "シングルモルト・ウイスキー（92プルーフ）"
+    },
+    {
+      "name": "Chocorua Straight Rye",
+      "note": "トップページがベストセラーとして載せる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tamworth Distilling（トップページ）",
+      "publisher": "Tamworth Distilling 公式サイト",
+      "url": "http://tamworthdistilling.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Learn",
+      "publisher": "Tamworth Distilling 公式サイト",
+      "url": "https://tamworthdistilling.com/learn",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.still",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Apiary Gin",
+      "publisher": "Tamworth Distilling 公式サイト",
+      "url": "https://tamworthdistilling.com/spirits/apiary-gin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Old Hampshire White Mountain Single Malt Whiskey",
+      "publisher": "Tamworth Distilling 公式サイト",
+      "url": "https://tamworthdistilling.com/spirits/old-hampshire-white-mountain-single-malt-whiskey/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.malt",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（21歳以上）が出たが回答せず、本文は取得できた。商品ページに含まれる雑誌の点数（88点）は書かず。商品は約80種あり、ここではベストセラー欄に載る定番から詳細を確認できた2点＋名前のみ1点。ヘンドリックス・ジン等への関与の記述は評価的なため書かず。",
+  "updated": "2026-12-24"
+}
