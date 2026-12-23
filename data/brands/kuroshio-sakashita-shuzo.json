@@ -1,0 +1,128 @@
+{
+  "id": "kuroshio-sakashita-shuzo",
+  "name": "黒潮（坂下酒造）",
+  "nameEn": "Kuroshio (Sakashita Shuzo)",
+  "kana": "くろしお さかしたしゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "東京都八丈島八丈町",
+  "maker": "坂下酒造有限会社",
+  "abv": {
+    "value": "25%",
+    "product": "黒潮"
+  },
+  "summary": "東京都八丈島の坂下酒造有限会社の焼酎。公式サイトの商品紹介には、単式蒸留焼酎の「黒潮」のほか、「黄八丈」「JONNALIE」が載っている。",
+  "history": "公式サイトによると、坂下酒造有限会社は東京都八丈島八丈町三根に所在する。同サイトのお知らせには、2020年12月にWEBサイトを公開したとの記載がある。",
+  "production": "公式サイトの製造風景のページによると、麹菌を種付けした麦麹を回転ドラムから三角棚へ移し、約42時間かけて麹をつくる。麦の二次醪は2週間から20日かけて発酵させ、完熟した醪の度数は約18％で、蒸留の初垂れは約75％。蒸留したての原酒は、浮いてくる油を取り除きながら貯蔵熟成する。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦・麦麹・さつま芋（麦90％、さつま芋10％のブレンド）",
+      "product": "黒潮"
+    },
+    {
+      "key": "koji",
+      "value": "麦麹（種付けした麹を約42時間かけてつくる）"
+    },
+    {
+      "key": "distillation",
+      "value": "単式蒸留",
+      "product": "黒潮"
+    },
+    {
+      "key": "fermentation",
+      "value": "麦の二次醪を2週間から20日発酵。完熟した醪の度数は約18％"
+    }
+  ],
+  "products": [
+    {
+      "name": "黒潮",
+      "abv": "25%",
+      "note": "単式蒸留焼酎。原材料は麦・麦麹・さつま芋で、麦90％・さつま芋10％のブレンド。720mlと1800mlの記載がある"
+    },
+    {
+      "name": "黄八丈",
+      "note": "商品紹介ページに700mlとして掲載"
+    },
+    {
+      "name": "JONNALIE",
+      "note": "商品紹介ページに700mlとして掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "坂下酒造 有限会社（トップページ）",
+      "publisher": "坂下酒造有限会社 公式サイト",
+      "url": "https://kuroshio.atukan.com/index.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "坂下酒造有限会社 公式サイト",
+      "url": "https://kuroshio.atukan.com/lineup.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "黒潮",
+      "publisher": "坂下酒造有限会社 公式サイト",
+      "url": "https://kuroshio.atukan.com/kuroshio.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.ingredients",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "製造風景：製麴",
+      "publisher": "坂下酒造有限会社 公式サイト",
+      "url": "https://kuroshio.atukan.com/works1.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "製造風景：二次仕込み",
+      "publisher": "坂下酒造有限会社 公式サイト",
+      "url": "https://kuroshio.atukan.com/works2.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "製造風景：蒸留",
+      "publisher": "坂下酒造有限会社 公式サイト",
+      "url": "https://kuroshio.atukan.com/works3.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "製造風景：貯蔵熟成",
+      "publisher": "坂下酒造有限会社 公式サイト",
+      "url": "https://kuroshio.atukan.com/works4.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年の記載なし。受賞（東京国税局の鑑評会）の記載はあるが載せない。製造風景ページがどの商品の工程かは明記なし（黒潮と断定せず『製造風景のページ』と書いた）。味わいの説明なし（taste null）。同じ八丈島の八丈島酒造・八丈興発は別会社。",
+  "updated": "2026-12-24"
+}

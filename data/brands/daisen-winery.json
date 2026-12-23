@@ -1,0 +1,114 @@
+{
+  "id": "daisen-winery",
+  "name": "大山ワイナリー",
+  "nameEn": "Daisen Winery",
+  "kana": "だいせんわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "鳥取県西伯郡伯耆町",
+  "maker": "大山ワイナリー株式会社",
+  "founded": {
+    "year": 2015,
+    "what": "大山ワイナリー株式会社の設立（2015年8月）"
+  },
+  "summary": "鳥取県西伯郡伯耆町のワイナリー、大山ワイナリー株式会社。公式サイトには、山ぶどうの「富士の夢」や「小公子」、シャルドネなどのワインが載っている。",
+  "history": "公式サイトの会社概要によると、大山ワイナリー株式会社は2015年8月の設立で、事業はブドウの栽培管理と果実酒類（ワイン）の製造・販売。同サイトは、標高300mの伯耆町から大山を一望でき、地元の人と育てたぶどうで醸造に取り組むと説明している。",
+  "production": "公式サイトによると、シャルドネやメルローなどのヨーロッパ品種のほか、マスカットベリーA、山葡萄の「小公子」「富士の夢」を栽培している。収穫したぶどうは直ちに除梗・破砕・圧搾し、赤と白それぞれの工法でタンクに入れて発酵させ、2〜3か月後に樽詰め・瓶詰めして熟成に入る。",
+  "taste": "公式の商品ページは、2024年産のシャルドネを爽やかな酸味の中に濃厚な味わいのある辛口、2024年産の小公子を穏やかなタンニンと山ぶどうらしいキレのある酸味と紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ（2024年産）",
+      "product": "Koharu シャルドネ 2024"
+    },
+    {
+      "key": "grapes",
+      "value": "山ブドウの改良種「小公子」100％（2024年産）",
+      "product": "2024年 Aoi 小公子"
+    },
+    {
+      "key": "fermentation",
+      "value": "収穫後に除梗・破砕・圧搾し、赤と白それぞれの工法でタンク発酵。2〜3か月後に樽詰め・瓶詰め"
+    }
+  ],
+  "products": [
+    {
+      "name": "Koharu シャルドネ 2024",
+      "note": "公式ページに2024年産・750mlと記載。辛口と紹介"
+    },
+    {
+      "name": "2024年 Aoi 小公子",
+      "note": "公式ページに2024年産・750mlと記載。山ブドウの改良種「小公子」100％"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大山ワイナリー（トップページ）",
+      "publisher": "大山ワイナリー株式会社 公式サイト",
+      "url": "https://daisenwinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "大山ワイナリー株式会社 公式サイト",
+      "url": "https://daisenwinery.com/company/index.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "大山ワイナリー",
+      "publisher": "大山ワイナリー株式会社 公式サイト",
+      "url": "https://daisenwinery.com/daisen/index.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "WINE シャルドネ",
+      "publisher": "大山ワイナリー株式会社 公式サイト",
+      "url": "https://daisenwinery.com/wine/Chardonnay/index.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "WINE 小公子",
+      "publisher": "大山ワイナリー株式会社 公式サイト",
+      "url": "https://daisenwinery.com/wine/Shokoshi/index.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "WINE 富士の夢",
+      "publisher": "大山ワイナリー株式会社 公式サイト",
+      "url": "https://daisenwinery.com/wine/Fujinoyume/index.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "度数の記載なし（abv null）。畑の面積（6.5ヘクタール等）は時点つきの記述のため載せない。『山陰有数の規模』などの自称、各ページは取得ツールの要約。限定・年産ごとの商品は年産を明記。価格は書かない。",
+  "updated": "2026-12-24"
+}

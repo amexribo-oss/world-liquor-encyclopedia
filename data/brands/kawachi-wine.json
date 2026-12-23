@@ -1,0 +1,104 @@
+{
+  "id": "kawachi-wine",
+  "name": "河内ワイン",
+  "nameEn": "Kawachi Wine",
+  "kana": "かわちわいん",
+  "type": "wine",
+  "country": "jp",
+  "area": "大阪府羽曳野市駒ヶ谷",
+  "maker": "株式会社河内ワイン",
+  "founded": {
+    "year": 1934,
+    "what": "果実酒製造免許を取得し「金徳屋洋酒醸造元」を設立（昭和9年10月1日）"
+  },
+  "summary": "大阪府羽曳野市のワイナリー、株式会社河内ワインのワイン。公式サイトの商品ページには、デラウェアやマスカットベリーA、シャルドネ、メルローなどの品種名を付けたワインが「金徳葡萄酒」「KIEI」「KONTOKUYA」などのシリーズで並ぶ。",
+  "history": "公式の会社概要によると、昭和9年の室戸台風でぶどう棚が大きな被害を受けた際、創業者の金銅徳一が農業振興策としてワインづくりを提案・実践し、同年10月1日に果実酒製造免許を取得して「金徳屋洋酒醸造元」を設立した。昭和53年に河内産ぶどう100％の「河内ワイン」の製造販売を始め、平成8年に株式会社河内ワインを設立している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "デラウェア",
+      "product": "金徳葡萄酒 デラウェア"
+    },
+    {
+      "key": "grapes",
+      "value": "マスカットベリーA",
+      "product": "金徳葡萄酒 マスカットベリーＡ"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "金徳葡萄酒 シャルドネ"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロー",
+      "product": "金徳葡萄酒 メルロー"
+    },
+    {
+      "key": "cask",
+      "value": "樽熟成（シャルドネ・メルロー・カベルネソーヴィニヨン）、樽発酵（マスカットベリーA）",
+      "product": "KONTOKUYA シリーズ"
+    }
+  ],
+  "products": [
+    {
+      "name": "金徳葡萄酒 デラウェア",
+      "note": "品種はデラウェア。750mlと1800mlの記載がある"
+    },
+    {
+      "name": "金徳葡萄酒 マスカットベリーＡ",
+      "note": "品種はマスカットベリーA。750mlと1800mlの記載がある"
+    },
+    {
+      "name": "金徳葡萄酒 シャルドネ",
+      "note": "品種はシャルドネ"
+    },
+    {
+      "name": "KIEI 駒ヶ谷デラウェア",
+      "note": "品種はデラウェア"
+    },
+    {
+      "name": "KONTOKUYA シャルドネ 樽熟成 2020",
+      "note": "ヴィンテージ2020と表記"
+    }
+  ],
+  "sources": [
+    {
+      "title": "株式会社河内ワイン（トップページ）",
+      "publisher": "株式会社河内ワイン 公式サイト",
+      "url": "http://www.kawachi-wine.co.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "COMPANY（会社概要）",
+      "publisher": "株式会社河内ワイン 公式サイト",
+      "url": "http://www.kawachi-wine.co.jp/company.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "WINE（ワイン商品一覧）",
+      "publisher": "株式会社河内ワイン 公式サイト",
+      "url": "http://www.kawachi-wine.co.jp/wine.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "商品ページに度数・説明文の記載なし（abv/taste null）。ワイナリー見学ページにも醸造・畑の説明なし（production null）。品種は商品名に含まれるもののみ記録。限定品・90周年記念ボトル・ギフトセットは載せない。梅酒・ジュースも扱う。『80年余年』の表記があるが創業年の根拠にはせず、会社概要の昭和9年を採用。",
+  "updated": "2026-12-24"
+}
