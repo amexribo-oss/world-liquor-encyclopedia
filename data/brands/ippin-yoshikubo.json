@@ -1,0 +1,77 @@
+{
+  "id": "ippin-yoshikubo",
+  "name": "一品（吉久保酒造）",
+  "nameEn": "Ippin (Yoshikubo Shuzo)",
+  "kana": "いっぴん",
+  "type": "sake",
+  "country": "jp",
+  "area": "茨城県水戸市",
+  "maker": "吉久保酒造株式会社",
+  "summary": "茨城県水戸市の吉久保酒造が造る清酒の銘柄。公式サイトの歴史のページは、水戸の米穀商だった吉久保清三郎が造り酒屋に転じたことを沿革の始まりに挙げている。",
+  "history": "公式サイトの歴史のページによると、寛政二年ごろ、水戸穀町（現在の本六町目）の米穀商だった吉久保清三郎が、米と水のよさから酒造りに適すると考えて造り酒屋に転じた。明治初期に銘柄を「いっぴん」に絞り込み、昭和27年（1952年）に株式会社に改組したと記している。",
+  "specs": [],
+  "products": [
+    {
+      "name": "純米吟醸 一品",
+      "note": "公式サイトの商品一覧に載る商品名"
+    },
+    {
+      "name": "純米酒 一品",
+      "note": "公式サイトの商品一覧に載る商品名"
+    },
+    {
+      "name": "大吟醸一品",
+      "note": "公式サイトの商品一覧に載る商品名"
+    },
+    {
+      "name": "純米吟醸 備前雄町",
+      "note": "公式サイトの商品一覧に載る商品名"
+    },
+    {
+      "name": "サバデシュ（鯖専用）",
+      "note": "公式サイトの商品一覧が「専用日本酒」の区分に載せる商品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IPPIN 吉久保酒造（トップページ）",
+      "publisher": "吉久保酒造 公式サイト",
+      "url": "https://www.ippin.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker"
+      ]
+    },
+    {
+      "title": "歴史",
+      "publisher": "吉久保酒造 公式サイト",
+      "url": "https://www.ippin.co.jp/jp/company/history.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "吉久保酒造 公式サイト",
+      "url": "https://www.ippin.co.jp/jp/items/index.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "吉久保酒造 公式サイト",
+      "url": "https://www.ippin.co.jp/jp/company/index.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト。所在地は歴史ページの水戸穀町の記述と、検索結果の紹介（水戸市）による（会社概要ページは未読）。創業年は「頃は寛政二年」とあり創業年として明記されていないため founded は null。仕込・醸造ページは一般的な日本酒の造り方の説明で銘柄固有でないため production に使っていない。商品一覧は商品名・容量・価格のみ（価格は載せない）。情報は薄め。",
+  "updated": "2026-12-23"
+}
