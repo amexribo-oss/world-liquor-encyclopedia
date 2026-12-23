@@ -1,0 +1,89 @@
+{
+  "id": "seppeltsfield",
+  "name": "セッペルツフィールド",
+  "nameEn": "Seppeltsfield",
+  "kana": "せっぺるつふぃーるど",
+  "type": "wine",
+  "country": "au",
+  "area": "南オーストラリア州バロッサ・ヴァレー（セッペルツフィールド）",
+  "maker": "Seppeltsfield Wines Pty Ltd",
+  "founded": {
+    "year": 1851,
+    "what": "バロッサ・ヴァレーでの創設（公式サイトの年表の表記は「Established in the Barossa Valley」）"
+  },
+  "summary": "南オーストラリア州バロッサ・ヴァレーのワイナリー兼エステート。公式サイトによると、赤・白・ロゼ・スパークリングのスティルワインと酒精強化ワインを扱い、1878年から毎年1つのヴィンテージのトウニー（Tawny）を取り分けるセンテニアル・コレクションを持つ。",
+  "history": "公式サイトの沿革によると、シレジア出身のジョセフ・セッペルトがヌリオオタ郡の158エーカーを購入してセッペルツフィールドと名づけ、当初はタバコ栽培を考えていた。1878年にセンテニアル・セラーが建てられ、1985年にB Seppelt & Sonsが売却されたのち、エステートは2007年に民間所有に戻ったとされる。",
+  "production": "公式サイトによると、1855年にグルナッシュがグレート・テラスト・ヴィンヤードにブッシュヴァインとして植えられ、1958年に等高線に沿った列で植え替えられた。1888年に丘の斜面に造られたグラビティ・セラーは重力でぶどうを移して穏やかに扱う設計で、2010年ヴィンテージに復活して現在はスティルワインに使われる。センテニアル・セラーでは毎年1つのシングルヴィンテージのトウニーを取り分ける。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "グルナッシュ（グレート・テラスト・ヴィンヤードに1855年植樹のブッシュヴァイン。1958年に等高線に沿った列で植え替え）"
+    },
+    {
+      "key": "style",
+      "value": "パラ・トウニー（Para Tawny）などの酒精強化ワイン。センテニアル・コレクションは1878年から各年のシングルヴィンテージ・トウニー"
+    }
+  ],
+  "products": [
+    {
+      "name": "Centennial Collection（センテニアル・コレクション）",
+      "note": "公式サイトによると、1878年から現在の年までの各年のトウニーが揃う"
+    },
+    {
+      "name": "Para Vintage Tawny（1920・1921・1922年のヴィンテージ）",
+      "note": "公式サイトのトップページに掲載されていた"
+    },
+    {
+      "name": "Fortified Collection（酒精強化ワイン）",
+      "note": "公式サイトはパラ・トウニー、熟成リリース、セラー・クラシックスを挙げる"
+    },
+    {
+      "name": "Still Wines（スティルワイン）",
+      "note": "公式サイトは赤・白・ロゼ・スパークリングと説明"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1985,
+      "what": "B Seppelt & Sons が売却された（公式サイトの沿革）"
+    },
+    {
+      "year": 2007,
+      "what": "エステートが民間所有に戻った（公式サイトの沿革。同じページの別の箇所では2009年にウォーレン・ランドールが筆頭株主になったともある）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Seppeltsfield（トップページ）",
+      "publisher": "Seppeltsfield 公式サイト",
+      "url": "https://seppeltsfield.com.au/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Seppeltsfield 公式サイト",
+      "url": "https://seppeltsfield.com.au/pages/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "owners",
+        "founded",
+        "spec.grapes",
+        "spec.style",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトの年齢確認は出ず本文を取得できた。『World's 50 Best Vineyards』『Best Tourism Winery』『世界で唯一』などの評価・順位の主張、価格は載せていない。年表の2007年と2009年のずれは owners に注記。",
+  "updated": "2026-12-24"
+}

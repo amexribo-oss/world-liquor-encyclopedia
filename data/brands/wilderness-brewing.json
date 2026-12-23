@@ -1,0 +1,65 @@
+{
+  "id": "wilderness-brewing",
+  "name": "ウィルダネス・ブルーイング",
+  "nameEn": "Wilderness Brewing",
+  "kana": "うぃるだねす ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "クライストチャーチ",
+  "summary": "クライストチャーチにある、夫婦で営む小規模な「ナノ・ブルワリー」。公式サイトによると、混合発酵や酵母を前面に出したビール、果実を加えたサワーエールなどを手がける。",
+  "history": "公式サイトによると、オリとハンナの夫婦が営むナノ・ブルワリーで、2017年から稼働している。",
+  "production": "公式サイトによると、300Lのシステムで仕込み、冬には自然発酵のビールを造る。ターンバル・マッシュと熟成ホップを使った長時間の煮沸を行い、麦汁をクールシップで一晩置いて翌日に2つの樽へ詰め、樽で1〜3年寝かせる。混合発酵のビールは瓶内でさらに3〜6か月熟成させ、瓶詰めとラベル貼りは手作業で行うと説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "混合発酵・自然発酵（冬に仕込み、麦汁をクールシップで一晩置いて樽へ）"
+    },
+    {
+      "key": "cask",
+      "value": "自然発酵のビールは樽で1〜3年（スタイルや使う酵母・微生物による）"
+    },
+    {
+      "key": "hops",
+      "value": "冬の自然発酵の仕込みには熟成ホップを使う"
+    }
+  ],
+  "products": [
+    {
+      "name": "Wit's End",
+      "note": "East Coast Wit（公式サイトのトップページに掲載）"
+    },
+    {
+      "name": "Maple Macchiato",
+      "note": "メープルシロップとトーストしたココナッツを加えたコーヒー・ミルクスタウト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wilderness Brewing（トップページ）",
+      "publisher": "Wilderness Brewing 公式サイト",
+      "url": "https://wildernessbrewing.co.nz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Wilderness Brewing 公式サイト",
+      "url": "https://wildernessbrewing.co.nz/pages/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "ビール一覧ページ（/collections/beer）は 429 で読めず、再試行していない。ABVは出典に無し。Russet 2026（2026年の樽詰めと思われる品）は載せていない。",
+  "updated": "2026-12-24"
+}

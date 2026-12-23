@@ -1,0 +1,70 @@
+{
+  "id": "hazendal",
+  "name": "ハーゼンダル",
+  "nameEn": "Hazendal",
+  "kana": "はーぜんだる",
+  "type": "wine",
+  "country": "za",
+  "area": "ステレンボッシュ（ボッテラリー・ヒルズ）",
+  "founded": {
+    "year": 1699,
+    "what": "エステートの設立（公式サイトは「established in 1699」と記述）"
+  },
+  "summary": "ステレンボッシュのボッテラリー・ヒルズにあるワイン・エステート。公式サイトによると、南アフリカでも古いワイン農場のひとつで、スパークリング（キャップ・クラシック）、白、ロゼ、赤を造っている。",
+  "history": "公式サイトによると、エステートは1699年に設立された歴史ある農場で、庭園は造園家のレオン・クルーゲが手がけた。ワインづくりを率いるセラーマスターはキアラ・スコット・ファーマーと紹介されている。",
+  "production": "公式サイトによると、手摘みで収穫し、ミニマル・インターベンション（最小限の介入）でテロワールを映すワインを目指す。慣行栽培から有機栽培への移行を進めており、2030年までの有機認証取得を目標とする。2026年には13品種の白のフィールド・ブレンド用に2.8ヘクタールを植える、と記している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "2026年に植える白のフィールド・ブレンドは13品種（2.8ヘクタール）。他の品種名は公式サイトの本文に無い"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cap Classique（スパークリング）",
+      "note": "ワイン・ヴィンヤードのページが挙げるレンジ"
+    },
+    {
+      "name": "White wine（白）",
+      "note": "同上のレンジ"
+    },
+    {
+      "name": "Rosé（ロゼ）",
+      "note": "同上のレンジ"
+    },
+    {
+      "name": "Red wine（赤）",
+      "note": "同上のレンジ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hazendal（トップページ）",
+      "publisher": "Hazendal 公式サイト",
+      "url": "https://www.hazendal.co.za/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Wine & Vineyards",
+      "publisher": "Hazendal 公式サイト",
+      "url": "https://www.hazendal.co.za/wine-vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "area",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "個別のワイン名・品種・ABVは公式サイトの本文に無く、画像ファイル名のみのものは使っていない。『受賞歴のあるセラーマスター』の受賞は書かず。",
+  "updated": "2026-12-24"
+}

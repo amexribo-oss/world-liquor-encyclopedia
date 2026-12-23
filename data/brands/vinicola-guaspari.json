@@ -1,0 +1,79 @@
+{
+  "id": "vinicola-guaspari",
+  "name": "ヴィニコラ・グアスパリ",
+  "nameEn": "Vinícola Guaspari",
+  "kana": "ゔぃにこら ぐあすぱり",
+  "type": "wine",
+  "country": "br",
+  "area": "エスピリトサント・ド・ピニャル",
+  "founded": {
+    "year": 2008,
+    "what": "最初のワインを造った年（公式サイトは「2008年に最初のワインを造った」と記述）"
+  },
+  "summary": "ブラジルのエスピリトサント・ド・ピニャルにある、ブドウ畑とワイナリー。公式サイトによると、ワインのほか、同じ土地のコーヒー、オリーブオイル、茶も扱う。",
+  "history": "公式サイトによると、農家出身の一家が伝統的にコーヒー産地だったこの地域に2001年に来て、ブドウ栽培に適した条件を見つけた。2006年にフランス系品種の苗木で最初のブドウを6ヘクタールに植え、2008年に最初のワインを職人的な方法（artesanal）で造った。",
+  "production": "公式サイトによると、畑は高地（terras altas）にあり、土地は花崗岩質で、現在は自社の畑が50ヘクタールある。Porcellino の白と赤はステンレスタンクで、赤の多くと一部の白はフレンチオークの樽で8〜32か月熟成させる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "アルバリーニョ、ソーヴィニヨン・ブラン、シラー、ヴィオニエ、セミヨン、カベルネ・フラン、カベルネ・ソーヴィニヨン、ピノ・ノワール（ネットショップに載る品種）"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオーク（ワインにより8〜32か月）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vale da Pedra Tinto",
+      "note": "シラー。ショップに載っていた2023年産はフレンチオークで8か月"
+    },
+    {
+      "name": "Syrah Vista da Serra",
+      "note": "ショップに載っていた2022年産はフレンチオークで18か月"
+    },
+    {
+      "name": "Terroir Pinot Noir",
+      "note": "ショップに載っていた2022年産はフレンチオークで13か月"
+    },
+    {
+      "name": "Porcellino Branco",
+      "note": "アルバリーニョとソーヴィニヨン・ブラン、2025年産はステンレスで4か月。ウルグアイのカネロネスのぶどうを使うと表記"
+    },
+    {
+      "name": "Rosé",
+      "note": "シラー。2025年産は直接プレス方式"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vinícola Guaspari（ショップ・トップページ）",
+      "publisher": "Vinícola Guaspari 公式サイト",
+      "url": "http://www.vinicolaguaspari.com.br/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Quem somos",
+      "publisher": "Vinícola Guaspari 公式サイト",
+      "url": "https://www.vinicolaguaspari.com.br/quem-somos/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "ショップのページ。価格は載せていない。公式の『Hoje 50ヘクタールの自社畑から全ワインを造る』と Porcellino Branco のカネロネス産ぶどうの表記が食い違うため後者を product の注記に限定。maker は会社名の記載を確認できず null。",
+  "updated": "2026-12-24"
+}

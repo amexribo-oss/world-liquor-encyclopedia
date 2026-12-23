@@ -1,0 +1,62 @@
+{
+  "id": "gage-roads-brewing",
+  "name": "ゲージ・ローズ・ブリュー・カンパニー",
+  "nameEn": "Gage Roads Brew Co",
+  "kana": "げーじ ろーず ぶりゅー かんぱにー",
+  "type": "beer",
+  "country": "au",
+  "area": "パルミラ／フリーマントル（Freo Brewery）",
+  "maker": "Gage Roads Brew Co",
+  "summary": "公式サイトによると、20年以上にわたってクラフトビールとサイダーを造ってきた醸造会社。フリーマントルのウォーターフロントにある A Shed に Freo Brewery を構える。",
+  "history": "公式サイトによると、社名はロットネスト島とフリーマントルを隔てる海域にちなむ。創業者のジョン・フーデメーカーは現在も専務取締役（Managing Director）を務め、創業時から在籍するアーロン・ヒアリーは戦略・ブランド・ホスピタリティ担当の取締役を務める。",
+  "production": "公式サイトは、通年のビールとサイダーを「ナチュラルで、ドライホップ、ろ過なし」と説明している。限定リリースは年2回出るとしている。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "通年のビールとサイダーは無ろ過（公式サイトの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Huey",
+      "note": "公式サイトのトップページは「Coastal Mid」と表記し、355mL缶でも販売すると案内している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gage Roads Brew Co（トップページ）",
+      "publisher": "Gage Roads Brew Co 公式サイト",
+      "url": "https://gageroads.com.au/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Gage Roads Brew Co 公式サイト",
+      "url": "https://gageroads.com.au/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Year-round beers",
+      "publisher": "Gage Roads Brew Co 公式サイト",
+      "url": "https://gageroads.com.au/our-beers/year-round-beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く書かず。ABVは出典に無し。親会社 Good Drinks・従業員持株20%は公式の自己説明にあるが所有の変化ではないため owners には入れず。Freo Brewery の A Shed 『100年』は建物の話。",
+  "updated": "2026-12-24"
+}

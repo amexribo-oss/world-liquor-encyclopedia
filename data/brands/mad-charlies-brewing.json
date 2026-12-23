@@ -1,0 +1,96 @@
+{
+  "id": "mad-charlies-brewing",
+  "name": "マッド・チャーリーズ・ブルーイング",
+  "nameEn": "Mad Charlie's Brewing Co.",
+  "kana": "まっど ちゃーりーず ぶるーいんぐ",
+  "type": "beer",
+  "country": "cl",
+  "area": "ロス・リオス州バルディビア",
+  "maker": "Mad Charlie's Brewing Co.",
+  "founded": {
+    "year": 2023,
+    "what": "醸造所の創業（公式サイトは「Valdivia nos vio nacer en 2023」「fundada en 2023」と記述）"
+  },
+  "summary": "チリ南部バルディビアの独立系クラフトビール醸造所。公式サイトによると、ヘイジーIPA、ウェストコーストIPA、アイリッシュ・レッドエール、ヴァイツェン、インペリアル・スタウトなどの定番スタイルと、ノンアルコールのアンバーを造る。",
+  "history": "公式サイトによると、バルディビアで2023年に始まった。醸造責任者（マエストロ・セルベセーロ）は生化学者のカルロス・カルテスで、ディエゴ・メサがゼネラルマネージャー（Gerente general）を務める。",
+  "production": "公式サイトによると、ビールはろ過も低温殺菌もせず、ホップの揮発性の香りと生きた酵母を残す。温度管理したレシピで、スタイルごとの酵母（ノンアルコールには Pinnacle Low Alcohol、ヘイジーIPAには London Ale III、ウェストコーストIPAには US-05）を使い、ピルスナーと特殊麦芽、アメリカ産のシトラ、モザイク、センテニアル、シムコー、サブロのホップを用いると説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "Pinnacle Low Alcohol（ノンアルコール）、London Ale III（ヘイジーIPA）、US-05（ウェストコーストIPA）"
+    },
+    {
+      "key": "hops",
+      "value": "アメリカ産のシトラ、モザイク、センテニアル、シムコー、サブロ"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー麦芽と特殊麦芽"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過なし・低温殺菌なし（公式サイトの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hazy IPA",
+      "note": "公式サイトが定番スタイルとして挙げる"
+    },
+    {
+      "name": "West Coast IPA",
+      "note": "同上"
+    },
+    {
+      "name": "Irish Red Ale",
+      "note": "同上"
+    },
+    {
+      "name": "Weissbier",
+      "note": "同上"
+    },
+    {
+      "name": "Imperial Stout",
+      "note": "同上"
+    },
+    {
+      "name": "Amber Sin Alcohol",
+      "abv": "0.5%未満",
+      "note": "ノンアルコールのアンバー。公式サイトは「0,5%未満」と表記"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mad Charlie's Brewing Co.（トップページ）",
+      "publisher": "Mad Charlie's 公式サイト",
+      "url": "https://madcharlies.cl/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.yeast",
+        "spec.hops",
+        "spec.malt",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Sobre MAD",
+      "publisher": "Mad Charlie's 公式サイト",
+      "url": "https://madcharlies.cl/pages/cerveceria-artesanal-valdivia",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "area",
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイトのポップアップは割引登録フォームで年齢確認は出ず。『20個の国際メダル』など受賞は書かず。Mad Gin（ジン）は別カテゴリのため載せていない。ノンアルコール品の度数は『0,5%未満』と表記。",
+  "updated": "2026-12-24"
+}

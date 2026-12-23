@@ -1,0 +1,73 @@
+{
+  "id": "waiheke-brewing",
+  "name": "ワイヘケ・ブルーイング",
+  "nameEn": "Waiheke Brewing",
+  "kana": "わいへけ ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "ワイヘケ島（The Heke、64 Onetangi Road）",
+  "summary": "ワイヘケ島で造るビール。公式サイトによると、ニュージーランド産の原料とコロマンデルの帯水層の水を使い、島内の醸造所とタップルームで「正直なビール」を提供している。",
+  "history": "公式サイトによると、創業者はブラジルのサンパウロでパブを20年経営したのちニュージーランドに戻りワイヘケ島に移った。ビールは当初エルア・ロードの小屋で造られていたと説明している。",
+  "production": "公式サイトによると、水はコロマンデルの帯水層から引いたものをほぼそのまま使い、ビール自体に保存料は加えない。",
+  "taste": "公式サイトは、飲みやすく分け合って飲めるセッション向けのビールを目指していると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "コロマンデルの帯水層の水（公式サイトによると、ほとんど手を加えずに使う）"
+    }
+  ],
+  "products": [
+    {
+      "name": "heke Premium Session Lager",
+      "abv": "4.8%"
+    },
+    {
+      "name": "Beached As Pils",
+      "abv": "4.8%"
+    },
+    {
+      "name": "Harry's Hazy Pale Ale",
+      "abv": "5.3%"
+    },
+    {
+      "name": "Laidback IPAye",
+      "abv": "5.5%"
+    },
+    {
+      "name": "The Drei APA",
+      "abv": "6.3%"
+    },
+    {
+      "name": "Whisky Barrel Aged Imperial Porter",
+      "abv": "8.5%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Waiheke Brewing（トップページ）",
+      "publisher": "Waiheke Brewing 公式サイト",
+      "url": "https://www.waihekebrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Waiheke Brewing 公式サイト",
+      "url": "https://www.waihekebrewing.com/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "トップページに『Since 2017』とあるが our-story の『operating for three years』と食い違うため創業年は書かず。maker は会社名の記載が無いため null。ワイヘケ島の醸造所の住所は The Heke（トップページ）。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "cervejaria-campinas",
+  "name": "セルヴェジャリア・カンピーナス",
+  "nameEn": "Cervejaria Campinas",
+  "kana": "せるべじゃりあ かんぴーなす",
+  "type": "beer",
+  "country": "br",
+  "area": "カンピーナス（SP）",
+  "maker": "Cervejaria Campinas",
+  "summary": "ブラジルのカンピーナスのクラフトビール醸造所。公式サイトによると、ピルスナー、ヴァイツェン、スタウト、各種IPAなど多くのスタイルを造り、市内にタップハウスを2店（タッカラル、スイス・パーク）構える。",
+  "history": "公式サイトによると、醸造責任者のカルロス・アルベルト・コロンボ（通称カルロン）は1991年に自宅でビールづくりを始め、ピラシカーバ（SP）で最初の醸造所を15年運営した。その後、兄弟のジョアン・パウロ・コロンボ、友人のラディール・アルマーダ・ネトとともにカンピーナスで新しいクラフトビールの醸造所を開いた。",
+  "production": "公式サイトによると、レシピは麦芽や未発芽の穀物、さまざまな焙燥度、ホップの品種、酵母を組み合わせて作る。原料は輸入で、米国、英国、ドイツ、ベルギー、チェコの産地証明つきとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "German Pilsen（ドイツ式ピルスナー）",
+      "product": "Campinas Pilsen"
+    },
+    {
+      "key": "hops",
+      "value": "チェコ産ホップ",
+      "product": "Campinas Pilsen"
+    },
+    {
+      "key": "malt",
+      "value": "ドイツのピルスナー麦芽",
+      "product": "Campinas Pilsen"
+    },
+    {
+      "key": "ibu",
+      "value": "15",
+      "product": "Campinas Pilsen"
+    },
+    {
+      "key": "hops",
+      "value": "アマリロとギャラクシー（ドライホップ）",
+      "product": "Forasteira IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "50",
+      "product": "Forasteira IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Campinas Pilsen（German Pilsen）",
+      "abv": "4.7%"
+    },
+    {
+      "name": "Legionária Weizen（German Weizen）",
+      "abv": "5.5%",
+      "note": "公式サイトはバナナの香りが先に立ち、クローブも感じられると説明"
+    },
+    {
+      "name": "Andarilha（English Oatmeal Stout）",
+      "abv": "6.0%",
+      "note": "イギリス産ホップ、5種類の麦芽、オーツ片を使うと説明"
+    },
+    {
+      "name": "Forasteira IPA（American IPA）",
+      "abv": "6.4%"
+    },
+    {
+      "name": "American Amber Ale",
+      "abv": "5.3%"
+    },
+    {
+      "name": "IPA Todo Dia（Session IPA）",
+      "abv": "4.4%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cervejaria Campinas（トップページ）",
+      "publisher": "Cervejaria Campinas 公式サイト",
+      "url": "https://www.cervejariacampinas.com.br/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "A Cervejaria Campinas",
+      "publisher": "Cervejaria Campinas 公式サイト",
+      "url": "https://www.cervejariacampinas.com.br/a_cervejaria.php",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Nossos Estilos",
+      "publisher": "Cervejaria Campinas 公式サイト",
+      "url": "https://www.cervejariacampinas.com.br/nossos_estilos.php",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "創業年はページに無く書かず。限定・季節品（Silvestre Sour、Matrioska、Videnz、Summer Fest）は載せていない。公式サイトには18歳以上の注意書きがあるが本文は取得できた。ESBの2017年記念缶も載せていない。",
+  "updated": "2026-12-24"
+}
