@@ -1,0 +1,67 @@
+{
+  "id": "fratelli-wines",
+  "name": "フラテッリ・ワインズ",
+  "nameEn": "Fratelli Wines",
+  "kana": "ふらてっり わいんず",
+  "type": "wine",
+  "country": "in",
+  "area": "マハラシュトラ州 ソラプール地方 アクルジ（Akluj）",
+  "founded": {
+    "year": 2006,
+    "what": "公式サイトが「Fratelliの夢」の始まりとする年"
+  },
+  "summary": "インド、マハラシュトラ州のソラプール地方、アクルジにあるワイナリー。公式サイトによると、240エーカーの畑でサンジョヴェーゼとシャルドネを育て、「インドのテロワールとイタリアの職人技」を掲げる。",
+  "history": "公式サイトによると、構想は2006年に始まり、ワインの銘柄は2007年以降に展開してきた。イタリアのセッチ兄弟と、インドのセクリ兄弟、モヒテ＝パティル兄弟の3組の兄弟が集まって始めたと説明し、トスカーナ出身のピエロ・マージがワイン造りを率いる。",
+  "production": "公式サイトによると、40,000平方フィートの醸造所に、多容量の発酵タンクが70基以上あり、瓶詰め・ラベル貼りのラインや品質を各工程で確認する検査室も備える。熟成の樽はフランス産オークで、製樽元としてDemptosとSauryを挙げている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "サンジョヴェーゼ、シャルドネ（公式サイトの畑の頁が名を挙げる品種）"
+    },
+    {
+      "key": "fermentation",
+      "value": "多容量の発酵タンク70基以上（イタリアから輸入）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークの樽。製樽元はDemptosとSaury"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Vineyards（畑）",
+      "publisher": "Fratelli Wines 公式サイト",
+      "url": "https://fratelliwines.in/blogs/our-story/our-vineyards",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Story of Fratelli（沿革）",
+      "publisher": "Fratelli Wines 公式サイト",
+      "url": "https://fratelliwines.in/blogs/our-story/story-of-fratelli",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Winery（醸造所）",
+      "publisher": "Fratelli Wines 公式サイト",
+      "url": "https://fratelliwines.in/blogs/our-story/our-winery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "ワイン一覧の頁(/collections/wine)は429のため読めず、productsなし。年齢確認の表示（Yes/No）には答えず本文のみ取得。Rights Issue 2026などの投資情報は不使用。",
+  "updated": "2026-12-23"
+}

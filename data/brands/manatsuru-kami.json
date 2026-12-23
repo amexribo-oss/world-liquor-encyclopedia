@@ -1,0 +1,144 @@
+{
+  "id": "manatsuru-kami",
+  "name": "真鶴（田中酒造店）",
+  "nameEn": "Manatsuru (Tanaka Shuzoten)",
+  "kana": "まなつる たなかしゅぞうてん",
+  "type": "sake",
+  "country": "jp",
+  "area": "宮城県加美郡加美町西町",
+  "maker": "株式会社山下誠志堂 田中酒造店",
+  "founded": {
+    "year": 1789,
+    "what": "田中酒造店の創業（寛政元年）"
+  },
+  "summary": "宮城県加美町の田中酒造店が造る日本酒の銘柄。公式サイトは、真鶴の純米大吟醸、純米吟醸、特別純米、本醸造などを紹介している。",
+  "history": "公式サイトの会社案内によると、田中酒造店の創業は寛政元年（1789年）で、山廃造りや生酛造りなどの伝統的な手法を200年以上受け継いでいると記している。生酛造りの復活にも取り組んでいる。",
+  "production": "公式サイトによると、奥羽山脈の伏流水に恵まれた地で、麹蓋による製麹、甑での蒸米、杉の暖気樽による酒母造りを行っている。良質な米と水を使い、山廃造り・生酛造りなどの手法で造ると説明している。",
+  "taste": "メーカーは、真鶴 純米吟醸をふくよかな含香で芳醇な風味とまろやかさが特徴の酒、真鶴 生酛特別純米を生酛ならではの豊かな風味と程よい酸味があり燗で本領を発揮する酒と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "奥羽山脈の伏流水"
+    },
+    {
+      "key": "koji",
+      "value": "麹蓋による製麹"
+    },
+    {
+      "key": "cooking",
+      "value": "甑で蒸す"
+    },
+    {
+      "key": "style",
+      "value": "山廃造り、生酛造りなどの伝統的な手法。酒母造りには杉の暖気樽を使う"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "真鶴 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "美山錦",
+      "product": "真鶴 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "真鶴 純米吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "特別純米酒",
+      "product": "真鶴 生酛特別純米"
+    },
+    {
+      "key": "rice",
+      "value": "蔵の華",
+      "product": "真鶴 生酛特別純米"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "真鶴 生酛特別純米"
+    },
+    {
+      "key": "classification",
+      "value": "本醸造酒",
+      "product": "真鶴 本醸造"
+    },
+    {
+      "key": "rice",
+      "value": "宮城県産米",
+      "product": "真鶴 本醸造"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "真鶴 本醸造"
+    }
+  ],
+  "products": [
+    {
+      "name": "真鶴 純米吟醸",
+      "note": "美山錦、精米歩合50%。"
+    },
+    {
+      "name": "真鶴 特別純米 美山錦",
+      "note": "美山錦、精米歩合60%。"
+    },
+    {
+      "name": "真鶴 生酛特別純米",
+      "note": "蔵の華、精米歩合60%。"
+    },
+    {
+      "name": "真鶴 本醸造",
+      "note": "宮城県産米、精米歩合70%。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "田中酒造店 公式サイト トップページ",
+      "publisher": "田中酒造店",
+      "url": "http://manatsuru.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "田中酒造店",
+      "url": "http://manatsuru.co.jp/company.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.koji",
+        "spec.cooking",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "田中酒造店",
+      "url": "http://manatsuru.co.jp/sake.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。商号は会社案内の表『株式会社山下誠志堂 田中酒造店』（フッターのロゴ代替テキストは『株式会社田中酒造店』、日本酒造組合中央会は『（株）田中酒造店』）。会社案内に『設立』の記載はなく、founded は創業。アルコール度数・日本酒度・酸度・酵母の記載なし。『TANAKA 1789 X CHARTIER』の取り組みは載せていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "fukii-yokkaichi",
+  "name": "噴井（石川酒造）",
+  "nameEn": "Fukii (Ishikawa Shuzo, Mie)",
+  "kana": "ふきい いしかわしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "三重県四日市市桜町",
+  "maker": "石川酒造株式会社",
+  "founded": {
+    "year": 1830,
+    "what": "石川酒造の創業（天保元年）"
+  },
+  "abv": {
+    "value": "15度",
+    "product": "噴井 純米吟醸"
+  },
+  "summary": "三重県四日市市の石川酒造が造る日本酒の銘柄。公式サイトは、自噴水にちなんだ銘柄「噴井」と、2018年に立ち上げた「やまいし」を紹介している。",
+  "history": "公式サイトによると、石川酒造は天保元年（1830年）の創業で、2012年に主屋など15棟が国の登録有形文化財に登録された。「やまいし」は2018年に立ち上げた銘柄と紹介されている。",
+  "production": "公式サイトによると、仕込みには鈴鹿山系の伏流水を使い、超軟水と説明している。麹づくりに力を入れ、総ハゼ・突きハゼを使い分けると説明している。",
+  "taste": "メーカーは、噴井をやわらかくまろやかな味わいの酒と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "鈴鹿山系の伏流水（超軟水）"
+    },
+    {
+      "key": "koji",
+      "value": "総ハゼ・突きハゼを使い分ける"
+    },
+    {
+      "key": "classification",
+      "value": "大吟醸",
+      "product": "噴井 大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "噴井 大吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "噴井 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "噴井 純米吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "純米",
+      "product": "噴井 純米"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "噴井 純米"
+    },
+    {
+      "key": "classification",
+      "value": "本醸造酒",
+      "product": "噴井 本醸造酒"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "噴井 本醸造酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "噴井 大吟醸",
+      "abv": "16度",
+      "note": "精米歩合40%。"
+    },
+    {
+      "name": "噴井 純米大吟醸",
+      "abv": "15度",
+      "note": "精米歩合50%の商品と40%の商品が掲載されている。"
+    },
+    {
+      "name": "噴井 純米吟醸",
+      "abv": "15度",
+      "note": "精米歩合60%。"
+    },
+    {
+      "name": "噴井 純米",
+      "abv": "15度",
+      "note": "精米歩合65%。"
+    },
+    {
+      "name": "噴井 本醸造酒",
+      "abv": "15度",
+      "note": "精米歩合70%。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "石川酒造 公式サイト トップページ",
+      "publisher": "石川酒造",
+      "url": "https://e-sakagura.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "summary",
+        "production",
+        "taste",
+        "spec.water",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "商品リスト",
+      "publisher": "石川酒造",
+      "url": "https://e-sakagura.co.jp/product-list.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.polishing",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "蔵元情報 石川酒造株式会社",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sakagura/jp/mie/ishikawa-shuzou-2/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。社名の表記『石川酒造株式会社』はトップページ要約の見出しによる。トップページにある『主に三重県産の酒米』『手作り』の記述は載せていない。商品リストに原料米・日本酒度・酸度・酵母の記載なし。季節限定ボトル・限定品は products に入れていない。『やまいし』系は products に入れていない。",
+  "updated": "2026-12-23"
+}

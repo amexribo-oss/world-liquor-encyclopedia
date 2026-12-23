@@ -1,0 +1,108 @@
+{
+  "id": "alto-de-la-ballena",
+  "name": "アルト・デ・ラ・バジェナ",
+  "nameEn": "Alto de la Ballena",
+  "kana": "あるとでらばじぇな",
+  "type": "wine",
+  "country": "uy",
+  "area": "マルドナード県 シエラ・デ・ラ・バジェナ（Sierra de la Ballena）",
+  "founded": {
+    "year": 1998,
+    "what": "パウラ・ピベルとアルバロ・ロレンソが、マルドナードに小さなワイナリーを作ることを決めた（公式サイトの沿革）"
+  },
+  "summary": "ウルグアイ南東部、マルドナード県のシエラ・デ・ラ・バジェナにあるワイナリー。公式サイトによると、メルロー、タナ、カベルネ・フラン、シラー、ヴィオニエを植えた8ヘクタールのブドウ畑を持つ。",
+  "history": "公式サイトによると、1998年にパウラ・ピベルとアルバロ・ロレンソが小さなワイナリーを作ると決め、2000年にシエラ・デ・ラ・バジェナで20ヘクタール近くの土地を買った。最初の植え付けは2001年の春で、初めての収穫は2005年、最初のワインの発売は2007年と記している。",
+  "production": "公式サイトによると、醸造棟は温度管理のできるステンレスタンク（3,000・5,000・7,500リットル）を備え、品種と区画ごとに分けて小さなロットで仕込む。熟成と瓶での貯蔵は半地下の階で行い、設備の頁は年に6万本あまりを造る能力があると記す。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "メルロー、タナ（Tannat）、カベルネ・フラン、シラー、ヴィオニエ（畑に植えている品種）"
+    },
+    {
+      "key": "fermentation",
+      "value": "温度管理のステンレスタンク（3,000・5,000・7,500リットル）。発酵の前後に浸漬（マセレーション）を行う"
+    },
+    {
+      "key": "cask",
+      "value": "樽での熟成と瓶での貯蔵は、斜面を生かした半地下の階で行う"
+    },
+    {
+      "key": "age",
+      "value": "発酵後、澱の上に5か月置く",
+      "product": "Viognier"
+    }
+  ],
+  "products": [
+    {
+      "name": "Viognier",
+      "note": "ヴィオニエ。公式サイトは、発酵後に澱の上で5か月置くと記す"
+    },
+    {
+      "name": "Rosé",
+      "note": "メルローとカベルネ・フランのロゼ（公式サイトの説明）"
+    },
+    {
+      "name": "Reserva Merlot",
+      "note": "メルロー（公式サイトのワイン一覧）"
+    },
+    {
+      "name": "Reserva Cabernet Franc",
+      "note": "カベルネ・フラン（公式サイトのワイン一覧）"
+    },
+    {
+      "name": "CETUS Cuvée",
+      "note": "メルローとカベルネ・フラン（公式サイトのワイン一覧）"
+    },
+    {
+      "name": "CETUS Syrah",
+      "note": "シラー（公式サイトのワイン一覧）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alto de la Ballena（トップページ）",
+      "publisher": "Alto de la Ballena 公式サイト",
+      "url": "https://www.altodelaballena.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Nosotros（私たちについて）",
+      "publisher": "Alto de la Ballena 公式サイト",
+      "url": "https://altodelaballena.com/nosotros/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "history",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Nuestros vinos（ワイン）",
+      "publisher": "Alto de la Ballena 公式サイト",
+      "url": "https://altodelaballena.com/nuestros-vinos/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Establecimiento（醸造所・設備）",
+      "publisher": "Alto de la Ballena 公式サイト",
+      "url": "https://altodelaballena.com/establecimiento/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトの4頁（トップ・Nosotros・Nuestros vinos・Establecimiento）を順に取得。ワイン一覧にABVの表示なし。Nosotrosの頁にある所有者・出資者の記述は所有の変化ではないためowners不使用。",
+  "updated": "2026-12-23"
+}

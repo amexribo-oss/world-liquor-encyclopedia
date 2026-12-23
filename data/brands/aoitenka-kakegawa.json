@@ -1,0 +1,85 @@
+{
+  "id": "aoitenka-kakegawa",
+  "name": "葵天下（遠州山中酒造）",
+  "nameEn": "Aoi Tenka (Enshu Yamanaka Shuzo)",
+  "kana": "あおいてんか えんしゅうやまなかしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "静岡県掛川市横須賀",
+  "maker": "遠州山中酒造株式会社",
+  "summary": "静岡県掛川市の遠州山中酒造が造る日本酒の銘柄。公式サイトは、葵天下の純米大吟醸、純米吟醸などを紹介している。",
+  "history": "公式サイトの会社案内によると、創業は文政年間（1818年〜1830年）で、近江商人の山中正吉が現在の富士宮で清酒醸造業を始めた。昭和4年に分家が横須賀の地に山中酒造合資会社を設立し、昭和61年に二代目の山中隆が「葵天下」の醸造を始めた。令和3年に遠州山中酒造株式会社に組織変更し、浜友グループの傘下に入ったと記している。",
+  "production": "公式サイトによると、仕込み水と洗米には蔵内の地下120メートルから汲み上げる超軟水を使い、水温は年間を通して16℃という。蒸米は機械式のスチームではなく伝統的な和釜で蒸し、搾りは古式の槽を使った槽搾りで、「葵天下 斗瓶取り」は袋吊りで搾るとしている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "蔵内の地下120メートルから汲み上げる超軟水（水温は年間を通して16℃。仕込み水と洗米に使う）"
+    },
+    {
+      "key": "cooking",
+      "value": "伝統的な和釜で蒸す"
+    },
+    {
+      "key": "style",
+      "value": "古式の槽を使った槽搾り。「葵天下 斗瓶取り」は袋吊り"
+    }
+  ],
+  "products": [
+    {
+      "name": "BLUE LABEL 純米大吟醸 AOI"
+    },
+    {
+      "name": "葵天下 純米吟醸55% 誉富士"
+    },
+    {
+      "name": "葵天下 35% 純米大吟醸 特A山田錦"
+    },
+    {
+      "name": "BLACK LABEL 純米大吟醸 BLACK"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2021,
+      "what": "遠州山中酒造株式会社に組織変更し、浜友グループの傘下に入る（令和3年）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "葵天下 公式サイト トップページ",
+      "publisher": "遠州山中酒造",
+      "url": "https://aoitenka.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "遠州山中酒造",
+      "url": "https://aoitenka.jp/pages/company-overview",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "葵天下の物語",
+      "publisher": "遠州山中酒造",
+      "url": "https://aoitenka.jp/pages/brand-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.cooking",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。創業年は『文政年間（1818〜1830年）』と範囲表記のため founded は null とし history に記載（会社概要の表の『設立 昭和30年（1955年）9月』と沿革の年が一部整合しないため設立年は載せていない）。商品一覧ページ（collections/all-product）は 429 で取得できなかったため、商品名はトップページの掲載のみ（価格・規格は載せていない）。限定酒・コラボ酒は載せていない。受賞（Kura Master・IWC 等）は載せていない。",
+  "updated": "2026-12-23"
+}

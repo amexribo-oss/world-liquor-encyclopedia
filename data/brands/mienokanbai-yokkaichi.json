@@ -1,0 +1,92 @@
+{
+  "id": "mienokanbai-yokkaichi",
+  "name": "三重の寒梅（丸彦酒造）",
+  "nameEn": "Mie no Kanbai (Maruhiko Shuzo)",
+  "kana": "みえのかんばい まるひこしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "三重県四日市市川島町",
+  "maker": "丸彦酒造株式会社",
+  "founded": {
+    "year": 1867,
+    "what": "丸彦酒造の創業（慶応3年）。会社の設立は昭和3年10月10日と記載"
+  },
+  "summary": "三重県四日市市の丸彦酒造が造る日本酒の銘柄。公式サイトは、三重の寒梅、樋乃口、女このみ、ゆき、神の穂、穂波、はま娘、伊勢正宗を紹介している。",
+  "history": "公式サイトの会社概要によると、丸彦酒造の創業は1867年（慶応3年）、設立は昭和3年10月10日。",
+  "production": "公式サイトによると、鈴鹿山系の地下水と、酒造りに適した山田錦を使い、山田錦は100％使用と説明している。火入れは62度で低温殺菌し、火入れをしないものは生貯蔵酒としている。",
+  "taste": "メーカーは、吟醸「三重の寒梅」を飲み飽きしない酒質で晩酌にすすめると紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "鈴鹿山系の地下水"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦100％"
+    },
+    {
+      "key": "filtration",
+      "value": "火入れは62度で低温殺菌（火入れをしないものは生貯蔵酒）"
+    }
+  ],
+  "products": [
+    {
+      "name": "三重の寒梅 吟醸"
+    },
+    {
+      "name": "純米大吟醸 三重の寒梅"
+    },
+    {
+      "name": "樋乃口 純米原酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "丸彦酒造 公式サイト トップページ",
+      "publisher": "丸彦酒造",
+      "url": "https://mienokanbai.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "丸彦酒造",
+      "url": "https://mienokanbai.jp/about/index",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "酒造りのこだわり",
+      "publisher": "丸彦酒造",
+      "url": "https://mienokanbai.jp/about/kodawari",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "丸彦酒造",
+      "url": "https://mienokanbai.jp/products/list",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。『精米歩合40%』『伊賀地方と兵庫県産の山田錦』の記述が酒造りのこだわりページにあるが、対象の商品が特定できないため spec に入れていない。商品一覧に規格（精米歩合・度数）の記載なし。全国新酒鑑評会の受賞、アニメとのコラボ商品、冬季限定品は載せていない。",
+  "updated": "2026-12-23"
+}

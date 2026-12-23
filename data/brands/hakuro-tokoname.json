@@ -1,0 +1,95 @@
+{
+  "id": "hakuro-tokoname",
+  "name": "白老（澤田酒造）",
+  "nameEn": "Hakuro (Sawada Shuzo)",
+  "kana": "はくろう さわだしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "愛知県常滑市古場町",
+  "maker": "澤田酒造株式会社",
+  "founded": {
+    "year": 1848,
+    "what": "澤田酒造の創業（嘉永元年）。会社としての設立は昭和28年（1953年）と記載"
+  },
+  "summary": "愛知県常滑市の澤田酒造が造る日本酒の銘柄。公式サイトは、白老のほか、梅酒の白老梅などを紹介している。",
+  "history": "公式サイトによると、澤田酒造は嘉永元年（1848年）に初代の澤田儀平冶が酒造業を興し、昭和28年に澤田酒造株式会社に組織変更した。酒名「白老」は初代の澤田儀平冶が命名したと伝えられている。平成19年には佐布里梅を使った梅酒「白老梅」を発売した。",
+  "production": "公式サイトによると、仕込み水は蔵から約2km離れた知多半島の中央丘陵部に湧く水を私設の水道で引いて使う軟水。米は木製の甑で蒸し、麹は麹蓋を用いて少量ずつ造り、仕込みは三段仕込みで、タンクは600kg〜1.5トンの小型仕込みとしている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "蔵から約2km離れた知多半島の中央丘陵部に湧く水（私設の水道で引く。軟水）"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県特A地区の東条山田錦、北陸産の五百万石、広島県産の八反錦・千本錦、愛知県産の若水・夢吟香"
+    },
+    {
+      "key": "cooking",
+      "value": "木製の甑で蒸す"
+    },
+    {
+      "key": "koji",
+      "value": "麹蓋を用いて少量ずつ造る"
+    },
+    {
+      "key": "style",
+      "value": "三段仕込み。酒母は速醸法（明治時代から使用）"
+    },
+    {
+      "key": "fermentation",
+      "value": "長期低温醪。タンクは600kg〜1.5トンの小型仕込み"
+    }
+  ],
+  "products": [
+    {
+      "name": "白老"
+    },
+    {
+      "name": "白老梅",
+      "note": "佐布里梅を使った梅酒（平成19年発売）として紹介されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "澤田酒造 公式サイト トップページ",
+      "publisher": "澤田酒造",
+      "url": "https://hakurou.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "澤田酒造のこと",
+      "publisher": "澤田酒造",
+      "url": "https://hakurou.com/f/_aboutus",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "澤田酒造の酒造り",
+      "publisher": "澤田酒造",
+      "url": "https://hakurou.com/f/_feature",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.rice",
+        "spec.cooking",
+        "spec.koji",
+        "spec.style",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。創業（嘉永元年）と設立（昭和28年）は会社概要で別項目のため founded は創業とした。商品の規格（精米歩合・度数など）は商品ページ未確認で products は名称のみ。全国新酒鑑評会などの受賞、愛知県内で唯一などの評価は載せていない。麹室の火災（2020年）は載せていない。",
+  "updated": "2026-12-23"
+}

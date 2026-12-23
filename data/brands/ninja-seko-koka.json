@@ -1,0 +1,93 @@
+{
+  "id": "ninja-seko-koka",
+  "name": "大甲賀・忍者（瀬古酒造）",
+  "nameEn": "Okoka / Ninja (Seko Shuzo)",
+  "kana": "おおこうか にんじゃ せこしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "滋賀県甲賀市甲賀町上野",
+  "maker": "瀬古酒造株式会社",
+  "founded": {
+    "year": 1869,
+    "what": "瀬古酒造の創業（明治2年）"
+  },
+  "summary": "滋賀県甲賀市の瀬古酒造が造る日本酒の銘柄。公式サイトは、中世の甲賀武士の里をテーマにした酒造りを掲げ、「忍者」「大甲賀」などの純米酒を紹介している。",
+  "history": "公式サイトの会社案内によると、瀬古酒造の創業は1869年（明治2年）。こだわりのページは、明治2年から酒造りを続けていると記している。",
+  "production": "公式サイトのこだわりのページによると、水は鈴鹿山系の伏流水に恵まれ、米は甲賀の「ずりんこ」と呼ばれる粘土質の土壌で育つとしている。地元の米と純米酒にこだわった酒造りで、古来から伝わる手法で伝統の味を守ると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "鈴鹿山系の伏流水"
+    },
+    {
+      "key": "rice",
+      "value": "甲賀の「ずりんこ」と呼ばれる粘土質の土壌で育つ地元の米"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米吟醸忍者 無濾過 火入れ"
+    },
+    {
+      "name": "純米吟醸忍者NEO 無濾過 火入れ"
+    },
+    {
+      "name": "忍者 特別純米"
+    },
+    {
+      "name": "純米大甲賀"
+    },
+    {
+      "name": "純米辛口斬"
+    }
+  ],
+  "sources": [
+    {
+      "title": "瀬古酒造 公式サイト トップページ",
+      "publisher": "瀬古酒造",
+      "url": "http://sekoshuzo.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "瀬古酒造",
+      "url": "https://www.sekoshuzo.co.jp/aboutus/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "こだわり",
+      "publisher": "瀬古酒造",
+      "url": "https://www.sekoshuzo.co.jp/determination/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "商品案内",
+      "publisher": "瀬古酒造",
+      "url": "https://www.sekoshuzo.co.jp/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。商品案内ページは商品名のみ（規格・度数・原料米・味わいの記載なし）。季節商品・限定品（花にごり、しぼりたて一番など）は products に入れていない。『関西の米どころ』などの評価は載せていない。酵母の記載なし。",
+  "updated": "2026-12-23"
+}

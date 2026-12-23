@@ -1,0 +1,145 @@
+{
+  "id": "kuminoura-kyotango",
+  "name": "久美の浦（熊野酒造）",
+  "nameEn": "Kuminoura (Kumano Shuzo)",
+  "kana": "くみのうら くまのしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "京都府京丹後市久美浜町",
+  "maker": "熊野酒造有限会社",
+  "abv": {
+    "value": "15.5%",
+    "product": "久美の浦 純米吟醸"
+  },
+  "summary": "京都府京丹後市の熊野酒造が造る日本酒の銘柄。公式サイトは、久美の浦の純米大吟醸、純米吟醸、特別本醸造などと、杜氏の独り言、祝 純米酒、梅酒を紹介している。",
+  "production": "公式サイトによると、蔵は久美浜湾の最奥岸にあり、純米酒や吟醸酒は蔵元杜氏が造っている。2022年12月の案内には、丹後産コシヒカリを全量使った荒走り生原酒を新たに発売し、「じょうの酒」は終売と書かれている。",
+  "specs": [
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "久美の浦 純米大吟醸"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+0.0",
+      "product": "久美の浦 純米大吟醸"
+    },
+    {
+      "key": "acidity",
+      "value": "1.2",
+      "product": "久美の浦 純米大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "久美の浦 純米吟醸"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+3.0",
+      "product": "久美の浦 純米吟醸"
+    },
+    {
+      "key": "acidity",
+      "value": "1.6",
+      "product": "久美の浦 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "祝 純米酒"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+6.0",
+      "product": "祝 純米酒"
+    },
+    {
+      "key": "acidity",
+      "value": "1.7",
+      "product": "祝 純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "久美の浦 特別本醸造"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+4.0",
+      "product": "久美の浦 特別本醸造"
+    },
+    {
+      "key": "acidity",
+      "value": "1.3",
+      "product": "久美の浦 特別本醸造"
+    }
+  ],
+  "products": [
+    {
+      "name": "久美の浦 純米大吟醸",
+      "abv": "15.8%",
+      "note": "精米歩合50%、日本酒度+0.0、酸度1.2。"
+    },
+    {
+      "name": "久美の浦 純米吟醸",
+      "abv": "15.5%",
+      "note": "精米歩合60%、日本酒度+3.0、酸度1.6。"
+    },
+    {
+      "name": "祝 純米酒",
+      "abv": "15.0%",
+      "note": "精米歩合65%、日本酒度+6.0、酸度1.7。"
+    },
+    {
+      "name": "久美の浦 特別本醸造",
+      "abv": "15.5%",
+      "note": "精米歩合60%、日本酒度+4.0、酸度1.3。"
+    },
+    {
+      "name": "純米吟醸 杜氏の独り言",
+      "abv": "15.5%",
+      "note": "精米歩合60%、日本酒度+3.0、酸度1.2。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "熊野酒造 公式サイト トップページ",
+      "publisher": "熊野酒造",
+      "url": "https://kuminoura.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "熊野酒造",
+      "url": "https://www.kuminoura.com/profile/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "熊野酒造",
+      "url": "https://www.kuminoura.com/list/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.polishing",
+        "spec.sakeMeter",
+        "spec.acidity",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。商品一覧の成分表（日本酒度・酸度・アルコール分）は『平均的な値』という注記つきのため、商品ごとの値は目安。会社概要ページ（特定商取引法表記）に創業・設立年の記載がなく、founded・history は null。原料米の品種は記載なし（じょうの酒の丹後産コシヒカリのみ）。トップページの蔵元杜氏の氏名と会社概要の代表者名が異なるため、人名は載せていない。『杜氏の独り言 荒走り 生原酒』は成分表と対応が不確かなため products に入れていない。",
+  "updated": "2026-12-23"
+}

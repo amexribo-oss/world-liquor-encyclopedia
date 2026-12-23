@@ -1,0 +1,74 @@
+{
+  "id": "shusshijo-hamamatsu",
+  "name": "出世城（浜松酒造）",
+  "nameEn": "Shusshijo (Hamamatsu Shuzo)",
+  "kana": "しゅっせじょう はままつしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "静岡県浜松市中央区天神町",
+  "maker": "浜松酒造株式会社",
+  "founded": {
+    "year": 1871,
+    "what": "浜松酒造の創業"
+  },
+  "summary": "静岡県浜松市の浜松酒造が造る日本酒の銘柄。公式サイトは、純米吟醸、本醸造、純米大吟醸などの「出世城」と、葵御紋の銘柄を紹介している。",
+  "history": "公式サイトの酒造りのページによると、浜松酒造の創業は1871年。「出世城」の名は、徳川家康をはじめ多くの城主がのちに幕府の要職に就いた浜松城の別名にちなむと説明している。",
+  "production": "公式サイトによると、仕込みには天竜川の伏流水を地下100メートルから汲み上げて使う。軟水で、醸造に適した水と説明している。",
+  "taste": "メーカーは、出世城の酒を味も香りもやさしく、食事に合わせやすい酒と説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "天竜川の伏流水（地下100メートルから汲み上げる。軟水）"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米吟醸 出世城 葵御紋"
+    },
+    {
+      "name": "純米大吟醸 出世城"
+    },
+    {
+      "name": "本醸造 出世城 葵御紋"
+    }
+  ],
+  "sources": [
+    {
+      "title": "浜松酒造 公式サイト トップページ",
+      "publisher": "浜松酒造",
+      "url": "http://hamamatsushuzo.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "浜松酒造",
+      "url": "http://hamamatsushuzo.com/company/company.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "出世城の酒造り",
+      "publisher": "浜松酒造",
+      "url": "http://hamamatsushuzo.com/tsukuri/tsukuri.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認（酒造りのページの英語要約を日本語にしたため、味わいの表現は要約による）。トップページに『早生の酒造好適米の美山錦を50％まで精白した純米吟醸酒がある』旨の記述があるが、どの商品か特定できないため spec に入れていない。受賞（全国新酒鑑評会など）は載せていない。商品一覧はPDFのため未確認で、商品名はトップページの掲載による。数量限定の中汲み生は products に入れていない。",
+  "updated": "2026-12-23"
+}

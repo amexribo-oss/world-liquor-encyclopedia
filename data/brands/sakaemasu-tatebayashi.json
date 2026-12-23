@@ -1,0 +1,127 @@
+{
+  "id": "sakaemasu-tatebayashi",
+  "name": "SAKAEMASU（清水屋酒造）",
+  "nameEn": "SAKAEMASU (Shimizuya Shuzo)",
+  "kana": "さかえます しみずやしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "群馬県館林市台宿町",
+  "maker": "清水屋酒造有限会社",
+  "founded": {
+    "year": 1873,
+    "what": "清水屋酒造の創業（明治6年。初代の星野榮吉）。設立年月日は1948年3月1日と記載"
+  },
+  "summary": "群馬県館林市の清水屋酒造が造る日本酒の銘柄。公式サイトは、ヴィンテージ日本酒のブランド「SAKAEMASU」と、2021年に出した「KIYOMIZU」を紹介している。",
+  "history": "公式サイトの会社沿革によると、1873年に初代の星野榮吉が創業し、1985年に休蔵した。2010年10月に本社醸造蔵が完成し、11月に南部杜氏を迎えて自社醸造を再開、ヴィンテージ日本酒のブランドを「SAKAEMASU」とした。2012年に杜氏の雇用をやめ、六代目が醸造責任者に就いたと記している。",
+  "production": "公式サイトによると、SAKAEMASUは酒造好適米の五百万石を100％使い、全量を600kg以下の少量で仕込む。限定吸水法、箱麹法、醪日数29〜34日・発酵品温6〜10℃の長期低温発酵を行い、槽搾り（一部は雫取り）で搾る。加水や炭素濾過をしない無濾過原酒で、63℃で1回加熱処理して5℃の冷蔵庫で貯蔵するとしている。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "酒造好適米の五百万石100％",
+      "product": "SAKAEMASU"
+    },
+    {
+      "key": "yeast",
+      "value": "協会酵母",
+      "product": "SAKAEMASU 55"
+    },
+    {
+      "key": "rice",
+      "value": "群馬県産米の「舞風」",
+      "product": "KIYOMIZU 50"
+    },
+    {
+      "key": "yeast",
+      "value": "群馬県産業技術センター開発酵母",
+      "product": "KIYOMIZU 50"
+    },
+    {
+      "key": "koji",
+      "value": "箱麹法（縦70cm×横50cm×高さ9cmの木箱に約10kgずつ分けて麹造りを行う）"
+    },
+    {
+      "key": "fermentation",
+      "value": "長期低温発酵（醪日数は最短29日から最長34日、発酵品温は6℃〜10℃）"
+    },
+    {
+      "key": "filtration",
+      "value": "加水や炭素濾過をしない無濾過原酒"
+    },
+    {
+      "key": "style",
+      "value": "全量600kg以下の少量仕込み、限定吸水法、槽搾り"
+    }
+  ],
+  "products": [
+    {
+      "name": "SAKAEMASU 55",
+      "note": "五百万石、協会酵母。"
+    },
+    {
+      "name": "SAKAEMASU 50",
+      "note": "五百万石、協会酵母。"
+    },
+    {
+      "name": "SAKAEMASU 40",
+      "note": "五百万石、協会酵母（新潟県産）。"
+    },
+    {
+      "name": "KIYOMIZU 50",
+      "note": "舞風、群馬県産業技術センター開発酵母。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "清水屋酒造 公式サイト トップページ",
+      "publisher": "清水屋酒造",
+      "url": "https://www.shimizuyasyuzo.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "清水屋酒造",
+      "url": "https://www.shimizuyasyuzo.co.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "10のこだわり",
+      "publisher": "清水屋酒造",
+      "url": "https://www.shimizuyasyuzo.co.jp/quality/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.fermentation",
+        "spec.filtration",
+        "spec.koji",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "商品情報",
+      "publisher": "清水屋酒造",
+      "url": "https://www.shimizuyasyuzo.co.jp/products/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.rice",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で確認。商品名の『55』『50』『40』は、ページ上で精米歩合と明記されていないため spec.polishing には入れていない。10のこだわりのうち『55・50は槽搾り、40は雫取り』の対応はページに説明がなく、搾りは『槽搾り（一部は雫取り）』と記述。ヴィンテージ別（醸造年別）の商品は products に入れていない。2018年の『特定名称』表記廃止に伴う品名変更は載せていない。会社概要に『2010年11月に南部杜氏を迎え』の記述あり。原料米の産地（新潟県・群馬県）は年ごとに異なるため載せていない。",
+  "updated": "2026-12-23"
+}

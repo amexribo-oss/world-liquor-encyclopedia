@@ -1,0 +1,104 @@
+{
+  "id": "chakana-wines",
+  "name": "チャカナ・ワインズ",
+  "nameEn": "Chakana Wines",
+  "kana": "ちゃかな わいんず",
+  "type": "wine",
+  "country": "ar",
+  "area": "メンドーサ州。ウコ渓谷のパラヘ・アルタミラ（サン・カルロス）に畑があり、醸造所はアグレロにあると公式ブログが記す",
+  "founded": {
+    "year": 2002,
+    "what": "公式ブログが「プロジェクトが始まった」とする年（5月3日）"
+  },
+  "summary": "アルゼンチン、メンドーサ州のワイナリー。公式ブログによると、ウコ渓谷のパラヘ・アルタミラに、36ヘクタールのアイニ農園と15ヘクタールのロス・セドロス農園を持つ。",
+  "history": "公式ブログによると、プロジェクトは2002年5月3日に、アンデスの世界観を指針として始まった。アイニ農園は2007年に自生の植物が残る未開墾の土壌に植え付け、ロス・セドロス農園は2011年に最初の植え付けをして、2012年の収穫から有機栽培で営んでいる。",
+  "production": "公式ブログは、ブドウ栽培への介入を最小限にする方針と、認証を受けた有機・ビオディナミの実践を掲げると説明している。ロス・セドロス農園は手摘みで小さな箱に収穫し、アイニ農園は有機認証を受け手摘みで収穫するという。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "パラヘ・アルタミラ（公式ブログによると、INVが2013年に地理的表示として認定）"
+    },
+    {
+      "key": "grapes",
+      "value": "ロス・セドロス農園はマルベック、カベルネ・フラン、それより少なくガルナッチャ。アイニ農園はシャルドネ、ピノ・ノワール、マルベック、ガルナッチャ、カベルネ・フラン、モナストレル（公式ブログの畑の説明）"
+    },
+    {
+      "key": "yeast",
+      "value": "天然酵母で発酵",
+      "product": "Estate Selection Cabernet Sauvignon"
+    },
+    {
+      "key": "cask",
+      "value": "30%を新樽で熟成（公式の販売ページ）",
+      "product": "Estate Selection Cabernet Sauvignon"
+    },
+    {
+      "key": "age",
+      "value": "新樽で12か月熟成",
+      "product": "Ayni Chardonnay"
+    }
+  ],
+  "products": [
+    {
+      "name": "Estate Selection Cabernet Sauvignon",
+      "note": "公式の販売ページによると、グアルタジャリー地区の畑のブドウ。2015年に初めて造った"
+    },
+    {
+      "name": "Ayni Chardonnay",
+      "note": "シャルドネ（公式の販売ページ）"
+    },
+    {
+      "name": "Nuna Malbec",
+      "note": "公式の販売ページは、樽の使用を控え、アルコールを抑えたよりエレガントな型と説明"
+    },
+    {
+      "name": "Finca Los Cedros Malbec",
+      "note": "マルベック（公式の販売ページ）"
+    },
+    {
+      "name": "Nuna White Blend",
+      "note": "ソーヴィニヨン・ブランを含む白のブレンド（公式の販売ページ）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chakana Wines（オンラインショップ）",
+      "publisher": "Chakana Wines 公式サイト",
+      "url": "https://www.chakanawines.com.ar/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.yeast",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "¡Cumplimos 20 años!",
+      "publisher": "Chakana Wines 公式ブログ",
+      "url": "https://chakanawines.com/blog/cumplimos-20-anos/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Paraje Altamira (San Carlos, Valle de Uco), hogar de Ayni y Finca Los Cedros",
+      "publisher": "Chakana Wines 公式ブログ",
+      "url": "https://chakanawines.com/blog/paraje-altamira-san-carlos-valle-de-uco-hogar-de-ayni-y-finca-los-cedros-2/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式のショップ頁はABV表示なし。ブログ一覧頁の要約（Agrelo, Finca Nuna等）は個別記事で確認していないため不使用。ブログ記事の日付表示（2023年1月6日）と本文（3 de mayo）が食い違うため公開日は使わない。",
+  "updated": "2026-12-23"
+}
