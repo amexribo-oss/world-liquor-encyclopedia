@@ -1,0 +1,125 @@
+{
+  "id": "moritz",
+  "name": "モリッツ",
+  "nameEn": "Moritz",
+  "nameLocal": "Cerveses Moritz",
+  "kana": "もりっつ",
+  "type": "beer",
+  "country": "es",
+  "area": "スペイン、バルセロナ（Barcelona）、Ronda de Sant Antoni 39（08011）。公式サイトは、バルセロナの真ん中にある Fàbrica Moritz と記す",
+  "maker": "Cerveses Moritz",
+  "founded": {
+    "year": 1856,
+    "what": "公式サイトの沿革が、ルイ・モリッツ（Louis Moritz）が、エル・ラバルとエシャンプラの間ですでに自分のビールを造っていたとする年"
+  },
+  "summary": "スペイン、バルセロナのビールのブランド。公式サイトの沿革によると、1856年にルイ・モリッツがバルセロナで自分のビールを造り始め、現在もロンダ・デ・サン・アントニの工場（Fàbrica Moritz）で造っている。",
+  "history": "公式サイトの沿革によると、1856年にルイ・モリッツがエル・ラバルとエシャンプラの間ですでに自分のビールを造っていて、1864年にロンダ・デ・サン・アントニに工場が開いた。1897年にビアホール（cerveseria）が開き、1978年に会社は解散して、モリッツ家がブランドの権利を取り戻して会社を設立し直した。2004年にブランドが復活し、2011年には建築家ジャン・ヌーヴェルが工場を改築し、2016年に研究・開発のための Moritz Beer Lab を開いたと記している。",
+  "production": "公式サイトによると、Moritz Fresca は非加熱殺菌（Sense Pasteuritzar）のビールで、Moritz Bruta はろ過しない昔ながらの方法（mètode tradicional）を取り戻して造る。Moritz Epidor はキャラメル麦芽で漬け込み（macerada）、Moritz Radler は Moritz の定番に、100%天然のレモン果汁を加えたものだという。",
+  "taste": "公式サイトは Moritz Original を「心地よく、黄金色で、泡が豊かで、バルセロナのよう」、Moritz Epidor を「自社でいちばん過激な、強くて香り高いビール」と表現している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー（公式の表現は Tipus pilsner）",
+      "product": "Moritz Original"
+    },
+    {
+      "key": "malt",
+      "value": "キャラメル麦芽で漬け込む（公式の表現は macerada amb malta caramel）",
+      "product": "Moritz Epidor"
+    },
+    {
+      "key": "ingredients",
+      "value": "モルト100%（公式の表現は 100% malta）",
+      "product": "Moritz 7"
+    },
+    {
+      "key": "ingredients",
+      "value": "Moritz の定番に、100%天然のレモン果汁を加える",
+      "product": "Moritz Radler"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過しない昔ながらの方法で造る（公式の表現は sense filtrar）",
+      "product": "Moritz Bruta"
+    },
+    {
+      "key": "filtration",
+      "value": "非加熱殺菌（公式の表現は Sense Pasteuritzar）",
+      "product": "Moritz Fresca"
+    }
+  ],
+  "products": [
+    {
+      "name": "Moritz 7",
+      "note": "公式の説明は100%のモルトのビール"
+    },
+    {
+      "name": "Moritz Original",
+      "note": "公式の表示はピルスナー"
+    },
+    {
+      "name": "Moritz Epidor",
+      "note": "公式の説明はキャラメル麦芽で漬け込むビール"
+    },
+    {
+      "name": "Moritz Radler",
+      "note": "公式の説明は Moritz の定番に100%天然のレモン果汁を加えたもの"
+    },
+    {
+      "name": "Moritz Bruta",
+      "note": "公式の表記は Moritz bruta sense filtrar。ろ過しない昔ながらの方法"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1978,
+      "what": "会社が解散し、モリッツ家がブランドの権利を取り戻して、会社を設立し直す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Moritz（トップページ・カタルーニャ語版）",
+      "publisher": "Moritz 公式サイト",
+      "url": "https://moritz.com/ca/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "La nostra història（沿革）",
+      "publisher": "Moritz 公式サイト",
+      "url": "https://moritz.com/ca/nostra-historia",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Les Moritz clàssiques（定番のビール）",
+      "publisher": "Moritz 公式サイト",
+      "url": "https://moritz.com/ca/les-moritz-classiques",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。18歳以上かを問う年齢確認（はい／いいえ）があるが入力せず、本文は読めた。moritz.cat は moritz.com へ転送された。度数・スタイルは定番の一覧に無く abv は null。『バルセロナ最初のビール（la primera cervesa de Barcelona）』『160年以上』の自己表現、受賞、工場見学・ワークショップ・店舗、Moritz 0,0 などのノンアルコール、Fresca ラインの個別商品名は載せていない。1978年の『会社が解散』の主語は出典の文のとおり。",
+  "updated": "2026-12-23"
+}

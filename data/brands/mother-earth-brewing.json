@@ -1,0 +1,95 @@
+{
+  "id": "mother-earth-brewing",
+  "name": "マザー・アース・ブルーイング",
+  "nameEn": "Mother Earth Brewing",
+  "kana": "まざー あーす ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ノースカロライナ州キンストン",
+  "maker": "Mother Earth Brewing",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトが、醸造所が生まれたとする年（夏）"
+  },
+  "abv": {
+    "value": "6.5%",
+    "product": "Long Weekend IPA"
+  },
+  "summary": "ノースカロライナ州東部の町キンストンのビール醸造所。公式サイトによると、スティーヴン・ヒルとトレント・ムーリングの2人が、製造を地元にとどめたまま製品を造ろうとして、2008年の夏に生まれた。",
+  "history": "公式サイトによると、スティーヴンは1980年代半ばにワシントンD.C.で自家醸造をしていたが中断し、のちに有機栽培の庭づくりから関心が戻った。家族のレシピ「レッドアイ」（クラフトビールとトマトジュースを混ぜる）をトレントに紹介し、トレントは自宅のクローゼットで醸造を始めた。トレントはスティーヴンの娘キャロラインと結婚し、2人は義理の親子でもある事業の仲間になった。",
+  "production": "公式サイトは、使命を「質の高い職人技、市民としての責任、環境への配慮」とし、自然に近いところで醸造したビールを目指すと説明している。トップページは、醸造所がLEEDゴールド認証を受けていると書いている。",
+  "taste": "メーカーはロング・ウィークエンドIPAを、このスタイルに典型的な苦みはごく少なく、大きくジューシーな果実味があると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "IPA（インディア・ペール・エール）",
+      "product": "Long Weekend IPA"
+    },
+    {
+      "key": "style",
+      "value": "ドイツスタイルのケルシュ",
+      "product": "Endless River"
+    }
+  ],
+  "products": [
+    {
+      "name": "Long Weekend IPA",
+      "abv": "6.5%",
+      "note": "公式サイトによると通年商品のIPA"
+    },
+    {
+      "name": "Endless River",
+      "abv": "5.0%",
+      "note": "公式サイトによると通年商品のケルシュ。メーカーは「ライトビールへの私たちの答え」と紹介している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mother Earth Brewing（トップページ）",
+      "publisher": "Mother Earth Brewing 公式サイト",
+      "url": "http://www.motherearthbrewing.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Founders",
+      "publisher": "Mother Earth Brewing 公式サイト",
+      "url": "http://www.motherearthbrewing.com/about/our-founders",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Long Weekend IPA",
+      "publisher": "Mother Earth Brewing 公式サイト",
+      "url": "http://www.motherearthbrewing.com/beer/long-weekend-ipa",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Endless River",
+      "publisher": "Mother Earth Brewing 公式サイト",
+      "url": "http://www.motherearthbrewing.com/beer/endless-river",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。年齢確認なし。http のページを取得（https 版は試していない）。他のビールはABV・スタイルの記載が一覧に無く入れていない。",
+  "updated": "2026-12-23"
+}

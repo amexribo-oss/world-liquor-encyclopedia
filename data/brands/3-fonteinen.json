@@ -1,0 +1,101 @@
+{
+  "id": "3-fonteinen",
+  "name": "ドライ・フォンテイネン",
+  "nameEn": "Brouwerij 3 Fonteinen",
+  "kana": "どらい ふぉんていねん",
+  "type": "beer",
+  "country": "be",
+  "area": "ベルギー、ベールセル（Beersel）のロット（Lot）、Molenstraat 47（1651）",
+  "summary": "ベルギーのロットにあるランビックの醸造所。公式サイトは自社を、ランビックの醸造所（lambic brewery）であり、ゲーズのブレンダー（geuze blendery）だと紹介している。",
+  "history": "公式サイトは、醸造所の歩みは「まっすぐではなかった」と述べ、将来が危ぶまれたことが一度ならずあったとしている。年表のページには、アルマン・デベルデル（Armand Debelder）が1951年にハッレのミーレンベルクにある家族の農場で生まれたという記述がある。同ページは、ランビックの産地にはかつて90を超えるランビック醸造所と250のゲーズ・ブレンダーがあったとも記している。",
+  "production": "公式サイトによると、ランビックは木樽で熟成し、瓶詰めの後も変化を続ける。ゲーズは年数の違うランビックを混ぜたもので、1年もの・2年もの・3年ものを少なくとも含み、瓶だけで造って、キーケグやステンレスのケグの中では発酵させない。クリークは、種を残し軸を除いたサワーチェリーを、ランビックに数か月漬け込む。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "木樽（オーク樽）で熟成。公式の表現は、ゲーズに使うランビックは oak barrels で長く熟成するというもの"
+    },
+    {
+      "key": "age",
+      "value": "1年もの・2年もの・3年もののランビックを少なくとも含む",
+      "product": "Geuze"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶だけで造り、キーケグやステンレスのケグの中では発酵させない",
+      "product": "Geuze"
+    },
+    {
+      "key": "ingredients",
+      "value": "種を残し軸を除いたサワーチェリーを、ランビックに数か月漬け込む",
+      "product": "Kriek"
+    }
+  ],
+  "products": [
+    {
+      "name": "Geuze",
+      "note": "公式の一覧に掲載。年数の違うランビックを混ぜる"
+    },
+    {
+      "name": "Lambic",
+      "note": "公式の一覧に掲載"
+    },
+    {
+      "name": "Kriek",
+      "note": "公式の一覧に掲載。サワーチェリーを漬け込む"
+    },
+    {
+      "name": "Other Fruit Lambics",
+      "note": "公式の一覧の分類名。ピュアなフルーツを漬け込む"
+    },
+    {
+      "name": "Other Specials",
+      "note": "公式の一覧の分類名。公式の説明は、ランビックから新しい風味や香りを生み出せるというもの"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brouwerij 3 Fonteinen（トップページ）",
+      "publisher": "Brouwerij 3 Fonteinen 公式サイト",
+      "url": "https://www.3fonteinen.be/en/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our story（沿革）",
+      "publisher": "Brouwerij 3 Fonteinen 公式サイト",
+      "url": "https://www.3fonteinen.be/en/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "history",
+        "production",
+        "spec.cask",
+        "spec.age",
+        "spec.fermentation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Geuze（ビール）",
+      "publisher": "Brouwerij 3 Fonteinen 公式サイト",
+      "url": "https://www.3fonteinen.be/en/our-beers/geuze",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.cask",
+        "spec.age",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。創業年・所有者・度数・味わいの説明はどのページにも無く null。『135年を超える（More than 135 years）』の表現は起点が不明のため載せていない。Oude Kriek など個別の商品ページ、価格、イベントは読んでいない。トップページの『traditional / authentic』の形容は載せていない。",
+  "updated": "2026-12-23"
+}

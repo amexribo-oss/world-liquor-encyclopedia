@@ -1,0 +1,143 @@
+{
+  "id": "tucher-braeu",
+  "name": "トゥーハー",
+  "nameEn": "Tucher Bräu",
+  "nameLocal": "Tucher Bräu",
+  "kana": "とぅーはー",
+  "type": "beer",
+  "country": "de",
+  "area": "ドイツ、ニュルンベルク（Nürnberg）。公式サイトは、ニュルンベルクとフュルト（Fürth）の市境に建てた「二都市の醸造所（Zwei-Städte-Sudhaus）」（2008年）を挙げる",
+  "abv": {
+    "value": "5.5%",
+    "product": "Original Tucher Nürnberger Rotbier"
+  },
+  "summary": "ドイツのニュルンベルクを拠点とするビールのブランド。公式サイトの沿革によると、1855年にフォン・トゥーハー男爵家が醸造所を取得し、赤ビール（ロートビア）のほか、ヘレスやヴァイツェンを造っている。",
+  "history": "公式サイトの沿革によると、1672年に市議会がヴァイツェン醸造所（Städtisches Weizenbräuhaus）を建て、これが同社のヴァイツェンの源流にあたる。1806年にバイエルンがニュルンベルクを併合したのち、醸造所は Königliches Bräuhaus zu Nürnberg として続き、1855年にフォン・トゥーハー男爵家が取得して Freiherrlich von Tucher'sche Brauerei になった。1945年の爆撃で麦芽工場や瓶詰め設備が壊れ、2004年にラーデベルガー・グルッペが同社を引き継ぎ、2008年に二都市の醸造所（Zwei-Städte-Sudhaus）が稼働した。",
+  "production": "公式サイトの沿革によると、仕込み水は保護されたレドニッツ川の氾濫原（Rednitzauen）の深井戸から、二都市の醸造所へ引いている。商品ページによると、Tucher Helles Naturtrüb と Tucher Rotes Naturtrüb の原料は水、大麦麦芽、ホップ、酵母で、下面発酵。Original Tucher Nürnberger Rotbier は、4種類の麦芽を使うレシピで、2018年に旧醸造所（Altes Sudhaus）で始めた木樽での熟成の工程をもつという。",
+  "taste": "公式サイトは Original Tucher Nürnberger Rotbier を「深みがあって力強い（Tiefgründig und kraftvoll）」、Tucher Rotes Naturtrüb を「とりわけ穏やかで、同時にまろやか」、Tucher Helles Naturtrüb を「味わいはマイルドで、軽く飲みやすい」と説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "保護されたレドニッツ川の氾濫原（Rednitzauen）の深井戸の水"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、酵母",
+      "product": "Tucher Helles Naturtrüb"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、酵母",
+      "product": "Original Tucher Nürnberger Rotbier"
+    },
+    {
+      "key": "malt",
+      "value": "4種類の麦芽（公式の表現は vier Malzsorten）",
+      "product": "Original Tucher Nürnberger Rotbier"
+    },
+    {
+      "key": "cask",
+      "value": "強いほうのビールを、オーク樽（Eichenholzfässern）で熟成する",
+      "product": "Original Tucher Nürnberger Rotbier"
+    },
+    {
+      "key": "style",
+      "value": "ヘレス（下面発酵）",
+      "product": "Tucher Helles Naturtrüb"
+    },
+    {
+      "key": "style",
+      "value": "ロートビア（下面発酵）",
+      "product": "Tucher Rotes Naturtrüb"
+    }
+  ],
+  "products": [
+    {
+      "name": "Original Tucher Nürnberger Rotbier",
+      "abv": "5.5%",
+      "note": "公式の表示は下面発酵のロートビア、Stammwürze 13.4%"
+    },
+    {
+      "name": "Tucher Helles Naturtrüb",
+      "abv": "4.9%",
+      "note": "公式の表示は下面発酵のヘレス"
+    },
+    {
+      "name": "Tucher Rotes Naturtrüb",
+      "abv": "5.2%",
+      "note": "公式の表示は下面発酵のロートビア"
+    },
+    {
+      "name": "Tucher Freies Alkoholfrei",
+      "abv": "0.5%未満",
+      "note": "公式の表示はアルコールフリーのヘレス"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1855,
+      "what": "フォン・トゥーハー男爵家が醸造所を取得し、Freiherrlich von Tucher'sche Brauerei になる"
+    },
+    {
+      "year": 2004,
+      "what": "ラーデベルガー・グルッペが Tucher Traditionsbrauerei を引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tucher Biere（トップページ）",
+      "publisher": "Tucher Bräu 公式サイト",
+      "url": "http://www.tucher.de/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Historie（沿革）",
+      "publisher": "Tucher Bräu 公式サイト",
+      "url": "http://www.tucher.de/brauerei/historie/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "owners",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Original Tucher Nürnberger Rotbier",
+      "publisher": "Tucher Bräu 公式サイト",
+      "url": "https://www.tucher.de/unsere-biere/original-tucher-nuernberger-rotbier/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "production",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Helles, Rotes & Freies",
+      "publisher": "Tucher Bräu 公式サイト",
+      "url": "https://www.tucher.de/unsere-biere/helles-rotes-freies/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "production",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。16歳以上の確認表示があるが入力せず、本文は読めた。創業年は公式の沿革に単一の年が無く（1855年は取得）founded は null。『700年以上』『1303年の大麦令に由来』『赤ビールがドイツの下面発酵ビールの起源』『世界のホップの首都』『最大の醸造所（1938年）』の主張、物流センター等の施設、クリストキンドルスマルクト・ビール（季節品）、ヴァイツェン類は載せていない。maker は本文に明記が無く null。",
+  "updated": "2026-12-23"
+}

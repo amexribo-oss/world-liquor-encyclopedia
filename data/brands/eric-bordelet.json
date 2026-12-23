@@ -1,0 +1,73 @@
+{
+  "id": "eric-bordelet",
+  "name": "エリック・ボルドレ",
+  "nameEn": "Eric Bordelet",
+  "nameLocal": "Domaine Eric Bordelet",
+  "kana": "えりっく ぼるどれ",
+  "type": "cider",
+  "country": "fr",
+  "area": "フランス、マイエンヌ県シャルシネ（Charchigné）のシャトー・ド・オートヴィル（Château de Hauteville, 53250）。公式サイトは、ドンフロンテ（Domfrontais）の近く、マイエンヌ県とオルヌ県の境にあると記す",
+  "founded": {
+    "year": 1992,
+    "what": "公式サイトが、エリック・ボルドレがシードルの事業を始めた（founded the cider business）とする年。英語版は同年に家業を引き継いだ（took over the family business）と記す"
+  },
+  "summary": "フランス、マイエンヌ県のシャルシネにある、りんごと洋なし、コルムのサイダー（シードル、ポワレ、コルメ）の造り手。公式サイトによると、元ソムリエのエリック・ボルドレが1992年に事業を始めた。",
+  "history": "公式サイトによると、エリック・ボルドレはパリのレストランで働き始め、スコットランドでも働いたのち、パリの L'Arpège のソムリエになった。レストランとワインの現場で12年の修業を積んだあと、1992年にシードルの事業を始めたと記している。",
+  "production": "公式サイトによると、自社の23ヘクタールの果樹園でシードル用のりんご、ポワレ用の洋なし、コルム（cormes）を育て、有機栽培に、土壌についてのバイオダイナミクスを組み合わせている。果実は9月から12月にかけて手で摘み、品種ごとに粗く砕いて穏やかに搾り、果汁は静置して澱引きする。発酵は祖先伝来の方法（ancestrale）でタンクで行い、数週間から数か月かけて瓶詰めする。砂糖は加えず、亜硫酸は総SO2で50〜80mg/lと記している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社の23ヘクタールの果樹園で、シードル用りんご30種ほど、ポワレ用の洋なし20種ほど、コルム12種（公式サイトの表記は about thirty、about twenty、twelve）"
+    },
+    {
+      "key": "fermentation",
+      "value": "祖先伝来の方法のタンク発酵（公式の表現は fermentation ancestrale）。砂糖は加えない"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sidre Nouvelle Vague",
+      "note": "公式サイト（英語版）のニュース欄に新製品として掲載"
+    },
+    {
+      "name": "Poiré",
+      "note": "公式サイト（英語版）のニュース欄に新製品として掲載"
+    },
+    {
+      "name": "Cormé",
+      "note": "公式サイト（英語版）のニュース欄に新製品として掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine Eric Bordelet（トップページ）",
+      "publisher": "Domaine Eric Bordelet 公式サイト",
+      "url": "https://www.ericbordelet.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Domaine Eric Bordelet（英語版）",
+      "publisher": "Domaine Eric Bordelet 公式サイト",
+      "url": "https://www.ericbordelet.com/index-en.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。度数と商品ごとの説明は無く abv・味わいは null。製品の欄の商品名は、英語版では瓶のサイズと年（ヴィンテージ）つきで載る。Argelette は証言欄の言及のみで products に入れていない。『ソムリエ・有名人との研修』の評価、Qualité France や有機の認証、受賞は載せていない。1992年は、トップページが『事業を始めた』、英語版が『家業を引き継いだ』と書き方が分かれるため併記した。maker は本文に明記が無く null。",
+  "updated": "2026-12-23"
+}

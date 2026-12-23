@@ -1,0 +1,128 @@
+{
+  "id": "sprecher-brewing",
+  "name": "スプレッチャー・ブルーイング",
+  "nameEn": "Sprecher Brewing Co.",
+  "kana": "すぷれっちゃー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ウィスコンシン州グレンデール（ミルウォーキー）",
+  "maker": "Sprecher Brewing Co.",
+  "founded": {
+    "year": 1984,
+    "what": "公式サイトの沿革が、ランダル・スプレッチャーが創業したとする年（醸造所の開業は1985年）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Special Amber"
+  },
+  "summary": "ウィスコンシン州ミルウォーキー圏のグレンデールにある醸造所。公式サイトによると、ビールのほか、本物のハチミツや果汁を使い「ファイア・ブルーイング」で造るクラフトソーダも手がけている。",
+  "history": "公式サイトによると、創業者のランダル・スプレッチャーはドイツのアウクスブルクに駐在中に醸造に関心を持ち、1972年から1984年までミルウォーキーのパブスト・ブルーイングで働いたのち、1984年に伝統的なヨーロッパスタイルの醸造をミルウォーキーに取り戻すため創業した。1985年にウォーカーズ・ポイント地区で開業し、1994年にグレンデールのより大きな施設に移った。",
+  "production": "公式サイトによると、スプレッチャーは当初の設備の多くを自分で作り、ガス焚きの醸造釜を使ったことが「ファイア・ブルーイング」と呼ぶ製法につながった。1年目の生産は1,000バレル未満で、生ハチミツを使う点を他との違いとして挙げている。",
+  "taste": "メーカーはスペシャル・アンバーを、半甘口でパンのような麦芽の風味があり、ホップをわずかに感じる辛口の後味の、なめらかで飲みやすいラガーと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ウィーン風ラガー",
+      "product": "Special Amber"
+    },
+    {
+      "key": "style",
+      "value": "シュヴァルツビア（ダークラガー）",
+      "product": "Black Bavarian"
+    },
+    {
+      "key": "yeast",
+      "value": "ドイツの酵母で発酵させるバイエルン風の無濾過小麦ビール",
+      "product": "Hefe Weiss"
+    },
+    {
+      "key": "yeast",
+      "value": "トラピスト式の酵母",
+      "product": "Abbey Triple"
+    },
+    {
+      "key": "ingredients",
+      "value": "生ハチミツ（raw honey）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Special Amber",
+      "abv": "5%",
+      "note": "公式サイトによるとウィーン風ラガー"
+    },
+    {
+      "name": "Black Bavarian",
+      "abv": "6%",
+      "note": "公式サイトによるとシュヴァルツビア（ダークラガー）。コーヒー、キャラメル、ビターチョコレートの風味と紹介"
+    },
+    {
+      "name": "Hefe Weiss",
+      "abv": "4.4%",
+      "note": "公式サイトによると無濾過の小麦ビール"
+    },
+    {
+      "name": "Abbey Triple",
+      "abv": "8.5%",
+      "note": "公式サイトによるとベルギースタイルのトリペル"
+    },
+    {
+      "name": "Oktoberfest",
+      "abv": "5.5%",
+      "note": "公式サイトによると秋の季節商品のメルツェン"
+    },
+    {
+      "name": "Mai Bock",
+      "abv": "6%",
+      "note": "公式サイトによると春の季節商品のブロンドボック"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2020,
+      "what": "2月、ランダル・スプレッチャーが引退し、会社を地元の投資家グループに売却したと公式サイトが説明している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sprecher Brewing Company（トップページ）",
+      "publisher": "Sprecher Brewing Co. 公式サイト",
+      "url": "http://sprecherbrewery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Sprecher Brewing Co. 公式サイト",
+      "url": "http://sprecherbrewery.com/pages/history",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Sprecher Brewing Co. 公式サイト",
+      "url": "http://sprecherbrewery.com/pages/beer",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認なし。『Milwaukee's first craft brewery since Prohibition』『signature』『flagship』『best-known』は書かず。ビール一覧は要約ツール経由なので、IBU・提供状況は書いていない。ソーダ類は商品に入れていない。1993年の護岸崩壊の記述は省略。",
+  "updated": "2026-12-23"
+}

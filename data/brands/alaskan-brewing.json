@@ -1,0 +1,120 @@
+{
+  "id": "alaskan-brewing",
+  "name": "アラスカン・ブルーイング",
+  "nameEn": "Alaskan Brewing Co.",
+  "kana": "あらすかん ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "アラスカ州ジュノー",
+  "maker": "Alaskan Brewing Co.",
+  "founded": {
+    "year": 1986,
+    "what": "公式サイトの沿革が、マーシー・ラーソンとジェフ・ラーソンがジュノーで醸造所を開いたとする年"
+  },
+  "abv": {
+    "value": "5.3%",
+    "product": "Alaskan Amber"
+  },
+  "summary": "アラスカ州ジュノーのビール醸造所。公式サイトによると、ラーソン夫妻が1986年に開き、現在は独立系の会社として運営されている。",
+  "history": "公式サイトによると、マーシーが見つけた船積み記録と新聞記事から、1899〜1907年にあったダグラス・シティ醸造所（Douglas City Brewing Co.）を知り、ゴールドラッシュ期のスタイルに目を向けた。ジェフがそのスタイルを自宅で醸造した一杯が、のちのアラスカン・アンバーになったという。",
+  "production": "公式サイトによると、仕込みの水にはジュノー氷原（Juneau Icefield）の水を使う。ウィンターエールとほかのビールには、グスタバスで手摘みしたシトカスプルースの新芽で風味をつけ、地元の魚の燻製小屋にヒントを得たアルダー燻製麦芽も紹介している。",
+  "taste": "メーカーはアラスカン・アンバーを、麦芽の風味が豊かで余韻が長く、ホップの苦みは控えめに支える、バランスのよい琥珀色のビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "オールト（alt）スタイルのエール",
+      "product": "Alaskan Amber"
+    },
+    {
+      "key": "malt",
+      "value": "二条のペールモルトとスペシャルモルト（two-row pale and specialty malts）",
+      "product": "Alaskan Amber"
+    },
+    {
+      "key": "hops",
+      "value": "ヨーロッパ産とパシフィック・ノースウエスト産のホップ（品種名は書かれていない）",
+      "product": "Alaskan Amber"
+    },
+    {
+      "key": "ibu",
+      "value": "18",
+      "product": "Alaskan Amber"
+    },
+    {
+      "key": "water",
+      "value": "ジュノー氷原（Juneau Icefield）の水"
+    },
+    {
+      "key": "ingredients",
+      "value": "グスタバスで手摘みしたシトカスプルースの新芽（ウィンターエールとほかのビール）"
+    },
+    {
+      "key": "owner",
+      "value": "独立系（independently owned）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Alaskan Amber",
+      "abv": "5.3%",
+      "note": "公式サイトによると、アルト（alt）スタイルのエールで、IBU 18。ジュノー地域の20世紀初めの醸造所のレシピがもと"
+    },
+    {
+      "name": "WILDNESS Alaskan Cold Beer",
+      "abv": "5%",
+      "note": "公式サイトのトップページでは軽くて爽やかなエールと紹介され、IBU 18"
+    },
+    {
+      "name": "Winter Ale",
+      "note": "公式サイトの沿革ページが、グスタバスで手摘みしたシトカスプルースの新芽で風味をつけるビールとして挙げる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alaskan Brewing Co.（トップページ）",
+      "publisher": "Alaskan Brewing Co. 公式サイト",
+      "url": "https://alaskanbeer.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Alaskan Brewing Co. 公式サイト",
+      "url": "https://www.alaskanbeer.com/our-story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.water",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Alaskan Amber",
+      "publisher": "Alaskan Brewing Co. 公式サイト",
+      "url": "https://www.alaskanbeer.com/amber/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "history",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認なし。『Alaska's oldest continuously operating brewery』『Best Beer in the Nation』『awards』の記述は書かず。WILDNESS のABV・IBUはトップページ表示。Wikiwand 等の検索結果は使わず。",
+  "updated": "2026-12-23"
+}

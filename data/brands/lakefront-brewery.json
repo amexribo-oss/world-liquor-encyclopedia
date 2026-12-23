@@ -1,0 +1,137 @@
+{
+  "id": "lakefront-brewery",
+  "name": "レイクフロント・ブルワリー",
+  "nameEn": "Lakefront Brewery",
+  "kana": "れいくふろんと ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ウィスコンシン州ミルウォーキー",
+  "maker": "Lakefront Brewery",
+  "founded": {
+    "year": 1987,
+    "what": "公式サイトが、最初の1樽を売ったとする年（12月2日）"
+  },
+  "abv": {
+    "value": "5.6%",
+    "product": "Riverwest Stein"
+  },
+  "summary": "ウィスコンシン州ミルウォーキーのビール醸造所。公式サイトによると、ジムとラスのクリッシュ兄弟が始め、1987年12月2日に最初の1樽を売った。",
+  "history": "公式サイトによると、兄弟はリバーウェスト地区の元パン屋で、55ガロンのドラム缶と乳製品用の機器を使って醸造を始めた。1998年には、市から購入した、1908年には石炭火力発電所が入っていた現在地（N. コマース・ストリート）に移り、2000年に本格的な醸造設備を導入した。",
+  "production": "公式サイトによると、2009年のローカル・エイカー（Local Acre）はウィスコンシン産のホップと麦芽だけで造り、2012年のウィスコンシナイト（Wisconsinite）はウィスコンシン原産の酵母株で醸造した。",
+  "taste": "メーカーはリバーウェスト・シュタインを、中程度のボディにキャラメル麦芽の甘みをひとさじ加えたアンバーラガーと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカン・アンバーラガー",
+      "product": "Riverwest Stein"
+    },
+    {
+      "key": "malt",
+      "value": "ツーロウ・ペール、キャラメル8°L、キャラメル45°L、ローステッドバーリー",
+      "product": "Riverwest Stein"
+    },
+    {
+      "key": "hops",
+      "value": "WI マグナム、マウント・フッド、カスケード",
+      "product": "Riverwest Stein"
+    },
+    {
+      "key": "ibu",
+      "value": "24",
+      "product": "Riverwest Stein"
+    },
+    {
+      "key": "style",
+      "value": "ボヘミアン・スタイルのシュヴァルツビア（ダークラガー）",
+      "product": "Eastside Dark"
+    },
+    {
+      "key": "malt",
+      "value": "ツーロウ・ペール、ミュンヘン、キャラメル30°L、脱皮ダークモルト、チョコレートモルト",
+      "product": "Eastside Dark"
+    },
+    {
+      "key": "hops",
+      "value": "マウント・フッド",
+      "product": "Eastside Dark"
+    },
+    {
+      "key": "ibu",
+      "value": "21",
+      "product": "Eastside Dark"
+    },
+    {
+      "key": "yeast",
+      "value": "ウィスコンシン原産の酵母株",
+      "product": "Wisconsinite（2012年）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Riverwest Stein",
+      "abv": "5.6%",
+      "note": "公式サイトによると、アメリカン・アンバーラガーでIBU 24"
+    },
+    {
+      "name": "Eastside Dark",
+      "abv": "5.6%",
+      "note": "公式サイトによると、通年のボヘミアン・スタイルのダークラガーで、IBU 21"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Lakefront Brewery 公式サイト",
+      "url": "https://lakefrontbrewery.com/about-lakefront/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Riverwest Stein",
+      "publisher": "Lakefront Brewery 公式サイト",
+      "url": "https://lakefrontbrewery.com/beer/riverwest-stein",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Eastside Dark",
+      "publisher": "Lakefront Brewery 公式サイト",
+      "url": "https://lakefrontbrewery.com/beer/eastside-dark",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Lakefront Brewery 公式サイト",
+      "url": "https://lakefrontbrewery.com/beer",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。年齢確認なし。『first certified organic brewery』『first gluten-free』『awards』『Beer Graveyard』は書かず。ローカル・エイカー・ウィスコンシナイトは年つきの記述のみで、現在の商品かは未確認なので products に入れていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "bayern-brewing",
+  "name": "バイエルン・ブルーイング",
+  "nameEn": "Bayern Brewing",
+  "kana": "ばいえるん ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "モンタナ州ミズーラ",
+  "maker": "Bayern Brewing",
+  "founded": {
+    "year": 1987,
+    "what": "公式サイトが、ミズーラで創業したとする年"
+  },
+  "abv": {
+    "value": "5.4%",
+    "product": "Bayern Amber"
+  },
+  "summary": "モンタナ州ミズーラのビール醸造所。公式サイトによると1987年に創業し、1516年のラインハイツゲボート（ドイツの純粋令）を基準に、ドイツ流のラガーを造っている。",
+  "history": "公式サイトによると、バイエルン出身のマスターブルワー、ユルゲン・クネラー（Jürgen Knoeller）が、伝統的なドイツスタイルのビールを目指して創業した。同ページの経歴には、1987年にドーメンスでマスターブルワーの資格を得て同年にブルーマスターとして採用され、1991年に最初のオーナーから醸造所を買ったと書かれている。",
+  "production": "公式サイトによると、「何世紀も続くドイツの伝統」に従い、麦芽・ホップ・酵母・水と時間で造り、近道や奇抜さは取り入れない。ゆっくりした低温発酵と自然な炭酸化を行うと説明している。生産はすべて醸造所内で行い、醸造所の窓から見える。",
+  "taste": "メーカーはバイエルン・アンバーを、豊かな麦芽の風味に、なめらかなホップの余韻を合わせたビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "メルツェン（ラガー）",
+      "product": "Bayern Amber"
+    },
+    {
+      "key": "ibu",
+      "value": "23",
+      "product": "Bayern Amber"
+    },
+    {
+      "key": "fermentation",
+      "value": "ゆっくりした低温発酵と自然な炭酸化"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bayern Amber",
+      "abv": "5.4%",
+      "note": "公式サイトによると通年商品（樽と瓶）で、1987年の最初のビール。IBU 23"
+    },
+    {
+      "name": "Montana Original Lager",
+      "abv": "5.6%",
+      "note": "公式サイトのビール一覧によると通年商品。IBU 25"
+    },
+    {
+      "name": "Dragon's Breath",
+      "abv": "6.0%",
+      "note": "公式サイトのビール一覧によると通年商品。IBU 18"
+    },
+    {
+      "name": "Doppelbock",
+      "abv": "8.4%",
+      "note": "公式サイトのビール一覧によると季節商品（10月下旬〜2月初め）。IBU 23"
+    },
+    {
+      "name": "Dump Truck",
+      "abv": "6.0%",
+      "note": "公式サイトのビール一覧によると季節商品（4月〜8月）。IBU 28"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bayern Brewing（トップページ）",
+      "publisher": "Bayern Brewing 公式サイト",
+      "url": "https://www.bayernbrewery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "About Bayern Brewing",
+      "publisher": "Bayern Brewing 公式サイト",
+      "url": "https://www.bayernbrewery.com/about-bayern-brewing",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Bayern Amber",
+      "publisher": "Bayern Brewing 公式サイト",
+      "url": "https://www.bayernbrewery.com/bayern-amber",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Bayern Beers",
+      "publisher": "Bayern Brewing 公式サイト",
+      "url": "https://www.bayernbrewery.com/bayern-beers",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。年齢確認なし。創業（1987年）と、同年のブルーマスター採用・1991年の買い取りが同じページに並んでいて経緯の整合が出典だけでは確かめられないため、founded は『ミズーラで創業したとする年』と書き、創業者の肩書きは断定していない。『pioneer』『gold medal』は書かず。ビール一覧ページの値は要約ツール経由で、IBU・ABV 以外のスタイル名は採用していない。",
+  "updated": "2026-12-23"
+}

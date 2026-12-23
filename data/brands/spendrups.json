@@ -1,0 +1,100 @@
+{
+  "id": "spendrups",
+  "name": "スペンドルプス",
+  "nameEn": "Spendrups",
+  "nameLocal": "Spendrups Bryggeri",
+  "kana": "すぺんどるぷす",
+  "type": "beer",
+  "country": "se",
+  "area": "スウェーデン、本社はストックホルムのSankt Eriksgatan 119。創業の地はグレンゲスベリ（Grängesberg）",
+  "founded": {
+    "year": 1897,
+    "what": "公式サイトの沿革が、グレンゲスベリ醸造所（Grängesbergs Bryggeri）が建てられ、定款が採択されたとする年。トップページは「1897年からのスウェーデンの家族経営の醸造所」と記す"
+  },
+  "summary": "スウェーデンの家族経営の醸造会社。公式サイトによると、1897年にグレンゲスベリで建てられた醸造所を、1923年に醸造長のルイス・スペンドルプが買い取り、2011年に4代目が引き継いだ。",
+  "history": "公式サイトの沿革によると、1897年に鉱山町グレンゲスベリでグレンゲスベリ醸造所が建てられ、定款が採択され、1923年に醸造長のルイス・スペンドルプ（Louis Spendrup）が5,000クローナで買い取った。1978年にはスウェーデンでのレーベンブロイの製造ライセンスが収益改善の転機となり、1983年に社名を Spendrups Bryggeri に改めて株式を上場した。1989年に KF から Wårby Bryggerier と Norrlands Guld を取得し、2001年に株式の上場を取りやめて、再び全株が一族の所有になった。2011年に4代目が引き継ぎ、フレドリック・スペンドルプ（Fredrik Spendrup）が CEO になった。",
+  "production": "公式サイトのトップページは、「自社のビールはスウェーデンの畑の麦芽用大麦（maltkorn）で醸造する」と記し、その大麦は Lantmännen の栽培プログラム Klimat & Natur に参加する農家が育てたものだと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "スウェーデンの畑の麦芽用大麦（Lantmännen の栽培プログラム Klimat & Natur の農家が栽培）。トップページの記事の見出し部分の説明"
+    }
+  ],
+  "products": [
+    {
+      "name": "Norrlands Guld",
+      "note": "公式サイトが挙げるブランド。沿革は1989年に KF から取得したと記す"
+    },
+    {
+      "name": "Mariestads",
+      "note": "公式サイトが挙げるブランド"
+    },
+    {
+      "name": "Melleruds",
+      "note": "公式サイトが挙げるブランド"
+    },
+    {
+      "name": "Gränges",
+      "note": "公式サイトが挙げるブランド"
+    },
+    {
+      "name": "Gotlands Bryggeri",
+      "note": "公式のブランド一覧に掲載。沿革は1995年に設立されたと記す"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1923,
+      "what": "醸造長のルイス・スペンドルプが、グレンゲスベリ醸造所を5,000クローナで買う"
+    },
+    {
+      "year": 1983,
+      "what": "社名を Spendrups Bryggeri に改め、株式を上場する"
+    },
+    {
+      "year": 2001,
+      "what": "株式の上場を取りやめ、再び全株が一族の所有になる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spendrups（トップページ）",
+      "publisher": "Spendrups 公式サイト",
+      "url": "http://spendrups.se/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production",
+        "products",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Vår historia（沿革）",
+      "publisher": "Spendrups 公式サイト",
+      "url": "https://www.spendrups.se/om-spendrups/var-historia/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "owners",
+        "products"
+      ]
+    },
+    {
+      "title": "Varumärken（ブランド一覧）",
+      "publisher": "Spendrups 公式サイト",
+      "url": "https://www.spendrups.se/varumarken/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。20歳以上かを問う年齢確認（はい／いいえ）があるが入力せず、本文は読めた。ブランド一覧には自社ブランドと提携ブランド（Heineken、Coors など）が混在し、どれが自社かの区別が一覧に無いため、products は沿革や紹介で自社ブランドと読める5件に絞った。度数・味わいは無く null。1923年の購入は『グレンゲスベリ醸造所』を指す（沿革の文脈）。従業員数、環境の評価（Financial Times）、提携ブランド、飲料の他の品目は載せていない。maker は本文に明記が無く null。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "monday-night-brewing",
+  "name": "マンデー・ナイト・ブルーイング",
+  "nameEn": "Monday Night Brewing",
+  "kana": "まんでー ないと ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ジョージア州アトランタ",
+  "maker": "Monday Night Brewing",
+  "founded": {
+    "year": 2006,
+    "what": "公式サイトが、創業者たちが月曜の夜に一緒に醸造を始めたとする年（アトランタでの発売は2011年と書かれている）"
+  },
+  "abv": {
+    "value": "5.8%",
+    "product": "Slap Fight"
+  },
+  "summary": "ジョージア州アトランタのビール醸造所。公式サイトによると、ジェフ・ヘック、ジョエル・アイバーソン、ジョナサン・ベイカーの3人が、2006年から月曜の夜に集まって醸造を始めたことが起源。",
+  "history": "公式サイトによると、アトランタの小さな聖書勉強会から生まれ、友人や近所の人が私道に集まって月曜の夜に一緒に醸造していた。5年近くかけてビールを磨き、2011年にアトランタで発売した。ウェスト・ミッドタウンの醸造所は2013年初めに、樽熟成とサワービールのためのザ・ガレージは2017年9月に開いた。",
+  "production": "公式サイトによると、ウェスト・ミッドタウンはコアビールの生産と小ロットのホッピーなビールを、ザ・ガレージは樽熟成、サワービール、実験的な醸造を担う。",
+  "taste": "メーカーはスラップ・ファイトを、ウエストコースト風のモルトの構成で引き込みつつ、トロピカルなホップの香りで強い印象を残すIPAと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ウエストコースト・IPA",
+      "product": "Slap Fight"
+    },
+    {
+      "key": "hops",
+      "value": "エル・ドラード、モテュエカ、モザイク・クライオ",
+      "product": "Slap Fight"
+    },
+    {
+      "key": "malt",
+      "value": "主にペールモルト、少量のミュンヘンモルト",
+      "product": "Slap Fight"
+    },
+    {
+      "key": "ibu",
+      "value": "58",
+      "product": "Slap Fight"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "404 Atlanta Lager"
+    },
+    {
+      "key": "hops",
+      "value": "コロンバス",
+      "product": "404 Atlanta Lager"
+    },
+    {
+      "key": "malt",
+      "value": "二条麦芽をベースにする",
+      "product": "404 Atlanta Lager"
+    }
+  ],
+  "products": [
+    {
+      "name": "Slap Fight",
+      "abv": "5.8%",
+      "note": "公式サイトによると、ウエストコースト・IPAでIBU 58"
+    },
+    {
+      "name": "404 Atlanta Lager",
+      "abv": "4.04%",
+      "note": "公式サイトによると、ラガー"
+    },
+    {
+      "name": "Dr. Robot",
+      "abv": "5%",
+      "note": "公式サイトのトップページでは、ベリーレモンのサワー（IBU 7）"
+    },
+    {
+      "name": "Taco Tuesday",
+      "abv": "4.5%",
+      "note": "公式サイトのトップページでは、メキシカンスタイルのラガー（IBU 20）"
+    },
+    {
+      "name": "Blind Pirate",
+      "abv": "7.4%",
+      "note": "公式サイトのトップページでは、ブラッドオレンジのIPA（IBU 55）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Monday Night Brewing（トップページ）",
+      "publisher": "Monday Night Brewing 公式サイト",
+      "url": "http://www.mondaynightbrewing.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Monday Night Brewing 公式サイト",
+      "url": "https://mondaynightbrewing.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Slap Fight",
+      "publisher": "Monday Night Brewing 公式サイト",
+      "url": "https://mondaynightbrewing.com/beer/slap-fight/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "404 Atlanta Lager",
+      "publisher": "Monday Night Brewing 公式サイト",
+      "url": "https://mondaynightbrewing.com/beer/404-atlanta-lager/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。年齢確認なし。トップページの『The Grove』など他州の店舗（バーミンガム・ナッシュビルほか）は書かず（About ページは The Grove に触れておらず、アトランタの店舗の記載が一貫していない）。404 Atlanta Lager の現行の提供状況は不明。",
+  "updated": "2026-12-23"
+}

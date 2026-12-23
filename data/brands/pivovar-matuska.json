@@ -1,0 +1,91 @@
+{
+  "id": "pivovar-matuska",
+  "name": "マトゥシュカ醸造所",
+  "nameEn": "Pivovar Matuška",
+  "nameLocal": "Pivovar Matuška",
+  "kana": "まとぅしゅか じょうぞうじょ",
+  "type": "beer",
+  "country": "cz",
+  "area": "チェコ、ブルームィ（Broumy）、U Radnice 115（267 42）。公式サイトはクシヴォクラートスコ保護景観地域（Křivoklátsko CHKO）内と記す",
+  "founded": {
+    "year": 2009,
+    "what": "公式サイトが、復活祭の月曜日（4月13日）に、特別な下面発酵の黒ビールの最初の仕込みを醸造して醸造所を創設（founded）したとする年"
+  },
+  "summary": "チェコ、ブルームィにある家族経営（rodinný pivovar）の小さな醸造所。公式サイトによると、2009年4月13日の復活祭の月曜日に創設され、マルティン・マトゥシュカ（Martin Matuška）が醸造責任者を務める。",
+  "history": "公式サイトによると、2009年4月13日の復活祭の月曜日に、特別な下面発酵の黒ビールの最初の仕込みを醸造して始まった。創設者で醸造責任者のマルティン・マトゥシュカは1981年から醸造に携わり、初期の従業員は本人とアダム・マトゥシュカ（Adam Matuška）、家族の祖母だったという。醸造設備はガレージから建物に移って規模を広げ、2016年には拡大後の旧醸造設備を、プラハのカルリーンへ売ったと記している。",
+  "production": "公式サイトによると、ラガーと上面発酵のビールを中心に造り、ろ過（filtrace）も低温殺菌（pasterizace）もしないと説明している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "ろ過も低温殺菌もしない（公式の表現は bez filtrace či pasterizace）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ラガー（下面発酵）と上面発酵のビールが中心。公式の一覧は下面発酵、上面発酵、酸味のエール、小麦、黒の区分で掲載"
+    }
+  ],
+  "products": [
+    {
+      "name": "Desítka",
+      "note": "公式の一覧では下面発酵（Spodně kvašená）の区分に掲載"
+    },
+    {
+      "name": "Dvanáctka",
+      "note": "公式の一覧では下面発酵（Spodně kvašená）の区分に掲載"
+    },
+    {
+      "name": "California",
+      "note": "公式の一覧では上面発酵（Svrchně kvašená）の区分に掲載"
+    },
+    {
+      "name": "Apollo Galaxy",
+      "note": "公式の一覧では上面発酵（Svrchně kvašená）の区分に掲載"
+    },
+    {
+      "name": "Černá raketa",
+      "note": "公式の一覧では黒（Tmavá）の区分に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovar Matuška（トップページ）",
+      "publisher": "Pivovar Matuška 公式サイト",
+      "url": "https://www.pivovarmatuska.cz/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production",
+        "products",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Náš příběh（ストーリー）",
+      "publisher": "Pivovar Matuška 公式サイト",
+      "url": "https://www.pivovarmatuska.cz/nas-pribeh/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Piva（ビール一覧）",
+      "publisher": "Pivovar Matuška 公式サイト",
+      "url": "https://www.pivovarmatuska.cz/piva/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。ビール一覧に度数・スタイル・説明が無く abv・味わいは null（区分の見出しのみ記載）。『ボヘミアで最初期の IPA（Raptor）』の記述、現在の従業員数・出荷量・取引先数、Dva kohouti の所有関係、販売地域は載せていない。maker は本文に明記が無く null。",
+  "updated": "2026-12-23"
+}

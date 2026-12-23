@@ -1,0 +1,113 @@
+{
+  "id": "birrificio-lambrate",
+  "name": "ビッリフィーチョ・ランブラーテ",
+  "nameEn": "Birrificio Lambrate",
+  "kana": "びっりふぃーちょ らんぶらーて",
+  "type": "beer",
+  "country": "it",
+  "area": "イタリア、ミラノ（Milano）のランブラーテ（Lambrate）地区、Via Privata G. Sbodio 30。市内にパブ Lambrate Adelchi（Via Adelchi 5）と Lambrate Golgi（Via Camillo Golgi 60）がある",
+  "founded": {
+    "year": 1996,
+    "what": "公式サイトが、最初のビールを出した（poured its first beer）年。トップページは「DAL 1996（1996年から）」と記す"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "Ma Che Keller"
+  },
+  "summary": "イタリア、ミラノのランブラーテ地区にある醸造所。公式サイトによると、1996年に最初のビールを出し、ろ過も低温殺菌もしないビールを造っている。",
+  "history": "公式サイトによると、1996年に最初のビールを出した当時は、3人の出資者、2つのレシピ、150リットルの設備と、1日おきに開く醸造所内の飲み場だった。創業の考えは「丁寧に造る手づくりのビール（fare birra artigianale con cura）」だと説明している。現在はミラノ市内に、醸造所のほか2軒のパブをもつ。",
+  "production": "公式サイトによると、ろ過も低温殺菌もしない（non filtrata e non pastorizzata）ビールを造り、造ったビールは、カウンターで飲むのと同じようにフレッシュなうちに飲んでもらうことを勧めている。製造の工程のページは、発酵槽に3〜7日置いたのち、熟成タンクでほぼ1か月かけると記している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "ろ過も低温殺菌もしない（公式の表現は non filtrata e non pastorizzata）"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵槽に3〜7日置き、そのあと熟成タンクでほぼ1か月かける（公式の工程の説明）"
+    },
+    {
+      "key": "style",
+      "value": "ケラー（Keller）",
+      "product": "Ma Che Keller"
+    },
+    {
+      "key": "style",
+      "value": "イタリアン・ピルスナー",
+      "product": "Monte Celebration"
+    },
+    {
+      "key": "style",
+      "value": "インペリアル・スモークド・スタウト",
+      "product": "Imperial Ghisa"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ma Che Keller",
+      "abv": "4.7%",
+      "note": "公式のビール一覧の表示はケラー"
+    },
+    {
+      "name": "Monte Celebration",
+      "abv": "5%",
+      "note": "公式のビール一覧の表示はイタリアン・ピルスナー"
+    },
+    {
+      "name": "Casorett",
+      "abv": "5%",
+      "note": "公式のビール一覧の表示はピルスナー"
+    },
+    {
+      "name": "Martinitt",
+      "abv": "6%",
+      "note": "公式のビール一覧の表示はインディア・ペールエール"
+    },
+    {
+      "name": "Imperial Ghisa",
+      "abv": "8.5%",
+      "note": "公式のビール一覧の表示はインペリアル・スモークド・スタウト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Birrificio Lambrate（トップページ）",
+      "publisher": "Birrificio Lambrate 公式サイト",
+      "url": "http://birrificiolambrate.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Il Birrificio（醸造所について）",
+      "publisher": "Birrificio Lambrate 公式サイト",
+      "url": "https://birrificiolambrate.com/birrificio-lambrate/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Le nostre birre（ビール一覧）",
+      "publisher": "Birrificio Lambrate 公式サイト",
+      "url": "https://birrificiolambrate.com/tag-prodotto/birra/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。ビール一覧は2ページ構成の1ページ目のみ確認し、度数は一覧の値（常設か限定かは未確認）。トップページの紹介にある Fa Bala L'Oeucc、Gaina、Montestella、Lambrate は、この一覧に表示が無いため products に入れていない。『水・麦芽・酵母だけ』という原料の記述は工程の説明（ホップ）と食い違うため載せていない。設備の容量（20ヘクトリットルと1回4000リットル）は食い違うため載せていない。30周年の表示、受賞、現在の共同出資者の人数は載せていない。maker は本文に明記が無く null。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "forst",
+  "name": "フォルスト",
+  "nameEn": "Forst",
+  "nameLocal": "Birra Forst",
+  "kana": "ふぉるすと",
+  "type": "beer",
+  "country": "it",
+  "area": "イタリア、アルト・アディジェ（南チロル）のフォレスタ／ラグンド（Foresta/Lagundo）。メラーノのすぐ外側",
+  "founded": {
+    "year": 1857,
+    "what": "公式サイトの FORST World が、メラーノの事業家ヨハン・ヴァルネーファーとフランツ・タッピナーがフォレスタ／ラグンドで FORST ビールを創業した（founded）とする年。トップページは同年にビールが生まれた（was born）と記す"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "FORST Premium"
+  },
+  "summary": "イタリア、アルト・アディジェのラグンドにあるビールのブランド。公式サイトによると、1857年にメラーノの二人の事業家が創業し、現在も家族経営で5代目にあたる。",
+  "history": "公式サイトによると、1857年にヨハン・ヴァルネーファーとフランツ・タッピナーが、この地でビールを創業した。1863年にヨーゼフ・フックスが小さな醸造所と隣の土地を買い、1969年にはヴァイエンシュテファンの醸造所と提携して、バイエルンのビールのイタリアでの正式な販売元になった。2009年に醸造棟（brewhouse）の礎石が置かれ、2021年には熟成用の貯蔵庫（lagering cellar）が開設されたと記している。",
+  "production": "公式サイトによると、創業の地は、湧き水（spring water）があること、谷に広さがあること、空気がきれいなことを理由に選ばれた。造りに使う水は、マルレンゴ山の湧き水（spring water from Marlengo mountain）と説明している。",
+  "taste": "公式サイトは、FORST Kronen を「丸みがあり、ボディのしっかりした、のどの渇きを癒やす味わい」、FORST Felsenkeller Bier を「ろ過しない味わい」、FORST Sixtus を「黒い、ダブルモルトで、魅力的な個性の味わい」と表現している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "マルレンゴ山の湧き水（公式の表現は spring water from Marlengo mountain）"
+    },
+    {
+      "key": "style",
+      "value": "ダークのダブルモルト（公式の表現は dark, double malt）",
+      "product": "FORST Sixtus"
+    }
+  ],
+  "products": [
+    {
+      "name": "FORST Premium",
+      "abv": "4.8%"
+    },
+    {
+      "name": "FORST 1857",
+      "abv": "4.8%"
+    },
+    {
+      "name": "FORST V.I.P. Pils",
+      "abv": "5.0%"
+    },
+    {
+      "name": "FORST Felsenkeller Bier",
+      "abv": "5.2%",
+      "note": "公式の説明は「ろ過しない味わい」"
+    },
+    {
+      "name": "FORST Kronen",
+      "abv": "5.2%"
+    },
+    {
+      "name": "FORST Sixtus",
+      "abv": "6.5%",
+      "note": "公式の説明は黒いダブルモルト"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1863,
+      "what": "ヨーゼフ・フックスが、小さな醸造所と隣の土地を買う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FORST（英語トップページ）",
+      "publisher": "FORST 公式サイト",
+      "url": "https://en.forst.it/en_EN/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "FORST World（会社の歩み）",
+      "publisher": "FORST 公式サイト",
+      "url": "https://en.forst.it/en_EN/forst-world/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "owners",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Beers（ビール一覧）",
+      "publisher": "FORST 公式サイト",
+      "url": "https://en.forst.it/en_EN/beers/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。英語版は forst.it から en.forst.it に転送された。法定年齢の確認表示（はい／いいえ）があるが入力せず、本文は読めた。造りの工程（発酵7〜8日、氷点下での熟成など）の記述は一般的な説明か自社の工程か判断できないため載せていない。2024年の『歴史的商標』認定は評価に当たるため載せていない。maker は本文に明記が無く null。Heller Bock（7.5%）などは季節品かの記載が無く載せていない。",
+  "updated": "2026-12-23"
+}

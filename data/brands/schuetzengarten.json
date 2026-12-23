@@ -1,0 +1,100 @@
+{
+  "id": "schuetzengarten",
+  "name": "シュッツェンガルテン",
+  "nameEn": "Brauerei Schützengarten",
+  "nameLocal": "Brauerei Schützengarten AG",
+  "kana": "しゅっつぇんがるてん",
+  "type": "beer",
+  "country": "ch",
+  "area": "スイス、ザンクト・ガレン（St. Gallen）",
+  "maker": "Brauerei Schützengarten AG",
+  "summary": "スイスのザンクト・ガレンにある醸造所。公式サイトによると、会社は現在まで独立を保っており、Lager Hell、St. Galler Klosterbräu、Schwarzer Bär を含むビールを一覧に載せている。",
+  "history": "公式サイトの沿革によると、ヨハン・ウルリヒ・トーブラー（Johann Ulrich Tobler）が射撃場の建物（Schützenhaus）のある土地を買って醸造所（Biersiederei）を設けたことが、この醸造所の歴史の礎とされる。のちにダーヴィト・ビルヴィラー（David Billwiller）が醸造所を買い、息子のアルノルト（Arnold）とともに近代的な会社に育てた。アルノルトは冷却設備、ジッター川の自家水力発電所、配達用の蒸気車を導入し、大広間の Schützengarten-Saal を開いた。会社はのちに株式会社（Aktiengesellschaft）になり、自動化した仕込み棟（Sudhaus）を設け、Gallus 612 を出したという。",
+  "production": "公式サイトによると、ジッター川にある自前の水力発電所 Erlenholz が1895年から電力を供給し、2003年に改修された。醸造の解説ページは、仕込みに二条大麦（zweizeilige Braugerste）を使うこと、主要な種類のビールには下面発酵酵母を使うことを記している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "二条大麦（zweizeilige Braugerste）。公式サイトの醸造解説ページの記述"
+    },
+    {
+      "key": "yeast",
+      "value": "スイスでは主要な種類のビールを下面発酵酵母で発酵させる（公式の醸造解説ページ。同社のビールについてではなく、スイス全般の記述）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lager Hell",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "St. Galler Klosterbräu",
+      "note": "公式のビール一覧に掲載。沿革は1993〜1996年の間に出た銘柄として記す"
+    },
+    {
+      "name": "Schwarzer Bär",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Edelspez",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Gallus 612",
+      "note": "公式のビール一覧に掲載。沿革は2012年に出たと記す"
+    },
+    {
+      "name": "Weisser Engel",
+      "note": "公式のビール一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei Schützengarten（トップページ）",
+      "publisher": "Brauerei Schützengarten 公式サイト",
+      "url": "https://www.schuetzengarten.ch/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Geschichte（沿革）",
+      "publisher": "Brauerei Schützengarten 公式サイト",
+      "url": "https://www.schuetzengarten.ch/de/ueber-uns/geschichte",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Unsere Biere（ビール一覧）",
+      "publisher": "Brauerei Schützengarten 公式サイト",
+      "url": "https://www.schuetzengarten.ch/de/unsere-biere",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Bierherstellung（醸造の解説）",
+      "publisher": "Brauerei Schützengarten 公式サイト",
+      "url": "https://www.schuetzengarten.ch/de/bierkultur/bierherstellung",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。年齢確認（18歳以上の確認）が表示されるが入力せず、本文は読めた。沿革のページに創業年の明記が無い（『1779年と同じ場所』の表現のみ）ため founded は null。度数・味わいは一覧に無く null。『スイス最古の醸造所』の自己評価、修道院計画に3つの醸造所があったとの記述、European Beer Star の受賞、従業員数、自家酵母が『ほぼ唯一』との主張、太陽光発電の数値、ノンアルコール・パナシェ等は載せていない。醸造解説ページの一般的な説明（水・ホップ・貯蔵期間）は銘柄の製法かの判断がつかず載せていない。",
+  "updated": "2026-12-23"
+}

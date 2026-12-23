@@ -1,0 +1,110 @@
+{
+  "id": "big-sky-brewing",
+  "name": "ビッグ・スカイ・ブルーイング",
+  "nameEn": "Big Sky Brewing",
+  "kana": "びっぐ すかい ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "モンタナ州ミズーラ",
+  "maker": "Big Sky Brewing",
+  "founded": {
+    "year": 1995,
+    "what": "公式サイトが、最初のビール（Whistle Pig Red Ale）を醸造したとする年（6月中旬）"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "Moose Drool"
+  },
+  "summary": "モンタナ州ミズーラのビール醸造所。ニール・リーザーズ、ビョルン・ナボズニー、ブラッド・ロビンソンの3人が始め、公式サイトによると、ビールはすべてミズーラで醸造・包装している。",
+  "history": "公式サイトによると、創業者たちは地元のケーブルテレビ番組『Beer Talk』でビールを試飲して批評していた。ビョルンが財務の学位の最終課題として事業計画を書き、出資と銀行融資を集めた。最初の5年半は樽詰め（ドラフト）のみで、一部はポートランド・ブルーイングで醸造・瓶詰めされ、2002年9月にミズーラの現在の醸造所で醸造を始め、2003年1月に瓶詰めを始めた。",
+  "production": "公式サイトによると、ビールはすべてミズーラで醸造・包装している。成長とともに科学的な訓練を受けた醸造家を採用してきたと述べ、その手法を「art and science」の組み合わせと説明している。",
+  "taste": "メーカーはムース・ドゥールを、口当たりが軽く、色は濃いマホガニー、ほのかなコーヒーとココアの風味に心地よい苦みがあるブラウンエールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカン・ブラウンエール",
+      "product": "Moose Drool"
+    },
+    {
+      "key": "malt",
+      "value": "4種類のモルト",
+      "product": "Moose Drool"
+    },
+    {
+      "key": "hops",
+      "value": "イースト・ケント・ゴールディングス、ウィラメット、リバティ",
+      "product": "Moose Drool"
+    },
+    {
+      "key": "ibu",
+      "value": "26",
+      "product": "Moose Drool"
+    },
+    {
+      "key": "style",
+      "value": "ウィンターIPA",
+      "product": "Powder Hound"
+    },
+    {
+      "key": "ibu",
+      "value": "60",
+      "product": "Powder Hound"
+    }
+  ],
+  "products": [
+    {
+      "name": "Moose Drool",
+      "abv": "5.2%",
+      "note": "公式サイトでは通年のアメリカン・ブラウンエール。IBU 26"
+    },
+    {
+      "name": "Powder Hound",
+      "abv": "7.2%",
+      "note": "ウィンターIPA。公式サイトによると10月〜2月の季節商品で、IBU 60（ページには重量比5.8%の表記もある）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History（Big Sky Brewing）",
+      "publisher": "Big Sky Brewing 公式サイト",
+      "url": "https://bigskybrew.com/taproom/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Moose Drool",
+      "publisher": "Big Sky Brewing 公式サイト",
+      "url": "https://bigskybrew.com/beers/moose-drool/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Powder Hound",
+      "publisher": "Big Sky Brewing 公式サイト",
+      "url": "https://bigskybrew.com/beers/powder-hound/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認なし。『best American Brown Ale in the World』は書かず。創業年は公式ページに『first beer brewed mid-June 1995』のみで、設立年そのものの記載はなかったため founded に『最初のビールを醸造した年』と明記。",
+  "updated": "2026-12-23"
+}

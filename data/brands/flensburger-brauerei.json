@@ -1,0 +1,99 @@
+{
+  "id": "flensburger-brauerei",
+  "name": "フレンスブルガー醸造所",
+  "nameEn": "Flensburger Brauerei",
+  "kana": "ふれんすぶるがー じょうぞうじょ",
+  "type": "beer",
+  "country": "de",
+  "area": "ドイツ、フレンスブルク（Flensburg）、Munketoft 12（24937）",
+  "maker": "Emil Petersen GmbH & Co. KG",
+  "founded": {
+    "year": 1888,
+    "what": "公式サイトの「Über uns」が、創業年（Gründungsjahr）とする年"
+  },
+  "summary": "ドイツのフレンスブルクにある醸造所。公式サイトによると、1888年が創業年で、独立した家族経営（selbstständiges Familienunternehmen）の会社。",
+  "history": "公式サイトは、1888年を創業年とし、独立した家族経営の会社だと説明している。現在の経営陣として、技術担当のミヒャエル・ザイプ（Michael Seip）とマーケティング・販売担当のイェルン・シューマン（Jörn Schumann）の名を挙げ、会社の歩みはドイツ帝国から二度の世界大戦、現在に及ぶと述べている。",
+  "production": "公式サイトによると、すべてのビールをドイツの純粋令（Reinheitsgebot）に従って造り、仕込み水には、醸造所の深さ240メートルの井戸「Flensburger Gletscherquelle」の水を使う。大麦は、シュレースヴィヒ＝ホルシュタイン産が20%以上の「Küstengerste」で、酵母は自社の純粋培養酵母を使うと説明している。",
+  "taste": "公式サイトは、Flensburger Edles Helles を「とりわけ麦芽の香りが強い（besonders malzaromatisch）」と表現している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "醸造所の深さ240メートルの井戸「Flensburger Gletscherquelle」の水"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦は「Küstengerste」で、シュレースヴィヒ＝ホルシュタイン産が20%以上（公式の表現は mindestens 20 %）"
+    },
+    {
+      "key": "yeast",
+      "value": "自社の純粋培養酵母（公式の表現は hauseigene Reinzuchthefe）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Flensburger Pilsener",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Flensburger Edles Helles",
+      "note": "公式サイトは1955年の元のレシピ（Originalrezept von 1955）で造ると記す"
+    },
+    {
+      "name": "Flensburger Dunkel",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Flensburger Gold",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Flensburger Kellerbier",
+      "note": "公式のビール一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Flensburger Brauerei（トップページ）",
+      "publisher": "Flensburger Brauerei 公式サイト",
+      "url": "http://www.flens.de/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Über uns（会社について）",
+      "publisher": "Flensburger Brauerei 公式サイト",
+      "url": "https://www.flens.de/unsere-brauerei/ueber-uns/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Bier（ビール一覧）",
+      "publisher": "Flensburger Brauerei 公式サイト",
+      "url": "https://www.flens.de/getraenke/bier/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。年齢確認の表示（18歳以上／未満の選択）があるが入力せず、本文は読めた。ビール一覧に度数・スタイル・成分の記載が無く abv は null。Historie のページは記事の一覧のみで歴史の本文なし。『最北の醸造所』『Bügelverschluss の先駆者・発祥』『Top-Marke 2025』の自己評価や受賞、従業員数・生産量、価格、季節限定のボック、Strand-Lager（0,0%の表示の有無が不明）は載せていない。",
+  "updated": "2026-12-23"
+}
