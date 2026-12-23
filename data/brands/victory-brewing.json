@@ -1,0 +1,122 @@
+{
+  "id": "victory-brewing",
+  "name": "ヴィクトリー・ブルーイング",
+  "nameEn": "Victory Brewing Company",
+  "kana": "う゛ぃくとりー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ペンシルベニア州ダウニングタウン",
+  "maker": "Victory Brewing Company",
+  "founded": {
+    "year": 1996,
+    "what": "公式サイトが、ビル・コヴァレスキとロン・バーシェがダウニングタウンの旧ペパリッジ・ファーム工場でヴィクトリーを開いたとする年"
+  },
+  "abv": {
+    "value": "9.1%",
+    "product": "Storm King Imperial Stout"
+  },
+  "summary": "ペンシルベニア州ダウニングタウンのクラフトブルワリー。公式サイトは、ダウニングタウンの旧工場で開業し、のちにパークスバーグにも醸造所を開いたと説明している。",
+  "history": "公式サイトによると、創業者のビル・コヴァレスキとロン・バーシェは1973年にスクールバスで出会い、1996年にダウニングタウンの旧ペパリッジ・ファーム工場でヴィクトリーを開いた。2013年にパークスバーグに新しい醸造所が開き、2015年にはパークスバーグとケネット・スクエアにタップルームを開いた。",
+  "production": "公式サイトのストーム・キングのページは、ホップにセンテニアル、カスケード、チヌーク、麦芽にピルスナー、ウィーン、ブラックプリンツを挙げている。ロン・バーシェはヴァイエンシュテファンで学び、ビルはデーメンス研究所で学んだと書かれている。",
+  "taste": "メーカーはストーム・キングを「ホップの存在感が強く、エスプレッソとダークチョコレートの香味が加わる」と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "インペリアル・スタウト",
+      "product": "Storm King Imperial Stout"
+    },
+    {
+      "key": "ibu",
+      "value": "80",
+      "product": "Storm King Imperial Stout"
+    },
+    {
+      "key": "hops",
+      "value": "センテニアル、カスケード、チヌーク",
+      "product": "Storm King Imperial Stout"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー、ウィーン、ブラックプリンツ",
+      "product": "Storm King Imperial Stout"
+    }
+  ],
+  "products": [
+    {
+      "name": "Storm King Imperial Stout",
+      "abv": "9.1%",
+      "note": "公式サイトによると、9月から12月に販売。IBU 80"
+    },
+    {
+      "name": "Merry Monkey",
+      "abv": "9.5%",
+      "note": "公式サイトの表記は Belgian-Style Holiday Ale"
+    },
+    {
+      "name": "Golden Monkey"
+    },
+    {
+      "name": "Prima Pils"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2016,
+      "what": "ニューヨーク州のサザン・ティア・ブルワリーと提携し、アーティザナル・ブルーイング・ベンチャーズ（Artisanal Brewing Ventures）を結成した（公式サイトの表現）"
+    },
+    {
+      "year": 2018,
+      "what": "ブルックリンのシックスポイント・ブルーイングがアーティザナル・ブルーイング・ベンチャーズに加わった（公式サイトの表現）"
+    },
+    {
+      "year": 2019,
+      "what": "ボールド・ロックが仲間に加わった（公式サイトの表現は「joins the family」）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Victory Brewing Company（トップページ）",
+      "publisher": "Victory Brewing Company 公式サイト",
+      "url": "http://www.victorybeer.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Victory Brewing Company 公式サイト",
+      "url": "https://victorybeer.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Storm King",
+      "publisher": "Victory Brewing Company 公式サイト",
+      "url": "https://victorybeer.com/beers/storm-king/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認なし。『world-renowned』『second largest』『iconic』などの自称・受賞は書かず。ストーム・キングは季節販売（9〜12月）のため、通年のような書き方をしていない。トップページの Merry Monkey 9.5% は季節の表記が無いが『Holiday Ale』の名称のまま。ABV のグループ会社の持ち分や現在の所有構造は出典に無く、結成・参加の事実のみ owners に書いた。",
+  "updated": "2026-12-23"
+}

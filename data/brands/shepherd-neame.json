@@ -1,0 +1,118 @@
+{
+  "id": "shepherd-neame",
+  "name": "シェパード・ニーム",
+  "nameEn": "Shepherd Neame",
+  "kana": "しぇぱーど にーむ",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、ケント州のフェイバーシャム（Faversham）。公式サイトは「中世の市場町」と記す",
+  "maker": "Shepherd Neame",
+  "founded": {
+    "year": 1698,
+    "what": "公式サイトが、会社の歴史をさかのぼれる最も古い年（trace back as far as 1698）とする年。同サイトは、フェイバーシャムの敷地での醸造はさらに古いとも記す"
+  },
+  "summary": "イングランド、ケント州フェイバーシャムの醸造所。公式サイトによると、会社の歴史は1698年までさかのぼれる独立した家族経営の会社で、ケントのエールと新しいビールを造っている。",
+  "history": "公式サイトによると、会社の歴史は1698年までさかのぼることができ、フェイバーシャムの敷地での醸造はそれよりさらに古い。現在は独立した家族経営の会社で、ロンドンと南東イングランドにパブとホテルを持つ。ホームページは、フェイバーシャムの醸造所で Hürlimann と Singha のラガーも醸造していると記している。",
+  "production": "公式サイトによると、フェイバーシャムで従来型のケントのエールと現代的なビールを造り、醸造や食の原料の多くはケント産で、ワイン・スピリッツ・サイダーでは地元の生産者と協力している。醸造所では、ビールの試飲つきの見学ツアーも行っている。",
+  "taste": "公式の商品一覧は、Bishops Finger を濃厚でルビー色のエール、Master Brew を、ケント産の大麦とホップだけで造るビールと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ケント産の大麦とホップ（公式の表現は the finest Kentish barley and hops）",
+      "product": "Master Brew"
+    },
+    {
+      "key": "hops",
+      "value": "英国産と米国産の4種類のホップ",
+      "product": "First Drop Session IPA"
+    },
+    {
+      "key": "style",
+      "value": "セッションIPA",
+      "product": "First Drop Session IPA"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Whitstable Bay Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "ニトロ・スタウト",
+      "product": "Iron Wharf"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Hürlimann"
+    }
+  ],
+  "products": [
+    {
+      "name": "Spitfire Amber Ale",
+      "note": "公式の説明はバトル・オブ・ブリテン50周年を記念して造られたアンバーエール"
+    },
+    {
+      "name": "Master Brew",
+      "note": "公式の表示はトラディショナル・エール"
+    },
+    {
+      "name": "Bishops Finger",
+      "note": "公式の表示はルビー色のエール"
+    },
+    {
+      "name": "Whitstable Bay Pale Ale",
+      "note": "公式の表示はペールエール"
+    },
+    {
+      "name": "First Drop Session IPA",
+      "note": "公式の表示はセッションIPA"
+    },
+    {
+      "name": "Iron Wharf",
+      "note": "公式の表示はニトロ・スタウト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shepherd Neame（トップページ）",
+      "publisher": "Shepherd Neame 公式サイト",
+      "url": "https://www.shepherdneame.co.uk/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "About Us（会社紹介）",
+      "publisher": "Shepherd Neame 公式サイト",
+      "url": "https://www.shepherdneame.co.uk/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Beers（ビール一覧）",
+      "publisher": "Shepherd Neame 公式サイト",
+      "url": "https://www.shepherdneame.co.uk/beers",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.hops",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。ビール一覧には度数がほぼ無く（0.5%、2.7% の商品のみ）abv は null。スタイルは一覧の表示のうち明記されたものだけ使い、名前から推測した項目は入れていない。『英国最古の醸造所』『受賞』の自己評価、パブ・ホテルの軒数、グランツのチェリーブランデー、サイダー（Orchard View）の記述は載せていない。",
+  "updated": "2026-12-23"
+}

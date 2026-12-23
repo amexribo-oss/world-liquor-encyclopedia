@@ -1,0 +1,138 @@
+{
+  "id": "orkney-brewery",
+  "name": "オークニー・ブルワリー",
+  "nameEn": "Orkney Brewery",
+  "kana": "おーくにー ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "スコットランド、オークニー諸島のクォイロー（Quoyloo）。旧校舎の建物で、スカラ・ブレイから約1マイル",
+  "abv": {
+    "value": "4.6%",
+    "product": "Dark Island"
+  },
+  "summary": "スコットランド、オークニー諸島のクォイローにある醸造所。公式サイトは、旧校舎に醸造所があり、Dark Island や Dragonhead などのエールを造っていると紹介している。",
+  "history": "公式サイトによると、醸造所はクォイローの旧校舎にあり、オークニーの史跡スカラ・ブレイ（Skara Brae）から1マイルの距離にある。同サイトは「醸造所は島の歴史と伝統から生まれた」と述べている。創業年は同サイトの読めたページに書かれていない。",
+  "production": "公式サイトは、麦芽、ホップ、酵母とオークニーの水を使い、受け継がれてきた方法（公式の表現は traditional methods）でエールを造ると説明している。Dark Island Reserve は、クォイローの醸造所で穏やかに発酵させたあと、スコッチ・モルトウイスキーの熟成に使ったオーク樽で仕上げるという。",
+  "taste": "公式サイトは、Dark Island を、熟したフルーツとローストコーヒーの香りで、ダークチョコレート、デーツ、ナッツの風味と表現している。Dragonhead は、ロースト麦芽とロースト大麦の風味が豊かな濃色のスタウトだという。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "ファースト・ゴールド、イースト・ケント・ゴールディングズ",
+      "product": "Dark Island"
+    },
+    {
+      "key": "malt",
+      "value": "ペール、クリスタル、チョコレート、モルテッド・ウィート",
+      "product": "Dark Island"
+    },
+    {
+      "key": "ibu",
+      "value": "19",
+      "product": "Dark Island"
+    },
+    {
+      "key": "hops",
+      "value": "チャレンジャー、イースト・ケント・ゴールディングズ",
+      "product": "Dragonhead"
+    },
+    {
+      "key": "malt",
+      "value": "ペール、クリスタル、チョコレート、モルテッド・ウィート、ブラック、ロースト・バーレー",
+      "product": "Dragonhead"
+    },
+    {
+      "key": "style",
+      "value": "スタウト",
+      "product": "Dragonhead"
+    },
+    {
+      "key": "cask",
+      "value": "スコッチ・モルトウイスキーの熟成に使ったオーク樽で仕上げ",
+      "product": "Dark Island Reserve"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dark Island",
+      "abv": "4.6%",
+      "note": "公式の表示はスコティッシュ・エール"
+    },
+    {
+      "name": "Dragonhead",
+      "abv": "4.0%",
+      "note": "公式の表示はスタウト"
+    },
+    {
+      "name": "Dark Island Reserve",
+      "note": "公式の説明はウイスキー樽で仕上げるエール"
+    },
+    {
+      "name": "Skull Splitter",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Red MacGregor",
+      "note": "公式のビール一覧に掲載"
+    },
+    {
+      "name": "Orkney Gold",
+      "note": "公式のビール一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Orkney Brewery（トップページ）",
+      "publisher": "Orkney Brewery 公式サイト",
+      "url": "https://www.orkneybrewery.co.uk/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Brewhouse（醸造所）",
+      "publisher": "Orkney Brewery 公式サイト",
+      "url": "https://www.orkneybrewery.co.uk/brewhouse",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Dark Island（ビール）",
+      "publisher": "Orkney Brewery 公式サイト",
+      "url": "https://www.orkneybrewery.co.uk/beer/dark-island",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Dragonhead（ビール）",
+      "publisher": "Orkney Brewery 公式サイト",
+      "url": "https://www.orkneybrewery.co.uk/beer/dragonhead",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。創業年は読めたページに無く null。フッターの © Sinclair Breweries Ltd は著作権表示のため maker・所有の根拠にしていない。Dark Island の『象徴的な（iconic）』、Red MacGregor の『最初期のカスケード使用』の表現は載せていない。Dark Island Reserve が通年商品か限定品かは未確認のため度数は書かず、一覧にある旨だけ記した。",
+  "updated": "2026-12-23"
+}

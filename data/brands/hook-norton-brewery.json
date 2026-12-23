@@ -1,0 +1,122 @@
+{
+  "id": "hook-norton-brewery",
+  "name": "フック・ノートン醸造所",
+  "nameEn": "Hook Norton Brewery",
+  "kana": "ふっく のーとん じょうぞうじょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、オックスフォードシャーのフック・ノートン（Brewery Lane, OX15 5NY）。公式サイトはコッツウォルズの丘陵地と記す",
+  "maker": "The Hook Norton Brewery Co Ltd",
+  "abv": {
+    "value": "4.8%",
+    "product": "Double Stout"
+  },
+  "summary": "イングランド、オックスフォードシャーの家族経営の醸造所。公式サイトによると、ヴィクトリア朝のタワー・ブルワリー（Victorian Tower Brewery）の建物で、リアルエールを造っている。",
+  "history": "公式サイトは、独立した情熱ある家族経営の会社で、ヴィクトリア朝のタワー・ブルワリーの建物にあると紹介している。手作りの醸造の伝統に現代的な考え方を組み合わせていると説明する。創業年は読めたページに書かれていない。",
+  "production": "公式サイトによると、リアルエールは麦芽、ホップ、酵母、泉の水の4つの自然な原料だけで造る。水は醸造所の地下の井戸から取り、酵母は同じ株を長年使い続けている。ドラフトのビールはカスクコンディション（パブで供される容器の中での自然な二次発酵）で、添加物は使わないと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽、ホップ、酵母、泉の水の4つ（公式の表現は four natural ingredients）"
+    },
+    {
+      "key": "water",
+      "value": "醸造所の地下の井戸の泉の水"
+    },
+    {
+      "key": "malt",
+      "value": "大麦はすべて英国産。一部のマリスオッター大麦はオックスフォードシャー産"
+    },
+    {
+      "key": "hops",
+      "value": "ファグルズ、ゴールディングズ、チャレンジャーを含む（ホップの大半は英国産）"
+    },
+    {
+      "key": "yeast",
+      "value": "醸造所独自の酵母の培養株を、長年同じ株のまま使用"
+    },
+    {
+      "key": "fermentation",
+      "value": "ドラフトのビールはカスクコンディション（容器内での自然な二次発酵）"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール（グルテンフリー）",
+      "product": "Lock Steady"
+    }
+  ],
+  "products": [
+    {
+      "name": "Double Stout",
+      "abv": "4.8%",
+      "note": "公式の説明は19世紀の元のレシピで造るスタウト"
+    },
+    {
+      "name": "Sundial IPA（缶）",
+      "abv": "4.2%"
+    },
+    {
+      "name": "Merula Nitro Stout（缶）",
+      "abv": "4.2%"
+    },
+    {
+      "name": "Hooky Mild",
+      "abv": "2.8%"
+    },
+    {
+      "name": "Lock Steady",
+      "abv": "2.5%",
+      "note": "公式の表示はグルテンフリーのペールエール"
+    },
+    {
+      "name": "Old Hooky Zero",
+      "abv": "0.0%",
+      "note": "アルコール分0.0%の表示"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hook Norton Brewery（トップページ）",
+      "publisher": "Hook Norton Brewery 公式サイト",
+      "url": "http://www.hooky.co.uk/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Story（会社紹介）",
+      "publisher": "Hook Norton Brewery 公式サイト",
+      "url": "https://www.hooky.co.uk/our-story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Provenance（原料と造り）",
+      "publisher": "Hook Norton Brewery 公式サイト",
+      "url": "https://www.hooky.co.uk/provenance/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。度数はトップページの商品名・URL に含まれた値で、現行かは未確認。創業年は文章に無く（メニューに『175周年 1849–2024』の表示のみ）、founded は null。『一国に32社しかない家族経営醸造所の一つ』『最高の例』の自己評価、受賞、パブの軒数、蒸気機関・シャイアホースの記述は載せていない。",
+  "updated": "2026-12-23"
+}

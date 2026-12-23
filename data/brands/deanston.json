@@ -1,0 +1,102 @@
+{
+  "id": "deanston",
+  "name": "ディーンストン",
+  "nameEn": "Deanston",
+  "kana": "でぃーんすとん",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド、パースシャーのドゥーン（Doune）近郊のディーンストン。ティース川（River Teith）沿い",
+  "maker": "Deanston Distillery",
+  "founded": {
+    "year": 1966,
+    "what": "公式サイトが、蒸溜所としての歩み（Politely challenging convention since 1966）の始まりとする年（建物は1785年に綿織物工場として生まれたと記す）"
+  },
+  "abv": {
+    "value": "46.3%",
+    "product": "12 Year Whisky"
+  },
+  "summary": "スコットランド・パースシャーのドゥーン近郊にあるシングルモルトの蒸溜所。公式サイトによると、1785年に水力の綿織物工場として生まれた建物で、1966年からウイスキーを造っている。",
+  "history": "公式サイトによると、建物は1785年に水力で動くヴィクトリア朝の綿織物工場として生まれ、2世紀近くにわたって地元の産業を動かした。1960年代にウイスキー・ブローカーのブローディ・ヘプバーン（Brodie Hepburn）が、使われなくなった工場にハイランドの水、水力、広さという可能性を見いだし、蒸溜所に転用した。同サイトは、2000年に英国の Organic Food Federation から有機の認証を受けたとも記している。",
+  "production": "公式サイトによると、仕込み水は蒸溜所の脇を流れるティース川から引き、電力も操業当初からティース川の水力で賄って余った分を送電網に送っている。大麦はスコットランド産100%で、蒸溜所で粉砕して確かめ、上が開いたマッシュタンで糖化し、発酵は最長100時間（up to 100 hours）かける。蒸溜は銅の蒸溜器で行い、カットはすべて手で行うと説明している。",
+  "taste": "公式サイトは、このスピリットを waxy（ろうのよう）な個性をもつと表現している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ティース川（River Teith）の水"
+    },
+    {
+      "key": "ingredients",
+      "value": "スコットランド産大麦100%（公式の表現は 100% Scottish barley）"
+    },
+    {
+      "key": "fermentation",
+      "value": "最長100時間（up to 100 hours）。上が開いたマッシュタンを使用"
+    },
+    {
+      "key": "still",
+      "value": "銅の蒸溜器（フェイント受け槽 feints receiver つき）"
+    },
+    {
+      "key": "cask",
+      "value": "選び抜いたオーク樽を、旧織物工場の織り場（weaving sheds）で熟成"
+    },
+    {
+      "key": "filtration",
+      "value": "ノンチルフィルタード、無着色（公式の表示）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Virgin Oak Whisky",
+      "abv": "46.3%"
+    },
+    {
+      "name": "12 Year Whisky",
+      "abv": "46.3%",
+      "age": "12年",
+      "cask": "バーボン樽（公式の一覧の表示）"
+    },
+    {
+      "name": "18 Year Whisky",
+      "abv": "46.3%",
+      "age": "18年",
+      "cask": "バーボン樽（公式の一覧の表示）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deanston（トップページ・ウイスキー一覧）",
+      "publisher": "Deanston 公式サイト",
+      "url": "http://www.deanstonmalt.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "abv",
+        "taste",
+        "products",
+        "spec.filtration",
+        "summary"
+      ]
+    },
+    {
+      "title": "About Deanston（蒸溜所について）",
+      "publisher": "Deanston 公式サイト",
+      "url": "https://deanstonmalt.com/pages/about-deanston",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.water",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。トップページに生年月日の年齢確認の表示があるが入力はしておらず、本文は読めた。現在の所有者は公式ページに書かれておらず owners は無し。『世界で最初期の有機シングルモルトの一つ』という自己表現、価格、60周年の限定品は載せていない。度数はトップページの商品表の値。",
+  "updated": "2026-12-23"
+}

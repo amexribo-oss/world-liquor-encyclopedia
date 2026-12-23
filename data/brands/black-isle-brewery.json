@@ -1,0 +1,136 @@
+{
+  "id": "black-isle-brewery",
+  "name": "ブラック・アイル・ブルワリー",
+  "nameEn": "Black Isle Brewery",
+  "kana": "ぶらっく あいる ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "スコットランド・ハイランド、マンロック（Munlochy）のオールド・アランゲインジ（Old Allangrange）。インヴァネスとフォート・ウィリアムにバーがある",
+  "maker": "Black Isle Brewing Co",
+  "founded": {
+    "year": 1998,
+    "what": "公式サイトの About が、創業者デイヴィッド・グラッドウィンのもとでビール造りが始まった（since its inception in 1998）とする年"
+  },
+  "abv": {
+    "value": "4.2%",
+    "product": "Red Kite"
+  },
+  "summary": "スコットランド・ハイランドにあるオーガニックのクラフト醸造所。公式サイトによると、1998年からオーガニックのクラフトビールを造っている。",
+  "history": "公式サイトによると、醸造所はオーナーのデイヴィッド・グラッドウィン（David Gladwin）が、品質を損なわずに自然を守る事業を望んだことから始まり、1998年に醸造を始めた。2011年に近くの新しい施設へ移り、周囲の農地130エーカーを購入した。インヴァネスとフォート・ウィリアムでバーも営んでいる。",
+  "production": "公式サイトによると、ビールはオーガニックで、一部はフィルターを通さず風味を残している。原料は水、麦芽（大麦）、ホップ、酵母で、Pale Ale には小麦、Porter にはオーツ麦も使うと記している。",
+  "taste": "公式サイトは、Red Kite を、フレッシュでリッチな麦芽の個性をもつビールと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、麦芽（大麦）、ホップ、酵母"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、小麦、ホップ、酵母",
+      "product": "Organic Pale Ale"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、オーツ麦、ホップ、酵母",
+      "product": "Organic Porter"
+    },
+    {
+      "key": "malt",
+      "value": "ラガーモルトに少量のクリスタルモルトとミュンヘンモルト",
+      "product": "Red Kite"
+    },
+    {
+      "key": "hops",
+      "value": "パリセード、シムコー、カスケード",
+      "product": "Red Kite"
+    },
+    {
+      "key": "style",
+      "value": "オーガニック・レッドエール（説明文は US 風アンバー）",
+      "product": "Red Kite"
+    }
+  ],
+  "products": [
+    {
+      "name": "Red Kite",
+      "abv": "4.2%",
+      "note": "公式の表示はオーガニック・レッドエール"
+    },
+    {
+      "name": "Blonde",
+      "abv": "4.5%",
+      "note": "公式の表示はオーガニック・ラガー"
+    },
+    {
+      "name": "Organic Pale Ale",
+      "abv": "4.1%"
+    },
+    {
+      "name": "Organic Porter",
+      "abv": "4.6%"
+    },
+    {
+      "name": "Hibernator",
+      "note": "公式の表示はオーガニック・オートミール・スタウト"
+    },
+    {
+      "name": "Spider Monkey",
+      "note": "公式の表示はオーガニック IPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Black Isle Brewery（トップページ）",
+      "publisher": "Black Isle Brewery 公式サイト",
+      "url": "https://www.blackislebrewery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "abv",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About（会社紹介）",
+      "publisher": "Black Isle Brewery 公式サイト",
+      "url": "https://www.blackislebrewery.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Core Range（コアレンジのビール一覧）",
+      "publisher": "Black Isle Brewery 公式サイト",
+      "url": "https://www.blackislebrewery.com/shop/core",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Red Kite（ビール）",
+      "publisher": "Black Isle Brewery 公式サイト",
+      "url": "https://www.blackislebrewery.com/shop/p/red-kite",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。Core Range のページには度数が無く、度数はトップページと商品ページの値。Red Kite の説明文は『US 風アンバー』、商品名は『オーガニック・レッドエール』と表記が分かれるため併記した。有機認証の団体名（ロゴの OF&G）、B Corp、植樹などの記述、価格は載せていない。maker は住所の事業者名（Black Isle Brewing Co）。",
+  "updated": "2026-12-23"
+}

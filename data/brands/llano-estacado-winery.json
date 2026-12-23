@@ -1,0 +1,53 @@
+{
+  "id": "llano-estacado-winery",
+  "name": "リャノ・エスタカード・ワイナリー",
+  "nameEn": "Llano Estacado Winery",
+  "kana": "りゃの えすたかーど わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "テキサス州ラボック",
+  "maker": "Llano Estacado Winery",
+  "founded": {
+    "year": 1976,
+    "what": "公式サイトが、ラボックで創業したとする年"
+  },
+  "summary": "テキサス州ラボックを拠点とするワイナリー。公式サイトは、テキサスのワインを1976年から造っていると説明している。",
+  "history": "公式サイトによると、1976年にテキサス工科大学の教授と地元の投資家のグループがラボックで創業した。「テキサスでもプレミアムワインが造れることを証明する」ことを目標にしたとしている。現在は、ワイン業界のベテランであるブレット・ペルーノーと、テキサスの投資家のグループが率いる新しい所有体制だと書かれている（時期の記載はない）。",
+  "production": "公式サイトによると、ブドウはブラウンフィールド、ラメサ、デル・シティ、プレインズ、レベランドなどにある22の提携栽培者の畑から調達している。ワインメーカーはジェイソン・センタンニで、リャノでの勤務は20年を超えるとしている。",
+  "specs": [
+    {
+      "key": "owner",
+      "value": "ワイン業界のブレット・ペルーノーとテキサスの投資家グループが率いる所有体制（公式サイトの表現。時期の記載なし）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Llano Estacado Winery（トップページ）",
+      "publisher": "Llano Estacado Winery 公式サイト",
+      "url": "http://www.llanowine.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Llano Estacado Winery 公式サイト",
+      "url": "https://llanowine.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "area",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。年齢確認なし。『Texas Wine Pioneer』『最大のプレミアムワイナリー』『金メダル』などの自称・受賞は書かず。ブドウ品種・商品名は出典に無く products・abv は無し。トップページのフレデリックスバーグのテイスティングルームは、About ページでは2027年12月開業予定とされ食い違うため書かず。所有変更の時期が出典に無いので owners 欄は付けず、本文中の記述のみ。",
+  "updated": "2026-12-23"
+}

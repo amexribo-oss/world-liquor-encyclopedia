@@ -1,0 +1,111 @@
+{
+  "id": "great-lakes-brewing",
+  "name": "グレート・レークス・ブルーイング",
+  "nameEn": "Great Lakes Brewing Company",
+  "kana": "ぐれーと れーくす ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "オハイオ州クリーブランド（オハイオ・シティ）",
+  "maker": "Great Lakes Brewing Company",
+  "founded": {
+    "year": 1988,
+    "what": "公式サイトが、コンウェイ兄弟がオハイオ・シティでブルーパブを開いたとする年"
+  },
+  "summary": "オハイオ州クリーブランドのオハイオ・シティにあるブルワリー。公式サイトは、通年のビールのほか、季節限定、樽熟成、ブルーパブ限定のビールがあると紹介している。",
+  "history": "公式サイトによると、パトリック（パット）とダニエル（ダン）のコンウェイ兄弟が1988年にオハイオ・シティでブルーパブを開いた。1992年に旧フリース＆シューレ百貨店の建物に30バレルの醸造設備を置き、1998年には旧レナード・シュラザー醸造所の厩舎と穀物貯蔵庫に現在の75バレルの醸造所を開いた。",
+  "production": "公式サイトによると、2017年に実験と研究のための2バレルのパイロット設備を設けた。2020年には新しい缶詰ラインと倉庫施設が稼働した。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Dortmunder Gold"
+    },
+    {
+      "key": "style",
+      "value": "ポーター",
+      "product": "Edmund Fitzgerald"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Commodore Perry"
+    },
+    {
+      "key": "style",
+      "value": "アンバー・ラガー",
+      "product": "Eliot Ness"
+    },
+    {
+      "key": "owner",
+      "value": "2018年から従業員持株制度（ESOP）による従業員所有"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dortmunder Gold",
+      "note": "公式サイトのビール一覧では通年販売のラガー"
+    },
+    {
+      "name": "Edmund Fitzgerald",
+      "note": "公式サイトのビール一覧では通年販売のポーター"
+    },
+    {
+      "name": "Commodore Perry",
+      "note": "公式サイトのビール一覧では通年販売のIPA"
+    },
+    {
+      "name": "Eliot Ness",
+      "note": "公式サイトのビール一覧では通年販売のアンバー・ラガー"
+    },
+    {
+      "name": "Christmas Ale",
+      "note": "公式サイトのビール一覧では10月発売の季節限定"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2018,
+      "what": "従業員持株制度（ESOP）により、従業員が所有者になった（公式サイトの表現）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Great Lakes Brewing Company（トップページ）",
+      "publisher": "Great Lakes Brewing Company 公式サイト",
+      "url": "https://www.greatlakesbrewing.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Great Lakes Brewing Company 公式サイト",
+      "url": "https://www.greatlakesbrewing.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "area",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Great Lakes Brewing Company 公式サイト",
+      "url": "https://www.greatlakesbrewing.com/beers",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認なし。『Ohio's original craft brewery』『Gold Medal』『top 20』などの自称・受賞は書かず。ビール一覧に度数・IBU・麦芽・ホップの記載が無いため abv は無し。『Independent for over 30 years』は年が付かない表現なので書かず。季節のビールは月の表示どおり（Christmas Ale は10月）。",
+  "updated": "2026-12-23"
+}

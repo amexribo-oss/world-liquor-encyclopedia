@@ -1,0 +1,126 @@
+{
+  "id": "robinsons-brewery",
+  "name": "ロビンソンズ醸造所",
+  "nameEn": "Robinsons Brewery",
+  "kana": "ろびんそんず じょうぞうじょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド北西部、ストックポート（Stockport）。ロウアー・ヒルゲートの Unicorn パブが起点で、2025年に醸造をブレッドベリー（Bredbury）の新しい醸造所へ移した",
+  "founded": {
+    "year": 1838,
+    "what": "公式サイトの沿革が、ウィリアム・ロビンソンがストックポートの Unicorn パブを買ったとする年（同サイトは自社を「Brewing perfection since 1838」とも表現する）"
+  },
+  "abv": {
+    "value": "4.2%",
+    "product": "Unicorn"
+  },
+  "summary": "イングランド北西部、ストックポートの家族経営の醸造所。公式サイトの沿革は、1838年にウィリアム・ロビンソンが Unicorn パブを買ったことから始まると記している。",
+  "history": "公式サイトの沿革によると、1838年にウィリアム・ロビンソンがストックポートのロウアー・ヒルゲートにある Unicorn パブをサミュエル・ホールから買った。1849年には長男ジョージが宿を任されてロビンソンズのエールの醸造を始め、1859年には弟のフレデリックがパブを引き継いで、裏の倉庫を買い足して醸造を拡大した。2010年には新しい醸造棟が建ち、2025年には、ヒルゲートで187年を過ごしたのち、ブレッドベリーの醸造・包装の拠点にある新しい醸造所へ移った。",
+  "production": "公式サイトは、ストックポートで英国のエールを造っていると説明し、ビール、サイダー、ソフトドリンクなどの受託醸造・瓶詰めも行うとしている。",
+  "taste": "公式のビール一覧は、Cascade を「フルボディの古典的なビール」と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "プレミアム・エール",
+      "product": "Unicorn"
+    },
+    {
+      "key": "style",
+      "value": "バーレーワイン",
+      "product": "Old Tom"
+    },
+    {
+      "key": "style",
+      "value": "ポーター",
+      "product": "Winter Nights"
+    },
+    {
+      "key": "style",
+      "value": "ラガー（ヘレス）",
+      "product": "Helles"
+    }
+  ],
+  "products": [
+    {
+      "name": "Unicorn",
+      "abv": "4.2%",
+      "note": "公式の表示はプレミアム・エール。公式の説明は看板のビール（flagship beer）で、1896年から造っている"
+    },
+    {
+      "name": "Old Tom",
+      "abv": "8.5%",
+      "note": "公式の表示はバーレーワイン。パブでは季節提供と書かれている"
+    },
+    {
+      "name": "Cumbria Way",
+      "abv": "4.1%",
+      "note": "公式の表示はプレミアム・エール"
+    },
+    {
+      "name": "Dizzy Blonde",
+      "abv": "3.8%",
+      "note": "公式の表示はブロンド"
+    },
+    {
+      "name": "Helles",
+      "abv": "4.6%",
+      "note": "公式の表示はラガー"
+    },
+    {
+      "name": "TROOPER",
+      "abv": "4.7%",
+      "note": "公式の表示はプレミアム・エール。公式の沿革は、2013年から IRON MAIDEN とともに造ると記す"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1838,
+      "what": "ウィリアム・ロビンソンが、サミュエル・ホールからストックポートの Unicorn パブを買う"
+    },
+    {
+      "year": 2021,
+      "what": "Individual Inns（カンブリア、ランカシャー、ヨークシャーのパブ6軒）を取得する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Robinsons Brewery & Pubs（トップページ）",
+      "publisher": "Robinsons Brewery 公式サイト",
+      "url": "http://www.robinsonsbrewery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "The Robinsons Story（沿革）",
+      "publisher": "Robinsons Brewery 公式サイト",
+      "url": "https://www.robinsonsbrewery.com/about-us/the-robinsons-story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "owners",
+        "products"
+      ]
+    },
+    {
+      "title": "Our beers（ビール一覧）",
+      "publisher": "Robinsons Brewery 公式サイト",
+      "url": "https://www.robinsonsbrewery.com/our-beers/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。沿革は『185年超』『187年』と別の基準の年数表現があるため年数は載せていない。Unicorn は説明に『受賞歴のある』とあるが載せていない。ビール一覧の Brewhouse の度数は『4.0』と%表記が無いため載せていない。パブ数、2017年の『世界で最も優れたデザインのビール』、家族の叙勲の記述は載せていない。maker は『Frederic Robinson Limited』が沿革に出るが現在の事業者名の明記が無く null。",
+  "updated": "2026-12-23"
+}

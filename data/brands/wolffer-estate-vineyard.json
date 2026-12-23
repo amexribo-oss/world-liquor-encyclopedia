@@ -1,0 +1,81 @@
+{
+  "id": "wolffer-estate-vineyard",
+  "name": "ウルファー・エステート・ヴィンヤード",
+  "nameEn": "Wölffer Estate Vineyard",
+  "kana": "うるふぁー えすてーと う゛ぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "ニューヨーク州ロングアイランド（サガポナック）",
+  "maker": "Wölffer Estate Vineyard",
+  "summary": "ニューヨーク州ロングアイランドのサガポナックにあるワイナリー。公式サイトは、55エーカーの畑に面したテイスティングルームを持つと紹介している。",
+  "history": "公式サイトによると、ハンブルク生まれの実業家クリスチャン・ウルファーが創業した。現在は、クリスチャンの子のマークとジョーイ・ウルファー、およびワインメーカーでパートナーのローマン・ロスが所有・運営している。",
+  "production": "公式サイトによると、ワインメーカーのローマン・ロスが伝統的な手法に革新の視点を加え、自社栽培または地元産のブドウでワインを造る。自社の畑のブドウはニューヨーク・サステナブル・ワイングローイングの認証を受けており、約200項目の農法の実践リストに沿って栽培するとしている。",
+  "publicNote": "創業年は、公式サイト内でも1987年と1988年の記述があるため載せていない。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "サガポナックの畑：メルロー、シャルドネ、カベルネ・フラン、カベルネ・ソーヴィニヨン（ほかに、トレッビアーノ、ピノ・ノワール、ヴィニョーレを少量）"
+    },
+    {
+      "key": "owner",
+      "value": "クリスチャン・ウルファーの子のマークとジョーイ・ウルファー、ワインメーカーのローマン・ロス"
+    }
+  ],
+  "products": [
+    {
+      "name": "Noblesse Oblige",
+      "note": "公式サイトのトップで2021年ヴィンテージが紹介されている"
+    },
+    {
+      "name": "Christian's Cuvée Pinot Noir",
+      "note": "公式サイトのトップに2022年ヴィンテージが載る"
+    },
+    {
+      "name": "The Grapes of Roth Dry Riesling",
+      "note": "公式サイトのトップに2022年ヴィンテージが載る"
+    },
+    {
+      "name": "Cabernet Franc",
+      "note": "公式サイトのトップに2024年ヴィンテージが載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wölffer Estate Vineyard（トップページ）",
+      "publisher": "Wölffer Estate Vineyard 公式サイト",
+      "url": "https://wolffer.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Wölffer Estate Vineyard 公式サイト",
+      "url": "https://wolffer.com/pages/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "publicNote",
+        "spec.grapes",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Sustainability",
+      "publisher": "Wölffer Estate Vineyard 公式サイト",
+      "url": "https://wolffer.com/pages/sustainability",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（トップ・About Us・Sustainability）。年齢確認は出なかった。創業年は About ページの『By 1987』と年表の『1988』が食い違うため null。敷地面積も 175／170 エーカーと本文内で食い違うため書かず、畑の55エーカーのみ。アルゼンチン（メンドーサ）・スペインの畑や Finca Wölffer は書かず。",
+  "updated": "2026-12-23"
+}

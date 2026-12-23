@@ -1,0 +1,108 @@
+{
+  "id": "glen-moray",
+  "name": "グレン・モーレイ",
+  "nameEn": "Glen Moray",
+  "kana": "ぐれん もーれい",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド、スペイサイド（公式サイトは「スペイサイドの中心」と記す）",
+  "founded": {
+    "year": 1897,
+    "what": "公式サイトが、手書きの帳簿にもとづき、蒸溜器からスピリットが流れ出た日（9月13日）とする年。同サイトは、1830年に Elgin West Brewery がエールを造り始め、のちに蒸溜所になったとも記す"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Classic"
+  },
+  "summary": "スコットランド・スペイサイドのシングルモルト蒸溜所。公式サイトによると、前身の醸造所が1830年にエールを造り始め、1897年に蒸溜所としてスピリットが流れ出た。",
+  "history": "公式サイトによると、1830年に Elgin West Brewery が地元向けのエールを造り始め、のちにこれが蒸溜所になった。1897年9月13日にスピリットが蒸溜器から流れ出たことが、保管された手書きの帳簿に残る。地元産の大麦で造ったニューメイクを、マルサラ樽やシェリー樽を含む多様な樽に詰めたという。1920年に Macdonald & Muir が蒸溜所を買い、1950年代には銅の蒸溜器2基と蒸溜棟を増設した。1999年には、シャルドネとシュナン・ブランの白ワイン樽でフィニッシュしたウイスキーを出した。",
+  "production": "公式サイトによると、仕込み水は蒸溜所のそばを流れるロッシー川（River Lossie）の水で、蒸溜は銅の蒸溜器で行う。スピリットはアメリカの元バーボン樽で熟成し、初期の記録には、ニューメイクを多様な樽で熟成していたことも残るという。",
+  "taste": "公式サイトは、Classic を「ライトでなめらか、フルーティー」と表現している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ロッシー川（River Lossie）の水"
+    },
+    {
+      "key": "still",
+      "value": "銅の蒸溜器"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカの元バーボン樽で熟成"
+    },
+    {
+      "key": "cask",
+      "value": "全量をアメリカンオーク樽で熟成",
+      "product": "Classic"
+    }
+  ],
+  "products": [
+    {
+      "name": "Classic",
+      "abv": "40%",
+      "cask": "アメリカンオーク樽",
+      "note": "公式の説明は「ライト、スムーズ、フルーティー」"
+    },
+    {
+      "name": "Explorer",
+      "note": "公式のコレクション名。カスクフィニッシュのスペイサイド・シングルモルト"
+    },
+    {
+      "name": "Heritage",
+      "note": "公式のコレクション名"
+    },
+    {
+      "name": "Warehouse 1",
+      "note": "公式のコレクション名。樽の実験的なリリース"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1920,
+      "what": "Macdonald & Muir が蒸溜所を買う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glen Moray（トップページ）",
+      "publisher": "Glen Moray 公式サイト",
+      "url": "http://www.glenmoray.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "abv",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Story（歴史）",
+      "publisher": "Glen Moray 公式サイト",
+      "url": "https://www.glenmoray.com/story-glen-moray",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our Craft（造り）",
+      "publisher": "Glen Moray 公式サイト",
+      "url": "https://www.glenmoray.com/our-craft",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。法定年齢の確認表示があるが本文は読めた。Story ページは所在地をエルギンと明記しないため area は『スペイサイド』のみ。maker は本文に明記が無く null。『スコッチ初のカベルネ・ソーヴィニヨン樽フィニッシュ』『ジム・マレーの評価』『120年』の記述は載せていない。Heritage の年数（12・15・18年）は2016年の発売時の記述で現行か未確認のため products にはコレクション名のみ。",
+  "updated": "2026-12-23"
+}

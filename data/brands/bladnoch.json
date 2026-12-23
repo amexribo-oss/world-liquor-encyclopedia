@@ -1,0 +1,106 @@
+{
+  "id": "bladnoch",
+  "name": "ブラドノック",
+  "nameEn": "Bladnoch",
+  "kana": "ぶらどのっく",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド、ギャロウェー（Galloway）のニュートン・ステュアート（Newton Stewart）。ブラドノック川沿い",
+  "founded": {
+    "year": 1817,
+    "what": "公式サイトの沿革が、ジョンとトマスのマクレランド兄弟が蒸溜の免許を受けた（first granted a licence to distil）とする年"
+  },
+  "summary": "スコットランドのギャロウェー地方のローランド・シングルモルトの蒸溜所。公式サイトによると、1817年にマクレランド兄弟が農場で蒸溜の免許を受けた。",
+  "history": "公式サイトの沿革によると、1817年にジョンとトマスのマクレランド兄弟が、ローランドのブラドノックの農場で蒸溜の免許を受け、マクレランド家はその後1世紀近くにわたって運営した。1956年に Bladnoch Distillery Limited が設立され、戦時中に止まっていた蒸溜器が再稼働し、1966年には蒸溜棟が拡張されて蒸溜器が4基になった。2017年には2年間の改修を経て生産を再開し、200周年を迎えた。",
+  "production": "公式サイトは、ローランド・シングルモルトを「味を第一に」造ると説明している。水はブラドノック川から、麦芽は英国の生産者のものを使うと記し、蒸溜器は1966年までに4基になったとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ローランド・シングルモルト・スコッチウイスキー"
+    },
+    {
+      "key": "water",
+      "value": "ブラドノック川（Bladnoch River）の水"
+    },
+    {
+      "key": "malt",
+      "value": "英国の生産者の麦芽（公式の表現は malt from British growers）"
+    },
+    {
+      "key": "still",
+      "value": "1966年までに蒸溜器4基（公式の沿革の記述）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bold Collection",
+      "note": "公式のコレクション名。公式の説明は親しみやすく華やかなウイスキー"
+    },
+    {
+      "name": "Galloway Collection",
+      "note": "公式のコレクション名。公式の説明は伝統と味の深さに焦点を当てたウイスキー"
+    },
+    {
+      "name": "Bladnoch 8 Year Old",
+      "age": "8年",
+      "note": "公式ショップの小容量（Drams）の一覧に掲載"
+    },
+    {
+      "name": "Samsara",
+      "note": "公式ショップの小容量（Drams）の一覧に掲載"
+    },
+    {
+      "name": "Alinta",
+      "note": "公式ショップの小容量（Drams）の一覧に掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1983,
+      "what": "Arthur Bell & Sons が蒸溜所を所有（1993年まで）"
+    },
+    {
+      "year": 1993,
+      "what": "レイモンド・アームストロングとコリン・アームストロングが私的に所有する"
+    },
+    {
+      "year": 2015,
+      "what": "オーストラリアの実業家デイヴィッド・プライアーがアームストロング兄弟から会社を取得し、大規模な改修を始める"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bladnoch（トップページ）",
+      "publisher": "Bladnoch 公式サイト",
+      "url": "http://www.bladnoch.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our History（沿革）",
+      "publisher": "Bladnoch 公式サイト",
+      "url": "https://www.bladnoch.com/pages/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.style",
+        "spec.water",
+        "spec.malt",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。年齢確認の表示（「まだ店に入れない」の文言）が出るが、沿革の本文は読めた（入力はしていない）。統計欄は仮の値『0』のため使っていない。『最南端』『独立系で最古』『ローランドの女王』の自己評価、限定品（Loch Maberry など）、価格は載せていない。maker は本文に明記が無く null。Bladnoch Distillery Limited の設立（1956年）は所有の変化とは書かれていないため owners に入れていない。",
+  "updated": "2026-12-23"
+}

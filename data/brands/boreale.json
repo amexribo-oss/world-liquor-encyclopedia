@@ -1,0 +1,126 @@
+{
+  "id": "boreale",
+  "name": "ボレアル",
+  "nameEn": "Boréale",
+  "nameLocal": "Boréale",
+  "kana": "ぼれある",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州ブランヴィル",
+  "maker": "Les Brasseurs du Nord",
+  "founded": {
+    "year": 1987,
+    "what": "公式サイトの見出し「Boréale depuis 1987」の年（この年に創業者たちが自分たちのビールを造り始めた）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "La Rousse"
+  },
+  "summary": "ケベック州ブランヴィルのマイクロブルワリー、レ・ブラッスール・デュ・ノール（Les Brasseurs du Nord）のビールのブランド。公式サイトは、ビールは大麦麦芽100%の麦芽ビールだと説明している。",
+  "history": "公式サイトによると、ローラ・ウルトノフスキ（Laura Urtnowski）とベルナール・モラン（Bernard Morin）が1987年に自分たちのビールを造り始め、1994年に生産を増やすためサン・ジェロームからブランヴィルへ移った。2012年にIPAを発売し、2014年に缶ビール、2018年にブランヴィルの直営店、2022年にモントリオールのブリューパブを開いた。",
+  "production": "公式サイトによると、ビールは大麦麦芽100%の純粋な麦芽ビールで、仕込みで出る麦芽の粕（ドレッシュ）は地元の農家に家畜の飼料として渡している。ブラッスール・デュ・ノールは2005年に太陽熱壁や瓶の再利用、タンクの排熱回収などの環境の取り組みを始めたと書かれている。",
+  "taste": "メーカーはラ・ルースを「ほんのり果実味があり、ほどよい苦味」と紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大麦麦芽100%（100% malted barley）"
+    },
+    {
+      "key": "style",
+      "value": "アンバーエール（ale ambrée）",
+      "product": "La Rousse"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽大麦、カラメル麦芽、焙煎麦芽",
+      "product": "La Rousse"
+    },
+    {
+      "key": "ibu",
+      "value": "28",
+      "product": "La Rousse"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Rousse",
+      "abv": "5%",
+      "note": "公式サイトの表記はアンバーエール。IBU 28。通年販売（Classiques）"
+    },
+    {
+      "name": "La Blonde",
+      "note": "公式サイトのクラシック（Classiques）の通年販売"
+    },
+    {
+      "name": "La Noire",
+      "note": "公式サイトのクラシック（Classiques）の通年販売"
+    },
+    {
+      "name": "La Blanche",
+      "note": "公式サイトのクラシック（Classiques）の通年販売"
+    },
+    {
+      "name": "La Dorée",
+      "note": "公式サイトのクラシック（Classiques）の通年販売"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2013,
+      "what": "創業者が25年以上の醸造のあと、Fonds de solidarité FTQ に席を譲った（公式サイトの表現）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boréale（トップページ）",
+      "publisher": "Les Brasseurs du Nord（Boréale）公式サイト",
+      "url": "http://www.boreale.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Notre microbrasserie",
+      "publisher": "Les Brasseurs du Nord（Boréale）公式サイト",
+      "url": "https://www.boreale.com/brasserie",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "area",
+        "maker",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Classiques",
+      "publisher": "Les Brasseurs du Nord（Boréale）公式サイト",
+      "url": "https://www.boreale.com/produits/classiques",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "La Rousse",
+      "publisher": "Les Brasseurs du Nord（Boréale）公式サイト",
+      "url": "https://www.boreale.com/produits/classiques/la-rousse",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（フランス語）。トップページはフランス語の年齢確認（18歳以上か）が出るが回答せず、本文・リンクのみ使用。『ケベック初のルース』『pionnière』などの自称は書かず。ルースの発売年（1988年）は書かず。創業者名のカタカナ表記は仮のため原語を併記。La Blonde・Noire・Blanche・Dorée は一覧ページの名前のみで度数なし（La Blonde の個別ページは404）。",
+  "updated": "2026-12-23"
+}

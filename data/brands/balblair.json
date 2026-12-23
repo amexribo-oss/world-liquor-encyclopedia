@@ -1,0 +1,95 @@
+{
+  "id": "balblair",
+  "name": "バルブレア",
+  "nameEn": "Balblair",
+  "kana": "ばるぶれあ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド・ハイランド、ロス・シャー州のエダートン（Edderton, Tain）。ストルイ・ヒル（Struie Hill）のふもとでドーノック湾を見渡す",
+  "founded": {
+    "year": 1790,
+    "what": "公式サイトの年表が、ジョン・ロスが蒸溜所を創業（founded）したとする年"
+  },
+  "summary": "スコットランド・ハイランドのエダートンにあるシングルモルトの蒸溜所。公式サイトによると、1790年にジョン・ロスが創業し、少量を小さなチームで造っている。",
+  "history": "公式サイトの年表によると、1790年にジョン・ロスが蒸溜所を創業した。1894年にはハイランド鉄道の線に合わせて、半マイル北へ移った。1947年にロバート・カミングスが Balblair を、姉妹蒸溜所の Old Pulteney とともに買い、両方を同時に再開した。2011年には、ケン・ローチ監督の映画『天使の分け前』の舞台に選ばれたという。",
+  "production": "公式サイトは、少量を小さなチームで造り、各リリースは「本当に熟したとき」にだけ出す方針だと説明している。コレクションのページによると、ニューメイクのスピリットはアメリカンオークの元バーボン樽で熟成し、その多くはさらに元シェリーのバット樽でも熟成する。",
+  "taste": "公式サイトのウイスキー紹介は、パイナップル、焼き菓子のスパイスを感じるバニラ、ダークチョコレートの風味をあげている。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "ニューメイクはアメリカンオークの元バーボン樽で熟成し、多くはさらに元シェリーのバット樽でも熟成（コレクションのページの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Balblair 12 Year Old",
+      "age": "12年"
+    },
+    {
+      "name": "Balblair 15 Year Old",
+      "age": "15年"
+    },
+    {
+      "name": "Balblair 17 Year Old",
+      "age": "17年",
+      "note": "公式の表示は Travel Exclusive"
+    },
+    {
+      "name": "Balblair 18 Year Old",
+      "age": "18年"
+    },
+    {
+      "name": "Balblair 21 Year Old",
+      "age": "21年"
+    },
+    {
+      "name": "Balblair 25 Year Old",
+      "age": "25年"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1947,
+      "what": "ロバート・カミングスが Balblair を、姉妹蒸溜所の Old Pulteney とともに買い、両方を再開する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Balblair（トップページ）",
+      "publisher": "Balblair 公式サイト",
+      "url": "http://www.balblair.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "Our Story（年表）",
+      "publisher": "Balblair 公式サイト",
+      "url": "http://www.balblair.com/timeline-our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Collection（コレクション）",
+      "publisher": "Balblair 公式サイト",
+      "url": "http://www.balblair.com/collection",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。コレクションのページに度数・樽の個別表示は無く abv は null。現在のブランド所有者（フッターの記載）は著作権表示ではないが、年と売り手が出典に無いため owners には入れていない。1939年の兵士の落書き、2007年のヴィンテージ、働く人数の記述は載せていない。maker は公式ページの本文に明記が無く null。",
+  "updated": "2026-12-23"
+}

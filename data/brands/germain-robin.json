@@ -1,0 +1,113 @@
+{
+  "id": "germain-robin",
+  "name": "ジェルマン＝ロバン",
+  "nameEn": "Germain-Robin",
+  "kana": "じぇるまん ろばん",
+  "type": "brandy",
+  "country": "us",
+  "area": "カリフォルニア州（公式サイトのフッターの所在地はサンガー）",
+  "maker": "Germain-Robin",
+  "summary": "カリフォルニア産のワイン用ブドウから造るブランデー（California Brandy）のブランド。公式サイトは、コニャックの伝統的なアランビック式の蒸留器を使い、リムーザンのオーク樽で熟成させると説明している。",
+  "history": "公式サイトによると、「北カリフォルニアのハイウェイを走る教授」アンスリー・コールと、「ヒッチハイクをしていたコニャックの蒸溜家」ユベール・ジェルマン＝ロバンが共同で生み出したブランド。ブランドの在庫は1983年にさかのぼるとし、2017年に E&J Gallo のスピリッツのファミリーに加わったと書かれている。",
+  "production": "公式サイトによると、ごく新鮮なカリフォルニア産のワインを蒸留器に2回通して蒸留し、1850年代の薪焚きの蒸留器の約8時間の加熱曲線を再現するとしている。蒸留したオー・ド・ヴィは、リムーザン産の風乾オーク樽（ヴィカール社製）で熟成させ、ピークに達した原酒だけをブレンドして手作業で瓶詰めする。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カリフォルニア産のワイン用ブドウ：ピノ・ノワール、リースリング、ヴィオニエ、セミヨン、コロンバール"
+    },
+    {
+      "key": "distillation",
+      "value": "ごく新鮮なワインを蒸留器に2回通す（アランビック式ポットスチル。カットは蒸溜家が感覚で手作業で行う）"
+    },
+    {
+      "key": "cask",
+      "value": "リムーザン地方の風乾した Vicard の樽。100年以上前にさかのぼる樽も熟成に使うとしている"
+    },
+    {
+      "key": "age",
+      "value": "17年",
+      "product": "Single Barrel Pinot Noir Brandy"
+    },
+    {
+      "key": "age",
+      "value": "16年",
+      "product": "Single Barrel Riesling Brandy"
+    }
+  ],
+  "products": [
+    {
+      "name": "Germain-Robin Brandy",
+      "note": "公式サイトによると、カリフォルニア産のコロンバールのブドウを使い、リムーザン産オークの樽で熟成"
+    },
+    {
+      "name": "Germain-Robin XO Brandy",
+      "note": "公式サイトによると、カリフォルニア産ピノ・ノワールを特徴の品種とし、コロンバールの蒸留酒とセミヨンも使う"
+    },
+    {
+      "name": "Single Barrel Pinot Noir Brandy",
+      "age": "17年",
+      "note": "公式サイトによると、アンダーソン・ヴァレー（メンドシーノ）産のピノ・ノワールを2005年に2回蒸留"
+    },
+    {
+      "name": "Single Barrel Brandy",
+      "abv": "41.5%",
+      "age": "17年",
+      "note": "限定リリース。公式サイトによると1997年に2回蒸留"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2017,
+      "what": "E&J Gallo のスピリッツのファミリーに加わった（公式サイトの表現）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Germain-Robin（トップページ）",
+      "publisher": "Germain-Robin 公式サイト",
+      "url": "http://www.germain-robin.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Germain-Robin 公式サイト",
+      "url": "https://www.germain-robin.com/ourstory.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Germain-Robin 公式サイト",
+      "url": "https://www.germain-robin.com/ourprocess.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Expressions",
+      "publisher": "Germain-Robin 公式サイト",
+      "url": "https://www.germain-robin.com/ourexpressions.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。トップページは年齢確認（生年月日）があるが入力せず、本文のみ使用。蒸留器の社名の綴りが ourprocess と ourexpressions で異なるため社名は書かず『アランビック式ポットスチル』とした。『カリフォルニア初のコニャックに縛られないブランデー』などの自称は書かず。創業年は出典に無く（在庫が1983年から、のみ）founded は null。Single Barrel Riesling Brandy は限定品で度数表記が揺れるため商品に載せていない。商標の表示（E. & J. Gallo Winery）は所有の根拠にせず、ブランド紹介文の『joined the E&J Gallo spirits family in 2017』のみ owners に使った。",
+  "updated": "2026-12-23"
+}

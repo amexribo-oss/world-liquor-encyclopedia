@@ -1,0 +1,129 @@
+{
+  "id": "tequila-cascahuin",
+  "name": "テキーラ・カスカウイン",
+  "nameEn": "Tequila Cascahuín",
+  "nameLocal": "Tequila Cascahuín",
+  "kana": "てきーら かすかうぃん",
+  "type": "tequila",
+  "country": "mx",
+  "area": "ハリスコ州エル・アレナル（バジェス地域）",
+  "maker": "Tequila Cascahuín",
+  "founded": {
+    "year": 1904,
+    "what": "公式サイトが、ブランドの起源（orígenes）とする年"
+  },
+  "summary": "ハリスコ州エル・アレナルの蒸溜所で造られるテキーラのブランド。公式サイトは、石積みのオーブンでアガベを加熱し、ブランコからエクストラ・アニェホまで造っていると紹介している。",
+  "history": "公式サイトによると、1904年に近くの酒場でカスカウインの歴史の最初のページが書かれた。第2世代のサルバドール・ロサス・ブリセーニョが会社とブランドを興し、1955年ごろに現在の蒸溜所の礎石を置いた。1980年代に加わった第3世代のロサス・トーレス家が、オーブンや粉砕機、ステンレスの発酵タンクを増やし、自社でアガベも栽培するようになった。",
+  "production": "公式サイトによると、アガベはハリスコ州のバジェス地域産で、成熟5年以上の畑を選ぶ。閉じた石積みのオーブンで25時間加熱して1日休ませ、ローラーミルまたはタオナで搾ったあと、野生酵母で加速させずに発酵させる。蒸留は2回で、熟成にはアメリカン・オークの樽を使う。",
+  "taste": "メーカーはブランコを、ミネラルを感じる香味に、加熱したアガベ由来の柑橘の爽やかさがあると紹介している。",
+  "specs": [
+    {
+      "key": "nom",
+      "value": "1123"
+    },
+    {
+      "key": "cooking",
+      "value": "閉じた石積み（mampostería）のオーブンで25時間加熱し、開ける前に1日休ませる"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然環境の酵母（添加しない）で、開放式で加速させない発酵を2回行う。ステンレスのタンクとセメントの槽を使う"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留（1回目で「ordinario」、2回目は高い濃度での精留）。蒸留液は頭・心・尾に分け、心の取り方は商品ごとに変える"
+    },
+    {
+      "key": "cask",
+      "value": "リポサード、アニェホ、エクストラ・アニェホはアメリカン・オーク（roble americano）の樽で熟成"
+    },
+    {
+      "key": "age",
+      "value": "6〜8か月",
+      "product": "Reposado"
+    },
+    {
+      "key": "age",
+      "value": "14〜16か月",
+      "product": "Añejo"
+    },
+    {
+      "key": "age",
+      "value": "アメリカン・オークで48か月、さらに蒸溜所の「pipones」で4年",
+      "product": "Extra Añejo"
+    }
+  ],
+  "products": [
+    {
+      "name": "Blanco",
+      "note": "公式サイトの紹介では、ミネラル感と加熱したアガベ由来の柑橘の爽やかさ"
+    },
+    {
+      "name": "Reposado",
+      "age": "6〜8か月",
+      "cask": "20年以上テキーラを入れたアメリカン・オーク樽"
+    },
+    {
+      "name": "Añejo",
+      "age": "14〜16か月",
+      "cask": "アメリカン・オーク樽"
+    },
+    {
+      "name": "Plata",
+      "note": "公式サイトによると、加水・ろ過をせず、1回の製造は2,500リットル以下"
+    },
+    {
+      "name": "Tahona",
+      "note": "公式サイトによると、タオナ（石臼）だけで搾ったジュースを使う"
+    },
+    {
+      "name": "Extra Añejo",
+      "age": "48か月（アメリカン・オーク）のあと蒸溜所の pipones で4年",
+      "cask": "アメリカン・オーク樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tequila Cascahuín（トップページ）",
+      "publisher": "Tequila Cascahuín 公式サイト",
+      "url": "https://tequilacascahuin.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "taste",
+        "products",
+        "spec.nom",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Tequila Cascahuín 公式サイト",
+      "url": "https://tequilacascahuin.com/historia",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Proceso",
+      "publisher": "Tequila Cascahuín 公式サイト",
+      "url": "https://tequilacascahuin.com/proceso",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（スペイン語）。年齢確認なし。度数・アガベの品種は出典に無し。『Cerro de Luz／Fiesta en el cerro』の名の由来は、トップページと沿革ページで説明が異なる（沿革には説明なし）ため書かず。ホームの『familia Cascahuín』の記述は所有関係の根拠にならないので owners は無し。製造・加熱時間などは proceso ページの記述で、商品ごとの違いは出典に明記が無い。",
+  "updated": "2026-12-23"
+}

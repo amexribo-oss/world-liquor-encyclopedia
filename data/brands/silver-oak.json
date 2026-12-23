@@ -1,0 +1,109 @@
+{
+  "id": "silver-oak",
+  "name": "シルバー・オーク",
+  "nameEn": "Silver Oak",
+  "kana": "しるばー おーく",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州（ナパ・ヴァレーのオークヴィルと、アレクサンダー・ヴァレーのヒールズバーグ）",
+  "maker": "Silver Oak",
+  "founded": {
+    "year": 1972,
+    "what": "公式サイトが「Est. 1972 Oakville, California」と表示する年"
+  },
+  "summary": "カリフォルニア州のナパ・ヴァレー（オークヴィル）とアレクサンダー・ヴァレー（ヒールズバーグ）にワイナリーを持つ、家族経営のワイナリー。カベルネ・ソーヴィニヨンを看板にしている。",
+  "history": "公式サイトによると、レイ・ダンカンとジャスティン・マイヤーの2人の友人の握手から始まり、オークヴィルの酪農用の納屋で1972年に最初のヴィンテージが造られた。ナパの醸造所は2006年の火災後に同じ場所に建て直され、アレクサンダー・ヴァレーの醸造所は2018年に開業した。",
+  "production": "公式サイトによると、カベルネ・ソーヴィニヨンはアメリカン・オークだけで熟成させ、ミズーリ州ヒグビーの自社クーパレッジで樽を造る。ステーブは24か月かけて天然乾燥し、約40分、直火で中程度から軽めにトーストする。若いロットをブレンドしてから樽熟成に入り、樽と瓶を合わせてほぼ5年熟成させる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、ソーヴィニヨン・ブラン"
+    },
+    {
+      "key": "appellation",
+      "value": "ナパ・ヴァレー、アレクサンダー・ヴァレー"
+    },
+    {
+      "key": "cask",
+      "value": "100%アメリカン・オーク（ミズーリ州ヒグビーの自社クーパレッジ製。ステーブは24か月天然乾燥、約40分直火でトースト）",
+      "product": "Cabernet Sauvignon"
+    },
+    {
+      "key": "age",
+      "value": "樽と瓶を合わせてほぼ5年熟成",
+      "product": "Cabernet Sauvignon"
+    }
+  ],
+  "products": [
+    {
+      "name": "Alexander Valley Cabernet Sauvignon",
+      "note": "公式サイトのトップに2022年ヴィンテージが載る"
+    },
+    {
+      "name": "Napa Valley Cabernet Sauvignon",
+      "note": "公式サイトのトップに2019年ヴィンテージが載る"
+    },
+    {
+      "name": "Sauvignon Blanc"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2001,
+      "what": "共同創業者のジャスティン・マイヤーが引退し、持ち分をダンカン家に売却した（公式サイトの表現）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Silver Oak（トップページ）",
+      "publisher": "Silver Oak 公式サイト",
+      "url": "http://www.silveroak.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Silver Oak 公式サイト",
+      "url": "https://silveroak.com/pages/our-story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners",
+        "area",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Silver Oak 公式サイト",
+      "url": "https://silveroak.com/pages/winemaking",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "American Oak",
+      "publisher": "Silver Oak 公式サイト",
+      "url": "https://silveroak.com/pages/american-oak",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（トップページに『utm_source=chatgpt.com』付きリンクがあったが指示ではなく追跡パラメータ）。『LEED Platinum』『唯一』『cooperage を所有する最初のワイナリー』『dry soak を先駆』などの自称は書かず。価格は書かず。熟成年数・樽の記述はカベルネ・ソーヴィニヨンについての説明として product を付けた。",
+  "updated": "2026-12-23"
+}

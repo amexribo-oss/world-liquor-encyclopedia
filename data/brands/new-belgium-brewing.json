@@ -1,0 +1,151 @@
+{
+  "id": "new-belgium-brewing",
+  "name": "ニュー・ベルギウム・ブルーイング",
+  "nameEn": "New Belgium Brewing",
+  "kana": "にゅー べるぎうむ ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "コロラド州フォートコリンズ",
+  "maker": "New Belgium Brewing",
+  "founded": {
+    "year": 1991,
+    "what": "公式サイトの沿革が、フォートコリンズの自宅の地下室に醸造設備を据えたとする年（3月）"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "Fat Tire"
+  },
+  "summary": "コロラド州フォートコリンズで始まったブルワリー。共同創業者のキム・ジョーダンとジェフ・レベッシュが1988年のベルギー旅行をきっかけに、ベルギーの醸造の伝統を地元に持ち込もうとしたと説明している。",
+  "history": "公式サイトの沿革によると、1991年3月に自宅の地下室に醸造設備を据え、同年6月にコロラド・ブルワーズ・フェスティバルでファット・タイヤとアビーが販売された。1995年10月に現在のフォートコリンズの場所へ移り、ノースカロライナ州アッシュビルの醸造所は2016年5月に開業した。2023年5月にはコンステレーション・ブランズからバージニア州デイルヴィルの醸造所を取得している。",
+  "production": "公式サイトによると、2003年に社内に持続可能性の部署を設け、認証Bコーポレーションとなった。ファット・タイヤのページは、ホップにトライアンフ、HBC-522、バルブ・ルージュ、麦芽にペール、C-80、ミュニック、ロー・バーレイ（Raw Barley）を挙げ、酵母を「House Ale Yeast」としている。",
+  "taste": "メーカーはファット・タイヤを「控えめな麦芽の存在感と、わずかに果実味のあるホップ、すっきりした後味を併せもつ」と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "クラシック・エール（Classic Ale）",
+      "product": "Fat Tire"
+    },
+    {
+      "key": "ibu",
+      "value": "15",
+      "product": "Fat Tire"
+    },
+    {
+      "key": "hops",
+      "value": "トライアンフ、HBC-522、バルブ・ルージュ",
+      "product": "Fat Tire"
+    },
+    {
+      "key": "malt",
+      "value": "ペール、C-80、ミュニック、ロー・バーレイ（Raw Barley）",
+      "product": "Fat Tire"
+    },
+    {
+      "key": "yeast",
+      "value": "House Ale Yeast",
+      "product": "Fat Tire"
+    },
+    {
+      "key": "style",
+      "value": "ジューシーIPA（Juicy IPA）",
+      "product": "Voodoo Ranger Sweet Ride"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "Voodoo Ranger Sweet Ride"
+    },
+    {
+      "key": "hops",
+      "value": "サブロ、ロータス、ストラータ、HBC 522",
+      "product": "Voodoo Ranger Sweet Ride"
+    },
+    {
+      "key": "malt",
+      "value": "ペール麦芽、オーツ、小麦",
+      "product": "Voodoo Ranger Sweet Ride"
+    }
+  ],
+  "products": [
+    {
+      "name": "Fat Tire",
+      "abv": "5.2%",
+      "note": "公式サイトの表記は Classic Ale。IBU 15"
+    },
+    {
+      "name": "Voodoo Ranger Sweet Ride",
+      "abv": "6.5%",
+      "note": "公式サイトの表記は Juicy IPA。IBU 25"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2012,
+      "what": "公式サイトによると、従業員持株制度（ESOP）が残りの株式を買い取り、会社は100%従業員所有になった（12月）"
+    },
+    {
+      "year": 2020,
+      "what": "公式サイトの沿革は、従業員が Lion Little World Beverages による New Belgium の買収に賛成票を投じたと記している（1月）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "New Belgium Brewing（トップページ）",
+      "publisher": "New Belgium Brewing 公式サイト",
+      "url": "https://www.newbelgium.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "New Belgium Brewing 公式サイト",
+      "url": "https://newbelgium.com/company/story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Fat Tire",
+      "publisher": "New Belgium Brewing 公式サイト",
+      "url": "https://newbelgium.com/beer/fat-tire/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops",
+        "spec.malt",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Voodoo Ranger Sweet Ride",
+      "publisher": "New Belgium Brewing 公式サイト",
+      "url": "https://newbelgium.com/beer/voodoo-ranger-sweet-ride/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。トップページには年齢確認（生年月日入力）が出るが回答せず、本文のみ使用。2020年の買収の記述は沿革ページの年表（8月と1月の並びが前後している）のままで、買収の完了時期や方向（誰が誰を）は出典の表現どおりにした。2022年のベルズ・ブルワリー合流（既存の bells-brewery）の記述は出典の表現が曖昧なので書かず。『米国初のカーボンニュートラル認証』『金メダル』などは書かず。",
+  "updated": "2026-12-23"
+}

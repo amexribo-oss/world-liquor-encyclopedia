@@ -1,0 +1,60 @@
+{
+  "id": "aber-falls-distillery",
+  "name": "アバー・フォールズ蒸溜所",
+  "nameEn": "Aber Falls Distillery",
+  "kana": "あばー ふぉーるず じょうりゅうじょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "ウェールズ北部、アバーグウィングレギン（Abergwyngregyn）、Station Road（LL33 0LB）。アバー・フォールズの麓で、コンウィの近く",
+  "summary": "ウェールズ北部、アバーグウィングレギンの蒸溜所。公式サイトによると、19世紀にスレート工場だった建物を改修して蒸溜所にしている。",
+  "history": "公式サイトによると、建物は19世紀にはスレート工場で、二つの世界大戦の間はマーガリン工場、のちには酒類卸の倉庫だった。それが修復・改装されて蒸溜所になった。創業年は読めたページに書かれていない。",
+  "production": "公式サイトによると、地元の農家と協力し、ウェールズ産の麦芽大麦だけを使う。蒸溜は大きな銅製の蒸溜器で行い、銅が硫黄分を取り除いてエステルの生成を助けると説明している。水はウェールズの水を使い、樽はアメリカンオークのバーボン樽、新樽のオーク、スペインのシェリー樽を選び、蒸溜所内で熟成させてメナイ海峡の空気の個性を取り込むとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ウェールズ産の麦芽大麦のみ（公式の表現は authentic Welsh malted barley）"
+    },
+    {
+      "key": "water",
+      "value": "ウェールズの水（公式の表現は fresh Welsh water）"
+    },
+    {
+      "key": "still",
+      "value": "大きな銅製の蒸溜器（large copper stills）"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークのバーボン樽、新樽のオーク、スペインのシェリー樽。蒸溜所内で熟成し、メナイ海峡の空気の個性を取り込む"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "The Distillery（蒸溜所について）",
+      "publisher": "Aber Falls Distillery 公式サイト",
+      "url": "https://www.aberfallsdistillery.com/en/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "The Process（造り）",
+      "publisher": "Aber Falls Distillery 公式サイト",
+      "url": "https://www.aberfallsdistillery.com/pages/the-process",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。商品一覧のページ（/collections/whisky）は429で読めず再試行していないため、商品名・度数・樽の個別情報は無く products は空、abv は null。創業年は読めたページに無い。所有者の記述（Halewood Artisanal Spirits PLC）は本文にあるが年が無いため owners にはせず、history の文に出典の言葉どおり書いた。『年間5万人超の来訪』『北ウェールズ初』の記述は載せていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "pickerings-gin",
+  "name": "ピカリングス・ジン",
+  "nameEn": "Pickering's Gin",
+  "kana": "ぴかりんぐす じん",
+  "type": "gin",
+  "country": "gb",
+  "area": "スコットランド、エディンバラのサマーホール（Summerhall）蒸溜所",
+  "maker": "Summerhall Distillery Ltd",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトが、Pickering's Gin が生まれた（born）とする年（3月）"
+  },
+  "summary": "エディンバラのサマーホール蒸溜所で造るジン。公式サイトによると、2014年3月に誕生し、1947年の日付をもつレシピを復活させて造っている。",
+  "history": "公式サイトによると、このジンのレシピは1947年7月17日の日付でボンベイで書き留められ、66年以上にわたって家族の秘密として保たれたのち、マーカスとマットが蒸溜を始めるときに復活させた。2014年3月にジンが誕生し、同年7月にネイビー・ストレングス、2015年7月にオリジナル1947ジンを出した。2019年6月に詰め替えの仕組み、2022年3月にヨーロッパへの展開が始まったという。",
+  "production": "公式サイトによると、マーカスとマットが蒸溜所を自分たちで作り、ジンは500リットルの銅製蒸溜器で造る。蒸溜器にはマットが湯せん式の加熱方式を取り付けた。ボタニカルは量って穀物スピリットに加え、穏やかに煮出して風味を引き出すと説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、コリアンダー、カルダモン、アンジェリカ、フェンネル、アニス、レモン、ライム、クローブの9種"
+    },
+    {
+      "key": "botanicals",
+      "value": "アンジェリカの代わりにシナモンを使う",
+      "product": "Pickering's Original 1947 Gin"
+    },
+    {
+      "key": "still",
+      "value": "500リットルの銅製蒸溜器（湯せん式の加熱方式を取り付けたもの）"
+    },
+    {
+      "key": "distillation",
+      "value": "ボタニカルを量って穀物スピリットに加え、穏やかに煮出して風味を引き出す"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pickering's Gin",
+      "note": "公式サイトのジン"
+    },
+    {
+      "name": "Pickering's Original 1947 Gin",
+      "note": "公式の説明は、アンジェリカの代わりにシナモンを使うボタニカル構成"
+    },
+    {
+      "name": "Pickering's Navy Strength Gin",
+      "note": "公式の沿革は2014年7月の発売と記す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us（会社紹介）",
+      "publisher": "Pickering's Gin 公式サイト",
+      "url": "https://pickeringsgin.com/pages/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.botanicals",
+        "spec.still",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "The Distillery（蒸溜所）",
+      "publisher": "Summerhall Distillery 公式サイト",
+      "url": "https://summerhalldistillery.com/pages/the-distillery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。pickeringsgin.com の蒸溜所ページは summerhalldistillery.com（同じ蒸溜所の公式サイト）へ転送された。度数は公式ページに無く null。『エディンバラで150年ぶりの専門ジン蒸溜所』の主張、受賞、北京のジンバー、ツアー・体験商品は載せていない。1947年のレシピの話は公式サイトの説明としてそのまま書き、ウィキペディア記載の2013年は使っていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "kinnegar-brewing",
+  "name": "キネガー・ブルーイング",
+  "nameEn": "Kinnegar Brewing",
+  "kana": "きねがー ぶるーいんぐ",
+  "type": "beer",
+  "country": "ie",
+  "area": "アイルランド、ドニゴール州レターケニー（Letterkenny）のバリレイン工業団地（K2）。元の醸造所（K1）はラスマレン（Rathmullan）",
+  "abv": {
+    "value": "4.7%",
+    "product": "Limeburner"
+  },
+  "summary": "アイルランド、ドニゴール州レターケニーの醸造所。公式サイトによると、ビールはろ過も低温殺菌もしない。同サイトは、同社のビールはアイルランド全土といくつかの輸出先で手に入ると記している。",
+  "history": "公式サイトによると、元の醸造所（K1）はラスマレンにあり、現在はそこで Phunk Farm の取り組みが行われている。現在の醸造所（K2）はレターケニーのバリレイン工業団地にある。創業年と移転の時期は読めたページに書かれていない。",
+  "production": "公式サイトによると、日常の醸造には2槽式の35HLの醸造設備を使い、10HLの元の醸造設備も敷地にある。コアレンジのビールはユニタンクで発酵・熟成させ、「スパンディング」（spunding）で酵母に自然に炭酸を含ませ、ろ過も低温殺菌もしない。Phunk Farm では混合発酵や自然発酵など、ファームハウス・ブルーイングの方法を使えるという。",
+  "taste": "公式のビール一覧は、Limeburner を、軽くて爽やかで終わりにホップのアクセントがあるケルシュ風のペールエールと説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "コアレンジのビールはユニタンクで発酵・熟成。スパンディング（spunding）で酵母に自然に炭酸を含ませる"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過も低温殺菌もしない（公式の説明）"
+    },
+    {
+      "key": "style",
+      "value": "ケルシュ風のペールエール",
+      "product": "Limeburner"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Scraggy Bay"
+    },
+    {
+      "key": "style",
+      "value": "ホップを効かせたライ麦のエール／IPA",
+      "product": "Rustbucket"
+    },
+    {
+      "key": "style",
+      "value": "ウェストコースト IPA",
+      "product": "Crossroads"
+    }
+  ],
+  "products": [
+    {
+      "name": "Limeburner",
+      "abv": "4.7%",
+      "note": "公式の表示はケルシュ風のペールエール（コアレンジの一覧）"
+    },
+    {
+      "name": "Scraggy Bay",
+      "abv": "5.3%",
+      "note": "公式の表示は IPA（コアレンジの一覧）"
+    },
+    {
+      "name": "Rustbucket",
+      "abv": "5.1%",
+      "note": "公式の表示はホップを効かせたライ麦のエール／IPA（コアレンジの一覧）"
+    },
+    {
+      "name": "Black Rabbit",
+      "abv": "4.6%",
+      "note": "公式の表示はナイトロ（コアレンジの一覧）"
+    },
+    {
+      "name": "Crossroads",
+      "abv": "6.2%",
+      "note": "公式の表示はウェストコースト IPA（コアレンジの一覧）"
+    },
+    {
+      "name": "Flying Saucer",
+      "abv": "6.5%",
+      "note": "公式の表示はフォーリン・エクスポート・スタウト（コアレンジの一覧）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Down to business（会社情報）",
+      "publisher": "Kinnegar Brewing 公式サイト",
+      "url": "https://www.kinnegarbrewing.ie/down-to-business",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Brewery（醸造所）",
+      "publisher": "Kinnegar Brewing 公式サイト",
+      "url": "https://www.kinnegarbrewing.ie/brewery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Beers（ビール一覧）",
+      "publisher": "Kinnegar Brewing 公式サイト",
+      "url": "https://www.kinnegarbrewing.ie/beers",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。創業年は読めたページに無く null（検索結果の要約にあった2013年は公式ページで確認していないため使っていない）。ビール一覧の Black Rabbit・Flying Saucer などの表示は一覧の値で、一覧内に表記の揺れ（No.1 の度数、Phunky Monk のスタイル）があるが載せた商品には影響しない。『ろ過も低温殺菌もしない』は醸造所のページの一般的な説明で、全商品に当てはまるかは未確認。限定・季節・実験的なビールは載せていない。maker は本文に明記が無く null。",
+  "updated": "2026-12-23"
+}

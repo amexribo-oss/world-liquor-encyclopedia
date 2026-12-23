@@ -1,0 +1,81 @@
+{
+  "id": "armagh-cider-company",
+  "name": "アーマー・サイダー・カンパニー",
+  "nameEn": "Armagh Cider Company",
+  "kana": "あーまー さいだー かんぱにー",
+  "type": "cider",
+  "country": "gb",
+  "area": "北アイルランド、アーマー県（County Armagh）のバリンテガート（Ballinteggart）農場",
+  "founded": {
+    "year": 2006,
+    "what": "公式サイトの沿革が、サイダー（Carsons Cider）を市場に出したとする年（1月）"
+  },
+  "summary": "北アイルランド、アーマー県の家族経営のサイダーメーカー。公式サイトによると、バリンテガートの地所で、2006年1月にサイダーを市場に出した。",
+  "history": "公式サイトの沿革によると、トーマス・ジョージ・トラフトンが1909年にアーマー県のバリンテガート・ハウスの一家の地所で生まれ、地所はその後も一家のものであり続けている。2006年1月にサイダー Carsons Cider が市場に出て、2007年にはノンアルコールの Armagh Apple Juice が、多くの要望を受けて発売された。ヘレンとフィリップが技術を学んだのち、サイダーとジュースの生産をバリンテガートに戻したという。同サイトは、アーマー県は英国でりんごの産地のうち唯一サイダーの生産者がいなかった地域で、その状況を変えることを目指したと記している。",
+  "production": "公式サイトは、サイダーは一家の果樹園で造り、品質を一定にすることは「厳密なレシピに従うだけの単純な話ではない」と説明している。サイダーのほかにりんごジュースとサイダー・ヴィネガーも造り、ほかの飲料メーカーの受託瓶詰めも行うとしている。",
+  "taste": "公式サイトは、Carsons Crisp を、酸味のあるりんごの風味の辛口のサイダー、Maddens Mellow をフルフレーバーの中口のサイダーと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "辛口サイダー（公式の説明は dry cider）",
+      "product": "Carsons Crisp"
+    },
+    {
+      "key": "style",
+      "value": "中口サイダー（公式の説明は medium cider）",
+      "product": "Maddens Mellow"
+    }
+  ],
+  "products": [
+    {
+      "name": "Carsons Crisp",
+      "note": "公式の説明は辛口でりんごの風味が強いサイダー"
+    },
+    {
+      "name": "Maddens Mellow",
+      "note": "公式の説明は中口でフルフレーバーのサイダー"
+    },
+    {
+      "name": "Doyles Dark Fruits",
+      "note": "公式の説明は少量のベリーを加えたサイダー"
+    },
+    {
+      "name": "Doyles Summer Fruit",
+      "note": "公式の説明は果汁を合わせたサイダー"
+    },
+    {
+      "name": "Doyles Honey",
+      "note": "公式の説明は蜂蜜を加えたサイダー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Armagh Cider Company（トップページ）",
+      "publisher": "Armagh Cider Company 公式サイト",
+      "url": "https://armaghcider.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "production",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "History（沿革）",
+      "publisher": "Armagh Cider Company 公式サイト",
+      "url": "https://armaghcider.com/history/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。度数は商品ページを読んでおらず abv は null。りんごの品種・果樹園の規模はページに無く載せていない。『花から瓶まで一世紀以上』（トップページの表現）は沿革の2006年と整合を判断できないため載せていない。受賞ロゴ（年・内容の記載なし）と、検索結果にあったポータダウン・PGI などはページで確認できず載せていない。Armagh Cider Zero（ノンアルコール）とジュース類は products に入れていない。maker は本文に明記が無く null。",
+  "updated": "2026-12-23"
+}

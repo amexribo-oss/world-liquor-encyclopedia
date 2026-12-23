@@ -1,0 +1,122 @@
+{
+  "id": "jura",
+  "name": "ジュラ",
+  "nameEn": "Jura",
+  "kana": "じゅら",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド、ジュラ島（Isle of Jura）。公式サイトは「海辺の蒸溜所」と表現",
+  "founded": {
+    "year": 1810,
+    "what": "公式サイトが、島の領主（laird）アーチボルド・キャンベルが「Small Isles distillery」として創業した（founded）とする年"
+  },
+  "summary": "スコットランドのジュラ島にあるシングルモルトのウイスキー。公式サイトによると、島では1810年からウイスキーを造っており、非常に背の高い蒸溜器を使うと説明している。",
+  "history": "公式サイトの沿革によると、蒸溜所は1810年に島の領主アーチボルド・キャンベルによって「Small Isles distillery」として創業し、1831年にジュラ・ウイスキーが公式に免許を受けた。1876年に James Ferguson & Sons が引き継ぎ、建物と設備を修復・近代化した。1901年には業界全体の需要減により一時閉鎖し、1960年に再建と拡張が始まって1963年に再開した。1994年に Whyte and Mackay が引き継いだ。",
+  "production": "公式サイトは、非常に背の高い蒸溜器を使い、その高さと幅の広い形が銅との接触を増やして、フルーティーで香り高いスピリットにつながると説明している。仕込み水は、島の最高地点パップス（Paps）に降った雨と雪解け水が岩盤でろ過されて Market Loch に入り、小川や滝を通って蒸溜所に届く。選べる樽は「何百種類」あるとしている。",
+  "taste": "公式サイトは、フルーティーでバランスのよい、分かち合うためのウイスキーを志向してきたと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "非常に背の高い蒸溜器（公式の表現は exceptionally tall stills）"
+    },
+    {
+      "key": "water",
+      "value": "パップス（Paps）に降った雨と雪解け水が岩盤でろ過されて Market Loch に入り、小川や滝を通って蒸溜所に届く"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンバーボン樽で熟成",
+      "product": "American Bourbon Cask"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンライ樽でフィニッシュ",
+      "product": "14 Year Old"
+    },
+    {
+      "key": "cask",
+      "value": "カリブ産ラム樽でフィニッシュ",
+      "product": "Caribbean Rum Cask"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産コニャックのバリックでフィニッシュ",
+      "product": "French Cognac Cask"
+    }
+  ],
+  "products": [
+    {
+      "name": "12 Year Old",
+      "age": "12年"
+    },
+    {
+      "name": "14 Year Old",
+      "age": "14年",
+      "cask": "アメリカンライ樽フィニッシュ"
+    },
+    {
+      "name": "18 Year Old",
+      "age": "18年"
+    },
+    {
+      "name": "American Bourbon Cask",
+      "cask": "アメリカンバーボン樽で熟成"
+    },
+    {
+      "name": "Caribbean Rum Cask",
+      "cask": "カリブ産ラム樽でフィニッシュ"
+    },
+    {
+      "name": "French Cognac Cask",
+      "cask": "フランス産コニャックのバリックでフィニッシュ"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1994,
+      "what": "Whyte and Mackay が蒸溜所を引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jura Single Malt Whisky（トップページ）",
+      "publisher": "Jura 公式サイト",
+      "url": "https://jurawhisky.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Distillery（蒸溜所）",
+      "publisher": "Jura 公式サイト",
+      "url": "https://jurawhisky.com/en-gb/distillery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.still",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Aged Range / Our Whisky（ウイスキー一覧）",
+      "publisher": "Jura 公式サイト",
+      "url": "https://jurawhisky.com/en-gb/our-whisky/aged-range/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（WebFetch の要約経由）。年齢・地域の確認表示があるが本文は読めた（入力はしていない）。度数は1989年ヴィンテージ（53.5%）のみ表示で限定品のため abv は null。maker は著作権表示（© Whyte & Mackay）以外に本文の記載が無く null。『英国で No.1』『最も背が高い蒸溜器の一つ』の自己評価、2018年の再出発、限定品・ヴィンテージ・免税店限定品は載せていない。",
+  "updated": "2026-12-23"
+}

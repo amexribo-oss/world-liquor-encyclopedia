@@ -1,0 +1,95 @@
+{
+  "id": "wilderness-trail-distillery",
+  "name": "ウィルダネス・トレイル蒸溜所",
+  "nameEn": "Wilderness Trail Distillery",
+  "kana": "うぃるだねす とれいる じょうりゅうじょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ケンタッキー州ダンビル",
+  "maker": "Wilderness Trail Distillery",
+  "founded": {
+    "year": 2012,
+    "what": "公式サイトの沿革が、ダンビルで Wilderness Trail Distillery を創業したとする年"
+  },
+  "summary": "ケンタッキー州ダンビルのバーボン蒸溜所。公式サイトは「現代の科学で古くからの蒸溜の伝統を最適化する」ことを掲げ、ウィーテッド・バーボン、ハイライ・バーボン、ライ・ウイスキーを扱っている。",
+  "history": "公式サイトによると、ケンタッキー大学で出会ったシェーン・ベイカーとパット・ハイスト（「ドクター・パット」）が2006年に発酵のコンサルティング会社 Ferm Solutions を設立し、2012年にダンビルで蒸溜所を創業した。2018年には3種のコアのウイスキーの最初のボトリングを出した。",
+  "production": "公式サイトによると、マッシュビルにはトウモロコシ、小麦、麦芽大麦、ライ麦の4つの穀物を使い、毎回すべて新しい原料で仕込むスイートマッシュ製法をとる。ボトルド・イン・ボンドの規格では、単一の蒸溜シーズンに自社で蒸留し、保税倉庫で最低4年熟成させ、ちょうど100プルーフで瓶詰めするとしている。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "トウモロコシ、小麦、麦芽大麦、ライ麦の4つの穀物をマッシュビルに使用"
+    },
+    {
+      "key": "fermentation",
+      "value": "スイートマッシュ（毎回すべて新しい原料を使う）。糖化は温度を厳密に保つインフュージョン方式"
+    },
+    {
+      "key": "age",
+      "value": "ボトルド・イン・ボンドの規格では保税倉庫で最低4年（公式サイトは、どの商品が該当するかまでは明記していない）"
+    },
+    {
+      "key": "style",
+      "value": "ケンタッキー・ストレート・ウィーテッド・バーボン、ケンタッキー・ストレート・ハイライ・バーボン、ケンタッキー・ストレート・ライ・ウイスキー"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kentucky Straight Wheated Bourbon"
+    },
+    {
+      "name": "Kentucky Straight High-Rye Bourbon"
+    },
+    {
+      "name": "Kentucky Straight Rye Whiskey"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wilderness Trail Distillery（トップページ）",
+      "publisher": "Wilderness Trail Distillery 公式サイト",
+      "url": "http://wildernesstraildistillery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Wilderness Trail Distillery 公式サイト",
+      "url": "https://www.wildernesstraildistillery.com/our-story/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Wilderness Trail Distillery 公式サイト",
+      "url": "https://www.wildernesstraildistillery.com/our-process/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.mashbill",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Our Whiskeys",
+      "publisher": "Wilderness Trail Distillery 公式サイト",
+      "url": "https://www.wildernesstraildistillery.com/whiskeys/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。トップは年齢確認の欄（生年月日）があるが入力せず本文のみ使用。『Danville's first legal distillery』『first bottled-in-bond wheated sweet mash』『Kentucky Manufacturer of the Year』『Kentucky Bourbon Trail 18番目』などの自称・受賞は書かず。度数・個別商品の年数は商品ページに無く abv は無し。ボトルド・イン・ボンドの規格の説明は、どの商品が該当するか出典に明記が無いので商品には結びつけていない。",
+  "updated": "2026-12-23"
+}
