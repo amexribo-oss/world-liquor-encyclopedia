@@ -1,0 +1,74 @@
+{
+  "id": "original-beer-company",
+  "name": "オリジナル・ビア・カンパニー",
+  "nameEn": "Original Beer Company",
+  "nameLocal": "(주)오리지널비어컴퍼니",
+  "kana": "おりじなる びあ かんぱにー",
+  "type": "beer",
+  "country": "kr",
+  "area": "京畿道坡州市（醸造所）、ソウル市江南区三成洞（フラッグシップ店）",
+  "maker": "(주)오리지널비어컴퍼니（Original Beer Company）",
+  "abv": {
+    "value": "9%",
+    "product": "불락 스타우트（Bullrock Stout）"
+  },
+  "summary": "韓国のクラフトビールの会社。公式サイトによると、京畿道坡州市に醸造所、ソウルの三成洞にフラッグシップ店があり、「불락 스타우트（Bullrock Stout）」などをつくっている。",
+  "production": "公式サイトによると、불락 스타우트はバーボンのオーク樽で熟成させたインペリアル・スタウト。年に一度6月に社内の醸造コンテスト「Original Beer Cup」を開き、優勝したレシピがクリスマス限定ビールになるとしている。",
+  "taste": "公式サイトは、불락 스타우트を、濃い黒褐色でアルコール度数が高く、重厚なボディと深い風味をもつインペリアル・スタウトと説明し、コーヒー、ダークチョコレート、キャラメル、ナッツの香味を挙げている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "インペリアル・スタウト",
+      "product": "불락 스타우트（Bullrock Stout）"
+    },
+    {
+      "key": "ibu",
+      "value": "31",
+      "product": "불락 스타우트（Bullrock Stout）"
+    },
+    {
+      "key": "cask",
+      "value": "バーボンのオーク樽（Aged in Bourbon Oak Barrels）",
+      "product": "불락 스타우트（Bullrock Stout）"
+    }
+  ],
+  "products": [
+    {
+      "name": "불락 스타우트（Bullrock Stout）",
+      "abv": "9%",
+      "cask": "バーボンのオーク樽",
+      "note": "インペリアル・スタウト。IBU 31、750mL"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Original Beer Company（トップページ）",
+      "publisher": "Original Beer Company 公式サイト",
+      "url": "https://originalbeer.co.kr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "불락 스타우트（Bullrock Stout）",
+      "publisher": "Original Beer Company 公式サイト",
+      "url": "https://originalbeer.co.kr/beers/yearround/bul",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "設立年・沿革のページが無く founded と history は null。トップページの受賞の記述・「国内最初」などの自称は載せない。Cosmos Ale（4.5%）は商品ページに限定の新年パッケージの表示があり、載せていない。トップページ・商品ページとも本文は読めた（韓国語中心）。",
+  "updated": "2026-12-24"
+}

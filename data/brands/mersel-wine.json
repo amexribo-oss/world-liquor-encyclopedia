@@ -1,0 +1,103 @@
+{
+  "id": "mersel-wine",
+  "name": "メルセル・ワイン",
+  "nameEn": "Mersel Wine",
+  "kana": "めるせる わいん",
+  "type": "wine",
+  "country": "lb",
+  "area": "北レバノン（ディマーネ）",
+  "maker": "Mersel Wine",
+  "summary": "北レバノンのディマーネにあるナチュラルワインのワイナリー。公式サイトによると、高地の畑から最小限の介入でワインをつくり、レバノンの土着品種も用いる。",
+  "history": "公式サイトによると、2人の母親が夫たちの支えを得て共同で立ち上げた。名前は、公式サイトが「レバノンで最も標高の高いブドウ栽培地域」と呼ぶマクサル・メルセル（Maksar Mersel）に由来するという。",
+  "production": "公式サイトによると、天然発酵で、ステンレスタンク、ニュートラルオーク、レバノンのアンフォラ、ジョージアのクヴェヴリを使う。有機農法で育てたブドウから、無濾過・無清澄で、亜硫酸はごく少量かほぼ無添加でつくる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "土着品種としてメルワ（Merwah）、マリーニ（Marini）、ダウ・アル・アマル（Daw Al Amar）、ジュザーニ（Jouzani）、オベイデ（Obeideh）を挙げる"
+    },
+    {
+      "key": "grapes",
+      "value": "メルワ、マスカット",
+      "product": "Jaffa Crush"
+    },
+    {
+      "key": "grapes",
+      "value": "メルワ（フィールドブレンドの商品にはサンジョヴェーゼも加わる）",
+      "product": "Phoenix"
+    },
+    {
+      "key": "grapes",
+      "value": "サンソー（Cinsault）",
+      "product": "Red Velvet"
+    },
+    {
+      "key": "cask",
+      "value": "ステンレスタンク、ニュートラルオーク、レバノンのアンフォラ、ジョージアのクヴェヴリ"
+    },
+    {
+      "key": "fermentation",
+      "value": "天然発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "LebNat Pét Nat",
+      "note": "ペティヤン・ナチュレル（ゴールド、ピンク・ロゼ、赤がある）"
+    },
+    {
+      "name": "Phoenix",
+      "note": "スキンコンタクトとフィールドブレンドのワイン"
+    },
+    {
+      "name": "Red Velvet",
+      "note": "サンソー（Cinsault）の、全房発酵の軽い赤の非発泡ワイン"
+    },
+    {
+      "name": "Jaffa Crush",
+      "note": "カーボニック製法のオレンジワインで、アンフォラで熟成させたもの"
+    },
+    {
+      "name": "Lebnani",
+      "note": "1000mlボトルの白（Abyad）と赤（Ahmar）の自然派ワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mersel Wine（トップページ）",
+      "publisher": "Mersel Wine 公式サイト",
+      "url": "https://www.merselwine.com",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Mersel Wine 公式サイト",
+      "url": "https://www.merselwine.com/aboutus",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Mersel Wine 公式サイト",
+      "url": "https://www.merselwine.com/wines",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "設立年はページに無く null。マクサル・メルセルの標高がページ内で2420mと2000〜2400mで食い違うため、標高は載せていない。アラックのページは詳細なし。受賞歴・順位は載せない。トップページ・aboutus・wines はいずれも本文を読めた。",
+  "updated": "2026-12-24"
+}
