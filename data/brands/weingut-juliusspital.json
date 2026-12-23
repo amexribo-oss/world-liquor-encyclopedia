@@ -1,0 +1,103 @@
+{
+  "id": "weingut-juliusspital",
+  "name": "ヴァイングート・ユリウスシュピタール",
+  "nameEn": "Weingut Juliusspital",
+  "kana": "ゔぁいんぐーと ゆりうすしゅぴたーる",
+  "type": "wine",
+  "country": "de",
+  "area": "フランケン、ヴュルツブルク（クリニクシュトラーセ1）",
+  "maker": "Stiftung Juliusspital Würzburg（ユリウスシュピタール財団）",
+  "founded": {
+    "year": 1576,
+    "what": "ユリウスシュピタール財団の創設（公式サイトの記載。ワイナリーは創設当初から財団の一部）"
+  },
+  "summary": "ドイツ・フランケン地方のヴュルツブルクにある、ユリウスシュピタール財団のワイナリー。公式サイトによると、VDPの会員で、VDPの格付けに沿った4段階のワインを造り、シルヴァーナーを特に重んじている。",
+  "history": "公式サイトによると、ユリウスシュピタール財団は1576年に司教ユリウス・エヒターが創設し、ワイナリーは当初から財団の一部で、収益は財団の社会事業を支えている。財団の公式サイトは、ブドウ栽培・農業・林業を財団の経済の柱としている。",
+  "production": "公式サイトによると、経営面積は「約180ヘクタール」で、畑は直線距離で100km以上にわたってフランケンに広がり、土壌はブンツザントシュタイン、ムシェルカルク、コイパーからなるフランケンの三畳系。畑では穏やかな剪定と厳しい収量制限を行い、醸造では「コントロールされた何もしない」を掲げる。ヴュルツブルク中心部の歴史ある地下蔵は長さ250mの木樽の蔵で、古い樽250本があり、最新設備を備えた醸造所と併用している。",
+  "taste": "公式サイトは、辛口のシルヴァーナーを「ジューシーでフレッシュ、気取らない」と紹介し、酸のバランスが常によいとする。一方で「密度があり、構造のしっかりした、力強い」シルヴァーナーもあると説明している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "VDPの4段階（VDP.GROSSES GEWÄCHS、VDP.ERSTE LAGE、VDP.ORTSWEIN、VDP.GUTSWEIN）"
+    },
+    {
+      "key": "grapes",
+      "value": "シルヴァーナーが「40%超」。ほかにリースリング、ミュラー＝トゥルガウ、ヴァイスブルグンダー・グラウブルグンダー・シュペートブルグンダー、ムスカテラー、トラミーナーに触れている"
+    },
+    {
+      "key": "cask",
+      "value": "長さ250mの木樽の地下蔵（古い樽250本）で熟成。木樽と近代的なワイン技術の両方を使う"
+    },
+    {
+      "key": "owner",
+      "value": "ユリウスシュピタール財団（ワイナリーは財団の一部）"
+    }
+  ],
+  "products": [
+    {
+      "name": "VDP.GROSSES GEWÄCHS",
+      "note": "公式サイトは「最良の、唯一無二の畑のワイン」で、熟成の可能性が大きいと説明"
+    },
+    {
+      "name": "VDP.ERSTE LAGE",
+      "note": "公式サイトは特別な畑の、熟成の可能性があるワインと説明"
+    },
+    {
+      "name": "VDP.ORTSWEIN",
+      "note": "公式サイトは、産地の特徴が出た、親しみやすいワインと説明"
+    },
+    {
+      "name": "VDP.GUTSWEIN",
+      "note": "公式サイトは、日常向けの手仕事のワインで、はつらつとして果実味が前に出ると説明"
+    },
+    {
+      "name": "Sekt & Secco",
+      "note": "公式サイトのショップに分類として掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Juliusspital（トップページ）",
+      "publisher": "Weingut Juliusspital 公式サイト",
+      "url": "https://www.juliusspital-weingut.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Das Weingut",
+      "publisher": "Weingut Juliusspital 公式サイト",
+      "url": "https://www.juliusspital-weingut.de/das-weingut/index.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "maker",
+        "spec.cask",
+        "spec.owner",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Weine",
+      "publisher": "Weingut Juliusspital 公式サイト",
+      "url": "https://www.juliusspital-weingut.de/weine/index.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なし。『世界最大のシルヴァーナー・ワイナリー』『ドイツで2番目の規模』は会社の主張・順位のため書かず。ブドウ園面積(ha)は『Betriebsfläche 約180ha』の表記のまま。juliusspital.de（財団サイト）は薄いので使わず。",
+  "updated": "2026-12-24"
+}

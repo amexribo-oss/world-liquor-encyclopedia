@@ -1,0 +1,110 @@
+{
+  "id": "cantina-santadi",
+  "name": "カンティーナ・サンタディ",
+  "nameEn": "Cantina Santadi",
+  "nameLocal": "Cantina di Santadi",
+  "kana": "かんてぃーな さんたでぃ",
+  "type": "wine",
+  "country": "it",
+  "area": "サルデーニャ島南西部、スルチス地方サンタディ（ヴィア・ジャコモ・タキス14）",
+  "maker": "Cantina Santadi（ブドウ生産者の協同組合）",
+  "founded": {
+    "year": 1960,
+    "what": "協同組合として設立された年（公式サイトは1960年10月24日に27人のブドウ生産者が設立証書に署名したと記す）"
+  },
+  "summary": "サルデーニャ島南西部のスルチス地方にある、ブドウ生産者の協同組合のワイナリー。公式サイトによると、カリニャーノ・デル・スルチスを自らのアイデンティティと位置づけ、複数のラインでワインを造っている。",
+  "history": "公式サイトの沿革によると、1960年10月24日にカリアリの公証人事務所で設立証書に署名し、27人のブドウ生産者が協同組合を設立した。1976年にアントネッロ・ピッローニが会長となって経営を立て直し、1970年代末から1980年代にかけて、醸造家のジャコモ・タキスが組合と協力を始めた。赤ワインのテッレ・ブルーネは1984年に造られた。",
+  "production": "公式サイトによると、スルチスの砂質土壌には、接ぎ木をしていない自根（ピエーデ・フランコ）のカリニャーノの畑が残っているという。沿革では、タキスが1980年代に低収量、厳しい果実選別、より丁寧な醸造、バリックの適度な使用を持ち込んだと説明している。",
+  "taste": "公式サイトは、カリニャーノを「強いがエレガント」と表現し、簡素なタイプはフレッシュで飲みやすく、セレクションやリゼルヴァは深み、複雑さ、熟成する力を示すと説明している。海に近い畑は地中海の果実味、砂の深い土壌は絹のようなタンニンと塩味を帯びたフレッシュさ、内陸の丘は骨格と長命さを与えるとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Carignano del Sulcis DOC（Superiore、Riservaを含む）のほか、Vermentino di Sardegna DOC、Cannonau di Sardegna DOC、Nuragus di Cagliari DOC、Monica di Sardegna DOC、Nasco di Cagliari DOC、Isola dei Nuraghi IGT、Valli di Porto Pino IGT"
+    },
+    {
+      "key": "grapes",
+      "value": "カリニャーノ（Carignano del Sulcis）"
+    },
+    {
+      "key": "cask",
+      "value": "バリック（Terre Brune）",
+      "product": "Terre Brune"
+    }
+  ],
+  "products": [
+    {
+      "name": "Terre Brune",
+      "note": "Carignano del Sulcis DOC Superior。公式サイトのワイン一覧では独立した項目"
+    },
+    {
+      "name": "Rocca Rubia",
+      "note": "Carignano del Sulcis DOC Riserva（Linea Radici）"
+    },
+    {
+      "name": "Grotta Rossa",
+      "note": "Carignano del Sulcis DOC（Linea Origini）"
+    },
+    {
+      "name": "Villa Solais",
+      "note": "Vermentino di Sardegna DOC（Linea Origini）"
+    },
+    {
+      "name": "Pani Loriga",
+      "note": "Cannonau di Sardegna DOC（Linea Origini）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cantina Santadi（トップページ）",
+      "publisher": "Cantina Santadi 公式サイト",
+      "url": "https://www.cantinadisantadi.it/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "La nostra storia",
+      "publisher": "Cantina Santadi 公式サイト",
+      "url": "https://www.cantinadisantadi.it/la-cantina/la-nostra-storia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Il Carignano del Sulcis",
+      "publisher": "Cantina Santadi 公式サイト",
+      "url": "https://www.cantinadisantadi.it/la-nostra-terra/i-vitigni/il-carignano-del-sulcis/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "I vini",
+      "publisher": "Cantina Santadi 公式サイト",
+      "url": "https://www.cantinadisantadi.it/i-vini/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なし（Cookieバナーの文言が一部未表示）。『サルデーニャ初の大型バリック熟成赤』等の『初』『最高』の表現は書かず。ワイン一覧ページに品種・度数・熟成の記載はなく、ABVは未確認。品種は名称からの推定を避け、DOC表記のみ記載。",
+  "updated": "2026-12-24"
+}

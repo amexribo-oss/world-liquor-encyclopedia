@@ -1,0 +1,137 @@
+{
+  "id": "chateau-simone",
+  "name": "シャトー・シモーヌ",
+  "nameEn": "Château Simone",
+  "kana": "しゃとー しもーぬ",
+  "type": "wine",
+  "country": "fr",
+  "area": "プロヴァンス、ムイルイユ（エクス＝アン＝プロヴァンスの東、AOCパレット）",
+  "maker": "Château Simone",
+  "summary": "プロヴァンスのエクス＝アン＝プロヴァンスの東、ムイルイユにあるシャトー。公式サイトによると、AOCパレットの赤・ロゼ・白のワインを造っている。",
+  "history": "公式サイトによると、このシャトーはエクスのグラン・カルム修道士の古いバスティード（田舎の館）だった。古い文書は、この場所で「太古から」ブドウが栽培されていたことを示し、1830年からルージエ家の手にあるという。ジャン・ルージエが1946年7月21日にシャトー・シモーヌのAOCを取得し、1948年4月28日にパレットがAOCとして認められた。",
+  "production": "公式サイトによると、ブドウは手摘みで選別し、40kgの小さなケースで醸造所へ運び、破砕前に再び選別する。発酵は「古典的で伝統的」な方法で野生酵母を使う。畑は鋤で耕し、除草剤や化学肥料は使わず、平均樹齢が高く、125年を超える区画もあるとしている。",
+  "taste": "公式サイトは、赤を「繊細な香りと極めて複雑なブーケ」を持つワインで、上質なタンニンに富み、熟成の可能性があると説明している。白は「非常にエレガント」で、若いうちは金色、花と果実の香りにほのかな樽の香りがあり、熟成の可能性が高いとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "パレット（AOC）"
+    },
+    {
+      "key": "grapes",
+      "value": "グルナッシュ45%、ムールヴェードル30%、サンソー5%、副次品種20%（シラー、カステ、マノスカン、カリニャン、各種ミュスカを含む）",
+      "product": "Château Simone Rouge"
+    },
+    {
+      "key": "grapes",
+      "value": "クレレット80%、グルナッシュ・ブラン10%、ブールブーラン5%、ユニ・ブラン3%、ミュスカ・ブラン2%",
+      "product": "Château Simone Blanc"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母"
+    },
+    {
+      "key": "cask",
+      "value": "小樽で8か月、その後は樽齢の異なるオーク樽で1年。ブレンドして、ろ過せずに瓶詰め",
+      "product": "Château Simone Rouge"
+    },
+    {
+      "key": "cask",
+      "value": "小樽で18か月（うち6か月は細かい澱とともに）、その後樽で1年",
+      "product": "Château Simone Blanc"
+    }
+  ],
+  "products": [
+    {
+      "name": "Château Simone Rouge"
+    },
+    {
+      "name": "Château Simone Blanc"
+    },
+    {
+      "name": "Château Simone Rosé"
+    },
+    {
+      "name": "Grands Carmes（赤・ロゼ・白）",
+      "note": "公式サイトのワイン一覧に載る、もうひとつのライン"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1830,
+      "what": "公式サイトが「1830年からルージエ家の手にある」と記す（所有者となった年）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AOC Palette",
+      "publisher": "Château Simone 公式サイト",
+      "url": "https://chateau-simone.fr/en/aoc-palette",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "products",
+        "spec.appellation",
+        "maker"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Château Simone 公式サイト",
+      "url": "https://chateau-simone.fr/en/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "area",
+        "owners"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "Château Simone 公式サイト",
+      "url": "https://chateau-simone.fr/en/vineyard",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Château Simone 公式サイト",
+      "url": "https://chateau-simone.fr/en/winemaking",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Château Simone Red",
+      "publisher": "Château Simone 公式サイト",
+      "url": "https://chateau-simone.fr/en/chateau-simone-red",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Château Simone White",
+      "publisher": "Château Simone 公式サイト",
+      "url": "https://chateau-simone.fr/en/chateau-simone-white",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なし。AOCページの『畑は約50ヘクタール』はパレット全体か当ドメーヌか不明なため面積は書かず。ブドウ園の高樹齢（『125年超』『平均で50年超』）は公式の表記のとおり。ロゼ・Grands Carmesの詳細ページは未取得。受賞・評価は書かず。",
+  "updated": "2026-12-24"
+}
