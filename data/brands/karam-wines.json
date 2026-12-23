@@ -1,0 +1,92 @@
+{
+  "id": "karam-wines",
+  "name": "カラム・ワインズ",
+  "nameEn": "Karam Wines",
+  "kana": "からむ わいんず",
+  "type": "wine",
+  "country": "lb",
+  "area": "レバノン南部のジェッジーン郡カッティーン",
+  "maker": "Karam Wines",
+  "founded": {
+    "year": 2002,
+    "what": "公式サイトが「founded in 2002」とする年（ジェッジーンで元パイロットの Habib Karam が創業）"
+  },
+  "summary": "レバノン南部ジェッジーン郡のカッティーンに畑をもつ家族経営のワイナリー。公式サイトによると、2002年にジェッジーンで元パイロットの Captain Habib Karam が創業した。",
+  "history": "公式サイトによると、Karam Wines は2002年にレバノン南部のジェッジーンで、元パイロットの Captain Habib Karam が創業した。物語は1950年代後半、Karam が祖母のラティーフェとアラック用のブドウを摘んだ子ども時代から始まると説明している。家族だけで営む事業だとしている。",
+  "production": "公式サイトによると、畑はジェッジーン郡カッティーンにあり、標高は最大1,400m、地中海に向かって西向き。品種ごとに合う土壌に植え、区画ごとに別々に醸造してからブレンドする「小さなロット」の方式だとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Les Raretés シリーズの単一品種：アルバリーニョ、トウリガ・ナシオナル、サペラヴィ、メクサシ（ジェッジーン地域が原産のレバノンの在来品種）"
+    },
+    {
+      "key": "grapes",
+      "value": "メクサシ",
+      "product": "Meksassi（Les Raretés、2024年）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産の新樽で6か月",
+      "product": "Meksassi（Les Raretés、2024年）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Meksassi（Les Raretés、2024年ヴィンテージ）",
+      "age": "6か月",
+      "cask": "フランス産の新樽",
+      "note": "公式ページは、青リンゴ・柑橘・白い花の香りで、酸がしっかりしていると紹介"
+    },
+    {
+      "name": "Cascade（白・赤）",
+      "note": "公式サイトのワイン一覧にある"
+    },
+    {
+      "name": "Arc-En-Ciel（ロゼ）",
+      "note": "公式サイトのワイン一覧にある"
+    },
+    {
+      "name": "Arak XO",
+      "note": "公式サイトのスピリッツ一覧にある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Who We Are（会社の紹介）",
+      "publisher": "Karam Wines 公式サイト",
+      "url": "https://www.karamwines.com/lebanon/who-we-are",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Meksassi（商品ページ）",
+      "publisher": "Karam Wines 公式サイト",
+      "url": "https://www.karamwines.com/product/meksassi",
+      "accessed": "2026-12-23",
+      "supports": [
+        "spec.grapes",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "トップページ（ワイン一覧）",
+      "publisher": "Karam Wines 公式サイト",
+      "url": "http://www.karamwines.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。『南部で最初』『受賞55』などの主張は載せていない。トップページの商品名は一覧のみ（ABV なし）。Meksassi の商品ページの ABV は書かれていなかった。",
+  "updated": "2026-12-23"
+}

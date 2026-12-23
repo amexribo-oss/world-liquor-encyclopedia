@@ -1,0 +1,54 @@
+{
+  "id": "stork-beer-morocco",
+  "name": "ストーク（モロッコのビール）",
+  "nameEn": "Stork (Morocco)",
+  "kana": "すとーく もろっこ びーる",
+  "type": "beer",
+  "country": "ma",
+  "area": "モロッコ",
+  "maker": "Groupe des Boissons du Maroc",
+  "abv": {
+    "value": "4.7%",
+    "product": "Stork"
+  },
+  "summary": "モロッコの Groupe des Boissons du Maroc のサイトに載っているビール。公式ページはホップの香りがする爽やかなビールで、天然素材で醸造すると紹介している。",
+  "history": "公式の商品ページは、Stork の容器デザインが赤と黄色に新しくなり、若い消費者に向けたものだと説明している。ブランドの発売年はページに書かれていない。",
+  "production": "公式の商品ページは、天然素材（ingrédients naturels）で醸造されるとしているが、原料の内訳は書かれていない。",
+  "taste": "公式の商品ページは、ホップの香りがあり、バランスの取れた味わいで、品質のよいビールの伝統的な味だと紹介している。飲む温度は6〜8℃前後としている。",
+  "products": [
+    {
+      "name": "Stork",
+      "abv": "4.7%",
+      "note": "公式ページの容器は50cl 缶、33cl 缶"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stork（商品ページ）",
+      "publisher": "Groupe des Boissons du Maroc 公式サイト",
+      "url": "https://www.boissons-maroc.com/produit/stock/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "history",
+        "production",
+        "taste",
+        "products",
+        "area"
+      ]
+    },
+    {
+      "title": "トップページ（会社・ブランド一覧）",
+      "publisher": "Groupe des Boissons du Maroc 公式サイト",
+      "url": "https://www.boissons-maroc.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    }
+  ],
+  "note": "商品ページ内で『Première bière brassée au Maroc』とあるが、順位・初の主張なので載せていない。FAQ 内の綴りが Storck になっていた。URL は /produit/stock/。同じ公式サイトのカサブランカ（既存 casablanca-beer）とは別銘柄。",
+  "updated": "2026-12-23"
+}

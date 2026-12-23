@@ -1,0 +1,71 @@
+{
+  "id": "tishbi-winery",
+  "name": "ティシュビ・ワイナリー",
+  "nameEn": "Tishbi Winery",
+  "nameLocal": "יקב תשבי",
+  "kana": "てぃしゅび わいなりー",
+  "type": "wine",
+  "country": "il",
+  "area": "ビンヤミナとジフロン・ヤアコブの近く",
+  "maker": "Tishbi Winery",
+  "founded": {
+    "year": 1984,
+    "what": "公式の沿革が、創業者が協同組合を離れて小さなワイナリーを開いたと述べる項の年"
+  },
+  "summary": "イスラエルのビンヤミナとジフロン・ヤアコブの近くにある家族経営のワイナリー。公式サイトによると、家族は1882年にジフロン・ヤアコブの地を踏んだ Michael と Malka Chmilitsky に始まり、シリーズ別にワインを造っている。",
+  "history": "公式サイトの沿革によると、1882年に Michael と Malka Chmilitsky がリトアニアから移り、ロスチャイルド男爵に選ばれてその地域で畑を植え、のちにシファヤに住んだ。1925年に一家が詩人ビアリクを迎え、「シファヤの住人」を意味する Tishbi の名を提案した。1984年、ブドウ価格が暴落しマスカットが市場にあふれる中、協同組合「Carmel Mizrahi」を離れ、小さなワイナリーを開いたと書かれている。最初は男爵にちなむ名で、のちに家名の Tishbi に改めた。",
+  "production": "公式サイトによると、現在は年に約100万本を造っている。息子の Golan がワインメーカーで、コニャックで蒸留のアランビック方式を学び、敷地内に蒸留所を建てて、オーク樽で熟成するブランデーに応用したとしている。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "アランビック方式（Golan がコニャックで学んだ蒸留方式。ブランデーに応用）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Estate シリーズ",
+      "note": "公式サイトのワイン一覧にあるシリーズ"
+    },
+    {
+      "name": "Single Vineyard シリーズ",
+      "note": "公式サイトのワイン一覧にあるシリーズ"
+    },
+    {
+      "name": "Special Reserve シリーズ",
+      "note": "公式サイトのワイン一覧にあるシリーズ"
+    },
+    {
+      "name": "Tishbi シリーズ",
+      "note": "公式サイトのワイン一覧にあるシリーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "אודות（会社の沿革）",
+      "publisher": "Tishbi Winery 公式サイト（ヘブライ語）",
+      "url": "https://www.tishbi.com/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "トップページ（ワインのシリーズ）",
+      "publisher": "Tishbi Winery 公式サイト（ヘブライ語）",
+      "url": "http://www.tishbi.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトはヘブライ語。ブランデーの『IWSC で世界最高』という主張は載せていない。ワインの品種・ABV は書かれていないので specs は蒸留のみ。年ごとの出来事の主語は出典のとおり。『最初は男爵にちなむ名』は出典の『Baron's Winery』。",
+  "updated": "2026-12-23"
+}

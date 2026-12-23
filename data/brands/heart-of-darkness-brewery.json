@@ -1,0 +1,80 @@
+{
+  "id": "heart-of-darkness-brewery",
+  "name": "ハート・オブ・ダークネス・ブルワリー",
+  "nameEn": "Heart of Darkness Brewery",
+  "kana": "はーと おぶ だーくねす ぶるわりー",
+  "type": "beer",
+  "country": "vn",
+  "area": "ホーチミン市（サイゴン）",
+  "maker": "Heart of Darkness Brewery",
+  "founded": {
+    "year": 2016,
+    "what": "公式サイトが「Founded in 2016」とする年（ベトナムで創業）"
+  },
+  "summary": "ベトナムのホーチミン市（サイゴン）を拠点にするクラフトビールの醸造所。公式サイトは、2016年にベトナムで創業し、アジアをリードするプレミアム・クラフトビールのブランドを目指したと説明している。",
+  "history": "公式サイトによると、2016年にベトナムで創業し、「アジアをリードするプレミアムなクラフトビールのブランドになる」ことを目標に始めた。これまでに数百種のビールを出しており、ベトナム、シンガポール、タイ、マレーシア、香港、マカオ、米国、ニュージーランドで販売していると書いている。",
+  "production": "公式サイトは、地元の素材を使い、ラガー、IPA、スタウトなどのスタイルを造るとしている。トップページにはホーチミン市のタップルームがあり、市内の配達も行っていると書かれている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー、IPA、スタウトなど（公式サイトの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "BiA All Malt Craft Lager",
+      "note": "公式サイトが定番として挙げる商品"
+    },
+    {
+      "name": "Dream Alone Pale Ale",
+      "note": "公式サイトが定番として挙げる商品"
+    },
+    {
+      "name": "Dream Sensations Hazy IPA",
+      "note": "公式サイトが定番として挙げる商品"
+    },
+    {
+      "name": "Eloquent Phantom Imperial Stout",
+      "note": "公式サイトが定番として挙げる商品"
+    },
+    {
+      "name": "The River IPA",
+      "note": "トップページに載る商品"
+    },
+    {
+      "name": "Quietest Creature Lemongrass Wit",
+      "note": "トップページに載る商品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story（会社の紹介）",
+      "publisher": "Heart of Darkness Brewery 公式サイト",
+      "url": "https://heartofdarknessbrewery.com/pages/about-us",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.style",
+        "products"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Heart of Darkness Brewery 公式サイト",
+      "url": "https://heartofdarknessbrewery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。商品ページは429で取得できなかった（同じサイトを続けて開いたため、再試行していない）ので ABV・IBU 無し。受賞歴は載せていない。創業者名は公式ページに無いため書いていない。情報量は薄め。",
+  "updated": "2026-12-23"
+}

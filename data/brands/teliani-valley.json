@@ -1,0 +1,101 @@
+{
+  "id": "teliani-valley",
+  "name": "テリアニ・ヴァレー",
+  "nameEn": "Teliani Valley",
+  "nameLocal": "თელიანი ველი",
+  "kana": "てりあに う゛ぁれー",
+  "type": "wine",
+  "country": "ge",
+  "area": "ジョージア・カヘティ地方",
+  "maker": "სს. თელიანი ველი（Teliani Valley JSC）",
+  "founded": {
+    "year": 1997,
+    "what": "公式サイトが、2人のワインメーカーがカヘティで伝統的なジョージアワインを造り始めたとする年"
+  },
+  "summary": "ジョージアのカヘティ地方のワイナリー。公式サイトは、1997年からジョージアワインの最前線にいると自己紹介し、赤・白・オレンジ（アンバー）のワインを造っている。",
+  "history": "公式サイトのAboutページによると、1997年に2人のワインメーカーがカヘティで伝統的なジョージアワインを造り始めたのが出発点。トップページにはプレミアムのシリーズとして Winery97、クヴェヴリ（粘土の甕）で造る Glekhuri、職人的なワインメーカーと造る Teliani Collection が載っている。",
+  "production": "公式サイトのAboutページによると、畑は700haで、4つの地域で収穫したブドウを25品種使い、クラシックで伝統的な方法でクヴェヴリで造るとしている。ワインは赤・白・アンバーがある。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ルカツィテリ、カフリ・ムツヴァネ",
+      "product": "Tsinandali"
+    },
+    {
+      "key": "grapes",
+      "value": "サペラヴィ",
+      "product": "Akhasheni"
+    },
+    {
+      "key": "grapes",
+      "value": "サペラヴィ",
+      "product": "Saperavi Rosé"
+    },
+    {
+      "key": "appellation",
+      "value": "ツィナンダリ（PDO）",
+      "product": "Tsinandali"
+    },
+    {
+      "key": "appellation",
+      "value": "アハシェニ（PDO）",
+      "product": "Akhasheni"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tsinandali",
+      "abv": "12.5%",
+      "note": "辛口の白。公式ページはカヘティ産で、色は淡い麦わら色、青リンゴ・柑橘・花の香りと紹介。飲む温度は10〜12℃"
+    },
+    {
+      "name": "Akhasheni",
+      "note": "やや甘口の赤（トップページの紹介による）"
+    },
+    {
+      "name": "Saperavi Rosé",
+      "note": "やや辛口のロゼ（トップページの紹介による）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ（ワイン・シリーズの紹介）",
+      "publisher": "Teliani Valley 公式サイト",
+      "url": "https://telianivalley.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "history",
+        "spec.grapes",
+        "spec.appellation",
+        "products"
+      ]
+    },
+    {
+      "title": "About（会社概要）",
+      "publisher": "Teliani Valley 公式サイト",
+      "url": "https://telianivalley.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Tsinandali（商品ページ）",
+      "publisher": "Teliani Valley 公式サイト",
+      "url": "https://telianivalley.com/ka/wines-spirits/tsinandali",
+      "accessed": "2026-12-23",
+      "supports": [
+        "spec.grapes",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（ジョージア語ページが中心）。同社のチャチャは既存の teliani-valley-chacha（別銘柄）。受賞歴・『ジョージアには500以上の品種』などの一般論は載せていない。Winery97 の1997との関係は出典に無いので書いていない。",
+  "updated": "2026-12-23"
+}

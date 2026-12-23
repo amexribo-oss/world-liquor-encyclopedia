@@ -1,0 +1,72 @@
+{
+  "id": "halida",
+  "name": "ハリダ",
+  "nameEn": "Halida",
+  "kana": "はりだ",
+  "type": "beer",
+  "country": "vn",
+  "area": "ベトナム（ハノイが発祥）",
+  "maker": "Carlsberg Việt Nam",
+  "founded": {
+    "year": 1993,
+    "what": "公式ページが、Southeast Asia Brewery（Nhà Máy Bia Đông Nam Á）で Halida が造られ始めた年とする年"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Halida"
+  },
+  "summary": "ベトナムの Carlsberg Việt Nam が手がけるペールラガーのブランド。公式ページによると、ハノイ・合弁・デンマークの語を組み合わせた名前で、1993年に Southeast Asia Brewery で造られ始めた。",
+  "history": "Carlsberg Việt Nam の公式の商品ページによると、Halida は1993年に Southeast Asia Brewery（Nhà Máy Bia Đông Nam Á）で造られ始めた。ブランドの発祥はハノイで、名前は Hà Nội、Liên doanh（合弁）、Đan Mạch（デンマーク）を組み合わせたものだとしている。",
+  "production": "公式の商品ページによると、スタイルはペールラガーで、原料は水、大麦、穀物、ホップ。品質を保つためにデンマークの技術を使っているとしている。容器は瓶、缶、樽（ケグ）。",
+  "taste": "公式の商品ページは、まろやかな味わいで、後味は軽く爽やかだと紹介している。北部ベトナムの好みに合う味だとも説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールラガー",
+      "product": "Halida"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦、穀物、ホップ",
+      "product": "Halida"
+    }
+  ],
+  "products": [
+    {
+      "name": "Halida",
+      "abv": "4.5%",
+      "note": "公式ページの容器は瓶・缶・ケグ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Halida（商品ページ）",
+      "publisher": "Carlsberg Việt Nam 公式サイト",
+      "url": "https://carlsbergvietnam.vn/vi/products/halida/halida/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "abv",
+        "history",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.ingredients",
+        "products"
+      ]
+    },
+    {
+      "title": "トップページ（会社・ブランド一覧）",
+      "publisher": "Carlsberg Việt Nam 公式サイト",
+      "url": "https://www.carlsbergvietnam.vn/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（ベトナム語ページ）。商品ページの『ra đời ... từ năm 1993』は発売年か製造開始かが曖昧なので、founded の what は『造られ始めた年』とした。会社が『デンマーク企業』と名乗る旨や Huda との関係は載せていない。ホップの品種・大麦の産地の記述は採用していない。",
+  "updated": "2026-12-23"
+}

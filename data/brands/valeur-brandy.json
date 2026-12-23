@@ -1,0 +1,54 @@
+{
+  "id": "valeur-brandy",
+  "name": "ヴァルール・ブランデー",
+  "nameEn": "Valeur Superior Brandy",
+  "kana": "う゛ぁるーる ぶらんでー",
+  "type": "brandy",
+  "country": "tz",
+  "area": "タンザニア（ブドウの産地はマクトゥポラ）",
+  "founded": {
+    "year": 1988,
+    "what": "Tanzania Breweries の公式ブランドページが、Valeur Superior Brandy を「Launched in 1988」とする年"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Valeur Superior Brandy"
+  },
+  "summary": "タンザニアのブランデー。Tanzania Breweries の公式サイトのブランド一覧に Valeur Superior Brandy として載っており、マクトゥポラのブドウから造られると紹介されている。",
+  "history": "Tanzania Breweries の公式ブランドページは、Valeur Superior Brandy を1988年に発売したと説明している。同ページはこのブランドを、タンザニアの職人技の象徴と受け止められていると書いている。",
+  "production": "公式ブランドページによると、原料のブドウはマクトゥポラ産で、同地は土壌が豊かできれいで、日照が通年あるとしている。蒸留や熟成の方法はページに書かれていない。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "マクトゥポラ産のブドウ",
+      "product": "Valeur Superior Brandy"
+    }
+  ],
+  "products": [
+    {
+      "name": "Valeur Superior Brandy",
+      "abv": "40%",
+      "note": "公式ページの容器は200ml 瓶と750ml 瓶"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Brands（ブランド一覧：Valeur Brandy）",
+      "publisher": "Tanzania Breweries PLC 公式サイト",
+      "url": "https://www.tanzaniabreweries.co.tz/brands",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "abv",
+        "history",
+        "production",
+        "spec.ingredients",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式のブランド一覧ページのみが商品情報の根拠。ページは Tanzania Breweries のもので、Valeur の製造元（同社が支配株を持つ Tanzania Distilleries Limited かどうか）はページに書かれていないため maker は null にした。蒸留・熟成の情報なし。同ページの Dodoma Wines は ABV の表記が不自然（ワインで40%）なので載せていない。",
+  "updated": "2026-12-23"
+}

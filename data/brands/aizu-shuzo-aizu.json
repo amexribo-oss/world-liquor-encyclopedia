@@ -1,0 +1,162 @@
+{
+  "id": "aizu-shuzo-aizu",
+  "name": "会津（会津酒造）",
+  "nameEn": "Aizu (Aizu Shuzo)",
+  "kana": "あいづ あいづしゅぞう たじま",
+  "type": "sake",
+  "country": "jp",
+  "area": "福島県南会津郡南会津町永田字穴沢",
+  "maker": "会津酒造株式会社",
+  "founded": {
+    "year": 1688,
+    "what": "会津酒造の創業（旧田島町にあたる南会津町で創業）"
+  },
+  "summary": "福島県南会津町の会津酒造が醸す清酒の銘柄。公式サイトは、同社の主要銘柄として「会津」「田島」「山の井」を挙げ、南会津で採れた酒米と南会津の水を使うとしている。",
+  "history": "公式サイトによると、会津酒造は1688年に福島県南西部で栃木県との県境に近い南会津町（旧田島町）で創業した。江戸時代からの仕込み蔵で、現在も酒造りを続けていると記されている。",
+  "production": "公式サイトは、地下40mからくみ上げた超軟水を使うと説明している。酒米は南会津で採れたものを使い、「一年に一度しか造れない日本酒」を一年一年大切に造っているとしている。",
+  "taste": "メーカーは、地下からくみ上げた水の特徴により、やわらかく丸みのあるきれいな味わいの酒になると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "地下40mからくみ上げた超軟水（南会津の水）"
+    },
+    {
+      "key": "rice",
+      "value": "南会津で採れた酒米"
+    },
+    {
+      "key": "classification",
+      "value": "大吟醸",
+      "product": "大吟醸 田島"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "大吟醸 田島"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "大吟醸 田島"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "純米大吟醸 会津"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "純米大吟醸 会津"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "純米大吟醸 会津"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "純米吟醸 会津"
+    },
+    {
+      "key": "rice",
+      "value": "夢の香",
+      "product": "純米吟醸 会津"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米吟醸 会津"
+    },
+    {
+      "key": "classification",
+      "value": "純米酒",
+      "product": "純米酒 会津"
+    },
+    {
+      "key": "rice",
+      "value": "夢の香",
+      "product": "純米酒 会津"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "純米酒 会津"
+    }
+  ],
+  "products": [
+    {
+      "name": "大吟醸 田島",
+      "note": "山田錦を精米歩合35%で使う。公式の商品一覧では720ml・1800ml。"
+    },
+    {
+      "name": "純米大吟醸 会津",
+      "note": "山田錦を精米歩合40%で使う。公式の商品一覧では720ml・1800ml。"
+    },
+    {
+      "name": "純米吟醸 会津",
+      "note": "夢の香を精米歩合50%で使う。公式の商品一覧では720ml・1800ml。"
+    },
+    {
+      "name": "純米酒 会津",
+      "note": "夢の香を精米歩合60%で使う。公式の商品一覧では720ml・1800ml。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会津酒造 トップページ",
+      "publisher": "会津酒造",
+      "url": "http://www.kinmon.aizu.or.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "会津酒造について（会社概要）",
+      "publisher": "会津酒造",
+      "url": "https://www.kinmon.aizu.or.jp/about_us/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "summary",
+        "production",
+        "taste",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "会津銘柄について",
+      "publisher": "会津酒造",
+      "url": "https://www.kinmon.aizu.or.jp/aizu-brand/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.rice",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会津（商品一覧）",
+      "publisher": "会津酒造",
+      "url": "https://www.kinmon.aizu.or.jp/aizu/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約にもとづく。トップページ・会社概要の『全国でも屈指』の評価語は載せていない。商品一覧の定番商品のみ採用し、季節商品・生産販売終了品は除いた。アルコール分・日本酒度・酸度・酵母・味わいの説明は商品一覧に記載なし。山の井は『リニューアル中（COMING SOON）』のため扱っていない。会津ほまれ（ほまれ酒造）は別の蔵。",
+  "updated": "2026-12-23"
+}

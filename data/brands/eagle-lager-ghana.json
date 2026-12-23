@@ -1,0 +1,102 @@
+{
+  "id": "eagle-lager-ghana",
+  "name": "イーグル・ラガー（ガーナ）",
+  "nameEn": "Eagle Lager (Ghana)",
+  "kana": "いーぐる らがー がーな",
+  "type": "beer",
+  "country": "gh",
+  "area": "ガーナ",
+  "maker": "Accra Brewery PLC",
+  "abv": {
+    "value": "6.5%",
+    "product": "Eagle Lager"
+  },
+  "summary": "ガーナの Accra Brewery PLC の公式サイトで紹介されているペールラガー。公式ページによると、キャッサバ、トウモロコシ、大麦麦芽、ホップ、水で造られ。",
+  "history": "Accra Brewery PLC の公式サイトの沿革ページによると、1931年にスイスの会社 Overseas Breweries Ltd. がアクラのアグボグブロシーを見下ろす土地を購入した。Eagle Lager の発売年はそのページにも商品ページにも書かれていない。",
+  "production": "公式の商品ページによると、ペールラガーのスタイルで、原料はキャッサバ、トウモロコシ、大麦麦芽、ホップ、水。地元で調達した原料を使い、Eagle Farmer Project が農村のコミュニティとガーナの小規模農家を支援するとしている。",
+  "taste": "公式の商品ページは、苦みは中程度で、ボディがしっかりしており、独特の個性があると紹介している。キャッサバ由来の酸味と、わずかに穀物っぽい風味があるとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールラガー",
+      "product": "Eagle Lager"
+    },
+    {
+      "key": "ingredients",
+      "value": "キャッサバ、トウモロコシ、大麦麦芽、ホップ、水",
+      "product": "Eagle Lager"
+    },
+    {
+      "key": "ingredients",
+      "value": "地元産のキャッサバ、地元産のトウモロコシ、カラメル、ホップ、水",
+      "product": "Eagle Extra Stout"
+    }
+  ],
+  "products": [
+    {
+      "name": "Eagle Lager",
+      "abv": "6.5%",
+      "note": "公式ページの容器は375ml 瓶と625ml 瓶"
+    },
+    {
+      "name": "Eagle Extra Stout",
+      "abv": "7.5%",
+      "note": "スタウト。公式ページの容器は375ml 瓶。味わいは「クリーミーでホップの風味がよい」と公式ページが紹介"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1975,
+      "what": "投資法を受け、Accra Brewery の株式を Overseas Breweries が45%、ガーナ政府が40%、ガーナの一般市民が15%保有する体制になり、社名が Accra Brewery Limited になった"
+    },
+    {
+      "year": 1997,
+      "what": "South African Breweries（のちの SABMiller PLC）が Overseas Breweries の買収を通じて Accra Brewery の支配株を取得した"
+    },
+    {
+      "year": 2016,
+      "what": "AB InBev による SABMiller の買収で、Accra Brewery は Anheuser-Busch InBev の一部になった"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eagle Lager（商品ページ）",
+      "publisher": "Accra Brewery PLC 公式サイト",
+      "url": "https://accrabrewery.com.gh/our-brands/eagle-lager/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "abv",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.ingredients",
+        "products",
+        "area"
+      ]
+    },
+    {
+      "title": "Eagle Extra Stout（商品ページ）",
+      "publisher": "Accra Brewery PLC 公式サイト",
+      "url": "https://accrabrewery.com.gh/our-brands/eagle-extra-stout/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "spec.ingredients",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Heritage（沿革）",
+      "publisher": "Accra Brewery PLC 公式サイト",
+      "url": "https://accrabrewery.com.gh/our-heritage/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（Accra Brewery PLC）。『アフリカで手頃な地域ビール』『最初の非伝統的製造会社』など順位・評価に当たる主張は載せていない。owners は会社（Accra Brewery）の所有の変化。Eagle Lager 自体の発売年は不明のため founded は null。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "vayk-winery",
+  "name": "ヴァイク・ワイナリー",
+  "nameEn": "Vayk Winery",
+  "kana": "う゛ぁいく わいなりー",
+  "type": "wine",
+  "country": "am",
+  "area": "ヴァヨツ・ゾル県のアルパ渓谷（ヴァイク）",
+  "maker": "Vayk Group CJSC",
+  "founded": {
+    "year": 2000,
+    "what": "公式サイトが、2年の醸造研究を経て Vayk Winery が完成したとする年"
+  },
+  "summary": "アルメニアのヴァヨツ・ゾル高地、アルパ渓谷に畑をもつ家族経営のワイナリー。公式サイトによると、アレニ・ノワールとヴォスケハトなど在来品種を中心に、Kars や Zakaré などのシリーズを造っている。",
+  "history": "公式サイトの沿革によると、機械技術者の Ashot Zakaryan が1990年代半ばに乾いた急斜面で畑を成り立たせる灌漑を設計し、1996年にアレニ・ノワールから最初の畑を設けた。2000年に Vayk Winery が完成し、2001年に最初の本格的なヴィンテージができた。2014年には息子の David Zakaryan が事業に加わった。",
+  "production": "公式サイトによると、生産する畑は44ha前後で、標高は約1,350〜1,550m、大半が北西向きの斜面。収穫は手摘みで小さな箱（bins）に入れ、房を1つずつ手で選別し、除梗して、低温で管理した環境で穏やかに破砕する。発酵は品種ごとに温度管理したステンレスタンクで行い、選んだ赤とリザーブはオークで6か月以上熟成させる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "畑のおよそ50%がアレニ・ノワール、およそ25%がヴォスケハト。ほかにカベルネ・ソーヴィニヨン、メルロー、シラー、シャルドネ、フンドグニ（在来の赤）"
+    },
+    {
+      "key": "fermentation",
+      "value": "品種ごとに温度管理したステンレスタンク（アレニ・ノワールは温かめ、ヴォスケハトは涼しめ）"
+    },
+    {
+      "key": "cask",
+      "value": "選んだ赤とリザーブはオークで6か月以上。フレッシュな白と半甘口はステンレスタンク"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kars White",
+      "note": "辛口の白（Kars コレクション）"
+    },
+    {
+      "name": "Kars Red Dry",
+      "note": "辛口のリザーブ赤（Kars コレクション）"
+    },
+    {
+      "name": "Kars Rosé",
+      "note": "ロゼ（Kars コレクション）"
+    },
+    {
+      "name": "Zakaré Red Dry",
+      "note": "辛口の赤（Zakaré コレクション）"
+    },
+    {
+      "name": "Zakaré White Dry",
+      "note": "辛口の白（Zakaré コレクション）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About（沿革・畑・醸造）",
+      "publisher": "Vayk Winery 公式サイト",
+      "url": "http://www.vaykwinery.com/en/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Wines（ワイン一覧）",
+      "publisher": "Vayk Winery 公式サイト",
+      "url": "http://www.vaykwinery.com/en/wines",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "Vayk Winery 公式サイト",
+      "url": "http://www.vaykwinery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ。ワイン一覧には価格・受賞歴があるが載せていない。ABV・個別の品種は商品ページが未取得のため無し。果実ワイン（ザクロなど）のシリーズは載せていない。『アレニ洞窟』など地域の一般論も載せていない。『Operated by Vayk Group CJSC』をもとに maker とした。",
+  "updated": "2026-12-23"
+}
