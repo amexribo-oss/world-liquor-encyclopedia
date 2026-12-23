@@ -1,0 +1,96 @@
+{
+  "id": "cardrona-distillery",
+  "name": "カードローナ・ディスティラリー",
+  "nameEn": "Cardrona Distillery",
+  "kana": "かーどろーな でぃすてぃらりー",
+  "type": "whisky",
+  "country": "nz",
+  "area": "カードローナ・ヴァレー（ニュージーランド南島のクラウン・レンジ、ワナカ近郊）",
+  "maker": "Cardrona Distillery",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトの沿革が、蒸溜所を建てたとする年（同年10月23日に初めて蒸留液が流れ、11月5日に最初の樽を置いた）"
+  },
+  "summary": "ニュージーランド南島、クラウン・レンジのカードローナ・ヴァレーにある蒸溜所。公式サイトによると、シングルモルト・ウイスキーのほか、ジン、ウォッカ、リキュールを造っている。",
+  "history": "公式サイトによると、Desiree Reid が、ニュージーランド産のシングルモルト・ウイスキーを造る夢を持ち、2011年から約2年半、スコットランドや米国を何度も訪ねて製造やマーケティングを学んだ。2013年5月に農業の事業を売ってワナカに移り、カードローナの土地を見つけ、建築の許可を得るのに約4年かかった。蒸溜所は2015年に建てられ、同年10月23日に初めて蒸留液が流れ、11月5日に最初の樽を置いたと書かれている。",
+  "production": "公式サイトによると、原料は山の水（カードローナの水）、麦芽、酵母で、大麦は南島で育てて規格どおりに麦芽にし、敷地で製粉する。セミ・ロイター式のマッシュタンで糖化し、ステンレスの発酵槽で最低70時間発酵させる。ウイスキーは、スコットランドで造られた Forsyths の銅製ポットスチル2基（Roaring Meg 2,000L、Gentle Annie 1,300L）で2回蒸留し、シェリー、ピノ・ノワール、バーボンの空き樽で熟成させると説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ニュージーランド南島産の大麦を規格に合わせて麦芽にし、敷地で製粉"
+    },
+    {
+      "key": "water",
+      "value": "カードローナの山の水"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスの発酵槽で最低70時間"
+    },
+    {
+      "key": "still",
+      "value": "Forsyths 製の銅製ポットスチル2基（Roaring Meg 2,000L、Gentle Annie 1,300L）。ほかに、ホワイトスピリッツ用の Jacob Carl 製カラムスチル2基（JC1、JC2）と、ジン用の600Lの銅製スチル Pretty Betty"
+    },
+    {
+      "key": "distillation",
+      "value": "ポットスチルでの2回蒸留",
+      "product": "The Cardrona Single Malt Whisky"
+    },
+    {
+      "key": "cask",
+      "value": "ex-sherry、ex-pinot noir、ex-bourbon の樽"
+    }
+  ],
+  "products": [
+    {
+      "name": "The Cardrona Single Malt Whisky",
+      "note": "シングルモルト・ウイスキー"
+    },
+    {
+      "name": "The Source",
+      "note": "ジン。地元のボタニカルを使うと説明"
+    },
+    {
+      "name": "The Reid",
+      "note": "ウォッカ（公式ショップのカテゴリ名）"
+    },
+    {
+      "name": "Rose Rabbit",
+      "note": "限定版のリキュールのカテゴリ名"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Cardrona Distillery 公式サイト（.co.nz）",
+      "url": "https://www.cardronadistillery.co.nz/pages/story",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "The Distillery",
+      "publisher": "Cardrona Distillery 公式サイト（.co.nz）",
+      "url": "https://www.cardronadistillery.co.nz/pages/distillery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.fermentation",
+        "spec.still",
+        "spec.distillation",
+        "spec.cask",
+        "products"
+      ]
+    }
+  ],
+  "note": ".co.nz の公式サイト2ページのみ使用（.co.uk の店舗サイトは公式か断定できず不使用）。年齢確認の表示があったが回答せず、本文のみ使用。商品一覧（collections/whisky）は429で取得できず（再試行せず）、度数・熟成年数は不明で abv は null。取得ツールの要約に基づく記述（The Reid をウォッカ、The Source をジンと書いた点は story・distillery ページの商品区分による）。公式の「revived whisky production in NZ」の主張や受賞は載せていない。",
+  "updated": "2026-12-23"
+}

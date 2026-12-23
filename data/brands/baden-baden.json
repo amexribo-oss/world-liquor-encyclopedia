@@ -1,0 +1,100 @@
+{
+  "id": "baden-baden",
+  "name": "バーデン・バーデン",
+  "nameEn": "Baden Baden",
+  "kana": "ばーでん ばーでん",
+  "type": "beer",
+  "country": "br",
+  "area": "カンポス・ド・ジョルダン（ブランドが生まれた地。ブラジル）",
+  "founded": {
+    "year": 1999,
+    "what": "公式サイトが「Desde 1999」（1999年から）、伝統的なビール造りに取り組むことを約束したとする年（創業年の記載ではない）"
+  },
+  "summary": "ブラジルのカンポス・ド・ジョルダンで生まれたクラフトビールのブランド。公式サイトによると、ピルスナー、ウィットビア、エール、IPAを造っている。",
+  "history": "公式サイトによると、ブランドはカンポス・ド・ジョルダンで生まれ、1999年から伝統的なビール造りの道に従うことを約束し、現在はブラジルのさまざまな場所で飲まれている。キャッチコピーは「Tradição em inovar」（革新する伝統）と書かれている。",
+  "production": "公式サイトは、ビールを職人的な（artesanal）クラフトビールと説明し、風味の組み合わせを試しながらレシピを作るとしている。ウィットビアはろ過をしないビール、アメリカンIPAは「puro malte」でパッションフルーツの果汁を加えたビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Baden Baden Cristal"
+    },
+    {
+      "key": "malt",
+      "value": "小麦麦芽と大麦麦芽",
+      "product": "Baden Baden Witbier"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過をしない",
+      "product": "Baden Baden Witbier"
+    },
+    {
+      "key": "ingredients",
+      "value": "パッションフルーツの果汁を加える",
+      "product": "Baden Baden American IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Baden Baden Cristal",
+      "note": "ピルスナー。特別な麦芽による軽い甘みと、花のようなホップの香りと紹介"
+    },
+    {
+      "name": "Baden Baden Witbier",
+      "note": "小麦のビール。ろ過をせず、オレンジの柑橘感とコリアンダーシードのニュアンスがあると紹介"
+    },
+    {
+      "name": "Baden Baden Golden",
+      "note": "エール。シナモンと赤い果実の香りがあると紹介"
+    },
+    {
+      "name": "Baden Baden American IPA",
+      "note": "アメリカンIPA。パッションフルーツと柑橘の香りがあると紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Baden Baden 公式サイト",
+      "url": "https://www.badenbaden.com.br/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.filtration",
+        "spec.ingredients",
+        "maker"
+      ]
+    },
+    {
+      "title": "Quem somos（会社紹介）",
+      "publisher": "Baden Baden 公式サイト",
+      "url": "https://www.badenbaden.com.br/quem-somos/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Produtos（商品一覧）",
+      "publisher": "Baden Baden 公式サイト",
+      "url": "https://www.badenbaden.com.br/produtos/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト（3ページ）。年齢確認（18歳以上か）の表示があったが回答せず、本文のみ使用。サイトは「© HEINEKEN Brasil」の表示だが、買収の時期・売り手などの記載が無いため owners と maker には書いていない。度数・IBU・ホップの記載なし（abv は null）。「pioneers」などの自称は載せていない。取得ツールの要約（ポルトガル語ページ）に基づく。",
+  "updated": "2026-12-23"
+}

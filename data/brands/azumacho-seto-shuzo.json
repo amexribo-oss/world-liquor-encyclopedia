@@ -1,0 +1,114 @@
+{
+  "id": "azumacho-seto-shuzo",
+  "name": "東長（瀬頭酒造）",
+  "nameEn": "Azumacho",
+  "kana": "あずまちょう せとうしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "佐賀県嬉野市塩田町五町田甲3117",
+  "maker": "瀬頭酒造株式会社",
+  "founded": {
+    "year": 1789,
+    "what": "瀬頭酒造の創業（寛政元年。初代瀬頭多次兵衛が「丸平正宗」の銘柄で創業）"
+  },
+  "summary": "佐賀県嬉野市の瀬頭酒造が造る清酒の銘柄。公式サイトでは、使う米はすべて佐賀県産と説明している。",
+  "history": "公式サイトの沿革によると、1789年（寛政元年）に初代瀬頭多次兵衛が「丸平正宗」の銘柄で創業した。1920年（大正9年）に法人化して瀬頭酒造株式会社となり、同年に「東長」の発売が始まった。",
+  "production": "公式サイトの製法ページによると、原温原湿精米機で自家精米し、添・仲・留の三段仕込みで造る。酒母はすべて速醸の製法で、大吟醸から本醸造まで米糠糖化装置や酵素剤は使わないとしている。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "佐賀県産米"
+    },
+    {
+      "key": "koji",
+      "value": "室温30℃の麹室で約48時間かけて育てる"
+    },
+    {
+      "key": "fermentation",
+      "value": "速醸酒母、三段仕込み（添・仲・留）"
+    },
+    {
+      "key": "age",
+      "value": "火入れ（約65℃）の後、蔵で約半年間熟成させる"
+    }
+  ],
+  "products": [
+    {
+      "name": "大吟醸東長",
+      "note": "公式の商品一覧では大吟醸酒に分類されている。"
+    },
+    {
+      "name": "純米吟醸 東長",
+      "note": "公式の商品一覧では純米吟醸酒に分類されている。"
+    },
+    {
+      "name": "慶紋東長",
+      "note": "公式の商品一覧では特別純米酒に分類されている。"
+    },
+    {
+      "name": "純米東長",
+      "note": "公式の商品一覧では純米酒に分類されている。"
+    },
+    {
+      "name": "特撰東長",
+      "note": "公式の商品一覧では本醸造酒に分類されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "瀬頭酒造 会社概要",
+      "publisher": "瀬頭酒造",
+      "url": "http://www.azumacho.co.jp/products/profile.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "歴史・沿革",
+      "publisher": "瀬頭酒造",
+      "url": "http://www.azumacho.co.jp/products/history.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "米",
+      "publisher": "瀬頭酒造",
+      "url": "http://www.azumacho.co.jp/products/kome.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "製法",
+      "publisher": "瀬頭酒造",
+      "url": "http://www.azumacho.co.jp/products/koutei.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.koji",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "商品紹介・商品リスト",
+      "publisher": "瀬頭酒造",
+      "url": "http://www.azumacho.co.jp/products/list.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "受賞歴・皇室献上・GHQの逸話は載せていない。商品一覧に度数・原料米の記載が無いため abv は null。「限定品」は商品に入れていない。",
+  "updated": "2026-12-23"
+}

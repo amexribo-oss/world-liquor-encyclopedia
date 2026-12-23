@@ -1,0 +1,116 @@
+{
+  "id": "ata-rangi",
+  "name": "アタ・ランギ",
+  "nameEn": "Ata Rangi",
+  "kana": "あた らんぎ",
+  "type": "wine",
+  "country": "nz",
+  "area": "マーティンバラ（ニュージーランド、14 Puruatanga Road）",
+  "maker": "Ata Rangi",
+  "founded": {
+    "year": 1980,
+    "what": "公式サイトが、Clive Paton が Ata Rangi を founded したとする年"
+  },
+  "summary": "ニュージーランド、マーティンバラのワイナリー。公式サイトによると、マーティンバラの村の周りに14の畑を持ち、約32ヘクタールを手がけている。",
+  "history": "公式サイトによると、1980年に Clive Paton が創業し、最初のブドウはマーティンバラの村はずれの、石の多い羊の放牧地に植えられた。その後まもなく、姉の Alison が隣の区画を買い、1986年には Phyll Pattie が事業の持ち分を買ったと書かれている。畑のページでは、1980年に購入した4.9ヘクタールの区画に、Abel クローンのピノ・ノワールを最初に植えたと説明している。",
+  "production": "公式サイトによると、自社の畑は2014年に完全な有機（organic）の資格を得て、ブドウ畑の作業は剪定から収穫まで手作業で行う。ワイン造りは「simple, hands-off, traditional」な方法で、培養酵母・酵素・清澄剤は使わず、ろ過は白ワインだけに行うと説明している。ピノ・ノワールの全房の割合は畑と樹齢によって20〜100%と書かれている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワールのクローンとして Abel、Dijon 115・667・777、Pommard など、シャルドネとして Mendoza クローンが公式の畑のページに挙がる"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロー、マルベック、カベルネ・フラン、シラー（2021年ヴィンテージ）",
+      "product": "Ata Rangi Célèbre"
+    },
+    {
+      "key": "grapes",
+      "value": "ディジョン・クローンの115、667、777のみ",
+      "product": "Ata Rangi Kotinga Pinot Noir"
+    },
+    {
+      "key": "yeast",
+      "value": "培養酵母・酵素・清澄剤は使わない"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過は白ワインのみ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ata Rangi Pinot Noir",
+      "note": "ピノ・ノワール"
+    },
+    {
+      "name": "Ata Rangi Crimson Pinot Noir",
+      "note": "ピノ・ノワール"
+    },
+    {
+      "name": "Ata Rangi Kotinga Pinot Noir",
+      "note": "ピノ・ノワール。ディジョン・クローンのみで造ると説明"
+    },
+    {
+      "name": "Ata Rangi Célèbre",
+      "note": "メルロー、マルベック、カベルネ・フラン、シラーのブレンドと説明（2021年ヴィンテージ）"
+    },
+    {
+      "name": "Ata Rangi Pōtiki Chardonnay",
+      "note": "シャルドネ"
+    },
+    {
+      "name": "Ata Rangi Te Wā Sauvignon Blanc",
+      "note": "ソーヴィニヨン・ブラン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Ata Rangi 公式サイト",
+      "url": "https://atarangi.co.nz/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Vineyards（畑）",
+      "publisher": "Ata Rangi 公式サイト",
+      "url": "https://atarangi.co.nz/vineyards",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Winemaking（ワイン造り）",
+      "publisher": "Ata Rangi 公式サイト",
+      "url": "https://atarangi.co.nz/winemaking",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Tasting Notes（ワイン一覧）",
+      "publisher": "Ata Rangi 公式サイト",
+      "url": "https://atarangi.co.nz/tasting-notes",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（4ページ）。年齢確認（18歳以上か）の表示があったが回答せず、本文のみ使用。ワイン一覧に度数の記載なし（abv は null）。公式の「most respected」などの評価、点数、受賞は載せていない。Célèbre の配合はヴィンテージによって異なる表記（2018年は比率入り）があるため、2021年表記のみ product 付きで記載。",
+  "updated": "2026-12-23"
+}

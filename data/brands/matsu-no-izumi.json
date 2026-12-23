@@ -1,0 +1,135 @@
+{
+  "id": "matsu-no-izumi",
+  "name": "松の泉（松の泉酒造）",
+  "nameEn": "Matsu no Izumi",
+  "kana": "まつのいずみ まつのいずみしゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "熊本県球磨郡あさぎり町上北169番地1",
+  "maker": "松の泉酒造合資会社",
+  "founded": {
+    "year": 1875,
+    "what": "松の泉酒造の創業（明治8年）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "球磨焼酎「松の泉」"
+  },
+  "summary": "熊本県あさぎり町の松の泉酒造が造る本格球磨焼酎の銘柄。公式サイトでは、白髪岳に降った雨が花崗岩を通って湧く水を、焼酎づくりの水として使うと紹介している。",
+  "history": "公式サイトの会社概要によると、松の泉酒造の創業は明治8年、法人設立は昭和29年4月とされている。",
+  "production": "公式サイトの製品ページによると、「松の泉」は国産米と国産米の米麹を原料に減圧蒸留で造られ、赤い「松の泉」は常圧蒸留、「もっこす」は黒麹を使う。仕込み水には、白髪岳に降った雨が花崗岩を通って湧く水が使われている。",
+  "taste": "公式サイトの製品ページは、赤い「松の泉」を米焼酎の旨みとコクが特徴、「かしだる」を樫樽で熟成させ優しい香りと深い味わいに仕上げた焼酎と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "米（国産）、米麹（国産米）",
+      "product": "球磨焼酎「松の泉」"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧蒸留",
+      "product": "球磨焼酎「松の泉」"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "赤い「松の泉」"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "球磨焼酎「もっこす」"
+    },
+    {
+      "key": "cask",
+      "value": "樫樽",
+      "product": "樫樽貯蔵「かしだる」"
+    },
+    {
+      "key": "water",
+      "value": "白髪岳に降った雨が花崗岩を通って湧く水"
+    }
+  ],
+  "products": [
+    {
+      "name": "球磨焼酎「松の泉」",
+      "abv": "25%",
+      "note": "米焼酎。減圧蒸留。晩酌焼酎として紹介されている。"
+    },
+    {
+      "name": "赤い「松の泉」",
+      "abv": "25%",
+      "note": "米焼酎。常圧蒸留。愛称は「アカマツ」。"
+    },
+    {
+      "name": "樫樽貯蔵「かしだる」",
+      "abv": "25%",
+      "cask": "樫樽",
+      "note": "常圧蒸留酒と減圧蒸留酒のブレンド。"
+    },
+    {
+      "name": "球磨焼酎「もっこす」",
+      "abv": "25%",
+      "note": "黒麹を使い減圧蒸留。古酒とブレンドしている。"
+    },
+    {
+      "name": "麦焼酎「おてもやん」",
+      "abv": "25%",
+      "note": "国産大麦と国産米の米麹を使い減圧蒸留。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "松の泉酒造 トップページ",
+      "publisher": "松の泉酒造",
+      "url": "https://matsunoizumi.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "松の泉酒造について",
+      "publisher": "松の泉酒造",
+      "url": "https://matsunoizumi.co.jp/about.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "松の泉酒造",
+      "url": "https://matsunoizumi.co.jp/about/about-us.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "founded",
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "製品紹介（本格焼酎）",
+      "publisher": "松の泉酒造",
+      "url": "https://matsunoizumi.co.jp/products/kuma-syoutyu.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.koji",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "2026年の酒類鑑評会の受賞の記載があるが載せていない。「黒麹仕込み 黒松」は原料・度数の記載が無く商品に入れていない。",
+  "updated": "2026-12-23"
+}

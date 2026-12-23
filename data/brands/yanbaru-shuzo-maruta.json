@@ -1,0 +1,86 @@
+{
+  "id": "yanbaru-shuzo-maruta",
+  "name": "まるた（やんばる酒造）",
+  "nameEn": "Maruta (Yanbaru Shuzo)",
+  "kana": "まるた やんばるしゅぞう",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県国頭郡大宜味村田嘉里417",
+  "maker": "やんばる酒造株式会社",
+  "founded": {
+    "year": 1950,
+    "what": "やんばる酒造の創業（昭和25年、大宜味村田嘉里地区で地域の人々の出資により）"
+  },
+  "summary": "沖縄県大宜味村のやんばる酒造が造る泡盛の銘柄群。公式サイトは、沖縄本島最北端の泡盛酒造所と紹介し、「まるた」「大山原」などを挙げている。",
+  "history": "公式サイトによると、1950年（昭和25年）に大宜味村田嘉里地区で、地域の人々の出資により創業した。",
+  "production": "公式サイトによると、酒造所近くの山から汲み上げる中硬水を、仕込み水と割水に使っている。発酵には通常の約2倍の時間をかけ、一般酒も蒸留後およそ1年間熟成させてから出荷し、古酒は3年以上貯蔵した古酒のみで仕上げるという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "酒造所近くの山から汲み上げる中硬水"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵に通常の約2倍の時間をかける"
+    },
+    {
+      "key": "age",
+      "value": "一般酒も蒸留後およそ1年間熟成させてから出荷。古酒は3年以上貯蔵した古酒のみ使用"
+    }
+  ],
+  "products": [
+    {
+      "name": "まるた",
+      "note": "公式サイトのトップページに掲載されている泡盛。"
+    },
+    {
+      "name": "大山原（ウフヤンバル）",
+      "note": "熟成させた古酒の銘柄。蔵元限定の特別な古酒で、通常は直売店のみの販売とトップページにある"
+    },
+    {
+      "name": "Maruta【30度】蒸留仕立て",
+      "note": "沖縄県産米を使った泡盛と公式サイトは紹介している。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "やんばる酒造 トップページ",
+      "publisher": "やんばる酒造",
+      "url": "http://takazato-maruta.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "やんばる酒造について",
+      "publisher": "やんばる酒造",
+      "url": "https://takazato-maruta.jp/aboutus/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.water",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "やんばる酒造",
+      "url": "https://takazato-maruta.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "商品ごとの度数は確認できたページが無いため abv は null。使用米の品種は記載なし。見学・会員制度・民泊は載せていない。",
+  "updated": "2026-12-23"
+}

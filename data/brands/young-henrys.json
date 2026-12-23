@@ -1,0 +1,68 @@
+{
+  "id": "young-henrys",
+  "name": "ヤング・ヘンリーズ",
+  "nameEn": "Young Henrys",
+  "kana": "やんぐ へんりーず",
+  "type": "beer",
+  "country": "au",
+  "area": "ニュータウン（シドニー、ニュー・サウス・ウェールズ州、435 King St）",
+  "maker": "Young Henrys",
+  "founded": {
+    "year": 2012,
+    "what": "公式サイトが「Est. 2012」とする年"
+  },
+  "summary": "シドニーのニュータウンにあるブルワリー。公式サイトによると、独立系でオーストラリア資本の会社で、ビールのほかジンやサイダーも造っている。",
+  "history": "公式サイトによると、2012年にニュータウンの路地裏で創業し、Oscar McMahon と Richard Adamson が創業者、Dan Hampton が2013年に共同ディレクターとして加わった。看板のビール Newtowner は、2042という郵便番号の地域の150周年を祝う贈り物として作られたと書かれている。",
+  "production": "公式サイトによると、2016〜2017年に33kWの太陽光発電設備を設置し、2018年には藻類のバイオリアクター（UTS）を導入した。2020〜2022年にはブルワリーで消毒液を造り、2023年にB Corp認証を取得して、炭素を回収するCiCiというシステムを導入したと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "オーストラリアン・ペールエール",
+      "product": "Newtowner"
+    }
+  ],
+  "products": [
+    {
+      "name": "Newtowner",
+      "note": "オーストラリアン・ペールエール。同社のフラッグシップのビールと紹介されている"
+    },
+    {
+      "name": "IPA"
+    },
+    {
+      "name": "Hazy Pale Ale"
+    },
+    {
+      "name": "Natural Lager"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ（商品一覧）",
+      "publisher": "Young Henrys 公式サイト",
+      "url": "https://younghenrys.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Young Henrys 公式サイト",
+      "url": "https://younghenrys.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイトのみ（トップと About）。年齢確認なし。各ビールの度数・ホップ・IBUの記載なし（abv は null）。「Brewery of the Year」などの受賞、Noble Cut Gin の「Best RTD Gin Worldwide」は載せていない。ニュースの日付が2026年だがフッターは©2025。",
+  "updated": "2026-12-23"
+}

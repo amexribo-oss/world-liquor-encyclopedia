@@ -1,0 +1,131 @@
+{
+  "id": "manrei-komatsu-shuzo",
+  "name": "万齢（小松酒造）",
+  "nameEn": "Manrei",
+  "kana": "まんれい こまつしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "佐賀県唐津市相知町千束1489",
+  "maker": "小松酒造株式会社",
+  "abv": {
+    "value": "15%",
+    "product": "万齢 純米吟醸"
+  },
+  "summary": "佐賀県唐津市相知町の小松酒造が醸す清酒の銘柄。公式サイトによると、日本酒の約9割が純米酒で、原料米の約9割が酒造好適米という。",
+  "history": "公式サイトによると、小松酒造は江戸時代末期に創業し、平成2年に酒造りを休止した。平成7年に長男の小松大祐氏が帰郷して蔵の再興を決意し、平成10年1月に8年ぶりの製造を再開している。",
+  "production": "公式サイトによると、日本酒の原料米の約9割が酒造好適米で、そのうち山田錦が約半分を占め、使用米の約3分の2は相知町での契約栽培という。製麹は箱麹で、自然放冷と槽しぼりを採用し、限定流通で少量生産を続けている。",
+  "taste": "公式サイトの商品ページは、万齢 純米吟醸を心地よい吟醸香とふっくらした口当たりの旨口タイプ、万齢 特別純米を芳香と純米酒らしい旨みと軽快な喉越しがある酒と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "地元相知産の山田錦（100%）",
+      "product": "万齢 純米酒（全量山田錦）"
+    },
+    {
+      "key": "polishing",
+      "value": "68%",
+      "product": "万齢 純米酒（全量山田錦）"
+    },
+    {
+      "key": "rice",
+      "value": "地元相知産の山田錦",
+      "product": "大吟醸 万齢"
+    },
+    {
+      "key": "polishing",
+      "value": "38%",
+      "product": "大吟醸 万齢"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦・美山錦",
+      "product": "万齢 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "万齢 純米吟醸"
+    },
+    {
+      "key": "koji",
+      "value": "箱麹"
+    }
+  ],
+  "products": [
+    {
+      "name": "大吟醸 万齢",
+      "abv": "17%",
+      "note": "精米歩合38%。地元相知産の山田錦を使う。"
+    },
+    {
+      "name": "万齢 純米吟醸",
+      "abv": "15%",
+      "note": "精米歩合50%。山田錦・美山錦を使う。"
+    },
+    {
+      "name": "万齢 特別純米",
+      "abv": "15%",
+      "note": "精米歩合55%。山田錦・西海を使う。"
+    },
+    {
+      "name": "万齢 純米酒（全量山田錦）",
+      "abv": "15%",
+      "note": "精米歩合68%。地元相知産の山田錦100%。"
+    },
+    {
+      "name": "おおち",
+      "abv": "27%",
+      "note": "同じ蔵の焼酎。中圧蒸留で、清酒製造技術を応用した製法と公式サイトは説明している。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "小松酒造 トップページ",
+      "publisher": "小松酒造",
+      "url": "https://manrei.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "小松酒造について",
+      "publisher": "小松酒造",
+      "url": "https://manrei.jp/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "area",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "日本酒",
+      "publisher": "小松酒造",
+      "url": "https://manrei.jp/nihonshu/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "焼酎・リキュール・みりん・その他",
+      "publisher": "小松酒造",
+      "url": "https://manrei.jp/shouchu/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "創業の年は「江戸時代末期」とあるだけで年の記載が無いため founded は null。福岡国税局の鑑評会の受賞、業界初の主張は載せていない。",
+  "updated": "2026-12-23"
+}

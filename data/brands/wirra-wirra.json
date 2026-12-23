@@ -1,0 +1,64 @@
+{
+  "id": "wirra-wirra",
+  "name": "ワイラ・ワイラ",
+  "nameEn": "Wirra Wirra",
+  "kana": "わいら わいら",
+  "type": "wine",
+  "country": "au",
+  "area": "マクラーレン・ヴェール（南オーストラリア州、255 Strout Road）",
+  "maker": "Wirra Wirra Vineyards",
+  "founded": {
+    "year": 1894,
+    "what": "公式サイトが、Robert Wigley がマクラーレン・ヴェールで Wirra Wirra を founded したとする年"
+  },
+  "summary": "南オーストラリア州マクラーレン・ヴェールのワイナリー。公式サイトによると、赤はマクラーレン・ヴェール、白は冷涼なアデレード・ヒルズのブドウから造り、セラードアとレストランを構えている。",
+  "history": "公式サイトによると、Wirra Wirra は1894年に Robert Wigley がマクラーレン・ヴェールで始めた。ウィグリーの死後は荒れた状態になり、のちに Greg Trott が1960年代にアイアンストーンのセラーを復興したと書かれている。セラーは築100年ほどの建物で、いまも見学できる。",
+  "production": "公式サイトによると、自社畑は「certified organic and biodynamic」で、一部は選んだ栽培家のブドウも使う。チーフ・ワインメーカーの Emma Wood が率い、小さなバッチで仕込み、畑ごとにヴィンテージを通して見守りながら、バランスと個性のあるワインを目指すと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "マクラーレン・ヴェール：グルナッシュ、シラーズ、カベルネ・ソーヴィニヨン。アデレード・ヒルズ：リースリング、ソーヴィニヨン・ブラン、シャルドネ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hiding Champion Sauvignon Blanc",
+      "note": "アデレード・ヒルズのワイン。公式のAboutページに2025年ヴィンテージとして載る"
+    },
+    {
+      "name": "Dry Grenache Rosé",
+      "note": "公式のAboutページに2025年ヴィンテージとして載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Wirra Wirra",
+      "publisher": "Wirra Wirra 公式サイト",
+      "url": "https://wirrawirra.com/pages/about-wirra-wirra",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "In Our Element",
+      "publisher": "Wirra Wirra 公式サイト",
+      "url": "https://wirrawirra.com/pages/in-our-element",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトの2ページのみ。年齢確認（18歳以上）の表示があったが回答せず、本文のみ使用。商品一覧ページ（collections/all）は429で取得できなかったため（再試行せず）、products は About ページに載る2本のみ、abv は無し。所有関係の記載なし。受賞の記述は載せていない。Wigley の死後の経緯は、取得ツールの要約（「left ruin upon his death」）に基づく。",
+  "updated": "2026-12-23"
+}
