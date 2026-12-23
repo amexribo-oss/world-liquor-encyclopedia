@@ -1,0 +1,48 @@
+{
+  "id": "terra-blanca-winery",
+  "name": "テラ・ブランカ・ワイナリー",
+  "nameEn": "Terra Blanca Winery & Estate Vineyard",
+  "kana": "てら ぶらんか わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ワシントン州ベントン・シティ（レッドマウンテン）",
+  "maker": "Terra Blanca Winery & Estate Vineyard",
+  "summary": "ワシントン州ベントン・シティ、レッドマウンテンの南西斜面にあるワイナリー兼エステート・ヴィンヤード。公式サイトによると、創業者は地質学者のキースと妻の ReNae で、スポケーンにも店がある。",
+  "history": "公式サイトによると、1992年にレッドマウンテンの土地300エーカーを購入し、1993年にワイナリーとエステート・ヴィンヤードの開発を始めた。1997年に自社産ブドウのヴィンテージを発売し、2001年に新しい施設の建設に着工した。同年にレッドマウンテンが AVA に定められ、新施設とバレルケーブは2006年に完成して、同年2月にグランドオープンした。",
+  "production": "公式サイトによると、エステート・ヴィンヤードの土壌は炭酸カルシウムという白い化合物を含んでいる。創業者のキースは UC デイヴィスで学んだ地質学者で、ブドウ栽培と醸造学も学んだと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "レッドマウンテン（Red Mountain）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Terra Blanca（トップページ）",
+      "publisher": "Terra Blanca Winery & Estate Vineyard 公式サイト",
+      "url": "https://terrablanca.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Terra Blanca Winery & Estate Vineyard 公式サイト",
+      "url": "https://terrablanca.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは取得でき、年齢確認は出なかった。ワインのショップページ（/wine-shop/、/collection/current-releases/）は商品名が取れず products は null。創業年は書かれておらず null。レストランの順位（USA Today）は載せていない。ワインクラブ限定の商品は載せていない。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "roederer-estate",
+  "name": "ロデレール・エステート",
+  "nameEn": "Roederer Estate",
+  "kana": "ろでれーる えすてーと",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州メンドシーノ郡アンダーソン・ヴァレー（フィロ）",
+  "maker": "Roederer Estate",
+  "founded": {
+    "year": 1982,
+    "what": "公式サイトが「1982年からスパークリングワインをつくっている」とする年（同年にジャン＝クロード・ルゾーがカリフォルニアでの土地探しを始めた）"
+  },
+  "summary": "カリフォルニア州メンドシーノ郡のアンダーソン・ヴァレーにあるスパークリングワインの生産者。公式サイトによると、自社畑のブドウだけを使い、メトード・トラディショナルでつくっている。",
+  "history": "公式サイトによると、当時シャンパーニュ・ルイ・ロデレールの社長だったジャン＝クロード・ルゾーが1982年にカリフォルニアでの土地探しを始めた。1984年に苗木を植え、1986年にワイナリーを建て、1988年に MV ブリュットのキュヴェを出した。",
+  "production": "公式サイトによると、ブドウは自社畑で育てたものだけを使い、メトード・トラディショナルで瓶内発酵させ、澱とともに熟成させる。標準的なキュヴェは基礎となるヴィンテージに、樽熟成した区画の予備ワインを12%合わせ、プレステージ・キュヴェの L'Ermitage では予備ワインを5%未満にとどめると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "アンダーソン・ヴァレー（メンドシーノ郡）"
+    },
+    {
+      "key": "style",
+      "value": "メトード・トラディショナルのスパークリングワイン"
+    },
+    {
+      "key": "grapes",
+      "value": "自社畑のシャルドネとピノ・ノワール（スパークリングワイン一覧ページの説明）"
+    },
+    {
+      "key": "cask",
+      "value": "予備ワインは容量1,200〜1,800ガロンの大型フレンチオーク樽で、平均4年熟成する"
+    },
+    {
+      "key": "fermentation",
+      "value": "メトード・トラディショナル（瓶内発酵）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Roederer Estate Brut MV",
+      "note": "公式のスパークリングワイン一覧に載る"
+    },
+    {
+      "name": "Roederer Estate Extra Dry",
+      "note": "公式のスパークリングワイン一覧に載る"
+    },
+    {
+      "name": "Roederer Estate Brut Rosé MV",
+      "note": "公式のスパークリングワイン一覧に載る"
+    },
+    {
+      "name": "Roederer Estate Brut Library Reserve",
+      "note": "公式のスパークリングワイン一覧に載る"
+    },
+    {
+      "name": "Roederer Estate L'Ermitage Brut",
+      "note": "公式サイトがプレステージ・キュヴェとする。一覧にはヴィンテージ表記で載る"
+    },
+    {
+      "name": "Roederer Estate L'Ermitage Brut Rosé",
+      "note": "一覧にはヴィンテージ表記で載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Roederer Estate（トップページ）",
+      "publisher": "Roederer Estate 公式サイト",
+      "url": "http://www.roedererestate.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "maker",
+        "spec.appellation",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Heritage",
+      "publisher": "Roederer Estate 公式サイト",
+      "url": "https://roedererestate.com/about/our-heritage/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Winemaking",
+      "publisher": "Roederer Estate 公式サイト",
+      "url": "https://roedererestate.com/about/winemaking/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.cask",
+        "spec.fermentation",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Sparkling Wines",
+      "publisher": "Roederer Estate 公式サイト",
+      "url": "https://roedererestate.com/collection/roederer-estate-sparkling-wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは取得でき、年齢確認は出なかった。abv は無し。味わいの説明は無く taste は null。シャンパーニュ・ルイ・ロデレールとの関係は人物の経歴としてのみ書き、所有関係は出典に明記が無いので owners は付けていない。",
+  "updated": "2026-12-24"
+}

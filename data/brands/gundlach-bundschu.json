@@ -1,0 +1,91 @@
+{
+  "id": "gundlach-bundschu",
+  "name": "ガンドラック・バンシュ",
+  "nameEn": "Gundlach Bundschu",
+  "kana": "がんどらっく ばんしゅ",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州ソノマ",
+  "maker": "Gundlach Bundschu",
+  "founded": {
+    "year": 1858,
+    "what": "公式サイトが「1858年からワインをつくっている」とする年"
+  },
+  "summary": "カリフォルニア州ソノマにあるワイナリー。公式サイトによると、ソノマ・ヴァレー、カーネロス、ナパ・ヴァレーの各アペラシオンが交わる場所に畑があり、リジェネラティブ・オーガニック認証を受けた家族経営だと説明している。",
+  "history": "公式サイトによると、1858年からワインをつくっており、バンシュ家が6世代、160年以上にわたってこの地所を営んできた。チャールズ・バンシュが家族や友人を集めるために設けたバッカス・クラブは、100年以上前にさかのぼる。",
+  "production": "公式サイトによると、ラインファームの地所でブドウを育て、畑はリジェネラティブ・オーガニック認証を受けている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ソノマ・ヴァレー、カーネロス、ナパ・ヴァレー（地所が3つのアペラシオンの交わる位置にある）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gundlach Bundschu Cabernet Sauvignon",
+      "note": "公式のワイン一覧に載る"
+    },
+    {
+      "name": "Gundlach Bundschu Pinot Noir",
+      "note": "公式のワイン一覧に載る。URL は sonoma-coast"
+    },
+    {
+      "name": "Gundlach Bundschu Zinfandel",
+      "note": "公式のワイン一覧に載る"
+    },
+    {
+      "name": "Gundlach Bundschu Chardonnay",
+      "note": "公式のワイン一覧に載る。トップページには Sonoma Chardonnay と載る"
+    },
+    {
+      "name": "Gundlach Bundschu Gewürztraminer",
+      "note": "公式のワイン一覧に載る"
+    },
+    {
+      "name": "Gundlach Bundschu Rhinefarm Rosé",
+      "note": "公式のワイン一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gundlach Bundschu（トップページ）",
+      "publisher": "Gundlach Bundschu 公式サイト",
+      "url": "https://www.gunbun.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Gundlach Bundschu 公式サイト",
+      "url": "https://www.gunbun.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "maker",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Gundlach Bundschu 公式サイト",
+      "url": "https://www.gunbun.com/sonoma-wine/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは取得でき、年齢確認は出なかった。/history/ ページはデータベースエラーで読めなかった。About ページに地所の面積が320エーカーと150エーカーで食い違うので面積は書かず、創業者名も出典に無く書かず。Vintage Reserve・Heritage Selection は限定品なので載せていない。abv の記載無し。",
+  "updated": "2026-12-24"
+}

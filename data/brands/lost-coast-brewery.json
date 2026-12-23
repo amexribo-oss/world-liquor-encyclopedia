@@ -1,0 +1,125 @@
+{
+  "id": "lost-coast-brewery",
+  "name": "ロスト・コースト・ブルワリー",
+  "nameEn": "Lost Coast Brewery",
+  "kana": "ろすと こーすと ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "カリフォルニア州ユーレカ",
+  "maker": "Lost Coast Brewery",
+  "abv": {
+    "value": "4.8%",
+    "product": "Great White"
+  },
+  "summary": "カリフォルニア州ユーレカのブルワリー。公式サイトによると、小規模バッチで醸造し、1年を通じてさまざまなビールをつくるほか、季節ごとのビールも出している。",
+  "history": "公式サイトによると、クラフトブルワリーが少なかった時代に最初のビールを仕込み、実験として始まった。ユーレカのダウンタウンにある築100年の建物の小さな醸造所から、世界中にファンを持つまでに育ち、いくつかの醸造施設では手狭になって、現在はユーレカの南にある専用に建てた施設で醸造している。",
+  "production": "公式サイトによると、小規模バッチ（マイクロブルーイング）に力を入れている。ビールのページには、Lost Coast Pilsner にテトナンガーとハラタウ・ミッテルフリューのホップ、Fogcutter Double IPA にセンテニアル、シトラ、シムコーのドライホップ、Downtown Brown にイギリスから輸入したチョコレートモルトとキャラメルモルトを使うといった記載がある。",
+  "taste": "公式サイトは Great White について、柑橘とコリアンダーの風味があり、フルボディでろ過しないビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ベルギー風のホワイト",
+      "product": "Great White"
+    },
+    {
+      "key": "ibu",
+      "value": "15",
+      "product": "Great White"
+    },
+    {
+      "key": "hops",
+      "value": "テトナンガー、ハラタウ・ミッテルフリュー",
+      "product": "Lost Coast Pilsner"
+    },
+    {
+      "key": "ibu",
+      "value": "38",
+      "product": "IPA"
+    },
+    {
+      "key": "hops",
+      "value": "センテニアル、シトラ、シムコー（ドライホップ）",
+      "product": "Fogcutter Double IPA"
+    },
+    {
+      "key": "malt",
+      "value": "イギリスから輸入したチョコレートモルトとキャラメルモルト",
+      "product": "Downtown Brown"
+    }
+  ],
+  "products": [
+    {
+      "name": "Great White",
+      "abv": "4.8%",
+      "note": "ベルギー風のホワイト。IBU 15"
+    },
+    {
+      "name": "Lost Coast Pilsner",
+      "abv": "5.0%",
+      "note": "ピルスナー。IBU 21.7"
+    },
+    {
+      "name": "IPA",
+      "abv": "6.5%",
+      "note": "IBU 38"
+    },
+    {
+      "name": "Tangerine Wheat",
+      "abv": "5.2%",
+      "note": "ウィート・エール"
+    },
+    {
+      "name": "Downtown Brown",
+      "abv": "5.0%",
+      "note": "ブラウン・エール"
+    },
+    {
+      "name": "Fogcutter Double IPA",
+      "abv": "8.7%",
+      "note": "ダブルIPA。IBU 60"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lost Coast Brewery（トップページ）",
+      "publisher": "Lost Coast Brewery 公式サイト",
+      "url": "https://lostcoast.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Lost Coast Brewery 公式サイト",
+      "url": "https://lostcoast.com/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Lost Coast Brewery 公式サイト",
+      "url": "https://lostcoast.com/beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイトには年齢確認（21歳以上）のボタンが出たが押さず、本文は取得できた。創業年はどのページにも無く null。ビール一覧は年間・季節の区別が書かれていないので、季節・限定の可能性のある品（ピーナッツバター・チョコレート・ミルクスタウト等）は載せていない。",
+  "updated": "2026-12-24"
+}

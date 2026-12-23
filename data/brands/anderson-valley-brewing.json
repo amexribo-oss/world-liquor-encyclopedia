@@ -1,0 +1,134 @@
+{
+  "id": "anderson-valley-brewing",
+  "name": "アンダーソン・ヴァレー・ブルーイング",
+  "nameEn": "Anderson Valley Brewing Company",
+  "kana": "あんだーそん ゔぁれー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "カリフォルニア州ブーンビル",
+  "maker": "Anderson Valley Brewing Company",
+  "founded": {
+    "year": 1987,
+    "what": "公式サイトが「1987年からエールとラガーを手づくりしている」とする年"
+  },
+  "abv": {
+    "value": "5.8%",
+    "product": "Boont Amber Ale"
+  },
+  "summary": "カリフォルニア州ブーンビルのブルワリー。公式サイトによると、1987年からエールとラガーを手づくりしており、太陽光発電で操業している。",
+  "history": "公式サイトによると、1987年からブーンビルでエールとラガーを手づくりしている。ビールの紹介ページでは Boont Amber Ale を「A Classic since 1987」と表現し、ブーントリング（Boontling）の歴史を紹介するページも設けている。",
+  "production": "公式サイトによると、醸造所は太陽光発電で、排水の100%を処理して敷地に戻す独自の水システムを持つ。窒素発生装置でCO2の使用量を最大80%減らし、使用済みの穀物と酵母は地元の牛の餌にしている。設備に銅製のケトルを備え、ほかの醸造所や飲料ブランド向けの受託醸造も行う。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アンバーエール",
+      "product": "Boont Amber Ale"
+    },
+    {
+      "key": "hops",
+      "value": "ホールコーンホップ",
+      "product": "Boont Amber Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "16",
+      "product": "Boont Amber Ale"
+    },
+    {
+      "key": "style",
+      "value": "ウエストコースト・スタイルのIPA",
+      "product": "Hop Ottin' IPA"
+    },
+    {
+      "key": "style",
+      "value": "オートミール・スタウト",
+      "product": "Barney Flats Oatmeal Stout"
+    },
+    {
+      "key": "style",
+      "value": "ゴーゼ",
+      "product": "Holy Gose"
+    },
+    {
+      "key": "ingredients",
+      "value": "麹（コウジカビ）を使う",
+      "product": "Koji Lager"
+    }
+  ],
+  "products": [
+    {
+      "name": "Boont Amber Ale",
+      "abv": "5.8%",
+      "note": "アンバーエール。ビールの紹介ページが「A Classic since 1987」と表現"
+    },
+    {
+      "name": "Barney Flats Oatmeal Stout",
+      "abv": "5.8%",
+      "note": "オートミール・スタウト"
+    },
+    {
+      "name": "Hop Ottin' IPA",
+      "note": "ウエストコースト・スタイルのIPA"
+    },
+    {
+      "name": "The Pilsner",
+      "abv": "5.2%",
+      "note": "ピルスナー"
+    },
+    {
+      "name": "Holy Gose",
+      "abv": "4.2%",
+      "note": "ゴーゼ"
+    },
+    {
+      "name": "Koji Lager",
+      "abv": "5.3%",
+      "note": "ラガー。麹を使う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anderson Valley Brewing Company（トップページ）",
+      "publisher": "Anderson Valley Brewing Company 公式サイト",
+      "url": "https://avbc.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "area",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu",
+        "spec.ingredients",
+        "summary"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Anderson Valley Brewing Company 公式サイト",
+      "url": "https://avbc.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Anderson Valley Brewing Company 公式サイト",
+      "url": "https://avbc.com/beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトには年齢確認（21歳以上）が出たが回答せず、本文は取得できた。トップページの商品欄の値（ABV・IBU）を使用。季節ビール（Summer Solstice Ale など）は載せていない。『世界初の太陽光発電ブルワリー』という自称は載せていない。",
+  "updated": "2026-12-24"
+}

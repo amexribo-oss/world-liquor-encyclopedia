@@ -1,0 +1,80 @@
+{
+  "id": "columbia-winery",
+  "name": "コロンビア・ワイナリー",
+  "nameEn": "Columbia Winery",
+  "kana": "ころんびあ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ワシントン州プロッサー",
+  "maker": "Columbia Winery",
+  "founded": {
+    "year": 1962,
+    "what": "公式サイトが、10人の友人（うち6人はワシントン大学の教授）によるワイナリーの創設の年とする年"
+  },
+  "summary": "ワシントン州のワイナリー。公式サイトによると、1962年に10人の友人が創設し、コロンビア・ヴァレー、レッドマウンテン、ホースヘブンヒルズ、エンシェント・レイクス、ヤキマ・ヴァレー、ワルーク・スロープの各地域のワインを扱っている。",
+  "history": "公式サイトによると、1962年に10人の友人が創設した。1979年にマスター・オブ・ワインのデイヴィッド・レイクがヘッド・ワインメーカーになり、レイクのもとで、畑の名を冠したヴィンヤード・デジグネートのワインが造られた。",
+  "production": "公式サイトは、コロンビア・ヴァレーがヨーロッパの優れたワイン産地と同じ緯度にあると説明し、ワインはワシントンの生育地域の多様さに着想を得たものだとしている。",
+  "taste": "公式サイトは、豊かで飲みやすいワインのコレクションだと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "コロンビア・ヴァレー、レッドマウンテン、ホースヘブンヒルズ、エンシェント・レイクス、ヤキマ・ヴァレー、ワルーク・スロープ（our-story ページが取り扱いの産地として挙げる）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cabernet Sauvignon",
+      "note": "公式のワイン一覧に載る"
+    },
+    {
+      "name": "Chardonnay",
+      "note": "公式のワイン一覧に載る"
+    },
+    {
+      "name": "Red Blend",
+      "note": "公式のワイン一覧に載る"
+    },
+    {
+      "name": "Merlot",
+      "note": "公式のワイン一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Columbia Winery（トップページ）",
+      "publisher": "Columbia Winery 公式サイト",
+      "url": "http://www.columbiawinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "taste",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Columbia Winery 公式サイト",
+      "url": "http://www.columbiawinery.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Columbia Winery 公式サイト",
+      "url": "http://www.columbiawinery.com/wines",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは取得でき、年齢確認は出なかった。所在地はフッターの表記のみ（プロッサー）。所有会社は出典に書かれておらず、owners なし。『ワシントン初』『ワシントンのオリジナル・プレミアムワイナリー』等の自称、『初のピノ・グリ…』の主張、受賞の記述は載せていない。abv は無し。",
+  "updated": "2026-12-24"
+}

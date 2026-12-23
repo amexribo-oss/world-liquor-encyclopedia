@@ -1,0 +1,111 @@
+{
+  "id": "rodney-strong-vineyards",
+  "name": "ロドニー・ストロング・ヴィンヤーズ",
+  "nameEn": "Rodney Strong Vineyards",
+  "kana": "ろどにー すとろんぐ ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州ヒールズバーグ（ソノマ・カウンティ）",
+  "maker": "Rodney Strong Vineyards",
+  "founded": {
+    "year": 1959,
+    "what": "公式サイトの沿革が、ロッド・ストロングがワイン造りを始め、ワイナリーを設立した年とする年"
+  },
+  "summary": "カリフォルニア州ソノマ・カウンティ、ヒールズバーグのワイナリー。公式サイトによると、ダンサーだったロッド・ストロングが1959年にワイン造りを始め、現在は12のエステート畑を自社で営んでいる。",
+  "history": "公式サイトの沿革によると、ロッド・ストロングは1959年にダンスをやめてワイン造りを始め、1962年にウィンザーの159エーカーの畑を買ってシャルドネを植え替え、1970年にリバー・ウェスト畑の近くで新しいワイナリーの建設に着工した。1989年にクライン家が Rodney Strong Vineyards を購入し、以来クライン家が率いている。",
+  "production": "公式サイトによると、アレキサンダー・ヴァレー7、シャルクヒル2、ラシアン・リバー・ヴァレー2、ノーザン・ソノマ・カウンティ1の計12のエステート畑を営んでいる。畑ごとの土壌や条件に合わせて品種を当てはめていると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "アレキサンダー・ヴァレー、シャルクヒル、ラシアン・リバー・ヴァレー、ノーザン・ソノマ・カウンティ（エステート畑の所在地）"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー",
+      "product": "Alexander's Crown 畑"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "Bud's Ranch 畑"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン",
+      "product": "Charlotte's Home 畑"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sonoma Collection",
+      "note": "公式サイトによると、主に自社のエステート畑のソノマ・カウンティ産のブドウで造るコレクション"
+    },
+    {
+      "name": "Estates Collection",
+      "note": "複数のソノマ・カウンティのアペラシオンのコレクション"
+    },
+    {
+      "name": "Reserves Collection",
+      "note": "公式サイトが「Artisan winery」で造ると説明するコレクション"
+    },
+    {
+      "name": "Single Vineyard Cabernets",
+      "note": "トップページが、ソノマ・カウンティのエステート畑産と説明するカベルネ"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1989,
+      "what": "クライン家が Rodney Strong Vineyards を購入した（公式サイトの沿革）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rodney Strong Vineyards（トップページ）",
+      "publisher": "Rodney Strong Vineyards 公式サイト",
+      "url": "http://www.rodneystrong.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Rodney Strong Vineyards 公式サイト",
+      "url": "https://www.rodneystrong.com/our-story/history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners"
+      ]
+    },
+    {
+      "title": "Appellations & Vineyards",
+      "publisher": "Rodney Strong Vineyards 公式サイト",
+      "url": "https://www.rodneystrong.com/our-story/appellations-vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Rodney Strong Vineyards 公式サイト",
+      "url": "https://www.rodneystrong.com/our-wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトには年齢確認（Enter ボタン）が出たが押さず、本文は取得できた。畑の面積は同じページ内で食い違うもの（Brothers、Hubbard）があるため書かず、受賞・『初の単一畑カベルネ』『初のカーボンニュートラル』等の自称は載せていない。Limited Collection は限定品なので載せていない。abv は無し。",
+  "updated": "2026-12-24"
+}

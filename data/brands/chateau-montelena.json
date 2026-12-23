@@ -1,0 +1,107 @@
+{
+  "id": "chateau-montelena",
+  "name": "シャトー・モンテレーナ",
+  "nameEn": "Chateau Montelena",
+  "kana": "しゃとー もんてれーな",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州カリストガ（ナパ・ヴァレー北端）",
+  "maker": "Chateau Montelena Winery",
+  "founded": {
+    "year": 1882,
+    "what": "公式サイトが「Established 1882」とする年"
+  },
+  "summary": "カリフォルニア州ナパ・ヴァレー北端のカリストガにあるワイナリー。公式サイトは1882年の設立とし、1800年代にさかのぼる歴史的なシャトーを構えていると紹介している。",
+  "history": "公式サイトのトップページは「Established 1882」と記し、1800年代にさかのぼる歴史的なシャトーがあると紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ナパ・ヴァレー",
+      "product": "Napa Valley Chardonnay"
+    },
+    {
+      "key": "appellation",
+      "value": "ナパ・ヴァレー",
+      "product": "Napa Valley Cabernet Sauvignon"
+    },
+    {
+      "key": "appellation",
+      "value": "ナパ・ヴァレー",
+      "product": "Napa Valley Sauvignon Blanc"
+    },
+    {
+      "key": "appellation",
+      "value": "ポッター・ヴァレー",
+      "product": "Potter Valley Riesling"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン",
+      "product": "Estate Cabernet Sauvignon"
+    }
+  ],
+  "products": [
+    {
+      "name": "Estate Cabernet Sauvignon",
+      "note": "公式サイトのワイン一覧が「Montelena Estate の旗艦ワイン」と説明"
+    },
+    {
+      "name": "Napa Valley Chardonnay",
+      "note": "公式のワイン一覧に載る"
+    },
+    {
+      "name": "Napa Valley Cabernet Sauvignon",
+      "note": "公式のワイン一覧に載る"
+    },
+    {
+      "name": "Estate Zinfandel",
+      "note": "公式のワイン一覧に載る"
+    },
+    {
+      "name": "Napa Valley Sauvignon Blanc",
+      "note": "公式のワイン一覧に載る"
+    },
+    {
+      "name": "Potter Valley Riesling",
+      "note": "公式のワイン一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chateau Montelena（トップページ）",
+      "publisher": "Chateau Montelena 公式サイト",
+      "url": "https://www.montelena.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Chateau Montelena 公式サイト",
+      "url": "https://montelena.com/wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Visit",
+      "publisher": "Chateau Montelena 公式サイト",
+      "url": "https://montelena.com/visit/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトは取得でき、年齢確認は出なかった。歴史・醸造の詳細ページは見つからず（Visit ページにも無し）、production・taste は null。1976年のパリスの審判や『1973年シャルドネ』の記述は受賞・評価に当たるため載せていない。商品名のヴィンテージは外した。メンバー限定の記述のあるライブラリー商品は載せていない。",
+  "updated": "2026-12-24"
+}

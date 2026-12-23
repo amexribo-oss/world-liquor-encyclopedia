@@ -1,0 +1,67 @@
+{
+  "id": "elk-cove-vineyards",
+  "name": "エルク・コーヴ・ヴィンヤーズ",
+  "nameEn": "Elk Cove Vineyards",
+  "kana": "えるく こーゔ ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州ガストン",
+  "maker": "Elk Cove Vineyards",
+  "founded": {
+    "year": 1974,
+    "what": "公式サイトが、パット・キャンベルとジョー・キャンベルによる Elk Cove Vineyards の創設の年とする年"
+  },
+  "summary": "オレゴン州ガストンのワイナリー。公式サイトによると、1974年にパット・キャンベルとジョー・キャンベルが創設し、現在も家族が所有している。ピノ・ノワールと冷涼な気候の白ワインをつくり、「100% estate-grown」と説明している。",
+  "history": "公式サイトによると、キャンベル夫妻は1974年にコースト・レンジの麓の草の生い茂った古い入植地の農家跡に最初のブドウを植え、もとからあった納屋をワイナリーにした。同年冬に約40頭のルーズベルトエルクの群れが家族のトレーラーの近くで夜を過ごしたことが、名前のきっかけになった。息子のアダム・キャンベルは1995年に加わり、1999年にヘッド・ワインメーカーになった。",
+  "production": "公式サイトによると、ワイナリーのある Winery Estate のほか、La Bohème、Roosevelt、Five Mountain、Clay Court、Goodrich、Mount Richmond、Windhill の畑があり、Windhill は1999年から完全に有機的な方法で栽培している。ワインメーカーのページは、ピノ・ノワールと冷涼な気候の白ワインをつくっていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワールと、冷涼な気候の白ワイン用品種（ワインメーカーのページの説明）"
+    },
+    {
+      "key": "appellation",
+      "value": "Five Mountain 畑は Laurelwood District サブAVA内（公式サイトの畑のページの記述）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Vineyards",
+      "publisher": "Elk Cove Vineyards 公式サイト",
+      "url": "https://elkcove.com/our-vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Elk Cove Vineyards 公式サイト",
+      "url": "https://elkcove.com/about-us/history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Elk Cove Vineyards 公式サイト",
+      "url": "https://elkcove.com/about-us/winemaking/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトの本文は取得できたが、ワインの商品ページ（/wines/、/red-wines、PDF の技術資料）は本文が空か読めず、商品・度数は載せていない。畑の面積は『400エーカー超』『380エーカー』『350エーカー』とページごとに食い違うため書かず。ウィラメット・ヴァレーの記載は本文で確認できず area に入れていない。年齢確認は出なかった。",
+  "updated": "2026-12-24"
+}

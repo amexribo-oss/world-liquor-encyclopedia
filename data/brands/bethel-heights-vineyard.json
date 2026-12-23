@@ -1,0 +1,81 @@
+{
+  "id": "bethel-heights-vineyard",
+  "name": "ベセル・ハイツ・ヴィンヤード",
+  "nameEn": "Bethel Heights Vineyard",
+  "kana": "べせる はいつ ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州セーラム（ウィラメット・ヴァレーのイオラ・エイミティ・ヒルズ）",
+  "maker": "Bethel Heights Vineyard",
+  "summary": "オレゴン州ウィラメット・ヴァレーのイオラ・エイミティ・ヒルズにあるワイナリー。公式サイトによると、自社畑のピノ・ノワールとシャルドネを、毎年16種類のボトリングで出している。",
+  "history": "公式サイトのトップページは、45年続く家族経営の地所として紹介している。ワインのページによると、Estate のピノ・ノワールとシャルドネは1984年から造られ、Legacy Blocks と呼ぶ区画には1977〜1979年に植えられた自根のブドウがある。",
+  "production": "公式サイトによると、畑ごとに異なる土壌のワインを造る。Justice Vineyard は古代の海底に由来する砂質の土壌、Lewman Vineyard は浅い火山性の土壌と説明している。",
+  "taste": "公式サイトは、エネルギーに満ちた、しっかりした骨格のワインと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、シャルドネ"
+    },
+    {
+      "key": "appellation",
+      "value": "イオラ・エイミティ・ヒルズ（ワイン一覧のページが Legacy Blocks の所在地として記す）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Estate Pinot Noir",
+      "note": "ピノ・ノワール。公式サイトによると1984年から造られている"
+    },
+    {
+      "name": "Estate Chardonnay",
+      "note": "シャルドネ"
+    },
+    {
+      "name": "Casteel Pinot Noir",
+      "note": "ピノ・ノワール。公式サイトは、場所でなく家族の名を冠した唯一のワインと説明"
+    },
+    {
+      "name": "Casteel Chardonnay",
+      "note": "シャルドネ"
+    },
+    {
+      "name": "Æolian Pinot Noir",
+      "note": "ピノ・ノワール。1994〜2016年に植えられたブドウから"
+    },
+    {
+      "name": "Justice Vineyard Pinot Noir",
+      "note": "ピノ・ノワール。砂質土壌の畑"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bethel Heights Vineyard（トップページ）",
+      "publisher": "Bethel Heights Vineyard 公式サイト",
+      "url": "http://www.bethelheights.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "taste",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Bethel Heights Vineyard 公式サイト",
+      "url": "https://www.bethelheights.com/wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイトは取得でき、年齢確認は出なかった。History ページは503エラーで読めず、創業年・創業者は不明のため null。商品の限定性は書かれていないが、Legacy Blocks（ブドウが枯れて終了する区画）は載せていない。abv の記載無し。",
+  "updated": "2026-12-24"
+}

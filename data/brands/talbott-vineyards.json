@@ -1,0 +1,72 @@
+{
+  "id": "talbott-vineyards",
+  "name": "タルボット・ヴィンヤーズ",
+  "nameEn": "Talbott Vineyards",
+  "kana": "たるぼっと ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州モントレー郡（カーメル・バイ・ザ・シー、サリナス）",
+  "maker": "Talbott Vineyards",
+  "founded": {
+    "year": 1982,
+    "what": "公式サイトが、ロブ・タルボットが父とともにワイナリーを始めた年とする年"
+  },
+  "summary": "カリフォルニア州モントレー郡のワイナリー。公式サイトによると、タルボット家が営み、自社畑のシャルドネとピノ・ノワールを、ブルゴーニュの伝統に着想を得てつくっている。",
+  "history": "公式サイトによると、1982年にロブ・タルボットが父のロバート・タルボット・シニアとともにワイナリーを始め、同年にダイヤモンドT畑で最初のブドウを植えた。1989年にカーメル・ヴァレーで最初のテイスティングルームを開き、1994年に1972年植樹のスリーピー・ホロウ畑を取得して「all-estate winery」になった。",
+  "production": "公式サイトによると、シャルドネは小ロットで圧搾して畑ごとの個性を残し、ステンレスタンク、オーク樽、またはその両方で発酵・熟成させる。複数のシャルドネのクローンを共発酵させる。ピノ・ノワールは「classic Burgundian techniques」と現代的な手法を組み合わせると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ、ピノ・ノワール"
+    },
+    {
+      "key": "fermentation",
+      "value": "シャルドネは複数のクローンを共発酵させる"
+    },
+    {
+      "key": "cask",
+      "value": "シャルドネは、ステンレスタンク、オーク樽、またはその両方で発酵・熟成（ヴィンテージとスタイルによって選ぶ）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Talbott Vineyards（トップページ）",
+      "publisher": "Talbott Vineyards 公式サイト",
+      "url": "http://www.talbottvineyards.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Talbott Vineyards 公式サイト",
+      "url": "https://www.talbottvineyards.com/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Winemaking: Chardonnay",
+      "publisher": "Talbott Vineyards 公式サイト",
+      "url": "https://www.talbottvineyards.com/about-us/winemaking-chardonnay/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトは取得でき、年齢確認は出なかった。商品ページ（コレクション）は商品名が取れず products は null。1997年のWine Spectator、2016年のコンクール、『パイオニア』の目標文など評価・受賞の記述は載せていない。フッターの住所はサリナス。採用ページのリンクがガロ社のサイトを指すが、所有関係の記述は出典に無く書いていない。",
+  "updated": "2026-12-24"
+}

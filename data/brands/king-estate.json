@@ -1,0 +1,106 @@
+{
+  "id": "king-estate",
+  "name": "キング・エステート",
+  "nameEn": "King Estate",
+  "kana": "きんぐ えすてーと",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州ローレイン近郊（ウィラメット・ヴァレー）",
+  "maker": "King Estate",
+  "founded": {
+    "year": 1991,
+    "what": "公式サイトが King Estate の創設の年とする年"
+  },
+  "summary": "オレゴン州ウィラメット・ヴァレーにあるワイナリー。公式サイトによると、認証を受けたバイオダイナミックの自社畑を持ち、ピノ・ノワールやピノ・グリなどをつくっている。",
+  "history": "公式サイトによると、King Estate は1991年に創設された。1992年に16.5エーカーへブドウを植え、1994年には100エーカー超を植えた。もともと有機認証を受けていた畑で、2016年にバイオダイナミックの基準を採用したと説明している。",
+  "production": "公式サイトによると、認証バイオダイナミックの自社畑に465エーカーのブドウを植え、ウィラメット・ヴァレーの提携畑や、オレゴンのリボン・リッジ、ヴァン・ドゥーザー・コリドー、ワシントンのコロンビア・ヴァレー、ワラワラ・ヴァレーの単一畑のブドウも使う。小さな発酵槽でブロックごとに収穫し、区画・ブロック・クローンを分けたままブレンド前まで管理して、年に400回を超える発酵を行うと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ウィラメット・ヴァレー（Willamette Valley と表示された商品について）"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、ピノ・グリ、シャルドネ、ソーヴィニヨン・ブラン、ミュスカ（公式ショップのワイン名にある品種）"
+    },
+    {
+      "key": "fermentation",
+      "value": "区画・ブロック・クローンを分けて管理し、年に400回を超える発酵を行う"
+    }
+  ],
+  "products": [
+    {
+      "name": "King Estate Willamette Valley Pinot Noir",
+      "note": "公式ショップに載る、ウィラメット・ヴァレー表示のピノ・ノワール"
+    },
+    {
+      "name": "King Estate Willamette Valley Pinot Gris",
+      "note": "公式ショップに載る、ウィラメット・ヴァレー表示のピノ・グリ"
+    },
+    {
+      "name": "King Estate Willamette Valley Chardonnay",
+      "note": "公式ショップに載る、ウィラメット・ヴァレー表示のシャルドネ"
+    },
+    {
+      "name": "King Estate Willamette Valley Rosé of Pinot Noir",
+      "note": "公式ショップに載るロゼ"
+    },
+    {
+      "name": "King Estate Brut Cuvée",
+      "note": "公式ショップに載るスパークリングワイン"
+    },
+    {
+      "name": "King Estate Domaine Pinot Noir",
+      "note": "公式ショップに載るドメーヌ表示のピノ・ノワール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "King Estate（トップページ）",
+      "publisher": "King Estate 公式サイト",
+      "url": "http://www.kingestate.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "King Estate 公式サイト",
+      "url": "https://kingestate.com/story/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "King Estate 公式サイト",
+      "url": "https://kingestate.com/estate/winemaking/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Shop",
+      "publisher": "King Estate 公式サイト",
+      "url": "https://kingestate.com/shop/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイトは取得でき、年齢確認は出なかった。味わいの説明は無く taste は null。abv はどのページにも無い。ショップページの商品はヴィンテージ付きだったので名称からヴィンテージを外した。Tower Club 限定品は載せていない。",
+  "updated": "2026-12-24"
+}
