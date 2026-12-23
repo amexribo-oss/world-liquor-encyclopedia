@@ -1,0 +1,144 @@
+{
+  "id": "benten-goto",
+  "name": "辯天（後藤酒造店）",
+  "nameEn": "Benten (Goto Shuzoten)",
+  "kana": "べんてん",
+  "type": "sake",
+  "country": "jp",
+  "area": "山形県東置賜郡高畠町",
+  "maker": "後藤酒造店",
+  "founded": {
+    "year": 1788,
+    "what": "公式サイトの会社概要が「創業年」とする年"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "辯天 特別純米酒 つや姫"
+  },
+  "summary": "山形県高畠町の蔵元、後藤酒造店の日本酒「辯天（べんてん）」。公式サイトによると、置賜地域にある地酒の蔵で、米にこだわり、造る清酒はすべて純米酒や純米吟醸酒などの特定名称酒だという。",
+  "history": "公式サイトの会社概要は創業年を1788年とし、「天明創業」とも記している。蔵の什器を入れ替えた際に「天明」と刻まれた什器が見つかったことから、その時期にはすでに酒造業を営んでいたと分かったと説明している。",
+  "production": "公式サイトは、米にこだわり、製造する清酒はすべて特定名称酒だと説明している。商品ページでは、特別純米酒につや姫、純米吟醸に出羽の里といった山形県産の米を使うものが載っている。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "製造する清酒はすべて特定名称酒（純米酒・純米吟醸酒など）"
+    },
+    {
+      "key": "rice",
+      "value": "山形県産米 つや姫",
+      "product": "辯天 特別純米酒 つや姫"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "辯天 特別純米酒 つや姫"
+    },
+    {
+      "key": "rice",
+      "value": "山形県産酒米 出羽の里",
+      "product": "辯天 純米吟醸 出羽の里"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "辯天 純米吟醸 出羽の里"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "辯天 Dry×Dry×Dry（純米酒辛口）"
+    }
+  ],
+  "products": [
+    {
+      "name": "辯天 特別純米酒 つや姫",
+      "abv": "15%",
+      "note": "山形県産米つや姫、精米歩合65%"
+    },
+    {
+      "name": "辯天 Dry×Dry×Dry（純米酒辛口）",
+      "abv": "16%",
+      "note": "精米歩合65%"
+    },
+    {
+      "name": "辯天 純米吟醸 出羽の里",
+      "abv": "16%",
+      "note": "山形県産酒米の出羽の里、精米歩合55%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "後藤酒造店 辯天（トップページ）",
+      "publisher": "後藤酒造店 公式サイト",
+      "url": "https://www.benten-goto.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "辯天の酒造り",
+      "publisher": "後藤酒造店 公式サイト",
+      "url": "https://www.benten-goto.com/view/page/commitment",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "後藤酒造店 公式サイト",
+      "url": "https://www.benten-goto.com/view/company",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "辯天 特別純米酒 つや姫",
+      "publisher": "後藤酒造店 公式サイト",
+      "url": "https://www.benten-goto.com/view/item/000000000012",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "production",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "辯天 Dry×Dry×Dry（純米酒辛口）",
+      "publisher": "後藤酒造店 公式サイト",
+      "url": "https://www.benten-goto.com/view/item/000000000015",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "辯天 純米吟醸 出羽の里",
+      "publisher": "後藤酒造店 公式サイト",
+      "url": "https://www.benten-goto.com/view/item/000000000025",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "production",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "会社名が会社概要では『株式会社』、フッターでは『合資会社』と食い違うため maker は『後藤酒造店』のみ。商品ページ『定番』カテゴリは0件。受賞歴は書かず。度数・精米歩合は各商品ページの値。",
+  "updated": "2026-12-24"
+}
