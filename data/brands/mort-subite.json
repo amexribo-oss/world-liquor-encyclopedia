@@ -1,0 +1,125 @@
+{
+  "id": "mort-subite",
+  "name": "モール・シュビット",
+  "nameEn": "Mort Subite",
+  "kana": "もーる しゅびっと",
+  "type": "beer",
+  "country": "be",
+  "area": "ベルギー、ゼンヌ渓谷（Zenne Valley）",
+  "maker": "Mort Subite",
+  "founded": {
+    "year": 1686,
+    "what": "公式サイトが「Since 1686」ゼンヌ渓谷でランビックを造ってきたと記す年"
+  },
+  "abv": {
+    "value": "7.2%",
+    "product": "Juicy Crime of Passion"
+  },
+  "summary": "ベルギーのゼンヌ渓谷でランビックを造るブランド。公式サイトは、野生酵母による自然発酵のビールで、グーズ・ランビックやクリーク・ランビックなどを造ると説明している。",
+  "history": "公式サイトの沿革によると、1869年にヨハンナ・フィリピナ・バスタールツが兄から醸造所を相続し、のちに結婚したデ・ケールスマーケル家の家業になった。1950〜1952年に近代的な醸造所が建てられ、1972年にランビック造りに戻った。",
+  "production": "公式サイトによると、野生酵母による自然発酵で造り、クリーク・ランビックには熟したサクランボを加える。Gueuze Lambic の原料は、水、大麦麦芽、小麦、砂糖、野生酵母、ホップ、ホップエキスと記されている。",
+  "taste": "公式サイトは Gueuze Lambic を、なめらかでバランスがよく、爽やかな酸味に続き、自然発酵由来の南国果実のようなニュアンスがあると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "グーズ・ランビック（Gueuze Lambic）",
+      "product": "Gueuze Lambic"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、小麦、砂糖、野生酵母、ホップ、ホップエキス",
+      "product": "Gueuze Lambic"
+    },
+    {
+      "key": "style",
+      "value": "クリーク（サクランボ）・ランビック",
+      "product": "Kriek Lambic"
+    },
+    {
+      "key": "fermentation",
+      "value": "野生酵母による自然発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gueuze Lambic",
+      "note": "公式サイトは「なめらかでバランスがよく、爽やかな酸味」と紹介。度数は商品ページに記載なし"
+    },
+    {
+      "name": "Kriek Lambic",
+      "note": "サクランボのランビック。公式サイトは、強い果実味に続くベルギーのクリークらしい酸味と紹介。度数は商品ページに記載なし"
+    },
+    {
+      "name": "Juicy Crime of Passion",
+      "abv": "7.2%",
+      "note": "パッションフルーツとトロピカルなスパイスを使う。公式サイトによると、自然発酵の伝統で醸造"
+    },
+    {
+      "name": "Juicy Bloody Berry",
+      "abv": "7.2%",
+      "note": "ダークベリーとスパイスを使う、紫色のビール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1989,
+      "what": "デ・ケールスマーケル家のポール・デ・ケールスマーケルが持ち分を Alken-Maes に売却する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mort Subite（トップページ）",
+      "publisher": "Mort Subite 公式サイト",
+      "url": "https://www.mort-subite.be/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Meet our brewery",
+      "publisher": "Mort Subite 公式サイト",
+      "url": "https://www.mort-subite.be/meet-our-brewery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Gueuze Lambic",
+      "publisher": "Mort Subite 公式サイト",
+      "url": "https://www.mort-subite.be/our-beers/gueuze-lambic",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Kriek Lambic",
+      "publisher": "Mort Subite 公式サイト",
+      "url": "https://www.mort-subite.be/our-beers/kriek-lambic",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで取得できた。Gueuze と Kriek の度数は商品ページに無く、度数は Juicy 2商品のみ。Juicy は2024年に始まった新しいシリーズ（公式トップの記述）。Alken-Maes が後に Scottish & Newcastle に買収されたという記述は年が不明確で owners に入れず。『受賞』『最古』等は書かず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "skagen-bryghus",
+  "name": "スカーエン・ブリュグス",
+  "nameEn": "Skagen Bryghus",
+  "nameLocal": "Skagen Bryghus A/S",
+  "kana": "すかーえん ぶりゅぐす",
+  "type": "beer",
+  "country": "dk",
+  "area": "デンマーク、スカーエン（Skagen、旧発電所の建物）",
+  "maker": "Skagen Bryghus A/S",
+  "founded": {
+    "year": 2005,
+    "what": "Skagen Bryghus A/S の設立（公式サイトは「blev etableret i 2005」と記載）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Drachmann"
+  },
+  "summary": "デンマーク北端の町スカーエンにある醸造所。公式サイトによると、旧発電所（Skagens gamle elværk）の機械ホールに醸造所があり、ピルスナーや小麦ビール、IPAなど多くのビールを造っている。",
+  "history": "公式サイトによると、Skagen Bryghus A/S は2005年にスカーエンの旧発電所（Kirkevej 10）に設立され、醸造所はかつて発電用のディーゼルエンジンが置かれていた機械ホールにある。2019年には醸造設備とステージを見下ろす2階のラウンジを加えたと記している。",
+  "production": "公式サイトによると、醸造設備はドイツのカスパー・シュルツ製の2,000リットルの仕込み釜（銅張り）で、発酵タンクを備える。ビール一覧は、Lars Kruse にミュンヘン麦芽とライ麦麦芽、Hallertau Mittelfrüh ホップを使うなど、ビールごとに麦芽やホップを記している。",
+  "taste": "ビール一覧は Drachmann を、金色で爽やかな、フルーティな香りと中程度の苦味を持つピルスナーと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Drachmann"
+    },
+    {
+      "key": "hops",
+      "value": "テトナング（Tettnanger）",
+      "product": "Drachmann"
+    },
+    {
+      "key": "malt",
+      "value": "ミュンヘン麦芽、ライ麦麦芽",
+      "product": "Lars Kruse"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウ・ミッテルフリュー（Hallertau Mittelfrüh）",
+      "product": "Lars Kruse"
+    },
+    {
+      "key": "hops",
+      "value": "カスケード、アマリロ、ウィラメット",
+      "product": "Gl. Skagen"
+    }
+  ],
+  "products": [
+    {
+      "name": "Drachmann",
+      "abv": "5.0%",
+      "note": "ピルスナー。テトナングホップ"
+    },
+    {
+      "name": "Nordlys",
+      "abv": "5.0%",
+      "note": "小麦ビール"
+    },
+    {
+      "name": "Lars Kruse",
+      "abv": "5.3%",
+      "note": "ライ麦ビール。ミュンヘン麦芽とライ麦麦芽、ハラタウ・ミッテルフリューホップ"
+    },
+    {
+      "name": "Skawskum",
+      "abv": "5.0%",
+      "note": "濃色のバイエルン風ビール"
+    },
+    {
+      "name": "Gl. Skagen",
+      "abv": "6.0%",
+      "note": "アメリカン IPA。カスケード、アマリロ、ウィラメットのホップ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Skagen Bryghus（トップページ）",
+      "publisher": "Skagen Bryghus 公式サイト",
+      "url": "http://www.skagenbryghus.dk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Om Skagen Bryghus",
+      "publisher": "Skagen Bryghus 公式サイト",
+      "url": "https://skagenbryghus.dk/om-skagen-bryghus/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Ølkort",
+      "publisher": "Skagen Bryghus 公式サイト",
+      "url": "https://skagenbryghus.dk/oelkort/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳）の表示が出たが回答せず、本文は取得できた。季節ビール（Påsketrold、Skawnisse、Gårdnisse など）は載せず。ølsnaps・ジン等の蒸留酒は出典の要約が曖昧で載せず。『デンマーク最大のビアガーデン』等の主張は書かず。",
+  "updated": "2026-12-24"
+}

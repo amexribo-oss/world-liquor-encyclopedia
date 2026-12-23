@@ -1,0 +1,147 @@
+{
+  "id": "rugenbraeu",
+  "name": "ルーゲンブロイ",
+  "nameEn": "Rugenbräu",
+  "nameLocal": "Rugenbräu AG",
+  "kana": "るーげんぶろい",
+  "type": "beer",
+  "country": "ch",
+  "area": "スイス、ベルン州インターラーケン近郊マッテン（ベルナー・オーバーラント）",
+  "maker": "Rugenbräu AG",
+  "founded": {
+    "year": 1866,
+    "what": "公式サイトが「Wir sind seit 1866 ein unabhängiges Familienunternehmen」と記す年"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Lager Hell"
+  },
+  "summary": "スイス・インターラーケン近郊の醸造所で、蒸留所も併設している。公式サイトは、同じ屋根の下でビールを醸造し、蒸留酒（ウイスキー、ジン、リキュールなど）も造っていると説明している。",
+  "history": "公式サイトによると、1866年から独立した家族経営の会社で、ビールに加えて蒸留酒も手がける。蒸留所のページは、1999年にビールの蒸留酒（Bierbrand）を発表し、2008年に Swiss Mountain Single Malt Whisky が続いたと記している。",
+  "production": "公式サイトによると、醸造所と蒸留所は同じ屋根の下にあり、蒸留所は仕込み設備（Sudhaus）の真上にある。ウイスキーは主にオロロソ・シェリー樽に詰め、1875年のものとされる岩の貯蔵庫（Rugen Felsenkeller）で熟成させる。",
+  "taste": "公式サイトのビール一覧は、Spezial dunkel を「ロースト香のあるビール」と紹介している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "オロロソ・シェリー樽（岩の貯蔵庫 Rugen Felsenkeller で貯蔵）",
+      "product": "Swiss Mountain Whisky Classic"
+    },
+    {
+      "key": "age",
+      "value": "4年以上（mindestens 4 Jahre）",
+      "product": "Swiss Mountain Whisky Double Barrel"
+    },
+    {
+      "key": "ibu",
+      "value": "22",
+      "product": "Lager Hell"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lager Hell",
+      "abv": "4.8%",
+      "note": "公式サイトの一覧では IBU 22"
+    },
+    {
+      "name": "Spezial dunkel",
+      "abv": "5.2%",
+      "note": "公式サイトは「ロースト香のあるビール」と紹介"
+    },
+    {
+      "name": "Weizen",
+      "abv": "5.2%",
+      "note": "公式サイトの一覧では IBU 14"
+    },
+    {
+      "name": "Swiss Mountain Whisky Classic",
+      "abv": "46%",
+      "cask": "オロロソ・シェリー樽",
+      "note": "Swiss Mountain Single Malt"
+    },
+    {
+      "name": "Swiss Mountain Whisky Double Barrel",
+      "abv": "43%",
+      "age": "4年以上",
+      "note": "Swiss Mountain Single Malt。岩の貯蔵庫で熟成"
+    },
+    {
+      "name": "The Wall",
+      "abv": "45%",
+      "note": "ジン。公式サイトは「スパイシーで、ほろ苦く、山の空気のように澄んでいる」と紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rugenbräu（トップページ）",
+      "publisher": "Rugenbräu AG 公式サイト",
+      "url": "http://www.rugenbraeu.ch/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Unternehmen",
+      "publisher": "Rugenbräu AG 公式サイト",
+      "url": "http://www.rugenbraeu.ch/de/unternehmen/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Distillery",
+      "publisher": "Rugenbräu AG 公式サイト",
+      "url": "http://www.rugenbraeu.ch/de/unternehmen/distilerie.php",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Rugenbräu AG 公式サイト",
+      "url": "http://www.rugenbraeu.ch/de/unternehmen/brauerei.php",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Rugenbräu（ビール一覧）",
+      "publisher": "Rugenbräu AG 公式サイト",
+      "url": "http://www.rugenbraeu.ch/de/unsere-biere/rugenbraeu.php",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Unsere Spirituosen",
+      "publisher": "Rugenbräu AG 公式サイト",
+      "url": "http://www.rugenbraeu.ch/de/unsere-spirituosen/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の表示が出たが回答せず、本文は取得できた（http で取得）。『初の〜』『市場をリードする』などの主張、限定・年次のウイスキー（ICE LABEL 2026、Master Distiller、Eiszapfen など）は載せず。1866年は創業とは書かず、公式の記述どおり。",
+  "updated": "2026-12-24"
+}

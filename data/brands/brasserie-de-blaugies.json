@@ -1,0 +1,111 @@
+{
+  "id": "brasserie-de-blaugies",
+  "name": "ブラスリー・ド・ブロージー",
+  "nameEn": "Brasserie de Blaugies",
+  "kana": "ぶらすりー どぅ ぶろーじー",
+  "type": "beer",
+  "country": "be",
+  "area": "ベルギー、ドゥール（Dour）",
+  "maker": "Brasserie de Blaugies",
+  "founded": {
+    "year": 1988,
+    "what": "醸造所の創業（公式サイトは founded in 1988 と記載）"
+  },
+  "abv": {
+    "value": "6%",
+    "product": "Saison d'Epeautre"
+  },
+  "summary": "ベルギーのドゥールにある家族経営の醸造所。公式サイトによると、ビールはすべて無濾過で、瓶または樽の中で再発酵させている。",
+  "history": "公式サイトによると、1988年にピエール＝アレックス・カリエとマリー＝ノエル・プルトワが創業し、最初の醸造室は自宅のガレージに設けた。2000年に息子たちが引き継いでケヴィンが醸造家になり、2018年にはケヴィンが隣に新しい建物を建てて醸造室を設けた。",
+  "production": "公式サイトによると、ビールはすべて無濾過で、瓶または樽の中で再発酵させる。ビールのページは Saison d'Epeautre の原料を、麦芽、スペルト小麦、ホップ、酵母、水と記している。",
+  "taste": "ビールのページは、La BDB（Blonde De Blaugies、トリプルのブロンド）を、穀物の香りの上に柑橘の後味が重なり、上品な苦味があると紹介している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "無濾過（公式サイトによると全てのビール）"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶または樽の中で再発酵（公式サイトによると全てのビール）"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽、スペルト小麦、ホップ、酵母、水",
+      "product": "Saison d'Epeautre"
+    },
+    {
+      "key": "style",
+      "value": "Saison",
+      "product": "Saison d'Epeautre"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Moneuse",
+      "abv": "8%",
+      "note": "ライトアンバーのビール"
+    },
+    {
+      "name": "Saison d'Epeautre",
+      "abv": "6%",
+      "note": "ブロンドのセゾン。スペルト小麦を使う"
+    },
+    {
+      "name": "La Blonde de Blaugies",
+      "abv": "8%",
+      "note": "トリプルのブロンド"
+    },
+    {
+      "name": "Blidegarian Imperial Stout",
+      "abv": "9%",
+      "note": "黒いビール。ビールのページによると、煮沸の終わり近くにコーヒーを加える"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie de Blaugies（トップページ）",
+      "publisher": "Brasserie de Blaugies 公式サイト",
+      "url": "https://brasseriedeblaugies.com/en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "abv",
+        "products",
+        "spec.filtration",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Notre histoire",
+      "publisher": "Brasserie de Blaugies 公式サイト",
+      "url": "https://brasseriedeblaugies.com/en/notre-histoire/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "summary",
+        "spec.filtration",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Les bières",
+      "publisher": "Brasserie de Blaugies 公式サイト",
+      "url": "https://brasseriedeblaugies.com/en/les-bieres/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "abv",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文を取得できた。限定・季節のビール（La Moneuse Winter Ale、Triple X）は載せず。ABV は一覧ページの表より、トップページの表と一致する4商品のみ。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "nordmarkens-destilleri",
+  "name": "ノードマルケンス蒸溜所",
+  "nameEn": "Nordmarkens Destilleri",
+  "kana": "のーどまるけんす じょうりゅうじょ",
+  "type": "akvavit",
+  "country": "se",
+  "area": "スウェーデン、ヴェルムランド地方、アルイェング（Årjäng）近郊のホルメダール（Holmedal）",
+  "maker": "Nordmarkens Destilleri",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトが「företaget startade 2014」（会社が始まった年）と記す年"
+  },
+  "abv": {
+    "value": "37.5%",
+    "product": "Nordmarkens Aqvavit"
+  },
+  "summary": "スウェーデンのヴェルムランド地方、アルイェング近郊ホルメダールにある蒸留所。公式サイトによると、アクアビット、ウォッカ、ウイスキー、ジン、リキュール、ラムなどを扱っている。",
+  "history": "公式サイトによると、会社は2014年にグンナル、モルガン、インゲマルの3人が始め、2018年に蒸留所は新しい場所に移った。アルイェング近郊のホルメダールにあり、周囲には大麦畑や森、水辺があると説明している。",
+  "production": "公式サイトによると、原料のスピリッツをスコットランド型のポットスチルで蒸留し、ウイスキーにはスウェーデン産の有機麦芽を使う。ウォッカはスウェーデン産の原料で造り、複数の商品のベースにすると説明している。独立系のボトラーとして、ウイスキーとラムを買い付けて小さなバッチで瓶詰めする事業もある。",
+  "taste": "公式サイトは Falu Brännvin を、バランスのとれた甘みがあり、食前酒にも食中酒にも合うと説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "キャラウェイ（kummin）、ディル、コリアンダー、ビターオレンジの皮（pomerans）。蒸留所自身のウォッカをベースにする",
+      "product": "Nordmarkens Aqvavit"
+    },
+    {
+      "key": "botanicals",
+      "value": "プラム、ビターオレンジの皮、アニス、フェンネル、キャラウェイ、レモンオイル",
+      "product": "Falu Brännvin"
+    },
+    {
+      "key": "still",
+      "value": "スコットランド型のポットスチル（台数の記載なし）"
+    },
+    {
+      "key": "malt",
+      "value": "スウェーデン産の有機麦芽（ウイスキー）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Nordmarkens Aqvavit",
+      "abv": "37.5%",
+      "note": "アクアビット。公式サイトの商品ページは500ml。香味付けはキャラウェイ、ディル、コリアンダー、ビターオレンジの皮"
+    },
+    {
+      "name": "Falu Brännvin",
+      "abv": "42%",
+      "note": "公式サイトによると、ファールン（Falun）の19世紀初めの飲み物を、ファールン・シュナップス・アカデミーと歴史的なレシピをもとに2017年に再現したもの"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Om oss",
+      "publisher": "Nordmarkens Destilleri 公式サイト",
+      "url": "https://www.nordmarkensdestilleri.se/om-oss/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.still",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Aqvavit",
+      "publisher": "Nordmarkens Destilleri 公式サイト",
+      "url": "https://www.nordmarkensdestilleri.se/aqvavit/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Falu Brännvin",
+      "publisher": "Nordmarkens Destilleri 公式サイト",
+      "url": "https://www.nordmarkensdestilleri.se/falu-brannvin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "taste",
+        "products",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "年齢確認なしで本文を取得できた。ジン・ウイスキーの限定版や夏季限定ジン（Summer Edition）、ウォッカ（品切れ表示）は載せず。Falu Brännvin の伝承（ボヴィン姉妹など）は蒸留所の商品ページの話で、銘柄全体の歴史には使わず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "stift-engelszell",
+  "name": "エンゲルスツェル修道院",
+  "nameEn": "Stift Engelszell",
+  "nameLocal": "Stift Engelszell",
+  "kana": "えんげるすつぇる しゅうどういん",
+  "type": "beer",
+  "country": "at",
+  "area": "オーストリア、エンゲルハルツツェル（ドナウ川沿いの旧トラピスト修道院）",
+  "maker": "Engelszeller Likör- & Brau GmbH",
+  "founded": {
+    "year": 1293,
+    "what": "公式サイトが「Seit 1293」として挙げる、Stift Engelszell（修道院）の始まりの年"
+  },
+  "abv": {
+    "value": "10.5%",
+    "product": "Gregorius"
+  },
+  "summary": "オーストリアのエンゲルハルツツェルにある修道院の敷地で、ビールとリキュールを造る醸造・蒸留の事業。公式サイトは、元のトラピスト修道院での生産と説明している。",
+  "history": "公式サイトによると、Stift Engelszell は1293年に始まり、はじめはシトー会の修道士が暮らし、1925年からはトラピスト会の修道士が暮らした。2024年からはトラピスト修道院ではないと記している。生産ページは、リキュールとビターを「1929年から」の静かな手仕事で造ってきたと説明している。",
+  "production": "公式サイトの生産ページによると、生産は旧トラピスト修道院エンゲルスツェルで行い、リキュールは選んだ原料を使い、修道士の秘密のレシピに基づく静かな手仕事で造ると説明している。ビール Gregorius と Benno の商品ページは、原料を水、大麦麦芽、蜂蜜、ホップ、酵母と記している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、蜂蜜、ホップ、酵母",
+      "product": "Gregorius"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、蜂蜜、ホップ、酵母",
+      "product": "Benno"
+    },
+    {
+      "key": "style",
+      "value": "蜂蜜入りのシュタルクビア（Honig-Starkbier）",
+      "product": "Gregorius"
+    },
+    {
+      "key": "style",
+      "value": "蜂蜜入りのシュペツィアルビア（Honig-Spezialbier）",
+      "product": "Benno"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gregorius",
+      "abv": "10.5%",
+      "note": "蜂蜜入りのシュタルクビア。原料は水、大麦麦芽、蜂蜜、ホップ、酵母"
+    },
+    {
+      "name": "Benno",
+      "abv": "6.7%",
+      "note": "蜂蜜入りのシュペツィアルビア。原料は水、大麦麦芽、蜂蜜、ホップ、酵母"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stift Engelszell（トップページ）",
+      "publisher": "Stift Engelszell 公式サイト",
+      "url": "https://engelszeller.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Mythos（Stift）",
+      "publisher": "Stift Engelszell 公式サイト",
+      "url": "https://engelszeller.com/mythos/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Produktion",
+      "publisher": "Stift Engelszell 公式サイト",
+      "url": "https://engelszeller.com/produktion/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Gregorius – 9er Karton",
+      "publisher": "Stift Engelszell 公式サイト（ショップ）",
+      "url": "https://engelszeller.com/produkt/gregorius-9er-karton/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Benno – 9er Karton",
+      "publisher": "Stift Engelszell 公式サイト（ショップ）",
+      "url": "https://engelszeller.com/produkt/benno-9er-karton/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで取得できた（クッキー同意のみ）。リキュールは商品ごとの度数・原料が取得できなかったため商品に載せず。『最後のトラピスト』などの記述は書かず。ビールの商品ページはショップの箱売りページ。",
+  "updated": "2026-12-24"
+}

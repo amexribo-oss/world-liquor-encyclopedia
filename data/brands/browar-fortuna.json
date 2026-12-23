@@ -1,0 +1,152 @@
+{
+  "id": "browar-fortuna",
+  "name": "ブロヴァル・フォルトゥナ（ミウォスワフ）",
+  "nameEn": "Browar Fortuna (Miłosław)",
+  "nameLocal": "Browar Fortuna",
+  "kana": "ぶろゔぁる ふぉるとぅな みうぉすわふ",
+  "type": "beer",
+  "country": "pl",
+  "area": "ポーランド、ミウォスワフ（Miłosław、ヴィェルコポルスカ）",
+  "maker": "Browar Fortuna",
+  "founded": {
+    "year": 1889,
+    "what": "公式サイトが、蒸気式の近代的な醸造所「Fortuna」が建てられた年として記す年"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "Miłosław Niefiltrowane"
+  },
+  "summary": "ポーランドのミウォスワフにある醸造所。公式サイトによると、伝統的な開放式の発酵槽を使い、Miłosław、Fortuna、Komes などの系統のビールを造っている。",
+  "history": "公式サイトによると、ミウォスワフのビールについては1626年の記録があり、1889年に地元の市民の尽力で蒸気式の醸造所「Fortuna」が建てられた。1950年に国有化され、1995年に戦前の所有者の相続人が取り戻し、2011年春からは新しい所有者の会社が運営している。",
+  "production": "公式サイトによると、伝統的な開放式の発酵槽を使い、温度を制御しない発酵で、新鮮な味と豊かな香りが得られると説明している。Komes の一部のビールは、瓶詰め前に酵母を加えて瓶内で再発酵させる。",
+  "taste": "公式サイトは Miłosław Niefiltrowane を、自然に濁った、軽くて淡色の、伝統的な味わいのビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "下面発酵の淡色ビール（piwo jasne dolnej fermentacji）、無濾過",
+      "product": "Miłosław Niefiltrowane"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー大麦麦芽、ロースト麦芽、小麦",
+      "product": "Miłosław Niefiltrowane"
+    },
+    {
+      "key": "style",
+      "value": "上面発酵の強い淡色ビール（金色）",
+      "product": "Komes Potrójny Złoty"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー大麦麦芽",
+      "product": "Komes Potrójny Złoty"
+    },
+    {
+      "key": "hops",
+      "value": "ゴールディング型のアロマホップと苦味用のホップ（品種名の記載なし）",
+      "product": "Komes Potrójny Złoty"
+    },
+    {
+      "key": "fermentation",
+      "value": "伝統的な開放式の発酵槽で、温度を制御しない発酵（公式サイトの醸造所全体の説明）"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵、瓶内で再発酵",
+      "product": "Komes Potrójny Złoty"
+    }
+  ],
+  "products": [
+    {
+      "name": "Miłosław Niefiltrowane",
+      "abv": "5.2%",
+      "note": "無濾過で自然に濁る淡色ビール"
+    },
+    {
+      "name": "Komes Potrójny Złoty",
+      "abv": "8.5%",
+      "note": "上面発酵の強い淡色ビール。瓶内で再発酵"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1950,
+      "what": "醸造所が国有化される"
+    },
+    {
+      "year": 1995,
+      "what": "戦前の所有者の相続人が醸造所を取り戻す"
+    },
+    {
+      "year": 2011,
+      "what": "新しい所有者の会社が醸造所を引き継ぐ（公式サイトは2011年春と記す）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Browar Fortuna（トップページ）",
+      "publisher": "Browar Fortuna 公式サイト",
+      "url": "http://www.browarfortuna.pl/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Browar",
+      "publisher": "Browar Fortuna 公式サイト",
+      "url": "https://browarfortuna.pl/browar/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Jak warzymy",
+      "publisher": "Browar Fortuna 公式サイト",
+      "url": "https://browarfortuna.pl/jak-warzymy/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Miłosław Niefiltrowane",
+      "publisher": "Browar Fortuna 公式サイト",
+      "url": "https://browarfortuna.pl/piwa/miloslaw-niefiltrowane/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Komes Potrójny Złoty",
+      "publisher": "Browar Fortuna 公式サイト",
+      "url": "https://browarfortuna.pl/piwa/komes-potrojny-zloty/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳）の表示が出たが回答せず、本文は取得できた。受賞歴、『欧州で数少ない開放槽の醸造所』という主張、限定の Fortunatus や新製品は載せず。company 名（Sp. z o.o.）は1997年の設立の記述のみで maker は Browar Fortuna とした。",
+  "updated": "2026-12-24"
+}

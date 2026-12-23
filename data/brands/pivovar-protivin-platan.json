@@ -1,0 +1,134 @@
+{
+  "id": "pivovar-protivin-platan",
+  "name": "プラタン（プロティヴィーン醸造所）",
+  "nameEn": "Platan (Pivovar Protivín)",
+  "nameLocal": "Pivovar Protivín",
+  "kana": "ぷらたん ぷろてぃゔぃーんじょうぞうしょ",
+  "type": "beer",
+  "country": "cz",
+  "area": "チェコ、南ボヘミア地方プロティヴィーン（Protivín）",
+  "maker": "Pivovar Protivín, a.s.",
+  "abv": {
+    "value": "4.6%",
+    "product": "Platan 11"
+  },
+  "summary": "チェコ南ボヘミアのプロティヴィーンにある醸造所のビール銘柄。公式サイトは「Platan」を全国的に知られた長い歴史のある銘柄として紹介し、二回煮沸式の仕込みと開放槽での発酵で造ると説明している。",
+  "history": "公式サイトによると、醸造所の最初の文書記録は1540年にさかのぼるが、創設の正確な年は分かっていない。1711年にシュヴァルツェンベルク家の所有となり、1872〜1876年に新しい醸造所が建てられた。",
+  "production": "公式サイトによると、仕込みは二回煮沸式（dvourmutový）のデコクションで、発酵は開放槽（otevřená spilka）、貯酒は貯蔵庫で行う。原料は自社の水、チェコ産の大麦麦芽、ジャテツ地方のチェコ産ホップで、酵母は自社の株を増殖設備で増やして使うと説明している。",
+  "taste": "公式サイトは Platan 11 を、しっかりした味わい、麦芽らしい香り、穏やかな苦味を持つ淡色ラガーと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "淡色ラガー（světlý ležák）",
+      "product": "Platan 11"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "Platan 11"
+    },
+    {
+      "key": "cooking",
+      "value": "二回煮沸式のデコクション（dvourmutový dekokční způsob）"
+    },
+    {
+      "key": "hops",
+      "value": "ジャテツ（žatecká）地方のチェコ産ホップ"
+    },
+    {
+      "key": "malt",
+      "value": "チェコ産の醸造用大麦の麦芽"
+    },
+    {
+      "key": "yeast",
+      "value": "自社の酵母株（自前の増殖設備で増やす）"
+    },
+    {
+      "key": "fermentation",
+      "value": "主発酵と後発酵を分けて行い、開放槽（otevřená spilka）で発酵させる"
+    },
+    {
+      "key": "owner",
+      "value": "Pivovary Lobkowicz Group, a.s.（Pivovar Protivín, a.s. が属する）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Platan 11",
+      "abv": "4.6%",
+      "note": "淡色ラガー。公式サイトの表示は ALK 4,6 %、IBU 30。瓶・缶・ジョッキ用の樽などで提供"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1711,
+      "what": "醸造所がシュヴァルツェンベルク家の所有となる"
+    },
+    {
+      "year": 2008,
+      "what": "醸造所が Pivovary Lobkowicz Group の傘下に入る（公式サイトは2008年2月と記す）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Platan – Pivovar Protivín（トップページ）",
+      "publisher": "Pivovar Protivín 公式サイト（pivo-platan.cz）",
+      "url": "https://www.pivo-platan.cz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.hops",
+        "spec.malt",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Historie a současnost",
+      "publisher": "Pivovar Protivín 公式サイト（pivo-platan.cz）",
+      "url": "https://pivo-platan.cz/historie-a-soucasnost/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "owners",
+        "maker",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Technologie a výroba",
+      "publisher": "Pivovar Protivín 公式サイト（pivo-platan.cz）",
+      "url": "https://pivo-platan.cz/technologie-a-vyroba/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.hops",
+        "spec.malt",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Platan 11",
+      "publisher": "Pivovar Protivín 公式サイト（pivo-platan.cz）",
+      "url": "https://pivo-platan.cz/platan-11/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳）の表示が出たが回答せず、本文は取得できた。創設年は出典に無いため founded は null。ALK 4,6 % は体積%の明記なし（ページ表記のまま）。季節の特別ビール（Čertovský speciál）は載せず。『ビールの生産量記録』『欧州初の酵母増殖設備』等の沿革の主張は書かず。2000年の売却の経緯は買い手・売り手の関係が複雑なため owners に入れず。",
+  "updated": "2026-12-24"
+}

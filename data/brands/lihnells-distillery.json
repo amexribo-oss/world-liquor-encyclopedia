@@ -1,0 +1,136 @@
+{
+  "id": "lihnells-distillery",
+  "name": "リンネルス蒸溜所",
+  "nameEn": "Lihnell's Distillery",
+  "nameLocal": "Lihnells Distillery",
+  "kana": "りんねるす じょうりゅうじょ",
+  "type": "whisky",
+  "country": "se",
+  "area": "スウェーデン、エーレブルー近郊のヒェルマルスベリ（Hjälmarsberg Säteri、ヒェルマレン湖の近く）",
+  "maker": "Lihnell's Distillery（旧 Bergslagens Destilleri）",
+  "founded": {
+    "year": 2012,
+    "what": "公式サイトが「蒸留所は2012年から稼働している」と記す年（創業者が業界に入ったのは2009年と記載）"
+  },
+  "abv": {
+    "value": "46.7%",
+    "product": "Svartån"
+  },
+  "summary": "スウェーデンのエーレブルー近郊にある小さな家族経営の蒸留所で、旧称は Bergslagens Destilleri。公式サイトによると、ウイスキー、ジン、ラム、スナップスを造っている。",
+  "history": "公式サイトによると、蒸留所は旧 Bergslagens Destilleri で、改称の時期は書かれていない。地所の歴史は1500年代にさかのぼり、蒸留所は2012年から稼働している。創業者はマッツ・リンネルで2009年に業界に入り、息子のカールがマスターディスティラーを務める。",
+  "production": "公式サイトによると、ウイスキーはスウェーデン産の麦芽大麦と酵母で造り、糖化では麦芽を65度、次いで75度で2回抽出し、発酵は約72時間行う。蒸留は300リットルのアランビック「Denise」（サイドコラム付き）で、ジンは200リットルのポットスチル「Ginny」で行う。",
+  "taste": "公式サイトは Svartån を、やわらかな焚き火の煙と黒糖の甘み、パイナップルを感じる香りとし、味はしっかりした煙とメープルシロップ、桃、スパイシーな新しいオークを挙げ、余韻は煙とオークのスパイスが釣り合うと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "300リットルのアランビック（サイドコラム付き）「Denise」。ウイスキーのニューメイク用"
+    },
+    {
+      "key": "still",
+      "value": "200リットルのアランビック型ポットスチル「Ginny」（着脱できるジンバスケット付き）。ジン用"
+    },
+    {
+      "key": "malt",
+      "value": "スウェーデン産の麦芽大麦（ウイスキー）"
+    },
+    {
+      "key": "cooking",
+      "value": "糖化槽で麦芽を65度、次いで75度の2回で抽出（ウイスキー）"
+    },
+    {
+      "key": "fermentation",
+      "value": "約72時間（ウイスキー）"
+    },
+    {
+      "key": "cask",
+      "value": "新品のアメリカンオーク樽とバーボン樽（二度の熟成）",
+      "product": "Svartån"
+    },
+    {
+      "key": "age",
+      "value": "5年",
+      "product": "Svartån"
+    },
+    {
+      "key": "peat",
+      "value": "ppm の記載なし。蒸留液は「mellanrökigt（中程度のスモーキー）」と説明",
+      "product": "Svartån"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー、コリアンダーシード、アンジェリカの根、タイム、リコリスの根、カルダモンシード、レモンピール、ライムピール",
+      "product": "Lihnell's Dry Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Svartån",
+      "abv": "46.7%",
+      "age": "5年",
+      "cask": "新品のアメリカンオーク樽とバーボン樽",
+      "note": "シングルモルト。500ml。中程度のスモーキー"
+    },
+    {
+      "name": "Lihnell's Dry Gin",
+      "abv": "43%",
+      "note": "ジン。スウェーデン産の小麦スピリッツをベースに、ジュニパーなどのボタニカルを約18時間、温めてマセレーションしてから蒸留"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lihnell's Distillery（トップページ）",
+      "publisher": "Lihnell's Distillery 公式サイト",
+      "url": "https://lihnells.se/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Om oss",
+      "publisher": "Lihnell's Distillery 公式サイト",
+      "url": "https://lihnells.se/om-oss/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.still",
+        "spec.malt",
+        "spec.cooking",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Svartån",
+      "publisher": "Lihnell's Distillery 公式サイト",
+      "url": "https://lihnells.se/svartan/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.age",
+        "spec.peat"
+      ]
+    },
+    {
+      "title": "Lihnell´s Dry Gin",
+      "publisher": "Lihnell's Distillery 公式サイト",
+      "url": "https://lihnells.se/lihnells-dry-gin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "Wikipedia の外部リンク欄で知った bergslagensdestilleri.se は改称の案内ページで、そこにあるリンク先 lihnells.se を使った。年齢確認なし。限定・シリーズ（Santa、Vintage、Troll、Norse Saga）と受賞の記述（World Gin Awards）は載せず。ラムは輸入した未熟成ラムを使うとあるが商品情報が無く載せず。Svartån の5年表記はその商品ページの記載。",
+  "updated": "2026-12-24"
+}

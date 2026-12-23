@@ -1,0 +1,101 @@
+{
+  "id": "brouwerij-verhaeghe",
+  "name": "ブラウウェライ・フェルハーゲ",
+  "nameEn": "Brouwerij Verhaeghe",
+  "kana": "ぶらううぇらい ふぇるはーげ",
+  "type": "beer",
+  "country": "be",
+  "area": "ベルギー、西フランデレン州南部（ヴィフト）",
+  "maker": "Brouwerij Verhaeghe",
+  "founded": {
+    "year": 1885,
+    "what": "公式サイトが醸造所の歴史がさかのぼると記す年（Het begin van de brouwerij）"
+  },
+  "abv": {
+    "value": "6.2%",
+    "product": "Duchesse de Bourgogne"
+  },
+  "summary": "ベルギー西フランデレン州南部のヴィフトにある小さな家族経営の醸造所。公式サイトは、Duchesse、Barbe、地域ビール（Streekbieren）の3系統を挙げ、フランドル・レッドブラウンのビールを造るとしている。",
+  "history": "公式サイトによると、歴史は1885年にさかのぼる。第一次世界大戦中、パウル・フェルハーゲは占領軍のための醸造を拒み、ドイツ軍が設備を解体したが、戦後に設備を直して醸造を再開した。",
+  "production": "公式サイトによると、フランドル・レッドブラウン（Vlaams Roodbruin）のビールは伝統的に醸造し、オーク製のフーダー（foeders）で熟成させる。Duchesse de Bourgogne は混合発酵のビールで、オーク製の樽で熟成させ、西フランデレン州南部に典型的な伝統的醸造法で造ると紹介されている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "フランドル・レッドブラウン（Vlaams Roodbruin）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク製のフーダー（フランドル・レッドブラウンのビール）"
+    },
+    {
+      "key": "fermentation",
+      "value": "混合発酵（gemengde gisting）",
+      "product": "Duchesse de Bourgogne"
+    }
+  ],
+  "products": [
+    {
+      "name": "Duchesse de Bourgogne",
+      "abv": "6.2%",
+      "note": "ロビー・レッド（robijnrood）の色で、混合発酵"
+    },
+    {
+      "name": "Duchesse Cherry",
+      "abv": "6.8%",
+      "note": "公式サイトはチェリーを加えたDuchesseと紹介。混合発酵"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brouwerij Verhaeghe Vichte（トップページ）",
+      "publisher": "Brouwerij Verhaeghe 公式サイト",
+      "url": "https://www.brouwerijverhaeghe.be/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.style",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Historie",
+      "publisher": "Brouwerij Verhaeghe 公式サイト",
+      "url": "https://www.brouwerijverhaeghe.be/historie",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Duchesse（ビール一覧）",
+      "publisher": "Brouwerij Verhaeghe 公式サイト",
+      "url": "https://www.brouwerijverhaeghe.be/new-index",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Bieren",
+      "publisher": "Brouwerij Verhaeghe 公式サイト",
+      "url": "https://www.brouwerijverhaeghe.be/bieren",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで取得できた（オランダ語で読んだ）。ホームページの『歴史は1885年にさかのぼる』を founded に採用し、設立年とは書かず。Duchesse Cherry Chocolate は載せず。味わいの説明は標語のみのため taste は null。",
+  "updated": "2026-12-24"
+}

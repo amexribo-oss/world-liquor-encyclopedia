@@ -1,0 +1,124 @@
+{
+  "id": "amelander-bierbrouwerij",
+  "name": "アーメランダー・ビールブラウウェライ",
+  "nameEn": "Amelander Bierbrouwerij",
+  "kana": "あーめらんだー びーるぶらううぇらい",
+  "type": "beer",
+  "country": "nl",
+  "area": "オランダ、アーメラント島バルム（Ballum）",
+  "maker": "Amelander Bierbrouwerij",
+  "founded": {
+    "year": 2008,
+    "what": "醸造所が正式になった年（公式トップページの記述。2006年に自宅で醸造を始めたと記載）"
+  },
+  "abv": {
+    "value": "6.5%",
+    "product": "Barnstiën"
+  },
+  "summary": "オランダのアーメラント島バルムにある小さな醸造所。公式サイトによると、小さな手作りの醸造所で、アーメラント島の水道水を調整せずに使っている。",
+  "history": "公式サイトによると、2006年にオーナーの自宅で醸造を始め、2008年に正式な醸造所となった。2009年11月からは、バルム近くのスミッテウェフにある家族の農場「Doekes hiëm」で営業している。",
+  "production": "公式サイトによると、醸造の前後も工程に手を加えず、アーメラント島の水道水は調整しない。2011年夏までは1回の仕込みが約75リットルだったが、のちに設備を拡張し、現在は見学用の大きな窓がある建物に1000リットルの醸造設備がある。",
+  "taste": "公式サイトは Barnstiën を、ルビー色で、しっかりした爽やかな味わいと力強い余韻のビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アンバービール",
+      "product": "Barnstiën"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽と小麦麦芽、ホップ、酵母、コリアンダー（説明文にはアンバー麦芽とカラメル麦芽も挙がる）",
+      "product": "Barnstiën"
+    },
+    {
+      "key": "style",
+      "value": "ヴァイツェン",
+      "product": "Seumeraven"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽と小麦麦芽、ホップ、酵母、コリアンダー",
+      "product": "Seumeraven"
+    },
+    {
+      "key": "water",
+      "value": "アーメラント島の水道水（調整しない）"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過、非加熱殺菌（ビールのページの記載）",
+      "product": "Barnstiën"
+    }
+  ],
+  "products": [
+    {
+      "name": "Barnstiën",
+      "abv": "6.5%",
+      "note": "アンバービール。定番のラインナップ"
+    },
+    {
+      "name": "Seumeraven",
+      "abv": "5%",
+      "note": "ヴァイツェン。公式サイトは「爽やかでマイルド」と紹介"
+    },
+    {
+      "name": "Bij 't Roaie Hek",
+      "note": "公式サイトのトップページによると、バルムの砂丘で摘んだアーメラント産クランベリーを使うご当地ビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amelander Bierbrouwerij（トップページ）",
+      "publisher": "Amelander Bierbrouwerij 公式サイト",
+      "url": "https://www.amelanderbier.nl/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Brouwerij",
+      "publisher": "Amelander Bierbrouwerij 公式サイト",
+      "url": "https://www.amelanderbier.nl/brouwerij/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Barnstiën",
+      "publisher": "Amelander Bierbrouwerij 公式サイト",
+      "url": "https://www.amelanderbier.nl/bieren/barnstien/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Seumeraven",
+      "publisher": "Amelander Bierbrouwerij 公式サイト",
+      "url": "https://www.amelanderbier.nl/bieren/seumeraven/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なし（クッキー同意のみ）。トップページの『2021年に新しい建物』と醸造所ページの『2020年11月から1000L設備』が食い違うため、設備の年は書かず。季節ビール（Ballumer Sap 等）、記念ビールは載せず。ABVはトップページの表の『約6.5%』ではなく個別ページの値を使用。",
+  "updated": "2026-12-24"
+}

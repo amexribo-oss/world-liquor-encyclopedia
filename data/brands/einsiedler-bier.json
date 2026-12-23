@@ -1,0 +1,98 @@
+{
+  "id": "einsiedler-bier",
+  "name": "アインジードラー・ビール（ブラウェライ・ローゼンガルテン）",
+  "nameEn": "Einsiedler Bier (Brauerei Rosengarten)",
+  "nameLocal": "Brauerei Rosengarten AG",
+  "kana": "あいんじーどらー びーる ぶらうぇらい ろーぜんがるてん",
+  "type": "beer",
+  "country": "ch",
+  "area": "スイス、シュヴィーツ州アインジーデルン",
+  "maker": "Brauerei Rosengarten AG",
+  "founded": {
+    "year": 1872,
+    "what": "公式トップページが「Uns gibt es seit 1872」と記す年"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Maisgold"
+  },
+  "summary": "スイス・シュヴィーツ州のアインジーデルンにある醸造所。公式サイトは「bodenständiges Familienunternehmen」（地に足のついた家族経営）と自称し、Einsiedler Bier の名でトウモロコシやスペルト小麦を使うビールなどを造っている。",
+  "history": "公式サイトの醸造所紹介によると、1905年にビルヒラー家からフランツ・リンディンガーとカタリーナ・リンディンガーに売却された。1956年にはブラウェライ・ローゼンガルテン AG（家族株式会社）に改組され、1954年の結婚以来、ガミュアの名が醸造所と結びついていると記されている。",
+  "production": "公式サイトの商品ページによると、Maisgold は大麦麦芽とホップに、約30%のリント平野産トウモロコシを使う。Dinkelbier BIO は有機のビールで、中央スイス産のスペルト小麦を30%使うと記されている。",
+  "taste": "公式サイトは Maisgold を、トウモロコシのおかげで飲みやすく軽く、やや甘めで、上品なホップの香りがあるビールと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽、ホップ、約30%のトウモロコシ（リント平野産）",
+      "product": "Maisgold"
+    },
+    {
+      "key": "ingredients",
+      "value": "スペルト小麦30%（中央スイス産）。有機（BIO）のビール",
+      "product": "Dinkelbier BIO"
+    }
+  ],
+  "products": [
+    {
+      "name": "Maisgold",
+      "abv": "5.0%",
+      "note": "トウモロコシを使うビール。公式サイトは33cl瓶入りと記す"
+    },
+    {
+      "name": "Dinkelbier BIO",
+      "abv": "4.5%",
+      "note": "有機のスペルト小麦入りビール。公式サイトは、軽くて飲みやすく、風味はスパイシーでまろやかでフルーティと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei Rosengarten AG（トップページ）",
+      "publisher": "Brauerei Rosengarten AG 公式サイト（einsiedlerbier.ch）",
+      "url": "https://www.einsiedlerbier.ch/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Die Brauerei",
+      "publisher": "Brauerei Rosengarten AG 公式サイト（einsiedlerbier.ch）",
+      "url": "https://www.einsiedlerbier.ch/index.php?option=com_content&view=category&layout=theme2021:category&id=36&Itemid=134&lang=de-de",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Maisgold",
+      "publisher": "Brauerei Rosengarten AG 公式サイト（einsiedlerbier.ch）",
+      "url": "https://www.einsiedlerbier.ch/index.php?option=com_content&view=article&id=25:maisgold&catid=22&Itemid=140&lang=de-de",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Dinkelbier BIO",
+      "publisher": "Brauerei Rosengarten AG 公式サイト（einsiedlerbier.ch）",
+      "url": "https://www.einsiedlerbier.ch/index.php?option=com_content&view=article&id=115:dinkel&catid=22&Itemid=140&lang=de-de",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで取得できた。1872年はトップの記述。醸造所紹介ページでは『1872〜1882年に醸造の最初の手がかり』とあり表現が異なるため、設立とは書かず。Dinkelbier の誕生年は商品ページ（1995）と沿革（1996）が食い違うため年は載せず。受賞・『初のマイスビール』等は書かず。",
+  "updated": "2026-12-24"
+}

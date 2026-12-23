@@ -1,0 +1,118 @@
+{
+  "id": "berentsens-brygghus",
+  "name": "ベレンセンス・ブリュッグフース",
+  "nameEn": "Berentsens Brygghus",
+  "kana": "べれんせんす ぶりゅっぐふーす",
+  "type": "beer",
+  "country": "no",
+  "area": "ノルウェー、エゲルスン（Egersund）",
+  "maker": "Berentsens Brygghus",
+  "founded": {
+    "year": 1895,
+    "what": "ヴィルヘルム・ベレンセンが Egersunds Mineralvandfabrik（現在の Berentsens Brygghus）を設立した年（公式サイトの沿革）"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "Rogalandspils"
+  },
+  "summary": "ノルウェーのエゲルスンにある家族経営の醸造所。公式サイトによると、1895年に清涼飲料の工場として始まり、現在はビールのほかジンやアクアビットなどの蒸留酒も扱っている。",
+  "history": "公式サイトの沿革によると、1895年に元帆船の船長ヴィルヘルム・ベレンセンが Egersunds Mineralvandfabrik を設立し、これが現在の Berentsens Brygghus になった。1961年に新しい工場を建て、その約10年後に現在のイェルンバーネヴェイエン通りへ移った。2018年にはスコッチを意識したノルウェー産ウイスキー、ジン、アクアビットのための蒸留設備を購入した。",
+  "production": "公式サイトのRogalandspilsのページによると、ピルスナー麦芽とチェコ産ザーツホップを使い、最低6週間熟成させる。発酵中はタンクを閉じて、酵母が作る自然の炭酸を保つ。",
+  "taste": "公式サイトは Rogalandspils を、バランスがよく爽やかで、麦芽のかすかな甘みが残る、独特の個性があるビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Rogalandspils"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー麦芽",
+      "product": "Rogalandspils"
+    },
+    {
+      "key": "hops",
+      "value": "チェコ産ザーツ（Saaz）",
+      "product": "Rogalandspils"
+    },
+    {
+      "key": "age",
+      "value": "最低6週間の熟成",
+      "product": "Rogalandspils"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵中はタンクを閉じ、酵母が作る自然の炭酸を保つ",
+      "product": "Rogalandspils"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rogalandspils",
+      "abv": "4.7%",
+      "note": "ピルスナー。公式サイトは、典型的なチェコのピルスナーより苦味が控えめと説明"
+    },
+    {
+      "name": "Herbarium London Dry",
+      "abv": "37.5%",
+      "note": "ジン。公式サイトによると、ジュニパーベリーの典型的な個性を持つロンドン・ドライの一変形。現在はバー・レストラン・ホテル向けのみ"
+    },
+    {
+      "name": "Egerö Dillakevitt",
+      "abv": "38%",
+      "note": "アクアビット。公式サイトは「ディルの風味がはっきりした夏向きのアクアビット」と紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Historie",
+      "publisher": "Berentsens Brygghus 公式サイト",
+      "url": "https://www.berentsens.no/historie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Rogalandspils",
+      "publisher": "Berentsens Brygghus 公式サイト",
+      "url": "https://www.berentsens.no/ol/rogalandspils/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.age",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Herbarium London Dry",
+      "publisher": "Berentsens Brygghus 公式サイト",
+      "url": "https://www.berentsens.no/brennevin/herbarium-london-dry/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Egerö Dillakevitt",
+      "publisher": "Berentsens Brygghus 公式サイト",
+      "url": "https://www.berentsens.no/brennevin/egero-dillakevitt/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで取得できた（英語で読んだ部分あり）。季節・クリスマス・実験的ビールと終売品は載せず。『ノルウェー初の発酵サイダー』等の主張は書かず。ジンは現在バー等向けのみと商品ページにあるため note に明記。",
+  "updated": "2026-12-24"
+}
