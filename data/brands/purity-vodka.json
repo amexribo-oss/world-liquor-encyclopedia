@@ -1,0 +1,91 @@
+{
+  "id": "purity-vodka",
+  "name": "ピュリティ・ウオッカ",
+  "nameEn": "Purity Vodka",
+  "kana": "ぴゅりてぃ うぉっか",
+  "type": "vodka",
+  "country": "se",
+  "maker": "Purity Distillery",
+  "summary": "公式サイトによると、小麦と麦芽化した大麦を原料にした有機（オーガニック）のウオッカとジンを造るピュリティ・ディスティラリーの、ウオッカのブランド。",
+  "history": "公式サイトによると、ピュリティはトネソン家が3世代にわたって築いたもの。マスターブレンダーはマティアス・トネソン、マスターディスティラーはステファン・マグヌソンと紹介している。",
+  "production": "公式サイトによると、冬小麦と麦芽化した大麦から作る「ハート・スピリット」に、銅の表面と長く接触させる。接触は Vodka 34 で約12時間・34段、Vodka 51 で約20時間・51段にわたり、その後、塔式（カラム）で蒸溜した小麦のスピリットとピュリティの水を合わせる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "冬小麦と麦芽化した大麦（有機）"
+    },
+    {
+      "key": "distillation",
+      "value": "銅の表面との接触が約12時間、34段",
+      "product": "Purity Vodka 34 Signature Edition Organic"
+    },
+    {
+      "key": "distillation",
+      "value": "銅の表面との接触が約20時間、51段",
+      "product": "Purity Vodka 51 Connoisseur Reserve Organic"
+    }
+  ],
+  "products": [
+    {
+      "name": "Purity Vodka 34 Signature Edition Organic",
+      "note": "銅の表面との接触は約12時間、34段"
+    },
+    {
+      "name": "Purity Vodka 51 Connoisseur Reserve Organic",
+      "note": "銅の表面との接触は約20時間、51段"
+    },
+    {
+      "name": "Purity Citron 34",
+      "note": "公式サイトのウオッカ一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Purity Distillery（トップページ）",
+      "publisher": "Purity Distillery 公式サイト",
+      "url": "https://www.puritydistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "About Purity",
+      "publisher": "Purity Distillery 公式サイト",
+      "url": "https://www.puritydistillery.com/about-purity",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Copper distillation",
+      "publisher": "Purity Distillery 公式サイト",
+      "url": "https://www.puritydistillery.com/copper-distillation",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Purity Distillery",
+      "publisher": "Business Sweden（スウェーデン政府の貿易・投資促進機関）",
+      "url": "https://www.business-sweden.com/try-swedish/swedish-companies/purity-distillery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "ABV は公式サイトに表記なし（小売サイトの値は不採用）。創業年・城での製造などは公式・公的出典で確認できず載せず。「世界最高のジン」や受賞・評価の記述は書かず。ジン類は別の種類のため載せず。area は Business Sweden に載る所在地住所（マルメ）。",
+  "updated": "2026-12-24"
+}

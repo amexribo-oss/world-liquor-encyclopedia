@@ -1,0 +1,119 @@
+{
+  "id": "humbel",
+  "name": "フンベル",
+  "nameEn": "Humbel",
+  "nameLocal": "Humbel Spezialitätenbrennerei",
+  "kana": "ふんべる",
+  "type": "brandy",
+  "country": "ch",
+  "area": "アールガウ州シュテッテン",
+  "maker": "Humbel Spezialitätenbrennerei AG",
+  "founded": {
+    "year": 1918,
+    "what": "祖父のマックス・フンベルが農場に蒸溜所を建てた年（公式サイトの沿革）"
+  },
+  "abv": {
+    "value": "43%",
+    "product": "Humbel's Nr.-Brände（ライン）"
+  },
+  "summary": "スイス・アールガウ州シュテッテンにある、1918年に始まった家族経営の蒸溜所。公式サイトによると、スイス産の果実からキルシュなどの果実の蒸溜酒を造り、1995年から有機（オーガニック）の生産をしている。",
+  "history": "公式サイトの沿革によると、1918年に祖父のマックス・フンベルが農場の収入を補うため蒸溜所を建てた。1964年に次の世代のマクシミリアンが事業を引き継ぎ、1991年に息子のロレンツが後を継いだ。新しい蒸溜所は2004年に完成し、2018年に100周年を迎えた。",
+  "production": "公式サイトによると、自社産と購入したスイス産の果実から、クラシックなものと革新的なものの両方の果実の蒸溜酒を造る。原料はスイスの農家からのみ調達し、Hochstamm Suisse または Bio Suisse の認証を受けたものを使う。",
+  "taste": "公式サイトは、Humbel's Nr.-Brände を砂糖で丸めない、まっすぐな味わいと説明し、eXtra はバーテンダー向けに作った、力強くふくよかな蒸溜酒と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "スイスの農家から調達したスイス産の果実（Hochstamm Suisse または Bio Suisse の認証原料）"
+    },
+    {
+      "key": "style",
+      "value": "単一品種のキルシュと希少な果実の蒸溜酒。砂糖を加えて丸めない",
+      "product": "Humbel's Nr.-Brände（ライン）"
+    },
+    {
+      "key": "ingredients",
+      "value": "黒いハイシュタム（Hochstamm）の甘果チェリーとサワーチェリーのブレンド",
+      "product": "eXtra Kirsch"
+    },
+    {
+      "key": "ingredients",
+      "value": "Gelbmöstler種のナシとウィリアムスナシ",
+      "product": "eXtra Birne"
+    },
+    {
+      "key": "ingredients",
+      "value": "ミュスカ・ブルー種のブドウの搾りかす",
+      "product": "eXtra Traube"
+    }
+  ],
+  "products": [
+    {
+      "name": "Humbel's Nr.-Brände",
+      "abv": "43%",
+      "note": "単一品種のキルシュや希少な果実の蒸溜酒のライン。ヴィンテージ表記のある瓶もある"
+    },
+    {
+      "name": "eXtra Kirsch",
+      "abv": "45%",
+      "note": "バーテンダー向けに作られた eXtra シリーズ"
+    },
+    {
+      "name": "eXtra Birne",
+      "abv": "45%",
+      "note": "バーテンダー向けに作られた eXtra シリーズ"
+    },
+    {
+      "name": "eXtra Traube",
+      "abv": "45%",
+      "note": "バーテンダー向けに作られた eXtra シリーズ"
+    },
+    {
+      "name": "Bure Kirsch",
+      "note": "Bure シリーズ。ラベルは1918年から変わっていないと公式サイトが説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Humbel（トップページ）",
+      "publisher": "Humbel 公式サイト",
+      "url": "https://www.humbel.ch/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Humbel 公式サイト",
+      "url": "https://www.humbel.ch/brennerei/geschichte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Sortiment",
+      "publisher": "Humbel 公式サイト",
+      "url": "https://www.humbel.ch/sortiment/sortiment/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "ヴィンテージ名入りのキルシュ（Nr. 29 Lauerzer Kirsch 2024 など）は載せず。Bure・Vieille・Organic・Einfach Schnaps ラインの ABV は出典に無し。受賞・認証名は Hochstamm Suisse / Bio Suisse のみ原料の条件として記述。",
+  "updated": "2026-12-24"
+}

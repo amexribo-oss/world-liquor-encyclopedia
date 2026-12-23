@@ -1,0 +1,144 @@
+{
+  "id": "tariquet",
+  "name": "タリケ",
+  "nameEn": "Domaine Tariquet",
+  "kana": "たりけ",
+  "type": "brandy",
+  "country": "fr",
+  "area": "ガスコーニュ地方、ジェール県オーズ",
+  "maker": "Domaine Tariquet",
+  "founded": {
+    "year": 1683,
+    "what": "公式サイトが、アルマニャック生産について確認できる最初の文書の記載として挙げる年"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "VS Classique"
+  },
+  "summary": "フランス南西部ガスコーニュのオーズにあるドメーヌ。公式サイトは「1683年からのアルマニャックの生産者」と名乗り、品種ごとの蒸溜や木火で熱する銅製の蒸溜器を紹介している。",
+  "history": "公式サイトによると、1683年にこの農園のアルマニャック生産についての文書の記載が確認される。1912年にピエール・アルトーと息子のジャン＝ピエールが、7ヘクタールのブドウ畑を持つ農園を購入し、1946年に娘のエレーヌがピエール・グラッサと結婚した。",
+  "production": "公式サイトによると、アルマニャックは「蒸溜用のワイン（ヴァン・ド・ショーフ）」の質で決まるとし、品種ごとに別々に蒸溜する。蒸溜は銅製の蒸溜器を木火で熱し、連続式で1回だけ行う。蒸溜してできるのは53〜56%で、熟成はフレンチオークの樽で行い、熟成後にブレンド（クープ）する。",
+  "taste": "公式サイトのテイスティングノートでは、VS Classique は香辛料とブロンドキャラメル、マルメロのペースト、トースト、シナモンの香りで、余韻にチョコレートと甘草。XO は干した果実とマルメロのペースト、乾燥した花の香りとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ユニ・ブラン60%、バコ40%",
+      "product": "VS Classique"
+    },
+    {
+      "key": "grapes",
+      "value": "フォル・ブランシュ40%、ユニ・ブラン30%、バコ30%",
+      "product": "Le Légendaire"
+    },
+    {
+      "key": "still",
+      "value": "銅製の蒸溜器。木火で加熱する"
+    },
+    {
+      "key": "distillation",
+      "value": "連続式で1回だけ蒸溜する（蒸溜後は53〜56%）"
+    },
+    {
+      "key": "cask",
+      "value": "アリエ産・ニエーヴル産のフレンチオーク。400リットルのアルマニャック用ピエスなど"
+    },
+    {
+      "key": "age",
+      "value": "3〜5年",
+      "product": "VS Classique"
+    }
+  ],
+  "products": [
+    {
+      "name": "VS Classique",
+      "abv": "40%",
+      "age": "3〜5年",
+      "note": "ユニ・ブラン60%、バコ40%"
+    },
+    {
+      "name": "VSOP",
+      "abv": "40%",
+      "age": "5〜7年",
+      "note": "ユニ・ブラン60%、バコ40%"
+    },
+    {
+      "name": "XO",
+      "abv": "40%",
+      "age": "平均15年",
+      "note": "ユニ・ブラン60%、バコ40%"
+    },
+    {
+      "name": "Hors d'Âge 20 ans",
+      "abv": "42%",
+      "age": "最低20年",
+      "note": "ユニ・ブラン60%、バコ40%"
+    },
+    {
+      "name": "Le Légendaire",
+      "abv": "42%",
+      "age": "オール・ダージュ、平均15年",
+      "cask": "フレンチオーク樽",
+      "note": "フォル・ブランシュ40%、ユニ・ブラン30%、バコ30%"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1912,
+      "what": "ピエール・アルトーと息子のジャン＝ピエールが、7ヘクタールのブドウ畑を持つ農園を購入"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine Tariquet（トップページ）",
+      "publisher": "Domaine Tariquet 公式サイト",
+      "url": "https://tariquet.com/en/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "A family history",
+      "publisher": "Domaine Tariquet 公式サイト",
+      "url": "https://www.tariquet.com/en/a-family-history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "owners"
+      ]
+    },
+    {
+      "title": "Elaborating the vin de chauffe",
+      "publisher": "Domaine Tariquet 公式サイト",
+      "url": "https://www.tariquet.com/en/elaborating-the-vin-de-chauffe/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.still",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "The traditional range",
+      "publisher": "Domaine Tariquet 公式サイト",
+      "url": "https://www.tariquet.com/en/the-traditonal-range/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ワインの話はアルマニャックの項目に混ぜず。ガスコーニュの「白ワインの先駆け」等の主張、限定のRare bottles（ミレジム等）は載せず。グラッサ家への所有の移り変わりは出典が明言していないため、結婚の事実のみ記載。トップページ要約にある『1912年からグラッサ家』は沿革ページと食い違うため不採用。",
+  "updated": "2026-12-24"
+}

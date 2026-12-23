@@ -1,0 +1,85 @@
+{
+  "id": "kuenz-naturbrennerei",
+  "name": "クエンツ・ナトゥールブレンネライ",
+  "nameEn": "Kuenz Naturbrennerei",
+  "kana": "くえんつ なとぅーるぶれんねらい",
+  "type": "brandy",
+  "country": "at",
+  "area": "東チロル（オストチロル）ドルザッハ",
+  "maker": "Kuenz Naturbrennerei",
+  "summary": "オーストリア東チロルのドルザッハにある家族経営の蒸溜所。公式サイトによると、リエンツ・ドロミテ（Lienzer Dolomiten）にある農場で、地域の果実を使った果実の蒸溜酒（エーデルブラント）を小ロットで造っている。",
+  "history": "公式サイトによると、蒸溜所のある農場は400年になる世襲農場（Erbhof）で、現在は家族経営の12代目にあたる。マリア・テレジアが農場に「大蒸溜権（Großes Brennrecht）」を与えたことが、蒸溜の仕事の土台になったと説明している。",
+  "production": "公式サイトによると、原料の80%は自家の農業で育てたもので、選んだ果実を選抜酵母（Edelhefe）で穏やかに発酵させる。蒸溜は銅製のケッセルで、粗留と精留の2段階に分け、少量ずつ行う。果実の蒸溜酒は少なくとも1年寝かせ、飲用の度数に調整して瓶詰めする。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製のケッセル（粗留と精留の2段階）"
+    },
+    {
+      "key": "yeast",
+      "value": "選抜酵母（Edelhefe）を使い、穏やかに発酵させる"
+    },
+    {
+      "key": "age",
+      "value": "果実の蒸溜酒は少なくとも1年寝かせる"
+    },
+    {
+      "key": "ingredients",
+      "value": "原料の80%は自家の農業で栽培"
+    }
+  ],
+  "products": [
+    {
+      "name": "N°1 Osttiroler Pregler Edelbrand",
+      "note": "公式サイトの商品ページに載るエーデルブラント"
+    },
+    {
+      "name": "N°3 Williams Edelbrand",
+      "note": "公式サイトの商品ページに載る、ウィリアムスナシのエーデルブラント"
+    },
+    {
+      "name": "Roter Turm Alpine Dry Gin",
+      "note": "公式サイトの商品ページに載るジン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "KUENZ NATURBRENNEREI（トップページ）",
+      "publisher": "Kuenz Naturbrennerei 公式サイト",
+      "url": "https://www.kuenz.tirol/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Der Kuenzhof",
+      "publisher": "Kuenz Naturbrennerei 公式サイト",
+      "url": "https://www.kuenz.tirol/pages/der-kuenzhof",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Produktion & Herstellung",
+      "publisher": "Kuenz Naturbrennerei 公式サイト",
+      "url": "https://www.kuenz.tirol/pages/produktion-herstellung",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.yeast",
+        "spec.age",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null。ABV・味わいの説明は出典に無し。ウイスキー（Rauchkofel）は別の種類のため載せず、受賞に当たる記述も載せず。価格・バッチ番号は書かず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "lantenhammer",
+  "name": "ランテンハンマー",
+  "nameEn": "Lantenhammer",
+  "kana": "らんてんはんまー",
+  "type": "brandy",
+  "country": "de",
+  "area": "バイエルン州ハウスハム（シュリアーゼー）",
+  "maker": "Lantenhammer Destillerie GmbH",
+  "founded": {
+    "year": 1928,
+    "what": "アマリーエとヨーゼフ・ランテンハンマーが、ハウスハム＝アガタリートでエンツィアン（リンドウ）蒸溜所として設立した年"
+  },
+  "abv": {
+    "value": "42%",
+    "product": "Williamsbirnenbrand"
+  },
+  "summary": "公式サイトによると、1928年にバイエルン州ハウスハムで創業した蒸溜所。果実の蒸溜酒（エーデルブラント）をはじめ、リキュールなどを造っている。",
+  "history": "公式サイトによると、1928年にアマリーエとヨーゼフ・ランテンハンマーがエンツィアンの蒸溜所として創業した。1935年にシュリアーゼーのウルトルバッハ通りへ移り、銅製の蒸溜器を備えた工房と店を構えたが、第二次世界大戦中は閉鎖された。1948年に通貨改革で得た最初のドイツマルクで再建した。",
+  "production": "公式サイトによると、銅製の蒸溜器（Kupferbrennblasen）を使い、上質な果実を、添加物や人工香料を加えずに加工する。果実は地元の果樹農家から調達し、蒸溜職人は自社で育てている。2020年に貯蔵庫（Fass- und Steinzeuglager）を拡張したと記している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製の蒸溜器（Kupferbrennblasen）。1935年のシュリアーゼーの工房から"
+    },
+    {
+      "key": "ingredients",
+      "value": "地元の果樹農家から調達した果実。添加物・人工香料は使わない"
+    },
+    {
+      "key": "cask",
+      "value": "ポート樽で熟成",
+      "product": "Williamsbirnenbrand im Port-Fass gereift"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過しない（unfiltriert）",
+      "product": "Williamsbirnenbrand unfiltriert"
+    }
+  ],
+  "products": [
+    {
+      "name": "Williamsbirnenbrand",
+      "abv": "42%",
+      "note": "ウィリアムスナシの蒸溜酒"
+    },
+    {
+      "name": "Marillenbrand",
+      "abv": "42%",
+      "note": "アンズの蒸溜酒"
+    },
+    {
+      "name": "Waldhimbeergeist",
+      "abv": "42%",
+      "note": "野生のラズベリーのガイスト"
+    },
+    {
+      "name": "Schlehengeist",
+      "abv": "42%",
+      "note": "リンボクの実のガイスト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lantenhammer Destillerie（トップページ）",
+      "publisher": "Lantenhammer 公式サイト",
+      "url": "https://www.lantenhammer.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "products",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Über uns",
+      "publisher": "Lantenhammer 公式サイト",
+      "url": "https://lantenhammer.de/pages/uber-uns",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "spec.still",
+        "spec.ingredients",
+        "maker"
+      ]
+    }
+  ],
+  "note": "出典は公式サイトのトップと『Über uns』のみ（商品一覧ページは HTTP 429 のため再試行せず）。味わいの説明は取れず null。ウイスキー・ラム・ジンなど別ブランド・別の種類は載せず。限定の「1928 RARITÄT」は載せず。ガイスト（Geist）は果実のアルコール浸漬後の蒸溜であることを出典で確認していないので説明を足さず。",
+  "updated": "2026-12-24"
+}

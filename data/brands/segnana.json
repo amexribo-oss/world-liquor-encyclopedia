@@ -1,0 +1,120 @@
+{
+  "id": "segnana",
+  "name": "セニャーナ",
+  "nameEn": "Segnana",
+  "kana": "せにゃーな",
+  "type": "grappa",
+  "country": "it",
+  "founded": {
+    "year": 1860,
+    "what": "ボルゴ・ヴァルスガーナのパオロ・セニャーナが移動式蒸溜所を設けた年"
+  },
+  "summary": "公式サイトによると、1860年にパオロ・セニャーナが移動式蒸溜所を設けたことに始まり、現在はグルッポ・ルネッリに属するグラッパのブランド。",
+  "history": "公式サイトによると、1860年にボルゴ・ヴァルスガーナのパオロ・セニャーナが、蒸溜器を馬車に載せて谷や農家を巡る移動式蒸溜所を設けた。1982年にフェッラーリのスパークリングワインを造るルネッリ家がセニャーナを取得し、ルネッリのグループでは最初の取得だったとしている。",
+  "production": "公式サイトによると、グラッパの一部は、フェッラーリ用ブドウを軽く圧搾した後の搾りかすから造る。搾りかすを蒸溜に回すまでの時間が短く、香りと風味を保てるという。蒸溜は蒸気を使った湯煎式の不連続式で、蒸溜後は数か月、ステンレスのタンクで休ませる。",
+  "taste": "公式サイトは、Chardonnay には「シャルドネらしい香りの上品さ」、Pinot Nero には「ピノ・ネーロらしい香り」が出ると説明している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "蒸気を使った湯煎式の不連続式。特定のヴィンテージでは、「フレンメ」の特許取得済みの再蒸溜を行う"
+    },
+    {
+      "key": "ingredients",
+      "value": "主にトレンティーノ産シャルドネの搾りかす（一部はフェッラーリのスパークリングワイン用）",
+      "product": "Segnana Chardonnay"
+    },
+    {
+      "key": "ingredients",
+      "value": "主にトレンティーノ産ピノ・ネーロの搾りかす（一部はフェッラーリのロゼのスパークリングワイン用）",
+      "product": "Segnana Pinot Nero"
+    },
+    {
+      "key": "cask",
+      "value": "貴重な木材の樽（botti di essenze pregiate）",
+      "product": "Solera di Solera"
+    }
+  ],
+  "products": [
+    {
+      "name": "Segnana Chardonnay",
+      "note": "Bianche（白）のシリーズ。トレンティーノ産シャルドネの搾りかすを主に使う"
+    },
+    {
+      "name": "Segnana Pinot Nero",
+      "note": "Bianche（白）のシリーズ。トレンティーノ産ピノ・ネーロの搾りかすを主に使う"
+    },
+    {
+      "name": "Solera di Solera",
+      "cask": "貴重な木材の樽",
+      "note": "Invecchiate（熟成）のシリーズ。トレンティーノ産の白・赤ブドウの搾りかすのブレンド"
+    },
+    {
+      "name": "Solera di Solera Collezione Invecchiata",
+      "cask": "オーク樽",
+      "note": "Invecchiate（熟成）のシリーズ"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1982,
+      "what": "フェッラーリのスパークリングワインの生産者であるルネッリ家がセニャーナを取得（ルネッリのグループでの最初の取得）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Segnana（トップページ）",
+      "publisher": "Segnana 公式サイト",
+      "url": "https://www.segnana.it/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Distilleria",
+      "publisher": "Segnana 公式サイト",
+      "url": "https://www.segnana.it/distilleria/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "owners",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Gruppo Lunelli",
+      "publisher": "Segnana 公式サイト",
+      "url": "https://www.segnana.it/gruppo-lunelli/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "owners"
+      ]
+    },
+    {
+      "title": "Grappe Bianche",
+      "publisher": "Segnana 公式サイト",
+      "url": "https://www.segnana.it/grappe/bianche/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Grappe Invecchiate",
+      "publisher": "Segnana 公式サイト",
+      "url": "https://www.segnana.it/grappe/invecchiate/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトの所在地・生産主体の明記が無く、area と maker は null。限定品（Anniversario 150°）、ABV・熟成年数は載せず。ページ中の「150°」限定品の本数表記は出典内で食い違いがあり不使用。",
+  "updated": "2026-12-24"
+}

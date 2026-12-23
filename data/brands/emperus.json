@@ -1,0 +1,108 @@
+{
+  "id": "emperus",
+  "name": "エンペルス",
+  "nameEn": "Emperus",
+  "nameLocal": "EMPERUS Destilerija",
+  "kana": "えんぺるす",
+  "type": "rakija",
+  "country": "rs",
+  "maker": "EMPERUS",
+  "abv": {
+    "value": "40%",
+    "product": "EMPERUS Zora, šljivovica, barik 7"
+  },
+  "summary": "セルビアの蒸溜所。公式サイトによると、スモモのラキヤ（シュリヴォヴィツァ）やマルメロのラキヤなどを造り、セルビアのラキヤを世界に紹介することを目標にしている。",
+  "history": "公式サイトによると、一族のVasilije Senićは1953年の秋に在来種のスモモ（požegača と rankovača）の果樹園を作り、実がなると銅製の蒸溜器を買って自家用のラキヤを造った。のちに息子のスロボダンが果樹園を広げ、ドイツの技術を取り入れた蒸溜所を建て、より広く伝わる名として「House of Senić」ではなくEMPERUSを選んだという。",
+  "production": "公式サイトによると、熟成にはセルビアの山地のセッシルオーク（hrast kitnjak）の樽を使う。EMPERUS Zora は3回蒸溜し、最低7年、Voždov grumen は最低5年、オーク樽で熟成させる。",
+  "taste": "公式サイトは、Zlatni Voždov grumen を「バニラとバルサムを思わせる強い香り」「豊かで丸みのある調和した味わい」と説明している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "3回蒸溜（Trostruko destilovana）",
+      "product": "EMPERUS Zora, šljivovica, barik 7"
+    },
+    {
+      "key": "age",
+      "value": "最低7年、セルビアの山地のセッシルオーク（hrast kitnjak）の樽",
+      "product": "EMPERUS Zora, šljivovica, barik 7"
+    },
+    {
+      "key": "age",
+      "value": "最低5年、オーク樽",
+      "product": "Voždov grumen, šljivovica, barik 5"
+    },
+    {
+      "key": "ingredients",
+      "value": "赤いランカ種のスモモの蒸溜液が主体のブレンド",
+      "product": "Voždov grumen, šljivovica, barik 5"
+    },
+    {
+      "key": "ingredients",
+      "value": "在来品種のスモモのみ",
+      "product": "Zlatni Voždov grumen, šljivovica, barik 10"
+    }
+  ],
+  "products": [
+    {
+      "name": "EMPERUS Zora, šljivovica, barik 7",
+      "abv": "40%",
+      "age": "最低7年",
+      "cask": "セルビアの山地のセッシルオーク樽",
+      "note": "3回蒸溜のシュリヴォヴィツァ"
+    },
+    {
+      "name": "Voždov grumen, šljivovica, barik 5",
+      "abv": "43%",
+      "age": "最低5年",
+      "cask": "オーク樽",
+      "note": "赤いランカ種のスモモの蒸溜液が主体のブレンド"
+    },
+    {
+      "name": "Zlatni Voždov grumen, šljivovica, barik 10",
+      "abv": "43%",
+      "cask": "セルビアの山地のオーク樽",
+      "note": "在来品種のスモモのみを使うシュリヴォヴィツァ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "EMPERUS（トップページ）",
+      "publisher": "EMPERUS 公式サイト",
+      "url": "https://emperus.rs/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Nastanak Emperusa",
+      "publisher": "EMPERUS 公式サイト",
+      "url": "https://emperus.rs/o-nama/nastanak-emperusa/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Šljivovice",
+      "publisher": "EMPERUS 公式サイト",
+      "url": "https://emperus.rs/sljivovice/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.distillation",
+        "spec.age",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認のポップアップが出たが回答せず、本文は読めた。創業年・所在地は出典に無く null。「最もよく売れる」「最高評価」「地理的表示の第1号」等の主張、数量限定の古い蒸溜酒（Relikvija / Arhiva / Reserva Antica）、受賞は書かず。人名 Vasilije Senić のカナ表記は避けて原綴。",
+  "updated": "2026-12-24"
+}

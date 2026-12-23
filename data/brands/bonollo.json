@@ -1,0 +1,126 @@
+{
+  "id": "bonollo",
+  "name": "ボノッロ",
+  "nameEn": "Bonollo",
+  "kana": "ぼのっろ",
+  "type": "grappa",
+  "country": "it",
+  "maker": "Distillerie Bonollo Umberto S.p.A.",
+  "founded": {
+    "year": 1908,
+    "what": "公式サイトが「Bonollo 1908」と掲げる年（会社はファーラ・ヴィチェンティーノで生まれたと説明）"
+  },
+  "summary": "公式サイトで「Bonollo 1908」を掲げるグラッパの蒸溜所。独自の生産体系S.U.B.のもと、搾りかすから不連続式や連続式の蒸溜器でグラッパを造っている。",
+  "history": "公式サイトの沿革ページによると、会社はファーラ・ヴィチェンティーノで生まれた。1951年にウンベルトと息子たちがパドヴァ県メストリーノに自分たちの蒸溜所を設け、1964年にコンセルヴェへ移った。1978年・1982年・2015年には、Modin、Dalla Vecchia、Ballor の3つの歴史あるブランドを取得したとしている。",
+  "production": "公式サイトによると、独自の生産体系S.U.B.（Sistema Unico Bonollo）が、搾りかすの回収から蒸溜、熟成、包装、副産物の利用までの各段階を支える。搾りかすはできるだけ新鮮な状態でワイナリーから蒸溜所へ運び、不連続式か連続式（再蒸溜の有無も含む）の蒸溜器を、原料と狙う味に合わせて選ぶと説明している。",
+  "taste": "公式サイトは、若いグラッパのシリーズ Le Giovani Eccellenze のうち、アマローネは豊かな香りとバランス、モスカートはモスカートらしい香りとまるみ、シャルドネは繊細で上品な味わいと紹介している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "不連続式または連続式の蒸溜器を、原料と狙う味に合わせて選ぶ（再蒸溜の有無も選択）"
+    },
+    {
+      "key": "distillation",
+      "value": "不連続式の蒸溜器",
+      "product": "Bonollo Le Giovani Eccellenze（アマローネ・モスカート・シャルドネ）"
+    },
+    {
+      "key": "ingredients",
+      "value": "アマローネ・デッラ・ヴァルポリチェッラDOCGの搾りかす",
+      "product": "Bonollo Grappa Amarone"
+    },
+    {
+      "key": "cask",
+      "value": "オーク製のトノー（容量500リットル）",
+      "product": "Ligneum（シリーズ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bonollo Grappa Amarone",
+      "note": "Le Giovani Eccellenze のひとつ。アマローネ・デッラ・ヴァルポリチェッラDOCGの搾りかすを使う"
+    },
+    {
+      "name": "Bonollo Grappa Moscato",
+      "note": "Le Giovani Eccellenze のひとつ。モスカートの搾りかすを使う"
+    },
+    {
+      "name": "Bonollo Grappa Chardonnay",
+      "note": "Le Giovani Eccellenze のひとつ。シャルドネの搾りかすを使う"
+    },
+    {
+      "name": "Ligneum Moscato",
+      "cask": "オーク製トノー（500リットル）",
+      "note": "Ligneum シリーズ"
+    },
+    {
+      "name": "Ligneum Prosecco",
+      "cask": "オーク製トノー（500リットル）",
+      "note": "Ligneum シリーズ。プロセッコ用ブドウの搾りかすを使う"
+    },
+    {
+      "name": "Ligneum Cru Italiae",
+      "cask": "オーク製トノー（500リットル）",
+      "note": "Ligneum シリーズ。イタリア各地のブドウ産地の搾りかすを選んで使う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bonollo（トップページ）",
+      "publisher": "Distillerie Bonollo 公式サイト",
+      "url": "https://www.bonollo.it/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Le nostre radici",
+      "publisher": "Distillerie Bonollo 公式サイト",
+      "url": "https://www.bonollo.it/le-nostre-radici/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Sistema Unico Bonollo",
+      "publisher": "Distillerie Bonollo 公式サイト",
+      "url": "https://www.bonollo.it/sistema-unico-bonollo/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Bonollo Le Giovani Eccellenze",
+      "publisher": "Distillerie Bonollo 公式サイト",
+      "url": "https://www.bonollo.it/bonollo-giovani-eccellenze/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.distillation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Ligneum",
+      "publisher": "Distillerie Bonollo 公式サイト",
+      "url": "https://www.bonollo.it/ligneum/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "ABV・熟成年数は出典に無く書かず。現在の所在地は出典に明記が無いため area は null。受賞・評価（誌の順位、表彰）は書かず。限定コレクションも載せず。取得3ブランドは年との対応が出典で不明のため年は並記のみ。",
+  "updated": "2026-12-24"
+}
