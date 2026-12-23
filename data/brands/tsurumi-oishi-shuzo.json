@@ -1,0 +1,136 @@
+{
+  "id": "tsurumi-oishi-shuzo",
+  "name": "鶴見（大石酒造）",
+  "nameEn": "Tsurumi (Oishi Shuzo)",
+  "kana": "つるみ おおいししゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県阿久根市波留1676番地",
+  "maker": "大石酒造株式会社",
+  "founded": {
+    "year": 1899,
+    "what": "大石酒造の創業（明治32年、初代・大石長次郎）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "鶴見"
+  },
+  "summary": "鹿児島県阿久根市の大石酒造が造る焼酎の銘柄。公式サイトは「鶴見」を、初代の大石長次郎から受け継ぐ銘柄と紹介している。",
+  "history": "公式サイトの会社概要によると、創業は明治32年（1899年）で初代は大石長次郎。昭和28年7月7日に大石酒造有限会社として設立し、昭和32年7月7日に大石酒造株式会社として設立した。令和7年に大石恭介が六代目となったと書かれている。",
+  "production": "公式サイトの「大石酒造について」のページでは、レギュラー銘柄には地元の井戸水と、地元の農家が作る「しろゆたか」を使うと説明している（限定ブランドは別のわき水・芋を使うとも書かれている）。商品ページでは、古式かぶと釜蒸留の商品（かぶと鶴見など）と、常圧蒸留の商品（鶴見など）が並んでいる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "しろゆたか（国産）、米麹（国産）",
+      "product": "鶴見"
+    },
+    {
+      "key": "ingredients",
+      "value": "しろゆたか（国産）、米麹ひのひかり（国産）",
+      "product": "かぶと鶴見"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "鶴見"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "莫祢氏"
+    },
+    {
+      "key": "koji",
+      "value": "黄麹",
+      "product": "鶴見黄麹"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "鶴見"
+    },
+    {
+      "key": "distillation",
+      "value": "古式かぶと釜蒸留",
+      "product": "かぶと鶴見"
+    }
+  ],
+  "products": [
+    {
+      "name": "鶴見",
+      "abv": "25%",
+      "note": "しろゆたか（国産）・米麹（国産）、白麹、常圧蒸留。"
+    },
+    {
+      "name": "莫祢氏",
+      "abv": "25%",
+      "note": "しろゆたか（国産）・米麹（国産）、黒麹、常圧蒸留。"
+    },
+    {
+      "name": "かぶと鶴見",
+      "abv": "25%",
+      "note": "しろゆたか（国産）・米麹ひのひかり（国産）、白麹、古式かぶと釜蒸留。"
+    },
+    {
+      "name": "橙華",
+      "abv": "25%",
+      "note": "ハマコマチ（国産）・米麹（国産米）、白麹、常圧蒸留。"
+    },
+    {
+      "name": "樫（KASHI）",
+      "abv": "35%",
+      "note": "麦焼酎。麦（国産）・米麹（国産）、白麹、常圧蒸留。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大石酒造 トップページ",
+      "publisher": "大石酒造",
+      "url": "https://www.oishishuzo.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "大石酒造について",
+      "publisher": "大石酒造",
+      "url": "https://www.oishishuzo.co.jp/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "大石酒造",
+      "url": "https://www.oishishuzo.co.jp/company",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "大石酒造",
+      "url": "https://www.oishishuzo.co.jp/product",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "大石酒造の公式サイトのみ。商品ページは価格・飲み方も載っているが書いていない。受賞・品評会の記述は載せていない。商品ページの一覧は取得ツールの要約を介して読んだ。熊本の「大石」（ohishi-kuma）とは別の蔵。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,146 @@
+{
+  "id": "batsugun-shuzo",
+  "name": "ばつぐん（抜群酒造）",
+  "nameEn": "Batsugun (Batsugun Shuzo)",
+  "kana": "ばつぐん ばつぐんしゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "熊本県球磨郡多良木町黒肥地1662",
+  "maker": "抜群酒造合資会社",
+  "founded": {
+    "year": 1923,
+    "what": "抜群酒造の設立（大正12年）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "ばつぐん"
+  },
+  "summary": "熊本県多良木町の抜群酒造が造る球磨焼酎の銘柄。公式サイトの商品紹介には、ばつぐん、黒麹抜群、樽抜群、熟香抜群が並んでいる。",
+  "history": "公式サイトの会社案内によると、抜群酒造合資会社の設立は大正12年で、所在地は熊本県球磨郡多良木町黒肥地。創業年は別に書かれていない。",
+  "production": "公式サイトの仕込みのページによると、こうじ米は国産米のみで、酵母はCan1を使う。一次もろみは7日間、二次もろみは10～12日間で、「ばつぐん／樽貯蔵酒」は減圧蒸留、「黒麹抜群」は常圧蒸留と書かれている。製品になるまでに計3回ろ過する。",
+  "taste": "公式サイトの商品ページは、ばつぐんを、お米と天然水だけでつくった、ソフトな味わいの球磨焼酎と紹介している。黒麹抜群は、深い味わいとコクが楽しめる常圧蒸留の本格焼酎と説明されている。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "国産米のみ（こうじ米）"
+    },
+    {
+      "key": "koji",
+      "value": "白こうじ菌",
+      "product": "ばつぐん／樽貯蔵酒"
+    },
+    {
+      "key": "koji",
+      "value": "河内製NK黒麹菌",
+      "product": "黒麹抜群"
+    },
+    {
+      "key": "yeast",
+      "value": "Can1"
+    },
+    {
+      "key": "fermentation",
+      "value": "一次もろみ7日間、二次もろみ10～12日間"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧蒸留",
+      "product": "ばつぐん／樽貯蔵酒"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "黒麹抜群"
+    },
+    {
+      "key": "filtration",
+      "value": "製品になるまで計3回ろ過（ろ過助剤は炭素とセリッシュ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "ばつぐん",
+      "abv": "25%",
+      "note": "お米と天然水だけでつくった球磨焼酎と公式サイトは説明。"
+    },
+    {
+      "name": "黒麹抜群",
+      "abv": "25%",
+      "note": "黒麹、常圧蒸留。"
+    },
+    {
+      "name": "熟香抜群",
+      "abv": "25%",
+      "note": "樽貯蔵酒。公式サイトは甘口の長期貯蔵酒と説明。"
+    },
+    {
+      "name": "樽抜群",
+      "abv": "35%",
+      "note": "長期特別貯蔵酒をブレンドした純米焼酎と記載。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "抜群酒造 トップページ",
+      "publisher": "抜群酒造",
+      "url": "https://www.batsugun-syuzou.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "抜群酒造",
+      "url": "https://www.batsugun-syuzou.com/annai.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "仕込み",
+      "publisher": "抜群酒造",
+      "url": "https://www.batsugun-syuzou.com/shikomi.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.koji",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "商品紹介（ばつぐん・黒麹抜群）",
+      "publisher": "抜群酒造",
+      "url": "https://www.batsugun-syuzou.com/shokai_batsugun.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.distillation",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "商品紹介（樽抜群・熟香抜群）",
+      "publisher": "抜群酒造",
+      "url": "https://www.batsugun-syuzou.com/shokai_taru.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "抜群酒造の公式サイトのみ（取得ツールの要約を介して読んだ）。創業年の記載は無く、設立（大正12年）のみ。「伝統の球磨焼酎」の語は載せていない。くまモン300などの終売品は載せていない。",
+  "updated": "2026-12-23"
+}

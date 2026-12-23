@@ -1,0 +1,106 @@
+{
+  "id": "ryusen-shuzo",
+  "name": "龍泉酒造の泡盛（龍泉）",
+  "nameEn": "Ryusen Shuzo",
+  "kana": "りゅうせんしゅぞうのあわもり りゅうせん",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県名護市字仲尾次222",
+  "maker": "株式会社龍泉酒造",
+  "abv": {
+    "value": "43%",
+    "product": "龍泉３年古酒"
+  },
+  "summary": "沖縄県名護市の龍泉酒造が造る泡盛の銘柄。公式サイトは、沖縄本島北部の山々から流れ出る水と老麹で本格泡盛を造っていると紹介し、ハブ酒やリキュールも並べている。",
+  "production": "公式サイトの「龍泉のこだわり」では、通常より時間をかけて製麹し、黒麹菌を米にしっかりつかせた老麹（ひねこうじ）を使うと説明している。水は沖縄本島北部の山々から流れ出る水で、古酒用の原酒は静かに熟成させ、香りと味わいが十分に開くまで待つという。",
+  "taste": "公式サイトの商品案内は、龍泉ブルーを、やわらかな口当たりで新酒の若々しさが楽しめる泡盛と紹介している。",
+  "specs": [
+    {
+      "key": "koji",
+      "value": "老麹（ひねこうじ）。黒麹菌を使い、通常より時間をかけて製麹する"
+    },
+    {
+      "key": "water",
+      "value": "沖縄本島北部の山々から流れ出る水"
+    },
+    {
+      "key": "age",
+      "value": "3年",
+      "product": "龍泉３年古酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "龍泉３年古酒",
+      "abv": "43%",
+      "age": "3年"
+    },
+    {
+      "name": "龍泉ゴールド",
+      "abv": "25%"
+    },
+    {
+      "name": "龍泉ブルー",
+      "abv": "30%",
+      "note": "新酒。青い瓶。公式サイトはやわらかな口当たりと紹介している。"
+    },
+    {
+      "name": "赤龍泉",
+      "abv": "43%"
+    },
+    {
+      "name": "シークヮーサーのお酒",
+      "abv": "10%",
+      "note": "リキュール。沖縄県産シークヮーサー100％使用と公式サイトに記載。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "龍泉酒造 トップページ",
+      "publisher": "龍泉酒造",
+      "url": "http://ryusen.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "龍泉のこだわり",
+      "publisher": "龍泉酒造",
+      "url": "https://ryusen.co.jp/?page_id=23",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.koji",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品案内",
+      "publisher": "龍泉酒造",
+      "url": "https://ryusen.co.jp/?page_id=2",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "アクセス",
+      "publisher": "龍泉酒造",
+      "url": "https://ryusen.co.jp/?page_id=25",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "龍泉酒造の公式サイトのみ。創業・設立の年は読めたページに無いので founded は null。ハブ酒・KAFUシリーズ・47度原酒 刻 は載せていない。",
+  "updated": "2026-12-23"
+}

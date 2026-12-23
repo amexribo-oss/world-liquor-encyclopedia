@@ -1,0 +1,126 @@
+{
+  "id": "nansen-kouzuma-shuzo",
+  "name": "南泉（上妻酒造）",
+  "nameEn": "Nansen (Kouzuma Shuzo)",
+  "kana": "なんせん こうづましゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県熊毛郡南種子町中之上2480",
+  "maker": "上妻酒造株式会社",
+  "founded": {
+    "year": 1926,
+    "what": "上妻酒造の創業（昭和元年、当時の南種子村で初代・上妻直志が事業を開始）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "南泉"
+  },
+  "summary": "鹿児島県種子島の南種子町にある上妻酒造が造る芋焼酎の銘柄。公式サイトは、同社を種子島焼酎を造り続けている小さな蔵と紹介し、南泉のほか、宝満、むらさき浪漫などを並べている。",
+  "history": "公式サイトの会社案内によると、創業は昭和元年（1926年）で、当時の南種子村で初代・上妻直志が事業を始めた。同サイトには「創業100周年を迎えました」との見出しがあり、100周年記念プロジェクトとして南泉開闢などが紹介されている。",
+  "production": "公式サイトの製造工程ページによると、島内の契約農家が育てた「シロサツマ」を使い、ドラム式製麹機で約40時間かけて麹を作る。一次仕込みは6日間、二次仕込みは8日間発酵させ、蒸留後は貯蔵・熟成を経て古酒とブレンドし、度数を調整して瓶詰めする。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつまいも（種子島産）、黒麹",
+      "product": "黒こうじ仕込み南泉"
+    },
+    {
+      "key": "ingredients",
+      "value": "赤米（古代米）、白麹",
+      "product": "宝満（赤米こうじ仕込み）"
+    },
+    {
+      "key": "ingredients",
+      "value": "紫いも（種子島ゴールド）、黒麹",
+      "product": "むらさき浪漫"
+    },
+    {
+      "key": "ingredients",
+      "value": "島内の契約農家が育てた「シロサツマ」"
+    },
+    {
+      "key": "koji",
+      "value": "ドラム式製麹機で約40時間かけて麹を作る"
+    },
+    {
+      "key": "fermentation",
+      "value": "一次仕込み6日間、二次仕込み8日間"
+    }
+  ],
+  "products": [
+    {
+      "name": "南泉",
+      "abv": "25%",
+      "note": "公式サイトは創業当初から守られる伝統の焼酎と説明。"
+    },
+    {
+      "name": "黒こうじ仕込み南泉",
+      "abv": "25%",
+      "note": "種子島産のさつまいもを黒麹で仕込む。"
+    },
+    {
+      "name": "宝満（赤米こうじ仕込み）",
+      "abv": "25%",
+      "note": "赤米（古代米）を白麹で仕込む。"
+    },
+    {
+      "name": "むらさき浪漫",
+      "abv": "25%",
+      "note": "紫いも（種子島ゴールド）を黒麹で仕込む。自社農園産の紫いもと記載。"
+    },
+    {
+      "name": "南泉 35%",
+      "abv": "35%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "上妻酒造 トップページ",
+      "publisher": "上妻酒造",
+      "url": "https://kouzuma-shuzou.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "上妻酒造",
+      "url": "https://kouzuma-shuzou.com/information/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "製造工程",
+      "publisher": "上妻酒造",
+      "url": "https://kouzuma-shuzou.com/process/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "上妻酒造",
+      "url": "https://kouzuma-shuzou.com/product/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "上妻酒造の公式サイトのみ（取得ツールの要約を介して読んだ）。限定商品（南泉開闢・MMX Departure など）、宇宙麹の商品、ペットボトル商品は載せていない。味わいの記述は定番商品には無かったので taste は null。「日本で初めて」の記述は載せていない。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,127 @@
+{
+  "id": "ookane-no-tsuyu-shinhira-shuzo",
+  "name": "大金の露（新平酒造）",
+  "nameEn": "Ookane no Tsuyu (Shinhira Shuzo)",
+  "kana": "おおかねのつゆ しんひらしゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県曽於郡大崎町横瀬2366番地",
+  "maker": "新平酒造株式会社",
+  "founded": {
+    "year": 1904,
+    "what": "新平酒造の創業（明治37年、初代・新平金計佐）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "大金の露"
+  },
+  "summary": "鹿児島県大崎町の新平酒造が造る芋焼酎の銘柄。公式サイトでは「大金の露」と「金計佐」の2銘柄を紹介しており、金計佐は初代当主の名にちなむと説明されている。",
+  "history": "公式サイトの会社案内によると、明治37年に初代・新平金計佐が創業した。昭和29年に二代目・新平重人、昭和52年に三代目・新平金道、平成26年に四代目・新平翼が社長に就任したと書かれている。",
+  "production": "公式サイトによると、契約農家で栽培したさつま芋のみを使い、麹は蒸した国産米に種麹をまぶして総ひのき造りの麹室で約40時間培養する。仕込みは昔ながらのかめ壷で行い、蒸留には木樽と錫蛇管を使う。仕込み水を含む全工程で、自社の取水場で汲み上げた天然水を使うと説明されている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつま芋（鹿児島県産）、米麹（国産米）",
+      "product": "大金の露"
+    },
+    {
+      "key": "ingredients",
+      "value": "さつま芋（鹿児島県産）、米麹（国産米）",
+      "product": "金計佐"
+    },
+    {
+      "key": "koji",
+      "value": "蒸した国産米に種麹をまぶし、総ひのき造りの麹室で約40時間培養"
+    },
+    {
+      "key": "fermentation",
+      "value": "かめ壷仕込み"
+    },
+    {
+      "key": "still",
+      "value": "木樽と錫蛇管",
+      "product": "金計佐"
+    },
+    {
+      "key": "water",
+      "value": "自社の取水場で汲み上げた天然水"
+    }
+  ],
+  "products": [
+    {
+      "name": "大金の露",
+      "abv": "25%",
+      "note": "さつま芋（鹿児島県産）、米麹（国産米）。公式サイトは「BRILLIANT GOLD LABEL」のラベルと説明。"
+    },
+    {
+      "name": "金計佐",
+      "abv": "25%",
+      "note": "木樽錫蛇管で蒸留。名称は初代当主「新平金計佐」にちなむと公式サイトは説明。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "新平酒造 トップページ",
+      "publisher": "新平酒造",
+      "url": "https://www.shinhira.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "ABOUT US（会社案内）",
+      "publisher": "新平酒造",
+      "url": "https://www.shinhira.co.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "ART OF SHOCHU",
+      "publisher": "新平酒造",
+      "url": "https://www.shinhira.co.jp/artofshochu/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.koji",
+        "spec.fermentation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "大金の露",
+      "publisher": "新平酒造",
+      "url": "https://www.shinhira.co.jp/ookane/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "金計佐",
+      "publisher": "新平酒造",
+      "url": "https://www.shinhira.co.jp/kingesa/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products",
+        "spec.ingredients",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "新平酒造の公式サイトのみ（取得ツールの要約を介して読んだ）。「手造り蔵」「手作業」「最高級」「ふるさと認証食品」の記述は載せていない。商品ページに味わいの記述が無いので taste は null。",
+  "updated": "2026-12-23"
+}
