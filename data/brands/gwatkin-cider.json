@@ -1,0 +1,89 @@
+{
+  "id": "gwatkin-cider",
+  "name": "ギャトキン・サイダー",
+  "nameEn": "Gwatkin Cider",
+  "kana": "ぎゃときん さいだー",
+  "type": "cider",
+  "country": "gb",
+  "area": "ヘレフォードシャー州アビー・ドア（ムーアハンプトン・パーク農場）",
+  "maker": "Gwatkin Cider",
+  "summary": "ヘレフォードシャー州アビー・ドアのムーアハンプトン・パーク農場を拠点とする、小規模な家族経営のサイダーとペリー（洋梨酒）の造り手。公式サイトでは、農場の直売所がサイダーとペリーの全商品35種を扱うとしている。",
+  "history": "公式サイトによると、ゴールデン・バレーの丘陵地にある農場は仕事場であり、家族の住まいでもある。自社のりんご果樹園と洋梨果樹園があり、サイダーとペリーに使う果実を供給している。創業年は確認できなかった。",
+  "production": "公式サイトによると、自社のりんご果樹園と洋梨果樹園の果実からサイダーとペリーを造る。ショップは商品をサイダー、フルーツサイダー、ペリー、スピリッツ、ビールに分けている。具体的な醸造工程の説明は確認できなかった。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社のりんご果樹園と洋梨果樹園の果実"
+    },
+    {
+      "key": "style",
+      "value": "サイダー、フルーツサイダー、ペリー（洋梨酒）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vintage",
+      "note": "ショップの分類はサイダー"
+    },
+    {
+      "name": "Scrumpy",
+      "note": "ショップの分類はサイダー"
+    },
+    {
+      "name": "Kingstone Black Cider",
+      "note": "ショップの分類はサイダー"
+    },
+    {
+      "name": "Golden Valley Cider",
+      "note": "ショップの分類はサイダー"
+    },
+    {
+      "name": "Squeal Pig Perry",
+      "note": "ショップの分類はペリー"
+    },
+    {
+      "name": "Rum Barrel Cider",
+      "note": "ショップの分類はサイダー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gwatkin Cider（トップページ）",
+      "publisher": "Gwatkin Cider 公式サイト",
+      "url": "https://www.gwatkincider.co.uk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Gwatkin Cider 公式サイト",
+      "url": "https://www.gwatkincider.co.uk/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Shop",
+      "publisher": "Gwatkin Cider 公式サイト",
+      "url": "https://www.gwatkincider.co.uk/shop/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページの『more than 15 varieties』と About の『35 ciders and perries』は数が異なり、数は About の表記のみ使用。ABV・品種・創業年は取得できたページに無く null。商品名は価格付きのトップページ掲載分。限定・在庫切れの商品（Wicked Cow など）は載せず。",
+  "updated": "2026-12-24"
+}

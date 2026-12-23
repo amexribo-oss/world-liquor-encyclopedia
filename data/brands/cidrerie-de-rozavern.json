@@ -1,0 +1,105 @@
+{
+  "id": "cidrerie-de-rozavern",
+  "name": "ロザヴェルン醸造所（シドルリー・ド・ロザヴェルン）",
+  "nameEn": "Cidrerie de Rozavern",
+  "kana": "ろざゔぇるん じょうぞうしょ しどるりー ど ろざゔぇるん",
+  "type": "cider",
+  "country": "fr",
+  "area": "ブルターニュ地方フィニステール県テルグリュク＝シュル＝メール（クロゾン半島地域）",
+  "maker": "Cidrerie de Rozavern",
+  "summary": "ブルターニュのフィニステール県テルグリュク＝シュル＝メールにあるシードル醸造所。公式サイトによると、約15ヘクタールの果樹園を持ち、AOP コルヌアイユのシードルのほか、ポモーやランビグなどのりんご製品を扱う。",
+  "history": "公式サイトによると、2016年にニコラ・マゾー氏とJennifer Scouarnec氏が、ミレーヌ・マゾー＝デュブルイユ氏の後を継ぎ、来訪者を迎える空間を改装した。家族に受け継がれた技法として、自然な発泡を守るとしている。",
+  "production": "公式サイトの製造工程のページによると、りんごは貯蔵して熟度を確かめ、選別・洗浄して破砕し、二重の油圧プレスで圧搾する。果汁は2000リットルのタンクに移し、8〜12℃で空気を遮断して3〜5か月発酵させる。瓶詰めの時点では発泡しておらず、瓶の中でごく軽い再発酵が起きて自然な発泡が生まれるとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "AOP Cornouaille（シードル）",
+      "product": "Cidre Finisterrae AOP Cornouaille"
+    },
+    {
+      "key": "ingredients",
+      "value": "再植樹した品種は AOC「Cornouaille」の仕様書が認めるものが中心（Guillevic、Douce Moën、Kermerrien、Rouget de Dol など）"
+    },
+    {
+      "key": "fermentation",
+      "value": "8〜12℃で空気を遮断して3〜5か月発酵。瓶内でごく軽い再発酵が起きて自然に発泡"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cidre Finisterrae AOP Cornouaille"
+    },
+    {
+      "name": "Cidre Soñj"
+    },
+    {
+      "name": "Cidre Fleur de l'Aber"
+    },
+    {
+      "name": "Pommeau de Bretagne AOC \"Etredaou\""
+    }
+  ],
+  "owners": [
+    {
+      "year": 2016,
+      "what": "ニコラ・マゾー氏とJennifer Scouarnec氏が、ミレーヌ・マゾー＝デュブルイユ氏の後を継ぎ、経営を担う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cidrerie de Rozavern（トップページ）",
+      "publisher": "Cidrerie de Rozavern 公式サイト",
+      "url": "https://rozavern.fr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "La Cidrerie de Rozavern",
+      "publisher": "Cidrerie de Rozavern 公式サイト",
+      "url": "https://www.rozavern.fr/La-Cidrerie-de-Rozavern.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Le verger",
+      "publisher": "Cidrerie de Rozavern 公式サイト",
+      "url": "https://www.rozavern.fr/Verger.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "La cidrerie（製造工程）",
+      "publisher": "Cidrerie de Rozavern 公式サイト",
+      "url": "https://www.rozavern.fr/Cidrerie.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Produits",
+      "publisher": "Cidrerie de Rozavern 公式サイト",
+      "url": "https://www.rozavern.fr/-Produits-.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "創業年・ABV は出典に無し。有機認証はページに明記が無く書かず（パートナーのロゴのみ）。ランビグは掲載時に一時在庫切れ、Blanche・Aod・Poiré Loar も在庫切れ/近日発売のため products から除外。",
+  "updated": "2026-12-24"
+}

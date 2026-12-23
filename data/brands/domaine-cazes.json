@@ -1,0 +1,84 @@
+{
+  "id": "domaine-cazes",
+  "name": "ドメーヌ・カーズ（メゾン・カーズ）",
+  "nameEn": "Domaine Cazes (Maison Cazes)",
+  "kana": "どめーぬ かーず めぞん かーず",
+  "type": "fortified-wine",
+  "country": "fr",
+  "area": "ルシヨン地方リヴザルト（Rivesaltes）",
+  "maker": "Maison Cazes",
+  "founded": {
+    "year": 1895,
+    "what": "ミシェル・カーズ（Michel Cazes）によるメゾン・カーズの創業"
+  },
+  "summary": "ルシヨン地方リヴザルトに拠点を置くワイン生産者。公式サイトによると、天然甘口ワイン（vins doux naturels）の Rivesaltes Aimé Cazes のほか、辛口ワインも造る。畑は220ヘクタール（2022年の記述）。",
+  "history": "公式サイトによると、1895年にミシェル・カーズが創業し、1955年に初めて「Cazes」の名のボトルが登場した。1971年にエメ（Aimé）の息子アンドレとベルナールが経営を引き継ぎ、1997年に有機・ビオディナミ農法へ転換した。2005年には農園全体が AB（有機）とビオディナミの認証を取得した。",
+  "production": "公式サイトによると、Rivesaltes Aimé Cazes は「百年を超える大樽（foudres）」で熟成すると紹介されている。畑はビオディナミ農法で、粘土石灰質の土壌と説明するページもある。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Rivesaltes（Vins Doux Naturels）",
+      "product": "Rivesaltes Aimé Cazes"
+    },
+    {
+      "key": "cask",
+      "value": "百年を超える大樽（foudres centenaires）での熟成",
+      "product": "Rivesaltes Aimé Cazes"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rivesaltes Aimé Cazes",
+      "note": "天然甘口ワイン。1963年に誕生し、ヴィンテージとして1963、1973、1975、1976、1978、1980が掲載されていた"
+    },
+    {
+      "name": "Cuvée Aimé Cazes 1978",
+      "note": "公式サイトのトップページで紹介されている商品"
+    },
+    {
+      "name": "Le Credo",
+      "note": "Côtes du Roussillon Villages の辛口ワイン。Syrah、Grenache、Mourvèdre を使用"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine Cazes（トップページ）",
+      "publisher": "Domaine Cazes 公式サイト",
+      "url": "https://www.cazes-rivesaltes.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Historique",
+      "publisher": "Domaine Cazes 公式サイト",
+      "url": "https://www.cazes-rivesaltes.com/historique/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Grands vins",
+      "publisher": "Domaine Cazes 公式サイト",
+      "url": "https://www.cazes-rivesaltes.com/grands-vins/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.appellation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "ABV・使用品種（Rivesaltes）は出典に無し。Cuvée Aimé Cazes 1978 はトップページに『古いオーク樽で22年』、グランヴァンのページに Rivesaltes Aimé Cazes『30年熟成』の語があり数字が食い違うため、熟成年数は書かず。味わいの語句（rancio など）は商品との対応が確認できず taste は null。2012年の Les Clos de Paulilles 取得は主語が明確でなく owners に入れず。受賞メダル数は書かず。",
+  "updated": "2026-12-24"
+}

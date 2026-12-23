@@ -1,0 +1,95 @@
+{
+  "id": "cantine-pellegrino",
+  "name": "カンティーネ・ペレグリーノ",
+  "nameEn": "Cantine Pellegrino",
+  "kana": "かんてぃーね ぺれぐりーの",
+  "type": "fortified-wine",
+  "country": "it",
+  "area": "シチリア島マルサラ（トラーパニ県）",
+  "maker": "Carlo Pellegrino & C.",
+  "founded": {
+    "year": 1880,
+    "what": "公証人パオロ・ペレグリーノによるカンティーナの創業"
+  },
+  "summary": "シチリア島マルサラのワイナリー。公式サイトによると、マルサラ・ワインを造り、ペレグリーノ家は6代目にあたる。1992年にパンテッレリーア島へ進出している。",
+  "history": "公式サイトによると、1880年に公証人のパオロ・ペレグリーノが、情熱からブドウ栽培を営む立場でカンティーナを創業した。1992年にパンテッレリーア島に進出し、現在はペレグリーノ家の6代目が事業を率いている。",
+  "production": "公式サイトによると、マルサラの原料として、グリッロ、インゾリア、カタッラット、ネロ・ダーヴォラを、気候の恩恵が強い海岸沿いの畑で栽培する。熟成は歴史的な酒蔵（Cantine Storiche）で、フランス産オーク樽を使い、焙煎度の高い樽でバニラのような香りが際立つとしている。",
+  "publicNote": "公式サイトのマルサラのページには、酒精強化についての記述を確認できなかった。分類は、既存のマルサラの項目（フローリオ）に合わせて酒精強化ワインとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "マルサラ"
+    },
+    {
+      "key": "grapes",
+      "value": "グリッロ、インゾリア、カタッラット、ネロ・ダーヴォラ"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽（焙煎度の高い樽を使うと説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vergine Soleras",
+      "note": "辛口でスパイスの香りと紹介"
+    },
+    {
+      "name": "Vergine Riserva",
+      "note": "辛口でスパイスの香りと紹介"
+    },
+    {
+      "name": "Old John",
+      "note": "Superiore Riserva。アンバー色でセミドライ"
+    },
+    {
+      "name": "Uncle Joseph",
+      "note": "Superiore。ルビー色で甘口"
+    },
+    {
+      "name": "BIP Benjamin",
+      "note": "Superiore Riserva。ゴールド色で甘口"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cantine Pellegrino（トップページ）",
+      "publisher": "Cantine Pellegrino 公式サイト",
+      "url": "https://www.carlopellegrino.it/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "La famiglia",
+      "publisher": "Cantine Pellegrino 公式サイト",
+      "url": "https://www.carlopellegrino.it/famiglia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Marsala",
+      "publisher": "Cantine Pellegrino 公式サイト",
+      "url": "https://www.carlopellegrino.it/territorio/marsala/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "publicNote",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "ABV は出典に無し。製品表の年（2000、1998 など）の意味が不明なため products に書かず。Single Barrel N°018 は受賞に関する記事のため載せず。創業年はトップページの『Dal 1880』とマルサラ・家族のページで一致。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "bodegas-toro-albala",
+  "name": "ボデガス・トロ・アルバラ",
+  "nameEn": "Bodegas Toro Albalá",
+  "kana": "ぼでがす とろ あるばら",
+  "type": "wine",
+  "country": "es",
+  "area": "コルドバ県アギラール・デ・ラ・フロンテーラ（D.O.P. Montilla-Moriles）",
+  "maker": "Bodegas Toro Albalá",
+  "founded": {
+    "year": 1922,
+    "what": "「Bodegas Toro Albalá」が誕生した年（旧発電所を取得してワイナリーを移した年）"
+  },
+  "summary": "コルドバ県アギラール・デ・ラ・フロンテーラにある、D.O.P. Montilla-Moriles の家族経営のワイナリー。公式サイトによると、ヴィンテージ（añadas）ごとのワインとワインビネガーを造る。",
+  "history": "公式サイトによると、1844年に一族がアギラール・デ・ラ・フロンテーラの城の麓にある旧製粉所で小さなワイナリーを始めた。それから何世代か後の1922年にホセ・マリア・トロ・アルバラが町の旧発電所を取得して移し、この年に「Bodegas Toro Albalá」が誕生した。1960年代にはアントニオ・サンチェスが加わり、ヴィンテージ（añadas）の制度を導入した。",
+  "production": "公式サイトによると、ペドロ・ヒメネスを辛口ワインと甘口ワインの両方に使い、産地は石灰質のアルバリサ土壌が特徴とされる。ヴィンテージごとに選別して保存し、長期熟成させる。モリレスの施設では、古いヴィンテージのワイン、フィノ、ワインビネガーを熟成させ、オーク樽（botas）は1,000本以上ある。",
+  "publicNote": "モンティーリャ・モリレスのワインを造る生産者。公式サイトには酒精強化についての記述を確認できなかったため、分類は酒精強化ワインではなくワインとしている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "D.O.P. Montilla-Moriles"
+    },
+    {
+      "key": "grapes",
+      "value": "ペドロ・ヒメネス（辛口と甘口の両方に使用）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽（botas de roble）。モリレスの施設に1,000本以上"
+    },
+    {
+      "key": "age",
+      "value": "ヴィンテージ（añadas）ごとに選別・保存し、長期熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Don PX 2004"
+    },
+    {
+      "name": "Don PX Convento Selección 1946"
+    },
+    {
+      "name": "Fino Eléctrico 5 años"
+    },
+    {
+      "name": "Gran Reserva al Pedro Ximénez Special Chef"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Toro Albalá（トップページ）",
+      "publisher": "Bodegas Toro Albalá 公式サイト",
+      "url": "https://www.toroalbala.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Nuestra historia",
+      "publisher": "Bodegas Toro Albalá 公式サイト",
+      "url": "https://www.toroalbala.com/pages/nuestra-historia",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "publicNote",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "創業年は公式サイトのトップに『1844年から』と『1922年』の両方の表示があり、歴史ページで両方の出来事が説明されているため、founded は1922（Bodegas Toro Albalá の誕生）とし、1844年は history に書いた。価格・Parker の点数・『スペイン初』の主張は書かず。商品ページ（collections/don-px）は429で取得できず。ABV はページに無し。",
+  "updated": "2026-12-24"
+}

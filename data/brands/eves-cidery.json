@@ -1,0 +1,60 @@
+{
+  "id": "eves-cidery",
+  "name": "イヴズ・サイダリー",
+  "nameEn": "Eve's Cidery",
+  "kana": "いゔず さいだりー",
+  "type": "cider",
+  "country": "us",
+  "area": "ニューヨーク州ヴァン・エッテン（フィンガー・レイクス南部）",
+  "maker": "Eve's Cidery",
+  "founded": {
+    "year": 2001,
+    "what": "公式サイトが、ジェームズとオータムが Eve's Cidery を始めたとする年"
+  },
+  "summary": "ニューヨーク州ヴァン・エッテンにある、小さな家族経営の農場のシードル醸造所。公式サイトによると、自社栽培の有機果実、野生採集のりんごと洋梨、近隣農場の果実を原料に、自然発酵のシードルを造る。",
+  "history": "公式サイトによると、2001年にジェームズ（James）とオータム（Autumn）が、ジェームズの摘み取り用（u-pick）果樹園のりんごを使って Eve's Cidery を始めた。ジェームズは6代目の果樹栽培者とされる。その後、シードル用のりんご栽培だけを行う体制になったと説明している。",
+  "production": "公式サイトによると、果樹園は Newfield（12エーカー、ジェームズが1980年代に植樹）と Van Etten の2か所にあり、どちらも有機栽培のりんごを育てる。伝統的製法（Traditional Method）のシードルを造るとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社栽培の有機果実、野生採集のりんごと洋梨、近隣農場の果実"
+    },
+    {
+      "key": "style",
+      "value": "伝統的製法（Traditional Method）のシードル"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵（naturally fermented）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eve's Cidery（トップページ）",
+      "publisher": "Eve's Cidery 公式サイト",
+      "url": "https://www.evescidery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "People & Place",
+      "publisher": "Eve's Cidery 公式サイト",
+      "url": "https://www.evescidery.com/place/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "商品名・ABV・品種名は公式サイトの取得できたページ（トップ、Our Cider、People & Place、Pair & Serve）に書かれておらず、products は空にした。アイスシードルが写真にあるが画像情報のみで書かず。",
+  "updated": "2026-12-24"
+}

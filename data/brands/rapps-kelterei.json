@@ -1,0 +1,73 @@
+{
+  "id": "rapps-kelterei",
+  "name": "ラップス（Rapp's Kelterei）",
+  "nameEn": "Rapp's Kelterei",
+  "kana": "らっぷす けるたらい",
+  "type": "cider",
+  "country": "de",
+  "area": "ヘッセン州（ヴェッテラウ地方）",
+  "maker": "Rapp's Kelterei",
+  "summary": "ヘッセン州のヴェッテラウ地方にある果汁・りんご酒（Apfelwein）の製造会社（Kelterei）。公式サイトはジュース、ネクター、ショルレ、りんご酒、季節商品を製品群とし、りんご酒には Meisterschoppen や No. 1 Speyerling がある。",
+  "history": "公式サイトによると、製品づくりは「ほぼ100年」続いている。創業年は確認できなかった。りんご酒のページでは、りんご酒を「ヘッセンの国民的な飲み物」と紹介している。",
+  "production": "公式サイトによると、原料を慎重に選び、納入業者を選んで品質管理を続けるとしている。ミツバチ、高幹果樹園（Streuobstwiese）、Kelterobstwiese などの取り組みも紹介しているが、具体的な醸造工程の説明は確認できなかった。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Apfelwein（りんご酒）。公式サイトは「ヘッセンの国民的な飲み物」と紹介"
+    }
+  ],
+  "products": [
+    {
+      "name": "Meisterschoppen",
+      "note": "公式サイトのりんご酒のページに掲載"
+    },
+    {
+      "name": "No. 1 Speyerling",
+      "note": "公式サイトのりんご酒のページに掲載"
+    },
+    {
+      "name": "No. 1 Apfelwein alkoholfrei",
+      "note": "名称に「alkoholfrei」とあり、ノンアルコールのりんご酒と読める"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rapp's Kelterei（トップページ）",
+      "publisher": "Rapp's Kelterei 公式サイト",
+      "url": "https://www.rapps.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Apfelweine",
+      "publisher": "Rapp's Kelterei 公式サイト",
+      "url": "https://www.rapps.de/sortiment/apfelweine/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Werte",
+      "publisher": "Rapp's Kelterei 公式サイト",
+      "url": "https://www.rapps.de/werte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "『ヘッセン州で1位』『市場リーダー』『認知度80%』などの自称は書かず。ABV・原料品種・創業年は出典に無し。親会社などの所有関係は取得できたページに無く書かず。",
+  "updated": "2026-12-24"
+}

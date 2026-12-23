@@ -1,0 +1,67 @@
+{
+  "id": "petritegi",
+  "name": "ペトリテギ",
+  "nameEn": "Petritegi",
+  "kana": "ぺとりてぎ",
+  "type": "cider",
+  "country": "es",
+  "area": "ギプスコア県アスティガラガ（サン・セバスティアンから約5km）",
+  "maker": "Petritegi",
+  "summary": "ギプスコア県アスティガラガにあるシードル醸造所兼シードル酒場（sidrería）。公式サイトによると、シードル造りを5世代にわたって担ってきた家族で、約25品種のりんごを使う。",
+  "history": "公式サイトによると、家族は100年以上にわたり天然シードル（sidra natural）を造り、販売してきた。当初は木製の搾り場でシードルを造り、家庭用のほか、ギプスコア県の漁船団への供給、個人への販売、シードル酒場での提供も行っていた。祖父のペドロ・オタニョ（Pedro Otaño）が、現在のシードル酒場の基礎を築いた人物とされる。",
+  "production": "公式サイトによると、約25品種のりんごを使い、酸味・タンニン・甘みのある品種を、品種ごとの成分分析に基づいて配合する。圧搾は低圧で行い、発酵は10〜14℃で、低温ほど香りが豊かになると説明している。瓶詰めは配管を窒素で不活性化して酸素を除き、低温で行う。",
+  "publicNote": "公式サイトは「500周年（500 Aniversario）」を掲げているが、創業年そのものは明記されていないため、創業年は載せていない。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "約25品種のりんご（moko、urtebi txiki、urtebi haundi など）"
+    },
+    {
+      "key": "fermentation",
+      "value": "10〜14℃で発酵（低温ほど香りが豊か）"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過（sin filtrar）",
+      "product": "Nueva Petritegi 0,0 sin filtrar"
+    }
+  ],
+  "products": [
+    {
+      "name": "Nueva Petritegi 0,0 sin filtrar",
+      "note": "公式サイトが新商品として紹介する無濾過のシードル。名称の「0,0」からノンアルコールと読めるが、度数の記載は確認できなかった"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Petritegi（トップページ）",
+      "publisher": "Petritegi 公式サイト",
+      "url": "https://www.petritegi.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.filtration",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Bodega（Petritegi）",
+      "publisher": "Petritegi 公式サイト",
+      "url": "https://www.petritegi.com/es/petritegi",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "創業年は公式サイトに明記がなく null。ABV・樽の記述なし。保存の飲用温度はページにより異なるため書かず。",
+  "updated": "2026-12-24"
+}

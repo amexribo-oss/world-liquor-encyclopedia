@@ -1,0 +1,113 @@
+{
+  "id": "perrys-cider",
+  "name": "ペリーズ・サイダー",
+  "nameEn": "Perry's Cider",
+  "kana": "ぺりーず さいだー",
+  "type": "cider",
+  "country": "gb",
+  "area": "サマセット州イルミンスター（ダウリッシュ・ウェイク）",
+  "maker": "Perry's Cider",
+  "founded": {
+    "year": 1920,
+    "what": "公式サイトが事業を始めたとする年（鍛冶屋の副業として開始）"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Barn Owl"
+  },
+  "summary": "サマセット州ダウリッシュ・ウェイクの農場に拠点を置くサイダーの造り手。公式サイトによると、自社の果樹園で育てたりんごを使い、圧搾から瓶詰め・樽詰めまでを敷地内で行う。",
+  "history": "公式サイトによると、1920年にウィリアム・チャーチル（William Churchill）が鍛冶屋の副業として事業を始め、その建物は現在、会社の事務所になっている。農場は創業の地でもあるとしている。",
+  "production": "公式サイトによると、ビタースウィート種とビターシャープ種のりんごだけを使い、圧搾・発酵・熟成・ブレンド・瓶詰め・樽詰めをすべて敷地内で行う。自然発酵、小ロットの手法、野生酵母、果汁100%で、ろ過はせず、濃縮果汁・香料・着色料は加えないと説明している。",
+  "taste": "公式サイトの商品ページは、Barn Owl を爽やかで飲みやすいサイダー、Grey Heron を若々しくフルーティーな甘口、Vintage を柔らかくバランスのとれた中口でバニラのほのかな香りがあると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ビタースウィート種とビターシャープ種のりんごのみを使用"
+    },
+    {
+      "key": "ingredients",
+      "value": "Redstreak、Dabinett（単一果樹園産のりんご）",
+      "product": "Grey Heron"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵、小ロットの手法"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過をしない（unfiltered）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Puffin",
+      "abv": "4.8%",
+      "note": "辛口でフルボディと紹介。500ml瓶"
+    },
+    {
+      "name": "Barn Owl",
+      "abv": "4.5%",
+      "note": "爽やかで飲みやすいサイダーと紹介。500ml瓶ほか"
+    },
+    {
+      "name": "Grey Heron",
+      "abv": "4.5%",
+      "note": "Redstreak と Dabinett を使った若々しくフルーティーな甘口と紹介"
+    },
+    {
+      "name": "Vintage",
+      "abv": "6.2%",
+      "note": "柔らかくバランスのとれた中口で、バニラのほのかな香りと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Perry's Cider（トップページ）",
+      "publisher": "Perry's Cider 公式サイト",
+      "url": "https://www.perryscider.co.uk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Perry's Cider 公式サイト",
+      "url": "https://www.perryscider.co.uk/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Our Core Ciders",
+      "publisher": "Perry's Cider 公式サイト",
+      "url": "https://www.perryscider.co.uk/our-core-ciders/c2",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（18歳以上）の表示があったが回答せず、本文は取得できた。「最も評価される」などの自称・受賞の記述、輸出国数は書かず。サイトのトップは『自社の果樹園でりんごを栽培』と『りんごの調達はサマセット内』の両方の表現があるため、産地はサマセットとだけ書いた。",
+  "updated": "2026-12-24"
+}
