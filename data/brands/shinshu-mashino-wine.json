@@ -1,0 +1,99 @@
+{
+  "id": "shinshu-mashino-wine",
+  "name": "信州まし野ワイン",
+  "nameEn": "Shinshu Mashino Wine",
+  "kana": "しんしゅうましのわいん",
+  "type": "wine",
+  "country": "jp",
+  "area": "長野県下伊那郡松川町大島",
+  "maker": "信州まし野ワイン株式会社",
+  "founded": {
+    "year": 1991,
+    "what": "信州まし野ワイン株式会社の設立（会社概要・コンセプトの「平成3年」設立）"
+  },
+  "summary": "長野県下伊那郡松川町のワイナリー。公式サイトによると、周辺で収穫された果実（りんご、ぶどう、梨、梅など）をジュースとワインに加工し、少量の果実からの委託加工も行っている。",
+  "history": "公式サイトのコンセプトによると、平成3年に地域の果実のジュース加工と販売を主な業務として信州まし野ワイン株式会社を設立した。2018年にはブランデー蒸留器を備えた果実酒・蒸留酒の新工場「ピオニエ蒸留・醸造所」が完成したと案内している。",
+  "production": "公式サイトによると、原料は自社農園の果実と、その年の収穫量に応じて近隣の農業者が生産した果実。りんごは品種ごとに搾り、ヤマブドウや信濃リースリングなど単一品種のワインのほか、シードルやポワレ、蒸留酒も手がける。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ヤマブドウ、信濃リースリング（単一品種のワインの例として公式サイトに記載）"
+    },
+    {
+      "key": "ingredients",
+      "value": "りんごは主に生食用として人気の高い6品種を選び、それぞれの個性を出す製造法を開発中（MASHINOりんごワインシリーズ）",
+      "product": "MASHINO りんごワイン"
+    }
+  ],
+  "products": [
+    {
+      "name": "MASHINO りんごワイン",
+      "abv": null,
+      "note": "2023年6月20日に新発売と公式サイトに記載。500ml"
+    },
+    {
+      "name": "ヤマブドウのワイン",
+      "abv": null,
+      "note": "単一品種にこだわった長野県産ワインの例として記載"
+    },
+    {
+      "name": "信濃リースリングのワイン",
+      "abv": null,
+      "note": "同上"
+    },
+    {
+      "name": "シードル",
+      "abv": null,
+      "note": "南信州のりんごを使ったもの"
+    }
+  ],
+  "sources": [
+    {
+      "title": "コンセプト",
+      "publisher": "信州まし野ワイン株式会社",
+      "url": "https://www.mashinowine.com/concept.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "spec.grapes",
+        "products"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "信州まし野ワイン株式会社",
+      "url": "https://www.mashinowine.com/company.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "トップページ",
+      "publisher": "信州まし野ワイン株式会社",
+      "url": "https://www.mashinowine.com/index.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "ワイナリーからのお知らせ",
+      "publisher": "信州まし野ワイン株式会社",
+      "url": "https://www.mashinowine.com/recruit.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトは http/https 両対応。商品紹介ページ(itemlist)の本文は取得できず、商品はコンセプトとトップページの記載のみ。標高の記載がページ間（700m以上／750m超）で異なるため載せず。価格は載せず。",
+  "updated": "2026-12-23"
+}

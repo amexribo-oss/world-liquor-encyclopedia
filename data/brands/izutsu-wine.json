@@ -1,0 +1,139 @@
+{
+  "id": "izutsu-wine",
+  "name": "井筒ワイン",
+  "nameEn": "Izutsu Wine",
+  "kana": "いづつわいん",
+  "type": "wine",
+  "country": "jp",
+  "area": "長野県塩尻市（桔梗ヶ原）",
+  "maker": "株式会社井筒ワイン",
+  "founded": {
+    "year": 1933,
+    "what": "井筒屋葡萄酒醸造所の創業（会社概要の「創業」。株式会社の設立は1984年）"
+  },
+  "abv": {
+    "value": "12度",
+    "product": "井筒ワイン スタンダード"
+  },
+  "summary": "長野県塩尻市の桔梗ヶ原にあるワイナリー。会社概要によると創業は1933年で、自社葡萄園約8ha（塩尻市）と契約葡萄園約40ha（塩尻市・松本市）を持つ。",
+  "history": "公式サイトの会社概要によると、1927年に井筒屋農園が醸造部門を開業し、1933年に井筒屋葡萄酒醸造所を創業した。2002年に長野県原産地呼称管理制度が施行されると認定取得に取り組み、「井筒ワインNAC」シリーズを発売した。",
+  "production": "公式サイトによると、標高700メートルの桔梗ヶ原に、日本独特の棚仕立てとヨーロッパ本来の垣根仕立ての両方のブドウ園が広がる。コンコード、ナイヤガラといった地元の品種のほか、メルローなどヨーロッパ系品種も醸造し、ゴールドとシャトーイヅツは地下倉のオーク樽で長期貯蔵熟成する。",
+  "taste": "公式サイトは、スタンダードを、桔梗ヶ原で古くから親しまれてきた品種を醸造した、葡萄そのままの味わいが広がるフルーティーなワインと紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "長野県原産地呼称管理制度（NAC）の認定を取得した「井筒ワインNAC」シリーズ",
+      "product": "井筒ワインNACシリーズ"
+    },
+    {
+      "key": "grapes",
+      "value": "赤：コンコード／白：ナイヤガラ",
+      "product": "スタンダード"
+    },
+    {
+      "key": "grapes",
+      "value": "赤：メルロー75％＋ドルンフェルダー25%",
+      "product": "信州（赤）"
+    },
+    {
+      "key": "grapes",
+      "value": "白：シャルドネ",
+      "product": "ゴールド"
+    },
+    {
+      "key": "grapes",
+      "value": "赤：メルロー",
+      "product": "シャトーイヅツ"
+    },
+    {
+      "key": "cask",
+      "value": "醸造後、地下倉のオーク新樽で長期貯蔵熟成",
+      "product": "シャトーイヅツ"
+    },
+    {
+      "key": "cask",
+      "value": "醸造後、地下倉のオーク樽で長期貯蔵熟成",
+      "product": "ゴールド"
+    }
+  ],
+  "products": [
+    {
+      "name": "スタンダード",
+      "abv": "12度",
+      "note": "赤はコンコード、白はナイヤガラ、ロゼはナイヤガラとコンコード"
+    },
+    {
+      "name": "信州",
+      "abv": "12度",
+      "note": "赤はメルロー75％＋ドルンフェルダー25%、白はケルナー＋セイヴヴィラール"
+    },
+    {
+      "name": "ゴールド",
+      "abv": "12度",
+      "note": "赤はメルロー、白はシャルドネ。地下倉のオーク樽で長期貯蔵熟成"
+    },
+    {
+      "name": "シャトーイヅツ",
+      "abv": "12度",
+      "note": "メルロー。地下倉のオーク新樽で長期貯蔵熟成"
+    },
+    {
+      "name": "デザート",
+      "abv": "16度",
+      "note": "赤はコンコード、白はナイヤガラの極甘"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "株式会社井筒ワイン",
+      "url": "http://www.izutsuwine.co.jp/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "summary",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "井筒ワインの主な製品",
+      "publisher": "株式会社井筒ワイン",
+      "url": "http://www.izutsuwine.co.jp/about/product.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "taste",
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "ワイナリーのご案内",
+      "publisher": "株式会社井筒ワイン",
+      "url": "http://www.izutsuwine.co.jp/winery/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "area",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "井筒ワインについて",
+      "publisher": "株式会社井筒ワイン",
+      "url": "http://www.izutsuwine.co.jp/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは http のみ（https 不可）。会社概要に国際ワインコンクールの受賞の記載があるが載せず。サイト内に「最高級」など評価語があるが使わず。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "uehara-shuzo-itoman",
+  "name": "上原酒造（南都 神泉）",
+  "nameEn": "Uehara Shuzo (Nanto Shinsen)",
+  "kana": "うえはらしゅぞう なんとしんせん",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県糸満市字座波",
+  "maker": "上原酒造株式会社",
+  "founded": {
+    "year": 1947,
+    "what": "上原酒造所の創業（公式サイトの沿革。会社設立は2008年）"
+  },
+  "summary": "沖縄県糸満市座波の泡盛蔵。公式サイトによると1947年に上原酒造所として創業し、2015年からの休眠を経て2021年に泡盛造りを再開した。代表銘柄は「南都 神泉」。",
+  "history": "公式サイトの沿革によると、1947年に上原酒造所が創業し、1994年に電子技法を用いた泡盛製造を始めた。2008年3月に上原酒造株式会社を設立し、2021年2月に株式会社南都へ事業承継した。",
+  "production": "公式サイトによると、電子技法（マイナスイオン技法）として酒造所内の12箇所に備長炭約200kgを埋設し、イオン水のシャワーで原料米と水を還元・活性化させる。沖縄県酒造組合の紹介では、創業当初から酒造所近辺の井戸水を使った酒造りをしているという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "創業当初から酒造所近辺の井戸水を使用（沖縄県酒造組合の紹介）"
+    },
+    {
+      "key": "filtration",
+      "value": "備長炭約200kgを酒造所内12箇所に埋設し、天井からイオン水のシャワーで原料米と水を還元する「電子技法（マイナスイオン技法）」を1994年から採用（公式サイトの説明）"
+    },
+    {
+      "key": "age",
+      "value": "蔵に貯蔵していた7〜8年ものの原酒3種類をブレンドした数量限定の古酒",
+      "product": "南都 神泉プレミアム"
+    }
+  ],
+  "products": [
+    {
+      "name": "南都 神泉",
+      "abv": null,
+      "note": "代表銘柄。酒造所裏手の湧水「ンブガー」の水源への感謝から名付けたと公式サイトに記載"
+    },
+    {
+      "name": "地酒泡盛「糸満」",
+      "abv": null,
+      "note": "糸満市の酒造所として、地元への想いを込めて命名した泡盛と公式サイトに記載"
+    },
+    {
+      "name": "南都 神泉プレミアム",
+      "abv": null,
+      "note": "数量限定の古酒（7〜8年ものの原酒3種類のブレンド）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2021,
+      "what": "上原酒造株式会社が株式会社南都へ事業承継した（公式サイトの沿革）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "上原酒造について",
+      "publisher": "上原酒造株式会社",
+      "url": "https://www.awamori-sinsen.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "area",
+        "owners"
+      ]
+    },
+    {
+      "title": "電子技法について",
+      "publisher": "上原酒造株式会社",
+      "url": "https://www.awamori-sinsen.com/technique/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "上原酒造（トップページ）",
+      "publisher": "上原酒造株式会社",
+      "url": "https://www.awamori-sinsen.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "南都 神泉プレミアム",
+      "publisher": "上原酒造株式会社",
+      "url": "https://www.awamori-sinsen.com/shinsen_premium/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "上原酒造株式会社（酒造所一覧）",
+      "publisher": "沖縄県酒造組合",
+      "url": "https://okinawa-awamori.or.jp/distilleries/uehara/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "area",
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ＋沖縄県酒造組合。公式サイトの受賞歴、「県内最古」系の表現、電子技法の健康・二日酔いに関する宣伝文は載せず。spec.filtration は便宜上のキー（水・原料米の還元処理の説明）。度数は未掲載のため null。",
+  "updated": "2026-12-23"
+}

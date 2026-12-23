@@ -1,0 +1,100 @@
+{
+  "id": "le-cinq-winery",
+  "name": "ルサンクワイナリー",
+  "nameEn": "Le CINQ Winery",
+  "kana": "るさんくわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "新潟県新潟市西蒲区角田浜",
+  "maker": "ルサンクワイナリー",
+  "summary": "新潟市西蒲区の角田浜にあるワイナリー。公式サイトは「トラディショナルでエレガント」をモットーに、テロワールや品種の特徴を生かした、香り高くやさしい味わいのワインを追求していると説明している。",
+  "production": "公式サイトのワインリストによると、デラウェアやセイベル、ミュラー・トゥルガウ、マスカット・ベーリーA、メルロー、シラー、ピノ・ノワールのワインがある。マスカット・ベーリーAの一部とシラーはフレンチオーク樽で熟成し、ピノ・ノワールは樽に入れず瓶詰めしたと記載されている。",
+  "taste": "公式サイトは、2024年のメルローを華やかな香りと新鮮な果実味のあるワイン、2023年のシラーをスパイシーな香りとカシスを想わせる果実味のワインと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "新潟県弥彦村産のマスカット・ベーリーA（ロゼ）",
+      "product": "2024 マスカット・ベーリーA"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオーク樽で熟成",
+      "product": "2023 シラー"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオーク樽で熟成",
+      "product": "2022 マスカット・ベーリーA"
+    },
+    {
+      "key": "grapes",
+      "value": "自社栽培のピノ・ノワール。樽に入れずに瓶詰め",
+      "product": "2024 ピノ・ノワール"
+    }
+  ],
+  "products": [
+    {
+      "name": "2024 メルロー",
+      "abv": null,
+      "note": "750ml。公式サイトは華やかな香りと新鮮な果実味と紹介"
+    },
+    {
+      "name": "2023 シラー",
+      "abv": null,
+      "note": "750ml。フレンチオーク樽熟成"
+    },
+    {
+      "name": "2024 ピノ・ノワール",
+      "abv": null,
+      "note": "750ml。自社栽培、樽に入れずに瓶詰め"
+    },
+    {
+      "name": "2024 デラウェア",
+      "abv": null,
+      "note": "750ml。やや辛口の白ワインと公式サイトに記載"
+    },
+    {
+      "name": "2023 セイベル&ミュラー・トゥルガウ",
+      "abv": null,
+      "note": "750ml。オレンジワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Le CINQ Winery（トップページ）",
+      "publisher": "ルサンクワイナリー",
+      "url": "https://lecinqwinery.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "COMPANY",
+      "publisher": "ルサンクワイナリー",
+      "url": "https://lecinqwinery.com/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "WINE LIST",
+      "publisher": "ルサンクワイナリー",
+      "url": "https://lecinqwinery.com/free/wine",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（グーペ製）。創業年・沿革は掲載がなく founded・history は null。ワインはヴィンテージ別の商品で、掲載時点（2026年12月）のリスト。価格は載せず。「品質の高い」は事業目的の文言のため載せず。",
+  "updated": "2026-12-23"
+}

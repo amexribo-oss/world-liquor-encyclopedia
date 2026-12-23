@@ -1,0 +1,115 @@
+{
+  "id": "oyama-jinshichi-shoten",
+  "name": "大山甚七商店（薩摩の誉・甚七）",
+  "nameEn": "Oyama Jinshichi Shoten",
+  "kana": "おおやまじんしちしょうてん",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県指宿市宮ヶ浜",
+  "maker": "有限会社大山甚七商店",
+  "founded": {
+    "year": 1875,
+    "what": "芋焼酎の蔵元としての創業（公式サイトの「明治八年…創業」）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "薩摩の誉 白麹"
+  },
+  "summary": "薩摩半島の最南端、鹿児島県指宿市宮ヶ浜の芋焼酎蔵。公式サイトによると明治八年（1875年）に芋焼酎の蔵元として創業し、「薩摩の誉」「甚七」「問わず語らず名も無き焼酎」を造る。",
+  "history": "公式サイトによると、前身は初代・大山甚七の大山呉服店で、呉服と布団の傍ら「富久泉」という芋焼酎を造っていた。明治八年に芋焼酎の蔵元として創業し、四代目甚七が考案した「薩摩の誉」を造っている。",
+  "production": "公式サイトによると、蔵の地下水を仕込水に使い、薩摩の誉 白麹の原材料はさつま芋（黄金千貫）と米麹で、かめ壺仕込み。2011年のスペースシャトル・エンデバー号最終フライトに積まれた酵母と麹菌のうち、指宿市の今和泉島津家別邸跡地の土から分離した「篤姫酵母」を扱っている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつま芋（黄金千貫）・米麹",
+      "product": "薩摩の誉 白麹"
+    },
+    {
+      "key": "water",
+      "value": "蔵の地下水を仕込水に使用"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "薩摩の誉 白麹"
+    },
+    {
+      "key": "yeast",
+      "value": "篤姫酵母（今和泉島津家別邸跡地の土から分離。同商店のページでは「天翔宙」に使用と紹介）"
+    }
+  ],
+  "products": [
+    {
+      "name": "薩摩の誉（白麹）",
+      "abv": "25%",
+      "note": "さつま芋（黄金千貫）・米麹。かめ壺仕込み。黒麹・紅さつまの種類もある"
+    },
+    {
+      "name": "問わず語らず名も無き焼酎",
+      "abv": "25%",
+      "note": "白・黒・赤・黄の種類がある"
+    },
+    {
+      "name": "甚七",
+      "abv": "25%",
+      "note": "代々伝わる製法で造る芋焼酎と公式サイトに記載"
+    },
+    {
+      "name": "薩摩の誉 原酒",
+      "abv": "37%",
+      "note": "公式サイトの商品一覧の度数表記"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大山甚七商店の紹介",
+      "publisher": "有限会社大山甚七商店",
+      "url": "http://www.jin7.co.jp/introductions.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "spec.water",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "商品の原材料・度数一覧",
+      "publisher": "有限会社大山甚七商店",
+      "url": "http://www.jin7.co.jp/material.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "薩摩の誉 白麹",
+      "publisher": "有限会社大山甚七商店",
+      "url": "http://www.jin7.co.jp/detail.php?cms_item_group_id=56",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "production",
+        "spec.ingredients",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "有限会社大山甚七商店（蔵元紹介）",
+      "publisher": "鹿児島県酒造組合",
+      "url": "https://www.honkakushochu.or.jp/kuramoto/706/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト（http のみ）3ページ＋鹿児島県酒造組合。受賞歴の一覧は載せず。ジンの JIN7 シリーズ（クラフトジン）も製造しているが度数が未確認のため記載せず。maker は鹿児島県酒造組合の蔵元紹介の表記による。spec.koji・spec.water の根拠は material/detail ページ。",
+  "updated": "2026-12-23"
+}
