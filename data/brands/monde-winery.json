@@ -1,0 +1,114 @@
+{
+  "id": "monde-winery",
+  "name": "モンデ酒造（YOAKENOほか）",
+  "nameEn": "Monde Winery (Yoakeno and others)",
+  "kana": "もんでしゅぞう",
+  "type": "wine",
+  "country": "jp",
+  "area": "山梨県笛吹市石和町市部476番地",
+  "maker": "モンデ酒造株式会社",
+  "founded": {
+    "year": 1952,
+    "what": "モンデ酒造の前身にあたる東邦酒造の設立（1952年（昭和27年）5月9日。1960年にモロゾフ酒造、1972年にモンデ酒造へ改称）"
+  },
+  "summary": "山梨県笛吹市のモンデ酒造が造るワインの銘柄群。公式サイトの商品一覧には、YOAKENO、塚ノ越、上屋敷、牧丘、モンテリアなどのブランドが並んでいる。",
+  "history": "公式サイトの会社情報によると、会社は1952年（昭和27年）5月に東邦酒造として設立され、1960年にモロゾフ酒造、1972年にモンデ酒造へ名称を変えた。2005年3月に山梨市牧丘町に自社ぶどう畑を開設し、2022年12月には株式会社モンデファームとしてモンデファームを開いた。",
+  "production": "公式サイトの「山梨の風土とワイン」によると、自社畑のほかに契約農家のぶどうも使い、契約農家の品種として甲州とマスカット・ベーリーAを挙げている。醸造では、その年のぶどうの特徴に合わせて方法を選び、畑ごとにできる限り別々に醸造し、多様な酵母で発酵させ、酸化を防ぐための技術を使うと説明している。",
+  "taste": "公式サイトの商品ページは、YOAKENO 天王原ソーヴィニヨン・ブラン 2023を、洋ナシや白桃の華やかな香りにミネラル感が調和した白ワインと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン100%",
+      "product": "YOAKENO天王原ソーヴィニヨン・ブラン 2023"
+    },
+    {
+      "key": "grapes",
+      "value": "ヴィオニエ100%",
+      "product": "YOAKENO天王原ヴィオニエ 2023"
+    },
+    {
+      "key": "grapes",
+      "value": "マルセラン100%",
+      "product": "YOAKENO天王原マルセラン 2023"
+    },
+    {
+      "key": "grapes",
+      "value": "プティ・ヴェルド100%",
+      "product": "YOAKENO天王原プティヴェルド 2023"
+    },
+    {
+      "key": "yeast",
+      "value": "多様な酵母で発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "YOAKENO天王原ソーヴィニヨン・ブラン 2023",
+      "note": "白ワイン。ソーヴィニヨン・ブラン100%。"
+    },
+    {
+      "name": "YOAKENO天王原ヴィオニエ 2023",
+      "note": "ヴィオニエ100%。新樽で発酵し、8か月熟成と公式サイトに記載。"
+    },
+    {
+      "name": "YOAKENO天王原シャルドネ 2023",
+      "note": "シャルドネ100%。"
+    },
+    {
+      "name": "YOAKENO天王原マルセラン 2023",
+      "note": "マルセラン100%。"
+    },
+    {
+      "name": "YOAKENO天王原プティヴェルド 2023",
+      "note": "プティ・ヴェルド100%。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "モンデ酒造 トップページ",
+      "publisher": "モンデ酒造",
+      "url": "https://www.mondewinery.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "モンデ酒造",
+      "url": "https://www.mondewinery.co.jp/company-profile",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "山梨の風土とワイン",
+      "publisher": "モンデ酒造",
+      "url": "https://www.mondewinery.co.jp/commitment",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "YOAKENO",
+      "publisher": "モンデ酒造",
+      "url": "https://www.mondewinery.co.jp/product/brand/yoakeno/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "モンデ酒造の公式サイトのみ（取得ツールの要約を介して読んだ）。「フラッグシップ」の記述、受賞歴、缶ワインの記述は載せていない。YOAKENO のページには度数の記載が無いので abv は null。ヴィンテージは商品名のとおり。会社情報の「東邦酒造株式会杜」は要約の表記で、東邦酒造としている。",
+  "updated": "2026-12-23"
+}

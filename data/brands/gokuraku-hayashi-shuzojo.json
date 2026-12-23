@@ -1,0 +1,115 @@
+{
+  "id": "gokuraku-hayashi-shuzojo",
+  "name": "極楽（林酒造場）",
+  "nameEn": "Gokuraku (Hayashi Shuzojo)",
+  "kana": "ごくらく はやししゅぞうじょう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "熊本県球磨郡湯前町下城3092",
+  "maker": "有限会社林酒造場",
+  "abv": {
+    "value": "25%",
+    "product": "極楽 常圧蒸留 長期貯蔵"
+  },
+  "summary": "熊本県湯前町の林酒造場が造る球磨焼酎の銘柄。公式サイトの商品ページには、原酒ごくらく、極楽 常圧蒸留 長期貯蔵、極楽 減圧蒸留が並んでいる。",
+  "history": "公式サイトの案内には、創業は「江戸中期」と書かれている。",
+  "production": "公式サイトによると、原料は米で、仕込み水には創業より湧き出る井戸水を使う。仕込みは市房山に雪が積もる頃に始まり、雪解けとともに終わり、新酒は春にできあがるという。商品ページでは、極楽 常圧蒸留 長期貯蔵は3年以上寝かせた原酒を25％に加水調整したもので、極楽 減圧蒸留は減圧蒸留の商品とされている。",
+  "taste": "公式サイトの商品ページは、原酒ごくらくを、濃醇な風味と旨味を凝縮し、熟成感と独特の甘味、後キレ、香ばしい薫りのある焼酎と紹介している。極楽 減圧蒸留は、フルーティで柔らかな甘い香りときめ細かい口当たり、すっきりした後味と説明されている。",
+  "publicNote": "公式サイトの案内には創業年が複数書かれており、日本語ページは天和2年（1682年）、英語ページは1602年と食い違っているため、創業年は載せていない。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "米（米もろみ）",
+      "product": "極楽 常圧蒸留 長期貯蔵"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "極楽 常圧蒸留 長期貯蔵"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧蒸留",
+      "product": "極楽 減圧蒸留"
+    },
+    {
+      "key": "age",
+      "value": "3年以上寝かせた原酒を25％に加水調整",
+      "product": "極楽 常圧蒸留 長期貯蔵"
+    },
+    {
+      "key": "water",
+      "value": "創業より湧き出る井戸水"
+    }
+  ],
+  "products": [
+    {
+      "name": "原酒ごくらく",
+      "abv": "39〜44%",
+      "age": "3年以上",
+      "note": "常圧蒸留。度数は製造年により異なると記載。加水せず瓶詰め。"
+    },
+    {
+      "name": "極楽 常圧蒸留 長期貯蔵",
+      "abv": "25%",
+      "age": "3年以上",
+      "note": "35度の商品もある。"
+    },
+    {
+      "name": "極楽 減圧蒸留",
+      "abv": "25%",
+      "note": "減圧蒸留。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "林酒造場 トップページ",
+      "publisher": "林酒造場",
+      "url": "https://www.gokuraku-shochu.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "about",
+      "publisher": "林酒造場",
+      "url": "https://www.gokuraku-shochu.jp/about.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "history",
+        "production",
+        "spec.water",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "product",
+      "publisher": "林酒造場",
+      "url": "https://www.gokuraku-shochu.jp/product.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "蔵元紹介",
+      "publisher": "球磨焼酎酒造組合",
+      "url": "https://kumashochu.or.jp/wp/product/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker"
+      ]
+    }
+  ],
+  "note": "林酒造場の公式サイトと球磨焼酎酒造組合の蔵元紹介（取得ツールの要約を介して読んだ）。創業年は日本語ページ（天和2年・1682年）と英語ページ（1602年）で食い違うため founded は null。代数も本文と情報欄で食い違うので載せていない。「球磨焼酎で最も古く小さい」の記述は載せていない。koji・酵母・蒸留器の記述は無かった。",
+  "updated": "2026-12-23"
+}
