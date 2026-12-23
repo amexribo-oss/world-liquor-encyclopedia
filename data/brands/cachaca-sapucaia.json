@@ -1,0 +1,96 @@
+{
+  "id": "cachaca-sapucaia",
+  "name": "カシャーサ・サプカイア",
+  "nameEn": "Cachaça Sapucaia",
+  "kana": "かしゃーさ さぷかいあ",
+  "type": "cachaca",
+  "country": "br",
+  "area": "サンパウロ州ピラスヌンガ",
+  "maker": "Alexandre Bertin（公式サイトが「オーナー兼生産者」とする人物）",
+  "founded": {
+    "year": 1933,
+    "what": "公式サイトによると、シセロ・ダ・シルヴァ・プラード博士がヴァレ・ド・パライバのピンダモニャンガーバで Sapucaia ブランドを始めた年"
+  },
+  "summary": "サンパウロ州ピラスヌンガの蒸溜所が造るカシャーサのブランド。公式サイトは、アランビッキ（単式蒸溜器）で造る職人的なカシャーサと紹介している。",
+  "history": "公式サイトによると、Sapucaia は1933年にシセロ・ダ・シルヴァ・プラード博士がピンダモニャンガーバで始めたブランドで、アレシャンドリ・ベルタンが2008年に取得した。生産はピラスヌンガに移り、2024年には都市型の蒸溜所とバーを開いたという。",
+  "production": "公式サイトは、カシャーサをアランビッキで造る職人的なものと説明している。商品のページには、オーク（carvalho）、アンブラナ、アメンドアン（Pterogyne nitens）の樽で熟成・貯蔵する商品があり、熟成期間は商品ごとに2年から18年まで幅がある。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "オーク（carvalho）、アンブラナ、アメンドアン（Pterogyne nitens）などの樽を商品ごとに使い分ける"
+    },
+    {
+      "key": "age",
+      "value": "18年",
+      "product": "Cachaça Sapucaia Real"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cachaça Sapucaia Real",
+      "age": "18年",
+      "cask": "オーク",
+      "note": "750ml"
+    },
+    {
+      "name": "Cachaça Sapucaia Velha（Reserva da Família）",
+      "age": "10年",
+      "note": "700ml"
+    },
+    {
+      "name": "Cachaça Sapucaia Velha",
+      "age": "5年",
+      "note": "700ml"
+    },
+    {
+      "name": "Cachaça Sapucaia Envelhecida（アメンドアン樽）",
+      "age": "2年",
+      "cask": "アメンドアン（Pterogyne nitens）",
+      "note": "700ml"
+    },
+    {
+      "name": "Sapucaia Cristal",
+      "note": "熟成年数の記載なし。750ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cachaça Sapucaia（トップページ）",
+      "publisher": "Cachaça Sapucaia 公式サイト",
+      "url": "http://www.cachacasapucaia.com.br/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Sobre Alexandre Bertin",
+      "publisher": "Cachaça Sapucaia 公式サイト",
+      "url": "https://cachacasapucaia.com.br/sobre-alexandre-bertin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Produtos Sapucaia",
+      "publisher": "Cachaça Sapucaia 公式サイト",
+      "url": "https://cachacasapucaia.com.br/produtos-sapucaia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトに商品ごとの度数は無く（ジンに「44%（estimado）」とあるのみ）abv は null。「最良のジン10選」などの評価、Cúpula ランキングは書かず。トップページには「1933年から」の標語があるが、創設年は Sobre ページの記述による。",
+  "updated": "2026-12-24"
+}

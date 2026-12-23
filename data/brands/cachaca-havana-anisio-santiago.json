@@ -1,0 +1,100 @@
+{
+  "id": "cachaca-havana-anisio-santiago",
+  "name": "カシャーサ・ハバナ（アニージオ・サンチアゴ）",
+  "nameEn": "Cachaça Havana (Anísio Santiago)",
+  "nameLocal": "Cachaça Havana e Anísio Santiago",
+  "kana": "かしゃーさ はばな あにーじお さんちあご",
+  "type": "cachaca",
+  "country": "br",
+  "area": "ミナスジェライス州サリーナス（ファゼンダ・ハバナ、セーラ・ドス・ボイスのふもと）",
+  "maker": "Cachaça Havana e Anísio Santiago（ファゼンダ・ハバナ）",
+  "abv": {
+    "value": "47%",
+    "product": "Cachaça Havana Tradicional"
+  },
+  "summary": "ミナスジェライス州サリーナスのファゼンダ・ハバナで造るカシャーサ。公式サイトによると、小さな銅製の蒸溜器でゆっくり蒸溜し、バルサモ材の古い大桶で約12年熟成させる。",
+  "history": "公式サイトによると、ハバナは1940年代の初めに、アニージオ・サンチアゴ（1912〜2002年）がセーラ・ドス・ボイスのふもとのファゼンダ・ハバナで造り始めた。年間約1万リットルの小規模な生産で、評判はミナスジェライス州とブラジルの外にも広がったという。現在も家族が製造工程を変えずに続けると説明している。",
+  "production": "公式サイトによると、ファゼンダ内の小さな銅製の「象の鼻（tromba de elefante）」型蒸溜器でゆっくり蒸溜し、ヘッド・ハート・テールを分ける。バルサモ材の古い大桶（ドルナ）で約12年熟成させ、年間の生産量は約1万リットル。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "サリーナス（公式サイトは、カシャーサの IG（地理的表示）を持つ産地と記している）"
+    },
+    {
+      "key": "still",
+      "value": "小さな銅製の「象の鼻（tromba de elefante）」型蒸溜器"
+    },
+    {
+      "key": "distillation",
+      "value": "ゆっくり蒸溜し、ヘッド・ハート・テールの各留分を分ける"
+    },
+    {
+      "key": "cask",
+      "value": "バルサモ材の古い大桶（ドルナ）"
+    },
+    {
+      "key": "age",
+      "value": "約12年"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cachaça Havana Tradicional",
+      "abv": "47%",
+      "cask": "バルサモ材",
+      "note": "600ml"
+    },
+    {
+      "name": "Cachaça Anísio Santiago",
+      "abv": "47%",
+      "cask": "バルサモ材",
+      "note": "600ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cachaça Havana e Anísio Santiago（トップページ）",
+      "publisher": "Cachaça Havana 公式サイト",
+      "url": "https://www.cachacahavanaoficial.com.br/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.appellation",
+        "products"
+      ]
+    },
+    {
+      "title": "Quem Somos",
+      "publisher": "Cachaça Havana 公式サイト",
+      "url": "https://www.cachacahavanaoficial.com.br/quem-somos/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Cachaças",
+      "publisher": "Cachaça Havana 公式サイト",
+      "url": "https://www.cachacahavanaoficial.com.br/cachacas/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "history",
+        "production",
+        "products",
+        "spec.still",
+        "spec.distillation",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "標語の「1943年から」は標語なので founded には入れず。2022年のランキング1位などの評価は書かず。cachacas ページで商品ごとの熟成は未記載（全体の説明が約12年）。原料のサトウキビ・発酵の記述は出典に無し。",
+  "updated": "2026-12-24"
+}

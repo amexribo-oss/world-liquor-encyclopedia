@@ -1,0 +1,102 @@
+{
+  "id": "rhum-depaz",
+  "name": "ドゥパズ",
+  "nameEn": "Rhum Depaz",
+  "kana": "どぅぱず",
+  "type": "rum",
+  "country": "mq",
+  "area": "マルティニーク島（プレー山の斜面）",
+  "maker": "Depaz",
+  "founded": {
+    "year": 1917,
+    "what": "ヴィクトール・ドゥパズがサン＝ピエールで蒸溜所を始めたとする年（公式サイトは「1917年5月8日」）"
+  },
+  "summary": "マルティニーク島のプレー山の斜面に畑を持つアグリコール・ラムのブランド。公式サイトによると、ブランドの源は1651年に創設された農園ラ・モンターニュで、ラムはAOCマルティニークの認証を受けている。",
+  "history": "公式サイトによると、ブランドの源は島の初代総督ジャック・デュパルケが1651年に創設した農園ラ・モンターニュ。1902年5月8日のプレー山の噴火でサン＝ピエールの町が壊滅し、ヴィクトール・ドゥパズは家族を失った。ドゥパズは1917年5月8日に蒸溜所を始め、1950年代には息子のアンドレとラウールが栽培と蒸溜所を近代化した。",
+  "production": "公式サイトによると、サトウキビは2月に収穫が始まり、刈ったらすぐに搾る。搾汁には非常に古い蒸気機関の機械を使う伝統的な方法を今も用い、搾り汁は48時間（通常は36時間と説明）発酵させる。できた5〜7度の「ワイン」をカラムで蒸溜し、熟成では樽の選定に注意を払い、熟成庫の責任者（Maître de Chai）が樽と年数を選んでアッサンブラージュする。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "AOCマルティニーク（公式サイトは1996年からとする。ドゥパズのラムもAOC認証と記す）"
+    },
+    {
+      "key": "fermentation",
+      "value": "48時間（通常は36時間と説明）。発酵後は5〜7度の「ワイン」になる"
+    },
+    {
+      "key": "distillation",
+      "value": "カラム式蒸溜（公式サイトは、カラムを出た白ラムは70度と説明している）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Depaz Cuvée de la Montagne",
+      "note": "白ラム（公式サイトの「Nos rhums blancs」に載る）"
+    },
+    {
+      "name": "Depaz Cuvée Papao",
+      "note": "公式サイトは、サトウキビ100%・単一区画・単一品種の白ラムと紹介している"
+    },
+    {
+      "name": "Depaz Rhum vieux Plantation",
+      "note": "公式サイトの「Nos rhums vieux」に載る熟成ラム"
+    },
+    {
+      "name": "Depaz Réserve spéciale VSOP",
+      "note": "公式サイトの「Nos rhums vieux」に載る熟成ラム"
+    },
+    {
+      "name": "Depaz Grande réserve XO",
+      "note": "公式サイトの「Nos rhums vieux」に載る熟成ラム"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Depaz（トップページ）",
+      "publisher": "Depaz 公式サイト",
+      "url": "http://www.depaz.fr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "Notre Héritage",
+      "publisher": "Depaz 公式サイト",
+      "url": "https://depaz.fr/fr/notre-heritage",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Notre Savoir-faire",
+      "publisher": "Depaz 公式サイト",
+      "url": "https://depaz.fr/fr/notre-savoir-faire",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.appellation",
+        "spec.fermentation",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Nos rhums vieux agricoles",
+      "publisher": "Depaz 公式サイト",
+      "url": "https://depaz.fr/fr/nos-rhums-vieux-agricoles",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトに年齢確認の表示があったが回答せず、本文は取得できた。「世界最大のラム港」「最も豊かなサトウキビ」「最初のメダル」などの自己評価は書かず。度数は商品ページに無く（ボトル画像のラベル表記のみ）abv は null。所有者の記述は出典に無く owners なし。",
+  "updated": "2026-12-24"
+}

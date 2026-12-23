@@ -1,0 +1,93 @@
+{
+  "id": "domaine-des-hautes-glaces",
+  "name": "ドメイン・デ・オート・グラス",
+  "nameEn": "Domaine des Hautes Glaces",
+  "kana": "どめーぬ で おーと ぐらす",
+  "type": "whisky",
+  "country": "fr",
+  "area": "フランス・アルプスのトリエーヴ地方（コルニヨン＝アン＝トリエーヴ）",
+  "maker": "Domaine des Hautes Glaces",
+  "founded": {
+    "year": 2009,
+    "what": "フレデリック・ルヴォルがこの道に入った年（公式サイトの表記）"
+  },
+  "abv": {
+    "value": "44%",
+    "product": "INDIGENE"
+  },
+  "summary": "フランス・アルプスのトリエーヴ地方で、麦を育てる農場が麦芽づくりと蒸溜までを行うウイスキーの蒸溜所。公式サイトによると、大麦のほかスペルト小麦やライ麦も使う。",
+  "history": "公式サイトによると、フレデリック・ルヴォルが2009年にこの道に入った。かつての農場が麦芽製造所と蒸溜所になり、納屋は熟成庫と試飲用の貯蔵庫に改装された。「プロジェクト」のページでは、農学者のルヴォルが土壌の肥沃さを高めるウイスキーを目指したと説明している。",
+  "production": "公式サイトによると、大麦は有機・再生型農業で育てる。「プロジェクト」のページは、大麦・スペルト小麦・ライ麦を19の農家が140〜200ヘクタールで栽培するとし、蒸溜器は薪火の直火式（chauffe directe）で自動運転すると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦（有機・再生型農業）、スペルト小麦、ライ麦"
+    },
+    {
+      "key": "distillation",
+      "value": "薪火の直火式蒸溜器（chauffe directe）"
+    },
+    {
+      "key": "cask",
+      "value": "二つの異なる樽のシリーズで熟成させる二重熟成",
+      "product": "R15C25（Epistémè）"
+    }
+  ],
+  "products": [
+    {
+      "name": "INDIGENE",
+      "abv": "44%",
+      "note": "公式サイトはスコットランドのシングルモルトに着想を得た商品とする。50cl"
+    },
+    {
+      "name": "R15C25（Epistémè）",
+      "abv": "47%",
+      "note": "二重熟成の探究的なエディション。50cl"
+    },
+    {
+      "name": "CARYOPS",
+      "abv": "42.6%",
+      "note": "麦芽を使った構成の商品として公式サイトに載る。50cl"
+    },
+    {
+      "name": "VULSON",
+      "abv": "43%",
+      "note": "ライ麦のオー・ド・ヴィ。50cl"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine des Hautes Glaces（トップページ）",
+      "publisher": "Domaine des Hautes Glaces 公式サイト",
+      "url": "https://www.hautesglaces.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "abv",
+        "history",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Le Projet",
+      "publisher": "Domaine des Hautes Glaces 公式サイト",
+      "url": "https://hautesglaces.com/pages/le-projet",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップに生年月日の年齢確認が出たが回答せず、本文は取得できた。「世界最古の有機ウイスキー蒸溜所」などの自己評価は書かず。価格・熟成年数（記載なし）は書かず。Rémy Cointreau 傘下になった時期は公式ページで確認できず owners に入れず。",
+  "updated": "2026-12-24"
+}
