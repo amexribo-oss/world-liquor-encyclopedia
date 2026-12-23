@@ -1,0 +1,125 @@
+{
+  "id": "miyajima-brewery",
+  "name": "宮島ブルワリー（MIYAJIMA BEER）",
+  "nameEn": "Miyajima Brewery (Miyajima Beer)",
+  "kana": "みやじま ぶるわりー みやじまびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "広島県廿日市市宮島町",
+  "maker": "MIYAJIMA BEER株式会社",
+  "founded": {
+    "year": 2010,
+    "what": "MIYAJIMA BEER株式会社の登記（会社概要に「2010年3月19日登記」）"
+  },
+  "summary": "広島県廿日市市の宮島にある醸造所「宮島ブルワリー」と、運営するMIYAJIMA BEER株式会社のビール。公式サイトによると、宮島の天然水を仕込み水に使い、やわらかい口当たりの自社オリジナルビールを造っている。",
+  "history": "公式サイトの「STORY」は、MIYAJIMA BEER株式会社のCEO有本樹生氏が、故郷に新名物を作って地域活性化につなげたいと起業した経緯を語る文章で、第1弾のビールの製造は新潟麦酒に依頼したと書いている。醸造所のページでは、2018年に自家醸造を始めたとしている。",
+  "production": "公式サイトによると、宮島の天然水を仕込み水に使っている。ISLAND LABELのラインナップのうち、HIROSHIMA MORE MORE LEMONは広島・瀬戸田レモンのピールを発酵タンクに入れ、MIYAJIMA OYSTER STOUTは宮島産の牡蠣むき身と牡蠣殻を使うと説明している。",
+  "taste": "公式サイトは、やわらかい口当たりが特徴の自社オリジナルビールと紹介している。ラインナップのページでは、MIYAJIMA OYSTER STOUTをマイルドな口当たりとほのかに香る燻製香が特徴と説明している。",
+  "publicNote": "ISLAND LABELシリーズは、公式サイトで宮島島内限定商品とされている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "宮島の天然水"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジーIPA（説明文中の表記）",
+      "product": "弥山DRAGON IPA"
+    },
+    {
+      "key": "style",
+      "value": "フルーツビール",
+      "product": "HIROSHIMA MORE MORE LEMON"
+    },
+    {
+      "key": "ingredients",
+      "value": "広島・瀬戸田レモンのピール（発酵タンクに投入）",
+      "product": "HIROSHIMA MORE MORE LEMON"
+    },
+    {
+      "key": "style",
+      "value": "白ビール",
+      "product": "MIYAJIMA WEIZEN"
+    },
+    {
+      "key": "style",
+      "value": "黒ビール",
+      "product": "MIYAJIMA OYSTER STOUT"
+    },
+    {
+      "key": "ingredients",
+      "value": "宮島産の牡蠣むき身と牡蠣殻",
+      "product": "MIYAJIMA OYSTER STOUT"
+    }
+  ],
+  "products": [
+    {
+      "name": "弥山DRAGON IPA",
+      "note": "ISLAND LABEL。アロマホップを多く使い、柑橘系の香りと苦味が特徴のHazy IPAと説明。宮島島内限定商品"
+    },
+    {
+      "name": "HIROSHIMA MORE MORE LEMON",
+      "note": "ISLAND LABEL。広島・瀬戸田レモンのピールを使ったフルーツビール。宮島島内限定商品"
+    },
+    {
+      "name": "MIYAJIMA WEIZEN",
+      "note": "ISLAND LABEL。なめらかな口当たりの白ビールと説明。宮島島内限定商品"
+    },
+    {
+      "name": "MIYAJIMA OYSTER STOUT",
+      "note": "ISLAND LABEL。宮島産の牡蠣むき身と牡蠣殻を使った黒ビール。宮島島内限定商品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "STORY",
+      "publisher": "MIYAJIMA BEER 公式サイト",
+      "url": "https://miyajimabeer.com/about/story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "MIYAJIMA BEER 公式サイト",
+      "url": "https://miyajimabeer.com/aboutus/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "BREWERY",
+      "publisher": "宮島ブルワリー 公式サイト",
+      "url": "https://miyajima-brewery.com/course/brewery-1/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "spec.water",
+        "area"
+      ]
+    },
+    {
+      "title": "LINE UP",
+      "publisher": "MIYAJIMA BEER 公式サイト",
+      "url": "https://miyajimabeer.com/line-up/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "publicNote",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは2ドメイン（miyajima-brewery.com＝醸造所、miyajimabeer.com＝運営会社）。設立年はSTORYに明記なく、会社概要の「登記」を採用。ISLAND LABELの個別の度数・定番/限定の区分は記載なし。「島内で唯一」「女性口コミ人気No.1」等の主張は書かず。新発売のHAZY IPA等（お知らせ記事）は載せていない。",
+  "updated": "2026-12-24"
+}

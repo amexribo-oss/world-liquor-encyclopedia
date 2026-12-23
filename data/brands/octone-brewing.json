@@ -1,0 +1,167 @@
+{
+  "id": "octone-brewing",
+  "name": "オクトワンブルーイング",
+  "nameEn": "OCTONE BREWING",
+  "kana": "おくとわん ぶるーいんぐ",
+  "type": "beer",
+  "country": "jp",
+  "area": "群馬県利根郡みなかみ町湯原",
+  "maker": "合同会社オクトワン（OCTONE LLC.）",
+  "founded": {
+    "year": 2017,
+    "what": "合同会社オクトワンの設立（公式サイトの沿革に「2017年9月：設立」）"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "オクトネ・エール"
+  },
+  "summary": "群馬県みなかみ町のブルワリー。公式サイトによると、みなかみの水を使ったビールを造り、ビールのほかにハードサイダー「木々は春」も手がけている。",
+  "history": "公式サイトの沿革によると、2017年9月に設立し、2018年4月25日にプレオープン、同年5月26日にグランドオープンした。",
+  "production": "公式サイトのトップページは、みなかみの水を使ったビールでみなかみの自然を楽しんでほしいと述べている。商品ページでは、オクトネ・エールは小麦モルトを半量使いカスケード、アマリロ、シトラのホップを使うこと、ヤマビトエールはホップをカスケード1種に絞りアイルランド産エールモルトをベースにすることを説明している。",
+  "taste": "公式の商品ページは、オクトネ・エールを小麦由来のまろやかで飲みやすい口当たりで、ホップの香りよりベルギー系セゾンイースト由来のエステル香が前面に出るビールと説明している。ヤマビトエールはモルトの風味が中心で複雑さがあるとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ウィートエール",
+      "product": "オクトネ・エール"
+    },
+    {
+      "key": "hops",
+      "value": "カスケード、アマリロ、シトラ",
+      "product": "オクトネ・エール"
+    },
+    {
+      "key": "malt",
+      "value": "小麦モルトを半量使用",
+      "product": "オクトネ・エール"
+    },
+    {
+      "key": "ibu",
+      "value": "28",
+      "product": "オクトネ・エール"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "ヤマビトエール"
+    },
+    {
+      "key": "hops",
+      "value": "カスケードのみ",
+      "product": "ヤマビトエール"
+    },
+    {
+      "key": "malt",
+      "value": "アイルランド産エールモルトをベースに、数種類の焙煎麦芽を組み合わせる",
+      "product": "ヤマビトエール"
+    },
+    {
+      "key": "ibu",
+      "value": "36",
+      "product": "ヤマビトエール"
+    },
+    {
+      "key": "style",
+      "value": "ポーター",
+      "product": "モリノ・ポーター"
+    },
+    {
+      "key": "hops",
+      "value": "Fuggle",
+      "product": "モリノ・ポーター"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "モリノ・ポーター"
+    }
+  ],
+  "products": [
+    {
+      "name": "オクトネ・エール（OKUTONE ALE）",
+      "abv": "5.5%",
+      "note": "ウィートエール。IBU 28"
+    },
+    {
+      "name": "ヤマビトエール（YAMABITO ALE）",
+      "abv": "5.5%",
+      "note": "ペールエール。IBU 36"
+    },
+    {
+      "name": "モリノ・ポーター（MORINO PORTER）",
+      "abv": "6.0%",
+      "note": "英国式の黒ビールと商品ページが説明。IBU 30"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OCTONE BREWING（トップページ）",
+      "publisher": "オクトワンブルーイング 公式サイト",
+      "url": "https://oct-1.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "ABOUT",
+      "publisher": "オクトワンブルーイング 公式サイト",
+      "url": "https://oct-1.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "OKUTONE ALE",
+      "publisher": "オクトワンブルーイング 公式サイト",
+      "url": "https://oct-1.com/okutone-ale/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "YAMABITO ALE",
+      "publisher": "オクトワンブルーイング 公式サイト",
+      "url": "https://oct-1.com/yamabito-ale/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "MORINO PORTER",
+      "publisher": "オクトワンブルーイング 公式サイト",
+      "url": "https://oct-1.com/morino-porter/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "トップページ・ABOUTに埋め込まれたInstagram投稿は出典にしていない（自社栽培ホップ等は書かず）。TANIGAWA SUNRIZE（季節限定）とUPSTREAM IPA（通年か限定か記載なし）は載せていない。モリノ・ポーターの通年/限定の記載なし。公式サイトにAI宛て指示文・不審リンクなし。",
+  "updated": "2026-12-24"
+}
