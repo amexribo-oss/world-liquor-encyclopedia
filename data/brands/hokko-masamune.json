@@ -1,0 +1,154 @@
+{
+  "id": "hokko-masamune",
+  "name": "北光正宗（角口酒造店）",
+  "nameEn": "Hokko Masamune (Kadoguchi Shuzoten)",
+  "kana": "ほっこうまさむね かどぐちしゅぞうてん",
+  "type": "sake",
+  "country": "jp",
+  "area": "長野県飯山市大字常郷",
+  "maker": "株式会社角口酒造店",
+  "founded": {
+    "year": 1869,
+    "what": "角口酒造店の創業（明治2年）"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "金紋錦 純米大吟醸"
+  },
+  "summary": "長野県飯山市の角口酒造店が造る清酒の銘柄。公式サイトの見出しは「奥信濃の地酒　北光正宗」で、酒造好適米の金紋錦などを使うと紹介している。",
+  "history": "公式サイトによると、創業は明治2年（1869年）で、創業者の村松彦三郎は米穀商を営み、屋号は「こくや」だった。当初の銘柄は「今泉」で、のちに「北光正宗」と改称し、法人化は昭和29年（1954年）10月だと記している。",
+  "production": "公式サイトによると、仕込みには鍋倉山から湧き出る水を使い、酒造好適米は金紋錦、美山錦、しらかば錦、ひとごこちを使うという。昔ながらの寒仕込みを続け、年間に販売する酒を冬期間にすべて造ると説明している。",
+  "taste": "メーカーは、金紋錦 純米大吟醸を超長期低温発酵による綺麗さとボディ感を兼ね備えた酒、純米酒を穏やかな香りの辛口でサッパリとした味わいと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "鍋倉山から湧き出る水"
+    },
+    {
+      "key": "rice",
+      "value": "金紋錦、美山錦、しらかば錦、ひとごこち（酒造好適米）"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "金紋錦 純米大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "木島平村産金紋錦100%",
+      "product": "金紋錦 純米大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "39%",
+      "product": "金紋錦 純米大吟醸"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "±0",
+      "product": "金紋錦 純米大吟醸"
+    },
+    {
+      "key": "classification",
+      "value": "特別純米",
+      "product": "金紋錦 特別純米"
+    },
+    {
+      "key": "rice",
+      "value": "木島平村産金紋錦100%",
+      "product": "金紋錦 特別純米"
+    },
+    {
+      "key": "polishing",
+      "value": "59%",
+      "product": "金紋錦 特別純米"
+    },
+    {
+      "key": "rice",
+      "value": "飯山産ひとごこち100%",
+      "product": "純米吟醸 雪明かり"
+    },
+    {
+      "key": "polishing",
+      "value": "59%",
+      "product": "純米吟醸 雪明かり"
+    },
+    {
+      "key": "rice",
+      "value": "飯山産ひとごこち100%",
+      "product": "純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "純米酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "金紋錦 純米大吟醸",
+      "abv": "15%",
+      "note": "木島平村産金紋錦100%、精米歩合39%。"
+    },
+    {
+      "name": "金紋錦 特別純米",
+      "abv": "15%",
+      "note": "木島平村産金紋錦100%、精米歩合59%。"
+    },
+    {
+      "name": "純米吟醸 雪明かり",
+      "abv": "14%",
+      "note": "飯山産ひとごこち100%、精米歩合59%。メーカーは、ライトタイプで淡麗、様々な料理に合うと紹介している。"
+    },
+    {
+      "name": "純米酒",
+      "abv": "15%",
+      "note": "飯山産ひとごこち100%、精米歩合70%。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "角口酒造店 公式サイト トップページ",
+      "publisher": "角口酒造店",
+      "url": "https://kadoguchi.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "酒蔵のご案内",
+      "publisher": "角口酒造店",
+      "url": "https://kadoguchi.jp/brewery.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "商品案内",
+      "publisher": "角口酒造店",
+      "url": "https://kadoguchi.jp/products.html",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "商品案内ページは季節品・限定品・試験製造酒（北光トライアル）も載るが、定番品のみ products に採用。酸度・酵母の記載なし。",
+  "updated": "2026-12-23"
+}

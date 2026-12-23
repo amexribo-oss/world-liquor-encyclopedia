@@ -1,0 +1,132 @@
+{
+  "id": "kurobekyo-hayashi",
+  "name": "黒部峡（林酒造場）",
+  "nameEn": "Kurobekyo (Hayashi Shuzojo)",
+  "kana": "くろべきょう はやししゅぞうじょう",
+  "type": "sake",
+  "country": "jp",
+  "area": "富山県下新川郡朝日町境",
+  "maker": "林酒造場",
+  "founded": {
+    "year": 1626,
+    "what": "林酒造場の創業（寛永3年）"
+  },
+  "summary": "富山県朝日町の林酒造場が造る日本酒の銘柄。公式サイトは、同蔵を「越中境の酒蔵」とし、ブランドとして「黒部峡」「関桜」「林」を紹介している。",
+  "history": "公式サイトによると、創業は寛永3年（1626年）で、江戸時代に境関所に武士として勤めていた創業者が、勤めの傍ら酒を造ったのが始まりとされる。当初は酒・味噌・醤油を造っていたが、現在は酒造りに専念している。平成23年（2011年）に林秀樹氏が県内最年少で杜氏を継ぎ、平成25年（2013年）に新銘柄「林」を発表した。",
+  "production": "公式サイトによると、「黒部峡」は創業約400年の伝統を受け継ぐ昔ながらの寒造りで、冬に初雪が降る頃に仕込みが始まる。立山連峰の水で醸し、製造量は少なくとも手造りに徹すると説明している。",
+  "taste": "メーカーは、大吟醸 黒部峡を厳冬期に醸造した華やかな香りと端麗・芳醇な味わい、純米大吟醸 黒部峡を純真で円熟した味わい、特別本醸造 黒部峡をキレのある味わいと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "立山連峰の水"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "純米大吟醸 黒部峡"
+    },
+    {
+      "key": "rice",
+      "value": "酒造好適米「山田錦」",
+      "product": "純米大吟醸 黒部峡"
+    },
+    {
+      "key": "classification",
+      "value": "特別本醸造",
+      "product": "特別本醸造 黒部峡"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "特別本醸造 黒部峡"
+    },
+    {
+      "key": "rice",
+      "value": "富山県産五百万石100%",
+      "product": "林 純米吟醸〈五百万石〉"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県産山田錦100%",
+      "product": "林 純米吟醸〈山田錦〉"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米吟醸 黒部峡",
+      "note": "磨いた酒米と米麹のみで造る。"
+    },
+    {
+      "name": "大吟醸 黒部峡",
+      "note": "メーカーは、厳冬期に醸造した華やかな香りと端麗・芳醇な味わいと紹介している。"
+    },
+    {
+      "name": "純米大吟醸 黒部峡",
+      "note": "酒造好適米「山田錦」を使う。"
+    },
+    {
+      "name": "特別本醸造 黒部峡",
+      "note": "精米歩合55%。"
+    },
+    {
+      "name": "林 純米吟醸〈五百万石〉",
+      "note": "富山県産五百万石100%。限定酒として掲載されている。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "林酒造場 公式サイト トップページ",
+      "publisher": "林酒造場",
+      "url": "https://hayashisyuzo.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "林酒造場について",
+      "publisher": "林酒造場",
+      "url": "https://www.hayashisyuzo.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "history",
+        "production",
+        "summary",
+        "area",
+        "founded",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "林酒造場",
+      "url": "https://www.hayashisyuzo.com/company/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "ブランド",
+      "publisher": "林酒造場",
+      "url": "https://www.hayashisyuzo.com/brand/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "トップページの「少量生産と手造り」は production で『少量生産』のみ使用。商品ページに度数・日本酒度・酸度の記載なし。受賞・「県内最古」等の評価は載せていない。",
+  "updated": "2026-12-23"
+}

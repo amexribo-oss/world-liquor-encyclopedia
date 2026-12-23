@@ -1,0 +1,115 @@
+{
+  "id": "ayakomachi-wakamiya",
+  "name": "綾小町（若宮酒造）",
+  "nameEn": "Ayakomachi (Wakamiya Shuzo)",
+  "kana": "あやこまち わかみやしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "京都府綾部市味方町",
+  "maker": "若宮酒造株式会社",
+  "founded": {
+    "year": 1920,
+    "what": "若宮酒造の創業（大正9年）"
+  },
+  "summary": "京都府綾部市の若宮酒造が造る清酒の銘柄。公式サイトは、同社の酒蔵を由良川沿いの蔵と紹介している。",
+  "history": "公式サイトの会社情報によると、創業は大正9年。挨拶文では、大正9年に三丹酒造から若宮酒造へ改称し、市内の若宮神社の宮水で仕込みを始め、商標も「鷹雀」から「綾小町」に変わったと説明している。",
+  "production": "公式サイトは、独特の味わいと香りを生かせる水を探して井戸水にたどり着いたと紹介している。麹はうまみと甘みのもとで、長い時間をかけて独自の工程でつくるとしている。",
+  "taste": "メーカーは、純米大吟醸 綾小町を柔らかさが際立ち和洋どちらの料理にも合わせやすい酒、純米酒 綾小町を冷やでも燗でも楽しめる食中酒向きの酒と紹介している。純米大吟醸 丹の国は、フレッシュハーブのような香りと豊かな甘みが特徴としている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "井戸水"
+    },
+    {
+      "key": "rice",
+      "value": "京都産の米"
+    },
+    {
+      "key": "classification",
+      "value": "大吟醸",
+      "product": "大吟醸 星降る夜の夢"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "大吟醸 星降る夜の夢"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "大吟醸 星降る夜の夢"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸 綾小町",
+      "note": "メーカーは、柔らかさが際立ち和洋どちらの料理にも合わせやすいと紹介している。"
+    },
+    {
+      "name": "純米大吟醸 丹の国",
+      "note": "メーカーは、フレッシュハーブのような香りと豊かな甘みが特徴と紹介している。"
+    },
+    {
+      "name": "大吟醸 星降る夜の夢",
+      "note": "山田錦を35%まで精米したと説明されている。"
+    },
+    {
+      "name": "純米酒 綾小町",
+      "note": "メーカーは、冷やでも燗でも楽しめる食中酒向きと紹介している。"
+    },
+    {
+      "name": "純米吟醸 綾音",
+      "note": "メーカーは、社内の井戸水を仕込みに使い、ふわりとした甘味が特徴と紹介している。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "若宮酒造 公式サイト トップページ",
+      "publisher": "若宮酒造",
+      "url": "http://www.wakamiyasyuzou-kyoto.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "summary",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "若宮酒造の酒づくり",
+      "publisher": "若宮酒造",
+      "url": "https://wakamiyasyuzou-kyoto.com/%e8%8b%a5%e5%ae%ae%e9%85%92%e9%80%a0%e3%81%ae%e9%85%92%e3%81%a5%e3%81%8f%e3%82%8a/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "若宮酒造",
+      "url": "https://wakamiyasyuzou-kyoto.com/%e4%bc%9a%e7%a4%be%e6%83%85%e5%a0%b1/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "若宮酒造",
+      "url": "https://wakamiyasyuzou-kyoto.com/%e5%95%86%e5%93%81%e4%b8%80%e8%a6%a7/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "トップページの『京都産の米にこだわっています』を spec.rice に使用。商品一覧に度数・日本酒度の記載なし。",
+  "updated": "2026-12-23"
+}

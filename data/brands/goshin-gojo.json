@@ -1,0 +1,108 @@
+{
+  "id": "goshin-gojo",
+  "name": "五神（五條酒造）",
+  "nameEn": "Goshin (Gojo Shuzo)",
+  "kana": "ごしん ごじょうしゅぞう",
+  "type": "sake",
+  "country": "jp",
+  "area": "奈良県五條市今井",
+  "maker": "五條酒造株式会社",
+  "founded": {
+    "year": 1924,
+    "what": "五條酒造の創業（大正13年）"
+  },
+  "summary": "奈良県五條市の五條酒造が造る清酒の銘柄。公式サイトは、伝統的な「但馬流」の造りで酒を醸していると紹介している。",
+  "history": "公式サイトの蔵元紹介によると、創業は大正13年（1924年）で、初代の中元藤浩氏がさまざまな事業に乗り出した中の一つとして始まったと伝えられている。現在の代表は4代目の中元英司氏で、平成27年に就任したと記している。",
+  "production": "公式サイトは、金剛山系の伏流水と自家井戸の清水を使い、昔ながらの手造りを活かして少量生産で醸すと紹介している。熟成の温度は酒の種類に応じて、氷温以下から常温の範囲で管理しているという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "金剛山系の伏流水と自家井戸の清水"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "五神 純米大吟醸 山田錦"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "五神 純米大吟醸 山田錦"
+    },
+    {
+      "key": "classification",
+      "value": "大吟醸",
+      "product": "五神 大吟醸 山田錦"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "五神 大吟醸 山田錦"
+    }
+  ],
+  "products": [
+    {
+      "name": "五神 純米大吟醸 山田錦",
+      "note": "1.8Lと720mlがある。"
+    },
+    {
+      "name": "五神 大吟醸 山田錦",
+      "note": "1.8Lと720mlがある。"
+    },
+    {
+      "name": "五神 本醸造",
+      "note": "1.8Lと720mlがある。"
+    },
+    {
+      "name": "五神 にごり酒",
+      "note": "季節限定。1.8Lと720mlがある。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "五條酒造 公式サイト（五神）トップページ",
+      "publisher": "五條酒造",
+      "url": "http://sake-goshin.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "founded",
+        "production",
+        "products",
+        "spec.water",
+        "spec.classification",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "五神の酒造り",
+      "publisher": "五條酒造",
+      "url": "http://sake-goshin.com/pages/process",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.rice",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "蔵元紹介",
+      "publisher": "五條酒造",
+      "url": "http://sake-goshin.com/pages/profile",
+      "accessed": "2026-12-23",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "商品ページに度数・精米歩合の記載が無いため abv と詳細スペックは無し。味わいの記述も無いため taste は null。",
+  "updated": "2026-12-23"
+}
