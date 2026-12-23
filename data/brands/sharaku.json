@@ -1,0 +1,108 @@
+{
+  "id": "sharaku",
+  "name": "冩樂",
+  "nameEn": "Sharaku",
+  "kana": "しゃらく",
+  "type": "sake",
+  "country": "jp",
+  "area": "福島県会津若松市東栄町",
+  "maker": "宮泉銘醸株式会社",
+  "founded": {
+    "year": 1955,
+    "what": "公式サイトの会社概要が、宮森啓治酒造場として設立したとする年（昭和30年12月）"
+  },
+  "summary": "福島県会津若松市の宮泉銘醸が造る日本酒の銘柄。公式サイトによると、同社は日本酒と本格焼酎を造り、銘柄は會津宮泉・冩樂・玄武の3つ。",
+  "history": "公式サイトの会社概要によると、昭和30年12月に宮森啓治酒造場として設立し、昭和39年4月に宮泉銘醸株式会社として法人化した。",
+  "production": "公式サイトによると、仕込みには磐梯山を源流とする雪解け水由来の地下水を汲み上げて使う。酒母室を含めて蔵の衛生環境を維持し、蔵に存在する天然酵母が酒母に入り込むという。「添」「仲」「留」の三段仕込みで、自動制御タンクは使わず、上槽は低温下で行う。搾った酒は即瓶詰めし、出荷まで冷蔵貯蔵する。",
+  "taste": "公式サイトの商品一覧は、冩樂 純米酒を、果実感とコクがあり、後味は引き締まってすっきりした酒と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "磐梯山を源流とする、雪解け水由来の地下水"
+    },
+    {
+      "key": "yeast",
+      "value": "蔵に存在する天然酵母が酒母に入り込む"
+    },
+    {
+      "key": "rice",
+      "value": "夢の香",
+      "product": "冩樂 純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "冩樂 純米酒"
+    },
+    {
+      "key": "rice",
+      "value": "五百万石",
+      "product": "冩樂 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "冩樂 純米吟醸"
+    }
+  ],
+  "products": [
+    {
+      "name": "冩樂 純米酒",
+      "note": "公式サイトの商品一覧で通年品に載り、夢の香、精米歩合60%、1回火入"
+    },
+    {
+      "name": "冩樂 純米吟醸",
+      "note": "公式サイトの商品一覧で通年品に載り、五百万石、精米歩合50%、1回火入"
+    }
+  ],
+  "sources": [
+    {
+      "title": "宮泉銘醸（トップページ）",
+      "publisher": "宮泉銘醸 公式サイト",
+      "url": "http://miyaizumi.co.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "宮泉銘醸 公式サイト",
+      "url": "http://miyaizumi.co.jp/about",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "酒造り",
+      "publisher": "宮泉銘醸 公式サイト",
+      "url": "http://miyaizumi.co.jp/gallery",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "冩樂",
+      "publisher": "宮泉銘醸 公式サイト",
+      "url": "http://miyaizumi.co.jp/sake",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（WebFetch要約経由）。日本酒造組合中央会の蔵情報は設立年を1954年とするが、公式の会社概要（昭和30年12月）を採用し、組合の値は出典に使っていない。極上二割は『通年販売』表示と『年2回発売』の記述が食い違うため載せず。季節限定酒は載せない。ABV・日本酒度は商品一覧に無い。『手作業』は書かず。",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "mitsutake",
+  "name": "光武（光武酒造場）",
+  "nameEn": "Mitsutake (Mitsutake Shuzojo)",
+  "kana": "みつたけ みつたけしゅぞうじょう",
+  "type": "sake",
+  "country": "jp",
+  "area": "佐賀県鹿島市浜町",
+  "maker": "合資会社光武酒造場",
+  "founded": {
+    "year": 1688,
+    "what": "公式サイトの会社概要が、光武酒造場の創業とする年（元禄元年）"
+  },
+  "abv": {
+    "value": "13%",
+    "product": "純米吟醸 光武 Dark style（原酒）"
+  },
+  "summary": "佐賀県鹿島市浜町の酒蔵、光武酒造場の日本酒。公式サイトによると元禄元年（1688年）創業で、清酒・焼酎・リキュール・発酵食品の製造・販売を事業とし、企業理念は「酒造りは人づくり」。",
+  "history": "公式サイトの会社概要によると、創業は元禄元年（1688年）、会社の設立は昭和30年（1955年）10月1日。合言葉は「伝統の中からの革新」と書いている。",
+  "production": "公式サイトによると、主に佐賀県の専属農家が作った酒米を使い、近年は全国の酒造好適米も使う。水はすべて多良山系の伏流水で、敷地内の井戸から汲む。佐賀県の食用米「夢しずく」での酒造りにも取り組んでいると説明している。",
+  "taste": "メーカーは、純米吟醸 光武 Dark style を、パイナップルのようなすっきりと甘い香りがあり、軽快さの中に奥行きを感じられるお酒と紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米吟醸（原酒）",
+      "product": "純米吟醸 光武 Dark style"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦100%",
+      "product": "純米吟醸 光武 Dark style"
+    },
+    {
+      "key": "yeast",
+      "value": "佐賀県オリジナル新酵母 StyP（Saga type Pineapple）",
+      "product": "純米吟醸 光武 Dark style"
+    },
+    {
+      "key": "water",
+      "value": "多良山系の伏流水（敷地内の井戸）"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦、五百万石、美山錦、雄山錦、夢しずく（公式サイトの酒造りのページが挙げる酒米）"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米吟醸 光武 Dark style",
+      "abv": "13%",
+      "note": "公式サイトによると原酒で、山田錦100%、酵母は佐賀県オリジナル新酵母 StyP。香りを引き出すためあえて13%に設定したとある"
+    },
+    {
+      "name": "光武 Soda style",
+      "note": "公式サイトの新着情報で紹介された商品"
+    },
+    {
+      "name": "光武 山田錦 13",
+      "note": "公式サイトの新着情報で紹介された商品"
+    }
+  ],
+  "sources": [
+    {
+      "title": "光武酒造場（トップページ）",
+      "publisher": "光武酒造場 公式サイト",
+      "url": "https://kinpa.jp/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "光武酒造場 公式サイト",
+      "url": "https://www.kinpa.jp/company.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "こだわりの酒造り",
+      "publisher": "光武酒造場 公式サイト",
+      "url": "https://www.kinpa.jp/sake-brewing.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "純米吟醸 光武 Dark style",
+      "publisher": "光武酒造場 公式サイト",
+      "url": "https://www.kinpa.jp/products/sake/junmaiginjou-mitsutake-darkstyle.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（WebFetch要約経由）。同じ蔵の芋焼酎『魔界への誘い』は別銘柄（既存 makai-no-izanai）。精米歩合は商品ページに無く省略。受賞歴は書かず。販売価格は書かない。Soda style・山田錦13は名前のみ（トップページのナビゲーション）。",
+  "updated": "2026-12-23"
+}

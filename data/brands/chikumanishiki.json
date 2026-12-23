@@ -1,0 +1,119 @@
+{
+  "id": "chikumanishiki",
+  "name": "千曲錦（千曲錦酒造）",
+  "nameEn": "Chikumanishiki (Chikumanishiki Shuzo)",
+  "kana": "ちくまにしき",
+  "type": "sake",
+  "country": "jp",
+  "area": "長野県佐久市大字長土呂1110番地",
+  "maker": "千曲錦酒造株式会社",
+  "founded": {
+    "year": 1681,
+    "what": "公式サイトの会社概要が、創業とする年（天和元年）"
+  },
+  "summary": "長野県佐久市の千曲錦酒造の日本酒。公式サイトによると、製造品目は清酒（千曲錦、吉田屋治助、帰山、藤村のにごり酒）と本格焼酎で、蔵のある佐久平は標高約700mにある。",
+  "history": "公式サイトの会社概要によると、創業は1681年（天和元年）。沿革には、1962年に現在地へ移転、1970年に自社販売酒を100%自社醸造にしたこと、1997年に「酒蔵吉田屋」を開館して「帰山」を発売したことが載っている。",
+  "production": "公式サイトによると、蔵のある佐久市は標高約700mの佐久平で、真冬の早朝は氷点下10℃前後まで冷え込み、この寒さは蒸米を仕込み温度まで冷やすことと雑菌の抑制に役立つとしている。米は酒造好適米を使い、主に長野県産の「美山錦」を使うと説明している。水は浅井戸（13m）2本と深井戸（60m）2本の計4本を使い分け、鉄分が少なく適度にミネラルを含む水を得ることを目的にしている。",
+  "taste": "メーカーは、千曲錦をすっきりとした辛口で、米の旨みと輪郭のはっきりした味わいと紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "美山錦（高精白）",
+      "product": "純米吟醸 千曲錦"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "千曲錦大吟醸 酒の精"
+    },
+    {
+      "key": "yeast",
+      "value": "吟醸系酵母K-901",
+      "product": "辛口本醸造 千曲錦"
+    },
+    {
+      "key": "water",
+      "value": "浅井戸（13m）2本と深井戸（60m）2本の計4本を使い分け、鉄分が少なく適度にミネラルを含む水"
+    }
+  ],
+  "products": [
+    {
+      "name": "千曲錦大吟醸 酒の精",
+      "note": "公式サイトによると山田錦を使い、若い杜氏が寒仕込みで醸した吟醸酒"
+    },
+    {
+      "name": "純米吟醸 千曲錦",
+      "note": "公式サイトによると美山錦（高精白）を使い、長期低温もろみで醸して火入れ後に低温貯蔵庫で熟成させる"
+    },
+    {
+      "name": "辛口特別純米酒 千曲錦",
+      "note": "公式サイトによると美山錦（高精白米）を使った、濃醇で辛口の酒"
+    },
+    {
+      "name": "辛口本醸造 千曲錦",
+      "note": "公式サイトによると麹米に長野県産美山錦、吟醸系酵母K-901を使う"
+    },
+    {
+      "name": "純米 藤村のにごり酒",
+      "note": "公式サイトによると名称は島崎藤村の詩に由来する純米のにごり酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "千曲錦酒造（トップページ）",
+      "publisher": "千曲錦酒造 公式サイト",
+      "url": "https://www.chikumanishiki.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "千曲錦酒造 公式サイト",
+      "url": "https://www.chikumanishiki.com/company/index.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "酒造りのこだわり",
+      "publisher": "千曲錦酒造 公式サイト",
+      "url": "https://www.chikumanishiki.com/concept/index.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "千曲錦酒造 公式サイト",
+      "url": "https://www.chikumanishiki.com/products/index.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste"
+      ]
+    },
+    {
+      "title": "商品紹介（千曲錦）",
+      "publisher": "千曲錦酒造 公式サイト",
+      "url": "https://www.chikumanishiki.com/products/chikumanishiki.php",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.rice",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（WebFetch要約経由）。会社概要に『創立年月日 平成21年8月24日』と『1929年 千曲錦酒造株式会社設立』が併記され創業年と混同しやすいため、設立年は載せず創業年のみ。受賞（お知らせ欄）は書かず。精米歩合・度数は商品ページに数値記載なし。",
+  "updated": "2026-12-23"
+}

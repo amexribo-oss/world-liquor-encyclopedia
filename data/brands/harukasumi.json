@@ -1,0 +1,121 @@
+{
+  "id": "harukasumi",
+  "name": "春霞",
+  "nameEn": "Harukasumi",
+  "kana": "はるかすみ",
+  "type": "sake",
+  "country": "jp",
+  "area": "秋田県美郷町（六郷）",
+  "maker": "合名会社栗林酒造店",
+  "founded": {
+    "year": 1874,
+    "what": "公式サイトが、栗林家が創業したとする年（明治7年）"
+  },
+  "summary": "秋田県美郷町（六郷）の酒蔵、栗林酒造店の日本酒銘柄。公式サイトによると明治7年（1874年）創業で、昭和50年頃から純米酒を造り始め、酒米「美郷錦」の契約栽培に取り組んでいる。",
+  "history": "公式サイトの沿革によると、大正後期から昭和初期にかけて製造量を増やし、現在の建物の大半はこの時期に建てられた。第二次大戦中は企業整備により仙北酒類製造（株）六郷南工場となり、戦後に「合名会社栗林酒造店」となった。昭和50年頃から純米酒を造り始めたという。酒銘の由来は謡曲「羽衣」の一節とされるが、いつから使われたかは定かではないと書いている。",
+  "production": "公式サイトによると、六郷の豊富な地下水を酒造りに使い、仙北平野の米を使う。酒米「美郷錦」は2005年（平成17年）から地元の契約農家と契約栽培を始めた。冬の寒冷な気候を生かして低温でゆっくり発酵させ、協会9号酵母のほか、蔵内で分離した「亀山酵母」を使ってきたと説明している。",
+  "taste": "公式サイトの商品ページは、春霞 純米大吟醸 袋吊り 黒ラベルを、香りは程よく、仕込み水の柔らかさと合わさってじっくり味わえる酒と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "六郷の豊富な地下水"
+    },
+    {
+      "key": "yeast",
+      "value": "協会9号酵母のほか、蔵内で分離した自社酵母「亀山酵母」（使用してきたと説明）"
+    },
+    {
+      "key": "rice",
+      "value": "美郷錦",
+      "product": "春霞 純米大吟醸 袋吊り 黒ラベル"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "春霞 純米大吟醸 袋吊り 黒ラベル"
+    },
+    {
+      "key": "rice",
+      "value": "美郷錦",
+      "product": "春霞 純米大吟醸 白ラベル"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "春霞 純米大吟醸 白ラベル"
+    }
+  ],
+  "products": [
+    {
+      "name": "春霞 純米大吟醸 袋吊り 黒ラベル",
+      "note": "公式サイトによると美郷錦を使い、精米歩合35%"
+    },
+    {
+      "name": "春霞 純米大吟醸 白ラベル",
+      "note": "公式サイトによると美郷錦を使い、精米歩合35%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "春霞 栗林酒造店（トップページ）",
+      "publisher": "栗林酒造店 公式サイト",
+      "url": "https://harukasumi.com/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "栗林酒造店",
+      "publisher": "栗林酒造店 公式サイト",
+      "url": "https://harukasumi.com/about/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.water",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "酒米『美郷錦』",
+      "publisher": "栗林酒造店 公式サイト",
+      "url": "https://harukasumi.com/misato-nishiki/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "春霞 純米大吟醸 袋吊り 黒ラベル",
+      "publisher": "栗林酒造店 公式サイト",
+      "url": "https://harukasumi.com/harukasumi/black/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "春霞 純米大吟醸 白ラベル",
+      "publisher": "栗林酒造店 公式サイト",
+      "url": "https://harukasumi.com/harukasumi/white/",
+      "accessed": "2026-12-23",
+      "supports": [
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（WebFetch要約経由）。日本語版と英語版で創業者名・独立の年（昭和30年／1954年）・ブランド再始動の年が食い違うため、独立年・人名は書かない（創業年1874は日英とも）。美郷錦の使用割合（『約半分』と『2019年以降は8割以上』）が出典内で食い違うため書かない。ABVは商品ページに無い。受賞歴は書かず。黒・白ラベルの説明文が同一なので説明はラベル名つきで黒ラベルのみ。",
+  "updated": "2026-12-23"
+}
