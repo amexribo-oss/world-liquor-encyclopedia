@@ -1,0 +1,144 @@
+{
+  "id": "matsui-beer",
+  "name": "マツイビール（松井酒造）",
+  "nameEn": "Matsui Beer",
+  "kana": "まついびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "鳥取県倉吉市",
+  "maker": "松井酒造合名会社",
+  "founded": {
+    "year": 1910,
+    "what": "公式の企業情報ページが「設立 明治43年（1910年）3月29日」と記す松井酒造の設立（「創業」の記載は無い）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "マツイビール 倉吉 レギュラー"
+  },
+  "summary": "鳥取県倉吉市の松井酒造が出しているビール。公式サイトのビールの欄には、マツイビール 倉吉、マツイビール MB、MB IPA、TOTTORI BEER GOLD などが並ぶ。",
+  "history": "公式サイトの企業情報ページは、松井酒造の設立を明治43年（1910年）3月29日と記している。同ページの施設の一覧には「倉吉醸造所 ビール工場」が載っている。",
+  "production": "公式サイトの商品ページによると、倉吉 レギュラー、MB、TOTTORI BEER GOLD の原材料欄は「麦芽（外国製造）、ホップ」、MB IPA は「大麦麦芽（外国製造）、小麦麦芽、ホップ」である。MB と TOTTORI BEER GOLD のページは、醸造技術を追求して飲みごたえとキレを両立させたと説明している。",
+  "taste": "公式サイトは、倉吉 レギュラーを「フルーティーでさっぱりとしたキレ」、MB を「麦本来の豊かなコクとスッキリとした爽快感」、MB IPA を小麦由来のやわらかな口当たりとホップの香りを両立させたものと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "マツイビール MB IPA"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（外国製造）、ホップ",
+      "product": "マツイビール 倉吉 レギュラー"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（外国製造）、ホップ",
+      "product": "マツイビール MB"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽（外国製造）、小麦麦芽、ホップ",
+      "product": "マツイビール MB IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "マツイビール 倉吉 レギュラー",
+      "abv": "5%",
+      "note": "公式サイトは「フルーティーでさっぱりとしたキレ」が特徴と説明。350ml"
+    },
+    {
+      "name": "マツイビール MB",
+      "abv": "5%",
+      "note": "公式サイトが「新たなスタンダードビール」として紹介。350ml"
+    },
+    {
+      "name": "マツイビール MB IPA",
+      "abv": "5%",
+      "note": "IPA。350ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "松井酒造（トップページ）",
+      "publisher": "松井酒造 公式サイト",
+      "url": "https://matsuiwhisky.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "マツイビール（商品カテゴリー）",
+      "publisher": "松井酒造 公式サイト",
+      "url": "https://matsuiwhisky.com/item_category/beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "マツイビール 倉吉 レギュラー",
+      "publisher": "松井酒造 公式サイト",
+      "url": "https://matsuiwhisky.com/item/beer-kurayoshi/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "マツイビール MB",
+      "publisher": "松井酒造 公式サイト",
+      "url": "https://matsuiwhisky.com/item/mb/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "マツイビール MB IPA",
+      "publisher": "松井酒造 公式サイト",
+      "url": "https://matsuiwhisky.com/item/mb-ipa/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "TOTTORI BEER GOLD",
+      "publisher": "松井酒造 公式サイト",
+      "url": "https://matsuiwhisky.com/item/tottoribeer-gold/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "企業情報",
+      "publisher": "松井酒造 公式サイト",
+      "url": "https://matsuiwhisky.com/company/corporate/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイト（whisky中心のサイトのビール欄）。商品ページの説明文は『麦芽・ホップ・水のみ』とするが原材料欄に水は無く、MB IPA は小麦麦芽も含むためブランド全体の原料としては書かず。希望小売価格は書かず。MATSUIビール ライト/ハイクラス/熟成 は未取得。製造元は企業情報ページの会社名（松井酒造合名会社）。",
+  "updated": "2026-12-24"
+}
