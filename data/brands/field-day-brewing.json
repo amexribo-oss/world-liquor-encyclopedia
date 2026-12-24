@@ -1,0 +1,88 @@
+{
+  "id": "field-day-brewing",
+  "name": "フィールド・デイ・ブルーイング",
+  "nameEn": "Field Day Brewing",
+  "kana": "ふぃーるど でい ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "アイオワ州ノース・リバティ",
+  "maker": "Field Day Brewing Company",
+  "founded": {
+    "year": 2023,
+    "what": "Field Day Brewing Company の設立（8月）"
+  },
+  "summary": "アイオワ州ノース・リバティにある、タップルーム・レストラン・イベントスペースを備えたブルワリー。ラガーを主な焦点に掲げている。",
+  "history": "公式サイトによると、Field Day Brewing Company は2023年8月にノース・リバティで設立された。ビールと、タップルーム、パティオ、レストラン、イベントスペースを組み合わせることを目標にしたと説明している。",
+  "production": "公式サイトによると、醸造所は2万2000平方フィートの建物にあり、特注の4槽式・15バレルのブルーハウスを備える。伝統的な醸造法と実験的な新しいスタイルの両方を取り入れる設計で、ラガーが主な焦点だと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "チェコ風のピルスナー（通年醸造と説明）",
+      "product": "Premium Pils"
+    },
+    {
+      "key": "style",
+      "value": "ライム風味のラガー",
+      "product": "Feather Weight"
+    }
+  ],
+  "products": [
+    {
+      "name": "Premium Pils",
+      "abv": "5.2%",
+      "note": "公式サイトが通年のチェコ風ピルスナーと説明"
+    },
+    {
+      "name": "Feather Weight",
+      "abv": "4.3%",
+      "note": "公式サイトがライムのラガーと説明"
+    },
+    {
+      "name": "Bromance",
+      "abv": "6.9%"
+    },
+    {
+      "name": "Juice Belly",
+      "abv": "7.5%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Field Day Brewing（トップページ）",
+      "publisher": "Field Day Brewing 公式サイト",
+      "url": "https://fielddaybrewing.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Drinks",
+      "publisher": "Field Day Brewing 公式サイト",
+      "url": "https://fielddaybrewing.com/drinks",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Field Day Brewing 公式サイト",
+      "url": "https://fielddaybrewing.com/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "maker",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ホームは『IPA2種・ラガー・ピルスナーを通年醸造』とだけ書き名前を挙げない。Drinks の『House Made Brews』4種（季節の欄には無い）を定番扱いにした。通年と明記されるのは Premium Pils のみ。季節欄の9種は載せず。受賞の語は書かず。",
+  "updated": "2026-12-25"
+}

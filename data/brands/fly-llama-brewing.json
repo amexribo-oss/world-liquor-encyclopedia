@@ -1,0 +1,86 @@
+{
+  "id": "fly-llama-brewing",
+  "name": "フライ・ラマ・ブルーイング",
+  "nameEn": "Fly Llama Brewing",
+  "kana": "ふらい らま ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ミシシッピ州ビロクシ",
+  "summary": "ミシシッピ州メキシコ湾岸のビロクシにあるブルワリー。ビールとハードセルツァーを、地元産の原料を使って造ると説明している。",
+  "history": "公式サイトによると、醸造家のデイヴィッド・リース氏が創設した。シーベル醸造技術研究所（シカゴ）で醸造を学び、中西部のいくつかのブルワリーで働いたのち、2014年にミシシッピへ移ったと紹介している。",
+  "production": "公式サイトは、親しみやすいクラフトビールとハードセルツァーを、地元産の原料を使って造るブルワリーだと説明している。伝統的な技法と新しい技法を組み合わせ、定番スタイルと南部らしい地元の風味を大切にするとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ピルスナー麦芽とミシシッピ産の米",
+      "product": "Fly Llager"
+    },
+    {
+      "key": "ingredients",
+      "value": "柑橘の皮とスパイス",
+      "product": "Bridget"
+    },
+    {
+      "key": "style",
+      "value": "ベルジャン・スタイルのウィット",
+      "product": "Bridget"
+    },
+    {
+      "key": "style",
+      "value": "インディア・ペール・エール",
+      "product": "Fly-PA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Fly Llager",
+      "abv": "5.0%",
+      "note": "ピルスナー麦芽とミシシッピ産の米を使う"
+    },
+    {
+      "name": "Bridget",
+      "abv": "5.1%",
+      "note": "ベルジャン・スタイルのウィット。柑橘の皮とスパイスを使う"
+    },
+    {
+      "name": "Fly-PA",
+      "note": "インディア・ペール・エール。ドライホップを多めに使い、柑橘と南国果実の香りと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fly Llama Brewing（トップページ）",
+      "publisher": "Fly Llama Brewing 公式サイト",
+      "url": "https://flyllamabrewing.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Fly Llama Brewing 公式サイト",
+      "url": "https://flyllamabrewing.com/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Fly Llama Brewing 公式サイト",
+      "url": "https://flyllamabrewing.com/beer/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無し（フッターの©2020–2026のみ）で null。トップはフラッグシップを『Amber Coastal Lager』とし、Our Beer ページは『Fly Llager』とするため名称が食い違う（Our Beer ページを採用、旧称の可能性）。Fly-PA の ABV は表示が途切れていたため書かず。季節・限定・樽熟成・セルツァーは載せず。人名の肩書きは書かず。",
+  "updated": "2026-12-25"
+}

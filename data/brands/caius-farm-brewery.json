@@ -1,0 +1,80 @@
+{
+  "id": "caius-farm-brewery",
+  "name": "カイアス・ファーム・ブルワリー",
+  "nameEn": "Caius Farm Brewery",
+  "kana": "かいあす ふぁーむ ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "コネティカット州ブランフォード",
+  "summary": "コネティカット州ブランフォードの元農場の敷地に建つ、ファームハウス（農家風）の雰囲気を掲げるブルワリー。",
+  "history": "公式サイトによると、創業者は2020年夏にブランフォードで元農場の土地を見かけ、ファームハウス・ブルワリーとしてよみがえらせたいと考えた。許可の遅れやコロナ禍の供給網の問題で、着工は2022年春にずれ込んだと説明している。",
+  "production": "公式サイトによると、醸造所はもとの農地に建っており、小さなホップ畑のホップは毎年のウェットホップ・セゾンに使われる。ミツバチの巣箱から採れる蜂蜜は、醸造とタップルームの盛り合わせに使い、原料はできるだけコネティカット産を使う方針と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "インディア・ペール・エール",
+      "product": "Brutus"
+    },
+    {
+      "key": "style",
+      "value": "インペリアルIPA",
+      "product": "Catilina"
+    },
+    {
+      "key": "style",
+      "value": "ジャーマン・スタイルのヘレス",
+      "product": "Sappho"
+    }
+  ],
+  "products": [
+    {
+      "name": "Brutus",
+      "abv": "6.5%",
+      "note": "公式サイトが「フラッグシップ」のIPAとする"
+    },
+    {
+      "name": "Catilina",
+      "abv": "8.0%",
+      "note": "公式サイトが「フラッグシップ」のインペリアルIPAとする"
+    },
+    {
+      "name": "Sappho",
+      "abv": "5.2%",
+      "note": "公式サイトが「フラッグシップ」のジャーマン・スタイルのヘレス・ラガーとする"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Caius Farm Brewery（トップページ）",
+      "publisher": "Caius Farm Brewery 公式サイト",
+      "url": "https://www.caiusfarmbrewery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Caius Farm Brewery 公式サイト",
+      "url": "https://caiusfarmbrewery.com/our-story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Caius Farm Brewery 公式サイト",
+      "url": "https://caiusfarmbrewery.com/our-beers",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（Yes/No）が出たが回答せず本文は取得できた。創業年は出典に無く null。Our Beers の大半（限定・樽熟成・コラボ・シリーズ・季節）は載せず、『flagship』と明記された3種のみ。Marcus は flagship だが ABV が6.5%と6.6%の2表記のため載せず。創業者・人物名・学歴は書かず。",
+  "updated": "2026-12-25"
+}

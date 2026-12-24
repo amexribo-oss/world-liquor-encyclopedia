@@ -1,0 +1,86 @@
+{
+  "id": "revelton-distilling",
+  "name": "レヴェルトン蒸溜所",
+  "nameEn": "Revelton Distilling Co.",
+  "kana": "れゔぇるとん じょうりゅうじょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "アイオワ州オセオラ",
+  "maker": "Revelton Distilling Co.",
+  "summary": "アイオワ州オセオラのクラフト蒸溜所。ウイスキーのほか、ジンやウォッカ、クリームリキュールなども手がける。",
+  "history": "公式サイトによると、蒸溜所の着想は、ケンタッキー・バーボン・フェスティバルを訪れたことと、アイオワ産トウモロコシをめぐる会話から生まれたと説明している。家族経営のクラフト蒸溜所で、I-35のすぐそばの10エーカーの敷地にある。",
+  "production": "公式サイトは、蒸留に「ルーシー」と名づけた33フィートのヴァンドーム製カラム式蒸留器を使うと紹介している。商品説明によると、シングルバレル・バーボンはアイオワ産のトウモロコシとライ麦で造り、樽ごとにプルーフを調整する。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "ライ麦51%以上",
+      "product": "Rye Whiskey"
+    },
+    {
+      "key": "mashbill",
+      "value": "アイオワ産のトウモロコシとライ麦",
+      "product": "Single Barrel Bourbon"
+    },
+    {
+      "key": "botanicals",
+      "value": "12種のボタニカル",
+      "product": "American Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rye Whiskey",
+      "note": "ライ麦を51%以上使い、焦がしたオーク樽で熟成"
+    },
+    {
+      "name": "Single Barrel Bourbon",
+      "note": "アイオワ産のトウモロコシとライ麦を使用。樽ごとにプルーフを調整"
+    },
+    {
+      "name": "American Gin",
+      "note": "少量生産で柑橘が前面に出るジン。12種のボタニカルを使う"
+    },
+    {
+      "name": "Mulberry Gin",
+      "note": "ルビー色のベリー系の果実ジン"
+    },
+    {
+      "name": "Honey Whiskey",
+      "note": "ウイスキーにハチミツを合わせたもの"
+    },
+    {
+      "name": "Vodka",
+      "note": "少量生産で、アイオワ産トウモロコシから造る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Revelton Distilling Co.（トップページ）",
+      "publisher": "Revelton Distilling Co. 公式サイト",
+      "url": "https://reveltondistillery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "products",
+        "spec.still",
+        "spec.mashbill",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Shop",
+      "publisher": "Revelton Distilling Co. 公式ショップ（公式サイトのサブドメイン）",
+      "url": "http://shop.reveltondistillery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（YES/NO）が出たが回答せず本文は取得できた。出典は事実上トップページ1枚（ショップは商品名の確認）で薄い。ABV・プルーフ・熟成年数は出典に無し。受賞・賞の記述は書かず。オーナー夫妻の名前は書かず。複数種の酒を造るため type は whisky とした（商品の最初に挙がるのはハニーウォッカ）。",
+  "updated": "2026-12-25"
+}

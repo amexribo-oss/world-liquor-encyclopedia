@@ -1,0 +1,75 @@
+{
+  "id": "delta-dirt-distillery",
+  "name": "デルタ・ダート蒸溜所",
+  "nameEn": "Delta Dirt Distillery",
+  "kana": "でるた だーと じょうりゅうじょ",
+  "type": "vodka",
+  "country": "us",
+  "area": "アーカンソー州ヘレナ",
+  "founded": {
+    "year": 2021,
+    "what": "蒸溜所のグランドオープン（4月1日）"
+  },
+  "summary": "アーカンソー州ヘレナの家族経営の蒸溜所。自家栽培の農産物や穀物を使い、ウォッカやジンなどを造っている。",
+  "history": "公式サイトによると、一家はフィリップス郡で4世代にわたり農業を営み、サツマイモを中心とする野菜栽培へ移ってきた。2017年にハーヴェイ・ジュニアが家族のサツマイモでウォッカを造る着想を得て、約3年の試行錯誤の末にスイート・ブレンド・ウォッカを世に出した。最初の1ケースの生産は2020年12月20日、蒸溜所のグランドオープンは2021年4月1日と説明している。",
+  "production": "公式サイトは、同じ地域で農産物と穀物を育てる「農場から瓶まで」（farm-to-bottle）の家系の蒸溜所だと紹介している。看板のスイート・ブレンド・ウォッカは、蒸留したサツマイモとトウモロコシの組み合わせで造る。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "サツマイモとトウモロコシ",
+      "product": "Sweet Blend Vodka"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sweet Blend Vodka",
+      "note": "ウォッカ。蒸留したサツマイモとトウモロコシを使う"
+    },
+    {
+      "name": "Tall Cotton Gin",
+      "note": "ジン"
+    },
+    {
+      "name": "Sweet Roots Arkansas Brown",
+      "note": "公式サイトが「Arkansas Brown」とする蒸留酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Delta Dirt Distillery（トップページ）",
+      "publisher": "Delta Dirt Distillery 公式サイト",
+      "url": "https://deltadirtdistillery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Delta Dirt Distillery 公式サイト",
+      "url": "https://deltadirtdistillery.com/about-us/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Shop",
+      "publisher": "Delta Dirt Distillery 公式ショップ（公式サイトのサブドメイン）",
+      "url": "https://shop.deltadirtdistillery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の覆いが出たが回答せず本文は取得できた。会社名の記載なしのため maker は null。Deep Roots Arkansas Brown は2024年3月に限定版として出たため載せず。ABV・プルーフは出典に無し。受賞歴は書かず。",
+  "updated": "2026-12-25"
+}

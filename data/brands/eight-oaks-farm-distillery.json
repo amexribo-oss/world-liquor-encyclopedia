@@ -1,0 +1,130 @@
+{
+  "id": "eight-oaks-farm-distillery",
+  "name": "エイト・オークス・ファーム・ディスティラリー",
+  "nameEn": "Eight Oaks Farm Distillery",
+  "kana": "えいと おーくす ふぁーむ でぃすてぃらりー",
+  "type": "whisky",
+  "country": "us",
+  "area": "ペンシルベニア州ニュー・トリポリ（リーハイ・バレー）",
+  "maker": "Eight Oaks Farm Distillery",
+  "summary": "ペンシルベニア州ニュー・トリポリの家族経営の農場蒸溜所。自分の農場で育てた穀物から、ライウイスキー、ジン、アップルジャックなどを造る。",
+  "history": "公式サイトによると、家族の夢は、地域とのつながりと土地を生かすことに軸足を置く家族経営の事業を作ることだった。創業のときから家族で運営してきたと説明している。",
+  "production": "公式サイトによると、再生型農法で育てた伝統品種の穀物を使い、製麦、粉砕、仕込み、蒸留、熟成、瓶詰めまでを敷地内で行う。ライウイスキーは製粉から蒸留まですべて敷地内で行い、2回蒸留する。",
+  "taste": "公式サイトは、ストレート・ライウイスキーを、ライ麦由来のスパイシーさが目立ち、サクランボのスパイス、木の香り、温かい黒砂糖を思わせると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "敷地で育てる穀物（Rosen ライ麦、非遺伝子組み換えトウモロコシ、Red Winter 小麦、Wintmalt 大麦）と、近隣の歴史ある果樹園のリンゴ"
+    },
+    {
+      "key": "mashbill",
+      "value": "ライ麦80%・トウモロコシ11%・大麦9%",
+      "product": "Straight Rye Whiskey"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留",
+      "product": "Straight Rye Whiskey"
+    },
+    {
+      "key": "cask",
+      "value": "新品のアメリカンオーク樽（チャー#3）で2年以上",
+      "product": "Straight Rye Whiskey"
+    },
+    {
+      "key": "distillation",
+      "value": "4段のカラム式蒸留器で2回蒸留",
+      "product": "Barrel-Aged Applejack"
+    },
+    {
+      "key": "mashbill",
+      "value": "小麦89%・トウモロコシ11%",
+      "product": "American Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー、レモングラス、オレンジピール、生のローズマリー、コリアンダー、オリスルート",
+      "product": "American Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Straight Rye Whiskey",
+      "age": "2年以上",
+      "cask": "新品のアメリカンオーク樽（チャー#3）",
+      "note": "樽詰め時の強度は60%ABV（120プルーフ）と記載"
+    },
+    {
+      "name": "Barrel-Aged Applejack",
+      "age": "2〜3年",
+      "note": "リンゴ果汁（シードル）を発酵させて蒸留し、添加物は使わないと説明。樽詰め時の強度は60%ABV（120プルーフ）と記載"
+    },
+    {
+      "name": "American Gin",
+      "note": "小麦とトウモロコシの中性スピリッツを土台に、蒸気抽出でボタニカルの香りを移すジン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eight Oaks Farm Distillery（トップページ）",
+      "publisher": "Eight Oaks Farm Distillery 公式サイト",
+      "url": "https://eightoaksdistillery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Philosophy",
+      "publisher": "Eight Oaks Farm Distillery 公式サイト",
+      "url": "https://eightoaksdistillery.com/philosophy/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Straight Rye Whiskey",
+      "publisher": "Eight Oaks Farm Distillery 公式サイト",
+      "url": "https://eightoaksdistillery.com/straight-rye-whiskey/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.mashbill",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Barrel-Aged Applejack",
+      "publisher": "Eight Oaks Farm Distillery 公式サイト",
+      "url": "https://eightoaksdistillery.com/barrel-aged-applejack/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "American Gin",
+      "publisher": "Eight Oaks Farm Distillery 公式サイト",
+      "url": "https://eightoaksdistillery.com/american-gin/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "spec.mashbill",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "公式サイトに創業年は無し。トップは年齢確認なし。ショップは別ドメインのため出典にしない。プルーフは『barrel aged at 60%ABV/120 Proof』の表記で、瓶詰め時の強度かは不明のため abv フィールドは null。ジンの ABV は出典に無し。受賞等は書かず。",
+  "updated": "2026-12-25"
+}
