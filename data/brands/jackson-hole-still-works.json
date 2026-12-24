@@ -1,0 +1,75 @@
+{
+  "id": "jackson-hole-still-works",
+  "name": "ジャクソンホール・スティル・ワークス",
+  "nameEn": "Jackson Hole Still Works",
+  "kana": "じゃくそんほーる すてぃる わーくす",
+  "type": "vodka",
+  "country": "us",
+  "area": "ワイオミング州ジャクソンホール",
+  "maker": "Jackson Hole Still Works",
+  "summary": "ワイオミング州ジャクソンホールのクラフト蒸溜所。公式サイトによると、地元ワイオミング産の原料から手作りでスピリッツを造り、蒸溜所ではテイスティングやツアーを行っている。",
+  "history": "公式サイトのAboutによると、友人同士のチャス・マーシュとトラビス・グッドマンが共同オーナーで、「西部開拓時代の勤勉さ」を捉えた地元のスピリッツを造ることを目標に掲げている。",
+  "production": "公式サイトによると、小ロットを手作りし、製粉、糖化、発酵、蒸溜、熟成、瓶詰めまでを自社で行う「grain to glass」の方式を取る。穀物はワイオミングの農家から、水はグロス・ヴァントル原生地域やグランド・ティトン、イエローストーン周辺のものを使うと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ワイオミング産のトウモロコシとオーツ麦",
+      "product": "Still Works Vodka"
+    },
+    {
+      "key": "ingredients",
+      "value": "ワイオミング産の穀物。ボタニカルにジュニパーとコリアンダーを含む",
+      "product": "Great Grey Gin"
+    },
+    {
+      "key": "water",
+      "value": "グロス・ヴァントル原生地域、グランド・ティトン、イエローストーン周辺の水"
+    }
+  ],
+  "products": [
+    {
+      "name": "Still Works Vodka",
+      "note": "公式サイトは、ワイオミング産のトウモロコシとオーツ麦から造る、グルテンを含まないヴォッカと説明している"
+    },
+    {
+      "name": "Great Grey Gin",
+      "note": "公式サイトは、ワイオミング産の穀物から蒸溜する「ultra small batch（超小ロット）」のジンと説明している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jackson Hole Still Works（トップページ）",
+      "publisher": "Jackson Hole Still Works 公式サイト",
+      "url": "https://www.jhstillworks.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Jackson Hole Still Works 公式サイト",
+      "url": "https://www.jhstillworks.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Jackson Hole Still Works 公式サイト",
+      "url": "https://www.jhstillworks.com/products",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null。ABV は商品ページに無い。Absaroka Double Cask Gin 49（限定600ケース）、スロッシー（カクテル）は載せず。type は筆頭商品のヴォッカ。",
+  "updated": "2026-12-24"
+}

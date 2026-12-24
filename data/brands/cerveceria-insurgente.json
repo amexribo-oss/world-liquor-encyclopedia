@@ -1,0 +1,105 @@
+{
+  "id": "cerveceria-insurgente",
+  "name": "セルベセリア・インスルヘンテ",
+  "nameEn": "Cervecería Insurgente",
+  "nameLocal": "Cervecería Insurgente",
+  "kana": "せるべせりあ いんするへんて",
+  "type": "beer",
+  "country": "mx",
+  "area": "ティファナ",
+  "maker": "Cervecería Insurgente",
+  "founded": {
+    "year": 2010,
+    "what": "公式サイトのマニフェストが「fundada en 2010（2010年に創業）」とする年"
+  },
+  "summary": "メキシコ、バハ・カリフォルニア州ティファナのクラフトビール醸造所。公式サイトは、大手の大量生産ビールに対抗する「インスルヘンテス（反乱者）」の集まりと自らを位置づけ、定番ラインのビールを紹介している。",
+  "history": "公式サイトのマニフェストによると、2010年にダミアン・モラレスとイバン・モラレスの兄弟が「proyecto casero（自家製の企画）」として始め、「味気ないビールの専制」から人々を解き放つことを掲げている。",
+  "production": "公式サイトは、定番ラインを「Hacemos cervezas artesanales que se rebelan contra lo aburrido（退屈なものに逆らうクラフトビールを造る）」と説明している。製造量や醸造の工程についての記載はない。",
+  "taste": "公式サイトは、定番ラインのビールを「cheves lupuladas, aromáticas y con carácter」（ホップが効き、香り高く、個性のあるビール）と紹介し、ティファナのビールの味を表すものだとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ウィットビア",
+      "product": "Tiniebla"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Juan Cordero"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "La Lupulosa"
+    },
+    {
+      "key": "style",
+      "value": "アメリカン IPA",
+      "product": "Rompeolas"
+    },
+    {
+      "key": "style",
+      "value": "オートミール・スタウト",
+      "product": "Dragula"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tiniebla",
+      "note": "ウィットビア。公式サイトの「定番（De línea）」ラインに載る"
+    },
+    {
+      "name": "Juan Cordero",
+      "note": "ペールエール"
+    },
+    {
+      "name": "La Lupulosa",
+      "note": "IPA"
+    },
+    {
+      "name": "Rompeolas",
+      "note": "アメリカン IPA"
+    },
+    {
+      "name": "Dragula",
+      "note": "オートミール・スタウト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cervecería Insurgente（トップページ）",
+      "publisher": "Cervecería Insurgente 公式サイト",
+      "url": "https://cervezainsurgente.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Manifiesto",
+      "publisher": "Cervecería Insurgente 公式サイト",
+      "url": "https://cervezainsurgente.com/manifiesto",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Cervezas de línea",
+      "publisher": "Cervecería Insurgente 公式サイト",
+      "url": "https://cervezainsurgente.com/cervezas-de-l%C3%ADnea",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ティファナの所在はトップページの記述（取得結果の要約）による。ABV・IBU は出典に無い。受賞・『先駆者』等の評価、季節限定ビール（Santa's Red など）は載せず。",
+  "updated": "2026-12-24"
+}

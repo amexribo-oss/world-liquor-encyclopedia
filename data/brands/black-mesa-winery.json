@@ -1,0 +1,82 @@
+{
+  "id": "black-mesa-winery",
+  "name": "ブラック・メサ・ワイナリー",
+  "nameEn": "Black Mesa Winery",
+  "kana": "ぶらっく めさ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ニューメキシコ州ヴェラルデ（1502 HWY 68）",
+  "maker": "Black Mesa Winery",
+  "founded": {
+    "year": 2000,
+    "what": "公式サイトのスタッフ紹介が、バード夫妻がワイナリーを「opened（開いた）」とする年"
+  },
+  "summary": "ニューメキシコ州ヴェラルデにあるワイナリー。公式サイトによると、ニューメキシコ産のワインと、「Bite Me Hard」ブランドのハードサイダーを造っている。",
+  "history": "公式サイトのスタッフ紹介によると、オーナーのリンダ・ウォーリング・バードとジェリー・バードの夫妻がこのワイナリーを購入し、2000年に開いた。ジェリーは初期のワインメーカーで、リンダはワインのラベルをデザインしたと説明している。",
+  "production": "公式サイトによると、ワインは「100%ニューメキシコ産」のブドウと地元のリンゴから造り、敷地には6品種のブドウを植えて手摘みしている。ハードサイダーの原料は、アルカルデ、ベラルデ、アビキウ、タオスのリンゴと商品ページに記されている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ワインはニューメキシコ産のブドウ（自社畑に6品種）、ハードサイダーは地元のリンゴ（アルカルデ、ベラルデ、アビキウ、タオス産）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Burd Pinot Grigio"
+    },
+    {
+      "name": "Burd Montepulciano"
+    },
+    {
+      "name": "Velarde Merlot"
+    },
+    {
+      "name": "Velarde Riesling"
+    },
+    {
+      "name": "Velarde Chardonnay"
+    },
+    {
+      "name": "Bite Me Hard Ciders",
+      "note": "商品ページが6つのフレーバーがあると記すハードサイダーのシリーズ（別にタップルーム限定の季節のサイダーがあるとされる）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Black Mesa Winery（トップページ）",
+      "publisher": "Black Mesa Winery 公式サイト",
+      "url": "http://www.blackmesawinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Wines & Bite Me Hard Ciders",
+      "publisher": "Black Mesa Winery 公式サイト",
+      "url": "https://www.blackmesawinery.com/our-wine",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Meet the Team",
+      "publisher": "Black Mesa Winery 公式サイト",
+      "url": "https://www.blackmesawinery.com/our-staff",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "maker"
+      ]
+    }
+  ],
+  "note": "ワインの品種名は商品名に含まれるだけで本文に品種の記述が無く、spec.grapes は入れず。ABV・各商品の説明は出典に無い。リンダ・バード氏の没年の記載がスタッフ紹介にあるが載せず。受賞（Wine Awards）は載せず。",
+  "updated": "2026-12-24"
+}

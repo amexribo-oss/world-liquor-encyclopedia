@@ -1,0 +1,68 @@
+{
+  "id": "golden-state-cider",
+  "name": "ゴールデン・ステート・サイダー",
+  "nameEn": "Golden State Cider",
+  "kana": "ごーるでん すてーと さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "セバストポル",
+  "maker": "Golden State Cider",
+  "founded": {
+    "year": 2012,
+    "what": "公式サイトが、セバストポルのデヴォト・オーチャーズで創業した年として記す"
+  },
+  "summary": "カリフォルニア州セバストポルを拠点とするサイダーのブランド。公式サイトによると、「100% Fresh, Cold-Pressed Apples（100%フレッシュで低温圧搾のリンゴ）」を掲げ、辛口のサイダーを造っている。",
+  "history": "公式サイトのAboutによると、2012年にセバストポルのデヴォト・オーチャーズで創業した。創業した果樹園の乾式栽培（dry-farmed）の在来品種のリンゴは、すでに地元のファーマーズマーケットで売られていたと説明している。",
+  "production": "公式サイトによると、サイダーは西海岸産リンゴの搾りたて果汁100%から造り、水や濃縮果汁を使わず、介入を最小限にしている。リンゴは主に乾式栽培を実践するパートナー農家（farming partners）から調達し、貯蔵庫の空気を制御して一年を通じてリンゴを搾ることができるとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "西海岸（カリフォルニアと太平洋岸北西部）の果樹園のリンゴの搾りたて果汁100%。水・濃縮果汁は使わない"
+    },
+    {
+      "key": "style",
+      "value": "辛口（dry）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Core Series",
+      "note": "公式サイトのトップページが挙げるサイダーのシリーズ名"
+    },
+    {
+      "name": "Radical Paradise",
+      "note": "同じくトップページが挙げるシリーズ名"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Golden State Cider（トップページ）",
+      "publisher": "Golden State Cider 公式サイト",
+      "url": "http://www.drinkgoldenstate.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Golden State Cider 公式サイト",
+      "url": "http://www.drinkgoldenstate.com/pages/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "ABV は出典に無い。Limited Edition・Harvest Series（季節・限定の可能性）・蒸溜酒シリーズは載せず。商品一覧ページは429で読めず、年齢確認（21歳以上）の表示が出たが回答せず本文は取得できた。",
+  "updated": "2026-12-24"
+}

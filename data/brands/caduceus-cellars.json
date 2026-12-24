@@ -1,0 +1,52 @@
+{
+  "id": "caduceus-cellars",
+  "name": "カドゥケウス・セラーズ",
+  "nameEn": "Caduceus Cellars",
+  "kana": "かどぅけうす せらーず",
+  "type": "wine",
+  "country": "us",
+  "area": "アリゾナ州ジェローム（テイスティングルーム）。畑はヴェルデ・ヴァレーほか",
+  "maker": "Caduceus Cellars",
+  "summary": "アリゾナ州のワイナリー。公式サイトによると、創業者はメイナード・ジェームス・キーナンで、Merkin Vineyards のブランドも手がけ、テイスティングルームはジェロームの街にある。",
+  "history": "公式サイトは、創業者のメイナード・ジェームス・キーナンがこの20年、アリゾナのワイン産業を国際的に知ってもらうために働いてきたと紹介している。ヴェルデ・ヴァレーのAVA（米国政府認定ブドウ栽培地域）認定のための活動も行い、同地域は2021年に指定されたと記している。",
+  "production": "公式サイトによると、アリゾナ州内の複数の畑で合計110エーカーを栽培し、標高は3,300〜4,900フィート。「低収量・高密植」の考え方で栽培し、全ブランド合わせて年間約14,000ケースを造る。2012年初めにコーンビル近くで植えたエリファンテ・ブロックは30エーカー、標高3,400フィートで、20を超える品種を育てている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ヴェルデ・ヴァレーAVA（公式サイトは2021年指定と記す）"
+    },
+    {
+      "key": "grapes",
+      "value": "畑ごとに、マルツォ畑はサンジョヴェーゼとカベルネ・ソーヴィニヨン、アゴスティーナ畑はモナストレル（ムールヴェードル）、アルバリーニョ、マルヴァジア・ビアンカなど、ガリレオ畑はテンプラニーリョ、ガルナッチャ、グラシアーノ。エリファンテ・ブロックはバルベーラ、デュリフ、スーゾンなど20を超える品種"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Caduceus Cellars（トップページ）",
+      "publisher": "Caduceus Cellars 公式サイト",
+      "url": "https://caduceus.org/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Eliphante（畑のページ）",
+      "publisher": "Caduceus Cellars 公式サイト",
+      "url": "https://caduceus.org/vineyard/eliphante/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null。商品ページは本文が読めず、products は載せず（トップの2022年産などはヴィンテージ限定のため）。ガリレオ畑のワインはVSCヴェンチュラ・ルーム限定販売と記載あり。",
+  "updated": "2026-12-24"
+}
