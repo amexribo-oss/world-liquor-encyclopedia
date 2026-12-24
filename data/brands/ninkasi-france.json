@@ -1,0 +1,94 @@
+{
+  "id": "ninkasi-france",
+  "name": "ニンカシ（フランス・リヨン）",
+  "nameEn": "Ninkasi (Lyon, France)",
+  "nameLocal": "Ninkasi",
+  "kana": "にんかし",
+  "type": "beer",
+  "country": "fr",
+  "area": "リヨン（ローヌ県。蒸溜所はタラール）",
+  "maker": "Ninkasi",
+  "founded": {
+    "year": 1997,
+    "what": "公式サイトが、リヨン（ジェルラン）で創業したとする年"
+  },
+  "summary": "リヨンで創業したクラフトビールの醸造所兼バー・レストランのネットワーク。公式サイトは「ビール、バーガー、音楽、スピリッツ」を掲げ、ウイスキーを造る蒸溜所も持つと紹介している。",
+  "history": "公式サイトによると、1997年にリヨンで創業し、リヨンの醸造の伝統に敬意を払うビールを造ってきたとしている。2015年にはウイスキーの製造を始め、ビール造りの経験の延長と位置づけている。",
+  "production": "公式サイトによると、ビールはローヌ県で醸造・開発している。タラールの蒸溜所はラ・テュルディーヌの水源に直接アクセスでき、非常にやわらかくミネラルの少ない水が醸造と蒸溜に向くと考えている。ウイスキーの樽は主に地域のワイン産地由来だという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "公式サイトがトップページで挙げるスタイル：ピルスナー、ウィットビア、ペールエール、ラガー、トリプル、インディア・ペール・エール、クリーク、セゾン"
+    },
+    {
+      "key": "water",
+      "value": "ラ・テュルディーヌの水源の水（非常にやわらかくミネラルが少ないと公式サイトは説明）"
+    },
+    {
+      "key": "hops",
+      "value": "フランス産ホップ",
+      "product": "Ninkasi French IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ninkasi Blonde",
+      "note": "公式サイトの区分ではピルスナー"
+    },
+    {
+      "name": "Ninkasi French IPA",
+      "note": "フランス産ホップで造るIPA"
+    },
+    {
+      "name": "Ninkasi Blanche",
+      "note": "小麦のビール"
+    },
+    {
+      "name": "Ninkasi Ambrée",
+      "note": "ペールエール"
+    },
+    {
+      "name": "Ninkasi Triple",
+      "note": "ベルギー風のビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ninkasi（トップページ）",
+      "publisher": "Ninkasi 公式サイト",
+      "url": "http://www.ninkasi.fr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "À propos de Ninkasi",
+      "publisher": "Ninkasi 公式サイト",
+      "url": "https://www.ninkasi.fr/a-propos-ninkasi/a-propos-ninkasi/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "area",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Nos produits",
+      "publisher": "Ninkasi 公式サイト",
+      "url": "https://www.ninkasi.fr/la-brasserie/nos-produits/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認が出たが回答せず、本文は取得できた。ビールのABVはページに無し。季節限定・クラフトエクスペリエンス系は載せず。バー・レストラン網（25店）の数は書かず。ウイスキー蒸溜所の詳細は未確認。米国の Ninkasi Brewing（ninkasi-brewing）とは別。 公開注記: 同名の米国オレゴン州の Ninkasi Brewing とは別の会社。",
+  "updated": "2026-12-24"
+}

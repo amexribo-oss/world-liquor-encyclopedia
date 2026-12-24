@@ -1,0 +1,104 @@
+{
+  "id": "lindeboom-brewery",
+  "name": "リンデブーム醸造所",
+  "nameEn": "Lindeboom Brewery",
+  "nameLocal": "Lindeboom Bierbrouwerij",
+  "kana": "りんでぶーむ じょうぞうしょ",
+  "type": "beer",
+  "country": "nl",
+  "area": "リンブルフ州ネール",
+  "maker": "Lindeboom Bierbrouwerij B.V.",
+  "founded": {
+    "year": 1870,
+    "what": "公式サイトが「1870年から」とする、ウィレム・ヘーネンによる創業の年"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Lindeboom Pilsener"
+  },
+  "summary": "オランダ南東部リンブルフ州ネールにあるビール醸造所。公式サイトは1870年からの家族経営で、完全に独立した醸造所だと自称している。",
+  "history": "公式サイトによると、1870年にウィレム・ヘーネンが樹齢80年のシナノキのそばで創業し、その年の10月に最初のビール「Geenen's Bier」を出した。1940年に開放式から密閉式の発酵槽に切り替え、2011年に第5世代のベルント・ヘーネンが醸造所を継いだ。2013年には改修した醸造棟が開いた。",
+  "production": "公式サイトは「スロー・ブルーイング」を掲げ、地元の原料と理想的な醸造工程を重んじ、速さより味と質を優先すると説明している。2022年にスロー・ブルーイング・エクセレンスの認証を得たと記す。",
+  "taste": "公式サイトは Pilsener について、輝く黄金色で、バランスのとれたホップの味とさわやかな飲み心地があると説明している。Oud Bruin は暗い色で甘く麦芽の風味が強いと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ（ホップは複数品種のブレンドで、品種名の記載はない）",
+      "product": "Lindeboom Pilsener"
+    },
+    {
+      "key": "water",
+      "value": "醸造所自前の水源の水",
+      "product": "Lindeboom Pilsener"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Lindeboom Pilsener"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lindeboom Pilsener",
+      "abv": "5.0%"
+    },
+    {
+      "name": "Lindeboom Oud Bruin",
+      "abv": "3.8%",
+      "note": "公式サイトは「昔ながらの暗い色のビール」と呼び、ダークモルトシロップで造ると説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lindeboom（トップページ）",
+      "publisher": "Lindeboom 公式サイト",
+      "url": "http://www.lindeboom.nl",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "De Brouwerij",
+      "publisher": "Lindeboom 公式サイト",
+      "url": "https://lindeboom.nl/de-brouwerij/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Lindeboom Pilsener",
+      "publisher": "Lindeboom 公式サイト",
+      "url": "https://lindeboom.nl/bieren/lindeboom-pilsener/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.water",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Lindeboom Oud Bruin",
+      "publisher": "Lindeboom 公式サイト",
+      "url": "https://lindeboom.nl/bieren/lindeboom-oud-bruin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上）が出たが回答せず、本文は取得できた。ピルスナーの導入年は出典内で1903年と1912年の食い違いがあるため書かず。受賞（ピルスナーのページ）、「ホフレヴランシエ」称号、Oud Bruin の甘味料の記載は書かず。Oud Bruinは『style』欄が公式に無いため明記せず。",
+  "updated": "2026-12-24"
+}

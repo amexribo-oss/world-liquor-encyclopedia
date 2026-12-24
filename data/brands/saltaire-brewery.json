@@ -1,0 +1,75 @@
+{
+  "id": "saltaire-brewery",
+  "name": "ソルテア・ブルワリー",
+  "nameEn": "Saltaire Brewery",
+  "kana": "そるてあ ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、ヨークシャー（シプリー）",
+  "maker": "Saltaire Brewery",
+  "abv": {
+    "value": "4%",
+    "product": "Saltaire Blonde Ale"
+  },
+  "summary": "ヨークシャーのシプリーにあるクラフトビール醸造所。公式サイトの歴史ページによると、創業者トニー・ガートランドが2003年に工業化学者のデレク・トッドと出会ったことから始まった。",
+  "history": "公式サイトによると、2003年に創業者トニー・ガートランドが工業化学者のデレク・トッドと出会い、2005年に特注の20バレルの醸造設備で醸造所を立ち上げた。Saltaire Blonde と Cascade Pale が早くから飲み手に受け入れられたと記している。2017年に40バレルの醸造設備を入れ、続けて自前の包装設備も設けた。",
+  "production": "公式サイトによると、現在は40バレルの醸造設備と自前の包装設備を持ち、他社向けの委託醸造・包装も行っている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ブロンドエール、ヨークシャー・ビター、ペールエール、アメリカンIPAを商品名に掲げる（公式サイトの商品一覧）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Saltaire Blonde Ale",
+      "abv": "4%"
+    },
+    {
+      "name": "Titus Yorkshire Bitter",
+      "abv": "3.9%"
+    },
+    {
+      "name": "Citra Pale Ale",
+      "abv": "4.2%"
+    },
+    {
+      "name": "Cascade American Pale Ale",
+      "abv": "4.8%"
+    },
+    {
+      "name": "Unity American IPA",
+      "abv": "6%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Saltaire Brewery（ショップ・トップページ）",
+      "publisher": "Saltaire Brewery 公式サイト",
+      "url": "https://www.saltairebrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "area",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us（Brewery）",
+      "publisher": "Saltaire Brewery 公式サイト",
+      "url": "https://www.saltairebrewery.com/pages/brewery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "area",
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページは『2006年から』、歴史ページは『2005年に立ち上げ、2026年で販売開始20年』と読めるため、創業年は載せず（founded: null）。「受賞」「年産500万パイント」は書かず。『Saltaire』名の由来は未確認。季節限定（White Christmas）は載せず。ABVはトップページの商品一覧の表示。",
+  "updated": "2026-12-24"
+}

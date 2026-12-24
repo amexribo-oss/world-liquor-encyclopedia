@@ -1,0 +1,88 @@
+{
+  "id": "champagne-deutz",
+  "name": "シャンパーニュ・ドゥーツ",
+  "nameEn": "Champagne Deutz",
+  "kana": "しゃんぱーにゅ どぅーつ",
+  "type": "wine",
+  "country": "fr",
+  "area": "アイ（シャンパーニュ地方）",
+  "maker": "Champagne Deutz",
+  "founded": {
+    "year": 1838,
+    "what": "公式サイトが「アイで1838年に創業したシャンパーニュ・ハウス」とする年"
+  },
+  "summary": "アイに本拠を置くシャンパーニュ・ハウス。公式サイトは1838年にアイで創業したと記し、家族経営で独立したハウスだと自称している。",
+  "history": "公式サイトによると、1838年にアイで創業し、ドイツの精密さとシャンパーニュのブドウ栽培の才を合わせた気風を持つと説明している。創業以来、安易さより精密さを、量より卓越を重んじる同じ方針を続けているとする。",
+  "production": "公式サイトによると、敷地は家族の家、庭、チョークのセラーを含む一続きの土地で、セラーは地下約30メートルに掘られている。ブリュット・ロゼは、すべてグラン・クリュとプルミエ・クリュの果実で、ピノ・ノワールとシャルドネを合わせるという。",
+  "taste": "公式サイトはブリュット・クラシックについて、深い金色ときわめて細かな泡、花から始まりトーストしたパンやアーモンドペースト、熟した果実へ移る香り、シャルドネのフレッシュさとピノの豊かさ、シルクのような質感と余韻を挙げている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネが多数で、ピノ・ノワールとピノ・ムニエも使う（比率の記載なし）",
+      "product": "Brut Classic"
+    },
+    {
+      "key": "age",
+      "value": "セラーで約3年",
+      "product": "Brut Classic"
+    },
+    {
+      "key": "grapes",
+      "value": "すべてグラン・クリュとプルミエ・クリュの果実で、ピノ・ノワールとシャルドネを合わせる",
+      "product": "Brut Rosé"
+    }
+  ],
+  "products": [
+    {
+      "name": "Brut Classic",
+      "note": "公式サイトがハウスのシグネチャー・スタイルとするキュヴェ"
+    },
+    {
+      "name": "Brut Rosé"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Champagne Deutz（トップページ）",
+      "publisher": "Champagne Deutz 公式サイト",
+      "url": "https://www.champagne-deutz.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "L'Identité",
+      "publisher": "Champagne Deutz 公式サイト",
+      "url": "https://www.champagne-deutz.com/la-maison/identite",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Brut Classic",
+      "publisher": "Champagne Deutz 公式サイト",
+      "url": "https://www.champagne-deutz.com/nos-champagnes/brut-classic",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の表示の有無は取得結果に出ず、本文は取得できた。ホームの内部リンクは www.deutz.com を指すが取得は champagne-deutz.com で行った。所有者はページに無く書かず。限定のパルセレール（Hommage à William Deutz）、ヴィンテージ・プレステージ各種は載せず。ABVはページに無し。",
+  "updated": "2026-12-24"
+}

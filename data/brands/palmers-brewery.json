@@ -1,0 +1,128 @@
+{
+  "id": "palmers-brewery",
+  "name": "パーマーズ醸造所",
+  "nameEn": "Palmers Brewery",
+  "kana": "ぱーまーず じょうぞうしょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、ドーセット州ブリドポート",
+  "maker": "Palmers Brewery",
+  "founded": {
+    "year": 1794,
+    "what": "公式サイトが、ブリドポートの現在の場所でエールを造り続けているとする起点の年（「1794年から」）"
+  },
+  "abv": {
+    "value": "4.2%",
+    "product": "Palmers IPA"
+  },
+  "summary": "イングランド南西部ドーセット州ブリドポートの醸造所。公式サイトによると、1794年から同じ場所でエールを造り、1896年からパーマー家が所有している。",
+  "history": "公式サイトの沿革によると、1896年にジョン・クリーヴスがブリドポートの醸造所の経営を引き継ぎ、同年にロバート・ヘンリー・パーマーとの新しい提携が結ばれ、以来パーマー家が所有している。1838年には醸造用の水を井戸水から敷地の西の畑の湧き水に替え、1953年に Palmers IPA を発売した。",
+  "production": "公式サイトによると、ブリドポートの敷地で今もエールを手で醸造（brewed by hand）し、水は醸造所自前の湧き水、原料はマリス・オッター麦芽とホールリーフのホップを使うとしている。",
+  "taste": "公式サイトは Palmers IPA について、色は銅色で、果実味とホップの香り、爽やかな苦味が特徴の英国流（English style）のIPAと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "マリス・オッター麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "ホールリーフのホップ"
+    },
+    {
+      "key": "water",
+      "value": "醸造所自前の湧き水（1838年に井戸水から切り替えた）"
+    },
+    {
+      "key": "style",
+      "value": "英国流（English style）のIPA（公式サイトは「ベスト・ビター」とも記す）",
+      "product": "Palmers IPA"
+    },
+    {
+      "key": "hops",
+      "value": "イングリッシュ・ゴールディングス（苦味用）とスロベニア産のアロマホップ",
+      "product": "Palmers IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Palmers IPA",
+      "abv": "4.2%",
+      "note": "公式サイトは「1953年に醸造された（first brewed in 1953）」と記す。ボトルとカスクがある"
+    },
+    {
+      "name": "Dorset Gold",
+      "note": "1999年にサマーエールとして発売され、のちに季節を限らず出されるようになったと公式サイトは記す"
+    },
+    {
+      "name": "Tally Ho!",
+      "note": "1949年に瓶ビールとして発売されたと公式サイトは記す"
+    },
+    {
+      "name": "Palmers 200",
+      "note": "1994年に醸造所の創業200年を記念して発売されたと公式サイトは記す"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1896,
+      "what": "以来パーマー家が所有している（同年にクリーヴスとロバート・ヘンリー・パーマーの提携が成立したと記す）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Palmers Brewery（トップページ）",
+      "publisher": "Palmers Brewery 公式サイト",
+      "url": "https://palmersbrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Palmers Brewery 公式サイト",
+      "url": "https://palmersbrewery.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "owners",
+        "products",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Our Range",
+      "publisher": "Palmers Brewery 公式サイト",
+      "url": "https://palmersbrewery.com/our-range",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Palmers IPA",
+      "publisher": "Palmers Brewery 公式サイト",
+      "url": "https://palmersbrewery.com/shop/details/palmers-ipa",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "history",
+        "spec.style",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "「英国唯一のかやぶき屋根の醸造所」等の自称・受賞・価格は書かず。Dorset Gold の度数は年によって変わった旨の記述のみで現行値は未確認のため載せず。公式サイトの沿革には年の不整合（Dorset Pale）があり、その部分は使わず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,127 @@
+{
+  "id": "st-bernardus-brewery",
+  "name": "シント・ベルナルデュス醸造所",
+  "nameEn": "St.Bernardus Brewery",
+  "nameLocal": "Brouwerij St.Bernardus",
+  "kana": "しんと べるなるでゅす じょうぞうしょ",
+  "type": "beer",
+  "country": "be",
+  "area": "西フランデレン州ワトゥ",
+  "maker": "St.Bernardus Brewery",
+  "founded": {
+    "year": 1946,
+    "what": "公式サイトの沿革が、ウェストフレテレンのトラピスト会のビールをライセンスで醸造・販売する期間（1946〜1992年）の始まりとして挙げる年"
+  },
+  "abv": {
+    "value": "10%",
+    "product": "St.Bernardus Abt 12"
+  },
+  "summary": "西フランデレン州ワトゥの醸造所。公式サイトの沿革によると、1946年から1992年までウェストフレテレンのトラピスト会の依頼でビールをライセンス醸造し、1992年以降は St.Bernardus の名で販売している。",
+  "history": "公式サイトによると、20世紀初めにフランスのモン・デ・カ（カッツベルク）のトラピスト修道士がワトゥに移り、農場を拠点にチーズ造りを始めた。第二次世界大戦の後、エヴァリスト・ドゥコニンクがウェストフレテレンのトラピスト会に頼まれて同会のビールをライセンスで醸造・販売し、1992年に契約が終わると St.Bernardus の名で販売するようになった。1998年にハンス・デピペレが醸造所を引き継いだ。",
+  "production": "公式サイトのビール紹介では、Abt 12 と Tripel はどちらも高発酵（Hoge gisting）とされている。Abt 12 は「1946年のオリジナルレシピ」で造るクワドルペルで、果実味のある香りは醸造所独自の酵母によると説明している。",
+  "taste": "公式サイトは Abt 12 について、独自の酵母による果実味の強い香りと複雑な風味、ほろ苦さと甘さのバランス、まろやかで豊かな口当たり、長くほろ苦い余韻を挙げている。Tripel は花や果実を思わせる味わいで、苦味と甘味のバランスがよいと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "クワドルペル（高発酵）。「1946年のオリジナルレシピ」と記載",
+      "product": "St.Bernardus Abt 12"
+    },
+    {
+      "key": "style",
+      "value": "トリペル（原文は traditioneel abdijbier、高発酵）",
+      "product": "St.Bernardus Tripel"
+    },
+    {
+      "key": "yeast",
+      "value": "醸造所独自の酵母（eigen specifieke gist）。菌株名の記載はない",
+      "product": "St.Bernardus Abt 12"
+    },
+    {
+      "key": "ibu",
+      "value": "20 EBU",
+      "product": "St.Bernardus Abt 12"
+    },
+    {
+      "key": "ibu",
+      "value": "25 EBU",
+      "product": "St.Bernardus Tripel"
+    }
+  ],
+  "products": [
+    {
+      "name": "St.Bernardus Abt 12",
+      "abv": "10%",
+      "note": "クワドルペル。公式サイトは同醸造所のビールの中の最上位に置いている"
+    },
+    {
+      "name": "St.Bernardus Tripel",
+      "abv": "8%",
+      "note": "金色のトリペル。公式サイトは「abdijbier（修道院ビール）」と説明"
+    },
+    {
+      "name": "St.Bernardus Tripel 0.0"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1998,
+      "what": "ハンス・デピペレが醸造所を引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "St.Bernardus（トップページ）",
+      "publisher": "St.Bernardus Brewery 公式サイト",
+      "url": "https://www.sintbernardus.be/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Geschiedenis（歴史）",
+      "publisher": "St.Bernardus Brewery 公式サイト",
+      "url": "https://www.sintbernardus.be/nl/brouwerij/geschiedenis",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "owners"
+      ]
+    },
+    {
+      "title": "St.Bernardus Abt 12",
+      "publisher": "St.Bernardus Brewery 公式サイト",
+      "url": "https://www.sintbernardus.be/nl/brouwerij/onze-bieren/stbernardus-abt-12",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.yeast",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "St.Bernardus Tripel",
+      "publisher": "St.Bernardus Brewery 公式サイト",
+      "url": "https://www.sintbernardus.be/nl/brouwerij/onze-bieren/stbernardus-tripel",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上）が出たが回答せず、本文は取得できた。ウェストフレテレンとの関係は沿革ページの記述どおり（ライセンス醸造）。Magnum限定版、売上・販売国の数値、評価は書かず。『Tripel 0.0』は名称のみ（詳細未確認）。",
+  "updated": "2026-12-24"
+}
