@@ -1,0 +1,88 @@
+{
+  "id": "ta-mena-estate",
+  "name": "タ・メナ・エステート",
+  "nameEn": "Ta' Mena Estate",
+  "kana": "ためな えすてーと",
+  "type": "wine",
+  "country": "mt",
+  "area": "ゴゾ島",
+  "founded": {
+    "year": 2007,
+    "what": "公式サイトが述べる、自社の醸造所でのワイン生産の開始"
+  },
+  "summary": "マルタのゴゾ島にあるエステート。公式サイトによると、自社で育てたブドウでワインをつくり、ワインのほかに食品の部門もある。",
+  "history": "公式サイトによると、エステートはカルメラ（愛称メナ）と夫のフランクが土地を買って耕したことに始まり、現在はスピテリ家が所有している。2002年に家族が果物と野菜の畑だった2ヘクタールを再生し、現在は約25ヘクタールに広がる。2007年に醸造所でワインの生産を始めたと説明している。",
+  "production": "公式サイトによると、自社のブドウをマルサルフォーンの谷とラムラの谷で育て、ブドウの栽培から瓶詰めまでを自社で管理している。畑では伝統的な手法のほか、緑の剪定を徹底して行うと説明している。",
+  "taste": "公式サイトは、Marsamenaシリーズの2本を「フルーティーでフルボディ」と説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Gozo D.O.K.（公式サイトは、大半のブレンドがこの認証を受けているとする）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tramont",
+      "note": "Winds Rangeの一つ。北風の名"
+    },
+    {
+      "name": "Gregal",
+      "note": "Winds Rangeの一つ。北東風の名"
+    },
+    {
+      "name": "Sciroc",
+      "note": "Winds Rangeの一つ。南東風の名"
+    },
+    {
+      "name": "Aris",
+      "note": "Ancient Gods Rangeの一つ"
+    },
+    {
+      "name": "Helios",
+      "note": "Ancient Gods Rangeの一つ"
+    },
+    {
+      "name": "Ceres",
+      "note": "Ancient Gods Rangeの一つ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Ta' Mena Estate 公式サイト",
+      "url": "https://tamena-gozo.com/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Ta' Mena Estate 公式サイト",
+      "url": "https://tamena-gozo.com/wines/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "products",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Ta Mena（トップページ）",
+      "publisher": "Ta' Mena Estate 公式サイト",
+      "url": "http://www.tamena-gozo.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約を通して読んだ。トップページは Wines/Foods の見出しのみで、事実の根拠は About と Wines。品種・度数・熟成の記載は無し。会社名（法人名）の記載が確認できず maker は null。founded は『創業』ではなく『醸造所でのワイン生産開始』の年。『最高の認証』等の評価は書かず。",
+  "updated": "2026-12-25"
+}

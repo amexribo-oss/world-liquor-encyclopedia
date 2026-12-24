@@ -1,0 +1,69 @@
+{
+  "id": "bravdo-winery",
+  "name": "ブラヴド・ワイナリー",
+  "nameEn": "Bravdo Winery",
+  "nameLocal": "יקב ברבדו",
+  "kana": "ぶらゔど わいなりー",
+  "type": "wine",
+  "country": "il",
+  "founded": {
+    "year": 2001,
+    "what": "公式サイトが述べる、エステート・ワイナリーを造ると決めた年（同年に最初のカベルネ・ソーヴィニヨンを仕込んだ）"
+  },
+  "summary": "イスラエルのブティック・ワイナリー。公式サイトによると、自社の畑の中に醸造所を構えるエステート・ワイナリーである。",
+  "history": "公式サイトによると、構想はブドウ栽培の専門家ベン・アミ・ブラヴド教授の娘婿ゾリ・アルキンから生まれ、教授の元教え子オデド・ショセヨフ教授とともに、2001年にショセヨフ家の畑の中にエステート・ワイナリーを造ると決めた。同年に樹齢の高い区画のカベルネ・ソーヴィニヨンを搾り、約2,000本を造ったと説明している。",
+  "production": "公式サイトによると、畑はKerem Lavan、Kerem Tzvi、Kerem Nahal Shechem、Kerem Luach Gezerの4つで、それぞれ別の品種を植えている。単一畑（シングル・ヴィンヤード）のワインは、必ず同じ畑のブドウでつくると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、シラーズ、ソーヴィニヨン・ブラン、シャルドネ（ほか、キュヴェとロゼ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cabernet Sauvignon"
+    },
+    {
+      "name": "Merlot"
+    },
+    {
+      "name": "Sauvignon Blanc"
+    },
+    {
+      "name": "Chardonnay"
+    },
+    {
+      "name": "Landmark 2B",
+      "note": "公式サイトがプレミアムのLandmarkシリーズ（Merlotと2Bの2本）の一つとして挙げる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bravdo Winery（トップページ）",
+      "publisher": "Bravdo Winery 公式サイト",
+      "url": "http://www.bravdo.co.il/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "על היקב（ワイナリーについて）",
+      "publisher": "Bravdo Winery 公式サイト",
+      "url": "https://bravdo.co.il/%d7%a2%d7%9c-%d7%94%d7%99%d7%a7%d7%91/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "ヘブライ語ページを取得ツールの英訳要約を通して読んだ。所在地の具体的な地名が確認できず area は null。会社名の記載が確認できず maker は null。年間約7万本の生産量・コーシャ認証・価格は書かず。トップページの『120年のブドウ栽培』等の自己表現は書かず。",
+  "updated": "2026-12-25"
+}

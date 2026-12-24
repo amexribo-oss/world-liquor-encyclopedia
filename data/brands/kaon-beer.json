@@ -1,0 +1,107 @@
+{
+  "id": "kaon-beer",
+  "name": "カオン・ビール",
+  "nameEn": "Kaon Beer",
+  "kana": "かおん びーる",
+  "type": "beer",
+  "country": "al",
+  "area": "ティラナ",
+  "maker": "T.E.A Company",
+  "founded": {
+    "year": 1995,
+    "what": "公式サイトの会社紹介が「1995年の開業」とする年"
+  },
+  "abv": {
+    "value": "4.4%",
+    "product": "Kaon Lager（500mlびん）"
+  },
+  "summary": "アルバニアの首都ティラナの醸造所。公式サイトは、伝統的な醸造技法でクラフトビールをつくると説明している。",
+  "history": "公式サイトの会社紹介によると、1995年に開業し、小さなマイクロブルワリーから成長してきた。社名は、紀元前1千年紀に現在のアルバニア南部にいたとされる、ビール醸造で知られた古代イリュリア人の部族「Kaon」にちなむと説明している。",
+  "production": "公式サイトは、伝統的な醸造技法でクラフトビールをつくると説明している。Kaon Lager（500mlびん）の商品ページによると、下面発酵のラガーで、原料は水・大麦麦芽・ホップ・酵母。",
+  "taste": "Kaon Lager（500mlびん）の商品ページは、香りにホップと酵母のニュアンスがあり、味わいは麦芽とホップのバランスだと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー（下面発酵）",
+      "product": "Kaon Lager（500mlびん）"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、酵母",
+      "product": "Kaon Lager（500mlびん）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kaon Lager",
+      "abv": "4.4%",
+      "note": "500mlびんの商品ページの表示。びん・缶・樽の各容量がある"
+    },
+    {
+      "name": "Golden Pils"
+    },
+    {
+      "name": "St Berg Bier"
+    },
+    {
+      "name": "Kaon Light"
+    },
+    {
+      "name": "Kaon Weiss"
+    },
+    {
+      "name": "Kaon Dunkel"
+    }
+  ],
+  "sources": [
+    {
+      "title": "KAON BEER（トップページ）",
+      "publisher": "Kaon Beer 公式サイト",
+      "url": "https://www.kaonbeer.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Kaon Beer 公式サイト",
+      "url": "https://www.kaonbeer.com/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "founded",
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Kaon Beer 公式サイト",
+      "url": "https://www.kaonbeer.com/our-beers",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Kaon Lager Bottle 500ml",
+      "publisher": "Kaon Beer 公式サイト",
+      "url": "https://www.kaonbeer.com/kaon-lager-bottle-500ml",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約を通して読んだ（本文の逐語は未確認）。商品一覧ページには度数・原料の記載なし。個別商品ページはKaon Lager 500mlのみ確認。ブログ・レストランページは未使用。maker は公式ページ・フッターの 'T.E.A Company, Kaon Brewery' 表記による。「主要な工場」等の自己評価は書かず。",
+  "updated": "2026-12-25"
+}

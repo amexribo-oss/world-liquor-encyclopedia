@@ -1,0 +1,85 @@
+{
+  "id": "medaur",
+  "name": "メダウル",
+  "nameEn": "Medaur Winery",
+  "nameLocal": "Kantina Medaur",
+  "kana": "めだうる わいなりー",
+  "type": "wine",
+  "country": "al",
+  "area": "コプリク（Malësia e Madhe）",
+  "founded": {
+    "year": 2003,
+    "what": "公式サイトが述べる、コプリクでの創業"
+  },
+  "summary": "アルバニアのコプリクにあるワイナリー。公式サイトによると、ブドウ・ワイン・ラキヤの生産と加工を手がけ、自社の畑を持つ。",
+  "history": "公式サイトの沿革によると、2003年にコプリクで創業した。2010年に畑や製品を知る専門家と仕事を始めて新製品を出し、2018年に品質と生産の見直しを始めて、あらゆる部門に投資したと説明している。",
+  "production": "公式サイトによると、畑は約50ヘクタールで、13か所に分かれている。ザゴラの畑ではシャルドネ、トレッビアーノ、カベルネを、コプリクの畑ではカルメト（Kallmet）とヴェルメンティーノを育てると紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カルメト（公式サイトは固有品種と説明）、シャルドネ、トレッビアーノ、カベルネ、アンジェロット、ヴェルメンティーノ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Chardonnay Barrique"
+    },
+    {
+      "name": "Kallmet Barrique"
+    },
+    {
+      "name": "Kallmet Elegance"
+    },
+    {
+      "name": "Kallmet Reserve"
+    },
+    {
+      "name": "Trebbiano"
+    },
+    {
+      "name": "Vermentino"
+    },
+    {
+      "name": "Zagore Reserve"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Medaur Winery（トップページ）",
+      "publisher": "Medaur 公式サイト",
+      "url": "http://www.medaur.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Medaur 公式サイト",
+      "url": "https://medaur.com/our-story/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Vineyards（Vreshtarite）",
+      "publisher": "Medaur 公式サイト",
+      "url": "https://medaur.com/vreshtarite/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約を通して読んだ。会社名（法人名）の記載が確認できないため maker は null。トップページには2018年に特定の醸造家が引き継いだとあるが、Our Story の本文には人名がなく、食い違いを避けて書かず。商品の度数・容量は表示が不明瞭で載せず。味わいの説明はページに無し。",
+  "updated": "2026-12-25"
+}

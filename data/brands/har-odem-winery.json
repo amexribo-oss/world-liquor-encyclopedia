@@ -1,0 +1,70 @@
+{
+  "id": "har-odem-winery",
+  "name": "ハル・オデム・ワイナリー",
+  "nameEn": "Har Odem Winery",
+  "nameLocal": "יקב הר אודם",
+  "kana": "はる おでむ わいなりー",
+  "type": "wine",
+  "country": "il",
+  "area": "オデム（ゴラン高原北部）",
+  "founded": {
+    "year": 2003,
+    "what": "公式サイトが述べる、アルファシ家による創業"
+  },
+  "summary": "イスラエルのゴラン高原北部、オデムにある家族経営のワイナリー。公式サイトによると、赤・白・ロゼ・デザートワインをつくる。",
+  "history": "公式サイトによると、アルファシ家が2003年にワイナリーを創業した。",
+  "production": "公式サイトによると、畑はゴラン高原北部のエメク・ハバカ（Emek HaBakha）にあり、標高が高く冷涼で、ミネラルに富む玄武岩の土壌。標高1,060mの「1060 Vineyard」は2ドゥナムに800本を密植していると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、シャルドネ、リースリング、ヴィオニエ、ガメイ・ノワール、カベルネ・フラン、ネッビオーロ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gamay Noir",
+      "note": "Har Odemシリーズ。トップページは、ボジョレーの品種で、イスラエルではこのワイナリーだけが育てると説明している"
+    },
+    {
+      "name": "Har Odem Cabernet Franc"
+    },
+    {
+      "name": "Volcanic Viognier"
+    },
+    {
+      "name": "Anbar",
+      "note": "トップページは、白のデザートワイン（酒精強化）と表示している"
+    },
+    {
+      "name": "Alfasi Red"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Har Odem Winery（トップページ）",
+      "publisher": "Har Odem Winery 公式サイト",
+      "url": "https://harodem.co.il/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "הכרמים（畑）",
+      "publisher": "Har Odem Winery 公式サイト",
+      "url": "https://harodem.co.il/%D7%94%D7%9B%D7%A8%D7%9E%D7%99%D7%9D/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "ヘブライ語ページを取得ツールの英訳要約を通して読んだ。トップページの『イスラエルで最も高い所にあるワイナリー』は自己評価・順位の主張なので書かず。価格・セール・SNS投稿は使わず。会社名の記載が確認できず maker は null。",
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "stone-castle-winery",
+  "name": "ストーン・キャッスル",
+  "nameEn": "Stone Castle Vineyards & Winery",
+  "kana": "すとーん きゃっする",
+  "type": "wine",
+  "country": "xk",
+  "area": "ラホヴェツ（Rahovec）",
+  "maker": "Stone Castle Vineyards & Winery",
+  "abv": {
+    "value": "13.80%",
+    "product": "StoneCastle Cabernet Sauvignon Reserve（2021年産）"
+  },
+  "summary": "コソボのラホヴェツ渓谷にあるワイナリー。公式サイトによると、自社畑で育てたブドウでワインをつくる。",
+  "history": "公式サイトの沿革によると、1953年にラホヴェツ渓谷のワイン生産を支えるため、国営の大型ワイナリー「NBI Rahoveci」として設立された。2006年にGecaj家がこの旧NBI Rahoveciを取得してStone Castleと改称し、ラホヴェツ渓谷の自社畑のブドウだけを使うと説明している。",
+  "production": "公式サイトによると、畑は約700ヘクタールで、標高330〜550mの丘陵にあり、土壌は粘土石灰質。ワインはハンガリー産オークの中で熟成させ、地下セラーは500万リットル超を収め、温度は13〜16℃に保つとしている。",
+  "taste": "Cabernet Sauvignon Reserve（2021年産）の商品ページは、黒い森の果実やカシス、ブラックラズベリーの香りに、控えめな黒胡椒とオークが調和し、口当たりはなめらかでフルボディ、きめ細かいタンニンと生き生きした酸があると紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、シャルドネ、メルロー、ピノ・グリージョ、シラー、リースリング、ピノ・ノワール、ライン・リースリング、ヴラナツ、スメデレフカ、プティ・ヴェルド、ガメイ、プロクパツ"
+    },
+    {
+      "key": "cask",
+      "value": "ハンガリー産オーク（地下セラーでの熟成）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークで12か月",
+      "product": "StoneCastle Cabernet Sauvignon Reserve（2021年産）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cabernet Sauvignon Reserve",
+      "abv": "13.80%",
+      "age": "フランス産オークで12か月",
+      "note": "商品ページは2021年産。辛口、750ml"
+    },
+    {
+      "name": "Chardonnay Reserve"
+    },
+    {
+      "name": "Gecaj Estate",
+      "note": "公式サイトのカテゴリ名はオーナーズ・チョイス"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2006,
+      "what": "Gecaj家が旧NBI Rahoveciのワイナリーを取得し、Stone Castleと改称"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stone Castle Vineyards & Winery（トップページ）",
+      "publisher": "Stone Castle 公式サイト",
+      "url": "http://stonecastlewine.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Stone Castle 公式サイト",
+      "url": "https://stonecastlewine.com/who-we-are/history/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Stone Castle 公式サイト",
+      "url": "https://stonecastlewine.com/who-we-are/vineyards/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "StoneCastle Cabernet Sauvignon Reserve",
+      "publisher": "Stone Castle 公式サイト",
+      "url": "https://stonecastlewine.com/product/stonecastle-cabernet-sauvignon-reserve/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "国ID xk（コソボ）が data/countries.json に無いため pending に分離。取得ツールの要約を通して読んだ（歴史ページは逐語の転載不可の応答で要約）。創業年は1953年（国営時代の設立）と2006年（現在の名称と所有）があり、founded は null にして history と owners に書いた。ABV は2021年産の特定商品のみ。ウェブにある受賞歴・生産能力（年間1300万リットル）は書かず。",
+  "updated": "2026-12-25"
+}
