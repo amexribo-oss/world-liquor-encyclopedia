@@ -1,0 +1,106 @@
+{
+  "id": "riviere-du-mat",
+  "name": "リヴィエール・デュ・マ",
+  "nameEn": "Rivière du Mât",
+  "kana": "りゔぃえーる でゅ ま",
+  "type": "rum",
+  "country": "re",
+  "area": "レユニオン島サン＝ブノワ（東海岸）",
+  "founded": {
+    "year": 1886,
+    "what": "公式サイトが「1886年に創られた（Créée en 1886）」とする蒸溜所"
+  },
+  "summary": "レユニオン島東海岸のサン＝ブノワにあるラム蒸溜所。公式サイトによると1886年に創られ、東部の川の水と糖蜜からラムを造る。",
+  "history": "公式サイトによると、蒸溜所は1886年に創られた。名前については、難破した船のマストが蒸溜所近くの川底に残ったという言い伝えが由来だと、ページに書かれている。",
+  "production": "公式サイトによると、火山性の土壌で育つサトウキビから得た糖蜜を使い、発酵槽は今も開放式で、多段式の蒸溜塔で選択的な蒸溜を行う。熟成用のラムはサン＝ルイで選んでブレンドし、新樽と古樽に詰めると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "火山性の土壌で育つサトウキビから得た糖蜜"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放式の発酵槽（cuves de fermentation ouvertes）"
+    },
+    {
+      "key": "still",
+      "value": "多段式（複数の棚段）の蒸溜塔。公式サイトは塔の数を記していない"
+    },
+    {
+      "key": "cask",
+      "value": "新樽と古樽（年数の異なるラムをブレンド。熟成期間は記載なし）"
+    },
+    {
+      "key": "appellation",
+      "value": "公式サイトは、レユニオンのラムの地理的表示（Identification Géographique Rhum de la Réunion）の規定に沿って造ると説明"
+    }
+  ],
+  "products": [
+    {
+      "name": "Grand Rhum",
+      "note": "公式サイトの商品一覧に「Smooth Rare Rum」の表示で載っている"
+    },
+    {
+      "name": "Ambré",
+      "note": "公式サイトの商品一覧に「Bourbon Cask Finish」の表示で載っている"
+    },
+    {
+      "name": "Gold Barrel",
+      "note": "公式サイトの商品一覧に「Bourbon Cask Finish」の表示で載っている"
+    },
+    {
+      "name": "Black Spiced",
+      "note": "公式サイトの商品一覧に「Epicé et Vanillé」の表示で載っている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rivière du Mât（トップページ）",
+      "publisher": "Distillerie Rivière du Mât 公式サイト",
+      "url": "https://www.rivieredumat.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded"
+      ]
+    },
+    {
+      "title": "Notre Héritage",
+      "publisher": "Distillerie Rivière du Mât 公式サイト",
+      "url": "https://www.rivieredumat.com/notre-heritage/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Savoir-faire",
+      "publisher": "Distillerie Rivière du Mât 公式サイト",
+      "url": "https://www.rivieredumat.com/savoir-faire/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Nos Rhums",
+      "publisher": "Distillerie Rivière du Mât 公式サイト",
+      "url": "https://www.rivieredumat.com/nos-rhums/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認が出たが回答せず本文は取得できた。国ID re は countries.json に無いため pending。maker（会社名）は出典に明確に無く null。商品一覧ページ（nos-rhums）と『Dégustation』カテゴリーで商品名が異なるため、nos-rhums の4件のみ採用、ABV・熟成年数はどのページにも無し。ラム・トラディショナルの基準値（非アルコール分225g/hl以上、40%以上）は商品全体ではなく規格の話なので書かず。",
+  "updated": "2026-12-24"
+}

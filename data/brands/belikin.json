@@ -1,0 +1,95 @@
+{
+  "id": "belikin",
+  "name": "ベリキン",
+  "nameEn": "Belikin Beer",
+  "kana": "べりきん",
+  "type": "beer",
+  "country": "bz",
+  "area": "ベリーズ、ラディービル",
+  "maker": "Belize Brewing Company",
+  "summary": "ベリーズのビール。公式サイトによると、ベリーズ・ブルーイング・カンパニーがラディービルで造り、Belikin Beer、Stout、Light、Ultra、AF などを出している。",
+  "history": "公式サイトによると、ベリーズ・ブルーイング・カンパニーを創業したのは第7世代のベリーズ人サー・バリー・ボーエンで、2010年の死去後はマイケル・ボーエンが経営を率いている。ブランド名は古代マヤ語で「東への道」を意味すると言われている、とトップページに書かれている。",
+  "production": "公式サイトのプロセスのページによると、原料は大麦麦芽、ろ過した水、ホップ、酵母。麦芽を粉砕して仕込み、煮沸の際にホップを加え、醸造責任者がラガー酵母かエール酵母を選ぶ。発酵と熟成を7〜28日行ってから瓶・缶に詰めると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽、ろ過した水、ホップ、酵母"
+    },
+    {
+      "key": "yeast",
+      "value": "ラガー酵母またはエール酵母（醸造責任者が選ぶ）"
+    },
+    {
+      "key": "water",
+      "value": "ろ過した水（酵母が働きやすいようミネラルを調整する）"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵と熟成（lager）を7〜28日行ってから包装"
+    }
+  ],
+  "products": [
+    {
+      "name": "Belikin Beer",
+      "note": "公式トップページの商品一覧に掲載"
+    },
+    {
+      "name": "Belikin Stout",
+      "note": "公式トップページの商品一覧に掲載"
+    },
+    {
+      "name": "Belikin Light",
+      "note": "公式トップページの商品一覧に掲載"
+    },
+    {
+      "name": "Belikin Ultra",
+      "note": "公式トップページの商品一覧に掲載"
+    },
+    {
+      "name": "Belikin AF",
+      "note": "公式トップページの商品一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Belikin Beer（トップページ）",
+      "publisher": "Belikin 公式サイト",
+      "url": "https://www.belikin.bz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Belikin 公式サイト",
+      "url": "https://belikin.bz/our-process/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Team",
+      "publisher": "Belikin 公式サイト",
+      "url": "https://belikin.bz/our-team/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで読めた。国ID bz は countries.json に無いため pending。創業年は出典に無く null。ABVは商品ページ未取得で null。季節限定ビール（Sorrel Stout、Oktoberfest、Black and Tan、Chocolate Stout）は載せず。包装ラインに Lighthouse、LandShark とあるが別銘柄のため書かず。",
+  "updated": "2026-12-24"
+}

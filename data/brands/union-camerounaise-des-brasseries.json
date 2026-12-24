@@ -1,0 +1,93 @@
+{
+  "id": "union-camerounaise-des-brasseries",
+  "name": "ユニオン・カメルネーズ・デ・ブラスリー（UCB）",
+  "nameEn": "Union Camerounaise des Brasseries (UCB)",
+  "kana": "ゆにおん かめるねーず で ぶらすりー",
+  "type": "beer",
+  "country": "cm",
+  "area": "ドゥアラ（本社は工業団地ドゥアラ・バッサ）",
+  "maker": "Union Camerounaise des Brasseries",
+  "abv": {
+    "value": "5%",
+    "product": "K44"
+  },
+  "summary": "カメルーンのドゥアラに本社を置くビール会社。公式サイトによると、Kadji、K44、Bissé、Spécial などのビールを造る。",
+  "history": "公式サイトの沿革は、UCBを作ったのはKadjiグループの創設者ジョゼフ・カジ・デフォッソだと説明している。2016年にK44を発売した。",
+  "production": "公式サイトのブランドページは、Kadjiを「麦芽100%」のビールと説明している。UCBは製品をガラス瓶、PETボトル、樽で販売している。",
+  "taste": "公式サイトは、Kadjiを「洗練された味わい、すっきりした爽やかさ、バランスのよい苦み、やわらかな口当たり」、K44を「なめらかで丸みがあり飲みやすい」と説明している。",
+  "publicNote": "公式サイトの中で、設立年が1969年（沿革の年表）と1972年（紹介文）とで食い違っているため、設立年は載せていない。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "麦芽100%（公式サイトの表現は「100% malted」）",
+      "product": "Kadji"
+    },
+    {
+      "key": "style",
+      "value": "ブロンドビール",
+      "product": "K44"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kadji",
+      "note": "公式サイトは麦芽100%のビールと説明"
+    },
+    {
+      "name": "K44",
+      "abv": "5%",
+      "note": "ブロンドビール。2016年発売"
+    },
+    {
+      "name": "Bissé",
+      "abv": "4.7%",
+      "note": "公式サイトは「分かち合うビール」として位置づけている"
+    },
+    {
+      "name": "Spécial",
+      "note": "公式サイトのビールの一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "UCB（トップページ）",
+      "publisher": "Union Camerounaise des Brasseries 公式サイト",
+      "url": "http://www.sa-ucb.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Histoire",
+      "publisher": "Union Camerounaise des Brasseries 公式サイト",
+      "url": "https://www.sa-ucb.com/histoire/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "publicNote",
+        "products"
+      ]
+    },
+    {
+      "title": "Bières",
+      "publisher": "Union Camerounaise des Brasseries 公式サイト",
+      "url": "https://www.sa-ucb.com/marques/bieres/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（フランス語）。年齢確認なしで読めた。国ID cm は countries.json に無いため pending。設立年は沿革ページの年表（1969年3月10日）と紹介文（1972年）で食い違うため null。所有（Kadjiグループの子会社）はトップページの記載のみで沿革ページは所有に触れないため owners なし。『最大のカメルーン醸造会社』『先駆』の主張は書かず。",
+  "updated": "2026-12-24"
+}

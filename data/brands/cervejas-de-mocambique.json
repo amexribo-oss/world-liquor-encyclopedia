@@ -1,0 +1,91 @@
+{
+  "id": "cervejas-de-mocambique",
+  "name": "セルヴェジャス・デ・モサンビーク",
+  "nameEn": "Cervejas de Moçambique (CDM)",
+  "kana": "せるゔぇじゃす で もさんびーく",
+  "type": "beer",
+  "country": "mz",
+  "area": "モザンビーク（沿革にマプト、ベイラ、ナンプラ、マラクエネの工場が出てくる）",
+  "maker": "Cervejas de Moçambique（CDM）",
+  "founded": {
+    "year": 1995,
+    "what": "公式サイトの沿革が「Cervejas de Moçambique, SARL が生まれた」とする年。マプトのマクマオン工場とベイラのマニカ工場の民営化による"
+  },
+  "summary": "モザンビークのビール会社。公式サイトの銘柄一覧に、2M、Impala、Manica、Laurentina Preta などが並ぶ。",
+  "history": "公式サイトの沿革によると、1995年にマプトのマクマオン工場とベイラのマニカ工場の民営化から Cervejas de Moçambique, SARL が生まれ、同年に南アフリカの South African Breweries International に売られた。2002年に Laurentina Cervejas を取得し、Laurentina Clara と Laurentina Preta を造るようになった。",
+  "production": "公式サイトの沿革によると、2010年にナンプラの工場が新設され、2020年にマラクエネの工場が開いた。2M のページは、2M の原料を水、麦芽、砂糖と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、麦芽、砂糖",
+      "product": "2M"
+    }
+  ],
+  "products": [
+    {
+      "name": "2M",
+      "note": "公式サイトは「軽くて爽やか」と説明"
+    },
+    {
+      "name": "Impala",
+      "note": "公式サイトの銘柄一覧に掲載"
+    },
+    {
+      "name": "Manica",
+      "note": "公式サイトの銘柄一覧に掲載"
+    },
+    {
+      "name": "Laurentina Preta",
+      "note": "公式サイトの銘柄一覧に掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1995,
+      "what": "民営化の後、CDM は南アフリカの South African Breweries International に売られた"
+    },
+    {
+      "year": 2016,
+      "what": "Anheuser-Busch InBev が SABMiller Plc と合併し、間接的に CDM の主要株主となった"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cervejas de Moçambique（トップページ）",
+      "publisher": "Cervejas de Moçambique 公式サイト",
+      "url": "https://cdm.co.mz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "História da CDM",
+      "publisher": "Cervejas de Moçambique 公式サイト",
+      "url": "https://cdm.co.mz/historia-cdm/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "founded",
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "2M",
+      "publisher": "Cervejas de Moçambique 公式サイト",
+      "url": "https://cdm.co.mz/as-marcas-cdm/2m/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（ポルトガル語）。国ID mz は countries.json に無いため pending。ABV は出典に無し。『最大の醸造会社』『ナンバーワン』『受賞』の主張は書かず。2M の誕生年（1965年）は沿革の工場年（1950年）と別の話で整理しきれず書かず。他社ブランド（Castle Lite、Corona、Budweiser など）は載せず。",
+  "updated": "2026-12-24"
+}

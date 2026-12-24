@@ -1,0 +1,63 @@
+{
+  "id": "vignes-d-azour",
+  "name": "ヴィーニュ・ダズール",
+  "nameEn": "Vignes d'Azour",
+  "kana": "ゔぃーにゅ だずーる",
+  "type": "wine",
+  "country": "ma",
+  "summary": "モロッコのワイン。Société des Boissons du Maroc の公式サイトが商品として載せる有機のワインで、グリとルージュがある。",
+  "taste": "公式サイトの商品ページは、グリを「淡い銀色がかったピンクで、桃とグロゼイユの香り」、ルージュを「濃いルビー色で、カシスとブルーベリー、わずかにユーカリの香り」と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、グルナッシュ、サンソー",
+      "product": "Le Gris"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロー、カベルネ・フラン、シラー",
+      "product": "Le Rouge"
+    },
+    {
+      "key": "ingredients",
+      "value": "有機（biologique）のワインと説明"
+    }
+  ],
+  "products": [
+    {
+      "name": "Le Gris",
+      "note": "公式サイトは、サーブの温度を8〜10℃としている"
+    },
+    {
+      "name": "Le Rouge",
+      "note": "公式サイトは、サーブの温度を12〜16℃としている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boissons du Maroc（トップページ）",
+      "publisher": "Société des Boissons du Maroc 公式サイト",
+      "url": "https://www.boissons-maroc.com/fr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Vignes d'Azour",
+      "publisher": "Société des Boissons du Maroc 公式サイト",
+      "url": "https://www.boissons-maroc.com/produit/vin-vignedazour/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（フランス語）。年齢確認なしで読めた。産地・アペラシオン・畑の場所・ABV・醸造工程は出典に無く area/abv/production は null。製造元（醸造所）は出典に無く maker は null（SBMはブランド一覧に載せている会社）。同サイトの Halana は品種・産地とも記載が薄く外した。SBMの設立年（1919年）・Castel の所有は会社の話で銘柄の話ではないため書かず。",
+  "updated": "2026-12-24"
+}

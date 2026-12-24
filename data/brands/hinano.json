@@ -1,0 +1,104 @@
+{
+  "id": "hinano",
+  "name": "ヒナノ",
+  "nameEn": "Hinano",
+  "kana": "ひなの",
+  "type": "beer",
+  "country": "pf",
+  "area": "タヒチ（フランス領ポリネシア）",
+  "maker": "Brasserie de Tahiti",
+  "founded": {
+    "year": 1955,
+    "what": "公式サイトが「1955年にHinanoビールが生まれた」とする年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Hinano Super Dry"
+  },
+  "summary": "フランス領ポリネシア・タヒチのビール。公式サイトによると1955年に生まれ、ブロンド、アンブレ、ゴールド、ブランシュ、IPA、スーパードライをそろえる。",
+  "history": "公式サイトによると、Hinanoは1955年7月のティウライ祭で発売され、当初の度数は4%だった。2012年にアンブレ、2014年にブラスリー・ド・タヒチの100周年に合わせてゴールド、2019年にブランシュ、2021年にIPAを出し、2026年に5%のスーパードライを発売した。",
+  "production": "公式サイトによると、基本は水、麦芽、ホップで、麦芽はフランスとオーストラリアから、ホップはドイツ、チェコ、米国から取り寄せる。アンブレとゴールドには焙煎した麦芽を使う。生産は2001年にプナルウの敷地へ集約された。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、麦芽、ホップ"
+    },
+    {
+      "key": "malt",
+      "value": "フランスとオーストラリアから輸入。アンブレとゴールドは焙煎麦芽を使い、それぞれの色になる"
+    },
+    {
+      "key": "hops",
+      "value": "ドイツ、チェコ、米国産"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hinano Blonde"
+    },
+    {
+      "name": "Hinano Ambrée",
+      "note": "2012年発売"
+    },
+    {
+      "name": "Hinano Gold",
+      "note": "2014年発売"
+    },
+    {
+      "name": "Hinano Blanche",
+      "note": "2019年発売。公式サイトは柑橘とコリアンダーの香りと説明"
+    },
+    {
+      "name": "Hinano IPA",
+      "note": "2021年発売"
+    },
+    {
+      "name": "Hinano Super Dry",
+      "abv": "5%",
+      "note": "2026年発売"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hinano（トップページ）",
+      "publisher": "Hinano 公式サイト",
+      "url": "http://www.hinano.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Histoire de la marque",
+      "publisher": "Hinano 公式サイト",
+      "url": "https://www.hinano.com/fr/histoire",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Secrets de fabrication",
+      "publisher": "Hinano 公式サイト",
+      "url": "https://www.hinano.com/fr/secretdefabrication",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（フランス語）。トップページに年齢確認（18歳以上）が出たが回答せず本文は取得できた。国ID pf は countries.json に無いため pending。Brasserie de Tahiti の正規ドメインは別ドメインへ転送されたため開いていない（会社名は Hinano の沿革ページの記載）。瓶の容量はトップ64cl・沿革65clで食い違うため書かず。金賞・限定コレクター缶・Cuvée Prestige は書かず。所有者は出典に無し。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "copalli-rum",
+  "name": "コパッリ",
+  "nameEn": "Copalli",
+  "kana": "こぱっり",
+  "type": "rum",
+  "country": "bz",
+  "area": "ベリーズ南部プンタ・ゴルダ（Copal Tree Farm と Copal Tree Distillery）",
+  "summary": "ベリーズ南部プンタ・ゴルダのラム。公式サイトによると、自社農場の有機のサトウキビと雨水から造り、ホワイト、バレル・レステッド、カカオの3種がある。",
+  "history": "公式サイトによると、創設者はフライフィッシングでベリーズを訪れ、その後14年かけて事業モデルを築いた。創業年は出典に記されていない。",
+  "production": "公式サイトによると、有機で遺伝子組み換えでないブラックとレッドのノーブルケーンを Copal Tree Farm で育て、農薬を使わず手で除草する。ホワイトはポットとカラムの両方の蒸溜器、バレル・レステッドはポット蒸溜で造り、バレル・レステッドは使用済みのアメリカンオークのバーボン樽で休ませる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "有機・非遺伝子組み換えのノーブルケーン（ブラックとレッド）、雨水"
+    },
+    {
+      "key": "yeast",
+      "value": "非遺伝子組み換えの酵母"
+    },
+    {
+      "key": "still",
+      "value": "ポットとカラムの両方の蒸溜器",
+      "product": "Copalli Premium Organic White Rum"
+    },
+    {
+      "key": "still",
+      "value": "ポット蒸溜",
+      "product": "Copalli Organic Barrel Rested Rum"
+    },
+    {
+      "key": "cask",
+      "value": "使用済みのアメリカンオークのバーボン樽で休ませる",
+      "product": "Copalli Organic Barrel Rested Rum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Copalli Premium Organic White Rum"
+    },
+    {
+      "name": "Copalli Organic Barrel Rested Rum"
+    },
+    {
+      "name": "Copalli Organic Cacao Rum",
+      "note": "公式サイトのトップページは、ロースト・オーガニックのカカオニブで風味づけすると説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Copalli Rum（トップページ）",
+      "publisher": "Copalli Rum 公式サイト",
+      "url": "https://www.copallirum.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Crafting Process",
+      "publisher": "Copalli Rum 公式サイト",
+      "url": "https://www.copallirum.com/crafting-process/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。トップに年齢確認が出たが回答せず本文は取得できた。URLは検索結果の蒸溜所データベースに載っていた公式サイト表記から（推測ではない）。国ID bz は countries.json に無いため pending。maker は『Copal Tree Distillery』の名が出るが会社名かは不明のため null。カカオラムの蒸溜方式はトップ（再蒸溜）とプロセスページ（カラム）で表現が違うため書かず。ABV・創業年は出典に無し。『炭素排出が業界平均の半分未満』などの主張は書かず。",
+  "updated": "2026-12-24"
+}
