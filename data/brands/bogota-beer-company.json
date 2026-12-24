@@ -1,0 +1,109 @@
+{
+  "id": "bogota-beer-company",
+  "name": "ボゴタ・ビア・カンパニー（BBC）",
+  "nameEn": "Bogotá Beer Company (BBC)",
+  "kana": "ぼごた びあ かんぱにー びーびーしー",
+  "type": "beer",
+  "country": "co",
+  "abv": {
+    "value": "5.0%",
+    "product": "BBC Monserrate"
+  },
+  "summary": "コロンビアのビールブランド「BBC」。公式サイトでは、赤・黒・白・金色（ブロンド）など色別のビールを商品として並べている。",
+  "production": "公式サイトは、規模よりも品質を量より優先する姿勢を示している。商品ページでは、Monserrate（赤）を「純粋なモルト」で、Chapinero（黒）を「焙煎麦芽のみ」で造ると記し、どちらも英国由来のレシピと説明している。",
+  "taste": "メーカーは Monserrate をフルーティーな味わいでコクが強く、香りがバランスしたビールと紹介している。Chapinero はコクがあってクリーミーで、焙煎麦芽の風味がほのかなビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "赤ビール（Cerveza roja）",
+      "product": "BBC Monserrate"
+    },
+    {
+      "key": "ingredients",
+      "value": "純粋なモルト（pura malta）",
+      "product": "BBC Monserrate"
+    },
+    {
+      "key": "hops",
+      "value": "ホップを多く使う（cargada de lúpulo）。品種の記載なし",
+      "product": "BBC Monserrate"
+    },
+    {
+      "key": "style",
+      "value": "黒ビール（Cerveza negra）",
+      "product": "BBC Chapinero"
+    },
+    {
+      "key": "ingredients",
+      "value": "焙煎麦芽のみ（pura malta tostada）",
+      "product": "BBC Chapinero"
+    }
+  ],
+  "products": [
+    {
+      "name": "BBC Monserrate",
+      "abv": "5.0%",
+      "note": "赤ビール。公式サイトの苦味スケールは37/120"
+    },
+    {
+      "name": "BBC Chapinero",
+      "abv": "5.0%",
+      "note": "黒ビール。公式サイトの苦味スケールは35/120"
+    },
+    {
+      "name": "BBC Cajicá Miel",
+      "note": "金色（rubia）のビール。蜂蜜を使うとトップページにある"
+    },
+    {
+      "name": "BBC Bacatá",
+      "note": "白ビール。小麦とオレンジの皮を使うとトップページにある"
+    },
+    {
+      "name": "Macondo",
+      "note": "黒ビール。コロンビア産コーヒーの抽出液を加えるとトップページにある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BBC Cervecería（トップページ）",
+      "publisher": "BBC 公式サイト",
+      "url": "https://www.bbccerveceria.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Cerveza Roja Monserrate",
+      "publisher": "BBC 公式サイト",
+      "url": "https://www.bbccerveceria.com/cerveza-roja-monserrate",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Cerveza Negra Chapinero",
+      "publisher": "BBC 公式サイト",
+      "url": "https://www.bbccerveceria.com/cerveza-negra-chapinero",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認が出たが回答せず、本文は取得できた。/historia は403のため使わず（再試行せず）。創業年・所在地は出典に無く書かず（ページ下部の連絡先住所はBavaria & CIA S.C.A.のもので、醸造所の所在地とは書かれていない）。フッターのAB InBev表記は著作権表示のみで所有関係の根拠にならず書かず。maker も書かず。『最も受賞歴のある』等の自称は書かず。",
+  "updated": "2026-12-24"
+}

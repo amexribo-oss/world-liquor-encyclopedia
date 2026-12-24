@@ -1,0 +1,104 @@
+{
+  "id": "cerveceria-clandestina",
+  "name": "セルベセリア・クランデスティーナ",
+  "nameEn": "Cervecería Clandestina",
+  "kana": "せるべせりあ くらんですてぃーな",
+  "type": "beer",
+  "country": "pa",
+  "area": "アラハン（パナマ・パシフィコ）",
+  "founded": {
+    "year": 2017,
+    "what": "営業開始（公式サイトは2015年に投資家グループが構想を始め、2017年に営業を開始したと説明）"
+  },
+  "summary": "パナマのアラハン（パナマ・パシフィコ）にある、自らを手工芸のビール醸造所と紹介する醸造所。公式サイトには常設のビールとして Malek（ラガー）などが並ぶ。",
+  "history": "公式サイトによると、2015年に投資家のグループが構想を始め、2017年に営業を開始した。当初は4種類のビールを地元のバーやレストランに売っていたが、現在は15種類以上を造り、パナマ全土に300店舗以上の取扱店があると説明している。",
+  "production": "公式サイトによると、生産設備はドイツの技術を用いたBraukon製で、麦芽とホップの選定から発酵、充填・包装までを生産チームが管理する。ビール粕は地元の畜産農家に売って飼料に使われ、タンク間の移送にはCO2ではなく窒素を使うと説明している。",
+  "taste": "メーカーは、Malek を麦芽の風味と柑橘系のほのかな苦味が調和したラガー、Xa´ Madre を複数のホップによるフルーティーで柑橘系の香りのIPAと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Malek"
+    },
+    {
+      "key": "style",
+      "value": "ウィットビア",
+      "product": "Intriga"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Nómada"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Xa´ Madre"
+    },
+    {
+      "key": "style",
+      "value": "ブロンドエール",
+      "product": "Bandida"
+    }
+  ],
+  "products": [
+    {
+      "name": "Malek",
+      "note": "公式サイトの説明ではラガー"
+    },
+    {
+      "name": "Intriga",
+      "note": "公式サイトの説明ではウィットビア（ベルギー小麦ビール）"
+    },
+    {
+      "name": "Nómada",
+      "note": "公式サイトの説明ではピルスナー"
+    },
+    {
+      "name": "Xa´ Madre",
+      "note": "公式サイトの説明ではIPA"
+    },
+    {
+      "name": "Bandida",
+      "note": "公式サイトの説明ではブロンドエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cervecería Clandestina（トップページ）",
+      "publisher": "Cervecería Clandestina 公式サイト",
+      "url": "https://cerveceriaclandestina.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Quienes Somos",
+      "publisher": "Cervecería Clandestina 公式サイト",
+      "url": "https://cerveceriaclandestina.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Fijas",
+      "publisher": "Cervecería Clandestina 公式サイト",
+      "url": "https://cerveceriaclandestina.com/fijas/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ABVは常設ページにも無く null。会社名は出典に明示が無く maker は null。『パナマ全土の300店舗以上』『15種類以上』は時点が出典に無い。",
+  "updated": "2026-12-24"
+}

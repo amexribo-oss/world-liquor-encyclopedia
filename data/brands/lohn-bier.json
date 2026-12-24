@@ -1,0 +1,98 @@
+{
+  "id": "lohn-bier",
+  "name": "ローン・ビア",
+  "nameEn": "Lohn Bier",
+  "kana": "ろーん びあ",
+  "type": "beer",
+  "country": "br",
+  "area": "サンタカタリーナ州ラウロ・ミュラー",
+  "founded": {
+    "year": 2014,
+    "what": "醸造所の開業（公式サイトは2014年10月に開業と説明）"
+  },
+  "abv": {
+    "value": "4.6%",
+    "product": "Pilsen"
+  },
+  "summary": "ブラジル南部サンタカタリーナ州ラウロ・ミュラーにある家族経営のクラフトビール醸造所。公式サイトにはピルゼン、ビエナ、IPA、カルヴォエイラなどの常設ビールが並ぶ。",
+  "history": "公式サイトの会社紹介によると、メンバーの一人の趣味のビールづくりから始まった家族経営の醸造所で、2014年10月に開業した。開業当初から地元の原料を使い、ドイツのスタイルにとらわれない個性を重視していると説明している。",
+  "production": "公式サイトの会社紹介によると、醸造にはマスターブルワーが関わり、地元の原料を使うことを特徴としている。ビールの一覧ページには、各銘柄のABVとIBUが載っている。",
+  "specs": [
+    {
+      "key": "ibu",
+      "value": "11",
+      "product": "Pilsen"
+    },
+    {
+      "key": "ibu",
+      "value": "50",
+      "product": "IPA Premium"
+    },
+    {
+      "key": "ibu",
+      "value": "60",
+      "product": "Carvoeira"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pilsen",
+      "abv": "4.6%"
+    },
+    {
+      "name": "Viena",
+      "abv": "4.6%"
+    },
+    {
+      "name": "IPA Premium",
+      "abv": "5.0%"
+    },
+    {
+      "name": "IPA Serra do Rio do Rastro",
+      "abv": "5.8%"
+    },
+    {
+      "name": "Carvoeira",
+      "abv": "9.5%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lohn Bier（トップページ）",
+      "publisher": "Lohn Bier 公式サイト",
+      "url": "https://www.lohnbier.com.br/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Empresa",
+      "publisher": "Lohn Bier 公式サイト",
+      "url": "https://www.lohnbier.com.br/empresa",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Cervejas",
+      "publisher": "Lohn Bier 公式サイト",
+      "url": "https://www.lohnbier.com.br/cervejas",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "『受賞』『最も受賞したビール』等の自称は書かず。Lager com Pinhão は使い方の記載が無く載せず。maker は『Cervejaria Lohn』が醸造所名として出るだけなので null。ページ内の詐欺注意の記載は使わず。",
+  "updated": "2026-12-24"
+}

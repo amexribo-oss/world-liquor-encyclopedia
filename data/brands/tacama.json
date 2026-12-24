@@ -1,0 +1,71 @@
+{
+  "id": "tacama",
+  "name": "タカマ",
+  "nameEn": "Viña Tacama",
+  "kana": "たかま",
+  "type": "wine",
+  "country": "pe",
+  "area": "イカ渓谷",
+  "summary": "ペルーのイカ渓谷にあるワイナリー。公式サイトにはワイン、ピスコ、スパークリングワインが並び、レストランの「タンボ・デ・タカマ」も紹介されている。",
+  "history": "公式サイトの沿革ページは、1540年代にイカ渓谷で創設されたブドウ園が起源だと説明している。1889年にオラエチェア家が取得し、1920年にダニエル・オラエチェアがフランスの技術を導入したと記されている。",
+  "production": "公式サイトの沿革ページによると、2008年に生産工程の技術改良へ大きな投資をし、2014年には新しい品種を導入した。同じ2014年にピスコ「モスト・ベルデ」のラインを発表したとも記している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "公式サイトの商品名に見える品種は、マルベック、タナ、カルメネール、ソーヴィニヨン・ブラン、サンジョヴェーゼ、プティ・ヴェルド、アルビージャなど"
+    }
+  ],
+  "products": [
+    {
+      "name": "Origen Malbec Malbec"
+    },
+    {
+      "name": "Blanco de Blancos Sauvignon Blanc"
+    },
+    {
+      "name": "Gran Tinto Las Tablas Malbec Tannat"
+    },
+    {
+      "name": "Pisco Demonio de los Andes Reserva de Familia Quebranta",
+      "note": "ピスコ"
+    },
+    {
+      "name": "Pisco Mulita Quebranta",
+      "note": "ピスコ"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1889,
+      "what": "オラエチェア家が取得したと沿革ページに記載（取得元は記載なし）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tacama（トップページ）",
+      "publisher": "Viña Tacama 公式サイト",
+      "url": "https://www.tacama.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Nuestra Historia（institucional）",
+      "publisher": "Viña Tacama 公式サイト",
+      "url": "https://www.tacama.com/institucional/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "owners"
+      ]
+    }
+  ],
+  "note": "トップは年齢確認ポップアップが出たが回答せず、本文は取得できた。創業年は他資料（報道）で1540年代以外の説明もあり founded は null。『南米初のブドウ園』は自称のため書かず。maker は著作表示のみのため null。1821年の修道院の所有は表現が曖昧なため書かず。ピスコ(Mulita等)の品種は商品名のみ。",
+  "updated": "2026-12-24"
+}
