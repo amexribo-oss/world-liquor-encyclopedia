@@ -1,0 +1,59 @@
+{
+  "id": "sombai",
+  "name": "ソンバイ",
+  "nameEn": "Sombai",
+  "kana": "そんばい",
+  "type": "liqueur",
+  "country": "kh",
+  "area": "シェムリアップ（ワット・ダムナック地区）",
+  "summary": "カンボジア・シェムリアップのリキュール工房兼みやげ物店。公式サイトによると、ショウガやレモングラスなどで風味づけしたリキュールを造る。",
+  "production": "公式サイトによると、ショウガ、レモングラス、タマリンド、唐辛子などの組み合わせで風味づけしたリキュールを造る。素材は地元で調達し、廃棄を減らしてプラスチックを使わないとしている。また、果物とスパイスを数か月漬け込んだ風味づけ版も販売している。",
+  "products": [
+    {
+      "name": "Ginger & Red Chili",
+      "note": "公式サイトに載るリキュールのフレーバー"
+    },
+    {
+      "name": "Lemon & Lemongrass",
+      "note": "公式サイトに載るリキュールのフレーバー"
+    },
+    {
+      "name": "Galangal & Tamarind",
+      "note": "公式サイトに載るリキュールのフレーバー"
+    },
+    {
+      "name": "Banana & Cinnamon",
+      "note": "公式サイトに載るリキュールのフレーバー"
+    },
+    {
+      "name": "Mango & Green Chilli",
+      "note": "公式サイトに載るリキュールのフレーバー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sombai（トップページ）",
+      "publisher": "Sombai",
+      "url": "http://www.sombai.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients",
+        "products"
+      ]
+    },
+    {
+      "title": "Sombai — How Cambodian rice wine is made",
+      "publisher": "Sombai",
+      "url": "https://sombai.com/how-to-do-cambodian-rice-wine/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "トップページは「10種類」と書きつつ9種を掲載。ABV・創業年・運営会社名はページに無し。how-to ページの一般的な製法（米・酵母・蒸留25度）はソンバイ自身の製法と明記されていないため使っていない。type は公式が liqueur と呼ぶため liqueur（糖分の有無は未確認）。",
+  "updated": "2026-12-25"
+}

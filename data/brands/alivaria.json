@@ -1,0 +1,85 @@
+{
+  "id": "alivaria",
+  "name": "アリヴァリア",
+  "nameEn": "Alivaria",
+  "nameLocal": "Аливария",
+  "kana": "ありゔぁりあ",
+  "type": "beer",
+  "country": "by",
+  "area": "ミンスク",
+  "maker": "JSC Brewing Company Alivaria",
+  "founded": {
+    "year": 1864,
+    "what": "公式サイトが、木造の醸造所が建てられたとする年"
+  },
+  "summary": "ベラルーシ・ミンスクのビール醸造所。公式サイトによると、1864年に建てられた木造の醸造所が始まりで、現在は19世紀に建てられた赤レンガの建物で醸造している。",
+  "history": "公式サイトによると、1864年に木造の醸造所が建てられ、1894年にカロル・ヤン・チャプスキが製造工程を改良して、現在もビールを醸造する建物を築いた。1917年に国有化されて「ベラルーシ」と改称し、1990年代に株式会社となって近代化が始まり、2018年に現在の正式名称（Brewing Company Alivaria）になった。",
+  "production": "公式サイトによると、アリヴァリアのビールはすべて19世紀に建てられた赤レンガの醸造所で造られ、仕込み釜、マッシュタン、ロイタータンなどの最新設備を使っている。",
+  "specs": [],
+  "products": [
+    {
+      "name": "Alivaria Zalatoe",
+      "abv": "4.8%",
+      "note": "公式サイトの銘柄一覧でピルスナーとされる。2000年からの表示"
+    },
+    {
+      "name": "Alivaria 1894 Premium",
+      "abv": "4.8%",
+      "note": "公式サイトの銘柄一覧で淡色ラガーとされる。2016年からの表示"
+    },
+    {
+      "name": "Alivaria Porter",
+      "abv": "6.5%",
+      "note": "公式サイトの銘柄一覧でスタウトとされる。2008年からの表示"
+    },
+    {
+      "name": "Alivaria Dzyasyatka",
+      "abv": "4.2%",
+      "note": "公式サイトの銘柄一覧で淡色ラガーとされる。2001年からの表示"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2008,
+      "what": "カールスバーグ・グループが戦略的投資家となる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alivaria — Heritage（Наследие）",
+      "publisher": "Alivaria",
+      "url": "https://www.alivaria.by/kto-my/nasledie/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "maker",
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Alivaria（英語版トップページ）",
+      "publisher": "Alivaria",
+      "url": "http://www.alivaria.by/en/Pages/default.aspx",
+      "accessed": "2026-12-25",
+      "supports": [
+        "owners",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Alivaria — Our varieties（Наши сорта）",
+      "publisher": "Alivaria",
+      "url": "https://www.alivaria.by/vashe-ljubimoe-pivo/nashi-sorta/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "ベラルーシ（by）は data/countries.json に無いため pending ファイルへ。ロシア語ページを機械翻訳的に読んだため、商品名のラテン文字化は翻訳表記。ノンアルコール品は載せていない。創業者名の綴りはページ間で揺れ（Rokhlya/Rohlya）。",
+  "updated": "2026-12-25"
+}

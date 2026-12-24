@@ -1,0 +1,101 @@
+{
+  "id": "shepherds-birzeit-brewery",
+  "name": "シェパーズ（ビルゼイト・ブルワリー）",
+  "nameEn": "Shepherds (Birzeit Brewery)",
+  "kana": "しぇぱーず びるぜいと ぶるわりー",
+  "type": "beer",
+  "country": "ps",
+  "area": "ビルゼイト（ラマッラー北の丘陵地）",
+  "maker": "Birzeit Brewery",
+  "founded": {
+    "year": 2013,
+    "what": "ビルゼイト・ブルワリーの創業"
+  },
+  "summary": "パレスチナのビルゼイト・ブルワリーが醸造するビール。公式サイトによると、水・麦芽・ホップ・酵母で造る「100%モルト」を掲げる。",
+  "history": "公式サイトによると、ビルゼイト・ブルワリーは2013年に創業し、家族が1999年にパレスチナで製造業を始めたことが源流にある。醸造設備は2014年に建てられ、シェパーズの最初の1バッチは2015年6月15日にできあがった。2017年に殺菌機と充填ラインを加え、米国向けの輸出を始めた。",
+  "production": "公式サイトによると、すべてのシェパーズは水・麦芽・ホップ・酵母から造る「100%モルト」で、ピルスナーにはチェコ産のサーツ・ホップ、ヘイジーIPAには5種のホップ、スタウトには5種のスペシャルティ麦芽とオーツ麦、バニラを使う。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水・麦芽・ホップ・酵母（100%モルト）"
+    },
+    {
+      "key": "hops",
+      "value": "チェコ産サーツ",
+      "product": "Shepherds Pilsner"
+    },
+    {
+      "key": "hops",
+      "value": "5種のホップ",
+      "product": "Shepherds Hazy IPA"
+    },
+    {
+      "key": "malt",
+      "value": "5種のスペシャルティ麦芽（オーツ麦とバニラも使用）",
+      "product": "Shepherds Stout"
+    },
+    {
+      "key": "ibu",
+      "value": "23",
+      "product": "Shepherds Pilsner"
+    }
+  ],
+  "products": [
+    {
+      "name": "Shepherds Pilsner",
+      "abv": "5%",
+      "note": "ピルスナー"
+    },
+    {
+      "name": "Shepherds Hazy IPA",
+      "abv": "5.5%",
+      "note": "ヘイジーIPA"
+    },
+    {
+      "name": "Shepherds Stout",
+      "abv": "5.5%",
+      "note": "スタウト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shepherds — About",
+      "publisher": "Shepherds（Birzeit Brewery）",
+      "url": "https://shepherds.ps/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "maker",
+        "area",
+        "spec.ingredients",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Shepherds — Beers",
+      "publisher": "Shepherds（Birzeit Brewery）",
+      "url": "https://shepherds.ps/beers/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "summary"
+      ]
+    },
+    {
+      "title": "Shepherds（トップページ）",
+      "publisher": "Shepherds（Birzeit Brewery）",
+      "url": "https://shepherds.ps/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "spec.ibu",
+        "area"
+      ]
+    }
+  ],
+  "note": "パレスチナ（ps）は data/countries.json に無いため pending ファイルへ。新ビール(Coming soon)は載せていない。IBU・度数はトップページと beers ページの表示。",
+  "updated": "2026-12-25"
+}
