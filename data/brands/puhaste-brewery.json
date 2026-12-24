@@ -1,0 +1,148 @@
+{
+  "id": "puhaste-brewery",
+  "name": "ピュハステ醸造所",
+  "nameEn": "Pühaste Brewery",
+  "nameLocal": "Pühaste Pruulikoda",
+  "kana": "ぴゅはすて じょうぞうしょ",
+  "type": "beer",
+  "country": "ee",
+  "area": "タルトゥ",
+  "maker": "Pühaste Pruulikoda OÜ",
+  "founded": {
+    "year": 2016,
+    "what": "タルトゥに醸造所の工場を開設（公式サイトの醸造所ページ）"
+  },
+  "summary": "エストニア・タルトゥの醸造所。公式サイトによると、2016年9月10日にタルトゥで工場を開き、Tartu Hele や Tartu Pilsner などのビールを造っている。",
+  "history": "公式サイトの醸造所ページによると、2011年に主任醸造責任者のEero Manderが、バルガマー県Pühaste村にある夏の別荘で試験醸造を始めた。2016年9月10日にはタルトゥで工場を開いた。",
+  "production": "公式サイトの商品ページによると、Tartu Hele は大麦麦芽を使い、Tartu Pilsner はFinest LagerとPilsnerの麦芽、Hersbrucker・Perle・Loralのホップで造る。醸造所ページは、2016年にPRIAの投資支援を受けて醸造設備を購入したと説明している。",
+  "taste": "公式の商品ページは、Tartu Hele を麦芽のブリオッシュのような甘みをホップの苦味と柑橘の風味が引き締める軽やかなラガー、Tartu Pilsner を雑味がなく辛口で、ホップの草やハーブのような香りがあるピルスナーと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大麦麦芽",
+      "product": "Tartu Hele"
+    },
+    {
+      "key": "malt",
+      "value": "Finest Lager、Pilsner",
+      "product": "Tartu Pilsner"
+    },
+    {
+      "key": "hops",
+      "value": "Hersbrucker、Perle、Loral",
+      "product": "Tartu Pilsner"
+    },
+    {
+      "key": "malt",
+      "value": "ウィーン麦芽（大麦麦芽）",
+      "product": "Mosaiik"
+    },
+    {
+      "key": "hops",
+      "value": "Strata（主）、オーストラリア産のVic Secret（補助）",
+      "product": "Mosaiik"
+    },
+    {
+      "key": "style",
+      "value": "ウィーンIPA",
+      "product": "Mosaiik"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tartu Hele",
+      "abv": "4.8%",
+      "note": "ラガー（0.33L）"
+    },
+    {
+      "name": "Tartu Pilsner",
+      "abv": "5%",
+      "note": "ピルスナー（0.33L）"
+    },
+    {
+      "name": "Mosaiik",
+      "abv": "6.9%",
+      "note": "ウィーンIPA（0.33L）"
+    },
+    {
+      "name": "Patt",
+      "abv": "6.6%",
+      "note": "ポーター（0.33L）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pruulikoda（醸造所）",
+      "publisher": "Pühaste 公式サイト",
+      "url": "https://puhastebeer.com/pruulikoda",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Põhisortiment（商品一覧）",
+      "publisher": "Pühaste 公式サイト",
+      "url": "https://puhastebeer.com/tooted/pohisortiment",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Tartu Hele",
+      "publisher": "Pühaste 公式サイト",
+      "url": "https://puhastebeer.com/tooted/pohisortiment/tartu-hele",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "products",
+        "taste",
+        "production",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Tartu Pilsner",
+      "publisher": "Pühaste 公式サイト",
+      "url": "https://puhastebeer.com/tooted/pohisortiment/tartu-pilsner",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "products",
+        "taste",
+        "production",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Mosaiik",
+      "publisher": "Pühaste 公式サイト",
+      "url": "https://puhastebeer.com/tooted/pohisortiment/mosaiik",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Patt",
+      "publisher": "Pühaste 公式サイト",
+      "url": "https://puhastebeer.com/tooted/pohisortiment/patt",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "エストニア語ページを取得ツールで翻訳して読んだ（固有名・数値は取得ツールの原文引用で確認）。トップページは年齢確認画面が中心だが回答せず、サブページ本文は取得できた。2016年は「工場を開設」で founded/established の表記ではないため what にそう書いた。EUの共同出資による設備導入『計画』や商品ページの飲み方の提案は書かず。Wikidata の P856 から URL を知った。商品は『Põhisortiment』カテゴリーの8種のうち4種（季節・コラボ品は含めず）。",
+  "updated": "2026-12-25"
+}

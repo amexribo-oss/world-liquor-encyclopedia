@@ -1,0 +1,103 @@
+{
+  "id": "carlsberg-srbija-celarevo",
+  "name": "カールスバーグ・セルビア（チェラレヴォ醸造所）",
+  "nameEn": "Carlsberg Srbija (Čelarevo brewery)",
+  "nameLocal": "Carlsberg Srbija・čelarevska pivara",
+  "kana": "かーるすばーぐ せるびあ ちぇられゔぉ じょうぞうしょ",
+  "type": "beer",
+  "country": "rs",
+  "area": "チェラレヴォ",
+  "maker": "Carlsberg Srbija d.o.o.",
+  "founded": {
+    "year": 1892,
+    "what": "ラザル・ドゥンジェルスキが家族の農業用地に醸造所を設立（公式サイトの会社紹介ページ）"
+  },
+  "summary": "セルビアのチェラレヴォにある醸造所。公式サイトによると、1892年に大地主のラザル・ドゥンジェルスキが設立し、2003年にCarlsbergグループの一員となった。LAVやMerakなどを手がける。",
+  "history": "公式サイトの会社紹介によると、1892年にラザル・ドゥンジェルスキが醸造所を設立し、1946年に国有化された。1970年にミュンヘンのLöwenbräuのライセンスを購入し、1980年代にはLAVが醸造所を代表するブランドになった。2003年9月にCarlsberg Breweries A/Sが株式の過半数を取得し、2005年11月に社名がCarlsberg Srbija d.o.o.になった。",
+  "production": "公式サイトの会社紹介によると、2008年にドイツから円筒円錐形発酵槽6基を導入し、発酵槽の総容量を93,900hlから126,900hlに増やした。ブランド紹介ページはLAVを1981年から販売する軽いビール（4.5%）としている。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "円筒円錐形発酵槽（2008年にドイツから6基を導入、発酵槽の総容量は93,900hlから126,900hlへ）"
+    },
+    {
+      "key": "owner",
+      "value": "Carlsberg Breweries A/S（2003年9月に株式の過半数を取得）"
+    }
+  ],
+  "products": [
+    {
+      "name": "LAV",
+      "abv": "4.5%",
+      "note": "公式のブランド紹介では淡色ビール（Svetlo pivo）。1981年から販売とある"
+    },
+    {
+      "name": "LAV Premium",
+      "abv": "4.9%",
+      "note": "淡色ビール（Svetlo pivo）"
+    },
+    {
+      "name": "Merak",
+      "abv": "4.5%",
+      "note": "淡色ビール（Svetlo pivo）"
+    },
+    {
+      "name": "Tuborg Green",
+      "abv": "4.6%",
+      "note": "淡色ビール（Svetlo pivo）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1946,
+      "what": "国有化法に基づき、ドゥンジェルスキの孫3名が所有していた醸造所が国有となる"
+    },
+    {
+      "year": 2003,
+      "what": "Carlsberg Breweries A/S が Pivara Čelarevo a.d. の株式の過半数を取得し、醸造所がCarlsbergグループの一員となる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Carlsberg Srbija（トップページ）",
+      "publisher": "Carlsberg Srbija 公式サイト",
+      "url": "https://carlsbergsrbija.rs/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "maker",
+        "history",
+        "owners",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Carlsberg Srbija・čelarevska pivara（会社紹介）",
+      "publisher": "Carlsberg Srbija 公式サイト",
+      "url": "https://carlsbergsrbija.rs/ko-smo-mi/carlsberg-srbija/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.fermentation",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Brendovi（ブランド）",
+      "publisher": "Carlsberg Srbija 公式サイト",
+      "url": "https://carlsbergsrbija.rs/brendovi/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "products"
+      ]
+    }
+  ],
+  "note": "セルビア語ページを取得ツールで翻訳して読んだ（固有名・数値は取得ツールの原文引用で確認）。年表は年の順序が前後する箇所があり、2003年の取得は『9月・過半数』をトップページの原文引用で確認。ブランド紹介ページの『原産地』欄はLAVとTuborg Greenで誤記があり使わず。Carlsberg ブランド（原産地デンマーク）は商品に含めず。Wikidata の P856 から URL を知った。",
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "de-lucca-wines",
+  "name": "デ・ルッカ",
+  "nameEn": "De Lucca",
+  "kana": "で るっか",
+  "type": "wine",
+  "country": "uy",
+  "area": "カネロネス県エル・コロラド",
+  "summary": "ウルグアイ・カネロネス県エル・コロラドのワイナリー。公式サイトによると、20世紀初頭にイタリアから移ったデ・ルッカ家とガレラート家に始まり、現在は第3・第4世代のブドウ栽培者が経営する。",
+  "history": "公式サイトによると、20世紀初頭にデ・ルッカ家とガレラート家がイタリアからウルグアイに移り、第二次世界大戦前にエル・コロラドでブドウ栽培を始めた。2020年には自然派ワインの新しいラインが作られた。",
+  "production": "公式サイトによると、ウルグアイのブドウ栽培が転換した時期に統合生産システムを導入し、持続可能でビオダイナミックな技術も取り入れている。畑はエル・コロラドの凸状の斜面の中腹から上部にあり、土壌は粘土質で石灰質を多く含み、水はけがよいと説明している。",
+  "taste": "公式のテロワールのページは、大西洋の影響で夏も海風が気温を和らげ、フレッシュで香りが豊かで、自然な酸味がとても良いワインになると説明している。",
+  "publicNote": "創業の年について、公式サイトの2つのページで記載が食い違うため、年は載せていません。",
+  "specs": [],
+  "products": [
+    {
+      "name": "Aglianico",
+      "note": "トップページの商品一覧に品種名と同じ名前で載るワイン"
+    },
+    {
+      "name": "Cabernet Sauvignon Reserva",
+      "note": "トップページの商品一覧に載るワイン。製品ラインとして Reserva Paraje El Colorado がある"
+    },
+    {
+      "name": "Cabernet Sauvignon Roble",
+      "note": "トップページの商品一覧に載るワイン。製品ラインとして「Roble, vinos jóvenes（若いワイン）」がある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "De Lucca（トップページ）",
+      "publisher": "De Lucca 公式サイト",
+      "url": "https://deluccawines.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Quiénes somos",
+      "publisher": "De Lucca 公式サイト",
+      "url": "https://deluccawines.com/pages/quienes-somos",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Terroir",
+      "publisher": "De Lucca 公式サイト",
+      "url": "https://deluccawines.com/pages/terroir",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "production",
+        "taste"
+      ]
+    }
+  ],
+  "note": "スペイン語ページを取得ツールで翻訳して読んだ（固有名・数値は取得ツールの原文引用で確認）。創業年は、トップページの『Vitivinicultura familiar sustentable desde 1949』と、Quiénes somos の『1945年にワインの商業生産・販売を開始』が食い違うため founded は null（年は本文に書かず）。商品ページ（/collections/*）は 429 が出たため再試行せず、商品はトップページの一覧のみで度数・熟成は未確認。ヴィンテージ限定の Botrytis Noble Florencia 2016 は載せず。Wikidata の P856 から URL を知った（Wikidata の会社名は無し）。",
+  "updated": "2026-12-25"
+}

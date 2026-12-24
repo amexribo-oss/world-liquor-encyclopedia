@@ -1,0 +1,114 @@
+{
+  "id": "cervejaria-stannis",
+  "name": "スタニス",
+  "nameEn": "Stannis",
+  "nameLocal": "Cerveja Stannis",
+  "kana": "すたにす",
+  "type": "beer",
+  "country": "br",
+  "area": "サンタカタリーナ州ジャラグア・ド・スル",
+  "maker": "Stannis Indústria de Bebidas Ltda.",
+  "summary": "ブラジル・サンタカタリーナ州ジャラグア・ド・スルのビールメーカー。公式サイトによると、2011年に友人2人が知人宅のガレージでビール造りを始め、いまは自前の醸造所やパブ、タップルームを持つ。",
+  "history": "公式サイトによると、2011年にジャラグア・ド・スルで、友人のJorgeとDenisが自分たちの飲みたいビールを造ろうと、Dona Améliaのガレージでビールを造り始めた。最初のレシピは Red Sönja、2つ目はDona Améliaにちなむ Gold Amélia。自社で造る場所がなかった時期にはHeimat家の醸造所が製造の場を提供し、その後ジャラグア・ド・スルの醸造所、パブ、タップルームなどへ事業が広がった。",
+  "production": "公式サイトのビール紹介ページによると、Stannis Pilsner にはドイツ産のノーブルホップを、Dear Paula にはアメリカ産のフローラルホップを使っている。",
+  "taste": "公式のビール紹介ページは、Stannis Pilsner を金色で爽やかで麦芽の風味があるビール、Gold Amélia をコクがありクリーミーでプラムとアプリコットの香りがあるビール、Dear Paula を苦味が特徴でフローラルなアメリカンホップを使ったIPAと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ジャーマン・ピルスナー",
+      "product": "Stannis Pilsner"
+    },
+    {
+      "key": "hops",
+      "value": "ドイツ産のノーブルホップ",
+      "product": "Stannis Pilsner"
+    },
+    {
+      "key": "style",
+      "value": "ベルジャン・ブロンド・エール",
+      "product": "Gold Amélia"
+    },
+    {
+      "key": "style",
+      "value": "アメリカン・インディア・ペール・エール",
+      "product": "Dear Paula"
+    },
+    {
+      "key": "hops",
+      "value": "アメリカ産のフローラルホップ",
+      "product": "Dear Paula"
+    }
+  ],
+  "products": [
+    {
+      "name": "Stannis Pilsner",
+      "abv": "4.5%",
+      "note": "ジャーマン・ピルスナー"
+    },
+    {
+      "name": "White Rose",
+      "note": "ヴァイツェン（トップページ・ビール紹介ページに度数の記載なし）"
+    },
+    {
+      "name": "Red Sönja",
+      "abv": "5.0%",
+      "note": "アイリッシュ・レッド・エール。最初のレシピとされる"
+    },
+    {
+      "name": "Gold Amélia",
+      "abv": "8.0%",
+      "note": "ベルジャン・ブロンド・エール"
+    },
+    {
+      "name": "Brigit Ale",
+      "abv": "5.6%",
+      "note": "アメリカン・ペール・エール"
+    },
+    {
+      "name": "Dear Paula",
+      "abv": "6.6%",
+      "note": "アメリカン・インディア・ペール・エール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cerveja Stannis（トップページ）",
+      "publisher": "Stannis 公式サイト",
+      "url": "https://stannis.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Sobre（会社概要）",
+      "publisher": "Stannis 公式サイト",
+      "url": "https://stannis.com/sobre/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "Cervejas（ビール）",
+      "publisher": "Stannis 公式サイト",
+      "url": "https://stannis.com/cervejas/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "taste",
+        "production",
+        "spec.style",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "ポルトガル語ページを取得ツールで翻訳して読んだ（固有名・数値は取得ツールの原文引用で確認）。『2011年に始めた』は founded/established の表記ではないため founded は null。会社概要には受賞（Cervejaria do Ano など）の記述があるが書かず。製法・設備の記述は無く production はホップのみ。Core 以外（Aged・ノンアルコール等）は商品に含めず。Wikidata の P856 から URL を知った。",
+  "updated": "2026-12-25"
+}

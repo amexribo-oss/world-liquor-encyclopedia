@@ -1,0 +1,83 @@
+{
+  "id": "hop-federation",
+  "name": "ホップ・フェデレーション",
+  "nameEn": "Hop Federation",
+  "kana": "ほっぷ ふぇでれーしょん",
+  "type": "beer",
+  "country": "nz",
+  "area": "リウワカ（創業地）、トップ・オブ・ザ・サウス",
+  "founded": {
+    "year": 2013,
+    "what": "同年9月にHop Federationとして開業（公式サイトの Our Story）"
+  },
+  "summary": "ニュージーランドのビール醸造所。公式サイトは自らを「ホップの産地の中心部に根ざしたクラフト醸造所」と紹介し、2013年にリウワカの農村部で開業した。",
+  "history": "公式サイトのOur Storyによると、夜遅くにTrade Meで「brewery」を検索して見つけたリウワカの農村部の醸造所で事業を始め、2013年に家族とともにオークランドから移り、同年9月にHop Federationとして開業した。当初はニュージーランド・スタイルのエール4種を造る小規模な独立系醸造所で、2025年にDNA Brewingグループに加わった。",
+  "production": "公式サイトによると、現在はホップを前面に出した幅広いラインナップを造っている。2025年にDNA Brewingグループに加わった後も、醸造はトップ・オブ・ザ・サウス（Top of the South）で行われているとしている。",
+  "specs": [
+    {
+      "key": "owner",
+      "value": "DNA Brewingグループ（2025年に加わる）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hop Federation Lager",
+      "note": "ラガー"
+    },
+    {
+      "name": "Hop Federation Pilsner",
+      "note": "ピルスナー"
+    },
+    {
+      "name": "Hop Federation Hazy IPA",
+      "note": "ヘイジーIPA"
+    },
+    {
+      "name": "Hop Federation Stout",
+      "note": "スタウト"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2025,
+      "what": "DNA Brewingグループに加わる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hop Federation（トップページ）",
+      "publisher": "Hop Federation 公式サイト",
+      "url": "http://www.hopfederation.co.nz/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Hop Federation 公式サイト",
+      "url": "http://www.hopfederation.co.nz/about/our-story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Hop Federation 公式サイト",
+      "url": "http://www.hopfederation.co.nz/our-beer",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "英語ページを取得ツールで要約させて読んだ（固有名・数値は原文の引用で確認）。トップページは年齢確認（18歳以上）のポップアップが出たが回答せず、本文は取得できた。Our Beer ページの商品一覧は途中で切れており、季節・限定・コラボ品が混在するため、名前に Hop Federation を冠した4種のみを商品とした（原料・説明の記載は無し）。DNA Brewing Limited は酒類販売免許の名義で、製造者として書かれていないため maker は null。Wikidata の P856 から URL を知った。",
+  "updated": "2026-12-25"
+}

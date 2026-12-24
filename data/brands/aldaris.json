@@ -1,0 +1,113 @@
+{
+  "id": "aldaris",
+  "name": "アルダリス",
+  "nameEn": "Aldaris",
+  "kana": "あるだりす",
+  "type": "beer",
+  "country": "lv",
+  "area": "リガ",
+  "maker": "AS Aldaris",
+  "founded": {
+    "year": 1937,
+    "what": "国営の株式会社 Aldaris が設立された（公式サイトの歴史ページ。醸造所の起源は1865年とされる）"
+  },
+  "summary": "ラトビア・リガの醸造所。公式サイトによると、起源は1865年にリガ郊外で建てられた醸造所にさかのぼり、2008年からCarlsbergグループの一員で、Mežpils などのラガーを造る。",
+  "history": "公式サイトの歴史ページによると、1865年にリガ郊外で醸造所 Waldschlösschen（Meža pils）が建てられた。1937年に国営の株式会社 Aldaris が設立され、1976年には他の醸造所と統合して生産連合 Aldaris となった。1992年にBaltic Beverages Holding（BBH）と提携し、2008年にCarlsberg Groupの一員となった。2014年には創業時の建物で歴史的醸造所が再開された。",
+  "production": "公式サイトの歴史ページは、1865年に建てられた醸造所が歴史的な場所で今も醸造を続けているとしている。原料については、水を特別にろ過・浄化し、ミネラルを加えて使うと説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "特別にろ過・浄化し、ミネラルを加えた水"
+    },
+    {
+      "key": "owner",
+      "value": "Carlsberg Group（2008年に一員となる）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Aldaris Gaišais",
+      "abv": "5%",
+      "note": "ラガー"
+    },
+    {
+      "name": "Aldaris Luksus",
+      "abv": "5.2%",
+      "note": "ラガー"
+    },
+    {
+      "name": "Aldaris Pilzenes",
+      "abv": "4.2%",
+      "note": "ピルスナー"
+    },
+    {
+      "name": "Mežpils Gaišais",
+      "abv": "5.3%",
+      "note": "ラガー"
+    },
+    {
+      "name": "Mežpils Tumšais",
+      "abv": "5.7%",
+      "note": "ラガー（濃色）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1992,
+      "what": "Baltic Beverages Holding（BBH）と提携し、その後民営化されて株式はBBHと従業員が保有するようになる"
+    },
+    {
+      "year": 2008,
+      "what": "Carlsberg Group の一員となる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aldaris（トップページ）",
+      "publisher": "Aldaris 公式サイト",
+      "url": "http://www.aldaris.lv/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Aldara vēsture（歴史）",
+      "publisher": "Aldaris 公式サイト",
+      "url": "http://www.aldaris.lv/kas-mes-esam/aldara-vesture/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Alus sastāvs un brūvēšana（ビールの原料と醸造）",
+      "publisher": "Aldaris 公式サイト",
+      "url": "http://www.aldaris.lv/par-alu/alus-sastavs-un-bruvesana/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Alus（商品一覧）",
+      "publisher": "Aldaris 公式サイト",
+      "url": "http://www.aldaris.lv/musu-produkti/alus/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "ラトビア語ページを取得ツールで翻訳して読んだ（固有名・数値は取得ツールの原文引用で確認）。醸造工程の11段階は一般論の説明でAldaris固有ではないため書かず。『水を特別にろ過・浄化しミネラルを加える』は翻訳ツールが【Aldaris】と区別した箇所で、原文の主語が会社であるかは未確認。歴史ページの数値（1986年の生産量など）は食い違いが疑われるため書かず。Carlsberg・Tuborg・Grimbergen 等の他社ブランド（同社が取り扱う）は商品に含めず。Wikidata の P856 から URL を知った。",
+  "updated": "2026-12-25"
+}

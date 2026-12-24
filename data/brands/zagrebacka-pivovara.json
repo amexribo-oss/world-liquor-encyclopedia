@@ -1,0 +1,71 @@
+{
+  "id": "zagrebacka-pivovara",
+  "name": "ザグレバチュカ・ピヴォヴァラ（ザグレブ醸造所）",
+  "nameEn": "Zagrebačka pivovara",
+  "nameLocal": "Zagrebačka pivovara",
+  "kana": "ざぐればちゅか ぴゔぉゔぁら ざぐれぶ じょうぞうしょ",
+  "type": "beer",
+  "country": "hr",
+  "founded": {
+    "year": 1892,
+    "what": "醸造所の設立（公式サイトの会社紹介「Utemeljena 1892. godine」）"
+  },
+  "summary": "クロアチアのビール醸造所。公式サイトによると、1892年に設立され、2012年からMolson Coorsの所有で、Ožujsko などのビールを扱う。",
+  "history": "公式サイトの会社紹介によると、醸造所は1892年に設立され、2012年からMolson Coorsの所有になっている。",
+  "production": "公式サイトの製造・品質のページは、ビールを製造の全段階で検査・管理・試験していると説明し、工程としてホップと大麦の収穫、製麦、製粉と糖化、麦汁のろ過と煮沸、発酵、熟成、ろ過、充填・包装などの12段階を挙げている。",
+  "specs": [
+    {
+      "key": "owner",
+      "value": "Molson Coors（2012年から）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ožujsko",
+      "note": "公式サイトのトップページと製造ページがビールとして挙げる銘柄（度数は取得できたページに記載なし）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2012,
+      "what": "醸造所がMolson Coorsの所有となる（公式サイトは「2012年からMolson Coorsの所有」と記載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zagrebačka pivovara（トップページ）",
+      "publisher": "Zagrebačka pivovara 公式サイト",
+      "url": "https://zagrebackapivovara.hr/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "O nama（会社紹介）",
+      "publisher": "Zagrebačka pivovara 公式サイト",
+      "url": "https://zagrebackapivovara.hr/o-nama/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Proizvodnja i kvaliteta（製造と品質）",
+      "publisher": "Zagrebačka pivovara 公式サイト",
+      "url": "https://zagrebackapivovara.hr/proizvodnja-i-kvaliteta/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "products"
+      ]
+    }
+  ],
+  "note": "クロアチア語ページを取得ツールで翻訳して読んだ（固有名・数値は取得ツールの原文引用で確認）。トップページに閲覧前の同意表示、商品ページ（/vise-o-proizvodima/）は年齢確認のみで読めず（回答せず）。そのため商品の度数・種類は未確認で、商品は Ožujsko のみ。所在地はページ本文に住所が無く area は null。フッターの『® Zagrebačka pivovara d.o.o.』は著作権・商標表示のため maker の根拠にせず null。『最も売れている』『受賞』『国内市場のリーダー』の記述は書かず。情報が薄い銘柄。Wikidata の P856 から URL を知った。",
+  "updated": "2026-12-25"
+}

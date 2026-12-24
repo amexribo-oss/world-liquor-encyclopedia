@@ -1,0 +1,101 @@
+{
+  "id": "shortjaw-brewing",
+  "name": "ショートジョー・ブルーイング",
+  "nameEn": "Shortjaw Brewing",
+  "kana": "しょーとじょー ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "ウェストコースト地方ウェストポート",
+  "founded": {
+    "year": 2020,
+    "what": "「Shortjaw」の名称での醸造を開始（公式サイトに「2020年からShortjawとして醸造している」とある）"
+  },
+  "summary": "ニュージーランドのウェストコースト地方ウェストポートにある醸造所。公式サイトによると、1994年開業の醸造所を2020年にLukeとEmmaが買収して改称した。",
+  "history": "公式サイトによると、1994年にLyndhurst StreetでMiners Breweryが開業し、2000年代初めにWest Coast Brewingと名を変え、今も同じ敷地で醸造を続けている。2020年にLukeとEmmaが醸造所を買収して新しい名前を付け、近代化を進めた。これがShortjaw Brewingの始まりという。",
+  "production": "公式サイトによると、ヘッドブルワーのMarc Gardinerが、ニュージーランドの生産者・栽培者から調達した原料で定番のビールを醸造している。Clear Sky Pils はドイツ産酵母とニュージーランド産ピルスナーモルトを使うと説明している。",
+  "taste": "公式のメニューは、Kiwi Dark Lager をチョコレートモルトとロースト小麦麦芽を使い、ニュージーランド産ホップの控えめな苦味があるダークラガー、Clear Sky Pils をパシフィカホップによるキレのある後味のピルスナーと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "チョコレートモルト、ロースト小麦麦芽",
+      "product": "Kiwi Dark Lager"
+    },
+    {
+      "key": "malt",
+      "value": "ニュージーランド産ピルスナーモルト",
+      "product": "Clear Sky Pils"
+    },
+    {
+      "key": "yeast",
+      "value": "ドイツ産酵母",
+      "product": "Clear Sky Pils"
+    },
+    {
+      "key": "hops",
+      "value": "パシフィカ（Pacifica）",
+      "product": "Clear Sky Pils"
+    },
+    {
+      "key": "ingredients",
+      "value": "ニュージーランド産のオーツ麦、小麦、ホップ",
+      "product": "Breezy Pale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kiwi Dark Lager",
+      "abv": "4%",
+      "note": "ダークラガー"
+    },
+    {
+      "name": "Clear Sky Pils",
+      "abv": "4.8%",
+      "note": "ヨーロピアン・スタイルのピルスナー系ラガー"
+    },
+    {
+      "name": "Breezy Pale",
+      "abv": "4.5%",
+      "note": "ヘイジーペールエール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2020,
+      "what": "LukeとEmmaが醸造所（West Coast Brewing）を買収し、Shortjaw Brewingに改称"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shortjaw Brewing（トップページ）",
+      "publisher": "Shortjaw Brewing 公式サイト",
+      "url": "http://shortjaw.co.nz/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "Food & Drink（タップルームのメニュー）",
+      "publisher": "Shortjaw Brewing 公式サイト",
+      "url": "https://shortjaw.co.nz/food-drink",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.yeast",
+        "spec.hops",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "英語ページを取得ツールで要約させて読んだ（固有名・数値は原文の引用で確認）。トップページには年齢確認の表示は無し。メニューは『定番ライン』3種のみを商品とし、季節品・ゲストビール・低アルコールは含めず。メニューの価格は書かず。トップページに1869年の地元瓶詰めビールの記述があるが前身との関係が不明のため書かず。ABVはタップルームのメニュー（12oz/パイント）の表示で、缶の商品の値ではない。Wikidata の P856 から URL を知った。",
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "berdychiv-brewery",
+  "name": "ベルディチウ醸造所",
+  "nameEn": "Berdychiv Brewery",
+  "nameLocal": "Бердичівський пивоварний завод",
+  "kana": "べるでぃちう じょうぞうしょ べるでぃちーうすけ",
+  "type": "beer",
+  "country": "ua",
+  "area": "ジトーミル州ベルディチウ",
+  "maker": "Berdychivskyi Pyvovarnyi Zavod（TOV）",
+  "summary": "ウクライナ・ジトーミル州ベルディチウの醸造所。公式サイトによると、自社の麦芽工場と深さ110mの掘り抜き井戸の水を使い、低温殺菌をしないビールを造る。",
+  "history": "公式サイトの歴史ページによると、1861年にチェコ系入植者のスタニスラウ・チェプが土地を取得して醸造所を建て、1902年には壁の厚さ1.5m超の麦芽工場が建てられた。1980年にレオン・リペツキーが新しいディレクターとなり、2016年からは息子のヴォロディミル・リペツキーが事業を継いでいる。",
+  "production": "公式サイトによると、ビールは自社の麦芽と、1861年に掘られた深さ110mの掘り抜き井戸の水を使って造られる。発酵と後発酵の部屋は、1890年代初めに建てられた地下の貯蔵室にある。保存料と着色料は使わず、低温殺菌をしないとしている。",
+  "taste": "公式の商品ページは、ラガーを柔らかな麦芽の味わいで甘みとわずかな草の感じがあるビール、ヴェチルニー・ブリヴァルをキャラメルの苦味と黒パンの皮を思わせる香ばしさがある黒ビールとして紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "自社の麦芽工場（1902年から稼働）で作る麦芽"
+    },
+    {
+      "key": "water",
+      "value": "自社の深さ110mの掘り抜き井戸の水"
+    },
+    {
+      "key": "fermentation",
+      "value": "地下の貯蔵室にある発酵室・後発酵室（1890年代初めに建設）"
+    },
+    {
+      "key": "filtration",
+      "value": "低温殺菌をしない（保存料・着色料不使用）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Berdichivske Lager（ベルディチウスケ・ラガー）",
+      "abv": "4.3%",
+      "note": "淡色ビール"
+    },
+    {
+      "name": "Berdichivske Leon（ベルディチウスケ・レオン）",
+      "abv": "6.5%",
+      "note": "淡色ビール"
+    },
+    {
+      "name": "Berdichivske Pshenychne Gold（ベルディチウスケ・ピシェニチネ・ゴールド）",
+      "abv": "4.9%",
+      "note": "淡色の小麦ビール"
+    },
+    {
+      "name": "Berdichivske Vechirniy Bulvar（ベルディチウスケ・ヴェチルニー・ブリヴァル）",
+      "abv": "4.9%",
+      "note": "黒ビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Бердичівський пивоварний завод（トップページ）",
+      "publisher": "Berdychiv Brewery 公式サイト",
+      "url": "https://berdpivo.com.ua/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Історія Бердичівського пивоварного заводу",
+      "publisher": "Berdychiv Brewery 公式サイト",
+      "url": "https://berdpivo.com.ua/history/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Бердичівське Лагер",
+      "publisher": "Berdychiv Brewery 公式サイト",
+      "url": "https://berdpivo.com.ua/products/berdichivske-lager.html",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "taste"
+      ]
+    },
+    {
+      "title": "Бердичівське Леон",
+      "publisher": "Berdychiv Brewery 公式サイト",
+      "url": "https://berdpivo.com.ua/products/berdichivske-leon.html",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Бердичівське Пшеничне Gold",
+      "publisher": "Berdychiv Brewery 公式サイト",
+      "url": "https://berdpivo.com.ua/products/berdichivske-pshenichne-gold.html",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Бердичівське Вечірній бульвар",
+      "publisher": "Berdychiv Brewery 公式サイト",
+      "url": "https://berdpivo.com.ua/products/berdichivske-vechirniy-bulvar.html",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "taste",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "取得ツール経由でウクライナ語ページを翻訳して読んだ（固有名・数値は取得ツールの原文引用で確認）。トップページに年齢確認（18歳以上 はい/いいえ）の表示があったが回答せず、本文は取得できた。1861年は『醸造所を建設した』年で founded/established の表記ではないため founded は null。ページには受賞数・健康効果の記述があるが書かず。住所はYevropeiska St. 114とあるが area は市・州まで。Wikidata の P856 から URL を知った。商品は公式の商品ページ4件（ABV・種類は各商品ページの値）。",
+  "updated": "2026-12-25"
+}

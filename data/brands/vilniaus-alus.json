@@ -1,0 +1,82 @@
+{
+  "id": "vilniaus-alus",
+  "name": "ヴィリニュス・アルス",
+  "nameEn": "Vilniaus Alus",
+  "kana": "ゔぃりにゅす あるす",
+  "type": "beer",
+  "country": "lt",
+  "area": "ヴィリニュス",
+  "founded": {
+    "year": 1999,
+    "what": "ヴィリニュスで小さなビール醸造所として事業を開始（公式サイトの会社概要。トップページは「1999年から」と記載）"
+  },
+  "summary": "リトアニア・ヴィリニュスの醸造所。公式サイトによると、1999年からヴィリニュスで飲料を造り、ラガー、IPA、ドッペル、小麦ビールなど複数のスタイルを手がける。",
+  "history": "公式サイトの会社概要によると、1999年にヴィリニュスで小さなビール醸造所として事業を始め、リトアニアのビール文化の復興を目指した。2009年には最初の直営店「13 Statinių」をOgmios地区に開き、現在はリトアニアの主要都市に約30店舗の直営店網を持つと説明している。",
+  "production": "公式サイトの会社概要は、近代的な醸造技術と伝統的なリトアニアの製法を組み合わせ、古典的なビール醸造技術を用いると説明している。原料には麦芽、ホップ、酵母、果汁などを使い、レシピは社内のチームが作るとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽、ホップ、酵母、果汁など（会社概要が挙げる原料）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vilniaus Pilsner",
+      "note": "公式サイトの商品一覧ではピルスナー"
+    },
+    {
+      "name": "Vilniaus American IPA",
+      "note": "アメリカンIPA"
+    },
+    {
+      "name": "Vilniaus Kvietinis",
+      "note": "小麦ビール"
+    },
+    {
+      "name": "Vilniaus Dubbel",
+      "note": "ベルギー系の濃色ドッペル"
+    },
+    {
+      "name": "Senojo Vilniaus Tamsusis",
+      "note": "濃色ビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vilniaus alus（トップページ）",
+      "publisher": "Vilniaus alus 公式サイト",
+      "url": "https://www.vilniausalus.lt/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "Apie mus（会社概要）",
+      "publisher": "Vilniaus alus 公式サイト",
+      "url": "https://www.vilniausalus.lt/apie-mus/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Alus（ビール）",
+      "publisher": "Vilniaus alus 公式サイト",
+      "url": "https://www.vilniausalus.lt/gerimai/alus/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "リトアニア語ページを取得ツールで翻訳して読んだ（固有名・数値は取得ツールの原文引用で確認）。商品一覧ページに ABV の記載が無く（樽の Bačkorių 6,0% / 5,2% と限定品のみ）、商品の度数は載せず。限定・祝祭用ボトル・試飲セット・ラドラーは商品に含めず。会社概要は途中で切れており、製造者名（UAB 等）は読めなかったため maker は null。Wikidata の P856 から URL を知った。",
+  "updated": "2026-12-25"
+}

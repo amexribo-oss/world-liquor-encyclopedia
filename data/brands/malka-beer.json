@@ -1,0 +1,86 @@
+{
+  "id": "malka-beer",
+  "name": "マルカ・ビール",
+  "nameEn": "Malka Beer",
+  "nameLocal": "בירה מלכה",
+  "kana": "まるか びーる",
+  "type": "beer",
+  "country": "il",
+  "area": "西ガリラヤ、ミグダル・テファン",
+  "summary": "イスラエルの西ガリラヤ、ミグダル・テファンにある醸造所。公式サイトによると、2006年にアサフ・レビア氏が醸造を始め、2018年に設備を移して現在の醸造所を構えた。",
+  "history": "公式サイトの紹介ページによると、2006年にアサフ・レビア氏が、2軒のパブのオーナーだったが、都会を離れて醸造を始め、エコロジー集落（כליל）に移ってモシャブ（עמקה）で小規模な醸造を行った。2008年に醸造所はキブツ・ヤヒアム（יחיעם）に移り、2018年に設備一式を西ガリラヤのミグダル・テファンに移して新しい醸造所を構えた。",
+  "production": "公式サイトの紹介ページによると、ヒンディ（IPA）はホップを工程の異なる段階で3種類加え、カヘ（スタウト）は麦芽を強く長く焙煎して黒い色合いを出す。アドモニット（ペールエール）はホップを大量に使い、ヒタは小麦のビールである。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "ホップを工程の異なる段階で3種類加える",
+      "product": "Hindi"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽を強く長時間焙煎して黒い色合いにする",
+      "product": "Kehe"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦を使ったビール",
+      "product": "Hita"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hindi（מלכה הינדי）",
+      "abv": "6.2%",
+      "note": "IPA"
+    },
+    {
+      "name": "Admonit（מלכה אדמונית）",
+      "abv": "5.5%",
+      "note": "イングリッシュ・ペールエール"
+    },
+    {
+      "name": "Kehe（מלכה כהה）",
+      "abv": "6%",
+      "note": "アイリッシュ・スタウト"
+    },
+    {
+      "name": "Hita（מלכה חיטה）",
+      "abv": "5%",
+      "note": "小麦ビール"
+    },
+    {
+      "name": "Bahira（מלכה בהירה）",
+      "abv": "6.5%",
+      "note": "ベルギー式ブロンドエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "בירה מלכה（トップページ）",
+      "publisher": "Malka Beer 公式サイト",
+      "url": "http://www.malkabeer.co.il/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "About us（醸造所の紹介）",
+      "publisher": "Malka Beer 公式サイト",
+      "url": "http://www.malkabeer.co.il/about-us",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "ヘブライ語ページを取得ツールで翻訳して読んだ（固有名・数値は取得ツールの原文引用で確認。商品名のラテン文字表記は音写で、ヘブライ語表記を併記）。『2006年に醸造を始めた』は founded/established の表記ではないため founded は null。集落名 כליל・עמקה は音写に自信が無くヘブライ語のまま記載。トップページの商品は蒸留酒（Malka Gin など）も載るが商品には含めず。ページ記載のカロリーは書かず。Wikidata の P856 から URL を知った。",
+  "updated": "2026-12-25"
+}
