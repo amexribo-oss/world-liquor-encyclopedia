@@ -1,0 +1,58 @@
+{
+  "id": "alpenfire-cider",
+  "name": "アルペンファイア・サイダー",
+  "nameEn": "Alpenfire Cider",
+  "kana": "あるぺんふぁいあ さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "ワシントン州ポート・タウンゼンド",
+  "maker": "Alpenfire Orchards LLC",
+  "summary": "ワシントン州ポート・タウンゼンドの家族経営のサイダリー。公式サイトによると、サイダー造りのために植えた有機の自社果樹園と、地元の有機の家族経営の果樹園のリンゴだけを使い、昔ながらのスタイルと新しいスタイルのサイダーを造る。",
+  "production": "公式サイトの製法ページによると、リンゴは手摘みで、収穫は10月中旬から下旬の早生のビターシャープから、11月第2週まで続く晩生のビタースイートまで。圧搾はラック・アンド・クロス式のプレスで、ステンレスタンクまたはオーク樽で一次発酵させ、最長8か月熟成させる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社の有機の果樹園と、地元の有機の家族経営の果樹園のリンゴ"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンクまたはオーク樽で一次発酵"
+    },
+    {
+      "key": "yeast",
+      "value": "スタイルによって、野生酵母を促すか、培養酵母を加えて抑える"
+    },
+    {
+      "key": "age",
+      "value": "最長8か月（ステンレス、オーク、または両方）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alpenfire Cider（トップページ）",
+      "publisher": "Alpenfire Cider 公式サイト",
+      "url": "https://alpenfirecider.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Alpenfire Cider 公式サイト",
+      "url": "https://alpenfirecider.com/process",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.yeast",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "創業年・ABV・品種ごとの値は出典に無く null。商品名（Glow Rosé など）は画像キャプション由来のため載せていない。有機認証の機関名はページに無く書いていない。検索結果の第三者記事にある『2003年植樹・2009年に有機認証』などは公式ページで確認できず不採用。収穫の記述は製法ページの果樹園（2エーカーの垣根仕立て）の話で、トップの『自社と地元の果樹園』とは別の記述のため分けて書いた。取得ツールの要約を使っている。",
+  "updated": "2026-12-24"
+}

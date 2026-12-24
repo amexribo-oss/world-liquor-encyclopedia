@@ -1,0 +1,115 @@
+{
+  "id": "santa-fe-brewing",
+  "name": "サンタフェ・ブルーイング",
+  "nameEn": "Santa Fe Brewing Co.",
+  "kana": "さんたふぇ ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ニューメキシコ州サンタフェ",
+  "maker": "Santa Fe Brewing Co.",
+  "founded": {
+    "year": 1988,
+    "what": "公式サイトが「1988年から」と記す年（サンタフェ・ペールエールの醸造開始の記述がある）"
+  },
+  "abv": {
+    "value": "5.4%",
+    "product": "Santa Fe Pale Ale"
+  },
+  "summary": "ニューメキシコ州サンタフェのブルワリー。公式サイトによると1988年から醸造しており、サンタフェ、アルバカーキ、ラスクルーセス、エルドラドにタップルームがある。",
+  "history": "公式サイトのAboutページは、1988年にサンタフェ・ペールエールを仕込んだと記し、ここが1988年から自社の拠点だとしている。Santa Fe Pale Ale の商品ページは、1988年に古い醸造設備を馬小屋に据えたと説明している。",
+  "taste": "メーカーは 7K IPA を、ドライでウエストコースト風の IPA で、グレープフルーツ、柑橘、トロピカルの風味があり、クリーンなホップの印象だと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカン・ペールエール",
+      "product": "Santa Fe Pale Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "50",
+      "product": "Santa Fe Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "ウエストコースト IPA",
+      "product": "7K IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "70",
+      "product": "7K IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Santa Fe Pale Ale",
+      "abv": "5.4%",
+      "note": "アメリカン・ペールエール、IBU 50"
+    },
+    {
+      "name": "7K IPA",
+      "abv": "7.0%",
+      "note": "ウエストコースト IPA、IBU 70"
+    },
+    {
+      "name": "Premium Pilsner",
+      "note": "公式サイトの一覧では NM Pilsner と表示"
+    },
+    {
+      "name": "Java Stout",
+      "note": "公式サイトの一覧では Imperial Java Stout と表示"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About",
+      "publisher": "Santa Fe Brewing 公式サイト",
+      "url": "https://santafebrewing.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Santa Fe Brewing Co.（トップページ）",
+      "publisher": "Santa Fe Brewing 公式サイト",
+      "url": "https://santafebrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "Santa Fe Pale Ale",
+      "publisher": "Santa Fe Brewing 公式サイト",
+      "url": "https://santafebrewing.com/beer/pale-ale/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "history",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "7K IPA",
+      "publisher": "Santa Fe Brewing 公式サイト",
+      "url": "https://santafebrewing.com/beer/7k-ipa/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（21歳以上）の表示があったが回答せず、本文は取得できた。トップページの一覧に定番・季節の区別が無いため、定番かどうかは書かず、季節名の付くもの（Oktoberfest、Adobe Igloo など）は載せていない。『New Mexico's Original Craft Brewery』は自称なので使っていない。ABV はページ表記どおり（Pale Ale 5.4%、7K IPA 7.0%）。",
+  "updated": "2026-12-24"
+}

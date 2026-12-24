@@ -1,0 +1,84 @@
+{
+  "id": "2-towns-ciderhouse",
+  "name": "2タウンズ・サイダーハウス",
+  "nameEn": "2 Towns Ciderhouse",
+  "kana": "つー たうんず さいだーはうす",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州コーバリス",
+  "maker": "2 Towns Ciderhouse",
+  "founded": {
+    "year": 2010,
+    "what": "公式サイトに「Established in 2010」と表記"
+  },
+  "abv": {
+    "value": "8.0%",
+    "product": "Seattle Kraken Original Cosmic Crisp 19.2oz"
+  },
+  "summary": "オレゴン州のサイダリー。公式サイトは、コーバリスのサイダリーでノースウェスト産のリンゴを使って造ると説明し、「Independently Owned & Operated」（独立した所有・運営）と表記している。",
+  "history": "公式サイトによると、2010年の設立と表記され、「Independently Owned & Operated」と表記している。自社のヘリテージ品種のサイダー用リンゴの果樹園は2012年に植えたと説明している。",
+  "production": "公式サイトによると、オレゴン州とワシントン州の農家のノースウェスト産リンゴを搾ったフレッシュな果汁だけを使い、濃縮果汁、精製糖、エッセンスは使わない。低温でゆっくり発酵させ、澱を沈めたあと、ブライト（ろ過）、ほのかな濁りを残すもの、樽熟成のいずれかに仕上げる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "オレゴン州とワシントン州の農家のノースウェスト産リンゴの果汁100%（濃縮果汁・精製糖・エッセンスは使わない）"
+    },
+    {
+      "key": "fermentation",
+      "value": "低温でゆっくり発酵"
+    },
+    {
+      "key": "yeast",
+      "value": "スタイルごとに、ワイン酵母・ビール酵母・野生酵母の特定の株を使う、または野生発酵"
+    },
+    {
+      "key": "cask",
+      "value": "一部のサイダーは樽熟成。好まれる樽はシャルドネ、ピノ、バーボン"
+    }
+  ],
+  "products": [
+    {
+      "name": "Seattle Kraken Original Cosmic Crisp 19.2oz",
+      "abv": "8.0%",
+      "note": "コズミック・クリスプ種のリンゴを使う缶。公式トップページに載っていた"
+    },
+    {
+      "name": "2 Towns BrightCider",
+      "note": "公式トップページに載っていた缶。ABV・品種はページに無い"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2 Towns Ciderhouse（トップページ）",
+      "publisher": "2 Towns Ciderhouse 公式サイト",
+      "url": "http://2townsciderhouse.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "abv",
+        "products",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "How It's Made",
+      "publisher": "2 Towns Ciderhouse 公式サイト",
+      "url": "http://2townsciderhouse.com/ourmission/how-its-made",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "spec.yeast",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "ciders ページは取得ツールが何も返さず（動的表示と推測）、品名・ABV はトップページの商品のみ。設立の表記は取得ツールが『Established in 2010』と返したもの。設立者名は別ページにあるが書いていない。Seattle Kraken の缶は提携商品で限定かどうかは不明。『Whoweare』ページでは設立年・所在地が出なかった。取得ツールの要約を使っている。",
+  "updated": "2026-12-24"
+}

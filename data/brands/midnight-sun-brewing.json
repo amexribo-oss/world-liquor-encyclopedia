@@ -1,0 +1,84 @@
+{
+  "id": "midnight-sun-brewing",
+  "name": "ミッドナイト・サン・ブルーイング",
+  "nameEn": "Midnight Sun Brewing Co.",
+  "kana": "みっどないと さん ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "abv": {
+    "value": "5.7%",
+    "product": "Puffin Pale Ale"
+  },
+  "summary": "公式サイトでは「Bold Beer. Brewed Here.」を掲げるブランド。トップページは自らをオンラインのブランドショーケースとし、一般向けのタップルームは無いと記している。",
+  "history": "公式サイトのトップページは、アラスカ州タルキートナの Denali Brewing Company に取得されたと記している（取得の年は書かれていない）。",
+  "specs": [
+    {
+      "key": "ibu",
+      "value": "15〜75（Year-Rounders のラインアップ全体の範囲として記載）"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Puffin Pale Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Puffin Pale Ale",
+      "abv": "5.7%",
+      "note": "ペールエール。公式の Year-Rounders 一覧に載っている"
+    },
+    {
+      "name": "Sockeye Red",
+      "abv": "5.7%",
+      "note": "公式の Year-Rounders 一覧に載っている"
+    },
+    {
+      "name": "Kodiak Brown Ale",
+      "abv": "5.0%",
+      "note": "公式の Year-Rounders 一覧に載っている"
+    },
+    {
+      "name": "Sun Thief Porter",
+      "abv": "5.5%",
+      "note": "公式の Year-Rounders 一覧に載っている"
+    },
+    {
+      "name": "Wolf Pack Pilsner",
+      "abv": "5%",
+      "note": "公式の Year-Rounders 一覧に載っている"
+    },
+    {
+      "name": "Monk's Mistress",
+      "abv": "11.5%",
+      "note": "公式の Year-Rounders 一覧に載っている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Midnight Sun Brewing Co.（トップページ）",
+      "publisher": "Midnight Sun Brewing 公式サイト",
+      "url": "http://www.midnightsunbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "maker",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Year-Rounders",
+      "publisher": "Midnight Sun Brewing 公式サイト",
+      "url": "http://www.midnightsunbrewing.com/beers/year-rounders",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "産地・創業年は出典に無く null。Year-Rounders 一覧には Fallen Angel、Panty Peeler、Pleasure Town、SnowShoe White もある（載せていない）。ページ内に『Monk's Mistress (11.5%) は範囲外』という取得ツールの注記あり。ABV はページ表記どおり。取得ツールの要約を使っている。",
+  "updated": "2026-12-24"
+}

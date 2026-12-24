@@ -1,0 +1,84 @@
+{
+  "id": "santa-fe-spirits",
+  "name": "サンタフェ・スピリッツ",
+  "nameEn": "Santa Fe Spirits",
+  "kana": "さんたふぇ すぴりっつ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ニューメキシコ州サンタフェ",
+  "maker": "Santa Fe Spirits",
+  "summary": "ニューメキシコ州サンタフェの蒸溜所。公式サイトによると、メスキートの煙やハイデザートのセージを使った蒸溜酒を造り、アメリカン・シングルモルト・ウイスキー、ジン、ウォッカ、アップルブランデー、リキュールを商品に載せている。",
+  "production": "公式サイトは「From grain to glass」と記し、標高7,000フィートを超える場所で熟成させていると説明している。薄い空気と寒暖差で、液体が樽に出入りしやすくなるという。",
+  "publicNote": "同蒸溜所はウイスキーのほか、ジン、ウォッカ、アップルブランデー、リキュールも造っている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカン・シングルモルト・ウイスキー（メスキートの煙を使う Original Mesquite と、Unsmoked の2種が公式サイトにある）"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽",
+      "product": "Sherry Cask（シングルモルト）"
+    },
+    {
+      "key": "cask",
+      "value": "アップルブランデー樽",
+      "product": "Apple Brandy Cask（シングルモルト）"
+    }
+  ],
+  "products": [
+    {
+      "name": "American Single Malt Whiskey Original Mesquite",
+      "note": "メスキートの煙を使うシングルモルト"
+    },
+    {
+      "name": "American Single Malt Whiskey Unsmoked",
+      "note": "シングルモルト"
+    },
+    {
+      "name": "American Single Malt Whiskey Sherry Cask",
+      "cask": "シェリー樽"
+    },
+    {
+      "name": "American Single Malt Whiskey Apple Brandy Cask",
+      "cask": "アップルブランデー樽"
+    },
+    {
+      "name": "Desert Bloom Gin Purple Sage",
+      "note": "ジン"
+    },
+    {
+      "name": "Expedition Vodka",
+      "note": "ウォッカ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Santa Fe Spirits（トップページ）",
+      "publisher": "Santa Fe Spirits 公式サイト",
+      "url": "https://santafespirits.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.style",
+        "spec.cask",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Santa Fe Spirits 公式サイト",
+      "url": "https://santafespirits.com/pages/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年・ABV・蒸溜器の種類は出典に無く null（検索結果の第三者記事に2010年創業とあったが公式ページで確認できず不採用）。価格は書いていない。商品名は公式トップの一覧どおり。Bottled-In-Bond・Cask Strength など限定性が不明なものは載せていない。型は whisky としたが、ジン・ウォッカ・ブランデー・リキュールも造る。",
+  "updated": "2026-12-24"
+}

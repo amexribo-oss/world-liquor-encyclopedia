@@ -1,0 +1,116 @@
+{
+  "id": "sun-king-brewing",
+  "name": "サン・キング・ブルーイング",
+  "nameEn": "Sun King Brewing",
+  "kana": "さん きんぐ ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "インディアナ州インディアナポリス",
+  "maker": "Sun King Brewing Company",
+  "founded": {
+    "year": 2009,
+    "what": "最初のケグが納品に出荷された（2009年7月、公式サイトのストーリーページ）"
+  },
+  "abv": {
+    "value": "5.3%",
+    "product": "Sunlight Cream Ale"
+  },
+  "summary": "インディアナ州インディアナポリスのブルワリー。公式サイトの拠点一覧には、インディアナ州のインディアナポリス、ウェストフィールド、カーメル、フィッシャーズ、ミシャワカ、コーコモと、フロリダ州サラソタが載っている。",
+  "history": "公式サイトのストーリーページによると、デイブ・コルトとクレイ・ロビンソンの発案で生まれた会社。メイン州の閉鎖したブルワリーから設備を買ってインディアナポリスへ移し、2009年7月に最初のケグが納品に出荷された。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "クリームエール",
+      "product": "Sunlight Cream Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "20",
+      "product": "Sunlight Cream Ale"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Osiris Pale Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "36",
+      "product": "Osiris Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "ウエストコースト IPA",
+      "product": "GFJ IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "55",
+      "product": "GFJ IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sunlight Cream Ale",
+      "abv": "5.3%",
+      "note": "クリームエール。公式の一覧で Year-Round 表示"
+    },
+    {
+      "name": "Osiris Pale Ale",
+      "abv": "5.7%",
+      "note": "ペールエール。公式の一覧で Year-Round 表示"
+    },
+    {
+      "name": "GFJ IPA",
+      "abv": "6.5%",
+      "note": "ウエストコースト IPA。公式の一覧で Year-Round 表示"
+    },
+    {
+      "name": "Wee Mac Scottish-Style Ale",
+      "abv": "5.7%",
+      "note": "スコティッシュスタイルのエール。公式の一覧で Year-Round 表示"
+    },
+    {
+      "name": "Pachanga Mexican-Style Lager",
+      "abv": "4.5%",
+      "note": "メキシカンスタイルのラガー。公式の一覧で Year-Round 表示"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Sun King Brewery 公式サイト",
+      "url": "http://sunkingbrewing.com/story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Sun King Brewery 公式サイト",
+      "url": "http://sunkingbrewing.com/our-beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Sun King Brewery（トップページ）",
+      "publisher": "Sun King Brewery 公式サイト",
+      "url": "http://sunkingbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップは季節限定・今後発売の商品が中心だったので、定番の表示（Year-Round）がある商品だけを products に載せた。創業年そのものは出典に無く、最初の出荷の年だけを founded にした。取得ツールが返した要約を使っている。",
+  "updated": "2026-12-24"
+}

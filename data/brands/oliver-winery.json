@@ -1,0 +1,108 @@
+{
+  "id": "oliver-winery",
+  "name": "オリバー・ワイナリー",
+  "nameEn": "Oliver Winery",
+  "kana": "おりばー わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "インディアナ州ブルーミントン",
+  "maker": "Oliver Winery",
+  "founded": {
+    "year": 1972,
+    "what": "ワイナリーの開業（公式サイトのヒストリーページ）"
+  },
+  "summary": "インディアナ州ブルーミントンのワイナリー。公式サイトは、フルーティーで親しみやすいワインを掲げ、ワインのほかにサイダーのシリーズ（Oliver Ciderworks）やミード（Camelot Mead）も商品ページに載せている。",
+  "history": "公式サイトによると、1960年代にインディアナ大学の法学教授ウィリアム・オリバーが趣味でブルーミントンの北西にブドウを植えたのが始まりで、インディアナ・スモール・ワイナリー法が施行された後の1972年に開業した。息子のビルが1983年に引き継ぎ、クリークベンド・ヴィンヤードは1994年に植えられた。",
+  "production": "公式サイトの醸造ページによると、果実は自社で除梗・圧搾してステンレスタンクへ送る。原料としてブラックベリー、リンゴ、ヴィニフェラ種のブドウ、チェリー果汁、オレンジブロッサムのハチミツを挙げ、素材を損なわないよう、できるだけ穏やかに造ると説明している。",
+  "publicNote": "ワインのほか、果実のサイダー、ミード、スプリッツァーなどのシリーズも造っている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ブラックベリー、リンゴ、ヴィニフェラ種のブドウ、チェリー果汁、オレンジブロッサムのハチミツ（醸造ページが挙げる原料）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Flight Series Chardonnay",
+      "note": "公式サイトの Flight Series にある。シリーズ全体は「セミスイートからドライまで」と説明"
+    },
+    {
+      "name": "Flight Series Riesling",
+      "note": "公式サイトの Flight Series にある"
+    },
+    {
+      "name": "Flight Series Merlot",
+      "note": "公式サイトの Flight Series にある"
+    },
+    {
+      "name": "Flight Series Cabernet Sauvignon",
+      "note": "公式サイトの Flight Series にある"
+    },
+    {
+      "name": "Camelot Mead",
+      "note": "ミードのシリーズ"
+    },
+    {
+      "name": "Oliver Ciderworks",
+      "note": "サイダーのシリーズ。公式の紹介文は「Hand Crafted from Real Fruit」"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2006,
+      "what": "公式サイトのヒストリーページによると、この年から従業員100%所有のワイナリーになっている"
+    },
+    {
+      "year": 2021,
+      "what": "公式サイトのヒストリーページによると、2021年初めに NexPhase Capital との提携を始めた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Oliver Winery 公式サイト",
+      "url": "https://www.oliverwinery.com/about/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "owners"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Oliver Winery 公式サイト",
+      "url": "https://www.oliverwinery.com/winemaking",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Flight Series",
+      "publisher": "Oliver Winery 公式サイト",
+      "url": "https://www.oliverwinery.com/wine/flight-series",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Oliver Winery（トップページ）",
+      "publisher": "Oliver Winery 公式サイト",
+      "url": "https://www.oliverwinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "products",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認が出たが回答せず、本文は取得できた。ABV・ブドウの産地は出典に無く null。『Voted #3 Tasting Room』『only』などの順位・唯一性の主張は書いていない。Flight Series の商品ページ（個別）は未取得で、品種名のみ。取得ツールの要約を使っている。",
+  "updated": "2026-12-24"
+}

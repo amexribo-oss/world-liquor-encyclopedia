@@ -1,0 +1,154 @@
+{
+  "id": "left-hand-brewing",
+  "name": "レフトハンド・ブルーイング",
+  "nameEn": "Left Hand Brewing Company",
+  "kana": "れふとはんど ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "コロラド州ロングモント",
+  "maker": "Left Hand Brewing Co.",
+  "founded": {
+    "year": 1993,
+    "what": "ブルワリーがロングモントで誕生（公式サイトの表現は「was born」、1993年9月）"
+  },
+  "abv": {
+    "value": "6.0%",
+    "product": "Milk Stout"
+  },
+  "summary": "コロラド州ロングモントのブルワリー。公式サイトによると、ロングモントのブルワリー＆テイスティングルームのほか、ビアガーデンと RiNo の店舗があり、ブルワーズ・アソシエーションの独立系クラフトブルワーのシールを掲げている。",
+  "history": "公式サイトによると、1993年9月にコロラド州ロングモントで誕生した。エリック・ウォレス（トップページの肩書は Co-Founder & President）がヨーロッパで出会ったビアスタイルに刺激を受けた趣味の醸造から始まったと説明している。",
+  "production": "公式の商品ページによると、Milk Stout は麦芽に 2-Row、Crystal、Chocolate、Munich、Rolled Oats、Flaked Barley、Roasted Barley を、ホップに CTZ と Golding を使う。Left Hand IPA は麦芽が 2-Row、Munich、C40、ホップが Azacca、Galaxy、Citra。",
+  "taste": "メーカーは Milk Stout を、ローストしたコーヒーとミルクチョコレートの風味にほのかな甘みがあると紹介し、クリーミーな余韻が特徴だと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ミルクスタウト",
+      "product": "Milk Stout"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "Milk Stout"
+    },
+    {
+      "key": "malt",
+      "value": "2-Row、Crystal、Chocolate、Munich、Rolled Oats、Flaked Barley、Roasted Barley",
+      "product": "Milk Stout"
+    },
+    {
+      "key": "hops",
+      "value": "CTZ、Golding",
+      "product": "Milk Stout"
+    },
+    {
+      "key": "style",
+      "value": "Rocky Mountain IPA（ウエストコーストスタイルの IPA と説明）",
+      "product": "Left Hand IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "70",
+      "product": "Left Hand IPA"
+    },
+    {
+      "key": "malt",
+      "value": "2-Row、Munich、C40",
+      "product": "Left Hand IPA"
+    },
+    {
+      "key": "hops",
+      "value": "Azacca、Galaxy、Citra",
+      "product": "Left Hand IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Milk Stout",
+      "abv": "6.0%",
+      "note": "ミルクスタウト、IBU 25。公式の一覧で Year Round に載っている"
+    },
+    {
+      "name": "Left Hand IPA",
+      "abv": "6.6%",
+      "note": "IBU 70。公式の一覧で Year Round に載っている"
+    },
+    {
+      "name": "Sawtooth Amber Ale",
+      "note": "公式の一覧で Year Round に載っている"
+    },
+    {
+      "name": "Left Hand Pilsner",
+      "note": "公式の一覧で Year Round に載っている"
+    },
+    {
+      "name": "Peanut Butter Milk Stout",
+      "note": "公式の一覧で Year Round に載っている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Left Hand Brewing 公式サイト",
+      "url": "https://lefthandbrewing.com/our-story/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Left Hand Brewing（トップページ）",
+      "publisher": "Left Hand Brewing 公式サイト",
+      "url": "https://lefthandbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Milk Stout",
+      "publisher": "Left Hand Brewing 公式サイト",
+      "url": "https://lefthandbrewing.com/beers/milk-stout",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Left Hand IPA",
+      "publisher": "Left Hand Brewing 公式サイト",
+      "url": "https://lefthandbrewing.com/beers/left-hand-ipa",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Left Hand Brewing 公式サイト",
+      "url": "https://lefthandbrewing.com/beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは特筆の自称（American Nitro を発明した、受賞歴など）があるが書いていない。Beers ページの商品名は取得ツールがリンク先の綴りから拾ったもの。『Since 1999』の Milk Stout の記述は使っていない。",
+  "updated": "2026-12-24"
+}

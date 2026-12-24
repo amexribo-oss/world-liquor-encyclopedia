@@ -1,0 +1,97 @@
+{
+  "id": "montgomery-distillery",
+  "name": "モンゴメリー蒸溜所",
+  "nameEn": "Montgomery Distillery",
+  "kana": "もんごめりー じょうりゅうじょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "モンタナ州ミズーラ",
+  "maker": "Montgomery Distillery",
+  "summary": "モンタナ州ミズーラの蒸溜所。公式サイトは自社を、モンタナに五世代続くルーツを持つ家族経営と説明し、ライウイスキー、シングルモルト、バーボン、ウォッカ、ジン、アクアヴィットを商品ページに載せている。",
+  "history": "公式サイトによると、一族がモンタナ州ヒースの農場を90年近く所有しており、農場は200エーカーで、小麦とライ麦を育てている。蒸溜所のスティルルームは、蒸溜担当のチャド・ラーラビーとクリストファー・コンリーが2012年から運営していると説明している。",
+  "production": "公式サイトによると、穀物を粉砕し、酵母で発酵させたマッシュを、Christian Carl 製の450リットルのポット・コラム兼用スチルに入れる。ウイスキーを造るときは単式（ポット）として使い、21段のコラムでウォッカ、ジン、アクアヴィット向けの純度の高いアルコールを得る。",
+  "taste": "メーカーは Sudden Wisdom Rye を、スパイス、乾燥した熟したリンゴ、秋の革の香りと紹介している。",
+  "publicNote": "同蒸溜所はウイスキーのほか、ウォッカ、ジン、アクアヴィット、リキュールも造っている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "Christian Carl 製のポット・コラム兼用スチル（450リットル、21段のコラム）"
+    },
+    {
+      "key": "ingredients",
+      "value": "100%ライ麦（自社で育て、製粉、発酵、蒸溜）",
+      "product": "Sudden Wisdom Rye"
+    },
+    {
+      "key": "ingredients",
+      "value": "自社で育てた小麦",
+      "product": "Quick Silver Vodka"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sudden Wisdom Rye",
+      "note": "ライウイスキー。100%ライ麦"
+    },
+    {
+      "name": "Montgomery's Single Malt",
+      "note": "アメリカン・シングルモルト・ウイスキー"
+    },
+    {
+      "name": "Mama Tried Bourbon",
+      "note": "バーボン"
+    },
+    {
+      "name": "Quick Silver Vodka",
+      "note": "ウォッカ。自社で育てた小麦"
+    },
+    {
+      "name": "Whyte Laydie Gin",
+      "note": "ドライジン。地元・輸入のボタニカルを使うと説明"
+    },
+    {
+      "name": "Skadi Aquavit",
+      "note": "アクアヴィット。キャラウェイ、リコリスルートの香りと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Montgomery Distillery（トップページ）",
+      "publisher": "Montgomery Distillery 公式サイト",
+      "url": "https://www.montgomerydistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Montgomery Distillery 公式サイト",
+      "url": "https://www.montgomerydistillery.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Our Spirits",
+      "publisher": "Montgomery Distillery 公式サイト",
+      "url": "https://www.montgomerydistillery.com/ourspirits",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "創業年・ABV・熟成年は出典に無く null。Our Spirits ページに ABV・樽の表示は無い。受賞の記述（Gold Outstanding）は書いていない。型は whisky としたが、同蒸溜所はウォッカ・ジン・アクアヴィット・リキュールも造る。取得ツールの要約を使っている。",
+  "updated": "2026-12-24"
+}
