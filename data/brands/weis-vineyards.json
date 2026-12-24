@@ -1,0 +1,95 @@
+{
+  "id": "weis-vineyards",
+  "name": "ワイス・ヴィンヤーズ",
+  "nameEn": "Weis Vineyards",
+  "kana": "わいす ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ニューヨーク州フィンガーレイクス地方ハモンズポート（キューカ湖畔）",
+  "maker": "Weis Vineyards",
+  "founded": {
+    "year": 2016,
+    "what": "ピーターとアシュリーが Limeberry Winery を友人から買い取り、Weis Vineyards を立ち上げた年（公式サイトの「launched」）"
+  },
+  "summary": "ニューヨーク州フィンガーレイクスのキューカ湖畔にあるワイナリー。ドイツ・モーゼルの伝統的なスタイルを目指して造っている。",
+  "history": "公式サイトによると、ピーターとアシュリーが2016年に Limeberry Winery を友人から買い取って Weis Vineyards を立ち上げ、2017年に学校の校舎を使ったテイスティングルームを開いて最初のヴィンテージを出した。2020年には初の自社畑を植えた。",
+  "production": "公式サイトによると、ワインメーカーのピーターはドイツ・モーゼルのツェルで家族のワイナリーに育ち、伝統的なモーゼル流を学んだ。目標は「伝統的なドイツ式のワインを手造りすること」と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "デイロード自社畑はリースリング、シャルドネ、カベルネ・フラン、サペラヴィ"
+    },
+    {
+      "key": "style",
+      "value": "ドイツ式（モーゼルの伝統）のワイン造りを目標と説明"
+    }
+  ],
+  "products": [
+    {
+      "name": "Unoaked Chardonnay",
+      "note": "トップページには2025年産が載っていた"
+    },
+    {
+      "name": "Seyval Blanc",
+      "note": "トップページには2025年産が載っていた"
+    },
+    {
+      "name": "Gewürztraminer",
+      "note": "トップページには2024年産が載っていた"
+    },
+    {
+      "name": "Grüner Veltliner",
+      "note": "トップページには2025年産が載っていた"
+    },
+    {
+      "name": "Schulhaus Red",
+      "note": "トップページには2024年産が載っていた。品種は書かれていない"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2016,
+      "what": "ピーターとアシュリー（ワイス夫妻）が Limeberry Winery を友人から買い取り、Weis Vineyards を始める"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weis Vineyards（トップページ）",
+      "publisher": "Weis Vineyards 公式サイト",
+      "url": "https://www.weisvineyards.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Weis Vineyards 公式サイト",
+      "url": "https://www.weisvineyards.com/about-us/our-history/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "owners",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Weis Vineyards 公式サイト",
+      "url": "https://www.weisvineyards.com/about-us/vineyards/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "トップページのワインはヴィンテージ表記つきなので、年を note に残して名前から年を外した。度数は商品ごとにも書かれていない。ニューヨーク州ワイナリー・オブ・ザ・イヤーなどの受賞の記述は載せていない。AVA はどのページにも明記が無い。",
+  "updated": "2026-12-25"
+}

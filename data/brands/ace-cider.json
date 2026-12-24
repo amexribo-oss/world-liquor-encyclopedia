@@ -1,0 +1,107 @@
+{
+  "id": "ace-cider",
+  "name": "エース・サイダー",
+  "nameEn": "ACE Cider",
+  "kana": "えーす さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "カリフォルニア州ソノマ郡セバストポル",
+  "founded": {
+    "year": 1993,
+    "what": "公式サイトが「Since 1993」とするサイダー造りの始まり"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "ACE Pineapple Cider"
+  },
+  "summary": "カリフォルニア州セバストポルのサイダリー。1993年からサイダーを造り、通常ラインのほか、度数を高めたインペリアル・ラインがある。",
+  "history": "公式サイトによると、1993年にカリフォルニア・サイダー・カンパニー（ACE Cidery）として始まった。2021年にヴィンテージ・ワイン・エステーツ（VWE）が ACE を買収してインペリアル・ラインを加え、2024年にはリプトン姉妹が VWE から ACE を取得したと説明している。",
+  "production": "公式サイトによると、砂糖は加えず、甘みはリンゴ本来のものと説明している。現在もセバストポルの元のサイダリーで手作りされ、主任サイダーメーカーのサヴァが仕込む。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "砂糖・人工香料を加えない（公式サイトは全ての自社シードルについてこう説明）。Perry は洋梨果汁とマダガスカル産バーボンバニラを使う"
+    }
+  ],
+  "products": [
+    {
+      "name": "ACE Pineapple Cider",
+      "abv": "5%",
+      "note": "公式サイトの CORE ラインの1つ"
+    },
+    {
+      "name": "ACE Perry Cider",
+      "abv": "5%",
+      "note": "洋梨のサイダー（ペリー）。公式サイトの CORE ラインの1つ"
+    },
+    {
+      "name": "ACE Joker Cider",
+      "note": "公式サイトが辛口（dry）のサイダーと紹介する CORE ラインの1つ"
+    },
+    {
+      "name": "Imperial Pineapple",
+      "abv": "8%",
+      "note": "公式サイトのインペリアル・ライン（セクション見出しに8%）"
+    },
+    {
+      "name": "Imperial Peach",
+      "abv": "8%",
+      "note": "公式サイトのインペリアル・ライン"
+    },
+    {
+      "name": "Imperial Apple",
+      "abv": "8%",
+      "note": "公式サイトのインペリアル・ライン"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2021,
+      "what": "ヴィンテージ・ワイン・エステーツ（VWE）が ACE を買収する"
+    },
+    {
+      "year": 2024,
+      "what": "リプトン姉妹（Reva Lipton・Gila Lipton Blum）が VWE から ACE を取得する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ACE Cider（トップページ）",
+      "publisher": "ACE Cider 公式サイト",
+      "url": "https://acecider.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "ACE Cider 公式サイト",
+      "url": "https://acecider.com/our-process",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "Ciders",
+      "publisher": "ACE Cider 公式サイト",
+      "url": "https://acecider.com/ciders",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "abv",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（over 21?）の表示があったが、答えずに本文のみ読んだ。フッターの著作権表示（Ace Cider i, LLC）は maker の根拠にしないため maker は null。Blood Orange は「Summer Seasonal」表示のため載せていない。Mango/Guava/Joker の度数は ciders ページに無いので記載なし。「top-selling」「world's first」などの宣伝語は載せていない。",
+  "updated": "2026-12-25"
+}

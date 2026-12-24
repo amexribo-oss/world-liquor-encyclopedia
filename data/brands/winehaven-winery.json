@@ -1,0 +1,78 @@
+{
+  "id": "winehaven-winery",
+  "name": "ワインヘイヴン・ワイナリー",
+  "nameEn": "Winehaven Winery",
+  "kana": "わいんへいゔん わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ミネソタ州チサゴ・シティ",
+  "maker": "Winehaven Winery",
+  "founded": {
+    "year": 1995,
+    "what": "Winehaven の創業（公式サイトの「Founded ... in 1995」）"
+  },
+  "summary": "ミネソタ州チサゴ・レイクス地域にある家族経営のワイナリー。50エーカーの敷地に畑を持ち、自社で開発したブドウ品種も育てている。",
+  "history": "公式サイトによると、1995年にチサゴ郡の自社畑のワイナリーとして創業し、ピーターソン家が4世代にわたり土地と畑を守っている。自社で開発したブドウ品種は米国の植物特許を受け、Chisago（2008年）、Nokomis（2013年）、Nicollet と Franconia（ともに2019年）がある。",
+  "production": "公式サイトによると、ブドウはすべて手摘みで収穫し、発酵槽は300〜1200ガロンの大きさがあり、一部のワインは小さなオーク樽で発酵させる。酵母はアメリカ、ドイツ、フランス産の専用酵母を使うと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "自社開発の品種（米国植物特許）：Chisago（2008年）、Nokomis（2013年）、Nicollet・Franconia（ともに2019年）"
+    },
+    {
+      "key": "yeast",
+      "value": "アメリカ、ドイツ、フランス産の専用ワイン酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "300〜1200ガロンの発酵槽。一部のワインは小さなオーク樽で発酵"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Winehaven Winery（トップページ）",
+      "publisher": "Winehaven Winery 公式サイト",
+      "url": "http://www.winehaven.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Winehaven Winery 公式サイト",
+      "url": "http://www.winehaven.com/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Winehaven Winery 公式サイト",
+      "url": "http://www.winehaven.com/vineyards/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Winemaking Process",
+      "publisher": "Winehaven Winery 公式サイト",
+      "url": "http://www.winehaven.com/wine-education/winemaking-process/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "ワイン一覧ページ（/collection/）は商品が読み込まれず、トップページの商品名は画像キャプションだけなので、products は付けていない。度数・AVA は公式サイトに明記が無い。受賞数や外部メディアの評価、「first estate winery」の順位の表現は載せていない。",
+  "updated": "2026-12-25"
+}

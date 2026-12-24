@@ -1,0 +1,111 @@
+{
+  "id": "kochendorfer-brewing",
+  "name": "コーヘンドルファー・ブルーイング",
+  "nameEn": "Kochendorfer Brewing Co.",
+  "kana": "こーへんどるふぁー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "オクラホマ州ダンカン",
+  "maker": "Kochendorfer Brewing Co.",
+  "abv": {
+    "value": "7.3%",
+    "product": "IPA"
+  },
+  "summary": "オクラホマ州ダンカンのビール醸造所。森に囲まれた約5エーカーの敷地にタップルームを構え、アイリッシュレッドやヘフェヴァイツェンなどを造っている。",
+  "history": "公式サイトは、クリス（Chris）とローラ（Laura）をオーナー兼醸造担当（Owners/Brewers）として紹介している。創業年は公式サイトに書かれていない。",
+  "production": "公式サイトは醸造所を「Duncan woodlands」と呼ぶ森の中の5エーカーほどの敷地にあると紹介し、タップルーム、ステージ、フードトラック、散策路などを備えると説明している。醸造工程や設備の詳細は書かれていない。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アイルランド式レッドエール",
+      "product": "Irish Red"
+    },
+    {
+      "key": "style",
+      "value": "ドイツ式の小麦ビール",
+      "product": "Hefeweizen"
+    },
+    {
+      "key": "ibu",
+      "value": "82.5",
+      "product": "IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "46",
+      "product": "Pale Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Irish Red",
+      "abv": "5.8%",
+      "note": "公式サイトの一覧ではアイルランド式レッドエール、IBU 25"
+    },
+    {
+      "name": "Hefeweizen",
+      "abv": "6.4%",
+      "note": "ドイツ式の小麦ビール、IBU 12"
+    },
+    {
+      "name": "Cream Ale",
+      "abv": "6%",
+      "note": "公式サイトの表記は禁酒法以前のスタイルのアメリカンエール、IBU 15"
+    },
+    {
+      "name": "Ruby Porter",
+      "abv": "5.5%",
+      "note": "ポーター、IBU 27"
+    },
+    {
+      "name": "IPA",
+      "abv": "7.3%",
+      "note": "IBU 82.5"
+    },
+    {
+      "name": "Pale Ale",
+      "abv": "6.5%",
+      "note": "アメリカンペールエール、IBU 46"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kochendorfer Brewing Co.（トップページ）",
+      "publisher": "Kochendorfer Brewing Co. 公式サイト",
+      "url": "https://www.kochendorferbrewing.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Kochendorfer Brewing Co. 公式サイト",
+      "url": "https://www.kochendorferbrewing.com/about-us",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Kochendorfer Brewing Co. 公式サイト",
+      "url": "https://www.kochendorferbrewing.com/all-beer",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "summary"
+      ]
+    }
+  ],
+  "note": "創業年・設備の記述が公式サイトに無いので founded は null。ビール一覧に通年/季節の区別は無い。Cider（6.9%）、Imperial Stout、Stout、Dunkelweizen も一覧にあるが載せていない。",
+  "updated": "2026-12-25"
+}

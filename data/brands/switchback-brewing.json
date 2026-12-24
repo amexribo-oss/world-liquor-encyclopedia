@@ -1,0 +1,96 @@
+{
+  "id": "switchback-brewing",
+  "name": "スイッチバック・ブルーイング",
+  "nameEn": "Switchback Brewing Company",
+  "kana": "すいっちばっく ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "バーモント州バーリントン",
+  "maker": "Switchback Brewing Company",
+  "founded": {
+    "year": 2002,
+    "what": "Switchback Brewing Company の設立（公式サイトの「founded in 2002」）"
+  },
+  "summary": "バーモント州バーリントンのビール醸造所。2002年に設立され、2017年から従業員がすべてを所有する会社として運営されている。",
+  "history": "公式サイトによると、2002年にビル・チェリーと旧友のジェフが設立し、同年10月22日にバーリントンの店で最初のパイントが出された。2017年2月にチェリーは従業員持株制度（ESOP）を通じて醸造所を従業員に移し、100%従業員所有になったと説明している。",
+  "production": "公式サイトによると、2008〜2010年にドイツ・ビアフェルデン（Beerfelden）の醸造所から来た1964年製の銅製ブルーハウスを導入した。2002年から独自の酵母「Brave Little Strain」を全バッチに使っており、「無濾過」「自然炭酸」をうたっている。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "「Brave Little Strain」（2002年から全バッチに使用と説明）"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過（公式サイトトップの「100% UNFILTERED」の表記）"
+    },
+    {
+      "key": "owner",
+      "value": "従業員持株制度（ESOP）による100%従業員所有（2017年2月から）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Switchback Ale",
+      "note": "公式サイトの「YEAR-ROUND」欄"
+    },
+    {
+      "name": "E-Z Ale",
+      "note": "公式サイトの「YEAR-ROUND」欄"
+    },
+    {
+      "name": "Mansfield IPA",
+      "note": "公式サイトの「YEAR-ROUND」欄"
+    },
+    {
+      "name": "Citra Vista",
+      "note": "公式サイトの「YEAR-ROUND」欄"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2017,
+      "what": "創業者のビル・チェリーが、従業員持株制度（ESOP）を通じて醸造所を従業員に移し、従業員100%所有になる（2月）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Switchback Brewing（トップページ）",
+      "publisher": "Switchback Brewing Company 公式サイト",
+      "url": "https://www.switchbackvt.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "abv",
+        "area",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Switchback Brewing Company 公式サイト",
+      "url": "https://www.switchbackvt.com/about-us",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "maker",
+        "owners",
+        "spec.yeast",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "The Beer",
+      "publisher": "Switchback Brewing Company 公式サイト",
+      "url": "https://www.switchbackvt.com/the-beer",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認の表示があったが、答えずに本文のみ読んだ。ページ内の「first 100% employee-owned brewery」の表記は、本文と年表で New England / Northeast と食い違うため載せていない。「award-winning」の宣伝語も載せていない。ビールのスタイル・度数は the-beer ページに無く、Switchback Ale の 5% はトップページのみ。",
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "crow-peak-brewing",
+  "name": "クロウ・ピーク・ブルーイング",
+  "nameEn": "Crow Peak Brewing",
+  "kana": "くろう ぴーく ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "サウスダコタ州スピアフィッシュ",
+  "maker": "Crow Peak Brewing Company",
+  "abv": {
+    "value": "6.5%",
+    "product": "11th Hour IPA"
+  },
+  "summary": "サウスダコタ州スピアフィッシュのビール醸造所。2007年春に5バレルの設備で始め、2009年12月に新しい醸造所の建物で営業を始めた。",
+  "history": "公式サイトによると、2007年春に5バレルの小さな醸造所として始まり、店内でのパイント提供と持ち帰り用の64オンス・ガラウラー販売から出発した。新しい醸造所の建物は2009年12月に開業し、会社は6人のメンバーが運営する有限責任会社と説明している。",
+  "production": "公式サイトによると、新しい30バレルのブルーハウスに60バレルの発酵槽3基と60バレルのブライトビアタンク1基を備え、2010年6月に完成した。2018年の増設で発酵槽2基とブライトビアタンク1基が加わり、年間のおおよその容量は5,000バレルとしている。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ペールエール麦芽、キャラメル麦芽、カラピルス",
+      "product": "11th Hour IPA"
+    },
+    {
+      "key": "hops",
+      "value": "センテニアル、カスケード",
+      "product": "11th Hour IPA"
+    },
+    {
+      "key": "style",
+      "value": "公式サイトは Canyon Cream Ale を「ブロンドまたはゴールデンエール」の区分とし、Pile O'Dirt Porter は濃い（ほぼ黒の）色とクリーミーなタン色の泡が特徴のスタイルと説明している"
+    }
+  ],
+  "products": [
+    {
+      "name": "11th Hour IPA",
+      "abv": "6.5%",
+      "note": "公式サイトが、流通向けに造る通年のビール3種のうちIPAに当たると紹介"
+    },
+    {
+      "name": "Canyon Cream Ale",
+      "abv": "5.0%",
+      "note": "公式サイトが、通年のビール3種のうちブロンドエールに当たると紹介"
+    },
+    {
+      "name": "Pile O'Dirt Porter",
+      "abv": "6.0%",
+      "note": "公式サイトが、通年のビール3種のうちポーターに当たると紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crow Peak Brewing（トップページ）",
+      "publisher": "Crow Peak Brewing 公式サイト",
+      "url": "https://www.crowpeakbrewing.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Crow Peak Brewing 公式サイト",
+      "url": "https://www.crowpeakbrewing.com/our-history/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "founded は出典が「started」としか書かないため null（historyで説明）。トップページの「BEERS ON TAP」欄は現在の提供リストなので、通年と説明された3種（IPA・ブロンドエール・ポーター）に当たる3銘柄だけ載せた。ページの賞関連の記述は載せていない。",
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "sebago-brewing",
+  "name": "セバゴ・ブルーイング",
+  "nameEn": "Sebago Brewing Company",
+  "kana": "せばご ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "メイン州",
+  "maker": "Sebago Brewing Company",
+  "founded": {
+    "year": 1998,
+    "what": "最初のブルーパブで最初の1パイントを注いだ年（公式サイトの「since」の表記）"
+  },
+  "abv": {
+    "value": "6.0%",
+    "product": "Frye's Leap IPA"
+  },
+  "summary": "メイン州のクラフトビール醸造所。1998年に最初のブルーパブでビールを注ぎ始め、複数のブルーパブとテイスティングルームを営む。",
+  "history": "公式サイトによると、Sebago Brewing Company はカイ、ティム、ブラッドの3人の友人で1998年に始まった。現在は3つのブルーパブとテイスティングルームがあり、メイン州とニューハンプシャー州の一部の店にも卸していると説明している。",
+  "production": "公式サイトによると、ポートランドに水を供給する水道本管が醸造所の目の前を通っており、そこから直接水を引いて、醸造するすべてのビールに使っている。ビールは通年の銘柄と限定醸造に分けて紹介されている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ポートランドに水を供給する水道本管から直接引いた水（すべてのビールに使用と説明）"
+    },
+    {
+      "key": "style",
+      "value": "Frye's Leap は IPA、Maine Blueberry はブルーベリーエール、Runabout Red はアメリカン・アンバーエール、Streets of Rome はイタリアン・スタイルのピルスナー、Saddleback Ale はライトエール",
+      "product": "Frye's Leap IPA ほか"
+    }
+  ],
+  "products": [
+    {
+      "name": "Frye's Leap IPA",
+      "abv": "6.0%",
+      "note": "公式サイトの「Year Round」欄。スタイルは IPA"
+    },
+    {
+      "name": "Maine Blueberry",
+      "abv": "5.1%",
+      "note": "公式サイトの「Year Round」欄。スタイルは Maine Blueberry Ale"
+    },
+    {
+      "name": "Runabout Red",
+      "abv": "4.4%",
+      "note": "公式サイトの「Year Round」欄。スタイルは American Amber Ale"
+    },
+    {
+      "name": "Streets of Rome",
+      "abv": "5.2%",
+      "note": "公式サイトの「Year Round」欄。スタイルは Italian-Style Pilsner"
+    },
+    {
+      "name": "Saddleback Ale",
+      "abv": "4.0%",
+      "note": "公式サイトの「Year Round」欄。スタイルは Light Ale"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sebago Brewing Company（トップページ）",
+      "publisher": "Sebago Brewing Company 公式サイト",
+      "url": "https://www.sebagobrewing.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Sebago Brewing Company 公式サイト",
+      "url": "https://www.sebagobrewing.com/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Sebago Brewing Company 公式サイト",
+      "url": "https://www.sebagobrewing.com/beers/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "products",
+        "production",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "メイン州内の所在地は /about/ に Portland の水道本管の記述があるが、醸造所の住所は本文に無いので area は州のみ。ページ内の水道本管の寸法表記（36-foot）は出典の誤記と思われるため載せていない。限定醸造は載せていない。トップページに年齢確認は出なかった。",
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "bathtub-row-brewing",
+  "name": "バスタブ・ロウ・ブルーイング",
+  "nameEn": "Bathtub Row Brewing Co-op",
+  "kana": "ばすたぶ ろう ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ニューメキシコ州ロスアラモス",
+  "founded": {
+    "year": 2015,
+    "what": "醸造所の開業（公式サイトによると4月22日）"
+  },
+  "abv": {
+    "value": "7.3%",
+    "product": "Hoppenheimer IPA"
+  },
+  "summary": "ニューメキシコ州ロスアラモスの協同組合方式の醸造所。2015年4月に開業し、2023年に7バレルの設備に更新した。",
+  "history": "公式サイトによると、2012年9月に「Los Alamos Beer Co-op」として法人化し、創設メンバーが図書館の小部屋で週1回集まって準備した。醸造所は2015年4月22日に開業し、最初のビールは5月24日に提供された。",
+  "production": "公式サイトによると、醸造は店内で行い、最初はボスケ・ブルーイングから来た3.5バレルの設備で始め、2023年にアルバカーキのトルテック・ブルーイングから来た7バレルの設備に更新した。この更新では設備の電気・水道まわり、床、貯蔵能力の改良も行ったという。",
+  "specs": [
+    {
+      "key": "owner",
+      "value": "協同組合（Los Alamos Beer Co-op として2012年9月に法人化）"
+    },
+    {
+      "key": "ibu",
+      "value": "71",
+      "product": "Hoppenheimer IPA"
+    },
+    {
+      "key": "hops",
+      "value": "サブロ（Sabro）をたっぷり使うと商品ページが説明",
+      "product": "Hoppenheimer IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hoppenheimer IPA",
+      "abv": "7.3%",
+      "note": "商品ページの表示は Year Round、IBU 71"
+    },
+    {
+      "name": "New Mexi Lager",
+      "abv": "5.2%",
+      "note": "商品ページの表示は On Tap / Year Round。メキシカンラガーに着想を得た、軽い味わいで苦味の低いビールと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bathtub Row Brewing Co-op（トップページ）",
+      "publisher": "Bathtub Row Brewing Co-op 公式サイト",
+      "url": "https://www.bathtubrowbrewing.coop/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Bathtub Row Brewing Co-op 公式サイト",
+      "url": "https://www.bathtubrowbrewing.coop/our-story/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Hoppenheimer IPA",
+      "publisher": "Bathtub Row Brewing Co-op 公式サイト",
+      "url": "https://bathtubrowbrewing.coop/beer/hoppenheimer-ipa/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "products",
+        "spec.ibu",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "New Mexi Lager",
+      "publisher": "Bathtub Row Brewing Co-op 公式サイト",
+      "url": "https://bathtubrowbrewing.coop/beer/new-mexi-lager/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "ビール一覧ページは39銘柄以上の名前のみで、度数・区分が無いため、個別ページで Year Round と確認できた2銘柄だけ載せた。会社名の「Co-op」は公式サイトの表記だが、maker 欄は本文に製造者としての記載が無いので null。「first craft brewery」「fourth cooperatively run」等の順位の主張は載せていない。",
+  "updated": "2026-12-25"
+}
