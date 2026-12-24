@@ -1,0 +1,83 @@
+{
+  "id": "cirrus-vodka",
+  "name": "シーラス・ウォッカ",
+  "nameEn": "Cirrus Vodka",
+  "kana": "しーらす うぉっか",
+  "type": "vodka",
+  "country": "us",
+  "area": "バージニア州リッチモンド",
+  "maker": "The Parched Group, LLC",
+  "abv": {
+    "value": "約40%（80プルーフ）",
+    "product": "Cirrus Vodka"
+  },
+  "summary": "バージニア州リッチモンドで蒸溜・瓶詰めする、ジャガイモ原料のクラフトウォッカ。",
+  "history": "公式サイトによると、ヨーロッパの飲んで味わう蒸溜酒に並ぶウォッカをつくることを目標に始まり、リッチモンドの The Parched Group, LLC が所有・運営している。",
+  "production": "公式サイトによると、遺伝子組み換えでないラセット種のジャガイモをタンクで加熱・撹拌し、酵母で発酵させて、銅とステンレスの設備で3回蒸溜し190プルーフの原酒にする。その後、木炭ろ過した水と合わせる8段階の工程を経て、リッチモンドの蒸溜所で瓶詰めする。",
+  "taste": "公式サイトは、ジャガイモ原料のため、ライ・小麦・トウモロコシが主流のウォッカよりまろやかでクリーミーな口当たりになり、飲んで味わうのに向くと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "遺伝子組み換えでないラセット種のジャガイモ"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸溜（銅とステンレスの設備で190プルーフの原酒をつくる）"
+    },
+    {
+      "key": "filtration",
+      "value": "木炭ろ過（8段階）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cirrus Vodka",
+      "abv": "80プルーフ",
+      "note": "公式サイトの工程ページに、仕上がりは80プルーフとある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cirrus Vodka（トップページ）",
+      "publisher": "Cirrus Vodka 公式サイト",
+      "url": "https://www.cirrusvodka.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Cirrus Vodka 公式サイト",
+      "url": "https://www.cirrusvodka.com/pages/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "maker",
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Process",
+      "publisher": "Cirrus Vodka 公式サイト",
+      "url": "https://www.cirrusvodka.com/pages/process",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式3ページ。/collections/all は429（Retry-After 60）だったため再試行せず、商品は1件のみ。年齢確認は表示されず。受賞の記載は書かず。創業年は出典に無く null。",
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "alchemy-cider",
+  "name": "アルケミー・サイダー",
+  "nameEn": "Alchemy Cider Co.",
+  "kana": "あるけみー さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州ポートランド（南東部のタップルーム「The Guild」）",
+  "maker": "Alchemy Cider Co.",
+  "summary": "オレゴン州ポートランドに30タップのタップルームを構え、辛口のフラッグシップとヘアルーム（伝統品種）のサイダーをつくるサイダー会社。",
+  "production": "公式サイトによると、フラッグシップのサイダーは辛口に発酵させ、甘みは新鮮なリンゴ果汁だけで加え、多くにボタニカルや果実を加える。ヘアルームのサイダーは品種を特定したリンゴを使い、オレゴン州スイートホームの Pleasant Valley Cider Apples 産としている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ハリソン、ロクスベリー・ラセット、ピュージェット・スパイス",
+      "product": "South of Salem"
+    },
+    {
+      "key": "ingredients",
+      "value": "フランス系の20種を超える品種（ミシェル、ビネ・ルージュ、フルカン、ダビネット、メダイユ・ドールなど）",
+      "product": "Le Sorcier"
+    },
+    {
+      "key": "ingredients",
+      "value": "オレゴン産ブラックベリーとレモンバーベナ",
+      "product": "Blackberry Magic"
+    },
+    {
+      "key": "style",
+      "value": "完全な辛口（レモン果汁を加える）",
+      "product": "Desolation Dry"
+    },
+    {
+      "key": "style",
+      "value": "セミドライ",
+      "product": "Eternal Semi-Dry"
+    }
+  ],
+  "products": [
+    {
+      "name": "Desolation Dry",
+      "note": "フラッグシップ。完全な辛口で、酸味にレモン果汁を使う"
+    },
+    {
+      "name": "Blackberry Magic",
+      "note": "フラッグシップ。オレゴン産ブラックベリーとレモンバーベナ"
+    },
+    {
+      "name": "Eternal Semi-Dry",
+      "note": "フラッグシップ。セミドライのリンゴのブレンド"
+    },
+    {
+      "name": "South of Salem",
+      "note": "ヘアルーム。ハリソン、ロクスベリー・ラセット、ピュージェット・スパイスを使う"
+    },
+    {
+      "name": "Le Sorcier",
+      "note": "ヘアルーム。フランス系の20種を超える品種を使う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alchemy Cider（トップページ）",
+      "publisher": "Alchemy Cider Co. 公式サイト",
+      "url": "https://alchemy-cider.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Alchemy Cider Co. 公式サイト",
+      "url": "https://alchemy-cider.com/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式2ページ（トップはリンクが少なく About のみ内部ページ）。トップの『Flagship』6品のうち3品（Forbidden Fields, Leviathan Bite, Garden of Delights は省略）と『Heirloom』2品を載せた。ABV の記載なし。創業者・創業年の記載なし。『オレゴンで唯一のSalmon Safe認証』は書かず。",
+  "updated": "2026-12-25"
+}

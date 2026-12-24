@@ -1,0 +1,83 @@
+{
+  "id": "finnriver",
+  "name": "フィンリバー・ファーム＆サイダリー",
+  "nameEn": "Finnriver Farm & Cidery",
+  "kana": "ふぃんりばー ふぁーむ あんど さいだりー",
+  "type": "cider",
+  "country": "us",
+  "area": "ワシントン州チマカム（オリンピック半島北部）",
+  "summary": "ワシントン州チマカム・バレーで、有機の農場・果樹園を営みながらクラフトサイダーをつくるサイダリー。",
+  "history": "公式サイトは、農場が約15年にわたり地域で営まれてきたと説明し、太平洋岸北西部のハードサイダー復興の一員と位置づけている（閲覧時点の記載）。",
+  "production": "公式サイトによると、有機のリンゴと洋ナシを育てたり調達したりして発酵させ、野生で採集した素材や季節の素材も使う。農場と果樹園は有機認証と Salmon Safe の認証を受け、サイダリーは認証B Corp（Certified B Corporation）とされている。",
+  "taste": "公式サイトは、Finnriver Dry を、キリッとして軽く、100%有機のノースウェスト産リンゴでつくる、いつでも飲めるサイダーと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ワシントン産の有機グラニースミスとピンクレディに、オレゴン州アシュランド産の有機ゴールデンラセットをブレンド",
+      "product": "Finnriver Dry"
+    },
+    {
+      "key": "yeast",
+      "value": "ゴールデンラセットはソーヴィニヨン・ブラン用の酵母で別に発酵",
+      "product": "Finnriver Dry"
+    },
+    {
+      "key": "fermentation",
+      "value": "ゴールデンラセットは搾汁・別発酵のあと、少なくとも3か月貯蔵してからほかの品種とブレンド",
+      "product": "Finnriver Dry"
+    },
+    {
+      "key": "style",
+      "value": "モダン・ドライ（低タンニンの辛口）",
+      "product": "Finnriver Dry"
+    }
+  ],
+  "products": [
+    {
+      "name": "Finnriver Dry",
+      "note": "『モダン・シリーズ』の辛口サイダー。公式トップページに缶入りの発売の案内がある。度数の記載なし"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Finnriver Farm & Cidery（トップページ）",
+      "publisher": "Finnriver 公式サイト",
+      "url": "https://finnriver.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Plan Your Visit",
+      "publisher": "Finnriver 公式サイト",
+      "url": "https://www.finnriver.com/visit",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Dry",
+      "publisher": "Finnriver 公式サイト",
+      "url": "https://www.finnriver.com/bottles/dry",
+      "accessed": "2026-12-25",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式3ページ。『What's On Tap』は入れ替わりのため商品に使わず、限定・季節品は載せず。創業者名・創業年は出典に無い。ABVの記載なし。maker は会社名が出典に無く null。",
+  "updated": "2026-12-25"
+}

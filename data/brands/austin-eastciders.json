@@ -1,0 +1,72 @@
+{
+  "id": "austin-eastciders",
+  "name": "オースティン・イーストサイダーズ",
+  "nameEn": "Austin Eastciders",
+  "kana": "おーすてぃん いーすとさいだーず",
+  "type": "cider",
+  "country": "us",
+  "area": "テキサス州オースティン",
+  "summary": "テキサス州オースティンを拠点とするサイダーのブランドで、ビターなリンゴの果汁濃縮液から白ワイン酵母で発酵させる。",
+  "history": "公式サイトのストーリーには、イングランドのサイダー産地出身で元サイダー・バー経営者のエド・ギブソンが登場し、サイダーの知識とレシピ、ブランディングの目をもつ人物と紹介されている。",
+  "production": "公式サイトによると、ビターなサイダー用リンゴの果汁濃縮液を出発点に、白ワイン酵母で発酵させて発泡感のあるサイダーにし、缶または樽に詰める。テキサス産のハチミツと果実を使い、人工的な原料は使わないとしている。",
+  "taste": "公式サイトは、Original Dry を、ビターなリンゴを使ったボーンドライ（極辛口）として紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ビターなサイダー用リンゴの果汁濃縮液（産地で搾汁）、テキサス産ハチミツ、果実"
+    },
+    {
+      "key": "yeast",
+      "value": "白ワイン酵母"
+    }
+  ],
+  "products": [
+    {
+      "name": "Original Dry",
+      "note": "ビターなリンゴを使ったボーンドライ。度数の記載なし"
+    },
+    {
+      "name": "Texas Honey",
+      "note": "度数の記載なし"
+    },
+    {
+      "name": "Blood Orange",
+      "note": "度数の記載なし"
+    },
+    {
+      "name": "Imperial シリーズ（Gold、Watermelon、Tropical Punch、Mango Lime）",
+      "abv": "8.3%",
+      "note": "トップページの記載。Watermelon にはセミスイートな余韻とある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Austin Eastciders（トップページ）",
+      "publisher": "Austin Eastciders 公式サイト",
+      "url": "https://austineastciders.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Austin Eastciders 公式サイト",
+      "url": "https://austineastciders.com/pages/story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "公式2ページ。トップに年齢確認の表示があったが回答せず本文は取得できた。『テキサスで最も売れているクラフトサイダー』『受賞』などの主張は書かず。新発売予告の Hazy Pineapple Mango は載せず。創業年は出典に無く null。maker は出典に製造会社の明記が無く null。",
+  "updated": "2026-12-25"
+}

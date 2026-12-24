@@ -1,0 +1,86 @@
+{
+  "id": "rhine-hall",
+  "name": "ライン・ホール",
+  "nameEn": "Rhine Hall",
+  "kana": "らいん ほーる",
+  "type": "brandy",
+  "country": "us",
+  "area": "イリノイ州シカゴ",
+  "founded": {
+    "year": 2013,
+    "what": "Rhine Hall の開業（11月1日、製造施設とテイスティングルーム）"
+  },
+  "summary": "シカゴで、果実を発酵・蒸溜してつくるヨーロッパ式の果実のブランデー（オー・ド・ヴィ）を手がける蒸溜所。",
+  "history": "公式サイトによると、父娘のチャーリーとジェニーが所有・運営している。チャーリーはオーストリアでプロのホッケー選手をしていた時に蒸溜を知り、会社名はそのアイスリンク「Rheinhalle」に由来する。一家はのちドイツでオー・ド・ヴィを学び、シカゴの自宅裏庭での試作を経て、2013年11月1日にシカゴ西フルトン通りに製造施設とテイスティングルームを開いた。",
+  "production": "公式サイトによると、新鮮な果実を砕き、発酵・蒸溜して瓶詰めし、香料・甘味料・中性スピリッツは加えない。1本におよそ25ポンドの果実を使い、果実は主に五大湖地域産、熱帯ラインは産地に近い海外のパートナーと製造している。",
+  "taste": "公式サイトは、甘くはなく、果実の味と香りの本質を表すものだと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ヨーロッパ式の果実のブランデー（オー・ド・ヴィ、シュナップスとも）"
+    },
+    {
+      "key": "ingredients",
+      "value": "新鮮な果実（香料・甘味料・中性スピリッツは加えない。1本におよそ25ポンドの果実）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Apple Brandy"
+    },
+    {
+      "name": "Pear Brandy"
+    },
+    {
+      "name": "Plum Brandy"
+    },
+    {
+      "name": "Cherry Brandy"
+    },
+    {
+      "name": "Mango EDV",
+      "note": "熱帯ラインの最初の商品として2023年に再発売されたマンゴーのオー・ド・ヴィ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About",
+      "publisher": "Rhine Hall 公式サイト",
+      "url": "https://www.rhinehall.com/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "taste",
+        "area",
+        "spec.style",
+        "spec.ingredients",
+        "products"
+      ]
+    },
+    {
+      "title": "Spirits",
+      "publisher": "Rhine Hall 公式サイト",
+      "url": "https://www.rhinehall.com/spirits",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Rhine Hall（トップページ）",
+      "publisher": "Rhine Hall 公式サイト",
+      "url": "https://www.rhinehall.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "トップに「I AM 21+」の表示があったが回答せず、/about と /spirits の本文を取得。商品ページには度数・容量・限定の記載がなく名前のみ。蒸溜器の記載なし。会社名の記載なく maker は null。",
+  "updated": "2026-12-25"
+}

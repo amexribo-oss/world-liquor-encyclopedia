@@ -1,0 +1,95 @@
+{
+  "id": "ciderworks-salt-spring",
+  "name": "サイダーワークス（ソルトスプリング・アップル・カンパニー）",
+  "nameEn": "Ciderworks (Salt Spring Apple Company)",
+  "kana": "さいだーわーくす そるとすぷりんぐ あっぷる かんぱにー",
+  "type": "cider",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州ソルトスプリング島",
+  "maker": "Salt Spring Apple Company Ltd.",
+  "founded": {
+    "year": 2011,
+    "what": "ペリ・ラベンダーとブライアン・ウェブスターが、ソルトスプリング・アップル・カンパニーとサイダーワークスの事業を始めた年（土地の購入と有機の果樹園の植樹の開始）"
+  },
+  "summary": "ブリティッシュコロンビア州ソルトスプリング島で、ソルトスプリング島産の有機リンゴだけからサイダーをつくる認証有機のサイダリー。",
+  "history": "公式サイトによると、ペリ・ラベンダーとブライアン・ウェブスターが2011年に土地を買って、希少な伝統品種のリンゴを守るための有機リンゴ園の植樹を始め、約7年後に十分な収穫を得てサイダーワークスを立ち上げた。",
+  "production": "公式サイトによると、無添加の糖分なしで自然発酵と最小限の介入を基本とし、伝統的なスタイルの主に辛口のサイダーを複数の品種のブレンドでつくる。フラッグシップとスペシャルティ・コレクションは自社の果樹園、シングル・オーチャード・コレクションは島内の別の果樹園のリンゴを使う。",
+  "taste": "公式サイトは、Serious を、ビターなサイダー用リンゴによる色、ボディ、渋みをもつ極辛口、Oast House をマウント・フッド産ホップでドライホップしたスクランピー風の辛口と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ソルトスプリング島産の有機リンゴ100%（公式トップページの記載。Red Rebel は敷地内の有機ブラックベリーで色づけ）"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵、最小限の介入、糖分は加えない"
+    },
+    {
+      "key": "hops",
+      "value": "ソルトスプリング島の農場産マウント・フッド・ホップでドライホップ",
+      "product": "Oast House"
+    },
+    {
+      "key": "style",
+      "value": "極辛口（ビターなサイダー用リンゴ）",
+      "product": "Serious"
+    }
+  ],
+  "products": [
+    {
+      "name": "Red Rebel",
+      "abv": "5.3%",
+      "note": "甘口。敷地内の有機ブラックベリーで色づけ。750ml"
+    },
+    {
+      "name": "Oast House",
+      "abv": "6.0%",
+      "note": "辛口。マウント・フッド・ホップでドライホップしたスクランピー風。750ml"
+    },
+    {
+      "name": "Sky Blue",
+      "abv": "5.9%",
+      "note": "やや甘口。近代品種とヨーロッパの伝統品種のブレンド。750ml"
+    },
+    {
+      "name": "Serious",
+      "abv": "6.9%",
+      "note": "極辛口。ビターなサイダー用リンゴ。750ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ciderworks（トップページ）",
+      "publisher": "Ciderworks 公式サイト",
+      "url": "https://ciderworks.ca/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.hops",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Ciderworks 公式サイト",
+      "url": "https://ciderworks.ca/our-story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "maker",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式2ページ。トップに載る 365 は売り切れ表示のため載せず。品種数が出典内で食い違う（425／365）ため書かず。『Certified by NOOA』は誤記の疑いがあり認証名は書かず。",
+  "updated": "2026-12-25"
+}

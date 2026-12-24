@@ -1,0 +1,101 @@
+{
+  "id": "toms-foolery-distillery",
+  "name": "トムズ・フーラリー蒸溜所",
+  "nameEn": "Tom's Foolery Distillery",
+  "kana": "とむず ふーらりー じょうりゅうじょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "オハイオ州（公式サイトの所在地はバートン）",
+  "founded": {
+    "year": 2008,
+    "what": "オハイオ州での蒸溜の開始（公式サイトの『since 2008』）"
+  },
+  "abv": {
+    "value": "45%（90プルーフ）",
+    "product": "Straight Applejack"
+  },
+  "summary": "オハイオ州の農場で、リンゴのブランデーであるアップルジャックとバーボン、ライ・ウイスキーをつくる蒸溜所。",
+  "history": "公式サイトによると、創業者はトムとリアン・ハーブラックで、納屋と蒸溜器と品質と伝統への情熱をもつ家族の趣味から始まり、2008年からオハイオ州で蒸溜している。",
+  "production": "公式サイトによると、アップルジャックは新鮮な丸ごとのリンゴを使い、砂糖・着色料・香料を加えず、銅製ポットスチルで2回蒸溜する。穀物の一部は115エーカーの農場で育てており、アップルジャック用の果実は地元の農家から調達している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "新鮮な丸ごとのリンゴ（砂糖・着色料・香料は加えない）",
+      "product": "Straight Applejack"
+    },
+    {
+      "key": "distillation",
+      "value": "銅製ポットスチルで2回蒸溜",
+      "product": "Straight Applejack"
+    },
+    {
+      "key": "age",
+      "value": "オーク樽で約4年",
+      "product": "Straight Applejack"
+    },
+    {
+      "key": "mashbill",
+      "value": "通常はトウモロコシ約54%、ライ麦約23%、大麦麦芽約23%（バッチによりわずかに変わる）",
+      "product": "バーボン各種"
+    }
+  ],
+  "products": [
+    {
+      "name": "Straight Applejack",
+      "abv": "90プルーフ",
+      "age": "約4年",
+      "cask": "オーク樽",
+      "note": "リンゴのブランデー（アップルジャック）"
+    },
+    {
+      "name": "Straight Bourbon",
+      "note": "度数の記載なし"
+    },
+    {
+      "name": "Straight Rye",
+      "note": "度数の記載なし"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tom's Foolery Distillery（トップページ）",
+      "publisher": "Tom's Foolery Distillery 公式サイト",
+      "url": "https://www.tomsfoolery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "founded",
+        "production",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Spirits",
+      "publisher": "Tom's Foolery Distillery 公式サイト",
+      "url": "https://www.tomsfoolery.com/spirits",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "products",
+        "production",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.age",
+        "spec.mashbill"
+      ]
+    },
+    {
+      "title": "Distilling Process",
+      "publisher": "Tom's Foolery Distillery 公式サイト",
+      "url": "https://www.tomsfoolery.com/distilling-process",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "公式3ページ。公式サイトの主力はバーボン・ライ等のウイスキーでもあるが、アップルジャック（ブランデー）を看板商品としているため brandy とした。アップルジャックの熟成年は商品ページの記載（約4年）。単一樽・ボンデッド・カスクストレングスは不定期のため載せず。蒸溜工程ページはウイスキー中心でアップルジャックの記載なし。",
+  "updated": "2026-12-25"
+}
