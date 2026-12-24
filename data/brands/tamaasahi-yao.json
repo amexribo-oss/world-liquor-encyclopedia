@@ -1,0 +1,162 @@
+{
+  "id": "tamaasahi-yao",
+  "name": "玉旭（玉旭酒造）",
+  "nameEn": "Tamaasahi",
+  "kana": "たまあさひ",
+  "type": "sake",
+  "country": "jp",
+  "area": "富山県富山市八尾町",
+  "maker": "玉旭酒造有限会社",
+  "founded": {
+    "year": 1808,
+    "what": "公式サイトが玉旭酒造の創業とする年"
+  },
+  "abv": {
+    "value": "15度",
+    "product": "おわら娘 大吟醸"
+  },
+  "summary": "富山市八尾町の玉旭酒造が造る日本酒。公式サイトによると、すべての酒に富山県産米を使い、仕込みの前段の酒母の段階で搾る「酒母搾り」の酒も手がける。",
+  "history": "公式サイトによると、玉旭酒造の創業は1808年で、蔵のある八尾町は「越中八尾おわら風の盆」で知られる。2013年に稲作を始め、自分たちで米作りも行っていると説明している。",
+  "production": "公式サイトによると、すべての酒に富山県産米を使い、北アルプス立山連峰の恵みである軟水の地下水で仕込む。本仕込みの前の酒母の段階で絞る「酒母搾り」を採り、酒母だけで搾れる量は10%程度と説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "富山県産山田錦",
+      "product": "おわら娘 大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "おわら娘 大吟醸"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+3～+4",
+      "product": "おわら娘 大吟醸"
+    },
+    {
+      "key": "acidity",
+      "value": "1.2",
+      "product": "おわら娘 大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "富山県産雄山錦",
+      "product": "おわらの里（純米吟醸）"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "おわらの里（純米吟醸）"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "おわら娘（上撰本醸造）"
+    },
+    {
+      "key": "rice",
+      "value": "富山県産富富富",
+      "product": "玉旭 富富富"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "玉旭 ECHOES"
+    },
+    {
+      "key": "water",
+      "value": "北アルプス立山連峰の恵みである軟水の地下水"
+    },
+    {
+      "key": "ingredients",
+      "value": "すべての酒に富山県産米（雄山錦、山田錦、富富富など）"
+    },
+    {
+      "key": "fermentation",
+      "value": "酒母搾り（本仕込みの前の酒母の段階で絞る）",
+      "product": "玉旭 ECHOES"
+    }
+  ],
+  "products": [
+    {
+      "name": "おわら娘 上撰本醸造",
+      "abv": "15度",
+      "note": "富山県産米、精米歩合65%"
+    },
+    {
+      "name": "おわら娘 大吟醸",
+      "abv": "15度",
+      "note": "富山県産山田錦、精米歩合50%"
+    },
+    {
+      "name": "おわらの里 純米吟醸",
+      "abv": "16度",
+      "note": "富山県産雄山錦、精米歩合55%"
+    },
+    {
+      "name": "玉旭 BLACK",
+      "abv": "16度",
+      "note": "生酒の純米吟醸。富山県産雄山錦、精米歩合55%"
+    },
+    {
+      "name": "玉旭 DESPERADO",
+      "abv": "18度",
+      "note": "生酒の純米無濾過原酒。富山県産雄山錦、精米歩合55%"
+    },
+    {
+      "name": "玉旭 ECHOES",
+      "abv": "12度",
+      "note": "生酒の酒母搾り純米原酒。精米歩合60%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "玉旭酒造（トップページ）",
+      "publisher": "玉旭酒造 公式サイト",
+      "url": "https://tamaasahi.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products",
+        "spec.water",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "玉旭酒造 公式サイト",
+      "url": "https://tamaasahi.jp/products",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter",
+        "spec.acidity"
+      ]
+    },
+    {
+      "title": "蔵の想い",
+      "publisher": "玉旭酒造 公式サイト",
+      "url": "https://tamaasahi.jp/philosophy",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "spec.water",
+        "spec.ingredients",
+        "spec.rice",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（度数は「度」表記のまま）。商品一覧には限定（風の盆恋唄）、夏季・秋季限定の純米酒もあるが載せず。味わいの説明文はサイトに無く taste は null。受賞歴は書かず。",
+  "updated": "2026-12-24"
+}
