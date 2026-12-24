@@ -1,0 +1,100 @@
+{
+  "id": "gyumri-beer",
+  "name": "ギュムリ・ビール",
+  "nameEn": "Gyumri Beer",
+  "kana": "ぎゅむり びーる",
+  "type": "beer",
+  "country": "am",
+  "area": "ギュムリ",
+  "maker": "Gyumri-Garejour LLC",
+  "founded": {
+    "year": 1970,
+    "what": "Gyumri-Garejour LLC の設立（公式サイトの表記は established in 1970）"
+  },
+  "abv": {
+    "value": "4.7%以上",
+    "product": "Gyumri Gold 0.25L"
+  },
+  "summary": "アルメニア第2の都市ギュムリのビールメーカー。ギュムリ、アララト、アレクサンドラポルの3ブランドのビールと、麦芽を造っている。",
+  "history": "公式サイトによると、会社は1970年にギュムリで設立された。1988年の地震で醸造所はほぼ壊滅し、1995年の民営化後に再建が始まった。アララトは2011年に作られたと説明している。",
+  "production": "公式サイトは、原料は大麦麦芽・ホップ・酵母・飲用水で人工添加物は使わず、伝統的なレシピで造ると説明している。自社で麦芽を造る醸造所はザカフカス地方では数少ないとし、生産は食品安全管理の ISO 22000:2018 に沿っているという。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽・ホップ・酵母・飲用水"
+    },
+    {
+      "key": "malt",
+      "value": "自社で麦芽を製造している"
+    },
+    {
+      "key": "style",
+      "value": "ラガー系",
+      "product": "Aleksandrapol"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gyumri Gold",
+      "abv": "4.7%以上",
+      "note": "0.25L の表示。淡色、初期麦汁濃度12%"
+    },
+    {
+      "name": "Ararat",
+      "abv": "4.5%以上",
+      "note": "0.33L の表示。淡色、初期麦汁濃度12%"
+    },
+    {
+      "name": "Aleksandrapol",
+      "abv": "4.5%以上",
+      "note": "0.33L の表示。ラガー系、初期麦汁濃度12.5%"
+    },
+    {
+      "name": "Gyumri Light"
+    },
+    {
+      "name": "Gyumri Extra"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gyumri Beer（トップページ）",
+      "publisher": "Gyumri-Garejour LLC 公式サイト",
+      "url": "http://www.gyumribeer.am/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "abv",
+        "products",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Gyumri Beer（英語版）",
+      "publisher": "Gyumri-Garejour LLC 公式サイト",
+      "url": "https://gyumribeer.am/en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "abv",
+        "products",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは1ページ完結型（アンカーと言語切替のみ）。年齢確認オーバーレイ（Are you over 18?）が出たが回答せず、本文は取得できた。Aleksandrapol 醸造所の1898年創設の記述は商品欄のみのため不使用。度数・麦汁濃度は3商品の特定容量のみ記載。",
+  "updated": "2026-12-24"
+}

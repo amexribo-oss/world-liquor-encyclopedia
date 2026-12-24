@@ -1,0 +1,125 @@
+{
+  "id": "kellers-brewery",
+  "name": "ケラーズ",
+  "nameEn": "Kellers",
+  "kana": "けらーず",
+  "type": "beer",
+  "country": "am",
+  "area": "セヴァン",
+  "abv": {
+    "value": "4.4%以上",
+    "product": "Classic（樽生）"
+  },
+  "summary": "アルメニアのセヴァンにある、レストラン併設のブルワリー。ピルスナー系、ヴァイツェン、ドライスタウト、ペールエールの無濾過ビールを醸造所で造っている。",
+  "production": "公式サイトによると、ビールは水・麦芽・ホップ・酵母から造り、醸造日から完成まで最低21日かかる。醸造所とレストランは同じ住所にある。",
+  "taste": "公式サイトは、Classic を琥珀色でやわらかい味わいと釣り合いのとれた苦味、Weizen を自然な濁りと厚い白い泡、バナナやクローブのような香り、Dark をコーヒーやダークチョコレートの香りとドライな後味、American Pale Ale を柑橘や南国の香りと麦芽の土台と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー系の淡色・無濾過",
+      "product": "Classic（樽生）"
+    },
+    {
+      "key": "style",
+      "value": "ドイツ式の小麦ビール（ヴァイツェン）・無濾過",
+      "product": "Weizen（樽生）"
+    },
+    {
+      "key": "style",
+      "value": "ドライスタウト・無濾過",
+      "product": "Dark（樽生）"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール（金色〜琥珀色）・無濾過",
+      "product": "American Pale Ale（樽生）"
+    },
+    {
+      "key": "filtration",
+      "value": "濾過のあと、瓶詰め後にパスチャライズ（低温殺菌）",
+      "product": "Classic（瓶）"
+    },
+    {
+      "key": "ingredients",
+      "value": "水・麦芽・ホップ・酵母"
+    }
+  ],
+  "products": [
+    {
+      "name": "Classic（樽生）",
+      "abv": "4.4%以上",
+      "note": "公式サイトの表記はピルスナー系の淡色・無濾過"
+    },
+    {
+      "name": "Weizen（樽生）",
+      "abv": "4.2%以上",
+      "note": "ドイツ式の小麦ビール・無濾過"
+    },
+    {
+      "name": "Dark（樽生）",
+      "abv": "4.8%以上",
+      "note": "ドライスタウト・無濾過"
+    },
+    {
+      "name": "American Pale Ale（樽生）",
+      "abv": "4.5%以上",
+      "note": "無濾過"
+    },
+    {
+      "name": "Classic（瓶）",
+      "abv": "4.2%以上",
+      "note": "濾過・パスチャライズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kellers（トップページ）",
+      "publisher": "Kellers 公式サイト",
+      "url": "http://www.kellers.am/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Kellers 公式サイト",
+      "url": "http://www.kellers.am/en/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Kellers 公式サイト",
+      "url": "http://www.kellers.am/en/beer",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Brewery",
+      "publisher": "Kellers 公式サイト",
+      "url": "http://www.kellers.am/en/brewery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年・創業者は出典に無く書かず。会社名はフッターに Likhnitis LLC とあるが製造元と明記されていないため maker は null。ブルワリーページのABV欄は空欄、ステンレス製容器は画像キャプションのみのため不使用。トップページに『準備中』風の文言(Getting ready to welcome you)がマークアップに残るが、サイトはメニュー・予約まで機能している。",
+  "updated": "2026-12-24"
+}
