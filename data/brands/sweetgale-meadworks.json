@@ -1,0 +1,112 @@
+{
+  "id": "sweetgale-meadworks",
+  "name": "スウィートゲール・ミードワークス",
+  "nameEn": "Sweetgale Meadworks & Cider House",
+  "kana": "すうぃーとげーる みーどわーくす",
+  "type": "mead",
+  "country": "us",
+  "area": "アラスカ州ホーマー",
+  "maker": "Sweetgale Meadworks & Cider House",
+  "abv": {
+    "value": "8%",
+    "product": "Wildflower Honey Mead"
+  },
+  "summary": "アラスカ州ホーマーのミード醸造所兼テイスティングルームで、公式サイトは蜂蜜や地元の果実から造るミードやベリーのワインを手がけると説明している。",
+  "history": "公式サイトによると、ワインメーカーのジェイソン・デイヴィスは2008年にマルタでナチュラルワイン造りを始め、シチリアで学んだのち、夏が涼しくワイン用ブドウが育たないホーマーに移った。2018年にフランクフルトを訪れたことが、リンゴの辛口サイダー（アップフェルヴァイン）を造るきっかけになった。",
+  "production": "公式サイトによると、野花の蜂蜜に地元のベリーや果実を合わせ、培養した地元の酵母で蜂蜜とベリーのもろみを発酵させる。ミードには亜硫酸塩もソルビン酸塩も加えていないと説明している。",
+  "taste": "公式サイトは、Wildflower Honey Mead を「aromatic, wild-fermented semi-sweet」で花とミネラルの香りがあるミード、Sweetgale Mead を香り高くハーブの印象があるミードと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "野花の蜂蜜、アラスカの水",
+      "product": "Wildflower Honey Mead"
+    },
+    {
+      "key": "ingredients",
+      "value": "野花の蜂蜜、スウィートゲール",
+      "product": "Sweetgale Mead"
+    },
+    {
+      "key": "ingredients",
+      "value": "野花の蜂蜜、地元で栽培されたスウェーデン系のブラックカラント",
+      "product": "Blackcurrant Mead"
+    },
+    {
+      "key": "ingredients",
+      "value": "野花の蜂蜜、アラスカの野生のブルーベリー",
+      "product": "Alpine Blueberry Mead"
+    },
+    {
+      "key": "yeast",
+      "value": "培養した地元の酵母で発酵（ワイルド発酵）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Wildflower Honey Mead",
+      "abv": "8%",
+      "note": "セミスウィート"
+    },
+    {
+      "name": "Sweetgale Mead",
+      "abv": "6%"
+    },
+    {
+      "name": "Blackcurrant Mead",
+      "abv": "12%"
+    },
+    {
+      "name": "Alpine Blueberry Mead",
+      "abv": "8%"
+    },
+    {
+      "name": "Nagoonberry Mead",
+      "abv": "8%",
+      "note": "ファイアウィード蜂蜜とナグーンベリー。セミスウィート"
+    },
+    {
+      "name": "Alpine Blueberry Wine",
+      "abv": "8%",
+      "note": "樹林限界より上で採集した野生のブルーベリーで造るセミスウィートのワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sweetgale Meadworks & Cider House（トップページ）",
+      "publisher": "Sweetgale Meadworks & Cider House 公式サイト",
+      "url": "https://sweetgalewines.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Sweetgale Meadworks & Cider House 公式サイト",
+      "url": "https://sweetgalewines.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Our Products",
+      "publisher": "Sweetgale Meadworks & Cider House 公式サイト",
+      "url": "https://sweetgalewines.com/our-wine/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年・創業者は出典に無し（ワインメーカーの経歴のみ）。商品一覧にサイダーは載っておらず products に含めず。受賞（Texas Mead Cup）、『best seller』は書かず。Blackcurrant Wine は売り切れ表示のため載せず。Alaska は Alaska Ciderworks と合わせて2件（Bear Creek Winery は予備として外した）。",
+  "updated": "2026-12-24"
+}

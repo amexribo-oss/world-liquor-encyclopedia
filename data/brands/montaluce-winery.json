@@ -1,0 +1,61 @@
+{
+  "id": "montaluce-winery",
+  "name": "モンタルーチェ・ワイナリー",
+  "nameEn": "Montaluce Winery",
+  "kana": "もんたるーちぇ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ジョージア州ダロネガ",
+  "maker": "Montaluce Winery & Restaurant",
+  "summary": "ジョージア州ダロネガにあるワイナリー兼レストランで、公式サイトは自社のブドウによるワインを手がける農業の事業と説明している。",
+  "production": "公式サイトによると、Apple Wine はエリジェイ産のリンゴを搾って白ワインのスタイルで仕込む。Centurio はサンジョヴェーゼとカベルネ・ソーヴィニヨンのブレンドで、スーパー・トスカーナ風と紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "サンジョヴェーゼとカベルネ・ソーヴィニヨンのブレンド（スーパー・トスカーナ風）",
+      "product": "Centurio"
+    },
+    {
+      "key": "ingredients",
+      "value": "搾りたてのエリジェイ産リンゴ（白ワインのスタイル）",
+      "product": "Apple Wine"
+    }
+  ],
+  "products": [
+    {
+      "name": "Centurio",
+      "note": "ノンヴィンテージ（NV）。公式サイトがフラッグシップとする赤。サンジョヴェーゼとカベルネ・ソーヴィニヨンのブレンド"
+    },
+    {
+      "name": "Apple Wine",
+      "note": "エリジェイ産リンゴを搾って白ワインのスタイルで造る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Montaluce Winery & Restaurant（トップページ）",
+      "publisher": "Montaluce Winery 公式サイト",
+      "url": "https://www.montaluce.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Wine",
+      "publisher": "Montaluce Winery 公式サイト",
+      "url": "https://www.montaluce.com/wine",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無し（フッターの©2020、レストラン2021年開業は創業年ではないので書かず）。ヴィンテージつきのワイン（Dolce Divino Eredita 2023、Petit Verdot 2022 等）はヴィンテージ限定のため products に載せず。『Award Winning』は書かず。トップページの英語表記は『Montaluce Winery & Restaurant』。",
+  "updated": "2026-12-24"
+}

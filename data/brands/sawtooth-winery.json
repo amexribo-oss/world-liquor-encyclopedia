@@ -1,0 +1,77 @@
+{
+  "id": "sawtooth-winery",
+  "name": "ソートゥース・ワイナリー",
+  "nameEn": "Sawtooth Winery",
+  "kana": "そーとぅーす わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "アイダホ州コールドウェル",
+  "summary": "アイダホ州コールドウェルにテイスティングルームがあるワイナリーで、スネークリバー・バレーのワインを手がける。",
+  "history": "公式サイトの紹介ページは、アイダホのワイン造りが1860年代に北部で始まったと記している。ワインメーカーのメレディス・スミスは2009年に収穫の手伝いとして加わり、2013年にアソシエイト・ワインメーカーになった。",
+  "production": "公式サイトによると、発酵タンクは1,000〜27,000ガロンのものが60基あり、赤の発酵槽は底が傾斜している。樽の容量は2,550（単位の記載なし）としている。ワインメーカーは、シャルドネとローヌ系品種を挙げている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "スネークリバー・バレー（テイスティングルームの所在地として表記）"
+    },
+    {
+      "key": "fermentation",
+      "value": "1,000〜27,000ガロンの発酵タンク60基。赤の発酵槽は底が傾斜"
+    }
+  ],
+  "products": [
+    {
+      "name": "Core",
+      "note": "公式サイトが「estate collection」とするシリーズ"
+    },
+    {
+      "name": "Sparkling",
+      "note": "スパークリングワインのシリーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sawtooth Winery（トップページ）",
+      "publisher": "Sawtooth Winery 公式サイト",
+      "url": "https://www.sawtoothwinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Sawtooth Winery 公式サイト",
+      "url": "https://www.sawtoothwinery.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Sawtooth Winery 公式サイト",
+      "url": "https://www.sawtoothwinery.com/winemaking",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Sawtooth Winery 公式サイト",
+      "url": "https://www.sawtoothwinery.com/our-wines",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（21+）が出たが回答せず、本文は取得できた。トップページの取得要約に『1987年』とあったが、原文の表現（創業か、ほかの出来事か）が確認できないため founded は null。Trout Series（限定）、Catch & Release、SamMoor は載せず。受賞なし。ステ・シャペルと同じ所在地・同じワインメーカー名が出るが、所有関係は出典に無く書かず。",
+  "updated": "2026-12-24"
+}

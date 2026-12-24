@@ -1,0 +1,103 @@
+{
+  "id": "marshall-brewing",
+  "name": "マーシャル・ブルーイング",
+  "nameEn": "Marshall Brewing",
+  "kana": "ましゃる ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "オクラホマ州タルサ",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトの「SINCE 2008」（操業開始の年）"
+  },
+  "summary": "オクラホマ州タルサでビールを手づくりし、瓶詰めしているブルワリー。",
+  "history": "公式サイトによると、2008年から操業している。オクラホマにクラフトブルーイングの技、品質、楽しさをもたらすことを目標に掲げている。",
+  "production": "公式サイトによると、ビールはタルサで手づくりされ、瓶詰めされる。通年のビールのほかに、季節ごとのビールやタップルーム限定のビールも造る。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "インディア・ペール・エール",
+      "product": "Atlas IPA"
+    },
+    {
+      "key": "style",
+      "value": "ウィートエール",
+      "product": "Sundown Wheat"
+    },
+    {
+      "key": "style",
+      "value": "ジャーマン・ヘレス",
+      "product": "This Land Lager"
+    },
+    {
+      "key": "style",
+      "value": "ミュンヘン風のダークラガー",
+      "product": "Dunkel"
+    }
+  ],
+  "products": [
+    {
+      "name": "Atlas IPA",
+      "note": "通年。インディア・ペール・エール"
+    },
+    {
+      "name": "Sundown Wheat",
+      "note": "通年。ウィートエール"
+    },
+    {
+      "name": "This Land Lager",
+      "note": "通年。ジャーマン・ヘレス"
+    },
+    {
+      "name": "Dunkel",
+      "note": "通年。ミュンヘン風のダークラガー"
+    },
+    {
+      "name": "Volks Pils",
+      "note": "通年。北ドイツ風のピルスナー"
+    },
+    {
+      "name": "McNellie's Pub Ale",
+      "note": "通年。ベスト・ビター"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marshall Brewing（トップページ）",
+      "publisher": "Marshall Brewing 公式サイト",
+      "url": "https://marshallbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Marshall Brewing 公式サイト",
+      "url": "https://marshallbrewing.com/about-us/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Marshall Brewing 公式サイト",
+      "url": "https://marshallbrewing.com/beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（21歳以上）が出たが回答せず、本文は取得できた。会社名（法人名）は出典で確認できず maker は null。ABV・IBUはどのページにも無し。『タルサ初の醸造所』『オクラホマ一の醸造所を目指す』等の自己評価は書かず。This Machine IPA はページ間でスタイル表記が食い違う（Belgian-style IPA 等）ため products から外した。バレルエイジドの過去品・季節品・タップルーム限定は載せず。",
+  "updated": "2026-12-24"
+}

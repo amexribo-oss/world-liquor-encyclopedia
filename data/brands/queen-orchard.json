@@ -1,0 +1,92 @@
+{
+  "id": "queen-orchard",
+  "name": "クイーン・オーチャード",
+  "nameEn": "Queen Orchard",
+  "kana": "くいーん おーちゃーど",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州ウェストリン",
+  "maker": "Queen Orchard（7Bev Corporation の子会社）",
+  "founded": {
+    "year": 2016,
+    "what": "公式サイトの「launch in December 2016」（2016年12月の事業開始）"
+  },
+  "abv": {
+    "value": "6.8%",
+    "product": "Queen Orchard BASE Brut"
+  },
+  "summary": "オレゴン州ウェストリンを拠点に、ハードサイダーと果実のスパークリングワインを造る。",
+  "history": "公式サイトによると、2016年12月に事業を始め、2019年にウェストリンの65エーカーの農場を取得してサイダー用リンゴの果樹園を作り始めた。1万本を超える複数品種のリンゴの木を植えたと説明している。",
+  "production": "公式サイトによると、果実はパシフィック・ノースウェスト地域で調達して搾る。主力とする BASE Brut は「100% real apple juice」で造り、タンニンの低いリンゴのブレンドが土台になる。Fruity Cider は BASE にフルーツのピューレを合わせたスパークリングのフルーツワインで、人工香料を使わず天然の原料に頼ると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "エキストラ・ドライのブリュット・ハードサイダー",
+      "product": "Queen Orchard BASE Brut"
+    },
+    {
+      "key": "ingredients",
+      "value": "濃縮還元ではないリンゴ果汁100%",
+      "product": "Queen Orchard BASE Brut"
+    },
+    {
+      "key": "ingredients",
+      "value": "BASE にフルーツのピューレを合わせる",
+      "product": "Fruity Cider"
+    }
+  ],
+  "products": [
+    {
+      "name": "Queen Orchard BASE Brut",
+      "abv": "6.8%",
+      "note": "エキストラ・ドライのブリュット・ハードサイダー"
+    },
+    {
+      "name": "Fruity Cider",
+      "abv": "6.4%",
+      "note": "トップページが挙げる750ml瓶の表示。BASE にフルーツのピューレを合わせたもの"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Queen Orchard（トップページ）",
+      "publisher": "Queen Orchard 公式サイト",
+      "url": "http://www.queenorchard.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "products",
+        "founded"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Queen Orchard 公式サイト",
+      "url": "http://www.queenorchard.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Queen Orchard 公式サイト",
+      "url": "http://www.queenorchard.com/products",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "7Bev Corporation の子会社という記述は会社の自己紹介（about）のみで、買収の経緯・年は出典に無く owners には入れず。Cider Cocktail 6-Pack は『coming soon』のため載せず。フルーツワインの各種フレーバーは載せず。ABV はトップページ表示（Products ページには ABV 無し）。",
+  "updated": "2026-12-24"
+}

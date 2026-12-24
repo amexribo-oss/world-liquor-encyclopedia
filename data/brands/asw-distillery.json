@@ -1,0 +1,93 @@
+{
+  "id": "asw-distillery",
+  "name": "ASWディスティラリー",
+  "nameEn": "ASW Distillery",
+  "kana": "えーえすだぶりゅー でぃすてぃらりー",
+  "type": "whisky",
+  "country": "us",
+  "area": "ジョージア州アトランタ",
+  "maker": "ASW Distillery",
+  "summary": "ジョージア州アトランタの蒸溜所で、バーボンやライ、ジン、ウォッカ、シングルモルトなどを手がける。",
+  "history": "公式サイトによると、ジョージア大学の学生時代に出会ったジム・チェスティーンとチャーリー・トンプソンが、アメリカン・スピリット・ウイスキーを売り出し、その後アトランタで拠点を探した。",
+  "production": "公式サイトによると、ウイスキーは小規模バッチで銅製ポットスチルを使い、スコットランド式の二重の銅製ポット蒸留と、穀物の固形分を残す南部式の「グレーン・イン」蒸留を組み合わせる。発酵でできたもろみを初留釜に送り、そこで得た蒸留液を再留釜でもう一度蒸留し、その後オーク樽に移して熟成させる。ウォッカは活性炭でろ過すると説明している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "スコットランド式の二重の銅製ポット蒸留と、穀物の固形分を残す南部式のグレーン・イン蒸留の組み合わせ（ウイスキー）"
+    },
+    {
+      "key": "still",
+      "value": "銅製ポットスチル（初留釜と再留釜）。ウォッカ・ジン用には別の蒸留器があり、The Battery ATL の拠点で使う"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽に移して熟成（樽の選び方、樽に入れる度数、定期的な試飲が仕上がりに影響すると説明）"
+    },
+    {
+      "key": "filtration",
+      "value": "ウォッカは活性炭でろ過"
+    }
+  ],
+  "products": [
+    {
+      "name": "Fiddler Bourbon"
+    },
+    {
+      "name": "Resurgens Rye"
+    },
+    {
+      "name": "Winterville Gin"
+    },
+    {
+      "name": "Hunker Vodka"
+    },
+    {
+      "name": "Duality Double Malt"
+    },
+    {
+      "name": "Maris Otter Single Malt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ASW Distillery（トップページ）",
+      "publisher": "ASW Distillery 公式サイト",
+      "url": "https://www.aswdistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "ASW Distillery 公式サイト",
+      "url": "https://www.aswdistillery.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.distillation",
+        "spec.still",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Our Production Process",
+      "publisher": "ASW Distillery 公式サイト",
+      "url": "https://www.aswdistillery.com/our-production-process",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.distillation",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く書かず（トップページの『since 2018』は受賞歴の文脈で、創業年とは書かれていない）。ABVはトップページに無し。Fiddler の限定・コラボ版（Combine, Steel Plow, Chin Music, Big Green Egg 等）は載せず。受賞・「最も受賞した」等は書かず。Fiddler 一部は他州（インディアナ）の蒸留と書かれているが、銘柄全体の製法にはしていない。年齢確認は出なかった。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ste-chapelle-winery",
+  "name": "ステ・シャペル・ワイナリー",
+  "nameEn": "Ste. Chapelle Winery",
+  "kana": "すて しゃぺる わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "アイダホ州コールドウェル",
+  "maker": "Ste. Chapelle Winery",
+  "founded": {
+    "year": 1975,
+    "what": "ワイナリーの創業（公式サイトの「founded in 1975」）"
+  },
+  "summary": "アイダホ州コールドウェルにあるワイナリーで、スネークリバー・バレーのブドウからワインやスパークリングワインを手がける。",
+  "history": "公式サイトのヘリテージのページによると、1975年に創業し、名前はルイ9世が宮廷礼拝堂として建てたパリのサント・シャペルにちなむ。ワインメーカーのメレディス・スミスは2016年にステ・シャペルに加わった。",
+  "production": "公式サイトの産地紹介は、スネークリバー・バレーAVA（2007年設定、8,000平方マイル超）について、ブドウ畑が海抜3,000フィート近くに達し、火山性の堆積物と洪水の堆積物による水はけのよい土壌で、暖かい昼と涼しい夜があると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "スネークリバー・バレー（ブドウの産地として紹介）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ste. Chapelle Winery（トップページ）",
+      "publisher": "Ste. Chapelle Winery 公式サイト",
+      "url": "https://www.stechapelle.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "founded"
+      ]
+    },
+    {
+      "title": "Heritage",
+      "publisher": "Ste. Chapelle Winery 公式サイト",
+      "url": "https://www.stechapelle.com/heritage",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Winemaker",
+      "publisher": "Ste. Chapelle Winery 公式サイト",
+      "url": "https://www.stechapelle.com/winemaker",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Region",
+      "publisher": "Ste. Chapelle Winery 公式サイト",
+      "url": "https://www.stechapelle.com/region",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（21+）が出たが回答せず、本文は取得できた。『アイダホ最大』『受賞』の語は書かず。ブドウ品種・醸造・樽の情報は出典に無く、spec は産地のみ。製品の ABV・ヴィンテージは出典に無し。産地紹介の記述は産地（AVA）の説明であり、ワイナリー自身の畑の記述とはしていない。",
+  "updated": "2026-12-24"
+}

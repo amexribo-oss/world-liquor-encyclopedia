@@ -1,0 +1,148 @@
+{
+  "id": "alaska-ciderworks",
+  "name": "アラスカ・サイダーワークス",
+  "nameEn": "Alaska Ciderworks & Meadery",
+  "kana": "あらすか さいだーわーくす",
+  "type": "cider",
+  "country": "us",
+  "area": "アラスカ州タルキートナ",
+  "maker": "Alaska Ciderworks & Meadery",
+  "abv": {
+    "value": "6.5%",
+    "product": "Backcountry Cider"
+  },
+  "summary": "アラスカ州タルキートナのサイダリー兼ミードリーで、通年のサイダーのほか、ボトル入りのミードも手がける。",
+  "history": "公式サイトの紹介ページは、この施設がデナリ・ブルーイング・カンパニーとデナリ・スピリッツの拠点でもあると記している。創業者や創業年は書かれていない。",
+  "production": "公式サイトでは、ミードを蜂蜜・水・酵母を発酵させるものと説明している。Backcountry Cider はノースウエストなどのリンゴにシトラとカスケードのホップを使い、Northwind Cider はシャンパン酵母で発酵させる。",
+  "taste": "公式サイトは、Backcountry Cider を「柑橘の風味が豊か」で後味がすっきり、Skyline Cider をフルボディで、リンゴの風味と軽い黒砂糖の香りがあり、Northwind Cider をリンゴの爽やかさとわずかな甘さがあると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ホップを加えたセミスウィート",
+      "product": "Backcountry Cider"
+    },
+    {
+      "key": "style",
+      "value": "スウィート",
+      "product": "Skyline Cider"
+    },
+    {
+      "key": "style",
+      "value": "セミスウィート",
+      "product": "Northwind Cider"
+    },
+    {
+      "key": "ingredients",
+      "value": "ノースウエストなどのリンゴ、シトラとカスケードのホップ",
+      "product": "Backcountry Cider"
+    },
+    {
+      "key": "yeast",
+      "value": "シャンパン酵母",
+      "product": "Northwind Cider"
+    }
+  ],
+  "products": [
+    {
+      "name": "Backcountry Cider",
+      "abv": "6.5%",
+      "note": "通年。ホップを加えたセミスウィート"
+    },
+    {
+      "name": "Skyline Cider",
+      "abv": "6.3%",
+      "note": "通年。スウィート"
+    },
+    {
+      "name": "Northwind Cider",
+      "abv": "6.5%",
+      "note": "通年。セミスウィート"
+    },
+    {
+      "name": "Creekside Cider",
+      "note": "公式サイトのサイダー一覧で通年に分類"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alaska Ciderworks & Meadery（トップページ）",
+      "publisher": "Alaska Ciderworks & Meadery 公式サイト",
+      "url": "https://alaskaciderworks.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Alaska Ciderworks & Meadery 公式サイト",
+      "url": "https://alaskaciderworks.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Ciders",
+      "publisher": "Alaska Ciderworks & Meadery 公式サイト",
+      "url": "https://alaskaciderworks.com/ciders",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Meads",
+      "publisher": "Alaska Ciderworks & Meadery 公式サイト",
+      "url": "https://alaskaciderworks.com/meads",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Backcountry Cider",
+      "publisher": "Alaska Ciderworks & Meadery 公式サイト",
+      "url": "https://alaskaciderworks.com/backcountry-cider",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Skyline Cider",
+      "publisher": "Alaska Ciderworks & Meadery 公式サイト",
+      "url": "https://alaskaciderworks.com/skyline-cider",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Northwind Cider",
+      "publisher": "Alaska Ciderworks & Meadery 公式サイト",
+      "url": "https://alaskaciderworks.com/northwind-cider",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "創業年・創業者・リンゴの産地は出典に無し。季節品（Lemon Ginger, Blueberry Spiced, Hibiscus & Berry）は載せず。ミード3種（razzery, belgique, northern pearl）は名前だけで説明が無く、products にも入れていない。Creekside は名前のみ（通年に分類）。Sunbound はページに内容説明が無く載せず。",
+  "updated": "2026-12-24"
+}
