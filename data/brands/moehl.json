@@ -1,0 +1,99 @@
+{
+  "id": "moehl",
+  "name": "メール",
+  "nameEn": "Möhl",
+  "nameLocal": "Mosterei Möhl",
+  "kana": "めーる もすてらい めーる",
+  "type": "cider",
+  "country": "ch",
+  "area": "アルボン（MoMö-Museum所在地）／シュタッヘン（創業地）",
+  "maker": "Mosterei Möhl AG",
+  "founded": {
+    "year": 1895,
+    "what": "ハンス・ゲオルク・メールとエリーゼ・メールによるモスト醸造所（Mosterei）の創業"
+  },
+  "abv": {
+    "value": "7%",
+    "product": "Cidre Cuvée Jean Georges"
+  },
+  "summary": "1895年創業のスイスのモスト醸造所。りんご酒の Saft vom Fass や Swizly Cider、Möhl Cider Clan などを造る。",
+  "history": "公式サイトの沿革によると、1895年にハンス・ゲオルク・メールとエリーゼ・メールがモスト醸造所を創業し、モストを馬車で St. Gallen へ運んだ。1957年に瓶詰めに投資し、1995年に Swizly Cider を発売、2018年にはアルボンで MoMö-Museum を開いた。",
+  "production": "公式サイトによると、Saft vom Fass は地域で選んだ果実を使った濁ったりんご酒で、伝統的なやり方でスイス産オーク樽に3か月貯蔵する。Cidre Cuvée Jean Georges はスイスのりんごのスパークリングワインで、伝統的な瓶内発酵（Flaschengärverfahren）で造る。",
+  "taste": "公式サイトは Saft vom Fass を「まろやかで調和がとれている」、Cidre Cuvée Jean Georges を「フルーティーで軽く、泡立ちのある」りんご酒と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Apfelwein（りんご酒）、Apfelschaumwein（りんごのスパークリング）",
+      "product": "Saft vom Fass／Cidre Cuvée Jean Georges"
+    },
+    {
+      "key": "ingredients",
+      "value": "地域で選んだ果実",
+      "product": "Saft vom Fass"
+    },
+    {
+      "key": "cask",
+      "value": "スイス産オーク樽で3か月貯蔵",
+      "product": "Saft vom Fass"
+    },
+    {
+      "key": "fermentation",
+      "value": "伝統的な瓶内発酵（Flaschengärverfahren）",
+      "product": "Cidre Cuvée Jean Georges"
+    }
+  ],
+  "products": [
+    {
+      "name": "Saft vom Fass",
+      "note": "濁ったりんご酒。アルコールあり・なしの2種類がある"
+    },
+    {
+      "name": "Swizly Cider",
+      "note": "りんご酒にエルダーフラワー（Holunderblüten）を合わせたもの"
+    },
+    {
+      "name": "Möhl Cider Clan",
+      "note": "複数のサイダーのシリーズ"
+    },
+    {
+      "name": "Cidre Cuvée Jean Georges",
+      "abv": "7%",
+      "note": "スイスのりんごのスパークリングワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Geschichte（家族と沿革）",
+      "publisher": "Mosterei Möhl AG 公式サイト",
+      "url": "https://www.moehl.ch/de/familiengeschichte/geschichte",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Apfelweine & Cider",
+      "publisher": "Mosterei Möhl AG 公式サイト",
+      "url": "https://www.moehl.ch/de/produkte-1/apfelweine-cider/uebersicht",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "abv",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "ページ上の受賞（Cider World 2018 銀賞）は載せていない。Möhl Saft klar など果汁系・アルコールなし商品は除外。ABVは Cuvée Jean Georges 以外は出典に無し。創業地シュタッヘンが何州かは出典に無いので州名は書かず（トゥールガウは果樹栽培地として出る）。",
+  "updated": "2026-12-24"
+}

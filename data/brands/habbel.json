@@ -1,0 +1,85 @@
+{
+  "id": "habbel",
+  "name": "ハッベル蒸溜所",
+  "nameEn": "Destillerie & Brennerei Heinrich Habbel",
+  "kana": "はっべる じょうりゅうしょ",
+  "type": "brandy",
+  "country": "de",
+  "area": "ノルトライン＝ヴェストファーレン州シュプロックヘーヴェル",
+  "maker": "Destillerie & Brennerei Heinrich Habbel GmbH & Co. KG",
+  "founded": {
+    "year": 1878,
+    "what": "この年から家族所有（公式サイトの表記）"
+  },
+  "summary": "シュプロックヘーヴェルにある家族所有の蒸溜所。果実の蒸溜酒とリキュールを造り、Hillock のウイスキーも手がける。",
+  "history": "公式サイトによると、蒸溜所は1878年から家族が所有している。ミヒャエル・ハッベルは1960年代に父から穀物蒸溜所を引き継ぎ、1970年代に穀物（Korn）から果実の蒸溜へ切り替えた。2011年にミヒャエラ・ハッベルが家業に入り、父と共同で蒸溜所を運営し、2013年に Hillock Park Distillery の建物が建てられた。",
+  "production": "公式サイトによると、2013年の新しい蒸溜所はポットスチル型の蒸溜器を備え、その兜（ヘルム）の形はミヒャエル・ハッベル自身が考案した。充填量は1,700リットルで、工業的にならずに量を造れるとし、自社を手仕事の製造所（Manufaktur）と位置づけている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ポットスチル（充填量1,700リットル。ヘルムの形はミヒャエル・ハッベルの考案）",
+      "product": "Hillock Park Distillery"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hillock 6 ex Bourbon Single Malt Whisky",
+      "note": "公式ショップの Hillock カテゴリに掲載"
+    },
+    {
+      "name": "Hillock 6 Oloroso Single Malt",
+      "note": "公式ショップの Hillock カテゴリに掲載"
+    },
+    {
+      "name": "Hillock 5¾ peated Single Malt",
+      "note": "公式ショップの Hillock カテゴリに掲載"
+    },
+    {
+      "name": "Hillock 4 Chief German Rye Whisky",
+      "note": "公式ショップの Hillock カテゴリに掲載"
+    },
+    {
+      "name": "Hillock Cream",
+      "note": "Hillock ブランドのリキュール。公式ショップに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Über uns",
+      "publisher": "Destillerie & Brennerei Heinrich Habbel 公式サイト",
+      "url": "https://habbel.com/ueber-uns/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.still",
+        "area"
+      ]
+    },
+    {
+      "title": "Hillock – German Whisky Distillery（ショップのカテゴリ）",
+      "publisher": "Destillerie & Brennerei Heinrich Habbel 公式サイト",
+      "url": "https://habbel.com/produkt-kategorie/hillock-german-whisky-distillery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Habbel（トップページ）",
+      "publisher": "Destillerie & Brennerei Heinrich Habbel 公式サイト",
+      "url": "https://www.habbel.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "ショップ（WooCommerce）が主体で度数・熟成年・樽の表示が商品ページ外には無いため、abv・age・cask は商品に付けず。商品名の数字（6、5¾ など）は年数と明示されていないので name のみ。『ドイツ最古のウイスキー』（Uralte Whisky）は最上級の評価なので書かず。フッターの「Über uns」リンクは brennerei-habbel.de（別ドメイン）を指すため開かず。type は果実の蒸溜酒が主体のため brandy とした。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "ecusson",
+  "name": "エキュッソン",
+  "nameEn": "Écusson",
+  "kana": "えきゅっそん",
+  "type": "cider",
+  "country": "fr",
+  "area": "ノルマンディー（創業の地はカルヴァドス県リヴァロ）",
+  "founded": {
+    "year": 1919,
+    "what": "リヴァロでジョルジュ・ルロワが醸造所（cidrerie）を創業"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Brut bio"
+  },
+  "summary": "1919年にノルマンディーのリヴァロで生まれたシードルのブランド。ブリュット・ビオ、ドゥー・ビオ、ロゼなどを造る。",
+  "history": "公式サイトによると、1919年にジョルジュ・ルロワがリヴァロの駅の近くで醸造所を創り、2007年にルージュ・デリス種のりんごによるロゼのシードルを発売した。2020年には全商品がオーガニック（bio）になった。",
+  "production": "公式サイトによると、醸造所から半径およそ100km以内で収穫したりんごを集めて加工し、りんごの75%はこの範囲から来る。名前はノルマンディーで行われる接ぎ木の技法「écusson」に由来し、醸造責任者（Maître de Chai）がりんごを調合して各シードルのスタイルを作る。",
+  "taste": "公式サイトは、Brut bio を爽やかさと酸味のバランスに終わりのわずかな苦みがあるもの、Rosé を爽やかでやや酸味があり花とラズベリーのニュアンスがあるものと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "赤い果肉のりんご「ルージュ・デリス」（Rouge Délice）",
+      "product": "Rosé"
+    },
+    {
+      "key": "ingredients",
+      "value": "Pur Jus（果汁100%）と表示",
+      "product": "Brut bio／Doux bio"
+    }
+  ],
+  "products": [
+    {
+      "name": "Brut bio",
+      "abv": "5%",
+      "note": "公式サイトの説明では、柑橘と切りたてのりんごを思わせる香りで色は麦わら色"
+    },
+    {
+      "name": "Doux bio",
+      "abv": "2.5%",
+      "note": "甘くフルーティーなシードル"
+    },
+    {
+      "name": "Rosé",
+      "note": "赤い果肉のりんごによる桃色。度数の記載は無し"
+    },
+    {
+      "name": "Cidre à la poire",
+      "abv": "2.5%",
+      "note": "洋梨のシードル"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Notre histoire",
+      "publisher": "Écusson 公式サイト",
+      "url": "https://www.cidre-ecusson.com/notre-histoire/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Nos produits",
+      "publisher": "Écusson 公式サイト",
+      "url": "https://www.cidre-ecusson.com/nos-produits/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "所有・親会社は出典に無く maker は null（Eclor グループへのリンクが採用ページにあるが関係は書かれていない）。『全国首位』『初のロゼ』などの主張・限定品（2019年の限定ビオ）・Cidre 0% は載せず。製品の度数は商品ページの表示。取得は http://cidre-ecusson.com/ から www へ同一ドメイン内。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "reichsgraf-von-kesselstatt",
+  "name": "ライヒスグラーフ・フォン・ケッセルシュタット",
+  "nameEn": "Reichsgraf von Kesselstatt",
+  "nameLocal": "VDP.Weingut Reichsgraf von Kesselstatt",
+  "kana": "らいひすぐらーふ ふぉん けっせるしゅたっと",
+  "type": "wine",
+  "country": "de",
+  "area": "モーゼル・ザール・ルーヴァーの3つの河谷（本拠はルーヴァータールのシュロス・マリエンライ）",
+  "maker": "Reichsgraf von Kesselstatt GmbH",
+  "summary": "モーゼル、ザール、ルーヴァーにワイン畑を持つVDPのワイナリー。本拠はルーヴァータールのシュロス・マリエンライ。",
+  "history": "公式サイトの沿革によると、1978年にライ家（Weinfamilie Reh）がワイナリーを引き継ぎ、1983年から2016年までアンネグレート・ライ＝ガルトナーが率いた。1999年にシュロス・マリエンライへの移転が始まり、2005年にVDPに加盟し、2020年からはカルステン・ヴァイアント博士が指揮している。",
+  "production": "公式サイトによると、シュロス・マリエンライの醸造所は斜面に造られ、圧搾機へは重力でぶどうを供給し、果汁は落差で地下の発酵所へ流れる。発酵はステンレスタンクで行い、手を加えるのは最小限にして遅めに瓶詰めする。畑は rund 50 ha で、そのうち約35haが急斜面。",
+  "publicNote": "公式サイトの二つのページで1349年の位置づけの書き方が異なるため、創業年は載せていません。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "リースリング、シュペートブルグンダー、ヴァイスブルグンダー"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンクで発酵"
+    },
+    {
+      "key": "classification",
+      "value": "VDP.Gutswein、VDP.Ortswein、VDP.Erste Lage（1G）、VDP.Große Lage（GG、または Prädikatswein）の格付けで展開"
+    }
+  ],
+  "products": [
+    {
+      "name": "ÜRZIG Riesling trocken",
+      "note": "トップページに掲載（ヴィンテージの記載は確認していない）"
+    },
+    {
+      "name": "GRAACH Spätburgunder trocken",
+      "note": "トップページに掲載"
+    },
+    {
+      "name": "SCHLOSS MARIENLAY Riesling trocken",
+      "note": "トップページに掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1978,
+      "what": "ライ家（Weinfamilie Reh）がワイナリーを引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reichsgraf von Kesselstatt（トップページ）",
+      "publisher": "Reichsgraf von Kesselstatt 公式サイト",
+      "url": "https://www.kesselstatt.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "history",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Weingut（Geschichte & Gegenwart）",
+      "publisher": "Reichsgraf von Kesselstatt 公式サイト",
+      "url": "https://www.kesselstatt.de/pages/weingut",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "owners",
+        "publicNote",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "1349年の扱いが、トップは『erstmals urkundlich erwähnt』、沿革ページは『Weinbau beginnen』と書きぶりが異なるため founded は null。面積はトップが『rund 50 ha』『fast 50 ha』と揺れ（沿革ページも同様）、『rund 50 ha』と原文表記。ヴィンテージは商品ページ未確認のため商品に書かず。EcoStep認証・『唯一のVDP.Weingut』の主張は評価にあたるため書かず。",
+  "updated": "2026-12-24"
+}
