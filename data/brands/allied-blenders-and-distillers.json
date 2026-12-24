@@ -1,0 +1,99 @@
+{
+  "id": "allied-blenders-and-distillers",
+  "name": "ABD（オフィサーズ・チョイス）",
+  "nameEn": "ABD (Officer's Choice)",
+  "kana": "えーびーでぃー おふぃさーず ちょいす",
+  "type": "whisky",
+  "country": "in",
+  "maker": "ABD Ltd.",
+  "summary": "インドの蒸溜酒会社 ABD。公式サイトは、ウイスキーの Officer's Choice のほか、ジン、ブランデー、ラム、ウオッカのブランドを紹介している。",
+  "history": "公式サイトの沿革によると、1988年に Officer's Choice のウイスキーを発売した。2001年に同ブランドのブランデーとラム、2010年に Jolly Roger のラムと Class 21 のウオッカを発売したとしている。",
+  "production": "公式サイトによると、Sterling Reserve B7 は輸入したスコッチのモルトをチャード（焦がした）元バーボン樽で熟成し、インドのグレーンスピリッツとブレンドする。Class 21 は活性炭処理を行った穀物のウオッカで、ジンの Pumori は小ロットで、ヒマラヤ産のジュニパーと12種のボタニカルを使うとしている。",
+  "taste": "公式サイトは Officer's Choice Star を、豊かでなめらかな味わいのブレンドとして紹介している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "チャードした元バーボン樽（輸入スコッチのモルトを熟成）",
+      "product": "Sterling Reserve B7"
+    },
+    {
+      "key": "filtration",
+      "value": "活性炭処理",
+      "product": "Class 21"
+    },
+    {
+      "key": "ingredients",
+      "value": "穀物",
+      "product": "Class 21"
+    },
+    {
+      "key": "botanicals",
+      "value": "ヒマラヤ産のジュニパー、12種のボタニカル",
+      "product": "Pumori"
+    }
+  ],
+  "products": [
+    {
+      "name": "Officer's Choice",
+      "note": "公式サイトが同社のウイスキーブランドとして紹介。ブランデーとラムの展開もある"
+    },
+    {
+      "name": "Officer's Choice Star",
+      "note": "公式サイトが豊かでなめらかな味わいのブレンドとして紹介"
+    },
+    {
+      "name": "Sterling Reserve B7",
+      "cask": "チャードした元バーボン樽",
+      "note": "公式サイトが輸入スコッチのモルトとインドのグレーンスピリッツのブレンドとして紹介"
+    },
+    {
+      "name": "Class 21",
+      "note": "公式サイトが活性炭処理を行う穀物のウオッカとして紹介"
+    },
+    {
+      "name": "Pumori",
+      "note": "公式サイトが小ロット蒸溜のジンとして紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ABD（トップページ）",
+      "publisher": "ABD 公式サイト",
+      "url": "https://www.abdindia.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.cask",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "ABD 公式サイト",
+      "url": "https://www.abdindia.com/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Brands Hub",
+      "publisher": "ABD 公式サイト",
+      "url": "https://www.abdindia.com/brands-hub/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "production",
+        "products",
+        "spec.filtration",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "会社の沿革・設立者の記述：トップページは創業者として Kishore R. Chhabria を挙げるが、About Us は創業者名・創業年・本社所在地・上場を明記しないため、founded・area・owners は載せず。『世界最大／3位／最も成長が速い』などの順位・評価の主張、2025年の Russian Standard 等の追加（権利関係が本文で不明）は不使用。ABV は出典に無し。operations ページは未読。",
+  "updated": "2026-12-24"
+}

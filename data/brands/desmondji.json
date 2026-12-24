@@ -1,0 +1,121 @@
+{
+  "id": "desmondji",
+  "name": "デズモンドジ",
+  "nameEn": "DesmondJi",
+  "kana": "ですもんどじ",
+  "type": "liqueur",
+  "country": "in",
+  "area": "マルガオ（事務所の所在地。ボルダ）",
+  "maker": "DesmondJi (DJ)",
+  "summary": "マフアの蒸溜酒、アガベの蒸溜酒、オレンジのリキュールなどを造るインドのブランド。公式サイトは、44エーカーの敷地にあるクラフト蒸溜所で造ると説明している。",
+  "history": "公式サイトによると、ブランド名はデズモンド・ナザレス氏の名による。同氏は米国で18年を過ごして2000年にインドへ戻り、その後20年にわたって各地の土着の酒と、その原料が育つ場所を訪ね歩いたという。",
+  "production": "公式サイトによると、マフアとアガベの蒸溜酒は小ロットでポットスチルにより蒸溜する。アガベは9〜13年で成熟し、心の部分（ピニャ）を収穫して蒸溜する。マフアの酒は、森から直接集めたマフアの木の恵みから造るとしている。",
+  "taste": "公式サイトは、DJ Mahua Liqueur には蜂蜜とスパイスの風味があり、51% Agave Gold は温かくまろやかな味わいに仕上げていると説明している。",
+  "publicNote": "マフアの蒸溜酒、アガベの蒸溜酒、リキュールなど複数の種類を造るブランドで、分類は便宜上リキュールとしている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ポットスチル（小ロット蒸溜）"
+    },
+    {
+      "key": "agave",
+      "value": "アガベ・アメリカーナ（デカン高原に帰化したもの）",
+      "product": "AGAVE 51"
+    },
+    {
+      "key": "ingredients",
+      "value": "アガベ・アメリカーナと粗糖",
+      "product": "AGAVE 51"
+    },
+    {
+      "key": "ingredients",
+      "value": "アガベ・アメリカーナ100%",
+      "product": "AYAM"
+    },
+    {
+      "key": "cask",
+      "value": "焦がしたオーク樽で仕上げ",
+      "product": "51% Agave Gold"
+    }
+  ],
+  "products": [
+    {
+      "name": "DJ Mahua",
+      "note": "公式サイトがインドの伝統的な蒸溜酒（Heritage Spirit）として紹介"
+    },
+    {
+      "name": "DJ Mahua Liqueur",
+      "note": "公式サイトがマフアの蒸溜酒に蜂蜜とスパイスの風味を添えたリキュールとして紹介"
+    },
+    {
+      "name": "AGAVE 51",
+      "note": "公式サイトがアガベ・アメリカーナと粗糖から造るアガベの蒸溜酒として紹介"
+    },
+    {
+      "name": "AYAM",
+      "note": "公式サイトがアガベ・アメリカーナ100%のアガベの蒸溜酒として紹介"
+    },
+    {
+      "name": "51% Agave Gold",
+      "cask": "焦がしたオーク樽で仕上げ",
+      "note": "公式サイトがアガベの蒸溜酒を焦がしたオークで仕上げたものとして紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "DesmondJi（トップページ）",
+      "publisher": "DesmondJi 公式サイト",
+      "url": "https://desmondji.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "DesmondJi 公式サイト",
+      "url": "https://desmondji.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Offerings: Mahua",
+      "publisher": "DesmondJi 公式サイト",
+      "url": "https://desmondji.com/offerings/product1",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.still",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Offerings: Agave Spirits",
+      "publisher": "DesmondJi 公式サイト",
+      "url": "https://desmondji.com/offerings/product2",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.agave",
+        "spec.ingredients",
+        "spec.cask",
+        "spec.still",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "トップページは冒頭に年齢確認の表示が出たが回答せず、本文は取得できた。蒸溜所自体の所在地・創業年・度数は出典に無く載せず（連絡先住所はマルガオのボルダの事務所のみで、州名は本文に無いため書かず）。公式サイトが『India's first official craft distillery』『Asia's only agave spirits distillery』と書く『初』『唯一』の主張は不使用。分類は便宜上 liqueur（取り扱いはマフア酒・アガベ酒・ラム・リキュール等）。トップページの Pure Cane（ラム）などは概要欄のみで詳細ページを読んでいないため products に載せず。",
+  "updated": "2026-12-24"
+}

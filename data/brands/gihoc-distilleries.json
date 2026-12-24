@@ -1,0 +1,111 @@
+{
+  "id": "gihoc-distilleries",
+  "name": "ギホック・ディスティラリーズ",
+  "nameEn": "GIHOC Distilleries",
+  "kana": "ぎほっく でぃすてぃらりーず",
+  "type": "brandy",
+  "country": "gh",
+  "area": "アクラ（North Industrial Area）",
+  "maker": "GIHOC Distilleries Company Limited",
+  "abv": {
+    "value": "40%",
+    "product": "Chevalier"
+  },
+  "summary": "ガーナの首都アクラの蒸溜所。公式サイトはブランデー、ジン、カカオとコーヒーのリキュール、ジンビターズを紹介している。",
+  "history": "公式サイトは、1958年にさかのぼる蒸溜所としている。経営トップは、会社が六十年余り続いてきたと述べている。",
+  "production": "公式サイトによると、ブランデーの Chevalier は欧州の認定蒸溜所の熟成したぶどう蒸溜酒をブレンドし、オーク樽で5年を超えて熟成する。リキュールの Takai にはガーナ産のローストしたカカオとコーヒーの抽出物を、ジンビターズの Herb Afrik にはアフリカのハーブ、香辛料、根、果実、樹皮を用いるとしている。",
+  "taste": "公式サイトは、ジンの Castle Bridge について、香りは力強くすっきりとして柑橘の印象があり、味わいはボタニカルの風味となめらかさ、余韻はすっきりしたボタニカルの特徴と説明している。",
+  "publicNote": "公式サイトのトップページは1958年に GIHOC の一部として設立としているが、蒸溜所の紹介ページは同年に別の機関が設立し、1968年に GIHOC の部門になったと説明していて食い違うため、創業年と所有の経緯は載せていない。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "欧州の認定蒸溜所の熟成したぶどう蒸溜酒をブレンド",
+      "product": "Chevalier"
+    },
+    {
+      "key": "age",
+      "value": "5年を超える",
+      "product": "Chevalier"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽",
+      "product": "Chevalier"
+    }
+  ],
+  "products": [
+    {
+      "name": "Chevalier",
+      "abv": "40%",
+      "age": "5年を超える",
+      "cask": "オーク樽",
+      "note": "公式サイトが同社のプレミアムブランデーとして紹介"
+    },
+    {
+      "name": "Castle Bridge",
+      "note": "公式サイトがアフリカのボタニカルを使うハーブ系のジンとして紹介"
+    },
+    {
+      "name": "Takai",
+      "note": "公式サイトがガーナ産のカカオとコーヒーのリキュールとして紹介"
+    },
+    {
+      "name": "Herb Afrik",
+      "note": "公式サイトがジンビターズとして紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GIHOC Distilleries（トップページ）",
+      "publisher": "GIHOC Distilleries 公式サイト",
+      "url": "https://gihocdistil.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "products",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "The Distillery",
+      "publisher": "GIHOC Distilleries 公式サイト",
+      "url": "https://gihocdistil.com/distillery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "area",
+        "maker",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Chevalier",
+      "publisher": "GIHOC Distilleries 公式サイト",
+      "url": "https://gihocdistil.com/chevalier.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.age",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Castle Bridge",
+      "publisher": "GIHOC Distilleries 公式サイト",
+      "url": "https://gihocdistil.com/castle.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "種類は、公式サイトが signature brandy とする Chevalier に合わせて brandy にした（実際はジン・リキュール・ビターズも造る）。トップページは『1958年にGIHOCの一部として設立』、蒸溜所紹介ページは『1958年に当時の IDC（State Distilleries Corporation）が設立し、1968年にGIHOCの部門になった』と書き、所有の経緯が食い違うため founded と owners は載せず。Castle Bridge の度数は『40% stated on the existing product page』という曖昧な表記のため products に載せず。トップページの標語（Premier、7+ premium products など）・ニュース（バス・営業車）は不使用。トップページは冒頭に飲酒年齢の確認文が出たが回答せず、本文は取得できた。",
+  "updated": "2026-12-24"
+}
