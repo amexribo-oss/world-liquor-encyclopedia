@@ -1,0 +1,74 @@
+{
+  "id": "beerfarm",
+  "name": "ビアファーム",
+  "nameEn": "Beerfarm",
+  "kana": "びあふぁーむ",
+  "type": "beer",
+  "country": "au",
+  "area": "西オーストラリア州メトリカップ（マーガレット・リヴァー地域）",
+  "maker": "Beerfarm",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトが、5人の創業者によってブルワリーが「生まれた」とする年"
+  },
+  "summary": "西オーストラリア州南西部、メトリカップにある独立系のブルワリー兼レストラン。公式サイトによると、元は酪農場だった敷地で醸造し、ラガー、IPA、ミルクスタウト、フルーツサワーのスタイルを挙げている。",
+  "history": "公式サイトによると、2015年にジョージ・スコット、イアン・アトキンス、クレイグ・トーモ、ベン・ジョセフ、ジョシュ・トーマスの5人が元酪農場の敷地に出会い、ブルワリーを始めた。干し草小屋をタバーン（酒場）に改装し、円形の建物に醸造所を造ったという。",
+  "production": "公式サイトによると、醸造所は元酪農場の敷地にあり、屋根に太陽光パネルを置き、排水を処理して牧草地の灌漑に再利用している。醸造で出た麦の搾りかすは敷地のブラックアンガス牛の餌になり、2024年8月にはパースの製造施設も取得した。マンジマップ産のリンゴで造るサイダーも出している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー、IPA、ミルクスタウト、フルーツサワー（公式サイトが挙げるスタイル）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Royal Haze",
+      "note": "公式サイトが人気商品として載せる商品。スタイルとABVは出典に無し"
+    },
+    {
+      "name": "Hazy Standard",
+      "note": "公式サイトが人気商品として載せる商品。スタイルとABVは出典に無し"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Beerfarm（トップページ）",
+      "publisher": "Beerfarm 公式サイト",
+      "url": "https://www.beerfarm.com.au",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Beerfarm 公式サイト",
+      "url": "https://www.beerfarm.com.au/pages/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "area",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "The Farm",
+      "publisher": "Beerfarm 公式サイト",
+      "url": "https://www.beerfarm.com.au/pages/the-farm",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の表示が出たが回答せず、本文は取得できた。限定リリース（Royal Flush）、ミックスパック、Tripadvisor の賞は載せず。ABVは出典に無し（Royal Flush のみ表示があったが限定品のため不使用）。",
+  "updated": "2026-12-24"
+}

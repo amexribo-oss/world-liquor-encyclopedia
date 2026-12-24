@@ -1,0 +1,68 @@
+{
+  "id": "mudbrick-vineyard",
+  "name": "マッドブリック",
+  "nameEn": "Mudbrick Vineyard",
+  "kana": "まっどぶりっく",
+  "type": "wine",
+  "country": "nz",
+  "area": "ワイヘケ島（オネロア）",
+  "maker": "Mudbrick",
+  "founded": {
+    "year": 1992,
+    "what": "公式サイトが、ロビンとニック・ジョーンズが最初のブドウを植えた年とする年"
+  },
+  "summary": "ニュージーランド、ワイヘケ島のワイナリー。公式サイトによると、レストラン、宿泊、ウェディングも営み、畑は島内の4か所に分かれている。",
+  "history": "公式サイトによると、1992年にロビンとニック・ジョーンズが最初のブドウを植え、1995年にMudbrick Cafeを開いた。1998年にはシェパーズ・ポイントの畑を購入している。",
+  "production": "公式サイトによると、畑はMudbrick、島西部のホークス・クレスト、オネタンギにあるシェパーズ・ポイントとシー・ビュー・ロードの4か所で、ワイナリーはオネタンギにある。収穫はすべて手摘みで、手での櫂入れとやさしい圧搾を重んじ、畑によっては混ぜて複雑さを足すこともあるという。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ワイヘケ島"
+    },
+    {
+      "key": "grapes",
+      "value": "赤はカベルネ・ソーヴィニヨン、メルロ、マルベック、シラー、モンテプルチアーノ、プティ・ヴェルド。白はシャルドネ、ピノ・グリ、アルバリーニョ（ほかの産地のブドウも使う）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Velvet",
+      "note": "公式サイトがフラッグシップとする、カベルネ・ソーヴィニヨンのブレンド"
+    },
+    {
+      "name": "Mudbrick Chardonnay",
+      "note": "公式サイトの畑の紹介ページに載るシャルドネ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mudbrick Vineyard & Restaurant（トップページ）",
+      "publisher": "Mudbrick 公式サイト",
+      "url": "https://mudbrick.co.nz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "About our vineyards",
+      "publisher": "Mudbrick 公式サイト",
+      "url": "https://mudbrick.co.nz/about-our-vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "トップページに入場画面（Enter）があったが回答せず、本文は取得できた。ミシュランの星・受賞・『複数のトロフィー』等の評価は書かず。畑の総面積は出典に無し。ABVは出典に無し。maker は出典の表記に合わせ Mudbrick。",
+  "updated": "2026-12-24"
+}

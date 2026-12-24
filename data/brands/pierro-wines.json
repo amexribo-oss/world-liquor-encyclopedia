@@ -1,0 +1,79 @@
+{
+  "id": "pierro-wines",
+  "name": "ピエロ",
+  "nameEn": "Pierro",
+  "kana": "ぴえろ",
+  "type": "wine",
+  "country": "au",
+  "area": "西オーストラリア州マーガレット・リヴァー（ウィリャブラップ）",
+  "maker": "Pierro",
+  "summary": "西オーストラリア州マーガレット・リヴァーのウィリャブラップにあるワイナリー。公式サイトによると、創設者は医師でもあるマイケル（マイク）・ピーターキン博士で、ワインの一覧にはシャルドネ、カベルネ・ソーヴィニヨン、シュナン・ブランが並ぶ。",
+  "history": "公式サイトの紹介ページによると、創設者のマイケル・ピーターキンは1973年に西オーストラリア大学で医学を修め、1976〜1977年にロゼワーシー農業大学でワイン醸造の資格を取った。1978〜1981年にはクレアのエンタープライズ・ワインズ、マーガレット・リヴァーのカレン・ワインズ、グレート・サザンのアルクーミでワインを造り、医師の仕事とワイン造りを約25年間両立したと説明している。",
+  "production": "公式サイトによると、畑は1ヘクタールあたり4,000〜5,500本の高密度植栽で、一般的なオーストラリアの畑は約1,900本とする。ブドウ樹どうしを競わせて収量を調整し、風味の凝縮を促す狙いと説明している。土壌は砂利質のラテライトに花崗岩が混じり、キャノピー（葉と枝）の管理で果実に日が当たるようにするという。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "マーガレット・リヴァー（ウィリャブラップの畑）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pierro Chardonnay",
+      "note": "公式サイトのワイン一覧に載る"
+    },
+    {
+      "name": "Pierro 'VR' Chardonnay",
+      "note": "公式サイトのワイン一覧に載る"
+    },
+    {
+      "name": "Pierro Chenin Blanc",
+      "note": "公式サイトのワイン一覧に載る（一覧には2022年の表示があった）"
+    },
+    {
+      "name": "Pierro Cabernet Sauvignon Merlot 'Reserve'",
+      "note": "公式サイトのワイン一覧に載る"
+    },
+    {
+      "name": "Pierro L.T.C.",
+      "note": "公式サイトのワイン一覧に載る（一覧には2021年の表示があった）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pierro（トップページ）",
+      "publisher": "Pierro 公式サイト",
+      "url": "http://www.pierro.com.au/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Pierro 公式サイト",
+      "url": "https://www.pierro.com.au/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Wines（ストア）",
+      "publisher": "Pierro 公式サイト",
+      "url": "https://www.pierro.com.au/store",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の表示が出たが回答せず、本文は取得できた。創業年は出典に無く書かず。トップページのブドウ園名・創設者名は画像altのみのため使わず、紹介ページの本文から採用。評論家の引用・『高密度植栽の最初』等の主張は書かず。Fire Gully は別ラベルの可能性があるため商品に入れず。ABV・ワインの説明は一覧に無く未記載。",
+  "updated": "2026-12-24"
+}

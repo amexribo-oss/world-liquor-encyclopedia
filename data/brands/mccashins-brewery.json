@@ -1,0 +1,108 @@
+{
+  "id": "mccashins-brewery",
+  "name": "マッカシンズ",
+  "nameEn": "McCashin's Brewery",
+  "kana": "まっかしんず",
+  "type": "beer",
+  "country": "nz",
+  "area": "ネルソン",
+  "maker": "McCashin's Brewery",
+  "summary": "ニュージーランド、ネルソンのブルワリー。公式サイトによると、家族経営で、Stoke Beer のほか、リンゴのサイダー Rochdale や Wakachangi のブランドを手がけている。",
+  "history": "公式サイトによると、テリーとベヴのマッカシン夫妻が1980年代に、ネルソンの小さな工場で自分たちのレシピを使って事業を始め、国内の大手2社（ライオンとDB）が占める市場に挑んだ。ヨーロッパでカールスバーグでの醸造に携わったブルワーのジム・ポリットも加わった。一時の休止期間を経て、家族が新しい世代の商品を出し、Stoke Beer を発売し、Rochdale Cider を復活させたと説明している。",
+  "production": "公式サイトによると、Stoke Beer は水、麦芽、ホップ、酵母で造り、添加物・保存料・加えた砂糖は使わない。水はブルワリー自前の自噴井戸から汲み、公式サイトは1万4千年前の水と説明している。Rochdale はリンゴと氷河由来の水で造るサイダーと説明している。",
+  "publicNote": "公式サイトは創業を「1980年代」とも「1981年から」とも書いているため、創業年は載せていない。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水・麦芽・ホップ・酵母（添加物・保存料・加えた砂糖なし）",
+      "product": "Stoke Beer"
+    },
+    {
+      "key": "water",
+      "value": "ブルワリー自前の自噴井戸の水（公式サイトは1万4千年前の水と説明）",
+      "product": "Stoke Beer"
+    },
+    {
+      "key": "hops",
+      "value": "オーガニックのホップ",
+      "product": "Stoke Beer"
+    },
+    {
+      "key": "yeast",
+      "value": "独自の酵母（公式の表現は「our own bespoke yeast」）",
+      "product": "Stoke Beer"
+    },
+    {
+      "key": "ingredients",
+      "value": "リンゴ、氷河由来の水、酵母",
+      "product": "Rochdale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Stoke Beer",
+      "note": "公式サイトの商品ページが、2010年からネルソンで造っていると記すビール。ABVは出典に無し"
+    },
+    {
+      "name": "Rochdale",
+      "note": "公式サイトがリンゴ、氷河由来の水、酵母だけで造るとするサイダー。ABVは出典に無し"
+    },
+    {
+      "name": "Wakachangi Beer",
+      "note": "公式サイトの商品一覧に載るビール。説明とABVは出典に無し"
+    }
+  ],
+  "sources": [
+    {
+      "title": "McCashin's Brewery（トップページ）",
+      "publisher": "McCashin's Brewery 公式サイト",
+      "url": "http://www.mccashins.co.nz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "McCashin's Brewery 公式サイト",
+      "url": "http://www.mccashins.co.nz/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Stoke",
+      "publisher": "McCashin's Brewery 公式サイト",
+      "url": "http://www.mccashins.co.nz/pages/stoke",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.water",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Rochdale",
+      "publisher": "McCashin's Brewery 公式サイト",
+      "url": "http://www.mccashins.co.nz/pages/rochdale",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年は公式サイト内で『1980年代』と『1981年から』の2通りがあり、載せず。国内ビール革命の先駆けといった自己評価、Muldoon による開業の逸話、『ニュージーランド最古のサイダー醸造所』等は書かず。Stoke Ginger Beer は無アルコールのため商品に入れず。",
+  "updated": "2026-12-24"
+}
