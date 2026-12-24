@@ -1,0 +1,106 @@
+{
+  "id": "sawmill-brewery",
+  "name": "ソーミル・ブルワリー",
+  "nameEn": "Sawmill Brewery",
+  "kana": "そーみる ぶるわりー",
+  "type": "beer",
+  "country": "nz",
+  "area": "リー（Leigh）、1004 Leigh Road（Matakana の近郊）",
+  "maker": "Sawmill Brewery",
+  "founded": {
+    "year": 2004,
+    "what": "公式サイトの About Us が「醸造所は2004年に設立された（The Brewery was established in 2004）」とする年"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Pilsner（公式サイトのビール一覧の表示）"
+  },
+  "summary": "ニュージーランドのリー（Leigh）にあるクラフトの醸造所。公式サイトによると、独立系でニュージーランド資本の小さなチームが運営し、低温殺菌も保存料も使わないビールを造っている。",
+  "history": "公式サイトの About Us によると、醸造所は2004年に設立された。2016年2月に元の拠点から現在の1004 Leigh Roadへ移り、同年7月に併設のダイニング「Smoko Room」を開いた。創業者物語の筆者としてマイク・サザーランドとカースティ・マッケイの名が出る。",
+  "production": "公式サイトによると、ビールは低温殺菌せず保存料も使わないため、冷蔵保存を求めている。ニュージーランド産のホップと麦芽化した大麦を使うと説明し、Homegrown Lager はニュージーランド産のホップと麦芽だけを使うと記す。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "ニュージーランド産のホップ（New Zealand grown hops）"
+    },
+    {
+      "key": "malt",
+      "value": "ニュージーランド産のホップと麦芽のみ",
+      "product": "Homegrown Lager"
+    },
+    {
+      "key": "filtration",
+      "value": "低温殺菌せず、保存料も使わない"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Homegrown Lager"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジーIPA",
+      "product": "Hazy IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pilsner",
+      "abv": "4.8%",
+      "note": "ピルスナー。公式サイトの定番（Staples）の一覧に載る"
+    },
+    {
+      "name": "Hazy IPA",
+      "abv": "5.9%",
+      "note": "ヘイジーIPA。定番の一覧に載る"
+    },
+    {
+      "name": "Bright IPA",
+      "abv": "5.5%",
+      "note": "定番の一覧に載る"
+    },
+    {
+      "name": "Homegrown Lager",
+      "abv": "4.0%",
+      "note": "ラガー。ニュージーランド産のホップと麦芽のみを使うと説明"
+    },
+    {
+      "name": "The Doctor",
+      "abv": "6.5%",
+      "note": "ダークラガー。公式サイトはチョコレートの香りのなめらかなダークラガーと説明。定番の一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sawmill Brewery（トップページ）",
+      "publisher": "Sawmill Brewery 公式サイト",
+      "url": "https://www.sawmillbrewery.co.nz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "abv",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.filtration",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Sawmill Brewery 公式サイト",
+      "url": "https://www.sawmillbrewery.co.nz/pages/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "production",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "年齢確認の表示があったが回答せず本文は取得できた。『NZ初のB Corp認証』『NZ初の缶詰』は書かず。季節限定（Seasonals）は載せず。製材所の来歴・先住民の土地についての記述は出典の解釈が曖昧なため書かず。",
+  "updated": "2026-12-24"
+}

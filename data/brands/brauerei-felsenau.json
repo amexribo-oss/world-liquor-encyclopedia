@@ -1,0 +1,148 @@
+{
+  "id": "brauerei-felsenau",
+  "name": "フェルゼナウ醸造所",
+  "nameEn": "Brauerei Felsenau",
+  "kana": "ふぇるぜなう じょうぞうしょ",
+  "type": "beer",
+  "country": "ch",
+  "area": "ベルン市フェルゼナウ地区（アーレ川沿い）",
+  "maker": "Brauerei Felsenau",
+  "founded": {
+    "year": 1881,
+    "what": "公式サイトが「1881年から」醸造所フェルゼナウで醸造しているとする年。沿革ページは、創業者ヨハン・グスタフ・ヘンマンがこの年に全財産をホップフェルトの土地と交換したと記す"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "Bärner Junker（公式の商品ページの表示）"
+  },
+  "summary": "スイスの首都ベルンの、アーレ川沿いフェルゼナウ地区にある醸造所。公式サイトによると1881年から醸造しており、代表銘柄の Bärner Müntschi のほか、ビールを蒸留した SWAF も造っている。",
+  "history": "公式サイトの沿革によると、1881年に創業者ヨハン・グスタフ・ヘンマンが全財産をホップフェルトの土地と交換した。その土地にはもともと蒸留所と皮なめし工場があった。1997年に無濾過の Bärner Müntschi が発売され、2018年にはベルナール・フーラーが家族経営の会社の経営を引き継いだ。",
+  "production": "公式サイトによると、10の伝統的なビアスタイルを手がけ、そのうち8種は通年の定番、2種が春と冬の季節ビール。「Handarbeit（手仕事）と情熱」で醸造し、伝統的な開放式発酵槽での発酵と最新の技術を組み合わせるという。SWAF は Bärni Spezial Dunkel を2回蒸留した Edelbrand（蒸留酒）と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Spezial Hell",
+      "product": "Bärner Junker"
+    },
+    {
+      "key": "ibu",
+      "value": "24",
+      "product": "Bärner Junker"
+    },
+    {
+      "key": "style",
+      "value": "Zwickelbier（軽くホップを効かせた無濾過）",
+      "product": "Bärner Müntschi"
+    },
+    {
+      "key": "ibu",
+      "value": "16",
+      "product": "Bärner Müntschi"
+    },
+    {
+      "key": "style",
+      "value": "Hefeweizen",
+      "product": "Bärner Weizen"
+    },
+    {
+      "key": "ibu",
+      "value": "14",
+      "product": "Bärner Weizen"
+    },
+    {
+      "key": "fermentation",
+      "value": "伝統的な開放式の発酵槽（offenen Bottichen）での発酵を、最新技術と組み合わせる"
+    },
+    {
+      "key": "distillation",
+      "value": "Bärni Spezial Dunkel を2回蒸留",
+      "product": "SWAF"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bärner Junker",
+      "abv": "5.2%",
+      "note": "Spezial Hell。自社の水、大麦麦芽、ホップでアーレ川のほとりで醸造すると説明"
+    },
+    {
+      "name": "Bärner Müntschi",
+      "abv": "4.8%",
+      "note": "Zwickelbier。軽くホップを効かせた無濾過"
+    },
+    {
+      "name": "Bärni Spezial Dunkel",
+      "abv": "5.2%",
+      "note": "Spezial Dunkel"
+    },
+    {
+      "name": "Bärner Amber",
+      "abv": "5.6%",
+      "note": "下面発酵（untergärig）。カラメル麦芽とほろ苦いホップを使うと説明"
+    },
+    {
+      "name": "Bärner Weizen",
+      "abv": "5.4%",
+      "note": "Hefeweizen"
+    },
+    {
+      "name": "SWAF",
+      "note": "Bärni Spezial Dunkel を2回蒸留した Edelbrand（ビール由来の蒸留酒）。4cl・37.5cl・100cl の瓶がある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei Felsenau（トップページ）",
+      "publisher": "Brauerei Felsenau 公式サイト",
+      "url": "https://www.felsenau.ch/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Brauerei Felsenau 公式サイト",
+      "url": "https://felsenau.ch/felsenau/geschichte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Über uns",
+      "publisher": "Brauerei Felsenau 公式サイト",
+      "url": "https://felsenau.ch/felsenau/ueber-uns/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "founded",
+        "area",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Produkte",
+      "publisher": "Brauerei Felsenau 公式サイト",
+      "url": "https://felsenau.ch/produkte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "『ベルン市で最古の独立系醸造所』という自己紹介は評価にあたるため書かず。季節限定の Bärner Frübi・Fest Bock は載せず。Weizen の20L容器は季節限定との表示あり。年齢確認とCookie案内が出たが回答せず本文は取得できた。",
+  "updated": "2026-12-24"
+}

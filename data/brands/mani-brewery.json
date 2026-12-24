@@ -1,0 +1,110 @@
+{
+  "id": "mani-brewery",
+  "name": "マニ・ブルワリー",
+  "nameEn": "Mani Brewery",
+  "kana": "まに ぶるわりー",
+  "type": "beer",
+  "country": "gr",
+  "area": "メッシニア県の西マニ、ネオホリ村（Neochori。カラマタの南45km）",
+  "maker": "Mani Brewery",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトの醸造所紹介ページが、メイメテア家が「2017年に創業（founded in 2017）」したとする年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Maniatiki Lager（公式サイトの商品一覧の表示）"
+  },
+  "summary": "ギリシャのペロポネソス半島、西マニのネオホリ村にあるクラフトビールの醸造所。公式サイトによると、ろ過も低温殺菌もしない方針で、Nema や Neda などのビールを造っている。",
+  "history": "公式サイトによると、メイメテア（Meimetea）家が2017年に創業し、カラマタから南へ45kmの西マニ、ネオホリ村に醸造所がある。創業時から「ろ過も低温殺菌もしない」方針を掲げている。",
+  "production": "公式サイトによると、糖化、ホップを加えた煮沸、発酵、瓶詰めの各工程を管理し、フレッシュで無濾過、非加熱殺菌のビールを造る。発酵を終えた状態のままのビールを届ける考えだと説明している。",
+  "taste": "公式サイトは、Nema Blonde を軽くてすっきりした夏向きのビール、Nema IPA をホップの風味が強く柑橘の香りとアンバー色で余韻が長いビール、Nema Session Ale をトロピカルな香りとバランスの取れた苦味のビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Maniatiki Lager"
+    },
+    {
+      "key": "style",
+      "value": "インディア・ペールエール",
+      "product": "Nema I.P.A."
+    },
+    {
+      "key": "style",
+      "value": "Session Ale",
+      "product": "Nema Session Ale"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過せず、低温殺菌もしない（創業時からの方針）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Maniatiki Lager",
+      "abv": "5%",
+      "note": "ラガー。330ml・500ml"
+    },
+    {
+      "name": "Nema Blonde",
+      "abv": "4.5%",
+      "note": "公式サイトがライトでさわやかと説明する Messinian beer"
+    },
+    {
+      "name": "Nema Session Ale",
+      "abv": "4.5%",
+      "note": "トロピカルな香りとバランスの取れた苦味と説明"
+    },
+    {
+      "name": "Nema I.P.A.",
+      "abv": "5.5%",
+      "note": "インディア・ペールエール"
+    },
+    {
+      "name": "Neda Lager",
+      "abv": "4.5%",
+      "note": "公式サイトが「smooth flowing golden beer」と表現するラガー"
+    },
+    {
+      "name": "Neda Weiss",
+      "abv": "5.5%",
+      "note": "公式サイトが「refreshing smooth & cloudy」と表現"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mani Brewery（トップページ）",
+      "publisher": "Mani Brewery 公式サイト",
+      "url": "https://manibrewery.gr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "abv",
+        "products",
+        "spec.style",
+        "maker"
+      ]
+    },
+    {
+      "title": "Messinian Brewery - Mani Brewery",
+      "publisher": "Mani Brewery 公式サイト",
+      "url": "https://manibrewery.gr/messinian-brewery-mani-brewery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "production",
+        "taste",
+        "products",
+        "spec.filtration",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認は無く（ページ下部に18+表示のみ）、本文取得可。『メッシニアで初』などの主張は書かず。ツアー・試飲の情報は載せず。Kalamatianos（ラガー5%）はトップページの表に載るが商品欄は6件に絞った。",
+  "updated": "2026-12-24"
+}

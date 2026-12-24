@@ -1,0 +1,108 @@
+{
+  "id": "winnica-jura",
+  "name": "ヴィンニツァ・ユラ",
+  "nameEn": "Winnica Jura",
+  "kana": "ゔぃんにつぁ ゆら",
+  "type": "wine",
+  "country": "pl",
+  "area": "リブナ（チェルニホフ郡）。クラクフ中心部から約25km（車で約30分）",
+  "maker": "Winnica Jura",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトの会社紹介が、ミシュチャク夫妻がワイナリーを興した（powstała）とする年。トップページは同年に日当たりのよい石灰岩の斜面へ15,000本のブドウの木を植えたと記す"
+  },
+  "summary": "ポーランドのリブナ（クラクフ中心部から約25km）にある家族経営のワイナリー。公式サイトによると、石灰岩の斜面で有機栽培のブドウを育て、白・ロゼ・赤のワインを造る。",
+  "history": "公式サイトによると、2015年にヨアンナとマルチン・ミシュチャクの夫妻が日当たりのよい石灰岩の斜面に15,000本のブドウの木を植え、最初の日から農薬も化学肥料も使わないと掲げている。マルチンはワイン醸造家、ヨアンナはWSET 3の認定を持つソムリエと紹介されている。",
+  "production": "公式サイトによると、畑は5ヘクタール、品種は貴種と交配種を合わせて9種で、石灰岩の土壌に植え、EU規則2018/848の有機認証を受けている。醸造は自然発酵で、過度なろ過はせず、亜硫酸は控えめに使い、オーク樽で熟成させるとしている。",
+  "taste": "公式ショップは、2025年産のシャルドネを柑橘とライラックの花の香りで塩味のある味わい、2025年産のリースリングを青リンゴ・柑橘・熟した洋梨の香りで酸が生き生きしていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "9品種（貴種と交配種）。ショップに載るワインの品種は Solaris、Chardonnay、Riesling、Johanniter、Seyval Blanc、Hibernal、Cabernet Cortis、Pinot Noir、Pinot Gris など"
+    },
+    {
+      "key": "classification",
+      "value": "EU規則2018/848に基づく有機（Bio）認証"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵（spontaniczna fermentacja）。過度なろ過はしない"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成。Cabernet Cortis の Black label はハンガリー産オーク樽で熟成（2020年産は24か月）",
+      "product": "Cabernet Cortis Black label"
+    }
+  ],
+  "products": [
+    {
+      "name": "Solaris",
+      "note": "辛口の白。ショップに2025年産が載っていた"
+    },
+    {
+      "name": "Chardonnay",
+      "note": "辛口の白。ショップに2025年産が載っていた"
+    },
+    {
+      "name": "Riesling",
+      "note": "辛口の白。ショップに2025年産が載っていた"
+    },
+    {
+      "name": "Johanniter",
+      "note": "辛口の白。ショップに2024年産・2025年産が載っていた"
+    },
+    {
+      "name": "Pet Nat Rosé",
+      "note": "辛口のロゼの発泡ワイン。メトード・アンセストラル製法（ショップに2025年産が載っていた）"
+    },
+    {
+      "name": "Pinot Noir",
+      "note": "辛口の赤。複数の収穫年のブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Winnica Jura（トップページ）",
+      "publisher": "Winnica Jura 公式サイト",
+      "url": "https://winnicajura.pl/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "founded",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "O nas",
+      "publisher": "Winnica Jura 公式サイト",
+      "url": "https://winnicajura.pl/o-nas/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.classification",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Polskie wina bio（ワイン一覧）",
+      "publisher": "Winnica Jura 公式サイト",
+      "url": "https://winnicajura.pl/polskie-wina-bio-ekologiczne-spod-krakowa-winnica-jura-wina/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "『受賞ワイン』『Googleの評価』・メダルは書かず。Młode Wino（年に一度の限定）と売り切れのヴィンテージ（Hibernal 2024 の14%など）は載せず、度数は null。トップページに年齢確認なし（クッキー同意のみ）",
+  "updated": "2026-12-24"
+}

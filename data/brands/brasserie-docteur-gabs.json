@@ -1,0 +1,117 @@
+{
+  "id": "brasserie-docteur-gabs",
+  "name": "ドクトゥール・ガブス醸造所",
+  "nameEn": "Brasserie Docteur Gab's",
+  "kana": "どくとぅーる がぶす じょうぞうしょ",
+  "type": "beer",
+  "country": "ch",
+  "area": "ヴォー州ピュイドゥー（ラヴォー地方）",
+  "maker": "Brasserie Docteur Gab's SA",
+  "founded": {
+    "year": 2001,
+    "what": "公式サイトの沿革が、ガブリエル・ハスラーが自家醸造キットを受け取り、友人2人と醸造を始めたとする年"
+  },
+  "abv": {
+    "value": "2.5%",
+    "product": "SWAF Infinie（Session Lager。公式サイトの表示）"
+  },
+  "summary": "スイス・ヴォー州のラヴォー地方、ピュイドゥーにあるクラフトビールの醸造所。公式サイトは「Bière artisanale en Suisse Romande depuis 2001」を掲げ、IPA、ブロンド、ブランシュ、アンバー、ノンアルコールなどを醸造している。",
+  "history": "公式サイトの沿革によると、2001年にGabriel Hasler（当時16歳）が自家醸造キットを受け取り、友人のReto Engler、David Paraskevopoulosとともに醸造を始めた。最初は両親の台所で20リットルを仕込み、その後も移転を重ね、2018年に現在のピュイドゥーへ移って生産能力を倍にした。",
+  "production": "公式サイトの醸造手順のページによると、麦芽を砕いて仕込み槽で糖化し、麦汁を濾してから煮沸してホップを加え、ワールプールで香りづけのホップを入れる。発酵は約1週間で、上面発酵は20〜24℃、下面発酵は10〜15℃、その後0〜2℃で2〜4週間熟成させ、遠心分離機で清澄化して瓶・缶・樽に詰める。白ビールの Houleuse は濁りを保つため清澄化を控えめにする。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Session Lager",
+      "product": "SWAF Infinie"
+    },
+    {
+      "key": "style",
+      "value": "ノンアルコールの IPA",
+      "product": "Placebo IPA"
+    },
+    {
+      "key": "fermentation",
+      "value": "約1週間。上面発酵は20〜24℃、下面発酵は10〜15℃"
+    },
+    {
+      "key": "filtration",
+      "value": "遠心分離機で清澄化（白ビール Houleuse は濁りを保つため控えめ）"
+    },
+    {
+      "key": "malt",
+      "value": "焙煎した大麦（orge torréfié）を加えて色と焙煎香を出す",
+      "product": "Ténébreuse"
+    }
+  ],
+  "products": [
+    {
+      "name": "SWAF",
+      "note": "ブロンドのビール"
+    },
+    {
+      "name": "SWAF Sans alcool",
+      "note": "ノンアルコールのラガー"
+    },
+    {
+      "name": "SWAF Infinie",
+      "abv": "2.5%",
+      "note": "Session Lager"
+    },
+    {
+      "name": "Placebo IPA",
+      "note": "ノンアルコールの IPA"
+    },
+    {
+      "name": "Ténébreuse",
+      "note": "焙煎した大麦を加えて色と焙煎香を出すと説明"
+    },
+    {
+      "name": "Houleuse",
+      "note": "白ビール。濁りが特徴"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Docteur Gab's（トップページ）",
+      "publisher": "Brasserie Docteur Gab's 公式サイト",
+      "url": "https://www.docteurgabs.ch/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Histoire",
+      "publisher": "Brasserie Docteur Gab's 公式サイト",
+      "url": "https://www.docteurgabs.ch/fr/la-brasserie/histoire/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Notice de brassage",
+      "publisher": "Brasserie Docteur Gab's 公式サイト",
+      "url": "https://www.docteurgabs.ch/fr/la-brasserie/notice-de-brassage/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.fermentation",
+        "spec.filtration",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "季節限定の Winter 2026・Summer 2026、Placebo RED は載せず。トップページに年齢確認の表示は無し。度数は SWAF Infinie 以外ページに無し。『Depuis plus de 25 ans』『Beer with us』等の標語は書かず。",
+  "updated": "2026-12-24"
+}
