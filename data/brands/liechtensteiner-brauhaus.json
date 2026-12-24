@@ -1,0 +1,89 @@
+{
+  "id": "liechtensteiner-brauhaus",
+  "name": "リヒテンシュタイナー・ブラウハウス",
+  "nameEn": "Liechtensteiner Brauhaus",
+  "kana": "りひてんしゅたいなー ぶらうはうす",
+  "type": "beer",
+  "country": "li",
+  "area": "シャーン",
+  "maker": "Liechtensteiner Brauhaus AG",
+  "founded": {
+    "year": 2007,
+    "what": "公式サイトの沿革が会社の設立（Gründung）とする年（2007年3月）"
+  },
+  "summary": "リヒテンシュタインのシャーンにある醸造所。公式サイトによると2007年に会社を設立し、ラガー、ピルス、ヴァイツェン、ラドラー、クラフトビールなどのビールを扱っている。",
+  "history": "公式サイトの沿革によると、2006年にアイデアが事業計画になり、2007年3月に会社を設立、同年10月に最初の仕込みを行い、12月に Hell's と Weiza の2銘柄で市場に出た。2014年には CLUB BIER ラインでクラフトビールに参入したと記している。",
+  "production": "公式サイトの沿革によると、2015年にコールドホップ設備を稼働させ、発酵・貯蔵の能力を800 hlに広げた。同じ年にリニューアルした Alpagold を、コールドホップ製法のラガーとして発売したとしている。",
+  "taste": "公式の商品ページは、Liechtensteiner Hells を「Vollmundig herb」、Liechtensteiner Pils の瓶入りを「Frischer und herber Allrounder」と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー（コールドホップ製法）",
+      "product": "Alpagold"
+    }
+  ],
+  "products": [
+    {
+      "name": "Alpagold",
+      "note": "公式サイトの説明は「Lagerbier neu interpretiert」。缶がある"
+    },
+    {
+      "name": "Liechtensteiner Pils",
+      "note": "公式サイトの説明は「Frischer und herber Allrounder」（33cl 瓶）"
+    },
+    {
+      "name": "Liechtensteiner Hells",
+      "note": "公式サイトの説明は「Vollmundig herb」"
+    },
+    {
+      "name": "Liechtensteiner Weiza",
+      "note": "公式サイトの説明は「Vollmundig. Prickelnd. Fruchtig.」"
+    },
+    {
+      "name": "Alpen Pale Ale",
+      "note": "公式サイトの説明は「Unschuldig pur. Exotisch fruchtig.」"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Liechtensteiner Brauhaus（トップページ）",
+      "publisher": "Liechtensteiner Brauhaus 公式サイト",
+      "url": "https://brauhaus.li/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Über Uns",
+      "publisher": "Liechtensteiner Brauhaus 公式サイト",
+      "url": "https://brauhaus.li/ueber-uns/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "maker",
+        "area",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Unser Bier",
+      "publisher": "Liechtensteiner Brauhaus 公式サイト",
+      "url": "https://brauhaus.li/unser-bier/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "度数・原料はページに無く null。Swiss Beer Award の表示や限定の Weihnachtsbier（限定）、Whisky Beer 等は載せず。商品ページにはウイスキー等ビール以外も並ぶ。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "mova-brewing",
+  "name": "モヴァ・ブルーイング",
+  "nameEn": "MOVA Brewing Company",
+  "nameLocal": "MOVA",
+  "kana": "もゔぁ ぶるーいんぐ",
+  "type": "beer",
+  "country": "ua",
+  "area": "ドニプロ",
+  "maker": "MOVA Brewing Company",
+  "summary": "ウクライナのドニプロにあるビール醸造所。公式サイトによると、ビールを通じて人々が共通の話題を見つける手助けを目標にし、ビアバーやビール博物館も運営している。",
+  "history": "公式サイトの博物館ページによると、ドニプロの醸造の歴史を三つの時代（エカテリノスラフの時代、ソ連時代、現代）に分けて紹介しており、制作チームは古い工場の跡地を調べ、30年以上前に醸造に携わった人々から話を聞いたと説明している。",
+  "production": "公式サイトによると、醸造所は認証を受けた自社ラボを持ち、原材料は国際規格 ISO 22000 による検査を経てから使うとしている。",
+  "taste": "公式サイトは、アンバーエールを赤い果実とキャラメルの香り、IPAをアメリカ産ホップ由来のフルーティーな香りと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "チェコの伝統的なスタイルのピルスナー",
+      "product": "Pilsner"
+    },
+    {
+      "key": "ibu",
+      "value": "22",
+      "product": "Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "55",
+      "product": "IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "38",
+      "product": "Pilsner"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lager",
+      "abv": "4.6%",
+      "note": "公式サイトの説明は「クラシックで爽やかなラガー」"
+    },
+    {
+      "name": "Amber ale",
+      "abv": "4.3%",
+      "note": "公式サイトは赤い果実とキャラメルの香りと紹介"
+    },
+    {
+      "name": "Blanche",
+      "abv": "4.7%",
+      "note": "公式サイトの説明は「軽く爽やかな小麦ビール」"
+    },
+    {
+      "name": "IPA",
+      "abv": "4.8%",
+      "note": "公式サイトはアメリカ産ホップ由来のフルーティーな香りと紹介"
+    },
+    {
+      "name": "Pilsner",
+      "abv": "5.3%",
+      "note": "公式サイトはチェコの伝統的なスタイルと説明"
+    },
+    {
+      "name": "Stout Oatmeal",
+      "abv": "4.9%",
+      "note": "公式サイトの説明はオートミールを加えたミルクスタウト"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MOVA Brewing Company（トップページ）",
+      "publisher": "MOVA 公式サイト",
+      "url": "https://mova.beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Пивоварня（醸造所）",
+      "publisher": "MOVA 公式サイト",
+      "url": "https://mova.beer/brewery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Музей пива（ビール博物館）",
+      "publisher": "MOVA 公式サイト",
+      "url": "https://mova.beer/museum",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "ウクライナ語ページを取得ツールの要約で読んだ。創業年は出典に無く null。所在地はフッター・博物館ページの住所（プラツィ大通り8番地、ドニプロ）で、醸造所の住所かは明記なし。ノンアルコール2種は載せず。",
+  "updated": "2026-12-24"
+}

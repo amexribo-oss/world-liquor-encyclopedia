@@ -1,0 +1,107 @@
+{
+  "id": "birra-stela",
+  "name": "ステラ（ビッラ・ステラ）",
+  "nameEn": "Birra Stela",
+  "kana": "すてら びっら すてら",
+  "type": "beer",
+  "country": "al",
+  "area": "ティラナ",
+  "maker": "Stefani & Co（ILIRIA BREWERY）",
+  "founded": {
+    "year": 1994,
+    "what": "公式サイトの会社概要が記す、工場（のちの Stefani & Co）の設立年。製品表示には「1990年から」とも書かれており、ページ内で年が揃っていない"
+  },
+  "abv": {
+    "value": "4.6%",
+    "product": "Stela Premium（Premium Lager）"
+  },
+  "summary": "アルバニアの首都ティラナにある Stefani & Co（公式サイトでは ILIRIA BREWERY とも表記）が造るラガービールのブランド。公式サイトには Premium Lager の Stela と、アルコール分0.0%の Stela 0.0% が載っている。",
+  "history": "公式サイトの会社概要によると、工場は1994年に Stela & Dorina の名で設立され、2000年に Stefani & Co として株式会社に再編された。2026年5月に社名が ILIRIA BREWERY Sh.p.k. に変わり、同じ年に EIG が株式の100%を取得したとも記している。",
+  "production": "公式サイトの製造工程のページは、原料の選定、麦汁の製造、発酵、熟成、ろ過・安定化、充填の順に工程を説明し、原料として水・麦芽・ホップを挙げている（醸造の一般的な解説として書かれたページ）。トップページは、保存料を使わずに製造・瓶詰めしていると述べている。",
+  "taste": "Stela の商品ページは、明るい金色で、やわらかくバランスの取れた味わいのラガーと紹介している。",
+  "publicNote": "公式サイトの年の表記が一致していない（会社の設立は1994年、製品表示には「1990年から」）ため、設立年は会社概要に書かれた1994年のみを載せています。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー（公式の商品ページは「1994年に作られた伝統的なラガー」と説明）",
+      "product": "Stela Premium"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽、ホップ、トウモロコシ",
+      "product": "Stela Premium"
+    }
+  ],
+  "products": [
+    {
+      "name": "Stela Premium（Premium Lager）",
+      "abv": "4.6%",
+      "note": "公式の商品ページに載る容器は、瓶0.33L、缶0.33L・0.5L、PET 1.5L、樽30L・50L"
+    },
+    {
+      "name": "Stela 0.0%",
+      "abv": "0.0%",
+      "note": "トップページが0.0%のノンアルコール版として紹介している"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2026,
+      "what": "公式サイトの会社概要が「2026」の見出しの下に、EIG による Stefani & Co の株式100%の取得を記す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stefani & Co（トップページ）",
+      "publisher": "Stefani & Co（ILIRIA BREWERY）公式サイト",
+      "url": "https://stefani-co.al/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "abv",
+        "production"
+      ]
+    },
+    {
+      "title": "Rreth Nesh（会社概要）",
+      "publisher": "Stefani & Co（ILIRIA BREWERY）公式サイト",
+      "url": "https://stefani-co.al/rreth-nesh/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "maker",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Proceset e Prodhimit（製造工程）",
+      "publisher": "Stefani & Co（ILIRIA BREWERY）公式サイト",
+      "url": "https://stefani-co.al/teknologjia/proceset-e-prodhimit/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Stela Premium",
+      "publisher": "Stefani & Co（ILIRIA BREWERY）公式サイト",
+      "url": "https://stefani-co.al/produktet/stela-premium/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "abv",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約で読んだ（アルバニア語の原文を日本語に直した結果）。1990年と1994年の表記ゆれがあるため founded は会社概要の1994年のみ採用。EIG は Eurolab Internacional Group と思われるがページの文言どおり EIG とだけ書いた。受賞表示（Superbrands）・「最も広く流通」等の評価は書かず。トップページのニュースにある Birra Iliria（2026年発表の新商品）は載せず。",
+  "updated": "2026-12-24"
+}
