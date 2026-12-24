@@ -1,0 +1,103 @@
+{
+  "id": "balar-wines-estate",
+  "name": "バラール・ワインズ・エステート",
+  "nameEn": "Balar Wines Estate",
+  "nameLocal": "Балар",
+  "kana": "ばらーる わいんず えすてーと",
+  "type": "wine",
+  "country": "bg",
+  "area": "ヤンボル南西のスカリツァ村（マナスティルスキ高地の麓）",
+  "maker": "BALAR AD",
+  "founded": {
+    "year": 2006,
+    "what": "公式サイトが、土壌の詳しい調査のあとにワイナリーの歩みが始まったとする年"
+  },
+  "summary": "ブルガリアのヤンボルの南西、スカリツァ村にあるワイナリー。畑のすぐ隣で醸造し、赤、白、ロゼを造っている。",
+  "history": "公式サイトによると、ワイナリーの歩みは2006年、詳しい土壌調査のあとに始まった。収量を抑え、収穫が十分な年だけワインを造っており、2014年は収穫が悪く造らなかったと説明している。",
+  "production": "公式サイトによると、畑はマナスティルスキ高地の麓のスカリツァ村にあり、醸造所は畑の隣にある。赤ワインの造り方として、若いワインを225リットルのフランス産オーク樽で熟成させたあと、地下のセラーで瓶熟成させると説明している。",
+  "taste": "公式サイトは赤ワインを、濃い暗いルビー色でコクがあり、ビロードのようにやわらかく、余韻が長いと説明している。白は、ムスカットのような甘い香りと柑橘の香りがあり、ジューシーで柑橘の風味が際立つと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、シラーが中心で、プティ・ヴェルド、マルベック、カルメネール、テンプラニーリョともブレンドする",
+      "product": "赤ワイン"
+    },
+    {
+      "key": "grapes",
+      "value": "ムスカット・オットネル、ゲヴュルツトラミネール",
+      "product": "Balarina"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、シラー",
+      "product": "Rose Balarina"
+    },
+    {
+      "key": "cask",
+      "value": "225リットルのフランス産オーク樽で若いワインを熟成し、その後は瓶熟成",
+      "product": "赤ワイン"
+    }
+  ],
+  "products": [
+    {
+      "name": "Balarina",
+      "note": "ムスカット・オットネルとゲヴュルツトラミネールから、公式サイトが「クラシックな技術」で造ると説明する白"
+    },
+    {
+      "name": "Rose Balarina",
+      "note": "カベルネ・ソーヴィニヨン、メルロー、シラーから造るロゼ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Balar Wines Estate（トップページ）",
+      "publisher": "Balar Wines Estate 公式サイト",
+      "url": "http://www.wines-balar.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us（for.php）",
+      "publisher": "Balar Wines Estate 公式サイト",
+      "url": "http://www.wines-balar.com/for.php",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Red Wine（red-wine.php）",
+      "publisher": "Balar Wines Estate 公式サイト",
+      "url": "http://www.wines-balar.com/red-wine.php",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "taste",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "White and Rosé（white-wine-rose.php）",
+      "publisher": "Balar Wines Estate 公式サイト",
+      "url": "http://www.wines-balar.com/white-wine-rose.php",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式の本文は英語/ブルガリア語。ブルガリア語ページを取得ツールで英訳させた内容のため、固有名詞は要確認。「Balar は古ブルガリア語で賢者の意」やEU助成の記述は書かず。ABV・熟成年数は出典に無し。サイト本文は年齢確認なしで取得できた。同サイトで一度429が出たため間隔を空けて別ページを1回だけ取得した。",
+  "updated": "2026-12-25"
+}

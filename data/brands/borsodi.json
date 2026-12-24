@@ -1,0 +1,117 @@
+{
+  "id": "borsodi",
+  "name": "ボルショディ",
+  "nameEn": "Borsodi",
+  "kana": "ぼるしょでぃ",
+  "type": "beer",
+  "country": "hu",
+  "area": "ボルショド＝アバウーイ＝ゼンプレーン県のベーチ（Bőcs）",
+  "founded": {
+    "year": 1973,
+    "what": "ベーチ（Bőcs）に新しい醸造所が稼働し、Borsodi ブランドが始まった年（公式サイトの歴史ページ）"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Borsodi Világos"
+  },
+  "summary": "ハンガリーのビールブランド。1973年にボルショド＝アバウーイ＝ゼンプレーン県のベーチで稼働した醸造所で始まり、淡色ラガーの Borsodi Világos などを出している。",
+  "history": "公式サイトの歴史ページによると、1973年にベーチの新しい醸造所が稼働して Borsodi ブランドが始まり、最初は2ブランドで、その一つが Borsodi Világos だった。2003年には30周年の限定版と新しいライトな特製ビール Borostyán を出し、2011年にはフレーバービールのシリーズ Borsodi Friss、2014年には缶ビール向けの Open Air 技術を導入した。",
+  "production": "公式サイトのトップページは、Borsodi を大麦麦芽だけで造ると表示している。Borsodi Mester は2種の麦芽と2種のホップを使うと説明している。",
+  "taste": "公式サイトは Borsodi Világos を、心地よい苦味、黄金色、きめ細かい泡を備えると紹介している。Borsodi Mester は、コクがあり個性的な味と香りの黄金色のビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "淡色ラガー（világos sör）",
+      "product": "Borsodi Világos"
+    },
+    {
+      "key": "malt",
+      "value": "大麦麦芽のみ（トップページの表記）",
+      "product": "Borsodi Világos"
+    },
+    {
+      "key": "malt",
+      "value": "2種の麦芽",
+      "product": "Borsodi Mester"
+    },
+    {
+      "key": "hops",
+      "value": "2種のホップ",
+      "product": "Borsodi Mester"
+    }
+  ],
+  "products": [
+    {
+      "name": "Borsodi Világos",
+      "abv": "4.5%",
+      "note": "公式サイトが淡色ラガーとし、1973年から造られていると説明する"
+    },
+    {
+      "name": "Borsodi Mester",
+      "abv": "5%",
+      "note": "公式サイトがプレミアムの淡色ビールとする。醸造長が同醸造所の45周年に向けて造ったと説明"
+    },
+    {
+      "name": "Borsodi IPA",
+      "note": "公式サイトのビール一覧に載る"
+    },
+    {
+      "name": "Borsodi Hoppy",
+      "note": "公式サイトのビール一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Borsodi（トップページ）",
+      "publisher": "Borsodi 公式サイト",
+      "url": "http://www.borsodi.hu/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "maker",
+        "production",
+        "products",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Történetünk",
+      "publisher": "Borsodi 公式サイト",
+      "url": "http://www.borsodi.hu/tortenetunk",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Borsodi Világos",
+      "publisher": "Borsodi 公式サイト",
+      "url": "http://www.borsodi.hu/a-mi-sorunk/sor",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "summary",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Borsodi Mester",
+      "publisher": "Borsodi 公式サイト",
+      "url": "http://www.borsodi.hu/a-mi-sorunk/mester",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "所有会社は歴史ページに明記が無く owners は書かず（フッターに Borsodi Sörgyár Kft.）。『ハンガリー初』『代表チーム公式ビール』などの主張は書かず。Világos の『コーングリッツ不使用』は取得ツールの要約のみで未確認のため書かず。",
+  "updated": "2026-12-25"
+}

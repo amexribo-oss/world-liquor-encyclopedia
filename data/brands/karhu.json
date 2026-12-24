@@ -1,0 +1,95 @@
+{
+  "id": "karhu",
+  "name": "カルフ",
+  "nameEn": "Karhu",
+  "kana": "かるふ",
+  "type": "beer",
+  "country": "fi",
+  "area": "ケラヴァ（フィンランド南部）",
+  "founded": {
+    "year": 1853,
+    "what": "現在の Karhu につながるビールがポリで造られ始めた年（公式サイトの歴史ページ）"
+  },
+  "summary": "フィンランドのビールブランド。1853年にポリで造られ始めたビールにさかのぼり、ラガーの Karhu Kupari と Karhu Platina などを出している。",
+  "history": "公式サイトの歴史ページによると、Karhu は1929年に発売され、1972年にポリのビール会社がシネブリコフに完全合併、1999年にシネブリコフはデンマークの醸造グループ、カールスバーグの一部となった。Karhu は2009年にポリからケラヴァに移った。",
+  "production": "公式サイトによると、Karhu Kupari は通常より長い熟成で角が取れ、Karhu Platina は低温ろ過で仕上げるという。",
+  "taste": "公式サイトは Karhu Kupari をとてもなめらかでまるい味わい、Karhu Platina を低温ろ過によるすっきりとした味わいと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Karhu Kupari"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Karhu Platina"
+    },
+    {
+      "key": "filtration",
+      "value": "低温ろ過（cold-filtered）",
+      "product": "Karhu Platina"
+    }
+  ],
+  "products": [
+    {
+      "name": "Karhu Kupari",
+      "note": "公式サイトがソフトなラガーとする定番商品"
+    },
+    {
+      "name": "Karhu Platina",
+      "note": "公式サイトが、すっきりした味わいのラガーとする定番商品"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1972,
+      "what": "ポリの醸造会社 Porin Oluttehdas Oy が Oy Sinebrychoff Ab に完全に合併する"
+    },
+    {
+      "year": 1999,
+      "what": "Sinebrychoff がデンマークの醸造グループ、カールスバーグの一部となる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Karhu（トップページ）",
+      "publisher": "Karhu 公式サイト",
+      "url": "https://www.karhu.fi/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Karhu 公式サイト",
+      "url": "https://www.karhu.fi/historia/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Platina ja Kupari",
+      "publisher": "Karhu 公式サイト",
+      "url": "https://www.karhu.fi/platinajakupari/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認文があるが本文は取得できた（回答せず）。ABVはトップ・商品ページに無く、歴史ページの度数は年代つきのため書かず。『最も売れた』等の順位の主張は書かず。",
+  "updated": "2026-12-25"
+}

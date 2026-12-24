@@ -1,0 +1,96 @@
+{
+  "id": "toscanini-wines",
+  "name": "トスカニーニ・ワインズ",
+  "nameEn": "Toscanini Wines",
+  "nameLocal": "Viñedos y Bodega Juan Toscanini e Hijos",
+  "kana": "とすかにーに わいんず",
+  "type": "wine",
+  "country": "uy",
+  "area": "カネロネス県カネロン・チコ",
+  "maker": "Viñedos y Bodega Juan Toscanini e Hijos S.A.",
+  "founded": {
+    "year": 1908,
+    "what": "ホアン・トスカニーニが自分のワイナリーを設け、「La Fuente」の名でワインを売り始めた年（公式サイトの歴史ページ）"
+  },
+  "summary": "ウルグアイ・カネロネス県カネロン・チコのワイナリー。ジェノヴァから移り住んだ一家が1908年に始めたワイン造りを、子や孫の世代が受け継いでいると公式サイトは説明している。",
+  "history": "公式サイトの歴史ページによると、1894年にホアン・トスカニーニとマリア・ビアンキ夫妻がジェノヴァを離れてカネロン・チコに住み、1908年に自分のワイナリーを設けて「La Fuente」の名でワインを売った。1982年に畑を再編してタンナ、カベルネ、メルローに植え替え、1997年にイギリスへ初めて輸出した。",
+  "production": "公式サイトによると、畑はパソ・クエヨとカネロン・チコにあり90ヘクタール。土壌は水はけがよく石灰質で、ローム質の粘土を含むなだらかな斜面にある。収穫は人手で行って収量を抑え、自社畑のブドウだけを使い、フランス産とアメリカ産のオーク樽で熟成すると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "タンナ、カベルネ、メルロー（1982年の畑の再編で植え替えた品種）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産とアメリカ産のオーク樽"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tannat",
+      "note": "公式サイトのワイン一覧で Reserva に分類されている"
+    },
+    {
+      "name": "Marselan",
+      "note": "公式サイトのワイン一覧で Reserva に分類されている"
+    },
+    {
+      "name": "Tannat Merlot",
+      "note": "公式サイトのワイン一覧で Classic に分類されている"
+    },
+    {
+      "name": "Tannat Rosé",
+      "note": "公式サイトのワイン一覧で Classic に分類されている"
+    },
+    {
+      "name": "Extra Brut",
+      "note": "公式サイトのワイン一覧で Espumoso（発泡）に分類されている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Toscanini Wines（トップページ）",
+      "publisher": "Toscanini Wines 公式サイト",
+      "url": "https://www.toscaniniwines.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Toscanini Wines 公式サイト",
+      "url": "https://www.toscaniniwines.com/es/historia/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "maker",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Viñedos y Bodega",
+      "publisher": "Toscanini Wines 公式サイト",
+      "url": "https://www.toscaniniwines.com/es/vinedos-y-bodega/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Vinos",
+      "publisher": "Toscanini Wines 公式サイト",
+      "url": "https://www.toscaniniwines.com/es/vinos/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "ワイン一覧は価格・度数・ヴィンテージ表示なし。Adagio・Antología・Casa Vialona は限定・ヴィンテージ限定の記述があるため載せず。受賞の記述も書かず。公式の年齢確認は出なかった。",
+  "updated": "2026-12-25"
+}
