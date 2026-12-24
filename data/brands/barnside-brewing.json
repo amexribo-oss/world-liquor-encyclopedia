@@ -1,0 +1,92 @@
+{
+  "id": "barnside-brewing",
+  "name": "バーンサイド・ブルーイング",
+  "nameEn": "Barnside Brewing Co.",
+  "kana": "ばーんさいど ぶるーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州ラドナー",
+  "maker": "Barnside Brewing Co.",
+  "abv": {
+    "value": "4.7%",
+    "product": "Premium Craft Pilsner"
+  },
+  "summary": "ブリティッシュコロンビア州ラドナーの農場併設ブルワリー。公式サイトによると、地元の農家4家族が集まってビールを造り、自家農場産の原料を使うと説明している。",
+  "history": "公式サイトによると、創業者としてデイヴィッド・ハリスと息子のジョセフ、ジョンの名を挙げ、一家は1800年代後半にクレセント島の土地を開墾したという。",
+  "production": "公式サイトによると、自家農場産の原料（大麦やホップ）を使う。Premium Craft Pilsnerは農場産のピルスナーモルト大麦とチェコ産の麦芽、Mt. HoodとSterlingのホップで造ると説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "農場産のピルスナーモルト大麦とチェコ産の麦芽",
+      "product": "Premium Craft Pilsner"
+    },
+    {
+      "key": "hops",
+      "value": "Mt. Hood、Sterling",
+      "product": "Premium Craft Pilsner"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "Premium Craft Pilsner"
+    }
+  ],
+  "products": [
+    {
+      "name": "Premium Craft Pilsner",
+      "abv": "4.7%",
+      "note": "公式サイトで「Always Available」に分類"
+    },
+    {
+      "name": "Premium Helles Lager",
+      "abv": "4.7%",
+      "note": "公式サイトで「Always Available」に分類"
+    },
+    {
+      "name": "Honey Comb Amber Ale",
+      "abv": "5.2%",
+      "note": "公式サイトで「Always Available」に分類"
+    },
+    {
+      "name": "Home Field Hazy IPA",
+      "abv": "6%",
+      "note": "公式サイトで「Always Available」に分類"
+    },
+    {
+      "name": "Farm Dog Pale Ale",
+      "abv": "5%",
+      "note": "公式サイトで「Always Available」に分類"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Barnside Brewing Co.（トップページ）",
+      "publisher": "Barnside Brewing Co. 公式サイト",
+      "url": "https://barnsidebrewing.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Barnside Brewing Co. 公式サイト",
+      "url": "https://barnsidebrewing.ca/our-beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "トップページの見出しに「(since 1899)」とあるが、これは農場の話で醸造所の創業年ではないため founded は null。季節・限定・バレルエイジドのビールは載せず。ページ取得は要約ツール経由。",
+  "updated": "2026-12-24"
+}

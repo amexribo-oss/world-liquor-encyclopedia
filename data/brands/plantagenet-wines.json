@@ -1,0 +1,79 @@
+{
+  "id": "plantagenet-wines",
+  "name": "プランタジネット・ワインズ",
+  "nameEn": "Plantagenet Wines",
+  "kana": "ぷらんたじねっと わいんず",
+  "type": "wine",
+  "country": "au",
+  "area": "西オーストラリア州マウント・バーカー（グレート・サザン地域）",
+  "maker": "Plantagenet Wines",
+  "founded": {
+    "year": 1968,
+    "what": "公式サイトが「Established in 1968」とする年"
+  },
+  "summary": "西オーストラリア州グレート・サザン地域のマウント・バーカーにあるワイナリー。公式サイトは「家族所有で独立（family-owned and proudly independent）」と述べ、自社畑のブドウで冷涼気候のワインを造ると説明している。",
+  "history": "公式サイトの沿革ページによると、1968年設立で、創業者はトニー・スミス。最初のヴィンテージは1974年で、1975年にマウント・バーカーのリンゴの梱包小屋がワイナリー兼セラードアになった。2021年にはマイク・ガーランドが9代目のワインメーカーになった。",
+  "production": "公式サイトによると、自社所有の畑はマウント・バーカー地区に計156エーカーあり、リースリング、シャルドネ、カベルネ・ソーヴィニヨン、シラーズ、マルベックを挙げている。ウィジャップ畑は樹齢50年以上で収量が低い樹があると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "グレート・サザン（マウント・バーカー地区）"
+    },
+    {
+      "key": "grapes",
+      "value": "リースリング、シャルドネ、カベルネ・ソーヴィニヨン、シラーズ、マルベック"
+    },
+    {
+      "key": "owner",
+      "value": "トム・ウィズダムとジョー・ウィズダム（2021年から）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1992,
+      "what": "ライオネル・サムソン・アンド・サン（Lionel Samson & Son）が3分の1の持分を取得"
+    },
+    {
+      "year": 2000,
+      "what": "ライオネル・サムソン・アンド・サンが会社を全面的に購入"
+    },
+    {
+      "year": 2021,
+      "what": "トム・ウィズダムとジョー・ウィズダムがオーナーになる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Plantagenet Wines（トップページ）",
+      "publisher": "Plantagenet Wines 公式サイト",
+      "url": "https://plantagenetwines.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production",
+        "products",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Plantagenet Wines 公式サイト",
+      "url": "https://plantagenetwines.com/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "founded",
+        "owners",
+        "spec.grapes",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "公式サイトに年齢確認（18歳以上）が出たが回答せず、本文は取得できた。コレクションページ（/collections/…）は429のため取得できず、商品はトップページに載った名称のみ（所属コレクション・限定かどうかは未確認）。『最初の商業ワイナリー』『最古級』『受賞』等の評価・順位の主張は書かず。2000年の購入の売り手は出典に無く書かず。",
+  "updated": "2026-12-24"
+}
