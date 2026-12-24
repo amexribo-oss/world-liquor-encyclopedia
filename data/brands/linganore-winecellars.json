@@ -1,0 +1,76 @@
+{
+  "id": "linganore-winecellars",
+  "name": "リンガノア・ワインセラーズ",
+  "nameEn": "Linganore Winecellars",
+  "kana": "りんがのあ わいんせらーず",
+  "type": "wine",
+  "country": "us",
+  "area": "メリーランド州マウント・エアリー",
+  "summary": "メリーランド州マウント・エアリーの家族経営のワイナリー。公式サイトによると、辛口・甘口のぶどうワインやフルーツワイン、ハチミツのワインを造っている。",
+  "history": "公式サイトのWineryページによると、ジャック・エイレンとルシール・エイレンが1971年に設立し、最初の6エーカーの畑を1972年に植えた。1976年に19世紀の納屋の下半分で醸造所を開き、1977年には最初のヴィンテージを紹介するメリーランド初のワインフェスティバルを開いたと説明している。",
+  "production": "公式サイトによると、敷地は230エーカーで、2000年の時点で畑は40エーカー超になっていた。膜式プレス、温度管理できる発酵タンク、発酵後にワインを清澄する遠心分離機を導入している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "1980年代初めにコーネル大学の育種プログラムの実験品種を試験区画に植えた（具体的な品種名は本文に記載なし）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mountain White",
+      "note": "公式サイトの分類は甘口白"
+    },
+    {
+      "name": "Mountain Red",
+      "note": "公式サイトの分類は甘口赤"
+    },
+    {
+      "name": "Traminette",
+      "note": "公式サイトの分類は甘口白"
+    },
+    {
+      "name": "Steeplechase",
+      "note": "公式サイトの分類は甘口赤"
+    },
+    {
+      "name": "Skipjack",
+      "note": "公式サイトの分類は甘口白"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linganore Winecellars（トップページ）",
+      "publisher": "Linganore Winecellars 公式サイト",
+      "url": "https://www.linganorewines.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "The Winery",
+      "publisher": "Linganore Winecellars 公式サイト",
+      "url": "https://www.linganorewines.com/the-winery/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes",
+        "founded"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Linganore Winecellars 公式サイト",
+      "url": "https://www.linganorewines.com/wines/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "創業年はトップページが「In 1972」、Wineryページが「1971年に設立」「最初の畑は1972年」と食い違うため founded は null（本文は1971年設立と1972年植樹を区別して記載）。ABVは表示なし。ヴィンテージ付き・Sold Out・LIMITED表記の商品、受賞の自称、Berrywine Plantations Inc.（著作権表示のみ）は書かず。",
+  "updated": "2026-12-25"
+}

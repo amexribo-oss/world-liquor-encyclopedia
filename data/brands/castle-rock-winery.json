@@ -1,0 +1,86 @@
+{
+  "id": "castle-rock-winery",
+  "name": "キャッスル・ロック・ワイナリー",
+  "nameEn": "Castle Rock Winery",
+  "kana": "きゃっする ろっく わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "アメリカ（ナパ、ソノマ、ウィラメット・バレー、コロンビア・バレーの醸造所で瓶詰め）",
+  "founded": {
+    "year": 1994,
+    "what": "公式サイトが「since its inception in 1994」と表記する年（創業者の紹介文も同年に創業したとする）"
+  },
+  "summary": "各地の栽培家からブドウを買い付けて造るワイン生産者。公式サイトによると、自社では広大な畑や生産施設を持たず、提携する醸造所で瓶詰めしている。",
+  "history": "公式サイトは「1994年の創業以来」と記し、創業者グレッグ・ポポヴィッチが同年に創業したと紹介している。2020年6月にメーガン・ダニエルズが醸造責任者（Director of Winemaking）に就任した。",
+  "production": "公式サイトによると、約40の栽培家からブドウを買い付け、ナパ・ヴァレー、ソノマ郡、オレゴンのウィラメット・ヴァレー、ワシントンのコロンビア・ヴァレーにある醸造所で瓶詰めする。不動産ローン（real estate mortgages）や設備への投資を抑え、その分をワインの品質と価格に回す経営だと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ワイン名にカリフォルニア、セントラル・コースト、モントレー郡、メンドシーノ郡、ロダイ、ラシアン・リヴァー・ヴァレー、アレキサンダー・ヴァレー、ウィラメット・ヴァレー、コロンビア・ヴァレーの産地名を使う"
+    }
+  ],
+  "products": [
+    {
+      "name": "California Sauvignon Blanc",
+      "note": "ソーヴィニヨン・ブラン。ワイン一覧には2025年産が載っていた"
+    },
+    {
+      "name": "Central Coast Chardonnay",
+      "note": "シャルドネ。ワイン一覧には2025年産が載っていた"
+    },
+    {
+      "name": "California Pinot Noir",
+      "note": "ピノ・ノワール。ワイン一覧には2024年産が載っていた"
+    },
+    {
+      "name": "California Cabernet Sauvignon",
+      "note": "カベルネ・ソーヴィニヨン。ワイン一覧には2024年産が載っていた"
+    },
+    {
+      "name": "California Merlot",
+      "note": "メルロー。ワイン一覧には2024年産が載っていた"
+    },
+    {
+      "name": "Lodi Zinfandel",
+      "note": "ジンファンデル。ワイン一覧には2023年産が載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Castle Rock Winery（トップページ）",
+      "publisher": "Castle Rock Winery 公式サイト",
+      "url": "https://castlerockwinery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Castle Rock Winery 公式サイト",
+      "url": "https://castlerockwinery.com/our-story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Castle Rock Winery 公式サイト",
+      "url": "https://castlerockwinery.com/our-wines",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "本社の所在地は出典に無く、area はぶどうの産地・瓶詰め先を記載（トップページは自らを California wine producer と説明）。ABVは表示なし。受賞・点数・「最大・最も尊敬される」等の自称は書かず。「Dressage」の意味は不明。",
+  "updated": "2026-12-25"
+}

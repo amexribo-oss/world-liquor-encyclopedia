@@ -1,0 +1,83 @@
+{
+  "id": "lacadie-vineyards",
+  "name": "ラカディ・ヴィンヤーズ",
+  "nameEn": "L'Acadie Vineyards",
+  "kana": "らかでぃ ゔぃんやーず",
+  "type": "wine",
+  "country": "ca",
+  "area": "ノバスコシア州ガスペロー（ガスペロー・バレー）",
+  "founded": {
+    "year": 2004,
+    "what": "公式サイトのAboutが、創設者らがノバスコシアに移り「founded」したとする年"
+  },
+  "summary": "ノバスコシア州ガスペロー・バレーのワイナリー。公式サイトによると、有機認証とバイオサイクリック・ヴィーガン認証のスパークリングワインに力を入れている。",
+  "history": "公式サイトによると、創設者らは2004年にノバスコシアへ移ってワイナリーを創設した。地域を代表する品種L'Acadie Blancでスパークリングワインを造ることを目指し、最初の商業リリースは2008年とされる。",
+  "production": "公式サイトによると、畑はガスペロー・バレーの北向きの斜面にある30エーカーで、土壌は水はけのよいシスト（片岩）と砂岩。スパークリングはトラディショナル方式とシャルマ方式で、いずれも自然な二次発酵。ブドウは手摘みで全房圧搾する。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "L'Acadie Blanc（地域を代表する品種として、スパークリングの基礎に選んだと説明）"
+    },
+    {
+      "key": "style",
+      "value": "トラディショナル方式とシャルマ方式のスパークリングワイン"
+    },
+    {
+      "key": "classification",
+      "value": "有機認証（Pro-Certによる認証で、設立当初から）、Biocyclic Vegan Standard認証、Canada Organic"
+    },
+    {
+      "key": "age",
+      "value": "5年間、澱とともに熟成",
+      "product": "Prestige Brut Estate"
+    }
+  ],
+  "products": [
+    {
+      "name": "Prestige Brut Estate",
+      "note": "自社畑産の有機L'Acadie Blanc 100%によるトラディショナル方式のスパークリング。トップページには2019年産が載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "L'Acadie Vineyards（トップページ）",
+      "publisher": "L'Acadie Vineyards 公式サイト",
+      "url": "https://www.lacadievineyards.ca/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "products",
+        "spec.grapes",
+        "spec.age",
+        "spec.classification",
+        "summary"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "L'Acadie Vineyards 公式サイト",
+      "url": "https://lacadievineyards.ca/about-us/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.grapes",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Organic Vegan Wine in Canada",
+      "publisher": "L'Acadie Vineyards 公式サイト",
+      "url": "https://lacadievineyards.ca/organic-vegan-wine-in-canada/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.style",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "ショップのカテゴリページはJS描画で商品名が取れず、商品は1件のみ。『初の有機・初のバイオサイクリック』『受賞』は書かず。創設者の名前・夫婦関係は書かず。",
+  "updated": "2026-12-25"
+}

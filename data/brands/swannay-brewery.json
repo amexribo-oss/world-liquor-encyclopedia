@@ -1,0 +1,99 @@
+{
+  "id": "swannay-brewery",
+  "name": "スワナイ・ブルワリー",
+  "nameEn": "Swannay Brewery",
+  "kana": "すわない ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "スコットランド、オークニー本島北西部スワナイ",
+  "founded": {
+    "year": 2004,
+    "what": "公式サイトが「Est. 2004」と表記し、ロブ・ヒルが始めた年とする"
+  },
+  "abv": {
+    "value": "4.2%",
+    "product": "Scapa Special"
+  },
+  "summary": "スコットランド・オークニー諸島の醸造所。公式サイトによると、島の北西端にあるスワナイ農場の建物で、エール類やラガーを造っている。",
+  "history": "公式サイトによると、創業者のロブ・ヒルは2003年にスワナイ農場を訪れ、その1年後に建物群を買い取って醸造を計画した。最初に造ったビールは今も生産の約3分の1を占めるスキャパ・スペシャルで、設備は中古を調達して始めたと説明している。",
+  "production": "公式サイトによると、ビールは無濾過・無清澄・非加熱殺菌で、缶と5リットルのミニカスクで販売し、樽入りのビールは生きた酵母で自然に炭酸が付く。生産のおよそ4分の1はオークニー島内で売り、残りは英国各地と海外に出荷している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "スティリアン・ドラゴンとウルフ",
+      "product": "Blockship"
+    },
+    {
+      "key": "hops",
+      "value": "シトラとセンテニアル",
+      "product": "Orkney IPA"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過・無清澄・非加熱殺菌"
+    }
+  ],
+  "products": [
+    {
+      "name": "Scapa Special",
+      "abv": "4.2%",
+      "note": "ペールエール。創業時に最初に造ったビールと説明"
+    },
+    {
+      "name": "Dark Munro",
+      "abv": "4.0%",
+      "note": "ダーク・マイルド"
+    },
+    {
+      "name": "Orkney Best",
+      "abv": "3.6%",
+      "note": "ブリティッシュ・ビター"
+    },
+    {
+      "name": "Orkney Tartan",
+      "abv": "3.7%",
+      "note": "スコティッシュ・エール"
+    },
+    {
+      "name": "Orkney IPA",
+      "abv": "4.8%",
+      "note": "IPA"
+    },
+    {
+      "name": "Orkney Blast",
+      "abv": "6.0%",
+      "note": "ストロングエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Swannay Brewery（トップページ）",
+      "publisher": "Swannay Brewery 公式サイト",
+      "url": "https://www.swannaybrewery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "summary",
+        "founded",
+        "abv",
+        "products",
+        "production",
+        "spec.hops",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Swannay Brewery 公式サイト",
+      "url": "https://www.swannaybrewery.com/pages/our-story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production",
+        "summary"
+      ]
+    }
+  ],
+  "note": "創業年はトップページの「Est. 2004」と本文の記述に基づく。ABVは商品別（トップページ表記）。Summer in Winter・Banyan 等の季節・限定の可能性があるもの、クリスマス用の商品は載せず。商品の数は書かず。",
+  "updated": "2026-12-25"
+}

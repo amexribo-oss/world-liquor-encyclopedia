@@ -1,0 +1,43 @@
+{
+  "id": "cooper-mountain-vineyards",
+  "name": "クーパー・マウンテン・ヴィンヤーズ",
+  "nameEn": "Cooper Mountain Vineyards",
+  "kana": "くーぱー まうんてん ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州ビーバートン（ウィラメット・バレー）",
+  "summary": "オレゴン州ウィラメット・バレーのワイナリー。公式サイトは、オーガニックとバイオダイナミックの農法でブドウを育てていると説明している。",
+  "history": "公式サイトによると、ロバート・グロスと妻のコリーンが栽培家として始め、当初はオールド・ヴァインズ・ヴィンヤードのピノ・ノワールとシャルドネのブドウを売っていた。1987年に自社畑のピノ・ノワールで最初のラベルを出した。",
+  "production": "公式サイトによると、1995年にOregon Tilthの有機認証を、1999年にDemeterのバイオダイナミック認証を受けた。畑の管理は有機・バイオダイナミック栽培を前提に、土地を回復させることを重んじる全体的な農法だと説明している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "有機認証（Oregon Tilth、1995年）、バイオダイナミック認証（Demeter、1999年）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cooper Mountain Vineyards（トップページ）",
+      "publisher": "Cooper Mountain Vineyards 公式サイト",
+      "url": "https://www.coopermountainwine.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "People（Our Story）",
+      "publisher": "Cooper Mountain Vineyards 公式サイト",
+      "url": "https://www.coopermountainwine.com/people/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null。ショップページはJS描画で商品名が取れず products なし。ABVなし。ワイン用品種数・ラベル数、受賞は書かず。",
+  "updated": "2026-12-25"
+}
