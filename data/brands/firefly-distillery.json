@@ -1,0 +1,110 @@
+{
+  "id": "firefly-distillery",
+  "name": "ファイアフライ蒸溜所",
+  "nameEn": "Firefly Distillery",
+  "kana": "ふぁいあふらい じょうりゅうじょ",
+  "type": "vodka",
+  "country": "us",
+  "area": "サウスカロライナ州ノースチャールストン",
+  "maker": "Firefly Distillery",
+  "abv": {
+    "value": "70プルーフ",
+    "product": "Firefly Sweet Tea Vodka"
+  },
+  "summary": "サウスカロライナ州ノースチャールストンの蒸溜所。公式サイトによると、スイートティー・ウォッカをはじめ、ウォッカ、ムーンシャイン、ウイスキー、ラムなどを造り、コンサートも開いている。",
+  "history": "公式サイトによると、ジム・アーヴィンとスコット・ニューイットがワイン業界で出会い、2005年にパートナーシップを始めた。公式サイトは、それぞれの夫妻が開拓者になったと書いている。蒸溜所のルーツはワドマロー島にあるとされ、現在の建物は新築だと説明されている。",
+  "production": "公式サイトによると、Firefly Classic Vodka は6回蒸溜で、同社のウォッカのベースになると記されている。",
+  "taste": "公式の商品ページは、Firefly Sweet Tea Vodka を茶葉を使った、南部らしい風味のウォッカと説明している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "6回蒸溜",
+      "product": "Firefly Classic Vodka"
+    },
+    {
+      "key": "ingredients",
+      "value": "茶葉を使用",
+      "product": "Firefly Sweet Tea Vodka"
+    }
+  ],
+  "products": [
+    {
+      "name": "Firefly Sweet Tea Vodka",
+      "abv": "70プルーフ",
+      "note": "茶葉を使ったウォッカ"
+    },
+    {
+      "name": "Firefly Classic Vodka",
+      "abv": "80プルーフ",
+      "note": "6回蒸溜。同社のウォッカのベース"
+    },
+    {
+      "name": "Firefly Sweet Tea Whiskey"
+    },
+    {
+      "name": "Sea Island Spice Rum"
+    },
+    {
+      "name": "White Lightning Moonshine"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Firefly Distillery（トップページ）",
+      "publisher": "Firefly Distillery 公式サイト",
+      "url": "https://www.fireflydistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Firefly Distillery 公式サイト",
+      "url": "https://www.fireflydistillery.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Firefly Signature Spirits",
+      "publisher": "Firefly Distillery 公式サイト",
+      "url": "https://www.fireflydistillery.com/firefly-signature-spirits/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Sweet Tea Vodka",
+      "publisher": "Firefly Distillery 公式サイト",
+      "url": "https://fireflydistillery.com/spirit/sweet-tea-vodka/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Classic Vodka",
+      "publisher": "Firefly Distillery 公式サイト",
+      "url": "https://fireflydistillery.com/spirit/classic-vodka/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "ページ内のフッターに別会社サイトへのリンクがあるが、所有関係は書かれていないため owners は付けず。『world's first Sweet Tea Vodka』などの『初』の主張、受賞、フレーバー商品の数は書かず。スイートティー以外のフレーバーウォッカ・ムーンシャイン・RTDの詳細は未確認。創業年は出典に『創業の年』と明記がないため founded は null。",
+  "updated": "2026-12-24"
+}

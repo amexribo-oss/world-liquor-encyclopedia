@@ -1,0 +1,104 @@
+{
+  "id": "red-oak-brewery",
+  "name": "レッド・オーク・ブルワリー",
+  "nameEn": "Red Oak Brewery",
+  "kana": "れっど おーく ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ノースカロライナ州ウィッツェット",
+  "maker": "Red Oak Brewery",
+  "founded": {
+    "year": 1990,
+    "what": "公式サイトが「Real Beer since 1990」と記す年（Aboutは1990年から営業と説明）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Red Oak Bavarian Amber Lager"
+  },
+  "summary": "ノースカロライナ州ウィッツェットのブルワリー。公式サイトによると、ろ過も低温殺菌もしないラガーを造り、敷地にはラガー・ハウス＆ビアガルテンがある。",
+  "history": "公式サイトのAboutによると、1990年から営業している。創業者の名前は記載されていない。",
+  "production": "公式サイトによると、1516年のバイエルン純粋令に従い、原料は水、大麦麦芽、ホップ、酵母に限る。ビールはろ過・低温殺菌をせず自然炭酸で、通年の3種は7週間以上、ゆっくり低温で寝かせるとされている（ノーブル・ピルスナーは8週間以上）。",
+  "taste": "公式サイトは、同社のラガーを「まろやかで濃い味わいから、きりっとした後味まで」と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、酵母（1516年のバイエルン純粋令に従う）"
+    },
+    {
+      "key": "malt",
+      "value": "ヘリテージ・ミュンヘン麦芽",
+      "product": "Red Oak Bavarian Amber Lager"
+    },
+    {
+      "key": "hops",
+      "value": "ノーブル・シュパルト",
+      "product": "Red Oak Bavarian Amber Lager"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然炭酸、ろ過・低温殺菌なし、7週間以上低温で熟成",
+      "product": "Red Oak Bavarian Amber Lager"
+    }
+  ],
+  "products": [
+    {
+      "name": "Red Oak Bavarian Amber Lager",
+      "abv": "5%",
+      "note": "ヘリテージ・ミュンヘン麦芽とノーブル・シュパルトを使い、7週間以上低温で熟成"
+    },
+    {
+      "name": "Hummin' Bird Golden Light Lager",
+      "abv": "4.5%",
+      "note": "バイエルン産の麦芽4種、ノーブル・テトナンのホップ"
+    },
+    {
+      "name": "Red Oak Noble Pilsner",
+      "abv": "4.9%",
+      "note": "バーク種の麦芽、テトナンガーとハラタウ・ミッテルフリューのホップ。8週間以上低温で熟成"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Red Oak Brewery（トップページ）",
+      "publisher": "Red Oak Brewery 公式サイト",
+      "url": "http://www.redoakbrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Red Oak Brewery 公式サイト",
+      "url": "https://redoakbrewery.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Red Oak Brewery 公式サイト",
+      "url": "https://redoakbrewery.com/beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "トップページと About に『America's Largest Lager-Only Brewery』『North Carolina's oldest brewery』の自称があるが書かず。『品質と健康を保証』の表現も書かず。季節のボック・オクトーバーフェストは載せない。ビール一覧ページに Oktoberfest の熟成週数（10+/12+）やBig Oak のホップ表記に食い違いがあるため、それらの商品は載せていない。",
+  "updated": "2026-12-24"
+}

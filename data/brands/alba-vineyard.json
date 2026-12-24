@@ -1,0 +1,74 @@
+{
+  "id": "alba-vineyard",
+  "name": "アルバ・ヴィンヤード",
+  "nameEn": "Alba Vineyard",
+  "kana": "あるば ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "ニュージャージー州ウォーレン郡ミルフォード",
+  "maker": "Alba Vineyard",
+  "founded": {
+    "year": 1982,
+    "what": "ワイナリーが開業した年（公式サイトの記述。1997年に現在の所有者の家族が購入）"
+  },
+  "summary": "ニュージャージー州ウォーレン郡のワイナリー。公式サイトによると、シャルコ家が所有・運営する農場で、ムスコネトコン・ヴァレーの石灰質土壌の斜面にブドウを植えている。",
+  "history": "公式サイトによると、1982年にワイナリーが開業し、1988年にウォーレン・ヒルズAVAがこの敷地を囲んで設けられた。元のワイナリーが破産した後、1997年にトム・シャルコが土地を購入し、いまは息子のニックとトムが運営している。",
+  "production": "公式サイトによると、1998〜2008年に元の畑を抜き、石灰岩と花崗岩の土壌の斜面に、高密植のヴィニフェラを植え替えた。現在の区画は1エーカーあたり2,400本で、果実はすべて夜間に手摘みされ、新しい醸造所は2016年の収穫に向けて完成した。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ウォーレン・ヒルズAVA（1988年に設定）"
+    },
+    {
+      "key": "grapes",
+      "value": "主な品種はピノ・ノワール、シャルドネ、リースリング、カベルネ・フラン。ゲヴュルツトラミネール、ピノ・グリ、メルローは小区画、トラミネットとシャンボールサンも一部に植える"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1997,
+      "what": "元のワイナリーの破産後、トム・シャルコが家族とともに土地を購入した"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alba Vineyard（トップページ）",
+      "publisher": "Alba Vineyard 公式サイト",
+      "url": "http://www.albavineyard.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Alba Vineyard 公式サイト",
+      "url": "https://www.albavineyard.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "owners",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Alba Vineyard 公式サイト",
+      "url": "https://www.albavineyard.com/vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "トップページは評論家の引用（Jancis Robinson、Hugh Johnson）、About はワインメーカーの経歴、Vineyards は『東海岸で初』の記述があるが評価・順位として書かず。個別のワイン名・度数は未確認のため products は空。トップページの営業時間は表記が一致せず使わず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "brotherhood-winery",
+  "name": "ブラザーフッド・ワイナリー",
+  "nameEn": "Brotherhood Winery",
+  "kana": "ぶらざーふっど わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ニューヨーク州ワシントンビル",
+  "maker": "Brotherhood Winery",
+  "founded": {
+    "year": 1839,
+    "what": "ジョン・ジャックスが「Blooming Grove Winery」名義で商業ヴィンテージを出した年（公式サイトは「Since 1839」と記す）"
+  },
+  "summary": "ニューヨーク州ワシントンビルのワイナリー。公式サイトによると、ハドソン・ヴァレーで1839年から続き、19世紀後半に手で掘られたセラーには200を超えるオーク樽が収められている。",
+  "history": "公式サイトの年表によると、1824年にジョン・ジャックスが店の裏庭で在来種のブドウを育て始め、1839年に商業ヴィンテージを出した。1886年にニューヨークの酒商エマーソン家が買い取って Brotherhood Wine Company と改称し、禁酒法の時期は薬用・聖餐用のワインを造った。",
+  "production": "公式サイトによると、セラーは19世紀後半に手で掘られ、200を超えるオーク樽が収められている。年表は、エマーソン家の時代に伝統的な瓶内発酵法のシャンパンを造っていたと記している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "オーク樽（セラーに200超）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Brotherhood",
+      "note": "公式のオンライン店舗では、赤・白・スパークリング・スイート＆スペシャルティ・ロゼのコレクションに分かれている"
+    },
+    {
+      "name": "Casas Patronales",
+      "note": "赤と白のコレクション"
+    },
+    {
+      "name": "World Wines",
+      "note": "赤・白・スパークリング・ロゼのコレクション"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1886,
+      "what": "最後に残ったジャックス兄弟のチャールズが、ニューヨークの酒商 J. M. エマーソン＆サンにワイナリーと畑を売却した"
+    },
+    {
+      "year": 1987,
+      "what": "ワインメーカーのセサル・バエサを含む地元の実業家たちの共同出資が、ワイナリーを買い取った"
+    },
+    {
+      "year": 2005,
+      "what": "セサル・バエサが、ルイス・チャドウィックとパブロ・カストロの家族と新たな共同事業を組んだ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brotherhood Winery（トップページ）",
+      "publisher": "Brotherhood Winery 公式サイト",
+      "url": "https://brotherhood-winery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Brotherhood Winery 公式サイト",
+      "url": "https://brotherhood-winery.com/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "owners"
+      ]
+    }
+  ],
+  "note": "公式サイトの年表は『America's Oldest Winery』の呼称について事実関係が争われている旨を注記しており、この表現と『premium』『award-winning』等の自称・評価は書かず。ブドウ品種は画像説明にしか出ないため載せず。商品は公式店舗のコレクション名で、個別のワイン名・度数は未確認。1960年代以降の所有者（ファレル家）の変遷は owners に入れていない。",
+  "updated": "2026-12-24"
+}

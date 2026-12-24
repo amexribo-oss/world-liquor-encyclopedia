@@ -1,0 +1,113 @@
+{
+  "id": "barrel-house-distilling",
+  "name": "バレル・ハウス蒸溜所",
+  "nameEn": "Barrel House Distilling Co.",
+  "kana": "ばれる はうす じょうりゅうじょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ケンタッキー州レキシントン",
+  "maker": "Barrel House Distilling Co",
+  "founded": {
+    "year": 2006,
+    "what": "創業者の2人がこの事業に取りかかった年（公式サイトは「2006年の冬」と記す）"
+  },
+  "abv": {
+    "value": "90プルーフ",
+    "product": "Barrel House Select"
+  },
+  "summary": "ケンタッキー州レキシントンのクラフト蒸溜所。公式サイトによると、旧ペッパー蒸溜所の熟成庫（バレルリング・ハウス）の中にあり、バーボン、ライ、ウォッカ、ラムなどを造っている。",
+  "history": "公式サイトによると、ジェフ・ワイズマンとピート・ライト博士が所有・運営し、2006年の冬にこの事業に取りかかった。Pure Blue Vodka は2008年12月に発売されたと記されている。",
+  "production": "公式サイトによると、RockCastle Bourbon は地元ケンタッキー産のコーンと小麦で手作りされ、名は石灰質に富む山の湧き水がある郡にちなむ。Barrel House Select は樽詰め120プルーフのものをアパラチアの山の湧き水で90プルーフに調整している。",
+  "taste": "公式の商品ページは、RockCastle Kentucky Straight Bourbon Whiskey をトフィー、キャラメル、バニラの香りがする、なめらかで甘いバーボンと紹介している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "コーン、ライ麦、大麦麦芽（ライ麦比率の高い配合）",
+      "product": "Barrel House Select"
+    },
+    {
+      "key": "cask",
+      "value": "No.4 チャー樽",
+      "product": "Barrel House Select"
+    },
+    {
+      "key": "ingredients",
+      "value": "コーン100%",
+      "product": "Pure Blue Vodka"
+    },
+    {
+      "key": "age",
+      "value": "4年（一度使用済みのバーボン樽）",
+      "product": "Oak Rum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Barrel House Select",
+      "abv": "90プルーフ",
+      "cask": "No.4 チャー樽",
+      "note": "3樽を選んでブレンドし、アパラチアの山の湧き水で調整。公式の商品ページは通年販売と記す"
+    },
+    {
+      "name": "RockCastle Kentucky Straight Bourbon Whiskey",
+      "note": "スモールバッチ。ケンタッキー産のコーンと小麦で造る"
+    },
+    {
+      "name": "Pure Blue Vodka",
+      "note": "コーン100%で、石灰質に富むケンタッキーの山の湧き水で割る"
+    },
+    {
+      "name": "Oak Rum",
+      "age": "4年",
+      "cask": "一度使用済みのバーボン樽"
+    },
+    {
+      "name": "Devil John Moonshine",
+      "note": "公式サイトはデビル・ジョン・ライト（Devil John Wright）にちなむ商品と説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Barrel House Distilling Co（トップページ）",
+      "publisher": "Barrel House Distilling Co 公式サイト",
+      "url": "https://www.barrelhousedistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Barrel House Distilling Co 公式サイト",
+      "url": "https://barrelhousedistillery.com/lexington-distillery-district-barrel-house-distilling-co-about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Barrel House Distilling Co 公式サイト",
+      "url": "https://barrelhousedistillery.com/lexington-distillery-district-barrel-house-distilling-co-products",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.mashbill",
+        "spec.cask",
+        "spec.ingredients",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認の案内（21歳以上）が出たが回答せず、本文は取得できた。公式サイトの商品ページに度数の表示はプルーフのみ（Barrel House Select の90プルーフ以外は未記載）。『受賞』表記のあるラムの記述は書かず。創業年は『事業に取りかかった年』として記載。",
+  "updated": "2026-12-24"
+}

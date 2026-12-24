@@ -1,0 +1,108 @@
+{
+  "id": "dark-horse-brewing",
+  "name": "ダーク・ホース・ブルーイング",
+  "nameEn": "Dark Horse Brewing Company",
+  "kana": "だーく ほーす ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ミシガン州マーシャル",
+  "maker": "Dark Horse Brewing Co.",
+  "founded": {
+    "year": 1997,
+    "what": "公式サイトが「opened in 1997」と記す年"
+  },
+  "abv": {
+    "value": "6.5%",
+    "product": "Crooked Tree IPA"
+  },
+  "summary": "ミシガン州マーシャルのブルワリー。公式サイトによると、クラフトブルワリーのほか小さな蒸溜所と、食事のできる Commons Market and Taproom などを併設している。",
+  "history": "公式サイトによると、1997年に開業した。マネージング・パートナーはチャック・マスカリ・ジュニアで、Dark Horse、ROAK、Brew Detroit、Altes、Great America を同社のブランド群として挙げている。",
+  "production": "公式サイトによると、Hazy Crooked Tree IPA はオーツ麦と小麦を使い、ダブル・ドライホップで仕上げる。Raspberry Ale は発酵の終盤に本物のラズベリーを加えるという。",
+  "taste": "公式の商品ページは、Crooked Tree IPA を松と柑橘の香りがあり、辛口で切れのよい後味のIPAと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Crooked Tree IPA"
+    },
+    {
+      "key": "ingredients",
+      "value": "オーツ麦と小麦を使用、ダブル・ドライホップ",
+      "product": "Hazy Crooked Tree IPA"
+    },
+    {
+      "key": "yeast",
+      "value": "ベルギーの伝統にならった酵母株",
+      "product": "Amber Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Crooked Tree IPA",
+      "abv": "6.5%",
+      "note": "ドライホップを強く効かせたIPA"
+    },
+    {
+      "name": "Hazy Crooked Tree IPA",
+      "abv": "7%",
+      "note": "ニューイングランド・スタイルのヘイジーIPA"
+    },
+    {
+      "name": "Raspberry Ale",
+      "abv": "5%",
+      "note": "発酵の終盤に本物のラズベリーを加える"
+    },
+    {
+      "name": "Amber Ale",
+      "abv": "5.5%",
+      "note": "ベルギーの伝統にならった酵母株を使う"
+    },
+    {
+      "name": "Boffo Brown Ale",
+      "abv": "7%",
+      "note": "アメリカン・ブラウンエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dark Horse Brewing Co.（トップページ）",
+      "publisher": "Dark Horse Brewing Co. 公式サイト",
+      "url": "https://www.darkhorsebrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Dark Horse Brewing Co. 公式サイト",
+      "url": "https://www.darkhorsebrewery.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Dark Horse（ビール一覧）",
+      "publisher": "Dark Horse Brewing Co. 公式サイト",
+      "url": "https://www.darkhorsebrewery.com/dark-horse",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "『award-winning』『独立系の数少ない〜』『メダル』などの評価・自称は書かず。季節・限定（Pineapple Tree、Russian Imperial Stout、BBA など）は載せない。トップページには売買・イベントの価格表示があるが使わず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "great-lakes-distillery",
+  "name": "グレート・レークス蒸溜所",
+  "nameEn": "Great Lakes Distillery",
+  "kana": "ぐれーと れーくす じょうりゅうじょ",
+  "type": "gin",
+  "country": "us",
+  "area": "ウィスコンシン州ミルウォーキー",
+  "maker": "Great Lakes Distillery",
+  "founded": {
+    "year": 2004,
+    "what": "ガイ・レホルストが蒸溜所を創業した年（公式サイトの記述）"
+  },
+  "abv": {
+    "value": "44%",
+    "product": "Rehorst Gin"
+  },
+  "summary": "ウィスコンシン州ミルウォーキーの蒸溜所。公式サイトによると、ウォッカ、ジン、ウイスキー、ラム、ブランデー、リキュール、アブサンなどを造り、ミルウォーキーとウェスト・アリスにテイスティングルームがある。",
+  "history": "公式サイトによると、2004年にガイ・レホルスト（Guy Rehorst）が創業した。ミルウォーキーを拠点とする。",
+  "production": "公式サイトによると、小ロット用の銅製の蒸溜器2基を使い、原料は地元の農家から調達している。ウイスキーの Still & Oak シリーズにはウィスコンシン産の穀物を使うと記されている。",
+  "publicNote": "ウイスキー（Still & Oak）やラム、ブランデーなども造る蒸溜所です。この項目ではジンを代表の商品として分類しています。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "小ロット用の銅製の蒸溜器2基"
+    },
+    {
+      "key": "botanicals",
+      "value": "9種（スイートバジルとウィスコンシン産ジンセンを含む）",
+      "product": "Rehorst Gin"
+    },
+    {
+      "key": "mashbill",
+      "value": "コーン67%・麦芽22%・ライ麦11%（ウィスコンシン産穀物）",
+      "product": "Still & Oak Straight Bourbon Whiskey"
+    },
+    {
+      "key": "cask",
+      "value": "新品の内面を焼いた53ガロン樽",
+      "product": "Still & Oak Straight Bourbon Whiskey"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rehorst Gin",
+      "abv": "44%",
+      "note": "9種のボタニカルを使う。公式サイトはニュー・アメリカン・スタイルのジンと説明"
+    },
+    {
+      "name": "Rehorst Barrel Aged Gin",
+      "abv": "47%",
+      "note": "オーク樽で熟成したジン"
+    },
+    {
+      "name": "Still & Oak Straight Bourbon Whiskey",
+      "abv": "43%",
+      "cask": "新品の内面を焼いた53ガロン樽",
+      "note": "コーン67%・麦芽22%・ライ麦11%"
+    },
+    {
+      "name": "Still & Oak Straight Rye Whiskey",
+      "abv": "45%",
+      "cask": "新品の内面を焼いた53ガロン樽",
+      "note": "ライ麦100%（麦芽化80%・非麦芽化20%）"
+    },
+    {
+      "name": "Still & Oak Bottled-In-Bond Straight Bourbon Whiskey",
+      "abv": "50%",
+      "age": "4年以上",
+      "note": "ボトルド・イン・ボンドの規則で造る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Great Lakes Distillery & Tasting Room（トップページ）",
+      "publisher": "Great Lakes Distillery 公式サイト",
+      "url": "https://www.greatlakesdistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Great Lakes Distillery 公式サイト",
+      "url": "https://www.greatlakesdistillery.com/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Gin",
+      "publisher": "Great Lakes Distillery 公式サイト",
+      "url": "https://www.greatlakesdistillery.com/gin/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Whiskey",
+      "publisher": "Great Lakes Distillery 公式サイト",
+      "url": "https://www.greatlakesdistillery.com/whiskey/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.mashbill",
+        "spec.cask",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（21歳以上）の表示が出たが回答せず、本文は取得できた。ウォッカ・ジン・ウイスキーなど複数の酒を造る蒸溜所で、分類はジンページの記述が最も具体的なため gin としたが、ウイスキーも主要な製品。『first distillery to open since Prohibition』『best gin for G&T』『Double Gold』等の順位・受賞の自称は書かず。Orchard Gins・Holiday Gin・Repeal Reserve など限定・季節品は載せない。",
+  "updated": "2026-12-24"
+}
