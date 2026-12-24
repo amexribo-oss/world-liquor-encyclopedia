@@ -1,0 +1,127 @@
+{
+  "id": "chateau-cana",
+  "name": "シャトー・カナ",
+  "nameEn": "Château Cana",
+  "kana": "しゃとー かな",
+  "type": "wine",
+  "country": "lb",
+  "area": "レバノン山地ブムドゥーン（ラス・エル・ハーフ）",
+  "maker": "Château Cana",
+  "founded": {
+    "year": 2001,
+    "what": "公式サイトの「ファミリー経営のワイナリー、2001年から」という表記"
+  },
+  "summary": "レバノン山地のブムドゥーンにあるワイナリー。公式サイトは「ファミリー経営のワイナリー」と表記し、元歯科医でワインメーカーのファディ・ジェルジェス博士の名を挙げている。以前の名称は Clos de Cana。",
+  "history": "公式サイトによると、家族は内戦後に放棄されていた土地を立て直し、近隣の村々と協力してブドウ栽培を進めた。ファディ・ジェルジェス博士は元歯科医のワインメーカーで、娘のジョアナ・ジェルジェスが三代目として2018年に加わったと説明している。",
+  "production": "公式サイトによると、畑は標高約900mで、カベルネ・ソーヴィニヨン60%、サバギエ30%、シャルドネ10%を植えている。畑は主に砂利質の丘の上にあり、雨水を逃がすためにテラス状に植えているという。熟成は、ワインによって新樽または使用済みの樽で6〜18か月と、ワインリストに書かれている。",
+  "taste": "公式サイトのワインリストは、Le Château を色が濃くなめらかな味わいと、Pinot Noir を軽め〜中程度の飲み口で赤いチェリーや赤い果実の香りと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "畑の植栽はカベルネ・ソーヴィニヨン60%、サバギエ（地元品種）30%、シャルドネ10%"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、シラー",
+      "product": "Le Château"
+    },
+    {
+      "key": "grapes",
+      "value": "サバギエ100%",
+      "product": "Jardin Secret"
+    },
+    {
+      "key": "cask",
+      "value": "新樽で18か月",
+      "product": "Le Château"
+    },
+    {
+      "key": "cask",
+      "value": "使用済みの樽で18か月",
+      "product": "Mariage de Cana"
+    },
+    {
+      "key": "cask",
+      "value": "使用済みの樽で6か月",
+      "product": "Jardin Secret"
+    },
+    {
+      "key": "cask",
+      "value": "使用済みの樽で6か月",
+      "product": "Pinot Noir"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸留、テラコッタの壺で熟成",
+      "product": "Arak Soukara"
+    }
+  ],
+  "products": [
+    {
+      "name": "Le Château",
+      "note": "カベルネ・ソーヴィニヨン、メルロー、シラーの赤。新樽で18か月熟成と説明されている"
+    },
+    {
+      "name": "Mariage de Cana",
+      "note": "シンソー、カベルネ・ソーヴィニヨン、シラーの赤。使用済みの樽で18か月熟成。名前は南レバノンのカナの婚礼にちなむと説明されている"
+    },
+    {
+      "name": "Jardin Secret",
+      "note": "サバギエ100%の赤。使用済みの樽で6か月熟成"
+    },
+    {
+      "name": "Pinot Noir",
+      "note": "使用済みの樽で6か月熟成。軽め〜中程度の飲み口と説明されている"
+    },
+    {
+      "name": "Les Cabires Rouge",
+      "note": "カベルネ・ソーヴィニヨン、グルナッシュ、シラー、シンソーの赤"
+    },
+    {
+      "name": "Arak Soukara",
+      "note": "ブドウとアニスから作るレバノンのスピリッツ。3回蒸留し、テラコッタの壺で熟成と説明されている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story（トップページ）",
+      "publisher": "Château Cana 公式サイト",
+      "url": "https://www.chateaucana.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "The Winery",
+      "publisher": "Château Cana 公式サイト",
+      "url": "https://www.chateaucana.com/the-winery-1",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Wine & Spirits",
+      "publisher": "Château Cana 公式サイト",
+      "url": "https://www.chateaucana.com/thewinelist",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "公式サイトはSquarespaceで本文取得可、年齢確認なし。メニュー名とURLの不一致（/eat-tremont等）はテンプレの名残。創業年は『Since 2001』の表記を採用し、設立の出来事とは断定せず。限定生産と書かれた Sélection Spéciale・Comète Rouge、ヴィンテージ限定の Les Cabires Rosé/Blanc は載せず。ワインリストの価格・『旗艦』表現は書かず。ABVは出典に無し。『Sinsault』はCinsaultの意（シンソー）。",
+  "updated": "2026-12-24"
+}

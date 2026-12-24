@@ -1,0 +1,106 @@
+{
+  "id": "les-vignes-du-marje",
+  "name": "レ・ヴィーニュ・デュ・マルジェ",
+  "nameEn": "Les Vignes du Marje",
+  "kana": "れ ゔぃーにゅ でゅ まるじぇ",
+  "type": "wine",
+  "country": "lb",
+  "area": "南レバノン、ジュデイデット・マルジャユン",
+  "maker": "Les Vignes du Marje",
+  "founded": {
+    "year": 2010,
+    "what": "ブドウ畑の栽培開始（公式サイトに「2010年から栽培」とある）"
+  },
+  "summary": "南レバノンのジュデイデット・マルジャユンにあるワイナリー。公式サイトによると、ブドウ畑は2010年から栽培され、現在のワイナリーは2021年に完成した。ワインのほか、アラク、ジン、ウォッカ、リモンチェッロも扱っている。",
+  "history": "公式サイトは、ワイナリーを「長年の夢」の実現と説明している。アラクづくりについては、運営者の祖父が現在ワイナリーのある土地で蒸留していたことを受け継ぐと説明している。",
+  "production": "公式サイトによると、アラクは4回蒸留すると説明している。ワインは赤・白・ロゼのブレンドで、品種はワインページに挙げられている。ワイナリーにはレストランも併設されている。",
+  "taste": "公式サイトのワインページは、赤のブレンドをフルボディで果実味豊か、白のブレンドを香り高く酸のバランスがとれた味わいと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シラー、カベルネ・ソーヴィニヨン、メルロー",
+      "product": "Couvent de M"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、シラー",
+      "product": "Le Vin du Marje（赤のブレンド）"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン、ヴィオニエ、ミュスカ・ブラン・ア・プティ・グラン",
+      "product": "Le Vin du Marje（白のブレンド）"
+    },
+    {
+      "key": "distillation",
+      "value": "4回蒸留",
+      "product": "Arak"
+    }
+  ],
+  "products": [
+    {
+      "name": "Le Vin du Marje（Rouge・Blanc・Rosé）",
+      "note": "赤・白・ロゼのワイン。赤はカベルネ・ソーヴィニヨンとシラー、白はソーヴィニヨン・ブラン、ヴィオニエ、ミュスカ・ブラン・ア・プティ・グランのブレンドと説明されている"
+    },
+    {
+      "name": "Couvent de M",
+      "note": "赤。シラー、カベルネ・ソーヴィニヨン、メルローのブレンドと説明されている"
+    },
+    {
+      "name": "Arak",
+      "note": "4回蒸留すると公式サイトが説明している"
+    },
+    {
+      "name": "Marj-in",
+      "note": "公式サイトが「バスタブ・ジン」と呼ぶジン"
+    },
+    {
+      "name": "Marj-ka",
+      "note": "グルテンフリーと説明されているウォッカ"
+    },
+    {
+      "name": "Jdeida Rocks Limoncello",
+      "note": "マルジャユンのレモンから作るリモンチェッロと説明されている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Les Vignes du Marje（トップページ）",
+      "publisher": "Les Vignes du Marje 公式サイト",
+      "url": "https://lesvignesdumarje.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Les Vignes du Marje 公式サイト",
+      "url": "https://lesvignesdumarje.com/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Les Vignes du Marje 公式サイト",
+      "url": "https://lesvignesdumarje.com/wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なし。本文は取得できたが、ダミー画像（dummy.png）などWordPressの名残あり。受賞・評価点、『フラッグシップ』『Premier and Grand Cru』は書かず。Le Rouge du Marje は『限定リリース』のため除外。ヴィンテージ付きの商品ページ（2013〜2020）は載せず。ABV・創業年（ブドウ栽培開始の2010年のみ）。ページのフッターは©2018。",
+  "updated": "2026-12-24"
+}

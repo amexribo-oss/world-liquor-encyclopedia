@@ -1,0 +1,102 @@
+{
+  "id": "coteaux-du-liban",
+  "name": "コトー・デュ・リバン",
+  "nameEn": "Coteaux du Liban",
+  "kana": "ことー でゅ りばん",
+  "type": "wine",
+  "country": "lb",
+  "area": "ベカー高原（所在地はザハレ）",
+  "maker": "Libancave T&I SARL",
+  "founded": {
+    "year": 1999,
+    "what": "ニコラ・アブー＝ハテルによる創業（公式サイトの説明）"
+  },
+  "summary": "レバノンのベカー高原にあるワイナリー。公式サイトによると、1999年にブルゴーニュで学んだニコラ・アブー＝ハテルが創業し、自社畑のブドウだけでワインを造る。",
+  "history": "公式サイトによると、ブルゴーニュとローヌで経験を積んだニコラ・アブー＝ハテルが1999年に創業し、2009年に亡くなった。その後は妻のルーラ（ゼネラルマネージャー、2009年から）が引き継ぎ、2019年からはブルゴーニュで学んだローランとタマラがワインづくりに加わった。",
+  "production": "公式サイトによると、ブドウはベカー高原の自社畑（22ヘクタール）のものだけを使う。介入を最小限にして手摘みし、天然酵母で発酵させ、熟成は主にコンクリートタンク、オーク樽は控えめに使うと説明している。赤はコンクリートタンク、白とロゼはステンレスタンクで発酵させる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ザハレ（標高1,300m）の畑はオベイデ、シャルドネ、カベルネ・ソーヴィニヨン"
+    },
+    {
+      "key": "yeast",
+      "value": "天然酵母（公式サイトの説明）"
+    },
+    {
+      "key": "fermentation",
+      "value": "赤はコンクリートタンク、白とロゼはステンレスタンク"
+    },
+    {
+      "key": "cask",
+      "value": "熟成は主にコンクリートタンクで、オーク樽は控えめに使用（公式サイトの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rouge Passion",
+      "note": "赤のワイン。公式サイトのワイン一覧に載る"
+    },
+    {
+      "name": "Blanc Finesse",
+      "note": "白のワイン。公式サイトのワイン一覧に載る"
+    },
+    {
+      "name": "Rosé Désir",
+      "note": "ロゼのワイン。公式サイトのワイン一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Coteaux du Liban 公式サイト",
+      "url": "https://www.coteauxduliban.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "production",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Terroir",
+      "publisher": "Coteaux du Liban 公式サイト",
+      "url": "https://www.coteauxduliban.com/terroir",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Coteaux du Liban 公式サイト",
+      "url": "https://www.coteauxduliban.com/wines",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Coteaux du Liban（トップページ）",
+      "publisher": "Coteaux du Liban 公式サイト",
+      "url": "https://www.coteauxduliban.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded"
+      ]
+    }
+  ],
+  "note": "Google Sites製の公式サイトで本文取得可、年齢確認なし。Social のリンクがgoogle.com/urlのラッパー経由なだけで不審な転送は無し。Château は『特別な年のみ』、Viognier・Syrah等は Sélection（限定版）区分のため products から除外。『レバノン初の女性ワイナリー運営者』等の自己主張は書かず。ABV・味わいは出典に無し。標高は畑ごとの値（ザハレ1,300m）のみ採用し、トップページの『平均1,100m』は書かず。",
+  "updated": "2026-12-24"
+}

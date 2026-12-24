@@ -1,0 +1,93 @@
+{
+  "id": "chateau-belle-vue",
+  "name": "シャトー・ベル＝ヴュー",
+  "nameEn": "Château Belle-Vue",
+  "kana": "しゃとー べるゔゅー",
+  "type": "wine",
+  "country": "lb",
+  "area": "レバノン山地ブムドゥーン",
+  "maker": "Château Belle-Vue",
+  "founded": {
+    "year": 2000,
+    "what": "最初の新しいブドウの木を植えた年（2000年4月、公式サイトの説明）"
+  },
+  "summary": "レバノン山地のブムドゥーンにあるワイナリー。公式サイトによると、ジルとナジが1999年にロンドンから移り、2000年に新しいブドウの木を植えて、段々畑のブドウ園を再興した。",
+  "history": "公式サイトによると、村のブドウ畑は1982年に戦争で放棄され、その約17年後に村出身の人が戻って再興に取り組んだ。ナジとジルは1999年に4人の子どもとロンドンからブムドゥーンへ移り、2000年4月に古い石垣のそばで新しいブドウの木を植えたという。",
+  "production": "公式サイトは、段々畑のブドウ畑60エーカーを有機的・持続可能で介入を抑えて栽培し、年に約25,000本を造ると説明している。畑の標高は950〜1250m。ワインメーカーのダイアナ・サラメは、すべてのヴィンテージを天然酵母で発酵させる。",
+  "taste": "公式サイトのワイン一覧は、La Renaissance を暗い赤い果実とココア、Petit Geste を白い花・柑橘・トロピカルフルーツ・アニスと記述している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "メルロー55〜65%・カベルネ・ソーヴィニヨン35〜45%（ヴィンテージによって配合が異なる）",
+      "product": "La Renaissance"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・フランとシラーが中心で、カベルネ・ソーヴィニヨン、ヴィンテージによってはメルローも加わる",
+      "product": "Le Chateau"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン60〜75%・ヴィオニエ25〜40%（ヴィンテージによって配合が異なる）",
+      "product": "Petit Geste"
+    },
+    {
+      "key": "yeast",
+      "value": "すべてのヴィンテージを天然酵母で発酵（公式サイトの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Renaissance",
+      "note": "赤。ヴィンテージ一覧では、メルローとカベルネ・ソーヴィニヨンのブレンド"
+    },
+    {
+      "name": "Le Chateau",
+      "note": "赤。ヴィンテージ一覧では、カベルネ・フランとシラーを中心にしたブレンド"
+    },
+    {
+      "name": "Petit Geste",
+      "note": "白。ヴィンテージ一覧では、ソーヴィニヨン・ブランとヴィオニエのブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Château Belle-Vue 公式サイト",
+      "url": "https://chateaubelle-vue.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Château Belle-Vue（トップページ）",
+      "publisher": "Château Belle-Vue 公式サイト",
+      "url": "https://chateaubelle-vue.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Château Belle-Vue 公式サイト",
+      "url": "https://chateaubelle-vue.com/wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは21歳以上の年齢確認ポップアップが出るが回答せず、本文は取得できた。ワイン一覧は過去ヴィンテージ（library wines）中心なので、ヴィンテージごとのABV（13〜15%）は銘柄としては載せず。標高950〜1250mはトップページ、畑60エーカー・約25,000本は Our Story から。EUショップは第三者サイトで出典にせず。",
+  "updated": "2026-12-24"
+}
