@@ -1,0 +1,82 @@
+{
+  "id": "alira",
+  "name": "アリラ",
+  "nameEn": "Alira",
+  "kana": "ありら",
+  "type": "wine",
+  "country": "ro",
+  "area": "ドブロジャ地方、アリマン（Aliman）とラソヴァ（Rasova）の間、旧ドナウ川沿いの丘",
+  "summary": "ルーマニア・ドブロジャ地方のワイナリー。公式サイトによると、旧ドナウ川沿いの丘にあるブティック・ワイナリー。",
+  "history": "公式サイトによると、実業家のカール・ハウプトマン博士がルーマニアで良質な畑を持ちたいと考えて始めた。最初に試した土地は塩分が強すぎ、フランス人の醸造学者マルク・ドヴォルキンがアリマン一帯の日当たりのよい丘に気づいた。当時は畑がトウモロコシ畑で、フランスの研究所に送った土壌分析も選定を裏づけたとする。社名はアリマンとラソヴァの2つの地名を合わせたもの。",
+  "production": "公式サイトによると、自然への敬意と量より質を重んじ、土壌の詳しい分析をもとに畑を選び、一部のワインは手作業で選んだブドウを使う。",
+  "publicNote": "公式サイトのページによって創業の年が2006年と2007年に分かれているため、創業年は載せていません。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "公式サイトの沿革に挙がるワインの品種は、メルロー、カベルネ・ソーヴィニヨン、フェテアスカ・ネアグラ、ソーヴィニヨン・ブラン"
+    }
+  ],
+  "products": [
+    {
+      "name": "Merlot",
+      "note": "公式サイトの沿革が2009年のワインとして挙げる"
+    },
+    {
+      "name": "Cabernet Sauvignon",
+      "note": "沿革が2010年のワインとして挙げる。ボルドーに着想を得たスタイルと説明"
+    },
+    {
+      "name": "Fetească Neagră",
+      "note": "沿革が2011年のワインとして挙げる。手作業で選んだブドウを使うと説明"
+    },
+    {
+      "name": "Grand Vin",
+      "note": "沿革が2011年のワインとして挙げる。ボルドーの最上級ワインの伝統に着想を得たと説明"
+    },
+    {
+      "name": "Sauvignon Blanc",
+      "note": "沿革が2016年のワインとして挙げる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alira（トップページ）",
+      "publisher": "Alira 公式サイト",
+      "url": "http://www.alira.ro/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Povestea Alira（アリラの物語）",
+      "publisher": "Alira 公式サイト",
+      "url": "https://www.alira.ro/povestea-alira/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "products",
+        "spec.grapes",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Podgorie & Terroir（ブドウ畑とテロワール）",
+      "publisher": "Alira 公式サイト",
+      "url": "https://www.alira.ro/podgorie-terroir/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年はトップページの年表（2006年にプロジェクト開始）と物語ページ（2007年に設立）で食い違うため null。会社名は『Alira Vinul』『Alira』の表記があり確定できず maker は null。商品名は沿革に挙がるワインの種類で、ABVや商品ページは確認できず。ヴィンテージ名の画像ファイル名は使わず。",
+  "updated": "2026-12-24"
+}

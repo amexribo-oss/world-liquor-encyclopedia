@@ -1,0 +1,115 @@
+{
+  "id": "podrum-lukic",
+  "name": "ポドルム・ルキッチ",
+  "nameEn": "Podrum Lukić",
+  "nameLocal": "Podrum Lukić",
+  "kana": "ぽどるむ るきっち",
+  "type": "rakija",
+  "country": "rs",
+  "area": "ババイッチ村（Babajić、リグ（Ljig）近郊）",
+  "abv": {
+    "value": "41%",
+    "product": "Rakija DEKADA"
+  },
+  "summary": "セルビアのババイッチ村にある、ラキヤとワインの生産者。公式サイトによると、100年以上のラキヤ造りの伝統があり、40ヘクタールの農場でレストランも営む。",
+  "history": "公式サイトによると、一家は祖父のブドウ畑を復活させて新しい品種を植え、ブドウのラキヤ（Rakija od loze）は2011年に初めて造られた。",
+  "production": "公式サイトによると、農場は40ヘクタールで、シャルドネとピノ・ノワールが3ヘクタール、タミヤニカが60アール、ピノ・グリージョが50アール。看板の Dekada はプラム（ランカ種とポジェガチャ種）の蒸留酒を樫樽で熟成させたブレンドで、最も古い蒸留酒は1997年のもの。蒸留の方法や蒸留器についての記述はない。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "プラム（šljiva ranka と požegača）のブレンド",
+      "product": "Rakija DEKADA"
+    },
+    {
+      "key": "cask",
+      "value": "樫樽で熟成した原酒のブレンド（最も古い蒸留酒は1997年）",
+      "product": "Rakija DEKADA"
+    },
+    {
+      "key": "ingredients",
+      "value": "マルメロ",
+      "product": "Rakija od dunje"
+    },
+    {
+      "key": "ingredients",
+      "value": "洋梨（Viljamovka）",
+      "product": "Rakija od kruške"
+    },
+    {
+      "key": "ingredients",
+      "value": "家族の3ヘクタールの畑のブドウ",
+      "product": "Rakija od loze"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rakija DEKADA",
+      "abv": "41%",
+      "note": "プラム（ランカ種とポジェガチャ種）の原酒のブレンドで、樫樽で長年熟成させたもの。公式サイトが看板の商品とする"
+    },
+    {
+      "name": "Rakija od dunje",
+      "abv": "40%",
+      "note": "マルメロのラキヤ"
+    },
+    {
+      "name": "Rakija od kruške",
+      "abv": "40%",
+      "note": "洋梨（Viljamovka）のラキヤ"
+    },
+    {
+      "name": "Rakija od loze",
+      "abv": "40%",
+      "note": "ブドウのラキヤ。家族の3ヘクタールの畑のブドウを使い、2011年に初めて造られた"
+    },
+    {
+      "name": "Rakija od šljive",
+      "abv": "41%",
+      "note": "プラム（主にチャチャンカ・ロドナ種）のラキヤ"
+    },
+    {
+      "name": "Rakija od kajsije",
+      "abv": "40%",
+      "note": "アンズのラキヤ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Podrum Lukić（トップページ）",
+      "publisher": "Podrum Lukić 公式サイト",
+      "url": "http://www.podrumlukic.rs/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "O nama（私たちについて）",
+      "publisher": "Podrum Lukić 公式サイト",
+      "url": "https://podrumlukic.rs/o-nama/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Rakije（ラキヤ）",
+      "publisher": "Podrum Lukić 公式サイト",
+      "url": "https://podrumlukic.rs/rakije/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "history",
+        "products",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "会社名・創業年は出典に無く null。受賞歴（メダル・2021年の評価）は書かず。Rakija od šljive は熟成の記述がページ内で食い違うため熟成には触れず。リンゴのラキヤ（豊作の年のみ）は季節限定のため載せず、Dunja Barik は ABV 記載なしのため載せず。ワインも造るが主力として確認できたのはラキヤ。",
+  "updated": "2026-12-24"
+}

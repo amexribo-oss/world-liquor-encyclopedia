@@ -1,0 +1,82 @@
+{
+  "id": "volarik",
+  "name": "ヴォラジーク",
+  "nameEn": "Vinařství Volařík",
+  "kana": "ゔぉらじーく",
+  "type": "wine",
+  "country": "cz",
+  "area": "南モラヴィア、ミクロフ（Mikulov）",
+  "maker": "Vinařství Volařík a. s.",
+  "founded": {
+    "year": 2007,
+    "what": "公式サイトが、Vinařství Volařík の名で市場に出たとする年"
+  },
+  "summary": "チェコ南モラヴィアのミクロフにあるワイナリー。公式サイトによると、自社畑80ヘクタール超で、主に白ワインを造っている。",
+  "history": "公式サイトによると、家族のワイン造りは第二次大戦後、レオポルト・ヴォラジークが地元のドイツ語話者から学んで始まったが、集団化で中断し、1989年の革命後に畑が元の所有者へ戻されて再開した。Vinařství Volařík の名では2007年に市場に出ており、創設者は Ing. ミロスラフ・ヴォラジークで、一族が伝統を引き継ぐ。",
+  "production": "公式サイトによると、統合生産（integrated production）の自社畑が80ヘクタール超あり、有機栽培の畑4ヘクタール分のブドウも処理する。野生酵母で発酵させ、発酵・熟成の間に清澄剤は使わず、亜硫酸は最小限にし、瓶詰め前は珪藻土による粗いろ過だけと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "栽培品種のページに21品種（例: リースリング・ヴラシュスキー、リースリング・ライン、パヴァーロヴァ〔Pálava〕、ヴェルトリーンスケー・ゼレネー、シャルドネ、ソーヴィニヨン、ソラリス、カベルネ・ソーヴィニヨン、メルロー、フランコフカ）"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母の培養で発酵"
+    },
+    {
+      "key": "filtration",
+      "value": "発酵・熟成中に清澄剤は使わず、瓶詰め前は珪藻土による粗いろ過のみ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Organic",
+      "note": "公式サイトのワインのシリーズ（Řady vinařství）のひとつ。Organic は Perná の Věstonsko 畑のブドウ"
+    },
+    {
+      "name": "Terroir",
+      "note": "公式サイトのワインのシリーズのひとつ。畑名は Kotelná、Železná、Ořechová hora、Věstonsko、Purmice、U Venuše、Plotny"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vinařství Volařík（トップページ）",
+      "publisher": "Vinařství Volařík 公式サイト",
+      "url": "http://www.vinarstvivolarik.cz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "O vinařství（ワイナリーについて）",
+      "publisher": "Vinařství Volařík 公式サイト",
+      "url": "https://vinarstvivolarik.cz/cs/o-vinarstvi/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "maker",
+        "area",
+        "products",
+        "spec.yeast",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Pěstované odrůdy（栽培品種）",
+      "publisher": "Vinařství Volařík 公式サイト",
+      "url": "https://vinarstvivolarik.cz/cs/o-vinarstvi/pestovane-odrudy/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "『ヴィナジーストヴィ・ヴォラジーク・オブ・ザ・イヤー』等の賞の記述は書かず。個別のワインはヴィンテージ・価格つきの在庫品で定番として確認できないため、シリーズ名のみ products に載せた。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "holdvolgy",
+  "name": "ホルドヴェルジ",
+  "nameEn": "Holdvölgy",
+  "nameLocal": "Holdvölgy Birtok",
+  "kana": "ほるどゔぇるじ",
+  "type": "wine",
+  "country": "hu",
+  "area": "トカイ地方（Tokaj-Hegyalja）マード（Mád）",
+  "founded": {
+    "year": 2004,
+    "what": "公式サイトの紹介ページの年表が「農園の成立」の項として挙げる年"
+  },
+  "summary": "ハンガリー、トカイ地方のマードにあるワイナリー。公式サイトによると、7つの畑・計30区画を持ち、フルミントやハールシュレヴェリュなど6品種を挙げている。",
+  "history": "公式サイトの紹介ページの年表は、1998年にドルゴ＝テトゥー（Dorgó-tető）の小さな畑を買ったところから始まり、2004年の項に最初の2.5ヘクタールと「農園の成立」を挙げる。創設オーナーとして Demkó Pascal の名が挙がる。",
+  "production": "公式サイトによると、畑は Holdvölgy、Úrágya、Nyúlászó、Király、Becsek、Kakasok、Dorgó-tető の7つで、区画は計30。容量の小さなタンクで区画・品種ごとに別々に仕込み、のちにブレンドして選ぶと説明している。セラーは2011〜2013年に造られた3層・全長1.8kmの地下通路で、近代的な醸造棟につながる。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "トカイ地方（Tokaj-Hegyalja）"
+    },
+    {
+      "key": "grapes",
+      "value": "紹介ページが挙げる品種は、フルミント、ハールシュレヴェリュ、シャールガムシュコタイ、ゼータ、カバール、ケーヴェルセーレー"
+    },
+    {
+      "key": "grapes",
+      "value": "フルミント",
+      "product": "Meditation"
+    },
+    {
+      "key": "grapes",
+      "value": "ハールシュレヴェリュ",
+      "product": "Expression"
+    },
+    {
+      "key": "grapes",
+      "value": "シャールガムシュコタイ",
+      "product": "Exaltation"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vision",
+      "note": "トップページが辛口のエステート・セレクションとして挙げるトカイ"
+    },
+    {
+      "name": "Meditation",
+      "note": "辛口のトカイ。キラーイ畑のフルミント"
+    },
+    {
+      "name": "Expression",
+      "note": "辛口のトカイ。ベチェク畑のハールシュレヴェリュ"
+    },
+    {
+      "name": "Exaltation",
+      "note": "甘口のトカイ。ニュラーソー畑のシャールガムシュコタイ"
+    },
+    {
+      "name": "Culture",
+      "note": "6プットニョスのトカイ・アスー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Holdvölgy Borászat（トップページ）",
+      "publisher": "Holdvölgy 公式サイト",
+      "url": "https://holdvolgy.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Birtok（ワイナリー紹介）",
+      "publisher": "Holdvölgy 公式サイト",
+      "url": "https://holdvolgy.com/birtok/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは18歳以上の年齢確認が出たが回答せず、本文は取得できた。会社名は出典に明記が無く maker は null。賞の記述は書かず。商品名のヴィンテージ（Vision 2021 など）は省いた。ABVは出典に無し。",
+  "updated": "2026-12-24"
+}

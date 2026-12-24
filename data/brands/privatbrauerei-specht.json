@@ -1,0 +1,138 @@
+{
+  "id": "privatbrauerei-specht",
+  "name": "シュペヒト私営醸造所",
+  "nameEn": "Privatbrauerei Specht",
+  "kana": "しゅぺひと しえいじょうぞうじょ",
+  "type": "beer",
+  "country": "de",
+  "area": "エーレンフリーダースドルフ（Ehrenfriedersdorf）",
+  "maker": "Privatbrauerei Specht GmbH",
+  "founded": {
+    "year": 1844,
+    "what": "公式サイトが、醸造協同組合（Brauereigenossenschaft）として創立したとする年"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Pilsener"
+  },
+  "summary": "ザクセン州エーレンフリーダースドルフの醸造所。公式サイトによると、1844年に醸造協同組合として始まり、開放式の発酵槽で発酵させている。",
+  "history": "公式サイトによると、1844年に町の中心部の醸造・製麦の建物で醸造協同組合として創立し、1864年に町の端の現在地へ新しい醸造所の建物を建てた。協同組合は1954年に破産し、グスタフ・シュペヒトが引き継いだ。2024年にモルゲンシュテルン家が引き継ぎ、GbR から GmbH になった。",
+  "production": "公式サイトによると、原料は水・ホップ・麦芽・酵母の4つだけで、水は岩盤の湧き水。開放式の発酵槽で発酵させ、横置きの貯蔵タンクで少なくとも6週間熟成させる。ツヴィッケル以外はろ過し、醸造から出荷までに少なくとも7週間かかると説明している。",
+  "taste": "公式サイトは Pilsener を、黄金色で白い安定した泡があり、ホップが効いた生き生きとした味わいのビールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水・ホップ・麦芽・酵母の4つのみ"
+    },
+    {
+      "key": "water",
+      "value": "岩盤の湧き水"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放発酵"
+    },
+    {
+      "key": "age",
+      "value": "横置きの貯蔵タンクで少なくとも6週間"
+    },
+    {
+      "key": "filtration",
+      "value": "ツヴィッケル以外はろ過"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pilsener",
+      "abv": "4.8%",
+      "note": "原麦汁エキス11.5°P"
+    },
+    {
+      "name": "Landbier",
+      "abv": "4.8%",
+      "note": "原麦汁エキス11.5°P。麦芽とキャラメルの香りが強いと公式サイトが説明"
+    },
+    {
+      "name": "Spezial",
+      "abv": "5%",
+      "note": "原麦汁エキス12.5°P"
+    },
+    {
+      "name": "Bergmanns-Zwickel",
+      "abv": "5%",
+      "note": "ツヴィッケル。原麦汁エキス12.5°P"
+    },
+    {
+      "name": "Schwarzer Specht",
+      "abv": "6.1%",
+      "note": "黒ビール。原麦汁エキス16.5°P"
+    },
+    {
+      "name": "Bockbier",
+      "abv": "6.1%",
+      "note": "原麦汁エキス16.5°P"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1954,
+      "what": "醸造協同組合が破産し、グスタフ・シュペヒトが引き継ぐ"
+    },
+    {
+      "year": 2024,
+      "what": "モルゲンシュテルン家が引き継ぎ、GbR から GmbH に"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Privatbrauerei Specht（トップページ）",
+      "publisher": "Privatbrauerei Specht 公式サイト",
+      "url": "https://www.privatbrauerei-specht.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Historie（歴史）",
+      "publisher": "Privatbrauerei Specht 公式サイト",
+      "url": "https://www.privatbrauerei-specht.de/die-brauerei/historie",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners"
+      ]
+    },
+    {
+      "title": "Brauprozess（醸造工程）",
+      "publisher": "Privatbrauerei Specht 公式サイト",
+      "url": "https://www.privatbrauerei-specht.de/die-brauerei/brauprozess",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.fermentation",
+        "spec.age",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Unsere Biere（ビール一覧）",
+      "publisher": "Privatbrauerei Specht 公式サイト",
+      "url": "https://www.privatbrauerei-specht.de/unsere-biere",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは16歳以上の年齢確認が出たが回答せず、本文は取得できた。クリスマス時期の季節のフェストビールは載せず。",
+  "updated": "2026-12-24"
+}

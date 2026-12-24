@@ -1,0 +1,118 @@
+{
+  "id": "stadtbrauerei-wittichenau",
+  "name": "ヴィッティヒェナウ市営醸造所",
+  "nameEn": "Stadtbrauerei Wittichenau",
+  "nameLocal": "Wittichenauer",
+  "kana": "ゔぃってぃひぇなう しえいじょうぞうじょ",
+  "type": "beer",
+  "country": "de",
+  "area": "ヴィッティヒェナウ（Wittichenau）",
+  "maker": "Stadtbrauerei Wittichenau Eduard Glaab GmbH",
+  "abv": {
+    "value": "5.0%",
+    "product": "Premium Pils"
+  },
+  "summary": "ザクセン州ヴィッティヒェナウの醸造所。公式サイトによると、トップページで「1356年からの醸造権」を掲げ、1940年にエドゥアルト・グラープが購入した。",
+  "history": "公式サイトの歴史ページによると、1356年に皇帝カール4世の金印勅書でヴィッティヒェナウに醸造権が与えられ、1435年に共同の醸造所が設けられた。1900年に醸造マイスターのヴィリー・ヴォルターが私有として取得し、1940年にエドゥアルト・グラープが購入した。1972年に国有化されて人民公営企業となり、1990年5月1日に再民営化された。",
+  "production": "公式サイトの紹介によると、公式サイトのビール紹介には、有機（Bio）の表示があるものや、自然な濁り（naturtrüb）と表示されたものがある。製法や原料についての説明は公式サイトに無い。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルス（フレッシュで繊細なスパイス感と公式サイトが説明）",
+      "product": "Premium Pils"
+    },
+    {
+      "key": "style",
+      "value": "麦芽が際立つ銅色のビール",
+      "product": "Lausitzer Kupfer"
+    },
+    {
+      "key": "style",
+      "value": "自然な濁りのある有機のヘレス",
+      "product": "Bio Helles"
+    }
+  ],
+  "products": [
+    {
+      "name": "Premium Pils",
+      "abv": "5.0%",
+      "note": "原麦汁エキス11.6%。公式サイトが自社のクラシックとするピルス"
+    },
+    {
+      "name": "Krabat Pils",
+      "abv": "5.0%",
+      "note": "原麦汁エキス11.6%。金黄色でほどよいホップの苦味"
+    },
+    {
+      "name": "Bio Helles",
+      "abv": "4.4%",
+      "note": "原麦汁エキス10.6%。自然な濁りのある有機のヘレス"
+    },
+    {
+      "name": "Lausitzer Kupfer",
+      "abv": "5.2%",
+      "note": "原麦汁エキス12.5%。特別な麦芽による銅色で、麦芽が際立つと公式サイトが説明"
+    },
+    {
+      "name": "Schwarzer Müller",
+      "abv": "5.2%",
+      "note": "原麦汁エキス12.5%。穏やかなロースト香の黒ビール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1900,
+      "what": "醸造マイスターのヴィリー・ヴォルターが醸造所を私有として取得"
+    },
+    {
+      "year": 1940,
+      "what": "エドゥアルト・グラープが醸造所を購入"
+    },
+    {
+      "year": 1972,
+      "what": "国有化され、人民公営企業（VE Brauerei）として運営"
+    },
+    {
+      "year": 1990,
+      "what": "5月1日に再民営化"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stadtbrauerei Wittichenau（トップページ）",
+      "publisher": "Stadtbrauerei Wittichenau 公式サイト",
+      "url": "https://www.wittichenauer.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Unsere Geschichte（歴史）",
+      "publisher": "Stadtbrauerei Wittichenau 公式サイト",
+      "url": "https://www.wittichenauer.de/unsere-geschichte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Unser Bier（ビール）",
+      "publisher": "Stadtbrauerei Wittichenau 公式サイト",
+      "url": "https://www.wittichenauer.de/unser-bier/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは16歳以上の年齢確認が出たが回答せず、本文は取得できた。創業年は『1435年の共同醸造所』『1356年の醸造権』『1940年の購入』が混在し会社の創業年として確定できないため null。DLG金賞などの受賞は書かず。季節ビール（Heller Bock、Osterbier、Bio Weizen）・限定の Kellerbier 1356 は載せず。製法の記述が少ないため production は薄い。",
+  "updated": "2026-12-24"
+}

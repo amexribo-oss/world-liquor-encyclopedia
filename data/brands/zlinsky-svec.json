@@ -1,0 +1,109 @@
+{
+  "id": "zlinsky-svec",
+  "name": "ズリンスキー・シュヴェツ",
+  "nameEn": "Pivovar Zlínský švec",
+  "nameLocal": "Pivovar Zlínský švec",
+  "kana": "ずりんすきー しゅゔぇつ",
+  "type": "beer",
+  "country": "cz",
+  "area": "ズリーン市マレノヴィツェ（Zlín-Malenovice）",
+  "maker": "Pivovar Malenovice s.r.o.",
+  "founded": {
+    "year": 2010,
+    "what": "公式サイトが、税関から許可を得て醸造所が正式なものになったとする年（3月）。ホームブルーとしての最初の仕込みは2008年1月12日"
+  },
+  "summary": "ズリーン市マレノヴィツェにある醸造所。公式サイトによると、濃縮物や麦芽エキスを使わず基本の原料だけで造り、定番の4種はいずれも下面発酵・無ろ過・非加熱殺菌。",
+  "history": "公式サイトによると、2007〜2008年ごろにズリーン近郊のサゾヴィツェで始まった自家醸造の計画が出発点で、2008年1月12日に最初の仕込みを行った。2010年3月に税関の許可を得て正式な醸造所となり、2012年初めに現在のマレノヴィツェへ移り、旧シュテルンベルク醸造所の内部で70年ぶりに「マレノヴィツェ」のビールが造られることになったと記している。",
+  "production": "公式サイトによると、濃縮物や麦芽エキスは使わず、基本の原料だけで醸造する。定番の4種は下面発酵・無ろ過・非加熱殺菌で、煮出し法（デコクション）で仕込み、ザーフリニツェの製麦所のハナー産麦芽、ジャテツ産ホップ、水、ビール酵母を使うと説明している。熟成用の貯蔵庫（ležácký sklep）がある。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ザーフリニツェの製麦所のハナー産麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "ジャテツ（Žatec）産ホップ"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵（煮出し法で仕込む）"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過・非加熱殺菌（定番の4種）"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナータイプの下面発酵ビール（定番の4種）"
+    }
+  ],
+  "products": [
+    {
+      "name": "10% Světlá výčepní",
+      "abv": "4.2%",
+      "note": "公式サイトの定番ビール。原麦汁エキスは通常10.2〜10.4%"
+    },
+    {
+      "name": "11% Světlý ležák",
+      "abv": "4.7%",
+      "note": "公式サイトの定番ビール。原麦汁エキスは通常11.2〜11.4%"
+    },
+    {
+      "name": "11% Polotmavý ležák",
+      "abv": "4.5%",
+      "note": "公式サイトの定番ビール（半黒）。原麦汁エキスは通常11.2〜11.4%"
+    },
+    {
+      "name": "12% Světlý ležák",
+      "abv": "5%",
+      "note": "公式サイトの定番ビール。原麦汁エキスは通常12.2〜12.4%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovar Zlínský švec（トップページ）",
+      "publisher": "Pivovar Zlínský švec 公式サイト",
+      "url": "http://zlinskysvec.cz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Pivovar（醸造所）",
+      "publisher": "Pivovar Zlínský švec 公式サイト",
+      "url": "https://www.zlinskysvec.cz/pivovar",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Naše piva（私たちのビール）",
+      "publisher": "Pivovar Zlínský švec 公式サイト",
+      "url": "http://zlinskysvec.cz/nase-piva/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation",
+        "spec.filtration",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上）が出たが回答せず、本文は取得できた。受賞歴・季節限定ビール（Tmavá výčepní 等）は書かず。ABV は「通常」の幅つきの値で商品ごとに記載。『70年ぶり』は公式ページの記述に基づく。",
+  "updated": "2026-12-24"
+}

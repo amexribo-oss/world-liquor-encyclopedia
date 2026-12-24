@@ -1,0 +1,101 @@
+{
+  "id": "browar-na-jurze",
+  "name": "ブロヴァル・ナ・ユジェ",
+  "nameEn": "Browar na Jurze",
+  "kana": "ぶろゔぁる な ゆじぇ",
+  "type": "beer",
+  "country": "pl",
+  "area": "ザヴィエルチェ（Zawiercie）、クラクフ・チェンストホヴァ高原（Jura Krakowsko-Częstochowska）",
+  "summary": "ザヴィエルチェにあるクラフト醸造所。公式サイトによると、下面発酵・上面発酵のほか、ノンアルコールやサワーのビールも造っている。",
+  "history": "公式サイトによると、ピョンテク（Piątek）家の第二世代が1997年から醸造所で働いている。最初の上面発酵ビール Jurajskie Bursztynowe は2007年に仕込まれ、今も造られていると記している。",
+  "production": "公式サイトによると、立地は深さ125メートルの井戸を主な理由に選ばれ、貝殻石灰岩の地層に由来する湧き水を使い、カルシウムとマグネシウムの比率が整っていると説明している。自然な原料を使い、麦芽・ホップ・酵母・ハーブ・スパイス・果実・野菜などを試している。ポーランド各地の醸造家がレシピを持ち込んで醸造を頼むこともあるという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "深さ125メートルの井戸の水（貝殻石灰岩の地層に由来する湧き水）"
+    },
+    {
+      "key": "style",
+      "value": "下面発酵で低温で長く熟成",
+      "product": "Jurajskie Jasne Pełne"
+    },
+    {
+      "key": "style",
+      "value": "上面発酵のエール",
+      "product": "Jurajskie Bursztynowe"
+    },
+    {
+      "key": "style",
+      "value": "上面発酵の無ろ過の小麦ビール",
+      "product": "Jurajskie Pszeniczne Ciemne"
+    },
+    {
+      "key": "style",
+      "value": "ベルリーナ・ヴァイセ",
+      "product": "Kwas Pruski"
+    }
+  ],
+  "products": [
+    {
+      "name": "Jurajskie Jasne Pełne",
+      "note": "伝統的な下面発酵で低温で長く熟成させる、と一覧ページが説明"
+    },
+    {
+      "name": "Jurajskie Pils",
+      "note": "下面発酵で低温で長く熟成させる軽いビール、と一覧ページが説明"
+    },
+    {
+      "name": "Jurajskie Bursztynowe",
+      "note": "上面発酵のエール。濃色の特別な麦芽が色と味をつくると一覧ページが説明。2007年に最初に仕込まれたビール"
+    },
+    {
+      "name": "Jurajskie Pszeniczne Ciemne",
+      "note": "上面発酵の無ろ過の小麦ビール"
+    },
+    {
+      "name": "Jurajskie Porter Bałtycki",
+      "note": "濃色で複雑な強い下面発酵のポーターと一覧ページが説明"
+    },
+    {
+      "name": "Kwas Pruski",
+      "note": "ベルリーナ・ヴァイセ・スタイルの軽く酸っぱい小麦のエール。小麦麦芽と柑橘系ホップ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Browar na Jurze（トップページ）",
+      "publisher": "Browar na Jurze 公式サイト",
+      "url": "http://browarnajurze.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "O nas（私たちについて）",
+      "publisher": "Browar na Jurze 公式サイト",
+      "url": "https://www.browarnajurze.com/kategorie/o-Nas",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Nasze piwa（ビール一覧）",
+      "publisher": "Browar na Jurze 公式サイト",
+      "url": "https://www.browarnajurze.com/kategorie/piwa",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "創業年・会社名は出典に無く founded・maker は null（『20 LAT TRADYCJI』のバナーは年として書かず）。ABVは一覧ページに無し。受賞の記述は書かず。限定・新商品らしい Jurajskie Mojito などは載せず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "pivovar-slezan",
+  "name": "スレザン醸造所",
+  "nameEn": "Pivovar Slezan",
+  "nameLocal": "Řemeslný pivovar Slezan",
+  "kana": "すれざん じょうぞうじょ",
+  "type": "beer",
+  "country": "cz",
+  "area": "レスコヴェツ（Leskovec）近郊、旧軍の兵舎の敷地",
+  "maker": "IRB Trade s.r.o.",
+  "founded": {
+    "year": 2006,
+    "what": "公式サイトが、醸造所が創業したとする年（正式な生産開始は同年11月）"
+  },
+  "summary": "チェコのレスコヴェツ近郊にあるクラフト（Řemeslný）醸造所。公式サイトによると、下面発酵のビールを手作りで仕込み、ろ過も低温殺菌もしない。",
+  "history": "公式サイトによると、2006年に創業し、元は軍の建物だった施設の改装に1年近くかかって、同年11月に正式に生産を始めた。醸造所の運営者は IRB Trade s.r.o. で、ルネ・ビナル（Ing. René Binar）がブルーマスター兼オーナーとして挙がっている。",
+  "production": "公式サイトによると、大麦を原料としたチェコ風の下面発酵ビールを造り、立地は地元の水質の良さが決め手だったという。ビールは無ろ過・非加熱殺菌で、人工的な炭酸ガスや安定剤、人工添加物は使わず、1〜4か月かけて自然に熟成させる。自動化より手作業を重んじ、1シフトで運営し、年間生産量は約502ヘクトリットル。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "下面発酵（チェコ風の大麦ビール）"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過・非加熱殺菌で、人工的な炭酸ガス・安定剤・人工添加物は使わない"
+    },
+    {
+      "key": "age",
+      "value": "1〜4か月かけて自然に熟成"
+    },
+    {
+      "key": "hops",
+      "value": "ジャテツ（Žatec）の赤ホップ（Žatecký červeňák）",
+      "product": "11 Světlá"
+    },
+    {
+      "key": "hops",
+      "value": "Citra",
+      "product": "13 Citra"
+    },
+    {
+      "key": "hops",
+      "value": "Cascade",
+      "product": "13 Cascade"
+    },
+    {
+      "key": "hops",
+      "value": "Polaris",
+      "product": "13 Polaris"
+    }
+  ],
+  "products": [
+    {
+      "name": "11 Světlá",
+      "note": "伝統的な下面発酵のラガー。ほのかな苦味で、ジャテツの赤ホップを使うと公式サイトが説明"
+    },
+    {
+      "name": "12 Světlá",
+      "note": "11 より苦味がはっきりしたラガー。ジャテツの赤ホップ"
+    },
+    {
+      "name": "13 Citra",
+      "note": "柑橘の香りをもつスペシャル。Citra ホップ"
+    },
+    {
+      "name": "13 Cascade",
+      "note": "花と香辛料のようなニュアンスのスペシャル。Cascade ホップ"
+    },
+    {
+      "name": "13 Polaris",
+      "note": "非常に苦いスペシャル。Polaris ホップ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovar Slezan（トップページ）",
+      "publisher": "Řemeslný pivovar Slezan 公式サイト",
+      "url": "http://www.pivovarslezan.cz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "O pivovaru（醸造所について）",
+      "publisher": "Řemeslný pivovar Slezan 公式サイト",
+      "url": "https://pivovarslezan.cz/o-pivovaru/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "maker",
+        "spec.fermentation",
+        "spec.filtration",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Naše piva（私たちのビール）",
+      "publisher": "Řemeslný pivovar Slezan 公式サイト",
+      "url": "https://pivovarslezan.cz/nase-piva/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "ビール名の数字は度数らしいが一覧ページに明記が無く、ABV・度数は書かず。トップページ（11 Světlá、14 Černá、19 Svatováclavský など）と一覧ページ（13 Černá など）でビール名が食い違うものは載せず。復活祭・5月・聖ヴァーツラフの季節ビールは載せず。トップページの営業時間は矛盾があり使わず。",
+  "updated": "2026-12-24"
+}
