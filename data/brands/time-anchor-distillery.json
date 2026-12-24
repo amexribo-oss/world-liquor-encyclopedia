@@ -1,0 +1,68 @@
+{
+  "id": "time-anchor-distillery",
+  "name": "タイム・アンカー・ディスティラリー",
+  "nameEn": "Time Anchor Distillery",
+  "kana": "たいむ あんかー でぃすてぃらりー",
+  "type": "gin",
+  "country": "za",
+  "area": "ヨハネスブルグ（サントンのクレイマービル）",
+  "maker": "Time Anchor Distillery",
+  "summary": "ヨハネスブルグのクレイマービルにあるクラフトジンの蒸溜所で、ミラリ（Mirari）のブランド名でジンを造る。",
+  "history": "公式サイトによると、2013年にヨハネスブルグのマボネンで開業し、2023年に現在のクレイマービルへ移った。創業者のシャナ＝レイ・ウィルビーは、パートナーから贈られた5リットルの銅製の蒸留器で事業を始めたと説明している。",
+  "production": "公式サイトによると、ジンは小さなバッチで銅製の蒸留器を使って造る。ボタニカルは、500リットルの銅とスチール製の蒸留器「エメリン」のボタニカルバスケットで、蒸気に触れさせて香りを移す。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "500リットルの銅・スチール製の蒸留器「Emmeline」（ボタニカルバスケット付き）。ほかに50リットルの「Molly」などを使う"
+    },
+    {
+      "key": "distillation",
+      "value": "ボタニカルを蒸気で香りづけ（vapour-infused）する"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mirari London Dry Gin"
+    },
+    {
+      "name": "Mirari African Botanics Gin",
+      "note": "公式サイトの商品説明ではオレンジとハニーブッシュ"
+    },
+    {
+      "name": "Mirari Exotic Citrus Gin"
+    },
+    {
+      "name": "Mirari Damask Rose Gin",
+      "note": "公式サイトの商品説明ではダマスクローズと砂糖漬けのグレープフルーツ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time Anchor Distillery（トップページ）",
+      "publisher": "Time Anchor Distillery 公式サイト",
+      "url": "https://timeanchor.co.za/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Time Anchor story",
+      "publisher": "Time Anchor Distillery 公式サイト",
+      "url": "https://timeanchor.co.za/pages/time-anchor-story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.still",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "トップは18歳以上の確認が出たが回答せず、本文は取得できた。ページに『Wellness week』のスムージー販促など無関係なテンプレート残骸あり（悪意ある指示ではない）。トップに『Founded in 2013』の要約が出たが、ストーリーページは『opened / started in 2013』なので founded は null。ABVは出典に無し。",
+  "updated": "2026-12-25"
+}

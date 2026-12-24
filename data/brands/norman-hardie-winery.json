@@ -1,0 +1,66 @@
+{
+  "id": "norman-hardie-winery",
+  "name": "ノーマン・ハーディ・ワイナリー",
+  "nameEn": "Norman Hardie Winery & Vineyard",
+  "kana": "のーまん はーでぃ わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州プリンス・エドワード・カウンティ（ウェリントン）",
+  "summary": "オンタリオ州プリンス・エドワード・カウンティにあるワイナリーで、ノーマン・ハーディがワインメーカー兼オーナーを務め、ピノ・ノワールとシャルドネを中心に造る。",
+  "history": "公式サイトによると、2003年にプリンス・エドワード・カウンティでピノ・ノワール1万2千本を植え、2004年にワイナリーを開いて最初のヴィンテージを出した。同年にシャルドネ3千本とピノ・グリ2千本も植えている。創業者は1996年にホスピタリティの仕事を離れ、ワインメーカーのもとで修業を始めたという。",
+  "production": "公式サイトによると、2004年から介入を抑えた造りで、畑の天然酵母を使い、亜硫酸は最小限にする。赤は果皮とともに長く発酵させ、白は澱との接触を十分にとり、ピノ・ノワールとシャルドネは2年間熟成させる。除草剤は敷地で使ったことがなく、果実は手摘み・手選別だという。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール（2003年植樹）、シャルドネとピノ・グリ（2004年植樹）ほか冷涼気候向けの品種"
+    },
+    {
+      "key": "yeast",
+      "value": "畑の天然酵母"
+    },
+    {
+      "key": "age",
+      "value": "ピノ・ノワールとシャルドネは2年間のエルヴァージュ"
+    }
+  ],
+  "products": [
+    {
+      "name": "County Chardonnay"
+    },
+    {
+      "name": "County Pinot Noir Unfiltered"
+    },
+    {
+      "name": "County Chardonnay Unfiltered"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Norman Hardie Winery & Vineyard（トップページ）",
+      "publisher": "Norman Hardie Winery 公式サイト",
+      "url": "https://normanhardie.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Norman Hardie Winery 公式サイト",
+      "url": "https://normanhardie.com/pages/about-us",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.yeast",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。創業年を示す語（founded 等）は無く founded は null。受賞・格付け・ミシュラン星付き店での提供等の記述は載せず。ABVは出典に無し。",
+  "updated": "2026-12-25"
+}

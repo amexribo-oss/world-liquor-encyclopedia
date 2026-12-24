@@ -1,0 +1,72 @@
+{
+  "id": "dancing-sands-distillery",
+  "name": "ダンシング・サンズ蒸溜所",
+  "nameEn": "Dancing Sands Distillery",
+  "kana": "だんしんぐ さんず じょうりゅうしょ",
+  "type": "gin",
+  "country": "nz",
+  "area": "ゴールデンベイ・タカカ（南島）",
+  "maker": "Village Distillery Ltd",
+  "founded": {
+    "year": 2016,
+    "what": "サラとベン・ボノマによる創業"
+  },
+  "summary": "ニュージーランド南島ゴールデンベイのタカカにある家族経営の蒸溜所で、ジン、ラム、ウォッカ、リキュールを少量ずつ手作りしている。",
+  "history": "公式サイトによると、2016年にサラとベン・ボノマ夫妻が、企業での仕事を離れて創業した。現在も創業者が率いる家族経営だと説明している。",
+  "production": "公式サイトによると、仕込みには大昔の帯水層から引き、大理石と石灰岩で自然にろ過されたゴールデンベイの水を使う。ジンはすべて蒸気蒸溜（vapour distillation）で造り、新商品ごとに最長9か月の試作と試飲を重ねるという。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ゴールデンベイの水（古い帯水層から引き、大理石と石灰岩で自然にろ過）"
+    },
+    {
+      "key": "distillation",
+      "value": "ジンはすべて蒸気蒸溜（vapour distillation）",
+      "product": "ジン全般"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dry Gin"
+    },
+    {
+      "name": "Wasabi Gin"
+    },
+    {
+      "name": "Aged Rum"
+    },
+    {
+      "name": "Limoncello"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dancing Sands Distillery（トップページ）",
+      "publisher": "Dancing Sands Distillery 公式サイト",
+      "url": "https://dancingsands.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Dancing Sands Distillery 公式サイト",
+      "url": "https://dancingsands.com/pages/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.water",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。商品ページは429で取得できずABVは出典に無し。トップに『sold out』の Mediterranean Gin 等あり載せず。",
+  "updated": "2026-12-25"
+}

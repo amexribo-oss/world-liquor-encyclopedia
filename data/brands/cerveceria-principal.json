@@ -1,0 +1,78 @@
+{
+  "id": "cerveceria-principal",
+  "name": "セルベセリア・プリンシパル",
+  "nameEn": "Cervecería Principal",
+  "kana": "せるべせりあ ぷりんしぱる",
+  "type": "beer",
+  "country": "cl",
+  "area": "ピルケ（エル・プリンシパル）",
+  "maker": "Cervecería Principal",
+  "summary": "チリ・ピルケにある小規模な醸造所で、チューピンガー（Tübinger）とフラナリーズ（Flannery's）の2つのブランドのビールを造る。",
+  "history": "公式サイトによると、チューピンガーは2007年に生まれ、2011年にアイルランド出身の起業家マーティン・フラナリーと醸造チームとともに、セルベセリア・プリンシパルがピルケで操業を始めた。同じ年にチューピンガーも同社に加わり、ピルケで造られるようになった。",
+  "production": "公式サイトによると、フラナリーズのアイリッシュ・クリーム・スタウトは窒素を注入しており、泡がよりクリーミーで口当たりも異なる。ほかの醸造工程や設備の詳しい説明は載っていない。",
+  "taste": "公式サイトは、チューピンガーのホッピネスIPAを、マンゴーやパッションフルーツのような熱帯果実の強いホップの香りと、しっかりした苦味のあるビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ダーク・ストロング・エール",
+      "product": "Tübinator"
+    },
+    {
+      "key": "style",
+      "value": "アイリッシュ・クリーム・スタウト（窒素注入）",
+      "product": "Flannery's Irish Cream Stout"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tübinger Summer Ale"
+    },
+    {
+      "name": "Tübinger Pale Ale"
+    },
+    {
+      "name": "Tübinger Red Ale"
+    },
+    {
+      "name": "Tübinger Hoppiness IPA",
+      "note": "公式サイトの説明では熱帯果実の強いホップの香り"
+    },
+    {
+      "name": "Tübinator",
+      "note": "公式サイトではダーク・ストロング・エール"
+    },
+    {
+      "name": "Flannery's Irish Cream Stout",
+      "note": "窒素注入"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cervecería Principal（トップページ）",
+      "publisher": "Cervecería Principal 公式サイト",
+      "url": "https://cerveceriaprincipal.cl/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Brewery",
+      "publisher": "Cervecería Principal 公式サイト",
+      "url": "https://www.cerveceriaprincipal.cl/brewery",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "products",
+        "area",
+        "spec.style",
+        "maker"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。ABVはどのページにも無く null。創業・設立の語は無く『操業を始めた』のため founded は null。Tübinger サイト（cervezatubinger.cl）は18歳以上の確認が出たため出典にしていない。受賞の記述は載せず。",
+  "updated": "2026-12-25"
+}

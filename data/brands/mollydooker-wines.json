@@ -1,0 +1,59 @@
+{
+  "id": "mollydooker-wines",
+  "name": "モリードゥーカー・ワインズ",
+  "nameEn": "Mollydooker Wines",
+  "kana": "もりーどぅーかー わいんず",
+  "type": "wine",
+  "country": "au",
+  "area": "南オーストラリア州マクラーレン・ヴェール",
+  "summary": "南オーストラリア州マクラーレン・ヴェールのワイナリーで、サラとスパーキー・マーキス夫妻が創業した。紹介ページでは2人を「左利きのワインメーカー」としている。",
+  "history": "公式サイトによると、サラとスパーキー・マーキスが創業し、最初のモリードゥーカーのヴィンテージは2005年に発売された。サラは2017年からオーナー兼チーフ・ワインメーカーとして率いている。",
+  "production": "公式サイトによると、畑ではマーキス・ヴィンヤードの灌水プログラム（1994年に導入）で、生育段階ごとに水の量を変える。醸造では窒素を使ってワインを守り亜硫酸を抑え、味わいに占める果実感の割合「フルーツ・ウェイト」を栽培と醸造の間じゅう確かめるという。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シラーズ",
+      "product": "Carnival of Love Shiraz"
+    }
+  ],
+  "products": [
+    {
+      "name": "The Violinist",
+      "note": "公式サイトでは白ワイン"
+    },
+    {
+      "name": "The Boxer",
+      "note": "公式サイトでは赤ワイン"
+    },
+    {
+      "name": "Carnival of Love Shiraz"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mollydooker Wines（トップページ）",
+      "publisher": "Mollydooker Wines 公式サイト",
+      "url": "https://mollydookerwines.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "The Mollydooker Difference（About）",
+      "publisher": "Mollydooker Wines 公式サイト",
+      "url": "https://mollydookerwines.com/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "トップは国選択（AUS/USA）の成人確認画面だが回答せず本文取得。創業年は出典に無く founded は null。受賞・ランキング（Wine Spectator 等）は載せず。ABV・品種は Carnival of Love の Shiraz 以外出典に無し。",
+  "updated": "2026-12-25"
+}

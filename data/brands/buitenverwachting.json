@@ -1,0 +1,96 @@
+{
+  "id": "buitenverwachting",
+  "name": "ブイテンフェルワハティング",
+  "nameEn": "Buitenverwachting",
+  "kana": "ぶいてんふぇるわはてぃんぐ",
+  "type": "wine",
+  "country": "za",
+  "area": "ケープタウン・コンスタンシア",
+  "abv": {
+    "value": "13.5%",
+    "product": "Buiten Blanc（公式サイトの2024年産の表示）"
+  },
+  "summary": "ケープタウンのコンスタンシアにあるワイン農場で、ソーヴィニヨン・ブランやシャルドネなどのワインを造る。",
+  "history": "公式サイトの歴史ページによると、農場はコンスタンシアベルクの東向き斜面にあり、もとはシモン・ファン・デル・ステルが創設したコンスタンシア農園の一部だった。1773年に200モルゲンの区画としてコルネリス・ブリンクへ売られ、1825年にはライク・アルノルドゥス・クローテが9万本のブドウを植えた。名前は「期待を超えて」の意味で、のちにミュラー家が農場を立て直した。",
+  "production": "公式サイトのワイン紹介によると、樽の使い方はワインごとに異なる。例えばシャルドネはフレンチオークで10か月熟成し、Christineは新しいフレンチオークで24か月熟成させてから瓶で3年半置いて出す。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン89%、シャルドネ11%",
+      "product": "Sauvignon Blanc Chardonnay"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン主体に、シュナン・ブランとセミヨンを加える（割合の記載なし）",
+      "product": "Buiten Blanc"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークで10か月",
+      "product": "Chardonnay"
+    }
+  ],
+  "products": [
+    {
+      "name": "Buiten Blanc",
+      "abv": "13.5%",
+      "note": "公式サイトの2024年産の表示"
+    },
+    {
+      "name": "Sauvignon Blanc Constantia",
+      "abv": "13.5%",
+      "note": "公式サイトの2024年産の表示"
+    },
+    {
+      "name": "Sauvignon Blanc Chardonnay",
+      "abv": "13.0%",
+      "note": "公式サイトの2024年産の表示"
+    },
+    {
+      "name": "Chardonnay",
+      "abv": "14.5%",
+      "note": "公式サイトの2024年産の表示"
+    },
+    {
+      "name": "Meifort",
+      "abv": "14.0%",
+      "note": "公式サイトの2022年産の表示。ボルドー系品種のブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Buitenverwachting（トップページ）",
+      "publisher": "Buitenverwachting 公式サイト",
+      "url": "https://buitenverwachting.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Buitenverwachting 公式サイト",
+      "url": "https://buitenverwachting.com/history/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Buitenverwachting 公式サイト",
+      "url": "https://buitenverwachting.com/wines/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "products",
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。ミュラー家の年は出典に無く書かず。創業年は出典に無く founded は null。ABVは年産ごとの表示のため product に年産を明記。",
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "luckett-vineyards",
+  "name": "ラケット・ヴィンヤーズ",
+  "nameEn": "Luckett Vineyards",
+  "kana": "らけっと ゔぃんやーず",
+  "type": "wine",
+  "country": "ca",
+  "area": "ノバスコシア州ウルフビル（ガスペロー・バレー）",
+  "abv": {
+    "value": "7.0%",
+    "product": "Hair of the Dog Spritz"
+  },
+  "summary": "ノバスコシア州ガスペロー・バレーのワイナリーで、ファンディ湾沿いの気候のもとでブドウを育て、ワインやスプリッツァーを造る。",
+  "history": "公式サイトによると、ピート・ラケットが2000年にガスペロー・バレーを見下ろす92エーカーの干し草畑を買い、その後約10年かけてファンディ湾周辺の気候を調べながら野菜・果樹・ハーブとブドウを植えた。ワイナリーがセラードアを開いたのは2010年で、現在は娘のジーナがノバスコシアのワイナリーを運営している。",
+  "production": "公式サイトによると、合計100エーカー超で栽培し、そのうち52エーカーが自社所有（ガスペロー・エステート30エーカー、エイボンポート畑22エーカー）で、契約農家からも果実を受け入れている。土壌は重い壌土から軽い砂質壌土で、生育期の積算温度は平均1,100日度とある。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "L'Acadie、Osceola Muscat、Seyval Blanc、Chardonnay、Riesling、Lucie Kuhlmann、Léon Millot、Triomphe d'Alsace、Castel"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hair of the Dog Spritz",
+      "abv": "7.0%",
+      "note": "公式サイトによるとノバスコシア産のOsceola Muscat 100%と炭酸水、天然フレーバーで造る缶入りのスプリッツ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Luckett Vineyards（トップページ）",
+      "publisher": "Luckett Vineyards 公式サイト",
+      "url": "https://www.luckettvineyards.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our story",
+      "publisher": "Luckett Vineyards 公式サイト",
+      "url": "https://www.luckettvineyards.com/pages/our-story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Viticulture & process",
+      "publisher": "Luckett Vineyards 公式サイト",
+      "url": "https://www.luckettvineyards.com/pages/viticulture-process",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "summary",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "入口に19歳以上の確認が出たが回答せず本文取得。ワイン一覧ページは429で取得できず、商品はスプリッツ1件のみ。founded は出典に該当語が無く null。",
+  "updated": "2026-12-25"
+}

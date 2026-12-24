@@ -1,0 +1,95 @@
+{
+  "id": "mt-fyffe-distillery",
+  "name": "マウント・ファイフ蒸溜所",
+  "nameEn": "Mt Fyffe Distillery",
+  "kana": "まうんと ふぁいふ じょうりゅうしょ",
+  "type": "gin",
+  "country": "nz",
+  "area": "カイコウラ（南島）",
+  "maker": "Mt Fyffe Distillery",
+  "abv": {
+    "value": "42%",
+    "product": "Woolshed Gin・Shearwater Gin（どちらも）"
+  },
+  "summary": "ニュージーランド南島カイコウラの牧羊・牧牛の農場にある小さなジン蒸溜所で、ウールシェッド・ジンとシアウォーター・ジンを造る。",
+  "history": "公式サイトによると、創業者のジャスティンは2019年半ばにオークランドでジン造りの講座を受け、6〜8か月かけて農場でボタニカルを集めて配合を試した。最初はカイコウラ地震のあと家族が使っていた古いキャラバンに、2.5リットルのポルトガル製の銅製蒸留器を置いて始め、のちに40リットルの銅製アランビック蒸留器へ移したという。",
+  "production": "公式サイトによると、ボタニカルは銅製の蒸留器で中性スピリッツに蒸気浸漬し、ハートは約82%で取る。約50%まで湧き水で割って1週間置き、湧き水でさらに42%まで下げて瓶詰めする。1バッチで34本分になる。",
+  "taste": "公式サイトは、ウールシェッド・ジンを大胆でボタニカルが豊かなロンドン・ドライ、シアウォーター・ジンを海を感じさせる爽やかでフルーティーな軽い味わいと説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパーが主体。エルダーフラワー、ミント、農場のカヌカの花、コリアンダー、アンジェリカの根",
+      "product": "Woolshed Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "ローズヒップ、ブルーボリジの花、カイコウラ沿岸の在来の海藻に、基本のボタニカルを加える",
+      "product": "Shearwater Gin"
+    },
+    {
+      "key": "still",
+      "value": "40リットルの銅製アランビック蒸留器（ポルトガル製）。当初は2.5リットルの銅製蒸留器"
+    },
+    {
+      "key": "distillation",
+      "value": "ボタニカルを蒸気浸漬（vapour infused）。ハートカットは約82% ABV"
+    },
+    {
+      "key": "ingredients",
+      "value": "ベースは穀物由来のエタノール（96.5% ABV）で、カイアポイのSouthern Grain Spiritsから購入"
+    },
+    {
+      "key": "style",
+      "value": "ロンドン・ドライ",
+      "product": "Woolshed Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Woolshed Gin",
+      "abv": "42%",
+      "note": "公式サイトでロンドン・ドライ。ジュニパーが主体"
+    },
+    {
+      "name": "Shearwater Gin",
+      "abv": "42%",
+      "note": "公式サイトでロンドン・ドライ。海の鳥ハットンミズナギドリにちなんだ名"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mt Fyffe Distillery（トップページ）",
+      "publisher": "Mt Fyffe Distillery 公式サイト",
+      "url": "https://mtfyffedistillery.co.nz/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Mt Fyffe Distillery 公式サイト",
+      "url": "https://mtfyffedistillery.co.nz/about-us/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "abv",
+        "area",
+        "maker",
+        "products",
+        "spec.botanicals",
+        "spec.still",
+        "spec.distillation",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "入口で18歳以上の確認が出たが回答せず、本文は取得できた。『5 years』の表現はあるが創業年は無く founded は null。『award-winning』等は載せず。",
+  "updated": "2026-12-25"
+}
