@@ -1,0 +1,72 @@
+{
+  "id": "romero-distilling-co",
+  "name": "ロメロ・ディスティリング",
+  "nameEn": "Romero Distilling Co.",
+  "kana": "ろめろ でぃすてぃりんぐ",
+  "type": "rum",
+  "country": "ca",
+  "area": "アルバータ州カルガリー",
+  "maker": "Romero Distilling Co.",
+  "founded": {
+    "year": 2018,
+    "what": "公式サイトの Our Story が「2018年に始めた」と記す"
+  },
+  "summary": "公式サイトによると、アルバータ州カルガリーにある家族経営のラム蒸溜所で、ラムを造っている。",
+  "history": "公式サイトによると、禁酒法時代にラムの密売を手がけた「エンペラー・ピック」ことエミリオ・ピカリエッロの歴史を取り上げ、その地域の歴史を受け継ぎ、地元の慈善活動への寄付などを続けるとしている。",
+  "production": "公式サイトによると、地元のカナダ産の上質な原料と機器を使うことを価値観に掲げている。商品名には、バーボン樽での熟成やシェリー樽仕上げが使われている。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "バーボン樽熟成",
+      "product": "Dark Rum - Bourbon Barrel Aged"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽仕上げ",
+      "product": "Amber Rum - Sherry Cask Finish"
+    }
+  ],
+  "products": [
+    {
+      "name": "Amber Rum - Sherry Cask Finish",
+      "cask": "シェリー樽仕上げ"
+    },
+    {
+      "name": "Dark Rum - Bourbon Barrel Aged",
+      "cask": "バーボン樽"
+    },
+    {
+      "name": "Sherry Cask Finish - Cask Strength Rum",
+      "cask": "シェリー樽仕上げ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Romero Distilling Co.（トップページ）",
+      "publisher": "Romero Distilling Co. 公式サイト",
+      "url": "https://romerodistilling.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.cask",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Romero Distilling Co. 公式サイト",
+      "url": "https://romerodistilling.com/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "『カナダ最大のラム蒸溜所』『国際的な受賞歴』は自己主張のため書かず。創業者名・蒸留器・原料の種類は出典に無し。ABVは出典に無し。トップページの Bourbon Barrel Aged - Spiced Rum は商品リンクが別商品のスラッグを指しているため載せず。売り切れ表示の商品（Smoked Rum Old Fashioned 375ml）は載せず。",
+  "updated": "2026-12-24"
+}

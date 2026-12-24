@@ -1,0 +1,86 @@
+{
+  "id": "devils-keep-distillery",
+  "name": "デビルズ・キープ・ディスティラリー",
+  "nameEn": "Devils Keep Distillery",
+  "kana": "でびるず きーぷ でぃすてぃらりー",
+  "type": "gin",
+  "country": "ca",
+  "area": "ニューブランズウィック州フレデリクトン",
+  "maker": "Devils Keep Distillery",
+  "abv": {
+    "value": "45%",
+    "product": "London Style Dry Gin"
+  },
+  "summary": "公式サイトによると、ニューブランズウィック州フレデリクトンの蒸溜所で、ウォッカとジンを造っている。",
+  "history": "公式サイトによると、ジョー・アレンとレイ・フィッツパトリックの二人が、地元産の原料による少量生産のスピリッツが求められていると考えていた。レシピはCCNBの研究化学者マイク・ドゥセットの協力を得て作ったと説明している。",
+  "production": "公式サイトによると、ウォッカはニューブランズウィックの農場産のトウモロコシ・ライ麦・大麦の醪を使い、400リットルのスティルで初留（約50%）、次に10段のバブルプレートを備えた200リットルのスティルで再留し、カーボンフィルターに2回通す。ジンは96%のウォッカをベースに9種のボタニカルと一晩漬け、翌日に同じ9種を入れたジンバスケットで蒸気浸出を加え、ベースを1か月寝かせてウォッカとブレンドする。",
+  "taste": "公式サイトは、ジンの香味を、柑橘（オレンジ）の高い香りと長く続く花の余韻と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "トウモロコシ、ライ麦、大麦（ニューブランズウィックの農場産）",
+      "product": "ウォッカ"
+    },
+    {
+      "key": "still",
+      "value": "初留は400リットルのスティル、再留は10段・バブルプレート付きの200リットルのスティル",
+      "product": "ウォッカ"
+    },
+    {
+      "key": "filtration",
+      "value": "カーボンフィルターに2回通す",
+      "product": "ウォッカ"
+    },
+    {
+      "key": "botanicals",
+      "value": "9種のボタニカル（浸漬と蒸気浸出の両方に使用）",
+      "product": "London Style Dry Gin"
+    },
+    {
+      "key": "distillation",
+      "value": "96%のウォッカをベースに一晩浸漬し、翌日ジンバスケットで蒸気浸出を加える。ベースは1か月寝かせてウォッカとブレンド",
+      "product": "London Style Dry Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "London Style Dry Gin",
+      "abv": "45%",
+      "note": "公式サイトの製法ページに記載。シトラスの明るい香りと花の余韻と説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Devils Keep Distillery（トップページ）",
+      "publisher": "Devils Keep Distillery 公式サイト",
+      "url": "https://devilskeepdistillery.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "taste",
+        "maker"
+      ]
+    },
+    {
+      "title": "Distilling",
+      "publisher": "Devils Keep Distillery 公式サイト",
+      "url": "https://devilskeepdistillery.ca/distilling",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.still",
+        "spec.filtration",
+        "spec.botanicals",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "創業年は著作権表示の2018しか無く null。ウイスキーはトップで2023年デビューとあり、製法ページでは開発中と書かれ食い違うため本文・商品には書かず。ウォッカ・ジンの商品名は製法ページに無く、オンラインストア(/online-store)は商品が取得できず。『初のクラフト蒸溜所』『ウォッカの評価』は書かず。ジン type は便宜的に選択（ウォッカも製造）。",
+  "updated": "2026-12-24"
+}

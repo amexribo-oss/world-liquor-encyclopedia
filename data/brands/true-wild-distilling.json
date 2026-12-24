@@ -1,0 +1,117 @@
+{
+  "id": "true-wild-distilling",
+  "name": "トゥルー・ワイルド・ディスティリング",
+  "nameEn": "True Wild Distilling",
+  "kana": "とぅるー わいるど でぃすてぃりんぐ",
+  "type": "gin",
+  "country": "ca",
+  "area": "アルバータ州カルガリー",
+  "maker": "True Wild Distilling",
+  "summary": "公式サイトによると、カルガリーの1911年に完成した旧変電所で営む蒸溜所で、レストランとカクテルバーを併設している。自社のスティルでBreaker Boxのジンとウォッカを造り、Roper's Holdのウイスキーはカルガリーで選定・仕上げをしている。",
+  "history": "公式サイトによると、拠点の東カルガリー変電所は1911年に完成し、1968年まで稼働した。その後は自動車やホットロッドの修復作業、映画のロケ地、地下ナイトクラブなどに使われ、フランク・アーキテクチャー＆デザインと組んで改修し、蒸溜所・飲食・イベントの場として開いた。ブライス・パーソンズがファウンダー兼CEO兼マスターディスティラーと紹介されている。",
+  "production": "公式サイトによると、連続式スティル1基と、600リットルと2000リットルの銅製ポットスチル2基がある。Breaker Boxのジンは蒸気浸出で、パーソンズが設計した専用の浸出室に4段のトレイを置き、蒸気をボタニカルに通す。ウォッカは小麦とライ麦を原料に、連続式とポットで蒸留する。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "連続式スティル1基、600リットルと2000リットルの銅製ポットスチル2基"
+    },
+    {
+      "key": "botanicals",
+      "value": "13種（アルダーペッパー、ラブラドールティーの花、シラカバの樹皮などを含む）",
+      "product": "Breaker Box Dry Gin"
+    },
+    {
+      "key": "distillation",
+      "value": "蒸気浸出（4段のトレイにボタニカルを置き、蒸気を通す）",
+      "product": "Breaker Box Dry Gin"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦とライ麦",
+      "product": "Breaker Box Vodka"
+    },
+    {
+      "key": "distillation",
+      "value": "連続式とポットの両方で蒸留",
+      "product": "Breaker Box Vodka"
+    },
+    {
+      "key": "cask",
+      "value": "オカナガン・バレーのワイン樽で仕上げ",
+      "product": "Roper's Hold 8 Year"
+    }
+  ],
+  "products": [
+    {
+      "name": "Breaker Box Dry Gin",
+      "note": "13種のボタニカルを使う蒸気浸出のドライジン"
+    },
+    {
+      "name": "Breaker Box Vodka",
+      "note": "小麦とライ麦を原料にしたカナダのウォッカ"
+    },
+    {
+      "name": "Roper's Hold 6 Year",
+      "abv": "50%",
+      "age": "6年",
+      "note": "ケンタッキーで造られたストレート・バーボンを、カルガリーで仕上げたもの"
+    },
+    {
+      "name": "Roper's Hold 8 Year",
+      "abv": "47%",
+      "age": "8年",
+      "cask": "オカナガン・バレーのワイン樽仕上げ",
+      "note": "ストレート・ライ"
+    },
+    {
+      "name": "Roper's Hold 20 Year",
+      "abv": "47%",
+      "age": "20年",
+      "cask": "オカナガン・バレーのワイン樽仕上げ",
+      "note": "カナディアン・ライ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "True Wild Distilling（トップページ）",
+      "publisher": "True Wild Distilling 公式サイト",
+      "url": "https://www.truewilddistilling.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "The Distillery",
+      "publisher": "True Wild Distilling 公式サイト",
+      "url": "https://www.truewilddistilling.com/pages/distillery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "products",
+        "spec.still",
+        "spec.botanicals",
+        "spec.distillation",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "True Wild Distilling 公式サイト",
+      "url": "https://www.truewilddistilling.com/pages/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "会社の設立年は出典に無く null。1911年・1968年は建物の話で会社の話ではない。『受賞』バッジ・料理・ツアー価格は書かず。Roper's Holdは他所の原酒を選定・仕上げ・瓶詰めしたもので、自社蒸留ではない（公式の書き方に従った）。Breaker Boxが主力ブランドという書き方は避けた。type は便宜的に gin。",
+  "updated": "2026-12-24"
+}

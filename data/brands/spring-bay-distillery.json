@@ -1,0 +1,80 @@
+{
+  "id": "spring-bay-distillery",
+  "name": "スプリング・ベイ・ディスティラリー",
+  "nameEn": "Spring Bay Distillery",
+  "kana": "すぷりんぐ べい でぃすてぃらりー",
+  "type": "whisky",
+  "country": "au",
+  "area": "タスマニア州スプリング・ベイ（東海岸）",
+  "maker": "Spring Bay Distillery",
+  "founded": {
+    "year": 2015,
+    "what": "シングルモルト・ウイスキー造りの取り組みが始まった年（公式サイトの About）"
+  },
+  "summary": "公式サイトによると、タスマニア東海岸のスプリング・ベイにある蒸溜所で、2015年からシングルモルト・ウイスキーを造っている。ジンやウォッカも扱う。",
+  "history": "公式サイトによると、カム・ブレットとスージー・ブレットの二人が共同オーナー兼ディスティラーで、2015年に事業を始めた。2人は20年以上にわたってウイスキーが好きだったと紹介されている。",
+  "production": "公式サイトによると、ウイスキーの品質はタスマニア産の大麦、ウォッシュの質、蒸留、慎重な樽選びによると説明している。仕込みの水は東海岸の雨水で、海からの霧が屋根に付き、雨のときに集まって塩味を帯びたやわらかい水になるという。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "タスマニア産の大麦"
+    },
+    {
+      "key": "water",
+      "value": "東海岸の雨水（海霧が屋根に付いたものを雨とともに集める）"
+    },
+    {
+      "key": "cask",
+      "value": "マスカット樽仕上げ",
+      "product": "Solera, Muscat Cask Finish"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tasmanian Classic Gin"
+    },
+    {
+      "name": "Tasmanian Pink Gin"
+    },
+    {
+      "name": "Tasmanian Vodka"
+    },
+    {
+      "name": "Solera, Muscat Cask Finish",
+      "cask": "マスカット樽仕上げ",
+      "note": "シングルモルト・ウイスキー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spring Bay Distillery（トップページ）",
+      "publisher": "Spring Bay Distillery 公式サイト",
+      "url": "https://www.springbaydistillery.com.au/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.cask",
+        "spec.ingredients",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Spring Bay Distillery 公式サイト",
+      "url": "https://www.springbaydistillery.com.au/pages/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "ABVは商品URLにだけ44%とあり本文に無いため載せず。蒸留器は出典に無し。限定コレクション（Origins・Rheban・Family Reserve）やギフトパックは載せず。セラードアは複数（ケンブリッジ・スプリング・ビーチ）。",
+  "updated": "2026-12-24"
+}

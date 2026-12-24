@@ -1,0 +1,110 @@
+{
+  "id": "newfoundland-distillery-company",
+  "name": "ニューファンドランド・ディスティラリー・カンパニー",
+  "nameEn": "The Newfoundland Distillery Company",
+  "kana": "にゅーふぁんどらんど でぃすてぃらりー かんぱにー",
+  "type": "gin",
+  "country": "ca",
+  "area": "ニューファンドランド・ラブラドール州クラークスビーチ",
+  "maker": "Newfoundland Distillery Company",
+  "founded": {
+    "year": 2016,
+    "what": "蒸溜所の設立（公式サイトの About に Founded: 2016）"
+  },
+  "summary": "公式サイトによると、コンセプション湾沿いのクラークスビーチにある小さなクラフト蒸溜所。地元の原料と、容量1000リットルの特注の銅製スティルを使い、ジン、ラム、アクアヴィット、ウォッカ、ウイスキーなどを造る。",
+  "history": "公式サイトによると、2016年にウィリアム・カーターとピーター・ウィルキンスが設立した。2020年夏に需要に応えて拡張し、同年秋にウイスキーの樽詰めを始めたと説明している。",
+  "production": "公式サイトによると、多くの製品は地元産の大麦をベースのスピリッツにし、ジュニパーなどのボタニカルも陸や海から地元で調達する。ページには海藻、チャガ、クラウドベリー、ルバーブ、スイートゲイル、野バラなどの名が挙がっている。",
+  "taste": "公式サイトは、ニューファンドランド・ウイスキーの香味として、オーク、バタースコッチ、アーモンド、革、青リンゴを挙げている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "容量1000リットルの特注の銅製スティル"
+    },
+    {
+      "key": "ingredients",
+      "value": "多くの製品のベースは地元産の大麦。ボタニカルも陸・海から地元で調達"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸留、シングル・ポットスチル",
+      "product": "Newfoundland Whisky"
+    },
+    {
+      "key": "mashbill",
+      "value": "大西洋カナダ産の麦芽化した大麦と麦芽化していない大麦",
+      "product": "Newfoundland Whisky"
+    },
+    {
+      "key": "cask",
+      "value": "新しいヴァージンオーク樽と、使用済みのバーボン樽の2種を使う",
+      "product": "Newfoundland Whisky"
+    },
+    {
+      "key": "age",
+      "value": "3年と説明されている",
+      "product": "Newfoundland Whisky"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vodka"
+    },
+    {
+      "name": "Seaweed Gin"
+    },
+    {
+      "name": "Aquavit"
+    },
+    {
+      "name": "Newfoundland Whisky",
+      "age": "3年",
+      "cask": "新しいヴァージンオーク樽と使用済みバーボン樽",
+      "note": "公式サイトの商品ページに記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Newfoundland Distillery Company（トップページ）",
+      "publisher": "Newfoundland Distillery Company 公式サイト",
+      "url": "https://www.thenewfoundlanddistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Newfoundland Distillery Company 公式サイト",
+      "url": "https://www.thenewfoundlanddistillery.com/pages/about-us-2",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Newfoundland Whisky",
+      "publisher": "Newfoundland Distillery Company 公式サイト",
+      "url": "https://www.thenewfoundlanddistillery.com/pages/our-spiritsrtm-newfoundlandwhisky",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.distillation",
+        "spec.mashbill",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "『first craft distillery』『world's first whisky』等の自己主張は書かず。商品ページは429（Retry-After 60）のため読まず、ABVは出典に無し。トップの商品リンクに他商品へのリンク誤りがあり、商品名のみ使用。Cloudberry Gin・Chaga Rum は載せず。type は便宜的に gin（ウイスキー・ラム等も製造）。",
+  "updated": "2026-12-24"
+}

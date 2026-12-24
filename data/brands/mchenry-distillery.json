@@ -1,0 +1,69 @@
+{
+  "id": "mchenry-distillery",
+  "name": "マクヘンリー・ディスティラリー",
+  "nameEn": "McHenry Distillery",
+  "kana": "まくへんりー でぃすてぃらりー",
+  "type": "whisky",
+  "country": "au",
+  "area": "タスマニア州ポート・アーサー（タスマン半島）",
+  "maker": "McHenry Distillery",
+  "summary": "公式サイトによると、タスマニア州タスマン半島のポート・アーサーにある家族経営の蒸溜所兼ブルワリー。ウイスキー、ジン、ウォッカ、ビールなどを造っている。",
+  "history": "公式サイトによると、ビル（ウィリアム・フレーザー）・マクヘンリーはシドニーと米国で製薬会社を率いた経歴を持ち、2007年にタスマニアで蒸溜所の用地を探し始めた。蒸溜所の開業年は出典に書かれていない。",
+  "production": "公式サイトによると、敷地内の5つの天然の泉の水がウイスキーとジンのベースで、容量1500リットルと3000リットルのタスマニア製の銅製ポットスチル2基を使う。ウォッシュも敷地内で自前で造り、ウイスキーは涼しく海の影響を受けるタスマニアの気候の中でゆっくり熟成する。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "タスマニア製の銅製ポットスチル2基（1500リットルと3000リットル）"
+    },
+    {
+      "key": "water",
+      "value": "敷地内の5つの天然の泉の水（ウイスキーとジンのベース）"
+    }
+  ],
+  "products": [
+    {
+      "name": "10 Year Old French Oak Whisky"
+    },
+    {
+      "name": "Classic Dry Gin"
+    },
+    {
+      "name": "Navy Strength Gin"
+    },
+    {
+      "name": "Sloe Gin"
+    },
+    {
+      "name": "Pure Vodka"
+    }
+  ],
+  "sources": [
+    {
+      "title": "McHenry Tasmania（トップページ）",
+      "publisher": "McHenry Distillery 公式サイト",
+      "url": "https://www.mchenrydistillery.com.au/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "McHenry Distillery 公式サイト",
+      "url": "https://www.mchenrydistillery.com.au/pages/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "spec.still",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "開業年は出典に無く founded は null。商品ページは429（Retry-After 60）で読まず、ABVは出典に無し。家族の詳細（配偶者・子供・故人）は書かず。ビール・RTD・受賞は書かず。サイトに酒類販売法（未成年）の注意書きはあったが年齢確認ゲートではなく、本文は読めた。",
+  "updated": "2026-12-24"
+}
