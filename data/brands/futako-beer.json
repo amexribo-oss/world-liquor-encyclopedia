@@ -1,0 +1,123 @@
+{
+  "id": "futako-beer",
+  "name": "ふたこビール",
+  "nameEn": "Futako Beer",
+  "kana": "ふたこ びーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "東京都世田谷区",
+  "maker": "株式会社ふたこ麦麦公社",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトの会社概要が「2015年2月5日」とする、株式会社ふたこ麦麦公社の設立"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "FUTAKO ALE"
+  },
+  "summary": "二子玉川の街で生まれたローカルクラフトビール。公式サイトによると、街の景色になじむ日常のビールを目指し、地域でビールの原料となるホップや麦を育てている。",
+  "history": "公式サイトの会社概要によると、株式会社ふたこ麦麦公社は2015年2月5日に設立され、業務内容はビール製造販売。トップページには、Seta Breweryについて「2021年開設」とある。",
+  "production": "公式サイトによると、二子玉川駅からほど近い柳小路にブリューパブ（Futako Brewery）があり、Seta Brewery には500Lの醸造設備がある。地域でビールの原料となるホップや麦を育てている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Pale Ale",
+      "product": "FUTAKO ALE"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "FUTAKO IPA"
+    },
+    {
+      "key": "style",
+      "value": "White Ale",
+      "product": "HANAMIZUKI WHITE"
+    },
+    {
+      "key": "style",
+      "value": "Lager",
+      "product": "FUTAKO LAGER"
+    },
+    {
+      "key": "style",
+      "value": "Coffee Stout",
+      "product": "FUTAKO BLACK"
+    }
+  ],
+  "products": [
+    {
+      "name": "FUTAKO ALE",
+      "abv": "5%",
+      "note": "Pale Ale。公式サイトの Regular Beers に掲載"
+    },
+    {
+      "name": "FUTAKO IPA",
+      "abv": "6%",
+      "note": "IPA。Regular Beers に掲載"
+    },
+    {
+      "name": "HANAMIZUKI WHITE",
+      "abv": "4.5%",
+      "note": "White Ale。Regular Beers に掲載"
+    },
+    {
+      "name": "FUTAKO LAGER",
+      "abv": "5%",
+      "note": "Lager。Regular Beers に掲載"
+    },
+    {
+      "name": "FUTAKO BLACK",
+      "abv": "5.5%",
+      "note": "Coffee Stout。Regular Beers に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ふたこビール（トップページ）",
+      "publisher": "ふたこビール 公式サイト",
+      "url": "https://futakobeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "ふたこビール 公式サイト",
+      "url": "https://futakobeer.com/company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "ABOUT US",
+      "publisher": "ふたこビール 公式サイト",
+      "url": "https://futakobeer.com/aboutus/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "BEERS",
+      "publisher": "ふたこビール 公式サイト",
+      "url": "https://futakobeer.com/beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "BEERS ページの Seasonal Beers（Hazy IPA）は載せず Regular Beers のみ。会社住所は世田谷区玉川（area は区まで）。ニュース記事のコラボ・季節品は使わず。",
+  "updated": "2026-12-24"
+}

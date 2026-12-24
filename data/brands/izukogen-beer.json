@@ -1,0 +1,71 @@
+{
+  "id": "izukogen-beer",
+  "name": "伊豆高原ビール",
+  "nameEn": "Izukogen Beer",
+  "kana": "いずこうげん びーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "静岡県伊東市",
+  "maker": "伊豆高原ビール株式会社",
+  "founded": {
+    "year": 1998,
+    "what": "公式サイトの会社概要が「1998年5月8日」とする、伊豆高原ビール株式会社の設立"
+  },
+  "summary": "静岡県伊東市のビール会社。公式サイトによると、原料は大麦モルト100％で、熱処理もろ過もしないため、グラスやボトルの中に生きた酵母が残るという。",
+  "history": "公式サイトの沿革によると、1997年に伊豆高原ビール本店・ビール醸造場を開店し、1998年5月8日に伊豆高原ビール株式会社を設立した。事業内容は酒類製造（ビール・発泡酒・リキュール）、飲食店、土産物店。",
+  "production": "公式サイトのトップページによると、原料は大麦モルト100％、水は伊豆の水を使い、独自のレシピで造っている。熱処理をせず、ろ過もしないと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大麦モルト100％"
+    },
+    {
+      "key": "water",
+      "value": "伊豆の水"
+    },
+    {
+      "key": "filtration",
+      "value": "熱処理をせず、ろ過もしない（生きた酵母が残る）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "伊豆高原ビール（トップページ）",
+      "publisher": "伊豆高原ビール 公式サイト",
+      "url": "https://izubeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "伊豆高原ビール 公式サイト",
+      "url": "https://izubeer.com/company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "こだわり",
+      "publisher": "伊豆高原ビール 公式サイト",
+      "url": "https://izubeer.com/policy/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "個別のビール銘柄・度数は公式サイトのどのページにも見つからず products 無し。開店の月は会社概要（2月）とこだわりページ（春）で表現が違うため年のみ記載。受賞・「日本一」等の自称は載せず。",
+  "updated": "2026-12-24"
+}

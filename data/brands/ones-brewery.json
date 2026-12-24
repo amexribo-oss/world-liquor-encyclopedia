@@ -1,0 +1,158 @@
+{
+  "id": "ones-brewery",
+  "name": "ONE's BREWERY",
+  "nameEn": "ONE's BREWERY",
+  "kana": "わんず ぶるわりー",
+  "type": "beer",
+  "country": "jp",
+  "area": "大阪府大阪市西区",
+  "founded": {
+    "year": 2019,
+    "what": "公式サイトが「大阪市西区にて、2019年1月より製造をスタート」とする年（設立・創業の年ではない）"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "KLS-20"
+  },
+  "summary": "大阪市西区のクラフトビール醸造所。公式サイトによると、目指す味わいとして「究極のドリンカビリティ」を掲げ、フラッグシップのKLSはドイツ・ケルン地方のケルシュスタイル。",
+  "history": "公式サイトによると、大阪市西区で2019年1月から製造を始めた。",
+  "production": "公式サイトの商品ページによると、KLS-20（ケルシュ）はピルスナー、ウィーン、カラピルス、サワーモルトの麦芽に、ザーツ、タンゴ、タイタンのホップを使い、Version 19から20で小麦麦芽の代わりにウィーンモルトを使うようになった。ほかの銘柄には、スモーク麦芽を使うKRC-01、酸麦芽とりんごを使うAPW-03、清酒酵母と昆布を使う「醸 -KAMOSHI-」などがある。",
+  "taste": "公式サイトは、KLS-20をすっきりした口当たりとやさしく香る華やかさが特徴と紹介し、IPK-10はホップの苦味と香りが華やかだと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ケルシュ",
+      "product": "KLS-20"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー、ウィーン、カラピルス、サワーモルト",
+      "product": "KLS-20"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツ、タンゴ、タイタン",
+      "product": "KLS-20"
+    },
+    {
+      "key": "ibu",
+      "value": "16",
+      "product": "KLS-20"
+    },
+    {
+      "key": "malt",
+      "value": "Pilsen、Munich I、Carapils、Wheat Malt、Acid Malt",
+      "product": "IPK-10"
+    },
+    {
+      "key": "hops",
+      "value": "Centennial、Tango、Citra、Polaris",
+      "product": "IPK-10"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "IPK-10"
+    },
+    {
+      "key": "ingredients",
+      "value": "スモーク麦芽を使用",
+      "product": "KRC-01"
+    },
+    {
+      "key": "ingredients",
+      "value": "酸麦芽とりんごを使用",
+      "product": "APW-03"
+    },
+    {
+      "key": "ingredients",
+      "value": "清酒酵母と昆布を使用",
+      "product": "醸 -KAMOSHI-"
+    }
+  ],
+  "products": [
+    {
+      "name": "KLS-20",
+      "abv": "4.5%",
+      "note": "ケルシュ。IBU 16。公式サイトは「すっきりとした口当たり」と紹介。19から20で麦芽構成が変わったと公式サイトは説明"
+    },
+    {
+      "name": "IPK-10",
+      "abv": "4.5%",
+      "note": "IBU 25。公式サイトは「ホップの苦味と香りが華やか」と紹介"
+    },
+    {
+      "name": "醸 -KAMOSHI-",
+      "note": "清酒酵母と昆布を使う銘柄"
+    },
+    {
+      "name": "KRC-01",
+      "note": "スモーク麦芽を使う銘柄"
+    },
+    {
+      "name": "APW-03",
+      "note": "酸麦芽とりんごを使う銘柄"
+    },
+    {
+      "name": "OSM-04",
+      "note": "公式サイトがキンモクセイの香りを特徴とする銘柄"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ONE's BREWERY（トップページ）",
+      "publisher": "ONE's BREWERY 公式サイト",
+      "url": "https://onesbrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "KLS-20",
+      "publisher": "ONE's BREWERY 公式サイト",
+      "url": "https://onesbrewery.com/beer/kls-20/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "IPK-10",
+      "publisher": "ONE's BREWERY 公式サイト",
+      "url": "https://onesbrewery.com/beer/ipk-10/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "会員一覧（関西エリア）",
+      "publisher": "全国地ビール醸造者協議会",
+      "url": "https://beer.or.jp/list/area07/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップに法人名の記載なし。maker は全国地ビール醸造者協議会の会員一覧（株式会社 ONE's）から。ホームの LINE UP は定番・限定を区別せず（限定は別カテゴリ）。アルコール度数はKLS-20とIPK-10の商品ページのみで確認。",
+  "updated": "2026-12-24"
+}

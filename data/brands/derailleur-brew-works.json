@@ -1,0 +1,111 @@
+{
+  "id": "derailleur-brew-works",
+  "name": "ディレイラ ブリュー ワークス",
+  "nameEn": "Derailleur Brew Works",
+  "kana": "でぃれいら ぶりゅー わーくす",
+  "type": "beer",
+  "country": "jp",
+  "area": "大阪府大阪市西成区",
+  "abv": {
+    "value": "5.0%",
+    "product": "西成ライオットエール"
+  },
+  "summary": "大阪市西成区のビール醸造所。公式サイトの商品一覧は、各ビールの麦芽の製造国（イギリス・ドイツ・カナダ）と副原料まで原材料として載せている。",
+  "production": "公式サイトの商品一覧によると、西成ライオットエールは麦芽（イギリス製造）とホップ、Pilsner と Hazy IPA は麦芽（ドイツ製造）とホップ。Citrus Sour Ale は乳糖と柚子ピール、Mix Juiced IPA はバナナ濃縮果汁・黄桃濃縮果汁・乳糖を加えると表示している。",
+  "publicNote": "公式サイトは商品を定番と限定に分けず一覧にしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽（イギリス製造）、ホップ",
+      "product": "西成ライオットエール"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（イギリス製造）、乳糖、柚子ピール、ホップ",
+      "product": "Citrus Sour Ale"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（ドイツ製造）、ホップ",
+      "product": "Hazy IPA"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（ドイツ製造）、バナナ濃縮果汁、黄桃濃縮果汁、乳糖、ホップ",
+      "product": "Mix Juiced IPA"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（ドイツ製造）、ブドウ糖、ホップ、クエン酸、クミン、メース、カスリメティ",
+      "product": "set in motion"
+    }
+  ],
+  "products": [
+    {
+      "name": "西成ライオットエール",
+      "abv": "5.0%",
+      "note": "麦芽（イギリス製造）、ホップ"
+    },
+    {
+      "name": "Citrus Sour Ale",
+      "abv": "4%",
+      "note": "乳糖と柚子ピールを加える"
+    },
+    {
+      "name": "Hazy IPA",
+      "abv": "6.5%",
+      "note": "麦芽（ドイツ製造）、ホップ"
+    },
+    {
+      "name": "Pilsner",
+      "abv": "5%",
+      "note": "麦芽（ドイツ製造）、ホップ"
+    },
+    {
+      "name": "Mix Juiced IPA",
+      "abv": "7%",
+      "note": "バナナ濃縮果汁・黄桃濃縮果汁・乳糖を加える"
+    },
+    {
+      "name": "百鬼夜行",
+      "abv": "8%",
+      "note": "麦芽（ドイツ製造）、ブドウ糖、ホップ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Derailleur Brew Works（トップページ）",
+      "publisher": "Derailleur Brew Works 公式サイト",
+      "url": "https://derailleurbrewworks.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "abv",
+        "products",
+        "spec.ingredients",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "BREWERY",
+      "publisher": "Derailleur Brew Works 公式サイト",
+      "url": "https://derailleurbrewworks.com/brewery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "会員一覧（関西エリア）",
+      "publisher": "全国地ビール醸造者協議会",
+      "url": "https://beer.or.jp/list/area07/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイトの BREWERY/STORY ページは物語調（架空の出来事を含む記述）のため、歴史・設立年・考え方は使わず null。maker は全国地ビール醸造者協議会の会員一覧（株式会社シクロ、URLが一致）から。トップの商品一覧は定番と限定の区別が無い。ABVは原文が数字のみ（「5.0」など）で%を補った。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "yokohama-beer",
+  "name": "横浜ビール",
+  "nameEn": "Yokohama Beer",
+  "kana": "よこはま びーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "神奈川県横浜市中区住吉町",
+  "maker": "株式会社横浜ビール醸造所",
+  "founded": {
+    "year": 1999,
+    "what": "公式サイトの会社概要が「1999年6月29日 ビール製造事業を開始」とする年。醸造開始は1999年7月1日と記す"
+  },
+  "summary": "横浜市中区住吉町にあるビール会社。公式サイトの会社概要によると、横浜ブルワリーでビール・発泡酒を造り、同じビルの1階に醸造所併設のビアスタンド、2階にレストラン「UMAYA」を運営している。",
+  "history": "公式サイトの沿革によると、1999年6月29日にビール製造事業を開始し、横浜ブルワリーでの醸造開始は1999年7月1日。",
+  "production": "公式サイトによると、醸造所は横浜ブルワリーで、業務内容はビール・発泡酒の製造。地元の人に「ホームタウンビール」として親しんでもらうことを目指し、品質の向上を掲げている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "INDIA PALE LAGER",
+      "product": "横浜ラガー"
+    },
+    {
+      "key": "style",
+      "value": "SESSION BLACK IPA",
+      "product": "ハマクロ"
+    },
+    {
+      "key": "style",
+      "value": "GREEN CITRUS PILSNER",
+      "product": "グリーンシトラスピルスナー"
+    },
+    {
+      "key": "style",
+      "value": "YOKOHAMA SESSION IPA",
+      "product": "横浜セッションIPA"
+    },
+    {
+      "key": "style",
+      "value": "BOHEMIAN PILSNER",
+      "product": "ピルスナー"
+    },
+    {
+      "key": "style",
+      "value": "HEFE WEIZEN",
+      "product": "ヴァイツェン"
+    }
+  ],
+  "products": [
+    {
+      "name": "ピルスナー",
+      "note": "商品名にBOHEMIAN PILSNERの表記。公式サイトの定番ビールの一覧に掲載"
+    },
+    {
+      "name": "ヴァイツェン",
+      "note": "商品名にHEFE WEIZENの表記。公式サイトの定番ビールの一覧に掲載"
+    },
+    {
+      "name": "横浜ラガー",
+      "note": "商品名にINDIA PALE LAGERの表記。缶ビール"
+    },
+    {
+      "name": "ハマクロ",
+      "note": "商品名にSESSION BLACK IPAの表記。缶ビール"
+    },
+    {
+      "name": "グリーンシトラスピルスナー",
+      "note": "商品名にGREEN CITRUS PILSNERの表記。缶ビール"
+    },
+    {
+      "name": "横浜セッションIPA",
+      "note": "商品名にYOKOHAMA SESSION IPAの表記"
+    }
+  ],
+  "sources": [
+    {
+      "title": "企業情報",
+      "publisher": "横浜ビール 公式サイト",
+      "url": "https://yokohamabeer.com/company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "定番ビール（商品一覧）",
+      "publisher": "横浜ビール 公式サイト",
+      "url": "https://yokohamabeer.com/product-category/standard/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "横浜ビール（トップページ）",
+      "publisher": "横浜ビール 公式サイト",
+      "url": "http://www.yokohamabeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "products"
+      ]
+    }
+  ],
+  "note": "アルコール度数・原材料は一覧ページに無く未確認。受賞に関する記述（Japan Great Beer Awards、World Beer Cup）は載せず。スタイルは商品名の英語表記による。限定セット・コラボ品は載せず。",
+  "updated": "2026-12-24"
+}

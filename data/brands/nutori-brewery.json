@@ -1,0 +1,126 @@
+{
+  "id": "nutori-brewery",
+  "name": "ぬとり（麦酒処ぬとり）",
+  "nameEn": "Nutori",
+  "kana": "ぬとり",
+  "type": "beer",
+  "country": "jp",
+  "area": "埼玉県川口市",
+  "maker": "合同会社ぬとり",
+  "founded": {
+    "year": 2021,
+    "what": "公式サイトの会社概要が「2021年11月11日」とする、合同会社ぬとりの設立"
+  },
+  "abv": {
+    "value": "4%",
+    "product": "ぬとイツェン"
+  },
+  "summary": "埼玉県川口市のクラフトビール醸造所。公式サイトによると、築50年のアパートで小さなタンクを生かして様々な種類の自家製ビールを造り、店内とお持ち帰りで提供している。",
+  "history": "公式サイトの沿革によると、2020年9月にオープンし、2021年2月に自家醸造ビールの提供を始め、2021年11月に合同会社ぬとりを設立した。2023年3月には向かいの物件に「あかはな図書館」を開いた。",
+  "production": "公式サイトの会社概要によると、地元川口の水を使い、定番ビールや副原料を使ったビールを造っている。ビールのページには、ヴァイツェン、ペールエール、IPA、シュヴァルツなど15銘柄が一例として並ぶ。",
+  "publicNote": "ビールのページには「ラインナップは一例」と書かれており、実際の提供銘柄は変わる。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Weizen",
+      "product": "ぬとイツェン"
+    },
+    {
+      "key": "style",
+      "value": "Pale Ale",
+      "product": "ぬとぺ"
+    },
+    {
+      "key": "style",
+      "value": "India Pale Ale",
+      "product": "超ぬとぺ"
+    },
+    {
+      "key": "style",
+      "value": "Schwarz",
+      "product": "ぬとクロ"
+    },
+    {
+      "key": "style",
+      "value": "Yozu Belgian wit",
+      "product": "ぬとシロ"
+    },
+    {
+      "key": "water",
+      "value": "地元川口の水"
+    }
+  ],
+  "products": [
+    {
+      "name": "ぬとイツェン",
+      "abv": "4%",
+      "note": "スタイルは Weizen"
+    },
+    {
+      "name": "ぬとぺ",
+      "abv": "5%",
+      "note": "スタイルは Pale Ale"
+    },
+    {
+      "name": "超ぬとぺ",
+      "abv": "6.3%",
+      "note": "スタイルは India Pale Ale"
+    },
+    {
+      "name": "ぬとクロ",
+      "abv": "4.5%",
+      "note": "スタイルは Schwarz"
+    },
+    {
+      "name": "ぬとシロ",
+      "abv": "4%",
+      "note": "スタイルは Yozu Belgian wit"
+    },
+    {
+      "name": "おかわり",
+      "abv": "5%",
+      "note": "スタイルは SESSION IPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "麦酒処ぬとり（トップページ）",
+      "publisher": "ぬとり 公式サイト",
+      "url": "https://nu10rin.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "ぬとり 公式サイト",
+      "url": "https://nu10rin.com/company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "ビール",
+      "publisher": "ぬとり 公式サイト",
+      "url": "https://nu10rin.com/beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "ビールのページは「ラインナップは一例」と明記、現在の提供品は SNS 確認と案内あり。「終売」と表示された銘柄・年号つき銘柄は products に載せず。",
+  "updated": "2026-12-24"
+}
