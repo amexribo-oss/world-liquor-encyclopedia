@@ -1,0 +1,158 @@
+{
+  "id": "el-maestro-sierra",
+  "name": "エル・マエストロ・シエラ",
+  "nameEn": "El Maestro Sierra",
+  "kana": "える まえすとろ しえら",
+  "type": "fortified-wine",
+  "country": "es",
+  "area": "ヘレス",
+  "maker": "El Maestro Sierra",
+  "abv": {
+    "value": "15%",
+    "product": "Fino"
+  },
+  "summary": "ヘレスのシェリーのボデガ。公式サイトによると、DO ヘレス・ケレス・シェリーのワインを熟成・瓶詰め・販売し、フィノ、アモンティリャード、オロロソとブランデーを扱っている。",
+  "history": "公式サイトによると、ボデガは100年以上前に樽職人のホセ・アントニオ・シエラが始め、当時のヘレスの町はずれに建てられた。創業した一族が今も所有しているとし、1976年からはピラール・プラ・ペチョビエルトが率いてきたと説明している。",
+  "production": "公式サイトによると、ワインはアメリカンオークの樽（500リットル）で、ソレラ・クリアデラス方式により熟成される。フィノはフロール（酵母の膜）の下で熟成し、オロロソは空気に触れる酸化熟成とする。",
+  "taste": "公式サイトは、フィノを「辛口で淡く、刺激的で繊細」、アモンティリャードを「優雅で繊細、琥珀色でバランスがよい」、オロロソを「マホガニー色で温かく、余韻が続き、骨格がある」と紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "DO Jerez-Xérès-Sherry（公式サイトが、ボデガのワインの原産地呼称として記載）"
+    },
+    {
+      "key": "grapes",
+      "value": "パロミノ100%",
+      "product": "Fino"
+    },
+    {
+      "key": "grapes",
+      "value": "パロミノ100%",
+      "product": "Oloroso"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークの樽（500リットル）",
+      "product": "Fino"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークの樽（500リットル）",
+      "product": "Oloroso"
+    },
+    {
+      "key": "age",
+      "value": "フロール下で少なくとも4年の生物学的熟成",
+      "product": "Fino"
+    },
+    {
+      "key": "age",
+      "value": "15年",
+      "product": "Oloroso"
+    },
+    {
+      "key": "style",
+      "value": "ソレラ・クリアデラス方式で熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Fino",
+      "abv": "15%",
+      "age": "フロール下で少なくとも4年の生物学的熟成",
+      "cask": "アメリカンオーク（500リットル）",
+      "note": "パロミノ100%"
+    },
+    {
+      "name": "Amontillado",
+      "abv": "17.5%",
+      "cask": "アメリカンオーク",
+      "note": "パロミノ100%。フロール下の熟成に続く酸化熟成と公式サイトは説明"
+    },
+    {
+      "name": "Oloroso",
+      "abv": "19%",
+      "age": "15年",
+      "cask": "アメリカンオーク（500リットル）",
+      "note": "パロミノ100%。酸化熟成"
+    }
+  ],
+  "sources": [
+    {
+      "title": "La Bodega",
+      "publisher": "El Maestro Sierra 公式サイト",
+      "url": "https://www.maestrosierra.com/la-bodega/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Nuestra filosofía",
+      "publisher": "El Maestro Sierra 公式サイト",
+      "url": "https://www.maestrosierra.com/nuestra-filosofia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Fino",
+      "publisher": "El Maestro Sierra 公式サイト",
+      "url": "https://www.maestrosierra.com/fino/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.cask",
+        "spec.age",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Amontillado",
+      "publisher": "El Maestro Sierra 公式サイト",
+      "url": "https://www.maestrosierra.com/amontillado/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "taste",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Oloroso",
+      "publisher": "El Maestro Sierra 公式サイト",
+      "url": "https://www.maestrosierra.com/oloroso/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.cask",
+        "spec.age",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "El Maestro Sierra（トップページ）",
+      "publisher": "El Maestro Sierra 公式サイト",
+      "url": "https://www.maestrosierra.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "アモンティリャードのページは熟成年数の記述が不整合なため年数は載せず。『世界のベスト100ボデガ』等の評価、Joyas系（限定的な高級品）は載せず。創業年は『100年以上前』のみで年は null。",
+  "updated": "2026-12-24"
+}

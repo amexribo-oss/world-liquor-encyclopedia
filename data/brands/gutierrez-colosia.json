@@ -1,0 +1,106 @@
+{
+  "id": "gutierrez-colosia",
+  "name": "グティエレス・コロシア",
+  "nameEn": "Gutiérrez Colosía",
+  "nameLocal": "Bodega Gutiérrez Colosía",
+  "kana": "ぐてぃえれす ころしあ",
+  "type": "fortified-wine",
+  "country": "es",
+  "area": "グアダレーテ川河口（カディス湾）",
+  "maker": "Bodega Gutiérrez Colosía",
+  "abv": {
+    "value": "15%",
+    "product": "Fino"
+  },
+  "summary": "カディス湾のグアダレーテ川河口にあるシェリーのボデガ。公式サイトは、ワイン、ブランデー、ヴィネガーを手がけていると紹介している。",
+  "history": "公式サイトによると、ボデガは1838年に最初の建物が建てられて以来グアダレーテ川の河口にあり、20世紀初めにホセ・グティエレス・ドサルが購入した。1969年には、カルガドール・デ・インディアスの旧邸宅の跡地を取得し、2棟の熟成庫を増築したと説明している。",
+  "production": "公式サイトによると、熟成にはソレラ・クリアデラス方式を用い、樽の段を移しながら、フロールを傷めないよう少しずつ補充する。熟成庫はグアダレーテ川に面して開き、川の湿気が樽内のフロール下の生物学的熟成に役立つと説明している。",
+  "specs": [
+    {
+      "key": "age",
+      "value": "フロール下で少なくとも3年の熟成",
+      "product": "Fino"
+    },
+    {
+      "key": "age",
+      "value": "少なくとも3年の生物学的熟成と5年の樽熟成",
+      "product": "Amontillado"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽での熟成",
+      "product": "Oloroso"
+    },
+    {
+      "key": "style",
+      "value": "ソレラ・クリアデラス方式（コリミエント・デ・エスカラス）で熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Fino",
+      "abv": "15%",
+      "age": "フロール下で少なくとも3年",
+      "note": "公式サイトは、フロール下での生物学的熟成の辛口ワインと説明"
+    },
+    {
+      "name": "Amontillado",
+      "abv": "18%",
+      "age": "少なくとも3年の生物学的熟成と5年の樽熟成"
+    },
+    {
+      "name": "Oloroso",
+      "abv": "18%",
+      "age": "少なくとも5年",
+      "cask": "オーク樽"
+    },
+    {
+      "name": "Cream",
+      "abv": "18%",
+      "age": "最低4年"
+    },
+    {
+      "name": "Pedro Ximénez",
+      "abv": "18%",
+      "note": "公式サイトは、ブドウを日光で乾燥させて造る極甘口と説明"
+    },
+    {
+      "name": "Moscatel Soleado",
+      "abv": "16%",
+      "note": "公式サイトは、砂の上で天日乾燥する方法で造ると説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sobre nosotros",
+      "publisher": "Bodega Gutiérrez Colosía 公式サイト",
+      "url": "https://www.gutierrezcolosia.com/es/Sobre-nosotros/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.style",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Vinos/Brandies/Vinagre",
+      "publisher": "Bodega Gutiérrez Colosía 公式サイト",
+      "url": "https://www.gutierrezcolosia.com/es/VinosBrandiesVinagre/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認が出たが回答せず、本文は取得できた。Palo Cortado（限定生産と明記）、Fino en Rama、ブランデー（画像のみ）は載せず。創業年は出典に無く null。",
+  "updated": "2026-12-24"
+}

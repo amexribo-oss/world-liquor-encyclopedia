@@ -1,0 +1,105 @@
+{
+  "id": "avinyo",
+  "name": "アビニョ",
+  "nameEn": "Avinyó",
+  "nameLocal": "Avinyó (Can Fontanals)",
+  "kana": "あびにょ",
+  "type": "wine",
+  "country": "es",
+  "maker": "Avinyó",
+  "summary": "ペネデスのアビニョネット・デル・ペネデスにある、カン・フォンタナルスの農家（マス）のワイナリー。公式サイトによると、栽培は100%有機で、自社畑のブドウからカヴァとワインを造っている。",
+  "history": "公式サイトによると、カン・フォンタナルスの農家の最も古い痕跡は16世紀にさかのぼり、家族は14代目にあたる。1889年にジョアン・エステベ・マルセがフランスへ渡って耐フィロキセラの栽培を学び、農園を植え替えた。最初のアビニョのカヴァは1982年に2,418本で出されたと説明している。",
+  "production": "公式サイトによると、栽培は100%有機で、ブドウは100%自社畑産、醸造も100%自社で行う。区画ごとに別々に醸造し、発酵後にすべてのワインを試飲してからブレンドを決め、最低18か月の熟成とする。栽培には一部ビオディナミの慣行（月の満ち欠けに合わせた植え付けや接ぎ木、夏の耕起）も取り入れていると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "100%自社畑のブドウ、有機栽培"
+    },
+    {
+      "key": "age",
+      "value": "最低18か月の熟成（公式サイトの表記）"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Ticota",
+      "note": "公式サイトがグラン・レセルバとして掲載するカヴァ"
+    },
+    {
+      "name": "Blanc de Noirs",
+      "note": "公式サイトがレセルバとして掲載するカヴァ"
+    },
+    {
+      "name": "Rosé Sublim",
+      "note": "公式サイトがレセルバとして掲載するカヴァ"
+    },
+    {
+      "name": "Can Fontanals",
+      "note": "公式サイトがレセルバとして掲載するカヴァ"
+    },
+    {
+      "name": "Brut Nature",
+      "note": "公式サイトがレセルバとして掲載するカヴァ"
+    },
+    {
+      "name": "Brut",
+      "note": "公式サイトがレセルバとして掲載するカヴァ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Origen",
+      "publisher": "Avinyó 公式サイト",
+      "url": "https://www.avinyo.com/origen",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "Viticultura y bodega",
+      "publisher": "Avinyó 公式サイト",
+      "url": "https://www.avinyo.com/sentidos",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Biovida",
+      "publisher": "Avinyó 公式サイト",
+      "url": "https://www.avinyo.com/natura",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Colección",
+      "publisher": "Avinyó 公式サイト",
+      "url": "https://www.avinyo.com/coleccion",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "AVINYÓ（ボデガ紹介）",
+      "publisher": "DO Cava 規制委員会",
+      "url": "https://www.cava.wine/es/bodegas/avinyo/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "spec.appellation",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "公式トップは本文が薄く、サブページ（origen・sentidos・natura・coleccion）から取得。創業年は出典に無く null（16世紀の農家、最初のカヴァ1982年のみ）。ブドウ品種・ABVは出典に無し。DOカヴァのページの『ビオディナミ』表記は公式サイト本文の『一部』に合わせて採用せず。",
+  "updated": "2026-12-24"
+}

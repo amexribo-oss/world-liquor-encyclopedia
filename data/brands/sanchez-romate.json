@@ -1,0 +1,133 @@
+{
+  "id": "sanchez-romate",
+  "name": "サンチェス・ロマテ",
+  "nameEn": "Sánchez Romate",
+  "kana": "さんちぇす ろまて",
+  "type": "fortified-wine",
+  "country": "es",
+  "area": "ヘレス・デ・ラ・フロンテーラ",
+  "maker": "Sánchez Romate",
+  "founded": {
+    "year": 1781,
+    "what": "公式サイトが、フアン・サンチェス・デ・ラ・トーレがサンチェス・ロマテ・エルマノスとして会社を創業した年とする"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Cardenal Mendoza Clásico（ブランデー・デ・ヘレス）"
+  },
+  "summary": "ヘレス・デ・ラ・フロンテーラのボデガ。公式サイトによると、ワインとブランデーを造り、シェリーのほか、ブランデー・デ・ヘレスの「カルデナル・メンドーサ」を手がけている。",
+  "history": "公式サイトによると、1781年にフアン・サンチェス・デ・ラ・トーレが「サンチェス・ロマテ・エルマノス」として創業した。1887年には4代目が家族や親しい人のためにカルデナル・メンドーサ・ソレラ・グラン・レセルバを造ったと説明している。",
+  "production": "公式サイトによると、ブドウはパロミノ、モスカテル、ペドロ・ヒメネスで、畑は海に近いパゴ・アニーナ（フィノ）と内陸寄りのパゴ・クアルティージョ（オロロソ）にある。ワインとブランデーはアメリカンオークの樽でソレラ・クリアデラス方式により熟成し、ブランデーは銅製のアランビク（alquitara）で蒸留すると説明している。",
+  "taste": "公式サイトは、カルデナル・メンドーサ・クラシコを「濃いマホガニー色で、干しブドウやプラムの香り、バランスがよく、とてもまろやかで余韻が続く」と紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "パロミノ、モスカテル、ペドロ・ヒメネス"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークの樽（ワインとブランデー）"
+    },
+    {
+      "key": "cask",
+      "value": "オロロソとペドロ・ヒメネスのシェリーで使った樽",
+      "product": "Cardenal Mendoza Clásico"
+    },
+    {
+      "key": "age",
+      "value": "平均15年（ソレラ・クリアデラス方式）",
+      "product": "Cardenal Mendoza Clásico"
+    },
+    {
+      "key": "style",
+      "value": "ソレラ・クリアデラス方式で熟成"
+    },
+    {
+      "key": "still",
+      "value": "銅製のアランビク（alquitara）で蒸留（ブランデー）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cardenal Mendoza Clásico",
+      "abv": "40%",
+      "age": "平均15年",
+      "cask": "オロロソとペドロ・ヒメネスのシェリーで使った樽",
+      "note": "ブランデー・デ・ヘレス（ソレラ・グラン・レセルバの区分）"
+    },
+    {
+      "name": "Brandy Romate",
+      "note": "ブランデー・デ・ヘレス（ソレラ・レセルバの区分）"
+    },
+    {
+      "name": "Amontillado NPU",
+      "note": "公式サイトの商品として載っている"
+    },
+    {
+      "name": "Fino Viñedos Propios",
+      "note": "シェリーのフィノ（Viñedos Propios のシリーズ）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nosotros",
+      "publisher": "Sánchez Romate 公式サイト",
+      "url": "https://www.romate.com/nosotros/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "maker",
+        "spec.grapes",
+        "spec.cask",
+        "spec.style",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Sánchez Romate（トップページ）",
+      "publisher": "Sánchez Romate 公式サイト",
+      "url": "https://www.romate.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Vinos de Jerez",
+      "publisher": "Sánchez Romate 公式サイト",
+      "url": "https://www.romate.com/vinos-de-jerez/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Brandy de Jerez",
+      "publisher": "Sánchez Romate 公式サイト",
+      "url": "https://www.romate.com/brandy-de-jerez/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Cardenal Mendoza Clásico",
+      "publisher": "Sánchez Romate 公式サイト",
+      "url": "https://www.romate.com/producto/cardenal-mendoza-clasico/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ワインとブランデーの両方を造る。分類は DO Jerez のボデガとして fortified-wine。Vintage Sherries シリーズ、ジン等の他カテゴリ、御用達の記述は載せず。Amontillado NPU は Reservas especiales の区分（ページに限定との表記なし）。",
+  "updated": "2026-12-24"
+}
