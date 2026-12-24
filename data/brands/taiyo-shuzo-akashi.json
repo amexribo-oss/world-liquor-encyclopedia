@@ -1,0 +1,77 @@
+{
+  "id": "taiyo-shuzo-akashi",
+  "name": "太陽酒造（明石・江井島）",
+  "nameEn": "Taiyo Shuzo",
+  "kana": "たいよう しゅぞう あかし えいがしま",
+  "type": "sake",
+  "country": "jp",
+  "area": "兵庫県明石市大久保町江井島",
+  "maker": "太陽酒造株式会社",
+  "founded": {
+    "year": 1839,
+    "what": "公式サイトの会社概要が「創業」とする天保10年の年。田中利助が江井島で創業と記載"
+  },
+  "summary": "兵庫県明石市江井島の酒蔵。公式サイトによると、すべての製品に兵庫県産の酒造好適米を使い、無濾過原酒で、精米歩合は60％以上と説明している。",
+  "history": "公式サイトの会社概要によると、1839年（天保10年）に田中利助が江井島で創業した。前身は廻船問屋で、1958年（昭和33年）12月11日に太陽酒造株式会社となった。",
+  "production": "公式サイトの製法のページによると、製品はすべて兵庫県産の酒造好適米を使った無濾過原酒で、精米歩合は60％以上。炭素濾過、付香、加水などの処理は行わないとしており、濃醇辛口の酒を造っていると説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "すべて兵庫県産の酒造好適米"
+    },
+    {
+      "key": "polishing",
+      "value": "60%以上（製品すべて）"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過原酒。炭素濾過、付香、加水などは行わない"
+    }
+  ],
+  "sources": [
+    {
+      "title": "太陽酒造（トップページ）",
+      "publisher": "太陽酒造株式会社 公式サイト",
+      "url": "http://taiyoshuzo.sunnyday.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "太陽酒造株式会社 公式サイト",
+      "url": "https://taiyoshuzo.sunnyday.jp/info/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "製法",
+      "publisher": "太陽酒造株式会社 公式サイト",
+      "url": "https://taiyoshuzo.sunnyday.jp/%e8%a3%bd%e6%b3%95/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.rice",
+        "spec.polishing",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（取得ツールの要約で読んだ）。『淡麗辛口に反旗を翻す』等の標語は書かず（濃醇辛口の酒造りは本文の説明として記載）。従業員数・生産量は書かず。度数は未記載。Wikidata の P856 で URL を知っただけ。",
+  "updated": "2026-12-24"
+}

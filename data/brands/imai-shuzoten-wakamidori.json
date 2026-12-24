@@ -1,0 +1,113 @@
+{
+  "id": "imai-shuzoten-wakamidori",
+  "name": "今井酒造店（若緑・五岳）",
+  "nameEn": "Imai Shuzoten",
+  "kana": "いまい しゅぞうてん わかみどり ごがく",
+  "type": "sake",
+  "country": "jp",
+  "area": "長野県長野市",
+  "maker": "株式会社今井酒造店",
+  "founded": {
+    "year": 1691,
+    "what": "公式サイトが「創業」とする年（元禄4年）。株式会社の設立は1950年6月5日と別に記載"
+  },
+  "summary": "長野県長野市の酒蔵。公式サイトによると、代表銘柄は「若緑」で、第二のブランドとして「五岳」を育てており、日本酒のほか焼酎やワインも手がけている。",
+  "history": "公式サイトによると、創業は1691年（元禄4年）で、善光寺で差配をしていた先祖が現在の地に移り住んで始めた。1950年に法人化して株式会社となり、昭和30年頃から純米酒に取り組み、2017年には木島平産の金紋錦を使った純米大吟醸「五岳」を発表した。",
+  "production": "公式サイトによると、水は犀川の清らかで豊かな清水を使い、米は長野県産の美山錦や長野県木島平産の金紋錦などを使う。甑や和釜などの昔ながらの道具を使って仕込み、日本酒は特定名称酒のみを造っていると説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "長野県産の美山錦、長野県木島平産の金紋錦など"
+    },
+    {
+      "key": "rice",
+      "value": "長野県木島平産の金紋錦",
+      "product": "五岳 純米大吟醸（2017年に発表）"
+    },
+    {
+      "key": "water",
+      "value": "犀川の清らかで豊かな清水"
+    },
+    {
+      "key": "classification",
+      "value": "日本酒は特定名称酒のみを造る"
+    }
+  ],
+  "products": [
+    {
+      "name": "若緑 大吟醸",
+      "note": "商品紹介（日本酒）ページの区分は大吟醸"
+    },
+    {
+      "name": "五岳 純米大吟醸",
+      "note": "商品紹介ページの区分は純米大吟醸"
+    },
+    {
+      "name": "五岳 純米吟醸",
+      "note": "商品紹介ページの区分は純米吟醸"
+    },
+    {
+      "name": "五岳 特別純米酒",
+      "note": "商品紹介ページの区分は特別純米酒"
+    },
+    {
+      "name": "手造の酒",
+      "note": "商品紹介ページの区分は特別純米酒（特選は純米酒）"
+    },
+    {
+      "name": "若緑 本醸造",
+      "note": "商品紹介ページの区分は本醸造"
+    }
+  ],
+  "sources": [
+    {
+      "title": "今井酒造店（トップページ）",
+      "publisher": "株式会社今井酒造店 公式サイト",
+      "url": "https://www.wakamidori.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "今井酒造店とは",
+      "publisher": "株式会社今井酒造店 公式サイト",
+      "url": "https://www.wakamidori.com/about.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "spec.rice",
+        "spec.water",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "株式会社今井酒造店 公式サイト",
+      "url": "https://www.wakamidori.com/guide/company.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "商品紹介（日本酒）",
+      "publisher": "株式会社今井酒造店 公式サイト",
+      "url": "https://www.wakamidori.com/products/npponsyu.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（取得ツールの要約で読んだ）。度数・精米歩合は商品一覧に無く未記載。『味本位』『手造』等の標語、1847年の地震の記述、受賞は書かず。『可能な限り手作業』は『手作業』を避けて書かず。生原酒（12〜3月）・ひやおろしは季節品のため products に載せず。焼酎・杏ワインは詳細が無く載せず。Wikidata の P856 で URL を知っただけ。",
+  "updated": "2026-12-24"
+}

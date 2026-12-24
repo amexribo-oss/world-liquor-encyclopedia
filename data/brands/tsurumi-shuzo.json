@@ -1,0 +1,150 @@
+{
+  "id": "tsurumi-shuzo",
+  "name": "鶴見酒造（我山）",
+  "nameEn": "Tsurumi Syuzou",
+  "kana": "つるみ しゅぞう がざん",
+  "type": "sake",
+  "country": "jp",
+  "area": "愛知県津島市",
+  "maker": "鶴見酒造株式会社",
+  "founded": {
+    "year": 1873,
+    "what": "公式サイトの会社案内が「創業」とする年"
+  },
+  "abv": {
+    "value": "16%",
+    "product": "純米大吟醸 我山"
+  },
+  "summary": "愛知県津島市の酒蔵。公式サイトによると、日本酒の「我山」「山荘」「神鶴」「夢乃寒梅」のほか、梅酒とみりんを造っている。",
+  "history": "公式サイトの会社案内によると、創業は1873年で、所在地は愛知県津島市の百町地区。設立年の記載はない。",
+  "production": "公式サイトによると、津島で受け継いだ製法に最新技術を取り入れ、麹・酒母・もろみの温度データをクラウドに集約して、低温管理を24時間体制で実現している。「我山」の純米大吟醸には山田錦を使い、精米歩合は35%としている。",
+  "taste": "公式サイトは、純米大吟醸「我山」を淡麗旨口で、黄色いリンゴや洋梨のような果実香を中心とした上品でエレガントな味わいと紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "兵庫県産特A地区の山田錦100%",
+      "product": "純米大吟醸 我山"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "純米大吟醸 我山"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "大吟醸 我山"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "神鶴 千 純米吟醸 出羽燦々"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "神鶴 万 純米"
+    },
+    {
+      "key": "yeast",
+      "value": "吟醸酵母（低温発酵）",
+      "product": "我山"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "-1〜-3",
+      "product": "純米大吟醸 我山"
+    },
+    {
+      "key": "acidity",
+      "value": "1.2〜1.4",
+      "product": "純米大吟醸 我山"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸 我山",
+      "abv": "16%",
+      "note": "山田錦100%、精米歩合35%。淡麗旨口（日本酒度 -1〜-3、酸度 1.2〜1.4）"
+    },
+    {
+      "name": "大吟醸 我山",
+      "abv": "16%",
+      "note": "山田錦100%、精米歩合40%。淡麗やや甘口"
+    },
+    {
+      "name": "大吟醸 山荘",
+      "abv": "16%",
+      "note": "山田錦100%、精米歩合40%。淡麗辛口"
+    },
+    {
+      "name": "神鶴 千 純米吟醸 出羽燦々",
+      "abv": "16%",
+      "note": "出羽燦々100%、精米歩合60%。淡麗辛口"
+    },
+    {
+      "name": "神鶴 万 純米",
+      "abv": "16%",
+      "note": "国産米、精米歩合70%。濃醇旨口"
+    },
+    {
+      "name": "日本酒仕込みの梅酒",
+      "abv": "10度以上11度未満",
+      "note": "和歌山県産南高梅と日本酒などで仕込む。梅と氷砂糖を約6か月漬け込む"
+    }
+  ],
+  "sources": [
+    {
+      "title": "鶴見酒造（トップページ）",
+      "publisher": "鶴見酒造株式会社 公式サイト",
+      "url": "https://www.tsurumi-jp.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "鶴見酒造株式会社 公式サイト",
+      "url": "https://www.tsurumi-jp.com/company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "酒造り",
+      "publisher": "鶴見酒造株式会社 公式サイト",
+      "url": "https://www.tsurumi-jp.com/making/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.polishing",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "銘柄",
+      "publisher": "鶴見酒造株式会社 公式サイト",
+      "url": "https://www.tsurumi-jp.com/products/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter",
+        "spec.acidity"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（取得ツールの要約で読んだ）。受賞歴ページは使わず。価格は書かず。古酒（夢乃寒梅）・みりんは定番か不明または酒でないため products に載せず。『創業』のみで設立年の記載は無い。Wikidata の P856 で URL を知っただけ。",
+  "updated": "2026-12-24"
+}

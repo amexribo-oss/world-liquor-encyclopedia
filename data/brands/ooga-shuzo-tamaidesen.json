@@ -1,0 +1,118 @@
+{
+  "id": "ooga-shuzo-tamaidesen",
+  "name": "大賀酒造（玉出泉）",
+  "nameEn": "Ooga Shuzo",
+  "kana": "おおが しゅぞう たまいでせん",
+  "type": "sake",
+  "country": "jp",
+  "area": "福岡県筑紫野市二日市",
+  "maker": "大賀酒造株式会社",
+  "founded": {
+    "year": 1673,
+    "what": "公式サイトが「創業」とする延宝元年の年。創業者は大賀仁四郎と記載"
+  },
+  "summary": "福岡県筑紫野市二日市の酒蔵。公式サイトによると、代表銘柄は「玉出泉」「大賀」「筑紫野」「菅公の酒」の4つで、宝満山の伏流水が湧く井戸の水と地元の酒米で醸している。",
+  "history": "公式サイトの歴史ページによると、1673年（延宝元年）に創業者の大賀仁四郎が、先祖から受け継いだ名水の井戸に感謝して酒造りを始めた。会社概要では14代目蔵元の大賀喜一郎が代表取締役を務めている。",
+  "production": "公式サイトの酒造りのページによると、福岡県糸島産の山田錦や夢一献などを使い、蒸米は昔ながらの木の甑で蒸す。小さなタンクで初添え・仲添え・留添えの3回に分けて仕込み、低温でゆっくり発酵させ、もろみは約1か月かけて育てる。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "福岡県糸島産の山田錦や夢一献など"
+    },
+    {
+      "key": "water",
+      "value": "宝満山の伏流水が湧く井戸の水"
+    },
+    {
+      "key": "fermentation",
+      "value": "初添え・仲添え・留添えの3回に分けて仕込み、低温でゆっくり発酵。もろみは約1か月"
+    },
+    {
+      "key": "yeast",
+      "value": "太宰府天満宮の御神木「飛梅」の酵母",
+      "product": "菅公の酒"
+    }
+  ],
+  "products": [
+    {
+      "name": "玉出泉",
+      "note": "公式サイトは、宝のように湧き出る泉に感謝して醸した酒と説明"
+    },
+    {
+      "name": "大賀",
+      "note": "蔵元の名を冠した、純米にこだわった清酒と説明"
+    },
+    {
+      "name": "筑紫野",
+      "note": "創業の地の名を称した大吟醸と説明"
+    },
+    {
+      "name": "菅公の酒",
+      "note": "太宰府天満宮の御神木「飛梅」の酵母から生まれた酒と説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大賀酒造（トップページ）",
+      "publisher": "大賀酒造株式会社 公式サイト",
+      "url": "https://www.ogashuzo.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "大賀酒造について",
+      "publisher": "大賀酒造株式会社 公式サイト",
+      "url": "https://www.ogashuzo.com/company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "大賀酒造の歴史",
+      "publisher": "大賀酒造株式会社 公式サイト",
+      "url": "https://www.ogashuzo.com/history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "大賀酒造の酒造り",
+      "publisher": "大賀酒造株式会社 公式サイト",
+      "url": "https://www.ogashuzo.com/making/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.rice",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "代表銘柄",
+      "publisher": "大賀酒造株式会社 公式サイト",
+      "url": "http://www.ogashuzo.com/brands/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（取得ツールの要約で読んだ）。『福岡県で最も古い酒蔵』『最高級品種』等の評価・受賞歴・『手造り・手作業』は書かず。度数・精米歩合・使用米の商品別情報はページに無く未記載。お知らせ記載の干支徳利・生酒等の季節商品は載せず。Wikidata の P856 で URL を知っただけ。",
+  "updated": "2026-12-24"
+}
