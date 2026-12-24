@@ -1,0 +1,60 @@
+{
+  "id": "turkey-flat-vineyards",
+  "name": "ターキー・フラット",
+  "nameEn": "Turkey Flat Vineyards",
+  "kana": "たーきー ふらっと",
+  "type": "wine",
+  "country": "au",
+  "area": "南オーストラリア州バロッサ・ヴァレー（タナンダ・クリーク沿い）",
+  "maker": "Turkey Flat Vineyards",
+  "founded": {
+    "year": 1847,
+    "what": "ヨハン・フリードリヒ・アウグスト・フィードラーが最初のシラーズの木を植えた（公式サイトの沿革ページの記述）"
+  },
+  "summary": "バロッサ・ヴァレーのワイナリー。公式サイトによると、タナンダ・クリーク沿いの1847年のシラーズの植栽に始まる畑を、シュルツ家が受け継いでいる。",
+  "history": "公式サイトによると、シレジア出身の入植者ヨハン・フリードリヒ・アウグスト・フィードラーが1847年にタナンダ・クリーク沿いで最初のシラーズを植えた。1865年にこの土地を肉屋のゴットリープ・エルンスト・シュルツが買い、シュルツ家は1860年代から畑の管理者となって、現在は第4世代のクリスティ・シュルツが率いている。",
+  "production": "公式サイトによると、畑は最小限の介入で生態系として管理し、収量を抑え、土壌を保つために被覆作物を使い、自然由来の資材と最小限の散布で栽培する。雨水を集めて畑などに再利用し、主に太陽光で運営している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シラーズ（1847年に植えられた古木の畑。公式の沿革ページの記載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Turkey Flat Vineyards（トップページ）",
+      "publisher": "Turkey Flat Vineyards 公式サイト",
+      "url": "http://www.turkeyflat.com.au/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Turkey Flat Vineyards 公式サイト",
+      "url": "https://turkeyflat.com.au/pages/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "summary",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vineyard Philosophy",
+      "publisher": "Turkey Flat Vineyards 公式サイト",
+      "url": "https://turkeyflat.com.au/pages/vineyard-philosophy",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "年齢確認なしで本文が読めた。商品ページ（/collections/all）は429で取得できず、商品は載せていない（products なし）。『オーストラリア最古級の古木』の記述、受賞等は書かず。1860年代と1865年の食い違いのように見える点は、1865年が土地の購入、1860年代が管理者になった時期という出典の書き分けどおりに記載。ABVは出典に無し。",
+  "updated": "2026-12-24"
+}

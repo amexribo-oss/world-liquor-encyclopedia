@@ -1,0 +1,103 @@
+{
+  "id": "invivo-wines",
+  "name": "インヴィーヴォ・ワインズ",
+  "nameEn": "Invivo Wines",
+  "kana": "いんう゛ぃーう゛ぉ わいんず",
+  "type": "wine",
+  "country": "nz",
+  "area": "ニュージーランド（オークランドのイーデン・テラスに事務所）。ブドウの産地はマールボロ、ホークス・ベイ、ギズボーン、セントラル・オタゴ（バノックバーン）",
+  "maker": "Invivo & Co",
+  "founded": {
+    "year": 2008,
+    "what": "Invivo の立ち上げ（公式サイトは launched と記述）"
+  },
+  "summary": "ニュージーランドのワインとスピリッツの会社。公式サイトによると、ソーヴィニヨン・ブラン、ピノ・グリ、シャルドネ、ピノ・ノワール、ロゼからなるインヴィーヴォのワインに加え、ジン、ウォッカも手がけている。",
+  "history": "公式サイトによると、ニュージーランド人の旧友ロブとティムがロンドンのバーでワインについて語り合ったのが始まりで、2008年に Invivo を立ち上げた。ロブ・キャメロンは首席ワインメーカーを務める。2014年にはグレアム・ノートンのワインを、2019年にはサラ・ジェシカ・パーカーとの共同ワインを始めたと説明している。",
+  "production": "公式サイトによると、ワインはニュージーランドで造り、ニュージーランド、オーストラリア、イタリア、フランス、アルゼンチンで事業を行っている。スピリッツはアイルランドで、ウェスト・コークの提携先と造ると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン、ピノ・グリ、シャルドネ、ピノ・ノワール、ロゼ（公式サイトがインヴィーヴォのコア・レンジとして挙げる）"
+    },
+    {
+      "key": "cask",
+      "value": "一部を新品のフランス産オークのバリックで発酵し、マロラクティック発酵も経る（シャルドネのページの説明）",
+      "product": "Invivo Chardonnay"
+    },
+    {
+      "key": "grapes",
+      "value": "ギズボーン産ブドウ（シャルドネのページの記載）",
+      "product": "Invivo Chardonnay"
+    },
+    {
+      "key": "appellation",
+      "value": "セントラル・オタゴのバノックバーン（ピノ・ノワールのページの記載）",
+      "product": "Invivo Pinot Noir"
+    }
+  ],
+  "products": [
+    {
+      "name": "Invivo Sauvignon Blanc",
+      "note": "公式サイトがマールボロとホークス・ベイの産と記載"
+    },
+    {
+      "name": "Invivo Pinot Gris",
+      "note": "公式サイトがマールボロ産と記載"
+    },
+    {
+      "name": "Invivo Chardonnay",
+      "note": "公式サイトがギズボーン産と記載"
+    },
+    {
+      "name": "Invivo Taylor's Rosé",
+      "note": "公式サイトがピノ・ノワール主体とし、マールボロ、ホークス・ベイ、ギズボーン産と記載"
+    },
+    {
+      "name": "Invivo Pinot Noir",
+      "note": "公式サイトがセントラル・オタゴのバノックバーン産と記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Invivo Wines（トップページ）",
+      "publisher": "Invivo & Co 公式サイト",
+      "url": "http://www.invivowines.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Invivo & Co 公式サイト",
+      "url": "https://invivowines.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "maker",
+        "summary",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Invivo Wines",
+      "publisher": "Invivo & Co 公式サイト",
+      "url": "https://invivowines.com/invivo-wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "area",
+        "spec.grapes",
+        "spec.cask",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "年齢確認なしで本文が読めた。受賞数（600超のメダル）、クラウドファンディングの『初』、評点・トロフィー、サラ・ジェシカ・パーカーのジャラペーニョ入りワイン（限定品の疑い）は書かず。Graham Norton Wines・SJP・Unity は別ラインで詳細が薄いため商品に入れず。ABVは出典に無し。公式サイトのワインページは各ワインの味わいを書いているが、取得要約のため味わい欄は null。",
+  "updated": "2026-12-24"
+}

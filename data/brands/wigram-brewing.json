@@ -1,0 +1,113 @@
+{
+  "id": "wigram-brewing",
+  "name": "ウィグラム・ブルーイング",
+  "nameEn": "Wigram Brewing Company",
+  "kana": "うぃぐらむ ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "カンタベリー地方クライストチャーチのウィグラム（ソンター・ロード57番地）",
+  "maker": "Wigram Brewing Company",
+  "summary": "クライストチャーチのウィグラムにあるクラフトビールの醸造所。公式サイトのページ題は「独立した家族経営の醸造所」で、定番のヘイジーIPAやラガー、ヴァイツェンなどを醸造している。",
+  "history": "公式サイトによると、創業者のポール・マクガークは1980年代の海外滞在でヨーロッパ大陸の醸造に関心を持ち、帰国後に妻キャロラインの支えでガレージでの醸造を始め、のちにクラフトブルワリーを建てた。最初の仕込みは2002年12月8日だったと書かれている。",
+  "production": "公式サイトによると、始まりはガレージでのフルマッシュ醸造だった。自社は伝統的な醸造の価値観と天然素材を土台とし、保存料や人工添加物を使わずに醸造していると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "天然素材を使い、保存料や人工添加物なしで醸造（公式トップページの説明）"
+    },
+    {
+      "key": "yeast",
+      "value": "ノルウェーのクヴェイク酵母（Captain Fantastic の説明）",
+      "product": "Captain Fantastic"
+    },
+    {
+      "key": "hops",
+      "value": "カスケードとネクタロン（Captain Fantastic の説明）",
+      "product": "Captain Fantastic"
+    },
+    {
+      "key": "malt",
+      "value": "カンタベリー産の麦芽（Propeller の説明）",
+      "product": "Propeller"
+    },
+    {
+      "key": "hops",
+      "value": "ネルソン産のホップ（Propeller の説明）",
+      "product": "Propeller"
+    }
+  ],
+  "products": [
+    {
+      "name": "Captain Fantastic",
+      "abv": "5.8%",
+      "note": "公式サイトがヘイジーIPAとするビール。公式の定番（Core Range）の一覧に掲載"
+    },
+    {
+      "name": "Mustang Pale Ale",
+      "abv": "5.0%",
+      "note": "公式サイトがIPAとする、銅色のエール。定番の一覧に掲載"
+    },
+    {
+      "name": "Catalina Citra",
+      "abv": "4.5%",
+      "note": "公式サイトがアメリカン・ウィート・エールとするビール。定番の一覧に掲載"
+    },
+    {
+      "name": "Bavarian Pils",
+      "abv": "5.0%",
+      "note": "公式サイトがピルスナーとするビール。定番の一覧に掲載"
+    },
+    {
+      "name": "Propeller",
+      "abv": "5.0%",
+      "note": "公式サイトが、カンタベリー産の麦芽とネルソン産のホップを使うニュージーランド流の黄金色のラガーと説明。定番の一覧に掲載"
+    },
+    {
+      "name": "Hefe Weisen",
+      "abv": "5.0%",
+      "note": "公式サイトが、ドイツ流の濁った小麦のビールで、クローヴとバナナの香りがするとするビール。定番の一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wigram Brewing Company（トップページ）",
+      "publisher": "Wigram Brewing Company 公式サイト",
+      "url": "https://www.wigrambrewing.co.nz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Wigram Brewing Company 公式サイト",
+      "url": "https://www.wigrambrewing.co.nz/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Wigram Brewing Company 公式サイト",
+      "url": "https://www.wigrambrewing.co.nz/our-beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "summary",
+        "spec.yeast",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "年齢確認なしで本文が読めた。トップページに『2003年にウィグラムで創業』と読めたとの取得要約があったが、沿革ページの最初の仕込み（2002年12月8日）と食い違うため創業年は書かず（founded は null）。季節品（Czar Russian Stout など）と、一度きりの醸造として始まったと書かれた Tailgunner は載せず。受賞歴（Ace Smokey Porter）、NZ Brewers Guild の会員であることは書かず。",
+  "updated": "2026-12-24"
+}

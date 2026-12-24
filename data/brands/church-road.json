@@ -1,0 +1,83 @@
+{
+  "id": "church-road",
+  "name": "チャーチ・ロード",
+  "nameEn": "Church Road",
+  "kana": "ちゃーち ろーど",
+  "type": "wine",
+  "country": "nz",
+  "area": "ホークス・ベイ",
+  "maker": "Church Road",
+  "founded": {
+    "year": 1897,
+    "what": "バーソロミュー・ステインメッツが、現在 Church Road がある場所でワイナリーを設立した（公式の About ページの記述）"
+  },
+  "summary": "ニュージーランドのホークス・ベイにあるワイナリー。公式サイトによると、Church Road、McDonald Series、GWEN、Grand Reserve、Church Road 1 などのレンジに分かれている。",
+  "history": "公式サイトによると、1897年にルクセンブルク出身の移民バーソロミュー・ステインメッツがワイナリーを設立した。その後トム・マクドナルドがビジネスを借り受けて運営し、のちに買い取った。Church Road ラベルの最初のワインは1989〜1991年に同じ場所で造られ、2005年からクリス・スコットが首席ワインメーカーを務めている。",
+  "production": "公式サイトによると、Church Road 1 はホークス・ベイのシングルヴィンヤードのワイン、Grand Reserve はホークス・ベイとセントラル・オタゴの区画から選んだワインで、Church Road は熟したホークス・ベイの果実と伝統的な醸造を合わせたワインと紹介されている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ホークス・ベイ（Grand Reserve はセントラル・オタゴも含む）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Church Road",
+      "note": "公式サイトが、熟したホークス・ベイの果実と伝統的な醸造を合わせた、香りのよい個性豊かなワインと紹介するレンジ"
+    },
+    {
+      "name": "McDonald Series",
+      "note": "公式サイトが、トム・マクドナルドの構想を映す、複雑で質感のあるワインと紹介するレンジ"
+    },
+    {
+      "name": "GWEN",
+      "note": "公式サイトが、トム・マクドナルドの妻ゲンにちなむ名で、明るく持ち上がる果実味と爽やかさのあるワインと紹介するレンジ"
+    },
+    {
+      "name": "Grand Reserve",
+      "note": "公式サイトが、ホークス・ベイとセントラル・オタゴの最良の区画から造るとするレンジ"
+    },
+    {
+      "name": "Church Road 1 (ONE)",
+      "note": "公式サイトが、ホークス・ベイのシングルヴィンヤードのワインと紹介するレンジ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Church Road（トップページ）",
+      "publisher": "Church Road 公式サイト",
+      "url": "https://www.church-road.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Church Road 公式サイト",
+      "url": "https://church-road.com/pages/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Church Road 公式サイト",
+      "url": "https://church-road.com/pages/our-wines",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "年齢確認なしで本文が読めた。限定のレンジ TOM（出来のよい年のみ）は載せず。ブドウ品種は Church Road 自身の品種としては書かれておらず spec.grapes は書かず。現在の所有者は出典に無く owners は書かず。ステインメッツの1897年のワイナリーと現在のラベルの関係（ミッション・エステートとの関係の記述）は出典の文が曖昧で書かず。受賞（ワイナリー・オブ・ザ・イヤーなど）、『先駆者』『世界的』などの評価は書かず。ABVは出典に無し。",
+  "updated": "2026-12-24"
+}

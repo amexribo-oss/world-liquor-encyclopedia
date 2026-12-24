@@ -1,0 +1,117 @@
+{
+  "id": "puerta-del-lobo",
+  "name": "プエルタ・デル・ロボ",
+  "nameEn": "Puerta del Lobo",
+  "kana": "ぷえるた でる ろぼ",
+  "type": "wine",
+  "country": "mx",
+  "area": "ケレタロ州エル・マルケス市（ケレタロのワインルート内。所在地は Carretera La Griega – El Lobo、Km 4.5）",
+  "maker": "Puerta del Lobo",
+  "summary": "メキシコ・ケレタロ州のワイナリー。公式サイトによると、約25ヘクタールの畑でシラー、テンプラニーリョ、ソーヴィニヨン・ブランなどを栽培し、スティルワインとスパークリングを造っている。",
+  "history": "公式サイトによると、プロジェクトは「ケレタロの土地とワインへの情熱と愛」から生まれた。この地域でも質の高いワインを造れることを示し、専門的な人材を育てることを目標に掲げている。創業年は書かれていない。",
+  "production": "公式サイトによると、畑は約25ヘクタールで、土壌は種類が混じり粘土が多く、シルト、石灰岩、砂利と組み合わさっている。生態系に配慮したブドウ栽培（vitivinicultura ecológica）を行い、帯水層や動植物の保全にも気を配るとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "赤はシラー、テンプラニーリョ、マルベック、メルロ、カベルネ・フラン。白はマカベオ、ソーヴィニヨン・ブラン、ベルデホ、チャレッロ（Xarel-lo）（畑のページの記載）"
+    },
+    {
+      "key": "grapes",
+      "value": "チャレッロ（Xarel-lo）、マカベオ、パレリャーダ",
+      "product": "Brut Nature"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカ産とフランス産の2回目・3回目使用の樽で12か月",
+      "product": "Ensamble de Barricas"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークで発酵し6か月",
+      "product": "Sauvignon Blanc Finca"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶内での二次発酵と12か月の熟成、手作業のデゴルジュマン",
+      "product": "Brut Nature"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sauvignon Blanc",
+      "abv": "13.2%",
+      "note": "公式サイトが『Línea Puerta del Lobo』のワインとして掲載。ソーヴィニヨン・ブラン、樽熟成なし"
+    },
+    {
+      "name": "Verdejo",
+      "abv": "13.3%",
+      "note": "公式サイトが『Línea Puerta del Lobo』のワインとして掲載。ベルデホ、樽熟成なし"
+    },
+    {
+      "name": "Ensamble de Barricas",
+      "abv": "13.9%",
+      "note": "公式サイトが『Línea Finca』のワインとして掲載。マルベックとテンプラニーリョ"
+    },
+    {
+      "name": "Brut Nature",
+      "abv": "12%",
+      "note": "公式サイトが『Línea Finca』のスパークリングとして掲載。チャレッロ、マカベオ、パレリャーダ"
+    },
+    {
+      "name": "Tío Neto",
+      "abv": "13.9%",
+      "note": "公式サイトが『Línea Reserva de la Familia』のワインとして掲載。メルロ、テンプラニーリョ、マルベックで、アメリカ・フランス・ハンガリーの樽で12か月"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Puerta del Lobo（トップページ）",
+      "publisher": "Puerta del Lobo 公式サイト",
+      "url": "https://puertadellobo.mx/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Filosofía y valores",
+      "publisher": "Puerta del Lobo 公式サイト",
+      "url": "https://puertadellobo.mx/inicio/filosofia-y-valores/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Viñedo",
+      "publisher": "Puerta del Lobo 公式サイト",
+      "url": "https://puertadellobo.mx/inicio/vinedo/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "summary"
+      ]
+    },
+    {
+      "title": "Nuestros vinos",
+      "publisher": "Puerta del Lobo 公式サイト",
+      "url": "https://puertadellobo.mx/nuestros-vinos/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "summary",
+        "spec.grapes",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "年齢確認なしで本文が読めた。トップページの『ワインルートのエル・マルケス市』の記述と、住所（Santiago de Querétaro）の両方があるため area は両方を併記。創業年・創業者は出典に無し。受賞（medallas）は名指しなしのため書かず。ワイン一覧は『sin añada』（年なし）の表で、各行にヴィンテージ表記なし。ロゼ・ティント・ホーベンなど ABV 不明の行は products に入れず。『Naranja』（オレンジワイン）は載せず。同ページ『Reserva de la Familia』は公式の線名。",
+  "updated": "2026-12-24"
+}
