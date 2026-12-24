@@ -1,0 +1,99 @@
+{
+  "id": "yamato-brewery-nara",
+  "name": "大和醸造（YAMATO BREWERY）",
+  "nameEn": "Yamato Brewery",
+  "kana": "やまと じょうぞう やまと ぶるわりー",
+  "type": "beer",
+  "country": "jp",
+  "area": "奈良県奈良市",
+  "abv": {
+    "value": "5.0%",
+    "product": "はじまりの音 Pale Ale（鶸色）"
+  },
+  "summary": "奈良市のクラフトビール醸造所。公式サイトによると、近鉄奈良駅から徒歩1分の「はじまりの地」を拠点に、定番の「はじまりの音」シリーズと、月ごとの限定醸造のビールを案内している。",
+  "history": "公式サイトの紹介では、ある鉄道会社グループのビジネスマンが前例のない新規事業に手を挙げたことから始まり、クラフトビアバーや飲食店を巡ってビール造りを修行したうえで、醸造所とレストランをゼロから作り上げたと説明している。開業年は書かれていない。",
+  "production": "公式サイトによると、定番として「はじまりの音」シリーズ（Pale Ale、Saison、Stout、IPA）があり、これとは別に年月を付けた限定醸造のビールも案内している。常時10種類以上の樽生クラフトビールを用意しているという。",
+  "taste": "公式サイトは、はじまりの音 Pale Ale を柑橘系の香りとキレのある後味、Stout を香ばしい香りとクリーミーな泡と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "はじまりの音 Pale Ale（鶸色）"
+    },
+    {
+      "key": "style",
+      "value": "セゾン",
+      "product": "はじまりの音 Saison（灰桜色）"
+    },
+    {
+      "key": "style",
+      "value": "スタウト（アイリッシュドライスタウト）",
+      "product": "はじまりの音 Stout（白群）"
+    },
+    {
+      "key": "style",
+      "value": "IPA（アメリカンスタイル）",
+      "product": "はじまりの音 IPA（紅色）"
+    }
+  ],
+  "products": [
+    {
+      "name": "はじまりの音 Pale Ale（鶸色）",
+      "abv": "5.0%",
+      "note": "ペールエール。公式サイトは柑橘系の香りとキレのある後味と紹介"
+    },
+    {
+      "name": "はじまりの音 Saison（灰桜色）",
+      "abv": "6.0%",
+      "note": "セゾン。公式サイトは小麦由来のやわらかな香りと軽やかな飲み心地と紹介"
+    },
+    {
+      "name": "はじまりの音 Stout（白群）",
+      "abv": "4.5%",
+      "note": "アイリッシュドライスタウト。公式サイトは香ばしい香りとクリーミーな泡と紹介"
+    },
+    {
+      "name": "はじまりの音 IPA（紅色）",
+      "abv": "6.0%",
+      "note": "アメリカンスタイルのIPA。公式サイトは爽快な炭酸感とホップ由来の強い苦味の余韻と紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大和醸造（トップページ）",
+      "publisher": "大和醸造 公式サイト",
+      "url": "https://yamato-brewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "ABOUT",
+      "publisher": "大和醸造 公式サイト",
+      "url": "https://yamato-brewery.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "BEER",
+      "publisher": "大和醸造 公式サイト",
+      "url": "https://yamato-brewery.com/beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "運営会社名は本文に無く（著作権表示に近鉄リテーリング等の記載のみ）maker は null。設立・開業年は出典に無し。限定醸造（Strange Ensemble ほか年月つき）は products に載せず。",
+  "updated": "2026-12-24"
+}

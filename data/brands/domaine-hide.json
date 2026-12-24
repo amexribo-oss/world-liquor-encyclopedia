@@ -1,0 +1,68 @@
+{
+  "id": "domaine-hide",
+  "name": "ドメーヌヒデ",
+  "nameEn": "Domaine Hide",
+  "kana": "どめーぬ ひで",
+  "type": "wine",
+  "country": "jp",
+  "area": "山梨県南アルプス市小笠原",
+  "summary": "山梨県南アルプス市にあるワイナリー。公式サイトでは、畑とぶどう由来の材料だけで肥料を循環させる栽培や、昔ながらの足踏みでぶどうを搾る醸造を紹介している。",
+  "production": "公式サイトによると、栽培では化学肥料や堆肥を使わず、ワイン醸造後の搾りかすと、剪定した枝や種の炭を肥料にしている。幹の剪定は新月の引き潮の時間帯に行うと説明している。醸造では除梗破砕機を使わず、昔ながらの足踏みでぶどうを絞り、熟成は基本的に樽で行うという。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "基本は樽熟成（樽の種類・容量の記載は無し）"
+    }
+  ],
+  "products": [
+    {
+      "name": "「月」シリーズ"
+    },
+    {
+      "name": "「フラッグシップ」シリーズ"
+    },
+    {
+      "name": "「しろしろ」シリーズ",
+      "note": "公式サイトは白・オレンジワインと紹介"
+    },
+    {
+      "name": "アート＆プレミアムラベル"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ドメーヌヒデ（トップページ）",
+      "publisher": "ドメーヌヒデ 公式サイト",
+      "url": "https://www.domainehide.com",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "ぶどうづくり",
+      "publisher": "ドメーヌヒデ 公式サイト",
+      "url": "https://www.domainehide.com/grape",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "ワインづくり",
+      "publisher": "ドメーヌヒデ 公式サイト",
+      "url": "https://www.domainehide.com/wine",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無し（「十周年記念」はサポーター制度の表記のため不使用）。会社名（法人名）は公式サイトに明記が無く maker は null。品種・度数・個別商品名は出典に無し（シリーズ名のみ）。『完全無農薬』『約2万本を枯らしていない』等の自社主張は書かず。",
+  "updated": "2026-12-24"
+}
