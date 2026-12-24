@@ -1,0 +1,96 @@
+{
+  "id": "edi-simcic",
+  "name": "エディ・シムチッチ",
+  "nameEn": "Edi Simčič",
+  "nameLocal": "Edi Simčič",
+  "kana": "えでぃ しむちっち",
+  "type": "wine",
+  "country": "si",
+  "area": "スロベニア（畑はフォヤナ、コザナ、ヴィポルジェ）",
+  "summary": "スロベニアの家族のワイナリー。公式サイトによると、フォヤナ、コザナ、ヴィポルジェの畑で13ヘクタール、9万本のブドウの木を持ち、ワインはKlasik、Lex、Kolos、Single Vineyardの系列に分けて紹介されている。",
+  "history": "公式サイトの沿革によると、マリツァとエディのシムチッチ夫妻はドブロヴォの農業協同組合で働きながら3.5ヘクタールのブドウ畑を耕し、1989年に自分たちのワインを3,000本瓶詰めした。1990年代に息子のアレクスが主導権を取ってワイナリーのブランドを打ち立て、現在は孫のユレとヤコブも事業に加わっている。ワイナリーは家の中のセラーの部屋から始まり、段階的に現代的な建物になったと説明している。",
+  "production": "公式サイトによると、畑は13ヘクタールで9万本の木があり、年間の生産量は約65,000本。1990年代初めには家のセラーにステンレスタンクがあり、最初の木樽が入った。現在は貯蔵量10万リットル、バリック樽500本分の能力がある。ワインは樽または瓶でセラーに3〜4年置くと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "畑の品種表には、レブーラ、メルロー、ソーヴィニヨン、シャルドネ、カベルネ・フラン、マルヴァジア、レフォシュク、カベルネ・ソーヴィニヨン、ゼレニ・ソーヴィニヨン、クルナ・レブーラ（ポカリツァ）が載る"
+    },
+    {
+      "key": "cask",
+      "value": "セラーの貯蔵能力はバリック樽500本分。ワインは樽または瓶でセラーに3〜4年置く"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rebula",
+      "note": "公式サイトのKlasik（クラシック）の系列に載るワイン。名前から品種はレブーラ"
+    },
+    {
+      "name": "Malvazija",
+      "note": "Klasik の系列に載るワイン。名前から品種はマルヴァジア"
+    },
+    {
+      "name": "Triton",
+      "note": "Klasik の系列に載るワイン。使用品種はページに無い"
+    },
+    {
+      "name": "Triton Lex",
+      "note": "公式サイトでは Lex の系列（Klasik を発展させた系列とされる）に載る"
+    },
+    {
+      "name": "Fojana rebula",
+      "note": "Single Vineyard の系列に載るワイン。名前から品種はレブーラ"
+    },
+    {
+      "name": "Kozana sauvignon",
+      "note": "Single Vineyard の系列に載るワイン。名前から品種はソーヴィニヨン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Začetki（始まり）",
+      "publisher": "Edi Simčič 公式サイト",
+      "url": "https://edisimcic.si/nekoc/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Vinogradi（畑）",
+      "publisher": "Edi Simčič 公式サイト",
+      "url": "https://edisimcic.si/vinogradi-2/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Klet（セラー）",
+      "publisher": "Edi Simčič 公式サイト",
+      "url": "https://edisimcic.si/klet/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Vina（ワイン）",
+      "publisher": "Edi Simčič 公式サイト",
+      "url": "https://edisimcic.si/vina/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式トップは本文が無くメニューだけで、/nekoc/ /vinogradi-2/ /klet/ /vina/ を読んだ。ブドウ品種の表は畑ごとの合計が約11.5haで13haと一致しない（そのまま13haを採用し、畑別の面積は書かず）。ワインのABV・ヴィンテージはPDFファイル名由来なので書かず。Kolos・Single Vineyard の『最良の区画』などの形容は書かず。設立年は出典に無く null。",
+  "updated": "2026-12-24"
+}

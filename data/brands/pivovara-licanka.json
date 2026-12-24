@@ -1,0 +1,80 @@
+{
+  "id": "pivovara-licanka",
+  "name": "ピヴォヴァラ・リチャンカ",
+  "nameEn": "Pivovara Ličanka",
+  "nameLocal": "Pivovara Ličanka",
+  "kana": "ぴぼばら りちゃんか",
+  "type": "beer",
+  "country": "hr",
+  "area": "クロアチア、ヴェレビット山地",
+  "abv": {
+    "value": "5.0%",
+    "product": "Velebitsko pivo Svijetlo"
+  },
+  "summary": "クロアチアのヴェレビット山地にある醸造所。公式サイトによると、ヴェレビットのリチナ（Ričina）の湧水を仕込みに使い、淡色・濃色のビールと、両者を混ぜた特別なビールを造っている。",
+  "production": "公式サイトによると、ビールは1516年にさかのぼるバイエルンの純粋令に従い、自然な方法で造り、保存料や添加物は使わない。原料は醸造用の大麦、ホップ、酵母と、リチナの湧水だと説明している。",
+  "taste": "公式サイトは、Velebitsko pivo Svijetlo を香り豊かな味わいで淡い金色のビール、Velebitsko pivo Tamno を香りと味わいがとても心地よい濃色のビールと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ヴェレビットのリチナ（Ričina）の湧水"
+    },
+    {
+      "key": "ingredients",
+      "value": "醸造用の大麦、ホップ、酵母、水"
+    },
+    {
+      "key": "style",
+      "value": "特別なビール（Specijalno pivo）。淡色ビール60%と濃色ビール40%を混ぜたもの",
+      "product": "Kasačko"
+    }
+  ],
+  "products": [
+    {
+      "name": "Velebitsko pivo Svijetlo",
+      "abv": "5.0%",
+      "note": "淡色ビール。公式サイトは淡い金色で香り豊かな味わいと紹介している"
+    },
+    {
+      "name": "Velebitsko pivo Tamno",
+      "abv": "6.0%",
+      "note": "濃色ビール"
+    },
+    {
+      "name": "Kasačko",
+      "abv": "5.1%",
+      "note": "特別なビール。淡色60%・濃色40%を混ぜたもの"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovara Ličanka（トップページ）",
+      "publisher": "Pivovara Ličanka 公式サイト",
+      "url": "http://www.pivovara-licanka.hr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Proizvodi（製品）",
+      "publisher": "Pivovara Ličanka 公式サイト",
+      "url": "http://www.pivovara-licanka.hr/proizvodi.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップに『1997.』の見出しだけがあり説明文が無いので founded は null。運営会社名は本文で確認できず maker は null。『最も人気』『ヨーロッパ初』『最高品質の水』などの主張は書かず。年齢確認なし。",
+  "updated": "2026-12-24"
+}

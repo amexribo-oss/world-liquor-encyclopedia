@@ -1,0 +1,96 @@
+{
+  "id": "clai",
+  "name": "クライ",
+  "nameEn": "Clai",
+  "kana": "くらい",
+  "type": "wine",
+  "country": "hr",
+  "area": "クロアチア、イストリア北部、ブイェ南のクラシツァ（Krasica）",
+  "abv": {
+    "value": "14.0%",
+    "product": "Baracija Malvazija（公式サイトに載っていた2023年産）"
+  },
+  "summary": "クロアチア北部イストリアの、ブイェの南にあるクラシツァ村のワイナリー。公式サイトによると、ブドウ畑10ヘクタールとオリーブ畑5ヘクタールがあり、土壌は石灰質のフリッシュ。",
+  "production": "公式サイトによると、ブドウは果皮とともに自然に発酵させ、酵素や選抜酵母、マロラクティック発酵用の細菌は加えない。ワインはさまざまな大きさの木樽で、澱とともに長く熟成し、ほぼ2年後にマイクロ濾過も除菌濾過もせずに瓶詰めする。植栽密度は1ヘクタールあたり5,700本で、収量は低く抑えていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "レフォシュク、ピノ・グリ、イストリア・マルヴァジア、シャルドネ、プラヴィナ、メルロー、ホワイト・マスカット（主に在来品種で、一部は国際品種）"
+    },
+    {
+      "key": "fermentation",
+      "value": "果皮とともに自然発酵（酵素やマロラクティック発酵用の細菌は加えない）"
+    },
+    {
+      "key": "yeast",
+      "value": "選抜酵母は使わない"
+    },
+    {
+      "key": "cask",
+      "value": "さまざまな大きさの木樽で、澱とともに長く熟成"
+    },
+    {
+      "key": "filtration",
+      "value": "ほぼ2年後にマイクロ濾過も除菌濾過もせずに瓶詰め"
+    }
+  ],
+  "products": [
+    {
+      "name": "Baracija Malvazija",
+      "abv": "14.0%",
+      "note": "辛口の白。公式サイトには2023年産が載っていた"
+    },
+    {
+      "name": "Baracija Refošk",
+      "abv": "13.5%",
+      "note": "辛口の赤。公式サイトには2022年産が載っていた"
+    },
+    {
+      "name": "Ottocento Pinot Grigio",
+      "abv": "14.6%",
+      "note": "辛口の白。公式サイトには2021年産が載っていた"
+    },
+    {
+      "name": "Sv. Jakov Malvazija",
+      "abv": "14.5%",
+      "note": "辛口の白。公式サイトには2020年産が載っていた"
+    },
+    {
+      "name": "Tasel",
+      "abv": "12.5%",
+      "note": "甘口の白（デザートワイン）。公式サイトには2019年産が載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clai（トップページ）",
+      "publisher": "Clai 公式サイト",
+      "url": "https://www.clai.hr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Clai 公式サイト",
+      "url": "https://clai.hr/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.yeast",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "イストラ観光局（istra.hr）のワイナリーページでURLを知り、公式サイトを読んだ。設立年・運営会社は出典に無し。ABVは商品ごとの表示（ヴィンテージつき）。",
+  "updated": "2026-12-24"
+}

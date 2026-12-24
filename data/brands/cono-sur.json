@@ -1,0 +1,103 @@
+{
+  "id": "cono-sur",
+  "name": "コノスル",
+  "nameEn": "Cono Sur",
+  "kana": "このする",
+  "type": "wine",
+  "country": "cl",
+  "area": "チリ（ピノ・ノワール用のワイナリーはコルチャグア地方チンバロンゴ）",
+  "maker": "Cono Sur Vineyards & Winery",
+  "founded": {
+    "year": 1993,
+    "what": "Cono Sur Vineyards & Winery の設立（公式サイトは founded と記載）"
+  },
+  "summary": "チリのワイナリー。公式サイトによると、Cono Sur Vineyards & Winery は1993年に設立され、製品ページにはピノ・ノワール、シャルドネ、ヴィオニエ、リースリング、ゲヴュルツトラミネールを含む多くの品種名のワインが並ぶ。",
+  "history": "公式サイトによると、設立は1993年で、1999年にピノ・ノワールのプロジェクトを始めた。コルチャグア地方チンバロンゴのピノ・ノワール用ワイナリーは1999年に開いたと、谷とワイナリーの紹介ページに書かれている。",
+  "production": "公式サイトによると、各ラベルのブレンドは毎週月曜にワインメーカーがテイスティングルームに集まって全員で決める。製品ページにはオーガニックのシリーズ（Organic）もあり、醸造責任者（Winemaking Director）のマティアス・リオスは、オーガニック管理のプロジェクトに初期から関わってきたと紹介されている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール",
+      "product": "OCIO"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン",
+      "product": "Silencio"
+    }
+  ],
+  "products": [
+    {
+      "name": "OCIO",
+      "note": "公式サイトの製品ページでは Icon Wines のシリーズに載る、ピノ・ノワール"
+    },
+    {
+      "name": "Silencio",
+      "note": "Icon Wines のシリーズに載る、カベルネ・ソーヴィニヨン"
+    },
+    {
+      "name": "Bicicleta（シリーズ）",
+      "note": "カベルネ・ソーヴィニヨン、カルメネール、メルロー、マルベック、シラー、レッドブレンド、ピノ・ノワール・ロゼ、ピノ・グリージョ、ピノ・ノワール、ソーヴィニヨン・ブラン、シャルドネ、ヴィオニエ、ゲヴュルツトラミネール、リースリングが並ぶ"
+    },
+    {
+      "name": "20 Barrels（シリーズ）",
+      "note": "ピノ・ノワール、ソーヴィニヨン・ブラン、シャルドネ、カルメネール、シラー、カベルネ・ソーヴィニヨンが並ぶ"
+    },
+    {
+      "name": "Reserva Especial（シリーズ）",
+      "note": "ピノ・ノワール、ソーヴィニヨン・ブラン、シャルドネ、リースリング、メルロー、カルメネール、シラー、カベルネ・ソーヴィニヨンが並ぶ"
+    },
+    {
+      "name": "Organic（シリーズ）",
+      "note": "ソーヴィニヨン・ブラン、シャルドネ、ピノ・ノワール、マルベック、カベルネ・ソーヴィニヨン／カルメネール／シラーが並ぶ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cono Sur Winery",
+      "publisher": "Cono Sur 公式サイト",
+      "url": "https://www.conosur.com/en/cono-sur-winery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Valles y Bodegas",
+      "publisher": "Cono Sur 公式サイト",
+      "url": "https://www.conosur.com/valles-y-bodegas/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Vinos y Espumantes",
+      "publisher": "Cono Sur 公式サイト",
+      "url": "https://www.conosur.com/en/vinos-espumantes",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Enología",
+      "publisher": "Cono Sur 公式サイト",
+      "url": "https://www.conosur.com/en/enologia",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "トップは言語選択ページだけだったので /valles-y-bodegas/ と /en/ 配下を読んだ。年齢確認なし。所有会社は本文に明記が無いため書かず（メール・B Corpリンクからの推測のみ）。『最古のピノ・ノワール畑』『初のスクリューキャップ』『ネットゼロ』等の主張は書かず。味わいの記述は無く taste は null。ABVは出典に無し。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "mooiplaas",
+  "name": "ムーイプラース",
+  "nameEn": "Mooiplaas",
+  "kana": "むーいぷらーす",
+  "type": "wine",
+  "country": "za",
+  "area": "ステレンボッシュ、ボッテラリー・ヒルズ（ケープタウンの東約40km）",
+  "founded": {
+    "year": 1806,
+    "what": "公式サイトが農場の歴史の始まりとする年（ワイナリーの設立年とは書かれていない）"
+  },
+  "summary": "南アフリカ、ステレンボッシュのボッテラリー・ヒルズにあるワイン農園。公式サイトによると、ブドウ畑は約100ヘクタールで、ロース家のティールマンが栽培、ルイが醸造を担っている。",
+  "history": "公式サイトによると、農場の歴史は1806年にさかのぼり、邸宅は国の記念建造物になっている。1963年にニコラス・ロースが買い取り、息子のティールマン（栽培）とルイ（醸造）が加わった。1995年には私設の自然保護区を設け、70ヘクタールを絶滅の危機にあるフィンボス植物の保全にあてたと説明している。",
+  "production": "公式サイトによると、畑はケープ花崗岩が風化した土壌の急斜面にあり、約100ヘクタールにブドウを植えている。醸造では野生酵母による自然発酵、軽いろ過、小さなオーク樽での熟成といった昔ながらの方法をとり、手を加えすぎない造りだと説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "野生酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵"
+    },
+    {
+      "key": "filtration",
+      "value": "軽いろ過"
+    },
+    {
+      "key": "cask",
+      "value": "小さなオーク樽で熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mercia Collection Tabakland",
+      "note": "Mercia Collection のワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mooiplaas（トップページ）",
+      "publisher": "Mooiplaas 公式サイト",
+      "url": "http://www.mooiplaas.co.za/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Mooiplaas 公式サイト",
+      "url": "https://mooiplaas.co.za/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.filtration",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our wines",
+      "publisher": "Mooiplaas 公式サイト",
+      "url": "https://mooiplaas.co.za/our-wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "運営会社名は本文で確認できず maker は null。ワイン名に品種が入るもの以外の品種は不明。ABV・ヴィンテージは出典に無し（画像ファイル名のNVは使わず）。『最上級』などの形容は書かず。Mercia Collection の説明文は評価語を含むので使わず。年齢確認なし。",
+  "updated": "2026-12-24"
+}

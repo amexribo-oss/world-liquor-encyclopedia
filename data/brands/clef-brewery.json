@@ -1,0 +1,54 @@
+{
+  "id": "clef-brewery",
+  "name": "クレフ・ブルワリー",
+  "nameEn": "Clef Brewery",
+  "kana": "くれふ ぶるわりー",
+  "type": "beer",
+  "country": "si",
+  "area": "スロベニア、サヴィニャ地方のアリャ・ヴァス（Arja vas）",
+  "summary": "スロベニアのサヴィニャ地方にあるクラフトビールの醸造所。公式サイトによると、ホップ畑の真ん中にある古いホップ農家の建物で、サヴィニャ産のクラフトビールを造っている。",
+  "history": "公式サイトによると、醸造所は広いホップ畑の中の古いホップ農家の建物にあり、建物は改修されて、醸造法は前の世代から引き継いだ。トップページは、これを百年来の農家の家屋（stoletna domačija）で、記念物として保護されていると紹介している。5月から10月の毎週木曜・金曜には、納屋の下で食べ物と新しいビールを楽しむ夜の催しを開いている。",
+  "production": "公式サイトによると、地元で選んだホップと試された醸造法を使い。木樽で熟成させたビールもあり、案内つきの見学ではビールの種類やホップ栽培の歴史が紹介される。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "木樽で熟成させたビールがある"
+    }
+  ],
+  "products": [
+    {
+      "name": "Three Little Birds",
+      "note": "0.5L瓶。公式サイトでは、桃・マンゴー・パッションフルーツ入りのサワーエールと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clef Brewery（トップページ）",
+      "publisher": "Clef Brewery 公式サイト",
+      "url": "http://www.clefbrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "history",
+        "production",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Zgodba（物語）",
+      "publisher": "Clef Brewery 公式サイト",
+      "url": "https://www.clefbrewery.com/zgodba/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "設立年・運営会社名・ABVは出典に無く null。トップで sold out と出ていた Hruškov zavitek・Kokomo・Gibanica は載せず、サイズ・スタイルが読み取れない Tabu・Mi2・Potica も載せず。国名はページに明記が無く、スロベニア語・サヴィニャ地方の表記から。ページに年齢（18歳以上）の記載があるが確認フォームではなく、本文は読めた。",
+  "updated": "2026-12-24"
+}
