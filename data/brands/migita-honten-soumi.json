@@ -1,0 +1,125 @@
+{
+  "id": "migita-honten-soumi",
+  "name": "宗味（右田本店）",
+  "nameEn": "Soumi (Migita Honten)",
+  "kana": "そうみ みぎたほんてん",
+  "type": "sake",
+  "country": "jp",
+  "area": "島根県益田市本町",
+  "maker": "右田本店株式会社",
+  "founded": {
+    "year": 1602,
+    "what": "右田本店の創業（慶長7年。公式サイトのトップページの表記。会社概要ページでは「設立年」と表記）"
+  },
+  "summary": "島根県益田市の右田本店が造る日本酒の銘柄。公式サイトの商品ページには、普通酒、本醸造、純米酒、純米吟醸、大吟醸、純米大吟醸、にごり酒の区分の「宗味」が並ぶ。",
+  "history": "公式サイトによると、右田本店は慶長7年（1602年）の創業で、銘酒「宗味」は創業者・右田右京亮隆正の法号「恩誉宗味」から命名した。会社概要には清酒、ウイスキー、スピリッツ、リキュールの製造免許が挙がり、ウイスキーは2023年4月に製造免許を取得して益田蒸溜所で造っていると紹介している。",
+  "production": "公式サイトの「私たちの酒造り」ページは、精米・蒸米、麹、酒母、三段階の段仕込み（初添え・仲添え・留添え）、もろみ、搾りと貯蔵という流れを紹介している。トップページでは、蔵人は酒造期の間、寝食を共にして酒造りに励むと説明している。",
+  "taste": "公式サイトの商品ページは、「宗味 RED」（普通酒）を柔らかな甘味と爽やかな酸味のバランスが特徴の辛口、「宗味 PURPLE」（純米大吟醸）を華やかな吟醸香、しっかりした酸味、強く感じる旨味が特徴の辛口と紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "普通酒、本醸造、純米酒、純米吟醸、大吟醸、純米大吟醸、にごり酒（商品ページの区分）"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "日本酒度 3.0（辛口/やや濃）",
+      "product": "宗味 上撰"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "日本酒度 3.0（やや辛口/中濃）",
+      "product": "宗味 特別純米酒"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "日本酒度 1.0（辛口/淡麗）",
+      "product": "宗味 純米大吟醸酒 720ml"
+    }
+  ],
+  "products": [
+    {
+      "name": "宗味 上撰",
+      "note": "辛口/やや濃、日本酒度 3.0（商品ページの表記）"
+    },
+    {
+      "name": "宗味 本醸造",
+      "note": "中口/やや濃、日本酒度 1.0（1800mlの表記）"
+    },
+    {
+      "name": "宗味 特別純米酒",
+      "note": "やや辛口/中濃、日本酒度 3.0"
+    },
+    {
+      "name": "宗味 純米大吟醸酒",
+      "note": "辛口/淡麗、日本酒度 1.0（720mlの表記）"
+    },
+    {
+      "name": "宗味 大吟醸",
+      "note": "やや甘口/淡麗、日本酒度 3.0（720mlの表記）"
+    },
+    {
+      "name": "宗味 PURPLE 純米大吟醸",
+      "note": "西陣織ラベルシリーズ。華やかな吟醸香としっかりした酸味、強く感じる旨味が特徴の辛口と紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "右田本店（トップページ）",
+      "publisher": "右田本店 公式サイト",
+      "url": "https://migitahonten.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "右田本店 公式サイト",
+      "url": "https://migitahonten.com/companyprofile/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "私たちの酒造り",
+      "publisher": "右田本店 公式サイト",
+      "url": "https://migitahonten.com/our-brewing/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "商品",
+      "publisher": "右田本店 公式サイト",
+      "url": "https://migitahonten.com/product/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.sakeMeter"
+      ]
+    },
+    {
+      "title": "右田ウイスキー（益田蒸溜所）",
+      "publisher": "右田本店 公式サイト",
+      "url": "https://migitahonten.com/whisky-distillery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "URLは島根県酒造組合(shimane-sake.or.jp)の蔵元ページで知っただけで、出典は右田本店の公式サイトのみ。創業と設立の表記が公式内で違う(同じ慶長7年)ので what に両方書いた。『島根県最古』『島根県初のウイスキー蒸溜所』『受賞』は書かず。右田ウイスキー・ハイボール・シェリーカスク等の熟成酒は『島根県内限定販売』『数量限定』表示のため products に載せず。商品ページに度数・精米歩合・使用米の記載なし。『私たちの酒造り』は工程の一般的な説明が中心のため、production は『ページが紹介している』形にとどめた。",
+  "updated": "2026-12-24"
+}
