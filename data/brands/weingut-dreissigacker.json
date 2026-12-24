@@ -1,0 +1,77 @@
+{
+  "id": "weingut-dreissigacker",
+  "name": "ヴァイングート・ドライスィヒアッカー",
+  "nameEn": "Weingut Dreissigacker",
+  "nameLocal": "Weingut Dreissigacker",
+  "kana": "ゔぁいんぐーと どらいしひあっかー",
+  "type": "wine",
+  "country": "de",
+  "area": "ラインヘッセン（ベヒトハイム）",
+  "maker": "Weingut Dreissigacker",
+  "summary": "ドイツのラインヘッセンにある有機のワイナリー。ヨッヘン・ドライスィヒアッカーが家族のワイナリーを引き継いで運営し、ベヒトハイムとヴェストホーフェンの畑を重んじる。",
+  "history": "公式サイトによると、ヨッヘン・ドライスィヒアッカーが約20年前に家族のワイナリーを引き継ぎ、少しずつ近代化してきた。創業年は出典に書かれていない。",
+  "production": "公式サイトによると、畑の区画ごとに土壌・ブドウの樹・特性を見て品質を考え、すべてのワインを重力（Falldruck）だけで移送する。有機栽培のワイナリーで、ビオダイナミックと有機栽培のページも設けている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ラインヘッセン"
+    },
+    {
+      "key": "grapes",
+      "value": "グラウブルグンダー、ヴァイスブルグンダー、リースリング、シャルドネ、シュペートブルグンダー（ロゼに使用）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Grauburgunder（Gutswein）",
+      "note": "公式サイトの Gutsweine のライン"
+    },
+    {
+      "name": "Weissburgunder（Gutswein）",
+      "note": "公式サイトの Gutsweine のライン"
+    },
+    {
+      "name": "Riesling（Gutswein）",
+      "note": "公式サイトの Gutsweine のライン"
+    },
+    {
+      "name": "Bechtheim Chardonnay",
+      "note": "公式サイトの Ortsweine（村名ワイン）のライン"
+    },
+    {
+      "name": "Chardonnay Brut Nature",
+      "note": "ゼクト（スパークリング）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Dreissigacker（トップページ）",
+      "publisher": "Weingut Dreissigacker 公式サイト",
+      "url": "https://www.dreissigacker-wein.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Weingut",
+      "publisher": "Weingut Dreissigacker 公式サイト",
+      "url": "https://www.dreissigacker-wein.de/pages/weingut",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（18歳）が出たが回答せず、本文は取得できた。創業年は出典に無く null。ラインヘッセンの表記はページタイトル由来。NFT、価格、完売品、Kolibri等の特別品は載せず。ABVは出典に無し。",
+  "updated": "2026-12-24"
+}

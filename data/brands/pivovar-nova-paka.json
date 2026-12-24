@@ -1,0 +1,122 @@
+{
+  "id": "pivovar-nova-paka",
+  "name": "ノヴァー・パカ醸造所",
+  "nameEn": "Pivovar Nová Paka",
+  "nameLocal": "Pivovar Nová Paka a.s.",
+  "kana": "のゔぁー ぱか じょうぞうしょ",
+  "type": "beer",
+  "country": "cz",
+  "area": "ノヴァー・パカ（チェコ）",
+  "maker": "Pivovar Nová Paka a.s.",
+  "founded": {
+    "year": 1872,
+    "what": "現在の形の醸造所が操業を始めた（1872年7月25日。建設は1871年に開始）"
+  },
+  "abv": {
+    "value": "5.1%",
+    "product": "Kumburák 12"
+  },
+  "summary": "チェコのノヴァー・パカにある独立系の中規模醸造所。公式サイトによると自社用の製麦所を持ち、下面発酵のラガーを造る。",
+  "history": "公式サイトの沿革によると、1870年に蒸気醸造所を建てる株式会社の設立総会が開かれ、1871年に着工、1872年7月25日に操業を始めた。1948年に国有化され、1996年にMěstský pivovar Nová Paka a.s.に売却されたのち、2001年にIsobuilding a.s.が破産財団を買い取り、同年2月に社名がPivovar Nová Paka a.s.となった。",
+  "production": "公式サイトによると、自社用の麦芽だけをつくる製麦所があり、ホップはジャテツ（Žatec）産を使う。ビールは伝統的な下面発酵のラガーで、Kumburák は醸造所自前の井戸水を使うと書かれている。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "自社の製麦所で自社用の麦芽をつくる（一部のビールはプルゼニュ産麦芽）"
+    },
+    {
+      "key": "hops",
+      "value": "ジャテツ産ホップ（Žatecký poloraný červeňák、Sládek）。Osma には Saaz Shine"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵のラガー（伝統的な造り）"
+    },
+    {
+      "key": "water",
+      "value": "醸造所の井戸水",
+      "product": "Kumburák 12"
+    },
+    {
+      "key": "owner",
+      "value": "Pivovar Nová Paka a.s."
+    }
+  ],
+  "products": [
+    {
+      "name": "Osma",
+      "abv": "3.3%",
+      "note": "淡色のテーブルビール。8°（プラート度）"
+    },
+    {
+      "name": "Liška",
+      "abv": "4%",
+      "note": "10°の淡色ビール"
+    },
+    {
+      "name": "Kryštof",
+      "abv": "4.5%",
+      "note": "11°のプレミアム淡色ラガー"
+    },
+    {
+      "name": "Kumburák 12",
+      "abv": "5.1%",
+      "note": "淡色ラガー"
+    },
+    {
+      "name": "Podkrkonošský speciál světlý",
+      "abv": "6.3%",
+      "note": "強めの淡色ビール"
+    },
+    {
+      "name": "Valdštejn",
+      "abv": "7%",
+      "note": "淡色のスペシャルビール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1996,
+      "what": "国有財産基金の入札を経て、醸造所がMěstský pivovar Nová Paka a.s.に売却された（同社はのち破産）"
+    },
+    {
+      "year": 2001,
+      "what": "Isobuilding a.s.が破産財団を買い取り、同年2月にその会社が Pivovar Nová Paka a.s. に社名を改めた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovar Nová Paka（トップページ）",
+      "publisher": "Pivovar Nová Paka a.s. 公式サイト",
+      "url": "https://www.novopackepivo.cz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "production",
+        "products",
+        "founded",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation",
+        "spec.water",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Historie pivovaru",
+      "publisher": "Pivovar Nová Paka a.s. 公式サイト",
+      "url": "https://www.novopackepivo.cz/historie-pivovaru/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "owners"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文を取得できた。トップページの製品一覧から値を採用。季節品 Třeskuté、2026年改訂のKryštofの改訂内容、見学用の特製ビールは載せず。2001年の社名変更の主語（どの会社が改称したか）が要約では曖昧なため『社名が〜となった』と書いた。",
+  "updated": "2026-12-24"
+}

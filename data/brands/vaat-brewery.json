@@ -1,0 +1,123 @@
+{
+  "id": "vaat-brewery",
+  "name": "ヴァート醸造所",
+  "nameEn": "Vaat Brewery",
+  "nameLocal": "Vaat OÜ",
+  "kana": "ゔぁーと じょうぞうしょ",
+  "type": "beer",
+  "country": "ee",
+  "area": "タリン（エストニア）",
+  "maker": "Vaat OÜ",
+  "founded": {
+    "year": 2013,
+    "what": "Vaat の創業（創業者3人がカラマヤ地区の台所で30リットルの装置で試験醸造を始めた）"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Supernova"
+  },
+  "summary": "エストニアのタリンにあるマイクロブルワリー。公式サイトは低アルコールでバランスのよいビールを重視し、環境負荷を抑える革新的な醸造システムをうたう。",
+  "history": "公式サイトによると、2013年にヨハン・バッハマン、マルクス・ハウサマン、オリヴァー・レイタルが創業し、カラマヤ地区の台所で30リットルの装置を使って試験醸造をした。2017年に自分たちの醸造所を持つ決断をし、2021年にテリスキヴィでタップルームを開き、2026年2月に醸造所とタップルームを北タリンのフンディペアへ移した。",
+  "production": "公式サイトによると、環境負荷を抑えた革新的な醸造システムで、バランスがよく飲みやすいビールを目指す。醸造所を持つ前は、ベルギーのデ・プロエフブルワリー（De Proefbrouwerij）などで造っていたと書かれている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "モダン・ラガー",
+      "product": "Supernova"
+    },
+    {
+      "key": "style",
+      "value": "ホッピー・ピルス",
+      "product": "People Pleasner"
+    },
+    {
+      "key": "style",
+      "value": "ウィット",
+      "product": "Witty Nelson"
+    },
+    {
+      "key": "hops",
+      "value": "ネルソン・ソーヴィン",
+      "product": "Witty Nelson"
+    },
+    {
+      "key": "yeast",
+      "value": "ノルウェーのクヴェイク酵母",
+      "product": "Kveikly Now"
+    }
+  ],
+  "products": [
+    {
+      "name": "Supernova",
+      "abv": "4.8%",
+      "note": "モダン・ラガー"
+    },
+    {
+      "name": "People Pleasner",
+      "abv": "4.8%",
+      "note": "ホッピー・ピルス"
+    },
+    {
+      "name": "Witty Nelson",
+      "abv": "5.2%",
+      "note": "ウィット"
+    },
+    {
+      "name": "Tallinner Weizen",
+      "abv": "4.4%",
+      "note": "ドイツ式のヘーフェヴァイツェン"
+    },
+    {
+      "name": "Finally!",
+      "abv": "2.9%",
+      "note": "マイクロIPA"
+    },
+    {
+      "name": "Kveikly Now",
+      "abv": "5.3%",
+      "note": "クヴェイクIPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vaat（トップページ）",
+      "publisher": "Vaat OÜ 公式サイト",
+      "url": "https://vaat.ee/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Journey",
+      "publisher": "Vaat OÜ 公式サイト",
+      "url": "https://vaat.ee/journey/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Brewery",
+      "publisher": "Vaat OÜ 公式サイト",
+      "url": "https://vaat.ee/brewery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。コラボビール、限定品、ミード（Fizzy Bee）、ノングルテン等は載せず。助成金額・出資者数は載せず。出典のABVはトップページの商品欄の表記。2026年2月の移転後の住所はフンディペア（連絡先住所は Paljassaare tee 18）。",
+  "updated": "2026-12-24"
+}

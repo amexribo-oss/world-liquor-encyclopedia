@@ -1,0 +1,140 @@
+{
+  "id": "alfa-bier",
+  "name": "アルファ・ビール",
+  "nameEn": "Alfa Bier",
+  "nameLocal": "Alfa Bierbrouwerij",
+  "kana": "あるふぁ びーる",
+  "type": "beer",
+  "country": "nl",
+  "area": "リンブルフ州シンネン",
+  "maker": "Alfa Bierbrouwerij",
+  "founded": {
+    "year": 1870,
+    "what": "ジョゼフ・ミーンスが農場の延長として醸造所を創業（公式サイトの沿革）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Alfa Edel Pils"
+  },
+  "summary": "オランダ南部リンブルフ州の丘陵地にある家族経営の醸造所。公式サイトによると1870年から醸造を続け、現在は5代目にあたる。",
+  "history": "公式サイトの沿革によると、ジョゼフ・ミーンスが農場の延長として天然の湧き水と自家栽培の大麦麦芽で醸造所を創業した。1900年にバイエルン式の下面発酵ビールへ切り替え、1953年に「Meens Bier」から「Alfa」へ改称し、同年に Krachtig Dort が登場した。沿革ページは、2018年から現在までをミシェル、マルタイン、シャルロッテ・ミーンスの世代として記している。",
+  "production": "公式サイトによると、麦芽は大麦麦芽（Edel Pils は100%大麦麦芽）、ホップはテットナング種、水は公的に認められた水源の天然の湧き水で、酵母は「Meens-stamgist」と書かれている。仕込みは伝統的なデコクション法で、50℃・64℃・74℃で休止を取る。",
+  "taste": "公式サイトは、Alfa Edel Pils を爽やかでフルーティーな味わい、しっかりしたボディ、繊細な発泡感のプレミアム・ピルスナーと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大麦麦芽（Edel Pils は100%大麦麦芽）"
+    },
+    {
+      "key": "hops",
+      "value": "テットナング種"
+    },
+    {
+      "key": "water",
+      "value": "公的に認められた水源の天然の湧き水"
+    },
+    {
+      "key": "yeast",
+      "value": "Meens-stamgist"
+    },
+    {
+      "key": "cooking",
+      "value": "デコクション法の仕込み（50℃・64℃・74℃で休止）"
+    },
+    {
+      "key": "style",
+      "value": "プレミアム・ピルスナー",
+      "product": "Alfa Edel Pils"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵（lage gisting）",
+      "product": "Alfa Krachtig Dort"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵（ondergistend）",
+      "product": "Alfa Super Strong"
+    }
+  ],
+  "products": [
+    {
+      "name": "Alfa Edel Pils",
+      "abv": "5%",
+      "note": "プレミアム・ピルスナー。公式サイトは爽やかでフルーティーな味わいと紹介"
+    },
+    {
+      "name": "Alfa Krachtig Dort",
+      "abv": "7.5%",
+      "note": "下面発酵の濃いブロンドビール。1953年から醸造と公式サイトは説明"
+    },
+    {
+      "name": "Alfa Donker Bruin",
+      "abv": "3%",
+      "note": "やわらかな甘みの黒ビール。旧名 Alfa Oud Bruin"
+    },
+    {
+      "name": "Alfa Ongefilterd Puur",
+      "abv": "5.5%",
+      "note": "無ろ過・無殺菌。公式サイトによるとAlfa醸造所でのみ入手できる"
+    },
+    {
+      "name": "Alfa Super Strong",
+      "abv": "8.5%",
+      "note": "下面発酵のブロンドのスペシャルビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alfa Bier（トップページ）",
+      "publisher": "Alfa Bier 公式サイト",
+      "url": "https://www.alfabier.nl/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Historie",
+      "publisher": "Alfa Bier 公式サイト",
+      "url": "https://www.alfabier.nl/historie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Onze bieren",
+      "publisher": "Alfa Bier 公式サイト",
+      "url": "https://www.alfabier.nl/onze-bieren/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Het brouwproces",
+      "publisher": "Alfa Bier 公式サイト",
+      "url": "https://www.alfabier.nl/het-brouwproces/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.water",
+        "spec.yeast",
+        "spec.cooking"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（18歳）が出たが回答せず、本文は取得できた。季節品（Herfstbok・Lentebok）、受賞・『オランダで唯一』等の主張、6000年前の水の記述は載せず。1953年の改称は owners に入れない。",
+  "updated": "2026-12-24"
+}

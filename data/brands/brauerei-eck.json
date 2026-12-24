@@ -1,0 +1,104 @@
+{
+  "id": "brauerei-eck",
+  "name": "ブラウアライ・エック",
+  "nameEn": "Brauerei Gasthof Eck",
+  "nameLocal": "Brauerei Gasthof Eck",
+  "kana": "ぶらうあらい えっく",
+  "type": "beer",
+  "country": "de",
+  "area": "バイエルン州ベーブラハ（バイエルンの森）",
+  "maker": "Brauerei Gasthof Eck",
+  "founded": {
+    "year": 1462,
+    "what": "バイエルン公が Hof zu Eck に居酒屋・醸造の権利を含む世襲権利状を交付した年（公式サイトは「1462年からの伝統」と表現）"
+  },
+  "summary": "バイエルンの森のベーブラハにある、ホテルと伝統的な居酒屋を備えた醸造所。公式サイトによると、ビールは手作業でバイエルンの純粋令に沿って醸造する。",
+  "history": "公式サイトの沿革は「1462年からの伝統」と題し、1462年10月4日にバイエルン公ヨハンとジギスムントがゲオルク・マルヒェルに、居酒屋と醸造の権利を含む世襲権利状を出したと記す。1577年の文書には、その権利状を持つ所有者としてレオンハルト・フォーゲルが挙がる。",
+  "production": "公式サイトによると、水は自家の水源、麦芽はシェアリンクのMalzfabrik Müller、ホップはハラタウ産。1516年のバイエルン純粋令に沿い、仕込みから瓶詰めまで手作業で、地下の自然冷却の貯蔵庫で最長12週間熟成させる。",
+  "taste": "公式サイトは、Saphir Bock を黄金色で花のような新鮮な香りにマンダリンと熟した洋梨のニュアンス、ホップの下に麦芽とアルコールの風味があるボディのしっかりしたビールと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "自家の水源"
+    },
+    {
+      "key": "malt",
+      "value": "シェアリンクのMalzfabrik Müller製の麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウ産"
+    },
+    {
+      "key": "age",
+      "value": "地下の自然冷却の貯蔵庫で最長12週間"
+    },
+    {
+      "key": "style",
+      "value": "ヘラー・ボック",
+      "product": "Saphir Bock"
+    },
+    {
+      "key": "malt",
+      "value": "濃色麦芽100%、ホップは控えめ",
+      "product": "Wilderer Dunkel"
+    }
+  ],
+  "products": [
+    {
+      "name": "Wilderer Dunkel",
+      "note": "濃色麦芽100%でホップは控えめ。公式サイトは同醸造所で最も伝統的なビールと紹介"
+    },
+    {
+      "name": "Saphir Bock",
+      "note": "ヘラー・ボック。黄金色でわずかに酵母のにごり"
+    },
+    {
+      "name": "Lager Hell",
+      "note": "トップページに通年のビールとして載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei Gasthof Eck（トップページ）",
+      "publisher": "Brauerei Gasthof Eck 公式サイト",
+      "url": "https://www.brauerei-eck.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Brauerei Gasthof Eck 公式サイト",
+      "url": "https://www.brauerei-eck.de/geschichte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Brauerei Gasthof Eck 公式サイト",
+      "url": "https://www.brauerei-eck.de/brauerei/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.water",
+        "spec.malt",
+        "spec.hops",
+        "spec.age",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。ABV・Stammwürze は出典に無く null。季節品（Natur Festbier）、受賞（European Beer Star）、バーボン樽熟成の黒ビール（詳細なし）は載せず。『1462年に創業』とは書かず権利状交付の年として記述。",
+  "updated": "2026-12-24"
+}

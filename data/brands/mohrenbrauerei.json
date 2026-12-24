@@ -1,0 +1,114 @@
+{
+  "id": "mohrenbrauerei",
+  "name": "モーレンブロイ（ドルンビルン）",
+  "nameEn": "Mohrenbräu",
+  "nameLocal": "Mohrenbrauerei",
+  "kana": "もーれんぶろい",
+  "type": "beer",
+  "country": "at",
+  "area": "フォアアールベルク州ドルンビルン",
+  "maker": "Mohrenbrauerei Vertriebs GmbH & Co KG",
+  "founded": {
+    "year": 1763,
+    "what": "ヨハン・モーアが醸造所を併設した宿「Zum Mohren」を開いた"
+  },
+  "summary": "オーストリア西部フォアアールベルク州ドルンビルンの家族経営の醸造所。公式サイトによると1763年から醸造しており、現在はヒューバー家の6代目が運営する。",
+  "history": "公式サイトの沿革によると、1763年にヨハン・モーアが醸造所付きの宿を開き、自分の姓から「Zum Mohren」と名づけた。1834年5月1日にヒューバー家が醸造所を引き継いだ。",
+  "production": "公式サイトによると、受託醸造・受託充填も行っている。",
+  "taste": "公式サイトは、Helles を輝く黄金色でホップの香りが新鮮、麦芽の風味が繊細なビール、Kellerbier を無ろ過でにごりのある冷涼熟成の貯蔵ビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "淡色ラガー",
+      "product": "Mohrenbräu Helles"
+    },
+    {
+      "key": "style",
+      "value": "メルツェン",
+      "product": "Mohrenbräu Pfiff"
+    },
+    {
+      "key": "style",
+      "value": "無ろ過のケラービア",
+      "product": "Mohrenbräu Kellerbier"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過",
+      "product": "Mohrenbräu Kellerbier"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mohrenbräu Helles",
+      "note": "淡色ラガー。黄金色でホップの香りが新鮮と公式サイトは紹介"
+    },
+    {
+      "name": "Mohrenbräu Pfiff",
+      "note": "公式サイトの分類ではメルツェン。食前酒や特別な場面向けと紹介"
+    },
+    {
+      "name": "Mohrenbräu Spezial",
+      "note": "昔ながらの伝統で醸造した、しっかりした味わいと公式サイトは紹介"
+    },
+    {
+      "name": "Mohrenbräu Kellerbier",
+      "note": "無ろ過でにごりのある、自社流の冷涼熟成のビール"
+    },
+    {
+      "name": "Mohrenbräu Pilsner",
+      "note": "上品でほっそりした味わいと公式サイトは紹介"
+    },
+    {
+      "name": "Mohrenbräu Weizen",
+      "note": "明るい琥珀色ときめ細かい白い泡が特徴と公式サイトは紹介"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1834,
+      "what": "ヒューバー家が醸造所を引き継ぎ、原名を残した（以後、同家が運営）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mohrenbrauerei（トップページ）",
+      "publisher": "Mohrenbrauerei 公式サイト",
+      "url": "https://www.mohrenbrauerei.at/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "founded"
+      ]
+    },
+    {
+      "title": "Wir sind Mohrenbräu",
+      "publisher": "Mohrenbrauerei 公式サイト",
+      "url": "https://www.mohrenbrauerei.at/die-mohrenbrauerei/wir-sind-mohrenbraeu/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Mohren Biersortiment",
+      "publisher": "Mohrenbrauerei 公式サイト",
+      "url": "https://www.mohrenbrauerei.at/unser-bier/mohren-biersortiment/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。ABVは出典に無く null。季節品（Festbock・Eisbock）、ラドラー類、『最古の家族経営』等の主張は載せず。『How beer is made』ページは一般論のため銘柄の製法として使わず。",
+  "updated": "2026-12-24"
+}

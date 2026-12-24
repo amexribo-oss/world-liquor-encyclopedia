@@ -1,0 +1,75 @@
+{
+  "id": "u-fleku",
+  "name": "ウ・フレクー",
+  "nameEn": "U Fleků",
+  "nameLocal": "U Fleků",
+  "kana": "う ふれくー",
+  "type": "beer",
+  "country": "cz",
+  "area": "プラハ1区（Křemencova 11）",
+  "founded": {
+    "year": 1499,
+    "what": "最初の文献記録（麦芽製造者ヴィート・シュケジェメネツが家を購入）"
+  },
+  "summary": "プラハ1区のクシェメンツォヴァ通りにある、醸造所とレストランを兼ねた店。公式サイトでは13°のダークラガーが紹介されている。",
+  "history": "公式サイトの沿革によると、1499年の最初の文献記録では麦芽製造者のヴィート・シュケジェメネツが家を購入している。共産主義体制の開始とともに国有化されたが、体制崩壊後の1991年に元の所有者であるブルトニーク家が醸造所とレストランを取り戻した。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ダークラガー（13°）",
+      "product": "U Fleků ダークラガー"
+    }
+  ],
+  "products": [
+    {
+      "name": "U Fleků ダークラガー",
+      "note": "トップページでは13°の表記。ドリンクのページでは Dark lager beer（0.4 l）として載る"
+    },
+    {
+      "name": "U Fleků ライトラガー",
+      "note": "ドリンクのページに Light lager beer（0.4 l）として載る"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1991,
+      "what": "体制崩壊後、元の所有者であるブルトニーク（Brtník）家が醸造所とレストランを取り戻した"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U Fleků（英語版トップページ）",
+      "publisher": "U Fleků 公式サイト",
+      "url": "https://en.ufleku.cz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "History of the brewery U Fleků",
+      "publisher": "U Fleků 公式サイト",
+      "url": "https://en.ufleku.cz/about-us/history-of-the-brewery-u-fleku/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "owners"
+      ]
+    },
+    {
+      "title": "Drinks",
+      "publisher": "U Fleků 公式サイト",
+      "url": "https://en.ufleku.cz/restaurant/drinks/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。製法・原料は出典に無く null。『500年以上連続して醸造』は公式の自己主張のため載せず。度数（13°）は麦汁濃度で ABV ではないため abv は null。maker は出典に会社名が無く null。",
+  "updated": "2026-12-24"
+}

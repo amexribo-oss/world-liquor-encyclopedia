@@ -1,0 +1,129 @@
+{
+  "id": "dachsbraeu-weilheim",
+  "name": "ダックスブロイ（ヴァイルハイム）",
+  "nameEn": "Dachsbräu",
+  "nameLocal": "Dachsbräu",
+  "kana": "だっくすぶろい",
+  "type": "beer",
+  "country": "de",
+  "area": "バイエルン州ヴァイルハイム",
+  "maker": "Dachsbräu GmbH & Co. KG",
+  "founded": {
+    "year": 1879,
+    "what": "ミュンヘンの醸造家ゲオルク・ダックスが醸造所を創業"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Dachs Weizen"
+  },
+  "summary": "バイエルン州ヴァイルハイムの家族経営の醸造所。公式サイトによると1879年の創業で、併設のブロイシュトゥーベルで自家のビールを出している。",
+  "history": "公式サイトによると、1879年にミュンヘンの醸造家ゲオルク・ダックスが農場の土地を競売で買って醸造所を創業し、白ビールと茶ビールを造った。1948年にベック夫妻が引き継ぎ、のち1998年にウルリヒ・クローゼが事業を継ぎ、1999年に息子のギュンターが醸造長になった。",
+  "production": "公式サイトの商品ページによると、銘柄ごとに6〜12週間熟成させ（Hell・Urhell・Dunkel は氷室で熟成）、Dachs Dunkel と Ulimator は伝統的な3回仕込み（3-mash）の製法で造ると説明している。",
+  "taste": "公式サイトは、Dachs Hell をホップのきいた黄金色のエクスポート・ラガー、Dachs Dunkel を麦芽の香り高い黒ビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "エクスポート・ラガー（Exportlagerbier）",
+      "product": "Dachs Hell"
+    },
+    {
+      "key": "age",
+      "value": "氷室で6週間",
+      "product": "Dachs Hell"
+    },
+    {
+      "key": "age",
+      "value": "氷室で8週間（その後ろ過）",
+      "product": "Dachs Dunkel"
+    },
+    {
+      "key": "age",
+      "value": "12週間熟成（その後ろ過）",
+      "product": "Ulimator"
+    },
+    {
+      "key": "cooking",
+      "value": "伝統的な3回仕込み（3-mash）",
+      "product": "Dachs Dunkel"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dachs Weizen",
+      "abv": "5.0%",
+      "note": "琥珀色のヘーフェヴァイツェン。11%の原麦汁濃度、瓶内二次発酵"
+    },
+    {
+      "name": "Dachs Hell",
+      "abv": "5.5%",
+      "note": "エクスポート・ラガー。氷室で6週間熟成"
+    },
+    {
+      "name": "Weilheimer Urhell",
+      "abv": "5.5%",
+      "note": "無ろ過のケラービア。氷室で8週間熟成"
+    },
+    {
+      "name": "Dachs Dunkel",
+      "abv": "5.0%",
+      "note": "麦芽の香り高い黒ビール。3回仕込み"
+    },
+    {
+      "name": "Dachs Weizenbock",
+      "abv": "7.0%",
+      "note": "にごりのある強めの小麦ビール"
+    },
+    {
+      "name": "Ulimator",
+      "abv": "7.5%",
+      "note": "黒のドッペルボック。12週間熟成"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1948,
+      "what": "ベック夫妻（アウグストとベルタ）が醸造所を引き継いだ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dachsbräu（トップページ）",
+      "publisher": "Dachsbräu 公式サイト",
+      "url": "https://www.dachsbier.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Dachsbräu 公式サイト",
+      "url": "https://dachsbier.de/brauerei/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "owners"
+      ]
+    },
+    {
+      "title": "Biere",
+      "publisher": "Dachsbräu 公式サイト",
+      "url": "https://dachsbier.de/biere/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.age",
+        "spec.cooking"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。季節品（Heller Bock）、記念ビール（Jubiläumsbier）、Radler、Festbier は載せず。『最も強い』等の評価は書かず。1948年のベック夫妻の関係（ダックス家の未亡人など）は出典の記述が曖昧で書かず。",
+  "updated": "2026-12-24"
+}
