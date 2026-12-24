@@ -1,0 +1,65 @@
+{
+  "id": "hogna-brygg",
+  "name": "ホグナ・ブリュッグ",
+  "nameEn": "Hogna Brygg",
+  "kana": "ほぐな ぶりゅっぐ",
+  "type": "beer",
+  "country": "no",
+  "area": "シンスォス、コツョイ（ミッドトレ・ガウルダル）",
+  "summary": "ノルウェーのシンスォスにあるクラフトブルワリー。公式サイトによると、フルーティーでトロピカルなホップのビール、樽熟成のスタウトなどを造っている。",
+  "history": "公式サイトによると、構想は2014年、ミッドトレ・ガウルダル出身の友人たちが、地元の食文化とビール文化が噛み合っていないように思えることを話したことから始まった。",
+  "production": "公式サイトによると、閉店した元スーパーマーケットの建物に醸造所を置き、酪農用タンクを改造した設備などを使っている。ビールは缶に詰め、缶は光と酸素を完全に遮るとしている。地元産の麦芽（Bonsak Malt）を使うレシピもあると説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "地元産の麦芽（Bonsak Malt）を使うレシピがある"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gull",
+      "note": "公式サイトの分類は「4.7%以下」のビール（グルテンフリーの分類にも入る）"
+    },
+    {
+      "name": "Rødskjegg",
+      "note": "公式サイトの分類は「4.7%超」のビール"
+    },
+    {
+      "name": "Hogna Pils",
+      "note": "公式サイトの分類は「4.7%以下」のビール"
+    },
+    {
+      "name": "Kobberslager",
+      "note": "公式サイトの分類は「4.7%以下」のビール（グルテンフリーの分類にも入る）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hogna Brygg（トップページ）",
+      "publisher": "Hogna Brygg 公式サイト",
+      "url": "https://hognabrygg.no/home/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Hogna Brygg 公式サイト",
+      "url": "https://hognabrygg.no/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "history",
+        "production",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null。沿革の年見出しが本文の後ろに置かれ対応が曖昧なため、2014年以外の年は使っていない。『最初の缶詰ライン』などの先駆の主張、売れ筋・看板商品の記述、Gazelle企業や受賞は載せていない。度数は分類（4.7%以下／超）のみで数値は無い。地方名は出典に無いので載せていない。",
+  "updated": "2026-12-24"
+}

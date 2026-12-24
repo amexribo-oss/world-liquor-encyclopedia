@@ -1,0 +1,115 @@
+{
+  "id": "pivovar-kaltenecker",
+  "name": "カルテネッカー醸造所",
+  "nameEn": "Pivovar Kaltenecker",
+  "kana": "かるてねっかー じょうぞうしょ ぴぼばる",
+  "type": "beer",
+  "country": "sk",
+  "area": "ロジュニャヴァ（ザカルパツカー通り）",
+  "summary": "スロバキアのロジュニャヴァにある醸造所。公式サイトでは、安定剤を使わない麦芽100%の特色あるビールを小さなバッチで造ると説明している。",
+  "history": "公式サイトの醸造所紹介ページによると、ロジュニャヴァでの醸造は金の採掘とかかわり、ドイツの鉱山の親方が醸造の技をもたらしたとされる。同ページはカルテネッカーを1997年にロジュニャヴァで創設したと書く一方、トップページには「20年前から」とも書かれているため、創業年は載せていない。",
+  "production": "公式サイトによると、ドイツのBrauKon社のステンレス製の半自動醸造設備を使い、5×20ヘクトリットルを24時間で仕込む。20種類を超えるビールを浸出式の糖化で造り、円筒円錐形の発酵・貯蔵タンクで下面発酵・上面発酵の両方ができる。年間の生産量はおよそ15,000ヘクトリットルが上限とされる。",
+  "taste": "公式サイトは、Fiesta を柑橘とトロピカルの香りのゴールデンペールエール、Brokát をコーヒーとビターチョコレートの風味のダークラガーなどと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "特色あるビールは麦芽100%で、安定剤は使わない"
+    },
+    {
+      "key": "hops",
+      "value": "公式サイトが挙げるホップは、ジャテツ（ザーツ）、プレミアント、マンダリーナ・バヴァリア、アマリロ、シトラ、モザイク"
+    },
+    {
+      "key": "hops",
+      "value": "モザイク",
+      "product": "Yakima"
+    },
+    {
+      "key": "malt",
+      "value": "ヴァイヤーマン社のピルスナー麦芽と小麦麦芽",
+      "product": "Weizen"
+    },
+    {
+      "key": "ibu",
+      "value": "45",
+      "product": "Fiesta"
+    },
+    {
+      "key": "ibu",
+      "value": "50",
+      "product": "Yakima"
+    },
+    {
+      "key": "fermentation",
+      "value": "円筒円錐形タンクで下面発酵・上面発酵の両方が可能"
+    }
+  ],
+  "products": [
+    {
+      "name": "Prémiový slovenský ležiak（11tka）",
+      "note": "公式サイトはピルスナー風のゴールデンラガーと紹介"
+    },
+    {
+      "name": "Fiesta",
+      "abv": "5.0%",
+      "note": "ゴールデンペールエール"
+    },
+    {
+      "name": "Yakima",
+      "abv": "5.8%",
+      "note": "公式サイトは、モザイクホップのIPAと紹介"
+    },
+    {
+      "name": "Weizen",
+      "abv": "4.7%",
+      "note": "淡色の小麦ビール"
+    },
+    {
+      "name": "Brokát",
+      "abv": "5.5%",
+      "note": "ダークラガー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovar Kaltenecker（トップページ）",
+      "publisher": "Pivovar Kaltenecker 公式サイト",
+      "url": "https://kaltenecker.sk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.hops",
+        "spec.ibu",
+        "history"
+      ]
+    },
+    {
+      "title": "Pivovar",
+      "publisher": "Pivovar Kaltenecker 公式サイト",
+      "url": "https://www.kaltenecker.sk/pivovar/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "area",
+        "summary",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Výrobná technológia",
+      "publisher": "Pivovar Kaltenecker 公式サイト",
+      "url": "https://www.kaltenecker.sk/vyrobna-technologia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "創業年: 醸造所紹介ページは1997年、トップページは「20年」で食い違いのため null。maker は会社名の記載が無いため null。年齢確認の表示が出るが本文は読めた（回答はしていない）。『最も受賞した』の主張は載せていない。ろ過について、生産技術ページ『すべて無ろ過』とトップページ『低温殺菌または無ろ過』が食い違うため spec には入れない。",
+  "updated": "2026-12-24"
+}

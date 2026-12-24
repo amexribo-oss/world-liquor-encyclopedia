@@ -1,0 +1,104 @@
+{
+  "id": "lindheim-olkompani",
+  "name": "リンドハイム・ウルコンパニ",
+  "nameEn": "Lindheim Ølkompani",
+  "nameLocal": "Lindheim Ølkompani",
+  "kana": "りんどはいむ うるこんぱに",
+  "type": "beer",
+  "country": "no",
+  "area": "Gvarv（グヴァルヴ）",
+  "maker": "Lindheim Ølkompani",
+  "founded": {
+    "year": 2013,
+    "what": "納屋の中に新しい醸造所が設けられた年（公式サイトの沿革）"
+  },
+  "summary": "ノルウェーのガルヴにある農場の醸造所で、ビールとシードルを造る。公式サイトによると、農場のショップには50種を超えるビールとシードルが並ぶ。",
+  "history": "公式サイトによると、納屋は1954年に建てられ、2013年にその中へ新しい醸造所が設けられ、2016年にビールとシードルのセラーが造られた。",
+  "production": "公式サイトによると、醸造所には糖化槽1基、釜1基、湯のタンク1基、発酵槽6基、清澄槽2基の計11基のタンクがある。ビールとシードルは納屋の下のセラーでオーク樽やアンフォラ（180〜3000リットル）に入れて熟成させ、一部の小さなロットは野生酵母で発酵させる。果物の大半は農場のもので、麦芽は主にドイツ産、ホップは米国産と説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "麦芽は主にドイツ産"
+    },
+    {
+      "key": "hops",
+      "value": "ホップは主に米国産と説明（Valpadana はシムコー、シヌーク、シトラ）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽とアンフォラ（180〜3000リットル）"
+    },
+    {
+      "key": "yeast",
+      "value": "一部の小さなロットは野生酵母で発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hagepils",
+      "abv": "4.7%",
+      "note": "ピルスナー"
+    },
+    {
+      "name": "Valpadana",
+      "abv": "4.7%",
+      "note": "IPA（シムコー、シヌーク、シトラ）"
+    },
+    {
+      "name": "Stor Torstein",
+      "abv": "4.7%",
+      "note": "セゾン"
+    },
+    {
+      "name": "Johannes",
+      "abv": "4.7%",
+      "note": "乳糖を使ったミルクスタウト"
+    },
+    {
+      "name": "Tremlets",
+      "abv": "6.5%",
+      "note": "シードル。樽熟成（75cl）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lindheim Ølkompani（トップページ）",
+      "publisher": "Lindheim Ølkompani 公式サイト",
+      "url": "http://olkompani.no/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Om oss",
+      "publisher": "Lindheim Ølkompani 公式サイト",
+      "url": "https://olkompani.no/om-oss/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area",
+        "spec.malt",
+        "spec.hops",
+        "spec.cask",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Produkter",
+      "publisher": "Lindheim Ølkompani 公式サイト",
+      "url": "https://olkompani.no/produkter/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "取得結果の要約に基づく。ビールとシードルの両方を造る農場醸造所で、type は beer とした。季節・限定・ヴィンテージ限定の商品（Jul 系、Vinterfrukt、Issider、果実ワイン）は除外。トップページ『13年』と沿革の2013年は整合。",
+  "updated": "2026-12-24"
+}

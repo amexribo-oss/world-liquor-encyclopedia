@@ -1,0 +1,143 @@
+{
+  "id": "tornion-panimo",
+  "name": "トルニオン・パニモ",
+  "nameEn": "Tornion Panimo",
+  "nameLocal": "Tornion Panimo",
+  "kana": "とるにおん ぱにも",
+  "type": "beer",
+  "country": "fi",
+  "area": "トルニオ（Panimonranta）",
+  "maker": "Tornion Panimo Oy",
+  "summary": "フィンランド北部の町トルニオの醸造所。公式サイトでは、ラップランドの水と大麦麦芽を使ったラガーやエールを紹介している。",
+  "history": "公式サイトの沿革ページによると、トルニオでの醸造はツァーリ統治の時代に始まった。商品ページでは、国際的なオーナーが生産を南へ移して醸造所が閉鎖されたあと、2016年に地元の住民が復活させたと説明している。",
+  "production": "公式サイトの商品ページによると、原料はラップランドの水、大麦麦芽、ホップ、酵母。Lapland Red Ale は低温殺菌をしない全麦芽のエールで、Arctic North Lager はモザイクホップで乾燥ホッピングしたラガーとされる。",
+  "taste": "公式サイトは Lapland Red Ale を「赤みがかった麦芽の味」のやわらかいキャラメルのようなエールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ラップランドの水、大麦麦芽、ホップ、酵母",
+      "product": "Lapland Original Lager"
+    },
+    {
+      "key": "malt",
+      "value": "ペールエール、キャラメル150、ミュンヒナー・ライト、カラペール、チョコライト",
+      "product": "Lapland Red Ale"
+    },
+    {
+      "key": "hops",
+      "value": "チャレンジャー",
+      "product": "Lapland Red Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "20",
+      "product": "Lapland Red Ale"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー、ウィーン、ミュンヒナー・ライト、オートフレーク",
+      "product": "Arctic North Lager"
+    },
+    {
+      "key": "hops",
+      "value": "マグナム、モザイク、カスケード",
+      "product": "Arctic North Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "35",
+      "product": "Arctic North Lager"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lapland Original Lager",
+      "abv": "5.2%",
+      "note": "公式サイトは全麦芽のラガーと表示"
+    },
+    {
+      "name": "Lapland Red Ale",
+      "abv": "5.2%",
+      "note": "低温殺菌をしない全麦芽のエール"
+    },
+    {
+      "name": "Arctic North Lager",
+      "abv": "5.5%",
+      "note": "モザイクで乾燥ホッピングしたラガー"
+    },
+    {
+      "name": "Arctic IPA"
+    },
+    {
+      "name": "Arctic NEIPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tornion Panimo（トップページ）",
+      "publisher": "Tornion Panimo 公式サイト",
+      "url": "https://tornionpanimo.fi/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Tarinamme",
+      "publisher": "Tornion Panimo 公式サイト",
+      "url": "https://tornionpanimo.fi/tarinamme-2022/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Original Lapland Lager",
+      "publisher": "Tornion Panimo 公式サイト",
+      "url": "https://tornionpanimo.fi/original-lapland-lager",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Lapland Red Ale",
+      "publisher": "Tornion Panimo 公式サイト",
+      "url": "https://tornionpanimo.fi/lapland-red-ale",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Arctic North Lager",
+      "publisher": "Tornion Panimo 公式サイト",
+      "url": "https://tornionpanimo.fi/arctic-north-lager",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null。トップページは1964年の Lapland Original Lager を醸造長 Leo Andelin の功績とし、商品ページは Andelin が2016年の復活時に加わりレシピを持ち込んだとするため、Andelin の役割と1964年は載せていない。受賞（世界で最も受賞）の主張・グルテンフリー表示は載せていない。取得結果の要約に基づく。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "vaskakas-sorfozde",
+  "name": "ヴァシュカカシュ醸造所",
+  "nameEn": "Vaskakas Brewing",
+  "nameLocal": "Vaskakas Sörfőzde",
+  "kana": "ゔぁしゅかかしゅ じょうぞうしょ",
+  "type": "beer",
+  "country": "hu",
+  "area": "ジェール",
+  "summary": "ハンガリーのジェールにある小規模なクラフトビールの醸造所。公式サイトによると、個性的な名前とラベルのビールを造り、他の醸造所やバンドとのコラボレーションも多い。",
+  "production": "公式サイトによると、定番ビール、季節ビール、コラボビール、限定ビールなどに分けて販売し、見学や試飲も行っている。ゲメンツ蒸溜所と共同で、醸造所自前の樽で熟成させるウイスキーも造っていると説明している。",
+  "taste": "公式サイトは、Red Fox Amber Ale をホップの花のような香りとキャラメルの香りがあり、軽やかだがしっかりした口当たりのビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカン・アンバーエール",
+      "product": "Red Fox Amber Ale"
+    },
+    {
+      "key": "malt",
+      "value": "複数のキャラメル麦芽、ライ麦麦芽、オートフレーク",
+      "product": "Red Fox Amber Ale"
+    },
+    {
+      "key": "style",
+      "value": "メルツェン",
+      "product": "Respect for the Bober Märzen"
+    },
+    {
+      "key": "style",
+      "value": "ジャーマン・ピルス",
+      "product": "Győri Pils"
+    }
+  ],
+  "products": [
+    {
+      "name": "Győri Pils",
+      "abv": "4.4%",
+      "note": "公式サイトの定番ビール。ジャーマン・ピルス"
+    },
+    {
+      "name": "Johnny B. Good APA",
+      "abv": "5.5%",
+      "note": "公式サイトの定番ビール。アメリカン・ペールエール"
+    },
+    {
+      "name": "Red Fox Amber Ale",
+      "abv": "5.3%",
+      "note": "公式サイトの定番ビール。アメリカン・アンバーエール"
+    },
+    {
+      "name": "American Hop Dog West Coast IPA",
+      "abv": "6.0%",
+      "note": "公式サイトの定番ビール。アメリカンIPA"
+    },
+    {
+      "name": "Respect for the Bober Märzen",
+      "abv": "5.1%",
+      "note": "公式サイトの定番ビール"
+    },
+    {
+      "name": "Cherry Lady Meggyes Ale",
+      "abv": "4.2%",
+      "note": "公式サイトの定番ビール。サワーチェリーのエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vaskakas Sörfőzde（トップページ）",
+      "publisher": "Vaskakas Sörfőzde 公式サイト",
+      "url": "http://www.vaskakas.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Söreink",
+      "publisher": "Vaskakas Sörfőzde 公式サイト",
+      "url": "https://www.vaskakas.com/Sor",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "Állandó söreink（定番ビール）",
+      "publisher": "Vaskakas Sörfőzde 公式サイト",
+      "url": "https://www.vaskakas.com/spg/750025/Allando-soreink",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "taste",
+        "spec.style",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "取得結果の要約に基づく。創業年・会社名は出典に無く null。『ジェール初の小規模醸造所』の主張は載せていない。限定・季節・コラボ・売り切れのビールは除外し、公式サイトの『定番ビール』カテゴリーの商品のみ。",
+  "updated": "2026-12-24"
+}

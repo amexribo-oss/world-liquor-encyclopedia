@@ -1,0 +1,101 @@
+{
+  "id": "lucien-arkas-baglari",
+  "name": "ルシアン・アルカス・バーラル",
+  "nameEn": "Lucien Arkas Bağları",
+  "nameLocal": "Lucien Arkas Bağları",
+  "kana": "るしあん あるかす ばーらる",
+  "type": "wine",
+  "country": "tr",
+  "area": "イズミル県トルバル",
+  "founded": {
+    "year": 2006,
+    "what": "ワイン用ブドウ畑（şaraplık üzüm bağı）としての創設"
+  },
+  "summary": "トルコ西部、イズミル県トルバルのワイナリー。公式サイトによると、2006年にワイン用ブドウ畑として始まり、シャトー様式の生産を行うと説明している。",
+  "history": "公式サイトによると、2006年にワイン用ブドウ畑として創設された。デニズリ県ギュネイとマニサ県クラにもブドウ畑への投資があり、それぞれ異なるテロワールだと説明している。",
+  "production": "公式サイトによると、畑は1,168デュヌム（トルバル）で、品種を土壌と気候の分析にもとづいて選び、苗木をヨーロッパから輸入した。収穫は月明かりの下で始め、2,500平方メートルの室内ワイナリーで年に約120万キログラムのブドウを処理し、セラーのオーク樽で熟成させる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "公式サイトが挙げる畑の品種は、テンプラニーリョ、シュナン・ブラン、ヴィオニエ、マルセラン、ユニ・ブラン、シラー、カベルネ・ソーヴィニヨン、メルロー、シャルドネ、ボルノヴァ・ミスケティ（ワイン用ブドウは計21品種と説明）"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロー、シラーズ、カベルネ・ソーヴィニヨン、マルセラン",
+      "product": "Meandros"
+    },
+    {
+      "key": "cask",
+      "value": "セラー（Mahzen）でオーク樽（meşe fıçı）熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Meandros",
+      "note": "公式サイトの商品ページに、メルロー、シラーズ、カベルネ・ソーヴィニヨン、マルセランと表示"
+    },
+    {
+      "name": "Consensus"
+    },
+    {
+      "name": "Mon Rêve"
+    },
+    {
+      "name": "Smyrna"
+    },
+    {
+      "name": "Antre"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hakkımızda",
+      "publisher": "Lucien Arkas Bağları 公式サイト",
+      "url": "https://lawines.com.tr/bag-hakkimizda.aspx",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Bağımız",
+      "publisher": "Lucien Arkas Bağları 公式サイト",
+      "url": "https://lawines.com.tr/bag-bagimiz.aspx",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "area",
+        "founded",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Üretim",
+      "publisher": "Lucien Arkas Bağları 公式サイト",
+      "url": "https://lawines.com.tr/bag-uretim.aspx",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Meandros（商品ページ）",
+      "publisher": "Lucien Arkas Bağları 公式サイト",
+      "url": "https://lawines.com.tr/bag-marka.aspx?id=3",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "maker は会社の正式名が本文に無いため null。度数は商品ページに無く記載なし。製品名はサイトの国産ワイン（Ürünler）の一覧から。",
+  "updated": "2026-12-24"
+}

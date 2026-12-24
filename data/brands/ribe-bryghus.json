@@ -1,0 +1,121 @@
+{
+  "id": "ribe-bryghus",
+  "name": "リーベ・ブリュグス",
+  "nameEn": "Ribe Bryghus",
+  "nameLocal": "Ribe Bryghus",
+  "kana": "りーべ ぶりゅぐす",
+  "type": "beer",
+  "country": "dk",
+  "area": "リーベ（セミナリエヴァイ）",
+  "maker": "Ribe Bryghus",
+  "founded": {
+    "year": 2006,
+    "what": "公式サイトが「2006年から」とする起点（醸造設備が2006年3月10日にリーベへ届いた）"
+  },
+  "summary": "デンマークのリーベにある醸造所兼カフェ。公式サイトによると、すべてのビールを自社のレシピで、麦芽の粉砕からラベル貼りまで社内で造っている。",
+  "history": "公式サイトによると、醸造設備は2006年にリーベへ届き、最初は大聖堂の近くのスコーレ通りの借りた建物に置かれた。2018年に旧機関車庫を購入し、2020年春に醸造所が移った。外観は1875年の姿に近づけて修復したと書いている。",
+  "production": "公式サイトによると、設備はもとイングランドのパブ併設醸造所で使われていたもので、1回の仕込みは1,000リットルを2回、発酵と貯蔵に8〜10週間かける。年間の生産能力は約10万リットル（瓶で20万本）で、ビールの多くは樽詰めにする。原料は慎重に選び、できるだけデンマーク産を使うと説明している。",
+  "taste": "公式サイトは Langgaard Porter を、ホップを強めに効かせ、7種類の麦芽で造り、スターアニスで香りづけしたポーターと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "7種類の麦芽",
+      "product": "Langgaard Porter"
+    },
+    {
+      "key": "malt",
+      "value": "5種類の麦芽",
+      "product": "Brown Ale"
+    },
+    {
+      "key": "hops",
+      "value": "マグナム、シトラ、カスケード",
+      "product": "RIPA"
+    },
+    {
+      "key": "style",
+      "value": "ベルギー風のゴールデンエール",
+      "product": "Blond Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Blond Ale",
+      "abv": "5.7%",
+      "note": "公式サイトの定番ビール。ベルギー風のゴールデンエール"
+    },
+    {
+      "name": "Brown Ale",
+      "abv": "6%",
+      "note": "公式サイトの定番ビール"
+    },
+    {
+      "name": "Vikingebryg",
+      "abv": "6%",
+      "note": "公式サイトの定番ビール。赤いボック"
+    },
+    {
+      "name": "RIPA",
+      "abv": "5.0%",
+      "note": "公式サイトの定番ビール。クラシックなIPA"
+    },
+    {
+      "name": "Langgaard Porter",
+      "abv": "6.9%",
+      "note": "公式サイトの定番ビール"
+    },
+    {
+      "name": "Remise Pilsner",
+      "abv": "4.3%",
+      "note": "公式サイトの定番ビール。カフェ・レミセンのハウスビール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2022,
+      "what": "2022年7月1日、マーク（Mark）とラース（Lars）が所有持ち分の全部を引き継いだ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ribe Bryghus（トップページ）",
+      "publisher": "Ribe Bryghus 公式サイト",
+      "url": "https://www.ribebryghus.dk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Om os",
+      "publisher": "Ribe Bryghus 公式サイト",
+      "url": "https://www.ribebryghus.dk/om-os",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "Vores bryg",
+      "publisher": "Ribe Bryghus 公式サイト",
+      "url": "https://www.ribebryghus.dk/vores-bryg",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "取得結果の要約に基づく。創業時の共同運営者の氏名・兼業の経緯は書いていない。季節・特別ビール（Forårs Ale、Peters Julebryg）や名前のない6.2%の商品は除外。Vadehavsbryg は度数が出典に無いため除外。",
+  "updated": "2026-12-24"
+}

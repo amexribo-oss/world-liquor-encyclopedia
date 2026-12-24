@@ -1,0 +1,93 @@
+{
+  "id": "crama-ceptura",
+  "name": "クラマ・チェプトゥラ",
+  "nameEn": "Crama Ceptura",
+  "kana": "くらま ちぇぷとぅら",
+  "type": "wine",
+  "country": "ro",
+  "area": "プラホヴァ県チェプトゥラ・デ・ヨス（ダルル・マレ地域）",
+  "maker": "SC Crama Ceptura SRL",
+  "summary": "ルーマニアのプラホヴァ県、ダルル・マレ地域にあるワイナリー。公式サイトでは、フェテアスカ・ネアグラやカベルネ・ソーヴィニヨンなどのワインを紹介している。",
+  "history": "公式サイトの沿革ページによると、物語はプラホヴァ県ダルル・マレ地域のワイン用の土地の取得から始まる。取得の年は書かれていない。2003年にセラーで造った最初のワインを試飲したと記している。",
+  "production": "公式サイトによると、ブドウ畑は120ヘクタール超で、カベルネ・ソーヴィニヨン、メルロー、ピノ・ノワール、ソーヴィニヨン・ブラン、シャルドネ、リースリング・イタリコ、ミュスカ・オットネル、フェテアスカ・ネアグラを栽培している。ワインはオーク樽で熟成させ、瓶詰めは低温充填の方式を採っていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "畑で栽培する品種は、カベルネ・ソーヴィニヨン、メルロー、ピノ・ノワール、ソーヴィニヨン・ブラン、シャルドネ、リースリング・イタリコ、ミュスカ・オットネル、フェテアスカ・ネアグラ"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成（Magnus Monte は小樽バリックで6か月）",
+      "product": "Magnus Monte Fetească Neagră"
+    }
+  ],
+  "products": [
+    {
+      "name": "Motiv Fetească Neagră & Cabernet Sauvignon",
+      "abv": "14%",
+      "note": "公式サイトは半辛口（demisec）と表示"
+    },
+    {
+      "name": "Magnus Monte Fetească Neagră",
+      "note": "公式サイトは辛口と表示"
+    },
+    {
+      "name": "Astrum Cabernet Sauvignon",
+      "abv": "13.5%",
+      "note": "公式サイトは半辛口（demisec）と表示"
+    },
+    {
+      "name": "Cervus Rosé",
+      "abv": "13%",
+      "note": "公式サイトは半辛口（demisec）と表示"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crama Ceptura（トップページ）",
+      "publisher": "Crama Ceptura 公式サイト",
+      "url": "https://www.crama-ceptura.eu/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Istoria noastră",
+      "publisher": "Crama Ceptura 公式サイト",
+      "url": "https://crama-ceptura.eu/istoria-noastra/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "Podgorii",
+      "publisher": "Crama Ceptura 公式サイト",
+      "url": "https://crama-ceptura.eu/podgorii/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vinificație",
+      "publisher": "Crama Ceptura 公式サイト",
+      "url": "https://crama-ceptura.eu/vinificatie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無いため null。倉庫容量が7百万リットル／6百万リットルと表記ゆれのため不使用。トップページ取得結果の抜粋に基づく商品の度数。",
+  "updated": "2026-12-24"
+}
