@@ -1,0 +1,74 @@
+{
+  "id": "glasgow-distillery",
+  "name": "グラスゴー・ディスティラリー",
+  "nameEn": "The Glasgow Distillery",
+  "kana": "ぐらすごー でぃすてぃらりー",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド、グラスゴー郊外ヒリントン",
+  "maker": "The Glasgow Distillery Company Ltd",
+  "founded": {
+    "year": 2012,
+    "what": "The Glasgow Distillery Company Ltd. が設立された年（公式の沿革ページ。2012年12月）"
+  },
+  "summary": "スコットランドのグラスゴー郊外、ヒリントンにある蒸溜所。公式サイトでは、シングルモルトのGlasgow 1770のほか、ジンのMakar、ラムのBanditti Club、ウォッカのG52などを扱っている。",
+  "history": "公式の沿革ページによると、2012年12月に二人の創業者が計画を始めて会社を設立し、2013年8月にグラスゴー郊外のヒリントンで敷地を見つけた。最初の製品は2014年10月に出したジンの Makar Original Dry Gin で、2015年3月5日にシングルモルトの最初の樽を詰めた。",
+  "production": "公式の沿革ページによると、ジン用に500リットルの銅製ポットスチル（6段のカラム付き）を2014年に入れ、2015年1月にはウイスキー用の銅製ポットスチル2基（初留2,500リットル、再留1,500リットル）が届いた。2019年8月には同じ形の2基を追加し、ウイスキーの生産量は年約200,000リットルのアルコールに達したとしている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ウイスキー用の銅製ポットスチル：初留2,500リットル、再留1,500リットル（2019年に同型の2基を追加）。ジン用は500リットルの銅製ポットスチル（6段のカラム付き）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Glasgow 1770 The Original",
+      "note": "公式サイトのシングルモルト Signature Range のひとつ"
+    },
+    {
+      "name": "Glasgow 1770 Triple Distilled",
+      "note": "公式サイトのシングルモルト Signature Range のひとつ"
+    },
+    {
+      "name": "Glasgow 1770 Peated",
+      "note": "公式サイトのシングルモルト Signature Range のひとつ"
+    },
+    {
+      "name": "Makar Original Dry Gin",
+      "note": "公式の沿革ページが最初の製品とするジン"
+    },
+    {
+      "name": "Malt Riot",
+      "note": "公式サイトによると、スコットランド各地のシングルモルトを選んで合わせたブレンデッドモルトで、中心に Glasgow 1770 を使う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Glasgow Distillery（トップページ）",
+      "publisher": "The Glasgow Distillery 公式サイト",
+      "url": "http://www.glasgowdistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "The Glasgow Distillery 公式サイト",
+      "url": "http://www.glasgowdistillery.com/the-distillery/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.still",
+        "products"
+      ]
+    }
+  ],
+  "note": "サイトは年齢確認のオーバーレイが出たが回答せず、本文は取得できた。ABV は商品ごとのニュース記載しか無く null。『Scottish Whisky Distillery of the Year』等の受賞、『即日完売』などは書かず。売価も書かず。",
+  "updated": "2026-12-24"
+}

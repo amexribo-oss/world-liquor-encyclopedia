@@ -1,0 +1,78 @@
+{
+  "id": "cantina-del-taburno",
+  "name": "カンティーナ・デル・タブルノ",
+  "nameEn": "Cantina del Taburno",
+  "kana": "かんてぃーな でる たぶるの",
+  "type": "wine",
+  "country": "it",
+  "area": "ベネヴェント県フォリアニーゼ（タブルノ山のふもと）",
+  "maker": "Cantina del Taburno S.R.L.",
+  "founded": {
+    "year": 1972,
+    "what": "醸造所（cantina）が建てられた年（公式の紹介ページ）"
+  },
+  "summary": "イタリア南部ベネヴェント県フォリアニーゼ、タブルノ山のふもとにあるワイナリー。公式サイトでは、タブルノの白・赤ワインやスパークリング、グラッパなどを扱っている。",
+  "history": "公式の紹介ページによると、醸造所は1972年に建てられ、50年以上にわたってワイン造りを続けている。",
+  "production": "公式サイトによると、ブドウはタブルノ山の斜面にある12の自治体の約600ヘクタールの畑から集める。同サイトはタブルノ山を1,400メートルとし、石灰質の土壌と大きな昼夜の寒暖差が特徴と説明する。赤ワインは古い樽貯蔵庫（l'antica bottaia）で大樽とバリックで熟成させる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ファランギーナ、フィアーノ、アリアニコ（公式サイトが商品名で挙げる品種）"
+    },
+    {
+      "key": "appellation",
+      "value": "Aglianico del Taburno DOCG",
+      "product": "Bue Apis"
+    },
+    {
+      "key": "cask",
+      "value": "赤ワインは大樽とバリックで熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bue Apis",
+      "note": "公式サイトが Aglianico del Taburno DOCG として載せている赤"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cantina del Taburno（トップページ）",
+      "publisher": "Cantina del Taburno 公式サイト",
+      "url": "http://www.cantinadeltaburno.it/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Cantina",
+      "publisher": "Cantina del Taburno 公式サイト",
+      "url": "https://www.cantinadeltaburno.it/pages/cantina",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.cask",
+        "area"
+      ]
+    },
+    {
+      "title": "Il Taburno",
+      "publisher": "Cantina del Taburno 公式サイト",
+      "url": "https://www.cantinadeltaburno.it/pages/il-taburno",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年（会社の設立）は出典に無し。ABV・味わいは出典に無く null。グラッパ（Bue Apis）も扱うが type は wine。",
+  "updated": "2026-12-24"
+}

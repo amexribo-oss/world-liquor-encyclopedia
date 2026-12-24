@@ -1,0 +1,85 @@
+{
+  "id": "bodegas-reveron",
+  "name": "ボデガス・レベロン",
+  "nameEn": "Bodegas Reverón",
+  "kana": "ぼでがす れべろん",
+  "type": "wine",
+  "country": "es",
+  "area": "ビラフロール（D.O. アボナ）",
+  "maker": "Bodegas Reverón",
+  "founded": {
+    "year": 1947,
+    "what": "Eugenio Reverón Sierra が古い醸造所で、当初は樽売りのワインを造り始めた年（公式の歴史ページ）"
+  },
+  "summary": "スペインのビラフロールにあるワイナリー。公式サイトによると、標高1,300メートルを超える畑でブドウを育て、D.O. アボナのワインを造っている。畑のうち12ヘクタールは有機栽培としている。",
+  "history": "公式の歴史ページによると、Eugenio Reverón Sierra は1946年からブドウ畑で働き、1947年から古い醸造所で、当初は樽売りのワインを造った。息子のDiego が家族の土地を畑にする計画を進め、2006年3月に醸造所の拡張を父と話し合った。",
+  "production": "公式サイトによると、畑はビラフロールにあり、標高1,300メートルを超える。畑の面積は17.1ヘクタールで、そのうち12ヘクタールが有機栽培。土には生物由来の有機物だけを加えると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "D.O. アボナ"
+    },
+    {
+      "key": "grapes",
+      "value": "白はリスタン・ブランコ。赤はリスタン・ネグロ、テンプラニーリョ、カステジャーナ、カベルネ・ソーヴィニヨンなど"
+    }
+  ],
+  "products": [
+    {
+      "name": "Reverón Tinto Crianza",
+      "note": "公式サイトのワイン一覧に載っていた赤"
+    },
+    {
+      "name": "Reverón Blanco Tradicional",
+      "note": "公式サイトのワイン一覧に載っていた白"
+    },
+    {
+      "name": "Blanco Albillo Criollo",
+      "note": "公式サイトのワイン一覧に載っていた白"
+    },
+    {
+      "name": "Reverón Rosado",
+      "note": "公式サイトのワイン一覧に載っていた辛口のロゼ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bodegas Reverón（トップページ）",
+      "publisher": "Bodegas Reverón 公式サイト",
+      "url": "https://www.bodegareveron.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Bodegas Reverón 公式サイト",
+      "url": "https://www.bodegareveron.com/historia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "spec.appellation",
+        "summary"
+      ]
+    },
+    {
+      "title": "Viñedos",
+      "publisher": "Bodegas Reverón 公式サイト",
+      "url": "https://www.bodegareveron.com/vinedos/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "島の名前は出典に無く書かず（トップページに『Mejor Vino de Canarias 2022』の受賞表記あり。受賞は書かず）。ABV は出典に無し。",
+  "updated": "2026-12-24"
+}

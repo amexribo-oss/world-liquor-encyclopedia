@@ -1,0 +1,89 @@
+{
+  "id": "alde-sider",
+  "name": "アルデ・シデル",
+  "nameEn": "Alde Sider",
+  "nameLocal": "Alde",
+  "kana": "あるで しでる",
+  "type": "cider",
+  "country": "no",
+  "area": "ノー、インドレ・ブレイエ（ハルダンゲル）",
+  "abv": {
+    "value": "6.9%",
+    "product": "Alde Sider"
+  },
+  "summary": "ノルウェーのハルダンゲル、インドレ・ブレイエの農場で造るシードル。公式サイトによると、リンゴは農場で育て、農場の直売所で売っている。",
+  "production": "公式の商品ページによると、Alde Sider は甘みが十分に出たリンゴを収穫して搾り、ステンレスタンクで砂糖と酵母を加えて低温でゆっくり発酵させる。酸味と甘みのバランスを整えてブレンドし、炭酸ガスを加えて瓶詰めする。Issider は搾った果汁を凍らせ、ゆっくり解かして糖・酸・香りを濃縮する。",
+  "taste": "公式の商品ページは Alde Issider の味わいを、リンゴとキャラメルの香り、はっきりした酸味、高い残糖と紹介し、デザートやチーズに合わせるよう勧めている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "リンゴ（Summerred、Discovery、Aroma、Gravenstein）",
+      "product": "Alde Sider"
+    },
+    {
+      "key": "ingredients",
+      "value": "リンゴ（Summerred、Aroma）",
+      "product": "Alde Issider"
+    },
+    {
+      "key": "style",
+      "value": "辛口の発泡性リンゴ酒（酸度7 g/l、糖分10 g/l）",
+      "product": "Alde Sider"
+    },
+    {
+      "key": "style",
+      "value": "スティルの氷結濃縮デザートシードル（酸度30 g/l、糖分199 g/l）",
+      "product": "Alde Issider"
+    }
+  ],
+  "products": [
+    {
+      "name": "Alde Sider",
+      "abv": "6.9%",
+      "note": "辛口の発泡性リンゴ酒（75cl）"
+    },
+    {
+      "name": "Alde Rosè",
+      "abv": "6.9%",
+      "note": "辛口の発泡性。約5%の生のラズベリーを加える（75cl）"
+    },
+    {
+      "name": "Alde Svans",
+      "abv": "8.5%",
+      "note": "スティルの氷結濃縮シードル（75cl）。Issider と同様の造りで、通常のシードルの2倍のリンゴを使うと公式サイトが説明"
+    },
+    {
+      "name": "Alde Issider",
+      "abv": "9%",
+      "note": "スティルの氷結濃縮デザートシードル（37.5cl）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alde（トップページ）",
+      "publisher": "Alde 公式サイト",
+      "url": "https://www.aldesider.no/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Alkohol（商品ページ）",
+      "publisher": "Alde 公式サイト",
+      "url": "https://www.aldesider.no/new-index-1",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "歴史・創業年はサイトに無く null（guiding ページも沿革なし）。『Vinmonopolet で販売』『2018年の最優秀』等は書かず。運営会社名は出典に無く maker は null。Lotherus は別ラベル扱いのため載せず。",
+  "updated": "2026-12-24"
+}

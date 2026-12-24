@@ -1,0 +1,61 @@
+{
+  "id": "tenute-navarra",
+  "name": "テヌーテ・ナヴァッラ",
+  "nameEn": "Tenute Navarra",
+  "kana": "てぬーて なう゛ぁっら",
+  "type": "wine",
+  "country": "it",
+  "area": "シチリア島ブテーラ",
+  "maker": "Società Agricola Tenute Navarra S.r.l.",
+  "summary": "シチリア島中南部のブテーラにある家族のワイナリー。公式サイトによると、ブドウ畑にオリーブとアーモンドの畑を組み合わせた農園で、土着品種のネーロ・ダーヴォラやフラッパート、グリッロ、カタラットなどを扱う。",
+  "history": "公式サイトによると、家族は3世代で、Totò Sr. が方向を定め、Salvatore が会社を整え、Totò Jr. が国際展開やワイン観光などを率いている。最初の収穫は2019年で、このとき Battichiè（Riserva del Fondatore）を造った。",
+  "production": "公式サイトによると、農園は約175ヘクタールで、認証を受けた有機農法。土壌・方位・品種に合わせて区画ごとに管理し、収穫は通常8月初めにシャルドネから始まるという。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "土着品種はネーロ・ダーヴォラ、フラッパート、グリッロ、カタラット。国際品種はシャルドネ、ソーヴィニヨン・ブラン、メルロー"
+    }
+  ],
+  "products": [
+    {
+      "name": "Allucià Grillo",
+      "note": "公式サイトのワイン一覧に載っていた白。グリッロ、Sicilia DOC"
+    },
+    {
+      "name": "Scurò Nero d'Avola",
+      "note": "公式サイトのワイン一覧に載っていた赤。Sicilia DOC"
+    },
+    {
+      "name": "Disiato Frappato",
+      "note": "公式サイトのワイン一覧に載っていた赤。Sicilia DOC"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tenute Navarra（トップページ）",
+      "publisher": "Tenute Navarra 公式サイト",
+      "url": "https://tenutenavarra.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Tenute Navarra 公式サイト",
+      "url": "https://tenutenavarra.com/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "トップページは『2019年にブテーラで設立』、about-us は創業年なしで『最初の収穫が2019年』と書き、食い違うため founded は null。畑の面積は about-us で ha 表示が0のため、約175ヘクタールは農園全体の値。ABV は出典に無し。",
+  "updated": "2026-12-24"
+}

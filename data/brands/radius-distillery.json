@@ -1,0 +1,101 @@
+{
+  "id": "radius-distillery",
+  "name": "ラディウス・ディスティラリー",
+  "nameEn": "Radius Distillery",
+  "kana": "らでぃうす でぃすてぃらりー",
+  "type": "gin",
+  "country": "dk",
+  "area": "プレスト（Oremandsgaard Gods）",
+  "maker": "Radius Distillery A/S",
+  "founded": {
+    "year": 2019,
+    "what": "領地 Oremandsgaard の旧厩舎が蒸溜所になった年（公式の歴史ページ）"
+  },
+  "summary": "デンマークのプレスト、Oremandsgaard の領地にある蒸溜所。公式サイトでは、ジン、アクアビット、リキュール、ウイスキーを扱っている。",
+  "history": "公式の歴史ページによると、2016年にKristianがドイツのミュラー氏から Ellen と名づけた200リットルの銅製蒸溜器を買い、台所で試作を始めた。2018年にAugustが加わり、2019年に領地の旧厩舎が蒸溜所になった。",
+  "production": "公式サイトによると、蒸溜器は Helga（2,500リットル）と Ellen（200リットル）の2基で、どちらもミュラーのコラム付きポットスチル。穀物は蒸溜所の周りの畑と領地の農場のもの、水は領地の泉、リンゴは領地の果樹園の古いデンマーク品種を使うと説明している。",
+  "taste": "公式サイトはウイスキーの味わいを「すっきり、引き締まり、穀物に焦点」と表し、麦芽、果実、焼いた穀物、樽からくるやわらかな温かみを挙げている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "コラム付きポットスチル（ミュラー）2基：Helga 2,500リットル、Ellen 200リットル"
+    },
+    {
+      "key": "cask",
+      "value": "ウイスキーはヘレスの Bodegas Tradición で選んだシェリー樽と、バーボン樽",
+      "product": "ウイスキー"
+    },
+    {
+      "key": "ingredients",
+      "value": "ウイスキーの大麦とライ麦は領地で有機栽培、水は領地の泉",
+      "product": "ウイスキー"
+    }
+  ],
+  "products": [
+    {
+      "name": "Den Bløde Hage æblegin",
+      "note": "公式サイトのトップページにリンゴのジンとして載っていた"
+    },
+    {
+      "name": "Kommenakvavit",
+      "note": "トップページでキャラウェイのアクアビットとして載っていた"
+    },
+    {
+      "name": "Dildakvavit",
+      "note": "トップページでディルのアクアビットとして載っていた"
+    },
+    {
+      "name": "Solbærlikør",
+      "note": "トップページでカシスのリキュールとして載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Radius Distillery（トップページ）",
+      "publisher": "Radius Distillery 公式サイト",
+      "url": "https://radiusdistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Vores historie",
+      "publisher": "Radius Distillery 公式サイト",
+      "url": "https://radiusdistillery.com/vores-historie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Destilleri & Håndværk",
+      "publisher": "Radius Distillery 公式サイト",
+      "url": "https://radiusdistillery.com/destilleri-haandvaerk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Whisky",
+      "publisher": "Radius Distillery 公式サイト",
+      "url": "https://radiusdistillery.com/whisky/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "ABV は商品ごとに違い、定番の商品ページでは確認していないため null。ウイスキーは樽ごとの瓶詰めで限定的なため products に載せず。受賞歴・価格・オーガニック認証の記述は書かず。type は商品の中心のジンとした。",
+  "updated": "2026-12-24"
+}

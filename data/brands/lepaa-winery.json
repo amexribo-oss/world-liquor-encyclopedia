@@ -1,0 +1,97 @@
+{
+  "id": "lepaa-winery",
+  "name": "レパー・ワイナリー",
+  "nameEn": "Lepaa Winery",
+  "kana": "れぱー わいなりー",
+  "type": "cider",
+  "country": "fi",
+  "area": "レパー（Viinitilantie 12）",
+  "founded": {
+    "year": 1996,
+    "what": "ワイナリーが開業した年（公式サイトの紹介ページ）"
+  },
+  "abv": {
+    "value": "7.5%",
+    "product": "Lepaan punakaneli"
+  },
+  "summary": "フィンランドのレパーにあるワイナリー。公式サイトでは、リンゴなどの果実で造るシードルや果実酒、スパークリングのベリーワイン、リキュールを扱い、酒類の教育と並行して製造していると紹介している。",
+  "history": "公式サイトによると、現在のワイナリーの建物は1910年ごろのもので、1994年まで羊・馬・牛の小屋として使われていた。ワイナリーは1996年に開業した。",
+  "production": "公式サイトによると、生産能力は35,000リットルで、年間の生産量は約15,000〜17,000リットル。商品はレパーで収穫したリンゴやクロスグリ（Hedda）、ボケなどを使い、シードルの一部は炭酸ガスを加えて仕上げると説明している。",
+  "publicNote": "リンゴや洋梨の発酵酒のほか、ベリー類の果実酒やリキュールも造っている。ブドウのワインではないため、ここでは最も近い分類としてシードルに入れている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "Liereä 種のリンゴ。炭酸ガスを加える",
+      "product": "Lepaan liereä"
+    },
+    {
+      "key": "ingredients",
+      "value": "Punakaneli 種のリンゴ。炭酸ガスを加える",
+      "product": "Lepaan punakaneli"
+    },
+    {
+      "key": "ingredients",
+      "value": "リンゴ果汁100%、ハチミツで甘みをつける",
+      "product": "Born to Be Mild"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lepaan liereä",
+      "abv": "4.7%",
+      "note": "中辛口のシードル（0.33リットル）。Liereä 種のリンゴ"
+    },
+    {
+      "name": "Lepaan punakaneli",
+      "abv": "7.5%",
+      "note": "辛口のシードル（0.33リットル）。Punakaneli 種のリンゴ"
+    },
+    {
+      "name": "Born to Be Mild",
+      "abv": "5.4%",
+      "note": "甘口のシードル（0.33リットル）。リンゴ果汁100%でハチミツで甘みをつける"
+    },
+    {
+      "name": "Pärry",
+      "abv": "4.8%",
+      "note": "中辛口のペリー（洋梨の発酵酒、0.33リットル）。手で選んだ洋梨にドルゴ種のリンゴ果汁を加える"
+    },
+    {
+      "name": "Lehtorin omenaviini",
+      "abv": "11%",
+      "note": "辛口のリンゴのワイン（0.75リットル）。レパーのリンゴ果汁を使う"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lepaa Winery",
+      "publisher": "HAMI（Hämeen ammatti-instituutti）公式サイト",
+      "url": "https://hami.fi/en/lepaa-winery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Products of Lepaa Winery",
+      "publisher": "HAMI（Hämeen ammatti-instituutti）公式サイト",
+      "url": "https://hami.fi/en/products-of-lepaa-winery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "summary",
+        "production",
+        "products",
+        "publicNote",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "運営主体は出典がはっきり書いておらず（HAMI のサイト内のページ）、maker は null。Pomologi の2本は限定とあり products に載せず。タイプはシードル（リンゴ・洋梨の発酵酒が中心。ベリー類の果実酒も多く、ブドウのワインではない）。",
+  "updated": "2026-12-24"
+}

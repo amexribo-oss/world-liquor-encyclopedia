@@ -1,0 +1,106 @@
+{
+  "id": "croithli-distillery",
+  "name": "クロリー蒸溜所",
+  "nameEn": "Croithlí Distillery",
+  "nameLocal": "Drioglann Chroithlí",
+  "kana": "くろりー じょうりゅうしょ",
+  "type": "whisky",
+  "country": "ie",
+  "area": "ドニゴール県クロリー（Croithlí）",
+  "abv": {
+    "value": "40%",
+    "product": "Croithlí Single Malt Irish Whiskey"
+  },
+  "summary": "アイルランド北西部ドニゴール県のゲールタハト（アイルランド語圏）にある蒸溜所。公式サイトでは、古いコニャック用の銅製ポットスチルを直火で加熱して蒸溜すると説明している。",
+  "history": "公式サイトによると、蒸溜所の建物は1901年に Congested Districts Board が建て、のちに Donegal Carpets の拠点、独立闘争期の兵営、1940年代から1970年代にかけては Crolly Dolls の工場になった。この建物を修復して蒸溜所にしたと紹介している。",
+  "production": "公式サイトによると、フランスで手に入れて修復した古いコニャック用のシャラント式銅製ポットスチルを直火で加熱し、すべての酒を2回蒸溜する。穀物はアイルランド産、水はクロリー川の水を使うと説明している。",
+  "taste": "公式サイトは Single Malt の香りをキャラメル、バニラ、クローブ、生姜、味わいを熟したプラム、甘いオーク、バニラと紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "フランスのコニャック用シャラント式銅製ポットスチル（直火）"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜、直火式"
+    },
+    {
+      "key": "cask",
+      "value": "ファーストフィルのバーボン樽、オロロソ・シェリーのバット、バージンオーク、PX の仕上げなどを選んで使う"
+    },
+    {
+      "key": "water",
+      "value": "クロリー川の水"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却ろ過なし",
+      "product": "Sessile (Irish Oak)"
+    }
+  ],
+  "products": [
+    {
+      "name": "Croithlí Single Malt Irish Whiskey",
+      "abv": "40%",
+      "cask": "元バーボン樽で熟成し、3種のバージンオークで仕上げ",
+      "note": "公式サイトが「レンジの中心」と位置づける商品"
+    },
+    {
+      "name": "Sessile (Irish Oak)",
+      "abv": "46%",
+      "cask": "バージン・アイリッシュオークで仕上げ",
+      "note": "公式サイトは Coillín Darach Oak Series のスモールバッチ・シングルモルトとしている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Croithlí Distillery（トップページ）",
+      "publisher": "Croithlí Distillery 公式サイト",
+      "url": "https://thecrollydistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Croithlí Distillery 公式サイト",
+      "url": "https://thecrollydistillery.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.still",
+        "spec.distillation",
+        "spec.cask",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Croithlí Single Malt Irish Whiskey",
+      "publisher": "Croithlí Distillery 公式サイト",
+      "url": "https://thecrollydistillery.com/croithli-single-malt-irish-whiskey/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "production"
+      ]
+    },
+    {
+      "title": "Sessile (Irish Oak)",
+      "publisher": "Croithlí Distillery 公式サイト",
+      "url": "https://thecrollydistillery.com/our-whiskey-sessile/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く書かず。『ドニゴール180年ぶりの免許』『受賞』『6世紀の修道院の蒸溜』は書かず。トップページのコニャック樽・単一樽の商品は限定の可能性があり載せず。ろ過は our-story が「冷却ろ過なし」、Single Malt の商品ページは「冷却ろ過あり」で食い違うため銘柄全体の値にはしていない。",
+  "updated": "2026-12-24"
+}
