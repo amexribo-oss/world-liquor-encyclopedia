@@ -1,0 +1,107 @@
+{
+  "id": "mein-schloss-hamamatsu",
+  "name": "マイン・シュロス（浜松の地ビール）",
+  "nameEn": "Mein Schloss",
+  "kana": "まいん しゅろす はままつ じびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "静岡県浜松市中央区",
+  "summary": "静岡県浜松市中央区の、ドイツのビアホールを再現したレストランに併設された醸造所のビール。公式サイトによると、ヴァイツェン、アルト、シュヴァルツ、ヘレスの4種を常時提供している。",
+  "history": "公式サイトによると、店名の「マイン・シュロス」はドイツ語で「私のお城」という意味で、ドイツの古城をイメージした城壁と中庭の奥にレストランと醸造所がある。創業や開業の年は記載されていない。",
+  "production": "公式サイトによると、ドイツのベラプラント社製の設備で、麦芽・ホップ・水・酵母のみを使って造る。麦芽はドイツ直送で、ビールの種類に応じて5種類を配合する。上面発酵（ヴァイツェン・アルト）は約20℃で約4〜5日発酵し、下面発酵（ヘレス・シュヴァルツ）は約5℃で約10日発酵させる。",
+  "taste": "公式サイトのメニューは、ヴァイツェンを「フルーティーな味わい」、ヘレスを「すっきりしたキレのある味」の透明感のある淡色ビール、シュヴァルツを甘味を抑えコクのある黒ビールと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽・ホップ・水・酵母のみ"
+    },
+    {
+      "key": "malt",
+      "value": "ドイツ直送の麦芽。ビールの種類に応じて5種類を配合"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵。約20℃で約4〜5日",
+      "product": "ヴァイツェン・アルト"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵。約5℃で約10日",
+      "product": "ヘレス・シュヴァルツ"
+    },
+    {
+      "key": "age",
+      "value": "上面発酵は貯酒（熟成）25〜30日、下面発酵は約40日",
+      "product": "ヴァイツェン・アルト（上面）／ヘレス・シュヴァルツ（下面）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Weizen（ヴァイツェン）",
+      "note": "公式メニューはバイエルン地方特産のビールと紹介し、「フルーティーな味わい」と説明"
+    },
+    {
+      "name": "Alt（アルト）",
+      "note": "公式メニューはデュッセルドルフ特産のビールと紹介し、適度な苦味とコクのある深い味わいと説明"
+    },
+    {
+      "name": "Schwarz（シュヴァルツ）",
+      "note": "黒ビール。公式メニューは甘味を抑えてコクのある飲み口と説明"
+    },
+    {
+      "name": "Helles（ヘレス）",
+      "note": "淡色ビール。公式メニューは、すっきりしたキレのある味と説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "マイン・シュロス（トップページ）",
+      "publisher": "MEIN SCHLOSS 公式サイト",
+      "url": "http://www.meinschloss.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "マイン・シュロスとは",
+      "publisher": "MEIN SCHLOSS 公式サイト",
+      "url": "https://www.meinschloss.jp/meinschloss/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "美味しい地ビール",
+      "publisher": "MEIN SCHLOSS 公式サイト",
+      "url": "https://www.meinschloss.jp/beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "メニュー",
+      "publisher": "MEIN SCHLOSS 公式サイト",
+      "url": "https://www.meinschloss.jp/menu/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（取得ツールの要約）。会社名は /meinschloss/ に『株式会社浜松アクトビールコーポレーションと浜松倉庫株式会社のレストラン事業部が運営主体』と2者記載のため maker は null。創業年・ABV・水の出典なし。季節限定ビール1種は名称不明で載せず。『国際ビアカップ金賞』の言及は書かず。ドイツの『伝統的な基準』という文言は書かず。menuの『日本のビールに最も近い』等の主観表現は書かず。",
+  "updated": "2026-12-24"
+}
