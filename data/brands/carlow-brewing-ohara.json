@@ -1,0 +1,92 @@
+{
+  "id": "carlow-brewing-ohara",
+  "name": "カーロウ・ブルーイング（オハラズ）",
+  "nameEn": "Carlow Brewing Company (O'Hara's)",
+  "kana": "かーろう ぶるーいんぐ おはらず",
+  "type": "beer",
+  "country": "ie",
+  "area": "カーロウ県バゲナルズタウン（ロイヤル・オーク・ロード）",
+  "maker": "Carlow Brewing Company",
+  "founded": {
+    "year": 1996,
+    "what": "Carlow Brewing Company の設立（公式サイトの見出しは「ESTABLISHED」）"
+  },
+  "summary": "アイルランド・カーロウ県バゲナルズタウンの独立した家族経営のブルワリー。スタウト、レッドエール、ペールエール、ラガー、IPAなどを造っている。",
+  "history": "公式サイトによると、1996年にカーロウの町の駅構内にある19世紀の「グッズ・ストア」を借りて創業し、1998年に15HLの醸造設備を導入した。2009年9月に生産をバゲナルズタウンの専用施設へ移し、2012年には醸造所の中に小さな蒸溜所を設けたと説明している。",
+  "production": "公式サイトは、主な原料を水・麦芽・ホップ・酵母の4つとし、伝統的な醸造法でアイルランドの伝統的なスタイルを再現していると説明している。立地するバロー・バレーは麦芽とホップの産地だと説明し、仕込みには石灰岩を多く含む硬水が合うとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水・麦芽・ホップ・酵母（公式サイトが挙げる主な4原料）"
+    },
+    {
+      "key": "water",
+      "value": "石灰岩を多く含む硬水（公式サイトの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "O'Hara's Irish Stout",
+      "note": "スタウト。ナイトロ版（Irish Stout Nitro）もある"
+    },
+    {
+      "name": "O'Hara's Irish Red",
+      "note": "レッドエール。1998年の初期のビールのひとつで、当初の名は Moling's Red Ale だったと公式サイトは説明している"
+    },
+    {
+      "name": "O'Hara's Irish Pale Ale",
+      "note": "ペールエール"
+    },
+    {
+      "name": "O'Hara's Irish Lager"
+    },
+    {
+      "name": "Curim Gold",
+      "note": "1998年の初期のビールのひとつで、公式サイトはケルト風の小麦ビールと説明している"
+    },
+    {
+      "name": "O'Hara's Leann Folláin"
+    }
+  ],
+  "sources": [
+    {
+      "title": "O'Hara's | Carlow Brewing Company（トップページ）",
+      "publisher": "Carlow Brewing Company 公式サイト",
+      "url": "https://www.carlowbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Brewery",
+      "publisher": "Carlow Brewing Company 公式サイト",
+      "url": "https://carlowbrewing.com/our-brewery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "products",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Carlow Brewing Company 公式サイト",
+      "url": "https://carlowbrewing.com/our-beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "ABV は各ビールの個別ページに書かれているかもしれないが、一覧ページには無く、取得していないため null。『先駆者の一つ』などの自己評価、受賞歴は書かず。取得結果は年齢確認なしで読めた。",
+  "updated": "2026-12-24"
+}

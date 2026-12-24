@@ -1,0 +1,99 @@
+{
+  "id": "naparbier",
+  "name": "ナパルビエル",
+  "nameEn": "Naparbier",
+  "kana": "なぱるびえる",
+  "type": "beer",
+  "country": "es",
+  "area": "ナバーラ州ノアイン（タルンチェ工業団地）",
+  "maker": "Naparbier",
+  "founded": {
+    "year": 2009,
+    "what": "公式サイトの「Haciendo y compartiendo birra desde 2009」（2009年からビールを造り、分かち合っている）という表記"
+  },
+  "abv": {
+    "value": "5.2%",
+    "product": "Irati"
+  },
+  "summary": "スペイン・ナバーラ州ノアインのブルワリー。公式サイトによると、ヘレス、ヘフェヴァイツェン、ケラービア、ピルスナー、ウエストコーストIPA、ヘイジーIPAなどのスタイルのビールを揃えている。",
+  "history": "公式サイトの「Sobre nosotros」は、2009年からビールを造って分かち合っていると述べている。最良の原料を選び、細部にまで気を配ると説明している。",
+  "taste": "公式サイトは Irati を「すっきりして爽やかな純粋なヘレス」、Bardenas を「小麦とパンの香りに熟したバナナと柑橘が重なり、白い泡が特徴」と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ヘレス（Irati）、ヘフェヴァイツェン（Bardenas）、ケラービア（Baztán）、ピルスナー（Paradise）、ウエストコーストIPA（Aker）、アメリカン・アンバーエール（ZZ+）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Irati",
+      "abv": "5.2%",
+      "note": "ヘレス"
+    },
+    {
+      "name": "Bardenas",
+      "abv": "5.2%",
+      "note": "ヘフェヴァイツェン"
+    },
+    {
+      "name": "Baztán",
+      "abv": "5.3%",
+      "note": "ケラービア。公式サイトはドイツの伝統に地元らしさを加えたものと説明"
+    },
+    {
+      "name": "Paradise",
+      "abv": "5.3%",
+      "note": "ピルスナー"
+    },
+    {
+      "name": "Aker",
+      "abv": "6%",
+      "note": "ウエストコーストIPA"
+    },
+    {
+      "name": "ZZ+",
+      "abv": "5.5%",
+      "note": "アメリカン・アンバーエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Naparbier（トップページ）",
+      "publisher": "Naparbier 公式サイト",
+      "url": "http://naparbier.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Sobre nosotros",
+      "publisher": "Naparbier 公式サイト",
+      "url": "https://www.naparbier.com/sobre-nosotros/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Cervezas",
+      "publisher": "Naparbier 公式サイト",
+      "url": "https://www.naparbier.com/cervezas/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上かどうか）が出たが回答せず、本文は取得できた。創業者・所有者は出典に無く書かず（Bidassoa・Malagissona などのロゴが載っているが関係は不明）。醸造設備・製法は出典に無く production は null。Madness（グルテンフリー）・Bad Rabbit は一覧にあるが載せず。",
+  "updated": "2026-12-24"
+}

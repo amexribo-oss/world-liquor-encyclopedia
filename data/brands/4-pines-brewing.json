@@ -1,0 +1,72 @@
+{
+  "id": "4-pines-brewing",
+  "name": "フォー・パインズ・ブルーイング",
+  "nameEn": "4 Pines Brewing Co",
+  "kana": "ふぉー ぱいんず ぶるーいんぐ",
+  "type": "beer",
+  "country": "au",
+  "area": "ニューサウスウェールズ州シドニー（マンリー、ブルックベール）",
+  "maker": "4 Pines Brewing Co",
+  "summary": "オーストラリア・シドニーのマンリーで始まったブルワリー。公式サイトによると、醸造本社はブルックベールにあり、環境や地域のプロジェクトに取り組む「Brew Better」プログラムも掲げている。",
+  "history": "公式サイトによると、サーフィン後の父と息子の会話から始まり、最初の小さな醸造所をマンリーに開いた。名前は、第二次世界大戦中に撤去されてしまったマンリーの海岸遊歩道の4本の松にちなむと説明している。",
+  "production": "公式サイトによると、すべてのビールはオーストラリア各地にある醸造所のひとつで造り始め、その後に広く流通させる規模へ拡大する。",
+  "taste": "公式サイトのビール一覧は、Pacific Ale を「Fresh, Fruity, Floral」、Pale Ale を「Hoppy, Citrus, Crisp」、Nitro Stout を「Smooth, Dry, Coffee」と表記している。",
+  "products": [
+    {
+      "name": "Pacific Ale",
+      "note": "公式サイトの定番（core range）の一覧に載っている"
+    },
+    {
+      "name": "Pale Ale",
+      "note": "定番の一覧に載っている"
+    },
+    {
+      "name": "Japanese Style Lager (Rice Lager)",
+      "note": "定番の一覧に載っている"
+    },
+    {
+      "name": "Dark Lager",
+      "note": "定番の一覧に載っている"
+    },
+    {
+      "name": "Nitro Stout",
+      "note": "定番の一覧に載っている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "4 Pines Beer（トップページ）",
+      "publisher": "4 Pines 公式サイト",
+      "url": "http://www.4pinesbeer.com.au/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "4 Pines 公式サイト",
+      "url": "http://www.4pinesbeer.com.au/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "4 Pines 公式サイト",
+      "url": "http://www.4pinesbeer.com.au/beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "taste"
+      ]
+    }
+  ],
+  "note": "創業年は About ページが「back in '06」と書く一方、Values の記述では2008年に単一のブリューパブとあり、読み取りが揃わないため null。所有関係は出典に無い（フッターのプライバシーポリシーが asahibeverages.com にリンクしているだけで関係は不明）ため書かず。ABV は一覧に無し。年齢確認（回答せず）が出たが本文は取得できた。受賞歴・B Corp 認証・『Great Places to Work』は書かず。",
+  "updated": "2026-12-24"
+}
