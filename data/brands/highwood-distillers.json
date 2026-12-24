@@ -1,0 +1,120 @@
+{
+  "id": "highwood-distillers",
+  "name": "ハイウッド・ディスティラーズ",
+  "nameEn": "Highwood Distillers",
+  "kana": "はいうっど でぃすてぃらーず",
+  "type": "whisky",
+  "country": "ca",
+  "area": "アルバータ州ハイリバー",
+  "maker": "Highwood Distillers（連絡先欄の法人名は Caldera Distilling Inc.）",
+  "founded": {
+    "year": 1974,
+    "what": "公式サイトの沿革が「1974年に最初の社名 Sunnyvale で設立（incepted）」と記す。1984年に Highwood Distillers へ改称"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Highwood 5"
+  },
+  "summary": "アルバータ州ハイリバーの蒸溜所で、公式サイトはロッキー山脈のふもとで、ウイスキーのほかウォッカ、ラム、ジン、リキュールなども扱うと紹介している。",
+  "history": "公式サイトの沿革によると、1974年に Sunnyvale の名で始まり、1984年に Highwood Distillers に改称した。2005年にケロウナの Potter's Distillery を購入し、2006年に元の蒸溜所の向かいに新しい施設を建てた。2022年に Caldera Distilling Inc. に買収されたが、今も民間所有と記す。",
+  "production": "公式サイトによると、穀物は Twin Valley Farms から調達し（提携は15年超）、粉砕せずに使い、小麦は品種ごとに別々に蒸留・貯蔵したあと組み合わせて狙いの味にする。ビア・スチルのあとポット・スチルで仕上げ、発酵は90時間、オーク樽で最低3年熟成させると説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ビア・スチルのあとポット・スチルで精製"
+    },
+    {
+      "key": "fermentation",
+      "value": "90時間（酵素と酵母を加える）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で最低3年熟成"
+    },
+    {
+      "key": "water",
+      "value": "ロッキー山脈の水がたまる帯水層の水"
+    },
+    {
+      "key": "mashbill",
+      "value": "100%コーン",
+      "product": "Highwood 25"
+    }
+  ],
+  "products": [
+    {
+      "name": "Highwood 5",
+      "abv": "40%",
+      "age": "5年"
+    },
+    {
+      "name": "Highwood 15",
+      "abv": "43%",
+      "age": "15年"
+    },
+    {
+      "name": "Highwood 25",
+      "abv": "45%",
+      "age": "25年",
+      "note": "公式サイトの商品表で「100% corn」と記す"
+    },
+    {
+      "name": "White Owl",
+      "note": "公式サイトは、透明な熟成カナディアンウイスキーと説明"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2005,
+      "what": "ケロウナの Potter's Distillery を購入"
+    },
+    {
+      "year": 2022,
+      "what": "Caldera Distilling Inc. に買収された（沿革欄は「Caldera Distillers」と表記）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Highwood Distillers（トップページ）",
+      "publisher": "Highwood Distillers 公式サイト",
+      "url": "https://highwood-distillers.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "products",
+        "spec.mashbill"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Highwood Distillers 公式サイト",
+      "url": "https://highwood-distillers.com/about-us/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "products",
+        "production"
+      ]
+    },
+    {
+      "title": "The Distillery",
+      "publisher": "Highwood Distillers 公式サイト",
+      "url": "https://highwood-distillers.com/distillery/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "トップページのタイトルは「Since 1974」。受賞・「premium」等の宣伝語は書かず。穀物の種類（小麦）は distillery ページの記述（wheat varieties）による。Highwood 25 の100% cornは商品表の備考。",
+  "updated": "2026-12-25"
+}

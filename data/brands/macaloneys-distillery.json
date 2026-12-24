@@ -1,0 +1,122 @@
+{
+  "id": "macaloneys-distillery",
+  "name": "マカロニーズ蒸溜所",
+  "nameEn": "Macaloney's Distillery and Brewery",
+  "kana": "まかろにーず じょうりゅうじょ",
+  "type": "whisky",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州ビクトリア",
+  "maker": "Macaloney's",
+  "summary": "ブリティッシュコロンビア州ビクトリアのシングルモルト・ウイスキー蒸溜所で、ビールの醸造所も併設していると公式サイトが紹介している。",
+  "history": "公式サイトのAboutによると、創設者はグレアム・マカロニー博士で、カナダの出資者728人が支えている。設立や開業の年は記載がない。",
+  "production": "公式サイトによると、シングルモルトはBC州産の大麦麦芽（アームストロングの Gambrinus Malting）を蒸溜所で糖化・発酵し、スペイサイド製の手打ちの銅製ポット・スチル（Forsyth）で2回蒸留する。着色せず、冷却ろ過もしない。麦芽の一部は蒸溜所でピートを焚いて乾燥させるという。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "BC州産の大麦麦芽（アームストロングの Gambrinus Malting）"
+    },
+    {
+      "key": "still",
+      "value": "Forsyth製の手打ちの銅製ポット・スチル（スペイサイド製と記載）"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸留（シングルモルト）"
+    },
+    {
+      "key": "filtration",
+      "value": "着色なし・冷却ろ過なし（シングルモルト）"
+    },
+    {
+      "key": "peat",
+      "value": "ライトピート12ppm（ワシントン州産ピート）",
+      "product": "Bang Sauce"
+    },
+    {
+      "key": "peat",
+      "value": "ヘビーピート54ppm（ワシントン州産ピート）",
+      "product": "River Pirate"
+    },
+    {
+      "key": "cask",
+      "value": "オロロソとPXのシェリー樽",
+      "product": "Truth Serum"
+    },
+    {
+      "key": "cask",
+      "value": "ポルトガル産の赤ワイン樽",
+      "product": "Bang Sauce"
+    },
+    {
+      "key": "cask",
+      "value": "ボルドー産ソーテルヌの樽",
+      "product": "River Pirate"
+    }
+  ],
+  "products": [
+    {
+      "name": "Truth Serum",
+      "note": "ピートを使わないシングルモルト。オロロソとPXのシェリー樽"
+    },
+    {
+      "name": "Bang Sauce",
+      "note": "ライトピート（12ppm）のシングルモルト。ポルトガル産赤ワイン樽"
+    },
+    {
+      "name": "River Pirate",
+      "note": "ヘビーピート（54ppm）のシングルモルト。ソーテルヌ樽"
+    },
+    {
+      "name": "Harvest Coast",
+      "note": "ヘビーピート（54ppm）のシングルモルト。ピートにシュガーケルプを加えて燻す"
+    },
+    {
+      "name": "Triple Take",
+      "note": "3回蒸留のポット・スチル・ウイスキー。シングルモルトとは別のスタイルで、最初は Kildara Signature Selection の名で出た"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Macaloney's（トップページ）",
+      "publisher": "Macaloney's 公式サイト",
+      "url": "https://www.macaloneys.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Macaloney's 公式サイト",
+      "url": "https://www.macaloneys.com/pages/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production",
+        "products",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Canadian Single Malt Whisky",
+      "publisher": "Macaloney's 公式サイト",
+      "url": "https://www.macaloneys.com/pages/canadian-single-malt-whisky",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "products",
+        "spec.malt",
+        "spec.still",
+        "spec.distillation",
+        "spec.filtration",
+        "spec.peat",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認の表示は無し（本文取得可）。途中で /products/truth-serum が429のため再試行せず別ページを読んだ。『Canada's Most Awarded』等の受賞・宣伝は書かず。ABVは商品別の記載無し（法定の40%以上という一般論のみ）。Harvest Coast の樽は2ページで書き方が異なる（シェリー樽／複数樽）ため樽は書かず。maker はサイト名・ロゴ表記の「Macaloney's」。創業年は出典に無い。",
+  "updated": "2026-12-25"
+}

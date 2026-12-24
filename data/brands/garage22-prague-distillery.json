@@ -1,0 +1,94 @@
+{
+  "id": "garage22-prague-distillery",
+  "name": "ガレージ22",
+  "nameEn": "Garage22 Prague Distillery",
+  "nameLocal": "Garage22",
+  "kana": "がれーじ にじゅうに",
+  "type": "gin",
+  "country": "cz",
+  "area": "プラハ7区ホレショヴィツェ",
+  "maker": "Garage22, s.r.o.",
+  "abv": {
+    "value": "42%",
+    "product": "Gin22"
+  },
+  "summary": "プラハのホレショヴィツェでジンを造る小さな蒸溜所で、公式サイトは小ロットで手づくりしていると説明している。",
+  "history": "公式サイトによると、ホテル学校出身の友人オンドラとマルティンが創業者で、2018年に「22番のガレージ」でアイデアが生まれた。最初の商品はジンではなくトニックシロップで、2020年に蒸留の公式許可を得て、同年8月に Gin22 を発売したという。",
+  "production": "公式サイトによると、ドイツの Arnold Holstein 製の蒸留器で蒸留の温度と時間を細かく管理し、ボタニカルの選定から蒸留、手作業の瓶詰めまでを同じ場所で行う。ボタニカルはジュニパー、コリアンダー、アンジェリカを軸に、独自の素材を加えると説明している。ベースの酒は記載がない。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "Arnold Holstein製の蒸留器（台数・容量の記載なし）"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、コリアンダー、アンジェリカを軸にし、独自の素材を加える"
+    },
+    {
+      "key": "botanicals",
+      "value": "グレープフルーツ、カモミール、クベバペッパー",
+      "product": "Gin22"
+    },
+    {
+      "key": "botanicals",
+      "value": "ライム、コリアンダー、ハラペーニョ",
+      "product": "Fiesta Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gin22",
+      "abv": "42%",
+      "note": "ロンドン・ドライ。500ml"
+    },
+    {
+      "name": "Fiesta Gin",
+      "abv": "42%",
+      "note": "500ml"
+    },
+    {
+      "name": "Negroni",
+      "abv": "18%",
+      "note": "ネグローニのレディ・トゥ・ドリンク。500ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Garage22（トップページ）",
+      "publisher": "Garage22 公式サイト",
+      "url": "https://www.garage22.cz/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "products",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "O nás",
+      "publisher": "Garage22 公式サイト",
+      "url": "https://www.garage22.cz/o-nas",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Destilerie",
+      "publisher": "Garage22 公式サイト",
+      "url": "https://www.garage22.cz/destilerie",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "チェコ語の本文を取得ツール経由で読んだ（翻訳経由。固有名・数値は要約中の原文引用で確認）。創業年は出典に無い（2018=アイデア、2020=蒸留許可）ため founded は null。受賞や「プラハ初」の自称は書かず。ベースの酒・蒸留器の台数は記載なし。ABVは公式トップの商品表。",
+  "updated": "2026-12-25"
+}
