@@ -1,0 +1,116 @@
+{
+  "id": "privatbrauerei-zwettl",
+  "name": "ツヴェットラー（プリヴァートブラウアライ・ツヴェットル）",
+  "nameEn": "Privatbrauerei Zwettl (Zwettler)",
+  "kana": "つう゛ぇっとらー ぷりう゛ぁーとぶらうあらい つう゛ぇっとる",
+  "type": "beer",
+  "country": "at",
+  "area": "ニーダーエスターライヒ州ツヴェットル（ヴァルトフィアテル地方）",
+  "maker": "Privatbrauerei Zwettl",
+  "founded": {
+    "year": 1708,
+    "what": "シュルナウの「Preuer auf der Stiegen」が初めて文書に記録された年（公式サイトによると、会社はこの年を創業年として扱っている）"
+  },
+  "abv": {
+    "value": "5.1%",
+    "product": "Zwettler Original"
+  },
+  "summary": "ニーダーエスターライヒ州ツヴェットルの家族経営の醸造所。公式サイトは、自社の泉の水と地元産の大麦を使い、どの企業グループにも属さない独立の醸造所だと説明している。",
+  "history": "公式サイトの沿革によると、1708年にシュルナウの「Preuer auf der Stiegen」が初めて文書に現れ、会社はこの年を創業年としている。1890年にバイエルン出身の醸造長ゲオルク・シュヴァルツがシュルナウの醸造所を買い取り、その後は息子や孫が引き継いで、1959年にはカール・シュヴァルツが23歳で継いだと書かれている。",
+  "production": "公式サイトによると、水はツヴェットル後背地にある20以上の自社の泉から引き、軟らかく、石灰分が少なく花崗岩の成分が多いという。地元の農家と組んで国産の醸造用大麦を使い、ホップはヴァルトフィアテルの5つの家族から仕入れ、酵母は下面発酵酵母を使うと説明している。",
+  "taste": "公式の商品ページは Zwettler Saphir を、花や草を思わせる香りと複雑なホップの香り、果実の香りがあり、ほのかな甘みよりも上品な苦みが勝つ、すっきりとしてドライな後味のピルスと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ツヴェットル後背地の20以上の自社の泉の水（軟らかく、石灰分が少なく花崗岩の成分が多いと説明）"
+    },
+    {
+      "key": "hops",
+      "value": "ヴァルトフィアテルの5つの家族から仕入れる"
+    },
+    {
+      "key": "yeast",
+      "value": "下面発酵酵母"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、ホップ、大麦麦芽"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zwettler Saphir",
+      "abv": "5.3%",
+      "note": "公式一覧の表記は Pils norddeutscher Art。原麦汁12.3°"
+    },
+    {
+      "name": "Zwettler Original",
+      "abv": "5.1%",
+      "note": "公式一覧の表記は Österreichisches Märzen。原麦汁11.9°"
+    },
+    {
+      "name": "Export Lager",
+      "abv": "5.0%",
+      "note": "公式一覧の表記は Österreichisches Märzen/Lager。原麦汁11.8°"
+    },
+    {
+      "name": "Zwettler Zwickl",
+      "abv": "5.5%",
+      "note": "ろ過しない（naturtrüb）ビール。原麦汁12.5°"
+    },
+    {
+      "name": "Zwettler Dunkles",
+      "abv": "3.4%",
+      "note": "公式一覧の表記は Dunkles Lager。原麦汁11.3°"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1890,
+      "what": "バイエルン出身の醸造長ゲオルク・シュヴァルツがシュルナウの醸造所を買い取る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Privatbrauerei Zwettl（トップページ）",
+      "publisher": "Privatbrauerei Zwettl 公式サイト",
+      "url": "https://www.zwettler.at/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Brauerei im Waldviertel（Über uns）",
+      "publisher": "Privatbrauerei Zwettl 公式サイト",
+      "url": "https://www.zwettler.at/brauerei-im-waldviertel/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "production",
+        "owners",
+        "spec.water",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Sortiment",
+      "publisher": "Privatbrauerei Zwettl 公式サイト",
+      "url": "https://www.zwettler.at/sortiment/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで読めた。沿革ページには『12世紀の修道院醸造所』を1500年と書く箇所など年の食い違いがあり、その部分は書かず。従業員数も127人と120人で食い違うので書かず。『100％独立』『企業グループ非所属』は会社自身の説明として summary に書いた。Kuenringer Festbock・Pils Classic・Stiftsbräu 等の販路限定・季節の商品は載せず。",
+  "updated": "2026-12-24"
+}

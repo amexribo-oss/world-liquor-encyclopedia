@@ -1,0 +1,90 @@
+{
+  "id": "dreher-italia",
+  "name": "ドレハー（イタリア）",
+  "nameEn": "Dreher (Italia)",
+  "kana": "どれはー",
+  "type": "beer",
+  "country": "it",
+  "area": "イタリア",
+  "founded": {
+    "year": 1773,
+    "what": "フランツ・アントン・ドレハーがウィーンで自分の醸造所を開く（公式サイトの沿革による）"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "Dreher Ricetta Originale"
+  },
+  "summary": "公式サイトの沿革によると、1773年にウィーンで開かれた醸造所に始まり、1870年にトリエステの醸造所を買い取ってイタリアに入ったビール。",
+  "history": "公式サイトの沿革によると、1773年にフランツ・アントン・ドレハーがウィーンで自分の醸造所を開き、1841年に息子のアントンがラガービールを生み出したと紹介されている。1870年に三代目のアントンがトリエステの醸造所を買い取ってイタリアに入り、1962〜65年にはタラント近郊のプーリア州マッサフラに醸造所が建てられた。",
+  "production": "公式の商品ページによると、Ricetta Originale と Speciale の原材料は水、大麦麦芽、トウモロコシ、ホップ。Speciale のページは、煮沸の後半に加える香りの強いホップがこのビールの個性になると説明している。",
+  "taste": "公式の Speciale のページは、樽生でコクがあり、ハーブを思わせる香りと長く残る苦みがあると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、トウモロコシ、ホップ",
+      "product": "Dreher Ricetta Originale・Dreher Speciale"
+    },
+    {
+      "key": "hops",
+      "value": "煮沸の後半に加える香りの強いホップ",
+      "product": "Dreher Speciale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dreher Ricetta Originale",
+      "abv": "4.7%",
+      "note": "公式ページは「1773年に生まれた」と書き、スタイル名は付けていない"
+    },
+    {
+      "name": "Dreher Speciale",
+      "abv": "5.4%",
+      "note": "公式ページは樽生でコクがあるビールと紹介"
+    },
+    {
+      "name": "Dreher Limone Radler",
+      "note": "ビールとレモンのラドラー。公式ページ内で度数の表記が一致しないため度数は載せない"
+    }
+  ],
+  "sources": [
+    {
+      "title": "La storia",
+      "publisher": "Dreher 公式サイト",
+      "url": "https://www.dreher.it/storia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Ricetta originale",
+      "publisher": "Dreher 公式サイト",
+      "url": "https://www.dreher.it/ricetta-originale/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Speciale",
+      "publisher": "Dreher 公式サイト",
+      "url": "https://www.dreher.it/speciale/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトの年齢確認は出なかった。ハンガリーの dreher-beer（既存）とは別会社・別ブランド。所有者は著作権表示（Heineken Italia S.p.A.）にしか無いので maker・owners は書かず。ラドラー発売年は storia（2012）と商品ページ（2013）で食い違うため書かず。ラドラーの度数も 2% と 4,7% が混在。",
+  "updated": "2026-12-24"
+}

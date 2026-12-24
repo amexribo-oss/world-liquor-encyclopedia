@@ -1,0 +1,113 @@
+{
+  "id": "brauerei-egg",
+  "name": "ブラウアライ・エッグ（エッガー・ビア）",
+  "nameEn": "Brauerei Egg",
+  "kana": "ぶらうあらい えっぐ えっがー びあ",
+  "type": "beer",
+  "country": "at",
+  "area": "フォアアールベルク州エッグ",
+  "maker": "Simma, Kohler GesmbH & Co KG",
+  "founded": {
+    "year": 1894,
+    "what": "「Simma, Kohler & Cie」の名で最初のビールを樽出しした年（公式サイトの沿革による）"
+  },
+  "abv": {
+    "value": "5.6%",
+    "product": "Egger Spezial"
+  },
+  "summary": "フォアアールベルク州エッグの醸造所。公式サイトによると、すべてのビールを煮出し法で仕込み、低温殺菌をしないと説明している。",
+  "history": "公式サイトによると、1894年3月24日に「Simma, Kohler & Cie」の名で最初のビールを出した。1902年にブレゲンツ〜ベツァウ間のヴェルダーバーン線が開通し、ブレゲンツ周辺へビールを届けられるようになったと書かれている。",
+  "production": "公式サイトによると、すべてのビールを煮出し法で仕込み、はじめから清潔に作業するため低温殺菌はしない。ろ過はおだやかに行い、熟成と貯蔵の時間をとり、ビールは薄めないという。水はヴィンターシュタウデの麓の湧き水で、処理は不要と説明し、そのほかの原料もできるだけ地元のものを使うとしている。",
+  "taste": "公式サイトは Egger Spezial を、飲み口がよく、コクのある味わいと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ヴィンターシュタウデの麓の湧き水（公式サイトは処理不要と説明）"
+    },
+    {
+      "key": "filtration",
+      "value": "低温殺菌をせず、ろ過はおだやかに行う"
+    }
+  ],
+  "products": [
+    {
+      "name": "Egger Spezial",
+      "abv": "5.6%",
+      "note": "0.5リットル瓶。公式ページは金色のビールと紹介（原麦汁12.7°プラート）"
+    },
+    {
+      "name": "Egger Wälder",
+      "abv": "5.6%",
+      "note": "0.33リットル瓶。公式ページはSpezialとの違いは瓶のサイズだけと説明（原麦汁12.7°プラート）"
+    },
+    {
+      "name": "Egger Edel Pils",
+      "note": "公式の製品一覧がPilsと表示"
+    },
+    {
+      "name": "Egger Dunkel",
+      "note": "公式の製品一覧がDunkelと表示"
+    },
+    {
+      "name": "Egger IPA",
+      "note": "公式の製品一覧がIPAと表示"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kontakt / Info",
+      "publisher": "Brauerei Egg 公式サイト",
+      "url": "https://www.brauerei-egg.at/kontakt",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Haltung",
+      "publisher": "Brauerei Egg 公式サイト",
+      "url": "https://www.brauerei-egg.at/haltung",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Produkte",
+      "publisher": "Brauerei Egg 公式サイト",
+      "url": "https://www.brauerei-egg.at/produkte",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Egger Wälder",
+      "publisher": "Brauerei Egg 公式サイト",
+      "url": "https://www.brauerei-egg.at/produkte/bier/egger-walder",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Egger Spezial",
+      "publisher": "Brauerei Egg 公式サイト",
+      "url": "https://www.brauerei-egg.at/produkte/bier/egger-spezial",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（16歳）が出たが回答せず、本文は取得できた。公式サイトにある「地域で唯一の醸造所」という自己主張は書かず。スイスの egger-bier（ch）とは別の醸造所。",
+  "updated": "2026-12-24"
+}

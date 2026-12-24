@@ -1,0 +1,133 @@
+{
+  "id": "distilleria-sibona",
+  "name": "ディスティッレリア・シボーナ",
+  "nameEn": "Distilleria Sibona",
+  "kana": "でぃすてぃっれりあ しぼーな",
+  "type": "grappa",
+  "country": "it",
+  "area": "ピオベージ・ダルバ（ロエロ地方、アルバから数キロ）",
+  "abv": {
+    "value": "44%",
+    "product": "Grappa XO"
+  },
+  "summary": "ピオベージ・ダルバにある蒸溜所。公式サイトによると蒸留免許の第1号を持ち、グラッパのほかウイスキーやジン、ヴェルモットなども手がけている。",
+  "history": "公式サイトによると、百年ほど前に古い窯（フォルナーチェ）と同じ区域で創業した。蒸留は古い蒸気機関車を使うところから始まり、のちに銅製の蒸留器に替わった。",
+  "production": "公式サイトによると、地元で選んだブドウの搾りかすを届いてすぐ蒸留して香りを保ち、ヘッド（teste）とテール（code）を除く。熟成はおもにトノーとバリックの樽で長く行い、貯蔵庫にはポート、マデイラ、シェリー、テネシーウイスキー、ラム、ソーテルヌなどの樽がある。",
+  "taste": "公式の商品ページは Grappa di Nebbiolo を、調和がとれて豊かで力強く、余韻が長く続くと紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製の蒸留器"
+    },
+    {
+      "key": "cask",
+      "value": "おもにトノーとバリック（貯蔵庫にはポート、マデイラ、シェリー、テネシーウイスキー、ラム、ソーテルヌなどの樽）"
+    },
+    {
+      "key": "age",
+      "value": "10年を超える熟成（小さなフレンチオークのトノー）。その前にステンレスタンクで長く寝かせる",
+      "product": "Grappa XO"
+    },
+    {
+      "key": "ingredients",
+      "value": "ネッビオーロ（バローロ、バルバレスコ）とバルベーラの搾りかすのブレンド",
+      "product": "Grappa XO"
+    },
+    {
+      "key": "malt",
+      "value": "ピート麦芽を含む麦芽のブレンド",
+      "product": "Italian Whisky"
+    },
+    {
+      "key": "still",
+      "value": "バッチ式（alambicco discontinuo）の湯煎式蒸留",
+      "product": "Italian Whisky"
+    },
+    {
+      "key": "cask",
+      "value": "ピーテッドウイスキーの熟成に使った小さなオーク樽",
+      "product": "Italian Whisky"
+    }
+  ],
+  "products": [
+    {
+      "name": "Grappa XO",
+      "abv": "44%",
+      "age": "10年を超える",
+      "cask": "フレンチオークの小さなトノー"
+    },
+    {
+      "name": "Grappa di Nebbiolo",
+      "abv": "40%",
+      "note": "ステンレスタンクで長期間熟成"
+    },
+    {
+      "name": "Italian Whisky",
+      "abv": "44%",
+      "cask": "ピーテッドウイスキーの熟成に使った小さなオーク樽",
+      "note": "ピート麦芽を含む麦芽のブレンド（70cl）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distilleria Sibona（トップページ）",
+      "publisher": "Distilleria Sibona 公式サイト",
+      "url": "https://www.distilleriasibona.it/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "La distilleria Sibona",
+      "publisher": "Distilleria Sibona 公式サイト",
+      "url": "https://www.distilleriasibona.it/la-distilleria-sibona/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Grappa XO",
+      "publisher": "Distilleria Sibona 公式サイト",
+      "url": "https://www.distilleriasibona.it/prodotti/grappa-xo/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.age",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Grappa di Nebbiolo",
+      "publisher": "Distilleria Sibona 公式サイト",
+      "url": "https://www.distilleriasibona.it/prodotti/grappa-di-nebbiolo/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "taste"
+      ]
+    },
+    {
+      "title": "Italian Whisky",
+      "publisher": "Distilleria Sibona 公式サイト",
+      "url": "https://www.distilleriasibona.it/prodotti/italian-whisky/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.malt",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで読めた。創業年は『百年ほど前』のみで年は書かず。会社名・所有者は出典に無く maker=null。受賞歴は書かず。トップページの『古い蒸留免許第1号』は summary にのみ使用。",
+  "updated": "2026-12-24"
+}

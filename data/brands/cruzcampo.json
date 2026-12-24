@@ -1,0 +1,105 @@
+{
+  "id": "cruzcampo",
+  "name": "クルスカンポ",
+  "nameEn": "Cruzcampo",
+  "kana": "くるすかんぽ",
+  "type": "beer",
+  "country": "es",
+  "area": "セビリア（ネルビオン地区）",
+  "founded": {
+    "year": 1904,
+    "what": "ラ・クルス・デル・カンポの工場が独自の酵母株を見つけ、最初のクルスカンポが生まれた年（公式サイトによる）"
+  },
+  "abv": {
+    "value": "5.6%",
+    "product": "Cruzcampo Especial"
+  },
+  "summary": "セビリア発のビール。公式サイトによると、1904年に工場で見つかった酵母株から最初のクルスカンポが生まれた。公式サイトは Heineken España, S.A. の登録商標と表示している。",
+  "history": "公式サイトによると、オズボーン兄弟のトマスとロベルトが南部の暑い気候に合うビールを造ろうとセビリアに移り、ネルビオン地区のTemplete de la Cruz del Campoの隣の土地に工場を構えた。のちにビールはその場所の名を取り、1904年に最初のクルスカンポが生まれたと説明している。",
+  "production": "公式サイトは、セビリアの水の成分がチェコのピルゼンの川の水に似ていることを挙げている。1904年に見つかった独自の酵母株が、穏やかな苦みと草や果実を思わせる香りを与えるという。",
+  "taste": "公式の商品ページは Cruzcampo Especial を、金色で澄んだ色合いで、穏やかな苦み、麦芽のアニスを思わせる甘み、リンゴのような果実の香りが際立つビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー（公式ページの表記は Cerveza Lager Especial）",
+      "product": "Cruzcampo Especial"
+    },
+    {
+      "key": "ingredients",
+      "value": "ホップとホップエキス、水、大麦麦芽、トウモロコシ",
+      "product": "Cruzcampo Especial"
+    },
+    {
+      "key": "ingredients",
+      "value": "ホップとホップエキス、水、大麦麦芽",
+      "product": "Cruzcampo Gran Reserva"
+    },
+    {
+      "key": "yeast",
+      "value": "1904年に見つかった独自の酵母株"
+    },
+    {
+      "key": "water",
+      "value": "セビリアの水（公式サイトは、ピルゼンの川の水に成分が似ていると説明）"
+    },
+    {
+      "key": "owner",
+      "value": "Heineken España, S.A.（公式サイトに「CRUZCAMPO®は Heineken España, S.A. の登録商標」とある）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cruzcampo Especial",
+      "abv": "5.6%",
+      "note": "公式ページの表記は Cerveza Lager Especial"
+    },
+    {
+      "name": "Cruzcampo Gran Reserva",
+      "abv": "6.4%",
+      "note": "公式ページは、貯蔵庫で長くゆっくり休ませて造る、味が濃く、ボディのバランスがとれたビールと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Historia de Cruzcampo（Sobre nosotros）",
+      "publisher": "Cruzcampo 公式サイト",
+      "url": "https://cruzcampo.es/sobre-nosotros",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.yeast",
+        "spec.water",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Cruzcampo Especial",
+      "publisher": "Cruzcampo 公式サイト",
+      "url": "https://cruzcampo.es/cervezas-cruzcampo/cruzcampo-especial",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Cruzcampo Gran Reserva",
+      "publisher": "Cruzcampo 公式サイト",
+      "url": "https://cruzcampo.es/cervezas-cruzcampo/cruzcampo-gran-reserva",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "トップページと各ページのフッターには『6,4% alc./vol.』の共通表示があるが、Especial の商品ページは5.6%、Gran Reserva は6.4%で、フッターの値は銘柄全体の度数として使わず。『メーカー』は本文に製造会社の記載が無いので maker=null。年齢確認は出なかった。オーナーの変化（買収等）は出典に無いので owners は書かず。",
+  "updated": "2026-12-24"
+}
