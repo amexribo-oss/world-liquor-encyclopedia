@@ -1,0 +1,115 @@
+{
+  "id": "okells-brewery",
+  "name": "オーケルズ醸造所",
+  "nameEn": "Okell's Brewery",
+  "kana": "おーけるず じょうぞうしょ",
+  "type": "beer",
+  "country": "im",
+  "area": "マン島、キューアギー",
+  "founded": {
+    "year": 1850,
+    "what": "公式サイトが、ウィリアム・オーケル博士がダットンズ醸造所（キャッスル・ヒル）を引き継いだ年として、オーケルズの創業とする"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Smoked Porter"
+  },
+  "summary": "マン島のキューアギーにあるブルワリー。公式サイトによると、1850年にさかのぼり、ヘロン・アンド・ブレアリー・グループの一員で、スモークド・ポーターやビターなどを造る。",
+  "history": "公式サイトによると、1850年にウィリアム・オーケル博士がダットンズ醸造所を引き継いだことに始まり、1860年にダグラスのダービー・ロード近くに専用のファルコン醸造所が開いた。1946年にワイン・スピリッツ商のヘロン・アンド・ブレアリーが買収し、1986年にはキャッスルタウン醸造所の取得を受けて、操業を1か所のキューアギーに集約した。",
+  "production": "公式サイトによると、醸造はキューアギーの醸造所で行う。オーケル博士が推進し1874年に施行されたマン島のピュア・ビア法は、ビールに使えるのをホップ・麦芽・砂糖・水に限っていると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "スモークド・ポーター（カスク・缶・樽）",
+      "product": "Smoked Porter"
+    },
+    {
+      "key": "style",
+      "value": "マン島産ペール・エール（カスク）",
+      "product": "MPA"
+    },
+    {
+      "key": "style",
+      "value": "ラガー（樽）",
+      "product": "Falcon Manx Lager"
+    },
+    {
+      "key": "owner",
+      "value": "ヘロン・アンド・ブレアリー・グループ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Smoked Porter",
+      "abv": "5.0%",
+      "note": "公式サイトでは季節限定の表示がないビール"
+    },
+    {
+      "name": "Bitter",
+      "abv": "3.7%",
+      "note": "公式サイトでは伝統的なビター（カスクと樽）"
+    },
+    {
+      "name": "MPA",
+      "abv": "3.6%",
+      "note": "公式サイトでは Manx Pale Ale（カスク）"
+    },
+    {
+      "name": "Falcon Manx Lager",
+      "abv": "3.4%",
+      "note": "公式サイトではラガー（樽）"
+    },
+    {
+      "name": "Snaefell Pilsner",
+      "abv": "5.0%",
+      "note": "公式サイトではプレミアム・ラガー"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1946,
+      "what": "公式サイトによると、ワイン・スピリッツ商のヘロン・アンド・ブレアリー（Heron & Brearley）が買収した（1900年にはすでに同社と投資の提携を結んでいたと記す）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Okell's Brewery（トップページ）",
+      "publisher": "Okell's Brewery 公式サイト",
+      "url": "http://www.okells.co.uk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "products",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "The Brewery",
+      "publisher": "Okell's Brewery 公式サイト",
+      "url": "https://okells.co.uk/brewery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Okell's Brewery 公式サイト",
+      "url": "https://okells.co.uk/products/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "国ID im が data/countries.json に無いため pending ファイルに分離。季節限定（Jiarg・Triumph・Spring Ram・St Nicks）と缶の別ABVがある 1907 は除外。会社名は本文に無く（フッターの著作権表示のみ）maker は null。現在の所有構造は出典に明記が無く、トップページの『Heron & Brearley Group の一員』のみ。サイダー（Orchard Isle）も別にあるが本件はビール。",
+  "updated": "2026-12-24"
+}

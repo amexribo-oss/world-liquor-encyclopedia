@@ -1,0 +1,103 @@
+{
+  "id": "west-brewery",
+  "name": "ウェスト・ブルワリー",
+  "nameEn": "WEST Brewery",
+  "kana": "うぇすと ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "スコットランド、グラスゴー（グラスゴー・グリーン）",
+  "founded": {
+    "year": 2006,
+    "what": "公式サイトが、グラスゴー・グリーンでブルワリー・バー・レストラン「WEST on the Green」が開業した年とする"
+  },
+  "summary": "スコットランド・グラスゴーのビール醸造所。公式サイトによると、ドイツの純粋令（1516年）に沿ってラガーとエールを造り、標語は「グラスウェジアン・ハート、ジャーマン・ヘッド」。",
+  "history": "公式サイトによると、2006年にグラスゴー・グリーンで、ブルワリー・バー・レストランの「WEST on the Green」が開業した。創業者はバイエルン出身のペトラ・ヴェッツェル（Petra Wetzel）で、故郷のようなビールを見つけられなかった父ヘルベルトの来訪がきっかけで自分で造ろうと考えたと説明している。",
+  "production": "公式サイトによると、ドイツの純粋令（ラインハイツゲボート、1516年）に沿ってラガーとエールを醸造し、使う原料は水・麦芽・ホップ・酵母の4つ。水はソフトウォーターで Loch Katerine（ページの表記）から、麦芽は英国産の大麦麦芽が基本で、特殊麦芽はドイツ・バンベルクの Weyermann Malz から、ホップは主にドイツのハラタウから、酵母は2株を使うと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水・麦芽・ホップ・酵母の4つ（ドイツの純粋令に沿う）"
+    },
+    {
+      "key": "water",
+      "value": "Loch Katerine（公式ページの表記）の軟水"
+    },
+    {
+      "key": "malt",
+      "value": "どのバッチにも英国産の大麦麦芽。風味と色のための特殊麦芽はドイツ・バンベルクの Weyermann Malz から"
+    },
+    {
+      "key": "hops",
+      "value": "主にドイツのハラタウ産"
+    },
+    {
+      "key": "yeast",
+      "value": "2株（詳細は非公開と記す）"
+    }
+  ],
+  "products": [
+    {
+      "name": "St Mungo",
+      "note": "公式サイトのビール一覧でラガーの欄に載る"
+    },
+    {
+      "name": "HAUS Pilsner",
+      "note": "ラガーの欄"
+    },
+    {
+      "name": "Munich Red",
+      "note": "ラガーの欄"
+    },
+    {
+      "name": "Heidi-Weisse",
+      "note": "エールの欄"
+    },
+    {
+      "name": "BLACK",
+      "note": "エールの欄"
+    },
+    {
+      "name": "GPA",
+      "note": "エールの欄"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our History",
+      "publisher": "WEST Brewery 公式サイト",
+      "url": "https://westbeer.com/pages/our-history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Ethos",
+      "publisher": "WEST Brewery 公式サイト",
+      "url": "https://westbeer.com/pages/our-ethos",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "WEST Brewery 公式サイト",
+      "url": "https://westbeer.com/pages/beer",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "会社名は出典に無く maker は null。『英国で唯一』『パブ・オブ・ザ・イヤー』等の主張・受賞は書かず。ビール一覧に ABV・説明は無く products は名前と分類のみ。VELO(ラドラー)等は除外。",
+  "updated": "2026-12-24"
+}

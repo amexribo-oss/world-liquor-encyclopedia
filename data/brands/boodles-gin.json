@@ -1,0 +1,87 @@
+{
+  "id": "boodles-gin",
+  "name": "ブードルス",
+  "nameEn": "Boodles British Gin",
+  "kana": "ぶーどるす",
+  "type": "gin",
+  "country": "gb",
+  "area": "イングランド、チェシャー（蒸留地）",
+  "abv": {
+    "value": "45.2%",
+    "product": "Boodles Original London Dry"
+  },
+  "summary": "Boodles のジン。Original London Dry は1845年にさかのぼるレシピに着想を得て、チェシャーで蒸留している。",
+  "history": "公式サイトの Original London Dry のページによると、1845年にさかのぼるレシピに着想を得ている。",
+  "production": "公式サイトによると、Original London Dry は小麦から蒸留した澄んだスピリットをベースに、希少なカーターヘッド式蒸留器（Carter Head still）で再蒸留する。蒸留はチェシャー、瓶詰めはエセックスで行うと記している。",
+  "taste": "メーカーは、親しみやすいボタニカルの組み合わせで、穏やかでハーブ的な性格にジュニパーの松のような香りが重なると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "クラシックなロンドン・ドライ",
+      "product": "Boodles Original London Dry"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、セージ、ローズマリー、ナツメグ（柑橘は使わない）",
+      "product": "Boodles Original London Dry"
+    },
+    {
+      "key": "still",
+      "value": "カーターヘッド式蒸留器（Carter Head still）",
+      "product": "Boodles Original London Dry"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦から蒸留したスピリットがベース",
+      "product": "Boodles Original London Dry"
+    }
+  ],
+  "products": [
+    {
+      "name": "Boodles Original London Dry",
+      "abv": "45.2%",
+      "note": "公式サイトがクラシックなロンドン・ドライのスタイルと紹介"
+    },
+    {
+      "name": "Boodles Rhubarb & Strawberry Gin",
+      "note": "トップページで紹介されているフレーバードジン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boodles Gin（トップページ）",
+      "publisher": "Boodles 公式サイト",
+      "url": "http://www.boodlesgin.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "products",
+        "spec.botanicals",
+        "spec.ingredients",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Boodles Original London Dry",
+      "publisher": "Boodles 公式サイト",
+      "url": "https://boodlesgin.com/bulletin/original-london-dry/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "area",
+        "products",
+        "spec.style",
+        "spec.botanicals",
+        "spec.still",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "maker は会社名が本文に無く null（トップページの著作権表示に Proximo とあるが所有の根拠にしない）。ベースの小麦の産地はトップページ『British wheat』と商品ページ『English wheat』で食い違うため書かず。蒸溜器の銅製かどうかも食い違いのため書かず。",
+  "updated": "2026-12-24"
+}

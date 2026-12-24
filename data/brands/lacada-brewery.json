@@ -1,0 +1,72 @@
+{
+  "id": "lacada-brewery",
+  "name": "ラカダ・ブルワリー",
+  "nameEn": "Lacada Brewery",
+  "kana": "らかだ ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "アイルランド島北海岸、ポートラッシュ（北アイルランド）",
+  "maker": "Lacada Brewery Ltd",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトが、ブルワリーが産業共済組合（Industrial and Provident Society）として登録された日（2014年5月1日）とする"
+  },
+  "summary": "アイルランド島北海岸のポートラッシュにある、地域の人々が共同所有するクラフトブルワリー。公式サイトによると、親子の自家醸造から始まった。",
+  "history": "公式サイトによると、ポートラッシュの父と息子が自作の小さな醸造設備でビール造りを学ぶことから始まり、運営の形を協同組合にする検討を経て、2014年5月1日に産業共済組合として登録された。名前の Lacada は「長い石」を意味する Liach Fada に由来し、ジャイアンツ・コーズウェー東の岩場を指すと説明している。",
+  "production": "公式サイトによると、レシピはアメリカやニュージーランドなどのニューワールドのホップから試し始め、英国・ドイツ・チェコの品種と組み合わせるようになった。スタイルとしては、繊細な風味で飲みやすいポーターを仕上げたと説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "アメリカ・ニュージーランドのニューワールド品種と、英国・ドイツ・チェコの品種を組み合わせる（公式サイトの説明）"
+    },
+    {
+      "key": "owner",
+      "value": "協同組合（コープ）による共同所有"
+    }
+  ],
+  "products": [
+    {
+      "name": "West Bay",
+      "note": "公式サイトのトップページが挙げるビール"
+    },
+    {
+      "name": "Rathlin Gold",
+      "note": "公式サイトのトップページが挙げるビール"
+    },
+    {
+      "name": "Utopian Stout",
+      "note": "公式サイトのトップページが挙げるビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lacada Brewery（トップページ）",
+      "publisher": "Lacada Brewery 公式サイト",
+      "url": "https://www.lacadabrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Lacada Brewery 公式サイト",
+      "url": "https://www.lacadabrewery.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "area",
+        "spec.hops",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "共同所有の人数がトップページ内で『450超』『400超』と食い違うため書かず。ビール名のみでABV・説明は出典に無し。受賞の記載は書かず。トップページの会社名表記（Lacada Brewery Ltd）と our-story の『産業共済組合として登録』の整合は未確認。",
+  "updated": "2026-12-24"
+}

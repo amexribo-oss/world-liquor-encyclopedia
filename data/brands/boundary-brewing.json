@@ -1,0 +1,84 @@
+{
+  "id": "boundary-brewing",
+  "name": "バウンダリー・ブルーイング",
+  "nameEn": "Boundary Brewing",
+  "kana": "ばうんだりー ぶるーいんぐ",
+  "type": "beer",
+  "country": "gb",
+  "area": "北アイルランド、ベルファスト（ニュータウナーズ・ロード）",
+  "maker": "Boundary Brewing Co-operative Limited",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトが、会員が所有・運営するコープのブルワリーとして始まった年とする"
+  },
+  "summary": "北アイルランド・ベルファスト東部のブルワリー。公式サイトによると、2014年から会員が所有・運営するコープ（協同組合）として営まれている。",
+  "history": "公式サイトによると、誇れるブルワリーを作りたいと考えた人々が始め、2014年には447人がその実現を支え、以来、会員が所有・運営している。加入は1口100ポンド（1ポンドの株100株）で、会員は総会で1人1票を持ち、役員の選出や利益の使い道の決定に加わる。",
+  "production": "公式サイトは醸造法の一般的な説明を載せていないが、会員参加の醸造日の例として Vested Interest（ウエスト・コースト IPA）を挙げ、会員がスタイルとホップを選び、Idaho 7、Simcoe Cryo、Citra Hyperboost のホップを使うと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ウエスト・コースト IPA",
+      "product": "Vested Interest"
+    },
+    {
+      "key": "hops",
+      "value": "Idaho 7、Simcoe Cryo、Citra Hyperboost",
+      "product": "Vested Interest"
+    },
+    {
+      "key": "owner",
+      "value": "会員が所有するコープ（Boundary Brewing Co-operative Limited）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vested Interest",
+      "abv": "6.5%",
+      "note": "公式サイトがウエスト・コースト IPA とするビール"
+    },
+    {
+      "name": "IMBONGO Tropical IPA",
+      "abv": "5.5%",
+      "note": "トップページのビール一覧に載る"
+    },
+    {
+      "name": "All Things Considered",
+      "abv": "3.8%",
+      "note": "トップページのビール一覧に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boundary Brewing（トップページ）",
+      "publisher": "Boundary Brewing 公式サイト",
+      "url": "https://www.boundarybrewing.coop/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "products",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Membership",
+      "publisher": "Boundary Brewing 公式サイト",
+      "url": "https://boundarybrewing.coop/pages/membership",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "maker",
+        "production",
+        "founded",
+        "area",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "トップページのビール一覧はABV付きだが定番か限定かの区別が読み取れず、products は3件に絞った（Vested Interest は会員醸造日の例として紹介されている）。売り切れ表示のビール（Imposter Syndrome 等）は除外。",
+  "updated": "2026-12-24"
+}

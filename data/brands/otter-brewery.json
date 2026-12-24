@@ -1,0 +1,121 @@
+{
+  "id": "otter-brewery",
+  "name": "オッター・ブルワリー",
+  "nameEn": "Otter Brewery",
+  "kana": "おったー ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、デヴォン州（ブラックダウン・ヒルズ）",
+  "founded": {
+    "year": 1990,
+    "what": "公式サイトが、デヴォン州ブラックダウン・ヒルズの農家で醸造を始めた年とする"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Otter Ale"
+  },
+  "summary": "イングランド・デヴォン州のブラックダウン・ヒルズにあるブルワリー。公式サイトによると、家族経営で、リバー・オッターの源流の水を使う。",
+  "history": "公式サイトによると、1990年にデヴォン州のブラックダウン・ヒルズの農家で醸造を始めた。トップページは、ホニトンとトーントンの間の19エーカーの敷地にある家族経営のブルワリーと紹介している。",
+  "production": "公式サイトのトップページによると、水はリバー・オッターの源流から直接引いており、麦芽用の大麦は英国の複数の製麦業者から調達し、その中にはフロアモルティングを行うワーミンスターも含まれる。",
+  "taste": "公式サイトは Otter Ale について、香りは麦芽・スパイス・チェリー、味は甘みと苦みのバランスで余韻は辛口と説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "リバー・オッターの源流（head springs）から直接引く"
+    },
+    {
+      "key": "malt",
+      "value": "英国の複数の製麦業者の大麦麦芽（フロアモルティングを行うワーミンスターを含む）"
+    },
+    {
+      "key": "style",
+      "value": "セッション・スタウト",
+      "product": "Otter Black"
+    },
+    {
+      "key": "hops",
+      "value": "Willamette と Fuggle をブレンド",
+      "product": "Otter Black"
+    }
+  ],
+  "products": [
+    {
+      "name": "Otter Ale",
+      "abv": "4.5%",
+      "note": "公式サイトが「プレミアム・エール」とするコアビール。カスクとボトルがある"
+    },
+    {
+      "name": "Otter Black",
+      "abv": "4%",
+      "note": "公式サイトがセッション・スタウトとするコアビール"
+    },
+    {
+      "name": "Otter Bitter",
+      "note": "トップページの紹介ではゴールデン・ブラウンのセッションビール"
+    },
+    {
+      "name": "Otter Head",
+      "note": "トップページの紹介では、ラインナップで最も強い"
+    },
+    {
+      "name": "Tarka Pure",
+      "note": "トップページの紹介ではプレミアム・ラガー"
+    },
+    {
+      "name": "Tarka Four",
+      "note": "トップページの紹介ではセッション・ラガー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Otter Brewery（トップページ）",
+      "publisher": "Otter Brewery 公式サイト",
+      "url": "http://www.otterbrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "products",
+        "spec.water",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Otter Brewery 公式サイト",
+      "url": "https://otterbrewery.com/brewery/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Otter Ale",
+      "publisher": "Otter Brewery 公式サイト",
+      "url": "https://otterbrewery.com/core-beers/otter-ale/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Otter Black",
+      "publisher": "Otter Brewery 公式サイト",
+      "url": "https://otterbrewery.com/core-beers/otter-black/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "会社名は出典に無く maker は null。季節限定（Otter Elf 等）は除外。サイトにはサイダー（Wildsider）とジン（New Moon Gin）もあるが本件はビールのみ。受賞表記は書かず。Otter Bitter/Head/Tarka の説明はトップページの表の要約で、個別ページ未確認。",
+  "updated": "2026-12-24"
+}

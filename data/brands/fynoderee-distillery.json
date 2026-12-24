@@ -1,0 +1,74 @@
+{
+  "id": "fynoderee-distillery",
+  "name": "フィノデリー蒸溜所",
+  "nameEn": "The Fynoderee Distillery",
+  "kana": "ふぃのでりー じょうりゅうしょ",
+  "type": "gin",
+  "country": "im",
+  "area": "マン島北部、ラムジー",
+  "maker": "The Fynoderee Distillery Limited",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトのアバウトのページが、蒸溜所が設立された年とする"
+  },
+  "abv": {
+    "value": "43%",
+    "product": "Signature Gin"
+  },
+  "summary": "マン島北部の海辺の町ラムジーにあるクラフト蒸溜所。公式サイトによると、ジン・ラム・ウォッカを造り、名前はマン島の民話に登場する「フィノデリー」に由来する。",
+  "history": "公式サイトによると、蒸溜所は2017年に設立され、マン島北部の海辺の小さな町ラムジーにある。名前は、近くのグレン・オールディン（Glen Auldyn）を舞台とするマン島の民話のフィノデリーにちなむと説明している。",
+  "specs": [],
+  "products": [
+    {
+      "name": "Signature Gin",
+      "abv": "43%",
+      "note": "70cl。公式サイトの商品一覧に載る"
+    },
+    {
+      "name": "Spiced Rum",
+      "abv": "40%",
+      "note": "70cl。公式サイトの商品一覧に載る"
+    },
+    {
+      "name": "Manx Bumbee Vodka",
+      "note": "公式サイトの商品一覧に載る。商品一覧にABVの表示は無かった"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Fynoderee Distillery（トップページ）",
+      "publisher": "The Fynoderee Distillery 公式サイト",
+      "url": "https://fynoderee.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "abv"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "The Fynoderee Distillery 公式サイト",
+      "url": "https://fynoderee.com/pages/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Fynoderee Folk Story",
+      "publisher": "The Fynoderee Distillery 公式サイト",
+      "url": "https://fynoderee.com/pages/fynoderee-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "商品ページは429で読めず、製法・ボタニカル・蒸留器は出典に無く production は null。Winter Gin（季節限定）・Sloe Gin 2026（年限定）は除外。国ID im が data/countries.json に無いため pending ファイルに分離。",
+  "updated": "2026-12-24"
+}

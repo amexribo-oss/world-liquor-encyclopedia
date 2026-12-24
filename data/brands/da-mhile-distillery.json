@@ -1,0 +1,93 @@
+{
+  "id": "da-mhile-distillery",
+  "name": "Dà Mhìle 蒸溜所",
+  "nameEn": "Dà Mhìle Distillery",
+  "kana": "だ ゔぃーれ じょうりゅうしょ",
+  "type": "gin",
+  "country": "gb",
+  "area": "ウェールズ、セレディギオン州ランディスル（グリンヒノド農場）",
+  "founded": {
+    "year": 1992,
+    "what": "公式サイトが、ジョンがスプリングバンク蒸溜所に委託してウイスキーを造らせ、Dà Mhìle を立ち上げた年とする（自前の蒸溜所を農場に開いたのは2012年と記す）"
+  },
+  "abv": {
+    "value": "42%",
+    "product": "Dà Mhìle Organic Welsh Seaweed Gin"
+  },
+  "summary": "ウェールズ・セレディギオン州の家族の農場にあるオーガニックの蒸溜所。公式サイトによると、ウイスキーのほか、ジンやラムなどのオーガニックなスピリッツを造る。",
+  "history": "公式サイトによると、グリンヒノド農場は1981年7月からサヴェージ＝オンストウェッダー家が所有・運営している。1992年にジョンがスプリングバンク蒸溜所に委託して造らせたウイスキーで Dà Mhìle を始め、2000年にさらにオーガニックのウイスキーのバッチをロッホ・ローモンド蒸溜所に委託、2012年に農場内で自前の蒸溜所を開いた。",
+  "production": "公式サイトによると、蒸留器は Ceridwen という名の、精留塔を備えたヨーロッパ式で、熱源は農場で伐採した木から作る蒸気だけを使う。ボタニカルは一晩浸漬してから蒸留し、商品ごとにハーブやスパイスなどの配合が異なると説明している。",
+  "taste": "メーカーは Seaweed Gin を「セイボリーなジンで、もともとシーフードに合わせて設計した」と説明し、ガーデンハーブが主役で海藻は蒸留後に加えるとしている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "Ceridwen（精留塔を備えたヨーロッパ式）。熱源は農場で伐採した木から作る蒸気のみ"
+    },
+    {
+      "key": "distillation",
+      "value": "精留塔により、1回の運転で複数回蒸留できる（公式サイトの説明）"
+    },
+    {
+      "key": "botanicals",
+      "value": "ガーデンハーブが主体。海藻は蒸留後に加える",
+      "product": "Dà Mhìle Organic Welsh Seaweed Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dà Mhìle Organic Welsh Seaweed Gin",
+      "abv": "42%",
+      "note": "メーカーはセイボリーなジンと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dà Mhìle Distillery（トップページ）",
+      "publisher": "Dà Mhìle Distillery 公式サイト",
+      "url": "https://www.damhile.co.uk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "History & Farm",
+      "publisher": "Dà Mhìle Distillery 公式サイト",
+      "url": "https://www.damhile.co.uk/history-farm",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Distilling Process",
+      "publisher": "Dà Mhìle Distillery 公式サイト",
+      "url": "https://www.damhile.co.uk/distilling-process",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Organic Welsh Seaweed Gin",
+      "publisher": "Dà Mhìle Distillery 公式サイト",
+      "url": "https://www.damhile.co.uk/shop/p/seaweed-gin",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "ウイスキーが本業の蒸溜所だが、gb ウイスキーが既に多いため、公式サイトでABVを確認できたシーウィード・ジンを軸に type=gin とした（編集判断で whisky に変更可）。2026年リリースのウイスキー（限定）は除外。『世界初のオーガニックウイスキー』等の主張は書かず。maker の会社名は本文に無く null。",
+  "updated": "2026-12-24"
+}
