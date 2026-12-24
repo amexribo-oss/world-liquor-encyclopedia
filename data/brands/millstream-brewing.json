@@ -1,0 +1,140 @@
+{
+  "id": "millstream-brewing",
+  "name": "ミルストリーム・ブルーイング",
+  "nameEn": "Millstream Brewing Co.",
+  "kana": "みるすとりーむ ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "アイオワ州アマナ",
+  "maker": "Millstream Brewing Co.",
+  "founded": {
+    "year": 1985,
+    "what": "公式サイトの About ページが「It all started in 1985」とする年"
+  },
+  "summary": "アイオワ州アマナのブルワリー。公式サイトによると1985年に少量のジャーマン・ピルスナーから始まり、ビールとソーダを造っている。",
+  "history": "公式サイトの About ページは、1985年に夢と少量のジャーマン・ピルスナーから始まったと述べている。タップルームはアマナにあり、使い終えた麦芽は地元の牛に与えているという。",
+  "production": "About ページによると、ビールとソーダを年間およそ8000バレル（250万パイント）生産し、タップルームでは20種類のローテーションビールを出している。",
+  "taste": "公式サイトは Schild Brau Amber を、カラメル麦芽による甘くナッツのような風味で、なめらかなすっきりした後味のラガーと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Vienna-Style Lager",
+      "product": "Schild Brau Amber"
+    },
+    {
+      "key": "ibu",
+      "value": "16",
+      "product": "Schild Brau Amber"
+    },
+    {
+      "key": "malt",
+      "value": "カラメル麦芽",
+      "product": "Schild Brau Amber"
+    },
+    {
+      "key": "style",
+      "value": "Oatmeal Stout",
+      "product": "Back Road"
+    },
+    {
+      "key": "ibu",
+      "value": "22",
+      "product": "Back Road"
+    },
+    {
+      "key": "style",
+      "value": "German Pilsner",
+      "product": "Oom Pah Pah"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "Oom Pah Pah"
+    },
+    {
+      "key": "hops",
+      "value": "ノーブルホップ",
+      "product": "Oom Pah Pah"
+    }
+  ],
+  "products": [
+    {
+      "name": "Schild Brau Amber",
+      "abv": "4.9%",
+      "note": "Vienna-Style Lager"
+    },
+    {
+      "name": "Back Road",
+      "abv": "6.7%",
+      "note": "Oatmeal Stout。焙煎したようなコーヒーを思わせる香りと紹介されている"
+    },
+    {
+      "name": "Oom Pah Pah",
+      "abv": "5%",
+      "note": "German Pilsner。ノーブルホップ由来の花のような香りと紹介されている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Millstream Brewing（トップページ）",
+      "publisher": "Millstream Brewing Co. 公式サイト",
+      "url": "https://millstreambrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Millstream Brewing Co. 公式サイト",
+      "url": "https://millstreambrewing.com/brewery-about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Schild Brau Amber",
+      "publisher": "Millstream Brewing Co. 公式サイト",
+      "url": "https://millstreambrewing.com/beers/schild-brau-amber/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Back Road Oatmeal Stout",
+      "publisher": "Millstream Brewing Co. 公式サイト",
+      "url": "https://millstreambrewing.com/beers/back-road-oatmeal-stout/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Oom Pah Pah German Pilsner",
+      "publisher": "Millstream Brewing Co. 公式サイト",
+      "url": "https://millstreambrewing.com/beers/oom-pah-pah-german-pilsner/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（取得ツール要約経由）。ビール個別ページに「AVAILABILITY」の見出しはあるが値が無く、通年・限定は不明のため書かず。「Iowa's original craft brewery」「最も古い醸造所の一つ」等の自己評価は書かず。トップページの経過年数表記（35年／40年）は載せず。",
+  "updated": "2026-12-24"
+}

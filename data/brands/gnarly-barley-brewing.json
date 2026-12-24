@@ -1,0 +1,109 @@
+{
+  "id": "gnarly-barley-brewing",
+  "name": "グナーリー・バーリー・ブルーイング",
+  "nameEn": "Gnarly Barley Brewing Company",
+  "kana": "ぐなーりー ばーりー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ルイジアナ州ハモンド",
+  "maker": "Gnarly Barley",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトの About ページが「ハモンドに醸造所を開設した」とする年（醸造の始まりは2011年とされる）"
+  },
+  "summary": "ルイジアナ州ハモンドのブルワリー。公式サイトによると、2011年にガレージでのホームブリューイングから始まり、2014年にハモンドの醸造所を開設した。",
+  "history": "公式サイトの About ページによると、2011年に Zac Caramonta と Cari Caramonta の自宅のガレージで始まり、同年の New Orleans on Tap Beer Festival で Korova Milk Porter と Hoppopotamus IPA がデビューした。2014年にハモンドに醸造所を開設し、面積は14,000平方フィートと記されている。",
+  "production": "ビール一覧ページは「Year-Round」として Jucifer IPA、Korova Milk Porter、Catahoula Common など6種を挙げ、そのほかに季節限定（Seasonal）、数量限定（Limited）、タップルーム向けの Brewery Releases を分けて載せている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Juicy Hazy IPA",
+      "product": "Jucifer IPA"
+    },
+    {
+      "key": "style",
+      "value": "Baltic Oatmeal Porter",
+      "product": "Korova Milk Porter"
+    },
+    {
+      "key": "style",
+      "value": "Italian Pilsner",
+      "product": "Skater Aid"
+    },
+    {
+      "key": "style",
+      "value": "American Lager/California Common",
+      "product": "Catahoula Common"
+    },
+    {
+      "key": "style",
+      "value": "Margarita Gose",
+      "product": "Haus Marg"
+    }
+  ],
+  "products": [
+    {
+      "name": "Jucifer IPA",
+      "abv": "6%",
+      "note": "一覧ページで「Year-Round」に分類。スタイルは Juicy Hazy IPA"
+    },
+    {
+      "name": "Korova Milk Porter",
+      "abv": "6.20%",
+      "note": "一覧ページで「Year-Round」に分類。スタイルは Baltic Oatmeal Porter"
+    },
+    {
+      "name": "Skater Aid",
+      "abv": "4.20%",
+      "note": "一覧ページで「Year-Round」に分類。スタイルは Italian Pilsner"
+    },
+    {
+      "name": "Catahoula Common",
+      "abv": "5%",
+      "note": "一覧ページで「Year-Round」に分類。スタイルは American Lager/California Common"
+    },
+    {
+      "name": "Haus Marg",
+      "abv": "5%",
+      "note": "一覧ページで「Year-Round」に分類。スタイルは Margarita Gose"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brews",
+      "publisher": "Gnarly Barley 公式サイト",
+      "url": "https://gnarlybeer.com/brews",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Gnarly Barley 公式サイト",
+      "url": "https://gnarlybeer.com/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us（about.html）",
+      "publisher": "Gnarly Barley 公式サイト",
+      "url": "https://gnarlybeer.com/about.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認ゲートが出るが本文は取得でき、年齢確認には答えていない。取得ツールの要約を通して読んだ。受賞歴（Lantern Award 等）は書かず。説明文・味わいはビール一覧に無いため taste は null。",
+  "updated": "2026-12-24"
+}

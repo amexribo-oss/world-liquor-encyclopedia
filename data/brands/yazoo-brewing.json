@@ -1,0 +1,133 @@
+{
+  "id": "yazoo-brewing",
+  "name": "ヤズー・ブルーイング",
+  "nameEn": "Yazoo Brewing Company",
+  "kana": "やずー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "テネシー州ナッシュビル",
+  "maker": "Yazoo Brewing Company",
+  "founded": {
+    "year": 2003,
+    "what": "公式サイトのトップページが「SINCE 2003」とする年（About ページは2003年10月の開業と記す）"
+  },
+  "summary": "テネシー州ナッシュビルのブルワリー。公式サイトは「A NASHVILLE ORIGINAL - SINCE 2003」と掲げ、サワー系ビールのシリーズ「Embrace The Funk」も手がける。",
+  "history": "公式サイトの About ページによると、2003年10月に歴史ある建物 Marathon Motor Works で開業し、2005年にボトル詰めを始め、2010年に The Gulch 地区へ移って40バレルの醸造設備を加えた。",
+  "production": "About ページによると、2012年夏から「Embrace The Funk」シリーズを展開し、野生酵母、酸を生む微生物、木製の樽を使ったサワー系やワイルド系のビールを手がけている。",
+  "taste": "公式サイトは Hefeweizen を、バナナのようなフルーティーな香りとほのかなクローブの香りがあり、酸味のある後味のビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ブラウンエール",
+      "product": "Dos Perros"
+    },
+    {
+      "key": "ibu",
+      "value": "11",
+      "product": "Dos Perros"
+    },
+    {
+      "key": "malt",
+      "value": "ドイツ産ミュンヘン麦芽、イングリッシュペールモルト、チョコレートモルト（フレークメイズを少量使用）",
+      "product": "Dos Perros"
+    },
+    {
+      "key": "hops",
+      "value": "パール、ザーツ",
+      "product": "Dos Perros"
+    },
+    {
+      "key": "style",
+      "value": "ヘフェヴァイツェン",
+      "product": "Hefeweizen"
+    },
+    {
+      "key": "ibu",
+      "value": "17",
+      "product": "Hefeweizen"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dos Perros",
+      "abv": "5.4%",
+      "note": "ブラウンエール"
+    },
+    {
+      "name": "Hefeweizen",
+      "abv": "5.4%",
+      "note": "バイエルン式のヘフェヴァイツェンと紹介されている"
+    },
+    {
+      "name": "Gerst Amber Ale",
+      "note": "ビール一覧ページに掲載"
+    },
+    {
+      "name": "Daddy-O Pilsner",
+      "note": "ビール一覧ページに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yazoo Brewing Company（トップページ）",
+      "publisher": "Yazoo Brewing Company 公式サイト",
+      "url": "http://www.yazoobrew.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Yazoo Brewing Company 公式サイト",
+      "url": "https://yazoobrew.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Yazoo Brewing Company 公式サイト",
+      "url": "https://yazoobrew.com/beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Dos Perros",
+      "publisher": "Yazoo Brewing Company 公式サイト",
+      "url": "https://yazoobrew.com/dos-perros",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Hefeweizen",
+      "publisher": "Yazoo Brewing Company 公式サイト",
+      "url": "https://yazoobrew.com/hefeweizen",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（取得ツール要約経由）。About ページには新キャンパス計画（2018年）等の古い記述があり、設備・所有の現況は書かず。「禁酒法以来初」「テネシー初」「受賞歴」は書かず。通年・限定の区別は個別ページに無いので書かず。サイダーの Painted Porch は載せず。",
+  "updated": "2026-12-24"
+}

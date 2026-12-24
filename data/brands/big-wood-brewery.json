@@ -1,0 +1,125 @@
+{
+  "id": "big-wood-brewery",
+  "name": "ビッグ・ウッド・ブルワリー",
+  "nameEn": "Big Wood Brewery",
+  "kana": "びっぐ うっど ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ミネソタ州ヴァドネイス・ハイツ",
+  "maker": "Big Wood Brewery",
+  "founded": {
+    "year": 2009,
+    "what": "公式サイトの About ページが、ブルワリーを設立したとする年"
+  },
+  "summary": "ミネソタ州ヴァドネイス・ハイツのブルワリー。公式サイトによると2009年に設立し、タップルームと屋外のパティオがある。",
+  "history": "公式サイトの About ページによると、2009年にブルワリーを設立した。所在地は Vadnais Heights の Centerville Rd. で、タップルームと屋外パティオを備えている。",
+  "production": "Our Beer ページは、メインのラインナップとは別にタップルーム向けの「Taproom Series」を載せ、Taproom Series の品には ABV と IBU も記している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "American Pale Ale",
+      "product": "Jack Savage"
+    },
+    {
+      "key": "style",
+      "value": "Hazy IPA",
+      "product": "Cabin Daze"
+    },
+    {
+      "key": "style",
+      "value": "Flavored Hefeweizen",
+      "product": "Blood Orange Hefeweizen"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Wicked Ex"
+    },
+    {
+      "key": "style",
+      "value": "Czech Pilsner",
+      "product": "Drevo"
+    },
+    {
+      "key": "ibu",
+      "value": "36",
+      "product": "Drevo"
+    },
+    {
+      "key": "style",
+      "value": "Saison",
+      "product": "Northern Belle"
+    },
+    {
+      "key": "ibu",
+      "value": "23",
+      "product": "Northern Belle"
+    }
+  ],
+  "products": [
+    {
+      "name": "Jack Savage",
+      "note": "American Pale Ale。Our Beer ページのメインのラインナップ（通年の欄）に掲載"
+    },
+    {
+      "name": "Cabin Daze",
+      "note": "Hazy IPA。メインのラインナップ（通年の欄）に掲載"
+    },
+    {
+      "name": "Blood Orange Hefeweizen",
+      "note": "Flavored Hefeweizen。メインのラインナップ（通年の欄）に掲載"
+    },
+    {
+      "name": "Wicked Ex",
+      "note": "IPA。メインのラインナップ（通年の欄）に掲載"
+    },
+    {
+      "name": "Drevo",
+      "abv": "5.2%",
+      "note": "Czech Pilsner。Taproom Series として掲載"
+    },
+    {
+      "name": "Northern Belle",
+      "abv": "5.4%",
+      "note": "Saison。Taproom Series として掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Big Wood Brewery（トップページ）",
+      "publisher": "Big Wood Brewery 公式サイト",
+      "url": "http://bigwoodbrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Big Wood Brewery 公式サイト",
+      "url": "https://bigwoodbrewery.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Big Wood Brewery 公式サイト",
+      "url": "https://bigwoodbrewery.com/our-beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（取得ツール要約経由）。トップページ・About のロゴ alt に「White Bear Lake, MN」とあるが住所は Vadnais Heights と記載。About の「最初の受賞歴のある〜」は書かず。限定版（Stormin' Da Castle 等）と季節限定は載せず。Taproom Series は「Randomly Year-Round」等の表記で通年か不明のため、商品の note は「Taproom Series として掲載」にとどめた。",
+  "updated": "2026-12-24"
+}

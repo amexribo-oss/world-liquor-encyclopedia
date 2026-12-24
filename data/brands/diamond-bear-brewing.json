@@ -1,0 +1,123 @@
+{
+  "id": "diamond-bear-brewing",
+  "name": "ダイアモンド・ベア・ブルーイング",
+  "nameEn": "Diamond Bear Brewery",
+  "kana": "だいあもんど べあ ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "アーカンソー州ノース・リトルロック",
+  "maker": "Diamond Bear Brewery",
+  "founded": {
+    "year": 2000,
+    "what": "公式サイトのトップページが「ESTABLISHED 2000」と掲げる年"
+  },
+  "summary": "アーカンソー州ノース・リトルロックのブルワリー。公式サイトは「ESTABLISHED 2000」と掲げ、地元で醸造すると説明している。",
+  "history": "公式サイトのトップページは「ESTABLISHED 2000」と掲げている。所在地はノース・リトルロックの N Broadway St で、ページに創業の経緯や創業者の説明はない。",
+  "production": "公式サイトのビール紹介ページによると、BLU Golden Lager は 2 row と Pilsen の麦芽を使い、Two Term Double IPA はドライホッピングを行っている。Victory Pale Ale は英国産と西海岸系のホップを合わせると説明している。",
+  "taste": "公式サイトは Pig Trail Porter を、濃い色でなめらかな口当たりのポーターとし、コーヒーとチョコレートの風味があると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー・ラガー（公式の分類）",
+      "product": "BLU Golden Lager"
+    },
+    {
+      "key": "malt",
+      "value": "2 row・Pilsen 麦芽",
+      "product": "BLU Golden Lager"
+    },
+    {
+      "key": "style",
+      "value": "イングリッシュ・スタイル・ペールエール",
+      "product": "Victory Pale Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "33",
+      "product": "Victory Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "ウエストコースト・スタイル IPA",
+      "product": "Presidential IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "57",
+      "product": "Presidential IPA"
+    },
+    {
+      "key": "style",
+      "value": "ダブル IPA（ドライホッピングを行う）",
+      "product": "Two Term Double IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "95",
+      "product": "Two Term Double IPA"
+    },
+    {
+      "key": "style",
+      "value": "ポーター",
+      "product": "Pig Trail Porter"
+    },
+    {
+      "key": "ibu",
+      "value": "36",
+      "product": "Pig Trail Porter"
+    }
+  ],
+  "products": [
+    {
+      "name": "BLU Golden Lager",
+      "abv": "4.2%",
+      "note": "公式の紹介ではピルスナー・ラガーで、ホップは控えめ"
+    },
+    {
+      "name": "Victory Pale Ale",
+      "abv": "6%",
+      "note": "イングリッシュ・スタイルのペールエール"
+    },
+    {
+      "name": "Presidential IPA",
+      "abv": "6.2%",
+      "note": "ウエストコースト・スタイルの IPA"
+    },
+    {
+      "name": "Pig Trail Porter",
+      "abv": "6%",
+      "note": "コーヒーとチョコレートの風味があると紹介されている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Diamond Bear Brewery（トップページ）",
+      "publisher": "Diamond Bear Brewery 公式サイト",
+      "url": "http://www.diamondbear.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Diamond Bear Brewery 公式サイト",
+      "url": "https://diamondbear.com/our-beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイトはトップページと Our Beers の2ページ。取得ツールの要約を通して読んだ。トップページの「Arkansas' oldest」等の自己評価、受賞等は書かず。季節限定（Irish Red Ale、Fest）とハードセルツァー・ルートビアは載せず。トップページの「副原料・化学物質・添加物を使わない」旨の記述は、ストロベリー等のフレーバー商品があり範囲が不明なので書かず。年齢確認は出ず本文取得可。",
+  "updated": "2026-12-24"
+}

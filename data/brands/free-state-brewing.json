@@ -1,0 +1,88 @@
+{
+  "id": "free-state-brewing",
+  "name": "フリー・ステート・ブルーイング",
+  "nameEn": "Free State Brewing Company",
+  "kana": "ふりー すてーと ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "カンザス州ローレンス",
+  "maker": "Free State Brewing Company",
+  "founded": {
+    "year": 1989,
+    "what": "公式サイトがカンザス州でブルワリーを開いたとする年"
+  },
+  "summary": "カンザス州ローレンスのブルワリー。公式サイトによると1989年に開業し、マサチューセッツ通り（Mass Street）の本拠の本拠を構えている。",
+  "history": "公式サイトの Our Story ページは1989年の開業を記し、その後 Mass Street の本拠（636 Massachusetts Street）で営業していると述べている。",
+  "production": "ビール一覧ページは「Flagship Beer」として Yakimaniac IPA、Ad Astra Amber Ale、Copperhead Pale Ale、Stormchaser IPA、Guavatas Sour、Free State Lager、Oatmeal Stout を挙げ、別に「Seasonal Brews」と「Limited Release」を載せている。",
+  "taste": "公式サイトは Ad Astra Amber Ale を、チョコレートとトーストした麦芽の風味があり、ハーブのようなホップがわずかに感じられるビールと説明している。",
+  "specs": [],
+  "products": [
+    {
+      "name": "Yakimaniac IPA",
+      "note": "ビール一覧ページで「Flagship Beer」に分類"
+    },
+    {
+      "name": "Ad Astra Amber Ale",
+      "note": "「Flagship Beer」に分類。公式の個別ページはチョコレートとトースト麦芽の風味と説明"
+    },
+    {
+      "name": "Copperhead Pale Ale",
+      "note": "「Flagship Beer」に分類"
+    },
+    {
+      "name": "Free State Lager",
+      "note": "「Flagship Beer」に分類"
+    },
+    {
+      "name": "Oatmeal Stout",
+      "note": "「Flagship Beer」に分類"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Free State Brewing Company（トップページ）",
+      "publisher": "Free State Brewing Company 公式サイト",
+      "url": "http://www.freestatebrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Free State Brewing Company 公式サイト",
+      "url": "https://www.freestatebrewing.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Free State Brewing Company 公式サイト",
+      "url": "https://www.freestatebrewing.com/beer/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Ad Astra Amber Ale",
+      "publisher": "Free State Brewing Company 公式サイト",
+      "url": "https://www.freestatebrewing.com/beer/ad-astra-ale/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（取得ツール要約経由）。ABV・スタイル・説明文は一覧に無いため products は名前のみ。トップページと Our Story にある「first legal brewery in Kansas」「Kansas 初のクラフトビール」等の自己評価は書かず。Flagship Beer の語は出典どおり使い、「通年」とは書かず。",
+  "updated": "2026-12-24"
+}

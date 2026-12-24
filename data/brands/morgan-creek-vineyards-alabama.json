@@ -1,0 +1,108 @@
+{
+  "id": "morgan-creek-vineyards-alabama",
+  "name": "モーガン・クリーク・ヴィンヤーズ・アンド・ワイナリー（アラバマ）",
+  "nameEn": "Morgan Creek Vineyards and Winery",
+  "kana": "もーがん くりーく ゔぃんやーず あらばま",
+  "type": "wine",
+  "country": "us",
+  "area": "アラバマ州ハーパーズビル",
+  "maker": "Morgan Creek Vineyards and Winery",
+  "summary": "アラバマ州ハーパーズビルのワイナリー。公式サイトによると、マスカディンと果実のワインを専門とし、セミスイートからやや甘口のワインを造っている。",
+  "history": "公式サイトの About ページによると、2000年にワイン造りを事業にする話が持ち上がり、2001年に約600ケース、2007年に約15,000ケースを生産した。2007年にはアラバマ州内の約400店舗で販売されたという。",
+  "production": "About ページによると、ハーパーズビルの農場で育てたマスカディンなどの果実を使う。シャルドネやカベルネなどの伝統的なワインとは競合せず、この地域ならではの製品に注力しているという。",
+  "taste": "公式サイトのワイン一覧は Noble を、ルビー色で果実の香りが強く、酸味も高い辛口のワインと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "マスカディン（Noble 種100%）",
+      "product": "Noble"
+    },
+    {
+      "key": "grapes",
+      "value": "マスカディン（Magnolia 種100%）",
+      "product": "Magnolia"
+    },
+    {
+      "key": "grapes",
+      "value": "マスカディン（Carlos 種）",
+      "product": "Carlos"
+    },
+    {
+      "key": "grapes",
+      "value": "マスカディン",
+      "product": "Cahaba White"
+    },
+    {
+      "key": "style",
+      "value": "辛口",
+      "product": "Noble"
+    },
+    {
+      "key": "style",
+      "value": "中甘口",
+      "product": "Magnolia"
+    },
+    {
+      "key": "style",
+      "value": "甘口",
+      "product": "Carlos"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cahaba White",
+      "note": "マスカディンの辛口。香りが華やかで爽やかと紹介されている"
+    },
+    {
+      "name": "Noble",
+      "note": "マスカディン（Noble 種100%）の辛口"
+    },
+    {
+      "name": "Magnolia",
+      "note": "マスカディン（Magnolia 種100%）の中甘口"
+    },
+    {
+      "name": "Carlos",
+      "note": "マスカディン（Carlos 種）の甘口"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Morgan Creek Vineyards（トップページ）",
+      "publisher": "Morgan Creek Vineyards and Winery 公式サイト",
+      "url": "http://www.morgancreekwinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Morgan Creek Vineyards and Winery 公式サイト",
+      "url": "https://www.morgancreekwinery.com/?page_id=10",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Morgan Creek Vineyards and Winery 公式サイト",
+      "url": "https://www.morgancreekwinery.com/?page_id=15",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（取得ツール要約経由）。創業の年は本文に明記が無いため founded は null（2000年は事業化の話が出た年）。ABV はワイン一覧に無いため載せず。Peach は年1回の限定とあるので載せず。同名のミネソタ州 Morgan Creek Vineyards とは別（ID に alabama を付与）。家族関係の記述は書かず。ワイン一覧の Sweet Apple の説明文は Carlos とほぼ同じ文なので使わず。",
+  "updated": "2026-12-24"
+}

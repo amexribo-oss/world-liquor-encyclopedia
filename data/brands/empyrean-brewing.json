@@ -1,0 +1,107 @@
+{
+  "id": "empyrean-brewing",
+  "name": "エンピリアン・ブルーイング",
+  "nameEn": "Empyrean Brewing Co.",
+  "kana": "えんぴりあん ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ネブラスカ州リンカーン",
+  "maker": "Empyrean Brewing Co.",
+  "founded": {
+    "year": 1997,
+    "what": "公式サイトの歴史ページが、Empyrean Brewing Co. として独立した会社になったとする年（1991年に Lazlo's Brewery & Grill が開店）"
+  },
+  "summary": "ネブラスカ州リンカーンのブルワリー。公式サイトによると、1991年開店の Lazlo's Brewery & Grill が始まりで、1997年に Empyrean Brewing Co. として独立した会社になった。",
+  "history": "公式サイトの歴史ページによると、1991年3月20日にリンカーンで Lazlo's Brewery & Grill（710 P St.）が開店し、1997年に Empyrean Brewing Co. として独立した会社になった。2001年に新しい醸造所が稼働し、2002年には隣に FireWorks Restaurant が開店した。",
+  "production": "The Process ページによると、ツーロー麦芽をサイロから送り、粉砕時に他の特殊麦芽を配合して色と風味を出す。主発酵は5〜7日、発酵を止めたあとの熟成に5〜7日かかり、エールは通常約2週間、ラガーは最長8週間という。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ツーロー麦芽（粉砕時に他の特殊麦芽を配合）"
+    },
+    {
+      "key": "fermentation",
+      "value": "主発酵5〜7日のあと熟成5〜7日。エールは通常約2週間、ラガー（オクトーバーフェストなど）は最長8週間"
+    },
+    {
+      "key": "style",
+      "value": "Scottish-Style Ale",
+      "product": "Burning Skye"
+    },
+    {
+      "key": "style",
+      "value": "Extra Special Bitter",
+      "product": "Luna Sea ESB"
+    },
+    {
+      "key": "style",
+      "value": "Oatmeal Stout",
+      "product": "Collapsar"
+    },
+    {
+      "key": "style",
+      "value": "Hazy IPA",
+      "product": "Golden Cypher"
+    }
+  ],
+  "products": [
+    {
+      "name": "Chaco Canyon Gold",
+      "note": "ビール一覧ページの「Core Legends」（公式が通年とする区分）に掲載。スタイルは Ale"
+    },
+    {
+      "name": "Burning Skye",
+      "note": "「Core Legends」に掲載。Scottish-Style Ale"
+    },
+    {
+      "name": "Luna Sea ESB",
+      "note": "「Core Legends」に掲載。Extra Special Bitter"
+    },
+    {
+      "name": "Collapsar",
+      "note": "「Core Legends」に掲載。Oatmeal Stout"
+    },
+    {
+      "name": "Golden Cypher",
+      "note": "「Core Legends」に掲載。Hazy IPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Empyrean Brewing Co. 公式サイト",
+      "url": "https://empyreanbrewingco.com/history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Empyrean Brewing Co. 公式サイト",
+      "url": "https://empyreanbrewingco.com/beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "The Process",
+      "publisher": "Empyrean Brewing Co. 公式サイト",
+      "url": "https://empyreanbrewingco.com/the-process/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（取得ツール要約経由）。歴史ページの「ネブラスカ初のブルーパブ」「初の瓶詰め」「最大」「最も古い独立系」「銀メダル」等は書かず。ABV・IBU はビール一覧に無いため載せず。季節限定・数量限定・サワーの各ラインは載せず。商品名の ® は省いた。",
+  "updated": "2026-12-24"
+}

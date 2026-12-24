@@ -1,0 +1,101 @@
+{
+  "id": "nola-brewing",
+  "name": "ノーラ・ブルーイング",
+  "nameEn": "NOLA Brewing",
+  "kana": "のーら ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ルイジアナ州ニューオーリンズ",
+  "maker": "NOLA Brewing",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトのトップページが示す創業年"
+  },
+  "summary": "ルイジアナ州ニューオーリンズのブルワリー。公式サイトによると2008年創業で、醸造所併設のタップルームを持ち、バレル熟成のサワーを集めた「Funk Series」がある。",
+  "history": "公式サイトのトップページによると、2008年創業。2020年のパンデミック中に「NOLA Pizza Project」を始めてニューヨーク式ピザを出し、2023年にはバーを拡張してカクテル、スピリッツ、ワインのリストを加えた。",
+  "production": "ビール紹介ページは、LA Lager、NOLA Blonde、Juice Canoe、Hopitoulas、Irish Channel Stout を「Year-Round Core Beers」とし、季節限定のビールとサワービールのシリーズ（NOLA Funk Series）を別に載せている。Desire はシャルドネ樽、Piety は赤ワイン樽での熟成と書かれている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "American Lager",
+      "product": "LA Lager"
+    },
+    {
+      "key": "style",
+      "value": "Blonde Ale",
+      "product": "NOLA Blonde"
+    },
+    {
+      "key": "style",
+      "value": "India Pale Ale",
+      "product": "Hopitoulas"
+    },
+    {
+      "key": "style",
+      "value": "American Stout",
+      "product": "Irish Channel Stout"
+    },
+    {
+      "key": "cask",
+      "value": "シャルドネ樽で熟成",
+      "product": "Desire"
+    },
+    {
+      "key": "cask",
+      "value": "赤ワイン樽で熟成",
+      "product": "Piety"
+    }
+  ],
+  "products": [
+    {
+      "name": "LA Lager",
+      "abv": "4.2%",
+      "note": "「Year-Round Core」に分類。スタイルは American Lager"
+    },
+    {
+      "name": "NOLA Blonde",
+      "abv": "5.0%",
+      "note": "「Year-Round Core」に分類。スタイルは Blonde Ale"
+    },
+    {
+      "name": "Hopitoulas",
+      "abv": "6.5%",
+      "note": "「Year-Round Core」に分類。スタイルは India Pale Ale"
+    },
+    {
+      "name": "Irish Channel Stout",
+      "abv": "6.8%",
+      "note": "「Year-Round Core」に分類。スタイルは American Stout"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NOLA Brewing（トップページ）",
+      "publisher": "NOLA Brewing 公式サイト",
+      "url": "http://www.nolabrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "NOLA Brewing 公式サイト",
+      "url": "http://www.nolabrewing.com/new-orleans-irish-channel-nola-brewing-our-beers",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（取得ツール要約経由）。トップページの住所表記（3033 Tchoupitoulas）と注文リンクの表記（3001）が食い違うため、番地は書かず。「OG of New Orleans craft beer」「Louisiana's only」等の自己評価は書かず。季節限定とサワーの個別 ABV は載せず。",
+  "updated": "2026-12-24"
+}

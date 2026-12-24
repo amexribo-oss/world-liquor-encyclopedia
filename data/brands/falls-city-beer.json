@@ -1,0 +1,107 @@
+{
+  "id": "falls-city-beer",
+  "name": "フォールズ・シティ・ビア",
+  "nameEn": "Falls City Beer",
+  "kana": "ふぉーるず してぃ びあ",
+  "type": "beer",
+  "country": "us",
+  "area": "ケンタッキー州ルイビル",
+  "maker": "Falls City Beer",
+  "summary": "ケンタッキー州ルイビルのブルワリー。公式サイトは「LOUISVILLE'S BEER SINCE 1905」と掲げ、タップルームで地元醸造のクラフトビールを出している。",
+  "history": "公式サイトのトップページは「LOUISVILLE'S BEER SINCE 1905」と掲げ、所在地は East Liberty Street とされる。About ページにも沿革の具体的な年や経緯は書かれていない。",
+  "production": "トップページは、伝統的なスタイルに独自の風味や伝統的でない材料を加え、バランスのよい飲みやすいビールを造ると説明している。ビール一覧ページは「Core Beers」と「Rotating Seasonals」を分けて載せている。",
+  "taste": "公式サイトは Kentucky Common を、ライ麦によるスパイシーさとコーンによるドライな甘みがあると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Pilsner"
+    },
+    {
+      "key": "style",
+      "value": "イングリッシュ・スタイルのペールエール",
+      "product": "Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "ウエストコースト・スタイルの IPA",
+      "product": "Hipster Repellant"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦とオーツ麦のみで造る",
+      "product": "Hazy Hipster"
+    },
+    {
+      "key": "ingredients",
+      "value": "ライ麦、コーン",
+      "product": "Kentucky Common"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pilsner",
+      "abv": "4.5%",
+      "note": "ビール一覧ページの「Core Beers」に掲載"
+    },
+    {
+      "name": "Pale Ale",
+      "abv": "5.0%",
+      "note": "「Core Beers」に掲載。イングリッシュ・スタイル"
+    },
+    {
+      "name": "Hipster Repellant",
+      "abv": "7.0%",
+      "note": "「Core Beers」に掲載。ウエストコースト・スタイルの IPA"
+    },
+    {
+      "name": "Hazy Hipster",
+      "abv": "6.2%",
+      "note": "「Core Beers」に掲載。ニューイングランド系の IPA"
+    },
+    {
+      "name": "Kentucky Common",
+      "abv": "4.5%",
+      "note": "「Core Beers」に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Falls City Beer（トップページ）",
+      "publisher": "Falls City Beer 公式サイト",
+      "url": "http://www.fallscitybeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Falls City Beer 公式サイト",
+      "url": "https://fallscitybeer.com/louisville-nulu-falls-city-beer-about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Falls City Beer 公式サイト",
+      "url": "https://fallscitybeer.com/louisville-nulu-falls-city-beer-drink-menu",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（取得ツール要約経由）。「SINCE 1905」は標語なので founded は null（創業・再開の経緯は公式サイトに無い）。「Louisville's original brewery」「看板の人気銘柄」は書かず。コラボ（PARLOUR 等）・Rotating Seasonals は載せず。「通年」とは書かず出典の見出し「Core Beers」にとどめた。",
+  "updated": "2026-12-24"
+}

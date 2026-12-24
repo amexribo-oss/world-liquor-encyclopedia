@@ -1,0 +1,133 @@
+{
+  "id": "south-shore-brewery",
+  "name": "サウスショア・ブルワリー",
+  "nameEn": "South Shore Brewery",
+  "kana": "さうすしょあ ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ウィスコンシン州アシュランド",
+  "maker": "South Shore Brewery",
+  "founded": {
+    "year": 1995,
+    "what": "公式サイトの Culture ページが創業の年として記す年（「Doing it since 1995.」）"
+  },
+  "summary": "ウィスコンシン州アシュランドとワシュバーンのブルワリー。公式サイトによると、スペリオル湖の南岸で醸造し、ビールは12オンスのアルミ缶で売っている。",
+  "history": "公式サイトの Culture ページによると、スペリオル湖の南岸にある独立系のクラフトビール醸造所で、創業は1995年。ウィスコンシン醸造者ギルド、ブルワーズ・アソシエーション、ウィスコンシン・ホップ＆大麦協同組合の会員とも記している。",
+  "production": "Culture ページは「Lake Superior water.」と「Local farms, better ingredients.」を掲げる。アシュランドのパイロット醸造所（本社）とワシュバーンの生産醸造所・タップハウスの2か所で醸造しているという。",
+  "taste": "公式サイトは Nut Brown Ale を、ナッツのような風味が特徴の、飲みやすく分かち合いやすいビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ブラウンエール",
+      "product": "Nut Brown Ale"
+    },
+    {
+      "key": "malt",
+      "value": "香りのよい麦芽、キャラメルモルト",
+      "product": "Nut Brown Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "16.4",
+      "product": "Nut Brown Ale"
+    },
+    {
+      "key": "style",
+      "value": "スタウト",
+      "product": "Rhoades' Scholar Stout"
+    },
+    {
+      "key": "malt",
+      "value": "ロースト大麦、チョコレートモルト、クリスタルモルト",
+      "product": "Rhoades' Scholar Stout"
+    },
+    {
+      "key": "ibu",
+      "value": "35.5",
+      "product": "Rhoades' Scholar Stout"
+    },
+    {
+      "key": "hops",
+      "value": "Azacca",
+      "product": "Island Hopper IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "46",
+      "product": "Island Hopper IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Nut Brown Ale",
+      "abv": "5.8%",
+      "note": "Core Beers のページに掲載"
+    },
+    {
+      "name": "Rhoades' Scholar Stout",
+      "abv": "6.3%",
+      "note": "Core Beers のページに掲載"
+    },
+    {
+      "name": "Northern Lights Ale",
+      "abv": "5.3%",
+      "note": "Core Beers のページに掲載。ハーブを使ったクリームエール"
+    },
+    {
+      "name": "Cloud Machine Hazy IPA",
+      "abv": "6.0%",
+      "note": "Core Beers のページに掲載"
+    },
+    {
+      "name": "Island Hopper IPA",
+      "abv": "6.6%",
+      "note": "Core Beers のページに掲載"
+    },
+    {
+      "name": "Apostle Punch Juicy Pale Ale",
+      "abv": "5.0%",
+      "note": "Core Beers のページに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "South Shore Brewery（トップページ）",
+      "publisher": "South Shore Brewery 公式サイト",
+      "url": "http://southshorebrewery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Culture",
+      "publisher": "South Shore Brewery 公式サイト",
+      "url": "http://southshorebrewery.com/culture.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Core Beers",
+      "publisher": "South Shore Brewery 公式サイト",
+      "url": "http://southshorebrewery.com/core-beers.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.ibu",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（取得ツール要約経由）。トップページの「世界で最も澄んだ淡水」等の表現、受賞歴は書かず。トップページは Northern Lights Cream Ale と表記、Core Beers ページは Northern Lights Ale のため後者を採用。Specialty Beers は載せず。",
+  "updated": "2026-12-24"
+}

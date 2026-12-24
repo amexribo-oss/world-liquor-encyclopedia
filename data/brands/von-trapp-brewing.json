@@ -1,0 +1,108 @@
+{
+  "id": "von-trapp-brewing",
+  "name": "フォン・トラップ・ブルーイング",
+  "nameEn": "von Trapp Brewing",
+  "kana": "ふぉん とらっぷ ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "バーモント州ストウ",
+  "maker": "von Trapp Brewing",
+  "founded": {
+    "year": 2010,
+    "what": "公式サイトの About ページが醸造所の始まりとする年"
+  },
+  "summary": "バーモント州ストウのブルワリー。公式サイトは自社のビールを「Vermont-Made, Austrian-Style Lagers」と紹介している。",
+  "history": "公式サイトの About ページによると、2010年に Johannes von Trapp が始め、当初は von Trapp Family Lodge & Resort のベーカリー「Kaffeehaus」の地下にあった。その後、30,000平方フィートの新しい醸造所に移った。",
+  "production": "About ページは、Rolec Brew House を備え、年間最大36,000バレルの生産能力があると記している。ビール紹介ページによると、Kölsch Blonde Ale はケルンの酵母を使い低温で発酵させ、Light Lager はピルスナー麦芽とフレーク米を使う。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Vienna Austrian Style Lager",
+      "product": "Vienna Austrian Style Lager"
+    },
+    {
+      "key": "style",
+      "value": "Kölsch Blonde Ale",
+      "product": "Kölsch Blonde Ale"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツ",
+      "product": "Pilsner"
+    },
+    {
+      "key": "hops",
+      "value": "ペルレ、テットナン",
+      "product": "Helles Golden Lager"
+    },
+    {
+      "key": "yeast",
+      "value": "ケルン産の酵母（低温で発酵）",
+      "product": "Kölsch Blonde Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pilsner",
+      "abv": "5.4%",
+      "note": "ビール紹介ページの掲載品。ザーツホップを使う"
+    },
+    {
+      "name": "Helles Golden Lager",
+      "abv": "4.9%",
+      "note": "ページは醸造所の原点となったビールと紹介"
+    },
+    {
+      "name": "Vienna Austrian Style Lager",
+      "abv": "5.2%"
+    },
+    {
+      "name": "Dunkel Dark Lager",
+      "abv": "5.7%"
+    },
+    {
+      "name": "Kölsch Blonde Ale",
+      "abv": "5.0%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "von Trapp Brewing（トップページ）",
+      "publisher": "von Trapp Brewing 公式サイト",
+      "url": "https://www.vontrappbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About Our Stowe VT Brewery",
+      "publisher": "von Trapp Brewing 公式サイト",
+      "url": "https://www.vontrappbrewing.com/about-our-stowe-vt-brewery.htm",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "von Trapp Brewing 公式サイト",
+      "url": "https://www.vontrappbrewing.com/von-trapp-lagers-and-beers.htm",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（取得ツール要約経由）。ビールページには通年・限定の区別が無く、Winter Lager・コラボ・Variety Pack は載せず。Great American Beer Festival の受賞、サウンド・オブ・ミュージックに関する記述は書かず。創業者一族の家族関係は書かず。",
+  "updated": "2026-12-24"
+}

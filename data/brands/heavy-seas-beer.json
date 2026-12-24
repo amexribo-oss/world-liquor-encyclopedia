@@ -1,0 +1,132 @@
+{
+  "id": "heavy-seas-beer",
+  "name": "ヘヴィ・シーズ・ビア",
+  "nameEn": "Heavy Seas Beer",
+  "kana": "へゔぃ しーず びあ",
+  "type": "beer",
+  "country": "us",
+  "area": "メリーランド州ハレソープ",
+  "maker": "Heavy Seas Beer",
+  "founded": {
+    "year": 1995,
+    "what": "公式サイトが Clipper City Brewing Company の開業とする年（2010年に Heavy Seas Beer へ社名変更）"
+  },
+  "summary": "メリーランド州ハレソープのブルワリー。公式サイトによると1995年に Clipper City Brewing Company として開業し、2010年に社名を Heavy Seas Beer に変えた。",
+  "history": "公式サイトの Our Story ページによると、1995年に Clipper City Brewing Company がハレソープで開業した。2003年に高アルコール度数の「Heavy Seas」シリーズを始め、2005年に Loose Cannon IPA が登場し、2010年に社名を Heavy Seas Beer にした。",
+  "production": "Our Story ページの設備欄には、2014年の項目に60 BBLの醸造設備と250 BPMのボトリングライン、2018年の項目に小ロット・実験的な醸造やタップルーム限定ビール用の15 BBLの醸造設備と毎分100缶の缶詰ラインが挙げられている。",
+  "taste": "公式サイトは Loose Cannon IPA を、グレープフルーツ、ハーブ、松、トロピカルフルーツの風味があり、麦芽のほのかな甘みが苦味を抑える IPA と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "American IPA",
+      "product": "Loose Cannon"
+    },
+    {
+      "key": "hops",
+      "value": "Warrior、Simcoe、Centennial、Cascade、Citra",
+      "product": "Loose Cannon"
+    },
+    {
+      "key": "malt",
+      "value": "2-Row、Munich、Caramalt",
+      "product": "Loose Cannon"
+    },
+    {
+      "key": "style",
+      "value": "ブロンドエール",
+      "product": "BO*dacious Blonde"
+    },
+    {
+      "key": "hops",
+      "value": "Hallertau Tradition、Saaz",
+      "product": "BO*dacious Blonde"
+    },
+    {
+      "key": "malt",
+      "value": "Pilsen、Vienna、Munich",
+      "product": "BO*dacious Blonde"
+    }
+  ],
+  "products": [
+    {
+      "name": "Loose Cannon",
+      "abv": "7.25%",
+      "note": "American IPA。ビール一覧ページの「Available YEAR ROUND」に掲載"
+    },
+    {
+      "name": "BO*dacious Blonde",
+      "abv": "4.5%",
+      "note": "ブロンドエール。「Available YEAR ROUND」に掲載"
+    },
+    {
+      "name": "Hazy Cannon",
+      "note": "「Available YEAR ROUND」に掲載"
+    },
+    {
+      "name": "Double Cannon",
+      "note": "「Available YEAR ROUND」に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Heavy Seas Beer（トップページ）",
+      "publisher": "Heavy Seas Beer 公式サイト",
+      "url": "http://www.hsbeer.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Heavy Seas Beer 公式サイト",
+      "url": "http://www.hsbeer.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Core Brews",
+      "publisher": "Heavy Seas Beer 公式サイト",
+      "url": "http://www.hsbeer.com/core-brews",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Loose Cannon IPA",
+      "publisher": "Heavy Seas Beer 公式サイト",
+      "url": "http://www.hsbeer.com/loose-cannon",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "BO*dacious Blonde",
+      "publisher": "Heavy Seas Beer 公式サイト",
+      "url": "http://www.hsbeer.com/bodacious-blonde",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（取得ツール要約経由）。bodacious-blonde のページは公式サイト内の URL を試して取得できた。「メリーランド最大級で最初期」「州初」「ブルワリー・オブ・ザ・イヤー」「受賞」等は書かず。創業者名・買収（Oxford Brewing 1999年）は所有変化の主語が曖昧なので owners に入れず。",
+  "updated": "2026-12-24"
+}
