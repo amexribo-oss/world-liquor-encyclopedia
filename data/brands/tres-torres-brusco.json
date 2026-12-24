@@ -1,0 +1,98 @@
+{
+  "id": "tres-torres-brusco",
+  "name": "トレス・トーレス",
+  "nameEn": "Tres Torres (Fábrica de Licores Virgilio Brusco e Hijos)",
+  "kana": "とれす とーれす",
+  "type": "liqueur",
+  "country": "cl",
+  "area": "バルパライソ",
+  "maker": "Fábrica de Licores Virgilio Brusco e Hijos",
+  "summary": "チリ・バルパライソのリキュール工場。公式サイトによると、ハーブ・根・花・樹皮を使ったリキュールやビターなどを造り、Tres Torres と Águila の2つの銘柄がある。",
+  "history": "公式サイトによると、ジェノヴァから来たビルヒリオ・ブルスコ・カスタニーニョがバルパライソに蒸溜所を設け、ヨーロッパの伝統に沿ったリキュールを造り始めた。1918年に建物を建て、今もそこに工場と古いレシピがあり、現在は3代目と4代目が運営していると記す。",
+  "production": "公式サイトによると、ハーブ、根、花、樹皮を選び、成分や風味ごとの抽出方法で処理したのち、混合、デカンテーション、清澄を行う。リキュールは主にハーブの浸漬（マセレーション）に基づき、手づくりを基本としつつ、一部の工程は時間短縮のために技術を使う。",
+  "taste": "公式サイトの商品ページは、Bitter Araucano を24種のハーブから成る苦味のあるリキュールで、色は濃い茶色と説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "24種のハーブ",
+      "product": "Bitter Araucano"
+    },
+    {
+      "key": "botanicals",
+      "value": "15種のハーブのマセレーション。レモンの皮が主な材料",
+      "product": "Licor Bruja"
+    },
+    {
+      "key": "cask",
+      "value": "樽で保管してから瓶詰め（甘口のヘーゼルナッツのリキュール）",
+      "product": "Licor de Avellana"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bitter Araucano",
+      "note": "公式サイトは24種のハーブから成る苦味のあるリキュールと説明"
+    },
+    {
+      "name": "Licor Bruja",
+      "note": "公式サイトは15種のハーブのマセレーションで、レモンの皮が主な材料、色は濃い黄色と説明"
+    },
+    {
+      "name": "Licor de Avellana",
+      "note": "公式サイトは甘口のヘーゼルナッツのリキュールで、樽で保管してから瓶詰めすると説明。商品ページに「28°」の表示がある"
+    },
+    {
+      "name": "Licor Anis Águila",
+      "note": "公式サイトはアニスのリキュールで味が強いと説明。商品ページに「34°」の表示がある"
+    },
+    {
+      "name": "Fernet Águila",
+      "note": "公式サイトは植物と根を選んで造る食後酒（amargo digestivo）と説明"
+    },
+    {
+      "name": "Amargo Aromático Águila",
+      "note": "公式サイトはカクテルや食前酒の香りづけ用のビターと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tres Torres（トップページ）",
+      "publisher": "Fábrica de Licores Virgilio Brusco e Hijos 公式サイト",
+      "url": "https://trestorres.cl/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Nosotros",
+      "publisher": "Fábrica de Licores Virgilio Brusco e Hijos 公式サイト",
+      "url": "https://trestorres.cl/nosotros/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Productos",
+      "publisher": "Fábrica de Licores Virgilio Brusco e Hijos 公式サイト",
+      "url": "https://trestorres.cl/productos/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.botanicals",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年はNosotrosで『1906年に創業』、ニュース記事では『1907年に蒸溜所を設置』と食い違うため founded は null。度数は『28°』『34°』の表示のみで単位が%と確認できず abv にしていない。商品数・受賞（Concours Mondial 2017 等）・『最も古い工場の一つ』は書かず。年齢確認は無し。",
+  "updated": "2026-12-24"
+}

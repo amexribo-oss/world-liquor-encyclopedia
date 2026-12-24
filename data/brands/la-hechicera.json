@@ -1,0 +1,81 @@
+{
+  "id": "la-hechicera",
+  "name": "ラ・エチセラ",
+  "nameEn": "La Hechicera",
+  "kana": "らえちせら",
+  "type": "rum",
+  "country": "co",
+  "summary": "コロンビアのラム。公式サイトによると、家族経営のラム会社で、3世代の経験がある。",
+  "history": "公式サイトは、ブランド名をスペイン語で「魅惑する女性（enchantress）」を意味すると説明し、コロンビアの自然への深い敬意から生まれたブランドだと述べている。創業年は記されていない。",
+  "production": "公式サイトによると、使用済みのバーボン樽で熟成し、「樽から瓶まで、間に何も加えない」と掲げる。Muscat Experimentは、ムスカットワインを入れていた白オーク樽16本で熟成したと説明している。",
+  "taste": "公式サイトは、Reserva Familiar を、トフィーとオレンジの皮の香り、タバコとローストコーヒーの味わいで、ドライで個性的、なめらかと説明している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "使用済みのバーボン樽"
+    },
+    {
+      "key": "cask",
+      "value": "ムスカットワインを入れていた白オーク樽16本",
+      "product": "The Muscat Experiment（Serie Experimental No. 1）"
+    },
+    {
+      "key": "ingredients",
+      "value": "天日干しのバナナを熟成ラムに浸す",
+      "product": "The Banana Experiment（Serie Experimental No. 2）"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Hechicera Reserva Familiar",
+      "note": "公式サイトは熟成したラムと説明"
+    },
+    {
+      "name": "The Muscat Experiment（Serie Experimental No. 1）",
+      "cask": "ムスカットワインを入れていた白オーク樽",
+      "note": "公式サイトのExperimentalシリーズ"
+    },
+    {
+      "name": "The Banana Experiment（Serie Experimental No. 2）",
+      "note": "公式サイトは、天日干しのバナナを熟成ラムに浸したと説明。Experimentalシリーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "La Hechicera（トップページ）",
+      "publisher": "La Hechicera 公式サイト",
+      "url": "https://www.lahechicera.co/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Discover our rums",
+      "publisher": "La Hechicera 公式サイト",
+      "url": "https://www.lahechicera.co/discover-our-rums/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Colombia",
+      "publisher": "La Hechicera 公式サイト",
+      "url": "https://www.lahechicera.co/colombia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認（YES, ENTER）が出たが押さず、本文は取得できた。会社名・創業年・所在地・度数・熟成年数は出典に無く area/maker/founded/abv は null。『コロンビア唯一の家族経営ラム』『最多受賞』の主張は書かず。Muscat Experiment が Barranquilla で熟成された旨は製品別の記載のため area にしていない。",
+  "updated": "2026-12-24"
+}
