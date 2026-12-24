@@ -1,0 +1,74 @@
+{
+  "id": "ty-madoc-cider-farm",
+  "name": "ティ・マドック・サイダー・ファーム",
+  "nameEn": "Ty Madoc Cider Farm",
+  "kana": "てぃ まどっく さいだー ふぁーむ",
+  "type": "cider",
+  "country": "gb",
+  "area": "ブレコン・ビーコンズ（バンナウ・ブリケイニオグ）、ブレコン近郊メルシル・キノグ（ティ・マドック農場）",
+  "maker": "Ty Madoc Farm Ltd",
+  "founded": {
+    "year": 2018,
+    "what": "最初の果樹園を植える"
+  },
+  "summary": "ブレコン・ビーコンズを拠点とする小規模な家族経営のサイダー農場。公式サイトによると、自家の果樹園のリンゴと洋ナシでサイダーやペリーを造る。",
+  "history": "公式サイトによると、2018年に最初の果樹園を植え、2021年に最初のサイダーを仕込んだ。2022年に以前ブルマーズの果樹園だった畑の管理を任され、2024年に搾汁小屋を建て替えて、ヘイ＝オン＝ワイに直営店ザ・ウォブリー・アウルを開いた。",
+  "production": "公式サイトによると、サイダー造りは圧搾・発酵・瓶詰めまでを農場で行う。初期は90リットルのハイドロプレス（圧搾機）で仕込んだとされる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "農場の果樹園で育てたリンゴと洋ナシ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Wobbly Owl Cider"
+    },
+    {
+      "name": "Silly Goose Cider"
+    },
+    {
+      "name": "Long Eared Clive Cider"
+    },
+    {
+      "name": "Tipsy Tawny Cider"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ty Madoc Cider Farm（トップページ）",
+      "publisher": "Ty Madoc Cider Farm 公式サイト",
+      "url": "https://www.tymadoccider.co.uk/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Ty Madoc Cider Farm 公式サイト",
+      "url": "https://www.tymadoccider.co.uk/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Drinks",
+      "publisher": "Ty Madoc Cider Farm 公式サイト",
+      "url": "https://www.tymadoccider.co.uk/category/drinks",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式は創業年を書いておらず、founded は『最初の果樹園を植えた2018年』。ABV・品種は出典に無し。『New!』『Back soon!』の商品（Rosie、Quincey、Owlfred the Great、Seriously Silly Goose、Peregrine Perry）とジン・ラムは products に載せず。",
+  "updated": "2026-12-25"
+}

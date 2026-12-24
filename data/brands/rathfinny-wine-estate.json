@@ -1,0 +1,94 @@
+{
+  "id": "rathfinny-wine-estate",
+  "name": "ラスフィニー・ワイン・エステート",
+  "nameEn": "Rathfinny Wine Estate",
+  "kana": "らすふぃにー わいん えすてーと",
+  "type": "wine",
+  "country": "gb",
+  "area": "イングランド、イースト・サセックス（アルフリストン、サウス・ダウンズ）",
+  "founded": {
+    "year": 2010,
+    "what": "マークとサラ・ドライバーがワイン・エステートを設立（established）"
+  },
+  "summary": "イースト・サセックス州アルフリストンにあるワイン・エステート。公式サイトによると、サウス・ダウンズの南向きの斜面で、伝統方式のスパークリングワインを造る。",
+  "history": "公式サイトの沿革によると、2010年にマークとサラ・ドライバーが稼働中の畑作農場にワイン・エステートを設立した。2012年に最初の50エーカーを植え、2014年に最初の収穫、2018年に最初のSussex Sparklingを発売した。",
+  "production": "公式サイトによると、ブドウは手摘みして全房のまま圧搾し、二次発酵は瓶内で行う。ワインは澱とともに最低36か月熟成させ、ドザージュは低めという。樽での発酵・熟成は「on occasion」（ときどき）としている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、シャルドネ、ピノ・ムニエ、少量のピノ・グリ"
+    },
+    {
+      "key": "age",
+      "value": "澱とともに最低36か月"
+    },
+    {
+      "key": "fermentation",
+      "value": "二次発酵は瓶内。マロラクティック発酵は冬に行う"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rathfinny Classic Cuvée",
+      "note": "ヴィンテージ表記あり。商品ページには2020年産が載っていた"
+    },
+    {
+      "name": "Rathfinny Blanc de Noirs",
+      "note": "ヴィンテージ表記あり。商品ページには2020年産が載っていた"
+    },
+    {
+      "name": "Rathfinny Blanc de Blancs",
+      "note": "ヴィンテージ表記あり。商品ページには2019年産が載っていた"
+    },
+    {
+      "name": "Rathfinny Rosé",
+      "note": "ヴィンテージ表記あり。商品ページには2019年産が載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rathfinny Wine Estate（トップページ）",
+      "publisher": "Rathfinny Wine Estate 公式サイト",
+      "url": "https://rathfinnyestate.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Rathfinny Wine Estate 公式サイト",
+      "url": "https://rathfinnyestate.com/about/our-story/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Rathfinny Wine Estate 公式サイト",
+      "url": "https://rathfinnyestate.com/about/winemaking/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.age",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Sussex Sparkling",
+      "publisher": "Rathfinny Wine Estate 公式サイト",
+      "url": "https://rathfinnyestate.com/wines/sussex-sparkling/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "会社名が出典に無いため maker は null。B Corp、1エーカー数などは載せず。ABVは出典に無し。商品はすべてヴィンテージ表記つきのため、名前は種類名のみとし年は note に。マグナム・ケース・Cradle Valley・Seven Sisters Spirits は載せず。",
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "glayva",
+  "name": "グレイヴァ",
+  "nameEn": "Glayva",
+  "kana": "ぐれいゔぁ",
+  "type": "liqueur",
+  "country": "gb",
+  "area": "スコットランド、エディンバラのリース",
+  "founded": {
+    "year": 1947,
+    "what": "リースで考案された（invented）"
+  },
+  "summary": "スコッチウイスキーにタンジェリン、スパイス、ハチミツを合わせたリキュール。公式サイトによると、1947年にエディンバラのリースで考案された。",
+  "history": "公式サイトによると、1947年にリースのワインとウイスキーの商人ロナルド・モリソンが考案した。名前は、最初に味見した倉庫番のヘクターが漏らしたゲール語の「Glè mhath」（とても良い）に由来するという。のちにホワイト＆マッカイに買われ、さらにホワイト＆マッカイとともにエンペラドールに買収されたと説明している。",
+  "production": "公式サイトのFAQは、スコッチウイスキー、タンジェリン、エキゾチックなスパイス、ハチミツのブレンドと説明している。About ページによると、レシピは考案時から変わっていないという。",
+  "taste": "公式サイトは、タンジェリンとハチミツ、シナモンなどのスパイスの風味を持つリキュールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "スコッチウイスキー、タンジェリン、スパイス、ハチミツ（公式FAQの説明）"
+    },
+    {
+      "key": "owner",
+      "value": "エンペラドール（ホワイト＆マッカイの買収を通じて。公式サイトの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Glayva",
+      "note": "公式サイトは「tangerine and honey spiced whisky liqueur」と紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glayva（トップページ）",
+      "publisher": "Glayva 公式サイト",
+      "url": "https://www.glayva.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Glayva 公式サイト",
+      "url": "https://www.glayva.com/about-us/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.owner",
+        "spec.ingredients",
+        "taste"
+      ]
+    },
+    {
+      "title": "FAQs",
+      "publisher": "Glayva 公式サイト",
+      "url": "https://www.glayva.com/faqs/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "ABVは公式ページに無く null。製造会社名も無く maker は null。『record 15 awards』『most glorious liqueur』は不使用。2022年の新ボトルは載せず。",
+  "updated": "2026-12-25"
+}

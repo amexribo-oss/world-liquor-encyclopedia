@@ -1,0 +1,83 @@
+{
+  "id": "muff-liquor-company",
+  "name": "ザ・マフ・リカー・カンパニー",
+  "nameEn": "The Muff Liquor Company",
+  "kana": "ざ まふ りかー かんぱにー",
+  "type": "gin",
+  "country": "ie",
+  "area": "ドニゴール州イニショーエン、マフ村",
+  "maker": "Vega & Wallace Limited",
+  "summary": "ドニゴール州イニショーエンの村マフにちなむ酒類ブランド。公式サイトによると、ジャガイモを原料にしたアイリッシュ・ジンとウオッカ、ウイスキーを手がける。",
+  "history": "公式サイトの紹介ページによると、ジャガイモ農家のフィリップ・マクレナハンが、ジンとウオッカのもとになった蒸留法とポチーン（poitín）のレシピを考え出した。孫のローラ・ボナーが、その祖父と祖父の造った酒を称えるために会社を興し、創業者兼CEOになったという。",
+  "production": "公式サイトによると、ジャガイモを原料とするスピリッツをポットスチルで蒸留し、ボタニカルは一晩の低温浸漬（cold infusion）にかける。ウオッカはジャガイモから六回蒸留で造り、ジンは瓶詰め直前にシャンパーニュのエキスを少量加えると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ジャガイモ（ジンは4種類のジャガイモ。公式サイトの説明）",
+      "product": "Muff Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "マンダリン、エルダーフラワー、ローズマリー（ほかに紹介ページはグレープフルーツの皮、ジュニパーも挙げる）",
+      "product": "Muff Gin"
+    },
+    {
+      "key": "still",
+      "value": "ポットスチル"
+    },
+    {
+      "key": "distillation",
+      "value": "六回蒸留",
+      "product": "Muff Vodka"
+    }
+  ],
+  "products": [
+    {
+      "name": "Muff Gin",
+      "note": "公式サイトは、ジュニパーの主張が控えめで、マンダリン・ローズマリー・レモン・エルダーフラワーを使い、シャンパーニュのエキスで仕上げたジャガイモのジンと紹介"
+    },
+    {
+      "name": "Muff Vodka",
+      "note": "公式サイトは、アイルランド産ジャガイモから六回蒸留で造ると紹介"
+    },
+    {
+      "name": "Irish Whiskey",
+      "note": "公式サイトは、5種類のアイリッシュ・モルトおよびグレーンウイスキーのブレンドと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Muff Liquor Company（トップページ）",
+      "publisher": "The Muff Liquor Company 公式サイト",
+      "url": "https://themuffliquorcompany.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.ingredients",
+        "spec.botanicals",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "The Muff Liquor Company 公式サイト",
+      "url": "https://themuffliquorcompany.com/pages/our-story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.botanicals",
+        "spec.still",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "創業年・ABVは出典に無く null。トップページ（ジン: マンダリン・ローズマリー・レモン・エルダーフラワー）と紹介ページ（マンダリン・エルダーフラワー・グレープフルーツの皮・ジュニパー・ローズマリー）でボタニカルの挙げ方が違うため、共通する3つを spec に入れ、他は併記。蒸留所の所在地は出典に無し。受賞歴・『premium』は不使用。ジンの『六回蒸留』は紹介ページの一般的記述で製品特定が不明のためウオッカのみに付けた。",
+  "updated": "2026-12-25"
+}

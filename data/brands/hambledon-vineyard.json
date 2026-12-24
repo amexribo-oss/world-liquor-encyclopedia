@@ -1,0 +1,80 @@
+{
+  "id": "hambledon-vineyard",
+  "name": "ハンブルドン・ヴィンヤード",
+  "nameEn": "Hambledon Vineyard",
+  "kana": "はんぶるどん ゔぃんやーど",
+  "type": "wine",
+  "country": "gb",
+  "area": "イングランド、ハンプシャー州ハンブルドン（サウス・ダウンズ国立公園内）",
+  "founded": {
+    "year": 1952,
+    "what": "サー・ガイ・ソールズベリー＝ジョーンズがブドウ園を設立（founded）"
+  },
+  "summary": "ハンプシャー州ハンブルドン村、サウス・ダウンズ国立公園内にあるブドウ園・ワイナリー。公式サイトによると、シャルドネ・ピノ・ノワール・ピノ・ムニエを植え、スパークリングワインを造る。",
+  "history": "公式サイトの沿革によると、1952年にサー・ガイ・ソールズベリー＝ジョーンズがハンブルドンの南向きの白亜質の斜面にブドウ園を設立し、シャンパーニュのポル・ロジェの助言を受けた。最初の商業向けワインは1955年に出た。",
+  "production": "公式サイトによると、畑はハンブルドン村とその周辺の複数の区画（ホーム・ヴィンヤードなど）にあり、200エーカー超。区画ごと、さらに小区画ごとに別々に収穫・圧搾・発酵する。醸造所は「最小限の介入」でワインを造ることを目指す施設と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ、ピノ・ノワール、ピノ・ムニエ（すべての区画に植えられていると紹介）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Classic Cuvée"
+    },
+    {
+      "name": "Classic Cuvée Rosé"
+    },
+    {
+      "name": "Première Cuvée Rosé",
+      "note": "公式サイトはピノ・ムニエ主体（Pinot Meunier-led）と紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hambledon Vineyard（トップページ）",
+      "publisher": "Hambledon Vineyard 公式サイト",
+      "url": "https://hambledonvineyard.co.uk/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Heritage",
+      "publisher": "Hambledon Vineyard 公式サイト",
+      "url": "https://hambledonvineyard.co.uk/pages/our-heritage",
+      "accessed": "2026-12-25",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Our Terroir",
+      "publisher": "Hambledon Vineyard 公式サイト",
+      "url": "https://hambledonvineyard.co.uk/pages/our-terroir",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Winemaking",
+      "publisher": "Hambledon Vineyard 公式サイト",
+      "url": "https://hambledonvineyard.co.uk/pages/our-process",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "トップページに『ランク（Major-General / Major）の食い違い』あり、肩書きは書かず氏名のみ。会社名が出典に無いため maker は null。Berry Bros. & Rudd / Symington の関与はトップページの『guide』表現のみで所有関係の記述では無いため owners は付けず。『England's oldest commercial vineyard』『England's Original Commercial Vineyard』は最古の主張のため不使用。売り切れ（Blanc de Blancs Cuvée・Première Cuvée）は products から除外。ABV・熟成期間は出典に無し。2ページ目取得後に429（Retry-After 60）が出たため同サイトはこれ以上開いていない。",
+  "updated": "2026-12-25"
+}

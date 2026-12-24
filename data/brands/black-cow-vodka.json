@@ -1,0 +1,55 @@
+{
+  "id": "black-cow-vodka",
+  "name": "ブラック・カウ",
+  "nameEn": "Black Cow Vodka",
+  "kana": "ぶらっく かう",
+  "type": "vodka",
+  "country": "gb",
+  "area": "イングランド、ドーセット州西部（ボーミンスター近郊）",
+  "summary": "ドーセット州西部の農場で造られる、牛乳だけを原料にしたウオッカ。公式サイトは「Pure Milk Vodka」と名乗っている。",
+  "production": "公式サイトによると、牛乳をカード（凝乳）とホエイに分け、カードはチーズに、ホエイは「secret distilling process」（秘密の蒸留工程）でウオッカにする。発酵と蒸留を経て、農場で蒸留と瓶詰めを手作業で行うと説明している。穀物やグルテンは製造のどの段階でも使わないとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "牛乳のみ（放牧の牛の乳）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Black Cow Pure Milk Vodka（Our Story）",
+      "publisher": "Black Cow 公式サイト",
+      "url": "https://www.blackcow.co.uk/our-story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Black Cow（トップページ）",
+      "publisher": "Black Cow 公式サイト",
+      "url": "https://www.blackcow.co.uk/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "FAQs",
+      "publisher": "Black Cow 公式サイト",
+      "url": "https://www.blackcow.co.uk/pages/faqs",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "ABV・創業年・会社名は公式ページに無く null（検索結果の要約にあった Pure Milk Vodka Ltd. や2012年は非公式出典のため不使用）。商品ページはすべて「Sold out」表示だったため products は空。『world's first Pure Milk Vodka』は初の主張のため不使用。FAQ の『4 units』は ABV の記載ではないため不使用。",
+  "updated": "2026-12-25"
+}

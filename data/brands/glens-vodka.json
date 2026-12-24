@@ -1,0 +1,77 @@
+{
+  "id": "glens-vodka",
+  "name": "グレンズ",
+  "nameEn": "Glen's Vodka",
+  "kana": "ぐれんず",
+  "type": "vodka",
+  "country": "gb",
+  "area": "スコットランド",
+  "founded": {
+    "year": 1972,
+    "what": "ブランドが「first established」とされる年（公式サイトは「since 1972」とも表記）"
+  },
+  "summary": "スコットランドで生産・瓶詰めされるウオッカのブランド。公式サイトによると、1972年に確立され、ロッホ・ローモンド・グループの蒸溜所の所在地が連絡先に載っている。",
+  "history": "公式サイトによると、ブランドは1972年に最初に確立された（first established）。",
+  "production": "公式サイトによると、製品はスコットランドで生産・瓶詰めされ、Originalは三回蒸留（triple distilled）、Platinumは穀物を使って蒸留したウオッカと説明している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "三回蒸留",
+      "product": "Glen's Original"
+    },
+    {
+      "key": "ingredients",
+      "value": "穀物（グレーン）で蒸留",
+      "product": "Glen's Platinum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Glen's Original",
+      "note": "公式サイトは三回蒸留（triple distilled）のウオッカと紹介"
+    },
+    {
+      "name": "Glen's Platinum",
+      "note": "公式サイトは「premium grain vodka」と紹介"
+    },
+    {
+      "name": "Glen's Tropical Fusion",
+      "note": "公式サイトでは「Flavoured Vodka Based Spirit Drink」。パイナップル、マンゴー、パッションフルーツのノート"
+    },
+    {
+      "name": "Glen's Berry Punch",
+      "note": "公式サイトはラズベリー、チェリー、ブルーベリーのノートと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glen's Vodka（トップページ）",
+      "publisher": "Glen's Vodka 公式サイト",
+      "url": "https://www.glensvodka.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Vodka",
+      "publisher": "Glen's Vodka 公式サイト",
+      "url": "https://www.glensvodka.com/pages/ourvodka",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "products",
+        "spec.distillation",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "運営は Loch Lomond Group とみられるが、公式ページは所有関係を明記していないため maker・owners は書かず。トップページ取得結果にあった Catrine（エアシャー）の記載は Our Vodka の取得結果で確認できなかったため不使用。『UK's second best-selling spirit』は順位の主張のため不使用。ABVは出典に無し。RTD缶（コーラ、ピンクレモネード）は載せず。product 1件の取得は429で未取得。",
+  "updated": "2026-12-25"
+}

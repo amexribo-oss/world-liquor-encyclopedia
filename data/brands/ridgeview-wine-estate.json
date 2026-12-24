@@ -1,0 +1,68 @@
+{
+  "id": "ridgeview-wine-estate",
+  "name": "リッジビュー・ワイン・エステート",
+  "nameEn": "Ridgeview Wine Estate",
+  "kana": "りっじびゅー わいん えすてーと",
+  "type": "wine",
+  "country": "gb",
+  "area": "イングランド、イースト・サセックス（ディッチリング・コモン）",
+  "founded": {
+    "year": 1995,
+    "what": "マイクとクリスティーン・ロバーツがサウス・ダウンズのふもとで最初のブドウの木を植える"
+  },
+  "summary": "イースト・サセックスのワイナリー。公式サイトによると、伝統方式（traditional method）のスパークリングワインを手がける。",
+  "history": "公式サイトによると、1995年にマイクとクリスティーン・ロバーツがサウス・ダウンズのふもとで最初のブドウの木を植えた。地下セラーは1999年に造られ、2020年に新しいワイナリーが開いてセラーの収容量は100万本になったという。",
+  "production": "公式サイトは、伝統方式を守っていると説明している。ブドウは房ごとに手摘みして穏やかに圧搾し、サセックスの畑のほか、南イングランド各地の提携畑のブドウも使う。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ、ピノ・ノワール、ピノ・ムニエ"
+    },
+    {
+      "key": "style",
+      "value": "伝統方式（traditional method）のスパークリングワイン"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bloomsbury NV",
+      "note": "公式サイトは「Signature English Sparkling Brut」と紹介"
+    },
+    {
+      "name": "Fitzrovia Rosé NV",
+      "note": "公式サイトは「Signature English sparkling Rosé Brut」と紹介"
+    },
+    {
+      "name": "Cavendish NV",
+      "note": "公式サイトは「Rich English Sparkling Brut」、ピノ主体のブレンド（Pinot-dominant blend）と紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Ridgeview",
+      "publisher": "Ridgeview Wine Estate 公式サイト",
+      "url": "https://www.ridgeview.co.uk/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "English Sparkling Wine（商品カテゴリー）",
+      "publisher": "Ridgeview Wine Estate 公式サイト",
+      "url": "https://www.ridgeview.co.uk/product-category/english-sparkling-wine",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "会社名が出典に無いため maker は null。ヴィンテージ限定（Blanc de Noirs / Blanc de Blancs / Rosé de Noirs）と Oak Reserve は products に載せず。ABV・ドザージュ・熟成期間は出典に無し。『England's first underground cellars』の表現は初の主張のため不使用。CEO交代等は載せず。",
+  "updated": "2026-12-25"
+}

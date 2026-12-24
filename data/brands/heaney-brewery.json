@@ -1,0 +1,51 @@
+{
+  "id": "heaney-brewery",
+  "name": "ヒーニー・ブルワリー",
+  "nameEn": "Heaney Brewery",
+  "kana": "ひーにー ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "ベラギー（Bellaghy）、The Wood",
+  "summary": "ベラギーの家族の農場「The Wood」で醸造するブルワリー。公式サイトによると、ラガーやIPAなどのビールを販売している。",
+  "history": "公式サイトのAbout Usによると、マルは2015年にベルファストのBoundary Breweryに加わって醸造を学んだ。2019年までに醸造所がThe Wood（スザンヌの一族が代々所有してきた農場）の上に建てられたという。",
+  "specs": [],
+  "products": [
+    {
+      "name": "Premium Irish Lager",
+      "note": "トップページに掲載"
+    },
+    {
+      "name": "Classic IPA",
+      "note": "トップページに掲載"
+    },
+    {
+      "name": "Irish Blonde",
+      "note": "トップページに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Heaney Brewery（トップページ）",
+      "publisher": "Heaney Brewery 公式サイト",
+      "url": "https://www.heaney.ie/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Heaney Brewery 公式サイト",
+      "url": "https://www.heaney.ie/pages/about-us",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    }
+  ],
+  "note": "429（Retry-After 60）が出たため商品ページ・Toursページは未取得。ABV・創業年・製法は出典に無し。ページ内にNorthern Irelandの所在表記は無く（配送先に「NI & GB」とだけ）、area は Bellaghy のみ。季節品（Blackberry Picking Porter、売り切れ）は載せず。個人名（マル、スザンヌ）の関係は書かず。情報が薄いので採否は編集者判断。",
+  "updated": "2026-12-25"
+}

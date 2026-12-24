@@ -1,0 +1,76 @@
+{
+  "id": "ad-gefrin-distillery",
+  "name": "アド・ゲフリン蒸溜所",
+  "nameEn": "Ad Gefrin Distillery",
+  "kana": "あど げふりん じょうりゅうしょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "イングランド、ノーサンバーランド州ウーラー（チェビオット丘陵のふもと）",
+  "summary": "ノーサンバーランド州ウーラーの蒸溜所。公式サイトによると、地元の大麦とチェビオットの水でシングルモルトを造り、博物館やレストランも併設している。",
+  "history": "公式サイトによると、蒸溜所は博物館、レストラン、会員制度、イベント、ショップとともに運営されている。最初のウイスキーとして出したのはブレンデッドの Tácnbora で、シングルモルトは熟成中でまだ出していない。",
+  "production": "公式サイトによると、大麦は地元ノーサンバーランドの4つの農場の共同体が育てる「ディアブロ」種で、ベリック＝アポン＝ツイードの Simpsons Malt が製麦する。水は蒸溜所の地下から汲み上げるチェビオットの水で、発酵はダグラスファー製のウォッシュバック、蒸留は手打ちの銅製蒸留器で行い、粉砕から蒸留までは5日かかるという。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "エクス・バーボン樽、新樽のオーク樽、シェリー樽（仕上げ・追加熟成）",
+      "product": "Tácnbora Blended Whisky"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tácnbora Blended Whisky",
+      "note": "公式サイトが「our first whisky blend」とするブレンデッド。エクス・バーボン、新樽のオーク、シェリー樽で追加熟成・仕上げ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ad Gefrin（トップページ）",
+      "publisher": "Ad Gefrin 公式サイト",
+      "url": "https://adgefrin.co.uk/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Provenance",
+      "publisher": "Ad Gefrin 公式サイト",
+      "url": "https://adgefrin.co.uk/distillery/provenance",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Process",
+      "publisher": "Ad Gefrin 公式サイト",
+      "url": "https://adgefrin.co.uk/distillery/process",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.fermentation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Whisky",
+      "publisher": "Ad Gefrin 公式サイト",
+      "url": "https://adgefrin.co.uk/spirits/whisky",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（18歳以上）が出たが回答せず、本文は取得できた。創業・開業年、ABV、年数は出典に無く null。『England's most northerly whisky distillery』は最北の主張のため不使用。Single Malt は未発売、Crǣft Series・Corenkyn・Corengyst は名前のみのため載せず。ジンとウイスキー・クリーム（Flyte）も載せず。情報が薄いので採否は編集者判断。",
+  "updated": "2026-12-25"
+}

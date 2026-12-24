@@ -1,0 +1,85 @@
+{
+  "id": "mourne-dew-distillery",
+  "name": "モーン・デュー蒸溜所",
+  "nameEn": "Mourne Dew Distillery",
+  "kana": "もーん でゅー じょうりゅうしょ",
+  "type": "gin",
+  "country": "gb",
+  "area": "北アイルランド、ダウン州ロストレヴァー（モーン山地のふもと）",
+  "abv": {
+    "value": "40%",
+    "product": "Rostrevor Ruby Irish Gin"
+  },
+  "summary": "ダウン州ロストレヴァー、モーン山地のふもとのクラフト蒸溜所。公式サイトによると、独自の低温蒸留（cold distillation）でジン、ウオッカ、ポチーンなどを造る。",
+  "production": "公式サイトは、ジン、ウオッカ、ポチーンの蒸留に「cold still」（低温蒸留器）を使うと説明している。通常の蒸留は85〜100℃・約1,000ミリバールだが、自社の蒸留は20〜30℃・20〜50ミリバールで行うという。ウイスキーは、昔ながらのマッシュビル（原料配合）と木材の選び方で熟成させるとしている。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "低温蒸留（20〜30℃、20〜50ミリバール。公式サイトの説明）"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽にした大麦（ポチーン）",
+      "product": "Pooka No.1 Blend Irish Poitín"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rostrevor Ruby Irish Gin",
+      "abv": "40%",
+      "note": "公式サイトは「fruity and floral」と紹介"
+    },
+    {
+      "name": "Pooka No.1 Blend Irish Poitín",
+      "note": "公式サイトは、無色で熟成させず、麦芽にした大麦から造ると紹介"
+    },
+    {
+      "name": "Triple Distilled Irish Whiskey",
+      "abv": "40%",
+      "note": "公式サイトはアイリッシュのブレンデッドウイスキーと紹介"
+    },
+    {
+      "name": "Pooka Hazelnut Poitín Liqueur",
+      "abv": "35%",
+      "note": "公式サイトはローストしたヘーゼルナッツの風味と紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mourne Dew Distillery（トップページ）",
+      "publisher": "Mourne Dew Distillery 公式サイト",
+      "url": "https://mournedew.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Mourne Dew Distillery 公式サイト",
+      "url": "https://www.mournedew.com/pages/our-story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Cold Distillation",
+      "publisher": "Mourne Dew Distillery 公式サイト",
+      "url": "https://www.mournedew.com/pages/cold-distillation",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "production",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "創業年・創業者・会社名は出典に無し。蒸留器の種類・ボタニカルは出典に無し。『50%少ないエネルギー』『zero gin tails』『fundamentally different』は会社の主張のため不使用。ミニチュア・ジャム等は載せず。複数種を造る蒸溜所なので type は gin（最初に載る Rostrevor Ruby に合わせた）。",
+  "updated": "2026-12-25"
+}

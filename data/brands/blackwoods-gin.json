@@ -1,0 +1,66 @@
+{
+  "id": "blackwoods-gin",
+  "name": "ブラックウッズ・ジン",
+  "nameEn": "Blackwoods Gin",
+  "kana": "ぶらっくうっず じん",
+  "type": "gin",
+  "country": "gb",
+  "area": "スコットランド西海岸、アーズゴーワン・エステート内のバンクフット農場",
+  "abv": {
+    "value": "60%",
+    "product": "Navy Strength"
+  },
+  "summary": "スコットランドのジンとボタニカル・ウオッカのブランド。公式サイトによると、ジンのアイデアはシェトランド諸島で生まれ、現在はスコットランド西海岸のバンクフット農場で蒸留している。",
+  "history": "公式サイトのトップページによると、アイデアはシェトランド諸島で始まり、「紛れもなくスコットランドの味」のするジンを目指したという。",
+  "production": "公式サイトのトップページによると、アーズゴーワン・エステート内のバンクフット農場で、伝統的な銅製のポットスチルを使い小さなバッチで蒸留する。ボタニカルはスコットランドの季節の作物に合わせて毎年変わるという。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "海岸の昆布（ケルプ）、ウォーターミント、シーバックソーンのほか、グレープフルーツ、ライム、フェンネル、黒コショウ（Navy Strengthはさらにレモン、オレンジ、リコリスを使う）",
+      "product": "Navy Strength"
+    },
+    {
+      "key": "still",
+      "value": "銅製のポットスチル（伝統的なもの）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Navy Strength",
+      "abv": "60%",
+      "note": "公式サイトはカクテル向けのジンと紹介"
+    },
+    {
+      "name": "Botanical Vodka",
+      "note": "ケルプ、ウォーターミント、シーバックソーンとともに蒸留するウオッカ（ジンではない）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blackwoods Gin（トップページ）",
+      "publisher": "Blackwoods Gin 公式サイト",
+      "url": "http://www.blackwoodsgin.co.uk/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Our Spirits（Range）",
+      "publisher": "Blackwoods Gin 公式サイト",
+      "url": "http://www.blackwoodsgin.co.uk/pages/range",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "products",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "会社名・創業年は出典に無し。シェトランドの記述はトップページにあり Range ページには無い。Vintage Gin（毎年ボタニカルが変わるヴィンテージ）と First Drop は products に載せず。ABV は Navy Strength のみ。",
+  "updated": "2026-12-25"
+}
