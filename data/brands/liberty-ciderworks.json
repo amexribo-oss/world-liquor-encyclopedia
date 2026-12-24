@@ -1,0 +1,109 @@
+{
+  "id": "liberty-ciderworks",
+  "name": "リバティ・サイダーワークス",
+  "nameEn": "Liberty Ciderworks",
+  "kana": "りばてぃ さいだーわーくす",
+  "type": "cider",
+  "country": "us",
+  "area": "ワシントン州スポケーン",
+  "abv": {
+    "value": "8.5%",
+    "product": "Sixpenny"
+  },
+  "summary": "ワシントン州スポケーンのシードル醸造所。公式サイトによると、すべての発酵で「ナチュラルワイン」の手法をとり、ろ過せず、培養酵母も加えず、各果樹園の天然酵母で発酵させる。",
+  "history": "公式サイトの紹介ページは、オーナー兼サイダー醸造家としてリック・ヘイスティングス（Rick Hastings）の名を挙げ、世界各地のシードルのスタイルに着想を得て、地元の果実と風土で造る方針を述べている。",
+  "production": "公式サイトによると、果実の多くはパルース地方の小麦・豆類の農場から、あるいはさらに西のワシントン州のワイン産地の中心部から届く。すべての発酵でナチュラルワインの手法をとり、ろ過せず、培養酵母は加えず、各果樹園の天然酵母で発酵させる。",
+  "taste": "公式サイトは、Sixpenny をパイナップル・核果・蜂蜜の香りの辛口、McIntosh をリンゴ・クリーム・蜂蜜の香味のやや辛口と紹介している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "各果樹園の天然酵母（培養酵母は加えない）"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過しない"
+    },
+    {
+      "key": "ingredients",
+      "value": "クリムゾン・ゴールド種のクラブアップルを土台に、季節ごとにアメリカの在来品種のリンゴを加える",
+      "product": "Sixpenny"
+    },
+    {
+      "key": "ingredients",
+      "value": "ドルゴ種のクラブアップル",
+      "product": "Garratza"
+    },
+    {
+      "key": "style",
+      "value": "バスクのシドラに着想を得た辛口。野生酵母で発酵し、自然由来の細菌で熟成させる",
+      "product": "Garratza"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sixpenny",
+      "abv": "8.5%",
+      "note": "公式サイトが「Craft Series（毎日楽しむシリーズ）」の辛口として紹介。500ml"
+    },
+    {
+      "name": "Garratza",
+      "abv": "7.5%",
+      "note": "バスクのシドラに着想を得た辛口。500ml"
+    },
+    {
+      "name": "McIntosh",
+      "abv": "5.7%",
+      "note": "「Heirloom Series」のやや辛口。500ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Liberty Ciderworks（トップページ）",
+      "publisher": "Liberty Ciderworks 公式サイト",
+      "url": "https://libertycider.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Liberty Ciderworks 公式サイト",
+      "url": "https://libertycider.com/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.yeast",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Craft Series",
+      "publisher": "Liberty Ciderworks 公式サイト",
+      "url": "https://libertycider.com/craft-series",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Heirloom Series",
+      "publisher": "Liberty Ciderworks 公式サイト",
+      "url": "https://libertycider.com/heirloom-series",
+      "accessed": "2026-12-25",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "年齢確認なし、本文取得可。創業年・会社名は出典に無く null。受賞歴（Good Food Awards 等）は書かず。Gravenstein は『夏の人気』の表現があり季節品の可能性があるため除外。Sixpenny は『季節ごとに在来品種を加える』ため度数は商品ページの表示値。",
+  "updated": "2026-12-25"
+}

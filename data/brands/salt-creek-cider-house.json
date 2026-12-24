@@ -1,0 +1,95 @@
+{
+  "id": "salt-creek-cider-house",
+  "name": "ソルト・クリーク・サイダー・ハウス",
+  "nameEn": "Salt Creek Cider House",
+  "kana": "そると くりーく さいだー はうす",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州ダラス（ウィラメット・バレー）",
+  "abv": {
+    "value": "7.2%",
+    "product": "Freedom"
+  },
+  "summary": "オレゴン州ダラスの、家族経営の果樹園兼シードル醸造所。公式サイトによると、自社農場のリンゴと洋ナシを使い、ウィラメット・バレーの果実も合わせて小ロットのシードルを造る。",
+  "history": "公式の紹介ページによると、オーナーはカーター・リッカートとリンディ・リッカートで、家族の土地を子どもたちと地域のための財産にすることを目標にしたとされる。カーターがオーナー兼サイダー醸造家として生産を統括している。",
+  "production": "公式サイトによると、20エーカーの果樹園兼シードル醸造所で、シードル用のリンゴと洋ナシを育てている。自社農場の果実と、ウィラメット・バレーと太平洋岸北西部の果樹園の果実も使うと説明している。",
+  "taste": "公式サイトは、Freedom を爽やかなセミドライの農家風リンゴのシードル、Wild をリンゴとサクランボで造る酸味のあるセミドライと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "リンゴと洋ナシ",
+      "product": "Rebel"
+    },
+    {
+      "key": "ingredients",
+      "value": "マリオンベリー、洋ナシ、リンゴ",
+      "product": "Rebel Rose"
+    },
+    {
+      "key": "ingredients",
+      "value": "リンゴとサクランボ",
+      "product": "Wild"
+    }
+  ],
+  "products": [
+    {
+      "name": "Freedom",
+      "abv": "7.2%",
+      "note": "公式サイトがフラッグシップ（通年）とする、爽やかなセミドライの農家風リンゴのシードル"
+    },
+    {
+      "name": "Rebel",
+      "abv": "7.2%",
+      "note": "フラッグシップ（通年）。リンゴと洋ナシで造るなめらかなセミドライ"
+    },
+    {
+      "name": "Rebel Rose",
+      "abv": "7.2%",
+      "note": "フラッグシップ（通年）。マリオンベリー、洋ナシ、リンゴを合わせたブラッシュ色のシードル"
+    },
+    {
+      "name": "Wild",
+      "abv": "7.2%",
+      "note": "フラッグシップ（通年）。リンゴとサクランボで造る深い赤色のシードル"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Salt Creek Cider House（トップページ）",
+      "publisher": "Salt Creek Cider House 公式サイト",
+      "url": "https://saltcreekciderhouse.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Salt Creek Cider House 公式サイト",
+      "url": "https://www.saltcreekciderhouse.com/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Ciders",
+      "publisher": "Salt Creek Cider House 公式サイト",
+      "url": "https://www.saltcreekciderhouse.com/ciders",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "年齢確認なし、本文取得可。創業年は出典に無く null。紹介ページの『05 years in business』『17 cider varieties』は年・数の根拠にならず書かず。出典には共同創業者の死去の記載があるが載せず。Seasonal（Hope, Pioneer, Brave, Glory, Folklore）は載せず。トップページの『all semi-dry, averaging 7.2%』は個別ページと食い違うため銘柄全体の度数としては書かず、商品ページの表示値を使用。会社名は出典に無く maker は null。",
+  "updated": "2026-12-25"
+}

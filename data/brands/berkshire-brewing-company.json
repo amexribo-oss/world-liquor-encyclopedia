@@ -1,0 +1,75 @@
+{
+  "id": "berkshire-brewing-company",
+  "name": "バークシャー・ブルーイング・カンパニー",
+  "nameEn": "Berkshire Brewing Company",
+  "kana": "ばーくしゃー ぶるーいんぐ かんぱにー",
+  "type": "beer",
+  "country": "us",
+  "area": "マサチューセッツ州サウス・ディアフィールド",
+  "founded": {
+    "year": 1994,
+    "what": "Berkshire Brewing Company の創業（公式サイトのトップページに「SINCE 1994」とある）"
+  },
+  "summary": "マサチューセッツ州サウス・ディアフィールドのブルワリー。公式サイトによると、エールとラガーを少量ずつ仕込み、ろ過も低温殺菌もせず、化学的な添加物や保存料は使わない。",
+  "history": "公式の紹介ページによると、創業者はゲーリー・ボゴフで、醸造所は地下室から始まった。2011年に息子のノアが営業担当として加わり、2015年にヘッドブルワーとなった。2021年には甥のブレット・ライターが社長になった。",
+  "production": "公式サイトによると、エールとラガーを少量ずつ仕込み、ろ過も低温殺菌もしない。化学的な添加物や保存料も使わないと説明している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "ろ過せず、低温殺菌もしない"
+    }
+  ],
+  "products": [
+    {
+      "name": "Steel Rail Extra Pale Ale",
+      "note": "公式サイトのビール一覧で、通年（YEAR-ROUND）の欄に載る"
+    },
+    {
+      "name": "Berkshire Lager",
+      "note": "公式サイトのビール一覧で、通年（YEAR-ROUND）の欄に載る"
+    },
+    {
+      "name": "Coffeehouse Porter",
+      "note": "公式サイトのビール一覧で、通年（YEAR-ROUND）の欄に載る"
+    },
+    {
+      "name": "Hoosac Tunnel Amber Ale",
+      "note": "公式サイトのビール一覧で、通年（YEAR-ROUND）の欄に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Berkshire Brewing Company（トップページ）",
+      "publisher": "Berkshire Brewing Company 公式サイト",
+      "url": "https://www.berkshire-brewing.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Berkshire Brewing Company 公式サイト",
+      "url": "https://www.berkshire-brewing.com/our-story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Berkshire Brewing Company 公式サイト",
+      "url": "https://www.berkshire-brewing.com/our-beers",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "年齢確認なし、本文取得可。紹介ページに創業年の記載は無く、1994年はトップページの『SINCE 1994』による。会社名（Co., Inc. 表記）は出典の確度が低く maker は null。季節品・限定は載せず、『年間（YEAR-ROUND）』欄のみ。度数は出典に無し。流通事業（卸）の記述は載せず。『年間20,000バレル』は曖昧なため書かず。",
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "county-cider-company",
+  "name": "カウンティ・サイダー・カンパニー",
+  "nameEn": "The County Cider Company",
+  "kana": "かうんてぃ さいだー かんぱにー",
+  "type": "cider",
+  "country": "ca",
+  "area": "オンタリオ州ワウプース（プリンスエドワード・カウンティ）",
+  "maker": "The County Cider Company",
+  "founded": {
+    "year": 1995,
+    "what": "認可を受けたシードル醸造所の設立（公式の紹介ページ）"
+  },
+  "summary": "オンタリオ州プリンスエドワード・カウンティのワウプースにあるシードル醸造所。公式サイトによると、1995年にシードル醸造所が設立され、リンゴ果汁100%でシードルを造る。",
+  "history": "公式の紹介ページによると、湾を見下ろす一家の農場は1850年代にリンゴの生産を始め、1970年にウィリアムとバーバのハウズ夫妻が買った。1990年代初めに息子のグラントが果樹園を引き継いでシードル造りを目指し、1995年に認可を受けたシードル醸造所が設立された。",
+  "production": "公式サイトによると、自家農場と近隣の果樹園で育てたリンゴを使い、リンゴ果汁100%で造る。紹介ページは、30エーカー超のリンゴの木と18種超の品種があるとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自家農場と近隣の果樹園のリンゴ（リンゴ果汁100%）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "The County Cider Company（トップページ）",
+      "publisher": "The County Cider Company 公式サイト",
+      "url": "https://www.countycider.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story（The Cidery）",
+      "publisher": "The County Cider Company 公式サイト",
+      "url": "https://countycider.com/pages/our-story",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "年齢確認なし、本文取得可。商品ページ（/collections/ciders-regular, /collections/all）は429のため再試行せず、商品の度数・説明を確認できなかったので products は空。トップページの通販一覧には County Apple/Pear/Peach/Blood Orange 等の名前があるが、定番か限定か不明のため載せず。『Ontario's first licensed cidery』『Grandfather of Ontario Cider』は評価・順位の主張として書かず。年間生産量・リンゴ量の数値は時点が不明で書かず。2017年の創業者関連の記述は載せず。",
+  "updated": "2026-12-25"
+}

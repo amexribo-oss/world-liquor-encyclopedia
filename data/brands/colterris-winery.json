@@ -1,0 +1,67 @@
+{
+  "id": "colterris-winery",
+  "name": "コルテリス・ワイナリー",
+  "nameEn": "Colterris Winery",
+  "kana": "こるてりす わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "コロラド州パリセード",
+  "summary": "コロラド州パリセードのワイナリー。公式サイトは、ワインはすべてグランド・バレーAVAの自社畑のブドウによる「エステート・グロウン」「エステート・ボトルド」だと説明している。",
+  "history": "公式サイトによると、社名 COLTERRIS は「コロラドの土地から」の意味。ワインメーカーはボー・フェルトン、アシスタント・ワインメーカーはジャスティン・ジャヌシュ（Justin Jannusch）とされる。",
+  "production": "公式サイトによると、全ワインが自社畑のブドウによるエステート・ボトルド。ワインメーカーの手法は、畑ごとの個性を生かす「畑主導」と説明されている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "グランド・バレーAVA（パリセード）"
+    },
+    {
+      "key": "grapes",
+      "value": "自社畑の品種として、カベルネ・ソーヴィニヨン、メルロ、マルベック、カベルネ・フラン、シャルドネ、プティ・ヴェルド、ソーヴィニヨン・ブラン、ピノ・グリ、シラーが挙げられている"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cabernet Sauvignon",
+      "note": "公式サイトのトップページが、ボルドー・スタイルのワイン造りの「フラッグシップ」と説明している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Colterris（トップページ）",
+      "publisher": "Colterris 公式サイト",
+      "url": "https://www.colterris.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Colterris 公式サイト",
+      "url": "https://www.colterris.com/about-us/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Colterris 公式サイト",
+      "url": "https://www.colterris.com/our-story/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文取得可。創業年は出典に無く書かず。敷地は『200エーカー』（about-us・our-story）と、6区画の合計約75エーカー（表）で食い違うため面積は書かず。トップページの2022 Old Vine（160ケース限定）・2023 Coloradeaux（新発売）・2023 Barrel Fermented Chardonnay・Coral White Cabernet Sauvignon（『返り咲き』表記）は限定/ヴィンテージ/季節の可能性があり載せず。受賞（金メダル）や『コロラド最大のエステート』等の自己評価は書かず。ショップは別ドメイン（orderport.net）なので使わず。",
+  "updated": "2026-12-25"
+}

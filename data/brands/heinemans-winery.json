@@ -1,0 +1,84 @@
+{
+  "id": "heinemans-winery",
+  "name": "ハイネマンズ・ワイナリー",
+  "nameEn": "Heineman's Winery",
+  "kana": "はいねまんず わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "オハイオ州プットインベイ",
+  "founded": {
+    "year": 1888,
+    "what": "グスタフ・ハイネマンによる Heineman's Winery の創業"
+  },
+  "summary": "オハイオ州プットインベイのワイナリー。公式サイトによると、ドイツのバーデン出身の移民グスタフ・ハイネマンが1888年に創業し、島でブドウを育てて「vine to wine」の管理をしている。",
+  "history": "公式の紹介ページによると、1900年までにプットインベイには17のワイナリーがあり、そのひとつだった。1919年の禁酒法で島のブドウ・ワイン産業は打撃を受けたが、グスタフの息子ノーマンが未発酵のグレープジュースの販売や洞窟のツアーなどで事業を続けた。現在はダスティン・ハイネマンがワイン造りを続けている。",
+  "production": "公式サイトによると、ハイネマン家と地元の栽培者が島で20エーカーのブドウを育て、「vine to wine」で品質を管理している。栽培するブドウの2大品種はコンコードとカトーバ。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "コンコードとカトーバ（サウスバスで栽培する主な2品種）"
+    },
+    {
+      "key": "grapes",
+      "value": "コンコードとカトーバのブレンド",
+      "product": "Sweet Belle"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sweet Catawba",
+      "note": "公式サイトのワイン一覧で、カトーバ種を使う甘口の白として載る"
+    },
+    {
+      "name": "Sweet Concord",
+      "note": "公式サイトのワイン一覧で、コンコード種を使う甘口の赤として載る"
+    },
+    {
+      "name": "Pink Catawba",
+      "note": "公式サイトのワイン一覧でロゼとして載る"
+    },
+    {
+      "name": "Sweet Belle",
+      "note": "公式サイトのワイン一覧でロゼとして載る甘口。コンコードとカトーバのブレンドと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Heineman's Winery（トップページ）",
+      "publisher": "Heineman's Winery 公式サイト",
+      "url": "http://www.heinemanswinery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "spec.grapes",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Heineman's Winery 公式サイト",
+      "url": "https://heinemanswinery.com/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Wine & Gifts",
+      "publisher": "Heineman's Winery 公式サイト",
+      "url": "https://heinemanswinery.com/wine/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "年齢確認なし、本文取得可。『Ohio's oldest family owned and operated winery』『Producers of Fine Island Wine Since 1888』は自社の主張で書かず。Crystal Cave（洞窟ツアー）の説明は本文が薄く未使用。Cabernet Sauvignon, Moscato, Dry Catawba, Chardonnay, Pinot Grigio は売り切れ表示のため載せず。度数は出典に無し。会社名は出典に無く maker は null。",
+  "updated": "2026-12-25"
+}

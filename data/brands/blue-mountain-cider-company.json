@@ -1,0 +1,75 @@
+{
+  "id": "blue-mountain-cider-company",
+  "name": "ブルーマウンテン・サイダー・カンパニー",
+  "nameEn": "Blue Mountain Cider Company",
+  "kana": "ぶるーまうんてん さいだー かんぱにー",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州ミルトン・フリーウォーター（ウォラウォラ・バレー）",
+  "maker": "Blue Mountain Cider Company",
+  "summary": "オレゴン州ミルトン・フリーウォーターで、ウォラウォラ・バレーのリンゴなどからシードルを造る醸造所。公式サイトによると、ジュースはすべて自社で搾り、自然発酵させる。",
+  "history": "公式の紹介ページによると、2000年代の初めに地元の農業コミュニティへの思いから始まった。当初から甘口が多い市場の中で辛口のシードルに取り組み、今も低糖の辛口に力を入れているという。",
+  "production": "公式サイトによると、ジュースはすべて自社で搾り、シードルは自然発酵させる。リンゴはバレーの果樹園から調達し、地元産の果実も使う。",
+  "taste": "公式サイトは、Dry を「セミドライの看板商品」、Pear を「セミスイート」、Peach Mango を「軽い甘さ」と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ウォラウォラ・バレー産のリンゴ",
+      "product": "Dry"
+    },
+    {
+      "key": "ingredients",
+      "value": "ワシントン州産の洋ナシ",
+      "product": "Pear"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dry",
+      "note": "公式サイトがセミドライの看板とするシードル。ウォラウォラ・バレー産のリンゴを使う"
+    },
+    {
+      "name": "Pear",
+      "note": "セミスイート。ワシントン州産の洋ナシを使う"
+    },
+    {
+      "name": "Peach Mango",
+      "note": "軽い甘さのシードル"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blue Mountain Cider Company（トップページ）",
+      "publisher": "Blue Mountain Cider Company 公式サイト",
+      "url": "https://drinkcider.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Blue Mountain Cider Company 公式サイト",
+      "url": "https://drinkcider.com/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "年齢確認なし、本文取得可。創業年は『2000年代初め』のみで founded は null。『最古級』『パイオニア』の自己評価は書かず。季節・限定（Cranberry, Cherry, Salted Caramel, Pink Lemonade=売り切れ）は載せず。度数は出典に無し。『Dry』は看板商品がセミドライと説明されており、辛口の一般論は銘柄全体の話として扱った。",
+  "updated": "2026-12-25"
+}

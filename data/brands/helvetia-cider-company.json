@@ -1,0 +1,95 @@
+{
+  "id": "helvetia-cider-company",
+  "name": "ヘルベティア・サイダー・カンパニー",
+  "nameEn": "Helvetia Cider Company",
+  "kana": "へるべてぃあ さいだー かんぱにー",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州ヒルズボロ",
+  "maker": "Helvetia Cider Company",
+  "abv": {
+    "value": "6.5%",
+    "product": "Dusty Apple"
+  },
+  "summary": "オレゴン州ヒルズボロのシードル醸造所。公式サイトによると、農場に圧搾設備と専用の発酵施設を備え、樽・缶・ボトルで出荷している。",
+  "history": "公式の紹介ページは、物語が1891年に曽祖父がハードサイダーを造ったことに始まるとし、家族がその伝統を受け継いでいると述べている。曽祖父や家族の名前は書かれていない。",
+  "production": "公式サイトによると、農場に圧搾設備と専用の発酵施設を備え、樽（keg）・缶・ボトルで出荷している。",
+  "taste": "公式サイトは、Dusty Apple を4種のリンゴをブレンドしたセミドライで、さわやかな秋らしい性格、Miltenberger Dry Apple をリンゴ本来の風味を引き出す辛口のシードルと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "4種のリンゴのブレンド",
+      "product": "Dusty Apple"
+    },
+    {
+      "key": "ingredients",
+      "value": "リンゴのシードルにオレゴン産ブルーベリーを合わせる",
+      "product": "Oregon Blueberry"
+    },
+    {
+      "key": "ingredients",
+      "value": "リンゴのベースにボスクとアンジューの洋ナシ",
+      "product": "French Pear"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dusty Apple",
+      "abv": "6.5%",
+      "note": "4種のリンゴをブレンドしたセミドライ"
+    },
+    {
+      "name": "Miltenberger Dry Apple",
+      "abv": "7.8%",
+      "note": "リンゴ本来の風味を生かした辛口"
+    },
+    {
+      "name": "Oregon Blueberry",
+      "abv": "6%",
+      "note": "リンゴのシードルにオレゴン産ブルーベリーを合わせたもの"
+    },
+    {
+      "name": "French Pear",
+      "abv": "6%",
+      "note": "リンゴのベースにボスクとアンジューの洋ナシを使うセミスイート"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Helvetia Cider Company（トップページ）",
+      "publisher": "Helvetia Cider Company 公式サイト",
+      "url": "https://helvetiacidercompany.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Helvetia Cider Company 公式サイト",
+      "url": "https://www.helvetiacidercompany.com/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Ciders",
+      "publisher": "Helvetia Cider Company 公式サイト",
+      "url": "https://www.helvetiacidercompany.com/ciders",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "年齢確認なし、本文取得可。1891年は『曽祖父の仕事』に関する記述で、会社の創業年とは書かれていないため founded は null。Mountain Strawberry・Crantastic は季節品のため載せず。Sun of a Peach は『crowd favorite』の評価語があるため載せず。度数は商品ページの値。",
+  "updated": "2026-12-25"
+}

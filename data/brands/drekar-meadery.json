@@ -1,0 +1,96 @@
+{
+  "id": "drekar-meadery",
+  "name": "ドレカー・ミーダリー",
+  "nameEn": "Drekar Meadery",
+  "kana": "どれかー みーだりー",
+  "type": "mead",
+  "country": "us",
+  "area": "コロラド州コロラドスプリングス",
+  "founded": {
+    "year": 2019,
+    "what": "公式の紹介ページが「Drekar Meadery was founded in 2019」と記す年"
+  },
+  "abv": {
+    "value": "14%",
+    "product": "Freyr's Sail"
+  },
+  "summary": "コロラド州コロラドスプリングスのミード（蜂蜜酒）醸造所。公式サイトによると、コロラド産の蜂蜜で北欧神話の神々にちなんだ名のミードを造り、テイスティングルームを「Viking Mead Hall」と呼ぶ。",
+  "history": "公式の紹介ページによると、ミード作りを長年磨いてきたホームブルワーのマイク・ソンダービー（Mike Sonderby）と、ティム・マーティン（Tim Martin）の2人が、小売業の仕事を離れて始めた。最初に造ったのは Freyr's Sail、Freya's Tears、Loki's Barb の3種。2020年1月のグランドオープン直後に新型コロナの流行でテイスティングルームが1年以上閉まったが、ボトル販売で続けたという。",
+  "production": "公式サイトの商品ページによると、Freya's Tears はアルファルファと野の花の蜂蜜、Loki's Barb にはブラックベリーを合わせる。Freyr's Sail には自然なにごりがあり、Loki's Barb は最小限のろ過としている。",
+  "taste": "公式サイトは、Freyr's Sail を繊細な花の香りのあるミード、Freya's Tears をラズベリーがほのかに香るフルボディのミードと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "コロラド産のアルファルファと野の花の蜂蜜、ラズベリー",
+      "product": "Freya's Tears"
+    },
+    {
+      "key": "ingredients",
+      "value": "蜂蜜、ブラックベリー",
+      "product": "Loki's Barb"
+    },
+    {
+      "key": "filtration",
+      "value": "最小限のろ過",
+      "product": "Loki's Barb"
+    }
+  ],
+  "products": [
+    {
+      "name": "Freyr's Sail",
+      "abv": "14%",
+      "note": "公式の紹介ページが「伝統的なミード」とする。商品ページは、繊細な花の香りと自然なにごりがあると説明している"
+    },
+    {
+      "name": "Freya's Tears",
+      "abv": "14%",
+      "note": "ラズベリーを合わせたミード"
+    },
+    {
+      "name": "Loki's Barb",
+      "abv": "14%",
+      "note": "ブラックベリーを合わせたミード"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Drekar Meadery（トップページ）",
+      "publisher": "Drekar Meadery 公式サイト",
+      "url": "https://drekarmeadery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Drekar Meadery 公式サイト",
+      "url": "https://drekarmeadery.com/about-us/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Meads",
+      "publisher": "Drekar Meadery 公式サイト",
+      "url": "https://drekarmeadery.com/category/meads/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "トップページに『All guests must be 21+』の記載はあるが年齢確認フォームは無く、本文取得可。Gorm the Old（限定）、Sif's Splendor・Ullr's Glory・Lofn's Gift（リリース年つき・季節の可能性）は載せず。創業年は紹介ページに2019年とも読めるが、明記は『2020年1月グランドオープン』のみなので founded は2020年のグランドオープンとした。会社名は出典に無く maker は null。",
+  "updated": "2026-12-25"
+}
