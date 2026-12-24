@@ -1,0 +1,99 @@
+{
+  "id": "celler-devinssi",
+  "name": "デヴィンシ",
+  "nameEn": "Celler Devinssi",
+  "nameLocal": "Celler Devinssi",
+  "kana": "でゔぃんし",
+  "type": "wine",
+  "country": "es",
+  "area": "カタルーニャ州プリオラート、グラタリョプス",
+  "maker": "Celler Devinssi",
+  "founded": {
+    "year": 2000,
+    "what": "公式サイトが、ジョゼップ・ロカによる創業とする年"
+  },
+  "summary": "プリオラートのグラタリョプスにある小さな家族経営のワイナリー。公式サイトによると、DOQ Priorat のワインを少量で造っている。",
+  "history": "公式サイトによると、2000年にジョゼップ・ロカが創業し、2001年にグラタリョプスのレス・プラネスの畑（プラナソス区画）を最初に植え、2枚の壁を旧オリーブ油工場から残して小さな醸造所を建て始めた。2005年にはオーバゲス区画の南側にある古いカリニェナ（Carignan）の畑を購入し、Rocapoll を造っている。",
+  "production": "公式サイトは、スレートの斜面と段々畑が広がる景観と、モンサント山地のそばという立地を紹介し、大きな寒暖差と夏の日照が特徴と説明している。ワインは手作りで少量生産とする。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "DOQ Priorat（グラタリョプス）"
+    },
+    {
+      "key": "grapes",
+      "value": "サムソー",
+      "product": "Rocapoll"
+    },
+    {
+      "key": "grapes",
+      "value": "ガルナッチャ・ネグラ、サムソー、カベルネ・ソーヴィニヨン",
+      "product": "IL·LIA"
+    },
+    {
+      "key": "grapes",
+      "value": "ガルナッチャ・ネグラ、サムソー、カベルネ・ソーヴィニヨン",
+      "product": "Mas de les Valls red"
+    },
+    {
+      "key": "grapes",
+      "value": "ペドロ・ヒメネス、ガルナッチャ・ブランカ",
+      "product": "Mas de les Valls white"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rocapoll",
+      "note": "Vi de la vila de Gratallops（DOQ Priorat）。サムソー。公式サイトは「ごく手作りのワイン」と説明"
+    },
+    {
+      "name": "IL·LIA",
+      "note": "DOQ Priorat。ガルナッチャ・ネグラ、サムソー、カベルネ・ソーヴィニヨン"
+    },
+    {
+      "name": "Mas de les Valls red",
+      "note": "DOQ Priorat。ガルナッチャ・ネグラ、サムソー、カベルネ・ソーヴィニヨン。公式サイトは畑とセラーの両方でブドウを選ぶと説明"
+    },
+    {
+      "name": "Mas de les Valls white",
+      "note": "DOQ Priorat。ペドロ・ヒメネスとガルナッチャ・ブランカ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Celler Devinssi（トップページ）",
+      "publisher": "Celler Devinssi 公式サイト",
+      "url": "https://devinssi.com/en/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "The winery and the vineyards",
+      "publisher": "Celler Devinssi 公式サイト",
+      "url": "https://devinssi.com/en/the-winery-and-the-vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "The wines",
+      "publisher": "Celler Devinssi 公式サイト",
+      "url": "https://devinssi.com/en/the-wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認のオーバーレイ（I AGREE / I DISAGREE）が出たが回答せず、本文は取得できた。Rocapoll の生産本数が出典内で食い違う（歴史ページ約300本、商品ページ600本）ため本数は書かず。トップページは Carignan、商品ページは Samsó と表記が分かれるため、同一視せずそれぞれの出典の表記のまま。トップの訃報記事（ジョゼップ・ロカ）は使わず。Decanter 等の点数は書かず。",
+  "updated": "2026-12-24"
+}

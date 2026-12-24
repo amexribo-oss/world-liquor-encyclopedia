@@ -1,0 +1,120 @@
+{
+  "id": "domaine-de-la-pinte",
+  "name": "ドメーヌ・ド・ラ・パント",
+  "nameEn": "Domaine de la Pinte",
+  "kana": "どめーぬ ど ら ぱんと",
+  "type": "wine",
+  "country": "fr",
+  "area": "ジュラ地方アルボワ",
+  "maker": "Domaine de la Pinte",
+  "founded": {
+    "year": 1953,
+    "what": "公式サイトが「1953年にジュラで創業」とする年。創業者はロジェ・マルタン"
+  },
+  "summary": "ジュラ地方アルボワのドメーヌ。公式サイトによると、1953年に創業した家族経営で、現在は3代目が率い、畑は34ヘクタール。",
+  "history": "公式サイトによると、1953年にロジェ・マルタンがアルボワとピュピヤンの間の「ラ・パント・ア・ラ・カピテーヌ」でサヴァニャンを植えて始め、息子のピエールが拡大し、ピエールの息子ヴァンサンが3代目として率いる。1999年に全畑を有機栽培に転換し、2009年からビオディナミを実践している。",
+  "production": "公式サイトによると、畑は34ヘクタール（標高約400メートル、アルボワとピュピヤンの区画）で、サヴァニャン14ha、シャルドネとムロン・ア・ケ・ルージュ8ha、プルサール6ha、ピノ・ノワール4ha、トゥルソー2ha。収穫は手摘みで、自生酵母のみで発酵し、亜硫酸は控えめに使い、樽、ドゥミ・ミュイ、フードルで熟成させる。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Arbois、Arbois-Pupillin、Château-Chalon、Crémant du Jura、Macvin du Jura、Marc du Jura"
+    },
+    {
+      "key": "grapes",
+      "value": "サヴァニャン、シャルドネ（ムロン・ア・ケ・ルージュを含む）、プルサール、ピノ・ノワール、トゥルソー"
+    },
+    {
+      "key": "yeast",
+      "value": "自生酵母のみで発酵"
+    },
+    {
+      "key": "cask",
+      "value": "樽、ドゥミ・ミュイ、フードル（熟成期間は品種で異なる）"
+    },
+    {
+      "key": "age",
+      "value": "樽で36か月（ouillé＝継ぎ足しあり）",
+      "product": "Arbois, Savagnin ouillé 36 mois"
+    },
+    {
+      "key": "age",
+      "value": "酵母の膜の下で3年",
+      "product": "Arbois, Savagnin Typé Cuvée Pierre"
+    }
+  ],
+  "products": [
+    {
+      "name": "Arbois, Savagnin ouillé 36 mois",
+      "note": "サヴァニャン（黄・緑）。公式サイトは樽で36か月と説明"
+    },
+    {
+      "name": "Arbois, Savagnin Typé Cuvée Pierre",
+      "note": "サヴァニャン。酵母の膜の下で3年"
+    },
+    {
+      "name": "Arbois, Vin jaune",
+      "note": "サヴァニャン。62clのクラヴラン瓶"
+    },
+    {
+      "name": "Château-Chalon",
+      "note": "サヴァニャン。ボーモンの34アールのブドウ畑から"
+    },
+    {
+      "name": "Arbois, Poulsard Pinte Bien",
+      "note": "プルサールの赤"
+    },
+    {
+      "name": "Crémant du Jura",
+      "note": "シャルドネ、ピノ・ノワール、サヴァニャン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine de la Pinte（トップページ）",
+      "publisher": "Domaine de la Pinte 公式サイト",
+      "url": "https://www.lapinte.fr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Le domaine",
+      "publisher": "Domaine de la Pinte 公式サイト",
+      "url": "https://lapinte.fr/le-domaine/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded"
+      ]
+    },
+    {
+      "title": "Qui sommes-nous",
+      "publisher": "Domaine de la Pinte 公式サイト",
+      "url": "https://lapinte.fr/qui-sommes-nous/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Nos vins",
+      "publisher": "Domaine de la Pinte 公式サイト",
+      "url": "https://lapinte.fr/nos-vins/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "トップページに18歳以上の年齢確認が出たが回答せず、本文は取得できた。/le-domaine/ は日付を記さず、/qui-sommes-nous/ に創業・転換年がある（食い違いなし）。『最大のサヴァニャン畑』『Biodyvin認証』『受賞』は書かず。ABVは出典に無し。商品の熟成期間はキュヴェの説明で、ヴィンテージ値ではない。",
+  "updated": "2026-12-24"
+}

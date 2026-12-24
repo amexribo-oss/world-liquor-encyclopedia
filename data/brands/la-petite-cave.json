@@ -1,0 +1,88 @@
+{
+  "id": "la-petite-cave",
+  "name": "ラ・プティット・カーヴ",
+  "nameEn": "La Petite Cave",
+  "kana": "ら ぷていっと かーゔ",
+  "type": "wine",
+  "country": "ch",
+  "area": "ヴァレー州シャモゾン",
+  "maker": "La Petite Cave Sàrl",
+  "founded": {
+    "year": 1996,
+    "what": "公式サイトの沿革が「ラ・プティット・カーヴ創業」とする年"
+  },
+  "summary": "ヴァレー州シャモゾンのワイナリー。公式サイトによると、ジャンとフロランス・カリュプ夫妻が畑仕事、醸造、販売を担い、シャモゾン、レイトロン、サイヨンの区画で17品種を育てている。",
+  "history": "公式サイトの沿革によると、両親のシモンとクロード・カリュプが酪農をやめて牧草地をブドウ畑に変えた。1992年に収穫の一部を醸造して直接販売を始め、1996年に La Petite Cave を創業。以後は醸造作業が増え、果樹栽培をやめた。",
+  "production": "公式サイトによると、畑は4.5ヘクタールで、17品種を栽培し、区画はシャモゾン、レイトロン、サイヨンの各ワイン村にある。畑仕事、醸造、販売はジャンとフロランス・カリュプ夫妻が担っている。",
+  "taste": "公式サイトは、ウマーニュ・ブランシュ（Humagne Blanche）を香りも味わいも繊細さで知られる品種のワインと紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "AOC Valais"
+    },
+    {
+      "key": "grapes",
+      "value": "ウマーニュ・ブランシュ（白）",
+      "product": "Humagne Blanche AOC Valais"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール（公式サイトはドール（Dôle）のベースとなる品種と説明）",
+      "product": "1 Coup d'Rouge"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロ50%、ほかの赤ブドウ50%",
+      "product": "Privilège"
+    }
+  ],
+  "products": [
+    {
+      "name": "Humagne Blanche AOC Valais",
+      "note": "白。公式サイトは香りも味わいも繊細さで知られると説明"
+    },
+    {
+      "name": "1 Coup d'Rouge",
+      "note": "ピノ・ノワールの赤。公式サイトは「豊かでボディがあり、熟した赤い果実と肉のようなニュアンス」と説明"
+    },
+    {
+      "name": "Merlot AOC Valais",
+      "note": "赤。公式サイトは「素朴で果実味があり、力強く、タンニンが細かい」と説明"
+    },
+    {
+      "name": "Privilège",
+      "note": "メルロ50%と他の赤ブドウ50%の赤ブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "La Petite Cave（トップページ）",
+      "publisher": "La Petite Cave 公式サイト",
+      "url": "https://www.petite-cave.ch/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "taste",
+        "products",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Notre histoire",
+      "publisher": "La Petite Cave 公式サイト",
+      "url": "https://www.petite-cave.ch/notre-histoire/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "トップページに16歳以上のポップアップ（年齢の注意書き）が出たが回答せず、本文は取得できた。ロゼ（1 Coup d'Rosé）は在庫切れ表示のため商品から外した。Merlot の商品ページのURLスラッグが商品名と一致しない（syrah-vieilles-vignes）ため、商品名はトップの表示を採用。『年産約15,000本』『受賞』は書かず。",
+  "updated": "2026-12-24"
+}

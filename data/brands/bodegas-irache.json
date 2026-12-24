@@ -1,0 +1,84 @@
+{
+  "id": "bodegas-irache",
+  "name": "ボデガス・イラーチェ",
+  "nameEn": "Bodegas Irache",
+  "kana": "ぼでがす いらーちぇ",
+  "type": "wine",
+  "country": "es",
+  "area": "ナバーラ州（ティエラ・エステージャ）",
+  "maker": "Bodegas Irache",
+  "founded": {
+    "year": 1891,
+    "what": "公式サイトが「創業」とする年。歴史ページは、地元の家族が Vinícola Montejurra の名でワイン造りを続けた私有の始まりの年と記す"
+  },
+  "summary": "ナバーラ州ティエラ・エステージャにあるワイナリー。公式サイトは1891年の創業とし、イラーチェ修道院でのワイン造りの歴史を背景として紹介している。",
+  "history": "公式サイトの歴史ページによると、かつて修道院のベネディクト会修道士がワインを造り、1891年に地元の家族が「Vinícola Montejurra」の名でその造りを引き継いだ。2008年に Vino de Pago「Prado de Irache」（DOP）の指定を受け、2018年に経営が変わってティエラ・エステージャを軸にする方針を打ち出した。",
+  "production": "公式サイトによると、畑は101ヘクタール以上で、ティエラ・エステージャにある。土壌は石灰質でミネラルに富み、気候は冷涼で湿り気があり昼夜の寒暖差が大きい。在来のテンプラニーリョ、ガルナッチャ、グラシアーノのほか、カベルネ・ソーヴィニヨンとメルローも育てる。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Vino de Pago「Prado de Irache」（DOP）。2008年に指定"
+    },
+    {
+      "key": "grapes",
+      "value": "テンプラニーリョ、ガルナッチャ、グラシアーノ（在来品種）、カベルネ・ソーヴィニヨン、メルロー"
+    }
+  ],
+  "products": [
+    {
+      "name": "Irache Crianza",
+      "note": "公式サイトは「口当たりがなめらかで、熟したタンニンがあり、ボディがあって余韻が長い」と説明"
+    },
+    {
+      "name": "Irache Reserva",
+      "note": "公式サイトは「力強いがなめらかで、エレガントで丸みがあり、余韻が続く」と説明"
+    },
+    {
+      "name": "Irache Chardonnay",
+      "note": "公式サイトは「フレッシュで持続性があり、フェンネルの香り」と説明"
+    },
+    {
+      "name": "1891 Crianza",
+      "note": "公式サイトは「なめらかで構成が大きく、後味が長い」と説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bodegas Irache（トップページ）",
+      "publisher": "Bodegas Irache 公式サイト",
+      "url": "https://www.irache.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Bodegas Irache 公式サイト",
+      "url": "https://www.irache.com/es/la-bodega/historia.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Nuestros viñedos",
+      "publisher": "Bodegas Irache 公式サイト",
+      "url": "https://www.irache.com/es/la-bodega/nuestros-vinedos.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "トップページの商品はヴィンテージ付きで掲載されていたため、ヴィンテージは書かず名前のみ。度数は出典に無し。『ナバーラ初のパゴ』『修道院の巡礼者の薬としてのワイン』等の記述は書かず。トップに『購入は Pago de Cirsus のオンラインショップへ送られる』という隠しモーダルがあるが、事実としては使わない。年表の「10世紀の修道院創設」は書かず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "weingut-artner",
+  "name": "アートナー",
+  "nameEn": "Weingut Artner",
+  "kana": "あーとなー",
+  "type": "wine",
+  "country": "at",
+  "area": "ニーダーエスターライヒ州カルヌントゥム、ヘーフライン",
+  "maker": "Weingut Artner",
+  "founded": {
+    "year": 1650,
+    "what": "公式サイトが、祖先が混合農業を始めたとする年。ワイン造りに専念するようになったのは1980年代から"
+  },
+  "summary": "カルヌントゥムのヘーフラインにあるワイナリー。公式サイトによると、畑は40ヘクタールで、赤ワインを中心に据え、2021年から有機認証を受けている。",
+  "history": "公式サイトによると、1650年に祖先が混合農業を始め、1980年代からワイン造りに専念している。2018年にオーストリア伝統ワイナリー協会（ÖTW）に加盟した。",
+  "production": "公式サイトによると、畑は40ヘクタールで、土壌はレスと石灰分の少ない砂利など。畑の列の間の草を残し、昆虫を呼ぶため木を植え、認証有機栽培は2021年から。ワインの品質はブドウ畑でほぼ決まると記す。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "白はグリューナー・ヴェルトリーナー、ゲルバー・ムスカテラー、シャルドネ。赤（中心）はツヴァイゲルト、ブラウフレンキッシュ、シラー"
+    },
+    {
+      "key": "appellation",
+      "value": "Carnuntum DAC",
+      "product": "Rubin Carnuntum Zweigelt"
+    },
+    {
+      "key": "grapes",
+      "value": "ツヴァイゲルト、ブラウフレンキッシュ、メルロー、シラーのブレンド",
+      "product": "Amarok"
+    },
+    {
+      "key": "grapes",
+      "value": "ツヴァイゲルト",
+      "product": "Rubin Carnuntum Zweigelt"
+    }
+  ],
+  "products": [
+    {
+      "name": "Amarok",
+      "note": "ツヴァイゲルト、ブラウフレンキッシュ、メルロー、シラーのブレンドの赤。畑はシュタインエッカー、ビュール、アウビュール"
+    },
+    {
+      "name": "Rubin Carnuntum Zweigelt",
+      "note": "Carnuntum DACのツヴァイゲルト。畑はシュタインエッカー、アウビュール、ビュールヴァインガルテン"
+    },
+    {
+      "name": "Ried Steinäcker Zweigelt",
+      "note": "畑名を冠したツヴァイゲルト"
+    },
+    {
+      "name": "Ried Kirchweingarten Blaufränkisch",
+      "note": "畑名を冠したブラウフレンキッシュ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut（Winery）",
+      "publisher": "Weingut Artner 公式サイト",
+      "url": "https://www.artner.co.at/wein/weingut.html?lang=en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Amarok",
+      "publisher": "Weingut Artner 公式サイト",
+      "url": "https://www.artner.co.at/wein/red-wines/amarok.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Rubin Carnuntum Zweigelt",
+      "publisher": "Weingut Artner 公式サイト",
+      "url": "https://www.artner.co.at/wein/red-wines/rubin-carnuntum-zweigelt.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "ABVは2023年産の商品ページ表示で、product 欄に明記。受賞・点数（Falstaff 等）、価格は書かず。トップページの『Amarok はシラー中心のトップキュヴェ』は商品ページの構成と異なり使わず。畑ごとの土壌詳細は省略。",
+  "updated": "2026-12-24"
+}

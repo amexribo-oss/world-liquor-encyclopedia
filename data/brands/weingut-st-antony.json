@@ -1,0 +1,102 @@
+{
+  "id": "weingut-st-antony",
+  "name": "ザンクト・アントニー",
+  "nameEn": "St. Antony",
+  "nameLocal": "Weingut St. Antony",
+  "kana": "ざんくと あんとにー",
+  "type": "wine",
+  "country": "de",
+  "area": "ラインヘッセン、ニアシュタイン（ローター・ハング）",
+  "maker": "St. Antony Weingut GmbH & Co. KG",
+  "founded": {
+    "year": 1920,
+    "what": "公式サイトが「1920年にニアシュタインで創設された」とする年。初ヴィンテージは1918年と記す"
+  },
+  "summary": "ラインヘッセンのニアシュタイン、ローター・ハングにあるワイナリー。公式サイトによると、ピッテンタールなど複数の畑を持ち、VDP加盟で有機認証を受けている。",
+  "history": "公式サイトによると、1920年にニアシュタインで創設され、1990年にVDP（ドイツ・プレディカーツヴァイングーツ協会）に加盟した。現在の所有者が2005年に購入し、以来家族所有で、購入後は畑への投資を続けている。",
+  "production": "公式サイトによると、畑は60ヘクタールで、うち15ヘクタールが急斜面。多くはニアシュタインのローター・ハングにあり、ピッテンタール、オルベル、ヒッピング、エルベルクの畑のほか、独占所有（モノポール）のブルーダースベルクとツェーンモルゲンがある。有機栽培は2006年から、デメターは2018年産から認証を受け、2019年産からは急斜面の機械作業をやめて畑仕事をすべて手作業にしている。醸造は自然酵母による自然発酵とする。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ラインヘッセン（ニアシュタインのローター・ハング）"
+    },
+    {
+      "key": "grapes",
+      "value": "リースリング、シャルドネ、ヴァイスブルグンダー、ピノ・ノワール、ブラウフレンキッシュ"
+    },
+    {
+      "key": "yeast",
+      "value": "自然発酵（vergären spontan）"
+    },
+    {
+      "key": "classification",
+      "value": "VDP.GROSSES GEWÄCHS（リースリング）",
+      "product": "Brudersberg"
+    },
+    {
+      "key": "classification",
+      "value": "VDP.GUTSWEIN（ブラウフレンキッシュ）",
+      "product": "Blaufränkisch \"P\""
+    }
+  ],
+  "products": [
+    {
+      "name": "Brudersberg",
+      "note": "リースリング。VDP.GROSSES GEWÄCHS"
+    },
+    {
+      "name": "Blaufränkisch \"P\"",
+      "note": "ブラウフレンキッシュ。VDP.GUTSWEIN"
+    },
+    {
+      "name": "Chardonnay Reserve",
+      "note": "シャルドネ。VDP.GUTSWEIN"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2005,
+      "what": "現在の所有者がワイナリーを購入（以来家族所有）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "St. Antony Weingut（トップページ）",
+      "publisher": "St. Antony 公式サイト",
+      "url": "https://www.st-antony.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Über uns",
+      "publisher": "St. Antony 公式サイト",
+      "url": "https://www.st-antony.de/weingut/ueber-uns/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.grapes",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Shop",
+      "publisher": "St. Antony 公式サイト",
+      "url": "https://www.st-antony.de/shop/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップはショップ形式で、年産ごとの価格付き商品一覧が出るため、ヴィンテージや価格は載せていない。創設者の社名の表記が出典の取得結果で揺れていたため（Gutehoffnungshütte 系）、名前は書かず。ABVは出典に無し。Caduceus Cellars のワインは提携ラベルのため商品に入れない。",
+  "updated": "2026-12-24"
+}

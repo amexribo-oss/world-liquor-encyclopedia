@@ -1,0 +1,94 @@
+{
+  "id": "weingut-von-othegraven",
+  "name": "フォン・オーテグラーフェン",
+  "nameEn": "Weingut von Othegraven",
+  "kana": "ふぉん おーてぐらーふぇん",
+  "type": "wine",
+  "country": "de",
+  "area": "ザール（カンツェム）",
+  "maker": "Weingut von Othegraven KG",
+  "summary": "ザール地方のカンツェムにあるワイナリー。公式サイトはリースリングを中心に据え、カンツェマー・アルテンベルクなど複数の畑を紹介している。",
+  "history": "公式サイトは、このワイナリーが16世紀から存在し、VDPの創設メンバーに含まれると記す。1805年から家族の所有で、2010年にギュンター・ヤウホと妻テアが引き継ぎ、7代目として営んでいる。",
+  "production": "公式サイトによると、畑はカンツェムのアルテンベルク（デボン紀の粘板岩、南南東向きの急斜面）、オッケンのボックシュタイン（銀灰色のスレートの斜面）、ヴァヴァーンのグローサー・ヘレンベルク（モノポール、1.65ヘクタール、1964年植樹のリースリング）、ヴィルティンゲンのクップ（風化した淡色のスレート）。これら4つの畑はVDP.GROSSE LAGEと表示されている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ザール（カンツェム）"
+    },
+    {
+      "key": "grapes",
+      "value": "リースリングを中心とする（辛口・やや辛口・甘口・スパークリングの各スタイル）"
+    },
+    {
+      "key": "classification",
+      "value": "VDP加盟。アルテンベルク、ボックシュタイン、グローサー・ヘレンベルク、クップはVDP.GROSSE LAGE"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kanzemer",
+      "note": "辛口。VDP.Ortswein"
+    },
+    {
+      "name": "Bockstein Großes Gewächs",
+      "note": "辛口"
+    },
+    {
+      "name": "Großer Herrenberg Kabinett",
+      "note": "feinfruchtig（果実味のある軽い甘口の表記）"
+    },
+    {
+      "name": "Altenberg Auslese",
+      "note": "甘口"
+    },
+    {
+      "name": "Riesling Sekt brut",
+      "note": "リースリングのスパークリング"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2010,
+      "what": "ギュンター・ヤウホと妻テアが、ハイディ・ケーゲル博士からワイナリーを引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut von Othegraven（トップページ）",
+      "publisher": "Weingut von Othegraven 公式サイト",
+      "url": "https://www.von-othegraven.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Weingut von Othegraven",
+      "publisher": "Weingut von Othegraven 公式サイト",
+      "url": "https://www.von-othegraven.de/pages/weingut-von-othegraven",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "owners",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Unsere Lagen",
+      "publisher": "Weingut von Othegraven 公式サイト",
+      "url": "https://www.von-othegraven.de/pages/unsere-lagen",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null（『16世紀から』『1805年から家族所有』のみ）。受賞（Winzer des Jahres）は書かず。クップの土壌・斜面は『stark verwittert, feinkörnig, hell』のスレートだが summary には含めず。商品はヴィンテージごとの在庫のため名前のみ。",
+  "updated": "2026-12-24"
+}
