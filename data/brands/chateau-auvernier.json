@@ -1,0 +1,118 @@
+{
+  "id": "chateau-auvernier",
+  "name": "シャトー・ドーヴェルニエ",
+  "nameEn": "Château d'Auvernier",
+  "kana": "しゃとー どーゔぇるにえ",
+  "type": "wine",
+  "country": "ch",
+  "area": "スイス・ヌーシャテル州オーヴェルニエ",
+  "maker": "Caves du Château d'Auvernier",
+  "summary": "スイス・ヌーシャテル州オーヴェルニエのワイナリー。公式サイトによると、領地は1603年から同じ一族のもとにあり、15代目のアンリ・アロイ・グロジャンが現在シャトーを運営している。",
+  "history": "公式サイトの歴史ページによると、シャトーは1559年にヴァランジャン領の総督ブレーズ・ジュノが建て、1603年にピエール・シャンブリエが取得した。当時の売買契約書には、約7ヘクタールにあたるブドウ畑が載っていた。1823年以降は、結婚を通じてサンドズ＝ロラン、プルタレス、モンモラン、グロジャンの各家に受け継がれた。",
+  "production": "公式サイトによると、ブドウ畑は計60ヘクタールで、シャトー所有が16ヘクタール、提携して手入れするのが24ヘクタール、長年の付き合いのある独立農家から買うブドウが20ヘクタール分。畑は石灰質の土壌で、ヌーシャテル湖が気温を和らげる。すべてのワインはまずタンクで発酵させ、熟成させないシャスラ、シャルドネ、ソーヴィニヨンはステンレスタンクで瓶詰めまで置く。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ、シャスラ、ピノ・グリ、ソーヴィニヨン・ブラン、ガマレ、ガラノワール、メルロー、ピノ・ノワール"
+    },
+    {
+      "key": "appellation",
+      "value": "ヌーシャテル AOC（ワイン名の表記）",
+      "product": "Neuchâtel Blanc AOC"
+    },
+    {
+      "key": "cask",
+      "value": "熟成用のピノ・ノワールは2,500Lの大樽を経て、220Lの樽で6〜8か月熟成",
+      "product": "Pinot Noir（樽熟成）"
+    },
+    {
+      "key": "cask",
+      "value": "容量10,000〜12,000Lの大樽で熟成（木の影響が小さくなる大きさ）",
+      "product": "L'Œil de Perdrix"
+    }
+  ],
+  "products": [
+    {
+      "name": "Neuchâtel Blanc AOC",
+      "note": "シャスラ。公式サイトのショップでは2025年産が載っていた"
+    },
+    {
+      "name": "The Eye of Perdrix (L'Œil de Perdrix)",
+      "note": "ピノ・ノワールから造る。公式サイトのショップでは2025年産が載っていた"
+    },
+    {
+      "name": "Pinot Noir",
+      "note": "公式サイトのショップでは2025年産が載っていた"
+    },
+    {
+      "name": "Pinot Gris",
+      "note": "公式サイトのショップでは2025年産が載っていた"
+    },
+    {
+      "name": "Chardonnay",
+      "note": "公式サイトのショップでは2025年産が載っていた"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1603,
+      "what": "ピエール・シャンブリエがシャトーの領地を取得（以後、同じ一族のもとにあるとされる）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Caves du Château d'Auvernier（トップページ）",
+      "publisher": "Château d'Auvernier 公式サイト",
+      "url": "https://www.chateau-auvernier.ch/en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our history（Notre histoire）",
+      "publisher": "Château d'Auvernier 公式サイト",
+      "url": "https://www.chateau-auvernier.ch/en/notre-histoire/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "The vines（Les vignes）",
+      "publisher": "Château d'Auvernier 公式サイト",
+      "url": "https://www.chateau-auvernier.ch/en/les-vignes/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "The cellar（La cave）",
+      "publisher": "Château d'Auvernier 公式サイト",
+      "url": "https://www.chateau-auvernier.ch/en/la-cave/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Wines（Les vins）",
+      "publisher": "Château d'Auvernier 公式サイト",
+      "url": "https://www.chateau-auvernier.ch/en/les-vins/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "シャトーの建築年（1559）は醸造所の創業年ではないので founded は null。ABV は出典に無し。受賞歴は載せず。maker はサイトの名称表記から。限定の Selection 1603 や単一畑のワインは載せず。年齢確認・カジノ系リンクは無し。「Ordering in Europe」は外部サイト switzerland-wine.com へのリンクだが使っていない。Wikipedia の外部リンク欄で URL を知った（出典にはしていない）。",
+  "updated": "2026-12-24"
+}

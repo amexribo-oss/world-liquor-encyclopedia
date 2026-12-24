@@ -1,0 +1,68 @@
+{
+  "id": "marsovin",
+  "name": "マルソヴィン",
+  "nameEn": "Marsovin",
+  "kana": "まるそゔぃん",
+  "type": "wine",
+  "country": "mt",
+  "area": "マルタ・マルサ",
+  "summary": "マルタのワイナリー。公式サイトによると、100年以上前に創業者シュヴァリエ・アンソニー・カッサールが地元の農家からブドウを買ってワインを造り始め、現在は創業者の曾孫ジェレミー・カッサールが率いている。",
+  "history": "公式サイトの説明では、創業者は地元の農家から買ったブドウでワインを造り、馬車で商店に売り歩いた。その馬車の1台はワイナリー併設のワイン博物館に展示されているという。のちの世代が設備や基準を整え、時代の要求に合わせて近代化した。",
+  "production": "公式サイトによると、マルタ島とゴゾ島の5つの私有のエステート（畑）で計199トゥムリ（マルタの土地の単位）超の土地を持ち、プレミアムなシングルエステートのワインに使う。セラーは聖ヨハネ騎士団の時代に遡る建物にあり、プレミアム赤ワインの熟成に使うオーク樽が220本超ある。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "オーク樽（プレミアム赤ワインの熟成用に220本超）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Domina",
+      "note": "公式サイトのショップに載るワイン。ショップには2024年産などが並んでいた"
+    },
+    {
+      "name": "Grand Maître",
+      "note": "公式サイトのショップに載るワイン。ショップには2024年産などが並んでいた"
+    },
+    {
+      "name": "Antonin Blanc Riżerva",
+      "note": "公式サイトのショップで Gozo Selection のカテゴリーに載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marsovin Winery（トップページ）",
+      "publisher": "Marsovin 公式サイト",
+      "url": "https://marsovinwinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Marsovin 公式サイト",
+      "url": "https://marsovinwinery.com/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "The Winery",
+      "publisher": "Marsovin 公式サイト",
+      "url": "https://marsovinwinery.com/the-winery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く（over 100 years）null。maker はフッターの © 表記しか無いので null。ABV は出典に無し。各ページに年齢確認・カジノ系リンクは無かった。1919 Artist Edition は限定的な扱いのため載せず。",
+  "updated": "2026-12-24"
+}

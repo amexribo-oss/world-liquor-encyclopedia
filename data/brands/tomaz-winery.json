@@ -1,0 +1,100 @@
+{
+  "id": "tomaz-winery",
+  "name": "トマズ",
+  "nameEn": "Tomaz",
+  "kana": "とまず",
+  "type": "wine",
+  "country": "hr",
+  "area": "クロアチア・イストラ（モトヴン）",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトが「一家の物語が始まった」とする年"
+  },
+  "summary": "クロアチア・イストラ半島のモトヴンにあるワイナリー。公式サイトは、スパークリング、フレッシュ、熟成、プレミアムの4つの系統でワインを紹介している。",
+  "history": "公式サイトによると、一家の物語は2008年、世界で最大級の危機のひとつだった年に始まった。勇気と熱意をもって自分たちのワインを造ろうと考えたと説明している。",
+  "production": "公式サイトによると、一家はモトヴン近くのミルナ川流域で、重い壌土と泥灰土の土壌にブドウを育てている。新しい醸造所は1,650平方メートル超で、先進的な技術を使い、地元イストラの石で建て、外壁にコルテン鋼を使っている。熟成系のワインはオーク樽で熟成させる。",
+  "taste": "公式サイトは、プレミアム系のワインを、豊かで心地よい香りがあり、モトヴンの森の白トリュフにたとえられると説明している。フレッシュ系は、重い壌土と泥灰土の土壌と微気候からくるミネラル感があるという。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成（熟成系の4種）",
+      "product": "Barbarossa / Silente / Sesto Senso / Nera"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pier",
+      "note": "スパークリング系"
+    },
+    {
+      "name": "Celeste",
+      "note": "スパークリング系"
+    },
+    {
+      "name": "Avangarde",
+      "note": "フレッシュ系"
+    },
+    {
+      "name": "Barbarossa",
+      "note": "熟成系"
+    },
+    {
+      "name": "Superior",
+      "note": "プレミアム系"
+    },
+    {
+      "name": "Viktorija",
+      "note": "プレミアム系"
+    }
+  ],
+  "sources": [
+    {
+      "title": "TOMAZ（トップページ）",
+      "publisher": "Tomaz 公式サイト",
+      "url": "https://www.vina-tomaz.hr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "founded",
+        "history",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Tomaz 公式サイト",
+      "url": "https://www.vina-tomaz.hr/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Tomaz 公式サイト",
+      "url": "https://www.vina-tomaz.hr/tomaz-wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Winery",
+      "publisher": "Tomaz 公式サイト",
+      "url": "https://www.vina-tomaz.hr/tomaz-winery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "会社名の記載は無く maker は null。ABV・品種は出典に無し（トップページの画像キャプションの品種名は使わず）。受賞歴（About Us）は載せず。ウェブショップは croatiarevealed.com へのリンクだが使っていない。ISTRA 観光局の掲載ページ経由で URL を知った（出典にはしていない）。年齢確認・カジノ系リンクは無し。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "carga",
+  "name": "チャルガ",
+  "nameEn": "Čarga",
+  "kana": "ちゃるが",
+  "type": "wine",
+  "country": "si",
+  "area": "スロベニア・ブルダ",
+  "maker": "Čarga",
+  "summary": "スロベニア・ブルダ地方のワイナリー。公式サイトによると、15ヘクタールのブドウ畑を持つ家族経営の農場で、収穫したブドウをすべて自分たちで販売している。",
+  "history": "公式サイトによると、農場に関する最も古い記録は1767年で、農夫キオルゴ（Chiorgo）が自然の高台に館を建て、村人からチャルガと呼ばれた。1990年代に、エドビン・エルゼティッチとドゥシャン・エルゼティッチの兄弟が農場全体をブドウ栽培とワイン生産に切り替え、ワインの商標を登録した。",
+  "production": "公式サイトによると、品種ごとに最も適した畑を選び、収穫時期と醸造の方法を決める。白・赤の Čarga シリーズは、温度を管理して発酵させ、ステンレスタンクで熟成させる。",
+  "taste": "公式サイトは、目指すワインを、やや熟度が高く、はっきり辛口で、ブルダの土壌に由来するミネラル感のあるものと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "15の区画に、メルロー、フルラン・トカイ（Tokaj）、ソーヴィニヨン、シャルドネ、マルヴァジア、ピノ・ブラン、ピノ・グリ、ルメナ・レブーラ（Rumena rebula）、カベルネ・フラン、カベルネ・ソーヴィニヨン、ピノ・ノワール、黄ムスカット（Rumeni muškat）を区画ごとに植えている"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で保管",
+      "product": "TA STAR（赤）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Čarga white",
+      "note": "Rebula、Sauvignon Blanc、Chardonnay、Jakot、Malvazija、Muškat の各ワインを含むシリーズ"
+    },
+    {
+      "name": "Čarga red",
+      "note": "Cabernet Sauvignon、Cabernet Franc、Modri pinot、Merlot の各ワインを含むシリーズ"
+    },
+    {
+      "name": "Donna Regina",
+      "note": "伝統的製法のスパークリング。Brut Blanc De Blancs、Extra Brut、Brut Rosé、Noir Extra Dry など"
+    },
+    {
+      "name": "TA STAR",
+      "note": "赤。オーク樽で保管"
+    },
+    {
+      "name": "REBUS",
+      "note": "白と赤。複数の品種を混ぜたワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Čarga（トップページ）",
+      "publisher": "Čarga 公式サイト",
+      "url": "https://www.carga.si/en/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "The Farm（O nas）",
+      "publisher": "Čarga 公式サイト",
+      "url": "https://www.carga.si/en/o-nas/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "maker",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Wines（Vina）",
+      "publisher": "Čarga 公式サイト",
+      "url": "https://www.carga.si/en/vina/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "1767 は『最古の記録』であり創業年ではないので founded は null。ワインのリスト（/vina/）のシリーズ別説明は一括の文章で、個々のワインの品種はワイン名からの推測を含むため、品種は区画の表から取った。ABV は出典に無し。ブルダ観光局の掲載ページ経由で URL を知った（出典にはしていない）。年齢確認・カジノ系リンクは無し。",
+  "updated": "2026-12-24"
+}
