@@ -1,0 +1,71 @@
+{
+  "id": "jerusalem-wineries",
+  "name": "エルサレム・ワイナリーズ",
+  "nameEn": "Jerusalem Wineries",
+  "kana": "えるされむ わいなりーず",
+  "type": "wine",
+  "country": "il",
+  "area": "エルサレム（モンテフィオーレの風車の近く）",
+  "maker": "Jerusalem Wineries Agricultural Cooperative",
+  "summary": "イスラエルのエルサレムで、旧市街の城壁内で始まったとされるワイナリー。",
+  "history": "公式サイトの紹介ページによると、ワイナリーは150年以上前にエルサレムの旧市街の城壁内で始まり、イスラエル建国後に外へ移った。現在は、ベニ・レエム村のゲッタ（Guetta）家が所有する農業協同組合と説明している。2018年には、改装した風車に訪問者センターを開いた。",
+  "production": "公式サイトによると、ブドウはエルサレム山地、ユダの平野、カルメル山の斜面の畑のもので、熟成にはオーク樽とステンレスタンクを併用する。すべてのワインは通年でコーシャーと説明している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "オーク樽とステンレスタンクの併用"
+    },
+    {
+      "key": "owner",
+      "value": "ゲッタ（Guetta）家が所有する農業協同組合（公式の紹介ページの記載）"
+    }
+  ],
+  "products": [
+    {
+      "name": "The Windmill Project",
+      "note": "公式サイトが旗艦のシリーズとして紹介"
+    },
+    {
+      "name": "Premium",
+      "note": "公式ワイン一覧にあるシリーズ"
+    },
+    {
+      "name": "Vintage",
+      "note": "公式ワイン一覧にあるシリーズ"
+    },
+    {
+      "name": "The Cellar",
+      "note": "公式ワイン一覧にあるシリーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story（英語版）",
+      "publisher": "Jerusalem Wineries 公式サイト",
+      "url": "https://jerusalemwineries.co.il/en/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.cask",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Jerusalem Wineries（英語版トップページ）",
+      "publisher": "Jerusalem Wineries 公式サイト",
+      "url": "https://jerusalemwineries.co.il/en/main/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products"
+      ]
+    }
+  ],
+  "note": "英語版の公式ページから採用。ヘブライ語版の題に『1848年から』とあるが英語版には年が無く、founded は null（書かず）。購入年・創業者は出典に無し。ABV・品種の一覧は無く、シリーズ名のみ。18歳以上の年齢確認が出たが回答せず本文は取得できた。",
+  "updated": "2026-12-24"
+}

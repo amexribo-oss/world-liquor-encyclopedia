@@ -1,0 +1,93 @@
+{
+  "id": "galil-mountain-winery",
+  "name": "ガリル・マウンテン・ワイナリー",
+  "nameEn": "Galil Mountain Winery",
+  "kana": "がりる まうんてん わいなりー",
+  "type": "wine",
+  "country": "il",
+  "area": "上ガリラヤ（キブツ・イロンの近く）",
+  "maker": "Galil Mountain Winery",
+  "founded": {
+    "year": 2000,
+    "what": "ワイナリーの設立（公式の紹介ページ「founded in 2000」）"
+  },
+  "summary": "イスラエル北部、上ガリラヤのキブツ・イロン近くにあるワイナリー。公式サイトは、標高420〜800メートルの6つの畑を持つと紹介している。",
+  "history": "公式サイトの紹介ページによると、ワイナリーは2000年に設立された。親ワイナリーはゴラン・ハイツ・ワイナリー（Golan Heights Winery）と紹介されている。",
+  "production": "公式サイトによると、畑は6か所で、標高は420〜800メートル。気候・土壌・地形・風向きなどにより、それぞれ性格が異なると説明している。ワイン一覧では、シングル・ヴィンヤード、スペシャル、フラッグシップの各ラインをオーク樽で熟成すると紹介している。",
+  "taste": "公式サイトは、フラッグシップのイロン・レッド（Yiron Red）を、フルボディでバランスのよい辛口の赤と紹介し、ベリー、チェリー、プラムジャムの香りに、バニラ、クローブ、トーストしたオークのニュアンスがあると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、シラー、プティ・ヴェルド（ブレンド。比率の記載なし）",
+      "product": "Yiron Red"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽で16か月熟成",
+      "product": "Yiron Red"
+    },
+    {
+      "key": "owner",
+      "value": "親ワイナリーは Golan Heights Winery（公式の紹介ページの記載）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Yiron Red",
+      "note": "公式ワイン一覧でフラッグシップの項に載る辛口の赤。シラーなど4品種のブレンド"
+    },
+    {
+      "name": "Yiron Sauvignon Blanc",
+      "note": "公式ワイン一覧でフラッグシップの項に載る白"
+    },
+    {
+      "name": "Galil Chardonnay",
+      "note": "公式ワイン一覧で Galil ラインに載る"
+    },
+    {
+      "name": "Aviv Red",
+      "note": "公式ワイン一覧で Aviv ラインに載る赤"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About（英語版）",
+      "publisher": "Galil Mountain Winery 公式サイト",
+      "url": "http://www.galilmountain.co.il/en/company/about/main/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "maker",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Our Wines（英語版）",
+      "publisher": "Galil Mountain Winery 公式サイト",
+      "url": "http://www.galilmountain.co.il/en/wines/a/main/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Yiron Red（英語版の商品ページ）",
+      "publisher": "Galil Mountain Winery 公式サイト",
+      "url": "http://www.galilmountain.co.il/en/wines/a/item/?ItemID=37",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "英語版の公式ページから採用（トップページはヘブライ語）。ABVは出典に無く null。ワイン一覧ページには品種・度数の記載が無く、Yiron Red の商品ページのみ品種と熟成を確認。ワインの賞や「最北」などの評価は書かず。Golan Heights Winery は別途 dropped にあるが、ここでは親会社名を公式の記載どおりに書くのみ。",
+  "updated": "2026-12-24"
+}

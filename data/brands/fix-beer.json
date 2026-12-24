@@ -1,0 +1,107 @@
+{
+  "id": "fix-beer",
+  "name": "フィックス（ΦΙΞ）",
+  "nameEn": "FIX",
+  "nameLocal": "ΦΙΞ",
+  "kana": "ふぃっくす ふぃくす",
+  "type": "beer",
+  "country": "gr",
+  "area": "アッティカ地方（本社はネア・キフィシア）",
+  "maker": "Olympic Brewery（Ολυμπιακή Ζυθοποιία）",
+  "founded": {
+    "year": 1864,
+    "what": "FIX ブランドの起点として公式サイトが示す年（商品ページに「Brewed since 1864」）"
+  },
+  "summary": "ギリシャのビールブランド。公式サイトは、ミュンヘンからアテネに来たイオアニス・フィクス（Ioannis Fix）の家名にちなむブランドだと紹介している。",
+  "history": "公式サイトの沿革によると、1850〜1864年の項に、イオアニス・フィクスがミュンヘンからアテネに移り、バイエルンの将校向けに醸造を始めたとある。1982〜95年に工場が閉鎖されて生産が止まり、2009〜2010年にオリンピック・ブルワリー社とFIXの商標が引き継がれた。2010〜2011年にはエヴィア島リツォナに新しい醸造所ができ、ブランドは市場に戻った。2014〜2015年に150周年を迎えたと記されている。",
+  "production": "公式の商品ページ（FIX Hellas）の醸造の説明には、大麦、麦芽、ホップ、水、酵母が挙がっている。",
+  "taste": "公式サイトは、FIX Hellas をギリシャのラガーとし、ソフトでフルボディの味わい、麦芽の香りが際立つ花のような香り、バランスのよい苦味、長く続く丸みのある余韻と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ギリシャのラガー",
+      "product": "FIX Hellas"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦、麦芽、ホップ、水、酵母（醸造の説明に挙がる原料）",
+      "product": "FIX Hellas"
+    }
+  ],
+  "products": [
+    {
+      "name": "FIX Hellas",
+      "note": "ギリシャのラガー。公式の商品ページでは瓶・缶（330ml・500ml）と樽が載る。度数の記載は無し"
+    },
+    {
+      "name": "FIX Dark",
+      "abv": "5.2%",
+      "note": "ダークラガー。度数はオリンピック・ブルワリー公式サイトの商品一覧（ΦΙΞ ΜΑΥΡΗ）の記載"
+    },
+    {
+      "name": "FIX Anef",
+      "abv": "0.5%",
+      "note": "ノンアルコールのビール。度数はオリンピック・ブルワリー公式サイトの商品一覧（ΦΙΞ ΑΝΕΥ）の記載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1995,
+      "what": "D. Kourtakis S.A. が国民銀行（National Bank）から FIX の商標を買い、委託生産を行う（沿革の1995〜2009年の項）"
+    },
+    {
+      "year": 2009,
+      "what": "イオアニス・ヒトス（Ioannis Chitos）と、ジョージ・グレキス、エリアス・グレキスがオリンピック・ブルワリー社と FIX の商標を引き継ぐ（沿革の2009〜2010年の項）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FIX（英語版トップページ）",
+      "publisher": "FIX 公式サイト",
+      "url": "https://www.fix-beer.gr/en/homepage/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "FIX 公式サイト",
+      "url": "https://www.fix-beer.gr/en/history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "FIX Hellas",
+      "publisher": "FIX 公式サイト",
+      "url": "https://www.fix-beer.gr/en/fix-hellas/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Olympic Brewery（商品一覧）",
+      "publisher": "Olympic Brewery 公式サイト",
+      "url": "https://olympicbrewery.gr",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "products"
+      ]
+    }
+  ],
+  "note": "『first beer』『No.1』『most historic』『受賞（38個の金メダル等）』は書かず。FIX Hellas の度数は商品ページに無く null（栄養表のみ）。FIX の度数2件は olympicbrewery.gr の商品一覧の表示（取得結果の読み取り）。olympicbrewery.gr は JS による年齢確認があるが本文は取得できた。メーカーは olympicbrewery.gr が FIX の商品を載せ、FIX公式の本社住所が同社と同じことから Olympic Brewery とした。",
+  "updated": "2026-12-24"
+}

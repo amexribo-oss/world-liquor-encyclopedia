@@ -1,0 +1,125 @@
+{
+  "id": "imperator-winery",
+  "name": "インペラトール・ワイナリー",
+  "nameEn": "Imperator Winery",
+  "kana": "いんぺらとーる わいなりー",
+  "type": "wine",
+  "country": "gr",
+  "area": "エピロス地方メツォヴォと東ザゴリ（ピンドス山脈）",
+  "maker": "ヴォツァ修道院（Holy Monastery of Votsas）とアギオス・ニコラオス修道院（Holy Monastery of Agios Nikolaos）",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトのロゴ表記「est 2017」（何の設立かは出典に明記なし）"
+  },
+  "abv": {
+    "value": "14%",
+    "product": "Imperator Lacrima"
+  },
+  "summary": "ギリシャ・エピロス地方のメツォヴォと東ザゴリにある、修道院が運営するワイナリー。公式サイトは、ワインを造ることを修道士たちへの奉仕（diakonima）と位置づけている。",
+  "history": "公式サイトによると、ワイン名の「インペラトール」は、ヴォツァ修道院の創設者として紹介する皇帝コンスタンティノス4世（Constantine IV Pogonatos）の称号に由来する。サイトのロゴ部分には「est 2017」と表記されている。",
+  "production": "公式サイトによると、試飲室と熟成セラーはメツォヴォのアギオス・ニコラオス修道院にある。メツォヴォ原産のブドウ品種ヴラハヴォナ（Vlachavona）は単一品種で醸造しており、このワインは年に約150本としている。",
+  "taste": "公式サイトは、インペラトール・ラクリマを辛口の白で、バラ、レモンの花、熟した桃の香りがあり、果実味がありバランスがよく、余韻が長いと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ゲヴュルツトラミネール",
+      "product": "Imperator Lacrima"
+    },
+    {
+      "key": "appellation",
+      "value": "PGI Metsovo",
+      "product": "Imperator Lacrima"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー",
+      "product": "Valia Calda"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽（アギオス・ニコラオス修道院のセラーで熟成）",
+      "product": "Valia Calda"
+    },
+    {
+      "key": "grapes",
+      "value": "ヴラハヴォナ（メツォヴォ原産の品種、単一品種）",
+      "product": "Vlachavona"
+    }
+  ],
+  "products": [
+    {
+      "name": "Imperator Lacrima",
+      "abv": "14%",
+      "note": "辛口の白。品種はゲヴュルツトラミネール、PGI Metsovo"
+    },
+    {
+      "name": "Valia Calda",
+      "abv": "13.5%",
+      "cask": "フランス産オーク樽",
+      "note": "辛口の赤。カベルネ・ソーヴィニヨンとメルロー、PGI Metsovo"
+    },
+    {
+      "name": "Vlachavona",
+      "abv": "13.5%",
+      "note": "メツォヴォ原産の品種ヴラハヴォナの単一品種ワイン（辛口の白）。公式は年に約150本と説明"
+    },
+    {
+      "name": "Rubini",
+      "note": "公式ワイン一覧では、エピロスの在来品種ヴラヒコ（Vlachiko）のロゼとして紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Imperator（英語版トップページ）",
+      "publisher": "Imperator Winery 公式サイト",
+      "url": "https://im-votsas.gr/en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "Imperator Lacrima",
+      "publisher": "Imperator Winery 公式サイト",
+      "url": "https://im-votsas.gr/en/krasia/lacrima",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Valia Calda",
+      "publisher": "Imperator Winery 公式サイト",
+      "url": "https://im-votsas.gr/en/krasia/valia-calda",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Vlachavona",
+      "publisher": "Imperator Winery 公式サイト",
+      "url": "https://im-votsas.gr/en/oinopoieio/vlachavona",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上）が出たが回答せず、本文は取得できた。「est 2017」は何の設立か明記が無いため founded の what に注記。ヘッダーの「672 AD」は説明が無く不使用。受賞、「最大」「唯一」「世界で他に無い」等の主張は書かず。ヴラハヴォナのABV 13.5% はヴラハヴォナの商品ページ（醸造ページ内）の記載。",
+  "updated": "2026-12-24"
+}
