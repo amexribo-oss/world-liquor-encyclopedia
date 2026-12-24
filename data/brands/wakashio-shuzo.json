@@ -1,0 +1,108 @@
+{
+  "id": "wakashio-shuzo",
+  "name": "若潮酒造（さつま若潮・千亀女）",
+  "nameEn": "Wakashio Distillery",
+  "kana": "わかしお しゅぞう さつま わかしお せんきめ",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県志布志市志布志町",
+  "maker": "若潮酒造株式会社",
+  "founded": {
+    "year": 1968,
+    "what": "志布志市と大崎町の蔵元5社による協業組合（若潮酒造協業組合）の設立。公式サイトの会社概要は1968年（昭和43年）8月と記す"
+  },
+  "summary": "鹿児島県志布志市の焼酎蔵。公式サイトによると、1968年に志布志市と大崎町の蔵元5社の協業組合として始まり、「さつま若潮」や「千亀女」などを造っている。",
+  "history": "公式サイトの沿革によると、1968年に5社が協業して「さつま若潮」の製造を始め、1989年に木樽蒸留とかめ壷仕込みを復刻して「千亀女」を発売した。2003年に千刻蔵が完成し、2008年8月に株式会社へ組織変更した。",
+  "production": "公式サイトによると、志燦蔵では「さつま若潮」と「GLOW」を造り、1日20〜30トンのサツマイモを仕込める大型設備を使う。千刻蔵では「千亀女」シリーズなどを造り、1仕込みの規模は志燦蔵の約30分の1。",
+  "publicNote": "公式サイトは、焼酎のほか、木樽蒸留器で造るジン「424GIN」やリキュールなども扱っている。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "本格芋焼酎（商品一覧の表記）",
+      "product": "千亀女"
+    },
+    {
+      "key": "classification",
+      "value": "本格麦焼酎（商品一覧の表記）",
+      "product": "千亀女（麦）"
+    },
+    {
+      "key": "still",
+      "value": "木樽蒸留（沿革は、1989年に木樽蒸留とかめ壷仕込みを復刻して千亀女を発売したと記す）",
+      "product": "千亀女"
+    }
+  ],
+  "products": [
+    {
+      "name": "さつま白若潮",
+      "note": "本格芋焼酎（商品一覧の表記）"
+    },
+    {
+      "name": "さつま黒若潮",
+      "note": "本格芋焼酎（商品一覧の表記）"
+    },
+    {
+      "name": "さつま黄若潮",
+      "note": "本格芋焼酎（商品一覧の表記）"
+    },
+    {
+      "name": "千亀女（芋）",
+      "note": "本格芋焼酎（商品一覧の表記）"
+    },
+    {
+      "name": "千亀女（麦）",
+      "note": "本格麦焼酎（商品一覧の表記）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "若潮酒造（トップページ）",
+      "publisher": "若潮酒造 公式サイト",
+      "url": "https://wakashio.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "若潮酒造 公式サイト",
+      "url": "https://wakashio.com/company",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "publicNote",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "私たちの想い",
+      "publisher": "若潮酒造 公式サイト",
+      "url": "https://wakashio.com/concept",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "若潮酒造 公式サイト",
+      "url": "https://wakashio.com/products",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "publicNote",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（取得ツールの要約）。度数・原料米・水・麹・酵母の記載なし。受賞（鑑評会・IWSC・焼酎大賞）、限定・企画品（GLOW EP、new pot、蔵ノ志、OTHERS）は載せず。2008年の組織変更は所有の変化ではないため owners なし。千亀女（麦）の木樽蒸留は出典が芋・麦を区別していないため、still の対象は『千亀女』のみ。",
+  "updated": "2026-12-24"
+}

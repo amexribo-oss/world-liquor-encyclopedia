@@ -1,0 +1,100 @@
+{
+  "id": "antelope-meadery",
+  "name": "ANTELOPE（アンテロープ）",
+  "nameEn": "ANTELOPE",
+  "kana": "あんてろーぷ",
+  "type": "mead",
+  "country": "jp",
+  "area": "滋賀県野洲市永原",
+  "maker": "ANTELOPE株式会社",
+  "founded": {
+    "year": 2020,
+    "what": "公式サイトの紹介ページが「創業は2020年」と記す年（月日は記載なし）"
+  },
+  "summary": "滋賀県野洲市のミード（蜂蜜酒）の醸造所。公式サイトによると、ミードを「はちみつを発酵させたお酒」と位置づけ、2026年からは国産はちみつでミードを造る取り組みを始めている。",
+  "history": "公式サイトによると、2019年に渋谷でアメリカのミードに出会ったことをきっかけに、日本で醸造所を始めることにし、創業は2020年。醸造所は、戦後から地元に親しまれたパン工場の跡地を引き継いだ。",
+  "production": "公式サイトのミード解説によると、主原料は蜂蜜で、使う素材はその土地を知る生産者が育てたものを選ぶ。酵母は主にワイン酵母、仕込み水は水道水を使い、主発酵は早いもので2〜3週間、長いもので約2か月、平均は約1か月とする。酸化防止剤、香料、着色料、人工甘味料は使わず、保存料も使わないと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "蜂蜜（創業当初はミャンマー産、2026年から国産はちみつでの醸造を始めた）"
+    },
+    {
+      "key": "yeast",
+      "value": "主にワイン酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "主発酵は早いもので2〜3週間、長いもので約2か月（平均は約1か月）"
+    },
+    {
+      "key": "water",
+      "value": "水道水"
+    }
+  ],
+  "products": [
+    {
+      "name": "SANAGI 4 - Mini",
+      "note": "公式サイトのミード解説が、蜂蜜のみで醸造するSANAGIシリーズの商品として紹介"
+    },
+    {
+      "name": "SANAGI 12 - Supper",
+      "note": "蜂蜜のみで醸造。SANAGIシリーズ"
+    },
+    {
+      "name": "SANAGI 8 - Ao",
+      "note": "ハーブを使用。SANAGIシリーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ANTELOPE（トップページ）",
+      "publisher": "ANTELOPE 公式サイト",
+      "url": "https://antelopemeadery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "ABOUT US",
+      "publisher": "ANTELOPE 公式サイト",
+      "url": "https://antelopemeadery.com/pages/about-antelope",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "ANTELOPE 公式サイト",
+      "url": "https://antelopemeadery.com/pages/companyinfo",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "ABOUT MEAD",
+      "publisher": "ANTELOPE 公式サイト",
+      "url": "https://antelopemeadery.com/pages/first-mead",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（取得ツールの要約）。ショップ（collections/sanagi）は429のため未読で、度数・価格は載せず。『日本初のミード専業醸造所』の自称、受賞（Mead Madness Cup、ICCサミット）、提携先は書かず。ABOUT MEAD の解説にはミード一般の説明が混じるため、ANTELOPE自身の仕様として書かれた酵母・水・発酵期間・添加物の部分のみ採用。",
+  "updated": "2026-12-24"
+}

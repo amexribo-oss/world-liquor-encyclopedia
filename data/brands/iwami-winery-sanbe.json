@@ -1,0 +1,107 @@
+{
+  "id": "iwami-winery-sanbe",
+  "name": "石見ワイナリー",
+  "nameEn": "Iwami Winery",
+  "kana": "いわみ わいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "島根県大田市三瓶町（三瓶山麓）",
+  "maker": "石見ワイナリー株式会社",
+  "founded": {
+    "year": 2015,
+    "what": "石見ワイナリー株式会社の設立。公式サイトの会社概要は「平成27年10月16日」と記す"
+  },
+  "summary": "島根県大田市、三瓶山麓にあるワイナリー。公式サイトによると、併設の葡萄畑は約4.7haで、ぶどうの栽培から醸造・販売までを一貫して行い、林檎酒を製造する醸造場でもある。",
+  "history": "公式サイトの会社概要の沿革によると、平成27年（2015年）10月に会社を設立し、平成29年6月に果実酒醸造免許を取得、平成30年4月に醸造販売所を開設した。",
+  "production": "公式サイトによると、畑は三瓶山麓のカルデラにあり、火山灰に由来する黒ボク土が中心。富士の夢、メルロー、北天の雫、シャルドネ、マルスランの5品種を中心に栽培し、農薬の使用をできるだけ抑えるとしている。コンセプトは「ワインの正当な味の追求」で、過度な味調整を避け、基本に忠実なワイン造りを目指すと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "富士の夢、メルロー、北天の雫、シャルドネ、マルスランの5品種を中心に栽培（ほかに実験的に他の品種）"
+    },
+    {
+      "key": "ingredients",
+      "value": "ぶどうのほかに林檎を使った林檎酒も醸造場で造ると説明"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sanbe（三瓶）Merlot",
+      "note": "赤。公式サイトのワイン紹介に2022年産が載っていた"
+    },
+    {
+      "name": "Sanbe（三瓶）Marslan",
+      "note": "赤。ワイン紹介に2021・2022年産が載っていた"
+    },
+    {
+      "name": "Pure Sanbe（三瓶）北天の雫",
+      "note": "白。ワイン紹介に2020・2021年産が載っていた"
+    },
+    {
+      "name": "Hiroaki Pure Sanbe（三瓶）Chardonnay",
+      "note": "白。ワイン紹介に2021年産が載っていた"
+    },
+    {
+      "name": "Shine Moscato",
+      "note": "白。ワイン紹介に2021年産が載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "石見ワイナリー（トップページ）",
+      "publisher": "石見ワイナリー 公式サイト",
+      "url": "https://iwami.wine/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "石見ワイナリーについて",
+      "publisher": "石見ワイナリー 公式サイト",
+      "url": "https://iwami.wine/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "葡萄畑・栽培品種",
+      "publisher": "石見ワイナリー 公式サイト",
+      "url": "https://iwami.wine/viticulture",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "ワイン紹介",
+      "publisher": "石見ワイナリー 公式サイト",
+      "url": "https://iwami.wine/wine",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "石見ワイナリー 公式サイト",
+      "url": "https://iwami.wine/company",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（取得ツールの要約）。『日本初のワイン醸造施設』の表現、最盛期27トンの収穫計画、ホテル・レストランは書かず。ワイン紹介は年産つきで掲載され、品種・度数・樽・スタイルの記載なし。会社の登記所在地は大田市大田町、ワイナリーは三瓶町。別ドメインの石見ワイナリーホテル美郷（hotel.iwamiwinery.com）はホテルサイトで、ここからリンクされた公式サイト iwami.wine を使った。島根ワイナリー（既存）とは別会社。",
+  "updated": "2026-12-24"
+}

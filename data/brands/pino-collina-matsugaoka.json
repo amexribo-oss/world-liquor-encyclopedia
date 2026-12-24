@@ -1,0 +1,104 @@
+{
+  "id": "pino-collina-matsugaoka",
+  "name": "ピノ・コッリーナ松ケ岡",
+  "nameEn": "Pino Collina Matsugaoka",
+  "kana": "ぴの こっりーな まつがおか",
+  "type": "wine",
+  "country": "jp",
+  "area": "山形県鶴岡市羽黒町松ケ岡",
+  "maker": "エルサンワイナリー松ケ岡株式会社",
+  "founded": {
+    "year": 2017,
+    "what": "運営会社（創立時の社名はエルサンワイナリー松ヶ岡株式会社）の創立。公式サイトの会社概要は2017年6月1日と記す"
+  },
+  "summary": "山形県鶴岡市羽黒町松ケ岡のワイナリー。公式サイトによると、ブランド名はピノ・コッリーナ松ケ岡で、ぶどう栽培から醸造までを行い、直売所とレストランを併設している。",
+  "history": "公式サイトの会社概要によると、2017年にぶどうの植え込みを始めて会社を創立し、2020年に醸造設備が完成して、10月に直売所・レストランを開業した。",
+  "production": "公式サイトによると、畑は松ケ岡の丘陵地にあり、7圃場に約9,500本（2026年時点、櫛引ヴィンヤードを除く）を植え、8品種を栽培している。醸造では丘の傾斜を使って果汁を重力でタンクへ流す「グラヴィティー・フロー」を採り、ポンプは使わない。発酵・貯蔵の設備は半地下構造と断熱層で温度変化を穏やかにする設計と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "8品種を栽培（公式サイトのページは個別の品種名を列挙していない）。商品名には Merlot、Syrah、Pinot noir、Chardonnay、Muscat Bailey A が挙がり、西荒屋地区の古木の甲州（鶴岡甲州）もワインの原料として紹介している"
+    },
+    {
+      "key": "fermentation",
+      "value": "重力で果汁をタンクへ流す（ポンプを使わない）。半地下構造と断熱層の発酵・貯蔵設備で、品種ごとに果皮の温度を見極めてから発酵を始めると説明"
+    }
+  ],
+  "products": [
+    {
+      "name": "Frou Frou Merlot（フルフル メルロー）",
+      "note": "公式サイトのワインセラーに掲載"
+    },
+    {
+      "name": "Frou Frou Syrah（フルフル シラー）",
+      "note": "公式サイトのワインセラーに掲載"
+    },
+    {
+      "name": "Frou Frou Pinot noir（フルフル ピノノワール）",
+      "note": "公式サイトのワインセラーに掲載"
+    },
+    {
+      "name": "Frou Frou Chardonnay（フルフル シャルドネ）",
+      "note": "公式サイトのワインセラーに掲載"
+    },
+    {
+      "name": "Rosso de MATSUGAOKA（ロッソ デ 松ケ岡）",
+      "note": "公式サイトのワインセラーに掲載"
+    },
+    {
+      "name": "PINO COLLINA Muscat Bailey A",
+      "note": "公式サイトのワインセラーに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ピノ・コッリーナ ファームガーデン&ワイナリー松ケ岡（トップページ）",
+      "publisher": "ピノ・コッリーナ松ケ岡 公式サイト",
+      "url": "https://pinocollina.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "ビンヤード＆ワイナリー",
+      "publisher": "ピノ・コッリーナ松ケ岡 公式サイト",
+      "url": "https://pinocollina.com/winery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "ピノ・コッリーナ松ケ岡 公式サイト",
+      "url": "https://pinocollina.com/operating-company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "ワインセラー",
+      "publisher": "ピノ・コッリーナ松ケ岡 公式サイト",
+      "url": "https://pinocollina.com/wine-cellar/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。取得ツールの要約で読んだ（年齢確認なし）。畑の面積・樽・酵母・度数はページに無く書かず。受賞（金賞など）の表記、限定品（PINO GRANDE MERLOT、クリスマスバレル）、年産つきのヌーヴォー・異端メルロー2023などは載せず。事業内容欄に『ワインおよび蒸留酒の製造、販売』とあるが、蒸留酒の商品は確認できず書かず。会社の本社は鶴岡市東原町、醸造所は羽黒町松ケ岡。",
+  "updated": "2026-12-24"
+}
