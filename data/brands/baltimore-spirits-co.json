@@ -1,0 +1,132 @@
+{
+  "id": "baltimore-spirits-co",
+  "name": "ボルチモア・スピリッツ・カンパニー",
+  "nameEn": "Baltimore Spirits Co.",
+  "kana": "ぼるちもあ すぴりっつ かんぱにー",
+  "type": "whisky",
+  "country": "us",
+  "area": "メリーランド州ボルチモア",
+  "maker": "The Baltimore Spirits Company",
+  "abv": {
+    "value": "100プルーフ",
+    "product": "Epoch Reserve"
+  },
+  "summary": "メリーランド州ボルチモアの蒸溜所。公式サイトは、メリーランド・ライの生産をゆかりの地に戻すために設立したと述べ、ポットスチルで蒸溜するライウイスキーに力を入れている。",
+  "history": "公式サイトのAboutによると、メリーランド・ライの生産を文化的なふるさとに取り戻すことを目的に設立された。多彩な酒を造るが、中心はライだと説明している。",
+  "production": "公式サイトによると、ウイスキーは仕込みから発酵、蒸溜、熟成まで自社で行う。Epoch Rye は穀物がライ100%で、2種類の酵母を木製の開放型発酵槽で発酵させ、銅製ポットスチル2基で2回蒸溜し、新しい内側を焦がしたアメリカンホワイトオークの53ガロン樽で熟成する。",
+  "taste": "公式サイトは、Epoch Reserve の味わいを、チェリーキャンディ、杉、熟したトロピカルフルーツ、シナモンと紹介している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "ライ麦100%（モルトしたライ麦をかなりの割合で含む）",
+      "product": "Epoch Rye"
+    },
+    {
+      "key": "yeast",
+      "value": "高エステルを生む2種（伝統的なアメリカンウイスキー酵母とベルギーエール酵母）",
+      "product": "Epoch Rye"
+    },
+    {
+      "key": "fermentation",
+      "value": "木製の開放型発酵槽",
+      "product": "Epoch Rye"
+    },
+    {
+      "key": "still",
+      "value": "銅製ポットスチル2基（低精留の設計）で2回蒸溜",
+      "product": "Epoch Rye"
+    },
+    {
+      "key": "cask",
+      "value": "新樽の内側を焦がしたアメリカンホワイトオークの53ガロン樽（焦がしの強さは2段階）",
+      "product": "Epoch Rye"
+    },
+    {
+      "key": "style",
+      "value": "メリーランド・ストレート・ライ",
+      "product": "Epoch Rye"
+    },
+    {
+      "key": "age",
+      "value": "4年以上",
+      "product": "Epoch Reserve"
+    }
+  ],
+  "products": [
+    {
+      "name": "Epoch Reserve",
+      "abv": "100プルーフ",
+      "age": "4年以上",
+      "note": "メーカーは味わいをチェリーキャンディ、杉、熟したトロピカルフルーツ、シナモンと説明"
+    },
+    {
+      "name": "Epoch Cask Strength 6 Year",
+      "abv": "125プルーフ以上",
+      "age": "6年以上",
+      "note": "樽出し強度で、加水・ろ過をしない"
+    },
+    {
+      "name": "Shot Tower Gin",
+      "note": "公式サイトがジンの商品として挙げる"
+    },
+    {
+      "name": "1904 Apple Brandy Liqueur",
+      "note": "公式サイトがジンジャーを漬け込んだアップルブランデーのリキュールと説明"
+    },
+    {
+      "name": "Green is Gold Apple Brandy",
+      "note": "公式サイトがソレラ方式のアップルブランデーと説明"
+    },
+    {
+      "name": "Baltamaro",
+      "note": "公式サイトがニューワールドのアマーロと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Baltimore Spirits Co.（トップページ）",
+      "publisher": "Baltimore Spirits Co. 公式サイト",
+      "url": "https://baltimorespiritsco.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Baltimore Spirits Co. 公式サイト",
+      "url": "https://baltimorespiritsco.com/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Epoch Rye Whiskey",
+      "publisher": "Baltimore Spirits Co. 公式サイト",
+      "url": "https://baltimorespiritsco.com/epoch-rye-whiskey",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.mashbill",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.still",
+        "spec.cask",
+        "spec.style",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "メリーランド州の蒸溜所協会の会員一覧でURLを知り、公式サイトの本文を読んだ。創業年はAboutに無く null。創業者名・受賞歴（SFWSC）は載せず。限定リリース・樽仕上げ（Barrel Finished）は載せず。type は Epoch Rye（ライウイスキー）が中心との公式の説明に基づき whisky。1904 Apple Brandy Liqueur などは公式トップの商品名と説明のみ（ABV無し）。",
+  "updated": "2026-12-25"
+}

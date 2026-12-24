@@ -1,0 +1,103 @@
+{
+  "id": "outer-banks-distilling",
+  "name": "アウター・バンクス・ディスティリング（キル・デビル・ラム）",
+  "nameEn": "Outer Banks Distilling",
+  "kana": "あうたー ばんくす でぃすてぃりんぐ きる でびる らむ",
+  "type": "rum",
+  "country": "us",
+  "area": "ノースカロライナ州マンティオ",
+  "summary": "ノースカロライナ州アウター・バンクスのマンティオにある蒸溜所で、Kill Devil のブランド名でスモールバッチのラムを造っている。",
+  "history": "公式サイトのAboutによると、蒸溜所はマンティオのダウンタウンにある1946年建築のレンガ造りの建物にある。バー Wheelhouse Lounge は2019年に開き、2023年の拡張では大きな銅製スチルや発酵槽、瓶詰めラインなどを加えた。",
+  "production": "公式サイトによると、アウター・バンクスの農家や業者から地元の素材をできるだけ仕入れ、「モラセスからグラスまで」の工程を自社で見ている。2023年の拡張で、より大きなアーノルド・ホルスタイン製の銅製スチルと発酵槽3基を加え、発酵槽は計8基になった。",
+  "taste": "公式サイトは、Kill Devil Gold Rum をバナナ、洋ナシ、あたたかいオークの香りとなめらかな口当たり、Kill Devil Silver Rum をバタースコッチ、焼いたマシュマロ、バニラの香りと紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "アーノルド・ホルスタイン製の銅製スチル（2023年の拡張で大型のものを追加）"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵槽は2023年の拡張後に計8基"
+    },
+    {
+      "key": "ingredients",
+      "value": "モラセスを原料とする",
+      "product": "Kill Devil Silver Rum"
+    },
+    {
+      "key": "ingredients",
+      "value": "カリブ産のモラセスとパネラ（panela）糖",
+      "product": "Kill Devil Gold Rum"
+    },
+    {
+      "key": "cask",
+      "value": "A. Smith Bowman Distillery で一度使われたバーボン樽",
+      "product": "Kill Devil Gold Rum"
+    },
+    {
+      "key": "age",
+      "value": "最低2年",
+      "product": "Kill Devil Gold Rum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kill Devil Silver Rum",
+      "note": "熟成で手を加えないラムとして紹介されている"
+    },
+    {
+      "name": "Kill Devil Gold Rum",
+      "age": "最低2年",
+      "cask": "A. Smith Bowman Distillery の使用済みバーボン樽"
+    },
+    {
+      "name": "Kill Devil Spiced Rum",
+      "note": "11種のスパイス、柑橘の皮、イチジクを使うと説明"
+    },
+    {
+      "name": "Kill Devil Pecan Rum",
+      "note": "ノースカロライナ産の野花のはちみつとマンズ・ハーバー（Manns Harbor）産のピーカンを使うと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Outer Banks Distilling（トップページ）",
+      "publisher": "Outer Banks Distilling 公式サイト",
+      "url": "http://www.outerbanksdistilling.com",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Outer Banks Distilling 公式サイト",
+      "url": "https://www.outerbanksdistilling.com/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "spec.still",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Rum",
+      "publisher": "Outer Banks Distilling 公式サイト",
+      "url": "https://www.outerbanksdistilling.com/our-rum",
+      "accessed": "2026-12-25",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ノースカロライナ州の蒸溜所協会（Distillers Association of North Carolina）の会員一覧でURLを知り、公式サイトの本文を読んだ。開業年は書かれておらず null。フッターの「Kill Devil Rum」は会社名の根拠にせず maker は null。Solspice（季節）、Shipwreck Series・Barrel Select（限定）は載せず。ABVは出典に無し。「ダウンタウンのレンガ造り」はAboutの記述。",
+  "updated": "2026-12-25"
+}

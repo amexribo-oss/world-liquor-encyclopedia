@@ -1,0 +1,98 @@
+{
+  "id": "apologue-liqueurs",
+  "name": "アポロジー・リキュールズ",
+  "nameEn": "Apologue Liqueurs",
+  "kana": "あぽろじー りきゅーるず",
+  "type": "liqueur",
+  "country": "us",
+  "area": "イリノイ州シカゴ",
+  "abv": {
+    "value": "24%",
+    "product": "Aronia"
+  },
+  "summary": "シカゴのリキュールメーカーが手がけるリキュールのブランドで、果実・根・ハーブ・樹皮を組み合わせ、アロニア、ニンジン、カキ、サフランなどを素材にした6種を出している。",
+  "production": "公式サイトによると、各リキュールは果実・根・ハーブ・樹皮を合わせ、遺伝子組み換えでない自然素材だけを使い、甘味づけには有機ケーンシュガーだけを使う。地元の農家からできるだけ仕入れ、アロニアはみずから搾った果汁をそのままリキュールに加えると説明している。",
+  "taste": "公式サイトのアロニアの紹介では、ベリー・チェリー・ラズベリーの果実味に、ラベンダーやローズヒップの花の香りが続き、シナモンがほのかに香るとメーカーが説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "果実・根・ハーブ・樹皮の組み合わせ。遺伝子組み換えでない素材だけを使い、甘味づけは有機ケーンシュガー"
+    },
+    {
+      "key": "ingredients",
+      "value": "アロニア、ラズベリー、モンモランシー種のタルトチェリー、ローズヒップ、アシュロック種のプルーン、シナモン、ラベンダーの花、オレンジの皮、レモンの皮、ビターオレンジの皮、オリスの根、有機ケーンシュガー",
+      "product": "Aronia"
+    }
+  ],
+  "products": [
+    {
+      "name": "Aronia",
+      "abv": "24%",
+      "note": "ベリーのリキュール"
+    },
+    {
+      "name": "Carrot",
+      "abv": "25%",
+      "note": "根菜のリキュール"
+    },
+    {
+      "name": "Persimmon",
+      "abv": "27%",
+      "note": "ほろ苦さのあるリキュール"
+    },
+    {
+      "name": "Paw Paw",
+      "abv": "31%",
+      "note": "果実のリキュール"
+    },
+    {
+      "name": "Saffron",
+      "abv": "35%",
+      "note": "スパイスのリキュール"
+    },
+    {
+      "name": "Celery Root",
+      "abv": "35%",
+      "note": "ハーブのリキュール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apologue Spirited Liqueurs（トップページ）",
+      "publisher": "Apologue Liqueurs 公式サイト",
+      "url": "https://www.apologueliqueurs.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "abv"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Apologue Liqueurs 公式サイト",
+      "url": "https://www.apologueliqueurs.com/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Aronia",
+      "publisher": "Apologue Liqueurs 公式サイト",
+      "url": "https://www.apologueliqueurs.com/liqueurs/aronia/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "taste",
+        "abv",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "イリノイ州の蒸溜所協会（ICDA）の会員一覧でURLを知り、公式サイトの本文を読んだ。創業年・創業者・会社名はAboutに無く書かず（©表示の主体名は所有の根拠にしないため maker は null）。社会貢献の数値、B Corp認証の記述は載せず。年齢確認は出なかった。",
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "blacksmith-artisanal-spirits",
+  "name": "ブラックスミス・アーティザナル・スピリッツ",
+  "nameEn": "Blacksmith Artisanal Spirits",
+  "kana": "ぶらっくすみす あーてぃざなる すぴりっつ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ミズーリ州中部の家族経営の農場",
+  "abv": {
+    "value": "45%",
+    "product": "Black Anvil"
+  },
+  "summary": "ミズーリ州中部の家族の農場で造るクラフト蒸溜所。バーボンやコーンウイスキーのほか、ジンとウォッカも手がけている。",
+  "history": "公式サイトによると、生産は農場にある1950年代の乳牛舎を改装した建物で始まり、その後に新しい施設と設備を加えた。家族の代々のレシピを使うと説明している。",
+  "production": "公式サイトによると、Iron Forge はミズーリ産トウモロコシ100%。Cold Chisel はミズーリ産トウモロコシ100%に農場の井戸水を合わせて7回蒸溜し、Quench Tank はトウモロコシ100%のウォッカをベースにしたジンと紹介している。",
+  "taste": "公式サイトは、Black Anvil をキャラメル、トフィー、バニラにスパイスと少しの熱さが調和するバーボン、Iron Forge を甘くまろやかでなめらかなコーンウイスキーと説明している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "ミズーリ産トウモロコシ100%",
+      "product": "Iron Forge"
+    },
+    {
+      "key": "mashbill",
+      "value": "トウモロコシ60%、ライ麦30%、大麦10%",
+      "product": "Hammered Rye"
+    },
+    {
+      "key": "mashbill",
+      "value": "ミズーリ産トウモロコシ100%",
+      "product": "Cold Chisel"
+    },
+    {
+      "key": "distillation",
+      "value": "7回蒸溜",
+      "product": "Cold Chisel"
+    },
+    {
+      "key": "water",
+      "value": "農場の井戸水",
+      "product": "Cold Chisel"
+    },
+    {
+      "key": "botanicals",
+      "value": "スナップエンドウ、キュウリ、ミント、コリアンダー、日本の山の胡椒（rare Japanese mountain pepper）",
+      "product": "Quench Tank"
+    }
+  ],
+  "products": [
+    {
+      "name": "Black Anvil",
+      "abv": "45%",
+      "note": "バーボン"
+    },
+    {
+      "name": "Iron Forge",
+      "abv": "40%",
+      "note": "ミズーリ産トウモロコシ100%のコーンウイスキー"
+    },
+    {
+      "name": "Hammered Rye",
+      "abv": "50%",
+      "note": "トウモロコシ60%、ライ麦30%、大麦10%のライ入りバーボン"
+    },
+    {
+      "name": "Quench Tank",
+      "abv": "45%",
+      "note": "ジン。公式サイトはロンドン・ドライではないと説明"
+    },
+    {
+      "name": "Cold Chisel",
+      "abv": "50%",
+      "note": "ウォッカ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blacksmith Distillery（トップページ）",
+      "publisher": "Blacksmith Artisanal Spirits 公式サイト",
+      "url": "https://blacksmithartisanalspirits.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Spirits",
+      "publisher": "Blacksmith Artisanal Spirits 公式サイト",
+      "url": "https://blacksmithartisanalspirits.com/our-spirits",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.mashbill",
+        "spec.distillation",
+        "spec.water",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "ミズーリ州の蒸溜所協会（Missouri Craft Distillers Guild）の会員一覧でURLを知り、公式サイトの本文を読んだ。創業年は無く null（「2019 launch」は動画への言及のみで不採用）。創業者名と逝去の記述、受賞歴、「Best Aged Gin」の主張、Black Anvil Family Reserve（限定性不明）は載せず。ページに Show More があり商品は他にもある可能性。会社名は「Blacksmith Distillery」「Blacksmith Artisanal Spirits」と表記が揺れるため maker は null。",
+  "updated": "2026-12-25"
+}

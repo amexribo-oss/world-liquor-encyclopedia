@@ -1,0 +1,103 @@
+{
+  "id": "cardinal-spirits",
+  "name": "カーディナル・スピリッツ",
+  "nameEn": "Cardinal Spirits",
+  "kana": "かーでぃなる すぴりっつ",
+  "type": "whisky",
+  "country": "us",
+  "area": "インディアナ州ブルーミントン",
+  "abv": {
+    "value": "92プルーフ",
+    "product": "Four Grain Bourbon"
+  },
+  "summary": "インディアナ州ブルーミントンのクラフト蒸溜所。地元の素材を生かしたバーボンなどのウイスキーのほか、ジン、ラム、ブランデー、リキュールも造る。",
+  "production": "公式サイトによると、穀物・はちみつ・クルミなどの地元の素材をできるだけ使い、ボタニカル・果実・スパイスは本物を使って、瓶入りのエキスや香料は使わない。コア商品はおよそ12種で、季節限定や限定品も出している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "地元の穀物・はちみつ・クルミなどをできるだけ使う"
+    },
+    {
+      "key": "botanicals",
+      "value": "本物のボタニカル・果実・スパイスを使い、瓶入りのエキスや香料は使わない"
+    },
+    {
+      "key": "mashbill",
+      "value": "4種のハートランド（中西部）の穀物",
+      "product": "Four Grain Bourbon"
+    },
+    {
+      "key": "ingredients",
+      "value": "ブラックストラップ・モラセス100%",
+      "product": "Blackstrap Rum"
+    },
+    {
+      "key": "grapes",
+      "value": "オリバー・ワイナリーが栽培した地元のカトーバ種ブドウ",
+      "product": "Creekbend Brandy"
+    }
+  ],
+  "products": [
+    {
+      "name": "Butcher's Bourbon",
+      "abv": "120プルーフ"
+    },
+    {
+      "name": "Four Grain Bourbon",
+      "abv": "92プルーフ",
+      "note": "公式サイトは4種のハートランドの穀物のバランスと紹介"
+    },
+    {
+      "name": "Blackstrap Rum",
+      "note": "ブラックストラップ・モラセス100%を原料とし、自家のブランデー樽で熟成したと公式トップに書かれている"
+    },
+    {
+      "name": "Creekbend Brandy",
+      "note": "オリバー・ワイナリーが栽培した地元のカトーバ種ブドウを蒸溜したと公式トップに書かれている"
+    },
+    {
+      "name": "Terra Botanical Gin",
+      "note": "公式サイトがジンの商品として挙げる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cardinal Spirits（トップページ）",
+      "publisher": "Cardinal Spirits 公式サイト",
+      "url": "https://www.cardinalspirits.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.grapes",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Cardinal Spirits 公式サイト",
+      "url": "https://cardinalspirits.com/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Whiskeys",
+      "publisher": "Cardinal Spirits 公式サイト",
+      "url": "https://cardinalspirits.com/whiskeys",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "products",
+        "spec.mashbill"
+      ]
+    }
+  ],
+  "note": "蒸溜所トレイルの情報サイト distillerytrail.com の掲載ページでURLを知り、公式サイトの本文を読んだ。創業年・会社名はAboutに無く null。創業者名は書かず。type は公式サイトのメニューの先頭が Whiskeys であることから whisky だが、ジン・ラム・ブランデー・リキュールも主要商品で、主力の断定は避けた。限定品（Perry's Secret Stock、Cardinal Gold Release No.2、Single Malt=蒸溜所限定）は載せず。",
+  "updated": "2026-12-25"
+}

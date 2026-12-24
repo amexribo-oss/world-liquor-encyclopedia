@@ -1,0 +1,122 @@
+{
+  "id": "company-distilling",
+  "name": "カンパニー・ディスティリング",
+  "nameEn": "Company Distilling",
+  "kana": "かんぱにー でぃすてぃりんぐ",
+  "type": "whisky",
+  "country": "us",
+  "area": "テネシー州（リンチバーグ、トンプソンズ・ステーション、タウンゼンド）",
+  "abv": {
+    "value": "45%（90プルーフ）",
+    "product": "Straight Bourbon Whiskey（メープルウッド仕上げ）"
+  },
+  "summary": "テネシー州で蒸溜所を構えるウイスキーのブランド。バーボン、ライ、テネシーウイスキーを木材で仕上げて出すほか、ジンとウォッカもある。",
+  "history": "公式サイトのAboutは、Kris Tatum と Jeff Arnett を founding partners（創設のパートナー）として紹介している。創業の年は書かれていない。",
+  "production": "公式サイトによると、定番のウイスキーはオーク樽で熟成したうえで、メープル、チェリーなどの木材で仕上げる。Straight Bourbon Whiskey は小麦入り（ウィーテッド）のバーボンで、コラム式とポット式の蒸溜を併用すると商品ページに書かれている。",
+  "taste": "公式サイトは、Straight Bourbon Whiskey の味わいをキャラメル、シナモントースト、青リンゴで始まり、オークとメープルがなめらかに溶け合う余韻と紹介している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "小麦入り（ウィーテッド）のバーボン",
+      "product": "Straight Bourbon Whiskey（メープルウッド仕上げ）"
+    },
+    {
+      "key": "still",
+      "value": "コラム式とポット式の蒸溜",
+      "product": "Straight Bourbon Whiskey（メープルウッド仕上げ）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成し、メープルの木材で仕上げる",
+      "product": "Straight Bourbon Whiskey（メープルウッド仕上げ）"
+    },
+    {
+      "key": "mashbill",
+      "value": "ライ麦100%",
+      "product": "Straight Rye Whiskey（チェリーウッド仕上げ）"
+    },
+    {
+      "key": "cask",
+      "value": "チェリーの木材で仕上げる",
+      "product": "Straight Rye Whiskey（チェリーウッド仕上げ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Straight Bourbon Whiskey（メープルウッド仕上げ）",
+      "abv": "45%（90プルーフ）",
+      "note": "年数表示なし。メーカーはキャラメル、シナモントースト、青リンゴと説明"
+    },
+    {
+      "name": "Straight Rye Whiskey（チェリーウッド仕上げ）",
+      "abv": "50%（100プルーフ）",
+      "note": "メーカーはライ麦の草、黒甘草、オーク、バニラ、ダークチェリー、黒胡椒、革の香りと説明"
+    },
+    {
+      "name": "Straight Tennessee Whiskey"
+    },
+    {
+      "name": "Cask Strength Straight Bourbon Whiskey"
+    },
+    {
+      "name": "Ghost Rail Tennessee Dry Gin",
+      "note": "公式トップがジンの商品として挙げる"
+    },
+    {
+      "name": "Nothing Vodka",
+      "note": "公式トップがウォッカの商品として挙げる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Company Distilling（トップページ）",
+      "publisher": "Company Distilling 公式サイト",
+      "url": "https://www.companydistilling.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.mashbill",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Company Distilling 公式サイト",
+      "url": "https://companydistilling.com/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Straight Bourbon Whiskey Finished with Maple Wood",
+      "publisher": "Company Distilling 公式サイト",
+      "url": "https://companydistilling.com/products/straight-bourbon-whiskey/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.mashbill",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Straight Rye Whiskey Finished with Cherry Wood",
+      "publisher": "Company Distilling 公式サイト",
+      "url": "https://companydistilling.com/products/straight-rye-whiskey/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "テネシー州の蒸溜所協会（Tennessee Distillers Guild）の蒸溜所一覧に出た Bootleggers は別ドメインへ転送、Big Machine も別ドメインへ転送のため外し、Company Distilling を採用。公式サイトの本文を読んだ。創業年は無く null。商標の持ち主として書かれた Tri Star Spirits, LLC は所有の根拠にせず maker は null。受賞歴、限定のSingle Barrel類、Ace Gap（フレーバー）は載せず。Straight Rye の100%ライ麦はトップページの記述（Straight Rye Whiskey Finished with Cherry Wood が100%ライ）に基づく。",
+  "updated": "2026-12-25"
+}

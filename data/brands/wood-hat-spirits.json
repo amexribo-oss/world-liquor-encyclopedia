@@ -1,0 +1,95 @@
+{
+  "id": "wood-hat-spirits",
+  "name": "ウッド・ハット・スピリッツ",
+  "nameEn": "Wood Hat Spirits",
+  "kana": "うっど はっと すぴりっつ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ミズーリ州ニューフローレンス",
+  "maker": "Wood Hat Spirits",
+  "abv": {
+    "value": "100プルーフ",
+    "product": "Bloody Dapper"
+  },
+  "summary": "ミズーリ州ニューフローレンスのクラフト蒸溜所。木質の廃材を燃やして熱する薪焚きのスチルでバーボンやコーンウイスキー、コーディアルを造る。",
+  "history": "公式サイトによると、種を最初にまいたのは2012年で、最初のバッチの蒸溜は2013年。蒸溜所の持ち主として Gary Hinegardner の名を載せ、ミズーリ・クラフト蒸溜所協会の会員だと書いている。",
+  "production": "公式サイトによると、近くの樽用の木材（ステーブ）の製造所から出る木くずを燃やし、その熱で熱媒油を温め、スチル内のコイルへ送って、高圧蒸気を使わずに蒸溜する。炉の灰はトウモロコシ畑に撒き、粕は、在来種のトウモロコシを育てる農場で家畜の飼料や肥料にしているという。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "木質廃材を燃やす炉で熱媒油を温め、スチル内のコイルに送って加熱する方式（高圧蒸気は使わない）"
+    },
+    {
+      "key": "ingredients",
+      "value": "農場で育てた在来種のトウモロコシ（heritage corn）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bloody Dapper",
+      "abv": "100プルーフ",
+      "note": "バーボン"
+    },
+    {
+      "name": "Montgomery County",
+      "note": "バーボン。度数は83と100の2種がメニューに載る"
+    },
+    {
+      "name": "Rubenesque",
+      "note": "バーボン。100プルーフと樽出し強度の2種がメニューに載る"
+    },
+    {
+      "name": "Aged Blue Corn Whiskey",
+      "abv": "80プルーフ",
+      "note": "コーンウイスキー"
+    },
+    {
+      "name": "Black Walnut Liqueur",
+      "abv": "55プルーフ",
+      "note": "リキュール"
+    },
+    {
+      "name": "Persimmon Cordial",
+      "abv": "40プルーフ",
+      "note": "コーディアル"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wood Hat Spirits（トップページ）",
+      "publisher": "Wood Hat Spirits 公式サイト",
+      "url": "https://woodhatspirits.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "Q+A",
+      "publisher": "Wood Hat Spirits 公式サイト",
+      "url": "https://woodhatspirits.com/faq",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Product Menu",
+      "publisher": "Wood Hat Spirits 公式サイト",
+      "url": "https://woodhatspirits.com/product-menu",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "ミズーリ州の蒸溜所協会（Missouri Craft Distillers Guild）の会員一覧でURLを知り、公式サイトの本文を読んだ。会社の創業年は書かれておらず null（種まき2012年・初蒸溜2013年は history に事実として記載）。「唯一の薪焚き蒸溜所」「カーボンニュートラル」は会社の主張なので書かず。Allocated Corn Series・WHO-8・250th Anniversary 等の限定・予約品は載せず。Montgomery County の度数は2種あるため abv は書かず。",
+  "updated": "2026-12-25"
+}

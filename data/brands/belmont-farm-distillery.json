@@ -1,0 +1,78 @@
+{
+  "id": "belmont-farm-distillery",
+  "name": "ベルモント・ファーム蒸溜所",
+  "nameEn": "Belmont Farm Distillery",
+  "kana": "べるもんと ふぁーむ じょうりゅうしょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "バージニア州カルペパー",
+  "abv": {
+    "value": "43%（86プルーフ）",
+    "product": "Kopper Kettle Virginia Whiskey"
+  },
+  "summary": "バージニア州カルペパーの農場にある蒸溜所。1933年製の銅製ポットスチルで、Kopper Kettle と Virginia Lightning のブランドの酒を造っている。",
+  "history": "公式サイトのAboutによると、農場は1836年に英国から土地を与えられたことに始まり、家族が所有し運営している（family owned and operated）。蒸溜所の創業年は書かれていない。",
+  "production": "公式サイトによると、容量3,000ガロンで1933年に造られた銅製のポットスチルで蒸溜し、その後ダブラーでさらに蒸溜して度数を上げる。農場でトウモロコシを育て、収穫・貯蔵・粉砕まで行い、粉を麦芽とともに調理して、銅製の発酵槽で4日間発酵させる。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "容量3,000ガロンの銅製ポットスチル（1933年製）とダブラー"
+    },
+    {
+      "key": "fermentation",
+      "value": "銅製の発酵槽で4日間"
+    },
+    {
+      "key": "ingredients",
+      "value": "農場で育てたトウモロコシ（195エーカーの畑でトウモロコシ、小麦、大麦を栽培）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kopper Kettle Virginia Whiskey"
+    },
+    {
+      "name": "Virginia Lightning Corn Whiskey"
+    },
+    {
+      "name": "Virginia Lightning Moonshine"
+    },
+    {
+      "name": "Kopper Kettle Vodka"
+    },
+    {
+      "name": "Kopper Kettle Golden Gin"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Belmont Farm Distillery & Brewery（トップページ）",
+      "publisher": "Belmont Farm Distillery 公式サイト",
+      "url": "https://www.belmontfarmdistillery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Belmont Farm Distillery 公式サイト",
+      "url": "https://www.belmontfarmdistillery.com/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.still",
+        "spec.fermentation",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "バージニア州の蒸溜所協会（Virginia Distillers Association）の一覧ページの掲載（プロフィール）で公式URLを知り、公式サイトの本文を読んだ。トップに「閉店中（reopening in March 2027）」の表示があるが、載せていない。蒸溜所の創業年は無く null（1836年は農場の土地下付、1933年はスチルの製造年）。Virginia Lightning の風味付き（Apple Pie 等）、Dark Chai Spice Rum、Honey Habanero は載せず。type は公式の商品群（Kopper Kettle Whiskey、Virginia Lightning Corn Whiskey）から whisky。",
+  "updated": "2026-12-25"
+}
