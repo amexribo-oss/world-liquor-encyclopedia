@@ -1,0 +1,164 @@
+{
+  "id": "masuichi-ichimura-shuzo",
+  "name": "桝一市村酒造場（スクウェア・ワンほか）",
+  "nameEn": "Masuichi-Ichimura Sake Brewery",
+  "kana": "ますいち いちむら しゅぞうじょう",
+  "type": "sake",
+  "country": "jp",
+  "area": "長野県小布施町",
+  "maker": "株式会社桝一市村酒造場",
+  "founded": {
+    "year": 1755,
+    "what": "公式サイトの会社概要が「創業」とする宝暦5年（1755年）"
+  },
+  "abv": {
+    "value": "16.5%",
+    "product": "白金（純米酒 山廃木桶仕込み）"
+  },
+  "summary": "長野県小布施町の酒蔵。公式サイトによると、純米酒を絶やさないよう努め、製造の全量を本店とオンラインショップでの直接販売に限って、卸販売はしていない。",
+  "history": "公式サイトの歴史ページによると、1755年の創業当時の蔵（上の蔵）を今も酒造りに使っている。1990年代に新しい銘柄「スクウェア・ワン」が加わり、2000年代に入って木桶仕込みを復活させ、創業時の代表銘柄だった「白金」を金紋錦で醸している。",
+  "production": "公式サイトによると、銘柄ごとに酒米を選び、スクウェア・ワンは美山錦、碧漪軒は備前雄町、鴻山は山田錦を使う。「白金」は木桶を使った昔ながらの山廃仕込みで、金紋錦（長野県産）を精米歩合59%に磨いて造ると説明している。",
+  "taste": "公式サイトの銘柄ページは、スクウェア・ワンを「米本来の、どこか懐かしい味わい」と紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米酒",
+      "product": "スクウェア・ワン"
+    },
+    {
+      "key": "classification",
+      "value": "純米酒 山廃木桶仕込み",
+      "product": "白金"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸 生酒",
+      "product": "碧漪軒"
+    },
+    {
+      "key": "rice",
+      "value": "美山錦",
+      "product": "スクウェア・ワン"
+    },
+    {
+      "key": "rice",
+      "value": "備前雄町",
+      "product": "碧漪軒"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "鴻山"
+    },
+    {
+      "key": "rice",
+      "value": "金紋錦（長野県産）",
+      "product": "白金"
+    },
+    {
+      "key": "polishing",
+      "value": "59%",
+      "product": "白金"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+10",
+      "product": "白金"
+    }
+  ],
+  "products": [
+    {
+      "name": "スクウェア・ワン",
+      "note": "純米酒。公式サイトは「原点を思う志を込めた」銘柄と説明"
+    },
+    {
+      "name": "白金",
+      "abv": "16.5%",
+      "note": "純米酒 山廃木桶仕込み。公式サイトは創業期の看板銘柄を現代に蘇らせたと説明"
+    },
+    {
+      "name": "碧漪軒",
+      "note": "純米大吟醸 生酒"
+    },
+    {
+      "name": "鴻山",
+      "note": "純米大吟醸 生酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "桝一市村酒造場（トップページ）",
+      "publisher": "桝一市村酒造場 公式サイト",
+      "url": "http://www.masuichi.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "企業情報",
+      "publisher": "桝一市村酒造場 公式サイト",
+      "url": "http://www.masuichi.com/view/company",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "founded",
+        "production",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "歴史",
+      "publisher": "桝一市村酒造場 公式サイト",
+      "url": "http://www.masuichi.com/view/page/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "銘柄紹介（全商品）",
+      "publisher": "桝一市村酒造場 公式サイト",
+      "url": "http://www.masuichi.com/view/page/all_categories",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.classification",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "SQUARE ONE（銘柄ページ）",
+      "publisher": "桝一市村酒造場 公式サイト",
+      "url": "http://www.masuichi.com/category/square-one/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "白金 750ml（商品ページ）",
+      "publisher": "桝一市村酒造場 公式サイト",
+      "url": "https://www.masuichi.com/view/item/000000000021",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "公式サイト6ページ。取得ツールは本文を要約して返すため、文言は要約越しの確認。設立（昭和26年）は創業と別なので founded には使わず。限定酒の「はなしぼり」は載せず。『日本で初めて木桶仕込みを復活』の主張は書かず。従業員数（2005年時点）・資本金は書かず。精米歩合・度数は白金の商品ページ（750ml）のみで確認。他銘柄の精米歩合は銘柄一覧に表示があったが商品ページ未確認のため入れず。",
+  "updated": "2026-12-24"
+}

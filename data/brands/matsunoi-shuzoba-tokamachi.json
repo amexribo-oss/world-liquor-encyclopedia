@@ -1,0 +1,124 @@
+{
+  "id": "matsunoi-shuzoba-tokamachi",
+  "name": "松乃井（松乃井酒造場）",
+  "nameEn": "Matsunoi (Matsunoi Shuzoba)",
+  "kana": "まつのい まつのいしゅぞうじょう",
+  "type": "sake",
+  "country": "jp",
+  "area": "新潟県十日町市",
+  "maker": "株式会社松乃井酒造場",
+  "summary": "新潟県十日町市の松乃井酒造場が造る日本酒。公式サイトによると、自社で精米した酒米を使い、米の手研ぎ、機械に頼らない麹づくり、泊まり込みでのもろみ管理などを「こだわり」に挙げている。",
+  "production": "公式サイトの酒づくりのページは、こだわり5項目として、ザルを使った米の手研ぎ、昔ながらの和釜での蒸米、機械に頼らない麹づくり、泊まり込みによるもろみ管理、吟醸酒以上はすべて槽搾りを挙げている。水は赤松林から湧き出る、創業当時からの横井戸の水を使うと説明している。",
+  "taste": "公式サイトの製品一覧は、純米大吟醸「松乃井」を「豊かな香りと芳醇な旨さ」、純米吟醸「松乃井」を「格調高い香りと味のバランス」と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "越淡麗",
+      "product": "純米大吟醸「英保」"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "純米大吟醸「英保」"
+    },
+    {
+      "key": "rice",
+      "value": "越淡麗（有機栽培）",
+      "product": "純米大吟醸「松乃井」"
+    },
+    {
+      "key": "polishing",
+      "value": "45%",
+      "product": "純米大吟醸「松乃井」"
+    },
+    {
+      "key": "rice",
+      "value": "越淡麗",
+      "product": "純米吟醸「松乃井」"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米吟醸「松乃井」"
+    },
+    {
+      "key": "rice",
+      "value": "たかね錦（契約栽培）",
+      "product": "特別純米酒「松乃井」"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "特別純米酒「松乃井」"
+    },
+    {
+      "key": "water",
+      "value": "赤松林から湧き出る、創業当時からの横井戸の水"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸「英保」",
+      "note": "越淡麗、精米歩合35%。公式サイトは「杜氏が極寒の酒蔵の中で情熱をかたむけた入魂の逸品」と説明"
+    },
+    {
+      "name": "純米大吟醸「松乃井」",
+      "note": "有機栽培の越淡麗、精米歩合45%"
+    },
+    {
+      "name": "純米吟醸「松乃井」",
+      "note": "越淡麗、精米歩合50%"
+    },
+    {
+      "name": "特別純米酒「松乃井」",
+      "note": "契約栽培のたかね錦、精米歩合55%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "松乃井酒造場（トップページ）",
+      "publisher": "松乃井酒造場 公式サイト",
+      "url": "http://www.matsunoi.net/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "松乃井の酒づくり",
+      "publisher": "松乃井酒造場 公式サイト",
+      "url": "http://www.matsunoi.net/makesake.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "製品一覧",
+      "publisher": "松乃井酒造場 公式サイト",
+      "url": "http://www.matsunoi.net/sakeindex.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "蔵の人々（Team Matsunoi）",
+      "publisher": "松乃井酒造場 公式サイト",
+      "url": "http://www.matsunoi.net/kura.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（静的HTMLの古いサイト。フッターの更新日表示が不自然）。創業年・沿革の記載が無く founded と history は null。『しずく』は蔵元限定400本・年1回の限定商品なので載せず。アルコール度数・日本酒度は出典に無し。受賞歴（全国新酒鑑評会金賞など）は書かず。取得ツールは本文を要約して返すため、文言は要約越しの確認。",
+  "updated": "2026-12-24"
+}
