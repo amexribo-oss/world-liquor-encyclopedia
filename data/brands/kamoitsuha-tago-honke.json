@@ -1,0 +1,64 @@
+{
+  "id": "kamoitsuha-tago-honke",
+  "name": "加茂五葉（多胡本家酒造場）",
+  "nameEn": "Kamoitsuha",
+  "kana": "かもいつは",
+  "type": "sake",
+  "country": "jp",
+  "area": "岡山県津山市楢",
+  "maker": "株式会社多胡本家酒造場",
+  "summary": "岡山県津山市の多胡本家酒造場が造る清酒の銘柄。公式サイトは、加茂川と五葉松にちなんだ名で、同社のはじまりの酒だと説明している。",
+  "history": "公式サイトによると、多胡本家酒造場は江戸時代の寛文年間（1661〜1673年）に津山市の楢村で創業した。清酒「加茂五葉」は同社のはじまりの酒とされ、1996年にはビール「作州津山ビール」が誕生している。",
+  "production": "公式サイトによると、仕込み水は加茂川の伏流水で、硬度70、カリウムやマグネシウムなどのミネラルが豊かだと説明している。米は近隣の契約農家が育てる日本晴と、兵庫県産の山田錦（特等）が中心で、備中杜氏と但馬杜氏の技を受け継ぐ杜氏と蔵人が造るとしている。",
+  "taste": "公式サイトは、まろやかな旨口で香りがふくよか、後味は淡麗な、食事に合う酒と説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "加茂川の伏流水（硬度70）"
+    },
+    {
+      "key": "rice",
+      "value": "日本晴（近隣の契約農家産）、山田錦（兵庫県産・特等）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "多胡本家酒造場（トップページ）",
+      "publisher": "多胡本家酒造場 公式サイト",
+      "url": "https://tagobrewery.co.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "多胡本家酒造場のこと",
+      "publisher": "多胡本家酒造場 公式サイト",
+      "url": "https://tagobrewery.co.jp/pages/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "清酒 加茂五葉のこと",
+      "publisher": "多胡本家酒造場 公式サイト",
+      "url": "https://tagobrewery.co.jp/pages/kamoitsuha",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.water",
+        "spec.rice"
+      ]
+    }
+  ],
+  "note": "創業は『寛文年間（1661〜1673年）』と年に幅があり、トップページは『約350年』とするため founded は null。トップページの加茂五葉は限定・蔵元限定・季節の商品のみで、定番の商品を確認できず products は付けず。同社の津山ビールは既存（tsuyama-beer）。ビール関連の受賞は書かず。日本語の公式ページを取得ツールの要約経由で読んでいる。",
+  "updated": "2026-12-24"
+}

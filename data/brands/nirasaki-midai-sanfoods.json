@@ -1,0 +1,89 @@
+{
+  "id": "nirasaki-midai-sanfoods",
+  "name": "韮崎御勅使蒸留所（サン・フーズ）",
+  "nameEn": "Nirasaki Midai Distillery (Sun Foods)",
+  "kana": "にらさき みだい じょうりゅうしょ",
+  "type": "whisky",
+  "country": "jp",
+  "area": "山梨県韮崎市（韮崎工場）",
+  "maker": "株式会社サン．フーズ",
+  "abv": {
+    "value": "40%",
+    "product": "韮崎"
+  },
+  "summary": "山梨県の酒類メーカー、サン・フーズの韮崎工場内にある蒸留所のウイスキー。公式サイトの商品一覧には、御勅使、韮崎、富士ヶ嶺などの名が並ぶ。",
+  "production": "ウイスキーのブランドサイトによると、蒸留所は御勅使川のほとりの山の森の入り口にあり、みりんや料理酒の工場内で小規模に稼働している。自社蒸留のモルトのほか、厳選したモルトとグレーンをブレンダーがブレンドし。水は飲みやすい軟水で、ウイスキーの仕込水や製造に適していると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社蒸留のモルト、厳選したモルト、グレーン（ブレンドして仕上げる）"
+    }
+  ],
+  "products": [
+    {
+      "name": "御勅使",
+      "note": "公式サイトの商品一覧のウイスキー。度数の記載なし"
+    },
+    {
+      "name": "韮崎",
+      "abv": "40%",
+      "note": "700ml"
+    },
+    {
+      "name": "富士ヶ嶺",
+      "abv": "43%",
+      "note": "700mlと180ml"
+    },
+    {
+      "name": "富士ヶ嶺 RICH PEAT",
+      "abv": "43%",
+      "note": "公式サイトの商品一覧の表記は「RICH PEAT（リッチピート）」"
+    },
+    {
+      "name": "富士ヶ嶺 SHERRY CASK FINISH",
+      "note": "700ml。度数の記載なし"
+    },
+    {
+      "name": "御勅使ウイスキー 白",
+      "abv": "40%",
+      "note": "700ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "サン．フーズ（トップページ）",
+      "publisher": "サン．フーズ 公式サイト",
+      "url": "https://www.sanfoods.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "ウイスキー ブランドサイト",
+      "publisher": "サン．フーズ 公式サイト",
+      "url": "https://www.sanfoods.jp/brand/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品一覧（ウィスキー）",
+      "publisher": "サン．フーズ 公式サイト",
+      "url": "https://www.sanfoods.jp/products/category-whiskey",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "設立年・創業年は公式サイトに無く null。蒸留器・樽・熟成の記載も無く書かず。2.7Lの御勅使は終売表示のため載せず。『富士ヶ嶺』『ブレンデッドジャパニーズウイスキー』などの商品がこの蒸留所の原酒かどうかは出典で確認できず、商品一覧に並ぶ名として記載。取得ツールの要約を使っており、『RICH PEAT』の綴りは原文と要確認。",
+  "updated": "2026-12-24"
+}
