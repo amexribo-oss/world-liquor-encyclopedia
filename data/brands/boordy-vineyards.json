@@ -1,0 +1,71 @@
+{
+  "id": "boordy-vineyards",
+  "name": "ボーディ・ヴィンヤーズ",
+  "nameEn": "Boordy Vineyards",
+  "kana": "ぼーでぃ ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "メリーランド州ハイズ（ロング・グリーン・バレー）",
+  "founded": {
+    "year": 1945,
+    "what": "公式サイトの About が、ボーディが免許を受け、最初の合法的なヴィンテージが瓶詰めされたとする年"
+  },
+  "summary": "メリーランド州ハイズのワイナリー。公式サイトによると、1945年に免許を受け、現在はデフォード家のもと、ロング・グリーン農場でワインを造っている。",
+  "history": "公式サイトの About によると、ボルチモアのフィリップ・ワグナーとジョスリン・ワグナーが創業し、1945年に免許を受けて、ジョスリンがその年に最初の合法的なヴィンテージを瓶詰めした。デフォード家はそれ以前、ワグナー家のブドウ栽培者だった。2013年にロング・グリーン農場に現在のワイナリーを建てた。",
+  "production": "公式サイトによると、ブドウは自社のロング・グリーン・バレーの畑と、フレデリック郡のサウス・マウンテン・ヴィンヤードで育てる。ワインは発酵温度を精密に管理し、赤ワインはフレンチオークで長めに熟成させ、白ワインは酵母のかすの上で熟成させる技法をとると説明している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "フレンチオーク（赤ワインの熟成）"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵温度を精密に管理"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1980,
+      "what": "デフォード家が所有するようになり、設備がデフォード家の農場に移った"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boordy Vineyards（トップページ）",
+      "publisher": "Boordy Vineyards 公式サイト",
+      "url": "https://www.boordy.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Boordy Vineyards 公式サイト",
+      "url": "https://boordy.com/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Boordy Vineyards 公式サイト",
+      "url": "https://boordy.com/about/winemaking/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "年齢確認は出なかった。ワイン一覧ページはシリーズ名（Landmark Series＝限定量、Chesapeake Icons）のみで個別の商品名・度数・品種が無く、products は載せず。「最初にヴィダル・ブランを輸入」等の「初」の主張、殿堂入り、受賞は書かず。トップページには評論家の引用があるが書かず。トップのイベント欄に stray な「test」文字列がある程度で、改ざんの兆候は無かった。会社名の記載が本文に無く maker は null。1980年の所有変化は、公式サイトの「所有は1980年から」の記述に基づく（売り手は書かれていない）。",
+  "updated": "2026-12-25"
+}

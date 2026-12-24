@@ -1,0 +1,112 @@
+{
+  "id": "ahnapee-brewery",
+  "name": "アーナピー・ブルワリー",
+  "nameEn": "Ahnapee Brewery",
+  "kana": "あーなぴー ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ウィスコンシン州アルゴマ（醸造はスアミコ）",
+  "founded": {
+    "year": 2013,
+    "what": "公式サイトが、1868年創業の醸造所を「re-imagined & reopened」したとする年"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "Little Soldier"
+  },
+  "summary": "ウィスコンシン州アルゴマのブルワリー。公式サイトによると、1868年にアーナピー（現アルゴマ）で創業した醸造所で、2013年に再構想されて再開した。",
+  "history": "公式サイトによると、1868年にアーナピー（現在のアルゴマ）で創業し、1886年まで地元向けにビールを造っていた。2013年に元の場所の近くのガレージを改装したタップルームとして再開し、2020年にスアミコに第2の拠点を設けて、2022年にはアルゴマのタップルームが少し南の新しい場所に移った。",
+  "production": "公式サイトによると、スアミコの施設がAhnapeeのクラフトビールの醸造をすべて担っている。Cherry Mechanic は、ドアカウンティ産と黒いスイートチェリーに、ソルガム、タピオカ、ベルジャン・キャンディシュガーを使うグルテンフリーのチェリーエールと説明している。",
+  "taste": "公式サイトは、Little Soldier を「麦芽のキャラメルのような風味とバランスのよいホップの骨格」、Two Stall を「ほのかに甘く、ロースト感とチョコレート風味がある」と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカン・アンバーエール",
+      "product": "Little Soldier"
+    },
+    {
+      "key": "style",
+      "value": "チェリーエール（グルテンフリー）",
+      "product": "Cherry Mechanic"
+    },
+    {
+      "key": "style",
+      "value": "チョコレート・ミルクスタウト",
+      "product": "Two Stall"
+    },
+    {
+      "key": "style",
+      "value": "ヘレス・ラガー",
+      "product": "Hail Mary Helles"
+    },
+    {
+      "key": "style",
+      "value": "オールドスクールIPA",
+      "product": "Papa IPA"
+    },
+    {
+      "key": "ingredients",
+      "value": "ドアカウンティ産と黒いスイートチェリー、ソルガム、タピオカ、ベルジャン・キャンディシュガー",
+      "product": "Cherry Mechanic"
+    }
+  ],
+  "products": [
+    {
+      "name": "Little Soldier",
+      "abv": "5.5%",
+      "note": "アメリカン・アンバーエール。公式サイトが「Year-Round Beers」に載せる"
+    },
+    {
+      "name": "Cherry Mechanic",
+      "abv": "5.8%",
+      "note": "チェリーエール（グルテンフリー）。Year-Round Beers"
+    },
+    {
+      "name": "Two Stall",
+      "abv": "5.5%",
+      "note": "チョコレート・ミルクスタウト。Year-Round Beers"
+    },
+    {
+      "name": "Hail Mary Helles",
+      "abv": "5.3%",
+      "note": "ヘレス・ラガー。Year-Round Beers"
+    },
+    {
+      "name": "Papa IPA",
+      "abv": "5.5%",
+      "note": "オールドスクールIPA。Year-Round Beers"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ahnapee Brewery（トップページ）",
+      "publisher": "Ahnapee Brewery 公式サイト",
+      "url": "https://www.ahnapeebrewery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Algoma Taproom",
+      "publisher": "Ahnapee Brewery 公式サイト",
+      "url": "https://www.ahnapeebrewery.com/algoma-taproom/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "abv",
+        "taste",
+        "area",
+        "production",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "年齢確認は出なかった。公式トップの著作権表示は2023年のままだが、イベントは2026年12月・2027年1月のものが載っていた。Algoma ページには季節品（Oktoberfest など）・限定品も載るが、Year-Round の5件のみ採用。受賞歴は書かず。会社名の記載が本文に無いので maker は null。1868年の創業と2013年の再開は別の出来事として分けて書いた。",
+  "updated": "2026-12-25"
+}

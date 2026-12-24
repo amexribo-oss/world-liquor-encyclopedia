@@ -1,0 +1,113 @@
+{
+  "id": "little-water-distillery",
+  "name": "リトル・ウォーター・ディスティラリー",
+  "nameEn": "Little Water Distillery",
+  "kana": "りとる うぉーたー でぃすてぃらりー",
+  "type": "rum",
+  "country": "us",
+  "area": "ニュージャージー州アトランティックシティ",
+  "maker": "Little Water Distillery",
+  "founded": {
+    "year": 2016,
+    "what": "公式サイトの年表で、建設が始まり11月に製造を始めたとされる年"
+  },
+  "abv": {
+    "value": "40%（80プルーフ）",
+    "product": "Liberty Rum"
+  },
+  "summary": "ニュージャージー州アトランティックシティの蒸溜所。公式サイトにはラムのほか、ジン、ウォッカ、ウイスキーが載っている。",
+  "history": "公式サイトの年表によると、2016年6月に建設が始まり、州と連邦の免許を受けて11月に製造を始めた。一般向けのグランドオープンは2017年3月と書かれている。",
+  "production": "公式サイトによると、Liberty Rum はアメリカ産サトウキビの糖蜜を独自に配合して発酵させ、ポットとカラムで蒸留する。Prosperity Rum はアトランティックシティで小規模なバッチで手造りし、アメリカン・オーク樽で少なくとも12か月熟成するとしている。",
+  "taste": "公式サイトは、Liberty Rum をバタースコッチ、バニラ、クレームブリュレのような風味でシルキーな口当たり、Prosperity Rum をブラウンシュガーとバニラのあとにオークの余韻が続くと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "アメリカ産サトウキビの糖蜜（独自配合）を発酵",
+      "product": "Liberty Rum"
+    },
+    {
+      "key": "distillation",
+      "value": "ポットとカラムの蒸留",
+      "product": "Liberty Rum"
+    },
+    {
+      "key": "age",
+      "value": "少なくとも12か月",
+      "product": "Prosperity Rum"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカン・オーク樽",
+      "product": "Prosperity Rum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Liberty Rum",
+      "abv": "40%（80プルーフ）",
+      "note": "ラム"
+    },
+    {
+      "name": "Prosperity Rum",
+      "abv": "40%（80プルーフ）",
+      "age": "少なくとも12か月",
+      "cask": "アメリカン・オーク樽",
+      "note": "ラム"
+    },
+    {
+      "name": "Rusted Revolver Gin",
+      "note": "ジン"
+    },
+    {
+      "name": "48 Blocks Vodka",
+      "note": "ウォッカ"
+    },
+    {
+      "name": "Whitecap Whiskey",
+      "note": "ウイスキー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Little Water Distillery（トップページ）",
+      "publisher": "Little Water Distillery 公式サイト",
+      "url": "https://www.lwdco.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Little Water Distillery 公式サイト",
+      "url": "https://www.lwdco.com/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Rum",
+      "publisher": "Little Water Distillery 公式サイト",
+      "url": "https://www.lwdco.com/rum",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "abv",
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページの著作権表示は2021年のまま。ラムページの Prosperity の樽は「新しいアメリカン・ホワイトオーク」と「焦がしたアメリカンオーク」の記述が併存するため、cask は「アメリカン・オーク樽」にとどめた。Distiller's Select は限定のため載せず。ジン・ウォッカ・ウイスキーの度数・製法は確認していない。複数種を造る蒸溜所だが、詳細を確認できたのがラムなので type は rum。年表の「唯一の合法的な蒸溜所」等の主張、受賞、創業者の逝去などは書かず。",
+  "updated": "2026-12-25"
+}

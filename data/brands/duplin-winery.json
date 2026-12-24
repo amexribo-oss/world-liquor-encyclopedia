@@ -1,0 +1,72 @@
+{
+  "id": "duplin-winery",
+  "name": "デュプリン・ワイナリー",
+  "nameEn": "Duplin Winery",
+  "kana": "でゅぷりん わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ノースカロライナ州ローズヒル",
+  "founded": {
+    "year": 1976,
+    "what": "公式サイトの沿革が、ローズヒルでの創業年とする年"
+  },
+  "summary": "ノースカロライナ州ローズヒルのワイナリー。公式サイトによると、1976年に兄弟が創業し、ノースカロライナ在来のマスカダインでワインを造っている。",
+  "history": "公式サイトの沿革によると、デイビッド・ファッセル・シニアとダン・ファッセルの兄弟が1976年にローズヒルで創業した。1972年にマスカダインを換金作物として植えたが、収穫時にブドウの価格が崩れたため、ワイン造りに転じたという。デイビッドの息子たちが父の夢を引き継いだと述べ、ノースカロライナ、フロリダ、サウスカロライナに拠点があると紹介している。",
+  "production": "公式サイトの醸造ページによると、ノースカロライナ在来のマスカダイン（Vitis rotundifolia）を使い、ブドウは家族経営の農場と自社の畑から調達する。収穫後すぐに圧搾してジュースをとり、低温発酵させるとしている。",
+  "taste": "公式サイトの醸造ページは、風味にハチミツ、柑橘、ベリー、レーズン、花の香りがあり、ヴィンテージによって変わると説明し、若いうちに冷やして飲むのがよいとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "マスカダイン（Vitis rotundifolia）。ノースカロライナ在来のマスカダイン品種を使うと説明"
+    },
+    {
+      "key": "fermentation",
+      "value": "低温発酵（温度の記載は無い）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Scuppernong",
+      "note": "公式サイトの醸造ページが、現在も造り続けるオリジナルのワインとして挙げる。1976年の最初のヴィンテージはスカッパーノンのワインだったと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Duplin Winery（トップページ）",
+      "publisher": "Duplin Winery 公式サイト",
+      "url": "http://www.duplinwinery.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Duplin History",
+      "publisher": "Duplin Winery 公式サイト",
+      "url": "https://www.duplinwinery.com/pages/duplin-history",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Duplin Winery 公式サイト",
+      "url": "https://www.duplinwinery.com/pages/winemaking",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "トップページは2回目以降の取得で 429（Retry-After 60）が出たため、ワイン一覧ページは見ていない。商品の度数・価格・説明は未確認で、ワインの商品名はスカッパーノン1件のみ。健康（抗酸化）に関する記述、受賞、生産量は書かず。トップページには年齢確認は出なかった。トップページに混在ドメイン（duplin-winery.myshopify.com）への一部リンクがあるが、出典には使っていない。会社名の記載が本文に無いため maker は null。",
+  "updated": "2026-12-25"
+}

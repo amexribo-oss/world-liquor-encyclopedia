@@ -1,0 +1,119 @@
+{
+  "id": "frontier-frau",
+  "name": "フロンティア・フラウ",
+  "nameEn": "The Frontier Frau",
+  "kana": "ふろんてぃあ ふらう",
+  "type": "beer",
+  "country": "us",
+  "area": "ネブラスカ州コザッド",
+  "abv": {
+    "value": "5.3%",
+    "product": "Helles"
+  },
+  "summary": "ネブラスカ州コザッドのブルワリー。公式サイトによると、ヨーロッパスタイルのラガーに力を入れ、アメリカの開拓時代の影響と、ドイツやチェコの醸造法を組み合わせている。",
+  "history": "公式サイトによると、コブス・ブロックとアマラ・ブロックの夫妻がオーナー兼醸造家で、コブスの家族が入植した土地に近いことからコザッドを選んだ。アマラは数年前にヨーロッパで過ごした夏のあと、ドイツのラガーが手に入りにくいと感じ、クリスマスに贈られたキットで試験的に醸造を始め、夫妻で醸造所を開くことにした。",
+  "production": "公式サイトによると、ドイツ・チェコ産の麦芽とノーブルホップを使い、仕込み水にはオガララ帯水層の水に手を加えずに使う。この醸造法は時間と費用がかかるとし、ラガーは冷たい貯蔵庫で熟成して、ろ過せずに自然に澄ませる。",
+  "taste": "公式サイトは、Helles を「クリアで軽く、すっきりした麦芽と控えめなホップの苦み」、Dunkel を「麦芽とパンのような風味で、焙煎した穀物とキャラメルが少しあり、後味は辛口」と説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ドイツ・チェコ産の麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "ノーブルホップ"
+    },
+    {
+      "key": "water",
+      "value": "オガララ帯水層の水（手を加えない）"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過せず、冷たい貯蔵庫での熟成で自然に澄ませる"
+    },
+    {
+      "key": "style",
+      "value": "ヘレス",
+      "product": "Helles"
+    },
+    {
+      "key": "style",
+      "value": "ジャーマン・ピルスナー",
+      "product": "German Pilsner"
+    },
+    {
+      "key": "style",
+      "value": "ヘフェヴァイツェン",
+      "product": "Hefeweizen"
+    },
+    {
+      "key": "style",
+      "value": "デュンケル",
+      "product": "Dunkel"
+    }
+  ],
+  "products": [
+    {
+      "name": "Helles",
+      "abv": "5.3%",
+      "note": "公式サイトが「Signature Beers」に載せる"
+    },
+    {
+      "name": "German Pilsner",
+      "abv": "4.3%",
+      "note": "Signature Beers"
+    },
+    {
+      "name": "Hefeweizen",
+      "abv": "5%",
+      "note": "Signature Beers"
+    },
+    {
+      "name": "Dunkel",
+      "abv": "5%",
+      "note": "Signature Beers"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Frontier Frau（トップページ）",
+      "publisher": "The Frontier Frau 公式サイト",
+      "url": "https://frontierfrau.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Brewery",
+      "publisher": "The Frontier Frau 公式サイト",
+      "url": "https://frontierfrau.com/our-brewery",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.water",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "The Frontier Frau 公式サイト",
+      "url": "https://frontierfrau.com/beers",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "abv",
+        "taste",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "年齢確認は出なかった。開業年は出典に無く founded は null（© 2024 のみ）。Beers ページの「Seasonals」「Radlers & more」は載せず、「Signature Beers」4種のみ採用（ページは年間提供とは書いていないため、note の表記は見出しどおり）。トップページは本文が途中で切れていた。会社名の記載が本文に無く maker は null。",
+  "updated": "2026-12-25"
+}

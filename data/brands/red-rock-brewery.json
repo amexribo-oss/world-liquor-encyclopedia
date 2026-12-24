@@ -1,0 +1,123 @@
+{
+  "id": "red-rock-brewery",
+  "name": "レッドロック・ブルワリー",
+  "nameEn": "Red Rock Brewery",
+  "kana": "れっどろっく ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ユタ州ソルトレイクシティ",
+  "founded": {
+    "year": 1994,
+    "what": "公式サイトが、ブリューパブとして開業したとする年（3月14日）"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Red Rock Amber Ale"
+  },
+  "summary": "ユタ州ソルトレイクシティのブルワリー。公式サイトによると、1994年3月14日にブリューパブとして開業し、公式サイトはコアのビールを「Available Year-Round」として載せている。",
+  "history": "公式サイトによると、1994年3月14日にブリューパブとして開業し、2011年に専用の製造用の醸造所を設けて醸造能力を広げた。その後、マレーのファッション・プレイス・モールと、パークシティ近郊のキンボール・ジャンクションにもレストランを開いた。",
+  "production": "公式サイトによると、製造用の醸造所が、瓶詰めのビールと大量に出す生ビールの醸造と包装をすべて担っている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ダブルIPA",
+      "product": "Elephino"
+    },
+    {
+      "key": "style",
+      "value": "ブロンドエール",
+      "product": "Golden Halo"
+    },
+    {
+      "key": "style",
+      "value": "ジャーマン・ピルスナー",
+      "product": "Frohlich"
+    },
+    {
+      "key": "style",
+      "value": "バイエルン風ヘフェヴァイツェン",
+      "product": "Grand Bavaria"
+    },
+    {
+      "key": "style",
+      "value": "アンバーエール",
+      "product": "Red Rock Amber Ale"
+    },
+    {
+      "key": "style",
+      "value": "ドイツスタイルのピルスナー",
+      "product": "Zwickel Pilsner"
+    }
+  ],
+  "products": [
+    {
+      "name": "Elephino",
+      "abv": "8.2%",
+      "note": "ダブルIPA。公式サイトが「Core Utah Beers（Available Year-Round）」に載せる"
+    },
+    {
+      "name": "Golden Halo",
+      "abv": "5.8%",
+      "note": "ブロンドエール。Core Utah Beers"
+    },
+    {
+      "name": "Frohlich",
+      "abv": "5.5%",
+      "note": "ジャーマン・ピルスナー。Core Utah Beers"
+    },
+    {
+      "name": "Grand Bavaria",
+      "abv": "5%",
+      "note": "バイエルン風ヘフェヴァイツェン。Core Utah Beers"
+    },
+    {
+      "name": "Red Rock Amber Ale",
+      "abv": "5%",
+      "note": "アンバーエール。Core Utah Beers"
+    },
+    {
+      "name": "Zwickel Pilsner",
+      "abv": "5%",
+      "note": "ドイツスタイルのピルスナー。Core Utah Beers"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Red Rock Brewery（トップページ）",
+      "publisher": "Red Rock Brewery 公式サイト",
+      "url": "https://redrockbrewing.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Brewery",
+      "publisher": "Red Rock Brewery 公式サイト",
+      "url": "https://redrockbrewing.com/brewery/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Red Rock Brewery 公式サイト",
+      "url": "https://redrockbrewing.com/beer/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "products",
+        "abv",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "年齢確認は出なかった。トップページの著作権表示は2022年のまま。「受賞多数」「Brewpub of the Year」等の主張は書かず。Beer ページの「Core Utah Beers」15件のうち6件のみ採用。季節品・スペシャルリリースは載せず。同じ Utah の Squatters は utahbeers.com へ転送のため不採用。2011年の製造用醸造所の記述はトップページのみ。会社名の記載が本文に無いため maker は null。",
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "wyldewood-cellars",
+  "name": "ワイルドウッド・セラーズ",
+  "nameEn": "Wyldewood Cellars",
+  "kana": "わいるどうっど せらーず",
+  "type": "wine",
+  "country": "us",
+  "area": "カンザス州マルベーン",
+  "founded": {
+    "year": 1995,
+    "what": "公式サイトの About が、ワイナリーを設立（established）した年"
+  },
+  "summary": "カンザス州マルベーンのワイナリー。公式サイトによると、エルダーベリーのワインを出発点とし、果実やベリー、ブドウ品種のワインも造っている。",
+  "history": "公式サイトの About によると、1988年に東カンザスの家族の農場で野生に育っていたエルダーベリーの商業化を始め、1995年にワイナリーを設立した。1999年1月に隣の事業所の配線不良による火事で建物を失い、同年末に I-35 沿いの新しいワイナリーを開いた。",
+  "production": "公式サイトによると、ワインはエルダーベリーから始まり、現在は果実、ベリー、ブドウ品種を使った40種を超えるワインを造っている。ワイナリーの紹介ページは、エルダーベリーのワインとエルダーベリーの濃縮液を挙げている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "エルダーベリー（Elderberry Wines のライン）",
+      "product": "Elderberry Wines"
+    }
+  ],
+  "products": [
+    {
+      "name": "Elderberry Wines",
+      "note": "公式サイトの「The Winery」ページが挙げる、エルダーベリーを使ったワインのライン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Wyldewood Cellars 公式サイト",
+      "url": "http://www.wyldewoodcellars.com/About_us.html",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "The Winery",
+      "publisher": "Wyldewood Cellars 公式サイト",
+      "url": "http://www.wyldewoodcellars.com/The_winery.html",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Wyldewood Cellars（トップページ）",
+      "publisher": "Wyldewood Cellars 公式サイト",
+      "url": "http://www.wyldewoodcellars.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "年齢確認は出なかった。About の年表にはエルダーベリー開発期間の記述の食い違い（8年・7年）があり、品種開発の話は書かず。受賞（600超）・国際シンポジウム等は書かず。ワイン一覧は外部の通販サイト（vinoshipper）で本文が無く、商品名は Elderberry Wines のライン名のみ。現在の施設は市名が書かれておらず、住所は書かず。トップページの一部メニューは # リンクだった。会社名の記載が無いため maker は null。",
+  "updated": "2026-12-25"
+}

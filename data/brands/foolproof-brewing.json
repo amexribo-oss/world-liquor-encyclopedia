@@ -1,0 +1,119 @@
+{
+  "id": "foolproof-brewing",
+  "name": "フールプルーフ・ブルーイング",
+  "nameEn": "Foolproof Brewing",
+  "kana": "ふーるぷるーふ ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ロードアイランド州ポータケット",
+  "maker": "Foolproof Brewing Company",
+  "founded": {
+    "year": 2012,
+    "what": "公式サイトの About ページが、ロードアイランドで活動を始めたとする年"
+  },
+  "abv": {
+    "value": "4.8%",
+    "product": "Ocean State Lager"
+  },
+  "summary": "ロードアイランド州ポータケットのブルワリー。公式サイトは、地元にちなんだ Ocean State シリーズと、フルーツを使ったサワーの Vango シリーズを紹介している。",
+  "history": "公式サイトの About ページによると、2012年にロードアイランドで活動を始めた。トップページはポータケットで10年以上続けていると述べ、コネチカット州ブリッジポートにも醸造所とタップルームを持つと紹介している。",
+  "production": "公式サイトの About ページによると、5バレル（5bbl）のシステムで醸造している。トップページは、Ocean State Lager を大麦・ホップ・酵母・水でつくり、低温発酵を長めにとると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Ocean State Lager"
+    },
+    {
+      "key": "style",
+      "value": "セッションIPA",
+      "product": "Ocean State IPA"
+    },
+    {
+      "key": "style",
+      "value": "アンバーエール",
+      "product": "Ocean State Amber"
+    },
+    {
+      "key": "style",
+      "value": "サワー",
+      "product": "Mango Vango"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦、ホップ、酵母、水",
+      "product": "Ocean State Lager"
+    },
+    {
+      "key": "fermentation",
+      "value": "低温発酵を長めにとる",
+      "product": "Ocean State Lager"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ocean State Lager",
+      "abv": "4.8%",
+      "note": "ラガー。公式サイトが Ocean State シリーズに載せる"
+    },
+    {
+      "name": "Ocean State IPA",
+      "abv": "4.6%",
+      "note": "セッションIPA。Ocean State シリーズ"
+    },
+    {
+      "name": "Ocean State Amber",
+      "abv": "4.8%",
+      "note": "アンバーエール。Ocean State シリーズ"
+    },
+    {
+      "name": "Mango Vango",
+      "abv": "5%",
+      "note": "サワー。フルーツを使った Vango シリーズ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Foolproof Brewing（トップページ）",
+      "publisher": "Foolproof Brewing 公式サイト",
+      "url": "https://www.foolproofbrewing.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "maker",
+        "history",
+        "production",
+        "products",
+        "abv",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Brews",
+      "publisher": "Foolproof Brewing 公式サイト",
+      "url": "https://www.foolproofbrewing.com/beers",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "abv",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Foolproof Brewing 公式サイト",
+      "url": "https://www.foolproofbrewing.com/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトに年齢確認は出なかった。ブリッジポート店は「NOW OPEN」と「2026年12月まで貸切のみ」の記載が併存していたため営業状況は書かず。About には住所の食い違い（800 Union Ave と 785 Union Ave）があり住所は書かず。トップページの味わい説明は無いので taste は null。受賞歴・季節品・ローテーション品は載せず。maker は本文の会社名表記（Foolproof Brewing Company）に基づく。",
+  "updated": "2026-12-25"
+}

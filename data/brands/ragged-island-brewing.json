@@ -1,0 +1,149 @@
+{
+  "id": "ragged-island-brewing",
+  "name": "ラギッド・アイランド・ブルーイング",
+  "nameEn": "Ragged Island Brewing",
+  "kana": "らぎっど あいらんど ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ロードアイランド州ポーツマス（ファーム・ブルワリー）",
+  "maker": "Ragged Island Brewing Company",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトの About が、1バレルの設備でブルワリーを開業したとする年（3月）"
+  },
+  "abv": {
+    "value": "6%",
+    "product": "Hoop House"
+  },
+  "summary": "ロードアイランド州ポーツマスのファーム・ブルワリー。公式サイトによると、ナラガンセット湾を望む37エーカーの農場にある。",
+  "history": "公式サイトの About によると、2016年に友人どうしの構想として始まり、2017年3月に1バレルの設備で開業して、同年7月には3.5バレルの設備に拡張した。約5年の紆余曲折を経て、ポーツマスのブリストル・フェリー・ロードにある現在の農場に移った。",
+  "production": "公式サイトの About によると、納屋を醸造所に改装し、新しい10バレルのブルーハウスを備えた。小ロットのレシピや実験的な醸造に向く設備だと説明している。",
+  "taste": "公式サイトは Beach Night を、ライトボディですっきりした後味で、グレープフルーツ、アプリコット、オレンジなどの香りと味に、軽い草とパインの苦みがあると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ニューイングランドIPA",
+      "product": "Hoop House"
+    },
+    {
+      "key": "ibu",
+      "value": "43",
+      "product": "Hoop House"
+    },
+    {
+      "key": "style",
+      "value": "少し濁ったシングルIPA",
+      "product": "Beach Night"
+    },
+    {
+      "key": "ibu",
+      "value": "60",
+      "product": "Beach Night"
+    },
+    {
+      "key": "style",
+      "value": "アメリカンスタイルのダブルIPA",
+      "product": "Liquid Hugs – Citra"
+    },
+    {
+      "key": "ibu",
+      "value": "68",
+      "product": "Liquid Hugs – Citra"
+    },
+    {
+      "key": "hops",
+      "value": "シトラ",
+      "product": "Liquid Hugs – Citra"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hoop House",
+      "abv": "6%",
+      "note": "ニューイングランドIPA。公式サイトの商品ページが「Year Round」と表示"
+    },
+    {
+      "name": "Beach Night",
+      "abv": "6.5%",
+      "note": "少し濁ったシングルIPA。「Year Round」と表示"
+    },
+    {
+      "name": "Liquid Hugs – Citra",
+      "abv": "8%",
+      "note": "ダブルIPA。シトラホップを使う。「Year Round」と表示"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ragged Island Brewing（トップページ）",
+      "publisher": "Ragged Island Brewing 公式サイト",
+      "url": "https://raggedislandbrewing.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Ragged Island Brewing 公式サイト",
+      "url": "https://raggedislandbrewing.com/about/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Ragged Island Brewing 公式サイト",
+      "url": "https://raggedislandbrewing.com/our-beer/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Hoop House",
+      "publisher": "Ragged Island Brewing 公式サイト",
+      "url": "https://raggedislandbrewing.com/beer/hoop-house/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "abv",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Beach Night",
+      "publisher": "Ragged Island Brewing 公式サイト",
+      "url": "https://raggedislandbrewing.com/beer/beach-night/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "taste",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Liquid Hugs – Citra",
+      "publisher": "Ragged Island Brewing 公式サイト",
+      "url": "https://raggedislandbrewing.com/beer/liquid-hugs-citra/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "年齢確認は出なかった。トップページの更新日表記に不整合（2026年5月の記事に12月の更新日）があった。Our Beer ページで「Year Round」と表示される3銘柄のみ採用（Dónde Está la Biblioteca は Seasonal のため除外）。Hoop House のスタイルは商品ページで「IPA（New England IPA）」。About のスタイル説明は商品ページどおり。創業年の扱い: 2016年は構想の年、開業は2017年3月。ABV・IBUは商品ページの値。",
+  "updated": "2026-12-25"
+}

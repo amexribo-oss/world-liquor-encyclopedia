@@ -1,0 +1,89 @@
+{
+  "id": "nashville-brewing",
+  "name": "ナッシュビル・ブルーイング",
+  "nameEn": "Nashville Brewing",
+  "kana": "なっしゅびる ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "テネシー州ナッシュビル",
+  "founded": {
+    "year": 2016,
+    "what": "公式サイトの History が、スコット・マーティがナッシュビル・ラガーでブランドを復活させたとする年（12月）"
+  },
+  "summary": "テネシー州ナッシュビルのビールブランド。公式サイトによると、1859年に建てられ1954年に閉鎖された醸造所の名を2016年に復活させ、ブラックストーン・ブルーイングが委託醸造している。",
+  "history": "公式サイトの History によると、元の醸造所は1859年にジェイコブ・スティーフェルがナッシュビル南部のサウス・ハイ・ストリートに建て、1954年に閉鎖された。2016年12月にスコット・マーティが、ブラックストーン・ブルーイングの共同創業者ケント・テイラーと組み、同社の委託醸造でナッシュビル・ラガーを出してブランドを復活させた。",
+  "production": "公式サイトによると、ナッシュビル・ラガーはワイヤーマンのピルスナー麦芽とハラタウアー・ミッテルフリューのホップで醸造する。ナッシュビル・ライトも輸入したドイツのハラタウ・ミッテルフリューのホップとドイツ産ピルスナー麦芽の一部を残している。",
+  "taste": "公式サイトは、ナッシュビル・ラガーを明るい黄金色のラガー、ナッシュビル・ライトをドイツのホップがスパイシーでハーブ的な香りとなめらかな苦みを与えるカロリーを抑えたラガーと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "バイエルン風ヘレス",
+      "product": "Nashville Lager"
+    },
+    {
+      "key": "malt",
+      "value": "ワイヤーマン・ピルスナー麦芽",
+      "product": "Nashville Lager"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウアー・ミッテルフリュー",
+      "product": "Nashville Lager"
+    },
+    {
+      "key": "style",
+      "value": "カロリーを抑えたラガー",
+      "product": "Nashville Light"
+    },
+    {
+      "key": "style",
+      "value": "禁酒法以前のスタイルのアンバーラガー",
+      "product": "Nashville Amber"
+    }
+  ],
+  "products": [
+    {
+      "name": "Nashville Lager",
+      "note": "バイエルン風ヘレス。公式サイトが「Flagship Beers」に載せる"
+    },
+    {
+      "name": "Nashville Light",
+      "note": "カロリーを抑えたラガー。Flagship Beers"
+    },
+    {
+      "name": "Nashville Amber",
+      "note": "禁酒法以前のスタイルのアンバーラガー。Flagship Beers"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nashville Brewing Company（トップページ）",
+      "publisher": "Nashville Brewing Company 公式サイト",
+      "url": "https://nashvillebrewing.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "area"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Nashville Brewing Company 公式サイト",
+      "url": "https://nashvillebrewing.com/history/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "年齢確認は出なかった（フッターに21歳以上の注意書きのみ）。度数は商品に書かれておらず abv は null。元の醸造所（1859〜1954年）と2016年に復活したブランドは別の事業として分けて書いた。再開年は出典内で食い違い（トップは1865年、History は1864年）があるため書かず。Seasonal / Special Release の商品は載せず。トップページの「Take A Virtual Tour」は外部ドメインへのリンクで、出典にしていない。会社名の記載が本文に無いため maker は null。ブランド名の®・™表示は所有の根拠にしていない。",
+  "updated": "2026-12-25"
+}
