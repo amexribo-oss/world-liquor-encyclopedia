@@ -1,0 +1,82 @@
+{
+  "id": "egger-bier",
+  "name": "エッガー・ビア",
+  "nameEn": "Egger Bier",
+  "nameLocal": "Brauerei Albert Egger AG",
+  "kana": "えっがー びあ",
+  "type": "beer",
+  "country": "ch",
+  "area": "ヴォルプ",
+  "maker": "Brauerei Albert Egger AG",
+  "founded": {
+    "year": 1863,
+    "what": "ゴットフリート・エッガーがヴォルプで醸造所を創業した年（公式サイトの沿革）"
+  },
+  "summary": "スイスのヴォルプにある醸造所。公式サイトによると、1863年にゴットフリート・エッガーが創業し、ホップ・麦芽・酵母・水だけで、自前の泉の水を使って造る。",
+  "history": "公式サイトの沿革によると、1863年にゴットフリート・エッガーがヴォルプで醸造所を創業し、1864年の元日に最初の自家醸造ビールを出した。現在はアッペンツェルのロッハー醸造所と長期の提携関係にあり、同社が一部のビールを瓶詰めしていると説明している。",
+  "production": "公式サイトによると、ビールはホップ・麦芽・酵母・水だけで造り、水は創業者が手に入れた自社の泉から取る。",
+  "taste": "公式サイトはスペツィアルビア・ダンケルについて、色と軽く甘い味わいは焙煎した麦芽に由来すると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ホップ・麦芽・酵母・水だけ"
+    },
+    {
+      "key": "water",
+      "value": "創業者ゴットフリート・エッガーが手に入れた自社の泉の水"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lagerbier",
+      "note": "公式サイトはヘレスのラガーと紹介"
+    },
+    {
+      "name": "Spezialbier Dunkel",
+      "note": "濃色の特別ビール。色と軽く甘い味わいは焙煎麦芽由来とされる"
+    },
+    {
+      "name": "Kellerbier",
+      "note": "天然の濁りのあるツヴィッケルビア（ケラービア）"
+    },
+    {
+      "name": "Weizen（La Belle）",
+      "note": "白ビール（ヴァイスビア）"
+    },
+    {
+      "name": "Single Hop",
+      "note": "ドライホップ（冷やしてホップを加える）のビール"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Geschichte",
+      "publisher": "Brauerei Albert Egger 公式サイト",
+      "url": "https://eggerbier.ch/ueber-uns/geschichte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Unsere Produkte",
+      "publisher": "Brauerei Albert Egger 公式サイト",
+      "url": "https://eggerbier.ch/sortiment/unsere-produkte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "ABVは公式サイトに記載なし。トップページ（eggerbier.ch）は年齢確認なしで読めた。Finest Blond など『高品質』形容の商品説明は不使用。1963年・1988年の年は本文に明記なしのため書かず。",
+  "updated": "2026-12-24"
+}

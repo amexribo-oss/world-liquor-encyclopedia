@@ -1,0 +1,125 @@
+{
+  "id": "pinkus-mueller",
+  "name": "ピンクス・ミュラー",
+  "nameEn": "Pinkus Müller",
+  "nameLocal": "Brauerei „Pinkus“ Müller",
+  "kana": "ぴんくす みゅらー",
+  "type": "beer",
+  "country": "de",
+  "area": "ミュンスター",
+  "maker": "Brauerei „Pinkus“ Müller GmbH & Co. KG",
+  "founded": {
+    "year": 1816,
+    "what": "ヨハネス・ミュラーがミュンスターでアルトビールの醸造所とパン屋を開いた（公式サイトの年表）"
+  },
+  "abv": {
+    "value": "5.1%",
+    "product": "Original Pinkus Alt"
+  },
+  "summary": "ミュンスターの家族経営の醸造所。公式サイトの年表は1816年にアルトビールの醸造所とパン屋を開いたところから始まり、現在は有機栽培の原料で造ると説明している。",
+  "history": "公式サイトの年表によると、1816年にヨハネス・ミュラーがミュンスターへ移り、アルトビールの醸造所とパン屋（チョコレート製造を含む）を開いた。1978年に有機栽培の麦芽で最初の仕込みを行い、1991年に全ビールの生産を有機原料へ切り替えたと記し、2016年には200周年を祝っている。",
+  "production": "公式サイトによると、原料は有機栽培のもので、オリジナル・ピンクス・アルトにはビオラント認証の麦芽と上面発酵酵母を使い、ダンケルにはヘルスブルックとハラタウ産の有機ホップを使う。長い熟成期間をとり、一部のビールは無濾過で瓶詰めすると説明している。年産は20,000ヘクトリットルで、その80%が瓶詰めという（「現在」の数字として記載）。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ミュンスター・アルトビール（上面発酵）",
+      "product": "Original Pinkus Alt"
+    },
+    {
+      "key": "ingredients",
+      "value": "有機栽培（kontrolliert biologischer Anbau）の原料だけを使うと公式サイトが説明している"
+    },
+    {
+      "key": "malt",
+      "value": "ビオラント（Bioland）の麦芽",
+      "product": "Original Pinkus Alt"
+    },
+    {
+      "key": "malt",
+      "value": "小麦麦芽60%・大麦麦芽40%",
+      "product": "Pinkus Hefe Weizen"
+    },
+    {
+      "key": "hops",
+      "value": "ヘルスブルックとハラタウ産の有機ホップ",
+      "product": "Pinkus Dunkel"
+    },
+    {
+      "key": "hops",
+      "value": "テットナング産のアロマホップ",
+      "product": "Pinkus Helles Lager"
+    },
+    {
+      "key": "yeast",
+      "value": "上面発酵酵母",
+      "product": "Original Pinkus Alt"
+    }
+  ],
+  "products": [
+    {
+      "name": "Original Pinkus Alt",
+      "abv": "5.1%",
+      "note": "ミュンスター・アルトビール"
+    },
+    {
+      "name": "Pinkus Pils",
+      "abv": "5.0%",
+      "note": "ピルスナー"
+    },
+    {
+      "name": "Pinkus Dunkel",
+      "abv": "5.3%",
+      "note": "濃色のフルビール"
+    },
+    {
+      "name": "Pinkus Hefe Weizen",
+      "abv": "5.0%",
+      "note": "ヘフェヴァイツェン"
+    },
+    {
+      "name": "Pinkus Helles Lager",
+      "abv": "4.6%",
+      "note": "ラガー"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Pinkus Müller（トップページ）",
+      "publisher": "Brauerei „Pinkus“ Müller 公式サイト",
+      "url": "https://www.pinkus.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "products",
+        "production",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Brauerei „Pinkus“ Müller 公式サイト",
+      "url": "https://www.pinkus.de/brauerei/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（16歳以上）が出たが回答せず、本文は取得できた。ページには1980年代からとする記述もあり、有機原料への切り替えは年表（1978年・1991年）の記載のみ使用。季節限定のClassic・Bockは載せていない。受賞・世代数・流通先の記述は使わず。",
+  "updated": "2026-12-24"
+}

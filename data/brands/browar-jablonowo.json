@@ -1,0 +1,91 @@
+{
+  "id": "browar-jablonowo",
+  "name": "ヤブウォノヴォ醸造所",
+  "nameEn": "Browar Jabłonowo",
+  "nameLocal": "Browar Jabłonowo",
+  "kana": "やぶうぉのうぉ じょうぞうじょ",
+  "type": "beer",
+  "country": "pl",
+  "area": "マゾフシェ地方のヤブウォノヴォ",
+  "maker": "Browar Jabłonowo",
+  "founded": {
+    "year": 1992,
+    "what": "醸造所が設立された年（公式サイトの沿革に「Browar Jabłonowo powstał w 1992 roku」とある）"
+  },
+  "summary": "ポーランドのマゾフシェ地方にある、独立した家族経営だと名乗る醸造所。公式サイトによると、1992年に3人の共同事業者が始め、蜂蜜入りのビールやポーターなどを造っている。",
+  "history": "公式サイトの沿革によると、1992年にレオン・ブクソヴィチ、フベルト・ブクソヴィチと、長年の友人ヴウォジミェシュ・パロルが貯金を投じて醸造所を始めた。当初は醸造の専門知識がなかったとし、10年で生産量が20倍以上に増えたと記している。オーナーの祖先のロフとヤクブ・ザヴァツキは、19世紀のワルシャワ・ポヴィシレ地区で名の知れた醸造所を営んでいたという。",
+  "production": "公式サイトは、1990年代半ばに缶の充填ラインを導入し、2002年に使い捨てのプラスチックボトル用の充填ラインを稼働させたと記している。濃色の「Belfast」は1997年に出したビールで、アイルランドのビールを手本にしたレシピだと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "蜂蜜、小麦麦芽、天然の果汁濃縮液（ラズベリー）を使う軽いビール",
+      "product": "Na Miodzie z Maliną"
+    },
+    {
+      "key": "fermentation",
+      "value": "無濾過で、生きた酵母が入ったまま熟成タンクから手で瓶詰めする",
+      "product": "Naturalne PROSTO z tanku"
+    }
+  ],
+  "products": [
+    {
+      "name": "Na Miodzie z Maliną",
+      "note": "公式サイトは蜂蜜、小麦麦芽、天然の果汁濃縮液を使った軽いビールと紹介"
+    },
+    {
+      "name": "Pivo Chmielove",
+      "note": "公式サイトはホップの苦味と香りが強いビールと紹介"
+    },
+    {
+      "name": "Porter Podbity Śliwką",
+      "note": "公式サイトはスモーキーな風味のあるインペリアル・バルティック・ポーターにプラムを加えたものと紹介"
+    },
+    {
+      "name": "Kawowy Irish Stout \"Caife Belfast\"",
+      "note": "小さな焙煎所の焙煎したてのコーヒーを使ったスタウトと紹介"
+    },
+    {
+      "name": "Naturalne PROSTO z tanku",
+      "note": "無濾過のビール"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Browar Jabłonowo（トップページ）",
+      "publisher": "Browar Jabłonowo 公式サイト",
+      "url": "http://www.jablonowo.pl/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Browar Jabłonowo 公式サイト",
+      "url": "https://jablonowo.pl/o-nas/historia/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Browar",
+      "publisher": "Browar Jabłonowo 公式サイト",
+      "url": "https://jablonowo.pl/o-nas/browar/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "年齢確認なしで読めた。度数は商品ページに記載がなく null。『2002年にポーランド初』等の「初」の主張、強いビールを先駆けた等の主張は書かず。ブランド名は『Manufaktura Piwna』と『Jabłonowo』の2系統。所在はトップページの「マゾフシェの中心」の記述による。",
+  "updated": "2026-12-24"
+}

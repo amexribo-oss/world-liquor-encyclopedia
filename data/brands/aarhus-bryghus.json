@@ -1,0 +1,97 @@
+{
+  "id": "aarhus-bryghus",
+  "name": "オーフス・ブリュグス",
+  "nameEn": "Aarhus Bryghus",
+  "nameLocal": "Aarhus Bryghus A/S",
+  "kana": "おーふす ぶりゅぐす",
+  "type": "beer",
+  "country": "dk",
+  "area": "オーフス南部のヴィビー",
+  "maker": "Aarhus Bryghus A/S",
+  "founded": {
+    "year": 2005,
+    "what": "ニールス・ブクヴァルトが2005年9月にマイクロブルワリーを設立した（公式サイトに「etableret i september 2005」とある）"
+  },
+  "abv": {
+    "value": "6%",
+    "product": "Klosterbryg"
+  },
+  "summary": "オーフス南部のヴィビーにあるマイクロブルワリー。公式サイトによると、大手が手がけない特別な原料や工程も取り入れ、少量ずつ手造りのスペシャルビールを造っている。",
+  "history": "公式サイトによると、2005年9月にニールス・ブクヴァルトが設立した。ブクヴァルトは1986年にかまど釜を見つけたことから自家醸造を始め、2000年代半ばにオーフスのセレス醸造所の敷地売却のうわさが出たのを受けて、オーフスの人々のためのビールを造る醸造所を始めたと説明している。設備はテキサスで解体した醸造設備をコンテナでオーフスへ運んで据え付けたもの。",
+  "production": "公式サイトによると、少量ずつ手造りのスペシャルビールを造り、定番のスタイルと季節のビールの両方を醸造する。アルコール度数はおよそ1%から13%の範囲に及ぶと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ゴールデンエール",
+      "product": "Klosterbryg"
+    },
+    {
+      "key": "style",
+      "value": "ニューイングランドIPA",
+      "product": "Neipa"
+    },
+    {
+      "key": "style",
+      "value": "ダブル・ドライホップド・ストロングエール",
+      "product": "Det Gyldne Anker"
+    }
+  ],
+  "products": [
+    {
+      "name": "Klosterbryg",
+      "abv": "6%",
+      "note": "ゴールデンエール"
+    },
+    {
+      "name": "Neipa",
+      "abv": "6.5%",
+      "note": "ニューイングランドIPA"
+    },
+    {
+      "name": "Det Gyldne Anker",
+      "abv": "8%",
+      "note": "ダブル・ドライホップド・ストロングエール"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Aarhus Bryghus（トップページ）",
+      "publisher": "Aarhus Bryghus 公式サイト",
+      "url": "http://www.aarhusbryghus.dk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Om bryghuset",
+      "publisher": "Aarhus Bryghus 公式サイト",
+      "url": "https://www.aarhusbryghus.dk/om-bryghuset/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Special øl",
+      "publisher": "Aarhus Bryghus 公式サイト",
+      "url": "https://www.aarhusbryghus.dk/vare-kategori/special-oel/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（18歳以上）が出たが回答せず、本文は取得できた。スピリッツ（Spirit of Aarhus）は載せていない。季節ビール・ノンアルコール・低アルコールは載せていない。ブクヴァルトの姓は出典の綴りが Buchwald。",
+  "updated": "2026-12-24"
+}

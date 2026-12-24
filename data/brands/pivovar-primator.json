@@ -1,0 +1,132 @@
+{
+  "id": "pivovar-primator",
+  "name": "プリマートル醸造所（ナーホト）",
+  "nameEn": "Primátor",
+  "nameLocal": "PRIMÁTOR a.s. (Pivovar Primátor)",
+  "kana": "ぷりまーとる",
+  "type": "beer",
+  "country": "cz",
+  "area": "ナーホト",
+  "maker": "PRIMÁTOR a.s.",
+  "founded": {
+    "year": 1872,
+    "what": "工業用醸造所の建設が始まった年（公式サイトの沿革。醸造は「1872年から」続くとも記載）"
+  },
+  "summary": "チェコのナーホトにある醸造所。公式サイトによると、1871年に市議会が工業用醸造所の建設を承認し、1872年に着工した。下面発酵のラガーのほか、上面発酵のビールも造る。",
+  "history": "公式サイトの沿革によると、1871年に市議会が工業用醸造所の建設を承認し、1873年12月6日に最初のビールが仕込まれて売られた。1874年に「Obecní pivovar v Náchodě」と名づけられ、1935年に商標「Náchodský PRIMÁTOR」が導入された。1993年の民営化で市に返還されて株式会社となり、2009年にリベレツの会社 LIF a.s. へ売却されたと記している。",
+  "production": "公式サイトによると、水はブロウモフスコ保護景観地域のテプリツェ＝アドルシュパハ岩石地帯自然保護区の湧水で、麦芽は春大麦から作る。ホップは「Žatecký poloraný červeňák」と「Sládek」が主で、ラガーには下面発酵酵母、ヴァイツェン・ペールエール・スタウトには上面発酵酵母を使う。ラガーは0〜3℃のタンクで50〜90日かけて後発酵させると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ブロウモフスコ保護景観地域のテプリツェ＝アドルシュパハ岩石地帯自然保護区の湧水"
+    },
+    {
+      "key": "malt",
+      "value": "春大麦から作る麦芽。基本はピルゼン系の淡色麦芽（SLAD SVĚTLÝ PLZEŇSKÝ）で、ほかにバイエルン麦芽・カラメル麦芽・着色用・小麦・燻製・焙煎麦芽も使う"
+    },
+    {
+      "key": "hops",
+      "value": "Žatecký poloraný červeňák と Sládek が主。上面発酵のビールにはゴールディングとノーザン・ブルワーも使う"
+    },
+    {
+      "key": "yeast",
+      "value": "ラガーは下面発酵酵母、ヴァイツェン・ペールエール・スタウトは上面発酵酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "主発酵は6〜11℃の開放式発酵槽で6〜10日、後発酵は0〜3℃のタンクで50〜90日"
+    }
+  ],
+  "products": [
+    {
+      "name": "Antonín",
+      "note": "公式サイトは淡色のヴィチェプニー（軽い生ビール）と分類"
+    },
+    {
+      "name": "11 Ležák",
+      "note": "淡色のレジャーク"
+    },
+    {
+      "name": "12 Fest hořká",
+      "note": "淡色のレジャーク"
+    },
+    {
+      "name": "Premium",
+      "note": "公式サイトは「prémiový ležák」と分類"
+    },
+    {
+      "name": "Dark",
+      "note": "濃色のレジャーク"
+    },
+    {
+      "name": "13 Polotmavé",
+      "note": "半濃色のレジャーク"
+    },
+    {
+      "name": "Weizen",
+      "note": "上面発酵の小麦ビール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1993,
+      "what": "民営化の際、醸造所がナーホト市に返還され、株式会社（a.s.）になった"
+    },
+    {
+      "year": 2009,
+      "what": "リベレツの会社 LIF a.s. に売却された（公式サイトの沿革）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PRIMÁTOR（トップページ）",
+      "publisher": "PRIMÁTOR a.s. 公式サイト",
+      "url": "https://primator.cz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Historie",
+      "publisher": "PRIMÁTOR a.s. 公式サイト",
+      "url": "https://primator.cz/pivovar/historie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "owners",
+        "maker"
+      ]
+    },
+    {
+      "title": "Výroba",
+      "publisher": "PRIMÁTOR a.s. 公式サイト",
+      "url": "https://primator.cz/vyroba/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Produkty",
+      "publisher": "PRIMÁTOR a.s. 公式サイト",
+      "url": "https://primator.cz/produkty/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページは年齢確認なしで読めた。度数はサイトに記載なし。限定ビール（Medové pivo・Špringl など）・ノンアルコール・缶入りのみの商品は載せていない。2013年のコンクール受賞は書かず。1951年と1961年の国有化の年が本文内で食い違うため国有化の年は書かず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "privatbrauerei-eibau",
+  "name": "アイバウ私営醸造所",
+  "nameEn": "Privatbrauerei Eibau",
+  "nameLocal": "Privatbrauerei Eibau i. Sa.",
+  "kana": "あいばう しえい じょうぞうじょ",
+  "type": "beer",
+  "country": "de",
+  "area": "ザクセン州オーバーラウジッツ、コットマー市アイバウ地区",
+  "maker": "Privatbrauerei Eibau i. Sa. GmbH",
+  "founded": {
+    "year": 1810,
+    "what": "ツィッタウの市民醸造組合がラントブラウエライ・アイバウを建てた年（公式サイトの沿革）"
+  },
+  "summary": "ザクセン州オーバーラウジッツのアイバウにある醸造所。公式サイトによると、1810年にツィッタウの市民醸造組合が建て、当初からアイバウアー・シュヴァルツビア（黒ビール）を造っている。",
+  "history": "公式サイトの沿革によると、1786年にツィッタウの市民醸造組合が自前の醸造所の建設を決め、1810年にラントブラウエライ・アイバウを建てた。1972年に接収されてバウツェン醸造所に組み込まれ、1990年にミュンヒ家が返還で取り戻し、2010年に現在の社名になったと記している。",
+  "production": "公式サイトは、地元産の軟水（ミネラルが少ない水）を自社の仕込み水として使い、水・麦芽・ホップ・酵母だけで造るビール純粋令に従っていると説明している。",
+  "taste": "公式サイトはアイバウアー・シュヴァルツビアを「繊細なスパイスのような風味があり、香り高く、コクがある」と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "地元（オーバーラウジッツ）産の軟水（ミネラルが少ない水）と公式サイトが説明している"
+    },
+    {
+      "key": "ingredients",
+      "value": "水・麦芽・ホップ・酵母（公式サイトの「ビール純粋令」の説明）"
+    },
+    {
+      "key": "style",
+      "value": "シュヴァルツビア（黒ビール）。当初から醸造しているとされる",
+      "product": "Eibauer Schwarzbier"
+    }
+  ],
+  "products": [
+    {
+      "name": "Eibauer Schwarzbier",
+      "note": "公式サイトは繊細なスパイスのような風味で香り高くコクがあると紹介。ABVは記載なし"
+    },
+    {
+      "name": "Lausitzer Dunkel",
+      "note": "公式サイトが「昔ながらの濃色ビール」と紹介"
+    },
+    {
+      "name": "Eibauer Jubiläumspils 1810",
+      "note": "ピルスナー"
+    },
+    {
+      "name": "Eibauer Hefeweizen",
+      "note": "上面発酵のヴァイツェン"
+    },
+    {
+      "name": "Eibauer Helles Landbier",
+      "note": "公式サイトは伝わる製法によると紹介"
+    },
+    {
+      "name": "Eibauer Zwick'l hell",
+      "note": "無濾過のケラービア"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1937,
+      "what": "醸造マイスターのハンス・ミュンヒが醸造所を買い取った"
+    },
+    {
+      "year": 1972,
+      "what": "醸造所が接収され、バウツェン醸造所に組み込まれた"
+    },
+    {
+      "year": 1990,
+      "what": "返還によりミュンヒ家が会社を取り戻した"
+    },
+    {
+      "year": 2008,
+      "what": "ミュンヒ家が会社を売却した（買い手は出典に記載なし）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eibauer Bier（トップページ）",
+      "publisher": "Privatbrauerei Eibau 公式サイト",
+      "url": "https://www.eibauer.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "taste",
+        "products",
+        "production",
+        "spec.water",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Privatbrauerei Eibau 公式サイト",
+      "url": "https://www.eibauer.de/brauerei",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "owners",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（16歳以上）が出たが回答せず、本文は取得できた。ABVはサイトに記載なし。受賞（national quality awards）や『最古級の黒ビール』の主張は書かず。Radler系・St.M.などは載せていない。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "privatbrauerei-zoetler",
+  "name": "ツェトラー私営醸造所",
+  "nameEn": "Privat-Brauerei Zötler",
+  "nameLocal": "Privat-Brauerei Zötler",
+  "kana": "つぇとらー しえい じょうぞうじょ",
+  "type": "beer",
+  "country": "de",
+  "area": "レッテンベルク",
+  "maker": "Privat-Brauerei Zötler GmbH",
+  "abv": {
+    "value": "4.9%",
+    "product": "Zötler Hell"
+  },
+  "summary": "バイエルン州オーバーアルゴイのラッテンベルクにある家族経営の醸造所。公式サイトは、時間をかける「スロー・ブルーイング」の方法と、天然の原料だけを使う点を紹介している。",
+  "history": "公式サイトによると、火災で記録の多くを失ったため正確な創業年は示せず、初期の歴史は郷土史家の推測に基づく。1920年にアンドレアス・ミュラーとヘルベルト・ツェトラー1世が醸造所・宿・農場の共同経営を始め、1949年にヘルベルト・ツェトラー2世が引き継いだと記している。",
+  "production": "公式サイトによると、時間をかける「スロー・ブルーイング」の方法で、天然の原料だけを使って造ると説明している。ラインナップには各種のビールのほか、リモナーデとビア・ブラント（ビール蒸留酒）が並ぶ。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "天然の原料だけを使うと公式サイトが説明している"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zötler Hell",
+      "abv": "4.9%"
+    },
+    {
+      "name": "Zötler Gold",
+      "abv": "5.3%"
+    },
+    {
+      "name": "Zötler Pils",
+      "abv": "4.9%"
+    },
+    {
+      "name": "Zötler Hefeweizen hell",
+      "abv": "5.2%"
+    },
+    {
+      "name": "Zötler Korbinian Dunkel",
+      "abv": "5.2%"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Privat-Brauerei Zötler（トップページ）",
+      "publisher": "Privat-Brauerei Zötler 公式サイト",
+      "url": "http://www.zoetler.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "products",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Familie & Geschichte",
+      "publisher": "Privat-Brauerei Zötler 公式サイト",
+      "url": "http://www.zoetler.de/familie.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Privat-Brauerei Zötler 公式サイト",
+      "url": "http://www.zoetler.de/geschichte.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（18歳以上）が出たが回答せず、本文は取得できた。公式の沿革は創業年を示していないため founded は null。ヨーロピアン・ビア・スターの受賞は書かず。Festbier・季節ビール・ノンアルコールは載せていない。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "mestansky-pivovar-policka",
+  "name": "ポリチカ市民醸造所",
+  "nameEn": "Měšťanský pivovar v Poličce (Pivovar Polička)",
+  "nameLocal": "Měšťanský pivovar v Poličce, a.s.",
+  "kana": "ぽりちか しみん じょうぞうじょ",
+  "type": "beer",
+  "country": "cz",
+  "area": "ポリチカ",
+  "maker": "Měšťanský pivovar v Poličce, a.s.",
+  "founded": {
+    "year": 1865,
+    "what": "市民たちが現在の場所（ドルニー・ペジェドミェスティ）に新しい醸造所を建てた年（公式サイトの沿革）"
+  },
+  "summary": "チェコのポリチカにある市民醸造所。公式サイトによると、1865年に市民が現在地に建てた醸造所を、1994年に醸造権をもつ市民の相続人が引き継いだ。下面発酵のチェコ式ビールだけを造る。",
+  "history": "公式サイトの沿革によると、ポリチカは1265年にプシェミスル・オタカル2世が王の町として創設し、市壁内に家をもつ市民が醸造の権利を得た。1771年に共同の醸造所が設けられ、1865年に市民が現在地に新しい醸造所を建てた。1950年に市民の醸造権が失われて国有化され、1994年5月1日に元の醸造権をもつ市民の相続人が引き継いだと記している。",
+  "production": "公式サイトによると、造るのは下面発酵のチェコ式ビールだけで、ホップはジャテツ産のペレットだけを使う。1930年にNovák & Jahn社が造った銅製の仕込み設備が今も使われており、ラガーを寝かせる貯蔵庫はオパカ（opuka）の岩盤を掘って造られたと説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "下面発酵のチェコ式ビールだけを造る（公式サイトの説明）"
+    },
+    {
+      "key": "hops",
+      "value": "ジャテツ産ホップのペレットだけを使う"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hradební",
+      "note": "淡色と濃色のヴィチェプニー（軽い生ビール）。公式サイトは10°と表記"
+    },
+    {
+      "name": "Otakar",
+      "note": "淡色のレジャーク。公式サイトは11°と表記"
+    },
+    {
+      "name": "Záviš",
+      "note": "淡色のレジャーク。公式サイトは12°と表記"
+    },
+    {
+      "name": "Kunhuta",
+      "note": "レザネー・レジャーク（řezaný ležák）。公式サイトは11%と表記"
+    },
+    {
+      "name": "František Bittner",
+      "note": "淡色の強いビール。公式サイトは13°と表記（2012年から）"
+    },
+    {
+      "name": "Eliška",
+      "note": "濃色の強いビール。公式サイトは13°と表記（2010年から）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1950,
+      "what": "市民の醸造権が失われ、醸造所が国有化された（公式サイトの記述）"
+    },
+    {
+      "year": 1994,
+      "what": "5月1日、元の醸造権をもつ市民の相続人が醸造所を引き継いだ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Měšťanský pivovar v Poličce（トップページ）",
+      "publisher": "Měšťanský pivovar v Poličce, a.s. 公式サイト",
+      "url": "http://www.pivovar-policka.cz/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "O pivovaru",
+      "publisher": "Měšťanský pivovar v Poličce, a.s. 公式サイト",
+      "url": "http://www.pivovar-policka.cz/o-pivovaru.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "owners",
+        "production",
+        "products",
+        "spec.fermentation",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（18歳以上）が出たが回答せず、本文は取得できた。ビールの『10°』等は公式サイトの表記のままで、ABVとは書かれていないため abv は null。クリスマス限定のZáviš瓶・ノンアルコール・リモナーデは載せていない。受賞・生産量・殿堂入りの記述は書かず。",
+  "updated": "2026-12-24"
+}

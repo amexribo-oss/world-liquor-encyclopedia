@@ -1,0 +1,108 @@
+{
+  "id": "brauerei-spezial",
+  "name": "シュペツィアル醸造所",
+  "nameEn": "Brauerei Spezial",
+  "nameLocal": "Brauerei Spezial",
+  "kana": "しゅぺつぃある じょうぞうじょ",
+  "type": "beer",
+  "country": "de",
+  "area": "バンベルク",
+  "maker": "Brauerei Spezial",
+  "founded": {
+    "year": 1536,
+    "what": "公式サイトが、醸造所が文書で言及された年として挙げる年"
+  },
+  "abv": {
+    "value": "約4.9%",
+    "product": "Lager"
+  },
+  "summary": "バンベルクのラオホビア（燻製麦芽ビール）の醸造所。公式サイトによると、自社の麦芽工場でブナ材の火にあてて燻製麦芽を作り、ビールを仕込む。",
+  "history": "公式サイトは、醸造所が1536年に文書で言及されたと記し、1898年からメルツ家の所有だと説明している。ラオホビアについても1536年から醸造していると書いている。",
+  "production": "公式サイトによると、燻製麦芽は自社の麦芽工場で作り、麦芽は約24時間、手でくべる開放式のブナ材の火の上で乾燥させる。燻製麦芽用の大麦はオーバーフランケン産の有機大麦、ホップはバイエルンの契約栽培のものだけを使うと説明している。",
+  "taste": "公式サイトはラガーについて、琥珀色で、繊細でマイルドな燻香があると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラオホビア（燻製麦芽ビール）"
+    },
+    {
+      "key": "malt",
+      "value": "自社の麦芽工場で作るブナ材燻製麦芽（燻製麦芽用の大麦はオーバーフランケン産の有機大麦）"
+    },
+    {
+      "key": "hops",
+      "value": "バイエルンの契約栽培のホップだけ"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵（瓶内で熟成させ、酵母入りの無濾過で供する）",
+      "product": "Spezialbräu Weisse"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lager",
+      "abv": "約4.9%",
+      "note": "公式サイトは琥珀色で繊細でマイルドな燻香と紹介"
+    },
+    {
+      "name": "Märzen",
+      "abv": "約5.3%",
+      "note": "公式サイトは濃色で麦芽の香りが豊か、燻香がはっきりしたビールと紹介"
+    },
+    {
+      "name": "Spezialbräu Weisse",
+      "abv": "約5.0%",
+      "note": "上面発酵のヴァイスビア"
+    },
+    {
+      "name": "Ungespundetes",
+      "abv": "約4.9%",
+      "note": "無濾過で炭酸が穏やかなビール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1898,
+      "what": "メルツ家の所有となる（公式サイトは「1898年からメルツ家の所有」と記載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei Spezial（トップページ）",
+      "publisher": "Brauerei Spezial 公式サイト",
+      "url": "https://brauerei-spezial.de/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "owners",
+        "production",
+        "spec.style",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Brauerei & Mälzerei",
+      "publisher": "Brauerei Spezial 公式サイト",
+      "url": "https://brauerei-spezial.de/brauerei-und-maelzerei/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "history",
+        "owners",
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "ドメインは www なしの brauerei-spezial.de に転送されたが同一ドメイン。ボック（季節）と、ガストホーフ限定のExportは載せていない。Märzenの麦汁濃度は本文内で数値が食い違うため書かず。スローフードの記述は評価に当たるため不使用。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "brauerei-baumgartner",
+  "name": "バウムガルトナー醸造所",
+  "nameEn": "Brauerei Baumgartner",
+  "nameLocal": "Brauerei Jos. Baumgartner",
+  "kana": "ばうむがるとなー じょうぞうじょ",
+  "type": "beer",
+  "country": "at",
+  "area": "シェルディング",
+  "maker": "Brauerei Jos. Baumgartner GmbH",
+  "founded": {
+    "year": 1609,
+    "what": "醸造所の本拠（シュタムハウス）がシェルディングの市壁内で初めて言及された年（公式サイトの沿革）"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Baumgartner Hell"
+  },
+  "summary": "オーストリアのシェルディングにある醸造所。公式サイトによると、自社の井戸の水と地元産の大麦・ホップを使い、企業グループに属さない独立の醸造所だと説明している。",
+  "history": "公式サイトの沿革によると、1609年に本拠がシェルディングの市壁内で初めて言及され、1954年に醸造所全体を市門の外へ移した。1989年にオーナーのマリー・シュパンラングが亡くなり、遺言どおり財団（Gemeinnützige Baumgartner-Spanlang-Stiftung）に組み込まれたと記し、2013年にはカプスライター醸造所を取得したとする。",
+  "production": "公式サイトによると、水は自社の井戸から直接取り、ホップはミューレフィアテル地方の農家のもの、醸造用の大麦はシェルディングから数キロの畑で育てたものを使う。大麦は地域の提携先が製麦してから使うと説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "シェルディングにある自社の井戸の水"
+    },
+    {
+      "key": "hops",
+      "value": "ミューレフィアテル地方の農家のホップ"
+    },
+    {
+      "key": "malt",
+      "value": "シェルディングから数キロの畑で栽培した大麦を、地域の提携先が製麦したもの"
+    }
+  ],
+  "products": [
+    {
+      "name": "Baumgartner Hell",
+      "abv": "4.5%"
+    },
+    {
+      "name": "Baumgartner Märzen",
+      "abv": "5.2%"
+    },
+    {
+      "name": "Baumgartner Zwickl",
+      "abv": "5.4%"
+    },
+    {
+      "name": "Baumgartner Pils",
+      "abv": "4.8%"
+    },
+    {
+      "name": "Baumgartner Export",
+      "abv": "5.7%"
+    },
+    {
+      "name": "Baumgartner Weisse hell",
+      "abv": "5.4%"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1989,
+      "what": "オーナーのマリー・シュパンラングの死去を受け、遺言に従い会社が財団（Gemeinnützige Baumgartner-Spanlang-Stiftung）に組み込まれた"
+    },
+    {
+      "year": 2013,
+      "what": "カプスライター醸造所（シュタットヴィルトの物件を含む）を取得した"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei Baumgartner（トップページ）",
+      "publisher": "Brauerei Jos. Baumgartner 公式サイト",
+      "url": "http://www.brauerei-baumgartner.at/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Brauerei Jos. Baumgartner 公式サイト",
+      "url": "https://www.brauerei-baumgartner.at/brauerei/geschichte",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "owners",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Rohstoffe",
+      "publisher": "Brauerei Jos. Baumgartner 公式サイト",
+      "url": "https://www.brauerei-baumgartner.at/produkte/rohstoffe",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Sorten",
+      "publisher": "Brauerei Jos. Baumgartner 公式サイト",
+      "url": "https://www.brauerei-baumgartner.at/produkte/sorten",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（16歳以上）が出たが回答せず、本文は取得できた。季節ビール（Herbstbier・Bock）やラドラー・ノンアルコールは載せていない。『400年の伝統』『最も近代的』等の標語は使わず。",
+  "updated": "2026-12-24"
+}
