@@ -1,0 +1,72 @@
+{
+  "id": "strewn-winery",
+  "name": "ストルーン・ワイナリー",
+  "nameEn": "Strewn Winery",
+  "kana": "すとるーん わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州ナイアガラ・オン・ザ・レイク",
+  "maker": "Strewn Winery",
+  "founded": {
+    "year": 1997,
+    "what": "ワイナリーの創業（公式サイトは、ジョー・ウィルとジェーン・ラングドンが1997年に創業したと説明）"
+  },
+  "summary": "オンタリオ州ナイアガラ・オン・ザ・レイクのワイナリー。公式サイトによると、1940年代の果実缶詰工場を改装した建物にあり、持続可能性の認証を受けている。",
+  "history": "公式サイトによると、ジョー・ウィルとジェーン・ラングドンが1997年に創業した。場所はかつてナイアガラ缶詰会社（1940年にピーター・ウォールが創設、1948年に閉鎖）の工場だった所で、1997年に畑を植え、旧い建物を改装して見学施設とワインカントリー・クッキングスクールにした。ウィルはこの前に近隣のピリテリ・エステーツ・ワイナリーの最初のワインメーカーを5年務めた。",
+  "production": "公式サイトによると、自社の2つの畑（ホームファーム1のレイクショアと、ホームファーム2のライン・ワン）と契約栽培者のブドウを使う。畑と醸造所はサステナブル・ワイナリーズ・オンタリオの認証を受けている。スパークリングは伝統方式とシャルマ方式の両方で造る。",
+  "taste": "公式サイトは、赤は複雑で熟成向き、白は明るく香り高いナイアガラの白だと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "レイクショア畑: ゲヴュルツトラミネール、ソーヴィニヨン・ブラン、ピノ・ブラン。ライン・ワン畑: シャルドネ、リースリング、ピノ・ブランの大半、メルロー、カベルネ・ソーヴィニヨン、カベルネ・フラン、アイスワイン用のヴィダル"
+    },
+    {
+      "key": "appellation",
+      "value": "VQA。サブアペラシオンはナイアガラ・オン・ザ・レイク（契約栽培者の大半もこのサブアペラシオン内）"
+    },
+    {
+      "key": "style",
+      "value": "スパークリングは伝統方式とシャルマ方式の両方で造る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Strewn Winery（トップページ）",
+      "publisher": "Strewn Winery 公式サイト",
+      "url": "http://www.strewnwinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary",
+        "taste",
+        "production",
+        "spec.style",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Strewn Winery 公式サイト",
+      "url": "https://www.strewnwinery.com/our-history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Strewn Winery 公式サイト",
+      "url": "https://www.strewnwinery.com/our-vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。ワイン個別の商品ページが取得できず products は無し。『初のワイナリー料理学校』『受賞』等の自己評価は書かず。出典に無いブドウ畑の面積は書かず。",
+  "updated": "2026-12-24"
+}

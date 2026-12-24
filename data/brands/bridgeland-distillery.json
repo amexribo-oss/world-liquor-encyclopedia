@@ -1,0 +1,98 @@
+{
+  "id": "bridgeland-distillery",
+  "name": "ブリッジランド蒸溜所",
+  "nameEn": "Bridgeland Distillery",
+  "kana": "ぶりっじらんど じょうりゅうじょ",
+  "type": "whisky",
+  "country": "ca",
+  "area": "アルバータ州カルガリー",
+  "maker": "Bridgeland Distillery",
+  "summary": "アルバータ州カルガリー中心部の小さな蒸溜所。公式サイトによると、粉砕、糖化、発酵、蒸溜、樽熟成、瓶詰めまでを敷地内で行い、ウイスキーとブランデーを造る。",
+  "history": "公式サイトによると、創業者はジャック・トランブレ（Jacques Tremblay）とダニエル・プレンジク（Daniel Plenzik）で、「樽熟成の蒸溜酒に絞ったらどうか」という発想から始めた。ダニエルの家のワイン造りの歴史がブランデーの着想になったと説明している。開業は「8年前」と書かれているが、開業年は書かれていない。",
+  "production": "公式サイトによると、小バッチの蒸溜酒を伝統的な銅製のポットスチルで造る。グレンボウはアルバータ産大麦をレッド・シェッド・モルティングで製麦したもの、イニスフェイルは地元の農家が育てた穀物を使い3回蒸溜して複数の樽で熟成、タバー・コーン・ウイスキーはタバー産コーンを使う。ブランデーはワインから造る。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製のポットスチル（小バッチの蒸溜酒について、伝統的なものと説明）"
+    },
+    {
+      "key": "malt",
+      "value": "アルバータ産大麦（レッド・シェッド・モルティングで製麦）",
+      "product": "Glenbow Whisky, Canadian Single Malt"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸溜（ポットスチル）",
+      "product": "Innisfail Whisky, Canadian Single Pot Still"
+    },
+    {
+      "key": "ingredients",
+      "value": "アルバータ州タバー産のコーン",
+      "product": "Taber Corn Whisky"
+    }
+  ],
+  "products": [
+    {
+      "name": "Glenbow Whisky, Canadian Single Malt",
+      "note": "畑、製麦所、カルガリーでの蒸溜・熟成まで追えるシングルモルトと説明"
+    },
+    {
+      "name": "Innisfail Whisky, Canadian Single Pot Still",
+      "note": "3回蒸溜し、複数の樽で熟成したポットスチル・ウイスキー"
+    },
+    {
+      "name": "Taber Corn Whisky",
+      "note": "アルバータ産コーンを使い、アメリカの伝統に倣うコーン主体のウイスキーと説明"
+    },
+    {
+      "name": "Moscato Canadian Brandy",
+      "note": "ワインから造るブランデー"
+    },
+    {
+      "name": "Eau de Vigne Barrique (Aged)",
+      "note": "イタリアの伝統的なブドウ粕蒸溜酒 Bianco Marc の熟成版と説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bridgeland Distillery（トップページ）",
+      "publisher": "Bridgeland Distillery 公式サイト",
+      "url": "https://bridgelanddistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.distillation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Bridgeland Distillery 公式サイト",
+      "url": "https://bridgelanddistillery.com/about-us/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Spirits",
+      "publisher": "Bridgeland Distillery 公式サイト",
+      "url": "https://bridgelanddistillery.com/spirits/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。開業年は「8年前」とだけでページに年が無く null。「カナダ初・唯一の 100% Craft Malt Certified」などの主張は書かず。ABV は商品ページに無し。『Single Blend Whisky 2026』など年付きの商品は載せず。",
+  "updated": "2026-12-24"
+}

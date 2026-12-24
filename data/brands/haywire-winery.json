@@ -1,0 +1,108 @@
+{
+  "id": "haywire-winery",
+  "name": "ヘイワイヤー・ワイナリー",
+  "nameEn": "Haywire Winery",
+  "kana": "へいわいやー わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州サマーランド（オカナガン・ヴァレー）",
+  "maker": "Haywire Winery",
+  "summary": "ブリティッシュコロンビア州サマーランドのワイナリー。公式サイトによると、コンクリート製の発酵槽を醸造の中心に置き、低介入・新樽不使用の方針で、冷涼な気候に合うピノ・ノワール、ガメイ、ピノ・グリ、シャルドネを挙げる。",
+  "history": "公式サイトによると、2011年のワイナリー建設時に最初のコンクリートタンク6基（卵型）が届き、当時のワイナリーは Okanagan Crush Pad という名だった。また2011年にブドウを持続可能な方法で育てると決め、2015年に「この畑」で有機認証を受けたと書いている（どの畑かはページからは分からない）。",
+  "production": "公式サイトによると、醸造所には300〜5,000リットルのコンクリートタンク40基があり、発酵はコンクリートの温度変化が緩やかな性質を生かす。ワインはオーク樽で数か月熟成した後にコンクリートへ移すこともあり、ステンレスやオークも使うが、中心はコンクリートだと説明している。",
+  "taste": "公式サイトは、コンクリートで発酵させたワインを、明るい果実味と華やかな香り、ビロードのような中盤の口当たり、より高い複雑さをもつものと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "中央オカナガンに向く冷涼地向きの品種として、ピノ・ノワール、ガメイ、ピノ・グリ、シャルドネを挙げる"
+    },
+    {
+      "key": "fermentation",
+      "value": "コンクリートタンク（卵型を含む）が中心。ステンレスやオークも使う"
+    },
+    {
+      "key": "cask",
+      "value": "オークで数か月熟成した後、コンクリートに移すことがある。新樽は使わない"
+    },
+    {
+      "key": "appellation",
+      "value": "オカナガン・ヴァレー（畑ごとのサブGIとして Summerland Lakefront、Summerland Valleys、Naramata Bench を挙げる）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Narrative Pinot Blanc",
+      "note": "「Our Wines」ページで、谷全体のブドウを使うレーベル Narrative の白として載る"
+    },
+    {
+      "name": "Narrative Cabernet Franc",
+      "note": "同ページで Narrative の赤として載る"
+    },
+    {
+      "name": "Narrative Non Fiction",
+      "note": "同ページが「プレミアムな赤のブレンド」とする"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Haywire Winery（トップページ）",
+      "publisher": "Haywire Winery 公式サイト",
+      "url": "http://www.haywirewinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Haywire Winery 公式サイト",
+      "url": "https://haywirewinery.com/story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "spec.grapes",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Raised in Concrete",
+      "publisher": "Haywire Winery 公式サイト",
+      "url": "https://haywirewinery.com/story/raised-in-concrete/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Vineyards and Viticulture",
+      "publisher": "Haywire Winery 公式サイト",
+      "url": "https://haywirewinery.com/story/vineyards-and-viticulture/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Haywire Winery 公式サイト",
+      "url": "https://haywirewinery.com/story/our-wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページ・各ページとも年齢確認なし。創業年・開業年は出典に無く書かず。ガーネット・ヴァレー・ランチ等の畑の品種は出典に無い。Free Form（一点物）は載せず。『最大級のコンクリート』等の自己評価は書かず。公式ページ上の日付が古い（2023年のブログ記事が最新）。",
+  "updated": "2026-12-24"
+}

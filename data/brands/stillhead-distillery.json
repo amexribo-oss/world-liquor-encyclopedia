@@ -1,0 +1,110 @@
+{
+  "id": "stillhead-distillery",
+  "name": "スティルヘッド蒸溜所",
+  "nameEn": "Stillhead Distillery",
+  "kana": "すてぃるへっど じょうりゅうじょ",
+  "type": "whisky",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州ダンカン（バンクーバー島南部、コウィチャン・ヴァレー）",
+  "maker": "Stillhead Distillery Inc.",
+  "founded": {
+    "year": 2017,
+    "what": "蒸溜所の開業（公式サイトは2017年10月に開業したと説明）"
+  },
+  "abv": {
+    "value": "37.5%",
+    "product": "Wild Blackberry Gin 750mL"
+  },
+  "summary": "ブリティッシュコロンビア州ダンカンの家族経営の蒸溜所。公式サイトによると、ライ麦100%のウイスキーを専門とし、コウィチャン・ヴァレー産のブラックベリーを使ったジンやウォッカも造る。",
+  "history": "公式サイトによると、コルバンク家が創業し、2017年10月に開業した。開業当初に詰めた樽は数十樽ほどで、マスターディスティラーのブレナン・コルバンクはIT業界での15年のキャリアを離れて蒸溜の道に進んだと説明している。",
+  "production": "公式サイトによると、ウイスキーはライ麦100%のものを専門とする。ライ麦ウイスキー（Small Cask Finish）はライ麦80%・麦芽20%で、バーボン樽2樽で2年熟成した後、メープルシロップ樽と小さなポート樽で1年仕上げる。ワイルド・ブラックベリー・ジンはコウィチャン産のブラックベリーを使う。蒸溜器の種類は書かれていない。",
+  "taste": "公式サイトは、ワイルド・ブラックベリー・ジンを「リキュールではなく、甘すぎない」ジン、ロンドン・ドライ・ジンをジュニパーが前に出て柑橘・スパイス・花の香りがあるジンと説明している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "ライ麦80%・麦芽20%（アンモルトのライ麦）",
+      "product": "Rye Whisky (Small Cask Finish)"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽2樽で2年熟成後、メープルシロップを入れていた小さなアメリカンオーク樽と、ポートを入れていた小さなハンガリアンオーク樽で1年仕上げ",
+      "product": "Rye Whisky (Small Cask Finish)"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、コリアンダー、アンジェリカ、カルダモン、キュベブ、カシア、スターアニス、レモンとライムの皮",
+      "product": "London Dry Gin 750mL"
+    },
+    {
+      "key": "ingredients",
+      "value": "ワイルドなコウィチャン産ブラックベリー、ジンのベース、カナダ産ハチミツ100%",
+      "product": "Wild Blackberry Gin 750mL"
+    }
+  ],
+  "products": [
+    {
+      "name": "Wild Blackberry Gin 750mL",
+      "abv": "37.5%",
+      "note": "公式サイトが「リキュールではなく甘すぎない」とするフレーバードジン"
+    },
+    {
+      "name": "London Dry Gin 750mL",
+      "note": "公式サイトが「糖分ゼロ」「ジュニパーが前に出る」とするジン"
+    },
+    {
+      "name": "Rye Whisky (Small Cask Finish)",
+      "note": "ライ麦80%・麦芽20%。バーボン樽で2年熟成後、小樽で1年仕上げ"
+    },
+    {
+      "name": "Wild Blackberry Vodka 750mL",
+      "note": "コウィチャン産のワイルドブラックベリー100%で、甘味料は加えないと説明"
+    },
+    {
+      "name": "Van-Isle Rye Vodka 750mL",
+      "note": "バンクーバー島アルバーニ・ヴァレー産のライ麦を使うと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stillhead Distillery（トップページ）",
+      "publisher": "Stillhead Distillery 公式サイト",
+      "url": "https://www.stillhead.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Stillhead Distillery 公式サイト",
+      "url": "https://stillhead.ca/story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Spirits",
+      "publisher": "Stillhead Distillery 公式サイト",
+      "url": "https://stillhead.ca/spirits/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.mashbill",
+        "spec.cask",
+        "spec.botanicals",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。トップページの『Find Us』リンクだけ stillhead.web-fusion.co.za（制作会社と思われる）を指していた。季節品・限定品（Rhubarb Gin、Maple Whisky、Ryetila the Hun、Smokin' Wheat、Apple Brandy など）は載せず。トップページは『フラッグシップはBC産ライ麦100%のウイスキー』、Our Story は『ワイルドブラックベリー・ジンがフラッグシップ』と食い違うため、フラッグシップは書かず。",
+  "updated": "2026-12-24"
+}

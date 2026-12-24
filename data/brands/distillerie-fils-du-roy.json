@@ -1,0 +1,109 @@
+{
+  "id": "distillerie-fils-du-roy",
+  "name": "ディスティルリー・フィス・デュ・ロワ",
+  "nameEn": "Distillerie Fils du Roy",
+  "kana": "でぃすてぃるりー ふぃす でゅ ろわ",
+  "type": "gin",
+  "country": "ca",
+  "area": "ニューブランズウィック州プティ＝パクトヴィル（ケベック州サン＝タルセーヌにも蒸溜所）",
+  "maker": "Distillerie Fils du Roy",
+  "founded": {
+    "year": 2012,
+    "what": "ニューブランズウィック州プティ＝パクトヴィルでの蒸溜所の創業（公式サイトは「2012年にアカディア半島で始まった」と説明）"
+  },
+  "abv": {
+    "value": "45%",
+    "product": "Gin Thuya"
+  },
+  "summary": "ニューブランズウィック州プティ＝パクトヴィルを拠点とする蒸溜所。公式サイトによると、最初の商品はジン・テュヤとアブサン・ラ・クーライユーズで、職人的な蒸溜所を自称し、地元産の素材を使うと説明している。",
+  "history": "公式サイトによると、蒸溜所の構想は2011年にニューブランズウィック州カラケの家族の集まりで生まれ、2012年にプティ＝パクトヴィルで創業した。2015年にはケベック州サン＝タルセーヌ（バ＝サン＝ローラン地方）に同名の2つ目の蒸溜所が開き、2018年には化学者ジョゼ・ブドローが加わってメゾン・フィス・デュ・ロワが始まった。",
+  "production": "公式サイトのトップページによると、銅のスチルを使い、ハーブは自家栽培している。ジン・テュヤは、コーン由来のアルコールを、ニオイヒバ（Thuja occidentalis）、ジュニパーベリー、コリアンダーやそのほかのハーブとともに再蒸溜して造る。メゾン・フィス・デュ・ロワは製麦、酵母の製造、研究開発を担い、ベースモルトを醸造所や蒸溜所に供給している。",
+  "taste": "公式サイトは、ジン・テュヤを「アカディアの蒸溜酒の象徴」と呼び、「針葉樹の森を歩くような」味わいだと表現している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ロンドン・ドライ・ジン",
+      "product": "Gin Thuya"
+    },
+    {
+      "key": "ingredients",
+      "value": "コーン由来のアルコールを再蒸溜",
+      "product": "Gin Thuya"
+    },
+    {
+      "key": "botanicals",
+      "value": "ニオイヒバ（Thuja occidentalis）、ジュニパーベリー、コリアンダー、ほかのハーブ",
+      "product": "Gin Thuya"
+    },
+    {
+      "key": "still",
+      "value": "銅のスチル（公式トップページの記載。型式や基数は書かれていない）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gin Thuya",
+      "abv": "45%",
+      "note": "公式サイトが最初の商品の1つとし、ロンドン・ドライ・ジンとする。50mlと750mlがある"
+    },
+    {
+      "name": "New Ireland Whiskey",
+      "abv": "40%",
+      "note": "商品ページは「Acadian whiskey」とだけ説明している。750mL"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distillerie Fils du Roy（トップページ・英語版）",
+      "publisher": "Distillerie Fils du Roy 公式サイト",
+      "url": "http://distilleriefilsduroy.com/en/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Distillerie Fils du Roy 公式サイト",
+      "url": "https://distilleriefilsduroy.com/en/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "history",
+        "production",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Gin Thuya",
+      "publisher": "Distillerie Fils du Roy 公式サイト",
+      "url": "https://distilleriefilsduroy.com/en/product/gin-thuya/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "New Ireland Whiskey",
+      "publisher": "Distillerie Fils du Roy 公式サイト",
+      "url": "https://distilleriefilsduroy.com/en/product/new-ireland-whiskey/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "年齢確認なし（トップページ末尾に bot チェックへのリンクあり）。St-Pèlerin Orange は5%のRTDで蒸溜酒ではないため載せず。受賞歴・メディア掲載は書かず。2019/2020年の製麦所建設、2022年のブランド変更は年・内容があいまいなため書かず。タイプは最初の商品であるジンとした。",
+  "updated": "2026-12-24"
+}

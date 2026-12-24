@@ -1,0 +1,53 @@
+{
+  "id": "la-barberie",
+  "name": "ラ・バルブリ",
+  "nameEn": "La Barberie",
+  "kana": "らばるぶり",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州ケベック市（サン＝ロック地区）",
+  "maker": "La Barberie（労働者協同組合）",
+  "founded": {
+    "year": 1997,
+    "what": "公式サイトの「1997年から」の表記による、協同組合の醸造所としての始まり"
+  },
+  "summary": "ケベック市のサン＝ロック地区にある、労働者協同組合の醸造所兼パブ。公式サイトによると、従業員が組合員となって共同で所有し、醸造所のほか料理も出す。",
+  "history": "公式サイトによると、ケベックのマイクロブルワリーがまだ歩み始めたばかりの1997年に始まった。最初はサン＝ロック通り310番地で、最初の醸造からすべての工程を同じ場所で手作業で行っていたとし、組合は急速に成長して利益を設備と人材の専門性に再投資したと説明している。",
+  "production": "公式サイトによると、年間の生産量は2,700ヘクトリットル以上。従業員は組合員になって会社を共同で所有でき、組合員は「1人1票」で方針を決め、取締役会に加わり、利益を還元（ristourne）として分け合う。",
+  "specs": [
+    {
+      "key": "owner",
+      "value": "労働者協同組合（従業員が組合員として会社を共同所有する）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "La Barberie（トップページ）",
+      "publisher": "La Barberie 公式サイト",
+      "url": "https://www.labarberie.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "summary",
+        "founded"
+      ]
+    },
+    {
+      "title": "La brasserie",
+      "publisher": "La Barberie 公式サイト",
+      "url": "https://labarberie.com/la-brasserie/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "founded",
+        "spec.owner",
+        "area"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。『ケベック初の協同組合型マイクロブルワリー』等の序列の主張は書かず。ビール一覧ページには数十銘柄が載るが、ABVが無く、通年・限定の区別も読み取れないため products は載せず。従業員数は出典内で近い2つの数字（約30人／28人・組合員11人）が出るため書かず。",
+  "updated": "2026-12-24"
+}
