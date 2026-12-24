@@ -1,0 +1,116 @@
+{
+  "id": "villacher",
+  "name": "ヴィラッハー",
+  "nameEn": "Villacher",
+  "kana": "ゔぃらっはー",
+  "type": "beer",
+  "country": "at",
+  "area": "ヴィラッハ（ブラウハウスガッセ6）",
+  "maker": "Villacher Stadtbrauerei",
+  "founded": {
+    "year": 1738,
+    "what": "公式サイトの沿革が「宿屋の主人ヤコブ・フィッシャーが熱した石で煮沸するシュタインビアの醸造を始めた」とする年"
+  },
+  "summary": "オーストリアのヴィラッハにあるビール。公式サイトは、ヴィラッハー・シュタットブラウエライ（Villacher Stadtbrauerei）が造るビールで、ここで「ほぼ300年前から（seit fast 300 Jahren）」ビールが造られてきたと説明している。",
+  "history": "公式サイトの沿革によると、1738年の石煮沸ビールに始まり、1858年に蒸気釜の醸造所となった時点を「Villacher Stadtbrauerei の誕生」とし、1900年から「Villacher」の名を公式に掲げた。1919年にはゲッサー、ライニングハウス、プンティガムとともにケルンテン醸造連合（Vereinigte Kärntner Brauereien）が結成され、2015年にブラウ・ウニオンがヴィラッハーを引き継いだ。",
+  "production": "公式サイトの商品ページによると、グロックナー・ピルスは水・大麦麦芽・小麦麦芽・ホップ・酵母で造る自然に濁ったケラーピルス、スペシャル・ブロンドは上面発酵（obergärig）のビール、マルツェンは水・大麦麦芽・ホップ・ホップエキスで造る。各商品のほかに、醸造法やホップの品種の説明は載っていない。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大麦麦芽、小麦麦芽",
+      "product": "Villacher Glockner Pils"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵（obergärig）",
+      "product": "Villacher Special Blonde"
+    },
+    {
+      "key": "style",
+      "value": "自然に濁ったケラーピルス（naturtrübes Kellerpils）",
+      "product": "Villacher Glockner Pils"
+    }
+  ],
+  "products": [
+    {
+      "name": "Villacher Märzen",
+      "abv": "5.0%",
+      "note": "公式サイトの商品ページで、麦汁濃度11.5°、水・大麦麦芽・ホップ・ホップエキスと記載"
+    },
+    {
+      "name": "Villacher Glockner Pils",
+      "abv": "4.9%",
+      "note": "麦汁濃度11.5°。naturtrübes Kellerpils として載る"
+    },
+    {
+      "name": "Villacher Draustadt Lager",
+      "abv": "4.9%",
+      "note": "麦汁濃度11.8°。琥珀色のビールとして載る"
+    },
+    {
+      "name": "Villacher Keller Dunkles",
+      "abv": "4.5%",
+      "note": "麦汁濃度11.5°。深い茶色で自然に濁ったビールとして載る"
+    },
+    {
+      "name": "Villacher Special Blonde",
+      "abv": "5.8%",
+      "note": "麦汁濃度12.9°。上面発酵の淡色のビールとして載る"
+    },
+    {
+      "name": "Villacher FREILICH 0,0%",
+      "abv": "0.0%",
+      "note": "アルコールゼロのビール。麦汁濃度5.1°"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1919,
+      "what": "公式サイトの沿革によると、ケルンテン醸造連合（Vereinigte Kärntner Brauereien AG）が結成された。以後、コウトニク家が持つのは過半数の持分のみとなった"
+    },
+    {
+      "year": 2015,
+      "what": "公式サイトの沿革によると、ブラウ・ウニオンがヴィラッハーを引き継いだ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Villacher Stadtbrauerei",
+      "publisher": "Villacher 公式サイト",
+      "url": "https://www.villacher.com/stadtbrauerei/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Villacher 公式サイト",
+      "url": "https://www.villacher.com/geschichte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Sortiment",
+      "publisher": "Villacher 公式サイト",
+      "url": "https://www.villacher.com/sortiment/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.malt",
+        "spec.fermentation",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "全ページで年齢確認（16歳以上）が出たが回答せず、本文は取得できた。ケルンテン醸造連合の結成年の記述から『ヴィラッハー自体が合併した』とは書かず、出典どおり。金賞などの受賞、キルヒタークス・メルツェン（行事用の限定品）、1858年に絡むYouTube名は書かず。取得ツールの要約を基にしているため、ABV・麦汁濃度は再確認を。",
+  "updated": "2026-12-24"
+}

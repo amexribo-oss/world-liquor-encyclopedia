@@ -1,0 +1,125 @@
+{
+  "id": "schwechater",
+  "name": "シュヴェヒャター",
+  "nameEn": "Schwechater",
+  "kana": "しゅゔぇひゃたー",
+  "type": "beer",
+  "country": "at",
+  "area": "シュヴェヒャート（Mautner Markhof-Straße 11、A-2320）",
+  "maker": "Brauerei Schwechat",
+  "founded": {
+    "year": 1632,
+    "what": "公式サイトの沿革が「ペーター・デスクローリエがクライン＝シュヴェヒャート醸造所を創設した」とする年"
+  },
+  "summary": "オーストリアのシュヴェヒャートで造られるビール。公式サイトによると、1632年に創設されたクライン＝シュヴェヒャート醸造所に由来し、ラガービールやツヴィックル、ヴィーナー・ラガーなどを造っている。",
+  "history": "公式サイトの沿革によると、1796年にフランツ・アントン・ドレーアーが19,000グルデンでクライン＝シュヴェヒャート醸造所を買い取り、1840年に息子のアントン・ドレーアーが母親から24,000グルデンで譲り受けた。1841年にはアントン・ドレーアーが下面発酵の淡色ビール（のちのラガービール）を醸造し、2016年発売のヴィーナー・ラガーは、そのドレーアーの1841年のスタイルを解釈し直したビールと説明されている。",
+  "production": "公式サイトの商品ページによると、シュヴェヒャーター・ビアは水・大麦麦芽・ホップ・ホップエキスで造る古典的なラガービールで、ツヴィックルは小麦麦芽と酵母も使い、無濾過で酵母による濁りがある。ヴィーナー・ラガーの大麦麦芽にはウィーン麦芽・ピルスナー麦芽・特別麦芽を使う。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大麦麦芽（ウィーン麦芽・ピルスナー麦芽・特別麦芽）",
+      "product": "Schwechater Wiener Lager"
+    },
+    {
+      "key": "malt",
+      "value": "大麦麦芽、小麦麦芽",
+      "product": "Schwechater Zwickl"
+    },
+    {
+      "key": "style",
+      "value": "古典的なラガービール（klassisches Lagerbier）",
+      "product": "Schwechater Bier"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過で、酵母による濁りがある（unfiltriert mit dichter Hefetrübung）",
+      "product": "Schwechater Zwickl"
+    }
+  ],
+  "products": [
+    {
+      "name": "Schwechater Bier",
+      "abv": "5.0%",
+      "note": "麦汁濃度11.5°。古典的なラガービールと記載"
+    },
+    {
+      "name": "Schwechater Zwickl",
+      "abv": "5.4%",
+      "note": "麦汁濃度12.5°。麦わら色で無濾過、酵母による濁りがあると記載"
+    },
+    {
+      "name": "Schwechater Wiener Lager",
+      "abv": "5.3%",
+      "note": "麦汁濃度12.8°。琥珀色でオレンジがかった反射があると記載"
+    },
+    {
+      "name": "Schwechater Alkoholfrei",
+      "abv": "0.5%未満",
+      "note": "麦汁濃度5.5°。アルコールなしのビール"
+    },
+    {
+      "name": "Schwechater Hopfenperle",
+      "abv": "5.0%",
+      "note": "麦汁濃度11.8°。公式サイトは樽で提供されると記載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1796,
+      "what": "公式サイトの沿革によると、フランツ・アントン・ドレーアーがクライン＝シュヴェヒャート醸造所を19,000グルデンで買い取った"
+    },
+    {
+      "year": 1840,
+      "what": "公式サイトの沿革によると、アントン・ドレーアー（1810年生まれ）が母親から24,000グルデンで醸造所を譲り受けた"
+    },
+    {
+      "year": 1935,
+      "what": "公式サイトの沿革によると、ゲオルク3世・マウトナー・マルクホーフのもとで、銀行団から株式の過半数を引き継いだ"
+    },
+    {
+      "year": 1978,
+      "what": "公式サイトの沿革によると、Brauerei Schwechat AG がオーストリア醸造会社（Österreichische Brau AG）に組み入れられた。のちに同社とシュタイアーブロイ社が合併してブラウ・ウニオン・エスターライヒになった"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei",
+      "publisher": "Schwechater 公式サイト",
+      "url": "https://www.schwechater.at/brauerei/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Schwechater 公式サイト",
+      "url": "https://www.schwechater.at/geschichte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "owners",
+        "maker"
+      ]
+    },
+    {
+      "title": "Sortiment",
+      "publisher": "Schwechater 公式サイト",
+      "url": "https://www.schwechater.at/sortiment/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.style",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "全ページで年齢確認（16歳以上）が出たが回答せず、本文は取得できた。沿革にある『最大』『初』『世界博での受賞』『ドレーアー王朝』などの評価や、既存の dreher-beer（ハンガリーのドレヘル）との関係は書かず。©表示（Brau Union Österreich AG）を根拠に maker は書かず、醸造所名（1939年に Brauerei Schwechat AG と改称）を採用。取得ツールの要約を基にしているため、金額・年は再確認を。",
+  "updated": "2026-12-24"
+}

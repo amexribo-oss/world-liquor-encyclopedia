@@ -1,0 +1,83 @@
+{
+  "id": "lungarotti",
+  "name": "ルンガロッティ",
+  "nameEn": "Lungarotti",
+  "kana": "るんがろってぃ",
+  "type": "wine",
+  "country": "it",
+  "area": "ウンブリア州トルジャーノ（モンテファルコにも畑）",
+  "maker": "Lungarotti（法人表記は Lungarotti Società Agricola a.r.l.）",
+  "summary": "ウンブリア州トルジャーノのワイナリー。公式サイトによると、ジョルジョ・ルンガロッティが興した家族経営の農業・ワイン会社で、トルジャーノとモンテファルコの2つの領地をもつ。",
+  "history": "公式サイトによると、ジョルジョ・ルンガロッティは1950年代に家の領地を混作から転換してブドウ栽培に力を入れ、それがルンガロッティのワイナリーにつながった。トルジャーノは1968年にロッソとビアンコがDOCとなり、1990年にロッソ・リゼルヴァがDOCGとなった。1999年の父の死後は娘のキアラが会社を引き継いでいる。",
+  "production": "公式サイトによると、トルジャーノとモンテファルコに合わせて250ヘクタールの畑があり、1990年代半ばから植え替えを進めて、1ヘクタールあたり4,000〜5,000本の密度で植えている。1本あたりの収量は、ルベスコ・リゼルヴァ・ヴィーニャ・モンティッキオ、サン・ジョルジョ、サグランティーノが1kg、ルベスコとロッソ・ディ・モンテファルコが2kgなど、ワインごとに設定している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "トルジャーノ（ロッソ・ビアンコは1968年にDOC、ロッソ・リゼルヴァは1990年にDOCG）、ロッソ・ディ・モンテファルコ"
+    },
+    {
+      "key": "ingredients",
+      "value": "トルジャーノとモンテファルコの250ヘクタールの畑のブドウ（公式サイトの畑のページ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rubesco",
+      "note": "公式サイトの畑のページに、1本あたり2kgの収量を設定するワインとして挙がる"
+    },
+    {
+      "name": "Rubesco Riserva Vigna Monticchio",
+      "note": "1本あたり1kgの収量を設定するワインとして挙がる"
+    },
+    {
+      "name": "San Giorgio",
+      "note": "1本あたり1kgの収量を設定するワインとして挙がる"
+    },
+    {
+      "name": "Torre di Giano",
+      "note": "1本あたり3kgの収量を設定する、爽やかな白ワインの一つとして挙がる"
+    },
+    {
+      "name": "Rosso di Montefalco",
+      "note": "1本あたり2kgの収量を設定するワインとして挙がる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lungarotti（トップページ）",
+      "publisher": "Lungarotti 公式サイト",
+      "url": "https://lungarotti.it/eng/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Family",
+      "publisher": "Lungarotti 公式サイト",
+      "url": "https://lungarotti.it/eng/family/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "The vineyards in Torgiano and Montefalco",
+      "publisher": "Lungarotti 公式サイト",
+      "url": "https://lungarotti.it/eng/vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "production",
+        "products",
+        "spec.appellation",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "歴史ページ(/eng/history/)は年表が空で使えず。DOCを『ウンブリア初』とする記述、観光・博物館の自己評価は書かず。創業年は出典ごとに揺れるため null。取得ツールの要約を基にしているため、数値は公式ページと再確認を。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "pannonhalmi-apatsagi-pinceszet",
+  "name": "パンノンハルマ大修道院ワイナリー",
+  "nameEn": "Pannonhalma Archabbey Winery (Pannonhalmi Apátsági Pincészet)",
+  "nameLocal": "Pannonhalmi Apátsági Pincészet",
+  "kana": "ぱんのんはるま だいしゅうどういん わいなりー",
+  "type": "wine",
+  "country": "hu",
+  "area": "パンノンハルマ（パンノンハルマ・ワイン産地）",
+  "maker": "Pannonhalmi Apátsági Pincészet Kft.",
+  "summary": "ハンガリーのパンノンハルマ・ワイン産地にある、パンノンハルマ大修道院（ベネディクト会）のワイナリー。公式サイトによると、畑は50ヘクタールで、白の品種にリースリング、赤の品種にピノ・ノワールを筆頭に挙げている。",
+  "history": "公式サイトの沿革によると、996年にパンノンハルマの聖なる山にベネディクト会の修道士が住み着き、20世紀初めの修道院の畑はパンノンハルマ周辺に約100ヘクタール、ショームローとトカイ＝ヘジャリャにもあった。第二次世界大戦後に畑と醸造所は国有となり、体制転換から10年後に再建の構想が形になって、2003年に新しい醸造所が建てられた。",
+  "production": "公式サイトによると、畑は50ヘクタールで、北方的な性格の産地で気象は穏やかな気候、石灰質でアルカリ性の褐色森林土が広がる。植え付けは2001年に始まり、ギュイヨ仕立てで1ヘクタールあたり5,000本以上を目指した。品種別の合計46.5053ヘクタールのうち、リースリングが約10.13ヘクタール、ピノ・ノワールが約8.96ヘクタールを占める。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "パンノンハルマ・ワイン産地（Pannonhalmi borvidék）"
+    },
+    {
+      "key": "grapes",
+      "value": "リースリング（ライン・リースリング）10.1272ha、ピノ・ノワール8.9598ha、ソーヴィニヨン・ブラン6.037ha、メルロー5.28ha、カベルネ・フラン3.7318ha、オラスリースリング3.00ha、ピノ・ブラン2.54ha、フューセレシュ・トラミニ2.39ha、シャルドネ2.00ha、キラーイレアーニカ2.00ha、ヴィオニエ0.4395ha（品種別の合計46.5053ha）"
+    },
+    {
+      "key": "owner",
+      "value": "公式サイトは、パンノンハルマ大修道院が多数持分、MBH銀行（当時の名称はMKB銀行）が少数持分を持つと記す"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tricollis",
+      "note": "公式サイトのショップに白・ロゼ・赤が載っている（2025年産の掲載）"
+    },
+    {
+      "name": "Hemina",
+      "note": "ショップに白・赤が載っている（2024年産の掲載）"
+    },
+    {
+      "name": "Prior",
+      "note": "ショップに白・赤が載っている"
+    },
+    {
+      "name": "Infusio",
+      "note": "ショップに赤が載っている。畑のページによると、バブセクー（Babszökő）の畑がこのトップワインの基になる"
+    },
+    {
+      "name": "Pinot Noir",
+      "note": "ショップに赤が載っている（2024年産の掲載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ültetvények（畑）",
+      "publisher": "Pannonhalmi Apátsági Pincészet 公式サイト",
+      "url": "https://apatsagipinceszet.hu/ultetvenyek/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Történet（歴史）",
+      "publisher": "Pannonhalmi Apátsági Pincészet 公式サイト",
+      "url": "https://apatsagipinceszet.hu/pinceszet/tortenet/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "maker",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Rólunk（私たちについて）",
+      "publisher": "Pannonhalmi Apátsági Pincészet 公式サイト",
+      "url": "https://apatsagipinceszet.hu/pinceszet/rolunk/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Borok（ワイン）",
+      "publisher": "Pannonhalmi Apátsági Pincészet 公式サイト",
+      "url": "https://apatsagipinceszet.hu/termekkategoria/borok/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "すべてのページに年齢確認（18歳以上）が出たが回答せず、本文は取得できた。創業年は出典に無く null。畑50haと品種別合計46.5053haの差は出典のまま。ショップの価格・年産の販促は書かず。取得ツールの要約を基にしているため、固有名詞は再確認を。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "cantina-zaccagnini",
+  "name": "カンティーナ・ザッカニーニ",
+  "nameEn": "Cantina Zaccagnini",
+  "kana": "かんてぃーな ざっかにーに",
+  "type": "wine",
+  "country": "it",
+  "area": "アブルッツォ州ボロニャーノ",
+  "maker": "Cantina Zaccagnini",
+  "summary": "イタリアのアブルッツォ州ボロニャーノにあるワイナリー。公式サイトによると、マイエッラ、グラン・サッソ、モッローネの山々の間、風が交わる場所に醸造所があると紹介されている。",
+  "history": "公式サイトによると、ワインのライン名には土地の歴史を重ねている。サン・クレメンテはサン・クレメンテ・ア・カザウリア修道院（1894年から国の記念建造物）に、クロニコンは中世の年代記『Chronicon Casauriense』にちなむ。トラルチェットは瓶の首にブドウの小枝（tralcetto）をつけ、同社の象徴になっている。",
+  "production": "公式サイトによると、醸造所の設備はステンレスタンクで約15,000ヘクトリットル、そのほとんどが温度管理つき。樽の貯蔵庫は2,600ヘクトリットルで、樽は主にフランス産オーク、少量のアメリカ産オークと説明している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "主にフランス産オーク、少量のアメリカ産オーク（樽の貯蔵庫の容量は2,600ヘクトリットル）"
+    }
+  ],
+  "products": [
+    {
+      "name": "San Clemente",
+      "note": "公式サイトのワインのライン。サン・クレメンテ・ア・カザウリア修道院にちなむ"
+    },
+    {
+      "name": "Chronicon",
+      "note": "公式サイトのワインのライン。中世の年代記『Chronicon Casauriense』にちなむ"
+    },
+    {
+      "name": "Tralcetto",
+      "note": "公式サイトのワインのライン。瓶の首にブドウの小枝がつく"
+    },
+    {
+      "name": "Terre dell'Abate",
+      "note": "公式サイトのワインのライン。土地の修道院長・皇帝・聖人の歴史にちなむ"
+    },
+    {
+      "name": "La mia pecora",
+      "note": "公式サイトによると、バッグ・イン・ボックスのライン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cantina Zaccagnini（トップページ）",
+      "publisher": "Cantina Zaccagnini 公式サイト",
+      "url": "https://www.cantinazaccagnini.it/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "La cantina",
+      "publisher": "Cantina Zaccagnini 公式サイト",
+      "url": "https://www.cantinazaccagnini.it/la-cantina/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "products",
+        "spec.cask",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "年齢確認（『Sì』で法定年齢を確認）が出たが回答せず、本文は取得できた。ブドウ品種・畑の面積は出典に無し。『Dal 1984』（アートの展示）との差があるため founded はトップページの題だけ。ラインごとのワイン数、ボトリング能力は書かず。取得ツールの要約を基にしているため再確認を。",
+  "updated": "2026-12-24"
+}

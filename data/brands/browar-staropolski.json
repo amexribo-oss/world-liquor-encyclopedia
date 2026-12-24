@@ -1,0 +1,109 @@
+{
+  "id": "browar-staropolski",
+  "name": "ブロヴァル・スタロポルスキ",
+  "nameEn": "Kultowy Browar Staropolski",
+  "nameLocal": "Kultowy Browar Staropolski",
+  "kana": "ぶろゔぁる すたろぽるすき",
+  "type": "beer",
+  "country": "pl",
+  "area": "ズドゥンスカ・ヴォラ",
+  "maker": "Kultowy Browar Staropolski",
+  "founded": {
+    "year": 1892,
+    "what": "公式サイトの沿革が「イズラエル・ティコチネルが醸造所を創設」とする年"
+  },
+  "summary": "ポーランドのズドゥンスカ・ヴォラにある醸造所。公式サイトは、開放発酵（otwarta fermentacja）でビールを醸造する、国内でも数少ない醸造所の一つだと自己紹介している。",
+  "history": "公式サイトの沿革によると、1892年にイズラエル・ティコチネルが創設し、1947年に旧所有者の相続人からヴワディスワフ・ブウシェヴィチ（Władysław Blusiewicz）が買い取って「Browar Staropolski」と名づけた。1996年にはストシェリンスキ夫妻が取り戻し、2014年5月4日に Dystrybucja Pomorze 社が買い取り、2017年に現在の名称に改めた。",
+  "production": "公式サイトによると、製造の工程は、製麦、糖化、ろ過、ホップを加えた煮沸、開放発酵、熟成（21〜180日）、ろ過、瓶詰めの順。ブリュット・エール（Brut Ale）は「シャンパン方式（metodą szampańską）」で造ると書かれ、蜂蜜入りのビールには天然蜂蜜を加えると説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "開放発酵（metodą otwartej fermentacji）"
+    },
+    {
+      "key": "age",
+      "value": "工程の説明では熟成（lagering）は21〜180日"
+    },
+    {
+      "key": "style",
+      "value": "「Piwo szampańskie（シャンパンビール）」",
+      "product": "Brut Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Porter 180",
+      "abv": "9.7%",
+      "note": "公式サイトの商品ページで、スタイルはポーター（暗色）"
+    },
+    {
+      "name": "Brut Ale",
+      "abv": "12.7%",
+      "note": "公式サイトの商品ページで「Piwo szampańskie」。シャンパン方式で造ると記載"
+    },
+    {
+      "name": "Zduńskie Polski Lager",
+      "abv": "6.0%",
+      "note": "公式サイトの商品ページで、スタイルはラガー"
+    },
+    {
+      "name": "Staropolskie Koźlak",
+      "abv": "6.2%",
+      "note": "公式サイトの商品ページで、スタイルはコズラク（暗色）"
+    },
+    {
+      "name": "Staropolskie Pszenne",
+      "abv": "5.2%",
+      "note": "公式サイトの商品ページで、スタイルは小麦ビール"
+    },
+    {
+      "name": "Staropolskie Miodne",
+      "abv": "4.7%",
+      "note": "公式サイトの商品ページで、スタイルは蜂蜜ビール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1947,
+      "what": "公式サイトの沿革によると、旧所有者の相続人からヴワディスワフ・ブウシェヴィチ（Władysław Blusiewicz）が買い取った"
+    },
+    {
+      "year": 2014,
+      "what": "公式サイトの沿革によると、Dystrybucja Pomorze 社が5月4日に買い取り、再建を始めた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kultowy Browar Staropolski（トップページ）",
+      "publisher": "Kultowy Browar Staropolski 公式サイト",
+      "url": "https://browarstaropolski.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Produkty",
+      "publisher": "Kultowy Browar Staropolski 公式サイト",
+      "url": "https://browarstaropolski.com/produkty",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.fermentation",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "賞（Kraft Roku、Nagradzane など）、EU補助事業、2008〜2012年の破産に関する記述は書かず。公式サイトの商品ページは数十銘柄が並ぶため一部のみ。取得ツールの要約を基にしているため、ABV・固有名詞は再確認を。",
+  "updated": "2026-12-24"
+}
