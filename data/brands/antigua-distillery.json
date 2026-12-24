@@ -1,0 +1,122 @@
+{
+  "id": "antigua-distillery",
+  "name": "アンティグア・ディスティラリー（イングリッシュ・ハーバー）",
+  "nameEn": "Antigua Distillery (English Harbour)",
+  "kana": "あんてぃぐあ でぃすてぃらりー いんぐりっしゅ はーばー",
+  "type": "rum",
+  "country": "ag",
+  "area": "アンティグア島セントジョンズ",
+  "maker": "Antigua Distillery Limited",
+  "founded": {
+    "year": 1932,
+    "what": "Antigua Distillery Limited として正式に設立された年（公式サイトの歴史ページ。1929年に8人の実業者が集まり、蒸溜所は1933年にセントジョンズ港のラット島に建てられたと記す）"
+  },
+  "summary": "アンティグア島セントジョンズの蒸溜所で、イングリッシュ・ハーバーとキャバリアなどのラムを造る。公式サイトによると、蒸溜には銅製のサヴァール式カラムスチルを使う。",
+  "history": "公式サイトの歴史ページによると、1929年に8人の実業者が糖蜜を共同で大量に買うために集まり、1932年に Antigua Distillery Limited として正式に設立された。蒸溜所は1933年にセントジョンズ港のラット島に建てられ、1947年に自社ラベルのキャバリア・ムスコバド・ラム、1994年にイングリッシュ・ハーバー・ラムを出した。",
+  "production": "公式サイトの製法ページによると、糖蜜に酵母などを加えた密閉タンク（BUBBタンク）で酵母を増やしてから発酵槽に移し、開放式の発酵槽で発酵させる。蒸溜は銅製のサヴァール式カラムスチルで行い、蒸溜した酒はオーク樽で熟成し、選んだラムをブレンドして商品にする。",
+  "taste": "公式サイトはキャバリア・ゴールドを、キャラメル・バニラ・軽いスパイスの香りで、口当たりにはトフィー、オーク、ドライフルーツの風味があり、なめらかに終わるラムと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "糖蜜"
+    },
+    {
+      "key": "fermentation",
+      "value": "BUBBタンクで酵母を増やしたのち、開放式の発酵槽で発酵させる"
+    },
+    {
+      "key": "still",
+      "value": "銅製のサヴァール式カラムスチル（歴史ページは、フランス由来の4塔式の銅製サヴァール式を1991年に改修し、ジョン・ドア／サヴァール式の3塔を5塔で運転できるようにしたと説明）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽"
+    },
+    {
+      "key": "age",
+      "value": "アンティグアで最低5年熟成",
+      "product": "English Harbour 5 Year Old"
+    },
+    {
+      "key": "age",
+      "value": "最低10年熟成",
+      "product": "English Harbour 10 Year Old"
+    }
+  ],
+  "products": [
+    {
+      "name": "English Harbour 5 Year Old",
+      "age": "最低5年",
+      "note": "公式トップページが、アンティグアで最低5年熟成と説明するイングリッシュ・ハーバーのラム"
+    },
+    {
+      "name": "English Harbour 10 Year Old",
+      "age": "最低10年",
+      "note": "公式トップページが、最低10年熟成と説明するラム"
+    },
+    {
+      "name": "Cavalier White Rum",
+      "note": "公式サイトが、軽やかでクリア、カクテルなどの割り材に向くと説明するキャバリアのホワイト"
+    },
+    {
+      "name": "Cavalier Gold Rum",
+      "note": "公式サイトが、穏やかなオークの影響でなめらかなラムと説明するキャバリアのゴールド"
+    },
+    {
+      "name": "Cavalier Dark Rum",
+      "note": "公式のキャバリアのページが定番の3種の1つに挙げるが、説明は載っていない"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Antigua Distillery（トップページ）",
+      "publisher": "Antigua Distillery 公式サイト",
+      "url": "https://antiguadistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.age",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "History of Antigua Distillery",
+      "publisher": "Antigua Distillery 公式サイト",
+      "url": "https://antiguadistillery.com/history-of-antigua-distillery/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Antigua Distillery 公式サイト",
+      "url": "https://antiguadistillery.com/rum-making-process/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Cavalier Rum",
+      "publisher": "Antigua Distillery 公式サイト",
+      "url": "https://antiguadistillery.com/cavalier-rum/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトに度数の記載なし（トップページ・キャバリアのページ）。トップページには限定品（90周年記念、Coeur de Savalle、High Congener Series）や樽仕上げ版も載るが、限定・不明のため products には入れていない。発酵時間は製法ページ内で記述が揺れる（36時間／36〜48時間）ため書かず。取得はWebFetch経由で、広告・カジノリンクなし。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "saint-george-zumot",
+  "name": "セント・ジョージ（ズモット・ワイナリー）",
+  "nameEn": "Saint George Wines (Zumot)",
+  "kana": "せんと じょーじ ずもっと",
+  "type": "wine",
+  "country": "jo",
+  "area": "ヨルダン北部",
+  "maker": "Zumot Winery",
+  "founded": {
+    "year": 1954,
+    "what": "公式サイトの歴史ページが、Bulos Zumot がアンマンでワインづくりの道を歩み始めたとする年"
+  },
+  "summary": "ヨルダンのズモット家が手がけるワイン。公式サイトによると、ワイン用のブドウがなかったヨルダンで、34品種を一から植えて造っている。",
+  "history": "公式サイトの歴史ページによると、1954年に Bulos Zumot がアンマンでワインづくりの道を歩み始め、ヨルダンをワイン産地として世界のワインの中に位置づけることを目指した。同ページは、一家が1996年からブドウ栽培とワイン醸造を手がけているとも記している。",
+  "production": "公式サイトの畑のページによると、畑はヨルダン北部のオラン平原にあり標高は630m。土壌は粘土・石灰岩・玄武岩の3層で、列を東西に走らせて西風を通す。ワインメーカーの Omar Zumot は、ほとんど手を加えない方針だと述べている。",
+  "taste": "公式サイトの畑のページは、ゲヴュルツトラミネールについて、トロピカルフルーツの香りと豊かなスパイス感があると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "畑に34品種を植えている"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "Saint George Chardonnay"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール",
+      "product": "Saint George Pinot Noir"
+    },
+    {
+      "key": "grapes",
+      "value": "ゲヴュルツトラミネール",
+      "product": "Saint George Gewürztraminer"
+    }
+  ],
+  "products": [
+    {
+      "name": "Saint George Chardonnay",
+      "note": "公式サイトの The Classic Range に載るワイン"
+    },
+    {
+      "name": "Saint George Pinot Noir",
+      "note": "The Classic Range に載るワイン"
+    },
+    {
+      "name": "Saint George Gewürztraminer",
+      "note": "The Classic Range に載るワイン"
+    },
+    {
+      "name": "Saint George Cabernet Sauvignon",
+      "note": "The Classic Range に載るワイン"
+    },
+    {
+      "name": "Machareus Chardonnay - Sauvignon Blanc",
+      "note": "The Classic Range に載る、シャルドネとソーヴィニヨン・ブランのワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Saint George（トップページ）",
+      "publisher": "Zumot 公式サイト",
+      "url": "http://www.zumot-wines.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Zumot 公式サイト",
+      "url": "http://www.zumot-wines.com/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "Zumot 公式サイト",
+      "url": "http://www.zumot-wines.com/vineyard",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "taste",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "The Classic Range",
+      "publisher": "Zumot 公式サイト",
+      "url": "http://www.zumot-wines.com/the-classic-range",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは英語。トップページには『マダバの土地で夢が実現した』とあり、畑のページは1996年から7地域を試して現在の畑（サマ村の北）を選んだとするため、area は畑のページに合わせて『ヨルダン北部』とした。度数・熟成の記載なし。『ヒュー・ジョンソン級ガイドに初掲載』等の評価・受賞の記述は書かず。maker は公式サイトの『Zumot vineyards』に基づく。",
+  "updated": "2026-12-24"
+}

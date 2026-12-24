@@ -1,0 +1,125 @@
+{
+  "id": "carakale-brewing",
+  "name": "カラカレ・ブルーイング",
+  "nameEn": "Carakale Brewing Company",
+  "kana": "からかれ ぶるーいんぐ",
+  "type": "beer",
+  "country": "jo",
+  "area": "アンマン（ヨルダン）",
+  "maker": "Carakale Brewing Company",
+  "abv": {
+    "value": "4.8%",
+    "product": "Lager（330 ml）"
+  },
+  "summary": "ヨルダンのアンマンで醸造・瓶詰めするクラフトビールのブランド。公式サイトによると、砂漠にすむ野生ネコ「カラカル」にちなんだ名で、死海の塩やヨルダン川流域のザクロなどを使ったビールもある。",
+  "history": "公式サイトの Our Story は、アルコールに複雑な態度をとる保守的な砂漠の王国で、ビールの選択肢が主流のラガーに限られていた中で立ち上がったと説明している。ハッダード家の蒸溜家との提携を掲げ、中東にクラフトビール文化を広げることを目標としている。",
+  "production": "公式サイトによると、アンマンのすぐ西のブルーバレーで醸造・瓶詰めし、世界各地の原料とヨルダン産の原料を使う。Red Serious はヨルダン川流域のザクロとブラッドオレンジ、Dead Serious は死海の塩、コリアンダー、ピンクグレープフルーツを使うと説明している。",
+  "taste": "公式サイトは Blue Valley（ケルシュ）を、爽やかで飲みやすく、なめらかなキレのあるビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ケルシュ",
+      "product": "Blue Valley"
+    },
+    {
+      "key": "style",
+      "value": "ベルリナー・ヴァイセ",
+      "product": "Red Serious"
+    },
+    {
+      "key": "style",
+      "value": "トリペル",
+      "product": "Belgian Triple 10%"
+    },
+    {
+      "key": "ingredients",
+      "value": "ザクロ、ブラッドオレンジ（ヨルダン川流域産）",
+      "product": "Red Serious"
+    },
+    {
+      "key": "ingredients",
+      "value": "死海の塩、コリアンダー、ピンクグレープフルーツ（コリアンダーとピンクグレープフルーツはヨルダン川流域産）",
+      "product": "Dead Serious"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lager",
+      "abv": "4.8%",
+      "note": "330 ml。公式サイトが、幅広い層に向けた軽めのスタイルと説明する"
+    },
+    {
+      "name": "Blue Valley",
+      "abv": "5.2%",
+      "note": "330 ml、ケルシュ。瓶と缶がある"
+    },
+    {
+      "name": "Pale Ale",
+      "abv": "6.5%",
+      "note": "330 ml。ホップの苦味と麦芽の味のバランスを説明する"
+    },
+    {
+      "name": "Red Serious",
+      "abv": "5%",
+      "note": "330 ml、ベルリナー・ヴァイセ。ザクロとブラッドオレンジ入り"
+    },
+    {
+      "name": "Dead Serious",
+      "abv": "5%",
+      "note": "330 ml。死海の塩、コリアンダー、ピンクグレープフルーツ入り"
+    },
+    {
+      "name": "Belgian Triple 10%",
+      "abv": "10%",
+      "note": "500 ml、トリペル。瓶と缶がある"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Carakale Craft Beer of Jordan（トップページ）",
+      "publisher": "Carakale 公式サイト",
+      "url": "https://www.carakale.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Carakale 公式サイト",
+      "url": "https://www.carakale.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Our Brewery",
+      "publisher": "Carakale 公式サイト",
+      "url": "https://www.carakale.com/our-brewery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Carakale 公式サイト",
+      "url": "https://www.carakale.com/beer",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "全ページの冒頭に18歳以上の年齢確認（Enter/Exit）が出たが回答せず、本文は取得できた。創業年の記載なし。バーレーワイン（12.5%、限定）は載せていない。写真キャプションの『first craft brewery』等は書かず。フッターの著作権表示に COLORADO TRADING CO. LTD. JORDAN とあるが所有関係は書いていない。",
+  "updated": "2026-12-24"
+}
