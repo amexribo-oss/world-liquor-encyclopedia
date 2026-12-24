@@ -1,0 +1,76 @@
+{
+  "id": "stonehouse-distillery",
+  "name": "ストーンハウス蒸溜所",
+  "nameEn": "Stonehouse Distillery",
+  "kana": "すとーんはうす じょうりゅうしょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "モンタナ州ウィンストン（エルクホーン山脈のふもと、キャニオン・フェリー湖を望む）",
+  "maker": "Stonehouse Distillery",
+  "summary": "モンタナ州ウィンストンの蒸溜所。公式サイトによると、ヨーロッパ出身のジョンとスネジが、小ロットのラムとウイスキーを造るために開いた。",
+  "history": "公式サイトによると、ブルガリアの家族のレシピを受け継ぐスネジと、ドイツでコルン（穀物の蒸溜酒）に関わる家に育ったジョンが、米国で出会い、ウィンストンに拠点を築いた。2012年にはヨーロッパを訪れ、ブルガリアの修道士から話を、ドイツで蒸溜家から話を聞き、スコットランドではグレンドロナック蒸溜所で1週間の仕事を体験した。",
+  "production": "公式サイトによると、蒸溜器はポルトガル製の手作りの伝統的な銅のポットスチル。ウィンストン小麦のウイスキーに使う小麦は隣の農家が育て、ライ麦と麦芽大麦は、ハイウェイを少し行った近くから調達すると説明している。",
+  "publicNote": "公式サイトは、ウイスキーのほかラムなども造っている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ポルトガル製の手作りの伝統的な銅のポットスチル"
+    },
+    {
+      "key": "ingredients",
+      "value": "隣の農家が育てたウィンストン産の小麦",
+      "product": "Winston Wheat Whiskey"
+    }
+  ],
+  "products": [
+    {
+      "name": "Montana Rye Whiskey"
+    },
+    {
+      "name": "Montana Huckleberry Whiskey"
+    },
+    {
+      "name": "Winston Wheat Whiskey",
+      "note": "ウィンストンの隣の農家が育てた小麦を使うと公式サイトが説明"
+    },
+    {
+      "name": "Bon-Fire Bourbon"
+    },
+    {
+      "name": "Treasure Gold Rum"
+    },
+    {
+      "name": "Montana White Rum"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stonehouse Distillery（トップページ・Our Story）",
+      "publisher": "Stonehouse Distillery 公式サイト",
+      "url": "https://stonehouse-distillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "products",
+        "spec.still",
+        "spec.ingredients",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Spirits",
+      "publisher": "Stonehouse Distillery 公式サイト",
+      "url": "https://stonehouse-distillery.com/spirits/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（トップページ＋スピリッツ一覧）。年齢確認は出なかった。創業年は出典に無く null（2012年は欧州訪問の年）。ABV・熟成の記載は無し。『Most Popular』『New Product』の表示がある商品は載せず（Huckleberry は名前のみ）。ウイスキーとラムを造るが分類は先頭のウイスキーとした。",
+  "updated": "2026-12-24"
+}

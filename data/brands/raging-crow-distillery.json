@@ -1,0 +1,112 @@
+{
+  "id": "raging-crow-distillery",
+  "name": "レイジング・クロウ蒸溜所",
+  "nameEn": "Raging Crow Distillery",
+  "kana": "れいじんぐ くろう じょうりゅうしょ",
+  "type": "rum",
+  "country": "ca",
+  "area": "ノバスコシア州キャニング（アナポリス・バレー）",
+  "maker": "Raging Crow Distillery",
+  "summary": "ノバスコシア州アナポリス・バレーのキャニングにある小規模蒸溜所。公式サイトによると、ラム、ジン、ウォッカ、リキュールのほか、アルコール0%の商品も手がけている。",
+  "production": "公式サイトによると、少量生産で丁寧さを重んじ、アナポリス・バレーの地元産の素材を使う。蜂蜜は近隣の養蜂家、大麦とライ麦は地元の農家、コーヒーはノバスコシアの焙煎所、メープルシロップはノバスコシアの製造所から調達すると説明している。ラムの原料は糖蜜とケーンシュガーで、蒸溜所内で樽熟成するものもある。",
+  "publicNote": "公式サイトでは、ラムのほかジン、ウォッカ、リキュールなど幅広い商品を扱っている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "糖蜜とケーンシュガー",
+      "product": "Rhaging Rhum"
+    },
+    {
+      "key": "age",
+      "value": "1年、蒸溜所の屋外で、高さ18フィートの柱の上の「クロウズ・ネスト（カラスの巣）」に置いて熟成",
+      "product": "Crow's Nest Rum"
+    },
+    {
+      "key": "age",
+      "value": "熟成させない（樽熟成なし）",
+      "product": "Rhaging Rhum"
+    },
+    {
+      "key": "botanicals",
+      "value": "11種のボタニカル",
+      "product": "Caw-Caw-Phany Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "蒸溜所から30分圏内で摘んだトウヒの新芽、ジュニパーなど",
+      "product": "Spruce Tip Gin"
+    },
+    {
+      "key": "ingredients",
+      "value": "ジャガイモ",
+      "product": "Nazdrowka Vodka"
+    }
+  ],
+  "products": [
+    {
+      "name": "Crow's Nest Rum",
+      "age": "1年",
+      "note": "屋外の「クロウズ・ネスト」で熟成するラムと公式サイトが説明"
+    },
+    {
+      "name": "Rhaging Rhum",
+      "note": "熟成させないラム。原料はケーンシュガーと糖蜜"
+    },
+    {
+      "name": "Caw-Caw-Phany Gin",
+      "note": "11種のボタニカルを使うジン"
+    },
+    {
+      "name": "Spruce Tip Gin",
+      "note": "トウヒの新芽とジュニパーなどを使うジン"
+    },
+    {
+      "name": "Haskap Gin",
+      "note": "ハスカップ、ジュニパー、レモンピール、コリアンダー、バニラを使うジン"
+    },
+    {
+      "name": "Nazdrowka Vodka",
+      "note": "ジャガイモのウォッカ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Raging Crow Distillery（トップページ）",
+      "publisher": "Raging Crow Distillery 公式サイト",
+      "url": "https://www.ragingcrow.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Raging Crow Distillery 公式サイト",
+      "url": "https://www.ragingcrow.com/products",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.age",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Contact Us（About Us・営業時間）",
+      "publisher": "Raging Crow Distillery 公式サイト",
+      "url": "https://www.ragingcrow.com/contact-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認は出なかった。創業年・創業者・蒸溜器の種類・ABVは出典に無く null。『Nova Scotia's only potato vodka』『award-winning』は書かず。限定品（\"48\" Barrel Aged Rum、Blackstrap Rum）・季節品・在庫切れ表示の商品（Apple Spice Rum、Black Crow Dark Rum）は載せず。ラム・ジン・ウォッカ・リキュールを扱うが分類は商品数の多いラムとした。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "headframe-spirits",
+  "name": "ヘッドフレーム・スピリッツ",
+  "nameEn": "Headframe Spirits",
+  "kana": "へっどふれーむ すぴりっつ",
+  "type": "whisky",
+  "country": "us",
+  "area": "モンタナ州ビュート",
+  "maker": "Headframe Spirits",
+  "summary": "モンタナ州ビュートの蒸溜所。公式サイトによると、ジン、ウォッカ、アメリカン・シングルモルト、バーボン、リキュールを造り、原料にモンタナ産の穀物とモンタナの雪解け水を使う。",
+  "history": "公式サイトによると、ビュートの歴史的なケリー鉱山の敷地を拠点とし、かつてスーパーファンド（汚染浄化の対象）の敷地だった場所を、地域の経済を支える場へ変えたと説明している。",
+  "production": "公式サイトによると、モンタナで育てた穀物をモンタナの雪解け水で糖化し、発酵の前に穀物を分離してから蒸溜し、残った穀物は牛の飼料として返す。トップページは、ビュートの蒸溜家が手作りの連続式（continuous-flow）蒸溜器で造ると説明している。",
+  "publicNote": "公式サイトは、スピリッツのほかに蒸溜器の製造・販売（Headframe Stills）も別事業として案内している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "モンタナの雪解け水"
+    },
+    {
+      "key": "ingredients",
+      "value": "モンタナ産の穀物"
+    },
+    {
+      "key": "malt",
+      "value": "モンタナ産の麦芽大麦100%",
+      "product": "Kelley Bottled in Bond American Single Malt Whiskey"
+    },
+    {
+      "key": "age",
+      "value": "最低4年",
+      "product": "Kelley Bottled in Bond American Single Malt Whiskey"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽大麦100%",
+      "product": "Kelley American Single Malt Whiskey"
+    },
+    {
+      "key": "age",
+      "value": "2年",
+      "product": "Neversweat Straight Bourbon Whiskey"
+    },
+    {
+      "key": "age",
+      "value": "4年",
+      "product": "Neversweat Bottled in Bond"
+    }
+  ],
+  "products": [
+    {
+      "name": "Anselmo Gin",
+      "note": "オレンジ、コリアンダー、ジュニパーなどを使う、柑橘が前に出るジンと公式サイトが説明"
+    },
+    {
+      "name": "High Ore Montana Vodka",
+      "note": "モンタナの雪解け水を使うウォッカ"
+    },
+    {
+      "name": "Kelley American Single Malt Whiskey",
+      "note": "麦芽大麦100%。新樽、使用済みのバーボン樽、オロロソ・シェリー樽の順で熟成すると公式サイトが説明"
+    },
+    {
+      "name": "Kelley Bottled in Bond American Single Malt Whiskey",
+      "age": "最低4年",
+      "note": "モンタナ産の麦芽大麦100%。100プルーフで瓶詰めと説明"
+    },
+    {
+      "name": "Neversweat Straight Bourbon Whiskey",
+      "age": "2年"
+    },
+    {
+      "name": "Neversweat Bottled in Bond",
+      "age": "4年"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Headframe Spirits（トップページ）",
+      "publisher": "Headframe Spirits 公式サイト",
+      "url": "https://www.headframespirits.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Spirits",
+      "publisher": "Headframe Spirits 公式サイト",
+      "url": "https://www.headframespirits.com/spirits/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.water",
+        "spec.malt",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Community",
+      "publisher": "Headframe Spirits 公式サイト",
+      "url": "https://www.headframespirits.com/community/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.water",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。トップページに21歳以上の年齢確認が出たが回答せず本文は取得できた。創業年・創業者は出典に無く null。『The First Legal Distillery in Butte』『Distillery of the Year』等の主張は書かず。Copper King（2024年版）・季節のリキュール・店頭限定のDistiller's Selectは載せず。Original Rye はページ内に商品説明が無く載せず。",
+  "updated": "2026-12-24"
+}

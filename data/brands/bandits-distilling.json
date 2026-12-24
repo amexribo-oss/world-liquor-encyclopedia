@@ -1,0 +1,94 @@
+{
+  "id": "bandits-distilling",
+  "name": "バンディッツ・ディスティリング",
+  "nameEn": "Bandits Distilling",
+  "kana": "ばんでぃっつ でぃすてぃりんぐ",
+  "type": "vodka",
+  "country": "ca",
+  "area": "サスカチュワン州ウェイバーン",
+  "maker": "Bandits Distilling Inc.",
+  "summary": "サスカチュワン州ウェイバーンの蒸溜所。公式サイトによると、ムーンシャイン、ウォッカ、ジンを造り、自社で育てた穀物と地元の供給元の穀物を使うと説明している。",
+  "history": "公式サイトによると、サスカチュワンで100年以上続く農家の暮らしに根ざした会社で、ムーンシャイン、ウォッカ、ジン、ウイスキーの蒸溜を、ロシアやアメリカ南部の手法も参考にして研究したと説明している。",
+  "production": "公式サイトによると、ウォッカはプレーリーの穀物を原料に、銅100%のポットスチルで蒸溜し、ろ過しない。ジンは小ロットで手造りし、ジュニパー、柑橘の皮、ライラック、シラカバの芽で風味づけする。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "プレーリーの穀物（自社で育てた穀物と地元の供給元の穀物）",
+      "product": "Northern Lights Vodka"
+    },
+    {
+      "key": "still",
+      "value": "銅100%のポットスチル",
+      "product": "Northern Lights Vodka"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過しない",
+      "product": "Northern Lights Vodka"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、柑橘の皮、ライラック、シラカバの芽",
+      "product": "Red Coat Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Northern Lights Vodka",
+      "note": "プレーリーの穀物を銅のポットスチルで蒸溜するウォッカ。ろ過しない"
+    },
+    {
+      "name": "Red Coat Gin",
+      "note": "公式サイトが「ニュー・ウエスタン・スタイル」と説明する小ロットのジン"
+    },
+    {
+      "name": "Moonshine（Traditional）",
+      "abv": "50%",
+      "note": "穀物の蒸溜酒。フレーバー違いもある。度数はトップページの表示"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bandits Distilling（トップページ）",
+      "publisher": "Bandits Distilling 公式サイト",
+      "url": "https://banditsdistilling.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.still",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Bandits Distilling 公式サイト",
+      "url": "https://banditsdistilling.ca/saskatchewan-distilleries/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Products",
+      "publisher": "Bandits Distilling 公式サイト",
+      "url": "https://banditsdistilling.ca/bandits-distilling-products/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.still",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認は出なかった。トップページ取得時のまとめに『Founded: 2013』とあったが、About ページには年が無く出典内で確認できないため founded は null。ウイスキーは研究中との記載のみで商品として載せず。ジンの蒸溜器は出典に無し。『DRINK RECIPES』メニューのリンクは # だった。",
+  "updated": "2026-12-24"
+}

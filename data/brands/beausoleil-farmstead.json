@@ -1,0 +1,116 @@
+{
+  "id": "beausoleil-farmstead",
+  "name": "ボーソレイユ・ファームステッド",
+  "nameEn": "Beausoleil Farmstead Winery & Cidery",
+  "kana": "ぼーそれいゆ ふぁーむすてっど",
+  "type": "wine",
+  "country": "ca",
+  "area": "ノバスコシア州ポート・ウィリアムズ（アナポリス・バレー）",
+  "maker": "Beausoleil Farmstead",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトが、メラニーとジェイク・エールマン夫妻がアナポリス・バレーの21エーカーをBeausoleil Farmsteadに変えたと記す年"
+  },
+  "summary": "ノバスコシア州ポート・ウィリアムズの家族経営の小さなファーム・ワイナリー。公式サイトによると、小ロットのワインと、シードルとワインをブレンドした「ヴィナス・サイダー」を造り、持続可能な農業とセラーでの実験を組み合わせると説明している。",
+  "history": "公式サイトによると、ともにノバスコシアのタタマゴウシュで農家に育ったメラニーとジェイク・エールマン夫妻が、2017年にアナポリス・バレーの21エーカーを農場に変えた。ブドウの最初の苗は2019年に植え、メラニーがワインとシードルの醸造を、ジェイクが畑の管理を担う。",
+  "production": "公式サイトによると、自社畑は8エーカーで、冷涼な気候向きのブドウを持続可能な農業の考え方で育てる。ピノ・ノワールとピノ・ムニエは、アナポリス・バレーのほかの畑から調達し、リンゴは同じ谷の農園（Stirling Fruit Farms）産を使うと説明している。ヴィナス・サイダーは、シードルとワインをブレンドし、シードル単体ともワイン単体とも異なる風味を作るものだという。",
+  "publicNote": "公式サイトは「ヴィナス・サイダー」を、シードルとワインをブレンドした酒と説明している。そのため、リンゴだけを原料とする一般的なシードルとは異なる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "自社畑はL'Acadie Blanc、シャルドネ、Frontenac Blanc、Frontenac Gris、ピノ・ブラン、Geisenheim-318、ニューヨーク・マスカット、Marquette。ピノ・ノワールとピノ・ムニエは他の畑から調達"
+    },
+    {
+      "key": "style",
+      "value": "シードルとワインのブレンド（ヴィナス・サイダー）。Annapolis Valley のシードルとフロンテナック・グリのワイン、野生のブルーベリーを使い、軽い発泡",
+      "product": "Frontenac & Blue"
+    },
+    {
+      "key": "grapes",
+      "value": "ニューヨーク・マスカットのワインと Annapolis Valley のシードルのブレンド",
+      "product": "Mirage"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネのワインと Annapolis Valley のシードルのブレンド。地元のホップを使う",
+      "product": "Hopped Chard"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hopped Chard",
+      "abv": "6.7%",
+      "note": "自社畑のシャルドネ、アナポリス・バレーのシードル、地元のホップを使う、やや甘みのある軽い発泡のヴィナス・サイダー"
+    },
+    {
+      "name": "Mirage",
+      "abv": "6.8%",
+      "note": "ニューヨーク・マスカットのワインとシードルのブレンドの発泡ヴィナス・サイダー"
+    },
+    {
+      "name": "Mimosa",
+      "abv": "6.9%",
+      "note": "生のオレンジを漬け込んだシャルドネとシードルのブレンドの、軽い発泡のヴィナス・サイダー"
+    },
+    {
+      "name": "Frontenac & Blue",
+      "abv": "6.9%",
+      "note": "フロンテナック・グリのワイン、シードル、野生のブルーベリーを使う、軽い発泡のブレンド"
+    },
+    {
+      "name": "Cherry Lane",
+      "note": "ロゼワインとシードルのブレンドにチェリーを漬け込んだもの"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Beausoleil Farmstead（トップページ）",
+      "publisher": "Beausoleil Farmstead 公式サイト",
+      "url": "https://beausoleilvineyards.ca/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Beausoleil Farmstead 公式サイト",
+      "url": "https://beausoleilvineyards.ca/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "What is Vinous Cider?",
+      "publisher": "Beausoleil Farmstead 公式サイト",
+      "url": "https://beausoleilvineyards.ca/what-is-vinous-cider/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Shop",
+      "publisher": "Beausoleil Farmstead 公式サイト",
+      "url": "https://beausoleilvineyards.ca/shop/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。年齢確認は出なかった。ヴィナス・サイダーはシードルにワインを加えるため、分類データのサイダーの定義（他の酒類を加えない）に合わず、分類はワインとした。2025年産のヴィンテージ限定ワイン、ホリデーボックス、会員制（Beausoleil Club）は載せず。『Nova Scotia's first vinous cidery』『Product of the Year』は書かず。ブドウの収穫年・面積は『8エーカー植樹済み』と記載のとおり。",
+  "updated": "2026-12-24"
+}

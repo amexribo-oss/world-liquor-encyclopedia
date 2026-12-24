@@ -1,0 +1,101 @@
+{
+  "id": "willies-distillery",
+  "name": "ウィリーズ・ディスティラリー",
+  "nameEn": "Willie's Distillery",
+  "kana": "うぃりーず でぃすてぃらりー",
+  "type": "whisky",
+  "country": "us",
+  "area": "モンタナ州エニス",
+  "maker": "Willie's Distillery",
+  "founded": {
+    "year": 2012,
+    "what": "公式サイトのストーリーページが設立年として挙げる年"
+  },
+  "summary": "モンタナ州エニスのメインストリートにある蒸溜所。公式サイトによると、ウィリーとロビン・ヘンズリー・ブレイザーが営み、バーボン、ライ、ウォッカ、ジン、アガベのスピリッツ、リキュールなどを造っている。",
+  "history": "公式サイトによると、創業者のウィリーは米軍と森林局での勤務経験を持つ退役軍人で、共同創業者のロビンは南西モンタナの穀物農家で育ち、事業開発とマーケティングの経験を持つ。蒸溜所はエニスのイースト・メイン通り312番地にある。",
+  "production": "公式サイトによると、特注の銅のポットスチル（ババリアン・ホルシュタイン製）を使い、トウモロコシ、大麦、オーツ麦、ライ麦を敷地内で粉砕・糖化・発酵・蒸溜する。蒸溜の各回の中心部分を蒸溜家が味見して選び、樽は10〜53ガロンで、地元の山の気候のもとで熟成させ、すべてのスピリッツは「non-chilled filtered」と説明している。",
+  "publicNote": "公式サイトは、ウイスキーのほかウォッカ、ジン、アガベのスピリッツ、リキュールなども扱っている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "特注の銅のポットスチル（ババリアン・ホルシュタイン製）"
+    },
+    {
+      "key": "ingredients",
+      "value": "トウモロコシ、大麦、オーツ麦、ライ麦を敷地内で処理"
+    },
+    {
+      "key": "cask",
+      "value": "10〜53ガロンの樽"
+    },
+    {
+      "key": "filtration",
+      "value": "ノンチルフィルタード（non-chilled filtered）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Million Acre Bourbon Whiskey"
+    },
+    {
+      "name": "Tobacco Root Mountain Rye Whiskey"
+    },
+    {
+      "name": "Bighorn Bourbon"
+    },
+    {
+      "name": "Snowcrest Vodka"
+    },
+    {
+      "name": "Green Truck Gin"
+    },
+    {
+      "name": "Brush Wolf Agave"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Willie's Distillery（トップページ）",
+      "publisher": "Willie's Distillery 公式サイト",
+      "url": "https://williesdistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "products",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Willie's Distillery 公式サイト",
+      "url": "https://williesdistillery.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.still",
+        "spec.ingredients",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Spirits",
+      "publisher": "Willie's Distillery 公式サイト",
+      "url": "https://williesdistillery.com/spirits/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。トップページに21歳以上の年齢確認が出たが回答せず本文は取得できた。ABV・熟成年数は商品ページに無く null。『Revolution Reserve』は2026年の限定品（1,776本）のため載せず。トップページのメニューに『ticket raffle（コンサートのくじ）』のリンクがあるが賭博サイトではなく、使用しなかった。商品名はスピリッツ一覧ページの商品名。分類は先頭のウイスキーとした。",
+  "updated": "2026-12-24"
+}

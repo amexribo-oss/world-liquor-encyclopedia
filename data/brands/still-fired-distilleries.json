@@ -1,0 +1,126 @@
+{
+  "id": "still-fired-distilleries",
+  "name": "スティル・ファイアード蒸溜所",
+  "nameEn": "Still Fired Distilleries",
+  "kana": "すてぃる ふぁいあーど じょうりゅうしょ",
+  "type": "gin",
+  "country": "ca",
+  "area": "ノバスコシア州アナポリス・バレー（アナポリス・ロイヤル近郊、ルキーユ）",
+  "maker": "Still Fired Distilleries Inc.",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトが、ノバスコシア州アナポリス・バレーで創業（開業）した年として記す（紹介ページは2015年6月）"
+  },
+  "summary": "ノバスコシア州アナポリス・バレーの蒸溜所。公式サイトによると、ウォッカ、ジン、ラム風のスピリッツ、ムーンシャイン（フレーバー付きの蒸溜酒）などを造っている。",
+  "history": "公式サイトによると、創業者のオーウェン・リッチーとアンドリュー・キャメロンは潜水の仕事仲間で、シアトルでの講座なども通じて蒸溜を学び、2015年にアナポリス・バレーで蒸溜所を始めた。",
+  "production": "公式サイトによると、蒸溜器は創業者が仲間と作ったステンレスと銅の「Kirby」で、ポットスチルと精留塔（リフラックスカラム）を短時間で切り替えられる。のちに加えた「Morgan」は口径8インチの精留塔を備え、クリアなスピリッツに使うと説明している。",
+  "publicNote": "公式サイトは「ムーンシャイン」の名で多くの商品を出しており、ジン、ウォッカ、ラム風のスピリッツなども扱っている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "Kirby：ステンレスと銅製。ポットスチルと精留塔を短時間で切り替えられる。Morgan：口径8インチの精留塔を備え、クリアなスピリッツ用"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸溜（トップページの記載）",
+      "product": "Fundy Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "8種のボタニカル（地元で手摘みして天日干ししたダルスを含む）",
+      "product": "Fundy Gin"
+    },
+    {
+      "key": "ingredients",
+      "value": "トウモロコシ主体のスピリット（二重蒸溜・3回ろ過）",
+      "product": "Premium Vodka"
+    },
+    {
+      "key": "age",
+      "value": "ステンレスタンクで8か月休ませる（mellowed）",
+      "product": "Three Sheets to the Wind White Molasses Moonshine"
+    },
+    {
+      "key": "cask",
+      "value": "使用済みのアメリカンオーク製バーボン樽で最低1年",
+      "product": "Barrel Aged Amber Rum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Premium Vodka",
+      "abv": "40%",
+      "note": "トウモロコシ主体。二重蒸溜・3回ろ過と公式サイトが説明"
+    },
+    {
+      "name": "Fundy Gin",
+      "note": "8種のボタニカルを使い、ファンディ湾の浜の石に通して造ると公式サイトが説明"
+    },
+    {
+      "name": "Granny's Apple Pie Moonshine",
+      "abv": "20%",
+      "note": "ムーンシャインにベリックのりんごのしぼりたてサイダーを加えたもの"
+    },
+    {
+      "name": "Divers Envy Spiced Molasses Moonshine",
+      "abv": "45%",
+      "note": "糖蜜とオーガニックのケーンシュガーにスパイスを加えた、スパイスドラム風のスピリッツ"
+    },
+    {
+      "name": "Three Sheets to the Wind White Molasses Moonshine",
+      "abv": "40%",
+      "note": "白いラム風のスピリッツ。原料は糖蜜とオーガニックのケーンシュガー"
+    },
+    {
+      "name": "Barrel Aged Amber Rum",
+      "age": "最低1年",
+      "cask": "使用済みのアメリカンオーク製バーボン樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Still Fired Distilleries（トップページ）",
+      "publisher": "Still Fired Distilleries 公式サイト",
+      "url": "https://www.stillfireddistilleries.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Still Fired Distilleries 公式サイト",
+      "url": "https://www.stillfireddistilleries.com/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Still Fired Distilleries 公式サイト",
+      "url": "https://www.stillfireddistilleries.com/products",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.distillation",
+        "spec.botanicals",
+        "spec.ingredients",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認は出なかった。『first legal still designed and built in Nova Scotia』の主張は書かず。Fundy Gin の蒸溜回数（triple distilled）はトップページの記載。ABVは商品別のみ（全体は null）。商品が多くジンは一部のため分類はジンとした。ムーンシャインは公式サイトの表現で、法的分類は出典に無し。",
+  "updated": "2026-12-24"
+}
