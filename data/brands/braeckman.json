@@ -1,0 +1,129 @@
+{
+  "id": "braeckman",
+  "name": "ブラックマン",
+  "nameEn": "Braeckman",
+  "kana": "ぶらっくまん",
+  "type": "genever",
+  "country": "be",
+  "area": "オウデナールデ",
+  "founded": {
+    "year": 1918,
+    "what": "公式サイトが、アシール・ブラックマンがネーデルズワルムで酒類の取引を始めたと記す年"
+  },
+  "abv": {
+    "value": "42%",
+    "product": "10 Years Single Grain Jenever"
+  },
+  "summary": "オウデナールデにあるベルギーの家族経営の蒸溜所。公式サイトは独立したジェネヴァ生産者と名乗り、ジェネヴァのほかジン、ウイスキー、リキュールも手がける。",
+  "history": "公式サイトによると、1918年にAchiel Braeckmanがネーデルズワルムで酒類の取引を始め、蒸溜所とジェネヴァは「De Blauwe Duif」と呼ばれた。1996年に新しい穀物蒸溜所を建てたと説明している。",
+  "production": "公式サイトによると、ライ麦と麦芽だけの「モルトワイン」を自社で造り、オウデナールデの泉の水で粉砕して約8時間マッシュにする。発酵は3日以上でアルコール8%の醪を得て、2回蒸溜し、2回目はアランビック（ポットスチル）で行う。熟成はバーボンに使ったアメリカンオーク樽で行うものもある。",
+  "taste": "公式サイトは、10 Years Single Grain Jeneverを「バニラとハチミツ、キャラメルの風味で、余韻は長くスパイシー」と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ライ麦と麦芽（モルトワイン）"
+    },
+    {
+      "key": "water",
+      "value": "オウデナールデの泉の水（粉砕の工程）"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵槽で3日以上。アルコール8%の醪になる"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜。2回目はアランビック（ポットスチル）で行い、モルトワインは最大80%vol"
+    },
+    {
+      "key": "cask",
+      "value": "バーボンに使ったアメリカンオーク樽で熟成するものもある"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンのファーストフィル・バーボン樽",
+      "product": "10 Years Single Grain Jenever"
+    },
+    {
+      "key": "age",
+      "value": "10年",
+      "product": "10 Years Single Grain Jenever"
+    }
+  ],
+  "products": [
+    {
+      "name": "10 Years Single Grain Jenever",
+      "abv": "42%",
+      "age": "10年",
+      "cask": "アメリカンのファーストフィル・バーボン樽",
+      "note": "ライ麦と麦芽の蒸溜液を使う"
+    },
+    {
+      "name": "Blauwe Duif",
+      "abv": "30%",
+      "note": "公式サイトは「ジュニパーの爽やかさが強い、ピュアでやわらかなジェネヴァ」と説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Braeckman Distillery（トップページ）",
+      "publisher": "Braeckman 公式サイト",
+      "url": "http://www.braeckman.eu/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Ons verhaal",
+      "publisher": "Braeckman 公式サイト",
+      "url": "https://www.braeckman.eu/nl/historie",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Productieproces",
+      "publisher": "Braeckman 公式サイト",
+      "url": "https://www.braeckman.eu/nl/distilleerderij/productieproces",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "10 Years Single Grain Jenever",
+      "publisher": "Braeckman 公式サイト",
+      "url": "https://www.braeckman.eu/nl/producten/jenever/10-years-single-grain-r-m",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Blauwe Duif",
+      "publisher": "Braeckman 公式サイト",
+      "url": "https://www.braeckman.eu/nl/producten/jenever/blauwe-duif",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の表示があったが回答せず、本文は取得できた。製造地の住所はオウデナールデ（Berchemweg 61）。初留の蒸溜器の種類は記載なし。maker は公式サイトの表示名。賞の記載は書かず。",
+  "updated": "2026-12-24"
+}

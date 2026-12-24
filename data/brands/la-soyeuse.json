@@ -1,0 +1,122 @@
+{
+  "id": "la-soyeuse",
+  "name": "ラ・ソワイユーズ",
+  "nameEn": "Ferme-Brasserie La Soyeuse",
+  "kana": "らいそわいゆーず",
+  "type": "beer",
+  "country": "fr",
+  "area": "ローヌ県ロンタロン（モン・デュ・リヨネ）",
+  "maker": "Ferme-Brasserie La Soyeuse",
+  "founded": {
+    "year": 2003,
+    "what": "公式サイトが、ベルトラン・ブルクレが農家として登録し、La Soyeuseを立ち上げたと記す年"
+  },
+  "abv": {
+    "value": "6.5%",
+    "product": "La Tradition Blonde"
+  },
+  "summary": "ローヌ県ロンタロンの農場併設ブルワリー。公式サイトによると、原料はすべて有機で、地元産の有機大麦を使う。",
+  "history": "公式サイトによると、ベルトラン・ブルクレは2000年に家庭で醸造を始め、2003年1月7日に農家として登録し、同年にLa Soyeuseを立ち上げた。2004年11月に家族でロンタロンへ移り、2019年の生産量は1,200ヘクトリットル、年約100回の仕込みだったと説明している。",
+  "production": "公式サイトによると、原料は100%有機で、ホップが不足するときは同等のホップを使うが、慣行栽培のものは使わない。畑はブルワリーから10km圏内にあり、地元産の有機大麦が年間必要量の約60〜70%を占める。",
+  "taste": "公式サイトは、La Tradition Blondeを「甘みがあり黄金色で、レンジの中で最も穀物感が強い」、La Grand Cru Tripleを「スパイスの効いた力強い麦芽のビール」と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "原料は100%有機（ホップが不足するときは同等のホップを使い、慣行栽培のものは使わない）"
+    },
+    {
+      "key": "malt",
+      "value": "地元産の有機大麦が年間必要量の約60〜70%"
+    },
+    {
+      "key": "style",
+      "value": "ブロンド（モルト1種・ホップ1種）",
+      "product": "La Tradition Blonde"
+    },
+    {
+      "key": "ingredients",
+      "value": "ロワール産の栗の蜂蜜で再発酵",
+      "product": "La Tradition Blonde au Miel"
+    },
+    {
+      "key": "hops",
+      "value": "カスケード",
+      "product": "La P'tite Soif Blonde"
+    },
+    {
+      "key": "style",
+      "value": "トリペル",
+      "product": "La Grand Cru Triple"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Tradition Blonde",
+      "abv": "6.5%",
+      "note": "ブロンド"
+    },
+    {
+      "name": "La Tradition Ambrée",
+      "abv": "6.5%",
+      "note": "アンバー"
+    },
+    {
+      "name": "La P'tite Soif Blanche",
+      "abv": "6%",
+      "note": "ニワトコの花とスパイスを使う小麦のビール"
+    },
+    {
+      "name": "La Grand Cru Triple",
+      "abv": "9%",
+      "note": "トリペル"
+    },
+    {
+      "name": "La Grand Cru IPA",
+      "abv": "6.5%",
+      "note": "苦味を抑えたIPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ferme-Brasserie La Soyeuse（トップページ）",
+      "publisher": "La Soyeuse 公式サイト",
+      "url": "https://www.lasoyeuse.fr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Qui sommes-nous ?",
+      "publisher": "La Soyeuse 公式サイト",
+      "url": "https://www.lasoyeuse.fr/brasserie-artisanale-bio-rhone-alpes.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Nos bières",
+      "publisher": "La Soyeuse 公式サイト",
+      "url": "https://www.lasoyeuse.fr/bieres-bio-tradition-artisanale.html",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。トップに年齢確認（18歳以上）が出たが回答せず、本文は取得できた。ブルワリーは農場併設。Éphémères（限定品）、Bio Innov賞、第一号のPCR設備などの主張は書かず。",
+  "updated": "2026-12-24"
+}

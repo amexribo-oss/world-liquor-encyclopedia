@@ -1,0 +1,105 @@
+{
+  "id": "nannoni-grappe",
+  "name": "ナンノーニ・グラッペ",
+  "nameEn": "Nannoni Grappe",
+  "kana": "なんのーに ぐらっぺ",
+  "type": "grappa",
+  "country": "it",
+  "area": "チヴィテッラ・パガニコ",
+  "maker": "Nannoni Grappe Srl",
+  "founded": {
+    "year": 1973,
+    "what": "公式サイトが「蒸溜所の創業の年（anno di fondazione della distilleria）」とする年"
+  },
+  "summary": "チヴィテッラ・パガニコのグラッパ蒸溜所。公式サイトによると、モンタルチーノのブルネッロやキャンティのブドウの搾りかすをバッチ式で蒸溜し、バリックで熟成する。",
+  "history": "公式サイトによると、蒸溜所は1973年に創業し、創業者のジョアッキーノ・ナンノーニは、現在の蒸溜責任者プリシッラ・オッキピンティの師にあたる。プリシッラの最初の蒸溜の仕込みは1997年だったと記している。",
+  "production": "公式サイトによると、蒸溜は連続式ではなくバッチ式（a cotte）で、蒸溜責任者が感覚で頭と尾を除き、心の部分だけを取る。ブルネッロのグラッパにはモンタルチーノDOCGのサンジョヴェーゼ・グロッソの搾りかすを使い、届いてから最長24時間以内に蒸溜する。熟成は税関の封印を受けた保税倉庫2棟で行い、225リットルのバリックが1,000樽以上あると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "サンジョヴェーゼ・グロッソ（モンタルチーノDOCG）",
+      "product": "Grappa di Brunello"
+    },
+    {
+      "key": "grapes",
+      "value": "サンジョヴェーゼ（ワイナリーによりカナイオーロ、コロリーノ、カベルネ・ソーヴィニヨン、メルローを混ぜることもある）",
+      "product": "キャンティのグラッパ"
+    },
+    {
+      "key": "ingredients",
+      "value": "品種ごとに搾りかすを分けて蒸溜し、有機栽培のものも別に蒸溜する"
+    },
+    {
+      "key": "distillation",
+      "value": "バッチ式（a cotte）。頭と尾を除き、心だけを取る"
+    },
+    {
+      "key": "cask",
+      "value": "225リットルのバリック（ワインを一度入れた樽を好むと説明）。バリックを熟成期間の半分以上使ったものを「barricata」と表示する"
+    },
+    {
+      "key": "age",
+      "value": "熟成させる蒸溜酒は18か月から25年。ブルネッロのグラッパは12か月（invecchiata）、18か月以上（riserva）、3・5・7・10年（reserve）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Grappa di Brunello, 5 anni",
+      "age": "5年"
+    },
+    {
+      "name": "Grappa di Brunello, 10 anni",
+      "age": "10年"
+    },
+    {
+      "name": "Grappa di Brunello, 20 anni",
+      "age": "20年"
+    },
+    {
+      "name": "Grappa di Moscato"
+    },
+    {
+      "name": "Grappa di Traminer"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nannoni Grappe（トップページ）",
+      "publisher": "Nannoni Grappe 公式サイト",
+      "url": "https://nannonigrappe.it/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Distillazione grappa toscana",
+      "publisher": "Nannoni Grappe 公式サイト",
+      "url": "https://nannonigrappe.it/distillazione-grappa-toscana/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Grappe e acquaviti",
+      "publisher": "Nannoni Grappe 公式サイト",
+      "url": "https://nannonigrappe.it/grappe-e-acquaviti/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。トップに年齢確認のポップアップが出たが回答せず、本文は取得できた。ABVは商品一覧に無く null。ジンやウイスキーも造るが分類はグラッパ。『230以上の金・金二重メダル』の主張は書かず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "brasserie-caracole",
+  "name": "カラコル",
+  "nameEn": "Brasserie Caracole",
+  "kana": "からこる",
+  "type": "beer",
+  "country": "be",
+  "area": "ファルミニュール（ディナン近郊、ナミュール州）",
+  "maker": "Brasserie Caracole",
+  "founded": {
+    "year": 1765,
+    "what": "公式サイトが、ムスー家（Moussoux）がファルミニュールでブルワリーを始めたとする年。1990年にフランソワ・トングレが再開して「Brasserie Caracole」と改称したと記す"
+  },
+  "abv": {
+    "value": "8.8%",
+    "product": "Caracole"
+  },
+  "summary": "ディナン近郊のファルミニュールで、薪火で加熱する銅製の槽を使ってビールを造るベルギーのブルワリー。",
+  "history": "公式サイトによると、1765年にムスー家がファルミニュールでブルワリーを始めた。1939年の嵐で煙突が倒れたあとラモット氏が引き継ぎ1971年まで営み、1990年にフランソワ・トングレが再開して「Brasserie Caracole」と改称した。2015年に醸造250年を祝ったと説明している。",
+  "production": "公式サイトによると、古い銅の槽を薪火で加熱する昔ながらの方法で醸造し、7種のビールはすべて薪火で造る。Troublette は有機（bio）のビールと説明している。",
+  "taste": "公式サイトは、Caracoleを「ビターオレンジとジンジャーの風味のある伝統的なアンバー」、Saxoを「細く品のある苦味にコリアンダーが少し効いたブロンド・トリペル」と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "伝統的なアンバー（ambrée traditionnelle）",
+      "product": "Caracole"
+    },
+    {
+      "key": "style",
+      "value": "ブロンド・トリペル",
+      "product": "Saxo"
+    },
+    {
+      "key": "style",
+      "value": "ブラウン・フォルト（強いブラウン）",
+      "product": "Nostradamus"
+    },
+    {
+      "key": "style",
+      "value": "ブランシュ（有機）",
+      "product": "Troublette"
+    }
+  ],
+  "products": [
+    {
+      "name": "Caracole",
+      "abv": "8.8%",
+      "note": "伝統的なアンバー"
+    },
+    {
+      "name": "Saxo",
+      "abv": "8.8%",
+      "note": "ブロンド・トリペル"
+    },
+    {
+      "name": "Nostradamus",
+      "abv": "9.5%",
+      "note": "ブラウン・フォルト"
+    },
+    {
+      "name": "Troublette",
+      "abv": "5.6%",
+      "note": "有機のブランシュ"
+    },
+    {
+      "name": "Spir-Ale",
+      "abv": "5.5%",
+      "note": "軽いブロンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie Caracole（トップページ）",
+      "publisher": "Brasserie Caracole 公式サイト",
+      "url": "https://brasseriecaracole.be/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Saxo",
+      "publisher": "Brasserie Caracole 公式サイト",
+      "url": "https://brasseriecaracole.be/bieres/saxo/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Caracole",
+      "publisher": "Brasserie Caracole 公式サイト",
+      "url": "https://brasseriecaracole.be/bieres/caracole/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。トップに年齢確認（16歳以上）が出たが回答せず、本文は取得できた。Bronzée は『bientôt disponible』のため載せず。『ブルワリー売却（reprendre la brasserie）』のメニューがあるが内容は読まず。1765年は歴史上の創業で、現在の名称・運営は1990年から。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "zgraggen-distillerie",
+  "name": "ツグラッゲン蒸溜所",
+  "nameEn": "Z'graggen Distillerie",
+  "kana": "つぐらっげん じょうりゅうじょ",
+  "type": "brandy",
+  "country": "ch",
+  "area": "ラウエルツ（ラウエルツ湖畔、リギ山のふもと）",
+  "maker": "Z'GRAGGEN DISTILLERIE AG",
+  "founded": {
+    "year": 1948,
+    "what": "公式サイトが、アントン・ツグラッゲン（父）がラウエルツ湖畔で趣味の蒸溜所として創業したと記す年"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Rigi Kirsch AOP"
+  },
+  "summary": "ラウエルツ湖畔にあるスイスの蒸溜所。公式サイトによると、果実の蒸溜酒を中心に、シングルモルトウイスキーやワイルドジンなども造る。",
+  "history": "公式サイトによると、1948年に創業者アントン・ツグラッゲン（父）がラウエルツ湖畔で趣味の蒸溜所として始め、1994年に現在の蒸溜所の建物が完成した。2023年に75周年を迎え、事業は従兄弟のダニエルとアレックスの世代へ引き継がれたと説明している。",
+  "production": "公式サイトによると、2025年8月に、600リットルの銅製蒸溜器4基の新しい蒸溜設備を稼働させた。Rigi Kirsch AOPには、リギ周辺の完熟したサクランボだけを使うと説明している。シングルモルトウイスキーはシュヴィーツのブルワリーの大麦麦芽を使い、2回蒸溜してオーク樽で3〜5年寝かせる。",
+  "taste": "公式サイトは、Wild Ginを「ジュニパーにタイム、森のハチミツ、柑橘の香りがあり、口当たりはビロードのように柔らか」と説明している。",
+  "publicNote": "公式サイトによると、果実の蒸溜酒のほか、シングルモルトウイスキー、ジン、リキュール、輸入して選んだラムなども扱っている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製の蒸溜器600リットル×4基（2025年8月に稼働した新設備）"
+    },
+    {
+      "key": "appellation",
+      "value": "Zuger und Rigi Kirsch AOP",
+      "product": "Rigi Kirsch AOP"
+    },
+    {
+      "key": "ingredients",
+      "value": "リギ周辺産の完熟したサクランボ",
+      "product": "Rigi Kirsch AOP"
+    },
+    {
+      "key": "malt",
+      "value": "シュヴィーツのブルワリーの大麦麦芽",
+      "product": "Single Malt Whisky"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜",
+      "product": "Single Malt Whisky"
+    },
+    {
+      "key": "cask",
+      "value": "選ばれたオーク樽",
+      "product": "Single Malt Whisky"
+    },
+    {
+      "key": "age",
+      "value": "3〜5年",
+      "product": "Single Malt Whisky"
+    },
+    {
+      "key": "botanicals",
+      "value": "スイバ、アカツメクサ、ブラックベリーの葉（シュヴィーツの野草）",
+      "product": "Wild Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rigi Kirsch AOP",
+      "abv": "40%",
+      "note": "サクランボの蒸溜酒（キルシュ）"
+    },
+    {
+      "name": "Wildkirsch",
+      "abv": "40%",
+      "note": "ヴォーゲルキルシェ（野生のサクランボ）の蒸溜酒"
+    },
+    {
+      "name": "Aprikosen",
+      "abv": "40%",
+      "note": "アプリコットの蒸溜酒"
+    },
+    {
+      "name": "Wild Gin",
+      "abv": "40%",
+      "note": "シュヴィーツの野草を使うドライジン"
+    },
+    {
+      "name": "Single Malt Whisky",
+      "abv": "45%",
+      "age": "3〜5年",
+      "cask": "オーク樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Z'graggen Distillerie（トップページ）",
+      "publisher": "Z'graggen Distillerie 公式サイト",
+      "url": "http://www.zgraggen.ch/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Firmengeschichte",
+      "publisher": "Z'graggen Distillerie 公式サイト",
+      "url": "https://www.zgraggen.ch/distillerie/firmengeschichte",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Steinobstbrände",
+      "publisher": "Z'graggen Distillerie 公式サイト",
+      "url": "https://www.zgraggen.ch/sortiment/steinobstbraende",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "publicNote",
+        "spec.appellation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Whisky, Gin & Wein-Aperitif",
+      "publisher": "Z'graggen Distillerie 公式サイト",
+      "url": "https://www.zgraggen.ch/sortiment/whisky-gin-rum",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "publicNote",
+        "spec.malt",
+        "spec.distillation",
+        "spec.cask",
+        "spec.age",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ。年齢確認は出なかった。『Swiss Distiller of the Year』等の受賞は書かず。トップの『75年以上』は表現どおり書かず、創業年は歴史ページの1948年を採用。facts-figuresページの『蒸溜器4基で1回2,400リットル』は2025年の新設備との関係が不明のため書かず。分類は果実の蒸溜酒が中心のため brandy。",
+  "updated": "2026-12-24"
+}

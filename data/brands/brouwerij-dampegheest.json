@@ -1,0 +1,107 @@
+{
+  "id": "brouwerij-dampegheest",
+  "name": "ブラウウェライ・ダンペヘースト",
+  "nameEn": "Brouwerij Dampegheest",
+  "kana": "ぶらううぇらい だんぺへーすと",
+  "type": "beer",
+  "country": "nl",
+  "area": "リンメン（北ホラント）",
+  "maker": "Brouwerij Dampegheest",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトが、ブルワリーを2008年にケース・クート、リヌス・クート、ヘルマン・ゾメルダイクが創設したと記す年"
+  },
+  "summary": "北ホラントのリンメンで、旧チーズ倉庫を使って醸造する家族経営のブルワリー。",
+  "history": "公式サイトによると、2008年にKees Koot、兄のRinus Koot、友人のHerman Zomerdijkが創設した。Keesは1992年に家庭用の醸造セットで醸造を始めたと説明している。",
+  "production": "公式サイトによると、醸造・発酵・瓶詰めを自社で行い、現在の設備は容量2,000リットル。設備の多くは自作で、タンクや部品は乳業由来のものを使い、独自のソフトで動かしている。MerakelsとAlkmaars Blondjeはチーズ造りのホエイ（乳清）を使って醸造すると説明している。",
+  "taste": "公式サイトは、Oikenbockを「キャラメル、ダークフルーツ、オークの気配のある麦芽の強いビール」、Dampegheest Weizenを「バナナとクローブの風味」と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ヘーフェヴァイツェン",
+      "product": "Dampegheest Weizen"
+    },
+    {
+      "key": "style",
+      "value": "トリペル",
+      "product": "Merakels"
+    },
+    {
+      "key": "ingredients",
+      "value": "新鮮なホエイ（乳清）を使う",
+      "product": "Merakels"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツ（Saaz）ホップ（コリアンダーも使う）",
+      "product": "Tarwe Tripel"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dampegheest Weizen",
+      "note": "公式サイトはヘーフェヴァイツェンと説明"
+    },
+    {
+      "name": "I.P.Antje",
+      "note": "公式サイトは「柑橘、トロピカルフルーツ、桃」の香りのホップの効いたビールと説明"
+    },
+    {
+      "name": "Merakels",
+      "note": "ホエイを使うトリペル"
+    },
+    {
+      "name": "Oikenbock",
+      "note": "公式サイトは麦芽の強いビールと説明"
+    },
+    {
+      "name": "Skoftig"
+    },
+    {
+      "name": "Zware Hufter"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brouwerij Dampegheest（トップページ）",
+      "publisher": "Brouwerij Dampegheest 公式サイト",
+      "url": "https://www.dampegheest.nl/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "taste"
+      ]
+    },
+    {
+      "title": "Bieren",
+      "publisher": "Brouwerij Dampegheest 公式サイト",
+      "url": "https://dampegheest.nl/bieren",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "taste",
+        "production",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Brouwerij",
+      "publisher": "Brouwerij Dampegheest 公式サイト",
+      "url": "https://dampegheest.nl/ons-verhaal/brouwerij",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（brouwerijdampegheest.nl は dampegheest.nl へ転送）。コア銘柄にはABVの記載が無いため abv は null。Dutch Beer Challenge の金賞の記載は書かず。パートナー向けのハウスビールは載せず。",
+  "updated": "2026-12-24"
+}

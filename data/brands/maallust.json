@@ -1,0 +1,126 @@
+{
+  "id": "maallust",
+  "name": "マールラスト",
+  "nameEn": "Bierbrouwerij Maallust",
+  "kana": "まーるらすと",
+  "type": "beer",
+  "country": "nl",
+  "area": "フェーンハウゼン",
+  "maker": "Bierbrouwerij Maallust",
+  "founded": {
+    "year": 2011,
+    "what": "公式サイトが、25人の発起人（Zware Jongen）がBierbrouwerij Maallustを設立したと記す年"
+  },
+  "abv": {
+    "value": "8.7%",
+    "product": "Zware Jongen Tripel"
+  },
+  "summary": "フェーンハウゼンの旧穀物製粉所で、2011年から銅製の醸造設備を使ってビールを造るオランダのブルワリー。",
+  "history": "公式サイトによると、2011年に25人の発起人「Zware Jongen」がBierbrouwerij Maallustを設立し、荒れていたMaallustの建物群も改修した。ブルワリーは同地の旧穀物製粉所にある。",
+  "production": "公式サイトによると、醸造は銅製のケトルで行い、設備はバンベルクのKaspar Schulz社が納めたもので、2011年から使っている。ビールは「よくホップが効いて」おり、苦味と甘みのバランスを目指すと説明している。",
+  "taste": "公式サイトは、De Weldoenerを「ホップの効いたブロンド」、Zware Jongenを「なめらかなトリペル」、Vagebondを古典的なレシピで造るウィーンスタイルと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "トリペル",
+      "product": "Zware Jongen Tripel"
+    },
+    {
+      "key": "style",
+      "value": "ダブル",
+      "product": "Mooie Madam Dubbel"
+    },
+    {
+      "key": "style",
+      "value": "クアドルペル",
+      "product": "1818 Quadrupel"
+    },
+    {
+      "key": "style",
+      "value": "ウィーンスタイル",
+      "product": "De Vagebond Vienna"
+    },
+    {
+      "key": "style",
+      "value": "ヴァイツェン",
+      "product": "De Kolonist Weizen"
+    },
+    {
+      "key": "style",
+      "value": "ブロンド",
+      "product": "De Weldoener Blond"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zware Jongen Tripel",
+      "abv": "8.7%",
+      "note": "公式サイトは「なめらかなトリペル」と説明"
+    },
+    {
+      "name": "De Weldoener Blond",
+      "abv": "6.7%",
+      "note": "公式サイトは「ホップの効いたブロンド」と説明"
+    },
+    {
+      "name": "De Vagebond Vienna",
+      "abv": "5%",
+      "note": "公式サイトは古典的なレシピで造るウィーンスタイルと説明"
+    },
+    {
+      "name": "Mooie Madam Dubbel",
+      "abv": "7%"
+    },
+    {
+      "name": "1818 Quadrupel",
+      "abv": "10%"
+    },
+    {
+      "name": "De Kolonist Weizen",
+      "abv": "5%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maallust Bierbrouwerij（トップページ）",
+      "publisher": "Bierbrouwerij Maallust 公式サイト",
+      "url": "https://www.maallust.nl/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Bierbrouwerij Maallust（ブルワリー紹介）",
+      "publisher": "Bierbrouwerij Maallust 公式サイト",
+      "url": "https://maallust.nl/bierbrouwerij-maallust/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "Ons Bier",
+      "publisher": "Bierbrouwerij Maallust 公式サイト",
+      "url": "https://maallust.nl/bier/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "products",
+        "taste",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。公式サイトのビール一覧は恒常品か季節品かを区別していないため、季節名のLentebokなどは載せず。『オランダ最大級の10社の一つ』の主張、受賞は書かず。州名は本文に無く area は村名のみ。",
+  "updated": "2026-12-24"
+}

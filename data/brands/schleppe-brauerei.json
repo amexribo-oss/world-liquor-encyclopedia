@@ -1,0 +1,127 @@
+{
+  "id": "schleppe-brauerei",
+  "name": "シュレッペ",
+  "nameEn": "Schleppe Brauerei",
+  "kana": "しゅれっぺ",
+  "type": "beer",
+  "country": "at",
+  "area": "クラーゲンフルト",
+  "abv": {
+    "value": "5.3%",
+    "product": "Primusbräu Spezial"
+  },
+  "summary": "クラーゲンフルトのブルワリー。公式サイトによると、特色のあるビール（Spezialitätenbiere）を造り、2014年に最初のクラフトビールとして Pale Ale N°1 を出した。",
+  "history": "公式サイトによると、1607年にクラーゲンフルトの城門の外で、熱した石で煮沸するケルンテン式の「シュタインビア」が造られていた。1827年にヨーゼフ・レシュニックが土地を買って最初のブルワリーの建物を建て、1993年にVereinigte Kärntner Brauereien AGのもとに入った。新しい醸造所と発酵・貯蔵セラーも造った。2025年にブランドを刷新したと説明している。",
+  "production": "公式サイトによると、Primusbräu Spezialは水、大麦麦芽、ホップから造る下面発酵のフルビア（Vollbier）で、ホップはオーストリア産のAuroraとTraditionの2種を使う。",
+  "taste": "公式サイトは、Primusbräu Spezialを「バランスのとれた穀物の風味に、穏やかなホップの苦味と柑橘の気配」、Kurvenbräu（Pale Ale N°1）を「パッションフルーツとルバーブの香りで、はっきりしたホップの特徴がある」と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "下面発酵のフルビア。メルツェンより強めのタイプ（Spezial）",
+      "product": "Primusbräu Spezial"
+    },
+    {
+      "key": "hops",
+      "value": "オーストリア産のAurora、Tradition",
+      "product": "Primusbräu Spezial"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ",
+      "product": "Primusbräu Spezial"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Kurvenbräu"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、酵母",
+      "product": "Kurvenbräu"
+    }
+  ],
+  "products": [
+    {
+      "name": "Primusbräu Spezial",
+      "abv": "5.3%",
+      "note": "下面発酵のフルビア"
+    },
+    {
+      "name": "Kurvenbräu",
+      "abv": "5.3%",
+      "note": "Pale Ale N°1"
+    },
+    {
+      "name": "Stadtbräu",
+      "note": "公式サイトはツヴィックルと表示"
+    },
+    {
+      "name": "Seebräu",
+      "note": "公式サイトはセッションIPAと表示"
+    },
+    {
+      "name": "Bergbräu",
+      "note": "公式サイトはアンバーエールと表示"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1993,
+      "what": "ブルワリーがVereinigte Kärntner Brauereien AGのもとに入る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Schleppe Brauerei（トップページ）",
+      "publisher": "Schleppe 公式サイト",
+      "url": "https://www.schleppe.at/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Philosophie & Geschichte",
+      "publisher": "Schleppe 公式サイト",
+      "url": "https://www.schleppe.at/philosophie-geschichte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Primusbräu",
+      "publisher": "Schleppe 公式サイト",
+      "url": "https://www.schleppe.at/bier/primusbraeu/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Kurvenbräu",
+      "publisher": "Schleppe 公式サイト",
+      "url": "https://www.schleppe.at/bier/kurvenbraeu/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。トップに年齢確認（16歳以上）が出たが回答せず、本文は取得できた。フッターに Brau Union Österreich AG の表記があるが著作権表示だけを根拠にした所有関係は書かず maker は null。創業年は出典に無く null。『欧州で最高のペールエール』等の受賞、2005年のビジネスパーク、2001年の『400年超』の記述は書かず。",
+  "updated": "2026-12-24"
+}

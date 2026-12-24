@@ -1,0 +1,104 @@
+{
+  "id": "noyau-de-poissy",
+  "name": "ノワイヨ・ド・ポワシー",
+  "nameEn": "Noyau de Poissy",
+  "kana": "のわいよ ど ぽわしー",
+  "type": "liqueur",
+  "country": "fr",
+  "area": "ポワシー（イル＝ド＝フランス）",
+  "founded": {
+    "year": 1698,
+    "what": "公式サイトが、マダム・シュザンヌが宿で家畜市場の商人に杏の核の仁のリキュールを出していたとし、「1698年からポワシーで供されてきた」とする年"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Le Vrai（Vrai Noyau de Poissy）"
+  },
+  "summary": "ポワシーで蒸溜される、杏の核の仁（amandon）から造るリキュール。公式サイトは白い「Le Vrai」と琥珀色の「Le Véritable」の2種を挙げる。",
+  "history": "公式サイトによると、1698年にマダム・シュザンヌがポワシーの宿で家畜市場の商人にこのリキュールを出していた。1826年ごろに、ベリー公爵夫人が品質をたたえて銀の杯（Gobelet d'Argent）を贈ったと記し、1954年にデュモン家からデュヴァル家へレシピが渡ったと説明している。",
+  "production": "公式サイトによると、杏の核の仁（amandes de noyaux d'abricots）から造り、ポワシーで銅の蒸溜器を使って蒸溜する。白い「Le Vrai」は透明で、琥珀色の「Le Véritable」と2つのレシピがあると説明している。",
+  "taste": "公式サイトは、Vrai Noyau de Poissy 40%を「無色透明で、甘いアーモンド、ドライフルーツ、繊細なスパイス、オー・ド・ヴィの温かみがある」と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "杏の核の仁（amandes de noyaux d'abricots）"
+    },
+    {
+      "key": "still",
+      "value": "銅の蒸溜器（ポワシーで蒸溜）"
+    },
+    {
+      "key": "style",
+      "value": "無色透明（白）のタイプ",
+      "product": "Le Vrai"
+    },
+    {
+      "key": "style",
+      "value": "琥珀色のタイプ",
+      "product": "Le Véritable « Gobelet d'Argent »"
+    }
+  ],
+  "products": [
+    {
+      "name": "Le Vrai（Vrai Noyau de Poissy）",
+      "abv": "40%",
+      "note": "白いタイプ"
+    },
+    {
+      "name": "Le Véritable « Gobelet d'Argent »",
+      "abv": "25%",
+      "note": "琥珀色のタイプ"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2026,
+      "what": "Maison Benjamin Kuentzが、Pagès VédrenneからNoyau de Poissyなど3つの歴史あるブランドを取得したと公式サイトが記す（3月24日）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Noyau de Poissy（トップページ）",
+      "publisher": "Noyau de Poissy 公式サイト",
+      "url": "https://noyaudepoissy.fr/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "abv",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Histoire",
+      "publisher": "Noyau de Poissy 公式サイト",
+      "url": "https://noyaudepoissy.fr/histoire/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "owners",
+        "spec.still",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Vrai Noyau de Poissy 40%",
+      "publisher": "Noyau de Poissy 公式サイト",
+      "url": "https://noyaudepoissy.fr/produit/vrai-noyau-de-poissy-40/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。トップに年齢確認（18歳以上）が出たが回答せず、本文は取得できた。maker は出典に製造者として明記が無く null（Maison Benjamin Kuentzはブランドの現所有者として owners に記載）。『イル＝ド＝フランス最古の蒸溜所』『Grand Marnierの2倍古い』などの優劣・比較、限定のCuvée du Sacre、受賞歴は書かず。Le Véritable がArmagnac漬けとするページの記述は histoire ページと一致せず書かず。",
+  "updated": "2026-12-24"
+}

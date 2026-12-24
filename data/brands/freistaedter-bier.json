@@ -1,0 +1,127 @@
+{
+  "id": "freistaedter-bier",
+  "name": "フライシュテッター",
+  "nameEn": "Freistädter Bier",
+  "kana": "ふらいしゅてったー",
+  "type": "beer",
+  "country": "at",
+  "area": "上オーストリア州フライシュタット",
+  "maker": "Braucommune in Freistadt",
+  "abv": {
+    "value": "5.2%",
+    "product": "Ratsherrn Premium"
+  },
+  "summary": "上オーストリア州フライシュタットの醸造所。公式サイトによると、149軒の市街地の家が所有する「ブラウコムーネ」という形で運営される。",
+  "production": "公式サイトによると、デコクション（煮出し）方式で仕込み、麦汁は90分煮沸、9℃で約1週間の主発酵のあと4週間以上貯蔵し、珪藻土ろ過と層ろ過の2回ろ過をして低温殺菌はしない。ホップはミュールフィアテル産100%で、水は自社の深井戸と泉の水を処理せず使うと説明している。",
+  "taste": "公式サイトは、Ratsherrn Premiumを「きらめく金色で、ホップと麦芽のほかベルガモットの気配がある」、Märzenを「黄金色でバランスのよい香り、繊細なホップのノート」と説明している。",
+  "specs": [
+    {
+      "key": "cooking",
+      "value": "デコクション（煮出し）方式の仕込み。麦汁は90分煮沸"
+    },
+    {
+      "key": "fermentation",
+      "value": "主発酵は9℃で約1週間、その後4週間以上貯蔵"
+    },
+    {
+      "key": "filtration",
+      "value": "珪藻土ろ過と層ろ過の2回。低温殺菌なし"
+    },
+    {
+      "key": "water",
+      "value": "自社の深井戸と泉の水。ドイツ硬度3.5度、処理せずに使用"
+    },
+    {
+      "key": "malt",
+      "value": "オーストリア産の大麦麦芽。製麦はStadlauer Malzfabrik（STAMAG）とGrieskirchenのPlohberger Malz"
+    },
+    {
+      "key": "hops",
+      "value": "ミュールフィアテル産100%（37軒のホップ農家・170ヘクタール・14種）"
+    },
+    {
+      "key": "yeast",
+      "value": "独自のラガー酵母株。ミュンヘンのDoemens Akademieの酵母バンクで保管"
+    },
+    {
+      "key": "style",
+      "value": "メルツェン",
+      "product": "Märzen"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ratsherrn Premium",
+      "abv": "5.2%",
+      "note": "Stammwürze 12.2°P。公式サイトは「ベルガモットの気配」と説明"
+    },
+    {
+      "name": "Märzen",
+      "abv": "4.8%",
+      "note": "Stammwürze 11.2°P"
+    },
+    {
+      "name": "Lager"
+    },
+    {
+      "name": "Junghopfenpils"
+    },
+    {
+      "name": "Bio Zwickl"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei",
+      "publisher": "Freistädter Bier 公式サイト",
+      "url": "https://www.freistaedter-bier.at/brauerei/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.filtration",
+        "spec.water",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Produkte",
+      "publisher": "Freistädter Bier 公式サイト",
+      "url": "https://www.freistaedter-bier.at/produkte/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Ratsherrn Premium",
+      "publisher": "Freistädter Bier 公式サイト",
+      "url": "https://www.freistaedter-bier.at/biere/ratsherrn-premium/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Märzen",
+      "publisher": "Freistädter Bier 公式サイト",
+      "url": "https://www.freistaedter-bier.at/biere/maerzen/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。創業年は出典に無く founded は null。『オーバーエスターライヒ最大の民間醸造所』『欧州で唯一の法形態』などの主張、季節品（Oktoberbier）・ヴィンテージ品（Imperator Jahrgangsbier）は書かず。Lager・Junghopfenpils・Bio Zwickl は商品一覧のみで度数は未確認。",
+  "updated": "2026-12-24"
+}
