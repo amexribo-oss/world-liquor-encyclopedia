@@ -1,0 +1,100 @@
+{
+  "id": "ankida-ridge-vineyards",
+  "name": "アンキダ・リッジ・ヴィンヤーズ",
+  "nameEn": "Ankida Ridge Vineyards",
+  "kana": "あんきだ りっじ ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "バージニア州アマースト郡",
+  "maker": "Ankida Ridge Vineyards",
+  "summary": "バージニア州アマースト郡のブルーリッジ山脈にある家族経営のワイナリー。公式サイトによると、ピノ・ノワール、シャルドネ、ガメイのワインを載せている。",
+  "history": "公式サイトによると、クリスティーンと娘のレイチェルが売りに出ていた山間の土地を訪れ、クリスティーンが家族で取得することを決めた。最初のヴィンテージは2010年産のピノ・ノワールとされる。",
+  "production": "公式サイトによると、畑は当初2エーカー未満で、のちに6エーカーに広がった。標高は1800フィートで、土壌はチャーノカイト花崗岩を母岩とする。ガメイはマロラクティック発酵の後、9か月のシュール・リー熟成を行う。",
+  "taste": "公式サイトは、ピノ・ノワールをワイルドブラックベリーやダークチェリーの風味、シャルドネを焼きリンゴや洋梨、ハニーサックルの風味があると紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、シャルドネ、ガメイ（ガメイ・ノワール）"
+    },
+    {
+      "key": "cask",
+      "value": "新樽10%、中性のフランス産オーク90%（9か月のシュール・リー熟成）",
+      "product": "Gamay"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワールとシャルドネが各50%",
+      "product": "Verday"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール50%、シャルドネ50%",
+      "product": "Sparkling Brut"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pinot Noir",
+      "note": "公式サイトはバランスのよい酸と果実、タンニンのあるエレガントなワインと説明している"
+    },
+    {
+      "name": "Chardonnay",
+      "note": "公式サイトはごく軽くオークを効かせたワインと説明している"
+    },
+    {
+      "name": "Verday",
+      "note": "公式サイトはヴィーニョ・ヴェルデ・スタイルのワインとし、ステンレスタンクで発酵させると説明している"
+    },
+    {
+      "name": "Gamay"
+    },
+    {
+      "name": "Rosé of Pinot Noir",
+      "note": "公式サイトは果皮に約2時間接触させてからプレスすると説明している"
+    },
+    {
+      "name": "Sparkling Brut",
+      "note": "公式サイトはメトード・シャンプノワーズ方式と説明している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ankida Ridge Vineyards（トップページ）",
+      "publisher": "Ankida Ridge Vineyards 公式サイト",
+      "url": "https://ankidaridge.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Explore Our Wines",
+      "publisher": "Ankida Ridge Vineyards 公式サイト",
+      "url": "https://ankidaridge.com/explore-our-wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Labels Story",
+      "publisher": "Ankida Ridge Vineyards 公式サイト",
+      "url": "https://ankidaridge.com/our-labels-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年・開業年は出典に無く null。価格は書かず。限定品・ヴィンテージ限定ワインは載せていない。ブドウ畑の産地呼称（AVA）は出典に無い。Blanc de Noir・Blanc de Blanc・Patiné はラベルの話のページにだけ出るため products に入れず。",
+  "updated": "2026-12-24"
+}

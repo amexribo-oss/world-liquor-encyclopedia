@@ -1,0 +1,60 @@
+{
+  "id": "linden-vineyards",
+  "name": "リンデン・ヴィンヤーズ",
+  "nameEn": "Linden Vineyards",
+  "kana": "りんでん ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "バージニア州リンデン",
+  "maker": "Linden Vineyards",
+  "founded": {
+    "year": 1987,
+    "what": "初めての商業ヴィンテージ（公式サイトの記載。創業年そのものの明記はない）"
+  },
+  "summary": "バージニア州リンデンのワイナリー。公式サイトによると、使うブドウはハードスクラブル、アヴェニウス、ボワソーの3つの畑のもの。",
+  "history": "公式サイトによると、1983年にジム・ローと家族が土地を購入し、1985年に最初の植栽を行った。醸造所の建物は1987年の収穫に間に合って完成し、1987年産が初めての商業ヴィンテージとされる。",
+  "production": "公式サイトによると、ハードスクラブル畑は標高1,100〜1,400フィートで、赤品種は花崗岩質の水はけのよい土壌、白品種はより重いグリーンストーン系のシルト・粘土質の土壌に植えている。アヴェニウス畑は1996年、ボワソー畑は2000年の植栽で、ボワソーは西向きの崖にある。",
+  "taste": "公式サイトは、ワインを濃縮感とミネラル感のあるものとし、ハードスクラブルは思索的で複雑、アヴェニウスは鋭く活力がある、ボワソーは官能的で豊かと表現している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ハードスクラブル畑の植栽品種は、赤がカベルネ・ソーヴィニヨン、メルロー、プティ・ヴェルド、カベルネ・フラン、白がシャルドネ、ソーヴィニヨン・ブラン、セミヨン、プティ・マンサン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Linden Vineyards 公式サイト",
+      "url": "https://www.lindenvineyards.com/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Linden's Three Vineyards",
+      "publisher": "Linden Vineyards 公式サイト",
+      "url": "https://www.lindenvineyards.com/lindens-three-vineyards",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Linden Vineyards 公式サイト",
+      "url": "https://www.lindenvineyards.com/our-wines",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste"
+      ]
+    }
+  ],
+  "note": "公式サイトのAbout Usは営業時間欄に21歳以上の記載があるが年齢確認フォームは無く本文を読めた。創業年そのものは出典に無い。Hardscrabble の面積は About Us（20エーカー）と畑のページ（18エーカー）で食い違い、最初の植栽面積も（8エーカー／6エーカー）食い違うため面積は書かず。Avenius の位置（約1マイル／約0.5マイル）も食い違うため書かず。個別のワイン名は Our Wines ページに無く products は null。",
+  "updated": "2026-12-24"
+}

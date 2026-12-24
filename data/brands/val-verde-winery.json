@@ -1,0 +1,75 @@
+{
+  "id": "val-verde-winery",
+  "name": "ヴァル・ヴェルデ・ワイナリー",
+  "nameEn": "Val Verde Winery",
+  "kana": "ゔぁる ゔぇるで わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "テキサス州デル・リオ",
+  "maker": "Val Verde Winery",
+  "founded": {
+    "year": 1883,
+    "what": "公式サイトが「Making Wine Since 1883」と掲げる年（イタリア移民のフランク・クアリアが醸造所を開いた）"
+  },
+  "summary": "テキサス州デル・リオのワイナリー。公式サイトによると、1883年にイタリア移民のフランク・クアリアが醸造所を開き、家族で受け継いでいる。",
+  "history": "公式サイトによると、フランク・クアリアがデル・リオでレノワール（ブラック・スパニッシュ）のブドウが育つのを見て、醸造所を開いた。2代目のルイス、3代目のトーマスへと引き継がれ、現在は4代目のマイケル・クアリアが運営している。",
+  "production": "公式サイトの歴史のページによると、栽培している品種はレノワール（ブラック・スパニッシュ）とブラン・デュ・ボワで、オリーブ用のアルベキーナの木も植えている。",
+  "taste": "公式サイトは、ドン・ルイス・トーニー・ポートをバターのようでナッツやキャラメルを思わせる風味で、ほのかなチョコレートのニュアンスがあると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "レノワール（ブラック・スパニッシュ）とブラン・デュ・ボワ"
+    },
+    {
+      "key": "grapes",
+      "value": "レノワール",
+      "product": "Don Luis Tawny Port"
+    }
+  ],
+  "products": [
+    {
+      "name": "Don Luis Tawny Port",
+      "note": "公式サイトのワインのページでレノワールを使ったポートとして載っている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Val Verde Winery（トップページ）",
+      "publisher": "Val Verde Winery 公式サイト",
+      "url": "https://valverdewinery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Val Verde Winery 公式サイト",
+      "url": "https://valverdewinery.com/history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Val Verde Winery 公式サイト",
+      "url": "https://valverdewinery.com/wines/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトの「テキサス最古」等の主張は書かず。Wines ページのほかのワインは2022・2023年産のヴィンテージ限定のため載せず、定番として確認できるのは Don Luis Tawny Port のみ（products が1件）。度数・熟成の記載は出典に無い。",
+  "updated": "2026-12-24"
+}

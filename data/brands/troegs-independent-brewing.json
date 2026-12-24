@@ -1,0 +1,78 @@
+{
+  "id": "troegs-independent-brewing",
+  "name": "トレーグス・インディペンデント・ブルーイング",
+  "nameEn": "Tröegs Independent Brewing",
+  "kana": "とれーぐす いんでぃぺんでんと ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ペンシルベニア州ハーシー",
+  "maker": "Tröegs Independent Brewing",
+  "summary": "ペンシルベニア州ハーシーの醸造所。公式サイトによると、ジョンとクリスのトローグナー兄弟が設立し、家族経営の独立系醸造所と説明している。",
+  "history": "公式サイトによると、ジョン・トローグナーとクリス・トローグナーの兄弟が設立し、25年余りで兄弟二人から約250人の規模になったとされる。",
+  "production": "公式サイトによると、年間225,000ポンド以上の地元産の穀物、はちみつ、果物を使う。3バレルの設備「スクラッチ・ラボ」で原料・技法・風味の関係を探り、少量生産の実験的な「スクラッチ・シリーズ」を醸造している。",
+  "publicNote": "公式サイトの記述が1996年と1997年で食い違うため、設立年は載せていません。",
+  "specs": [],
+  "products": [
+    {
+      "name": "Perpetual IPA",
+      "abv": "7.5%"
+    },
+    {
+      "name": "Tröegs Pennsylvania Lager",
+      "abv": "5.0%"
+    },
+    {
+      "name": "Graffiti Highway IPA",
+      "abv": "6%"
+    },
+    {
+      "name": "Troegenator Double Bock",
+      "abv": "8.2%"
+    },
+    {
+      "name": "Sunshine Pilsner",
+      "abv": "4.5%"
+    },
+    {
+      "name": "DreamWeaver Wheat",
+      "abv": "4.8%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tröegs Independent Brewing（トップページ）",
+      "publisher": "Tröegs Independent Brewing 公式サイト",
+      "url": "https://www.troegs.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Tröegs Independent Brewing 公式サイト",
+      "url": "https://troegs.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Tröegs Independent Brewing 公式サイト",
+      "url": "https://troegs.com/beers/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "Aboutページの本文は設立を1997年、別の欄は1996年としていて食い違うため founded は null。売上順位・「ペンシルベニアで最も売れている」等は書かず。products は公式サイトの Year Round（通年）だけを載せ、季節・年1回・限定・樽熟成は載せていない。",
+  "updated": "2026-12-24"
+}

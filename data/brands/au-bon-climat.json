@@ -1,0 +1,63 @@
+{
+  "id": "au-bon-climat",
+  "name": "オー・ボン・クリマ",
+  "nameEn": "Au Bon Climat",
+  "kana": "おー ぼん くりま",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州サンタバーバラ郡",
+  "maker": "Au Bon Climat Winery & Clendenen Family Vineyards",
+  "founded": {
+    "year": 1982,
+    "what": "公式サイトの沿革に出る年（ジム・クレンデネンがブルゴーニュ視察の旅の後にビジョンを定めた。創業年そのものの明記はない）"
+  },
+  "summary": "カリフォルニア州サンタバーバラ郡のワイナリー。公式サイトによると、1982年から、ブルゴーニュ流のシャルドネとピノ・ノワールに専念している。",
+  "history": "公式サイトによると、1982年にジム・クレンデネンがブルゴーニュ視察の旅の後にビジョンを定めた。最初のワイナリーは、ロス・アラモス・ヴィンヤードの敷地内にある小さな納屋だったとされる。",
+  "production": "公式サイトによると、旧世界の醸造法を新世界の産地で用い、樽発酵、ホール・クラスター・プレス、澱との接触熟成、フランソワ・フレール社の樽での長期熟成を行う。",
+  "taste": "公式サイトは、目指すスタイルを、層があり、構成がしっかりしていて、アルコール度数が低めのワインと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ビエン・ナシード畑はピノ・ノワール、シャルドネ、ピノ・グリ、ピノ・ブラン ほか。ル・ボン・クリマ畑はピノ・ノワール、シャルドネ、ヴィオニエ、アリゴテ、ゲヴュルツトラミネール"
+    },
+    {
+      "key": "fermentation",
+      "value": "樽発酵"
+    },
+    {
+      "key": "cask",
+      "value": "フランソワ・フレール社の樽での長期熟成"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Au Bon Climat 公式サイト",
+      "url": "https://aubonclimat.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Au Bon Climat 公式サイト",
+      "url": "https://aubonclimat.com/vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "history",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "個別のワイン名は Our Story と Vineyards に無く products は null。所有関係（Le Bon Climat 畑の取得と売却の記述など）は文意があいまいなため owners にしていない。「世界的評価」等は書かず。ビエン・ナシード畑の品種は一部省略（Tocai Friulano、Nebbiolo、Petit Verdot、Refosco もあり）。",
+  "updated": "2026-12-24"
+}

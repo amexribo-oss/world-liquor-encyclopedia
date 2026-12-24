@@ -1,0 +1,72 @@
+{
+  "id": "yards-brewing",
+  "name": "ヤーズ・ブルーイング",
+  "nameEn": "Yards Brewing",
+  "kana": "やーず ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ペンシルベニア州フィラデルフィア（ノーザン・リバティーズ）",
+  "maker": "Yards",
+  "founded": {
+    "year": 1994,
+    "what": "公式サイトに「1994年からフィラデルフィアのビールを醸造している」とある年"
+  },
+  "summary": "ペンシルベニア州フィラデルフィアのノーザン・リバティーズにある醸造所。公式サイトによると、1994年からフィラデルフィアのビールを醸造している。",
+  "history": "公式サイトによると、1980年代後半にトムとジョンが友人のためにビールを造り始めた。マナユンクのガレージ規模の醸造から、現在のノーザン・リバティーズの拠点へと広がったとされる。",
+  "production": "公式サイトによると、ビールはフィラデルフィアとその周辺向けに醸造され、瓶、樽、缶に詰められる。",
+  "specs": [],
+  "products": [
+    {
+      "name": "Philadelphia Pale Ale"
+    },
+    {
+      "name": "Trash Talk IPA"
+    },
+    {
+      "name": "Philly Standard"
+    },
+    {
+      "name": "Brawler"
+    },
+    {
+      "name": "Philthy"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yards Brewing Company（トップページ）",
+      "publisher": "Yards 公式サイト",
+      "url": "https://yardsbrewing.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Yards 公式サイト",
+      "url": "https://yardsbrewing.com/pages/about",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Yards 公式サイト",
+      "url": "https://yardsbrewing.com/pages/beer",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは取得時に一度429が出たため、待ってから別ページを1回だけ読んだ。トップページ・Aboutに創業者・所有者・ABVの記載は無い。Beerページの「Classic」に載る定番のみ products にし、季節限定は載せていない。商品のスタイル・ABVは出典に無し。",
+  "updated": "2026-12-24"
+}

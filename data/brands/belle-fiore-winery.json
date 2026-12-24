@@ -1,0 +1,71 @@
+{
+  "id": "belle-fiore-winery",
+  "name": "ベル・フィオーレ・ワイナリー",
+  "nameEn": "Belle Fiore Winery",
+  "kana": "べる ふぃおーれ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州アッシュランド",
+  "maker": "Belle Fiore Winery",
+  "summary": "オレゴン州アッシュランドのワイナリー。公式サイトによると、31エーカーの自社畑でブルゴーニュ系、ボルドー系、ローヌ系のほか、イタリアやスペイン系の品種も育てている。",
+  "history": "公式サイトの沿革によると、1993年にケーウィン家がデンバーからローグ・バレーに移り、2000年にアッシュランド郊外の55エーカーの土地を購入した。2003年から2007年にシャトーを建て、2007年にブドウを植えた。",
+  "production": "公式サイトによると、畑は16の小区画（マイクロブロック）に分かれ、破砕は屋外のクラッシュパッドで行い、発酵と熟成はタンクルームで行う。持続可能な栽培を採用し、農薬と肥料の使用を最小限に抑えている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "自社畑に、ピノ・ノワール、シャルドネ、ソーヴィニヨン・ブラン、カベルネ・ソーヴィニヨン、メルロー、プティ・ヴェルド、シラー、カプレットーネ、モンテプルチアーノ、バルベーラ、テロルデゴ、ベルデホ、マスカット・カネリ"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pinot Noir"
+    },
+    {
+      "name": "Cabernet Sauvignon"
+    },
+    {
+      "name": "Siderio",
+      "note": "公式サイトでは赤ブレンド"
+    },
+    {
+      "name": "Numinos",
+      "note": "公式サイトでは赤ブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Belle Fiore Winery（トップページ）",
+      "publisher": "Belle Fiore Winery 公式サイト",
+      "url": "https://bellefiorewine.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Belle Fiore Winery 公式サイト",
+      "url": "https://bellefiorewine.com/our-story/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Belle Fiore Winery 公式サイト",
+      "url": "https://bellefiorewine.com/history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null（2000年の土地購入、2007年のブドウ植栽は沿革ページにある）。トップページの受賞歴・イベント事業は書かず。ワインは Belle Fiore・Belle Esprit・Belle Arte の3ブランドに分かれるが、Our Story に Belle Fiore ブランドとして載る4つのみ products に入れた。トップページの Siderio の説明（Merlot blend）は Our Story の「赤ブレンド」と表記が異なるため品種は書かず。",
+  "updated": "2026-12-24"
+}

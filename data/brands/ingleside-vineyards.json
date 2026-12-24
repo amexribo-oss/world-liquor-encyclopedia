@@ -1,0 +1,72 @@
+{
+  "id": "ingleside-vineyards",
+  "name": "イングルサイド・ヴィンヤーズ",
+  "nameEn": "Ingleside Vineyards",
+  "kana": "いんぐるさいど ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "バージニア州オーク・グローブ（ノーザン・ネック）",
+  "maker": "Ingleside Vineyards",
+  "founded": {
+    "year": 1980,
+    "what": "ダグ・フレーマーの指揮でイングルサイド・ヴィンヤーズが開業（公式サイトの沿革）"
+  },
+  "summary": "バージニア州ノーザン・ネックにあるワイナリー。公式サイトによると、1980年にダグ・フレーマーの指揮で開業した。",
+  "history": "公式サイトの沿革によると、建物は1834年に建てられ、1890年からフレーマー家が所有・運営している。1940年にカール・フレーマー・ジュニアが事業を拡大してイングルサイド・プランテーション・ナーセリーズとなり、のちにワイン用ブドウの栽培に適した土地と分かってイングルサイド・ヴィンヤーズとなった。",
+  "production": "公式サイトによると、畑はロクスベリー、ウォルナット・ヒル、チェサピーク、ファウンダーズの4区画で、全体の土壌はサンディ・ローム。1980年ヴィンテージからメトード・シャンプノワーズによるスパークリングワインも造っている。",
+  "taste": "公式サイトは、土壌の違いにより、ロクスベリーの区画は「serious yet approachable」なワイン、ウォルナット・ヒルは強度と複雑さのあるワインになると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ノーザン・ネック・ジョージ・ワシントン・バースプレイス AVA（Northern Neck George Washington Birthplace American Viticultural Area）"
+    },
+    {
+      "key": "grapes",
+      "value": "ロクスベリー区画はメルロー、ヴィオニエ。ウォルナット・ヒル区画はシャルドネ、メルロー、プティ・ヴェルド、ピノ・グリージョ、サンジョヴェーゼ。ファウンダーズ区画はアルバリーニョ、カベルネ・ソーヴィニヨン、シャルドネ、メルロー、ノートン、プティ・ヴェルド、ヴィオニエ"
+    },
+    {
+      "key": "style",
+      "value": "メトード・シャンプノワーズによるスパークリングワイン（1980年ヴィンテージから）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ingleside Vineyards（トップページ）",
+      "publisher": "Ingleside Vineyards 公式サイト",
+      "url": "https://www.inglesidevineyards.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Ingleside Vineyards 公式サイト",
+      "url": "https://www.inglesidevineyards.com/about/our-history/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Ingleside Vineyards 公式サイト",
+      "url": "https://www.inglesidevineyards.com/about/vineyards/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "トップページのキャッチ「Award-winning Virginia wines since 1980」は受賞の主張のため書かず。沿革ページの「バージニア初」「ガバナーズカップ」等の主張・受賞は書かず。個別のワイン名は受賞ワインの年号つきで出るのみのため products は null。畑の面積は区画合計と文中の表記が揃わず書かず。チェサピーク区画の品種は一部省略。",
+  "updated": "2026-12-24"
+}

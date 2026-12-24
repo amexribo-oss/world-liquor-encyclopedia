@@ -1,0 +1,101 @@
+{
+  "id": "boyd-and-blair",
+  "name": "ボイド＆ブレア",
+  "nameEn": "Boyd & Blair",
+  "kana": "ぼいど あんど ぶれあ",
+  "type": "vodka",
+  "country": "us",
+  "area": "ペンシルベニア州",
+  "maker": "Boyd & Blair",
+  "abv": {
+    "value": "80 proof",
+    "product": "Potato Vodka"
+  },
+  "summary": "ペンシルベニア州を拠点とする蒸溜所。公式サイトによると、地元産のポテトを原料にしたポテト・ウォッカをフラッグシップとし、糖蜜原料のシルバー・ラムも造る。",
+  "history": "公式サイトによると、マスター・ディスティラーはバリー・ヤングで、20年以上化学者として働いた経験があるという。",
+  "production": "公式サイトによると、ポテト・ウォッカはペンシルベニア産のポテトとシャンパン酵母を使い、蒸留液のうち「ハーツ」だけを使う。シルバー・ラムは糖蜜を温水で薄めて酵母を加え、開放タンクで21〜28日発酵させ、ポットスチルで2回蒸留する。",
+  "taste": "公式サイトは、ポテト・ウォッカをなめらかでクリーミーと紹介し、シルバー・ラムを甘みのあるリッチでまろやかなニュアンスと表現している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ペンシルベニア産のポテト",
+      "product": "Potato Vodka"
+    },
+    {
+      "key": "yeast",
+      "value": "シャンパン酵母",
+      "product": "Potato Vodka"
+    },
+    {
+      "key": "ingredients",
+      "value": "糖蜜（baking molasses）と温水と酵母",
+      "product": "Silver Rum"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放タンクで21〜28日",
+      "product": "Silver Rum"
+    },
+    {
+      "key": "distillation",
+      "value": "銅のポットスチルで2回蒸留",
+      "product": "Silver Rum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Potato Vodka",
+      "abv": "80 proof",
+      "note": "公式サイトが蒸溜所のフラッグシップとする商品"
+    },
+    {
+      "name": "Silver Rum",
+      "note": "旧称 BLY Silver Rum。公式サイトは名称変更は見た目だけで中身は同じと説明している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boyd & Blair（トップページ）",
+      "publisher": "Boyd & Blair 公式サイト",
+      "url": "https://www.boydandblair.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Potato Vodka",
+      "publisher": "Boyd & Blair 公式サイト",
+      "url": "https://www.boydandblair.com/potato-vodka",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Silver Rum",
+      "publisher": "Boyd & Blair 公式サイト",
+      "url": "https://www.boydandblair.com/bly-rum",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "トップページの標語「ALL HEART SINCE 2008」は創業・開業の明記ではないため founded は null。フッターの著作権表記 Pennsylvania Pure Distilleries, LLC は所有の根拠にならず書かず。フッター住所（Glenshaw）は販売拠点の可能性があるため area は州のみ。度数は80 proofの表記のみ（％表記は本文に無い）。受賞・評価は書かず。",
+  "updated": "2026-12-24"
+}
