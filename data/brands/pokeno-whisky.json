@@ -1,0 +1,107 @@
+{
+  "id": "pokeno-whisky",
+  "name": "ポケノ・ウイスキー",
+  "nameEn": "Pōkeno Whisky",
+  "kana": "ぽけの ういすきー",
+  "type": "whisky",
+  "country": "nz",
+  "area": "ワイカト地方ポケノ",
+  "maker": "Pokeno Whisky Company",
+  "summary": "公式サイトによると、ワイカト地方のポケノにある蒸溜所で、ニュージーランドの文化と気候を映したシングルモルトを造っている。",
+  "production": "公式サイトによると、ボンベイ・ヒルズの湧き水を使い、大麦はニュージーランド産のローレット種100%。糖化槽は0.5トン、ウォッシュスチルは4,200リットル、スピリットスチルは3,800リットルで、熟成も瓶詰めもすべて敷地内で行うとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦はニュージーランド産ローレット種（Laureate）100%"
+    },
+    {
+      "key": "water",
+      "value": "ボンベイ・ヒルズの湧き水（公式サイトの表記は pure spring water）"
+    },
+    {
+      "key": "cooking",
+      "value": "糖化槽は0.5トン（セミ・ローター式）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ウォッシュバック4基（各3,000リットル）、発酵時間90時間"
+    },
+    {
+      "key": "still",
+      "value": "ウォッシュスチル4,200リットル、スピリットスチル3,800リットル"
+    },
+    {
+      "key": "age",
+      "value": "すべて敷地内で熟成（エンジェルズシェアは年9%と記載）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pōkeno Alchemy",
+      "note": "公式サイトのコア・レンジに掲載されているニュージーランド産シングルモルト。度数などはこのページに記載なし"
+    },
+    {
+      "name": "Pōkeno Origin",
+      "note": "公式サイトのコア・レンジに掲載されているニュージーランド産シングルモルト。度数などはこのページに記載なし"
+    },
+    {
+      "name": "Pōkeno Discovery",
+      "note": "公式サイトのコア・レンジに掲載されているニュージーランド産シングルモルト。度数などはこのページに記載なし"
+    },
+    {
+      "name": "Pōkeno Revelation",
+      "note": "公式サイトのコア・レンジに掲載されているニュージーランド産シングルモルト。度数などはこのページに記載なし"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pōkeno Whisky Company（トップページ）",
+      "publisher": "Pōkeno Whisky Company 公式サイト",
+      "url": "https://pokenowhisky.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Our Place",
+      "publisher": "Pōkeno Whisky Company 公式サイト",
+      "url": "https://pokenowhisky.com/our-place/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "area",
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.cooking",
+        "spec.fermentation",
+        "spec.still",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Our Whisky",
+      "publisher": "Pōkeno Whisky Company 公式サイト",
+      "url": "https://pokenowhisky.com/our-whisky/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Core Range",
+      "publisher": "Pōkeno Whisky Company 公式サイト",
+      "url": "https://pokenowhisky.com/core-range-products",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上か）が出たが回答せず、本文は取得できた。創業年・所有は本文に無く書かず。商品ページは名前のみでABV等は無し。Ringbearer（映画タイアップ）・Exploration Series・Single Casks は限定品のため載せず。",
+  "updated": "2026-12-25"
+}

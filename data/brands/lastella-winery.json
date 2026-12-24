@@ -1,0 +1,90 @@
+{
+  "id": "lastella-winery",
+  "name": "ラ・ステラ・ワイナリー",
+  "nameEn": "LaStella Winery",
+  "kana": "らすてら わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州オソヨース（サウス・オカナガン）",
+  "summary": "ブリティッシュコロンビア州サウス・オカナガンのオソヨース湖畔にあるワイナリーで、ワイン名はイタリア語の音楽用語から取っている。",
+  "history": "公式サイトのブドウ畑のページによると、サウス・オカナガンのブドウ畑を探して手に入れるのに、10年近くをかけたという。",
+  "production": "公式サイトによると、自社の畑のブドウからワインを造る。畑はサウス・オカナガンの複数の区画に分かれ、ホームブロックはオソヨース・レイク地区、ラ・フイユ・ドール（Feuille d'Or）はゴールデン・マイルにある。畑はSWBCの持続可能認証を受けているが、有機認証は取得していないと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "メルロー主体のトスカーナ風ブレンド（公式の表記は Merlot Dominant Tuscan Blend）",
+      "product": "Fortissimo"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ主体のトスカーナ風ブレンド（公式の表記は Cabernet Dominant Tuscan Inspired Blend）",
+      "product": "Espressivo"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロー",
+      "product": "Maestoso"
+    }
+  ],
+  "products": [
+    {
+      "name": "Maestoso",
+      "note": "メルローのワイン。公式サイトは「Flagship Wine」としている"
+    },
+    {
+      "name": "Fortissimo",
+      "note": "メルロー主体のブレンド"
+    },
+    {
+      "name": "Espressivo",
+      "note": "カベルネ主体のブレンド"
+    }
+  ],
+  "sources": [
+    {
+      "title": "LaStella Winery（トップページ）",
+      "publisher": "LaStella Winery 公式サイト",
+      "url": "https://lastella.ca/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.grapes",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "The Winery",
+      "publisher": "LaStella Winery 公式サイト",
+      "url": "https://lastella.ca/the-winery/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "LaStella Winery 公式サイト",
+      "url": "https://lastella.ca/the-winery/vineyards/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Current Releases",
+      "publisher": "LaStella Winery 公式サイト",
+      "url": "https://lastella.ca/wines/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで読めた。創業年は出典に無く書かず。フッターに © Enotecca Wineries & Resorts と姉妹ワイナリー Le Vieux Pin の記載があるが、所有関係は明記されていないため maker・owners・publicNote には使わず。限定表示のあるヴィンテージ（2021 Maestoso, 2021 Allegretto Pie Franco）は商品に載せず。ABVは出典に無し。",
+  "updated": "2026-12-25"
+}

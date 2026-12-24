@@ -1,0 +1,91 @@
+{
+  "id": "giaconda-winery",
+  "name": "ジャコンダ",
+  "nameEn": "Giaconda",
+  "kana": "じゃこんだ",
+  "type": "wine",
+  "country": "au",
+  "area": "ビクトリア州ビーチワース地域（アッパー・エヴァートン）",
+  "abv": {
+    "value": "13.5%",
+    "product": "Estate Vineyard Chardonnay（2024年産）"
+  },
+  "summary": "公式サイトによると、ビクトリア州ビーチワース地域の北東ビクトリア・アルプスのふもとに畑を持つワイナリーで、シャルドネ、ピノ・ノワール、ルーサンヌなどを造る。",
+  "history": "公式サイトによると、ブドウの植え付けは1982年に始まり、最初のワインは1986年のシャルドネと1985年のカベルネのブレンドで、1987年に出した。リック・キンツブルナー（Rick Kinzbrunner）の息子ネイサンは、2007年のヴィンテージから常勤で働いているとしている。",
+  "production": "公式サイトによると、エステート畑は4ヘクタールで標高は400メートル超。自生酵母で発酵し、フランス産オークの樽で熟成させ、瓶詰め前に濾過はしないと説明している。",
+  "publicNote": "公式サイトには「FINE WINES SINCE 1985」の表記と、1982年にブドウの植え付けを始めたとの記述があり、創業年は明記されていないため載せていない。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "現在はシャルドネ、ピノ・ノワール、ルーサンヌ（最初のヴィンテージは2022年）。ネッビオーロはレッドヒルの別の植栽"
+    },
+    {
+      "key": "yeast",
+      "value": "発酵は自生酵母、マロラクティック発酵も自然の細菌"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークの樽（シャルドネは新樽が約30%）",
+      "product": "Estate Vineyard Chardonnay"
+    },
+    {
+      "key": "filtration",
+      "value": "瓶詰め前に濾過しない"
+    }
+  ],
+  "products": [
+    {
+      "name": "Estate Vineyard Chardonnay",
+      "abv": "13.5%（2024年産。ほかのヴィンテージは13.0〜13.8%）"
+    },
+    {
+      "name": "Estate Vineyard Roussanne",
+      "abv": "14.0%",
+      "note": "2022年産が、このキュヴェの最初のリリースとされている"
+    },
+    {
+      "name": "Estate Vineyard Pinot Noir",
+      "abv": "13.5〜13.8%（ヴィンテージにより異なる）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Giaconda（トップページ）",
+      "publisher": "Giaconda 公式サイト",
+      "url": "http://www.giaconda.com.au/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Giaconda 公式サイト",
+      "url": "http://www.giaconda.com.au/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "publicNote",
+        "spec.grapes",
+        "spec.yeast",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Giaconda 公式サイト",
+      "url": "http://www.giaconda.com.au/our-wines",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認（OVER 18 / UNDER 18）が出たが回答せず、取得できた本文のみ使用。ヘッダーの『FINE WINES SINCE 1985』と植え付け開始1982年があり創業年は null。『リックが土地を買い築いた』の部分は About の記述に基づくが、会社の所有主体は出典に明記が無いため maker は null（フッターは Giaconda Marketing Pty Ltd の著作権表示のみ）。Shiraz は About では『現在は造っていない』、Our Wines では商品として載っていて食い違うので商品に載せず。",
+  "updated": "2026-12-25"
+}

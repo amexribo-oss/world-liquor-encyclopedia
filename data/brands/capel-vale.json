@@ -1,0 +1,95 @@
+{
+  "id": "capel-vale",
+  "name": "キャペル・ヴェール",
+  "nameEn": "Capel Vale",
+  "kana": "きゃぺる う゛ぇーる",
+  "type": "wine",
+  "country": "au",
+  "area": "西オーストラリア州キャペル（ジオグラフ地域）",
+  "founded": {
+    "year": 1974,
+    "what": "最初のブドウの木を植えた（公式サイトの表記は planted its first vines in 1974）"
+  },
+  "summary": "公式サイトによると、西オーストラリア州ジオグラフ地域のキャペルにあるワイナリーで、マーガレット・リバーとマウント・バーカーにも畑を持ち、家族経営だと説明している。",
+  "history": "公式サイトによると、ピーター・プラッテン博士（Dr Peter Pratten）が1974年にキャペルでブドウを植え、品種と産地の組み合わせを探した。ワイナリーは1979年にキャペルのスターリング・エステートに根づき、最初のヴィンテージは1980年だとしている。",
+  "production": "公式サイトによると、醸造はすべてキャペルのスターリング・エステートにあるジオグラフのワイナリーで行う。畑はジオグラフ、マーガレット・リバーのウィリャブルップ、グレート・サザンのマウント・バーカーにあり、従来の手法と新しい手法を組み合わせてブドウを育てている。",
+  "taste": "公式サイトは、冷涼な産地を映した、バランスと複雑さ、洗練された果実味のあるワインを目指していると説明している。",
+  "publicNote": "公式サイトのフッターには AUSVINEX PTY LTD という会社名が載っているが、ブランドとの関係は説明されていないため、製造元としては載せていない。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "リースリング（商品名から。公式サイトの商品一覧の表記は Whispering Hill Mount Barker Riesling）",
+      "product": "Whispering Hill Mount Barker Riesling"
+    },
+    {
+      "key": "grapes",
+      "value": "シラーズ（商品名から。公式サイトの商品一覧の表記は Whispering Hill Mount Barker Shiraz）",
+      "product": "Whispering Hill Mount Barker Shiraz"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン（商品名から）",
+      "product": "Scholar Margaret River Cabernet Sauvignon"
+    }
+  ],
+  "products": [
+    {
+      "name": "Whispering Hill Mount Barker Riesling",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Whispering Hill Mount Barker Shiraz",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Scholar Margaret River Cabernet Sauvignon",
+      "note": "公式サイトの商品一覧に掲載"
+    },
+    {
+      "name": "Black Label Margaret River Chardonnay",
+      "note": "公式サイトの商品一覧に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Capel Vale（トップページ）",
+      "publisher": "Capel Vale 公式サイト",
+      "url": "https://www.capelvale.com.au/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "taste",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Capel Vale 公式サイト",
+      "url": "https://www.capelvale.com.au/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "All Products",
+      "publisher": "Capel Vale 公式サイト",
+      "url": "https://www.capelvale.com.au/category/all-products",
+      "accessed": "2026-12-25",
+      "supports": [
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "ABVは出典に無し。品種は商品名からのみ。フッターに AUSVINEX PTY LTD が運営会社として載るが、ブランドとの関係の説明が無いため maker は null、owners も書かず。トップページの『EST. 1974』は『最初のブドウ植え付け1974年』と同じ年として扱ったが、Instagram等の埋め込みは出典にせず。",
+  "updated": "2026-12-25"
+}

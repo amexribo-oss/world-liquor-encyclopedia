@@ -1,0 +1,77 @@
+{
+  "id": "sea-cider-farm-ciderhouse",
+  "name": "シー・サイダー・ファーム＆サイダーハウス",
+  "nameEn": "Sea Cider Farm & Ciderhouse",
+  "kana": "しー さいだー ふぁーむ あんど さいだーはうす",
+  "type": "cider",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州サーニッチトン（バンクーバー島サーニッチ半島）",
+  "founded": {
+    "year": 2007,
+    "what": "ファームゲートを開いて営業を始めた（公式サイトの表記は opened its farm gate for business in 2007）"
+  },
+  "summary": "公式サイトによると、バンクーバー島のサーニッチ半島、サーニッチトンにある農園つきのサイダー醸造所で、有機栽培のリンゴから伝統的な発酵のサイダーを造る。",
+  "history": "公式サイトによると、2007年にファームゲートを開いて営業を始めた。オーナーのクリスティン・ニーダム（Kristen Needham）は2007年にこの土地を買い、有機の農園と果樹園で、伝統的に発酵させる職人的なサイダーを造る構想を持っていた。",
+  "production": "公式サイトによると、農場は10エーカーで、リンゴの木が1,300本超あり、50種超の伝統品種（ヘイルーム）のリンゴを植えている。リンゴは有機栽培で、サイダーは伝統的な方法で発酵させると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "有機栽培のリンゴ（農場で50種超のヘイルーム品種を栽培）"
+    },
+    {
+      "key": "fermentation",
+      "value": "伝統的な発酵（traditionally fermented）。酵母や期間などの詳細は書かれていない"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ruby Rose Sparkling Cider",
+      "note": "公式サイトのトップページに掲載されているスパークリングサイダー"
+    },
+    {
+      "name": "Bittersweet Sparkling Cider",
+      "note": "公式サイトのトップページに掲載されているスパークリングサイダー"
+    },
+    {
+      "name": "Kings & Spies Sparkling Cider",
+      "note": "公式サイトのトップページに掲載されているスパークリングサイダー"
+    },
+    {
+      "name": "Rumrunner Sparkling Cider",
+      "note": "公式サイトのトップページに掲載されているスパークリングサイダー"
+    },
+    {
+      "name": "Fortified Pomona Still Cider",
+      "note": "公式サイトが Fortified Cider の項目に載せているスティルのサイダー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sea Cider Farm & Ciderhouse（トップページ）",
+      "publisher": "Sea Cider Farm & Ciderhouse 公式サイト",
+      "url": "https://www.seacider.ca/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Sea Cider Farm & Ciderhouse 公式サイト",
+      "url": "https://www.seacider.ca/pages/about",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "同じサイトの商品ページ（collections）は2回とも429（Retry-After 60秒）で読めず、再試行せず。ABV・品種別の詳細は取れず。年産ケース数はページ間（検索結果の要約では16,000超、About では17,000超）で食い違いがあるため載せず。検索結果にあった別サイトの掲載年（2004年）は出典にせず。会社名は出典に無く maker は null。",
+  "updated": "2026-12-25"
+}

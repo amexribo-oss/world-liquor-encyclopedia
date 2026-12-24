@@ -1,0 +1,122 @@
+{
+  "id": "waterloo-brewing",
+  "name": "ウォータールー・ブルーイング",
+  "nameEn": "Waterloo Brewing",
+  "kana": "うぉーたーるー ぶるーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "オンタリオ州",
+  "founded": {
+    "year": 1984,
+    "what": "公式サイトのヘッダーと本文の見出しにある「Since 1984」の年"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "Dark"
+  },
+  "summary": "公式サイトによると、オンタリオ州で醸造するビールの銘柄で、ダーク、アンバー、数種のラドラーを出している。",
+  "history": "公式サイトのトップページには「Since 1984」の表記がある。ほかに沿革の記述は無い。",
+  "production": "公式サイトによると、ビールは「Brewed in Ontario」で、地元に根ざし、持続可能で、急がないやり方を掲げている。アンバーはノーザン・ホワイトオークでゆっくり熟成させ、ローストしたライ麦麦芽とディスティラーズ・モルトを使うと説明している。",
+  "taste": "公式サイトは、ダークを、ローストした麦芽の風味となめらかなココアのニュアンスのある、軽やかな味わいのダークラガーと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ダークラガー",
+      "product": "Dark"
+    },
+    {
+      "key": "ibu",
+      "value": "14",
+      "product": "Dark"
+    },
+    {
+      "key": "ibu",
+      "value": "22",
+      "product": "Amber"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、酵母",
+      "product": "Dark"
+    },
+    {
+      "key": "hops",
+      "value": "クラスターとハラタウアー（公式の表記は cluster and Hallertau hop）",
+      "product": "Amber"
+    },
+    {
+      "key": "malt",
+      "value": "ローストしたライ麦麦芽、特別なディスティラーズ・モルト",
+      "product": "Amber"
+    },
+    {
+      "key": "cask",
+      "value": "ノーザン・ホワイトオークでゆっくり熟成",
+      "product": "Amber"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dark",
+      "abv": "5%",
+      "note": "ダークラガー、IBU 14"
+    },
+    {
+      "name": "Amber",
+      "abv": "6.8%",
+      "note": "IBU 22。ホワイトオークで熟成"
+    },
+    {
+      "name": "Grapefruit Radler",
+      "abv": "2.5%"
+    },
+    {
+      "name": "Pineapple Radler",
+      "abv": "2.5%"
+    },
+    {
+      "name": "Mango Passionfruit Radler",
+      "abv": "2.5%"
+    },
+    {
+      "name": "Tart Cherry Radler",
+      "abv": "2.5%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Waterloo Brewing（トップページ）",
+      "publisher": "Waterloo Brewing 公式サイト",
+      "url": "http://www.waterloobrewing.com/",
+      "accessed": "2026-12-25",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "products",
+        "area"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Waterloo Brewing 公式サイト",
+      "url": "http://www.waterloobrewing.com/beer",
+      "accessed": "2026-12-25",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.ingredients",
+        "spec.hops",
+        "spec.malt",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページのフッターは © Carlsberg Canada だが著作権表示のみで所有の根拠にならないため maker・owners は書かず。ページにテンプレートの仮文（『Placeholder Header』などの画像名・フォームの設定メモ）が残っていたが、本文の事実は使用。創業地・所在地の記述は本文に無く（配達エリアとしてキッチナー・ウォータールー周辺の記載のみ）、area はオンタリオ州まで。アンバーの style は出典に無し。",
+  "updated": "2026-12-25"
+}
