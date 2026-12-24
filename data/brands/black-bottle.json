@@ -1,0 +1,74 @@
+{
+  "id": "black-bottle",
+  "name": "ブラックボトル",
+  "nameEn": "Black Bottle",
+  "kana": "ぶらっくぼとる",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド",
+  "founded": {
+    "year": 1879,
+    "what": "公式のブランド物語の始まりの年（グラハム3兄弟がトーフィンズを離れた年）"
+  },
+  "summary": "ブレンデッド・スコッチ・ウイスキーのブランド。公式サイトはコア・レンジとして、オリジナルと10年を挙げている。",
+  "history": "公式サイトの物語によると、1879年にチャールズ、デイヴィッド、ゴードンのグラハム3兄弟がトーフィンズの町を離れ、アバディーンで紅茶のブレンダーとして名を成した。その後、風味や手法の実験に移り、やがてウイスキーを生み出したという。",
+  "taste": "公式サイトは、オリジナルの香味にウッドスモーク・海塩・蜂蜜、10年に桜の薪の燻香・キャラメル・燃えさしを挙げている。",
+  "publicNote": "創業年は公式サイトの物語が語る起点の年で、ウイスキーの発売年とは限りません。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ブレンデッド・スコッチ・ウイスキー"
+    }
+  ],
+  "products": [
+    {
+      "name": "Black Bottle Original",
+      "note": "公式の香味: ウッドスモーク、海塩、蜂蜜"
+    },
+    {
+      "name": "Black Bottle 10 Year Old",
+      "age": "10年",
+      "note": "公式の香味: 桜の薪の燻香、キャラメル、燃えさし"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Black Bottle（トップページ）",
+      "publisher": "Black Bottle 公式サイト",
+      "url": "https://www.blackbottle.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "taste",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Range",
+      "publisher": "Black Bottle 公式サイト",
+      "url": "https://www.blackbottle.com/pages/our-range",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "taste",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Black Bottle 公式サイト",
+      "url": "https://www.blackbottle.com/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "年齢確認の表示があったが回答せず、本文は取得できた。所有者・ABV・原酒の構成は本文に無く書かず。アルケミー・シリーズ（限定）は載せていない。founded は製造開始年ではなくブランド物語の起点の年。",
+  "updated": "2026-12-24"
+}

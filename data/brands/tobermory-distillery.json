@@ -1,0 +1,87 @@
+{
+  "id": "tobermory-distillery",
+  "name": "トバモリー蒸溜所",
+  "nameEn": "Tobermory Distillery",
+  "kana": "とばもりー じょうりゅうじょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド、マル島トバモリー",
+  "maker": "Tobermory Distillery",
+  "founded": {
+    "year": 1798,
+    "what": "蒸溜所の設立（公式は「1798年の設立」と述べる）"
+  },
+  "abv": {
+    "value": "46.3%",
+    "product": "Ledaig 18 Year Old"
+  },
+  "summary": "スコットランドのマル島トバモリーにある蒸溜所。ピートを使わないトバモリーと、ピートを効かせたレダイグの2種類のシングルモルトを造り、ヘブリディーン・ジンも出している。",
+  "history": "公式サイトによると、蒸溜所の設立は1798年で、二百年以上にわたってウイスキーを造ってきたという。2017年から2019年にかけて改修を行い、持続可能性と効率に配慮して近代化した。",
+  "production": "公式サイトによると、水はゲアー・アヴァン（Gearr Abhainn）の小川から引き、小ロットで手作りする。ピートを使わないトバモリーと、ピートを効かせたレダイグの2タイプを造り、熟成にはオーク樽を使う。ヘブリディーン・ジンには、ウイスキーの蒸溜器で造った蒸溜液が少量入る。",
+  "taste": "公式サイトは、トバモリーを柑橘やオーク、ほのかな甘みのある明るい果実の香味、レダイグを土っぽさを伴う豊かなスモーキーさと説明している。",
+  "specs": [
+    {
+      "key": "peat",
+      "value": "トバモリーはピートなし、レダイグはピートを効かせたタイプ"
+    },
+    {
+      "key": "water",
+      "value": "ゲアー・アヴァン（Gearr Abhainn）の小川の水"
+    },
+    {
+      "key": "style",
+      "value": "小ロット（スモールバッチ）、手作り"
+    }
+  ],
+  "products": [
+    {
+      "name": "Tobermory 21 Year Old",
+      "abv": "46.3%",
+      "age": "21年",
+      "cask": "オロロソ・シェリー樽フィニッシュ",
+      "note": "公式ショップのトップページの商品一覧に載っていたもの"
+    },
+    {
+      "name": "Hebridean Gin",
+      "abv": "43.3%",
+      "note": "ウイスキーの蒸溜器の蒸溜液を少量加えたジン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tobermory Distillery（トップページ）",
+      "publisher": "Tobermory Distillery 公式サイト",
+      "url": "http://tobermorydistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "founded",
+        "spec.peat",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Tobermory Distillery 公式サイト",
+      "url": "https://tobermorydistillery.com/pages/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "production",
+        "taste",
+        "spec.peat",
+        "spec.water",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページに生年月日の年齢確認があったが回答せず、本文は取得できた。所有会社は本文に無く書かず（連絡先メールのドメインからの推測もしない）。コア・レンジのページ(collections/core-range-whisky)は429で読めなかったため、商品はトップページの一覧にあったもののうち、限定・単一樽・ヴィンテージ表記のないものだけを載せた（コア・レンジかどうかは未確認）。",
+  "updated": "2026-12-24"
+}

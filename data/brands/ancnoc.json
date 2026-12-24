@@ -1,0 +1,94 @@
+{
+  "id": "ancnoc",
+  "name": "アンノック（ノックデュー蒸溜所）",
+  "nameEn": "anCnoc (Knockdhu Distillery)",
+  "kana": "あんのっく のっくでゅー じょうりゅうじょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド、ハイランドのノック村",
+  "maker": "Knockdhu Distillery",
+  "founded": {
+    "year": 1894,
+    "what": "ノックデュー蒸溜所の開設（ジョン・モリソンが建てたと公式が説明）"
+  },
+  "summary": "スコットランドのハイランドにあるノックデュー蒸溜所のシングルモルト。公式サイトは、小さなチームが手作業で造るウイスキーと紹介し、10・12・16年などを並べている。",
+  "history": "公式サイトによると、ジョン・モリソンが土地を得てノックデュー蒸溜所を建て、1894年に開いた。ゲール語で「黒い丘」を意味するノックデューが蒸溜所の名の由来で、ウイスキーは蒸溜所名ではなく「丘」を意味するアンノックと名づけたという。ブランドの所有者として、公式サイトはインバーハウス・ディスティラーズ社（International Beverage名義）を挙げている。",
+  "production": "公式サイトによると、銅製のポットスチル、木製の発酵槽、ダンネージ式の貯蔵庫を使い、「マッシュ（糖化）から樽まで」すべて手作業で行う。チームは8人で、敷地を4つの湧き水が流れていると説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製のポットスチル"
+    },
+    {
+      "key": "fermentation",
+      "value": "木製の発酵槽"
+    },
+    {
+      "key": "owner",
+      "value": "インバーハウス・ディスティラーズ社（International Beverage名義）"
+    }
+  ],
+  "products": [
+    {
+      "name": "anCnoc 10 Year Old",
+      "age": "10年",
+      "note": "公式サイトの商品として載っている"
+    },
+    {
+      "name": "anCnoc 12 Year Old",
+      "age": "12年"
+    },
+    {
+      "name": "anCnoc 16 Year Old",
+      "age": "16年"
+    },
+    {
+      "name": "anCnoc Peated Sherry Cask Finish",
+      "cask": "シェリー樽フィニッシュ",
+      "note": "年数表記なし"
+    }
+  ],
+  "sources": [
+    {
+      "title": "anCnoc（トップページ）",
+      "publisher": "anCnoc 公式サイト",
+      "url": "http://www.ancnoc.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "maker",
+        "products",
+        "spec.owner",
+        "spec.peat"
+      ]
+    },
+    {
+      "title": "Our Distillery",
+      "publisher": "anCnoc 公式サイト",
+      "url": "http://www.ancnoc.com/our-distillery",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "area",
+        "founded",
+        "spec.still",
+        "spec.fermentation",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "anCnoc 公式サイト",
+      "url": "http://www.ancnoc.com/our-distillery/history",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の表示があったが回答せず、本文は取得できた。ABV・樽の種類（フィニッシュ以外）は出典に無く書かず。歴史ページには開設年が無く、トップページと蒸溜所ページの1894年を採用。「ウイスキーの名の由来」は history ページの記述。",
+  "updated": "2026-12-24"
+}

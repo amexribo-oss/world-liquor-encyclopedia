@@ -1,0 +1,76 @@
+{
+  "id": "compass-box",
+  "name": "コンパス・ボックス",
+  "nameEn": "Compass Box",
+  "kana": "こんぱす ぼっくす",
+  "type": "whisky",
+  "country": "gb",
+  "area": "ロンドン（設立地）。ウイスキーはスコットランドの原酒を使う",
+  "maker": "Compass Box",
+  "founded": {
+    "year": 2000,
+    "what": "ロンドンでの設立"
+  },
+  "summary": "2000年にロンドンで設立されたスコッチ・ウイスキーのメーカー。公式サイトはシグネチャーのブレンドとしてオーチャード・ハウスを挙げている。",
+  "history": "公式サイトによると、2000年にロンドンで設立された。同じ2000年に、ブレンデッド・グレーンの限定品シリーズ「ヘドニズム」も始まったとしている。",
+  "production": "公式サイトによると、スコットランド各地の40を超える蒸溜所から熟成原酒を探し、それらを組み合わせて、ひとつの蒸溜所では造れないブレンドに仕上げる。すべての商品のレシピを公開し、人工的な着色も冷却ろ過もしない。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "人工的な着色をしない、冷却ろ過をしない（公式の説明）"
+    },
+    {
+      "key": "style",
+      "value": "スコットランド各地の40を超える蒸溜所の熟成原酒をブレンド"
+    }
+  ],
+  "products": [
+    {
+      "name": "Orchard House",
+      "note": "公式サイトがシグネチャーのブレンドとするもの"
+    },
+    {
+      "name": "Nectarosity",
+      "note": "公式サイトはオークの影響を探るブレンドと紹介"
+    },
+    {
+      "name": "The Peat Monster",
+      "note": "公式サイトはピートの影響を探るブレンドと紹介"
+    },
+    {
+      "name": "Crimson Casks",
+      "note": "公式サイトはシェリーの影響を探るブレンドと紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compass Box（トップページ）",
+      "publisher": "Compass Box 公式サイト",
+      "url": "http://compassboxwhisky.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "founded",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Compass Box 公式サイト",
+      "url": "https://www.compassboxwhisky.com/pages/about-us",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.filtration",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページは地域選択のみで年齢確認なし。ABV・年数は出典に無く書かず。ヘドニズム等の限定品は商品に載せていない。創業者名・所有者は本文に無く書かず。about-us の「over 200 whiskies」は商品の数にあたるため書かず。",
+  "updated": "2026-12-24"
+}
