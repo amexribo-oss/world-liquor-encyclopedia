@@ -1,0 +1,139 @@
+{
+  "id": "kanhokuto",
+  "name": "寒北斗（寒北斗酒造）",
+  "nameEn": "Kanhokuto",
+  "kana": "かんほくと",
+  "type": "sake",
+  "country": "jp",
+  "area": "福岡県嘉麻市",
+  "maker": "寒北斗酒造株式会社",
+  "founded": {
+    "year": 1729,
+    "what": "寒北斗酒造の創業（享保14年）"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "特別純米"
+  },
+  "summary": "福岡県嘉麻市の寒北斗酒造が醸す日本酒。公式サイトはトップページで寒北斗を食中酒と位置づけ、純米大吟醸から本醸造までの商品を並べている。",
+  "history": "公式サイトの会社案内によると、創業は享保14年（1729年）、会社設立は大正3年（1914年）。トップページは、300年前から受け継いできた伝統と技術と風習について、歴史と革新の両立の文脈で触れている。",
+  "production": "公式サイトの商品ページによると、特別純米は搾りが終わって2〜3週間で火入れし、約半年貯蔵して調合、瓶詰めして出荷する。純米大吟醸45は低温熟成した吟醸造りで、純米吟醸は低温熟成した火入れの酒と説明している。",
+  "taste": "公式サイトは、特別純米を口当たり穏やかで優しい香りの飲み飽きしない旨口の酒、純米吟醸を果実感のある上品な香りと味わいのバランスがほどよい酒と紹介している。",
+  "specs": [
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "特別純米"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "45%",
+      "product": "純米大吟醸45"
+    },
+    {
+      "key": "classification",
+      "value": "特別純米、純米吟醸、純米大吟醸、吟醸、本醸造などを商品に掲載"
+    }
+  ],
+  "products": [
+    {
+      "name": "特別純米",
+      "abv": "15%",
+      "note": "精米歩合55%"
+    },
+    {
+      "name": "純米吟醸",
+      "abv": "15%",
+      "note": "精米歩合50%。火入れ"
+    },
+    {
+      "name": "純米大吟醸45",
+      "abv": "15%",
+      "note": "精米歩合45%"
+    },
+    {
+      "name": "純米大吟醸「吟遊」",
+      "note": "吟遊シリーズ（商品一覧に掲載）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "寒北斗酒造（トップページ）",
+      "publisher": "寒北斗酒造 公式サイト",
+      "url": "https://kanhokuto.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "area",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "会社案内（About）",
+      "publisher": "寒北斗酒造 公式サイト",
+      "url": "https://kanhokuto.com/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "寒北斗酒造 公式サイト",
+      "url": "http://kanhokuto.com/products/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "products",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "特別純米（商品詳細）",
+      "publisher": "寒北斗酒造 公式サイト",
+      "url": "https://kanhokuto.com/products/products-24/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "純米吟醸（商品詳細）",
+      "publisher": "寒北斗酒造 公式サイト",
+      "url": "https://kanhokuto.com/products/products-28/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "純米大吟醸45（商品詳細）",
+      "publisher": "寒北斗酒造 公式サイト",
+      "url": "https://kanhokuto.com/products/products-30/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "products",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "公式サイトに原料米・酵母・仕込み水の記載が無く書かず。特別純米の説明にある『毎年、仕込み本数NO.1』は順位の主張のため書かず。シビエン（春夏秋冬）の季節品、生酒、30 VISION、千支之祝酒は載せず。商品一覧と詳細ページは http（一覧）と https が混在。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "okinohikari-awamori",
+  "name": "沖之光（沖之光酒造）",
+  "nameEn": "Okinohikari",
+  "kana": "おきのひかり",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県宮古島市",
+  "maker": "沖之光酒造合資会社",
+  "founded": {
+    "year": 1948,
+    "what": "沖之光酒造の創業（昭和23年）"
+  },
+  "abv": {
+    "value": "30%",
+    "product": "30度沖之光"
+  },
+  "summary": "沖縄県宮古島市の沖之光酒造が造る泡盛。公式サイトでは、一般酒の30度・25度の沖之光と、古酒の43度・35度などを紹介している。",
+  "history": "公式サイトによると、沖之光酒造は1948年（昭和23年）に宮古島で創業し、以来この島で泡盛を造り続けている。",
+  "production": "公式サイトの商品ページによると、30度沖之光は出荷前に最低1年間熟成させている。原料や蒸留方法についての記載は、公式サイトの閲覧範囲には無かった。",
+  "taste": "公式サイトは、30度沖之光を泡盛らしい香りを残したすっきりした味わいで、熟成により飲み心地がやわらかいと紹介している。43度古酒沖之光は、お湯で割ると香ばしい香りが広がると説明している。",
+  "specs": [
+    {
+      "key": "age",
+      "value": "出荷前に最低1年間熟成",
+      "product": "30度沖之光"
+    },
+    {
+      "key": "age",
+      "value": "10年古酒",
+      "product": "35度10年古酒沖之光"
+    },
+    {
+      "key": "classification",
+      "value": "一般酒と古酒に分けて商品を掲載"
+    }
+  ],
+  "products": [
+    {
+      "name": "30度沖之光",
+      "abv": "30%",
+      "note": "一般酒"
+    },
+    {
+      "name": "25度沖之光",
+      "abv": "25%",
+      "note": "一般酒"
+    },
+    {
+      "name": "43度古酒沖之光",
+      "abv": "43%",
+      "note": "古酒"
+    },
+    {
+      "name": "35度古酒沖之光",
+      "abv": "35%",
+      "note": "古酒"
+    },
+    {
+      "name": "35度10年古酒沖之光",
+      "abv": "35%",
+      "age": "10年",
+      "note": "古酒"
+    },
+    {
+      "name": "25度古酒月桃の花",
+      "abv": "25%",
+      "note": "古酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "沖之光酒造（トップページ）",
+      "publisher": "沖之光酒造 公式サイト",
+      "url": "http://www.okinohikari.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "area",
+        "products",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "沖之光酒造 公式サイト",
+      "url": "http://www.okinohikari.com/会社概要/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "founded",
+        "maker",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "30度沖之光（商品ページ）",
+      "publisher": "沖之光酒造 公式サイト",
+      "url": "http://www.okinohikari.com/商品案内-一般酒/30度沖之光/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "43度古酒沖之光（商品ページ）",
+      "publisher": "沖之光酒造 公式サイト",
+      "url": "http://www.okinohikari.com/商品案内-古酒/43度古酒沖之光/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイトは Jimdo 製。原料・蒸留・麹の記載は無く書かず。30度2001年・30度10年古酒2001年は年産品のため載せず。ふるさと納税セットは載せず。データは薄めで、商品ページの度数は商品名の表記による。",
+  "updated": "2026-12-24"
+}

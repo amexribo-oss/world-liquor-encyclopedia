@@ -1,0 +1,140 @@
+{
+  "id": "ohtemon-kenjo-ginteki",
+  "name": "献上銀滴（酒蔵王手門）",
+  "nameEn": "Kenjo Ginteki (Sakagura Ohtemon)",
+  "kana": "けんじょうぎんてき さかぐらおうてもん",
+  "type": "shochu",
+  "country": "jp",
+  "area": "宮崎県日南市",
+  "maker": "株式会社酒蔵王手門",
+  "founded": {
+    "year": 1895,
+    "what": "王手門の創業（明治28年10月、門下一平が個人商店として創業）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "献上銀滴 25度"
+  },
+  "summary": "宮崎県日南市の焼酎蔵元、酒蔵王手門の芋焼酎。公式サイトによると、代表銘柄は銀滴で、献上銀滴のほか不阿羅王、銭にあらず、あくのくろぶかなどを造っている。",
+  "history": "公式サイトの会社概要によると、明治28年（1895年）10月に門下一平が日南市で個人商店として創業した。昭和10年に代表銘柄「銀滴」を天皇陛下に献上し、平成17年に日南市飫肥から北郷町へ蔵を移転、平成27年に現在の社名「株式会社酒蔵王手門」になった。",
+  "production": "公式サイトによると、芋は黄金千貫や紅寿などを生産農家と育て、麹は米または麦を蒸して種麹を付けて造る。2005年に北郷町へ移転して以降は小松山系の伏流水を使い、二次醪を約10日間発酵・熟成させてから蒸留し、原酒は濾過してタンク、甕、樽で貯蔵する。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "甘藷（黄金千貫・国産）",
+      "product": "献上銀滴 25度"
+    },
+    {
+      "key": "koji",
+      "value": "米麹（タイ米）",
+      "product": "献上銀滴 25度"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧／常圧",
+      "product": "献上銀滴 25度"
+    },
+    {
+      "key": "ingredients",
+      "value": "甘藷（紅寿・国産）",
+      "product": "超不阿羅王"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦（国産・豪州産）、麦麹（国産麦・豪州産麦）",
+      "product": "あくのくろぶか"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧",
+      "product": "あくのくろぶか"
+    },
+    {
+      "key": "water",
+      "value": "小松山系の伏流水（2005年に北郷町へ移転後）"
+    }
+  ],
+  "products": [
+    {
+      "name": "献上銀滴 25度",
+      "abv": "25%",
+      "note": "芋焼酎。甘藷は黄金千貫（国産）、米麹（タイ米）"
+    },
+    {
+      "name": "不阿羅王",
+      "abv": "25%",
+      "note": "芋焼酎。甘藷は黄金千貫（国産）"
+    },
+    {
+      "name": "超不阿羅王",
+      "abv": "25%",
+      "note": "芋焼酎。甘藷は紅寿（国産）"
+    },
+    {
+      "name": "銭にあらず 25度",
+      "abv": "25%",
+      "note": "芋焼酎。甘藷は黄金千貫・紅寿（国産）"
+    },
+    {
+      "name": "碧之凰",
+      "abv": "25%",
+      "note": "芋焼酎。甘藷は黄金千貫（国産）"
+    },
+    {
+      "name": "あくのくろぶか",
+      "abv": "28%",
+      "note": "麦焼酎。麦は国産・豪州産、常圧蒸留"
+    }
+  ],
+  "sources": [
+    {
+      "title": "酒蔵王手門（トップページ）",
+      "publisher": "酒蔵王手門 公式サイト",
+      "url": "https://ohtemon1895.jp/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "酒蔵王手門 公式サイト",
+      "url": "https://ohtemon1895.jp/company/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "焼酎について",
+      "publisher": "酒蔵王手門 公式サイト",
+      "url": "https://ohtemon1895.jp/about/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品情報",
+      "publisher": "酒蔵王手門 公式サイト",
+      "url": "https://ohtemon1895.jp/product/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "商品情報の限定商品（蔵内極秘稟議書・KAZA G-25ほか）、原酒の限定品、受賞歴の記載は載せず。商品説明の味わいは英訳要約しか確認できず taste は null。トップページに『130年以上』『焼酎の王様に由来』等の表現があるが載せず。公式サイトのトップに意味のない文字列が1つ出たが指示ではなく、その他の異常は無し。",
+  "updated": "2026-12-24"
+}
