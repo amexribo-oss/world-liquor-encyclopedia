@@ -1,0 +1,80 @@
+{
+  "id": "lind-and-lime",
+  "name": "リンド・アンド・ライム",
+  "nameEn": "Lind & Lime",
+  "kana": "りんど あんど らいむ",
+  "type": "gin",
+  "country": "gb",
+  "area": "スコットランド、エディンバラのリース",
+  "summary": "エディンバラのリースで造り、瓶詰めするロンドン・ドライ・ジン。公式サイトによると、オーガニック原料を使い、蒸溜には100%グリーン電力を使っている。",
+  "production": "公式サイトによると、1000リットルの銅製ポットスチルに、オーガニックのグレーン・ニュートラル・スピリット、水、6種のボタニカルを入れて16時間漬け込み、翌朝に生のライムピールを入れた蒸気バスケットを取り付けて9時間加熱して蒸溜する。樽熟成はせず、少なくとも2週間置いてから自社で瓶詰めすると説明している。",
+  "taste": "公式サイトは、ジュニパーを軸に、新鮮なライムピールとほんのりピンクペッパーを感じる、バランスのよい辛口でさわやかなジンと紹介している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、コリアンダー、アンジェリカ、甘草、オリス根、ピンクペッパー（蒸溜の前日に投入）と、ライムピール（蒸気バスケット）の7種（いずれもオーガニック）"
+    },
+    {
+      "key": "still",
+      "value": "1000リットルの銅製ポットスチル"
+    },
+    {
+      "key": "ingredients",
+      "value": "オーガニックのグレーン・ニュートラル・スピリットと水"
+    },
+    {
+      "key": "distillation",
+      "value": "6種のボタニカルを16時間漬け込み、翌朝にライムピールの蒸気バスケットを加えて9時間加熱（100%グリーン電力）"
+    },
+    {
+      "key": "age",
+      "value": "樽熟成なし。少なくとも2週間置いてから瓶詰め"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lind & Lime Gin（The Classic）",
+      "note": "公式サイトは、リースで造り瓶詰めするクラシックなロンドン・ドライ・ジンと説明している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Lind & Lime 公式サイト",
+      "url": "https://www.lindandlime.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "The Process",
+      "publisher": "Lind & Lime 公式サイト",
+      "url": "https://www.lindandlime.com/theprocess",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.botanicals",
+        "spec.still",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Our Products",
+      "publisher": "Lind & Lime 公式サイト",
+      "url": "https://www.lindandlime.com/ourproducts",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "ABV は本文に無く（ショップのURLスラッグに44%とあるのみ）null。創業年・創業者・運営会社名は出典に無し（maker はブランド名で代用）。Magnum・Mini・G&T缶・Bergamot・限定カクテルは載せず。",
+  "updated": "2026-12-24"
+}

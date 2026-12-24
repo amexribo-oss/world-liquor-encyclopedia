@@ -1,0 +1,116 @@
+{
+  "id": "birra-venezia",
+  "name": "ビッラ・ヴェネツィア",
+  "nameEn": "Birra Venezia",
+  "kana": "びっら ゔぇねつぃあ",
+  "type": "beer",
+  "country": "it",
+  "area": "ヴェネト州ヴェネツィア",
+  "maker": "Birra Venezia S.r.l.",
+  "founded": {
+    "year": 1835,
+    "what": "公式サイトの沿革が、のちに Fabbrica Birra Venezia となる Ditta Biliotti が旧サンタ・キアーラの醸造所で生まれた年として記す"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "Birra Venezia Bionda"
+  },
+  "summary": "ヴェネツィアのビールブランド。公式サイトの沿革によると、1835年に始まる醸造所の歴史を持ち、2007年に Birra Venezia S.r.l. がブランドを再開した。",
+  "history": "公式サイトの沿革によると、1835年にのちの Fabbrica Birra Venezia となる Ditta Biliotti が生まれ、1929年にブランドはほかの約10のブランドとともにビッラ・ペダヴェーナに吸収されて生産が止まった。2007年に Birra Venezia S.r.l. が設立されてブランドを復活させ、2010年に Birra Venezia Bianca を、2015年に Birra San Marco が戻ったと記している。",
+  "production": "公式サイトによると、ビールは大麦麦芽100%（puro malto）とドロミテの湧き水で造り、熟成・仕上げは6〜8週間、Birra San Marco Strong は12週間までかける。Birra Venezia Bionda はろ過しないラガー（ヘル）で、ビール純粋令に従って造ると説明している。",
+  "taste": "公式サイトは Birra Venezia Bionda を、金色で泡がクリーミー、ホップの心地よい香りがあるさわやかでやさしい香りのビールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽100%（puro malto d'orzo）とドロミテの湧き水"
+    },
+    {
+      "key": "style",
+      "value": "ラガー（ヘル）、ろ過なし",
+      "product": "Birra Venezia Bionda"
+    },
+    {
+      "key": "yeast",
+      "value": "Saccharomyces Carlsbergensis",
+      "product": "Birra Venezia Bionda"
+    },
+    {
+      "key": "water",
+      "value": "ドロミテの湧き水"
+    }
+  ],
+  "products": [
+    {
+      "name": "Birra Venezia Bionda",
+      "abv": "4.7%",
+      "note": "公式サイトの商品ページではラガー（ヘル）のろ過なしビール"
+    },
+    {
+      "name": "Birra Venezia Rossa Doppio Malto",
+      "note": "沿革ページの商品一覧ではダブルモルトの赤"
+    },
+    {
+      "name": "Birra Venezia Bianca",
+      "note": "2010年に加わったと記す"
+    },
+    {
+      "name": "Birra San Marco Strong Ale",
+      "note": "沿革ページの一覧では高温発酵のストロングエール"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1929,
+      "what": "Birra Venezia は約10のブランドとともにビッラ・ペダヴェーナに吸収され、生産が止まった"
+    },
+    {
+      "year": 2007,
+      "what": "Birra Venezia S.r.l. が設立され、ブランドを復活させた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Storia di Birra Venezia",
+      "publisher": "Birra Venezia 公式サイト",
+      "url": "https://www.birravenezia.it/storia",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "products",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Birra Venezia",
+      "publisher": "Birra Venezia 公式サイト",
+      "url": "https://www.birravenezia.it/birra-venezia",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Birra Venezia Bionda",
+      "publisher": "Birra Venezia 公式サイト",
+      "url": "https://www.birravenezia.it/birra-venezia/38-birravenezia-bionda",
+      "accessed": "2026-12-24",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "醸造所の現在の所在地は出典に無く、sede legale（カンナレージョ）のみ確認。area はヴェネツィアとしたが醸造地を示すものではない。『ビール純粋令（1516）』は Bionda の商品ページの記述。Rossa・Bianca のABVは出典に無し。",
+  "updated": "2026-12-24"
+}

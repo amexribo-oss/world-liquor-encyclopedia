@@ -1,0 +1,95 @@
+{
+  "id": "butford-organics",
+  "name": "バットフォード・オーガニクス",
+  "nameEn": "Butford Organics",
+  "kana": "ばっとふぉーど おーがにくす",
+  "type": "cider",
+  "country": "gb",
+  "area": "イングランド、ヘレフォードシャー（ボデナム）",
+  "maker": "Butford Organics",
+  "summary": "ヘレフォードシャーのバットフォード農場で、有機認証を受けたシードルとペリー（洋梨の発泡酒）、シードルブランデーを造る生産者。",
+  "history": "公式サイトによると、ジャネットとマーティンの夫妻が1999年にヘレフォードシャーへ移ってリンゴの木を植え始め、2002年にソイル・アソシエーションの有機認証を受けた。2007年には20種を超える洋梨品種のペリー用果樹園を植え、2018年にシードルブランデーを始めたと記している。",
+  "production": "公式サイトによると、毎秋15トン以上の果実を使い、搾汁後のジュースは農場の野生酵母で数週間から数か月かけて発酵させる。熟成は晩冬から大型のスチール製タンクまたは瓶で行い、瓶詰めも自社で行うと説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "農場の野生酵母（添加酵母の記載なし）"
+    },
+    {
+      "key": "ingredients",
+      "value": "リンゴ（シードル・ジュース用）と洋梨（ペリー用）。シードルは亜硫酸塩無添加"
+    },
+    {
+      "key": "classification",
+      "value": "ソイル・アソシエーションの有機認証（2002年から）"
+    },
+    {
+      "key": "distillation",
+      "value": "シードルブランデー・ペリーブランデーは銅製の蒸留器で3回蒸留（ショップページの商品説明）"
+    },
+    {
+      "key": "cask",
+      "value": "熟成は大型のスチール製タンクまたは瓶"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cider Brandy",
+      "abv": "42%",
+      "note": "ショップページはリンゴのシードルブランデーで、銅で3回蒸留し、有機ではないと記す"
+    },
+    {
+      "name": "Perry Brandy",
+      "abv": "42%",
+      "note": "ショップページは洋梨のペリーブランデーで、銅で3回蒸留し、有機ではないと記す"
+    },
+    {
+      "name": "Dry Draught Cider",
+      "note": "ショップページはブラウン・スナウト、ダビネット、ヤーリントン・ミルのブレンドと記す"
+    },
+    {
+      "name": "Medium Draught Cider",
+      "note": "ショップページはブラウン・スナウト、ダビネット、ヤーリントン・ミルのブレンドと記す"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Butford Organics 公式サイト",
+      "url": "https://butfordorganics.co.uk/about/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "spec.yeast",
+        "spec.ingredients",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Cider making process",
+      "publisher": "Butford Organics 公式サイト",
+      "url": "https://butfordorganics.co.uk/about/cider-making-process",
+      "accessed": "2026-12-24",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Shop",
+      "publisher": "Butford Organics 公式サイト",
+      "url": "https://butfordorganics.co.uk/shop",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "ショップのシードル・ペリーの多くは収穫年つき（ヴィンテージ）のため載せず、収穫年表記だけが付くドラフト2種は ABV を省いて掲載。住所（ボデナム）はOur Storyのフッター。事業の創業年は出典に無し。",
+  "updated": "2026-12-24"
+}

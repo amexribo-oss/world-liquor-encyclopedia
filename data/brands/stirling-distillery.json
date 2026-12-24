@@ -1,0 +1,69 @@
+{
+  "id": "stirling-distillery",
+  "name": "スターリング蒸溜所",
+  "nameEn": "Stirling Distillery",
+  "kana": "すたーりんぐ じょうりゅうしょ",
+  "type": "gin",
+  "country": "gb",
+  "area": "スコットランド、スターリング（スターリング城の下、ローワー・キャッスルヒル）",
+  "maker": "Stirling Distillery",
+  "summary": "スコットランドのスターリング城の下、旧鍛冶場「オールド・スミディ」にある蒸溜所。公式サイトによると、ジンのほかラムやウイスキーも造り、2027年に自前のシングルモルトを出す予定と記している。",
+  "history": "公式サイトによると、ジューンとキャメロン・マッキャンが2015年10月28日に最初のスターリング・ジンを蒸溜し、需要の増加で大きな蒸溜器「Flora」が生産を担うようになった。2019年に改装したオールド・スミディが来訪者に開かれ、2023年にスターリング自前のウイスキー用のマッシュを仕込んだと記している。",
+  "production": "公式サイトによると、ジンとウイスキーは手作業で小ロットを造っている。ジンのボタニカルはジュニパー、オレンジ、レモン、アンジェリカ根、スターリング周辺で採ったイラクサ、バジルの6種で、蒸溜器は初回用の2.4リットルの銅製「Jinty」と、1回に170本分を造る「Flora」。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、オレンジ、レモン、アンジェリカ根、スターリング周辺で採ったイラクサ、バジルの6種",
+      "product": "Stirling Gin"
+    },
+    {
+      "key": "still",
+      "value": "銅製の「Jinty」（2.4リットル、最初のジン用）と、大型の「Flora」（1回に170本分）"
+    },
+    {
+      "key": "distillation",
+      "value": "手作業による小ロット"
+    }
+  ],
+  "products": [
+    {
+      "name": "Stirling Gin",
+      "note": "公式サイトが挙げるボタニカルは6種"
+    },
+    {
+      "name": "Battle Strength Gin"
+    },
+    {
+      "name": "Stirling Spiced Rum"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Stirling Distillery 公式サイト",
+      "url": "https://stirlingdistillery.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Stirling Distillery 公式サイト",
+      "url": "https://stirlingdistillery.com/pages/our-story",
+      "accessed": "2026-12-24",
+      "supports": [
+        "history",
+        "production",
+        "spec.botanicals",
+        "spec.still",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "『創業』は出典内で2015年（最初のジン）と2019年（Since 2019／来訪者に開館）が並ぶため founded は null。ABVはジン・ラムとも出典に無し。Winter Gin（冬季）、Sons of Scotland の単一樽ボトリング、受賞歴は載せず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "glaswegin",
+  "name": "グラスウェジン",
+  "nameEn": "Glaswegin",
+  "kana": "ぐらすうぇじん",
+  "type": "gin",
+  "country": "gb",
+  "area": "スコットランド、グラスゴー（トレーズトン地区）",
+  "summary": "スコットランド、グラスゴーのトレーズトン地区で蒸溜・瓶詰めされるクラフトジン。公式サイトによると、8種のボタニカルを使い、直火式の銅製ポットスチルで小ロット蒸溜している。",
+  "production": "公式サイトによると、蒸溜所は鉄道の高架橋の下にあり、ジンは小ロットで蒸溜される。蒸溜器は直火式の銅製ポットスチルで、アランビックはポルトガルの Al-Ambiq 製。ボタニカルはミルクシスル、イタリア産ジュニパー、コリアンダー、アンジェリカ、オレンジフラワー、カモミールの花、ピンクペッパー、ベイリーフの8種と記している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ミルクシスル、イタリア産ジュニパー、コリアンダー、アンジェリカ、オレンジフラワー、カモミールの花、ピンクペッパー、ベイリーフの8種"
+    },
+    {
+      "key": "still",
+      "value": "直火式の銅製ポットスチル（アランビックはポルトガルの Al-Ambiq 製）"
+    },
+    {
+      "key": "distillation",
+      "value": "小ロット蒸溜"
+    }
+  ],
+  "products": [
+    {
+      "name": "Glaswegin Original Gin"
+    },
+    {
+      "name": "Glaswegin Raspberry & Rhubarb Gin"
+    },
+    {
+      "name": "Glaswegin Weegie Strength Gin"
+    },
+    {
+      "name": "GOAT Vodka",
+      "note": "トップページが、グラスゴーで造るオーツ麦のウオッカとして載せている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Glaswegin 公式サイト",
+      "url": "https://glaswegin.com/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.botanicals",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "About Us（Our Gin）",
+      "publisher": "Glaswegin 公式サイト",
+      "url": "https://glaswegin.com/pages/our-gin",
+      "accessed": "2026-12-24",
+      "supports": [
+        "area",
+        "production",
+        "spec.botanicals",
+        "spec.still",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "運営会社名・創業年・創業者名・ABV・ベース原料は出典に無し（maker はブランド名で代用）。受賞歴、Tequila Cask 版、King's Inch ウイスキー（売り切れあり）は載せず。",
+  "updated": "2026-12-24"
+}

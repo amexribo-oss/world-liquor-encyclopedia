@@ -1,0 +1,85 @@
+{
+  "id": "empresa-de-cervejas-da-madeira",
+  "name": "エンプレーザ・デ・セルヴェージャス・ダ・マデイラ（コラル）",
+  "nameEn": "Empresa de Cervejas da Madeira (Coral)",
+  "nameLocal": "Empresa de Cervejas da Madeira",
+  "kana": "えんぷれーざ で せるゔぇーじゃす だ までいら こらる",
+  "type": "beer",
+  "country": "pt",
+  "area": "マデイラ自治州",
+  "maker": "Empresa de Cervejas da Madeira, Soc. Unipessoal, Lda.",
+  "summary": "ポルトガルのマデイラ自治州でビールとソフトドリンクを造る会社。公式サイトによると、ビールのブランド「Coral（コラル）」のほか、Brisa、Laranjada 1872、Atlântida などのブランドを持つ。",
+  "production": "公式サイトによると、発酵タンクの容量は約140万リットルで、ビールの発酵は8〜9日ほどかかり、その後さらに熟成の日数を置く。仕込み設備は1回1万5000リットルの仕込みを1日11回行い、麦芽260トンとトウモロコシ120トンを貯蔵でき、ガラス瓶2ライン、PET1ライン、樽2ラインの計5つの充填ラインがあると説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "発酵タンクの容量は約140万リットル。ビールの発酵は通常8〜9日で、その後さらに熟成の日数を置く"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（貯蔵260トン）とトウモロコシ（貯蔵120トン）を貯蔵していると記す"
+    },
+    {
+      "key": "owner",
+      "value": "公式サイトは、Grupo Pestana の一員と記す"
+    }
+  ],
+  "products": [
+    {
+      "name": "Coral Branca",
+      "note": "公式サイトの会社ページがビールのレシピとして挙げる"
+    },
+    {
+      "name": "Coral Especial",
+      "note": "ポートフォリオのビール一覧に載る"
+    },
+    {
+      "name": "Coral Tónica",
+      "note": "公式サイトの会社ページがレシピとして挙げる"
+    },
+    {
+      "name": "Coral Sem Álcool",
+      "note": "公式サイトの会社ページがレシピとして挙げる、アルコール無しのビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Empresa de Cervejas da Madeira 公式サイト",
+      "url": "https://www.ecm.pt/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Empresa（会社）",
+      "publisher": "Empresa de Cervejas da Madeira 公式サイト",
+      "url": "https://www.ecm.pt/empresa/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.fermentation",
+        "spec.ingredients",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Portfólio",
+      "publisher": "Empresa de Cervejas da Madeira 公式サイト",
+      "url": "https://www.ecm.pt/portfolio/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "創業年は『History』欄が空のため不明。ABV・スタイルはどのページにも無し。ポートフォリオに載る Cerveja Portuguesa、Puro Malte、Sidra 類は自社製造か取扱品か判断できず載せず。他社ブランド（Carlsberg など）は取扱品のため除外。『地域最大』等の自己評価は書かず。取得は公式サイト3ページ。",
+  "updated": "2026-12-24"
+}

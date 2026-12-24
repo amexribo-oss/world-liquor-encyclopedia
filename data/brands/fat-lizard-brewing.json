@@ -1,0 +1,99 @@
+{
+  "id": "fat-lizard-brewing",
+  "name": "ファット・リザード・ブルーイング",
+  "nameEn": "Fat Lizard Brewing Co.",
+  "kana": "ふぁっと りざーど ぶるーいんぐ",
+  "type": "beer",
+  "country": "fi",
+  "area": "エスポー（オタニエミ）",
+  "maker": "Fat Lizard Brewing Co.",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトが会社の操業開始とする年（ホームブルーイングは2013年から）"
+  },
+  "summary": "フィンランドのエスポー、オタニエミにあるクラフトブルワリー。公式サイトによると、2013年にガレージでの自家醸造から始まり、2015年に操業を始めた。",
+  "history": "公式サイトによると、ヘッス・ユリネン、トポ・コスキパー、カッレ・ヴァルコネンが2013年に20リットルの自作設備で醸造を始め、2015年に営業担当のエーロ・クッコとブランディング担当のトピ・カイレニウスが加わった。2017年にオタニエミへ移り、ANT-Systems社の設備を使って生産量が20倍になったと記している。",
+  "production": "公式サイトによると、2017年からオタニエミでANT-Systems社の醸造設備を使い、2022年の生産量は100万リットルを超えた。DALUM社の装置で醸造に使うCO2を回収して再利用し、配送車は再生可能なバイオディーゼルとバイオガスで走らせていると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "101 California"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Lake Bodom"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Murder Point"
+    },
+    {
+      "key": "style",
+      "value": "ウエストコーストDIPA",
+      "product": "Splitty Westy"
+    },
+    {
+      "key": "style",
+      "value": "エクストラ・ペールエール",
+      "product": "XPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "101 California",
+      "abv": "5.8%",
+      "note": "公式サイトの通年ビール一覧ではペールエール。会社の最初の商業ビールと記す"
+    },
+    {
+      "name": "XPA",
+      "abv": "5.2%",
+      "note": "通年ビール一覧ではエクストラ・ペールエール"
+    },
+    {
+      "name": "Murder Point",
+      "abv": "5.5%",
+      "note": "通年ビール一覧ではIPA"
+    },
+    {
+      "name": "Lake Bodom",
+      "abv": "5.0%",
+      "note": "通年ビール一覧ではラガー"
+    },
+    {
+      "name": "Splitty Westy",
+      "abv": "8.0%",
+      "note": "通年ビール一覧ではウエストコーストDIPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Panimo（醸造所）",
+      "publisher": "Fat Lizard 公式サイト",
+      "url": "https://fatlizard.beer/panimo/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Oluet（ビール）",
+      "publisher": "Fat Lizard 公式サイト",
+      "url": "https://fatlizard.beer/oluet/",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイトは英語・フィンランド語の混在。『2015年に操業』は panimo ページの記述（取得ツールの要約）。Hopply（ノンアル）、季節・特別ビールは載せず。",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "chateau-bordeneuve",
+  "name": "シャトー・ボルドヌーヴ",
+  "nameEn": "Château Bordeneuve",
+  "kana": "しゃとー ぼるどぬーゔ",
+  "type": "brandy",
+  "country": "fr",
+  "area": "ジェール県カステルノー・ドーザン（バ・アルマニャック）",
+  "summary": "ジェール県カステルノー・ドーザンにある、家族経営のアルマニャック生産者。公式サイトによると、自社の畑と蒸溜所、熟成庫を持ち、バロン・ド・シゴニャックなどのブランドを展開している。",
+  "history": "公式サイトによると、熟成庫は1840年に遡り、ヴィンテージのコレクションで最も古いオー・ド・ヴィーは1893年のもの。邸内で使う小型の銅製蒸溜器は1921年のものと写真の説明に記している。創業年は記載がない。",
+  "production": "公式サイトによると、自社の蒸溜所と銅製の蒸溜器を持ち、収穫のたびにヴィンテージを蒸溜する。熟成はフランス産オークの新樽で行い、樽は評判のフランスの樽屋から、木材の質とトースト（焼き）の精度を見て選ぶと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "バ・アルマニャック（主にAOCの規則に従ってオー・ド・ヴィーを造ると記す）"
+    },
+    {
+      "key": "grapes",
+      "value": "畑の品種はバコとユニ・ブラン",
+      "product": "Baron de Sigognac"
+    },
+    {
+      "key": "still",
+      "value": "銅製の蒸溜器（ヴィンテージのページでは、小型のコラム式と銅製アランビックと記す）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークの新樽"
+    },
+    {
+      "key": "age",
+      "value": "ブレンドは3年から20年のオー・ド・ヴィーを熟成庫長が組み合わせる",
+      "product": "Baron de Sigognac"
+    }
+  ],
+  "products": [
+    {
+      "name": "Baron de Sigognac",
+      "note": "公式サイトによると、熟成庫長が3年から20年のオー・ド・ヴィーをブレンドして造る"
+    },
+    {
+      "name": "Baron de Sigognac 25 Year Old",
+      "age": "25年",
+      "note": "ギフト用のカラフェ・ケース入りの商品として載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "Château Bordeneuve 公式サイト",
+      "url": "https://www.chateau-bordeneuve.com/en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Terroir, Vineyards, Distillery（Our Values）",
+      "publisher": "Château Bordeneuve 公式サイト",
+      "url": "https://www.chateau-bordeneuve.com/en/terroir-vignes-distillerie-armagnac",
+      "accessed": "2026-12-24",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.still",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Baron de Sigognac",
+      "publisher": "Château Bordeneuve 公式サイト",
+      "url": "https://www.chateau-bordeneuve.com/en/armagnac-sigognac",
+      "accessed": "2026-12-24",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.still",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ABV・創業年は出典に無し。ヴィンテージ瓶（1893〜2010）、Millénium 1900 などのヴィンテージ限定品、70 Ans d'Age Heritage、Collection Privée 等は載せず。価格は書かず。",
+  "updated": "2026-12-24"
+}
