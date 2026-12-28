@@ -1,0 +1,39 @@
+{
+  "id": "tomasello-winery",
+  "name": "Tomasello Winery",
+  "nameEn": "Tomasello Winery",
+  "kana": "とませろ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ニュージャージー州ハモントン",
+  "summary": "ニュージャージー州ハモントンのワイナリー。赤・白・ロゼ、サイダー、スパークリング、フルーツワインなどの区分で商品を紹介している。",
+  "history": "公式サイトのAboutページによると、フランク・トマセロが禁酒法の終了後まもない1933年に米国でライセンス番号68を受け、1934年に最初のワインを出した。2017年にハードサイダー、2023年にワインベースのクリームカクテル「Incredible Creams」が加わったと説明している。第4世代の家族経営のワイナリーだという。",
+  "production": "公式サイトのAboutページによると、ほとんどの製品に自社畑のブドウと、ハモントン産のブルーベリーなど地元の果実を使う。畑はアウター・コースタル・プレーンの中心部にあり、海洋の影響で生育期が長く、土壌は砂質でpHがやや高いと説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Tomasello Winery（トップページ）",
+      "publisher": "Tomasello Winery 公式サイト",
+      "url": "http://www.tomasellowinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Tomasello Winery 公式サイト",
+      "url": "https://tomasellowinery.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "トップに「Since 1933」とあるが、Aboutでは1933年は免許番号68の取得年の文脈なので founded は null。取得ツールの要約で畑面積(約70エーカー)が出たが原文の語が未確認のため書かず。maker は会社名の記載なしで null。商品は年産（Vintage Port 2022等）・季節品のため products は空。「唯一の第4世代」は書かず。",
+  "updated": "2026-12-28"
+}

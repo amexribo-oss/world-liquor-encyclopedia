@@ -1,0 +1,59 @@
+{
+  "id": "isle-la-motte-vineyard",
+  "name": "Isle La Motte Vineyard",
+  "nameEn": "Isle La Motte Vineyard",
+  "kana": "あいる ら もっと ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "バーモント州アイル・ラ・モット",
+  "summary": "バーモント州アイル・ラ・モットにあるヴィンヤード兼ワイナリー。シャンプレーン湖に囲まれた土地にあり、単一品種のワインを多く手がける。",
+  "production": "公式サイトのワインのページによると、ワインの一覧は各ワインに「100%」の品種表示があり、ブレンドのLucentは「92% La Crescent; 8% Louise Swenson」と表示している。マルケット、フロンテナック・ブラン、ラ・クレッセントなどの品種があり、バーボン樽で熟成するマルケットや、ペティアン・ナチュレルのスタイルで造る微発泡のマルケットも紹介している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "バーボン樽",
+      "product": "Bourbon Barrel-Aged Marquette"
+    },
+    {
+      "key": "style",
+      "value": "ペティアン・ナチュレルのスタイルの微発泡",
+      "product": "Frizzante Marquette"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Isle La Motte Vineyard（トップページ）",
+      "publisher": "Isle La Motte Vineyard 公式サイト",
+      "url": "https://www.ilmvineyard.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Isle La Motte Vineyard 公式サイト",
+      "url": "https://www.ilmvineyard.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Isle La Motte Vineyard 公式サイト",
+      "url": "https://www.ilmvineyard.com/wines",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.cask",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "創業年・畑の面積・オーナーの経歴（アラスカ等）は銘柄情報に関係せず書かず。トップの『fermented and aged on-site』は来訪者レビューのため不使用。ワインは通年表示なし（Lucent は売り切れ）で products は空。maker は LLC 表記のみで null。",
+  "updated": "2026-12-28"
+}

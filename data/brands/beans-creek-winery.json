@@ -1,0 +1,46 @@
+{
+  "id": "beans-creek-winery",
+  "name": "Beans Creek Winery",
+  "nameEn": "Beans Creek Winery",
+  "kana": "びーんず くりーく わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "テネシー州マンチェスター",
+  "summary": "テネシー州マンチェスターのワイナリー。辛口の白・赤、ロゼ、スパークリング、ポート／シェリー風などを区分ごとに紹介している。",
+  "history": "公式サイトのWineryページによると、トム・ブラウンが1970年代に趣味でワイン造りを始め、2016年に亡くなった後は、妻のベッキーや子ども、孫たちが事業を続けている。ワインメーカー兼マネージャーは長男のジョシュ・ブラウン。ページは「Since 2004」で始まる。",
+  "production": "公式サイトによると、ブドウは、コーヒー、ウォーレン、ベッドフォード、オーバートン、マクミンなどの各郡（including）のテネシー産を調達している。醸造の容量は23,000ガロンで、破砕から瓶詰めまでの工程を行い、30以上のワインを造っていると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "辛口白、ロゼ、オフドライ、セミスイート、スイート／フルーツ、スパークリング、辛口赤、ポート／シェリー風"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Beans Creek Winery（トップページ）",
+      "publisher": "Beans Creek Winery 公式サイト",
+      "url": "https://beanscreekwinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Winery",
+      "publisher": "Beans Creek Winery 公式サイト",
+      "url": "https://beanscreekwinery.com/winery",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "『Operating since 2004』は founded/established の語ではないため founded は null、history 本文に引用のみ。ワイン名は一覧に無し、products は空。Traminette への言及は『favorite』のため品種一覧にせず。maker は null。",
+  "updated": "2026-12-28"
+}

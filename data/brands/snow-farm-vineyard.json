@@ -1,0 +1,58 @@
+{
+  "id": "snow-farm-vineyard",
+  "name": "Snow Farm Vineyard & Distillery",
+  "nameEn": "Snow Farm Vineyard & Distillery",
+  "kana": "すのう ふぁーむ ゔぃんやーど あんど でぃすてぃらりー",
+  "type": "wine",
+  "country": "us",
+  "area": "バーモント州サウスヒーロー",
+  "summary": "バーモント州サウスヒーローにあるヴィンヤード兼蒸溜所。シャンプレーン湖の島でワインを造り、ジンやグラッパなどのスピリッツも手がける。",
+  "history": "公式サイトのAbout Usによると、1990年代半ばに、引退した酪農地を農地として残したいという思いから始まり、1996年にワイナリーが誕生した。1997年に初めてブドウを植え、同じ1997年にテイスティングルームを開いた。",
+  "production": "公式サイトによると、シャンプレーン湖がつくる微気候のもとでブドウを育て、遅摘みやデザートワイン、12月中旬に手摘みしたヴィダル・ブランのアイスワインも造る。蒸溜所では、ブドウから造ったベーススピリッツにジュニパーを合わせたジンや、カユーガ種の茎と皮から造るグラッパを手がけると説明している。",
+  "publicNote": "ワインのほか、併設の蒸溜所でジンやグラッパなどのスピリッツも造っています。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "白はセイヴァル・ブラン、ヴィダル・ブラン、リースリングなど。赤はレオン・ミロー、バコ・ノワールなど"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Snow Farm Vineyard & Distillery（トップページ）",
+      "publisher": "Snow Farm Vineyard & Distillery 公式サイト",
+      "url": "http://snowfarm.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Snow Farm Vineyard & Distillery 公式サイト",
+      "url": "https://snowfarm.com/about_us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Distillery",
+      "publisher": "Snow Farm Vineyard & Distillery 公式サイト",
+      "url": "https://snowfarm.com/distillery/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "ワインとスピリッツの両方を造る。type はヴィンヤード（ワイン）を主として wine とした。創業年は 'came into existence in 1996' の表現のため founded は null。「バーモント初」は書かず。蒸溜所の商品（ジン・グラッパ等）は現地限定表示ありで products は空。受賞表示は書かず。",
+  "updated": "2026-12-28"
+}

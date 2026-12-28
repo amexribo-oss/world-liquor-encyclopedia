@@ -1,0 +1,50 @@
+{
+  "id": "jones-winery-ct",
+  "name": "Jones Winery",
+  "nameEn": "Jones Winery",
+  "kana": "じょーんず わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "コネチカット州シェルトン",
+  "founded": {
+    "year": 2003,
+    "what": "ワイナリーの設立（公式サイトが「established the Jones Winery in 2003」と書く年）"
+  },
+  "summary": "コネチカット州シェルトンのワイナリー。自社畑のブドウとコネチカット州産の果実でワインを造る。",
+  "history": "公式サイトの歴史ページによると、ジョーンズ家は1858年にこの土地で農業を始め、1999年にジェイミー・ジョーンズが最初の1エーカーのブドウ畑を植えた。2003年にワイナリーを設立し、2004年に小さなテイスティングルームを開いた。",
+  "production": "公式サイトによると、テロワールを映すワインを、自社畑のブドウとコネチカット州産の果実で造る。スパークリングのストロベリーワインやブルーベリーのデザートワインといったフルーツワインも手がける。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "古典的なヨーロッパ系ヴィニフェラ（リースリング、ピノ・グリ、シャルドネ、カベルネ・フランなど）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Jones Winery（トップページ）",
+      "publisher": "Jones Winery 公式サイト",
+      "url": "https://www.joneswineryct.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Winery History",
+      "publisher": "Jones Winery 公式サイト",
+      "url": "https://www.joneswineryct.com/about-us/winery-history",
+      "accessed": "2026-12-28",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "area",
+        "spec.grapes",
+        "summary"
+      ]
+    }
+  ],
+  "note": "トップページに住所は無く、歴史ページの Shelton, Connecticut を area に使った。フッターの Jones Family Farms は著作権表記のみで maker は null。各ワインの値段・ヴィンテージは書かず、products は空。",
+  "updated": "2026-12-28"
+}

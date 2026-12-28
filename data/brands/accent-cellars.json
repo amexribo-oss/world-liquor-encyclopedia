@@ -1,0 +1,55 @@
+{
+  "id": "accent-cellars",
+  "name": "Accent Cellars",
+  "nameEn": "Accent Cellars",
+  "kana": "あくせんと せらーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ジョージア州ダロネガ",
+  "summary": "ジョージア州ダロネガの家族経営のワイナリー。辛口から甘口、スパークリング、酒精強化、無濾過まで、さまざまなスタイルを紹介している。",
+  "history": "公式サイトのAboutページによると、2016年にこの物件を購入し（We bought the property in 2016）、その後1年半かけて自分たちで家を改装し、テイスティングルームにした。ここはテイスティングルームになる前は家だったという。",
+  "production": "公式サイトによると、ブドウはジョージア州の各地とその外から調達している。ワインメーカーはタイラー・バーンズとトリステン・ヴァンホフと紹介されている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "辛口、オフドライ、甘口、スパークリング、酒精強化、無濾過"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Accent Cellars（トップページ）",
+      "publisher": "Accent Cellars 公式サイト",
+      "url": "https://www.accentcellars.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Accent Cellars 公式サイト",
+      "url": "https://www.accentcellars.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Accent Cellars 公式サイト",
+      "url": "https://www.accentcellars.com/our-wines/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "創業年なし。ワイン名・品種の記載なし（PDFメニューは未取得）。products は空。maker は会社名の記載なしで null。ハードジンジャービール Root Awakening は書かず。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "century-farm-winery",
+  "name": "Century Farm Winery",
+  "nameEn": "Century Farm Winery",
+  "kana": "せんちゅりー ふぁーむ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "テネシー州ジャクソン",
+  "summary": "テネシー州ジャクソンのワイナリー。Tennessee Century Farm の指定を受けた農場にある。",
+  "history": "公式サイトによると、ワイナリーは趣味の自家製ワインから始まり、個人のブドウ畑が10エーカーに広がって、のちに商業ワイナリーになった。農場はテネシー・センチュリー・ファームの指定を受けている。",
+  "production": "公式サイトによると、ブドウ畑は急速に10エーカーまで広がった（quickly expanded to 10 acres）。秋に収穫したブドウを破砕・除梗・圧搾し、発酵、樽熟成、瓶詰めまで行う「ヴァイン・トゥ・ワイン」の工程だと説明している。",
+  "publicNote": "公式サイトの2つのページで、一家とこの土地の関わりの年が食い違う。トップページは1830年（ノースカロライナから来て土地を開いた）、Aboutは1839年（以来この土地を守ってきた）と書いている。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Century Farm Winery（トップページ）",
+      "publisher": "Century Farm Winery 公式サイト",
+      "url": "https://centuryfarmwinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "About Century Farm Winery",
+      "publisher": "Century Farm Winery 公式サイト",
+      "url": "https://centuryfarmwinery.com/about-century-farm-winery-heritage-award-winning-wines/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "トップページは先祖が1830年にNCから来て開墾したと書き、Aboutは1839年から土地を世話してきたと書いていて食い違うため、年は書かず。ワイナリー自体の創業年は出典に無し。トップのワイン名（Estate Reserve Red 等）は通年表示なしで products は空。受賞歴は書かず。maker は null。",
+  "updated": "2026-12-28"
+}
