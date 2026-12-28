@@ -1,0 +1,73 @@
+{
+  "id": "friendly-beasts-cider",
+  "name": "フレンドリー・ビースツ・サイダー",
+  "nameEn": "Friendly Beasts Cider",
+  "kana": "ふれんどりー びーすつ さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "インディアナ州ブルーミントン（615 N. Fairview St.）",
+  "summary": "インディアナ州ブルーミントンのサイダリー。インディアナ産リンゴの搾汁でドライ寄りのハードサイダーを造る。",
+  "history": "公式サイトの About によると、Friendly Beasts Cider は2017年に結成（formed）され、オーナーの Fatima と Ben が、中西部ではサイダーの味わいや種類の幅が限られていることから、甘くシロップ状の選択肢に代わるものとして造り始めた。2025年には Jacob、Toby、Ryan がオーナーに加わったと説明している。",
+  "production": "公式サイトによると、ハードサイダーはブルーミントンで発酵・ブレンドしており、搾汁はインディアナ州内で、McClure's の family orchard で育ったインディアナ産のリンゴから行う。伝統的なサイダーの造り方と「100% natural ingredients」を用い、辛口寄りのブレンドを得意とすると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "インディアナ産のリンゴ（McClure's の family orchard で育ったもの）の搾汁。100% natural ingredients"
+    },
+    {
+      "key": "style",
+      "value": "辛口寄り（the drier end of the spectrum）のサイダーのブレンドを得意とする"
+    },
+    {
+      "key": "ingredients",
+      "value": "Kingston Black と crabapple のブレンド",
+      "product": "King Crab"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Friendly Beasts Cider（トップページ）",
+      "publisher": "Friendly Beasts Cider 公式サイト",
+      "url": "https://www.friendlybeastscider.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Friendly Beasts Cider 公式サイト",
+      "url": "https://www.friendlybeastscider.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "On Tap",
+      "publisher": "Friendly Beasts Cider 公式サイト",
+      "url": "https://www.friendlybeastscider.com/ontap",
+      "accessed": "2026-12-28",
+      "supports": [
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Visit",
+      "publisher": "Friendly Beasts Cider 公式サイト",
+      "url": "https://www.friendlybeastscider.com/visit",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "年齢確認なし（タップルームは all-ages）。『formed in 2017』は founded/established 表記ではないため founded は null。On Tap の各サイダーに年間定番の明記が無く（Cinnasloth・Cranbeaver は季節）products は空。visit ページの住所は Fariview と綴りが揺れ、About の Fairview を採用。ABVの記載なし。",
+  "updated": "2026-12-28"
+}

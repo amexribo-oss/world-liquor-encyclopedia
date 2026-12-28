@@ -1,0 +1,92 @@
+{
+  "id": "sioux-city-distilling-co",
+  "name": "スーシティ・ディスティリング・カンパニー",
+  "nameEn": "Sioux City Distilling Company",
+  "kana": "すーしてぃ でぃすてぃりんぐ かんぱにー",
+  "type": "whisky",
+  "country": "us",
+  "area": "アイオワ州スーシティ（313 Perry St.）",
+  "abv": {
+    "value": "50%",
+    "product": "Haddock Straight Rye Whiskey"
+  },
+  "summary": "アイオワ州スーシティの蒸溜所。Haddock のウイスキーと Talbot のジンを公式サイトに載せている。",
+  "history": "公式サイトによると、拠点は修復した築110年の歴史的建物のオグデン・ビル（Ogden Building）で、自社は家族経営（family-owned）だと説明している。ジュニパーはロエス・ヒルズにある68エーカーの土地「Juniper Hills」で育てているという。",
+  "production": "公式サイトによると、蒸溜は手作りの250ガロンのヴァンドーム（Vendome）製コッパー・ポットスチルで行い、トウモロコシ、ライ麦、大麦などの原料は可能な限り地元から調達する。樽熟成が向く酒は選んだオーク樽で熟成し、Talbot Gin のためにジュニパーを栽培していると説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "手作りの250ガロンのヴァンドーム製コッパー・ポットスチル（Vendome Copper Pot Still）"
+    },
+    {
+      "key": "mashbill",
+      "value": "ライ麦95%、大麦麦芽5%",
+      "product": "Haddock Straight Rye Whiskey"
+    },
+    {
+      "key": "mashbill",
+      "value": "小麦90%、大麦麦芽10%",
+      "product": "Haddock American Whiskey"
+    },
+    {
+      "key": "botanicals",
+      "value": "Juniper, Coriander, Cardamom, Lemon Peel, Bitter Orange Peel, Heather Flowers, Lemon Verbena, Angelica Root, Licorice Root, Orris Root, Grains of Paradise, Cassia, Pine Tips（13種）",
+      "product": "Talbot Dry Gin"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Sioux City Distilling Co.（トップページ）",
+      "publisher": "Sioux City Distilling Company 公式サイト",
+      "url": "http://siouxcitydistillingco.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Sioux City Distilling Company 公式サイト",
+      "url": "http://siouxcitydistillingco.com/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Sioux City Distilling Company 公式サイト",
+      "url": "http://siouxcitydistillingco.com/our-process/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "history",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Haddock Whiskey",
+      "publisher": "Sioux City Distilling Company 公式サイト",
+      "url": "http://siouxcitydistillingco.com/haddock-whiskey/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "spec.mashbill"
+      ]
+    },
+    {
+      "title": "Talbot Gin",
+      "publisher": "Sioux City Distilling Company 公式サイト",
+      "url": "http://siouxcitydistillingco.com/talbot-gin/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "サイトに年齢確認なし。創業年は出典に無く null（『first legal distillery』は自称のため書かず）。社名表記が Sioux City Distilling Co / Distillery と揺れるため maker は null。商品に通年・定番の明記が無く products は空。Citrus Gin と Spice Gin は『Available Soon!』表記のため商品には載せない（specs のみ）。画像はSVGの空白。",
+  "updated": "2026-12-28"
+}

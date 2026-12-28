@@ -1,0 +1,64 @@
+{
+  "id": "echo-spirits-distilling",
+  "name": "エコー・スピリッツ蒸溜所",
+  "nameEn": "Echo Spirits Distilling Co.",
+  "kana": "えこー すぴりっつ じょうりゅうしょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "オハイオ州コロンバス（グランドビュー地区、985 W. 6th Ave.）",
+  "abv": {
+    "value": "46.5%",
+    "product": "Rye Whiskey"
+  },
+  "summary": "オハイオ州コロンバスの蒸溜所。ラム、ウイスキー、ジェネヴァ、ウォッカなどを公式サイトに載せている。",
+  "history": "公式サイトの About によると、9時から5時までの生活から抜け出し、蒸溜への情熱を形にすることにして始めた。コロンバスのグランドビュー地区にある。",
+  "production": "公式サイトによると、穀物はすべて Rustic Brew Farm と Brandt Family Farm から買い、スパイスド・ラムとジェネヴァのスパイスは North Market Spices から調達する。スピリッツの一部はゼロから造り、一部は調達してブレンドすると説明し、ラムは自社で仕込み・発酵・蒸溜・熟成を行う。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "穀物はすべて Rustic Brew Farm と Brandt Family Farm から購入"
+    },
+    {
+      "key": "botanicals",
+      "value": "スパイスは North Market Spices から調達",
+      "product": "Spiced Rum、Genever"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Echo Spirits Distilling Co.（トップページ）",
+      "publisher": "Echo Spirits Distilling Co. 公式サイト",
+      "url": "https://www.echospirits.com",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Echo Spirits Distilling Co. 公式サイト",
+      "url": "https://echospirits.com/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "spec.ingredients",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Rye Whiskey",
+      "publisher": "Echo Spirits Distilling Co. 公式サイト",
+      "url": "https://echospirits.com/spirits/rye-whiskey",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。創業年・開業年は出典に無く null。商品に通年・定番の明記が無く products は空。トップや Spirits ページに見出し・連絡先ブロックの重複あり（内容は読めた）。ウイスキーは『grain-to-glass と sourced-and-blended の組み合わせ』と About にあり、自家蒸溜とは限らないため原料・蒸溜の自社性は書かず。",
+  "updated": "2026-12-28"
+}

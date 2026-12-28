@@ -1,0 +1,74 @@
+{
+  "id": "koolau-distillery",
+  "name": "コオラウ蒸溜所",
+  "nameEn": "Ko'olau Distillery",
+  "kana": "こおらう じょうりゅうしょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ハワイ州オアフ島カイルア",
+  "maker": "Ko'olau Distillery",
+  "founded": {
+    "year": 2018,
+    "what": "Ko'olau Distillery の創業（公式サイトの表記は founded in 2018）"
+  },
+  "summary": "ハワイ・オアフ島カイルアの蒸溜所。ウイスキー、ジン、ムーンシャイン、ウォッカを手がける。",
+  "history": "公式サイトの About Us によると、Ko'olau Distillery は2018年に創業した。同ページは自社を「disabled veteran-owned business」と紹介している。",
+  "production": "公式サイトによると、Old Pali Road Whiskey は、コオラウ山脈の火山岩で何十年もかけて濾過され自噴井に入った「pure Hawaiian water」を使い、トウモロコシをマッシュのベースにしている。この手蒸溜のウイスキーを、熟成したアメリカンウイスキーとブレンドすると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "コオラウ山脈の火山岩で何十年もかけて濾過され、自噴井に入る「pure Hawaiian water」",
+      "product": "Old Pali Road Whiskey"
+    },
+    {
+      "key": "ingredients",
+      "value": "トウモロコシがマッシュのベース。手蒸溜のウイスキーを aged American whiskey とブレンドする",
+      "product": "Old Pali Road Whiskey"
+    },
+    {
+      "key": "ingredients",
+      "value": "Hawaiian artisan water と golden corn",
+      "product": "KaLā Vodka"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Ko'olau Distillery（トップページ）",
+      "publisher": "Ko'olau Distillery 公式サイト",
+      "url": "https://www.koolaudistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Ko'olau Distillery 公式サイト",
+      "url": "https://www.koolaudistillery.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Ingredients",
+      "publisher": "Ko'olau Distillery 公式サイト",
+      "url": "https://www.koolaudistillery.com/ingredients/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.ingredients",
+        "area"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。公式の商品ページは商品名とボトル容量のみで度数・熟成年数の記載が無く、products と abv は空。『aged American whiskey』は熟成年の記載なし。自称の評価語（finest 等）、Hawaiian legend、退役軍人の人名・肩書きは書かず。ブランド名と会社名は本文に Ko'olau Distillery とあるため maker に入れた。",
+  "updated": "2026-12-28"
+}

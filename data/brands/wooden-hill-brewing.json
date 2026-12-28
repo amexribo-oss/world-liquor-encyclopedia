@@ -1,0 +1,73 @@
+{
+  "id": "wooden-hill-brewing",
+  "name": "ウッデン・ヒル・ブルーイング",
+  "nameEn": "Wooden Hill Brewing",
+  "kana": "うっでん ひる ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ミネソタ州エディナ（7421 Bush Lake Rd）",
+  "founded": {
+    "year": 2018,
+    "what": "Wooden Hill Brewing の創業（公式サイトのヘッダーに Est. 2018）"
+  },
+  "abv": {
+    "value": "4.7%",
+    "product": "Kold Shoulder"
+  },
+  "summary": "ミネソタ州エディナのブルワリー。タップルームでさまざまなスタイルのビールを出す。",
+  "history": "公式サイトの About によると、共同創業者の James Ewen（Director of Brewing Operations）と Sean Ewen（Chief Beerpreneur）の兄弟が2017年に長く空いていた倉庫に着工し、2018年3月にブルワリー兼タップルームとして開いた。2023年にはタップルームを倍に広げたという。",
+  "production": "公式サイトのビールのページは、各ビールを Year-round、Seasonal、Limited、Retired の区分で載せている。About の James Ewen の紹介文は、水・ホップ・麦芽・酵母から多くの新しい風味を作る創作過程に触れている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ケルシュ（Kölsch）",
+      "product": "Kold Shoulder"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kold Shoulder",
+      "abv": "4.7%",
+      "note": "ケルシュ。公式サイトのビールのページで Year-round の区分"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wooden Hill Brewing（トップページ）",
+      "publisher": "Wooden Hill Brewing 公式サイト",
+      "url": "https://woodenhillbrewing.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "abv",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Wooden Hill Brewing 公式サイト",
+      "url": "https://woodenhillbrewing.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Wooden Hill Brewing 公式サイト",
+      "url": "https://woodenhillbrewing.com/beers/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "production",
+        "abv",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。『Edina's first brewery』は自称のため書かず。Hard Seltzer も Year-round だがビールではないため載せず。ビールページは長く後半は未読。トップのタップリストは入れ替わるため他のビールは載せない。",
+  "updated": "2026-12-28"
+}
