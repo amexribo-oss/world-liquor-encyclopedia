@@ -1,0 +1,73 @@
+{
+  "id": "playground-brewery",
+  "name": "プレイグラウンド・ブルワリー",
+  "nameEn": "Playground Brewery",
+  "nameLocal": "플레이그라운드 브루어리",
+  "kana": "ぷれいぐらうんど ぶるわりー",
+  "type": "beer",
+  "country": "kr",
+  "area": "韓国",
+  "summary": "韓国のクラフトビール醸造所。公式サイトは「Drink Better, Play Better」を掲げ、「정규（レギュラー）」のビールのラインナップを紹介している。",
+  "history": "公式サイトのブランドストーリーによると、2015年2月に出発した。より美味しいビールをより多くの消費者に楽しんでもらいたいという思いからだとし、社名には、ビールを一口飲んで子どものころの純粋な楽しさを取り戻してほしいという意味を込めたと説明している。",
+  "specs": [],
+  "products": [
+    {
+      "name": "바이킹 필스너",
+      "note": "公式サイトのBEERページが「정규 맥주 라인업」として紹介"
+    },
+    {
+      "name": "스윙 라거",
+      "note": "公式サイトのBEERページが「정규 맥주 라인업」として紹介"
+    },
+    {
+      "name": "메리 고 위트",
+      "note": "公式サイトのBEERページが「정규 맥주 라인업」として紹介"
+    },
+    {
+      "name": "홉코스터 아이피에이",
+      "note": "公式サイトのBEERページが「정규 맥주 라인업」として紹介"
+    },
+    {
+      "name": "시소 페일 에일",
+      "note": "公式サイトのBEERページが「정규 맥주 라인업」として紹介"
+    },
+    {
+      "name": "라이프 베스트 라거",
+      "note": "公式サイトのBEERページが「정규 맥주 라인업」として紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brand Story",
+      "publisher": "Playground Brewery 公式サイト",
+      "url": "https://www.playgroundbrewery.com/brand-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "BEER",
+      "publisher": "Playground Brewery 公式サイト",
+      "url": "https://www.playgroundbrewery.com/beer/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Playground Brewery（トップページ）",
+      "publisher": "Playground Brewery 公式サイト",
+      "url": "https://www.playgroundbrewery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは韓国語。取得ツールの要約を通して読んだ（韓国語の固有名・年は要約中の原文引用で確認）。「설립」の語は無く「出発」とあるため founded は null。ビール名はハングルのまま（ラテン文字表記は未確認）。7件の정규 のうち6件を掲載。ABV・スタイルはBEERページに記載なし。",
+  "updated": "2026-12-28"
+}

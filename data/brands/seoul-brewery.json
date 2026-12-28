@@ -1,0 +1,69 @@
+{
+  "id": "seoul-brewery",
+  "name": "ソウルブルワリー",
+  "nameEn": "Seoul Brewery",
+  "nameLocal": "서울브루어리",
+  "kana": "そうる ぶるわりー",
+  "type": "beer",
+  "country": "kr",
+  "area": "ソウル（聖水・合井）",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトの沿革が「서울크래프트비어(주) 법인 설립」と記す年"
+  },
+  "summary": "ソウルの聖水と合井に醸造所とタップハウスを構えるクラフトビール醸造所。公式サイトは、都心の「垂直醸造所」と紹介している。",
+  "history": "公式サイトの沿革によると、2017年に서울크래프트비어(주)が法人設立され、2018年に最初のビール「골드러쉬 캘리포니아 커먼」を醸造した。同年、合井の醸造所と漢南のタップハウスを開き、2023年に聖水の複合文化空間を開いてアジア向けの輸出を始めたと記す。",
+  "production": "公式サイトによると、モルト、ホップ、酵母と季節に合う副原料を使う。聖水の施設は地下1階・地上1〜5階とルーフトップの約350坪で、タップハウス、カフェ、醸造所（見学ツアー）を備える。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "モルト、ホップ、酵母、季節に合う副原料"
+    }
+  ],
+  "products": [
+    {
+      "name": "서울 라이스 라거",
+      "note": "公式サイトの「YEAR-ROUND BEERS」ページに掲載"
+    },
+    {
+      "name": "크라프트 베르크 필스",
+      "note": "公式サイトの「YEAR-ROUND BEERS」ページに掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BRAND",
+      "publisher": "Seoul Brewery 公式サイト",
+      "url": "https://www.seoulbrewery.com/BRAND",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "YEAR-ROUND BEERS",
+      "publisher": "Seoul Brewery 公式サイト",
+      "url": "https://www.seoulbrewery.com/yearround",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Seoul Brewery（トップページ）",
+      "publisher": "Seoul Brewery 公式サイト",
+      "url": "https://www.seoulbrewery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト（Imweb）を取得ツール経由で読んだ。YEAR-ROUND ページには画像リンクのみの4銘柄もあるが名前が本文に出ないため不採用。商品名の表記は韓国語のまま（ラテン文字表記は未確認）。沿革の「Untappd 1位」「受賞」等は書かず。法人名は沿革の記載のみで maker は null。",
+  "updated": "2026-12-28"
+}

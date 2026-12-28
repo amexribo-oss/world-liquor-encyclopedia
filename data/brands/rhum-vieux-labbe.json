@@ -1,0 +1,89 @@
+{
+  "id": "rhum-vieux-labbe",
+  "name": "ラム・ヴュー・ラベ",
+  "nameEn": "Rhum Vieux Labbé",
+  "kana": "らむ ゔぃゆー らべ",
+  "type": "rum",
+  "country": "ht",
+  "area": "ポルトープランス",
+  "maker": "Berling S.A.",
+  "abv": {
+    "value": "43%",
+    "product": "Rhum Vieux Labbé 3 Stars"
+  },
+  "summary": "ハイチの首都ポルトープランスの Berling S.A. が造るラム。公式サイトによると、同社は家族経営で、ラムのほかリキュールなどを手がけている。",
+  "history": "公式サイトの沿革の項は、1765年に Louis Barbancourt がハイチで上質なリキュールの蒸留を始めたと記す。2010年1月の地震までは、Berling の製品はすべてラブールの城館（Château）で造られていたという。",
+  "production": "公式サイトによると、サトウキビまたは糖蜜のアルコールからラムやリキュールを造り、各製品をハンドクラフトとブレンドで仕上げると説明している。ラムはオーク樽で熟成させる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "蒸留したサトウキビ果汁と糖蜜",
+      "product": "White Rum"
+    },
+    {
+      "key": "ingredients",
+      "value": "糖蜜とサトウキビのアルコールのブレンド",
+      "product": "Rhum Vieux Labbé 3 Stars"
+    },
+    {
+      "key": "age",
+      "value": "3年",
+      "product": "Rhum Vieux Labbé 3 Stars"
+    },
+    {
+      "key": "cask",
+      "value": "ホワイトオーク樽",
+      "product": "Rhum Vieux Labbé 3 Stars"
+    },
+    {
+      "key": "age",
+      "value": "7年",
+      "product": "Rhum Vieux Labbé 5 Stars"
+    },
+    {
+      "key": "age",
+      "value": "10年",
+      "product": "Rhum Vieux Labbé 10 Years"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "History / About us",
+      "publisher": "Berling S.A. 公式サイト",
+      "url": "http://berlingsa.com/history",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Rums",
+      "publisher": "Berling S.A. 公式サイト",
+      "url": "http://berlingsa.com/new-gallery",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "spec.ingredients",
+        "spec.age",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Berling S.A.（トップページ）",
+      "publisher": "Berling S.A. 公式サイト",
+      "url": "http://berlingsa.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは取得ツール経由。サイト内で「two centuries of family heritage」と1765年起点が食い違い、Louis / Labbé Barbancourt の表記も揺れるため、家系・世代の記述と創業年は書かず founded は null。通年・定番の明記が無く products は空（Signature Blend は限定品）。5 Stars が7年、10 Years のテイスティングに矛盾があり味わいは書かず。ページ内に Word の XML 断片が画像 alt に混入。年齢確認はテキスト注意書きのみで回答不要だった。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "taybeh-brewing",
+  "name": "タイベ",
+  "nameEn": "Taybeh Brewing Company",
+  "kana": "たいべ ぶるーいんぐ",
+  "type": "beer",
+  "country": "ps",
+  "area": "パレスチナ、ラマッラー近郊のタイベ",
+  "maker": "Taybeh Brewing Co.",
+  "summary": "パレスチナ・ラマッラー地区のタイベにあるブルワリー。公式サイトはゴールデン、ダーク、アンバー、ホワイト、IPAなどのビールを紹介している。",
+  "history": "公式サイトによると、Nadim Khoury は1982年にボストンの学生寮でビール造りを始めた。1994年に Nadim と David Khoury が父 Canaan Khoury に触発されてタイベへ戻り、趣味だったビール造りを仕事にした。Canaan は自宅の隣に醸造所を建て始め、同じ1994年にゴールデンが発売されたと記す。",
+  "production": "公式サイトによると、ゴールデンはドイツのビール純粋令に従い、保存料や添加物なしで造る。2017年には地元の素材や風味を使い始め、2021年には、セージ、タイム、スマックなど地元の風味を使うブルーマスター・シリーズを始めたと記す。",
+  "taste": "メーカーはゴールデンを、ホップも麦芽も強すぎず、風味がしっかりしてなめらかで、後味がすっきりしたビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "パレスチナ・ラガー",
+      "product": "Taybeh Golden"
+    },
+    {
+      "key": "style",
+      "value": "シュヴァルツビア（ダークラガー）",
+      "product": "Taybeh Dark"
+    },
+    {
+      "key": "style",
+      "value": "メルツェン",
+      "product": "Taybeh Amber"
+    },
+    {
+      "key": "style",
+      "value": "ヴィットビア",
+      "product": "Taybeh White"
+    },
+    {
+      "key": "hops",
+      "value": "ドイツ産ホップの特別なブレンド",
+      "product": "Taybeh Golden"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Taybeh Brewing Company（Story / About us）",
+      "publisher": "Taybeh Brewing Co. 公式サイト",
+      "url": "https://taybehbeer.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Taybeh Brewing Company（Beer）",
+      "publisher": "Taybeh Brewing Co. 公式サイト",
+      "url": "https://taybehbeer.com/beer/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Taybeh Golden",
+      "publisher": "Taybeh Brewing Co. 公式サイト",
+      "url": "https://taybehbeer.com/beer/taybeh-golden/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "taste",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Tours and tastings",
+      "publisher": "Taybeh Brewing Co. 公式サイト",
+      "url": "https://taybehbeer.com/tours-and-tastings/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト本文の取得結果（要約ツール経由）に基づく。創業を示す「founded/established」の語は見当たらず founded は null（1994年は醸造所の建設開始・ゴールデン発売の年として history に記載）。「Classics」「Seasonal」の見出しはあるが「通年」の明記が無いので products は空。ABV は商品ページに書式崩れの値のみで不採用。受賞・Tripadvisor 順位・「初のマイクロブルワリー」等の自称は書かず。",
+  "updated": "2026-12-28"
+}

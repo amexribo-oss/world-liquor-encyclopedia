@@ -1,0 +1,75 @@
+{
+  "id": "skol-brewery-rwanda",
+  "name": "スコル・ブルワリー（ルワンダ）",
+  "nameEn": "SKOL Brewery Ltd (Rwanda)",
+  "kana": "すこる ぶるわりー るわんだ",
+  "type": "beer",
+  "country": "rw",
+  "area": "キガリ、カニニャ＝ンゾベ（Kanyinya - Nzove）",
+  "maker": "SKOL Brewery Ltd",
+  "abv": {
+    "value": "5.1%",
+    "product": "SKOL Lager"
+  },
+  "summary": "ルワンダの首都キガリにあるビール会社。公式サイトによると、アルコール入りと無アルコールの麦芽飲料のほか、ヴィルンガ・ウォーターを造っている。",
+  "taste": "メーカーはヴィルンガ・ミストを香り高いダークラガー、ゴールドを中程度の甘さのペールラガー、シルバーをすっきりとした100%モルトのビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ストロングラガー（ABV 6.5%）",
+      "product": "Virunga Mist"
+    },
+    {
+      "key": "style",
+      "value": "ストロングラガー（ABV 6.5%）",
+      "product": "Virunga Gold"
+    },
+    {
+      "key": "style",
+      "value": "ラガー、「100% Malt」の表示（ABV 5%）",
+      "product": "Virunga Silver"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "SKOL Lager"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "SKOL Brewery（Home）",
+      "publisher": "SKOL Brewery Ltd 公式サイト",
+      "url": "https://www.skolbrewery.rw/home",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Virunga Beer",
+      "publisher": "SKOL Brewery Ltd 公式サイト",
+      "url": "https://www.skolbrewery.rw/brands/virunga-beer",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "taste",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "SKOL Lager",
+      "publisher": "SKOL Brewery Ltd 公式サイト",
+      "url": "https://www.skolbrewery.rw/brands/products/skol-lager",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "国ID rw が data/countries.json に無いため pending に分離。取得ツール経由で読んだ。創業年は本文に無し（「Celebrating 16 years」「25th Anniversary」が食い違うため書かず）。通年の記載が無く products は空。「世界で売れ行き上位5位」等の自称は書かず。ヴィルンガの原料表示（砂糖を含む）とシルバーの「無添加糖」表記が食い違うため原料は書かず。",
+  "updated": "2026-12-28"
+}

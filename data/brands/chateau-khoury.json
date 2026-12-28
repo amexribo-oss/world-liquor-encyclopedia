@@ -1,0 +1,74 @@
+{
+  "id": "chateau-khoury",
+  "name": "シャトー・クーリー",
+  "nameEn": "Château Khoury",
+  "kana": "しゃとー くーりー",
+  "type": "wine",
+  "country": "lb",
+  "area": "レバノン山脈東麓の標高1,300m（ザハレを見下ろす）",
+  "summary": "レバノン山脈の東麓、ザハレを見下ろす標高1,300mに畑を持つワイナリー。公式サイトによると、ワインのほかアラクなども造っている。",
+  "history": "公式サイトによると、ワイン用ブドウの最初の木は1995年に、内戦後に放棄されていた土地へ植えられた。その区画は戦前、ザハレの有名なアラク造りのために植えられていたという。醸造所の建設は2002年に始まり、最初の醸造は2004年に行われたと記す。",
+  "production": "公式サイトによると、畑は城館（château）の周りの15ヘクタールで、灌漑はしない。ブドウは手摘みし、重力を使うセラーで、区画ごとに別々に醸造する。赤ワインはフランス産オーク樽で12〜25か月（ヴィンテージによる）熟成させると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "赤は主に: カベルネ・ソーヴィニヨン、メルロー、プティ・ヴェルド、シラー、カベルネ・フラン／ほかにピノ・ノワール、ピノ・グリ、ゲヴュルツトラミネール、リースリング、シャルドネ、カラドック"
+    },
+    {
+      "key": "fermentation",
+      "value": "温度管理つきのステンレスタンク（白は低温で醸造、赤は破砕後に槽でマセラシオン）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽で12〜25か月（赤ワイン、ヴィンテージによる）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our castle",
+      "publisher": "Château Khoury 公式サイト",
+      "url": "https://www.chateaukhoury.com/content/our-castle.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Our vineyards",
+      "publisher": "Château Khoury 公式サイト",
+      "url": "https://www.chateaukhoury.com/content/our-vineyards.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our winery",
+      "publisher": "Château Khoury 公式サイト",
+      "url": "https://www.chateaukhoury.com/content/our-winery.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our products",
+      "publisher": "Château Khoury 公式サイト",
+      "url": "https://www.chateaukhoury.com/content/our-products.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "spec.grapes",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "公式サイトは2015年著作権表記の古い作りのページ。ワイン名の一覧ページは年次の商品名のみで通年の記載が無く products は空。創業年の記載は無く founded は null（1995年は植樹、2004年は最初の醸造）。ページ内に外部画像リンク（saq.com 等）があるが無関係な宣伝ではない。オーナー家・醸造責任者の経歴は書かず。有機認証（IMC）の記述は時点不明のため不採用。第一号等の自称も不採用。",
+  "updated": "2026-12-28"
+}
