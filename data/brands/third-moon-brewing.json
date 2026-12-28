@@ -1,0 +1,54 @@
+{
+  "id": "third-moon-brewing",
+  "name": "Third Moon Brewing",
+  "nameEn": "Third Moon Brewing",
+  "kana": "さーど むーん ぶるーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "オンタリオ州ミルトン",
+  "summary": "オンタリオ州ミルトンのクラフトビール醸造所。公式サイトによると、ヘイジーなIPAを筆頭に、ペイストリー・スタウトとサワーを造る。",
+  "history": "公式サイトのAbout Usは、小さなチームのクラフトビール愛好家による醸造所と自らを紹介し、共同設立者としてSteve PilottoとChris Steiningerの名を挙げている。",
+  "production": "公式サイトによると、ミルトンのAlliance Roadにあるタップルームは醸造所の生産施設でもあり、醸造日には醸造の様子を見られる。ビールは、手に入れにくいスタイルも含めて、自分たちが飲みたい現代的なスタイルを中心に造ると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ヘイジーでジューシーなホップ重視のIPA（苦味は控えめ）、コーヒー・チョコレート・ココナッツ・メープルシロップといったデザートのような風味のペイストリー・スタウト、果実を多く加えるサワー"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Third Moon Brewing 公式サイト",
+      "url": "https://thirdmoonbrewing.com/pages/about-us",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Tap Room",
+      "publisher": "Third Moon Brewing 公式サイト",
+      "url": "https://thirdmoonbrewing.com/pages/tap-room",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Third Moon Brewing（トップページ）",
+      "publisher": "Third Moon Brewing 公式サイト",
+      "url": "https://thirdmoonbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年は出典に無し。ビールの商品名・度数は定番表示が無く products は無し。maker は地の文に会社名の記載が無く null。",
+  "updated": "2026-12-29"
+}

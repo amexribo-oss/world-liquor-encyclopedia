@@ -1,0 +1,86 @@
+{
+  "id": "frogs-leap-winery",
+  "name": "Frog's Leap",
+  "nameEn": "Frog's Leap Winery",
+  "kana": "ふろっぐず りーぷ",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州ナパ・ヴァレー（ラザフォード）",
+  "founded": {
+    "year": 1981,
+    "what": "公式サイトのワイン造りのページが「Frog's Leap was founded in 1981」と記す年"
+  },
+  "summary": "ナパ・ヴァレーのラザフォードにあるワイナリー。公式サイトによると、180エーカーの畑を有機の原則と乾式栽培で営んでいる。",
+  "history": "公式サイトの沿革によると、1981年に最初の収穫を搾り、1982年にソーヴィニヨン・ブランをリリースした。1994年にラザフォード・ベンチの31エーカーの畑と古い納屋（Red Barn）を得て、同年からその場でワインを造り、拠点とした。",
+  "production": "公式サイトによると、ラザフォードの本拠のほか、セント・ヘレナ、カーネロスでもブドウを栽培している。ラザフォードにはカベルネ・ソーヴィニヨンとカベルネ・フランの畑があり、ジンファンデルはセント・ヘレナ、シャルドネはカーネロスのTruchardの畑から得る。醸造では天然酵母による発酵を好み、亜硫酸の使用は最小限で、清澄やろ過は限定的に使い、補助的な添加は行わない。樽は風味づけでなく熟成に使うと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ラザフォードの畑でカベルネ・ソーヴィニヨン、カベルネ・フラン、ソーヴィニヨン・ブランを育て、メルローは限られた植栽。ほかに10品種を育てる"
+    },
+    {
+      "key": "yeast",
+      "value": "天然酵母による発酵を好む"
+    },
+    {
+      "key": "filtration",
+      "value": "清澄やろ過の使用は限定的"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽は風味づけではなく熟成（エルヴァージュ）のために使う"
+    },
+    {
+      "key": "cask",
+      "value": "コンクリートタンクで熟成",
+      "product": "Zinfandel"
+    },
+    {
+      "key": "fermentation",
+      "value": "Petite SirahとCarignaneを含むフィールドブレンドを共発酵",
+      "product": "Zinfandel"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our History",
+      "publisher": "Frog's Leap 公式サイト",
+      "url": "https://www.frogsleap.com/our-history/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Vineyards of Frog's Leap",
+      "publisher": "Frog's Leap 公式サイト",
+      "url": "https://www.frogsleap.com/vineyard/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Winemaking（The Wines of Frog's Leap）",
+      "publisher": "Frog's Leap 公式サイト",
+      "url": "https://www.frogsleap.com/the-wines-of-frogs-leap/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "founded",
+        "production",
+        "spec.yeast",
+        "spec.filtration",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。ワイン一覧は年産品・現行リリースの表示を含み、通年・定番の明記が無いため products は無し。「35年以上の乾式栽培」「Napa Green」「LEED」「ニューヨーク・タイムズの記事」「Paris Tasting」等は書かず。1981年は winemaking ページの「founded in 1981」による（沿革は1981年に最初の収穫、1982年に最初のリリース）。maker は会社名の記載が地の文に無く null。",
+  "updated": "2026-12-29"
+}

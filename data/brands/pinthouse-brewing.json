@@ -1,0 +1,118 @@
+{
+  "id": "pinthouse-brewing",
+  "name": "Pinthouse",
+  "nameEn": "Pinthouse Brewing",
+  "kana": "ぴんとはうす ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "テキサス州オースティン",
+  "summary": "テキサス州オースティンのブリューパブ。公式サイトによると、独立系で、小ロットで素材を重視したクラフトビールを造り、ピザも出す。",
+  "history": "公式サイトによると、クラフトビールと料理への愛を共有する6人の友人が設立した。",
+  "production": "公式サイトによると、ビールは小ロットで素材を重視して造り、古くからあるビアスタイルに着想を得つつ、革新と協業に力を入れる。ホップを効かせた銘柄で知られると説明している。フラッグシップのブリュワリーはオースティンのBen Whiteにあり、厨房とベーカリーを併設している。",
+  "taste": "公式サイトは、Electric Jellyfishを明るくジューシーで柑橘の香りのヘイジーIPA、Magical Pilsを花の香りと爽やかさのあるピルスナーと紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "Citra、Simcoe、Chinook、Ekuanot、Azacca、Galaxy",
+      "product": "Electric Jellyfish"
+    },
+    {
+      "key": "hops",
+      "value": "Citra、Simcoe、Mosaic、Motueka",
+      "product": "Training Bines"
+    },
+    {
+      "key": "malt",
+      "value": "ドイツ産ピルスナーモルト",
+      "product": "Magical Pils"
+    },
+    {
+      "key": "hops",
+      "value": "Hallertau Mittlefrüh、Loral（ドライホップ）",
+      "product": "Magical Pils"
+    },
+    {
+      "key": "hops",
+      "value": "Mosaic、Nelson Sauvin、Citra、Strata（ドライホップ。アメリカ産とニュージーランド産を併用）",
+      "product": "Scorpion Disco"
+    },
+    {
+      "key": "malt",
+      "value": "2条大麦麦芽とフレークメイズ",
+      "product": "Burro's Breakfast"
+    },
+    {
+      "key": "hops",
+      "value": "Adeena",
+      "product": "Burro's Breakfast"
+    }
+  ],
+  "products": [
+    {
+      "name": "Electric Jellyfish",
+      "note": "アルコール度数 6.5%。ヘイジーIPA。公式サイトは通年のフラッグシップビールとして、ドラフトとパッケージで紹介"
+    },
+    {
+      "name": "Training Bines",
+      "note": "アルコール度数 7.0%。ヘイジーIPA。通年のフラッグシップビール"
+    },
+    {
+      "name": "Magical Pils",
+      "note": "アルコール度数 5.3%。ピルスナー。通年のフラッグシップビール"
+    },
+    {
+      "name": "Scorpion Disco",
+      "note": "アルコール度数 6.6%。ウエストコーストIPA。通年のフラッグシップビール"
+    },
+    {
+      "name": "Burro's Breakfast",
+      "note": "アルコール度数 5.5%。メキシカン・ラガー。通年のフラッグシップビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Pinthouse",
+      "publisher": "Pinthouse 公式サイト",
+      "url": "https://pinthouse.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Flagship Beers",
+      "publisher": "Pinthouse 公式サイト",
+      "url": "https://pinthouse.com/flagship-beers",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Pinthouse Brewing Ben White",
+      "publisher": "Pinthouse 公式サイト",
+      "url": "https://pinthouse.com/brewing-ben-white",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Pinthouse（トップページ）",
+      "publisher": "Pinthouse 公式サイト",
+      "url": "https://pinthouse.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。創業年は出典に無し。「Award-winning」「Top 35 Pizzeria」等は書かず。価格は書かず。Ben White ページの表示（住所）から area。会社名（maker）は地の文に無く null。",
+  "updated": "2026-12-29"
+}

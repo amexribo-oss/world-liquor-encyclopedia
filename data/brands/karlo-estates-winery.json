@@ -1,0 +1,65 @@
+{
+  "id": "karlo-estates-winery",
+  "name": "Karlo Estates Winery",
+  "nameEn": "Karlo Estates Winery",
+  "kana": "かーろ えすてーつ わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州ウェリントン（プリンス・エドワード・カウンティ）",
+  "summary": "オンタリオ州プリンス・エドワード・カウンティのワイナリー。公式サイトによると、手摘みと自然発酵、最小限の介入でワインを造る。",
+  "history": "公式サイトによると、Karlo Estatesは故Richard Karloと妻のSherry Karloが共同で設立した。Richardは2014年11月に亡くなり、Sherryは事業を続けることを決め、ワイン愛好家のSaxe Brickendenと組んだ。ワインを試飲できる納屋は、1805年に建てられたものだと説明している。",
+  "production": "公式サイトによると、ワインは単一品種のものと古典的なブレンドの両方で造り、旧世界スタイルと、自然なワイン造りへの職人的な取り組みを掲げる。収穫はすべて手摘みで、広範な自然発酵を行い、介入は最小限にとどめる。実を樹により長く残し、低温での長い浸漬も行う。畑はプリンス・エドワード・カウンティ南西部のヒリアー石灰質粘土ローム土壌にあり、暗渠（タイル）排水を施している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "フランス系のヴィニフェラ品種に加え、ハイブリッド品種のMarquette、Traminette、Frontenacを栽培"
+    },
+    {
+      "key": "fermentation",
+      "value": "広範な自然発酵を行う（介入は最小限）"
+    },
+    {
+      "key": "style",
+      "value": "単一品種のワインと、古典的なブレンドの両方"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Karlo Estates 公式サイト",
+      "url": "https://www.karloestates.com/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.appellation",
+        "spec.fermentation",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Winery",
+      "publisher": "Karlo Estates 公式サイト",
+      "url": "https://www.karloestates.com/winery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Green Philosophy",
+      "publisher": "Karlo Estates 公式サイト",
+      "url": "https://www.karloestates.com/green-philosophy",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年・商品の定番表示は出典に無し。「世界初のビーガン認証ワイン」「金賞23個」「Top Ten Cutting Edge Wines」等の主張は書かず。ビーガン関連は自己申告の主張が多く省略。maker は地の文に会社名の記載が無く null。",
+  "updated": "2026-12-29"
+}

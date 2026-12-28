@@ -1,0 +1,68 @@
+{
+  "id": "whistler-brewing-company",
+  "name": "Whistler Brewing",
+  "nameEn": "Whistler Brewing Company",
+  "kana": "うぃすらー ぶるーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "ブリティッシュ・コロンビア州ウィスラー",
+  "maker": "Whistler Brewing Company",
+  "founded": {
+    "year": 1989,
+    "what": "公式サイトが「First established in 1989」とする年（地元のビール愛好家のグループによる設立）"
+  },
+  "summary": "ブリティッシュ・コロンビア州ウィスラーのビール醸造所。公式サイトによると、1989年に設立され、BC州の資本でBC州内で醸造している。",
+  "history": "公式サイトによると、Whistler Brewing Companyは1989年に地元のビール愛好家のグループが設立した。現在もBC州100%の資本で、BC州で醸造しており、醸造の方針は1989年の設立当初から変わらないと説明している。",
+  "production": "公式サイトによると、モルトを重視した造りで、小ロットで丁寧にビールを醸す。使うのは厳選した麦芽、ホップ、きれいな水だけで、添加物と保存料は使わないと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "厳選した麦芽、ホップ、きれいな水のみ（添加物・保存料なし）"
+    },
+    {
+      "key": "style",
+      "value": "モルト重視の造り"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Brewery",
+      "publisher": "Whistler Brewing 公式サイト",
+      "url": "https://www.whistlerbeer.com/our-brewery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Home",
+      "publisher": "Whistler Brewing 公式サイト",
+      "url": "https://www.whistlerbeer.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Brewery Tours",
+      "publisher": "Whistler Brewing 公式サイト",
+      "url": "https://www.whistlerbeer.com/brewery-tours",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。「BCクラフトビール革命の先駆け」「受賞」等の主張は書かず。ツアー料金は同ページ内で食い違うため書かず。商品の定番表示は出典に無く products は無し。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "duncans-brewing-co",
+  "name": "Duncan's Brewing",
+  "nameEn": "Duncan's Brewing Co.",
+  "kana": "だんかんず ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "カピティ・コースト（パラパラウム）",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトが「EST 2014」と記す年"
+  },
+  "summary": "カピティ・コースト、パラパラウムの独立系マイクロブルワリー。公式サイトによると、フルーツを前面に出したサワーやペイストリーに着想を得たビールを造る。",
+  "history": "公式サイトによると、Duncan's Brewingは2014年に創業した、独立資本で所有・運営するマイクロブルワリーで、拠点はニュージーランドのカピティ・コースト。",
+  "production": "公式サイトによると、大胆でデザートのようなビールを造ることを使命とし、フルーツを前面に出したビールと、ペイストリーに着想を得たビールを手がける。タップルームはParaparaumuのSheffield Streetにある。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "フルーツを前面に出したサワーと、ペイストリーに着想を得たビール"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Who we are",
+      "publisher": "Duncan's Brewing 公式サイト",
+      "url": "https://www.duncansbrewing.co.nz/who",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Location & Hours",
+      "publisher": "Duncan's Brewing 公式サイト",
+      "url": "https://www.duncansbrewing.co.nz/brewery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Duncan's Brewing（トップページ）",
+      "publisher": "Duncan's Brewing 公式サイト",
+      "url": "https://www.duncansbrewing.co.nz/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。トップの商品はパヴロワ・シリーズなど季節・限定のパックで、通年・定番の明記が無く products は無し。「ニュージーランドで最も多くの賞を受けたサワー」の主張、価格は書かず。maker は地の文に会社名の記載が無く null。",
+  "updated": "2026-12-29"
+}

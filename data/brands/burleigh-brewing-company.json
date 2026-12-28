@@ -1,0 +1,58 @@
+{
+  "id": "burleigh-brewing-company",
+  "name": "Burleigh Brewing",
+  "nameEn": "Burleigh Brewing Company",
+  "kana": "ばーれい ぶるーいんぐ",
+  "type": "beer",
+  "country": "au",
+  "area": "クイーンズランド州バーレイ・ヘッズ",
+  "abv": {
+    "value": "4%",
+    "product": "Golden Point Lager"
+  },
+  "summary": "クイーンズランド州バーレイ・ヘッズのビール醸造所。公式サイトによると、醸造から缶詰めまでを自社の醸造所で行い、独立資本の家族経営だとする。",
+  "production": "公式サイトによると、ビールはゆっくり発酵させる製法で、醸造、発酵、熟成、ろ過、瓶詰め、缶詰めをすべてバーレイ・ヘッズの醸造所で自社で行う。ビールは加熱殺菌をせず、保存料を使わず、米やトウモロコシも使わないと説明している。原料や資材はオーストラリア国内で調達できるものは国内で買う方針をとる。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "加熱殺菌なし。保存料、清澄剤は使わない"
+    },
+    {
+      "key": "ingredients",
+      "value": "米とトウモロコシは使わない"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽、ドイツ産ホップ、水",
+      "product": "Golden Point Lager"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Learn about our Beers",
+      "publisher": "Burleigh Brewing 公式サイト",
+      "url": "https://burleighbrewing.com.au/pages/beers",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.filtration",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Golden Point Lager",
+      "publisher": "Burleigh Brewing 公式サイト",
+      "url": "https://burleighbrewing.com.au/products/golden-point-lager",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。創業年は出典に無し。受賞（World Beer Championship など）は書かず。Czech Mates は Budvar との共同の商品で、通年・定番の明記が無く書かず。products は定番の明記が無く無し。価格は書かず。maker は地の文に会社名の記載が無く null。",
+  "updated": "2026-12-29"
+}

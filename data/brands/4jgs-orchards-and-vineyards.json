@@ -1,0 +1,55 @@
+{
+  "id": "4jgs-orchards-and-vineyards",
+  "name": "4JG's Orchards & Vineyards",
+  "nameEn": "4JG's Orchards & Vineyards",
+  "kana": "ふぉーじぇいじーず おーちゃーず あんど ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ニュージャージー州コルツネック（モンマス郡）",
+  "founded": {
+    "year": 1999,
+    "what": "公式サイトが「Founded in 1999」と記す年"
+  },
+  "summary": "ニュージャージー州モンマス郡の農場にあるワイナリー。公式サイトによると、1999年に設立され、名は創業した家族4人にちなむ。",
+  "history": "公式サイトによると、4JG'sは1999年に設立された。Giunco家は2002年に、コルツネックの農場で育てたブドウから選び抜いたものを使い、初めての1樽のワインを造った。この1樽がのちにChambourcin Riservaとなった。農場には1700年代初めにさかのぼる納屋と家屋がある。2020年にはクリスマスツリーの農場からの収穫も始めた。",
+  "production": "公式サイトによると、小ロットのワインを、農場の良質な自社栽培ブドウと伝統的なワイン造りの技法を組み合わせて造る。台木はモンマス郡の土壌でよく育つものを選び、畑は冬の剪定から秋の収穫まで管理している。農場で育てた最良のブドウだけを瓶詰めに回す、という方針を掲げている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Vidal BlancとCabernet Franc",
+      "product": "Monmouth Blush"
+    },
+    {
+      "key": "grapes",
+      "value": "Cayuga",
+      "product": "Cayuga White"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About（4JG's Story and Traditions）",
+      "publisher": "4JG's Winery 公式サイト",
+      "url": "https://www.4jgswinery.com/ourstory",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "4JG's Winery 公式サイト",
+      "url": "https://www.4jgswinery.com/wines",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。「過去の受賞」「メダル」「2004年 NJ Wine Competition」は書かず。ワイン一覧は価格・売り切れ表示を含むため products は無し。Chambourcin Riserva は品種構成の明記が無く spec に書かず。maker は地の文に会社名の記載が無く null（屋号が4JG's Orchards & Vineyards）。",
+  "updated": "2026-12-29"
+}
