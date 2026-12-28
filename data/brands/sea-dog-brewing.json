@@ -1,0 +1,67 @@
+{
+  "id": "sea-dog-brewing",
+  "name": "シー・ドッグ・ブリューイング",
+  "nameEn": "Sea Dog Brewing Company",
+  "kana": "しー どっぐ ぶりゅーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "メイン州（創業地はカムデン。メイン州のほかニューハンプシャー州、フロリダ州にも店舗がある）",
+  "founded": {
+    "year": 1993,
+    "what": "公式サイトの紹介ページに「Founded in 1993 in Camden, Maine」とある"
+  },
+  "summary": "メイン州カムデンで創業したブルワリー兼レストランで、メイン州などに展開する店で自家醸造のビールを提供している。",
+  "history": "公式サイトの紹介ページに「Founded in 1993 in Camden, Maine」とあり、最初の店は1993年にカムデンで開店した。2002年に起業家の Fred Forsley が新しいオーナーになり、2013年にはフロリダ州にも進出したと説明している。",
+  "production": "公式サイトの紹介ページによると、ビールは伝統的なスタイルで醸造し、エールには輸入した英国産の麦芽、ラガーにはドイツ産のホップと穀物を使う。発酵には英国産の上面発酵酵母を使うと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "輸入した英国産の麦芽大麦（エール用）"
+    },
+    {
+      "key": "hops",
+      "value": "ドイツ産のホップと穀物（ラガー用）"
+    },
+    {
+      "key": "yeast",
+      "value": "英国産の上面発酵酵母"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2002,
+      "what": "起業家の Fred Forsley がSea Dogの新しいオーナーになる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sea Dog Brewing Company（トップページ）",
+      "publisher": "Sea Dog Brewing Company",
+      "url": "http://www.seadogbrewing.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Sea Dog Brewing Company",
+      "url": "http://www.seadogbrewing.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "summary",
+        "owners",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "ビール紹介ページ（beer-profiles）は季節・通年の区分見出しが無く、店舗により提供が異なると注記されていたため products は空。「7-8年に受賞」等の受賞記述、店舗数、関連企業の並びは載せていない。売り手・前の所有者は出典に無い。",
+  "updated": "2026-12-28"
+}

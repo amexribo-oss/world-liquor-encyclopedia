@@ -1,0 +1,111 @@
+{
+  "id": "neff-brewing",
+  "name": "ネフ・ブリューイング",
+  "nameEn": "NEFF Brewing",
+  "kana": "ねふ ぶりゅーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "オクラホマ州タルサ（321 S Frankfort Ave）",
+  "abv": {
+    "value": "5.5%",
+    "product": "Apollo Blonde"
+  },
+  "summary": "オクラホマ州タルサのブリューパブ兼タップルームで、自然にグルテンフリーのビールを醸造していると公式サイトが説明している。",
+  "history": "公式サイトの紹介ページによると、2012年に息子がセリアック病と診断されたことがきっかけで、質の高いグルテンフリービールを求めて自家醸造を始めた。同ページには「Since opening in 2018」とあり、父子のチームによる家族経営の事業と自らを紹介している。",
+  "production": "公式サイトの紹介ページは、ミレット（雑穀）、そば、米、キノアの新しい種類の「artisan malts」で醸造することを専門にしていると説明し、ビールは「naturally gluten-free」としている。Raspberry Prideの説明にはウィラメット・ホップが挙がっている。",
+  "taste": "公式サイトは、Apollo Blondeを「a smooth light, crisp taste」で、sessionable（飲みやすい）とも、Raspberry Prideを酸味のあるラズベリーの風味でほのかに花のような香りと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ミレット、そば、米、キノアのアルチザン麦芽（醸造所の紹介文による。自然にグルテンフリーと説明）"
+    },
+    {
+      "key": "style",
+      "value": "American Blonde Ale",
+      "product": "Apollo Blonde"
+    },
+    {
+      "key": "style",
+      "value": "Belgian style ale",
+      "product": "Ignition Switch"
+    },
+    {
+      "key": "style",
+      "value": "Fruited kettle sour golden ale",
+      "product": "Raspberry Pride"
+    },
+    {
+      "key": "hops",
+      "value": "Willamette",
+      "product": "Raspberry Pride"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "Apollo Blonde"
+    }
+  ],
+  "products": [
+    {
+      "name": "Apollo Blonde",
+      "abv": "5.5%",
+      "note": "公式サイトの「flagships」欄に載るアメリカン・ブロンドエール"
+    },
+    {
+      "name": "Ignition Switch",
+      "abv": "5.3%",
+      "note": "公式サイトの「flagships」欄に載るベルジャンスタイルのエール"
+    },
+    {
+      "name": "Raspberry Pride",
+      "abv": "5%",
+      "note": "公式サイトの「flagships」欄に載る、ラズベリーを使ったケトルサワーのゴールデンエール"
+    },
+    {
+      "name": "Spacerveza",
+      "abv": "4.5%",
+      "note": "公式サイトの「flagships」欄に載る。タルサの Elote Cafe とのコラボレーションと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NEFF Brewing（トップページ）",
+      "publisher": "NEFF Brewing",
+      "url": "https://neffbrewing.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "NEFF Brewing",
+      "url": "https://www.neffbrewing.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "summary",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "NEFF Brewing",
+      "url": "https://www.neffbrewing.com/our-beers/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "production",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "founded は「Since opening in 2018」のみで founded/established 表記が無いため null。会社名 New Era Brewing LLC dba NEFF Brewing はフッターの著作権表示のみで maker は null。受賞の記述（award-winning、GABF）は載せていない。Model X-331 は区分が曖昧なため商品に入れていない。",
+  "updated": "2026-12-28"
+}

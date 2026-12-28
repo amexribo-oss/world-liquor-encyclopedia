@@ -1,0 +1,57 @@
+{
+  "id": "vineyards-at-dodon",
+  "name": "ザ・ヴィンヤーズ・アット・ドドン",
+  "nameEn": "The Vineyards at Dodon",
+  "kana": "ざ ゔぃんやーず あっと どどん",
+  "type": "wine",
+  "country": "us",
+  "area": "メリーランド州デイヴィッドソンヴィル（アナランデル郡、391 Dodon Road）",
+  "summary": "メリーランド州アナランデル郡にある、家族の農場に併設された農場兼ワイナリー。農場は555エーカーで、Dodon Land Trustが所有している。",
+  "history": "公式サイトの歴史ページによると、農場の名「Dodon」は1671年に Francis Stockett が受けた664エーカーの特許に由来する。現在のブドウ園・ワイナリーの場所にあたる211エーカーは、1971年に Steuart Pittman Sr. が購入した。",
+  "production": "公式サイトの歴史ページによると、農場は555エーカーで、うち植栽ブドウ畑は17エーカー。ブドウ園とワイナリーは農場北東部の約43エーカーを占める。トップページは、その約43エーカーの半分以上を草地、生垣、在来植物が占め、家畜の放牧や被覆作物を取り入れていると紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "メルロー主体（歴史ページが「Merlot」ワインとして紹介）",
+      "product": "Dungannon"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン主体（歴史ページが「Cabernet Sauvignon」ワインとして紹介）",
+      "product": "Oronoco"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨンとシャルドネのブレンド",
+      "product": "Drum Point"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "The Vineyards at Dodon（トップページ）",
+      "publisher": "The Vineyards at Dodon",
+      "url": "https://www.dodonvineyards.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "The Vineyards at Dodon",
+      "url": "https://www.dodonvineyards.com/history",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "歴史ページは長く末尾が切れて表示された。設立・開業年は founded 表記が無く null。ワイン名は Collectors ワイン等で定番区分の記載が無く products は空。Annapolis から約16マイルとの記載あり（未使用）。",
+  "updated": "2026-12-28"
+}

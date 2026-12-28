@@ -1,0 +1,72 @@
+{
+  "id": "great-north-aleworks",
+  "name": "グレート・ノース・エールワークス",
+  "nameEn": "Great North Aleworks",
+  "kana": "ぐれーと のーす えーるわーくす",
+  "type": "beer",
+  "country": "us",
+  "area": "ニューハンプシャー州マンチェスター（1050 Holt Ave）",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトの紹介ページに「Founded in 2015 by Rob and Lisa North」とある"
+  },
+  "summary": "ニューハンプシャー州マンチェスターのブルワリー兼テイスティングルームで、ウェストコースト・スタイルのIPAやニューイングランドIPAなどを造る。",
+  "history": "公式サイトの紹介ページに「Founded in 2015 by Rob and Lisa North」とある。社名は、品質の高いビールを造る姿勢と、創業者の姓「North」、そして2人とも生まれ育ったカナダが「The Great White North」と呼ばれることに結びつけて説明されている。",
+  "production": "公式サイトのトップページは、Electric Hazeをシトラとモザイクのホップを使ったニューイングランドIPAと説明している。紹介ページは自らを「production brewery」としている。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "Citra、Mosaic",
+      "product": "Electric Haze"
+    },
+    {
+      "key": "style",
+      "value": "Classic West Coast-style IPA",
+      "product": "Great North IPA"
+    },
+    {
+      "key": "style",
+      "value": "New England IPA",
+      "product": "Electric Haze"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Great North Aleworks（トップページ）",
+      "publisher": "Great North Aleworks",
+      "url": "http://www.greatnorthaleworks.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary",
+        "production",
+        "spec.hops",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Great North Aleworks",
+      "url": "https://greatnorthaleworks.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Great North Aleworks",
+      "url": "https://greatnorthaleworks.com/beers/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "「award-winning」等の受賞表現、地域貢献の数字は載せていない。ビール一覧に度数・定番区分の記載が無く products は空。maker は本文で製造者として会社名の明記を確認できず null。",
+  "updated": "2026-12-28"
+}

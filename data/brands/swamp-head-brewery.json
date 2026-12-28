@@ -1,0 +1,97 @@
+{
+  "id": "swamp-head-brewery",
+  "name": "スワンプ・ヘッド・ブルワリー",
+  "nameEn": "Swamp Head Brewery",
+  "kana": "すわんぷ へっど ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "フロリダ州ゲインズビル",
+  "maker": "Swamp Head Brewery LLC",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトの紹介ページに「Founded in 2008」とある"
+  },
+  "abv": {
+    "value": "7.3%",
+    "product": "Big Nose（IPA）"
+  },
+  "summary": "フロリダ州ゲインズビルのクラフトビール醸造所で、通年商品にIPAのBig NoseとライトラガーのForever Floridaなどがある。",
+  "history": "公式サイトの紹介ページに「Founded in 2008」とあり、創業以来「Florida's brewery」を目指すことを使命にしていると説明している。",
+  "production": "公式サイトの紹介ページは、副産物の再利用として温水の再利用、酵母のリサイクル、使用済みの麦芽を家畜の飼料にすることを挙げている。タスティングルームについては、We Are Neutral社のオフセットプログラムでカーボンニュートラルにしていると説明している。",
+  "taste": "公式サイトは、Big Noseを4種のホップで香りを付けた主力のIPA、Forever Floridaを軽くてすっきりしたアメリカンスタイルのライトラガーと説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "Columbus、Centennial、Cascade、Simcoe",
+      "product": "Big Nose"
+    },
+    {
+      "key": "style",
+      "value": "American Light Lager",
+      "product": "Forever Florida"
+    }
+  ],
+  "products": [
+    {
+      "name": "Big Nose",
+      "abv": "7.3%",
+      "note": "公式サイトが通年（YEAR-ROUND）とするIPAで、説明文には「flagship IPA」とある"
+    },
+    {
+      "name": "Forever Florida",
+      "abv": "4.5%",
+      "note": "公式サイトが通年（YEAR-ROUND）とするアメリカン・ライトラガー"
+    },
+    {
+      "name": "Understory",
+      "abv": "6.7%",
+      "note": "公式サイトが通年（YEAR-ROUND）とするヘイジーIPA"
+    },
+    {
+      "name": "Lemon Days",
+      "abv": "4.5%",
+      "note": "公式サイトが通年（YEAR-ROUND）とするベルリーナ・ヴァイセ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Swamp Head Brewery（トップページ）",
+      "publisher": "Swamp Head Brewery",
+      "url": "https://swamphead.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Company / About Us",
+      "publisher": "Swamp Head Brewery",
+      "url": "https://swamphead.com/our-company/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Swamp Head Brewery",
+      "url": "https://swamphead.com/our-beer/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.style",
+        "summary"
+      ]
+    }
+  ],
+  "note": "トップページに年齢確認ポップアップあり（回答せず、取得した本文のみ使用）。Stump Knocker等は季節、Morning Glow等は限定表記のため商品に入れていない。",
+  "updated": "2026-12-28"
+}

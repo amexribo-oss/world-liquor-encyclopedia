@@ -1,0 +1,47 @@
+{
+  "id": "harvest-ridge-winery",
+  "name": "ハーベスト・リッジ・ワイナリー",
+  "nameEn": "Harvest Ridge Winery",
+  "kana": "はーべすと りっじ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "デラウェア州マリデル（447 Westville Rd）。ペンシルベニア州トゥーケナモンにも試飲室がある",
+  "maker": "Harvest Ridge Winery",
+  "summary": "公式サイトが「family farm winery」と紹介する、デラウェア州マリデルのワイナリー。",
+  "history": "公式サイトの紹介ページによると、Chuck Nunan氏が1995年に自宅の地下室でワイン造りを始め、2005年にデラウェア州マリデルに家族農場用の土地を購入した。最初のブドウは2011年に植えられ、ワイナリーは2013年11月1日に一般公開された。農場の元の名称「Harvest Ridge」をワイナリー名として残している。",
+  "production": "公式サイトの紹介ページによると、最初に植えられたブドウはシャルドネ、ヴィオニエ、マルベック、メルローである。ワインのほか、Rebel Seed Ciderの名でサイダーも扱い、醸造責任者の肩書きは「Winemaker and Cidermaker」とされている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "最初に植えられた品種：シャルドネ、ヴィオニエ、マルベック、メルロー（2011年の植樹）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Harvest Ridge Winery（トップページ）",
+      "publisher": "Harvest Ridge Winery",
+      "url": "https://www.harvestridgewinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Harvest Ridge Winery",
+      "url": "https://www.harvestridgewinery.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "トップページの一部リンクが harvestridge.wpenginepowered.com（同社のホスティング）を指していた。founded は「founded/established」表記が無いため null。デラウェア州で4番目、等の順位表現は載せていない。商品は通年・定番の区分記載が確認できず空。",
+  "updated": "2026-12-28"
+}

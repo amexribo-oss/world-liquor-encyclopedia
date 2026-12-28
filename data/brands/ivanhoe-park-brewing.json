@@ -1,0 +1,109 @@
+{
+  "id": "ivanhoe-park-brewing",
+  "name": "アイヴァンホー・パーク・ブリューイング",
+  "nameEn": "Ivanhoe Park Brewing Company",
+  "kana": "あいゔぁんほー ぱーく ぶりゅーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "フロリダ州オーランド（1300 Alden Road）",
+  "maker": "Ivanhoe Park Brewing Co.",
+  "abv": {
+    "value": "5%",
+    "product": "Park Hopp'r（ゴールデン・ピルスナー）"
+  },
+  "summary": "フロリダ州オーランドのアイヴァンホー地区にある独立系のクラフトブルワリー兼タップルームで、ピルスナーのPark Hopp'rなどを定番として造る。",
+  "history": "公式サイトの紹介ページは、オーランドの歴史ある「アイヴァンホー地区」にある独立系のクラフトブルワリー兼タップルームと自らを説明し、20世紀初頭にレイク・アイヴァンホーを開いた George I. Russell の精神を重んじるとしている。共同創業者として Glenn Closson、JD Todd、Brian Masters、Joe Bowling の4人を紹介している。",
+  "production": "公式サイトの紹介ページは、選んだホップ、大麦、麦芽だけを使うと説明している。共同創業者の Glenn Closson は、大麦とホップ以外は地元のサプライヤーから調達していると述べ、フロリダ産のホップは「いつの日か」と将来への希望として語っている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Golden Pilsner",
+      "product": "Park Hopp'r"
+    },
+    {
+      "key": "style",
+      "value": "Belgian Witbier",
+      "product": "Bungalow"
+    },
+    {
+      "key": "style",
+      "value": "American IPA",
+      "product": "Joyland"
+    },
+    {
+      "key": "style",
+      "value": "Blonde Ale",
+      "product": "Toboggan"
+    }
+  ],
+  "products": [
+    {
+      "name": "Park Hopp'r",
+      "abv": "5%",
+      "note": "公式サイトが「Core」とするゴールデン・ピルスナー（「Year Round」欄にも掲載）"
+    },
+    {
+      "name": "Bungalow",
+      "abv": "4.8%",
+      "note": "公式サイトが「Core」とするベルジャン・ウィットビア"
+    },
+    {
+      "name": "Joyland",
+      "abv": "7%",
+      "note": "公式サイトが「Core」とするアメリカンIPA"
+    },
+    {
+      "name": "Toboggan",
+      "abv": "5%",
+      "note": "公式サイトが「Core」とするブロンドエール"
+    },
+    {
+      "name": "Guavacation",
+      "abv": "3.6%",
+      "note": "公式サイトが「Year Round」とするベルリーナ・ヴァイセ系のサワー"
+    },
+    {
+      "name": "Tupac ShaPorter",
+      "abv": "7.3%",
+      "note": "公式サイトが「Year Round」とするアメリカン・ポーター"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ivanhoe Park Brewing Company（トップページ）",
+      "publisher": "Ivanhoe Park Brewing Co.",
+      "url": "https://ivanhoeparkbrewing.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Brews",
+      "publisher": "Ivanhoe Park Brewing Co.",
+      "url": "https://ivanhoeparkbrewing.com/our-brews/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Brewery",
+      "publisher": "Ivanhoe Park Brewing Co.",
+      "url": "https://ivanhoeparkbrewing.com/brewery/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "summary"
+      ]
+    }
+  ],
+  "note": "創業・開業年の記載なし（founded は null）。年齢確認ポップアップあり（回答せず取得した本文のみ使用）。Special Releases（Ball Drop 2020等）は載せていない。トップページに Park Hopp'r の2020年の金賞の記述があるが受賞のため載せない。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "still-hollow-spirits",
+  "name": "スティル・ホロウ・スピリッツ",
+  "nameEn": "Still Hollow Spirits",
+  "kana": "すてぃる ほろう すぴりっつ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ウェストバージニア州ハーマン（128 Stink Run Road）",
+  "summary": "ウェストバージニア州のアレゲニー山地にある、家族が所有・運営する蒸溜所で、山岳地帯の伝統的なスタイルのウイスキーと、植物を使ったスピリッツを造る。",
+  "history": "公式サイトの紹介ページは、西バージニアの農家が穀物をウイスキーに変えて現金化してきた歴史や、禁酒法によってアパラチアの小規模な合法蒸溜所の多様性が失われたことに触れ、同ページで西バージニア州民として5世代目の家族の歴史を語っている。",
+  "production": "公式サイトの紹介ページは、山の湧水を使い、敷地のJob Farmで育てる作物でマッシュを作り、使い終えたマッシュは牛の飼料にする、と今後の予定として書いている。山の植物を使うスピリッツも予定として挙げ、限定の生産品を出すとしている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "山の湧水（mountain spring water）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Still Hollow Spirits（トップページ）",
+      "publisher": "Still Hollow Spirits",
+      "url": "https://www.stillhollowspirits.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Still Hollow Spirits",
+      "url": "https://stillhollowspirits.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "設立年の記載なし。商品一覧（Our Spirits）に度数・定番区分の記載が無く products は空。営業時間の記載が本文とフッターで食い違うため載せていない。maker は本文で製造者としての会社名の明記を確認できず null。",
+  "updated": "2026-12-28"
+}
