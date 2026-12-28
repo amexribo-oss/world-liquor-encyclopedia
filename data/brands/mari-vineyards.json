@@ -1,0 +1,49 @@
+{
+  "id": "mari-vineyards",
+  "name": "Mari Vineyards",
+  "nameEn": "Mari Vineyards",
+  "kana": "まり ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ミシガン州オールドミッション半島",
+  "summary": "ミシガン州オールドミッション半島のワイナリー。公式サイトによると、自社の7つの畑（計73エーカー）で育てたブドウだけでワインを造っている。",
+  "history": "公式サイトによると、最初の畑は1999年に植えられ、その畑から生まれた Row 7 が2006年の最初の正式な製造ワインになった。名前は、創設者 Marty Lagina のイタリア人の祖母 Teresa Mari にちなむ。",
+  "production": "公式サイトによると、7つの畑（Jamieson、Bella Vista、Neason、Grishaw、McKian、Irish、Six Feet Under）で24品種を栽培し、すべてのボトルを自社栽培ブドウだけで造る。Nebbiolo や Sangiovese などを育てるため、独自の Nella Serra フープハウスを使うと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Old Mission Peninsula AVA"
+    },
+    {
+      "key": "grapes",
+      "value": "24品種。Nebbiolo、Sangiovese、Cabernet Franc、Merlot、Riesling などを含む"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Home",
+      "publisher": "Mari Vineyards 公式サイト",
+      "url": "https://www.marivineyards.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Mari",
+      "publisher": "Mari Vineyards 公式サイト",
+      "url": "https://www.marivineyards.com/about-mari/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "『was founded』の語はあるが設立年の明記なし（founded は null）。ワインは通年・定番の明記なく products は空。Nella Serra は™表記の独自システムと本文にあるため『独自』は原文由来。洞窟（8,000平方フィート）は未採用。",
+  "updated": "2026-12-29"
+}

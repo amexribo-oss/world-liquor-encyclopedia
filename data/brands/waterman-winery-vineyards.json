@@ -1,0 +1,46 @@
+{
+  "id": "waterman-winery-vineyards",
+  "name": "Waterman Winery & Vineyards",
+  "nameEn": "Waterman Winery & Vineyards",
+  "kana": "うぉーたーまん わいなりー あんど ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "イリノイ州ウォーターマン",
+  "summary": "イリノイ州ウォーターマンの農場にあるワイナリー兼ヴィンヤード。公式サイトによると、ブドウの栽培から収穫、発酵、瓶詰めまでを農場内で行っている。",
+  "history": "公式サイトによると、1998年3月にカリフォルニアから取り寄せた400本のブドウの苗でブドウ造りを始めた。最初の年に大半が枯れたため、その後はフランス系とアメリカ系の交配品種を畑に導入した。",
+  "production": "公式サイトによると、12エーカーの畑に赤・白合わせて40品種のブドウを植えている。ブドウの収穫から発酵、瓶詰めまでを農場内で行い、ワインになるまで農場の外には出さないと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "12エーカーの畑に赤・白合わせて40品種"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Waterman Winery & Vineyards",
+      "publisher": "Waterman Winery & Vineyards 公式サイト",
+      "url": "https://watermanwinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Waterman Winery & Vineyards 公式サイト",
+      "url": "https://watermanwinery.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "設立年の明記なし（founded は null）。『Voted DeKalb County's BEST Winery』等の評価は書かず。冬季休業の告知あり。ワイン名の通年・定番表記が無く products は空。maker は著作権表記（© 2026 Waterman Winery & Vineyards, Inc.）のみで null。",
+  "updated": "2026-12-29"
+}

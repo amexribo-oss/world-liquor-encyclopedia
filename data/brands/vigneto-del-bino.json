@@ -1,0 +1,46 @@
+{
+  "id": "vigneto-del-bino",
+  "name": "Vigneto del Bino",
+  "nameEn": "Vigneto del Bino Vineyard & Winery",
+  "kana": "ゔぃにえと でる びの",
+  "type": "wine",
+  "country": "us",
+  "area": "イリノイ州アンティオック",
+  "summary": "イリノイ州アンティオックにあるブティックワイナリー。公式サイトによると、地元のブドウから造るワインを掲げ、アメリカ系とフランス系のハイブリッド品種を育てている。",
+  "history": "公式サイトの沿革によると、畑は2009年春に植えた最初の苗から始まり、翌年にブドウの木は900本から1,900本に増えた。2011年には Edelweiss を300本以上植え、現在は4エーカーに2,300本の木がある。",
+  "production": "公式サイトによると、ワイナリーは10エーカーの敷地のうち1エーカーにあり、2,300本のブドウの木に囲まれている。Brianna、Frontenac、Marquette、Sabrevois、St. Pepin、Frontenac Gris、Sommerset、Edelweiss といったアメリカ系・フランス系ハイブリッド品種が畑で目立つという。建物には醸造所、テイスティングルーム、ギフトショップが入っている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Brianna、Frontenac、Marquette、Sabrevois、St. Pepin、Frontenac Gris、Sommerset、Edelweiss といったアメリカ系・フランス系ハイブリッド品種が畑で目立つ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Vigneto del Bino 公式サイト",
+      "url": "https://vignetodelbino.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Vineyard History",
+      "publisher": "Vigneto del Bino 公式サイト",
+      "url": "https://vignetodelbino.com/vineyard-history/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "創業年・設立年の明記なし（founded は null。2009年は最初の植樹）。ワイン個別の通年・定番の表記が無く products は空。maker は著作権表記のみで null。小売店名・価格は書かず。",
+  "updated": "2026-12-29"
+}

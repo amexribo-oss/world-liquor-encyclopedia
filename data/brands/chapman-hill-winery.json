@@ -1,0 +1,58 @@
+{
+  "id": "chapman-hill-winery",
+  "name": "Chapman Hill Winery",
+  "nameEn": "Chapman Hill Winery",
+  "kana": "ちゃっぷまん ひる わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "テネシー州ラフォレット",
+  "summary": "テネシー州ラフォレットにあるワイナリー。公式サイトによると、ノリス湖に近い丘陵地で、少量生産のワインを造っている。",
+  "history": "公式サイトによると、現在のオーナーは Chris と Lisa Davis で、旅したフランス、イタリア、スペインから着想を得た内装でワイナリーを整えている。Appalachian Region Wine Producers Association（Nine Lakes）の会員でもある。",
+  "production": "公式サイトによると、ワインは入手できる中で最良の果実と、その果実に最適な酵母を選んで造る。発酵、清澄、熟成を、できるだけ手を加えずに進めると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "主要品種として辛口白は Sauvignon Blanc、Riesling、Chardonnay、辛口赤は Merlot、Cabernet Sauvignon、Syrah "
+    },
+    {
+      "key": "yeast",
+      "value": "果実ごとに最適な酵母の系統を選ぶ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Home",
+      "publisher": "Chapman Hill Winery 公式サイト",
+      "url": "https://www.chapmanhillwinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Chapman Hill Winery 公式サイト",
+      "url": "https://www.chapmanhillwinery.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Wine",
+      "publisher": "Chapman Hill Winery 公式サイト",
+      "url": "https://www.chapmanhillwinery.com/wine/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "設立年の記載なし（founded は null）。トップに『New Chapter Under New Ownership』とあるが買収年は不明のため owners は書かず。ワインの価格・受賞表現は書かず。ワイン個別の通年・定番の明記が無く products は空。maker は著作権表記のみで null。",
+  "updated": "2026-12-29"
+}

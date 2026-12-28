@@ -1,0 +1,51 @@
+{
+  "id": "living-water-winery-vineyard",
+  "name": "Living Water Winery & Vineyard",
+  "nameEn": "Living Water Winery & Vineyard",
+  "kana": "りびんぐ うぉーたー わいなりー あんど ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "ジョージア州ブレアズビル",
+  "founded": {
+    "year": 2019,
+    "what": "公式サイトが設立の年として記す年（Living Water）"
+  },
+  "summary": "ジョージア州ブレアズビルにあるヴィンヤード兼ワイナリー。公式サイトによると、地元産のブドウを使った少量生産のワインを造っている。",
+  "history": "公式サイトによると、ワイナリーは2019年に設立された。構想は2019年夏に始まり、3つの州と2つの山脈をまたぐ探索の末に、ブレアズビルを場所に選んだという。",
+  "production": "公式サイトの紹介によると、ブドウ畑は9エーカー弱で9品種を植えている。2021年春に最初の4エーカーを植え、北と南のブロックには Chambourcin、Petit Verdot、Vidal Blanc、Petit Manseng、2022年春に植えた東のブロックには Cabernet Sauvignon、Merlot、Gruner Veltliner、Teroldego、Aravelle がある。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "北・南ブロック：Chambourcin、Petit Verdot、Vidal Blanc、Petit Manseng。東ブロック：Cabernet Sauvignon、Merlot、Gruner Veltliner、Teroldego、Aravelle"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Living Water Winery & Vineyard",
+      "publisher": "Living Water Winery & Vineyard 公式サイト",
+      "url": "https://www.livingwaterwinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Living Water Winery & Vineyard 公式サイト",
+      "url": "https://www.livingwaterwinery.com/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "ホームページは同じ場所で hard cider・ビールも出すと書くが、主体はワインとして type は wine。ワインの商品ページ（/wine）は本文が空だったため products は空。maker は著作権表記（© living water 2022）のみで null。受賞の記述（Best of Georgia）は書かず。",
+  "updated": "2026-12-29"
+}

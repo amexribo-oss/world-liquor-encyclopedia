@@ -1,0 +1,45 @@
+{
+  "id": "afton-mountain-vineyards",
+  "name": "Afton Mountain Vineyards",
+  "nameEn": "Afton Mountain Vineyards",
+  "kana": "あふとん まうんてん ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "バージニア州アフトン",
+  "summary": "バージニア州アフトンのワイナリー。公式サイトによると、アフトン山の東斜面に24エーカーのブドウ畑があり、ヴィティス・ヴィニフェラ種を11品種植えている。",
+  "history": "公式サイトによると、この場所では1978年に最初のブドウが植えられた。2009年以降は植栽を倍に増やして24エーカーとし、ワインメーカーの Damien Blanchon は2011年に加わって醸造とブドウ栽培の運営を統括している。",
+  "production": "公式サイトによると、畑はアフトン山の東斜面にあり、標高は1,000フィート近く、土壌は粘土とシルトが混ざった土壌。除草剤と合成殺虫剤を使わず、灌漑は一切行わず、堆肥、バイオダイナミックの調剤、被覆作物で土づくりをしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Albariño、Chardonnay、Gewurztraminer、Muscat、Pinot Noir、Merlot、Sangiovese、Cabernet Sauvignon、Cabernet Franc、Petit Verdot、Tannat の11品種（いずれも Vitis vinifera）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Afton Mountain Vineyards 公式サイト",
+      "url": "https://www.aftonmountainvineyards.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Responsible Practices",
+      "publisher": "Afton Mountain Vineyards 公式サイト",
+      "url": "https://www.aftonmountainvineyards.com/responsible-practices/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "設立年の明記なし（1978年は最初の植樹で founded は null）。ワインは年産品（ヴィンテージ表記）で通年・定番の明記が無く products は空。『バージニア最初期の畑の一つ』という自己評価は書かず。maker は著作権表記のみで null。",
+  "updated": "2026-12-29"
+}

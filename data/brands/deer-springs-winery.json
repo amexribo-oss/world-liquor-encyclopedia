@@ -1,0 +1,49 @@
+{
+  "id": "deer-springs-winery",
+  "name": "Deer Springs Winery",
+  "nameEn": "Deer Springs Winery",
+  "kana": "でぃあ すぷりんぐす わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ネブラスカ州リンカーン",
+  "summary": "ネブラスカ州リンカーン郊外のファームワイナリー。公式サイトによると、ネブラスカ産のブドウで少量ずつワインを造っている。",
+  "history": "公式サイトによると、畑のブドウが実り始めたころに家族でワイナリーの建設を決め、ワイナリーが生まれた。テイスティングルームには、復元した1880年代の家族の農家を使っている。改装工事は2006年と2007年に始まった。",
+  "production": "公式サイトによると、畑とワイン造りを完全に管理し、最小限の操作、ろ過、穏やかな澱引きで各ヴィンテージの個性を引き出す造りをしている。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Home",
+      "publisher": "Deer Springs Winery 公式サイト",
+      "url": "https://www.deerspringswinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "About Deer Springs",
+      "publisher": "Deer Springs Winery 公式サイト",
+      "url": "https://www.deerspringswinery.com/about-deer-springs/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Deer Springs Wine",
+      "publisher": "Deer Springs Winery 公式サイト",
+      "url": "https://www.deerspringswinery.com/deer-springs-wine/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "『born』は設立年の明記ではなく founded は null（renovation は2006・2007年）。『minimal manipulation, filtration, and gentle racking』は ろ過の程度が曖昧なため spec.filtration にせず production 内に原文語順で記述。受賞・価格は不採用。maker は著作権表記のみで null。",
+  "updated": "2026-12-29"
+}

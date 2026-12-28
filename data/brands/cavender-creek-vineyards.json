@@ -1,0 +1,58 @@
+{
+  "id": "cavender-creek-vineyards",
+  "name": "Cavender Creek Vineyards & Winery",
+  "nameEn": "Cavender Creek Vineyards & Winery",
+  "kana": "きゃべんだー くりーく ゔぃんやーず あんど わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ジョージア州ダロネガ",
+  "summary": "ジョージア州ダロネガにあるワイナリー。公式サイトによると、赤・白・ロゼのワインを造り、味わいは辛口からオフドライ、甘口まである。",
+  "history": "公式サイトのAboutによると、Claire Livingston が2015年にこのワイナリーを購入した。",
+  "production": "公式サイトによると、土地は全体で15エーカーで、そのうち4エーカーにブドウを植えている。アメリカ系品種のノートンを育てており、現在は3エーカーをヨーロッパ系の品種で植え替えているところ。ワインは自前のワイナリーで造る。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ノートン（アメリカ系品種）。3エーカーをヨーロッパ系の品種で植え替え中"
+    },
+    {
+      "key": "style",
+      "value": "赤・白・ロゼ。味わいは辛口、オフドライ、甘口"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2015,
+      "what": "Claire Livingston がワイナリーを購入した"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cavender Creek Vineyard & Winery",
+      "publisher": "Cavender Creek Vineyards & Winery 公式サイト",
+      "url": "https://www.cavendercreekvineyards.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Cavender Creek Vineyards & Winery 公式サイト",
+      "url": "https://www.cavendercreekvineyards.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "owners",
+        "area",
+        "spec.grapes",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "創業年・設立年の記載なし（founded は null）。購入の売り手は出典に無い。ワイン名・度数は公式サイトの本文に無く（購入ページは別サイトへ転送されるため未取得）products は空。公式サイトに『16+ are welcome』の注記はあるが年齢確認フォームは無い。maker は会社名の記載が無く null。",
+  "updated": "2026-12-29"
+}

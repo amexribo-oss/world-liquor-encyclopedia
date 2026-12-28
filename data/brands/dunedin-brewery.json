@@ -1,0 +1,55 @@
+{
+  "id": "dunedin-brewery",
+  "name": "Dunedin Brewery",
+  "nameEn": "Dunedin Brewery",
+  "kana": "だにーでん ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "フロリダ州ダニーデン",
+  "summary": "フロリダ州ダニーデンのダウンタウンにあるブルワリー。公式サイトによると、エールとラガーを小さなバッチで造り、パブとライブ音楽の会場も併設している。",
+  "history": "公式サイトによると、Michael Norman Bryant が自家醸造への情熱から始めたブルワリーで、1996年には正式に醸造を行っていた。最初に納めた樽はダウンタウンの Skip's Bar & Grille 向けのインペリアル・ブラウン・エールで、2021年には隣の建物に Moon Tower を拡張した。",
+  "production": "公式サイトによると、ビールは少人数のブルワーのチームが小さなバッチで、1回に14バレルずつ造っている。生産の多くは店内のテイスティングルーム向けで、タンパベイ地域のバーやレストランにはケグも出荷している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "エールとラガー"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Dunedin Brewery",
+      "publisher": "Dunedin Brewery 公式サイト",
+      "url": "https://dunedinbrewery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Dunedin Brewery 公式サイト",
+      "url": "https://dunedinbrewery.com/beer",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Info",
+      "publisher": "Dunedin Brewery 公式サイト",
+      "url": "https://dunedinbrewery.com/info",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年がページ間で食い違う（トップは『Founded in 1996』、Infoページは『founded in 1995 by Michael Norman Bryant』）ため founded は null とし、本文は『1996年には正式に醸造を行っていた』のみ。『フロリダ最古』『受賞』等の評価は書かず。ビール名は『よく出会うもの』の例示で通年・定番の明記が無く products は空。maker は会社名の記載が無く null。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "bluejacket-crossing",
+  "name": "BlueJacket Crossing",
+  "nameEn": "BlueJacket Crossing",
+  "kana": "ぶるーじゃけっと くろっしんぐ",
+  "type": "wine",
+  "country": "us",
+  "area": "カンザス州ユードラ",
+  "summary": "カンザス州ユードラにある、家族経営のヴィンヤード兼ワイナリー。公式サイトによると、7品種のブドウを育て、辛口から甘口までのワインを造っている。",
+  "history": "公式サイトによると、畑は2002年にノートン（シンシアナ）の最初の植樹から始まり、その後に品種を増やした。テイスティングルームは2008年5月に開いた。",
+  "production": "公式サイトによると、畑はカンザス州北東部のユードラにあり、ローレンスから東へ4マイルの場所にある。ノートン（シンシアナ）、St. Vincent、Seyval、Chambourcin、Fredonia、Vignoles、Traminette を育て、自社畑産と地元産のブドウによるワインを畑で造り、瓶詰めしている。",
+  "taste": "公式サイトのワイン紹介は、Seyval を梨、リンゴ、柑橘の締まった余韻をもつ辛口白、Norton を樽熟成でフルボディの辛口赤と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ノートン（シンシアナ）、St. Vincent、Seyval、Chambourcin、Fredonia、Vignoles、Traminette の7品種"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "BlueJacket Crossing 公式サイト",
+      "url": "https://bluejacketwinery.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "BlueJacket Crossing 公式サイト",
+      "url": "https://bluejacketwinery.com/handcrafted-wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "創業年の明記（established 等）は無いため founded は null。畑は『approximately 8 acres』と出典にあるが本文には載せていない。ワイン個別の通年・定番表記が無いため products は空。ページ下部の『%d』『Like Loading…』は WordPress.com の標準部品。アルコール度数の記載なし。maker は会社名の記載が無く null。",
+  "updated": "2026-12-29"
+}

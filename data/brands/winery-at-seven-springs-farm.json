@@ -1,0 +1,69 @@
+{
+  "id": "winery-at-seven-springs-farm",
+  "name": "The Winery at Seven Springs Farm",
+  "nameEn": "The Winery at Seven Springs Farm",
+  "kana": "ざ わいなりー あっと せぶん すぷりんぐす ふぁーむ",
+  "type": "wine",
+  "country": "us",
+  "area": "テネシー州ユニオン郡",
+  "summary": "テネシー州ユニオン郡の農場にあるワイナリー。公式サイトによると、自家栽培のブドウと地域産の果実から、辛口・やや辛口・甘口のワインを造っている。",
+  "history": "公式サイトの沿革によると、リドル家が2004年にユニオン郡の370エーカーの土地を購入した。ワイナリーは2015年にこの農場で開業し、オーナー兼ワインメーカーは Nikki Riddle。",
+  "production": "公式サイトによると、ブドウ畑は7エーカーで6品種（Concord、Catawba、Traminette、Chambourcin、Nobel、Magnolia）。果実は低温でゆっくり発酵させ、赤は70°F前後、白は55〜60°Fで発酵させる。タンクは510ガロンのステンレス製で、ワインの分析は醸造所内で行っている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Concord、Catawba、Traminette、Chambourcin、Nobel（赤のマスカダイン）、Magnolia（白のマスカダイン）の6品種"
+    },
+    {
+      "key": "fermentation",
+      "value": "低温でゆっくり発酵（赤は70°F前後、白は55〜60°F）。510ガロンのステンレスタンクを使用"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "The Winery at Seven Springs Farm",
+      "publisher": "The Winery at Seven Springs Farm 公式サイト",
+      "url": "https://www.winerysevenspringsfarm.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About The Winery",
+      "publisher": "The Winery at Seven Springs Farm 公式サイト",
+      "url": "https://www.winerysevenspringsfarm.com/about/winery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "About The Vineyard",
+      "publisher": "The Winery at Seven Springs Farm 公式サイト",
+      "url": "https://www.winerysevenspringsfarm.com/about/vineyard/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "The Winery at Seven Springs Farm 公式サイト",
+      "url": "https://www.winerysevenspringsfarm.com/history/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "開業は『opened』で established 等の表記が無く founded は null。ワイン名（Southern Belle 等）は出ているが通年・定番の明記が無く products は空。maker は会社名の記載が無く null。市名は本文で未確認のため area は郡まで。",
+  "updated": "2026-12-29"
+}

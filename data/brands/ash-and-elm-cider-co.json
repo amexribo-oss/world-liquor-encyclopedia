@@ -1,0 +1,48 @@
+{
+  "id": "ash-and-elm-cider-co",
+  "name": "Ash & Elm Cider Co.",
+  "nameEn": "Ash & Elm Cider Co.",
+  "kana": "あっしゅ あんど えるむ さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "インディアナ州（カーメルにタップルーム）",
+  "summary": "インディアナ州のサイダリー。公式サイトによると、濃縮還元ではない、中西部産のリンゴを使ったモダンなスタイルのシードルを造っている。",
+  "history": "公式サイトによると、2016年夏に Aaron と Andréa Homoya が始動した。アイルランドでの試飲をきっかけにシードルに関心をもち、すでにビールとワインを造っていた Aaron がシードル造りに専念するようになったという。",
+  "production": "公式サイトによると、シードルは濃縮還元ではなく、搾りたての中西部産リンゴを使う。フルーツ入りのシードルにはシロップや濃縮果汁ではなく本物の果実を使い、Autumntide や Sugar Plum Snow Day のようなシードルには丸ごとのスパイスを砕いて焙煎し、ブレンドしている。",
+  "taste": "公式サイトは自社のシードルを、複雑でバランスがよく、リンゴの風味が前に出ていると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "濃縮還元ではなく、搾りたての中西部産リンゴ。フルーツ入りのシードルは本物の果実を使う"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Ash & Elm Cider Co.",
+      "publisher": "Ash & Elm Cider Co. 公式サイト",
+      "url": "https://ashandelmcider.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Ash & Elm Cider Co. 公式サイト",
+      "url": "https://ashandelmcider.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "『launched』のみで established 等の表記が無く founded は null。受賞（award-winning）や『最大の品揃え』等の評価は書かず。ワイン名・シードル名の通年・定番表記が無く products は空。蔵の所在市は公式ページで明確に確認できずカーメルのタップルームのみ記載。maker は著作権表記のみで null。",
+  "updated": "2026-12-29"
+}
