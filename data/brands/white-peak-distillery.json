@@ -1,0 +1,78 @@
+{
+  "id": "white-peak-distillery",
+  "name": "ホワイト・ピーク蒸溜所",
+  "nameEn": "White Peak Distillery",
+  "kana": "ほわいと ぴーく じょうりゅうしょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "アンバーゲート（ダービーシャー）",
+  "founded": {
+    "year": 2016,
+    "what": "White Peak Distillery の設立（公式サイトの表記は Founded in 2016）"
+  },
+  "summary": "ダービーシャーのアンバーゲートにある蒸溜所。公式サイトは Wire Works Whisky、Shining Cliff Gin、ラムを紹介している。",
+  "history": "公式サイトの Our Story は「Founded in 2016」と書き、旧 Johnson & Nephew のワイヤー工場跡（アンバーゲート）に構えていると説明している。最初の Wire Works Whisky は2022年2月に蒸溜所を出た。",
+  "production": "公式サイトによると、Wire Works Whisky はイングランド（ダービーシャー）産の大麦を使い、独自配合の生きた酵母（live yeast）で長い発酵（long fermentations）を行い、自社の設計で手作りした銅のポットスチルで蒸溜する。蒸溜も熟成も敷地内で行い、軽くピートを効かせたスピリットと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "イングランド（ダービーシャー）産の大麦（English (and Derbyshire) barley）",
+      "product": "Wire Works Whisky"
+    },
+    {
+      "key": "yeast",
+      "value": "独自配合の生きた酵母（special blend of live yeast）。長い発酵（long fermentations）",
+      "product": "Wire Works Whisky"
+    },
+    {
+      "key": "still",
+      "value": "銅のポットスチル（copper pot stills）。自社の設計で手作り（hand-built to our designs）",
+      "product": "Wire Works Whisky"
+    },
+    {
+      "key": "peat",
+      "value": "軽くピートを効かせた（lightly peated）",
+      "product": "Wire Works Whisky"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "White Peak Distillery（トップページ）",
+      "publisher": "White Peak Distillery 公式サイト",
+      "url": "https://www.whitepeakdistillery.co.uk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "White Peak Distillery 公式サイト",
+      "url": "https://www.whitepeakdistillery.co.uk/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Wire Works Whisky",
+      "publisher": "White Peak Distillery 公式サイト",
+      "url": "https://www.whitepeakdistillery.co.uk/spirits/wire-works-whisky/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.still",
+        "spec.peat"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（英語。翻訳要約経由、年・固有名は要約の表記）。maker は会社名 White Peak Distillery Ltd がフッターにしか出ないため null。『Derbyshire's first full-scale craft distillery』等の自称、受賞は書かず。度数・通年表示（best sellers のみ）が無く abv は null、products は空。",
+  "updated": "2026-12-28"
+}

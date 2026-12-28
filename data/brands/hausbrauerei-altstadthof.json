@@ -1,0 +1,100 @@
+{
+  "id": "hausbrauerei-altstadthof",
+  "name": "ハウスブラウアライ・アルトシュタットホーフ（AYRER's ウイスキー）",
+  "nameEn": "Hausbrauerei Altstadthof (AYRER's Whisky)",
+  "kana": "はうすぶらうあらい あるとしゅたっとほーふ えやーず ういすきー",
+  "type": "whisky",
+  "country": "de",
+  "area": "ニュルンベルク",
+  "founded": {
+    "year": 1984,
+    "what": "Hausbrauerei Altstadthof（醸造所）の設立（公式サイトの年表の表記は Gründung）"
+  },
+  "summary": "ニュルンベルクの醸造所兼蒸溜所。公式サイトは有機原料のビールとウイスキーを紹介している。",
+  "history": "公式サイトの年表によると、1984年にハウスブラウアライ Altstadthof が設立され、1997年に Engel 家が醸造所を引き継いだ。ウイスキーは「Seit 2005」ここで造られている。",
+  "production": "公式サイトによると、ウイスキーは regionaler Sommergerste、rotem Spezialmalz、klarem Felsquellwasser から造り、Kupferkesseln と AYRER's Whiskydestille で3回蒸溜する（3-fache Destillation）。「Keine Färbung. Keine Kältefiltration.」とも書かれている。熟成はニュルンベルクの城壁の下の歴史的な地下室で行う。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "地域産の夏大麦（regionaler Sommergerste）、赤い特殊麦芽（rotem Spezialmalz）、岩清水（klarem Felsquellwasser）"
+    },
+    {
+      "key": "water",
+      "value": "岩清水（klarem Felsquellwasser）"
+    },
+    {
+      "key": "still",
+      "value": "「Kupferkesseln」（銅のケッセル）と「AYRER's Whiskydestille」"
+    },
+    {
+      "key": "distillation",
+      "value": "3回蒸溜（原文: 3-fache Destillation）"
+    },
+    {
+      "key": "filtration",
+      "value": "着色なし・冷却ろ過なし（原文: Keine Färbung. Keine Kältefiltration.）"
+    },
+    {
+      "key": "cask",
+      "value": "最初に新しいアメリカンホワイトオークの樽で熟成し、その後ペドロ・ヒメネス・シェリー樽へ移す",
+      "product": "AYRER's PX Sherry Cask"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1997,
+      "what": "Engel 家が醸造所（Hausbrauerei Altstadthof）を引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hausbrauerei Altstadthof（トップページ）",
+      "publisher": "Hausbrauerei Altstadthof 公式サイト",
+      "url": "https://hausbrauerei-altstadthof.de/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Whisky",
+      "publisher": "Hausbrauerei Altstadthof 公式サイト",
+      "url": "https://hausbrauerei-altstadthof.de/whisky/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.still",
+        "spec.distillation",
+        "spec.filtration",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Hausbrauerei Altstadthof 公式サイト",
+      "url": "https://hausbrauerei-altstadthof.de/geschichte/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "AYRER's PX Sherry Cask Finished",
+      "publisher": "Hausbrauerei Altstadthof 公式サイト",
+      "url": "https://hausbrauerei-altstadthof.de/ayrers-px-sherry-cask-finished/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（ドイツ語。翻訳要約経由）。maker は会社名 Hausbrauerei Altstadthof GmbH がフッターにしか出ないため null。年表の1999年は、ウイスキーのページが『Erwerb des Brennrechts』、年表が『Gründung der Destillerie』と取得結果で食い違ったため書かず。1984年はトップの『seit 1984』と年表の Gründung が一致。度数・熟成年数は商品ページに無く abv は null。通年・定番と明記された商品が無く（Bestseller 表示のみ）products は空。",
+  "updated": "2026-12-28"
+}

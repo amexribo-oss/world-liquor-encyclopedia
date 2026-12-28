@@ -1,0 +1,77 @@
+{
+  "id": "pittermanns-destillerie",
+  "name": "ピッターマンズ蒸溜所",
+  "nameEn": "Pittermanns Destillerie",
+  "kana": "ぴったーまんず じょうりゅうしょ",
+  "type": "gin",
+  "country": "de",
+  "area": "ケルン・ビルダーシュテッヒェン",
+  "founded": {
+    "year": 2016,
+    "what": "Pittermanns Destillerie の創業（公式サイトの表記は「erst 2016 gegründeten」）"
+  },
+  "abv": {
+    "value": "44.0%",
+    "product": "Session 11（Cologne Dry Gin）"
+  },
+  "summary": "ケルン・ビルダーシュテッヒェンの蒸溜所。公式サイトにはジン、ジェネヴァー、リキュール、ウイスキーの各ページがあり、ジュニパーを使うクラフトスピリッツを手作業で造ると説明している。",
+  "history": "公式サイトは自社を「In der noch jungen, erst 2016 gegründeten, Pittermanns Destillerie」と紹介している。ジンのページによると、Session 11 は2016年11月11日に初めて蒸溜された。",
+  "production": "公式サイトによると、蒸溜は100lの Geistanlage と600lの Verschlussbrennerei で行う。生のジュニパーベリーが主要な原料の一つで、ボスニアとトスカーナから来るという。ジンは「Per Hand gebrannt, abgeschmeckt und angefüllt」と説明されている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "100l の Geistanlage と 600l の Verschlussbrennerei（原文の語のまま）"
+    },
+    {
+      "key": "botanicals",
+      "value": "22種類（22 verschiedene Botanicals）。ボスニア産ジュニパー、自家醸造所のホップ（Cascade）、アンジェリカ、コリアンダー、キュベブペッパー、リコリス、ラズベリー、アカシアの花、オレンジ・レモン・ライムの皮などを含み、アロマバスケットでも加える",
+      "product": "Session 11"
+    },
+    {
+      "key": "cask",
+      "value": "ベリーズのラム樽で2年熟成（原文: 2 Jahre in einem Rumfass aus Belize gereift）",
+      "product": "Don Belizimo（Reserved Gin）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Pittermanns Destillerie（トップページ）",
+      "publisher": "Pittermanns Destillerie 公式サイト",
+      "url": "https://pittermanns.de/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Gin-Übersicht",
+      "publisher": "Pittermanns Destillerie 公式サイト",
+      "url": "https://pittermanns.de/gin/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "history",
+        "production",
+        "spec.botanicals",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Whisky",
+      "publisher": "Pittermanns Destillerie 公式サイト",
+      "url": "https://pittermanns.de/whisky/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（ドイツ語。翻訳要約経由。年・数値・固有名は引用要求で原文確認）。maker は本文に製造者としての会社名が無く null（deutsche-whiskybrenner.de の会員名は URL を知るためだけで出典にせず）。通年・定番と明記された商品が無い（Session 11 は『Klassiker』と書かれるが区分語としては使わず、Bread Pitt は limitierte Auflage）ため products は空。度数は Session 11 の商品説明の値。受賞等は書かず。type は gin（ジンのページが主）。",
+  "updated": "2026-12-28"
+}

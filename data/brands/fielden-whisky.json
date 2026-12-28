@@ -1,0 +1,49 @@
+{
+  "id": "fielden-whisky",
+  "name": "フィールデン",
+  "nameEn": "Fielden Whisky of England",
+  "kana": "ふぃーるでん",
+  "type": "whisky",
+  "country": "gb",
+  "area": "チルターン丘陵（熟成庫 Cask House）",
+  "summary": "ライ麦を原料にイングランドで造るウイスキーのブランド。公式サイトは、新酒をサフォークの Adnams Distillery と協力して造り、熟成は自社の Cask House で行うと説明している。",
+  "production": "公式サイトによると、ライ麦（rye）を原料にし、麦芽はウィルトシャーの Warminster Maltings と組んで製麦する。新酒（new make spirit）はサフォークの Adnams Distillery と協力して造り、熟成はチルターン丘陵の縁に設けた Cask House で行う。樽はアメリカンオーク、チェストナット、アカシアなどの木材や、モスカテル、ソーテルヌ、トカイなどのワイン樽を試していると書かれている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ライ麦（rye）。麦芽はウィルトシャーの Warminster Maltings と組んで製麦"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオーク、チェストナット、アカシアなどの木材と、モスカテル・ソーテルヌ・トカイなどのワイン樽を試している（experimenting）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Fielden（トップページ）",
+      "publisher": "Fielden 公式サイト",
+      "url": "https://fielden.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Distilling",
+      "publisher": "Fielden 公式サイト",
+      "url": "https://fielden.com/pages/distilling",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（英語。Distilling は引用要求で原文確認）。maker は会社名が本文に無く null（蒸溜は Adnams Distillery と協力して行うと書かれており、Fielden 自身の蒸溜所の所在地は不明のため area は熟成庫の所在）。創業年・度数・商品名（コレクション名のみ）の記載が無く products は空。『world class distiller』等の人物の評価語は書かず。",
+  "updated": "2026-12-28"
+}

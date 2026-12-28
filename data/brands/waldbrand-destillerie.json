@@ -1,0 +1,69 @@
+{
+  "id": "waldbrand-destillerie",
+  "name": "ヴァルトブラント蒸溜所",
+  "nameEn": "Waldbrand Destillerie",
+  "kana": "ばるとぶらんと じょうりゅうしょ",
+  "type": "gin",
+  "country": "de",
+  "area": "ヴァルト・イム・アルゴイ",
+  "abv": {
+    "value": "47%",
+    "product": "Waldbrand Gin"
+  },
+  "summary": "ヴァルト・イム・アルゴイの蒸溜所。公式サイトにはシングルモルト、ジン、ラム、オプストブラントなどの商品ページがあり、ジンはポルトガルの栗樽で熟成する。",
+  "production": "公式サイトによると、Waldbrand Gin は砕いたジュニパーベリーと柑橘類を1〜2日蒸溜液に漬け込み（Mazeration）、その液を蒸溜する。使う器具は Brennblase で、ポルトガル産の栗樽（Kastanienfässern）で最低1年熟成させる。蒸溜所のページは「vier kupferne Kochböden」を使う高度な蒸溜設備を紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "「Brennblase」（ジンのページの表記）",
+      "product": "Waldbrand Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパーベリー（Wacholderbeeren）、選んだ柑橘類（ausgesuchte Zitrusfrüchte）。1〜2日蒸溜液に漬け込んでから蒸溜",
+      "product": "Waldbrand Gin"
+    },
+    {
+      "key": "cask",
+      "value": "ポルトガル産の栗樽（Kastanienfässern）",
+      "product": "Waldbrand Gin"
+    },
+    {
+      "key": "age",
+      "value": "最低1年（Mindestens 1 Jahr）",
+      "product": "Waldbrand Gin"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Destillerie",
+      "publisher": "WALDBRAND 公式サイト",
+      "url": "https://waldbrand.com/destillerie.php",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Waldbrand Gin",
+      "publisher": "WALDBRAND 公式サイト",
+      "url": "https://waldbrand.com/produkt-gin.php",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "spec.still",
+        "spec.botanicals",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（ドイツ語。翻訳要約経由）。maker は会社名が製造者として本文に無く null。創業年の記載無し。商品一覧にシングルモルト・ラム等があるが度数・通年表記が無く products は空。ジンの商品ページの『Fassstärke 63%（割水前）』は書かず。type は gin（商品ページを読めたのがジン）。",
+  "updated": "2026-12-28"
+}

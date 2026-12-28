@@ -1,0 +1,74 @@
+{
+  "id": "ludlow-distillery",
+  "name": "ラドロー蒸溜所",
+  "nameEn": "Ludlow Distillery",
+  "kana": "らどろー じょうりゅうしょ",
+  "type": "gin",
+  "country": "gb",
+  "area": "ラドロー",
+  "founded": {
+    "year": 2018,
+    "what": "Ludlow Distillery の設立（トップページの表記は Established in 2018）"
+  },
+  "summary": "ラドローの蒸溜所。公式サイトは「Home of Ludlow Gin & Ludlow Whisky」を掲げ、ジンとシングルモルトウイスキーを造ると紹介している。",
+  "history": "公式サイトのトップページは「Established in 2018」と書き、Our Story のページは2018年のラドロー・ジンの誕生から物語が始まると説明している。",
+  "production": "公式サイトによると、スコットランド産のピーテッド麦芽を全てのウイスキーに使う。ジンは「traditional, copper-pot distillation」で、加えるのは瓶詰め度数にするための水だけだという。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "「traditional, copper-pot distillation」。Our Story の引用部には「copper alembic still」の語もある",
+      "product": "ジン"
+    },
+    {
+      "key": "malt",
+      "value": "スコットランド産のピーテッド麦芽（Scottish peated malt）を全てのウイスキーに使う",
+      "product": "ウイスキー"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカン・シングルユースの元バーボン樽（American single-use, ex-bourbon barrels）",
+      "product": "ウイスキー"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Ludlow Distillery（トップページ）",
+      "publisher": "Ludlow Distillery 公式サイト",
+      "url": "https://ludlowdistillery.co.uk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.still",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Ludlow Distillery 公式サイト",
+      "url": "https://ludlowdistillery.co.uk/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Whisky",
+      "publisher": "Ludlow Distillery 公式サイト",
+      "url": "https://ludlowdistillery.co.uk/whisky/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（英語。トップは引用要求で原文確認、Our Story と Whisky は要約）。maker は会社名 Shropshire Hills Distillery Limited が著作権表示にしか出ないため null。『England's only』『only distillery in England』の唯一の自称、受賞は書かず。Whisky ページには『our 200 litre German column still』『rare German hybrid still』の語があったが対象が不明で書かず。度数は商品ごと・限定品が混在し abv は null。通年・定番表示無く products は空。type は gin（Our Story が2018年のジン誕生から始まるため）。",
+  "updated": "2026-12-28"
+}

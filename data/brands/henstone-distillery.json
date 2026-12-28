@@ -1,0 +1,57 @@
+{
+  "id": "henstone-distillery",
+  "name": "ヘンストーン蒸溜所",
+  "nameEn": "Henstone Distillery",
+  "kana": "へんすとーん じょうりゅうしょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "シュロップシャー",
+  "founded": {
+    "year": 2017,
+    "what": "Henstone Distillery の設立（公式サイトの表記は established ... in 2017）"
+  },
+  "summary": "シュロップシャーのイングランドのウイスキー・ジン蒸溜所。公式サイトは家族経営の蒸溜所としてシングルモルトウイスキーを造ると説明し、ジンやラムも扱う。",
+  "history": "公式サイトのAboutによると、2017年に Chris と Alexandra Toller がシュロップシャーのオズウェストリーで設立した。2023年の再編後、Mike Harris が50%を取得し、会社は彼が所有するLong Mountainの農場へ移った。",
+  "production": "公式サイトによると、1000リットルの蒸溜器（愛称 Hilda）を導入した。ドイツの Kothe 製で、英国の代理店 Ryebeck Limited を通じて納入された。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "1000リットルの蒸溜器（愛称 Hilda、ドイツの Kothe 製）"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2023,
+      "what": "再編の後、Mike Harris が50%を取得し、会社は彼が所有する農場へ移転した"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Henstone Distillery（トップページ）",
+      "publisher": "Henstone Distillery 公式サイト",
+      "url": "https://www.henstonedistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Henstone Distillery 公式サイト",
+      "url": "https://www.henstonedistillery.com/pages/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "owners",
+        "spec.still",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（英語。引用要求で原文確認）。maker は会社名が製造者として本文に無く（フッターは会社番号のみ）null。度数・通年表示が無く（Best Selling 表示のみ）abv は null、products は空。受賞歴は書かず。/pages/founders には上記の記述が無かった。",
+  "updated": "2026-12-28"
+}

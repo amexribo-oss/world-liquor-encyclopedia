@@ -1,0 +1,60 @@
+{
+  "id": "steinhauser-brigantia",
+  "name": "シュタインハウザー／ブリガンティア",
+  "nameEn": "Steinhauser / Brigantia Whisky-Destillerie",
+  "kana": "しゅたいんはうざー ぶりがんてぃあ",
+  "type": "whisky",
+  "country": "de",
+  "area": "クレスブロン（ボーデン湖）",
+  "founded": {
+    "year": 2008,
+    "what": "BRIGANTIA ウイスキー蒸溜所の設立（公式サイトの年表の表記は Gründung）"
+  },
+  "summary": "クレスブロンを拠点に、Hausbrennerei・Brigantia ウイスキー蒸溜所・ワイン醸造所の3部門を持つ Steinhauser のウイスキー部門。",
+  "history": "公式サイトによると、Johann Baptist Steinhauser が Gattnau に Steinhauser Hausbrennerei を設立したのは1828年。ウイスキー部門は2008年に BRIGANTIA ウイスキー蒸溜所を設立し、1890年の蒸溜所（Destillerie von 1890）を稼働させた、と年表に書かれている。",
+  "production": "公式サイトによると、Brigantia のウイスキーは「traditionelle Destille aus dem Jahr 1890」で蒸溜し、オーク樽（Eichenholzfässern）で mindestens dreijährigen Reifezeit（最低3年の熟成）を行う。熟成は Whisky-Stadl で行うと紹介している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "1890年の伝統的な蒸溜設備（原文: traditionelle Destille aus dem Jahr 1890）"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽（原文: Eichenholzfässern）"
+    },
+    {
+      "key": "age",
+      "value": "最低3年（原文: mindestens dreijährigen Reifezeit）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Steinhauser（トップページ）",
+      "publisher": "Steinhauser 公式サイト",
+      "url": "https://steinhauser-bodensee.de/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Brigantia Whisky-Destillerie",
+      "publisher": "Steinhauser 公式サイト",
+      "url": "https://steinhauser-bodensee.de/whisky-destillerie/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.still",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（ドイツ語。翻訳要約経由。固有名・年はドイツ語の語句で確認）。maker は会社名 Steinhauser GmbH がニュースレター同意文にしか出ないため null。度数の記載は無く abv は null。通年・定番（Standardsortiment等）と明記された商品が無く products は空。『Seit 2008』は創業年として founded に使わず、年表の Gründung の語に合わせた。受賞・『1. Single Malt Whisky vom Bodensee』等の自称は書かず。",
+  "updated": "2026-12-28"
+}

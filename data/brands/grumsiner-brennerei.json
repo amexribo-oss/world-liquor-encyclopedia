@@ -1,0 +1,72 @@
+{
+  "id": "grumsiner-brennerei",
+  "name": "グルムジーナー蒸溜所",
+  "nameEn": "Grumsiner Brennerei",
+  "kana": "ぐるむじーなー じょうりゅうしょ",
+  "type": "whisky",
+  "country": "de",
+  "area": "アンガーミュンデ（ウッカーマルク）",
+  "summary": "ウッカーマルクのアンガーミュンデにあるウイスキー蒸溜所。公式サイトは「Vom Feld zum Fass」を掲げ、古い穀物品種を使うと紹介している。",
+  "production": "公式サイトによると、使う穀物の一部は地域産で、Imperialgerste、Preußischer Eppweizen、Marienroggen といった古い品種を使う。砕いた穀物を温水で仕込み、酵母で発酵させ、蒸溜は Raubrennen と Feinbrennen の2段階で行う。熟成は他の蒸溜酒が入っていたオーク樽で行う。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "古い品種の穀物（Imperialgerste、Preußischer Eppweizen、Marienroggen）。使う穀物の一部は地域産"
+    },
+    {
+      "key": "distillation",
+      "value": "2段階（Raubrennen と Feinbrennen）"
+    },
+    {
+      "key": "cask",
+      "value": "他の蒸溜酒が入っていたオーク樽。バーボン、マルティニークのラム、メキシコのテキーラ、アンダルシアのシェリー（オロロソとペドロ・ヒメネス）などの樽"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Grumsiner Brennerei（トップページ）",
+      "publisher": "Grumsiner Brennerei 公式サイト",
+      "url": "https://grumsiner.de/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Herstellung",
+      "publisher": "Grumsiner Brennerei 公式サイト",
+      "url": "https://grumsiner.de/herstellung/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "area",
+        "spec.ingredients",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Reifung",
+      "publisher": "Grumsiner Brennerei 公式サイト",
+      "url": "https://grumsiner.de/reifung/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Die Grumsiner Brennerei",
+      "publisher": "Grumsiner Brennerei 公式サイト",
+      "url": "https://grumsiner.de/brennerei-grumsiner/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（ドイツ語。翻訳要約経由）。各ページに年齢確認（Bist du über 18?）が表示されたが回答しておらず、本文は取得できた。maker は会社名 Grumsiner Brennerei GmbH がフッターの連絡先にしか出ないため null。創業年の記載は無く founded は null。蒸溜器の語（Brennblase/Pot Still/Kolonne）と度数・個別商品名は無し。『Raubrennen mit der Kraft des uckermärkischen Hartholzes』の意味が不確かなため書かず。",
+  "updated": "2026-12-28"
+}

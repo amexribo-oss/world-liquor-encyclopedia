@@ -1,0 +1,85 @@
+{
+  "id": "thousand-mountains-whisky",
+  "name": "サウザンド・マウンテンズ（Mc Raven）",
+  "nameEn": "Thousand Mountains (Sauerländer Edelbrennerei)",
+  "kana": "さうざんど まうんてんず まくれいぶん",
+  "type": "whisky",
+  "country": "de",
+  "area": "カレンハルト（ザウアーラント）",
+  "abv": {
+    "value": "46.2%",
+    "product": "Mc Raven Single Malt Whisky"
+  },
+  "summary": "カレンハルトの Sauerländer Edelbrennerei が手がけるウイスキーのブランド。公式サイトはシングルモルトの Mc Raven などを紹介している。",
+  "production": "公式サイトによると、Mc Raven は Sauerländer-Gerste の麦芽100%で、自社の Thousand Mountains Hefe で発酵させ、自社で改造した設備で蒸溜する。最初の12か月は赤ワインが入っていた樽で、その後少なくとも2年は新たに焼いたバーボン樽で、合計3年熟成し、冷却ろ過も着色もしない。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "Sauerländer-Gerste の麦芽100%（複数の地元の大麦品種を組み合わせる）",
+      "product": "Mc Raven Single Malt Whisky"
+    },
+    {
+      "key": "yeast",
+      "value": "自社の「Thousand Mountains Hefe」",
+      "product": "Mc Raven Single Malt Whisky"
+    },
+    {
+      "key": "water",
+      "value": "自社の井戸の水（深さ188m、Devongestein を通る）。蒸溜酒の製造に使い、樽出し約57 Vol.% から46.2 Vol.% への割水にも使うと書かれている",
+      "product": "Mc Raven Single Malt Whisky"
+    },
+    {
+      "key": "still",
+      "value": "自社で改造した設備で、Pot-Still 方式と分留（fraktionierte Destillation）を切り替える",
+      "product": "Mc Raven Single Malt Whisky"
+    },
+    {
+      "key": "cask",
+      "value": "最初の12か月は赤ワインが入っていた樽（Prefinish）、その後少なくとも2年は新たに焼いたバーボン樽",
+      "product": "Mc Raven Single Malt Whisky"
+    },
+    {
+      "key": "age",
+      "value": "合計3年",
+      "product": "Mc Raven Single Malt Whisky"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却ろ過なし・着色なし",
+      "product": "Mc Raven Single Malt Whisky"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Sauerländer Edelbrennerei（トップページ）",
+      "publisher": "Sauerländer Edelbrennerei 公式サイト",
+      "url": "https://www.sauerlaender-edelbrennerei.de/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "abv"
+      ]
+    },
+    {
+      "title": "Whisky Herstellung",
+      "publisher": "Sauerländer Edelbrennerei 公式サイト",
+      "url": "https://www.sauerlaender-edelbrennerei.de/whisky-herstellung",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "production",
+        "spec.malt",
+        "spec.yeast",
+        "spec.water",
+        "spec.still",
+        "spec.cask",
+        "spec.age",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（ドイツ語。翻訳要約経由）。会社名は『Sauerländer Edelbrand GmbH』（ページタイトル）だが製造者としての記述でなく maker は null。創業年は公式サイト本文に無く null（deutsche-whiskybrenner.de の紹介は URL を知るためだけに使い出典にしていない）。度数はショップ表示の5リットル瓶の46.2%と製造ページの飲用度数が一致。通年・定番と明記された商品が無く products は空。『ベストセラー』等は書かず。",
+  "updated": "2026-12-28"
+}

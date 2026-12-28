@@ -1,0 +1,78 @@
+{
+  "id": "copper-rivet-distillery",
+  "name": "コッパー・リベット蒸溜所",
+  "nameEn": "Copper Rivet Distillery",
+  "kana": "こっぱー りべっと じょうりゅうしょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "チャタム（ケント）",
+  "abv": {
+    "value": "45%",
+    "product": "Masthouse Single Malt (Signature)"
+  },
+  "summary": "ケント州のチャタム・ヒストリック・ドックヤードにある蒸溜所。公式サイトは Masthouse のウイスキー、Dockyard のジンやウォッカなどを紹介している。",
+  "history": "公式サイトの The Distillery のページは「Our family business started in 2016」と書き、Pumphouse Number 5 が2015年に「brought back to life」されたとしている。",
+  "production": "公式サイトによると、穀物はケントで育て、蒸溜所から20マイル以内のことが多い。Masthouse Single Malt (Signature) は、ケント産の大麦麦芽を長く発酵させてからポット蒸溜し、ファーストフィルのアメリカンオークのバーボン樽で熟成する。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ケント産の大麦麦芽（Kentish grown malted barley）",
+      "product": "Masthouse Single Malt (Signature)"
+    },
+    {
+      "key": "fermentation",
+      "value": "長い発酵（原文: long fermentation）の後、ポット蒸溜",
+      "product": "Masthouse Single Malt (Signature)"
+    },
+    {
+      "key": "still",
+      "value": "「the traditional copper pot still」と「our unique ten metre tall copper hybrid still」を組み合わせる。商品ページには「forty copper sieve plates」の語もある",
+      "product": "Masthouse Single Malt (Signature)"
+    },
+    {
+      "key": "cask",
+      "value": "ファーストフィルのアメリカンオークのバーボン樽（first fill American Oak Bourbon Barrels）",
+      "product": "Masthouse Single Malt (Signature)"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Copper Rivet Distillery（トップページ）",
+      "publisher": "Copper Rivet Distillery 公式サイト",
+      "url": "https://copperrivetdistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "The Distillery",
+      "publisher": "Copper Rivet Distillery 公式サイト",
+      "url": "https://copperrivetdistillery.com/the-distillery/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Masthouse Single Malt (Signature)",
+      "publisher": "Copper Rivet Distillery 公式サイト",
+      "url": "https://copperrivetdistillery.com/product/masthouse-single-malt-signature/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "production",
+        "spec.malt",
+        "spec.fermentation",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（英語。商品ページは引用要求で原文確認）。founded は『started in 2016』で founded/established の語が無いため null。maker は会社名が本文に無く null。『Signature』は商品名の一部で通年・定番の区分語ではなく products は空（abv は商品ページの値）。ジンの patented still『Janet』等は商品との対応が不明確で書かず。ABV 25% はコーヒーリキュールの画像 alt のみで不使用。",
+  "updated": "2026-12-28"
+}

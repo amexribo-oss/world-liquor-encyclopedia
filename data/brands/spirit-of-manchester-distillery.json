@@ -1,0 +1,51 @@
+{
+  "id": "spirit-of-manchester-distillery",
+  "name": "スピリット・オブ・マンチェスター蒸溜所",
+  "nameEn": "The Spirit of Manchester Distillery",
+  "kana": "すぴりっと おぶ まんちぇすたー じょうりゅうしょ",
+  "type": "gin",
+  "country": "gb",
+  "area": "マンチェスター",
+  "summary": "マンチェスターの蒸溜所。公式サイトは Manchester Gin、ラム、ウイスキー（One Point Six）、ウォッカを紹介している。",
+  "history": "公式サイトの年表によると、2016年に Manchester Gin を発売し、2019年に蒸溜所が開いた（年間100万本の蒸溜能力）。2022年にウイスキー設備の導入が始まり、最初の One Point Six Whisky の樽を詰めた。",
+  "production": "公式サイトの2022年の年表によると、ウイスキー設備として、2000リットルのステンレス製発酵槽4基と、特注の750リットルの銅製ポットスチル「Leo」を導入した。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "特注の750リットルの銅製ポットスチル「Leo」（ウイスキー設備として、2022年の年表）",
+      "product": "ウイスキー（One Point Six）"
+    },
+    {
+      "key": "fermentation",
+      "value": "2000リットルのステンレス製発酵槽4基（ウイスキー設備として、2022年の年表）",
+      "product": "ウイスキー（One Point Six）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "The Spirit of Manchester Distillery（トップページ）",
+      "publisher": "The Spirit of Manchester Distillery 公式サイト",
+      "url": "https://spiritofmanchester.co.uk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "The Spirit of Manchester Distillery 公式サイト",
+      "url": "https://spiritofmanchester.co.uk/pages/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.still",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（英語。年表は引用要求で原文確認）。maker は会社名が本文に無く（著作権表示のみ）null。年表は『opens』と『Launch』であり創業年の明記が無く founded は null。商品は名称と価格のみで度数・通年表示が無く products は空。『City Centre Distillery』は画像内の文字のため書かず。ラム『Aged for 5 Years』は商品ごとの表示で書かず。type は gin（Manchester Gin が最初の商品）。",
+  "updated": "2026-12-28"
+}
