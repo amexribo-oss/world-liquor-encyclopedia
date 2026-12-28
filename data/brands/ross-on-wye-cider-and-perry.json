@@ -1,0 +1,52 @@
+{
+  "id": "ross-on-wye-cider-and-perry",
+  "name": "ロス・オン・ワイ・サイダー＆ペリー",
+  "nameEn": "Ross-on-Wye Cider & Perry Company",
+  "kana": "ろす おん わい さいだー あんど ぺりー",
+  "type": "cider",
+  "country": "gb",
+  "area": "ヘレフォードシャー州（ロス・オン・ワイ近郊のブルーム農場、ピーターストウ）",
+  "summary": "ヘレフォードシャーのロス・オン・ワイ近郊で、サイダーとペリーを造る農場。公式サイトによるとジョンソン家が営み、ピーターストウのユー・トゥリー・インも運営している。",
+  "history": "公式サイトによると、ジョンソン家は何十年も前からロス・オン・ワイ近郊のブルーム農場でサイダーとペリーを造っており、同地で果実を搾ってきたのは「1930年代から」だと書かれている。",
+  "production": "公式サイトによると、サイダーは全果汁を現地で搾り、自然に発酵させる（「directed natural fermentation」と説明）。果実の大半は自社の果樹園のもので、単一品種のものとブレンドの小バッチを造り、通常60種を超える商品を出している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ビタースイート種はダビネット、ヤーリントン・ミル、メジャーなど。ブレンド用のビターシャープ種はフォックスウェルプ、ブラウンズ、フレデリックなど"
+    },
+    {
+      "key": "fermentation",
+      "value": "全果汁を搾り、自然に発酵させる（公式は directed natural fermentation と説明）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Ross-on-Wye Cider & Perry Company（トップページ）",
+      "publisher": "Ross-on-Wye Cider & Perry Company 公式サイト",
+      "url": "https://rosscider.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Cider Story",
+      "publisher": "Ross-on-Wye Cider & Perry Company 公式サイト",
+      "url": "https://rosscider.com/ourciderstory/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "年齢確認なし（Cookie通知のみ）。取得ツールの要約経由。トップページで見えた Raison d'Être は通年・定番の表記なし、ABVも商品URLのスラッグのみなので products は空。創業年なし（『since the 1930s』は搾汁の開始時期として history にのみ記載）。",
+  "updated": "2026-12-28"
+}

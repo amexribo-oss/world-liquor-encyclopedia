@@ -1,0 +1,86 @@
+{
+  "id": "vander-mill",
+  "name": "ヴァンダー・ミル",
+  "nameEn": "Vander Mill",
+  "kana": "ゔぁんだー みる",
+  "type": "cider",
+  "country": "us",
+  "area": "ミシガン州グランドラピッズ",
+  "summary": "ミシガン州グランドラピッズのサイダリー。公式サイトによると、ミシガン産りんごのハードサイダーを造り、ペリー（洋梨のサイダー）やサイザー（サイダーと蜂蜜）も扱っている。",
+  "history": "公式サイトによると、2005年にポールとアマンダ・ヴァンダー・ハイデがスプリングレイクでの伝統的なサイダーミルの構想を描き、2006年に Vander Mill が開業した。最初のハードサイダーは2009年、グランドラピッズの旧ビール卸の建物を新しい拠点と見つけたのは2015年、2016年までにはそこでりんごを搾っていたと書かれている。",
+  "production": "公式サイトによると、ミシガン産のりんごをグランドラピッズで搾り、容量12,000ガロンのタンクで発酵させる。地元の栽培者と組んでいると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ミシガン産のりんご"
+    },
+    {
+      "key": "fermentation",
+      "value": "12,000ガロンの発酵タンク"
+    },
+    {
+      "key": "yeast",
+      "value": "赤ワイン用酵母を使い、ステンレス槽で発酵（小バッチの Heritage シリーズの Bittersweet Migration）",
+      "product": "Bittersweet Migration"
+    },
+    {
+      "key": "fermentation",
+      "value": "りんごに付いている酵母による自然発酵（小バッチの Heritage シリーズ）",
+      "product": "Casnovia Wild"
+    }
+  ],
+  "products": [
+    {
+      "name": "Hard Apple",
+      "note": "公式サイトが「通年の定番（year-round classics）」とする Core Series の1つ。甘味と酸味のバランスをとったサイダーと説明している"
+    },
+    {
+      "name": "Honeycrisp",
+      "note": "Core Series の1つ。搾りたてのハニークリスプのジュースで造ると説明している"
+    },
+    {
+      "name": "Totally Roasted",
+      "note": "Core Series の1つ。シナモン、ピーカン、バニラの風味と説明している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vander Mill（トップページ）",
+      "publisher": "Vander Mill 公式サイト",
+      "url": "https://vandermill.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Vander Mill 公式サイト",
+      "url": "https://vandermill.com/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Products",
+      "publisher": "Vander Mill 公式サイト",
+      "url": "https://vandermill.com/our-products/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。取得ツールの要約経由。トップページは Heirloom 3種も core と表示するが /our-products/ は Core Series を3種のみとして Heirloom は small-batch とするため、食い違いを避け3種だけ載せた。ABVはどちらにも無し。『開業』（opened）であり founded は null。『Michigan Cider Association の設立に関わった』等は書かず。",
+  "updated": "2026-12-28"
+}

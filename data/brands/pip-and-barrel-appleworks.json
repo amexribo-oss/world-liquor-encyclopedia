@@ -1,0 +1,59 @@
+{
+  "id": "pip-and-barrel-appleworks",
+  "name": "ピップ・アンド・バレル・アップルワークス",
+  "nameEn": "Pip & Barrel Appleworks",
+  "kana": "ぴっぷ あんど ばれる あっぷるわーくす",
+  "type": "cider",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州マーヴィル（バンクーバー島コモックス・バレー）",
+  "summary": "バンクーバー島コモックス・バレーのマーヴィルにあるりんご農園。公式サイトによると60種を超えるりんごを育て、サイダーやりんごジュースも扱っている。",
+  "production": "公式サイトによると、育てているりんごは60種を超え、日持ちや輸送より風味を重んじて育てている。サイダーのページには、樽熟成のサイダー Against the Grain をキングストン・ブラック、ダビネット、ポーターズ・パーフェクションなどのクラシックなサイダー用りんごで造ると書かれている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "キングストン・ブラック、ダビネット、ポーターズ・パーフェクションなどのりんご",
+      "product": "Against the Grain"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成",
+      "product": "Against the Grain"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Pip & Barrel Appleworks（トップページ）",
+      "publisher": "Pip & Barrel Appleworks 公式サイト",
+      "url": "https://pipandbarrel.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Pip & Barrel Appleworks 公式サイト",
+      "url": "https://pipandbarrel.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Cider",
+      "publisher": "Pip & Barrel Appleworks 公式サイト",
+      "url": "https://pipandbarrel.com/cider",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。取得ツールの要約経由。サイダー商品は掲載されるが通年・定番の表記なく、ABVもなく products は空。/about のサイダー事業は『計画中』の表現があり現在の製法としては書かず。創業年の表記なし。",
+  "updated": "2026-12-28"
+}

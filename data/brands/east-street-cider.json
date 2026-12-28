@@ -1,0 +1,75 @@
+{
+  "id": "east-street-cider",
+  "name": "イースト・ストリート・サイダー",
+  "nameEn": "East Street Cider Co.",
+  "kana": "いーすと すとりーと さいだー",
+  "type": "cider",
+  "country": "ca",
+  "area": "オンタリオ州ゴドリッチ",
+  "summary": "オンタリオ州ゴドリッチのサイダリー。公式サイトによると、オンタリオ産りんご100%を使い、すっきりとした素直な味のサイダーを目指している。",
+  "history": "公式サイトによると、拠点はイースト通り130番地の建物で、1856年にランシマン鋳造所として設立されたものだという。サイダーの最初のバッチは18か月の改装を経て2018年7月に造られ、タップルームは2023年9月に開いた。",
+  "production": "公式サイトによると、サイダーにはオンタリオ産りんご100%を使う。フラッグシップとされる Landmark Dry は、辛口にするために長めに発酵させ、細かくろ過して澄んだ仕上がりにすると説明している。",
+  "taste": "公式サイトは、Landmark Dry を明るい麦わら色で、りんごやかんきつ、花の香りを持ち、わずかに酸味のある余韻と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "オンタリオ産りんご100%"
+    },
+    {
+      "key": "fermentation",
+      "value": "辛口にするために長めに発酵させる",
+      "product": "Landmark Dry"
+    },
+    {
+      "key": "filtration",
+      "value": "細かくろ過する",
+      "product": "Landmark Dry"
+    }
+  ],
+  "products": [
+    {
+      "name": "Landmark Dry",
+      "abv": "6.0%",
+      "note": "公式サイトが「classic」「flagship」と呼ぶ辛口のサイダー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "East Street Cider Co.（トップページ）",
+      "publisher": "East Street Cider 公式サイト",
+      "url": "https://www.eaststreetcider.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "East Street Cider 公式サイト",
+      "url": "https://www.eaststreetcider.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Cider",
+      "publisher": "East Street Cider 公式サイト",
+      "url": "https://www.eaststreetcider.com/our-cider",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "production",
+        "taste",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。取得ツールの要約経由。1856年は建物の設立年でサイダリーの創業年ではないため founded は null。Landmark Dry の説明は classic/flagship の語に基づく。他の商品は定番表記なく載せず。",
+  "updated": "2026-12-28"
+}

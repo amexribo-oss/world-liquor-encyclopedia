@@ -1,0 +1,47 @@
+{
+  "id": "baumans-cider",
+  "name": "バウマンズ・サイダー",
+  "nameEn": "Bauman's Cider Company",
+  "kana": "ばうまんず さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州ガーヴェイス（農場）、ポートランド（Bauman's on Oak）",
+  "summary": "オレゴン州の家族の農場が営むハードサイダーのサイダリー。ガーヴェイスの農場とポートランドの Bauman's on Oak の2か所を構えている。",
+  "history": "公式サイトによると、農場は1895年にエリザベスと息子のスティーブン、リオが入植し、スティーブンは1900年代初めにサイダーを造り始めた。のちに子孫のクリスティンが2016年にサイダー造りを始め、スティーブンの昔のハードサイダーを現代風に仕立て直そうとして、Bauman's Cider が生まれたと説明している。",
+  "production": "公式サイトは、現代のサイダー造りに農場で受け継いだ伝統的な方法を組み合わせ、可能な限り農場で育てたりんごなどの果実を使うと説明している。搾りたてのジュースや果実そのもの、自然の原料を使うとも書かれている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "農場で育てたりんごなどの果実（可能な限り）、搾りたてのジュース、果実そのもの、自然の原料"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bauman's Cider Company（トップページ）",
+      "publisher": "Bauman's Cider 公式サイト",
+      "url": "https://baumanscider.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "The Farm",
+      "publisher": "Bauman's Cider 公式サイト",
+      "url": "https://baumanscider.com/the-farm-1",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。取得ツールの要約経由（英語原文の要約を確認）。1895年は農場の入植年で創業年ではないため founded は null。スティーブンの入植・子孫関係の続柄は要約どおり（Great-Grandpa Stephen）。『internationally award-winning』は書かず。製品名・ABV・通年表記なし。",
+  "updated": "2026-12-28"
+}

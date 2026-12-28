@@ -1,0 +1,76 @@
+{
+  "id": "blossom-barn-cidery",
+  "name": "ブロッサム・バーン・サイダリー",
+  "nameEn": "Blossom Barn Cidery",
+  "kana": "ぶろっさむ ばーん さいだりー",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州グランツパス（アップルゲート・バレー）",
+  "founded": {
+    "year": 2018,
+    "what": "公式サイトの Our Story に、2018年にサイダリーを創業したとある年"
+  },
+  "summary": "オレゴン州南部アップルゲート・バレーの太陽光発電の家族農場にある、洋梨だけで造るペリー（pear cider）のサイダリー。",
+  "history": "公式サイトによると、ジェレミー・ホールとエリン・チャパロがユージーンを離れ、ジェレミーの家族の農場で2018年にサイダリーを創業した。2020年に二人が農場に移り住み、ペリー用の果樹園に転換したと書かれている。",
+  "production": "公式サイトによると、地元産のヘリテージ果実の搾りたての果汁100%で造る。梨は畑で移動式のジューサーで搾り、農場は有機的な方法で管理して太陽光発電で動かしており、搾りかすはシュロップシャー種の羊に与えている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ボスク種とコミス種の梨（ローグ・バレー産）",
+      "product": "Barrel Aged Perry"
+    },
+    {
+      "key": "cask",
+      "value": "以前シャルドネを熟成したフレンチオークの樽で3年熟成",
+      "product": "Barrel Aged Perry"
+    },
+    {
+      "key": "ingredients",
+      "value": "バーネット、バーランド、コミス、ゲルブモストラー、グリーン・ホース、マルタン・セック、ルーマニアの梨（自園のヨーロッパ系ペリー用梨）",
+      "product": "Estate Perry"
+    },
+    {
+      "key": "age",
+      "value": "発酵後に澱の上で8か月熟成",
+      "product": "Estate Perry"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Blossom Barn Cidery（トップページ）",
+      "publisher": "Blossom Barn Cidery 公式サイト",
+      "url": "https://blossombarncidery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Blossom Barn Cidery 公式サイト",
+      "url": "https://blossombarncidery.com/story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Ciders",
+      "publisher": "Blossom Barn Cidery 公式サイト",
+      "url": "https://blossombarncidery.com/browse-ciders",
+      "accessed": "2026-12-28",
+      "supports": [
+        "spec.ingredients",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（21歳以上）が出たが回答せず、本文は取得できた。取得ツールの要約経由。ペリー3種に通年・定番の表記なく products は空。受賞（NW Cider Cup）は書かず。『北西部で唯一のペリー専門』の主張は書かず。",
+  "updated": "2026-12-28"
+}
