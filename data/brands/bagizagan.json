@@ -1,0 +1,61 @@
+{
+  "id": "bagizagan",
+  "name": "Bagizagan",
+  "nameEn": "Bagizagan",
+  "kana": "ばぎざがん",
+  "type": "wine",
+  "country": "uz",
+  "area": "サマルカンド州（Samarkand region）タイラク郡（Taylak district）Bagizagan 村",
+  "founded": {
+    "year": 1964,
+    "what": "Bagizagan の正式な始まり（公式サイトの沿革に「家族は1964年を正式な始まりとみなす」とある）"
+  },
+  "summary": "ウズベキスタンのサマルカンド州にあるワイナリー。公式サイトによると、ワインのほかブランデーも造る。",
+  "history": "公式サイトの沿革によると、家族がブドウ栽培に携わったのは1949年からで、1964年に Bagizagan 村に最初のブドウ処理施設ができた。家族はこの1964年を正式な始まりとみなしている。2004年に自社ブランドの瓶詰め天然辛口ワインの生産を始め、Classic と Select のコレクションを導入した。",
+  "production": "公式サイトによると、自社畑は Bagizagan 村内の300ヘクタールで、標高780〜920m。冬は-30℃まで下がるため、ブドウ樹は土中に埋められると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "2002〜04年に植栽：赤の例（among the reds）はカベルネ・ソーヴィニヨン、メルロー、ピノ・ノワール、シラー、サペラヴィ、Khindagni。白の例（among the whites）はシャルドネ、リースリング、ルカツィテリ、Bayan Shirey、Kuljinskiy"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bagizagan（トップページ）",
+      "publisher": "Bagizagan 公式サイト",
+      "url": "https://bagizagan.wine/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Story",
+      "publisher": "Bagizagan 公式サイト",
+      "url": "https://bagizagan.wine/story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Bagizagan 公式サイト",
+      "url": "https://bagizagan.wine/wines",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "新規国（ウズベキスタン uz）のため pending ファイルに分けた。ブランデー（Samarkand・Tanbour・Imperia・Platan）や Aslama も造るが、トップページ・商品ページの主体はワインのため type は wine。法人名の記載なく maker は null。受賞・輸出先・生産量・従業員数・ホテル事業は書かず。ワインの商品一覧は通年品かの記載が無く products は空。商品ページに「46 products」と出るが一覧は47件で食い違うため数は書かず。",
+  "updated": "2026-12-29"
+}
