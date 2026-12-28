@@ -1,0 +1,60 @@
+{
+  "id": "misfit-island-cider-company",
+  "name": "ミスフィット・アイランド・サイダー・カンパニー",
+  "nameEn": "Misfit Island Cider Company",
+  "kana": "みすふぃっと あいらんど さいだー かんぱにー",
+  "type": "cider",
+  "country": "us",
+  "area": "ワシントン州ウィドビー島ラングレー",
+  "maker": "Misfit Island Cider Company",
+  "summary": "ワシントン州ウィドビー島ラングレーのサイダリー。公式サイトによると、ドライなシードルを造り、ラングレー中心部にサイダーハウスを構えている。",
+  "history": "公式サイトのストーリーによると、造り手が数年前（「8年前」と書かれているが時点は不明）に地下室でシードル造りを始め、ウィドビー島の土地を買ってイングリッシュ系とフレンチ系のシードル用リンゴの果樹園を始めた。",
+  "production": "公式サイトによると、樹がまだ育っている途中のため、リンゴは今のところ地元やワシントン州の農場から調達していて、将来は全量を自家栽培にするのが目標。シードルはイングランドの農家のシードルをモデルにしたドライなスタイルだと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ドライ（イングランドの農家系シードルをモデルにしている）"
+    },
+    {
+      "key": "ingredients",
+      "value": "地元やワシントン州の農場のリンゴ（自家果樹園の樹は成育中）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Misfit Island Cider Company（トップページ）",
+      "publisher": "Misfit Island Cider Company 公式サイト",
+      "url": "https://misfitislandcidercompany.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Misfit Island Cider Company 公式サイト",
+      "url": "https://misfitislandcidercompany.com/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Ciders",
+      "publisher": "Misfit Island Cider Company 公式サイト",
+      "url": "https://misfitislandcidercompany.com/ciders",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "トップは『American Style Dry』、画像説明は『English Style』と表記がずれるため、スタイルはストーリーページ（English farm-style）の記述のみ使用。創業年は出典に無く書かず。商品は /ciders に Misfit Island Dry を flagship と書く欄があるが売り切れ表示（OUT）のため載せず、products は空。",
+  "updated": "2026-12-28"
+}

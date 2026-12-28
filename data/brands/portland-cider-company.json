@@ -1,0 +1,90 @@
+{
+  "id": "portland-cider-company",
+  "name": "ポートランド・サイダー・カンパニー",
+  "nameEn": "Portland Cider Company",
+  "kana": "ぽーとらんど さいだー かんぱにー",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州クラカマス（ポートランド近郊）",
+  "maker": "Portland Cider Company",
+  "summary": "オレゴン州クラカマスのサイダリー兼パブ。公式サイトによると、太平洋岸北西部（ノースウェスト）産のリンゴを使い、通年のシードルのほか季節限定や少量生産のものも出している。",
+  "production": "公式サイトによると、地元の農家がノースウェスト産リンゴを搾った100%の果汁がサイダリーに届き、白ワイン酵母を使ってタンクで発酵させる。発酵後は辛口に仕上がり、望む甘さや風味に合わせて果実や搾りたての果汁を加え、濾過したのち缶・樽・瓶に詰めると説明している。人工香料・着色料・添加糖は避けているとしている。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "白ワイン酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "タンクで発酵（発酵後は辛口。果実や搾りたての果汁を加えて甘さ・風味を調える）"
+    },
+    {
+      "key": "filtration",
+      "value": "パッケージング前に濾過"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kinda Dry",
+      "note": "公式サイトの商品一覧で「Year Round（通年）」の欄に載っている"
+    },
+    {
+      "name": "Original Gold",
+      "note": "公式サイトの商品一覧で「Year Round（通年）」の欄に載っている"
+    },
+    {
+      "name": "Pacific Berry",
+      "note": "公式サイトの商品一覧で「Year Round（通年）」の欄に載っている"
+    },
+    {
+      "name": "Huckleberry Lemonade",
+      "note": "公式サイトの商品一覧で「Year Round（通年）」の欄に載っている"
+    },
+    {
+      "name": "Pear Lychee",
+      "note": "公式サイトの商品一覧で「Year Round（通年）」の欄に載っている"
+    },
+    {
+      "name": "Imperial Dry",
+      "note": "公式サイトの商品一覧で「Year Round（通年）」の欄に載っている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Portland Cider Company（トップページ）",
+      "publisher": "Portland Cider Company 公式サイト",
+      "url": "https://www.portlandcider.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Portland Cider Company 公式サイト",
+      "url": "https://www.portlandcider.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Our Cider",
+      "publisher": "Portland Cider Company 公式サイト",
+      "url": "https://www.portlandcider.com/ciders",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "『Since 2013』表記のみで創業・設立の語が無いため founded は書かず。通年欄には他に Imperial Blackberry Lime、Imperial Peach Tea、True Brut もあり（6件に絞った）。ABV は商品ページ未取得のため書かず。トップに2026年4月25日のタップルーム閉鎖の告知リンクあり（本文未確認、載せず）。",
+  "updated": "2026-12-28"
+}

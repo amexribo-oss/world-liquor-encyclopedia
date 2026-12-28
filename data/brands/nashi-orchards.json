@@ -1,0 +1,54 @@
+{
+  "id": "nashi-orchards",
+  "name": "ナシ・オーチャーズ",
+  "nameEn": "Nashi Orchards",
+  "kana": "なし おーちゃーず",
+  "type": "cider",
+  "country": "us",
+  "area": "ワシントン州ヴァション島（サウスピュージェット湾、シアトル近郊）",
+  "summary": "ワシントン州ヴァション島のペリー（洋ナシの酒）とシードルの造り手。公式サイトによると、アジアナシ15品種や欧州のペリー用ナシ、在来リンゴなどを自社の果樹園で育てている。",
+  "history": "公式サイトによると、ジム・ガーラックとシェリル・ルバートが2005年にヴァション島の家に惚れ込み、ジムが収穫した果実を発酵させ始めたことが事業の始まり。2021年にはオレゴン州フッドリバーの有機認証果樹園とサクラ・リッジ・ファーム＆ロッジが加わったと書かれている。",
+  "production": "公式サイトによると、ジムは最良の果実、興味深い酵母、確かなワイン造りの技術、そして時間を使うと説明している。ヴァション島の果樹園はサーモンセーフ認証、フッドリバーの果樹園は有機認証だと記されている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "アジアナシ（15品種）、欧州のペリー用ナシ（多数の品種）、在来リンゴ、スペイン系のシードル用リンゴなど（果樹園で栽培）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Nashi Orchards（トップページ）",
+      "publisher": "Nashi Orchards 公式サイト",
+      "url": "https://nashiorchards.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Nashi Orchards 公式サイト",
+      "url": "https://nashiorchards.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Tasting Room（ペリーとシードルの一覧）",
+      "publisher": "Nashi Orchards 公式サイト",
+      "url": "https://nashiorchards.com/cider-and-perry-1",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップは Enter のみで、本文は /about 以降。取得ツールは翻訳せず英語原文のまま確認。創業年は出典に無く書かず（2005年は購入年）。Tasting Room ページの商品は季節・クラブ限定・個別ヴィンテージで、通年・定番の記載が無いため products は空。受賞表記は書かず。maker は会社名が製造者として本文にあるか不明のため null。",
+  "updated": "2026-12-28"
+}

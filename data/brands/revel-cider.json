@@ -1,0 +1,50 @@
+{
+  "id": "revel-cider",
+  "name": "レヴェル・サイダー",
+  "nameEn": "Revel Cider",
+  "kana": "れゔぇる さいだー",
+  "type": "cider",
+  "country": "ca",
+  "area": "オンタリオ州グエルフ（62 Dawson Rd）",
+  "summary": "オンタリオ州グエルフの小さな発酵所（fermentory）でシードルなどを造る生産者。公式サイトによると、リンゴだけにこだわらず、オンタリオ産の果実・葉・根・花を原料にしている。",
+  "production": "公式サイトによると、シードルをはじめ（ワイン、ベルモットも含め）常に野生発酵で造り、原料はすべてオンタリオで育った果実、葉、根、花。州内の農場から調達するか、地元で採集した果実やボタニカルを発酵させ、発酵を、季節・一度きりの収穫・時と場所を保つ手段として語っている。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "常に野生発酵（公式は醸造所全体の説明として記す）"
+    },
+    {
+      "key": "ingredients",
+      "value": "オンタリオ産の果実、葉、根、花（リンゴだけに限らない）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Revel Cider（トップページ）",
+      "publisher": "Revel Cider 公式サイト",
+      "url": "https://revelcider.ca/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.fermentation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Revel Cider 公式サイト",
+      "url": "https://revelcider.ca/pages/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "トップの『Since 2014』は founded に入れず。商品（Txotx! は自然発泡でない sidra natural、Chanter la Poire はペリー等）は通販ページの掲載のみで通年・定番の記載が無く products は空。ABV は書かれておらず null。ワインのライン（IBI Wines）も扱うが本文詳細なし。maker 名は本文に無く null。",
+  "updated": "2026-12-28"
+}

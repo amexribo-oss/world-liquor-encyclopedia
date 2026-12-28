@@ -1,0 +1,47 @@
+{
+  "id": "cider-lab",
+  "name": "サイダー・ラボ",
+  "nameEn": "Cider Lab",
+  "kana": "さいだー らぼ",
+  "type": "cider",
+  "country": "us",
+  "area": "バージニア州スマーダック（森の中のサイダリー）、スポットシルバニア（市街地のテイスティングルーム）",
+  "summary": "バージニア州のクラフト・サイダリー。公式サイトによると、スマーダックの森の中のサイダリー兼テイスティングルームと、スポットシルバニアのキッチン付きテイスティングルームがあり、ジェームズとAJ・ラシュールが始めた。",
+  "history": "公式サイトによると、創業者のジェームズとAJ・ラシュールがワイン造りを始めたところから生まれた素朴な好奇心が、Cider Lab の始まりだったと書かれている。",
+  "production": "公式サイトによると、フルーツを使って、ブレンド、発酵、実験を重ねるスタイルで、少量の実験仕込みや試験管での飲み比べも行っている。商品のひとつ Cider Old Fashion はバーボン樽で熟成している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "バーボン樽（Cider Old Fashion）",
+      "product": "Cider Old Fashion"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Cider Lab（トップページ）",
+      "publisher": "Cider Lab 公式サイト",
+      "url": "https://www.cider-lab.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Sumerduck Menu",
+      "publisher": "Cider Lab 公式サイト",
+      "url": "https://www.cider-lab.com/menu-1",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く書かず。トップページの『Featured Blends』と menu-1 はいずれも通年・定番の表記が無く（新発売・会員限定を含む）products は空。ABV の高い商品（11%・22%）は商品名つきでないと書けないため載せず。スポットシルバニアは別店舗でレストラン併設。maker は null。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "farmhaus-cider-co",
+  "name": "ファームハウス・サイダー",
+  "nameEn": "Farmhaus Cider Co.",
+  "kana": "ふぁーむはうす さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "ミシガン州ハドソンビル",
+  "summary": "ミシガン州ハドソンビルのハード・サイダー（シードル）のタップルーム。公式サイトによると、150年の歴史のある家族の農場で、家族自身が修復した納屋を拠点にし、ミシガン産リンゴ100%を使って敷地内でシードルを造っている。",
+  "history": "公式サイトのストーリーによると、2006年、創業者のジョンが友人と親の車庫でシードルを趣味として造っていた。2013年にジョンがメーガンと出会い、シードリー巡りをきっかけに自分のシードリーを始めると宣言し、一週間後に家族が持っていた放置された納屋を見せた。納屋はジョンの高祖父母がドイツから移住して以来150年以上家族のもので、手作業で再建された。2023年には、1907年に開かれたグランドラピッズの果樹園ファームハウス・ファームズを購入した。",
+  "production": "公式サイトによると、シードルはすべて敷地内で造り、ミシガン産リンゴ100%を使っている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ミシガン産のリンゴ100%"
+    }
+  ],
+  "products": [
+    {
+      "name": "Daily Dry",
+      "note": "公式サイトのシードル一覧で「Core series - Year Round」とされる。公式の説明は「Pure apples, 0g sugar」"
+    },
+    {
+      "name": "Midwest Nice",
+      "note": "公式サイトのシードル一覧で「Core series - Year Round」とされる。セミスイートと説明されている"
+    },
+    {
+      "name": "Brunch",
+      "note": "公式サイトのシードル一覧で「Core series - Year Round」とされる。シナモンとメープルを使うと説明されている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Farmhaus Cider Co.（トップページ）",
+      "publisher": "Farmhaus Cider Co. 公式サイト",
+      "url": "https://www.farmhauscider.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Humble Beginnings（ストーリー）",
+      "publisher": "Farmhaus Cider Co. 公式サイト",
+      "url": "https://www.farmhauscider.com/story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Ciders",
+      "publisher": "Farmhaus Cider Co. 公式サイト",
+      "url": "https://www.farmhauscider.com/ciders",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く書かず（2013年は創業の決意、2006年は趣味時代）。『People's Choice 4年連続』等の受賞は書かず。季節品（Sweater Weather など）・Session Series は載せず。ABV は Session Series（4%）のみで通年品には無いため null。2023年の購入は取得ツール要約経由で確認。",
+  "updated": "2026-12-28"
+}

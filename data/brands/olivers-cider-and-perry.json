@@ -1,0 +1,57 @@
+{
+  "id": "olivers-cider-and-perry",
+  "name": "オリバーズ・サイダー＆ペリー",
+  "nameEn": "Oliver's Cider & Perry",
+  "kana": "おりばーず さいだー あんど ぺりー",
+  "type": "cider",
+  "country": "gb",
+  "area": "イングランド、ヘレフォードシャー州オークル・ピチャード（ムーアハウス・ファーム）",
+  "summary": "イングランドのヘレフォードシャーにある、小規模で独立系のシードルとペリーの造り手。公式サイトによると、シードル用リンゴとペリー用ナシを野生酵母で自然発酵させ、介入を最小限にしている。",
+  "history": "公式サイトの紹介ページによると、筆者（名前は書かれていない）が、家族の農場でシードル造りをもう一度ゼロから始めたと書いている。祖父は機械化が進んだ頃に農場でのシードル造りをやめたとされ、年は書かれていない。",
+  "production": "公式サイトによると、果実はヘレフォードシャーと周辺の「3 Counties」の果樹園産で、入荷時に酸・タンニン・糖のバランスを見て砕く割合を決める。洗って砕き、ベルトプレスで搾り、タンクまたは木樽で野生の在来酵母により自然発酵させる（発酵の段階では亜硫酸を加えない）。発酵後に樽やタンクごとに用途を決め、単一品種・ブレンド・ヴィンテージなどに分けて、味わいのバランスを見ながらブレンドする。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "シードル用リンゴの品種とペリー用ナシの品種（ヘレフォードシャーと周辺の3 Countiesの果樹園産）"
+    },
+    {
+      "key": "yeast",
+      "value": "野生の在来酵母（自然発酵）"
+    },
+    {
+      "key": "cask",
+      "value": "タンクまたは木樽で発酵"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Oliver's Cider & Perry（トップページ）",
+      "publisher": "Oliver's Cider & Perry 公式サイト",
+      "url": "https://www.oliversciderandperry.co.uk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Oliver's Cider & Perry 公式サイト",
+      "url": "https://www.oliversciderandperry.co.uk/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く書かず。トップの商品はケース販売・シーズン限定の品で、通年・定番の記載が無く products は空。Facebook リンク名の『Oliver's Cider and Perry Ltd』は本文ではないため maker は null。亜硫酸の目標値（50〜80ppm）は書かず。",
+  "updated": "2026-12-28"
+}
