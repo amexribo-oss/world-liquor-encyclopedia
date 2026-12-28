@@ -1,0 +1,82 @@
+{
+  "id": "sugarfield-spirits",
+  "name": "シュガーフィールド・スピリッツ",
+  "nameEn": "Sugarfield Spirits Co.",
+  "kana": "しゅがーふぃーるど すぴりっつ",
+  "type": "liqueur",
+  "country": "us",
+  "area": "ルイジアナ州ゴンザレス",
+  "summary": "ルイジアナ州ゴンザレスの蒸溜所。公式サイトによると、地元の果実やサトウキビを使ったリキュールやアグリコール風ラムなどのスピリッツのほか、ワインとサイダーも造る。",
+  "history": "公式サイトによると、新生児科医（医学と化学の経歴を持つ）のトーマス・ソルタウが、2011年のオレゴン旅行で家族経営の蒸溜所が地元の果実を瓶詰めしているのを見たことをきっかけに始めた。2011〜2015年はバトンルージュで働きながら副業としてリキュールを試作し、2016年にLSUのビジネス・インキュベーターを通り、2018年にゴンザレスの土地を購入、2019年10月に現地での蒸溜を始め、2020年1月4日にグランドオープン、2022年にワイナリーとサイダリーを加えた。",
+  "production": "公式サイトによると、アサンプション郡の地元産のサトウキビ、砂糖、糖蜜を使い、「サトウキビが育った土地によって風味が左右されうる」としている。各スピリッツは環境の表現だとして、ワインのテロワールの考え方を借りて説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ルイジアナ産の砂糖と糖蜜",
+      "product": "Aged Rum"
+    },
+    {
+      "key": "cask",
+      "value": "使用済みバーボン樽8本と、糖蜜100%のラムを熟成したレッドポート樽1本を合わせた、9樽のブレンド",
+      "product": "Aged Rum"
+    },
+    {
+      "key": "ingredients",
+      "value": "ポンチャトゥーラ（ルイジアナ州）産のイチゴとホワイトラム",
+      "product": "Strawberry Liqueur"
+    },
+    {
+      "key": "ingredients",
+      "value": "砂糖",
+      "product": "Vodka"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sugarfield Spirits Co.（トップページ）",
+      "publisher": "Sugarfield Spirits Co. 公式サイト",
+      "url": "https://www.sugarfieldspiritsla.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Sugarfield",
+      "publisher": "Sugarfield Spirits Co. 公式サイト",
+      "url": "https://www.sugarfieldspiritsla.com/about-sugarfield",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Distilling Science",
+      "publisher": "Sugarfield Spirits Co. 公式サイト",
+      "url": "https://www.sugarfieldspiritsla.com/our-story/distilling-science",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Spirits",
+      "publisher": "Sugarfield Spirits Co. 公式サイト",
+      "url": "https://www.sugarfieldspiritsla.com/spirits",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products",
+        "publicNote",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く（グランドオープン2020年1月4日は開業なので founded に入れず）。type は液体の数が多いリキュールとしたが、ラム・ジン・ウォッカ・バーボン・ワイン・サイダーも造る。トップページの『Official vodka of LSU Athletics』等の宣伝は書かず。Belle Rose Cane Juice Rum は『実験的小バッチ』の説明があるため products に載せず。maker は null。",
+  "updated": "2026-12-28"
+}

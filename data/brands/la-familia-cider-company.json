@@ -1,0 +1,84 @@
+{
+  "id": "la-familia-cider-company",
+  "name": "ラ・ファミリア・サイダー・カンパニー",
+  "nameEn": "La Familia Cider Company",
+  "kana": "ら ふぁみりあ さいだー かんぱにー",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州セーラム",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトが「La Familia Cider は2017年にゴンザレス家が創業した」と説明"
+  },
+  "summary": "オレゴン州セーラムのサイダー会社。公式サイトによると、メキシコのアグア・フレスカにヒントを得たサイダーを、北西部産のリンゴ果汁で造っている。",
+  "history": "公式サイトによると、ウィラメット・ヴァレーに1970年代に移り住んだメキシコ系移民のゴンザレス家が、2017年にこの会社を創業した。ホセが母ルルデスから学んだアグア・フレスカの味を、妻のシャニがサイダーで再現しようと提案したのが始まりで、子どもたちも家業に加わったという。",
+  "production": "公式サイトによると、サイダーは「北西部産リンゴ果汁100%」で、水や人工香料は加えない。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "北西部（Northwest）産のリンゴ果汁100%。水や人工香料は加えない"
+    },
+    {
+      "key": "style",
+      "value": "メキシコのアグア・フレスカにヒントを得たフレーバーサイダー"
+    }
+  ],
+  "products": [
+    {
+      "name": "Manzana",
+      "note": "公式サイトが定番（mainstay）のフレーバーとして挙げる3種の1つ"
+    },
+    {
+      "name": "Tamarindo",
+      "note": "公式サイトが定番（mainstay）のフレーバーとして挙げる3種の1つ"
+    },
+    {
+      "name": "Hibiscus（Jamaica）",
+      "note": "公式サイトが定番（mainstay）のフレーバーとして挙げる3種の1つ。商品ページでは Jamaica 表記"
+    },
+    {
+      "name": "Guayaba",
+      "note": "もとは季節限定だったが、現在は通年販売と公式サイトが説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "La Familia Cider Company（トップページ）",
+      "publisher": "La Familia Cider Company 公式サイト",
+      "url": "https://lafamiliacider.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "La Familia Cider Company 公式サイト",
+      "url": "https://lafamiliacider.com/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Ciders",
+      "publisher": "La Familia Cider Company 公式サイト",
+      "url": "https://lafamiliacider.com/our-ciders/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページには2020年にサイダーハウスを設立との記述があるが our-story には無く、書かず。ABV は出典に無し。商品ページは Jamaica 表記、our-story は Hibiscus 表記。新作の限定品は載せず。maker は null。",
+  "updated": "2026-12-28"
+}

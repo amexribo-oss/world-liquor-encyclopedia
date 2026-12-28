@@ -1,0 +1,75 @@
+{
+  "id": "origami-sake",
+  "name": "オリガミ・サケ",
+  "nameEn": "Origami Sake",
+  "kana": "おりがみ さけ",
+  "type": "sake",
+  "country": "us",
+  "area": "アーカンソー州",
+  "summary": "アーカンソー州の酒蔵。公式サイトによると、アーカンソー産の酒米とホットスプリングスの水を使って日本酒を造り、ノンアルコールの「ZERO」も出している。",
+  "history": "公式サイトによると、アーカンソー出身のベン・ベルは、リトルロックでワインの専門家として働いていた時に日本酒に出会い、「米の州」アーカンソーでも日本酒ができるのではと考えた。日本の花巻で2年間、酒造りに携わったのち、マット・ベルと組んで会社を立ち上げた。最初の試験醸造は2022年10月、販売の開始は2023年半ばとある。",
+  "production": "公式サイトによると、米はアーカンソー州イングランド近郊のアイズベル・ファームズが供給し、水はホットスプリングスのウォシタ山地の帯水層の水のみを使うと説明している。",
+  "taste": "公式サイトは、商品の Angelfish をメロン、洋梨、イチジク、スイカズラの香りがあり、軽やかな口当たりで引き締まった余韻の酒と紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米大吟醸（Junmai Daiginjo）",
+      "product": "Angelfish"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "Angelfish"
+    },
+    {
+      "key": "rice",
+      "value": "アイズベル・ファームズ産の山田錦（シングルオリジン）",
+      "product": "Angelfish"
+    },
+    {
+      "key": "water",
+      "value": "ホットスプリングスのウォシタ山地の帯水層の水のみを使用"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Origami Sake（トップページ）",
+      "publisher": "Origami Sake 公式サイト",
+      "url": "https://drinkorigami.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.water",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Origami Sake 公式サイト",
+      "url": "https://drinkorigami.com/pages/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "Our Sake",
+      "publisher": "Origami Sake 公式サイト",
+      "url": "https://drinkorigami.com/pages/our-sake",
+      "accessed": "2026-12-28",
+      "supports": [
+        "taste",
+        "spec.classification",
+        "spec.polishing",
+        "spec.rice"
+      ]
+    }
+  ],
+  "note": "サイトが『Arkansas' first and only sake brewery』と自称するが書かず。受賞歴・販売数などの宣伝文句も書かず。創業年は出典に無い（試験醸造・販売開始の年のみ）。酒蔵の所在地の市は公式サイトに明記が無く、州のみ。公式サイトは年齢確認が出たが回答せず、本文は取得できた。ABV は出典に無し。products は通年・定番の明記が無いため空。maker は null。",
+  "updated": "2026-12-28"
+}

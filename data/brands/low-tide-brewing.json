@@ -1,0 +1,60 @@
+{
+  "id": "low-tide-brewing",
+  "name": "ロー・タイド・ブルーイング",
+  "nameEn": "Low Tide Brewing",
+  "kana": "ろー たいど ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "サウスカロライナ州ジョンズ・アイランド",
+  "summary": "サウスカロライナ州ジョンズ・アイランドのブルワリー。公式サイトによると、地元で醸造したクラフトビールを造り、「コアビール」のページでビールを紹介している。",
+  "history": "公式サイトによると、名前は2012年にジョンズ・アイランドをカヤックで回った旅に由来する。マイク・フィールディングが長く抱いてきた夢を形にして、2016年3月12日に開業した。",
+  "production": "公式サイトは「ジョンズ・アイランドで地元醸造（Brewed locally on Johns island）」としている。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "シトラ、モザイク、シムコー",
+      "product": "Tide Chaser IPA"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウ・ミッテルフリュー",
+      "product": "Low Tide Lager"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Low Tide Brewing（トップページ）",
+      "publisher": "Low Tide Brewing 公式サイト",
+      "url": "https://lowtidebrewing.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "About Low Tide",
+      "publisher": "Low Tide Brewing 公式サイト",
+      "url": "https://lowtidebrewing.com/about-low-tide/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Beer Showcase",
+      "publisher": "Low Tide Brewing 公式サイト",
+      "url": "https://lowtidebrewing.com/about-low-tide/beer-showcase/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "開業は2016年3月12日（founded には入れず）。Beer Showcase ページは ABV が全て『0 %』の仮値表示で信頼できず、季節ものも同じ『コアビール』見出しの下に並ぶため products は空。原料を「慎重に選ぶ」旨の自称は書かず。受賞歴は書かず。maker は null。",
+  "updated": "2026-12-28"
+}

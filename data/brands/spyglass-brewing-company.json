@@ -1,0 +1,55 @@
+{
+  "id": "spyglass-brewing-company",
+  "name": "スパイグラス・ブルーイング・カンパニー",
+  "nameEn": "Spyglass Brewing Company",
+  "kana": "すぱいぐらす ぶるーいんぐ かんぱにー",
+  "type": "beer",
+  "country": "us",
+  "area": "ニューハンプシャー州ナシュア",
+  "summary": "ニューハンプシャー州ナシュアのブルワリー。公式サイトによると、店内で醸造し、ヘイジーなニューイングランドIPAを得意としている。",
+  "history": "公式サイトによると、AV、ジョー、ジョナス、ジョンの4人が創業した。4人とも技術・エンジニアリング畑の出身で、試行錯誤や実験、細部への注意を醸造に生かすという。トップページには「2018年から」醸造していると書かれている。",
+  "production": "公式サイトによると、ビールは店内（on premise）の醸造所で造る。ヘイジーなニューイングランドIPAのほか、ラガー、ピルスナー、エール、サワー、グルテンフリーのハードセルツァーも醸造している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ヘイジーなニューイングランドIPAが得意（ほかにラガー、ピルスナー、エール、サワー、ハードセルツァー）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Spyglass Brewing Company（トップページ）",
+      "publisher": "Spyglass Brewing Company 公式サイト",
+      "url": "https://www.spyglassbrewing.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Spyglass Brewing Company 公式サイト",
+      "url": "https://www.spyglassbrewing.com/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Spyglass Brewing Company 公式サイト",
+      "url": "https://www.spyglassbrewing.com/beer",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "開業・創業年は出典に無く（『since 2018』は醸造開始の趣旨で founded に入れず）。タップリストは入れ替わるため products は空。ABV はタップリストの値のみで通年の明記が無い。maker は null。",
+  "updated": "2026-12-28"
+}

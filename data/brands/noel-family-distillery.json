@@ -1,0 +1,77 @@
+{
+  "id": "noel-family-distillery",
+  "name": "ノエル・ファミリー蒸溜所",
+  "nameEn": "NOËL Family Distillery",
+  "kana": "のえる ふぁみりー じょうりゅうしょ",
+  "type": "rum",
+  "country": "us",
+  "area": "ルイジアナ州ドナルドソンビル",
+  "summary": "ルイジアナ州ドナルドソンビルの蒸溜所。公式サイトによると、ラム、テキーラ、ウォッカなどの少量生産のクラフトスピリッツを手がける。",
+  "history": "公式サイトによると、一家のルーツはドナルドソンビルで1800年代後半にさかのぼる。チップ・ノエルがマスターディスティラー、ナタリー・ノエルがCEOで、2人でこの蒸溜所を始め、地元の農家やドナルドソンビルの住民も出資したという。",
+  "production": "公式サイトによると、ラムには地元のサトウキビ農家の原料を使い、アグリコール・スタイルのブラン・ラムはルイジアナ産のフレッシュなサトウキビから蒸溜する。蒸溜はミシシッピ川の岸、海抜25フィートの場所で行うと説明している。テキーラ用のアガベは最長30時間加熱するという。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ルイジアナ産のフレッシュなサトウキビ（地元のサトウキビ農家の原料を使用）",
+      "product": "Agricole Style Blanc Rum"
+    },
+    {
+      "key": "age",
+      "value": "6年",
+      "product": "6 Year Aged Rum"
+    },
+    {
+      "key": "cask",
+      "value": "テキーラ樽で仕上げ（フィニッシュ）",
+      "product": "6 Year Aged Rum Finished in Tequila Casks"
+    },
+    {
+      "key": "cooking",
+      "value": "アガベを最長30時間加熱（\"up to 30 hours\"）",
+      "product": "テキーラ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "NOËL Family Distillery（トップページ）",
+      "publisher": "NOËL Family Distillery 公式サイト",
+      "url": "https://noeldistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients",
+        "spec.cooking"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "NOËL Family Distillery 公式サイト",
+      "url": "https://noeldistillery.com/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.cooking",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "NOËL Rum",
+      "publisher": "NOËL Family Distillery 公式サイト",
+      "url": "https://noeldistillery.com/noel-rum/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年・開業年は出典に無く書かず（©2023 のみ）。ABV・Core/通年の表記が無いため products は空。『最高品質のサトウキビ製品』等の自称は書かず。maker は null。",
+  "updated": "2026-12-28"
+}

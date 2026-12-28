@@ -1,0 +1,64 @@
+{
+  "id": "raw-cider-company",
+  "name": "ロー・サイダー・カンパニー",
+  "nameEn": "RAW Cider Co.",
+  "kana": "ろー さいだー かんぱにー",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州デイトン（ウィラメット・ヴァレー）",
+  "summary": "オレゴン州デイトンのサイダリー。公式サイトによると、トラディショナル・メソッドのスパークリング・サイダーとペリー（洋梨のサイダー）を造っている。",
+  "history": "公式サイトによると、レヴァイ・ダニエルソンがこの会社を始めた。屋外で自然と向き合う仕事がしたいという思いと、「大地からそのまま」の自然な飲み物を造りたいという考えから、サイダー造りを職業にしようとしたという。",
+  "production": "公式サイトによると、「伝統的な方法（多くはフランス式）に現代的なアプローチ」を合わせ、すべてのサイダーを果実に由来する野生酵母で発酵させる。ボトルは手作業でデゴルジュマン（澱抜き）する。サイダー用のリンゴは太平洋岸北西部の農家と栽培し、重点を置く品種の多くはビタースウィート、シャープ、ビターシャープで、フランス系の品種を重視している。ペリーはペリー専用の梨、アンジュー、野生の梨などから造る。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "トラディショナル・メソッドのスパークリング・サイダーとペリー"
+    },
+    {
+      "key": "ingredients",
+      "value": "サイダー用リンゴ（重点を置く品種の多くはビタースウィート、シャープ、ビターシャープ。フランス系品種を重視）／ペリー用はペリー専用の梨、アンジュー、野生の梨など"
+    },
+    {
+      "key": "yeast",
+      "value": "果実に由来する野生酵母（すべてのサイダー）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "RAW Cider Co.（トップページ）",
+      "publisher": "RAW Cider Co. 公式サイト",
+      "url": "https://rawcider.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "RAW Cider Co. 公式サイト",
+      "url": "https://rawcider.com/pages/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Visit Us",
+      "publisher": "RAW Cider Co. 公式サイト",
+      "url": "https://rawcider.com/pages/visit-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年・開業年は出典に無く書かず。受賞歴（トップページ記載）は書かず。トップページの『dry farm』等は about-us に無いので使わず。Koosah は予約販売のため products に載せず。maker はブランド名と同一視を避け null。",
+  "updated": "2026-12-28"
+}

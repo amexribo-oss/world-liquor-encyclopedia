@@ -1,0 +1,58 @@
+{
+  "id": "weathered-ground-brewery",
+  "name": "ウェザード・グラウンド・ブルワリー",
+  "nameEn": "Weathered Ground Brewery",
+  "kana": "うぇざーど ぐらうんど ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ウェストバージニア州クール・リッジ",
+  "summary": "ウェストバージニア州クール・リッジの農場にあるブルワリー。公式サイトによると、できる限り地元の原料を使ったクラフトビールを造っている。",
+  "history": "公式サイトによると、地元の医師トニー・ケリーが、娘の Aryn とその夫サムとともに共同でブルワリーを始めた。夫妻はシャーロットに移り地元のブルワリーで働いた経験があり、家族経営のブルワリーを持ちたいと考えて、クール・リッジの農場を見つけ、そこにバーン（納屋）風の建物を建てて醸造所にした。",
+  "production": "公式サイトによると、アパラチア産の麦芽用大麦やホップなど、できるだけ地元の原料を調達し、熟成にはバーボン樽やサイダー樽を使う。ほかのクラフトブルワリーとのコラボレーションも行っている。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "アパラチア産の麦芽用大麦（できるだけ地元の原料を使う方針）"
+    },
+    {
+      "key": "hops",
+      "value": "アパラチア産のホップ（できるだけ地元の原料を使う方針）"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽とサイダー樽（熟成用）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weathered Ground Brewery（トップページ）",
+      "publisher": "Weathered Ground Brewery 公式サイト",
+      "url": "https://weatheredgroundbrewery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Family",
+      "publisher": "Weathered Ground Brewery 公式サイト",
+      "url": "https://weatheredgroundbrewery.com/about-weathered-ground-brewery/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業・開業年は出典に無く書かず。通年・定番の明記が無いため products は空（冬のラガー Frosted Ground は季節もの）。公式サイトのトップの所在地はクール・リッジ（Yelp スラッグはゴーント）。maker は null。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "ciclops-cyderi-brewery",
+  "name": "シクロプス・サイダリー＆ブルワリー",
+  "nameEn": "Ciclops Cyderi & Brewery",
+  "kana": "しくろぷす さいだりー あんど ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "サウスカロライナ州スパルタンバーグ",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトのバナーに「EST.2015」と表記"
+  },
+  "summary": "サウスカロライナ州スパルタンバーグのブルワリー兼サイダリー。公式サイトによると、ビールとサイダーを自家醸造し、「ほぼいつも樽で見つかる」コアビールを揃えている。",
+  "history": "公式サイトのトップページには「EST.2015」と表記されている。",
+  "production": "公式サイトによると、ビールもサイダーも自分たちで造っている。コアビールのうちヘーフェヴァイツェンの Austrinken は、小麦と大麦、ノーブルホップ1種、水、酵母だけで造るという。サイダーの Sparkle City Cider はリンゴ、クランベリー、マンゴーを合わせたフルーツ入りのサイダーと説明されている。",
+  "publicNote": "products は、公式サイトが季節ものや変わり種とは別に「ほぼいつも樽で見つかる」コアビールとして挙げているもの（サイダー1種を含む）。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "小麦、大麦、ノーブルホップ1種、水、酵母",
+      "product": "Austrinken"
+    },
+    {
+      "key": "ingredients",
+      "value": "リンゴ、クランベリー、マンゴー",
+      "product": "Sparkle City Cider"
+    },
+    {
+      "key": "ibu",
+      "value": "13",
+      "product": "Austrinken"
+    },
+    {
+      "key": "ibu",
+      "value": "24",
+      "product": "Box Car Pilsner"
+    }
+  ],
+  "products": [
+    {
+      "name": "Downtown Spartanbrown",
+      "abv": "5.7%",
+      "note": "イングリッシュ・ブラウンエール。公式サイトは「ドライでナッツのようなエール」と説明"
+    },
+    {
+      "name": "Austrinken",
+      "abv": "5.2%",
+      "note": "ヘーフェヴァイツェン"
+    },
+    {
+      "name": "Bury Quay",
+      "abv": "7.4%",
+      "note": "アメリカン・アンバーエール"
+    },
+    {
+      "name": "One Eyed Pterodactyl",
+      "abv": "7%",
+      "note": "アメリカンIPA"
+    },
+    {
+      "name": "Box Car Pilsner",
+      "abv": "4.8%",
+      "note": "ニュージーランド・ピルスナー"
+    },
+    {
+      "name": "Sparkle City Cider",
+      "abv": "6.3%",
+      "note": "フルーツ入りのサイダー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ciclops Cyderi & Brewery（トップページ）",
+      "publisher": "Ciclops Cyderi & Brewery 公式サイト",
+      "url": "https://www.ciclopscyderiandbrewery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Core Beers",
+      "publisher": "Ciclops Cyderi & Brewery 公式サイト",
+      "url": "https://www.ciclopscyderiandbrewery.com/corebeers",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "publicNote",
+        "spec.ingredients",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "トップページのヘッダー住所（197 East Saint John Street）とフッター住所（1097 Union Street Suite 102）が食い違うため番地は書かず。ABV/IBU は corebeers ページの値。maker は null。",
+  "updated": "2026-12-28"
+}

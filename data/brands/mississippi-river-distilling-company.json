@@ -1,0 +1,72 @@
+{
+  "id": "mississippi-river-distilling-company",
+  "name": "ミシシッピ・リバー・ディスティリング・カンパニー",
+  "nameEn": "Mississippi River Distilling Company",
+  "kana": "みししっぴ りばー でぃすてぃりんぐ かんぱにー",
+  "type": "whisky",
+  "country": "us",
+  "area": "アイオワ州ル・クレア",
+  "summary": "アイオワ州ル・クレアの蒸溜所。公式サイトによると、ミシシッピ川沿いでコディ・ロード・ウイスキーのほか、ウォッカやジン、クリームリキュールなどを造っている。",
+  "history": "公式サイトによると、2010年に2人の兄弟のユニークなアイデアとして始まり、家族経営で続けている。蒸溜所はミシシッピ川沿いにある。",
+  "production": "公式サイトによると、蒸溜器は銅とステンレスでできた手作りのドイツ製で、愛称は「Rose」。沸騰釜と背の高い銅製の精留塔2本を備え、ウォッカは「95%まで」蒸溜でき、プレートを切り替えればポットスチル風のウイスキーなどにもできるという。穀物は地元の農家から調達している。コディ・ロード・バーボンは、70%がル・クレア産のトウモロコシ、20%がイリノイ州レイノルズ産の小麦、10%がダベンポート産の未発芽の大麦で、新品のチャー（内側を焦がした）オークの30ガロン樽で4年熟成する。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅とステンレスの手作りのドイツ製蒸溜器（愛称 Rose）。沸騰釜と背の高い銅製の精留塔2本で、プレートを切り替えるとポットスチル風の蒸溜もできる"
+    },
+    {
+      "key": "mashbill",
+      "value": "70%トウモロコシ（ル・クレア産）、20%小麦（イリノイ州レイノルズ産）、10%未発芽の大麦（ダベンポート産）",
+      "product": "Cody Road Bourbon Whiskey"
+    },
+    {
+      "key": "age",
+      "value": "4年",
+      "product": "Cody Road Bourbon Whiskey"
+    },
+    {
+      "key": "cask",
+      "value": "新品のチャー・オーク樽（30ガロン）。通常より低い度数で熟成するとある",
+      "product": "Cody Road Bourbon Whiskey"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Mississippi River Distilling Company 公式サイト",
+      "url": "https://mrdistilling.com/more/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Spirits",
+      "publisher": "Mississippi River Distilling Company 公式サイト",
+      "url": "https://www.mrdistilling.com/spirits/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Cody Road Bourbon Whiskey",
+      "publisher": "Mississippi River Distilling Company 公式サイト",
+      "url": "https://www.mrdistilling.com/spirit/cody-road-bourbon-whiskey/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.mashbill",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "会社名の表記はサイト上の略称 MRDC とドメイン名から。創業年は『We started in 2010』であり founded には入れず。『one of the top craft distilleries』等の自称は書かず。公式サイトは年齢確認が出たが回答せず、本文は取得できた。通年・定番の明記が無く、ABVもプルーフ表記のため products は空（Cody Road Bourbon は90プルーフ）。コディ・ロード・バーボンの mash は『about 70%』の限定語を保持。maker は null。",
+  "updated": "2026-12-28"
+}

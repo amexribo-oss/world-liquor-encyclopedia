@@ -1,0 +1,81 @@
+{
+  "id": "dakota-vines-vineyard-winery",
+  "name": "ダコタ・ヴァインズ・ヴィンヤード＆ワイナリー",
+  "nameEn": "Dakota Vines Vineyard and Winery",
+  "kana": "だこた ゔぁいんず ゔぃんやーど あんど わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ノースダコタ州コルファックス",
+  "summary": "ノースダコタ州コルファックスのワイナリー。公式サイトによると、北部大平原に適した耐寒性のブドウや果実から、少量ずつワインを造っている。",
+  "history": "公式サイトによると、ボブ・グロスは2003年に趣味で自宅でワイン造りを始めた。夫妻が子育てを終えたあと、カリフォルニアや上部中西部のワイナリーを訪ね歩き、2018年にワイナリーを開いた。ボブは醸造学も学んだという。家族経営で、最大3世代が接客や瓶詰めなどを手伝う。",
+  "production": "公式サイトによると、北部大平原に適した耐寒性のブドウや果実からワインを造り、あまり知られていない耐寒性品種に力を入れている。可能なときは地元産の原料を使い、近隣の生産者と協力する。ワインは少量ずつ造り、シーズン中に売り切れるものもあると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "King of the North",
+      "product": "King of the North"
+    },
+    {
+      "key": "grapes",
+      "value": "マレシャル・フォッシュ（Maréchal Foch）",
+      "product": "Farmland"
+    },
+    {
+      "key": "grapes",
+      "value": "フロンテナック（Frontenac）",
+      "product": "Roughrider"
+    },
+    {
+      "key": "grapes",
+      "value": "マルケット（Marquette）",
+      "product": "Mighty Bison"
+    },
+    {
+      "key": "grapes",
+      "value": "ラ・クレッセント（La Crescent）",
+      "product": "Prairie Sky"
+    },
+    {
+      "key": "grapes",
+      "value": "エーデルワイス（Edelweiss）",
+      "product": "Tundra"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Dakota Vines Vineyard and Winery（トップページ）",
+      "publisher": "Dakota Vines Vineyard and Winery 公式サイト",
+      "url": "https://www.dakotavines.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Dakota Vines Vineyard and Winery 公式サイト",
+      "url": "https://www.dakotavines.com/about-us.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Wine Menu",
+      "publisher": "Dakota Vines Vineyard and Winery 公式サイト",
+      "url": "https://www.dakotavines.com/wine-menu.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "創業年ではなく『2018年に開業』（トップページは since opening in 2018）。ワインメニューは通年・定番の記載が無く products は空。ワインごとの品種はメニューの記載による（季節ワインや売り切れ品は対象外）。受賞歴（ジェファーソン・カップ等）は書かず。maker は null。",
+  "updated": "2026-12-28"
+}
