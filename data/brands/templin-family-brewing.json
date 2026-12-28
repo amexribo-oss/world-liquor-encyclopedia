@@ -1,0 +1,41 @@
+{
+  "id": "templin-family-brewing",
+  "name": "テンプリン・ファミリー・ブルーイング",
+  "nameEn": "Templin Family Brewing",
+  "kana": "てんぷりん ふぁみりー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ユタ州ソルトレイクシティ（グラナリー地区）",
+  "summary": "ユタ州ソルトレイクシティのブルワリー。公式サイトによると、ラガーを専門とし、ドイツ式の醸造への敬意に根ざしている。",
+  "history": "公式サイトによると、ケビン・テンプリンは1990年にメイン州を離れてユタ州アルタに着き、のちに妻のブリットと家族とブルワリーを始めた。最初のビールが醸造所で注がれたのは2018年10月。",
+  "production": "公式サイトによると、ドイツ式の醸造への敬意に根ざし、すべてのビールを15バレルの醸造設備で発酵させる。醸造設備はタップルームにつながるオープンエアの構造になっている。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Templin Family Brewing（トップページ）",
+      "publisher": "Templin Family Brewing 公式サイト",
+      "url": "https://tfbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Templin Family Brewing 公式サイト",
+      "url": "https://tfbrewing.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "area"
+      ]
+    }
+  ],
+  "note": "トップに「traditional lager beers」とあるが「伝統的な」は書かず。創業年の明記が無く founded は null。フラッグシップの Granary Kellerbier は受賞付きの記述のため書かず。ビール一覧ページに通年・季節の区別と ABV が無い。",
+  "updated": "2026-12-29"
+}

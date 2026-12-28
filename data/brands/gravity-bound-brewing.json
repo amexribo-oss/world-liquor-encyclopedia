@@ -1,0 +1,55 @@
+{
+  "id": "gravity-bound-brewing",
+  "name": "グラビティ・バウンド・ブルーイング",
+  "nameEn": "Gravity Bound Brewing Company",
+  "kana": "ぐらびてぃ ばうんど ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ニューメキシコ州アルバカーキ（ダウンタウン）",
+  "summary": "ニューメキシコ州アルバカーキのブルワリー。公式サイトによると、手動の電気式5バレル設備で醸造している。",
+  "history": "公式サイトによると、キャメロン・フリゴン（Cameron Frigon）と兄弟のクリス・フリゴン（Chris Frigon）が始めた。キャメロンはワシントンでビールを学び、コロラド州の醸造微生物の研究所で働き、ニューヨーク市ブロンクスでブルワリーを運営したのち、アルバカーキを新しい拠点に選んだ。",
+  "production": "公式サイトによると、各バッチを手動の電気式5バレル設備で醸造し、ろ過よりも時間のほうが確実に良いとしている。タップのビールは無ろ過で、自然由来の原料で造っている。ビールのほかにコンブチャも造っている。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "タップのビールは無ろ過（ろ過よりも時間のほうが確実に良いとしている）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Gravity Bound Brewing Company（トップページ）",
+      "publisher": "Gravity Bound Brewing 公式サイト",
+      "url": "https://www.gravityboundbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Gravity Bound Brewing 公式サイト",
+      "url": "https://www.gravityboundbrewing.com/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Our Brewery",
+      "publisher": "Gravity Bound Brewing 公式サイト",
+      "url": "https://www.gravityboundbrewing.com/our-brewery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "創業年の記載無く founded は null。会社名の製造者としての明記が不確かで maker は null。タップ表の中で季節品と明記があるのは1品のみで、通年・定番の明記が無く products は空。サステナビリティ（電気100%等）は書かず。",
+  "updated": "2026-12-29"
+}

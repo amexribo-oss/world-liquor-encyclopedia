@@ -1,0 +1,75 @@
+{
+  "id": "minden-mill-distilling",
+  "name": "ミンデン・ミル・ディスティリング",
+  "nameEn": "Minden Mill Distilling",
+  "kana": "みんでん みる でぃすてぃりんぐ",
+  "type": "whisky",
+  "country": "us",
+  "area": "ネバダ州ミンデン（カーソン・バレー）",
+  "maker": "Minden Mill Distilling",
+  "summary": "ネバダ州ミンデンのウイスキー蒸溜所。公式サイトによると、高地砂漠の1,200エーカーで一貫して造る。",
+  "history": "公式サイトによると、蒸溜所は国家歴史登録財に登録された旧製粉所とクリーマリー（乳製品工場）の建物にあり、LEEDゴールド認証の改修を経て Minden Mill Distilling になった。",
+  "production": "公式サイトによると、ウイスキーを「最初から最後まで」ネバダの高地砂漠の1,200エーカーで造る。穀物はエステートで栽培したもので、水はシエラネバダの雪解け水を現地の井戸から取る。アメリカン・シングルモルトはハンドハンマー仕上げの銅製ポットスチルで、バーボンとライは旧クリーマリーのストリッピングスチルとポットスチルで蒸溜する。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "エステートで栽培した穀物"
+    },
+    {
+      "key": "water",
+      "value": "シエラネバダの雪解け水（現地の井戸から取水）"
+    },
+    {
+      "key": "still",
+      "value": "Forsyth のハンドハンマー仕上げの銅製ポットスチル（蒸気でなくサーマルオイルで加熱）",
+      "product": "American Single Malt"
+    },
+    {
+      "key": "still",
+      "value": "Headframe のストリッピングスチルと Christian CARL のポットスチル（旧クリーマリー内）",
+      "product": "Bourbon・Rye"
+    },
+    {
+      "key": "cask",
+      "value": "ex-バーボン樽、新樽、再チャーしたワイン樽・シェリー樽を含むさまざまな樽",
+      "product": "American Single Malt"
+    },
+    {
+      "key": "cask",
+      "value": "新品のアメリカンオーク（#3 チャー）",
+      "product": "Bourbon・Rye"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Minden Mill Distilling（トップページ）",
+      "publisher": "Minden Mill Distilling 公式サイト",
+      "url": "https://mindenmill.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Estate Distilling",
+      "publisher": "Minden Mill Distilling 公式サイト",
+      "url": "https://www.mindenmill.com/estate-distilling/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く書かず。商品は限定品が混在し通年・定番の明記が無いため products は空。樽熟成の「スペイサイド／ケンタッキーを模した」貯蔵庫の説明は書かず。",
+  "updated": "2026-12-29"
+}

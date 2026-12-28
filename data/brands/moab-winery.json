@@ -1,0 +1,39 @@
+{
+  "id": "moab-winery",
+  "name": "モアブ・ワイナリー",
+  "nameEn": "Moab Winery",
+  "kana": "もあぶ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ユタ州モアブ（スパニッシュ・バレー）",
+  "summary": "ユタ州モアブのワイナリー。公式サイトによると、ブドウの栽培から発酵、瓶詰めまでを現地で行う。",
+  "history": "公式サイトによると、1979年から家族で運営し、自社栽培のブドウを使っていると説明している。運営しているのはリチャーズ家（Richards family）。",
+  "production": "公式サイトによると、ワインのブドウの栽培、発酵、瓶詰めをすべて現地で行い、ワインはエステート（自社畑）産。ミネラルの豊富な土壌と強い日差しが、ブドウの性格をつくると説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Moab Winery（トップページ）",
+      "publisher": "Moab Winery 公式サイト",
+      "url": "http://www.moabwinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "About Moab Winery",
+      "publisher": "Moab Winery 公式サイト",
+      "url": "http://www.moabwinery.com/about-moab-winery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "「Moab's Only Winery」等の唯一の主張は書かず。創業年は since 表記のみで founded は null。会社名は住所欄だけのため maker は null。ワインは通年の明記が無く products は空。Our Wines ページは品種・味わいの一覧のみで未使用。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ferino-distillery",
+  "name": "フェリーノ・ディスティラリー",
+  "nameEn": "Ferino Distillery",
+  "kana": "ふぇりーの でぃすてぃらりー",
+  "type": "liqueur",
+  "country": "us",
+  "area": "ネバダ州リノ（ブルワリー・ディストリクト）",
+  "maker": "Ferino Distillery",
+  "abv": {
+    "value": "39%",
+    "product": "Ferino Amer"
+  },
+  "summary": "ネバダ州リノの蒸溜所。公式サイトによると、イタリアの伝統に根ざしたリキュールやアマーロを小ロットで造る。",
+  "history": "公式サイトによると、リノのブルワリー・ディストリクトで2019年後半に蒸溜所が開かれた。Cannella Cinnamon Cordial は2014年に初めて発売され、Ferino Amer は Torani から託されたレシピによるもので、託されたのは2024年。",
+  "production": "公式サイトによると、レシピはイタリアの伝統に根ざし、北ネバダのボタニカルや原料を取り入れている。小ロットで、一本ずつ細部に気を配って造ると説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Ferino Distillery（トップページ）",
+      "publisher": "Ferino Distillery 公式サイト",
+      "url": "https://ferinodistillery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Ferino Distillery 公式サイト",
+      "url": "https://ferinodistillery.com/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Ferino Distillery 公式サイト",
+      "url": "https://ferinodistillery.com/products",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv"
+      ]
+    }
+  ],
+  "note": "開業は2019年後半と書かれるが「設立」の明記が無く founded は null。年齢確認（21+）が出たが回答せず本文は取得できた。USA Today の選出などの評価は書かず。商品ページは通年・定番の明記が無いため products は空。",
+  "updated": "2026-12-29"
+}
