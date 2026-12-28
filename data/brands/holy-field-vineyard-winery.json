@@ -1,0 +1,49 @@
+{
+  "id": "holy-field-vineyard-winery",
+  "name": "ホーリーフィールド・ヴィンヤード＆ワイナリー",
+  "nameEn": "Holy-Field Vineyard & Winery",
+  "kana": "ほーりーふぃーるど ゔぃんやーど わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "カンザス州バセホー",
+  "maker": "Holy-Field Vineyard & Winery",
+  "summary": "カンザス州バセホーにある家族経営のワイナリー。公式サイトによると、アメリカ原産種とフランス系ハイブリッド種のブドウを栽培している。",
+  "history": "公式サイトによると、最初のブドウは1986年に植えられ、1994年に初めて来訪者へのワイン提供を始めた。Les MeyerとMichelle Meyer（父と娘）が設立した。",
+  "production": "公式サイトによると、14エーカーの畑に12,000本を超えるブドウ樹があり、収穫したブドウは手摘みですぐに圧搾する。ワインは試飲室の地下の貯蔵庫で発酵・熟成・瓶詰めし、毎年約7,000ガロンを10品種のブドウから造るという。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "アメリカ原産種とフランス系ハイブリッド種"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Holy-Field Vineyard & Winery 公式サイト",
+      "url": "https://www.holyfieldwinery.com/about_us.htm",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Wine List",
+      "publisher": "Holy-Field Vineyard & Winery 公式サイト",
+      "url": "https://www.holyfieldwinery.com/holyfield_wines.htm",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "創業年の明記なし（「開いた」1994年は開業扱いで founded にせず）。ワイン一覧は通年・定番の明記が無いので products は空。受賞（Jefferson Cup）は書かず。トップに創業者追悼の告知。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "greenvale-vineyards",
+  "name": "Greenvale Vineyards",
+  "nameEn": "Greenvale Vineyards",
+  "kana": "ぐりーんゔぇいる ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ロードアイランド州ポーツマス",
+  "maker": "Greenvale Vineyards",
+  "summary": "ロードアイランド州ポーツマスのワイナリー。公式サイトによると、ワインは自社の畑のブドウだけで造っている。",
+  "history": "公式サイトによると、1960年代にCortlandt Parker Jr.が赤のハイブリッド品種マレシャル・フォッシュを数十本植え、のちに栽培面積を広げてヴィダル・ブラン、続いてカユーガとシャルドネを近隣のワイナリー向けに植えた。約10年の商業栽培ののち、娘のNancy Parker Wilsonとともに自社ラベルでワインを造り始めた。",
+  "production": "公式サイトによると、ブドウ畑は27エーカーで、畑はすべて手摘みで除草剤を使わない。醸造は低介入の手法で、ワインのスタイルはセミスイートの発泡性の白から、ボルドー系3品種によるドライな赤までという。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・フラン、メルロー、マルベック（ドライな赤に使うボルドー系3品種）"
+    },
+    {
+      "key": "style",
+      "value": "セミスイートの発泡性の白からドライな赤まで"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Wine Making",
+      "publisher": "Greenvale Vineyards 公式サイト",
+      "url": "http://greenvale.com/wine-making/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.grapes",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Story & Mission",
+      "publisher": "Greenvale Vineyards 公式サイト",
+      "url": "http://greenvale.com/our-story-mission/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "創業年は「1863年の農場」「1988年に法人化」などで食い違い・法人設立なので founded は null。世代数（sixth/eighth）が食い違うため書かない。",
+  "updated": "2026-12-29"
+}

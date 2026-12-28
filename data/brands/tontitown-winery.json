@@ -1,0 +1,48 @@
+{
+  "id": "tontitown-winery",
+  "name": "Tontitown Winery",
+  "nameEn": "Tontitown Winery",
+  "kana": "とんてぃたうん わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "アーカンソー州Tontitown",
+  "maker": "Tontitown Winery",
+  "summary": "アーカンソー州Tontitownのワイナリー。公式サイトによると、Tontitownで育てたブドウから、その場でワインを造っている。",
+  "history": "公式サイトによると、ワイン造りはNazzareno Ranalliから受け継がれた家族の伝統で、最初のワインは現在地から2マイル足らずの旧家の地下室で造られた。今のワイナリーは1917年築の「Taldo House」にあり、かつては「Dixie Pride Bonded Winery #40」の建物でもあった。",
+  "production": "公式サイトによると、ワインはその場で、Tontitownで育てたブドウから造る。館内にはブドウ栽培とワイン造りを営んだイタリア系住民の伝統を紹介する歴史の部屋がある。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "Tontitownで栽培されたブドウ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About",
+      "publisher": "Tontitown Winery 公式サイト",
+      "url": "https://www.tontitownwinery.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Home",
+      "publisher": "Tontitown Winery 公式サイト",
+      "url": "https://www.tontitownwinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "「Ranalli Family Tradition since 1923」は創業の明記ではないので founded は null。ワイン一覧ページはJS描画で本文が空のため products は空。住所表記（335/355 N Barrington）が出典内で揺れている。「Tontitown」は読みが不確かなので原綴り。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "kettlehouse-brewing",
+  "name": "KettleHouse Brewing",
+  "nameEn": "KettleHouse Brewing Company",
+  "kana": "けとるはうす ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "モンタナ州ミズーラ",
+  "summary": "モンタナ州ミズーラで始まり、現在はボナーの醸造所を主な拠点とする醸造所。公式サイトは「1995年から独立所有」と説明している。",
+  "history": "公式サイトの沿革によると、1995年にTim O'LearyとSuzy Rizzaが、ミズーラのマートル・ストリートで客が自分でビールを仕込む「Uブルー」として開いた。2002年にスコッチエールのCold Smokeを初めて醸造し、2006年から16オンス缶で包装した。2009年にミズーラの第二醸造所を開き、2015年にブラックフット川沿いのボナーに醸造所を建設して、2023年にボナーが主なビールとタップルームの拠点になった。",
+  "production": "公式サイトによると、ボナーの醸造所にはタップルーム、品質管理の検査室、缶詰ライン、水処理施設、音楽会場があり、2023年に2系統目の醸造設備を入れて小ロットのビールも造る。ビールは環境に配慮した方法で造り、パッケージ化するという。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "KettleHouse Brewing 公式サイト",
+      "url": "https://kettlehouse.com/brewery/history/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "products",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "KettleHouse Brewing 公式サイト",
+      "url": "https://kettlehouse.com/brewery/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    }
+  ],
+  "note": "1995年は「opened」なので founded にしない。「first」「biggest award winner」等の主張・受賞は書かず。会社名が製造者として書かれていないので maker は null。",
+  "updated": "2026-12-29"
+}

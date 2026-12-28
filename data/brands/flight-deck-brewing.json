@@ -1,0 +1,40 @@
+{
+  "id": "flight-deck-brewing",
+  "name": "Flight Deck Brewing",
+  "nameEn": "Flight Deck Brewing",
+  "kana": "ふらいと でっき ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "メイン州ブランズウィック",
+  "summary": "メイン州ブランズウィックの醸造所。公式サイトによると、旧ブランズウィック海軍航空基地で、ビールを再生可能エネルギーだけで造っている。",
+  "history": "公式サイトの年表によると、2016年6月に旧海軍の建物を醸造所にする工事が始まり、2017年2月に一般向けに開いた。建物はかつて海軍の小火器射撃場だったという。",
+  "production": "公式サイトによると、ビールはすべて100%再生可能エネルギーで造る。醸造設備はオール電化で、屋根には太陽光パネルがあり、残りはブランズウィック・ランディングの再生可能エネルギーのマイクログリッドから得ている。酵素でグルテンのたんぱく質を分解して醸造するが、大麦原料のためグルテンフリーとは称していない。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our story",
+      "publisher": "Flight Deck Brewing 公式サイト",
+      "url": "https://www.flightdeckbrewing.com/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Drink（タップリスト）",
+      "publisher": "Flight Deck Brewing 公式サイト",
+      "url": "https://www.flightdeckbrewing.com/tap-list",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "summary"
+      ]
+    }
+  ],
+  "note": "開業（2017年2月）は founded にしない。会社名が製造者として書かれていないので maker は null。タップリストは入れ替わるため products は空。受賞（Best Brewery 等）は書かず。",
+  "updated": "2026-12-29"
+}

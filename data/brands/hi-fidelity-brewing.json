@@ -1,0 +1,45 @@
+{
+  "id": "hi-fidelity-brewing",
+  "name": "Hi-Fidelity Brewing",
+  "nameEn": "Hi-Fidelity Brewing",
+  "kana": "はい ふぃでりてぃ ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "メイン州ポートランド",
+  "summary": "メイン州ポートランドにあるナノブルワリー。公式サイトによると、すべて6%未満の低アルコールのビールを造っている。",
+  "history": "公式サイトによると、オーナーは2人で、うちDante Maderalは2014年にAtlantic Brewing Companyで醸造の世界に入り、2020年に戻って構想の実現に取りかかった。借りたアンダーソン・ストリートの空間を大きく改装して醸造所とタップルームにした。",
+  "production": "公式サイトによると、3バレルの醸造設備で、アメリカンとイングリッシュのさまざまなスタイルの低アルコールのビール（すべて6%未満）を造る。タップルームには30席以上と小さな調理場があり、アートや公演、イベントも構想の中心に置いている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカンとイングリッシュのさまざまなスタイル（すべて6%未満の低アルコール）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About",
+      "publisher": "Hi-Fidelity Brewing 公式サイト",
+      "url": "https://www.hifidelitybeer.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Who we are",
+      "publisher": "Hi-Fidelity Brewing 公式サイト",
+      "url": "https://www.hifidelitybeer.com/who-we-are",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年の明記なし。会社名が製造者として書かれていないので maker は null。受賞等なし。",
+  "updated": "2026-12-29"
+}
