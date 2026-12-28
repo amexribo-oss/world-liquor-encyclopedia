@@ -1,0 +1,69 @@
+{
+  "id": "joadja-distillery",
+  "name": "ジョアジャ蒸溜所",
+  "nameEn": "Joadja Distillery",
+  "kana": "じょあじゃ じょうりゅうしょ",
+  "type": "whisky",
+  "country": "au",
+  "area": "ニューサウスウェールズ州サザン・ハイランズ、ジョアジャ（1760 Joadja Road）",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトが「to establish Joadja Distillery in 2014」と書く、ジョアジャ蒸溜所の設立"
+  },
+  "summary": "ニューサウスウェールズ州サザン・ハイランズの蒸溜所。自社の畑で育てた大麦でシングルモルトを造る。",
+  "history": "公式サイトによると、ジョアジャの町は1870年代後半にオーストラリア・ケロシン・オイル・アンド・ミネラル社とスコットランド人の油頁岩の鉱夫たちが築いた。ジョアジャの町を所有・運営するJimenez家が、2014年に蒸溜所を設立した。",
+  "production": "公式サイトによると、シングルモルトウイスキー用の大麦は敷地内で栽培し、水はジョアジャ渓谷の崖にある天然の湧き水を使う。熟成には、スペインから調達したオロロソとペドロ・ヒメネスのシェリー樽（旧樽）を使うと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "シングルモルトウイスキー用の大麦は蒸溜所の敷地内で栽培"
+    },
+    {
+      "key": "water",
+      "value": "ジョアジャ渓谷の崖にある天然の湧き水"
+    },
+    {
+      "key": "still",
+      "value": "銅製の蒸溜器（公式サイトは「quality copper stills」を調達していると書く）"
+    },
+    {
+      "key": "cask",
+      "value": "スペインから調達したオロロソとペドロ・ヒメネスの旧樽に、オーストラリア産のモルト蒸溜液を詰める"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Joadja Distillery（トップページ）",
+      "publisher": "Joadja Distillery 公式サイト",
+      "url": "https://joadjadistillery.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Joadja Distillery 公式サイト",
+      "url": "https://www.joadjadistillery.com.au/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.still",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "商品は通年・定番の明記が無く products は空。会社名は書かれていないため maker は null。受賞表示（Gold/Bronze）は載せない。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "kiwi-spirit-distillery",
+  "name": "キウイ・スピリット蒸溜所",
+  "nameEn": "Kiwi Spirit Distillery",
+  "kana": "きうい すぴりっと じょうりゅうしょ",
+  "type": "gin",
+  "country": "nz",
+  "area": "ゴールデン・ベイ（430 Abel Tasman Drive）",
+  "summary": "ニュージーランドのゴールデン・ベイにある家族経営の蒸溜所。アガベのスピリッツやジンなどを造る。",
+  "history": "公式サイトのAboutによると、6エーカーの敷地に蒸溜所とセラードアがある。テリー・ナイト（Terry Knight、1957〜2024年）が商品開発を率い、ウェーバー・ブルー・アガベの栽培を後押しした。2025年12月にカクテル＆タパスバーを開いた。",
+  "production": "公式サイトによると、原料はできるだけ地元産で、一部は敷地の庭や果樹園で育てたものを使う。蒸溜から手でのラベル貼りまで自社で手がけ、多くの伝統的な技法を使うと説明している。",
+  "specs": [
+    {
+      "key": "agave",
+      "value": "ウェーバー・ブルー・アガベ・テキラーナ（TeKiwi は「100% Weber Blue Agave Tequilana Spirit」と書かれている）"
+    },
+    {
+      "key": "ingredients",
+      "value": "原料はできるだけ地元産。一部は蒸溜所の庭や果樹園で育てたもの"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Cocktail & Tapas Bar（セラードア）",
+      "publisher": "Kiwi Spirit Distillery 公式サイト",
+      "url": "https://kiwispiritdistillery.co.nz/pages/cellar-door",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary",
+        "spec.agave"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Kiwi Spirit Distillery 公式サイト",
+      "url": "https://kiwispiritdistillery.co.nz/pages/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.agave",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年・蒸溜器・度数は出典に無い。商品は通年・定番の明記が無く products は空。受賞歴は載せない。type は商品にジン3種があるため gin とした（TeKiwi をテキーラとは書かない）。",
+  "updated": "2026-12-28"
+}

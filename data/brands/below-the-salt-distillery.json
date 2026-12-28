@@ -1,0 +1,64 @@
+{
+  "id": "below-the-salt-distillery",
+  "name": "ビロウ・ザ・ソルト蒸溜所",
+  "nameEn": "Below The Salt Distillery",
+  "kana": "びろう ざ そると じょうりゅうしょ",
+  "type": "rum",
+  "country": "ca",
+  "area": "ノバスコシア州ハヴル・ブーシェ（13605 Highway 4 East）",
+  "summary": "ノバスコシア州ハヴル・ブーシェの蒸溜所。ラム、ジン、ウォッカ、グラッパなど複数の商品を造る。",
+  "history": "公式サイトによると、フランスで何世代にもわたり蒸溜酒を造ってきた家族経営の蔵から技を学んだという。",
+  "production": "公式サイトは、ノバスコシアで1から造る極少量生産だと説明している。ブランドの1つ Shield Maiden（蒸溜したブラッガット）は、蒸溜者が設計・製作した Adams Patent 式の蒸溜器で蒸溜し、フレンチ樽で寝かせる。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "蒸溜者が設計・製作した Adams Patent 式の蒸溜器",
+      "product": "Shield Maiden Distilled Braggot"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチ樽",
+      "product": "Shield Maiden Distilled Braggot"
+    },
+    {
+      "key": "ingredients",
+      "value": "オーガニックの穀物（Horton Ridge 産）と、ケープ・ブレトン島およびアンティゴニッシュ郡産のハチミツ",
+      "product": "Shield Maiden Distilled Braggot"
+    },
+    {
+      "key": "botanicals",
+      "value": "地元で採ったトウヒの若芽（spruce tips）",
+      "product": "Highland Tears Spruce Tip Gin"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Below The Salt Distillery（トップページ）",
+      "publisher": "Below The Salt Distillery 公式サイト",
+      "url": "https://www.belowthesalt.ca/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary",
+        "history",
+        "production",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Shield Maiden",
+      "publisher": "Below The Salt Distillery 公式サイト",
+      "url": "https://www.belowthesalt.ca/shieldmaidenabout",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年・会社名は出典に無い（ヘッダーの The Undisputed Smooth Spirit Company は標語的で会社名とは断定せず maker は null）。商品は通年・定番の明記が無く products は空。type は rum（Trois Capitaines, Rhumb Line 等）とした。Shield Maiden の度数は商品ページに無くトップページの表示のみで載せない。",
+  "updated": "2026-12-28"
+}
