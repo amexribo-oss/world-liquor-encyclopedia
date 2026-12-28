@@ -1,0 +1,72 @@
+{
+  "id": "geographe-distillery",
+  "name": "ジオグラフ蒸溜所",
+  "nameEn": "Geographe Distillery",
+  "kana": "じおぐらふ じょうりゅうしょ",
+  "type": "gin",
+  "country": "au",
+  "area": "西オーストラリア州マヤラップ（Lot 1238 Westbreak Rd）",
+  "abv": {
+    "value": "40%",
+    "product": "Beacon Gin"
+  },
+  "summary": "西オーストラリア州マヤラップの蒸溜所。ジンの Beacon Gin のほか、ウイスキーやリモンチェッロを造る。",
+  "production": "公式サイトによると、Beacon Gin はボタニカルをそれぞれ別々に蒸溜してから独自のレシピで合わせ、800リットルのジン用蒸溜器で最後の蒸溜を行う。リモンチェッロは、手摘みのレモン（Harvey lemon）の皮を純エタノールに6週間漬け、瓶詰め時に砂糖と濾過した雨水の液で割ると説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "800リットルのジン用蒸溜器（最終の蒸溜）",
+      "product": "Beacon Gin"
+    },
+    {
+      "key": "distillation",
+      "value": "ボタニカルをそれぞれ別々に蒸溜してから合わせ、最終蒸溜を行う",
+      "product": "Beacon Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、コリアンダー、レモン、ライム、タンジェリン、リコリスの根、ローズマリー、スターアニス、カッシア",
+      "product": "Beacon Gin"
+    },
+    {
+      "key": "style",
+      "value": "トラディショナルなロンドン・ドライ（traditional London Dry）",
+      "product": "Beacon Gin"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Geographe Distillery（トップページ）",
+      "publisher": "Geographe Distillery 公式サイト",
+      "url": "https://geographedistillery.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.still",
+        "spec.distillation",
+        "spec.botanicals",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Beacon Gin",
+      "publisher": "Geographe Distillery 公式サイト",
+      "url": "https://www.geographedistillery.com.au/shop/beacon-gin",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "production",
+        "spec.still",
+        "spec.distillation",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページに2008年とあるが『founded』等の語形を確認できず創業年は書かず。Bellwether ウイスキーは単一樽の限定リリースで、定番の明記も無く products は空・スペックにも載せず。type は定番の明記がある商品が無いため、ジン（Beacon Gin）の詳細が最も確かなことから gin とした。ブログ等のリンクの一部は壊れているが本文は取得できた。",
+  "updated": "2026-12-28"
+}

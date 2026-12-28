@@ -1,0 +1,65 @@
+{
+  "id": "belgrove-distillery",
+  "name": "ベルグローブ蒸溜所",
+  "nameEn": "Belgrove Distillery",
+  "kana": "べるぐろーぶ じょうりゅうしょ",
+  "type": "whisky",
+  "country": "au",
+  "area": "タスマニア州ケンプトン（3121 Midland Highway）",
+  "abv": {
+    "value": "46%",
+    "product": "Rye Whisky"
+  },
+  "summary": "タスマニア州ケンプトンの蒸溜所。自社で育てたライ麦を使うライウイスキーを造る。",
+  "production": "公式サイトによると、ライ麦は自分の畑で育て、100％ライ麦のウイスキーを造る。穀物の栽培、製麦、発酵、蒸溜、樽熟成まで敷地内で行うと説明している。蒸溜器は一から造った銅製のポットスチルで、近くのロードハウスから出る使用済みの食用油によるバイオ燃料で直火加熱する。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "一から造った銅製のポットスチル。バイオ燃料（近くのロードハウスの使用済み食用油）で直火加熱"
+    },
+    {
+      "key": "ingredients",
+      "value": "自家栽培のライ麦（ryecorn）から造る100％ライ麦のウイスキー"
+    },
+    {
+      "key": "water",
+      "value": "醸造用と割り水用の水は、屋根から集めたもの"
+    },
+    {
+      "key": "yeast",
+      "value": "酵母はしばしば再利用する"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Belgrove Distillery（トップページ）",
+      "publisher": "Belgrove Distillery 公式サイト",
+      "url": "https://belgrovedistillery.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "production"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Belgrove Distillery 公式サイト",
+      "url": "https://belgrovedistillery.com.au/pages/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.still",
+        "spec.ingredients",
+        "spec.water",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認のポップアップが出たが回答せず、本文は取得できた。創業年・創業者は出典に無く書かず（写真ファイル名だけの人名は使わない）。通年・定番の明記が無く products は空。『very few distilleries in the world』という自己評価は書かず。",
+  "updated": "2026-12-28"
+}

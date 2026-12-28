@@ -1,0 +1,73 @@
+{
+  "id": "turner-stillhouse",
+  "name": "ターナー・スティルハウス",
+  "nameEn": "Turner Stillhouse",
+  "kana": "たーなー すてぃるはうす",
+  "type": "gin",
+  "country": "au",
+  "area": "タスマニア州ローズベアーズ（1A Waldhorn Drive）",
+  "founded": {
+    "year": 2018,
+    "what": "公式サイトが「founding the distillery in 2018」と書く、ジャスティン・ターナー（Justin Turner）による蒸溜所の創業"
+  },
+  "summary": "タスマニア州ローズベアーズの蒸溜所。Three Cuts のジンとウォッカ、Rosevears のウイスキーを造る。",
+  "history": "公式サイトによると、ジャスティン・ターナーが2018年に蒸溜所を創業した。ローンセストンからわずか15分の、タマー・ヴァレーを見下ろす場所にあると説明している。",
+  "production": "公式サイトによると、全工程を自社で行う小ロット生産で、水はタスマニアの山岳高地から来るものを使い、原料はできるだけタスマニア産とする。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "Founder's Release のジンを、タスマニア産ピノ・ノワールのフレンチオーク旧樽で寝かせる",
+      "product": "Three Cuts Gin Pinot Barrel Rested"
+    },
+    {
+      "key": "water",
+      "value": "タスマニアの山岳高地の水（ノース・エスク川、サウス・エスク川を経て蒸溜所に届く）"
+    },
+    {
+      "key": "ingredients",
+      "value": "タスマニア産の穀物100％（敷地内で製粉・糖化・蒸溜・熟成）",
+      "product": "Rosevears Whisky"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Turner Stillhouse（トップページ）",
+      "publisher": "Turner Stillhouse 公式サイト",
+      "url": "https://turnerstillhouse.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Turner Stillhouse 公式サイト",
+      "url": "https://turnerstillhouse.com/discover/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "founded",
+        "history",
+        "area",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Three Cuts Gin",
+      "publisher": "Turner Stillhouse 公式サイト",
+      "url": "https://turnerstillhouse.com/our-spirits/three-cuts-gin/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.botanicals",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページは『12 botanicals・ぶどうベース』と書くがジンのページはベースを書かず食い違うため、原料ベースと数は載せない。蒸溜器の型式は出典に無い。ABV は出典に無し。リリースに通年・定番の明記が無く products は空。受賞は書かず。",
+  "updated": "2026-12-28"
+}

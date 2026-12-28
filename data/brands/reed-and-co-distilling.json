@@ -1,0 +1,73 @@
+{
+  "id": "reed-and-co-distilling",
+  "name": "リード＆コー蒸溜所",
+  "nameEn": "Reed & Co. Distillery",
+  "kana": "りーど あんど こー じょうりゅうしょ",
+  "type": "gin",
+  "country": "au",
+  "area": "ビクトリア州ブライト（15 Wills Street）",
+  "summary": "ビクトリア州ブライトの蒸溜所。公式サイトは、オーストラリアの焼酎とクラフトジンの造り手と名乗る。",
+  "history": "公式サイトによると、Hamish Nugent と Rachel Reed がオーナーで、シェフから蒸溜家に転じた。二人は日本での暮らしと仕事を経て、麹を使う蒸溜酒に関心を持ったと説明している。",
+  "production": "公式サイトによると、銅製のコラムスティル「Mabel」でジンなどを蒸溜し、焼酎には麹室と組み合わせた低圧の真空式ステンレス蒸溜器を使う。最初の銅製の蒸溜器「Molly」は、現在は研究開発用の Spirit Lab にある。地元のアルパイン産の原料と日本の蒸溜技術を取り入れ、焼酎の麹は自家製と説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製のコラムスティル「Mabel」（ジンとバー・エッセンシャル用）",
+      "product": "ジン"
+    },
+    {
+      "key": "still",
+      "value": "低圧の真空式ステンレス蒸溜器（麹室と組み合わせて使う）",
+      "product": "焼酎（Rice Shochu・Barley Shochu）"
+    },
+    {
+      "key": "koji",
+      "value": "自家製の麹（house-made koji）",
+      "product": "焼酎（Rice Shochu・Barley Shochu）"
+    },
+    {
+      "key": "ingredients",
+      "value": "オーストラリア産の原料と自家製の麹",
+      "product": "焼酎（Rice Shochu・Barley Shochu）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Reed & Co. Distillery（トップページ）",
+      "publisher": "Reed & Co. Distillery 公式サイト",
+      "url": "https://www.reedandcodistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Reed & Co. Distillery 公式サイト",
+      "url": "https://www.reedandcodistillery.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Koji Spirits（焼酎）",
+      "publisher": "Reed & Co. Distillery 公式サイト",
+      "url": "https://www.reedandcodistillery.com/kojispirits",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.koji",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "事業名はジンと焼酎の両方を掲げるが、type は gin とした（焼酎は日本の酒税法の定義とは別で、サイト自身が Australian Shochu と呼ぶ）。創業年・ABV は出典に無く書かず。『In 201』と切れた設置年は書かず。SHOP リンクは年齢確認ページに続くため開かず。商品に通年・定番の明記が無く products は空。受賞・レストランの格付けは書かず。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "tin-roof-distillery",
+  "name": "ティン・ルーフ蒸溜所",
+  "nameEn": "The Tin Roof Distillery",
+  "kana": "てぃん るーふ じょうりゅうしょ",
+  "type": "whisky",
+  "country": "ca",
+  "area": "ノバスコシア州ルーネンバーグ（15 Lincoln Street）",
+  "founded": {
+    "year": 2021,
+    "what": "公式サイトが「established in 2021」と書く、蒸溜所の設立"
+  },
+  "summary": "ノバスコシア州ルーネンバーグのマイクロ蒸溜所。ウイスキー、ウォッカ、ジンなどを造る。",
+  "history": "公式サイトによると、蒸溜所は2021年に設立された。創業者の酒と蒸溜への個人的な情熱と、長年の試行から生まれたと説明している。",
+  "production": "公式サイトによると、ウイスキーは選んだ焼いて炭化させた木材（select baked and charred woods）で仕上げ、超音波振動で熟成を早める特注の装置「Reflux Capacitor」を使う。伝統的なオーク樽熟成にとどまらない方法で、オーク熟成のものに匹敵する風味を狙うと説明している。ブレンドはごくわずかで、小ロットのため仕上がりが少しずつ異なることがある。",
+  "specs": [
+    {
+      "key": "age",
+      "value": "超音波振動を使う特注の装置「Reflux Capacitor」による熟成",
+      "product": "ウイスキー"
+    },
+    {
+      "key": "cask",
+      "value": "選んだ焼いて炭化させた木材（select baked and charred woods）で熟成",
+      "product": "Wood Series（ウイスキー）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "The Tin Roof Distillery（トップページ）",
+      "publisher": "The Tin Roof Distillery 公式サイト",
+      "url": "https://thetinroofdistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "The Tin Roof Distillery 公式サイト",
+      "url": "https://thetinroofdistillery.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "The Tin Roof Distillery 公式サイト",
+      "url": "https://thetinroofdistillery.com/products/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "about ページは『bourbon style』と『single malt』を併記し食い違うため、スタイル名は書かず。ABV は限定品 Bomb de Pomme のみで書かず。商品に通年・定番の明記が無く products は空。著作権表示(2023)は年として使わず。",
+  "updated": "2026-12-28"
+}

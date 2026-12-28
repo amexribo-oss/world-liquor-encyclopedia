@@ -1,0 +1,51 @@
+{
+  "id": "seppeltsfield-road-distillers",
+  "name": "セッペルツフィールド・ロード・ディスティラーズ",
+  "nameEn": "Seppeltsfield Road Distillers",
+  "kana": "せっぺるつふぃーるど ろーど でぃすてぃらーず",
+  "type": "gin",
+  "country": "au",
+  "area": "バロッサ（Barossa）",
+  "summary": "バロッサのジン蒸溜所。Barossa Dry Gin や Barossa Shiraz Gin などを造る。",
+  "history": "公式サイトによると、ジョン＆ニコール・ダーディン（Jon and Nicole Durdin）夫妻のジン蒸溜所で、2018年9月に開業した。",
+  "production": "公式サイトによると、蒸溜器はドイツから輸入した「Christine」で、コンテナを使ったテイスティングルームに置かれている。Barossa Semi Gin はバロッサ産セミヨンのブドウから造ると説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ドイツから輸入した蒸溜器「Christine」"
+    },
+    {
+      "key": "ingredients",
+      "value": "バロッサ産セミヨンのブドウ",
+      "product": "Barossa Semi Gin"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Seppeltsfield Rd Distillers（トップページ）",
+      "publisher": "Seppeltsfield Rd Distillers 公式サイト",
+      "url": "https://seppeltsfieldroaddistillers.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Seppeltsfield Rd Distillers 公式サイト",
+      "url": "https://seppeltsfieldroaddistillers.com.au/pages/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "history",
+        "production",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認のポップアップが出たが回答せず、本文は取得できた。住所は出典に無いため area は『バロッサ』のみ。『開業』は founded に入れず。ABV・原料の詳細は出典に無し。通年・定番の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

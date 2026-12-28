@@ -1,0 +1,63 @@
+{
+  "id": "illegal-tender-rum-co",
+  "name": "イリーガル・テンダー・ラム社",
+  "nameEn": "Illegal Tender Rum Co.",
+  "kana": "いりーがる てんだー らむ しゃ",
+  "type": "rum",
+  "country": "au",
+  "area": "西オーストラリア州スプリングフィールド（35 Illyarrie Rd。一般には開放していない）",
+  "summary": "西オーストラリア州ミッドウェスト地域の農場にあるラム蒸溜所。ラムとジンを造る。",
+  "history": "公式サイトの説明によると、ラムは1787年からおよそ30年間、オーストラリアで非公式の通貨として使われ、1808年にウィリアム・ブライ（William Bligh）総督が「illegal tender（不法な通貨）」とした。ヘッド・ディスティラーは Codie Palmer と記している。",
+  "production": "公式サイトによると、蒸溜所は西オーストラリア州ミッドウェストの農場にあり、水には雨水を使う。四段のプレートを持つコラムスティル「the Beast」（釜は1,200リットル超）を使い、最初のストリッピング・ランはポットスチルのように行い、2回目の蒸溜では水を加えてフェインツを再利用し、テイルズは捨てる。酵母は独自配合のものを使うと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "四段のプレートを持つコラムスティル「the Beast」（釜は1,200リットル超）"
+    },
+    {
+      "key": "distillation",
+      "value": "最初のストリッピング・ランはポットスチルのように行い、2回目の蒸溜で水を加えフェインツを再利用、テイルズは捨てる"
+    },
+    {
+      "key": "water",
+      "value": "雨水（処理はするがミネラル分は少ない）"
+    },
+    {
+      "key": "yeast",
+      "value": "独自配合の酵母（proprietary yeast blend）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Illegal Tender Rum Co.（トップページ）",
+      "publisher": "Illegal Tender Rum Co. 公式サイト",
+      "url": "https://illegaltenderrumco.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "How We Make Rum",
+      "publisher": "Illegal Tender Rum Co. 公式サイト",
+      "url": "https://www.illegaltenderrumco.com/pages/how-we-make-rum",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "abv",
+        "spec.still",
+        "spec.distillation",
+        "spec.water",
+        "spec.yeast",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは18歳以上の確認ポップアップが出たが回答せず、本文は取得できた。トップは『ダークブラウンシュガーで糖蜜ではない』と書き、製法ページは糖蜜のレシピも挙げるため、原料はレシピの区別だけ記載。『Distillery Business for Sale』の告知が出ている。熟成・樽は出典に記載なし。創業年は出典に無い。受賞（10個のメダル）は書かず。35%は製法ページがスパイスド・ラムについて書く値。通年・定番の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "laceys-hill-distilling-co",
+  "name": "レイシーズ・ヒル・ディスティリング・カンパニー",
+  "nameEn": "Laceys Hill Distilling Co.",
+  "kana": "れいしーず ひる でぃすてぃりんぐ かんぱにー",
+  "type": "gin",
+  "country": "au",
+  "area": "Laceys Creek を見下ろす丘",
+  "summary": "Laceys Creek を見下ろす丘にある蒸溜所。手作りの小ロットで、ジンやウォッカを造る。",
+  "production": "公式サイトによると、敷地で集めてろ過した雨水を使う。仕込みは自社で約12%まで発酵させ、500リットルのポットスチルで約40%までストリッピングし、200リットルのコラムスティルで約95%まで精留してハーツだけを使う。その後、50%で火山岩を通してろ過し、200リットルの蒸溜器に戻す。ジンでは、ボタニカルをスピリットに浸けず蒸気の通り道に置くと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "500リットルのポットスチル（ストリッピング用）"
+    },
+    {
+      "key": "still",
+      "value": "200リットルのコラムスティル（精留用）"
+    },
+    {
+      "key": "water",
+      "value": "敷地で集めてろ過した雨水"
+    },
+    {
+      "key": "yeast",
+      "value": "選んで培養した酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "敷地内で約12%まで発酵させる"
+    },
+    {
+      "key": "filtration",
+      "value": "50%で火山岩を通してろ過する"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Laceys Hill Distilling Co.（トップページ）",
+      "publisher": "Laceys Hill Distilling Co. 公式サイト",
+      "url": "https://laceyshill.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Process",
+      "publisher": "Laceys Hill Distilling Co. 公式サイト",
+      "url": "https://laceyshill.com.au/pages/process",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.still",
+        "spec.water",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認のモーダルが出たが回答せず、本文は取得できた。住所・創業年は出典に無く書かず。Limited Release の区分があり、商品に通年・定番の明記が無く products は空。ABV は出典に無し。",
+  "updated": "2026-12-28"
+}
