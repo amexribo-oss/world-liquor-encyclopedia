@@ -1,0 +1,46 @@
+{
+  "id": "birrificio-leumann",
+  "name": "Birrificio Leumann",
+  "nameEn": "Birrificio Leumann",
+  "kana": "びっりふぃちお れうまん",
+  "type": "beer",
+  "country": "it",
+  "area": "グルリャスコ（Grugliasco）",
+  "summary": "グルリャスコにあるビール醸造所。無濾過・非加熱殺菌のビールを造る。",
+  "history": "公式サイトによると、事業は1985年に「nasce come Pub」、つまりパブとして始まった。2014年にヴィア・プロヴァーナのいまもパブがある場所の一室に小さな醸造所を開き、2021年に醸造をグルリャスコのヴィア・ファッブリケッタ56の改装した倉庫に移した。",
+  "production": "公式サイトによると、ビールは「Rigorosamente artigianali, non filtrate e non pastorizzate」（職人的に造り、濾過せず、加熱殺菌もしない）。醸造設備は12ヘクトリットルの「impianto da 12 ettolitri」。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "無濾過・非加熱殺菌（non filtrate e non pastorizzate）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Birrificio Leumann（トップページ）",
+      "publisher": "Birrificio Leumann 公式サイト",
+      "url": "https://www.birrificioleumann.it/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Le nostre birre",
+      "publisher": "Birrificio Leumann 公式サイト",
+      "url": "https://birrificioleumann.it/le-nostre-birre/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "1985年は醸造所ではなくパブとしての始まりのため founded は null。パブ・ピッツェリアの運営会社名は書かない。ビール名は一覧にあるが通年品の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

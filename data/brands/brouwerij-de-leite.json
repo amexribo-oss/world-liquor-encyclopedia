@@ -1,0 +1,65 @@
+{
+  "id": "brouwerij-de-leite",
+  "name": "Brouwerij De Leite",
+  "nameEn": "Brouwerij De Leite",
+  "kana": "ぶらうえりい で れいて",
+  "type": "beer",
+  "country": "be",
+  "area": "オーストカンプ（Oostkamp）",
+  "summary": "オーストカンプにあるビール醸造所。樽で熟成させるサワービールも造る。",
+  "history": "公式サイトの沿革ページによると、Luc Vermeersch の醸造は1997年に始まり、2008年に趣味が会社の Brouwerij De Leite になった。2011年に最初の大きなタンクが届き、友人のワイン生産者（bevriende wijnboeren）から14本のワイン樽を得てサワービールを始めた。2018年に自前の瓶詰めラインを備え、2021年に Paljas、2024年に Tietje のビールブランドを引き継いだ。",
+  "production": "公式サイトの醸造工程ページによると、麦芽はスタイルによって使い分け、ホップを煮沸中に加え、レシピによってはスパイスも加える。発酵は4〜7日で、その後約3週間貯蔵する。サワービールは混合発酵で、ワイン樽とウイスキー樽（200〜4,700リットル）で熟成させる。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "サワービールの熟成にワイン樽とウイスキー樽（200〜4,700リットル）を使う"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵は4〜7日、その後約3週間の貯蔵。サワービールは混合発酵（mixed fermentation）"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母による発酵（wilde gisten）",
+      "product": "Cuvée Jeun'Homme"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brouwerij De Leite（トップページ）",
+      "publisher": "Brouwerij De Leite 公式サイト",
+      "url": "https://www.deleite.be/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Historiek",
+      "publisher": "Brouwerij De Leite 公式サイト",
+      "url": "https://www.deleite.be/nl/brouwerij/historiek/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "Het brouwproces",
+      "publisher": "Brouwerij De Leite 公式サイト",
+      "url": "https://www.deleite.be/nl/brouwerij/brouwproces/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "summary",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "2008年は「趣味が会社になった」年で founded には使わない。創業年の明記なし。Paljas・Tietje の取得はブランド取得でありブルワリー自体の所有変化ではないため owners に入れない。受賞・15周年の限定品は書かない。ABV は出典に無く null。",
+  "updated": "2026-12-28"
+}

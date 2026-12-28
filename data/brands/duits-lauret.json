@@ -1,0 +1,77 @@
+{
+  "id": "duits-lauret",
+  "name": "Duits & Lauret",
+  "nameEn": "Duits & Lauret",
+  "kana": "どいつ ろーれ",
+  "type": "beer",
+  "country": "nl",
+  "area": "エーフェルディンゲン（Everdingen）のフォート・エーフェルディンゲン",
+  "founded": {
+    "year": 2009,
+    "what": "Brouwerij Duits & Lauret の設立（opgericht）"
+  },
+  "summary": "エーフェルディンゲンのフォート・エーフェルディンゲンに拠点を置く、特殊ビール（speciaalbier）の醸造所。",
+  "history": "公式サイトによると、Brouwerij Duits & Lauret は2009年に設立され、2015年からフォート・エーフェルディンゲンに拠点を置いている。",
+  "production": "公式サイトの商品ページによると、Duits & Lauret Stout・Blond・Dubbelbock は高発酵（hoge gisting）で、Blond は無濾過・非加熱殺菌。Swarte Kray と Servus は下面発酵（ondergistend）で、Champagnebier はブドウ果汁（druivenmost）、シャンパン酵母、特定の酸性菌など（onder andere）を加えて造る。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "高発酵（hoge gisting）",
+      "product": "Duits & Lauret Blond"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵（ondergistend）",
+      "product": "Swarte Kray"
+    },
+    {
+      "key": "ingredients",
+      "value": "ブドウ果汁、シャンパン酵母、特定の酸性菌などを加える（有機）",
+      "product": "Champagnebier"
+    },
+    {
+      "key": "hops",
+      "value": "ドイツのノーブルホップのみ",
+      "product": "Wiess"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Fortbrouwerij Duits & Lauret（トップページ）",
+      "publisher": "Duits & Lauret 公式サイト",
+      "url": "https://duitslauret.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Info",
+      "publisher": "Duits & Lauret 公式サイト",
+      "url": "https://duitslauret.com/info/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Producten",
+      "publisher": "Duits & Lauret 公式サイト",
+      "url": "https://duitslauret.com/producten/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "受賞（Dutch Beer Challenge）は書かない。多くの商品が限定・季節品で、通年品の明記が無いため products は空。maker は会社名の明記が無く null。",
+  "updated": "2026-12-28"
+}

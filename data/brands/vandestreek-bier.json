@@ -1,0 +1,58 @@
+{
+  "id": "vandestreek-bier",
+  "name": "vandeStreek bier",
+  "nameEn": "vandeStreek bier",
+  "kana": "ふぁん で すとれーく",
+  "type": "beer",
+  "country": "nl",
+  "area": "ユトレヒト（Utrecht）",
+  "summary": "ユトレヒトのビール醸造所。ビオ・トリペルやニューイングランドIPA、ノンアルコールIPAを販売している。",
+  "history": "公式サイトの沿革ページによると、2010年に Sander と Ronald が自宅でのビール造り（thuisbrouwen）を始め、2013年5月に Utrechts Bierbrouwers Festival で醸造所としてデビューした。2017年3月にケトルとタンクがユトレヒトの Ontariodreef に届いた。",
+  "production": "公式サイトの醸造工程ページによると、原料は水・ホップ・麦芽（mout）・酵母（gist）。ビールは濾過せず、遠心分離機で固形分を取り除く。ほとんどのビールは一時間煮沸（één uur）する。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、ホップ、麦芽（mout）、酵母（gist）"
+    },
+    {
+      "key": "filtration",
+      "value": "濾過しない。遠心分離機で固形分を取り除く"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "vandeStreek bier（トップページ）",
+      "publisher": "vandeStreek 公式サイト",
+      "url": "https://vandestreekbier.nl/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Geschiedenis",
+      "publisher": "vandeStreek 公式サイト",
+      "url": "https://vandestreekbier.nl/pages/geschiedenis",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Brouwproces",
+      "publisher": "vandeStreek 公式サイト",
+      "url": "https://vandestreekbier.nl/pages/brouwprocess",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "創業年（opgericht 等）の記載は無く founded は null。2023年の10周年・フレッシュホップ祭などは書かない。通年品の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "brauerei-adler-schwanden",
+  "name": "Brauerei Adler",
+  "nameEn": "Brauerei Adler",
+  "kana": "ぶらうえらい あどらー",
+  "type": "beer",
+  "country": "ch",
+  "area": "シュヴァンデン（Schwanden）",
+  "abv": {
+    "value": "4.8%",
+    "product": "Original"
+  },
+  "summary": "シュヴァンデンにあるビール醸造所。ラガー、ピルスナー、ダークのスペシャルビールを造る。",
+  "history": "公式サイトによると、醸造所は「seit 1828 in Familienbesitz」、つまり1828年から家族の所有にあり、「Tradition und zeitgemässe Technologie im Einklang」（伝統と現代の技術の調和）を目指すという。",
+  "production": "公式サイトの商品ページによると、Original はチューリヒとアールガウのスイス産フレッシュホップを農家から直接仕入れて使い、Panix はテトナング産アロマホップ（Tettnanger Aromahopfen）で造る。Fridolin Kundert はミュンヘン風のダークモルトを使う。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "チューリヒとアールガウのスイス産フレッシュホップ（農家から直接仕入れ）",
+      "product": "Original"
+    },
+    {
+      "key": "hops",
+      "value": "テトナング産アロマホップ（Tettnanger Aromahopfen）",
+      "product": "Panix"
+    },
+    {
+      "key": "malt",
+      "value": "ミュンヘン風のダークモルト",
+      "product": "Fridolin Kundert"
+    },
+    {
+      "key": "style",
+      "value": "Lagerbier hell",
+      "product": "Original"
+    },
+    {
+      "key": "style",
+      "value": "Pilsner Bier",
+      "product": "Panix"
+    }
+  ],
+  "products": [
+    {
+      "name": "Original",
+      "abv": "4.8%",
+      "note": "Lagerbier hell。公式サイトの「Unsere Klassiker」に掲載"
+    },
+    {
+      "name": "Panix",
+      "abv": "5.2%",
+      "note": "Pilsner Bier。公式サイトの「Unsere Klassiker」に掲載"
+    },
+    {
+      "name": "Fridolin Kundert",
+      "abv": "5.0%",
+      "note": "Spezialbier dunkel。公式サイトの「Unsere Klassiker」に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei Adler（トップページ）",
+      "publisher": "Brauerei Adler 公式サイト",
+      "url": "http://www.brauereiadler.ch",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Brauerei Adler 公式サイト",
+      "url": "https://www.brauereiadler.ch/brauerei",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Unsere Klassiker",
+      "publisher": "Brauerei Adler 公式サイト",
+      "url": "https://www.brauereiadler.ch/biere/unsere-klassiker",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "summary",
+        "production",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "「Seit 1828」は創業の明記ではないため founded は null。世代数・「グラールスラントに残る唯一の醸造所」の主張は書かない。Original のホップの産地はフレッシュホップの説明（チューリヒ・アールガウ）を取得ツールの要約で確認、原文は要確認。",
+  "updated": "2026-12-28"
+}

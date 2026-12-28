@@ -1,0 +1,62 @@
+{
+  "id": "birrificio-sottobisio",
+  "name": "Birrificio Sottobisio",
+  "nameEn": "Birrificio Sottobisio",
+  "kana": "びっりふぃちお そっとびじお",
+  "type": "beer",
+  "country": "ch",
+  "area": "バレルナ（Balerna）",
+  "summary": "バレルナにあるクラフトビールの醸造所。Blonde、Red、X tucc、IPA、Stout のビールを販売している。",
+  "history": "公式サイトの紹介ページによると、「Sottobisio è nato nel 2013」（Sottobisio は2013年に生まれた）。ページは Jacopo Buraschi が自らを「biotecnologo industriale e fondatore」（工業バイオテクノロジストで、Birrificio Sottobisio の創設者）と名乗っている。",
+  "production": "公式サイトの紹介ページによると、酵素や酵母から発酵温度、特注設計の設備まで「Nulla è lasciato al caso」（何も偶然に任せない）とし、発酵は専用の実験機器で確認し、原料は生産者を直接訪ねて探すという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "American Pale Ale",
+      "product": "Blonde"
+    },
+    {
+      "key": "style",
+      "value": "Amber Ale",
+      "product": "Red"
+    },
+    {
+      "key": "style",
+      "value": "Smoked Stout",
+      "product": "Stout"
+    },
+    {
+      "key": "hops",
+      "value": "収穫したてのグリーン・チヌーク（Chinook）ホップでドライホッピング",
+      "product": "M'Stream Harvest"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Birrificio Sottobisio（トップページ）",
+      "publisher": "Birrificio Sottobisio 公式サイト",
+      "url": "https://birrificiosottobisio.ch",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.style",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Chi siamo",
+      "publisher": "Birrificio Sottobisio 公式サイト",
+      "url": "https://birrificiosottobisio.ch/chi-siamo/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "「è nato」は設立の明記ではないため founded は null。ABV は一覧の表示範囲が不明で書かない。通年品の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

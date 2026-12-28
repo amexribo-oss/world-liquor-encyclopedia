@@ -1,0 +1,64 @@
+{
+  "id": "pivovar-clock",
+  "name": "Pivovar Clock",
+  "nameEn": "Pivovar Clock",
+  "kana": "ぴぼばる くろっく",
+  "type": "beer",
+  "country": "cz",
+  "area": "ポトシュテイン（Potštejn）",
+  "summary": "ポトシュテインにあるビール醸造所。ペールエールやIPA、ノンアルコールのビールを造る。",
+  "history": "公式サイトによると、ポトシュテインでは2014年に醸造を再開し（「po sto letech」、百年ぶり）、2021年には旧工場 Fenetra の建物で醸造を始めた。",
+  "production": "公式サイトによると、醸造は Fenetra の敷地（Na Brnou 394）で行っている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "American Pale Ale",
+      "product": "Clock"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵（svrchně kvašené）",
+      "product": "Clock"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵（spodně kvašené）",
+      "product": "Hektor"
+    },
+    {
+      "key": "cask",
+      "value": "ウイスキー樽熟成（Whisky Barrel Aged）",
+      "product": "Guilty Pleasure"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Pivovar CLOCK（トップページ）",
+      "publisher": "Pivovar Clock 公式サイト",
+      "url": "https://www.pivovarclock.cz/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "spec.style",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "O nás",
+      "publisher": "Pivovar Clock 公式サイト",
+      "url": "https://www.pivovarclock.cz/o-nas",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "2012年の「Založení společnosti」は法人設立のため founded に使わない。受賞・価格は書かない。ABV は一覧に無く null。通年品の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

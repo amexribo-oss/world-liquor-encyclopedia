@@ -1,0 +1,55 @@
+{
+  "id": "vida-borbirtok",
+  "name": "Vida Borbirtok",
+  "nameEn": "Vida Borbirtok",
+  "kana": "ゔぃだ ぼるびるとく",
+  "type": "wine",
+  "country": "hu",
+  "area": "セクサールド（Szekszárd）",
+  "summary": "セクサールドの23haの畑で、ケークフランコシュ・カダルカ・ビカヴェールを造るワイナリー。",
+  "history": "公式サイトの畑の紹介ページによると、Lisztes völgy では1920年に植えられた1haの畑からカダルカのクローン試験が始まり、その区画は今も補植を続けているという。",
+  "production": "公式サイトによると、23haの畑を持続可能な方法（fenntartható módon）で扱っている。畑の紹介ページでは、Bakta、Baranyavölgy、Hidaspetre völgy、Lisztes völgy、Virághegy の5つの畑を挙げている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "メルロ、ケークフランコシュ、カダルカ、カベルネ・ソーヴィニヨン、カベルネ・フラン、シラー"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Vida Borbirtok（トップページ）",
+      "publisher": "Vida Borbirtok 公式サイト",
+      "url": "http://vidaborbirtok.hu/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Család",
+      "publisher": "Vida Borbirtok 公式サイト",
+      "url": "https://vidaborbirtok.hu/pages/csalad",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Dűlők",
+      "publisher": "Vida Borbirtok 公式サイト",
+      "url": "https://vidaborbirtok.hu/pages/dulok",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く書かず。2011年の「Év bortermelője」受賞は書かない。ワインの値段・ヴィンテージは書かない。通年品の明記が無いため products は空。maker は本文に会社名の記載が無く null。",
+  "updated": "2026-12-28"
+}

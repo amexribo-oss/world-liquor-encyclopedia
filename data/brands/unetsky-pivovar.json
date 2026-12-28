@@ -1,0 +1,64 @@
+{
+  "id": "unetsky-pivovar",
+  "name": "Únětický pivovar",
+  "nameEn": "Únětický pivovar",
+  "kana": "うにぇてぃっきー ぴぼばる",
+  "type": "beer",
+  "country": "cz",
+  "area": "ウニェティツェ（Únětice）",
+  "summary": "ウニェティツェにあるビール醸造所。10°や12°のビールと、季節ごとの特別ビール（speciál）を造る。",
+  "history": "公式サイトの沿革ページによると、醸造所の創設は「nejspíš」（おそらく）1710年とされ、第二次大戦後に生産が止まった。2010年3月に復活の取り組みが始まり、2011年5月15日に新しい醸造所で最初の仕込みを行った。",
+  "production": "公式サイトによると、Únětické pivo 10° は無濾過で天然の酵母を含み、10,7° は濾過したビールとして載っている。醸造所併設の出し場では、ビールをタンクから直接注ぐ（čepované rovnou z tanku）。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大麦麦芽4種（ピルスナー、ミュンヘン、カラメル、着色用）",
+      "product": "Únětický speciál Vánoční 13°"
+    },
+    {
+      "key": "hops",
+      "value": "チェコ産ホップ",
+      "product": "Únětický speciál Vánoční 13°"
+    },
+    {
+      "key": "hops",
+      "value": "ニュージーランド産ホップ",
+      "product": "Únětický speciál Svatováclavská 14°"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵",
+      "product": "Únětický speciál Masopustní bock 16°"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Únětický pivovar（トップページ）",
+      "publisher": "Únětický pivovar 公式サイト",
+      "url": "https://www.unetickypivovar.cz",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Už půl tisíciletí držíme pěnu（沿革）",
+      "publisher": "Únětický pivovar 公式サイト",
+      "url": "https://www.unetickypivovar.cz/uz-pul-tisicileti-drzime-penu",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "トップページは「byl založen už v roce 1710」、沿革ページは「nejspíš（おそらく）1710」で表現が違うため founded は null にして history に「おそらく」と書いた。受賞・Top100・約6%は書かない。通年品の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

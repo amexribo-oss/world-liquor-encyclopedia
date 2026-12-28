@@ -1,0 +1,50 @@
+{
+  "id": "brouwerij-de-poes",
+  "name": "Brouwerij De Poes",
+  "nameEn": "Brouwerij De Poes",
+  "kana": "ぶらうえりい で ぷーす",
+  "type": "beer",
+  "country": "be",
+  "area": "ティーセルト（Tielt）",
+  "summary": "ティーセルトにあるビール醸造所。地元の麦芽とポペリンゲ産のホップを使うと説明している。",
+  "history": "公式サイトの紹介ページによると、醸造所の物語は2012年にさかのぼり、「Brouwerij De Poes ziet het levenslicht in 2014」、つまり2014年に誕生した。名前は醸造家のお気に入りのペット（huisdier）に由来するという。",
+  "production": "公式サイトの紹介ページによると、醸造設備は新品と中古の部品を組み合わせたもので、1回の仕込みは10ヘクトリットル、年間の能力は1,250ヘクトリットル。「infusiebrouwerij」（浸出式の醸造所）として整えられ、麦芽は地元のもの、ホップはポペリンゲ（Poperinge）の畑のものを使う。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "地元の麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "ポペリンゲ（Poperinge）の畑のホップ（「Belgische hop」のロゴ付き）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brouwerij De Poes（トップページ）",
+      "publisher": "Brouwerij De Poes 公式サイト",
+      "url": "https://www.brouwerijdepoes.be",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Over De Poes",
+      "publisher": "Brouwerij De Poes 公式サイト",
+      "url": "https://www.brouwerijdepoes.be/nl/over-de-poes",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "「levenslicht（誕生）」は設立の明記ではないため founded は null。受賞は書かない。ビールの個別商品は未確認で products は空。",
+  "updated": "2026-12-28"
+}
