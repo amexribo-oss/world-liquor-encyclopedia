@@ -1,0 +1,87 @@
+{
+  "id": "lethbridge-wines",
+  "name": "レスブリッジ・ワインズ",
+  "nameEn": "Lethbridge Wines",
+  "kana": "れすぶりっじ わいんず",
+  "type": "wine",
+  "country": "au",
+  "area": "ビクトリア州ジーロング・ワイン産地のレスブリッジ",
+  "maker": "Lethbridge Wines",
+  "founded": {
+    "year": 1996,
+    "what": "Lethbridge Wines の設立（公式サイトは Established Lethbridge Wines in 1996 と説明）"
+  },
+  "summary": "ビクトリア州ジーロング地域のワイナリー。ピノ・ノワールとシャルドネを中心に、複数のラベルでワインを造る。",
+  "history": "公式サイトによると、マリー・コリスとレイ・ナデソンが友人のエイドリアン・トーマスとともに1996年に設立した。購入した敷地の小屋で古い木製の発酵槽が見つかり、調べると1870年代にスイス人のブドウ栽培者が植えた畑だったとされる。",
+  "production": "公式サイトによると、ワインメーカーはレイ・ナデソンで、単一品種または伝統的なヨーロッパ式のブレンドが中心。果実は可能な限り自社畑のものを使い、そうでない場合は選んだ畑から調達する。樽は直接輸入し、レイが樽業者とともに森を訪れて伐採する木を選ぶという。",
+  "taste": "公式サイトは、質感があり、savoury（風味豊か）で、品種とテロワールに忠実なワインを目指すと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、シャルドネ、シラーズで知られる。ほかにリースリング、ピノ・グリ、ヴィオニエ、メルロー、サンジョヴェーゼ、ガメイ"
+    },
+    {
+      "key": "cask",
+      "value": "樽は直接輸入（レイが樽業者と森で伐採する木を選ぶ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Between Five Bells Red",
+      "note": "Between Five Bells レンジ。複数地域・複数品種のブレンドを目指すと説明"
+    },
+    {
+      "name": "Between Five Bells White",
+      "note": "Between Five Bells レンジ"
+    },
+    {
+      "name": "Between Five Bells Amber",
+      "note": "Between Five Bells レンジ"
+    },
+    {
+      "name": "Between Five Bells Pet Nat",
+      "note": "Between Five Bells レンジのペティヤン・ナチュレル"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lethbridge Wines（トップページ）",
+      "publisher": "Lethbridge Wines 公式サイト",
+      "url": "https://www.lethbridgewines.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Lethbridge",
+      "publisher": "Lethbridge Wines 公式サイト",
+      "url": "https://lethbridgewines.com/stories/lethbridge",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "founded",
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Between Five Bells",
+      "publisher": "Lethbridge Wines 公式サイト",
+      "url": "https://lethbridgewines.com/stories/between-five-bells",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "取得ツール経由の要約で読んだ。創業者の学歴・Between Five Bells の名の由来（詩）は書かず。レンジ内の個別ワインの詳しい商品ページは JS 描画で読めず、products は Between Five Bells のレンジ表記のみ。トップの『Celebrating 30 years in 2026』は設立1996年と整合。",
+  "updated": "2026-12-28"
+}

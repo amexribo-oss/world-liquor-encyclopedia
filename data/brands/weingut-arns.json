@@ -1,0 +1,74 @@
+{
+  "id": "weingut-arns",
+  "name": "ヴァイングート・アルンス",
+  "nameEn": "Weingut Arns",
+  "kana": "わいんぐーと あるんす",
+  "type": "wine",
+  "country": "de",
+  "area": "モーゼル、ライル（Reil）",
+  "maker": "Weingut Arns",
+  "summary": "モーゼル河畔のライルにある有機（ビオ）のワイナリー。リースリングとシュペートブルグンダーを造る。",
+  "history": "公式サイトによると、一家は何世代も前から畑を営み、一部の樹は祖父母の時代のものが残る。有機のワイン造りは2011年からで、2021年からアレクサンダーが経営を率いている。",
+  "production": "公式サイトによると、畑はライルとブリーデル周辺のモーゼル両岸にあり、急な斜面の粘板岩の畑で、手摘みで収穫し、自家のセラーで仕込む。土づくりには緑肥、堆肥、植物炭を使う。スパークリングは有機栽培のブドウによる古典的な瓶内発酵とされる。",
+  "taste": "公式サイトは、リースリング・エクストラ・ブリュットについて「残糖はほとんどなく、フレッシュさが豊か」と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "リースリング、シュペートブルグンダー"
+    },
+    {
+      "key": "fermentation",
+      "value": "古典的な瓶内発酵（Klassische Flaschengärung）、有機栽培のブドウ",
+      "product": "Winzersekt（リースリング・ブリュット、エクストラ・ブリュット、シュペートブルグンダー・ロゼ）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Reiler Falklay Riesling trocken",
+      "note": "トップページには2025年産が載っていた"
+    },
+    {
+      "name": "Briedeler Weißerberg Riesling trocken",
+      "note": "トップページには2025年産が載っていた"
+    },
+    {
+      "name": "Riesling feinherb",
+      "note": "トップページには2025年産が載っていた"
+    },
+    {
+      "name": "Riesling extra brut Winzersekt",
+      "note": "トップページには2023年産が載っていた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Arns（トップページ）",
+      "publisher": "Weingut Arns 公式サイト",
+      "url": "https://arnswein.de/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Über uns",
+      "publisher": "Weingut Arns 公式サイト",
+      "url": "https://arnswein.de/pages/ueber-uns",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "ドイツ語ページを取得ツールの翻訳経由で読んだ（固有名・数値は要約の表記）。創業年・畑の面積は出典に無し。VINUM の金賞・点数は書かず。商品名は年産つきで掲載されていたため年産を note に記載。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "brick-bay-wines",
+  "name": "ブリック・ベイ",
+  "nameEn": "Brick Bay",
+  "kana": "ぶりっく べい",
+  "type": "wine",
+  "country": "nz",
+  "area": "オークランド、スネルズ・ビーチ（マタカナ周辺）",
+  "maker": "Brick Bay",
+  "summary": "オークランドのスネルズ・ビーチにある、ブドウ畑とスカルプチャー（彫刻）トレイル、レストランを併せ持つ敷地のワイナリー。",
+  "history": "公式サイトによると、1986年に一家がこの土地の可能性を見いだし、1995年に最初のブドウを植え、最初のヴィンテージは1998年。スカルプチャー・トレイルは2004年に始め、2007年にザ・グラス・ハウスとともに一般公開した。",
+  "production": "公式サイトによると、畑は4.5ヘクタールで、乾地栽培（ドライファーミング）、手作業での世話と手摘みを行い、年産は1,000〜1,500ケースほど。ワインはウェスト・ブルック・ワイナリーおよびワインメーカーのジェームズ・ロウアンと組んで造る。",
+  "taste": "公式サイトは、最小限の介入とやさしい扱いで、控えめで上品なワインに仕上げると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・グリ、シャルドネ、ボルドー系の赤（カベルネ・フラン、メルロー、マルベック、プティ・ヴェルド）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brick Bay（トップページ）",
+      "publisher": "Brick Bay 公式サイト",
+      "url": "https://www.brickbay.co.nz/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Brick Bay 公式サイト",
+      "url": "https://www.brickbay.co.nz/pages/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Wine",
+      "publisher": "Brick Bay 公式サイト",
+      "url": "https://www.brickbay.co.nz/pages/wine",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "取得ツール経由の要約で読んだ。創業年は出典に無し（1986年は土地を手にした年、1995年は植樹）。個別のワイン名は商品ページが読めず products は null。『sustainably accredited』『organic sprays』は書かず。レストランの受賞や『largest selection of outdoor sculptures』は書かず。",
+  "updated": "2026-12-28"
+}

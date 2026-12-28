@@ -1,0 +1,70 @@
+{
+  "id": "coordinates-vineyards",
+  "name": "コーディネーツ・ヴィンヤーズ",
+  "nameEn": "Coordinates Vineyards",
+  "kana": "こーでぃねーつ ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "テキサス州フレデリックスバーグ（テイスティングルーム）、ヒー（Hye、ブドウ畑）",
+  "maker": "Coordinates Vineyards",
+  "summary": "テキサス州のフレデリックスバーグとヒー（Hye）に拠点を置くワイナリー。テキサス、カリフォルニア、南アフリカのワインを扱う。",
+  "history": "公式サイトのAboutによると、ケル兄弟（マーロンとオースティン）が共同オーナーで、2022年にフレデリックスバーグのメインストリートに最初のテイスティングルームを開いた。その後、ヒーに2か所目が開いたという。",
+  "production": "公式サイトによると、ヒーの畑では自社のタナ（Tannat）を栽培している。南アフリカのワインは南アフリカで栽培・醸造し、カリフォルニアとテキサスのワインは、果実をテキサスのワイナリーに運んで造ると説明している。",
+  "publicNote": "創業年は、出典内に2021年とする記載と、2022年に最初のテイスティングルームを開いたとする記載があるため載せていません。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ヒーの畑で自社のタナ（Tannat）を栽培。看板のワインとしてピノタージュ、シュナン・ブランを挙げる"
+    },
+    {
+      "key": "style",
+      "value": "伝統方式（traditional method）のスパークリングワインも看板のワインに挙げている"
+    }
+  ],
+  "products": [
+    {
+      "name": "MCC Brut Reserve",
+      "note": "トップページが挙げるスパークリングワイン"
+    },
+    {
+      "name": "Pinotage",
+      "note": "Aboutが看板のワインに挙げる"
+    },
+    {
+      "name": "Chenin Blanc",
+      "note": "Aboutが看板のワインに挙げる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coordinates Vineyards（トップページ）",
+      "publisher": "Coordinates Vineyards 公式サイト",
+      "url": "https://coordinatesvineyards.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Coordinates Vineyards 公式サイト",
+      "url": "https://coordinatesvineyards.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "area",
+        "products",
+        "spec.grapes",
+        "spec.style",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "取得ツール経由の要約で読んだ。創業年は Aboutの本文に『2022年に最初のテイスティングルームを開いた』とあり、同ページ内の外部記事引用（Sommly）は『Founded in 2021』で食い違うため founded は null。メダル数・受賞・『Premium』等は書かず。テイスティング料金は書かず。ワイン一覧は別ドメイン（orderport）のため見ていない。",
+  "updated": "2026-12-28"
+}
