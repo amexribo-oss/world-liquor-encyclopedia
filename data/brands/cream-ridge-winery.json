@@ -1,0 +1,52 @@
+{
+  "id": "cream-ridge-winery",
+  "name": "クリーム・リッジ・ワイナリー",
+  "nameEn": "Cream Ridge Winery",
+  "kana": "くりーむ りっじ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ニュージャージー州クリームリッジ（モンマス郡）",
+  "founded": {
+    "year": 1988,
+    "what": "公式サイトの紹介ページが「founded in 1988」とする年"
+  },
+  "summary": "ニュージャージー州クリームリッジにあり、公式サイトによると1988年に設立された小ロットのワイナリー。",
+  "history": "公式サイトの紹介ページによると、1988年に設立され、以来モンマス郡で手造りのワインを造っている。設立者たちは、トムのイタリアのワイン造りのルーツを生かし、ニュージャージー産の果実を見せる、甘口で果実味のあるワインを目指した。2012年にトムとジョーンが引退し、トムの息子ジェリーがティムとジャッキー・シュリッツァーとともに引き継いだ。",
+  "production": "公式サイトによると、14エーカーの農場にはミツバチの群れ、ブドウ畑、ブラックベリー畑があり、ワインは敷地内の施設で、自社の収穫と地元農家から調達した果実を使って造る。小ロットで手造りし、果実味を重視するとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社の畑のブドウとブラックベリー、地元農家から調達した果実"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Cream Ridge Winery（トップページ）",
+      "publisher": "Cream Ridge Winery 公式サイト",
+      "url": "http://www.creamridgewinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Cream Ridge Winery 公式サイト",
+      "url": "https://www.creamridgewinery.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ、年齢確認なし。品種名は出典に無く grapes なし。ワイン名（Poco Loco 等）は通年・定番の記載が無く、トップのワイン名は画像の alt のみのため products は空。2012年の引き継ぎは経営か所有かが出典に明記されず owners には入れず。maker は null。",
+  "updated": "2026-12-28"
+}

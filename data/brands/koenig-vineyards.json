@@ -1,0 +1,69 @@
+{
+  "id": "koenig-vineyards",
+  "name": "ケーニグ・ヴィンヤーズ",
+  "nameEn": "Koenig Vineyards",
+  "kana": "けーにぐ ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "アイダホ州コールドウェル（スネーク・リバー・ヴァレー）",
+  "founded": {
+    "year": 1995,
+    "what": "公式サイトの紹介ページが「Established in 1995」とする年"
+  },
+  "summary": "アイダホ州コールドウェルにあり、公式サイトによると1995年に設立されたスネーク・リバー・ヴァレーのワイナリー。",
+  "history": "公式サイトの紹介ページによると、1995年に設立され、アイダホのワイン造りの「ルネサンス」の中で根を下ろした。",
+  "production": "公式サイトによると、醸造責任者の James Nederend は、ヨーロッパの伝統的な技術を用い、畑の管理、果実の質、発酵、オークの取り入れ（oak integration）、ブレンドを判断の対象に挙げる。自社のエステート畑は、品種別にシラー3、カベルネ・ソーヴィニヨン3、プティ・シラー2、ジンファンデル1、プティ・ヴェルド1エーカーで、南向きの斜面に植えている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "スネーク・リバー・ヴァレー（エステート畑はサニースロープ・ワイン・ディストリクト）"
+    },
+    {
+      "key": "grapes",
+      "value": "エステート畑：シラー3、カベルネ・ソーヴィニヨン3、プティ・シラー2、ジンファンデル1、プティ・ヴェルド1（エーカー）"
+    },
+    {
+      "key": "grapes",
+      "value": "Lanae Ridge 畑：カベルネ・ソーヴィニヨン、ジンファンデル、マルベック、サンジョヴェーゼ、ネッビオーロ、メルロー"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Koenig Vineyards（トップページ）",
+      "publisher": "Koenig Vineyards 公式サイト",
+      "url": "https://www.koenigvineyards.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Koenig Vineyards 公式サイト",
+      "url": "https://www.koenigvineyards.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Koenig Vineyards 公式サイト",
+      "url": "https://www.koenigvineyards.com/about-us/our-vineyards/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ、年齢確認なし。『thirty plus years』『受賞歴』は書かず。ワイン一覧（/wines/）は未取得のため products は空。maker は null。ラネイ・リッジ畑の『established 2016』は畑の設置年でワイナリーの創業ではない。他の畑（SCORIA・Williamson）は書かず。",
+  "updated": "2026-12-28"
+}

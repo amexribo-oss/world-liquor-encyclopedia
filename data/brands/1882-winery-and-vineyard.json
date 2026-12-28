@@ -1,0 +1,79 @@
+{
+  "id": "1882-winery-and-vineyard",
+  "name": "1882 ワイナリー＆ヴィンヤード",
+  "nameEn": "1882 Winery & Vineyard",
+  "kana": "せんはっぴゃくはちじゅうに わいなりー あんど ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "ノースダコタ州クーパーズタウン",
+  "summary": "ノースダコタ州クーパーズタウンにあり、公式サイトによると州産の果実と寒冷地向けのブドウだけで造るワイナリー。",
+  "history": "公式サイトの紹介ページによると、土地は1882年にトーマス・クーパーが最初に所有し、同じ年にクーパーズタウンが町として成立した。ワイン造りは、農場で育てた果実とブドウを使って2010年から続けている。",
+  "production": "公式サイトによると、使うのはノースダコタ産の果実と寒冷地向けのブドウだけ。ブドウのワインのほか、アロニア、サクランボ、ハスカップ、ラズベリー、ルバーブ、プラムを使ったワインを造っている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "St. Pepin",
+      "product": "Dakota Gold"
+    },
+    {
+      "key": "grapes",
+      "value": "Frontenac Blanc",
+      "product": "Gold Rush"
+    },
+    {
+      "key": "grapes",
+      "value": "Marquette",
+      "product": "Ransomed Red"
+    },
+    {
+      "key": "grapes",
+      "value": "Petite Pearl、Crimson Pearl",
+      "product": "Twisted Red"
+    },
+    {
+      "key": "cask",
+      "value": "ハンガリー産オークで熟成",
+      "product": "Twisted Red"
+    },
+    {
+      "key": "ingredients",
+      "value": "アロニア（Aronia）",
+      "product": "Drift Prairie Aronia Berry"
+    },
+    {
+      "key": "ingredients",
+      "value": "ノースダコタ産のプラム",
+      "product": "Plumdelirium"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "1882 Winery & Vineyard（トップページ）",
+      "publisher": "1882 Winery & Vineyard 公式サイト",
+      "url": "https://www.1882wineryandvineyard.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "area",
+        "spec.grapes",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "1882 Winery & Vineyard 公式サイト",
+      "url": "https://www.1882wineryandvineyard.com/about-2",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（Wix）、年齢確認なし。名前の1882が何を指すかは出典に明記が無い（土地の最初の所有・町の成立の年）。『the first winery in Griggs County』は書かず。創業年・度数は出典に無し。一部ワインは在庫切れ表示で通年・定番の記載も無く products は空。maker はフッターの著作権表記のみのため null。",
+  "updated": "2026-12-28"
+}

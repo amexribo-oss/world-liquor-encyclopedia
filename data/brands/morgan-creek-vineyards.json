@@ -1,0 +1,83 @@
+{
+  "id": "morgan-creek-vineyards",
+  "name": "モーガン・クリーク・ヴィンヤーズ",
+  "nameEn": "Morgan Creek Vineyards",
+  "kana": "もーがん くりーく ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "アラバマ州ハーパーズビル",
+  "summary": "アラバマ州ハーパーズビルにあり、公式サイトによるとマスカダイン・ワインとフルーツワインを造るワイナリー。",
+  "history": "公式サイトによると、2000年にチャールズ・ブラマー・シニアがワイン造りを試したいと話し、息子のチャールズ・ジュニアが事業にしようと提案した。ジュニアが大学を卒業する頃には、モーガン・クリーク・ヴィンヤーズ・アンド・ワイナリーはすでに稼働していた。2001年の生産は約600ケース、2007年には約15,000ケースで、アラバマ州内の約400店で販売していたという。",
+  "production": "公式サイトによると、マスカダイン種のワインとフルーツワインを造り、ワインの一覧にはドライワインと甘口ワインの両方がある。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ノーブル（Noble）種のマスカダイン100%",
+      "product": "Noble"
+    },
+    {
+      "key": "grapes",
+      "value": "マグノリア（Magnolia）種のマスカダイン100%",
+      "product": "Magnolia"
+    },
+    {
+      "key": "grapes",
+      "value": "カルロス（Carlos）種のマスカダイン",
+      "product": "Carlos"
+    },
+    {
+      "key": "ingredients",
+      "value": "新鮮なブルーベリー100%",
+      "product": "Semi Sweet Blueberry"
+    },
+    {
+      "key": "style",
+      "value": "セミスイートのマスカダイン",
+      "product": "Magnolia"
+    },
+    {
+      "key": "style",
+      "value": "甘口のマスカダイン",
+      "product": "Carlos"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Morgan Creek Vineyards（トップページ）",
+      "publisher": "Morgan Creek Vineyards 公式サイト",
+      "url": "http://www.morgancreekwinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Morgan Creek Vineyards 公式サイト",
+      "url": "https://www.morgancreekwinery.com/?page_id=10",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Morgan Creek Vineyards 公式サイト",
+      "url": "https://www.morgancreekwinery.com/?page_id=15",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "spec.grapes",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ、年齢確認なし。創業年は『2000年に構想、卒業時にはすでに稼働』とあるのみで founded は null。ワイン一覧に度数なし・通年販売の記載なし（Peach は年1回の限定）のため abv は null、products は空。Sweet Apple の説明文が Carlos と酷似しており使わず。Cahaba White は dry と just off dry の記載が揺れるため使わず。maker は会社名の製造者表記が無く null。",
+  "updated": "2026-12-28"
+}

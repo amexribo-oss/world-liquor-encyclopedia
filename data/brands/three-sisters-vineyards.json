@@ -1,0 +1,60 @@
+{
+  "id": "three-sisters-vineyards",
+  "name": "スリー・シスターズ・ヴィンヤーズ",
+  "nameEn": "Three Sisters Vineyards",
+  "kana": "すりー しすたーず ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ジョージア州ダロネガ",
+  "founded": {
+    "year": 1996,
+    "what": "公式サイトの紹介ページが「officially established（正式に設立）」と記す年（7月19日）"
+  },
+  "summary": "ジョージア州ダロネガにあり、公式サイトによると1996年に設立されたワイナリー。",
+  "history": "公式サイトの紹介ページによると、土地を購入し、その後に数年の土壌・気温の調査と計画を経て、1996年7月19日にスリー・シスターズ・ヴィンヤーズを正式に設立した。年表には、1998年に9,000本を超えるブドウの植樹、2000年に最初の収穫とある。",
+  "production": "公式サイトのブドウのページによると、畑はA〜Lの区画に分かれ、区画の例として、B・E・Hはカベルネ・フラン、I・Jはアルバリーニョ、A・K・Lはシンシアナを植えている。最も古いシンシアナの区画は1998年の植樹で、ほかにカベルネ・フラン、ヴィダル・ブラン、シャルドネ、ピノ・ブラン、アルバリーニョなどを植えている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シンシアナ（Cynthiana）、カベルネ・フラン、ヴィダル・ブラン、シャルドネ、ピノ・ブラン、アルバリーニョ、ほかに Aravelle・Catawba・Ambulo Blanc・Caminante Blanc・Camminare Noir・Pesante Noir"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Three Sisters Vineyards（トップページ）",
+      "publisher": "Three Sisters Vineyards 公式サイト",
+      "url": "https://threesistersvineyards.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Three Sisters Vineyards 公式サイト",
+      "url": "https://threesistersvineyards.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Grapes",
+      "publisher": "Three Sisters Vineyards 公式サイト",
+      "url": "https://threesistersvineyards.com/about-us/grapes/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文取得。フッターに『Operated by Three Sisters Vineyards, Inc.』とあるが製造者としての記載ではないため maker は null。ワイン一覧ページ（/full-wine-list/）には度数・品種・通年販売の記載が無く products は空。『First Family Farm Winery』等の主張、受賞は書かず。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "north-mountain-vineyard-and-winery",
+  "name": "ノース・マウンテン・ヴィンヤード＆ワイナリー",
+  "nameEn": "North Mountain Vineyard & Winery",
+  "kana": "のーす まうんてん ゔぃんやーど あんど わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "バージニア州モーラータウン（シェナンドー・ヴァレー）",
+  "summary": "バージニア州モーラータウンにあり、公式サイトによるとシェナンドー・ヴァレーで自社畑のワインを造るワイナリー。",
+  "history": "公式サイトの紹介ページによると、2025年にボブとジル・エドリッチがフォスター家からワイナリーを購入し、ワイナリーは三番目の家族の手に渡った。同ページの年表は1982年から始まる。",
+  "production": "公式サイトによると、47エーカーのうち、生産中のブドウ畑は15エーカー（fifteen producing acres）。もともとの植栽は、西側の石灰岩の土壌ではシャンブルシン、ヴィダル・ブラン、トラミネット、シャルドネ、カベルネ・フラン、カベルネ・ソーヴィニヨン、東側の砂岩の影響を受けた区画ではプティ・ヴェルド、カベルネ・ソーヴィニヨン、ツヴァイゲルト、リースリングだとする。畑の標高は約1,000フィートと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "もともとの植栽（original plantings）。西側の石灰岩の区画：Chambourcin、Vidal Blanc、Traminette、Chardonnay、Cabernet Franc、Cabernet Sauvignon。東側の砂岩の影響を受けた区画：Petit Verdot、Cabernet Sauvignon、Zweigelt、Riesling"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオークによる6か月の熟成",
+      "product": "Chambourcin – Fosters Reserve"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2025,
+      "what": "ボブとジル・エドリッチがフォスター家からワイナリーを購入し、三番目の家族に引き継がれた"
+    }
+  ],
+  "sources": [
+    {
+      "title": "North Mountain Vineyard & Winery（トップページ）",
+      "publisher": "North Mountain Vineyard & Winery 公式サイト",
+      "url": "https://www.northmountainvineyard.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "North Mountain Vineyard & Winery 公式サイト",
+      "url": "https://northmountainvineyard.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "North Mountain Vineyard & Winery 公式サイト",
+      "url": "https://northmountainvineyard.com/vineyard/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ、年齢確認なし。『since 1982』は創業の明記（founded/established）ではないため founded は null。受賞（金・銀メダル）は書かず。度数なし、通年・定番の記載が無く products は空。maker は null。ホームの『welcomed guests since 1982』と/about/ の『since 1982』を summary では引用の形にとどめた。",
+  "updated": "2026-12-28"
+}

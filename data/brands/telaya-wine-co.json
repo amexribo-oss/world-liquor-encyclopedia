@@ -1,0 +1,64 @@
+{
+  "id": "telaya-wine-co",
+  "name": "テラヤ・ワイン・カンパニー",
+  "nameEn": "Telaya Wine Co.",
+  "kana": "てらや わいん かんぱにー",
+  "type": "wine",
+  "country": "us",
+  "area": "アイダホ州ガーデンシティ",
+  "summary": "アイダホ州ガーデンシティにあり、公式サイトによるとアイダホとワシントンの畑のブドウで造るワイナリー。",
+  "history": "公式サイトによると、テラヤは2008年に始まり、そのとき造ったワインは50ケースだった。名前は、アールとキャリーが好きな二つの場所、ティトン（Tetons）と海辺（la playa）を組み合わせたものだという。",
+  "production": "公式サイトによると、アイダホとワシントンのワインを手がけ、生産施設と、ボイシ・グリーンベルトに面したテイスティングルームがある。畑のページでは、アイダホのSawtooth & Skyline（ナンパ）とWilliamson（コールドウェル）、ワシントンのQuintessence、Boushey、Discovery、Ciel du Cheval などを挙げ、Sawtooth & Skyline は契約で調達してテラヤが収穫日を決めると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Sawtooth & Skyline Vineyard：シラー、メルロー、ムールヴェードル、プティ・ヴェルド、マルベック、シャルドネ、シュナン・ブラン、ヴィオニエ"
+    },
+    {
+      "key": "grapes",
+      "value": "Williamson Vineyard：マルベック、ベルデホ、グリューナー・ヴェルトリーナー"
+    },
+    {
+      "key": "grapes",
+      "value": "Quintessence Vineyard：カベルネ・ソーヴィニヨン。Ciel du Cheval Vineyard：シラー"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Telaya Wine Co.（トップページ）",
+      "publisher": "Telaya Wine Co. 公式サイト",
+      "url": "https://www.telayawine.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Telaya Wine Co. 公式サイト",
+      "url": "https://www.telayawine.com/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Telaya Wine Co. 公式サイト",
+      "url": "https://www.telayawine.com/vineyards/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ、年齢確認なし。創業年は『started in 2008』のみで founded は null。Emerald Slope はオレゴン州アドリアンと記されアイダホの欄にあるため書かず。過去の畑の提携先（Lanae Ridge など）は書かず。maker は製造者としての記載が無く null。ワイン一覧は未取得で products 空、度数なし。",
+  "updated": "2026-12-28"
+}

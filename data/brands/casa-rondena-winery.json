@@ -1,0 +1,66 @@
+{
+  "id": "casa-rondena-winery",
+  "name": "カサ・ロンデーニャ・ワイナリー",
+  "nameEn": "Casa Rondeña Winery",
+  "kana": "かさ ろんでーにゃ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ニューメキシコ州ロス・ランチョス・デ・アルバカーキ",
+  "founded": {
+    "year": 1995,
+    "what": "公式サイトの歴史ページが「founded and bonded in 1995」とする年（同サイトの年表は「1995年後半」に家族の事業として設立と記す）"
+  },
+  "summary": "ニューメキシコ州ロス・ランチョス・デ・アルバカーキにあり、公式サイトによると1995年に設立されたワイナリー。",
+  "history": "公式サイトの歴史ページによると、ワイナリーは1995年に設立・免許取得され、1997年にテイスティングルームがオープンした。最初のブドウ畑は1990年に植えられ、初期には州内の他の畑から買ったブドウでもワインを造っていた。",
+  "production": "公式サイトのワイナリーのページは、品種としてメルロー、カベルネ・フラン、カベルネ・ソーヴィニヨン、リースリングを挙げている。メリタージュは、メルロー、カベルネ・フラン、カベルネ・ソーヴィニヨンの「ボルドー・スタイルのブレンド」と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "メルロー、カベルネ・フラン、カベルネ・ソーヴィニヨン、リースリング"
+    },
+    {
+      "key": "grapes",
+      "value": "メルロー、カベルネ・フラン、カベルネ・ソーヴィニヨンのボルドー・スタイルのブレンド",
+      "product": "Meritage"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Casa Rondeña Winery（トップページ）",
+      "publisher": "Casa Rondeña Winery 公式サイト",
+      "url": "http://www.casarondena.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Wine History",
+      "publisher": "Casa Rondeña Winery 公式サイト",
+      "url": "http://www.casarondena.com/wine-history/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "The Winery",
+      "publisher": "Casa Rondeña Winery 公式サイト",
+      "url": "http://www.casarondena.com/the-winery/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "founded",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ、年齢確認なし。『Best Vintner』『Best of Show』『金メダル11個』等の受賞、『New Mexico's oldest wine country』は書かず。1633年の州のワイン史（歴史ページ）は一般史のため不使用。ワイン一覧は通年・定番の記載が無く products は空。maker は null。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "carlson-creek-vineyard",
+  "name": "カールソン・クリーク・ヴィンヤード",
+  "nameEn": "Carlson Creek Vineyard",
+  "kana": "かーるそん くりーく ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "アリゾナ州ウィルコックス近郊（コチース郡）",
+  "summary": "アリゾナ州ウィルコックス近郊にあり、公式サイトによると家族経営で自社畑のブドウを使うワイナリー。",
+  "history": "公式サイトのブドウ畑のページによると、カールソン家が最初の7エーカーを植えたのは2009年で、畑はその後に広がった。",
+  "production": "公式サイトによると、300エーカー超のエステートのうち、60エーカー超にブドウを植えている。白はシャルドネやソーヴィニヨン・ブランなど、赤はシラーやサンジョヴェーゼなどを育て、毎年の収穫では選ばれたアリゾナのワイナリーにもブドウを供給している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "白：シャルドネ、ソーヴィニヨン・ブラン、リースリング、マスカット、Malvasia Biaca。赤：シラー、サンジョヴェーゼ、カベルネ・ソーヴィニヨン、グルナッシュ、マルベック、ムールヴェードル"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Carlson Creek Vineyard（トップページ）",
+      "publisher": "Carlson Creek Vineyard 公式サイト",
+      "url": "https://carlsoncreek.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Carlson Creek Vineyard 公式サイト",
+      "url": "https://www.carlsoncreek.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "Carlson Creek Vineyard 公式サイト",
+      "url": "https://www.carlsoncreek.com/vineyard/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Carlson Creek Vineyard 公式サイト",
+      "url": "https://www.carlsoncreek.com/collection/wines",
+      "accessed": "2026-12-28",
+      "supports": [
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ、年齢確認なし。標高はトップ4,300フィートと畑のページ4,200フィートで食い違うため書かず。創業年・度数は出典に無し。ワイン一覧は品種名つきの現行リリース（2022・2023年）のみで通年・定番の記載が無く products は空。『17番目のワイナリー免許』等は書かず。maker は会社名の製造者表記が無く null。",
+  "updated": "2026-12-28"
+}
