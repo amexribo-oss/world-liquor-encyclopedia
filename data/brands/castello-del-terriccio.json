@@ -1,0 +1,57 @@
+{
+  "id": "castello-del-terriccio",
+  "name": "カステッロ・デル・テリッチョ",
+  "nameEn": "Castello del Terriccio",
+  "kana": "かすてっろ でる てりっちょ",
+  "type": "wine",
+  "country": "it",
+  "area": "カステッリーナ・マリッティマ（ピサ）",
+  "summary": "カステッリーナ・マリッティマ（ピサ）のワイナリー。公式サイトのワイン紹介には、ルピカイア、タッシナイア、コン・ヴェントなどが並ぶ。",
+  "history": "公式サイトの沿革によると、この丘陵地のブドウ栽培はエトルリア人の時代にさかのぼり、中世にさかのぼるDoglia城（通称テリッチョ城）の廃墟がある。13〜14世紀にピサの司教がガエターニ伯爵家に領地を与え、18世紀末にポーランドから来たポニャトフスキ公爵家が買い取った。20世紀前半にセラフィーニ・フェッリ侯爵家が取得し、1975年に継いだジャン・アンニバーレ・ロッシ・ディ・メデラーナが、優れたブドウ畑とワインを研究する場として改めて立ち上げたと説明している。",
+  "production": "公式サイトのワイン紹介によると、ルピカイアは1993年、同名のカステッロ・デル・テリッチョは2000年に初めて造られた。タッシナイアはカベルネ・ソーヴィニヨンとメルローをほぼ同じ割合で混ぜ、コン・ヴェントはソーヴィニヨン・ブランとヴィオニエから造り、スチール製の容器で発酵・熟成させる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨンとメルローをほぼ同じ割合",
+      "product": "タッシナイア"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン、ヴィオニエ",
+      "product": "コン・ヴェント"
+    },
+    {
+      "key": "fermentation",
+      "value": "スチール製の容器で発酵（熟成も同様）",
+      "product": "コン・ヴェント"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Castello del Terriccio 公式サイト",
+      "url": "https://www.terriccio.it/en/storia.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Castello del Terriccio 公式サイト",
+      "url": "https://www.terriccio.it/en/vini.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "取得は沿革ページとワインのページのみ（トップは本文が薄い）。ワイン個別の詳細ページ（DETAILS）は開いていない。創業年の明記は無く null。maker は事務所欄の会社名表記のみで製造者としての記載ではないため null。メダル・「最も偉大」等の評価は書かず。ルピカイアを「旗艦」とする記述は会社の評価なので書かず。",
+  "updated": "2026-12-29"
+}

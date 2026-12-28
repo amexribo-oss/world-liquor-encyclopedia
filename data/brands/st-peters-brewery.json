@@ -1,0 +1,69 @@
+{
+  "id": "st-peters-brewery",
+  "name": "セント・ピーターズ・ブルワリー",
+  "nameEn": "St. Peter's Brewery",
+  "kana": "せんと ぴーたーず ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "サフォーク、St. Peter South Elmham（Bungay近郊）",
+  "founded": {
+    "year": 1996,
+    "what": "ブルワリーの設立（公式サイトに「founded in 1996」とある）"
+  },
+  "abv": {
+    "value": "4.1%",
+    "product": "Organic Best Bitter（カスク）"
+  },
+  "summary": "サフォークのブルワリー。公式サイトによると1996年設立で、自社の深井戸の水を使う。",
+  "history": "公式サイトによると、ブルワリーは1996年に、堀のあるSt. Peter's Hallに隣接する、もとは農業用だった建物に設立された。創設者はブランディングの専門家John Murphyで、名前は所在するサフォークの村に由来し、ロゴは醸造に使われてきた樽と、ヴァイキングの象徴であるワタリガラスを描いたものだと説明している。",
+  "production": "公式サイトによると、東アングリア産の麦芽と厳選したホップを使い、水はブルワリーの下のチョーク層を通した自社の深いボーリング井戸の水を使う。ビールは伝統的な製法で、500mlの楕円形ボトルや30リットルのキーケグでも出している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ブルワリーの下のチョーク層を通した自社の深いボーリング井戸の水"
+    },
+    {
+      "key": "ingredients",
+      "value": "東アングリア産の麦芽、厳選したホップ"
+    },
+    {
+      "key": "ingredients",
+      "value": "Soil Association認定の有機栽培の大麦麦芽と有機栽培のホップ",
+      "product": "Organic Best Bitter"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About St Peters Brewery",
+      "publisher": "St. Peter's Brewery 公式サイト",
+      "url": "https://www.stpetersbrewery.co.uk/about-us",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.water",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Cask Beers",
+      "publisher": "St. Peter's Brewery 公式サイト",
+      "url": "https://www.stpetersbrewery.co.uk/cask-beer",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "abv",
+        "area",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "フッターに運営会社名（Sunrise Beverages Ltd）があるが製造者としての記載ではないため maker は null。賞（Award-winning）・「最初期のクラフト醸造所」等の主張、Plymouth Gin に関する記述は書かず。ビール名は『伝統的（traditional）』『季節品』の区別で出ており通年・定番の明記が無いため products は空。",
+  "updated": "2026-12-29"
+}

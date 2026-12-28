@@ -1,0 +1,64 @@
+{
+  "id": "brouwerij-de-graal",
+  "name": "ブロワリー・デ・グラール",
+  "nameEn": "Brouwerij De Graal",
+  "nameLocal": "Brouwerij De Graal",
+  "kana": "ぶろわりー で ぐらーる",
+  "type": "beer",
+  "country": "be",
+  "area": "ブラーケル（フランドル・アルデンヌ）",
+  "summary": "フランドル・アルデンヌのブラーケルにある醸造所。公式サイトによると2002年から稼働し、De Graalの銘柄を造っている。",
+  "history": "公式サイトによると、醸造士Wim Saeyensの醸造所は2002年から稼働している。ここでは投資を重ねて需要に応えてきたといい、輸出は米国、日本、イタリア、デンマークなどが伸びていると説明している。",
+  "production": "公式サイトによると、ブラーケルにある職人的ながら自動化された醸造所で、自社銘柄De Graalのビールを造るほか、依頼に応じたオリジナルのスペシャルビールも造る。ビールのページでは、多くが瓶内二次発酵のビールだと記している。",
+  "taste": "公式サイトはDe Graal Blondを、とても柔らかく、麦芽、スパイス、花、バニラの風味があると紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ショウガの根",
+      "product": "De Graal Gember"
+    },
+    {
+      "key": "ingredients",
+      "value": "コリアンダー、オレンジの皮",
+      "product": "De Graal Triverius"
+    },
+    {
+      "key": "ingredients",
+      "value": "ポペリンゲ産ホップ",
+      "product": "De Graal Tripel"
+    },
+    {
+      "key": "ingredients",
+      "value": "100リットルあたり30kgのさくらんぼ",
+      "product": "De Graal Kriek"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "De Brouwerij",
+      "publisher": "Brouwerij De Graal 公式サイト",
+      "url": "https://degraal.be",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Bieren",
+      "publisher": "Brouwerij De Graal 公式サイト",
+      "url": "https://degraal.be/producten/bieren",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "「actief sinds 2002」は創業の明記ではないため founded は null。maker は会社名の明記が無く null。賞（2002年ツヴェフェゲム）・Triveriusの人物解説・グルテンフリー表示等は書かず。ビールのページには6種以上が並び（Kathar、Kriek、Tirse、Strontketske 等）、通年・定番の明記が無いため products は空。見学の料金は書かず。",
+  "updated": "2026-12-29"
+}

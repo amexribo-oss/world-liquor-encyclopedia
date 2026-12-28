@@ -1,0 +1,66 @@
+{
+  "id": "brouwerij-de-troch",
+  "name": "ブロワリー・デ・トロッホ",
+  "nameEn": "Brouwerij De Troch",
+  "nameLocal": "Brouwerij De Troch",
+  "kana": "ぶろわりー で とろっほ",
+  "type": "beer",
+  "country": "be",
+  "area": "ワンベーク（テルナット）",
+  "abv": {
+    "value": "3.5%",
+    "product": "Chapeau Kriek"
+  },
+  "summary": "ワンベーク（テルナット）のランビック醸造所。公式サイトによると、ゲーズとクリークを自然発酵と熟成で造る。",
+  "history": "公式サイトによると、19世紀の土地利用図には同じ場所にPetronnella De Trochが所有する醸造所が載り、さらに古い記録では18世紀後半に父のPieter De Trochがここで醸造所を営んでいた。1898年に息子のLouisが家業を継ぎ、1936年には同名の息子Louisが醸造所と農場を相続した。1974年にJos Raesと妻が家業を引き継ぎ、2002年に息子のPauwel Raesが加わって、2012年7月にPauwelと妻のKristel Schelfthoutが醸造所を継いだと説明している。",
+  "production": "公式サイトによると、GeuzeとKriekは自然発酵と熟成に頼る昔ながらの方法で造る。麦芽、小麦、水を混ぜて麦汁をつくり、熟成させたホップを加えて4〜5時間煮沸する。麦汁は浅い容器で冷まし、外気に触れさせる。ランビックの醸造は10月から4月末までの季節の作業で、約650リットルのオーク樽で熟成させる。Oude Geuzeは、1年もののランビックと古いランビックを混ぜて瓶内で二次発酵させたもので、名乗るには混ぜるビールが3年以上のものである必要があると説明している。Kriekはランビックの樽にさくらんぼを加え、約5か月後に得る。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ランビック（自然発酵）、ゲーズ、クリーク"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽、小麦、水、ホップ"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵（空気中の微生物を利用）"
+    },
+    {
+      "key": "cask",
+      "value": "約650リットルのオーク樽で熟成"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About us",
+      "publisher": "Brouwerij De Troch 公式サイト",
+      "url": "https://detroch.be/about.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.style",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our beers",
+      "publisher": "Brouwerij De Troch 公式サイト",
+      "url": "https://detroch.be/beers.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "トップページは文字化け（cp1252/UTF-8）のため使わず about.html と beers.html のみ。賞（1995年金メダル等）・「最高品質」・「14種類」等は書かず。創業年の明記が無く（家業の系譜のみ）founded は null。maker は会社名の明記が無く null。Chapeau の各ビールは通年・定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

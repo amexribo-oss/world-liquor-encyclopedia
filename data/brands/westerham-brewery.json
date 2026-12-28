@@ -1,0 +1,106 @@
+{
+  "id": "westerham-brewery",
+  "name": "Westerham Brewery",
+  "nameEn": "Westerham Brewery",
+  "kana": "うぇすたーらむ ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "Westerham（ケント）",
+  "maker": "Westerham Brewery Company",
+  "founded": {
+    "year": 2004,
+    "what": "Westerham Brewery Company の設立（公式サイトは2004年6月にRobert Wicksが設立したと記す）"
+  },
+  "summary": "Westerham（ケント）のブルワリー。2004年に設立され、使うホップの80%はケント産だと公式サイトは説明している。",
+  "history": "公式サイトの沿革によると、Westerhamでは1608年の遺言に醸造所とその設備を息子に譲る旨の記述があり、19世紀にはDay, Payne & Companyが1850年にWesterhamに塔型の醸造棟を建てた。Black Eagle醸造所は1965年3月3日に最後の仕込みを行って生産を終えた。2004年6月にRobert WicksがWesterham Brewery Companyを設立し、当時のBlack Eagleの酵母株と地元の砂岩層の地下水を使って昔のレシピの再現に取り組んだという。",
+  "production": "公式サイトによると、水は自社で掘った深さ90mのボーリング井戸（ロワー・グリーンサンドのHythe層）から得ている。麦芽はイングランド産の冬大麦の麦芽を使い、1つのビールに最大7種の麦芽を使うことがある。使うホップの80%はケント産で、Spirit of Kentには9種のケント産ホップを使う。酵母はBlack Eagle醸造所の酵母を再培養したものだと説明している。",
+  "taste": "公式サイトのSpirit of Kentのページは、香りをホッピー、レモン、シトラス、味を滑らかで甘く麦芽感があるとしている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "自社のボーリング井戸（深さ90m、ロワー・グリーンサンドのHythe層）の水"
+    },
+    {
+      "key": "yeast",
+      "value": "Black Eagle醸造所の酵母を再培養したもの"
+    },
+    {
+      "key": "hops",
+      "value": "使用ホップの80%はケント産"
+    },
+    {
+      "key": "style",
+      "value": "XXX Pale Ale",
+      "product": "Spirit of Kent"
+    },
+    {
+      "key": "malt",
+      "value": "Pale Ale、Caramalt",
+      "product": "Spirit of Kent"
+    },
+    {
+      "key": "hops",
+      "value": "ケント産：Target、Goldings、Pilgrim、Sovereign、Progress、First Gold、WGV、Bramling Cross、Challenger",
+      "product": "Spirit of Kent"
+    },
+    {
+      "key": "ibu",
+      "value": "40",
+      "product": "Spirit of Kent"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Westerham Brewery 公式サイト",
+      "url": "https://westerhambrewery.co.uk/pages/about-us",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "founded",
+        "spec.water",
+        "spec.yeast",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Westerham Brewery 公式サイト",
+      "url": "https://westerhambrewery.co.uk/pages/our-history",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Spirit of Kent",
+      "publisher": "Westerham Brewery 公式サイト",
+      "url": "https://westerhambrewery.co.uk/products/spirit-of-kent",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Contact",
+      "publisher": "Westerham Brewery 公式サイト",
+      "url": "https://westerhambrewery.co.uk/pages/contact",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "ショップのメニューに Spirits（スピリッツ）の項目があるが、公式サイトの中心はビールのため type は beer。Spirit of Kent は在庫切れ表示が出ていたため products は空（定番の明記も無い）。1608年・1730年等の沿革は歴史の記述であり、現在の醸造所の創業は2004年（Established in 2004）。賞・新聞評・「最も古い」等は書かず。",
+  "updated": "2026-12-29"
+}

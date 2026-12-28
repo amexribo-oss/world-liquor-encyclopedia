@@ -1,0 +1,82 @@
+{
+  "id": "celler-cal-pla",
+  "name": "Celler Cal Pla",
+  "nameEn": "Celler Cal Pla",
+  "kana": "せれー かる ぷら",
+  "type": "wine",
+  "country": "es",
+  "area": "Porrera（Tarragona）、DOQ Priorat",
+  "abv": {
+    "value": "15%",
+    "product": "Planots"
+  },
+  "summary": "Porrera（DOQ Priorat）のワイナリー。Mas d'en Compte、Planots、Cal Plaの銘柄を持つ。",
+  "history": "公式サイトによると、一族の歴史は17世紀半ばにさかのぼり、1780年のMateu Ardèvolから始まるCal Plaの家の歴史がPorreraにある。1893年6月にはJaume Montlleó MontlleóがPorreraで最初のフィロキセラの発生を見つけた。現在はJoan SangenísとCristina Grauが醸造と流通を担い、瓶詰めを始めてMas d'en Compte、Planots、Cal Plaの銘柄を作り、2017年にMas d'en Compteでの新しいセラーの建設計画を始めた。",
+  "production": "公式サイトのワイン紹介によると、ワインはPorreraでDOQ Prioratのもとで造られ、赤ワインは30日間果皮と接触させる。Planotsは樹齢100年のブドウを標高500mで育て、新しいフレンチオークの樽で15か月熟成する。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "DOQ Priorat"
+    },
+    {
+      "key": "grapes",
+      "value": "Garnatxa 50%、Carinyena 40%、Cabernet 10%",
+      "product": "Cal Pla"
+    },
+    {
+      "key": "grapes",
+      "value": "Garnatxa 50%、Carinyena 50%",
+      "product": "Planots"
+    },
+    {
+      "key": "cask",
+      "value": "新しいフレンチオークの樽で15か月",
+      "product": "Planots"
+    },
+    {
+      "key": "grapes",
+      "value": "Garnatxa Blanca 50%、Picapoll Blanc 25%、Xarel·lo 25%",
+      "product": "Mas d'en Compte Blanc"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Celler Cal Pla（トップページ）",
+      "publisher": "Celler Cal Pla 公式サイト",
+      "url": "https://cellercalpla.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Història del Celler Cal Pla",
+      "publisher": "Celler Cal Pla 公式サイト",
+      "url": "https://cellercalpla.com/historia-del-celler-cal-pla/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Els vins",
+      "publisher": "Celler Cal Pla 公式サイト",
+      "url": "https://cellercalpla.com/els-vins/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "abv",
+        "area",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "同じ銘柄 Cal Pla のページ内で樽熟成の記述が食い違う（15か月の新樽と12か月の4〜10年樽）ため、Cal Pla の樽は書かず Planots の値を採用。設立年の明記は無く（1780年は『家の始まり』）founded は null。「十世代」の世代数は書かず。販売店の一覧は書かず。maker は著作権表記のみのため null。products は定番・通年の明記が無いため空。",
+  "updated": "2026-12-29"
+}

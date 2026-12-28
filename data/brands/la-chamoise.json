@@ -1,0 +1,72 @@
+{
+  "id": "la-chamoise",
+  "name": "ラ・シャモワーズ",
+  "nameEn": "La Chamoise",
+  "kana": "ら しゃもわーず",
+  "type": "beer",
+  "country": "fr",
+  "area": "ニオール／ベシヌ（Niort / Bessines）",
+  "abv": {
+    "value": "5.0%",
+    "product": "Chamoise Sauvage"
+  },
+  "summary": "ニオールの醸造所。添加物や保存料を使わず、自然で有機の原料でビールを造ると公式サイトは説明している。",
+  "history": "公式サイトによると、ブルワリーは2015年3月にニオールで生まれた。名前は、街の産業の過去であるシャモワ（なめし革）の工場に由来するという。毎年、期間限定のレシピもいくつか手がけている。",
+  "production": "公式サイトによると、ビールは現地で醸造し、添加物も保存料も使わず、ろ過も低温殺菌もしない。使う原料は自然で有機のもので、各レシピは特定の原料の持ち味を引き出すことを狙っている。製造期間は35日と表示している。",
+  "taste": "公式サイトは、アメリカン・ペールエールの「Chamoise Sauvage」を、アカシアの花やドライフルーツの香りがある、丸みと長い余韻のあるやや強めにホップを効かせたブロンドビールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自然で有機の原料"
+    },
+    {
+      "key": "style",
+      "value": "ブロンド（アメリカン・ペールエール）",
+      "product": "Chamoise Sauvage"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵",
+      "product": "Chamoise Sauvage"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "La Chamoise — Bière artisanale de caractère（トップページ）",
+      "publisher": "La Chamoise 公式サイト",
+      "url": "http://www.lachamoise.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Mentions légales",
+      "publisher": "La Chamoise 公式サイト",
+      "url": "http://www.lachamoise.com/mentions-legales",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Chamoise Sauvage",
+      "publisher": "La Chamoise 公式サイト",
+      "url": "http://www.lachamoise.com/bieres/chamoise-sauvage",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.style",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "「née」は創業の明記ではないため founded は null。maker は発行者表記（SARL）のみで製造者としての記載ではないため null。メダル（Concours Général Agricole 2026）の表示や「bière de référence」は書かず。ラインナップ（20種ほど）や冬季限定ビールは定番の明記がなく products は空。同店はシードルも少量造ると書かれるが、ビールが中心のため type は beer。",
+  "updated": "2026-12-29"
+}

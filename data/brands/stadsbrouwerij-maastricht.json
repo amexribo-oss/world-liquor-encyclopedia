@@ -1,0 +1,85 @@
+{
+  "id": "stadsbrouwerij-maastricht",
+  "name": "スタッズブロワリー・マーストリヒト",
+  "nameEn": "Stadsbrouwerij Maastricht",
+  "nameLocal": "Stadsbrouwerij Maastricht",
+  "kana": "すたっずぶろわりー まーすとりひと",
+  "type": "beer",
+  "country": "nl",
+  "area": "マーストリヒト（Oeverwal）",
+  "summary": "マーストリヒトのブルワリー。旧De Ridder醸造所の敷地で2018年に試飲所と醸造所を開いた。",
+  "history": "公式サイトによると、旧De Ridder醸造所からStadsbrouwerij Maastrichtへの転換は、この街のビール醸造にとって大きな変化だった。2018年にOeverwalの敷地に、自家醸造所を備えた試飲所を開き、最大の目標は「Maltezer」のビールを復活させることだったと説明している。",
+  "production": "公式サイトによると、定番の「core range」（vaste reeks）は、Maastricht出身の人物の名を冠した銘柄で、De Dorstige Lambertus、De Royale Martinus、De Maltezer、De Avontuurlijke Gérard、De Eigenzinnige Elisabeth、De Muzikale Andreasからなる。ほかに期間限定のスペシャルも造る。De Maltezerは、1954年のレシピに倣った全麦芽のドルトムンダーだと説明している。",
+  "taste": "公式サイトはDe Dorstige Lambertusを、ピルスナー麦芽を使った、軽いスパイスと苦みの余韻のある爽やかなブロンドと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ピルスナー麦芽",
+      "product": "De Dorstige Lambertus"
+    },
+    {
+      "key": "style",
+      "value": "全麦芽のドルトムンダー",
+      "product": "De Maltezer"
+    }
+  ],
+  "products": [
+    {
+      "name": "De Dorstige Lambertus",
+      "abv": "5.5%",
+      "note": "ベルギー式のブロンド"
+    },
+    {
+      "name": "De Maltezer",
+      "abv": "6.5%",
+      "note": "全麦芽のドルトムンダー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stadsbrouwerij Maastricht（トップページ）",
+      "publisher": "Stadsbrouwerij Maastricht 公式サイト",
+      "url": "https://stadsbrouwerijmaastricht.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Bieren",
+      "publisher": "Stadsbrouwerij Maastricht 公式サイト",
+      "url": "https://stadsbrouwerijmaastricht.com/bieren/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "De Dorstige Lambertus",
+      "publisher": "Stadsbrouwerij Maastricht 公式サイト",
+      "url": "https://stadsbrouwerijmaastricht.com/bier/de-dorstige-lambertus/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "products",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "De Maltezer",
+      "publisher": "Stadsbrouwerij Maastricht 公式サイト",
+      "url": "https://stadsbrouwerijmaastricht.com/bier/de-maltezer/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "2018年は試飲所と醸造所の開設であり創業の明記ではないため founded は null。maker は会社名の明記が無く null。「マーストリヒト初の特別ビール」「最古」等の表現、顧客レビュー、Mergel Wit（コア外）は書かず。De Royale Martinus は詳細ページ未確認のため products に入れない。",
+  "updated": "2026-12-29"
+}

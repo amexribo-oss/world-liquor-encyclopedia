@@ -1,0 +1,101 @@
+{
+  "id": "brauerei-unser-bier",
+  "name": "ブラウエライ・ウンザー・ビア",
+  "nameEn": "Brauerei Unser Bier",
+  "nameLocal": "Brauerei Unser Bier",
+  "kana": "ぶらうえらい うんざー びあ",
+  "type": "beer",
+  "country": "ch",
+  "area": "バーゼル、リースタル",
+  "maker": "Brauerei Unser Bier AG",
+  "founded": {
+    "year": 1997,
+    "what": "公式サイトの沿革が「1997年6月に110人の株主がBrauerei Unser Bier AGを設立」とする年"
+  },
+  "summary": "バーゼルとリースタルに醸造所を持つ。公式サイトによると、ビールの多くは有機（Bio）のビールだ。",
+  "history": "公式サイトの沿革によると、1996年夏に仲間がスパゲッティ鍋で自分たちのビールを造り、翌年のMuba 97の特別展「ホームブルーイング」につながった。1997年6月に110人の株主がBrauerei Unser Bier AGを設立し、1998年10月にバーゼルのLaufenstrasseに醸造所を開き、最初のビールはAmberだった。2010年にはGundeldinger Feldの新しい醸造所に移り、2021年12月にはリースタルの旧Ziegelhofの出荷棟でクラフトビールの小さな醸造所を稼働させた。",
+  "production": "公式サイトの案内によると、ビールは自然のままで、多くが有機のビールだ。Basel Gundeldinger Feldの醸造所を2010年に移し、タンクと充填設備を増やした。リースタルの醸造所は、バーゼルでは足りなくなったクラフトビールと樽熟成ビールのために設けたという。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "ろ過しない（有機）",
+      "product": "Amber"
+    }
+  ],
+  "products": [
+    {
+      "name": "Amber",
+      "note": "最初に造ったビール。ろ過せず、有機"
+    },
+    {
+      "name": "Blond",
+      "note": "有機のビール"
+    },
+    {
+      "name": "Weizen",
+      "note": "有機の小麦ビール"
+    },
+    {
+      "name": "Öises Zwickel",
+      "note": "有機のビール"
+    },
+    {
+      "name": "AYPIEY",
+      "note": "有機のIPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Über uns",
+      "publisher": "Unser Bier 公式サイト",
+      "url": "https://www.unserbier.ch/ueber-uns",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Unser Bier 公式サイト",
+      "url": "https://www.unserbier.ch/ueber-uns/geschichte",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Standorte",
+      "publisher": "Unser Bier 公式サイト",
+      "url": "https://www.unserbier.ch/ueber-uns/standorte",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Klassiker",
+      "publisher": "Unser Bier 公式サイト",
+      "url": "https://www.unserbier.ch/klassiker",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Impressum",
+      "publisher": "Unser Bier 公式サイト",
+      "url": "https://www.unserbier.ch/impressum",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker"
+      ]
+    }
+  ],
+  "note": "「grösste Brauerei beider Basel」「Bierstatistik19位」「株主数」「25年」は書かず。Klassiker 一覧には Schwarzbier と Dreikommaacht（クラフトビール）も出るが、商品一覧の表記が揃わないため products は5種に限定。ノンアルコール、Pepibier（ミックス飲料）は書かず。蒸留酒も扱うが（ショップ未確認）type は beer。",
+  "updated": "2026-12-29"
+}
