@@ -1,0 +1,45 @@
+{
+  "id": "brouwerij-martinus",
+  "name": "ブラウウェライ・マルティヌス",
+  "nameEn": "Brouwerij Martinus",
+  "kana": "ぶらううぇらい まるてぃぬす",
+  "type": "beer",
+  "country": "nl",
+  "area": "オランダ、フローニンゲン（Kostersgang 32-34, 9711 CX Groningen）",
+  "summary": "フローニンゲン中心部のスペシャルビール醸造所。2015年半ばに始まった。",
+  "history": "公式サイトによると、印刷会社を20年営んだ起業家アルベルト＝ヤン・スウィールストラ（Albert-Jan Swierstra）が方向を変え、2015年半ば（medio 2015）に醸造所を始めた。公式サイトは家族経営の会社（familiebedrijf）とし、ビールを醸造するのは末息子の Martijn だと記している。",
+  "production": "公式サイトによると、スペシャルビール（speciaalbieren）は1階の容量1000リットルの仕込み釜で造り、2000リットルのタンク6基で発酵・熟成（gegist en gelagerd）させる。醸造能力は「10.000 liter per maand」（月1万リットル）で、麦芽は最上階の粉砕機（schrootmolen）で砕く。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "2000リットルのタンク6基で発酵・熟成（gegist en gelagerd）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brouwerij Martinus（トップページ）",
+      "publisher": "Brouwerij Martinus 公式サイト",
+      "url": "http://www.brouwerijmartinus.nl/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Over Martinus",
+      "publisher": "Brouwerij Martinus 公式サイト",
+      "url": "https://www.brouwerijmartinus.nl/over-martinus/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "「medio 2015 werd de brouwerij gestart」は創業の明記ではなく founded は null。ABV・通年の表示が無く products は空。maker は本文に会社名の製造者表記が無く null。",
+  "updated": "2026-12-28"
+}

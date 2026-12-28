@@ -1,0 +1,40 @@
+{
+  "id": "brauerei-falken",
+  "name": "ブラウエライ・ファルケン",
+  "nameEn": "Brauerei Falken",
+  "kana": "ぶらうえらい ふぁるけん",
+  "type": "beer",
+  "country": "ch",
+  "area": "スイス、シャフハウゼン（Brauereistrasse 1, 8200 Schaffhausen）",
+  "maker": "Brauerei Falken AG",
+  "summary": "スイス北部シャフハウゼンの醸造所。公式サイトは1799年の商業醸造開始を記す。",
+  "history": "公式サイトの沿革によると、1644年にマックス・ヴェルバーがヴェーバー小路（Webergasse）に最初の家庭醸造所をつくり、1799年にベルンハルト・フィッシャーが宿「Zum Zedernbaum」で商業醸造を始めた。隣の宿「Falken」でそのビールを出したことが、銘柄名の由来だと記している。",
+  "production": "公式サイトの沿革によると、2012年11月26日に缶充填ラインが稼働し、1時間に15,000缶を充填する。2021年6月29日には Brauerei H. Müller AG（バーデン）と SCHÜWO Trink-Kultur との長期的な提携に合意し、「Müller Bräu」ブランドのビールを製造・販売する権利を得たと記している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brauerei Falken（トップページ）",
+      "publisher": "Brauerei Falken 公式サイト",
+      "url": "http://www.falken.ch/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Brauerei Falken 公式サイト",
+      "url": "https://www.falken.ch/brauerei/geschichte",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年は、1644年（最初の家庭醸造所）と1799年（商業醸造の開始）のどちらを会社の創業とするか出典が明示しないため founded は null。通年・定番の商品表示（「Unsere Klassiker」のみ）が無く products は空。2022年の新醸造所（Neubau）の節約率・能力は書かず。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "birrificio-elvo",
+  "name": "ビッリフィーチョ・エルヴォ",
+  "nameEn": "Birrificio Elvo",
+  "kana": "びっりふぃーちょ えるぼ",
+  "type": "beer",
+  "country": "it",
+  "area": "イタリア、グラーリア（Casale Gatto, 12, 13895 Graglia (BI)）",
+  "founded": {
+    "year": 2013,
+    "what": "公式サイトが「NEL 2013 FONDIAMO LA SEDE DEL BIRRIFICIO」（2013年に醸造所の拠点を設立）と書く年"
+  },
+  "summary": "イタリア、グラーリアのクラフトビール醸造所。ドイツ流のラガーを造る。",
+  "history": "公式サイトによると、2013年に醸造所の拠点（sede）を設け、その後ビエッラの中心部に、自社の製品を味わえる場所も開いた。醸造所は元の木工所（falegnameria）を改装したもので、エルヴォ川の谷、モンバローネの山裾にある。",
+  "production": "公式サイトは、ドイツの伝統的な方法による下面発酵のビールだと説明し、工程を「maciniamo, ammostiamo, filtriamo, bolliamo, fermentiamo e lagerizziamo」（粉砕・糖化・ろ過・煮沸・発酵・ラガリング）と述べている。飲める状態になるまでに6〜8週間かかり、ビールは非ろ過・非加熱殺菌（non sono pastorizzate né filtrate）だとしている。水は無機塩類がほぼ含まれない（priva quasi totalmente di sali minerali）と説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "無機塩類がほぼ含まれない（priva quasi totalmente di sali minerali）山の水"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過も低温殺菌もしない（non sono pastorizzate né filtrate）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Birrificio Elvo（トップページ）",
+      "publisher": "Birrificio Elvo 公式サイト",
+      "url": "https://www.elvo.it/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Su di noi",
+      "publisher": "Birrificio Elvo 公式サイト",
+      "url": "https://www.elvo.it/it/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.water",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "社名 ELF S.R.L. はフッター表記のみで maker は null。「家族経営」「Smoke & Malts」（2020年）は書かず。ABV・通年の区分（Collezione classica/speciale）に商品の割り当てが無く products は空。",
+  "updated": "2026-12-28"
+}

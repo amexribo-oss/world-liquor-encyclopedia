@@ -1,0 +1,63 @@
+{
+  "id": "brewery-de-bie",
+  "name": "ブルワリー・デ・ビー",
+  "nameEn": "Brewery De Bie",
+  "nameLocal": "Brouwerij De Bie",
+  "kana": "ぶるわりー で びー",
+  "type": "beer",
+  "country": "be",
+  "area": "ベルギー、ヴァッケン（デンテルヘム）（Vijvestraat 47, B-8720 Wakken）",
+  "summary": "ベルギー、ヴァッケンの農場にあるブルワリー。ホップなどを自社の畑で育てる。",
+  "history": "公式サイトの沿革によると、1992年にポペリンゲ近郊ワトゥーのホップ畑で、フランドルで最も小さい職人的な醸造所の1つとして始まった。1998年にヨス・トーエン（Jos Tjoen）が引き継ぎ、2001年にロケルの大きな宿へ、2011年には需要の高まりを受けてヴァッケンのより大きな農場へ移った。",
+  "production": "公式サイトは、天然の原料だけを使い化学的な添加物は使わないと説明し、ホップ・小麦・大麦は自社の畑（onze akkers）で熟させると述べている。改装した農場では、ホップ畑から瓶詰めまでの醸造工程を見学できると記す。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "天然の原料のみ（化学的な添加物なし）。ホップ・小麦・大麦は自社の畑で育てると説明"
+    },
+    {
+      "key": "hops",
+      "value": "自社の畑で育てたホップ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brouwerij De Bie（トップページ）",
+      "publisher": "Brewery De Bie 公式サイト",
+      "url": "https://www.brouwerijdebie.be/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Historiek",
+      "publisher": "Brewery De Bie 公式サイト",
+      "url": "https://www.brouwerijdebie.be/nl/de-brouwerij/historiek",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Onze filosofie",
+      "publisher": "Brewery De Bie 公式サイト",
+      "url": "https://www.brouwerijdebie.be/nl/de-brouwerij/onze-filosofie",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "創業年は沿革が「1992年に始まった」と記すのみで founded には入れず。通年・定番の表示が無いため products は空。受賞の記事（ブログ）は書かず。",
+  "updated": "2026-12-28"
+}

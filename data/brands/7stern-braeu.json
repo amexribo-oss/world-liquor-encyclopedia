@@ -1,0 +1,75 @@
+{
+  "id": "7stern-braeu",
+  "name": "7シュテルン・ブロイ",
+  "nameEn": "7Stern Bräu",
+  "nameLocal": "Siebensternbräu",
+  "kana": "じーべんしゅてるんぶろい",
+  "type": "beer",
+  "country": "at",
+  "area": "オーストリア、ウィーン7区（Siebensterngasse 19, 1070 Wien）",
+  "maker": "7Stern Bräu",
+  "founded": {
+    "year": 1994,
+    "what": "公式サイトが「Estd. 1994」「seit 1994」と書く年"
+  },
+  "summary": "ウィーン7区の醸造所兼レストラン。公式サイトは「Estd. 1994」と記す。",
+  "history": "公式サイトは「Estd. 1994」「seit 1994」と記している。",
+  "production": "公式サイトによると、ホップと麦芽、ウィーンの Hochquellwasser（高地の湧水）でビールを造り、ビールは naturbelassen（自然なまま）だと説明している。ウィーナー・ヘレスにはザーツの貴族ホップ、ヘレス・ニュージーランド・スタイルにはニュージーランドの香りホップ、インペリアルIPAにはアメリカ産ホップだけ、ラオホビアにはブナ材で燻した麦芽を使う。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ウィーンの Hochquellwasser（高地の湧水）"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツ産の欧州貴族ホップ",
+      "product": "7Stern Wiener Helles"
+    },
+    {
+      "key": "hops",
+      "value": "ニュージーランド産の香りホップ",
+      "product": "7Stern Helles New Zealand Style"
+    },
+    {
+      "key": "hops",
+      "value": "アメリカ産ホップの品種だけ",
+      "product": "Das Legendäre 7Stern Imperial IPA"
+    },
+    {
+      "key": "malt",
+      "value": "ブナ材で燻した麦芽を大量に使用",
+      "product": "Das Legendäre 7Stern Rauchbier"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "7Stern Bräu（トップページ）",
+      "publisher": "7Stern Bräu 公式サイト",
+      "url": "https://www.7stern.at/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Bierspezialitäten",
+      "publisher": "7Stern Bräu 公式サイト",
+      "url": "https://www.7stern.at/bierspezialitaeten/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "受賞バッジ（Bier Guide 等）は書かず。通年の表示が無いため products は空。Hanfbier・Rauchbier は売り切れ表示。",
+  "updated": "2026-12-28"
+}

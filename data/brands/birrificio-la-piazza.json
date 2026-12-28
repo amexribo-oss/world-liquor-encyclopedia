@@ -1,0 +1,48 @@
+{
+  "id": "birrificio-la-piazza",
+  "name": "ビッリフィーチョ・ラ・ピアッツァ",
+  "nameEn": "Birrificio La Piazza",
+  "kana": "びっりふぃーちょ ら ぴあっつぁ",
+  "type": "beer",
+  "country": "it",
+  "area": "イタリア、トリノ（Via Durandi 13, Torino）",
+  "maker": "La Piazza Soc. Coop.",
+  "summary": "イタリア、トリノのクラフトビール醸造所。小ロットで醸造する。",
+  "history": "公式サイトによると、トリノの中心部（nel cuore di Torino）で2007年からクラフトビールを造っている。",
+  "production": "公式サイトによると、小さなロット（piccoli lotti）で醸造し、麦芽から発酵までの各段階に目を配ると説明している。原料は、選んだ農場の収穫から最良のもの（ホップ、麦芽、大麦など）を選ぶと述べている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "選んだ農場の収穫から選ぶ最良の原料（ホップ、麦芽、大麦など）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Birrificio La Piazza（トップページ）",
+      "publisher": "Birrificio La Piazza 公式サイト",
+      "url": "http://www.birrificiolapiazza.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Birra artigianale d'eccellenza a Torino",
+      "publisher": "Birrificio La Piazza 公式サイト",
+      "url": "https://birrificiolapiazza.com/birra-artigianale-deccellenza-a-torino/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "maker",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "「dal 2007」は醸造を続けている期間の言い方で、創業年と明記されないため founded は null。ABV・通年の表示が無く products は空。maker はフッターが運営者として挙げる社名。受賞・Piazza dei Mestieri との関係は書かず。",
+  "updated": "2026-12-28"
+}

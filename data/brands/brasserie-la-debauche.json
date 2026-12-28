@@ -1,0 +1,91 @@
+{
+  "id": "brasserie-la-debauche",
+  "name": "ラ・デボーシュ",
+  "nameEn": "Brasserie La Débauche",
+  "kana": "らでぼーしゅ",
+  "type": "beer",
+  "country": "fr",
+  "area": "フランス、アングレーム（13 Rue des Lignes, 16000 Angoulême）",
+  "founded": {
+    "year": 2013,
+    "what": "公式サイトが「fondée en juillet 2013, à Angoulême」（2013年7月にアングレームで創業）と書く年"
+  },
+  "summary": "フランス、アングレームの醸造所。銅製の仕込み釜をガスの直火で使う。",
+  "history": "公式サイトによると、2013年7月にアングレームで、情熱をもつ夫婦（un couple de passionnés）によって創業した。",
+  "production": "公式サイトによると、仕込み釜（cuves）は銅製で、ガスによる直火加熱（chauffe directe au gaz）だと説明し、この設備ならどんなスタイルのビールも造れると述べている。樽熟成のシリーズ「Oak Chronicles」は黒ビールで、樽の選定と熟成を伴う限定版（édition limitée）として紹介されている。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "樽の選定と熟成（élevage）を行う黒ビールのシリーズ。限定版",
+      "product": "Oak Chronicles"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pilsner",
+      "abv": "4,8 %",
+      "note": "公式サイトの「Notre gamme permanente」（常時販売の定番）に載る"
+    },
+    {
+      "name": "IPA",
+      "abv": "6 %",
+      "note": "同上"
+    },
+    {
+      "name": "NEIPA",
+      "abv": "6 %",
+      "note": "同上。New England IPA"
+    },
+    {
+      "name": "Double Belge",
+      "abv": "7 %",
+      "note": "同上。アンバー（Ambrée）"
+    },
+    {
+      "name": "Nevermore",
+      "abv": "9,5 %",
+      "note": "同上。インペリアルスタウト"
+    },
+    {
+      "name": "Mr Joe",
+      "abv": "5 %",
+      "note": "同上。コーヒースタウト（Coffee Stout）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie La Débauche（トップページ）",
+      "publisher": "Brasserie La Débauche 公式サイト",
+      "url": "https://www.brasserie-ladebauche.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "La brasserie",
+      "publisher": "Brasserie La Débauche 公式サイト",
+      "url": "https://www.brasserie-ladebauche.com/la-brasserie",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "La collection",
+      "publisher": "Brasserie La Débauche 公式サイト",
+      "url": "https://www.brasserie-ladebauche.com/la-collection",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "maker は本文に会社名が無く null。Oak Chronicles は限定版で products には入れず、spec の product として明記。「パイオニア」「350のレシピ」等の自称・数字は書かず。年齢確認は表示されず。",
+  "updated": "2026-12-28"
+}

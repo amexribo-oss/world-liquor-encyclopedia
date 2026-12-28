@@ -1,0 +1,80 @@
+{
+  "id": "knizeci-pivovar-plasy",
+  "name": "クニージェツィー・ピヴォヴァル・プラスィ",
+  "nameEn": "Knížecí pivovar Plasy",
+  "kana": "くにーぜつぃー ぴぼばる ぷらすぃ",
+  "type": "beer",
+  "country": "cz",
+  "area": "チェコ、プラスィ（Pivovarská 34, 331 01 Plasy）",
+  "maker": "Knížecí pivovar Plasy s.r.o.",
+  "summary": "チェコ、プラスィの醸造所。公式サイトによると、2015年に醸造を再開した。",
+  "history": "公式サイトの沿革によると、醸造所は1599年に初めて文書に登場し、1870年1月12日に新しい醸造所で最初の仕込みを行った。1967年12月31日に醸造が終わり、2015年に再開して、同年7月に最初の仕込み、8月15日に一般公開した。",
+  "production": "公式サイトは、ろ過せず低温殺菌もしないビール（nefiltrovaná a nepasterovaná piva）を、シトー会修道院の歴史的な建物の中で造ると説明している。ラガーのロタール（Lothar）にはジャテツ産の半早生赤ホップ、フェルチャル（Felčar）にはカラメル麦芽、ペクレルニーク（Pekelník）には焙煎麦芽を使うと紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "ジャテツ（Žatec）産の半早生赤ホップ（žatecký poloraný červeňák）",
+      "product": "Lothar"
+    },
+    {
+      "key": "malt",
+      "value": "カラメル麦芽（karamelové slady）",
+      "product": "Felčar"
+    },
+    {
+      "key": "malt",
+      "value": "焙煎麦芽（pražený slad）",
+      "product": "Pekelník"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過せず、低温殺菌もしない（nefiltrovaná a nepasterovaná）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lothar",
+      "abv": "4,8 %",
+      "note": "淡色ラガー（Světlý ležák）、12°。公式サイトが「Vlajková loď pivovaru」（醸造所の旗艦）とするビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Knížecí pivovar Plasy（トップページ）",
+      "publisher": "Knížecí pivovar Plasy 公式サイト",
+      "url": "http://www.pivovarplasy.cz/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Historie",
+      "publisher": "Knížecí pivovar Plasy 公式サイト",
+      "url": "http://www.pivovarplasy.cz/historie/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Piva",
+      "publisher": "Knížecí pivovar Plasy 公式サイト",
+      "url": "http://www.pivovarplasy.cz/piva/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "production",
+        "spec.hops",
+        "spec.malt",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "トップの「EST. 1144」「Tradice od roku 1144」は修道院の創設年で、醸造所の創業年ではないため founded は null。受賞等は書かず。",
+  "updated": "2026-12-28"
+}

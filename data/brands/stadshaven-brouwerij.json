@@ -1,0 +1,70 @@
+{
+  "id": "stadshaven-brouwerij",
+  "name": "スタッズハーフェン・ブルワリー",
+  "nameEn": "Stadshaven Brouwerij",
+  "kana": "すたっつはーふぇん ぶるわりー",
+  "type": "beer",
+  "country": "nl",
+  "area": "オランダ、ロッテルダム（Galileïstraat 24, 3029 AM Rotterdam／Merwe-Vierhavensgebied）",
+  "summary": "ロッテルダム港の旧果物倉庫にある、醸造所とガストロパブ。",
+  "history": "公式サイトによると、醸造所は100年前の果物倉庫（fruitpakhuis）を全面改装した建物にあり、ロッテルダムの港湾地区メルウェ＝フィーアハーフェン（M4H）の水辺に位置する。かつて果物の輸入会社が柑橘類の保管に使った建物だと記している。",
+  "production": "公式サイトの醸造所のページは、5,000平方メートル、年間2百万リットル（「2 MILJOEN LITER PER JAAR」）の生産、19基の発酵タンク、樽・缶・瓶それぞれの自社充填ラインを挙げ、工程を醸造・発酵・充填・試飲の4段階で示している。冷却水の熱は回収し、搾りかす（ビールかす）は地元の Rotterzwam にキノコ栽培用として渡すと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ピルスナー麦芽",
+      "product": "Octopus Blond"
+    },
+    {
+      "key": "hops",
+      "value": "ドイツ産とチェコ産のホップ",
+      "product": "Octopus Blond"
+    },
+    {
+      "key": "hops",
+      "value": "ドイツ産ホップ",
+      "product": "Piranha Tripel"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵タンク19基（公式サイトの設備紹介）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Stadshaven Brouwerij & Gastropub（トップページ）",
+      "publisher": "Stadshaven Brouwerij 公式サイト",
+      "url": "https://stadshavenbrouwerij.nl/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Brouwerij",
+      "publisher": "Stadshaven Brouwerij 公式サイト",
+      "url": "https://www.stadshavenbrouwerij.nl/brouwerij",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Onze bieren",
+      "publisher": "Stadshaven Brouwerij 公式サイト",
+      "url": "https://www.stadshavenbrouwerij.nl/Onzebieren",
+      "accessed": "2026-12-28",
+      "supports": [
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く書かず。通年・定番の表示が無い（カテゴリ名のみ）ため products は空。アジア・ビア・チャレンジ等の受賞は書かず。社名は「Stadshaven Brouwerij & Gastropub」だが製造者としての記載を確認できず maker は null。トップページの年産「about」の語は本文確認できず、ブルワリーページの表記に合わせた。",
+  "updated": "2026-12-28"
+}

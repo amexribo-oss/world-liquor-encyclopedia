@@ -1,0 +1,75 @@
+{
+  "id": "brauhaus-gusswerk",
+  "name": "ブラウハウス・グスヴェルク",
+  "nameEn": "Brauhaus Gusswerk",
+  "kana": "ぶらうはうす ぐすゔぇるく",
+  "type": "beer",
+  "country": "at",
+  "area": "オーストリア、ザルツブルク近郊ホーフ・バイ・ザルツブルク（Römerstraße 3, 5322 Hof bei Salzburg）",
+  "maker": "Brauhaus Gusswerk",
+  "founded": {
+    "year": 2007,
+    "what": "公式サイトが「Gründung des Brauhaus Gusswerk 2007」（ブラウハウス・グスヴェルクの設立）と書く年"
+  },
+  "summary": "オーストリア、ホーフ・バイ・ザルツブルクのブルワリー。2007年設立とする。",
+  "history": "公式サイトによると、ブラウハウス・グスヴェルクは2007年に設立された。",
+  "production": "公式サイトの「Zutaten」（原料）のページによると、仕込み水はホーフ・バイ・ザルツブルクの非常に硬い石灰岩の水（sehr hartes Kalkgesteinswasser）で、水の処理は一切行わず、湧き出たままの水を使うと説明している。麦芽は二条の夏大麦だけ、ホップは香りホップ（Aromahopfen）だけを使うと述べている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ホーフ・バイ・ザルツブルクの非常に硬い石灰岩の水（sehr hartes Kalkgesteinswasser）。水の処理は行わない"
+    },
+    {
+      "key": "malt",
+      "value": "二条の夏大麦（zweizeilige Sommergerste）だけ"
+    },
+    {
+      "key": "hops",
+      "value": "香りホップ（Aromahopfen）だけ"
+    },
+    {
+      "key": "yeast",
+      "value": "Saccharomyces cerevisiae（下面発酵と上面発酵の酵母に分けて説明）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brauhaus Gusswerk（トップページ）",
+      "publisher": "Brauhaus Gusswerk 公式サイト",
+      "url": "http://www.brauhaus-gusswerk.at/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Zutaten",
+      "publisher": "Brauhaus Gusswerk 公式サイト",
+      "url": "https://www.brauhaus-gusswerk.at/zutaten/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Unser Sortiment",
+      "publisher": "Brauhaus Gusswerk 公式サイト",
+      "url": "https://www.brauhaus-gusswerk.at/unser-sortiment/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "ABV・通年表示が無いため products は空。トップの受賞表示・Edelguss の説明は書かず。Bio の範囲（全ビールか）は本文から不明で書かず。見学は現在休止中の記載あり。",
+  "updated": "2026-12-28"
+}
