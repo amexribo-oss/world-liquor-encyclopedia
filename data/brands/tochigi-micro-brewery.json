@@ -1,0 +1,73 @@
+{
+  "id": "tochigi-micro-brewery",
+  "name": "栃木マイクロブルワリー",
+  "nameEn": "TOCHIGI MICRO BREWERY",
+  "kana": "とちぎまいくろぶるわりー",
+  "type": "beer",
+  "country": "jp",
+  "area": "栃木県宇都宮市東塙田1丁目5番12号",
+  "abv": {
+    "value": "5%",
+    "product": "オリジナルビール（フルーツエール・ライトエール・ダークエール、330ml）"
+  },
+  "summary": "栃木県宇都宮市で、栃木県産の農産物を使い、野菜・果物・ハーブ・スパイスなど多種多様なビールを造る醸造所。",
+  "production": "公式サイトによると、栃木県産の豊富な農産物を利用し、野菜・果物・ハーブ・スパイスなど多種多様なビールを製造していて、ビールスタイルにはこだわらないという。",
+  "taste": "公式サイトは、フルーツエールを様々な果物の味わいを生かしたビール、ライトエールをすっきりとした麦芽を使った淡色系のビール、ダークエールを芳醇な味わいの麦芽を使った濃色系のビールと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "栃木県産の農産物（野菜・果物・ハーブ・スパイスなど）"
+    },
+    {
+      "key": "ingredients",
+      "value": "季節により変わる果物（イチゴ、梨、リンゴ、ブドウ、グレープフルーツ等）",
+      "product": "フルーツエール"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "栃木マイクロブルワリー（トップページ）",
+      "publisher": "栃木マイクロブルワリー 公式サイト",
+      "url": "http://www.beatclub.jp/microb/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "栃木マイクロブルワリーの案内",
+      "publisher": "栃木マイクロブルワリー 公式サイト",
+      "url": "http://www.beatclub.jp/microb/about.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "栃木マイクロブルワリー オリジナルビール",
+      "publisher": "栃木マイクロブルワリー 公式サイト",
+      "url": "http://www.beatclub.jp/microb/beers.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "アクセス＆MAP",
+      "publisher": "栃木マイクロブルワリー 公式サイト",
+      "url": "http://www.beatclub.jp/microb/access.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "フッターの「Since2008」は創業の明記ではないため founded は null。運営会社名はこのサイトに無く（同じ運営の BLUE MAGIC サイトは未使用）maker は null。受賞の記述は使っていない。商品は季節限定を含み通年・定番の明記が無いため products は空。5%は「各種季節限定瓶ビール」を含む表示。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "jibeer-hida",
+  "name": "地ビール飛騨",
+  "nameEn": "HIDABEER",
+  "kana": "じびーるひだ",
+  "type": "beer",
+  "country": "jp",
+  "area": "岐阜県高山市西之一色町3丁目773-2",
+  "founded": {
+    "year": 1996,
+    "what": "地ビール飛騨の創業（公式サイトの「創業1996年」の記載）"
+  },
+  "summary": "岐阜県高山市の工房で、さるぼぼラベルの「飛騨ビール」を造る地ビール醸造所。",
+  "history": "公式サイトによると、1996年に創業した。「古里古里の国」は「地ビール飛騨」の旧店名で、旧商品名でもあったという。",
+  "production": "公式サイトによると、自社の地ビールは濾過をしておらず、酵母が生きている。プレッシャータンクで窒素をブレンドしてまろやかな味にし、最後に樽詰めして熟成させるという。",
+  "taste": "公式サイトの商品ページは、飛騨ゴールドを上面発酵・エール酵母由来のフルーティーな甘みとコクにホップの爽やかな香り、飛騨ブラックを下面発酵・ラガー酵母由来の深い味わいとロースト麦芽の豊かな香ばしさ、と紹介している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "上面発酵（エール酵母由来）",
+      "product": "飛騨ゴールド"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵（ラガー酵母由来）",
+      "product": "飛騨ブラック"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦麦芽と白川郷で育ったお米",
+      "product": "飛騨ホワイト"
+    },
+    {
+      "key": "water",
+      "value": "下呂市の「湯屋温泉」の炭酸源泉",
+      "product": "源泉仕込み 下呂麦酒"
+    },
+    {
+      "key": "filtration",
+      "value": "濾過をしていない（酵母が生きている）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "地ビール飛騨の「飛騨ビール」",
+      "publisher": "地ビール飛騨 公式サイト",
+      "url": "https://hidabeer.com/?mode=f1",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "地ビール330ml（商品一覧）",
+      "publisher": "地ビール飛騨 公式サイト",
+      "url": "https://hidabeer.com/?mode=cate&cbid=865055&csid=0",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.fermentation",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "ビール工場のご案内",
+      "publisher": "地ビール飛騨 公式サイト",
+      "url": "https://hidabeer.com/?mode=f2",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "店舗紹介・アクセス",
+      "publisher": "地ビール飛騨 公式サイト",
+      "url": "https://hidabeer.com/?mode=f3",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "特定商取引法の表記の「販売業者 (株)地ビール飛騨」は販売元の記載なので maker は null。商品は通年・定番の明記が無いため products は空。ABVは出典に無し。ビール工場ページの工程説明（約2時間・約1時間など）は一般的な工程説明のため使っていない。創業年は f1 の「創業1996年」のみ（他ページに食い違いなし）。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "jazz-brewing-fujino",
+  "name": "ジャズブルーイング藤野",
+  "nameEn": "JAZZ BREWING FUJINO",
+  "kana": "じゃずぶるーいんぐふじの",
+  "type": "beer",
+  "country": "jp",
+  "area": "神奈川県相模原市緑区佐野川659-3",
+  "summary": "神奈川県相模原市緑区の佐野川地区にある、無濾過・無清澄でビールを造る小さなクラフトブルワリー。",
+  "history": "公式サイトのトップページは、2018年5月に地域の協力によって立ち上がった超小規模醸造所と紹介している。",
+  "production": "公式サイトによると、佐野川地区を流れる清流の水を使い、無濾過・無清澄でビールを造る。無清澄は、清澄剤を使わず、時間と重力による自然沈降で固形物を取り除く製法だという。",
+  "taste": "公式サイトは、AMP UP IPAを舌全体で感じる麦芽の風味とホップの苦み、短い時間煮出したホップの香りのバランスが醍醐味のビール、VOX POPを優しい麦芽の甘みを包むゆずの香りとホップの華やかな香りのビールと説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "神奈川県相模原市緑区佐野川地区を流れる清流の水"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過・無清澄"
+    },
+    {
+      "key": "yeast",
+      "value": "アメリカ西海岸の酵母",
+      "product": "AMP UP IPA"
+    },
+    {
+      "key": "yeast",
+      "value": "ベルギーの小さな醸造所由来の酵母",
+      "product": "VOX POP"
+    },
+    {
+      "key": "malt",
+      "value": "ドイツの伝統的な麦芽の配合",
+      "product": "VOX POP"
+    },
+    {
+      "key": "ingredients",
+      "value": "アメリカンホップと地元の柚子果汁で香り付け",
+      "product": "VOX POP"
+    },
+    {
+      "key": "style",
+      "value": "ホワイトエール",
+      "product": "VOX POP"
+    }
+  ],
+  "products": [
+    {
+      "name": "AMP UP IPA",
+      "note": "公式サイトがレギュラーラインナップとして紹介。IPA"
+    },
+    {
+      "name": "VOX POP",
+      "note": "公式サイトがレギュラーラインナップとして紹介。ホワイトエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "JAZZ BREWING FUJINO（トップページ）",
+      "publisher": "JAZZ BREWING FUJINO 公式サイト",
+      "url": "https://www.jazzbrewing.fun/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "taste",
+        "products",
+        "spec.yeast",
+        "spec.malt",
+        "spec.ingredients",
+        "spec.style",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "ABOUT",
+      "publisher": "JAZZ BREWING FUJINO 公式サイト",
+      "url": "https://www.jazzbrewing.fun/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.water",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "All Products",
+      "publisher": "JAZZ BREWING FUJINO 公式サイト",
+      "url": "https://www.jazzbrewing.fun/category/all-products",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "area"
+      ]
+    }
+  ],
+  "note": "「立ち上がった」は設立の明記ではないため founded は null。運営会社名は無く maker は null。オーナー名・経歴は書かず。季節限定の UNITE SERIES は載せていない。ABV は出典に無し。ショップの商品名「AMP UP IPA（茶葉IPA）」「VOX POP（柚子ワイトエール）」より。",
+  "updated": "2026-12-29"
+}

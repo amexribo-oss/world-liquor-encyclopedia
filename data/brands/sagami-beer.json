@@ -1,0 +1,96 @@
+{
+  "id": "sagami-beer",
+  "name": "さがみビール",
+  "kana": "さがみびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "神奈川県厚木市七沢769",
+  "maker": "黄金井酒造株式会社",
+  "summary": "神奈川県厚木市の黄金井酒造株式会社が造るクラフトビール。",
+  "history": "公式サイトの歴史ページによると、黄金井酒造は平成に入って地ビール事業に参入し、ビール、発泡酒、米焼酎、リキュールの製造を始めた。ビール蔵は1998年にビール醸造のために新設されたという。",
+  "production": "公式サイトによると、さがみビールは麦100%の一番麦汁を使い、熱による殺菌も酵母のろ過もしない生ビールで、仕込みには東丹沢山麓の伏流水を使うという。",
+  "taste": "公式サイトは、さがみビールを食中酒として料理と共に楽しむビールとし、香りや苦味を少し抑えぎみにしていると説明している。",
+  "publicNote": "公式サイトによると、フレーバービアは酒税法上は発泡酒に分類される。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "東丹沢山麓のあふれ出る伏流水"
+    },
+    {
+      "key": "filtration",
+      "value": "熱による殺菌も酵母のろ過もしない無濾過の生ビール"
+    },
+    {
+      "key": "hops",
+      "value": "カスケードホップ",
+      "product": "ペールエール"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦麦芽、地元厚木で採れた小麦",
+      "product": "ヴァイツェン"
+    },
+    {
+      "key": "ingredients",
+      "value": "地元産のかぼすピールと山椒、小麦麦芽",
+      "product": "ホワイト"
+    },
+    {
+      "key": "style",
+      "value": "ベルジャンホワイトスタイル",
+      "product": "ホワイト"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "さがみビール",
+      "publisher": "黄金井酒造 公式サイト",
+      "url": "http://www.koganeishuzou.com/sagamibeer/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "publicNote",
+        "spec.ingredients",
+        "spec.water",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "さがみビール商品紹介",
+      "publisher": "黄金井酒造 公式サイト",
+      "url": "http://www.koganeishuzou.com/sagamibeer/beerlineup.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "publicNote",
+        "spec.hops",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "黄金井酒造 公式サイト",
+      "url": "http://www.koganeishuzou.com/company.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "黄金井酒造の歴史",
+      "publisher": "黄金井酒造 公式サイト",
+      "url": "http://www.koganeishuzou.com/history.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "会社の創業（1818年）は清酒の会社のもので founded は null（ビール蔵の新設1998年は history に記載）。商品ラインナップは通年・定番の明記が無く products は空。「7～8種類」等の数は書かない。「水源の森100選」は使っていない。同社の清酒・焼酎等は別銘柄。",
+  "updated": "2026-12-29"
+}

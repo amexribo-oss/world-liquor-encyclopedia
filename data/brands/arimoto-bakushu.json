@@ -1,0 +1,149 @@
+{
+  "id": "arimoto-bakushu",
+  "name": "有本麦酒",
+  "kana": "ありもとばくしゅ",
+  "type": "beer",
+  "country": "jp",
+  "area": "大阪府守口市八雲中町一丁目13-6",
+  "maker": "有本麦酒株式会社",
+  "abv": {
+    "value": "5.0%",
+    "product": "Richard Pilsner・Kateryna Brew・Crystal Ale・Ohdin Stout（定番ビール）"
+  },
+  "summary": "有本麦酒株式会社が、大阪府守口市の工場で造るクラフトビール。",
+  "history": "公式サイトの会社概要によると、法人登記は2017年9月で、免許の取得は2018年3月26日。コンセプトには、大阪味のビールを開発して地域経済の発展に寄与することを挙げている。",
+  "taste": "公式サイトは、Richard Pilsnerを「キレとコクが命」の深みのある王道ピルスナー、Kateryna Brewをほんのり甘くて飲みやすいビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Richard Pilsner"
+    },
+    {
+      "key": "style",
+      "value": "スペシャルエール",
+      "product": "Kateryna Brew"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Crystal Ale"
+    },
+    {
+      "key": "style",
+      "value": "スタウト",
+      "product": "Ohdin Stout"
+    }
+  ],
+  "products": [
+    {
+      "name": "Richard Pilsner",
+      "abv": "5.0%",
+      "note": "ピルスナー。公式サイトが定番ビールとして紹介。330ml"
+    },
+    {
+      "name": "Kateryna Brew",
+      "abv": "5.0%",
+      "note": "スペシャルエール。公式サイトが定番ビールとして紹介。330ml"
+    },
+    {
+      "name": "Crystal Ale",
+      "abv": "5.0%",
+      "note": "ペールエール。公式サイトが定番ビールとして紹介。330ml"
+    },
+    {
+      "name": "Ohdin Stout",
+      "abv": "5.0%",
+      "note": "スタウト。公式サイトが定番ビールとして紹介。330ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "有本麦酒（トップページ）",
+      "publisher": "有本麦酒 公式サイト",
+      "url": "https://arimotobre.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "有本麦酒について",
+      "publisher": "有本麦酒 公式サイト",
+      "url": "https://arimotobre.com/company_profile/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "製品紹介",
+      "publisher": "有本麦酒 公式サイト",
+      "url": "https://arimotobre.com/beers/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "taste"
+      ]
+    },
+    {
+      "title": "Richard Pilsner",
+      "publisher": "有本麦酒 公式サイト",
+      "url": "https://arimotobre.com/beers/richard-pilsner/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Kateryna Brew",
+      "publisher": "有本麦酒 公式サイト",
+      "url": "https://arimotobre.com/beers/kateryna-brew/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Crystal Ale",
+      "publisher": "有本麦酒 公式サイト",
+      "url": "https://arimotobre.com/beers/crystal-ale/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Ohdin Stout",
+      "publisher": "有本麦酒 公式サイト",
+      "url": "https://arimotobre.com/beers/ohdin-stout/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "アクセス",
+      "publisher": "有本麦酒 公式サイト",
+      "url": "https://arimotobre.com/access/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "法人登記（2017年9月）・免許取得は設立年ではなく founded は null。各商品ページの原材料欄は4商品とも同一（柑橘類を含む）でコピーの疑いがあるため spec には使っていない。2025年に工場移転のお知らせあり（住所は access ページの守口市の工場）。「大阪万博を経験したバンド」等のプロフィールは使っていない。",
+  "updated": "2026-12-29"
+}

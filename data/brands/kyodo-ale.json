@@ -1,0 +1,73 @@
+{
+  "id": "kyodo-ale",
+  "name": "経堂エール",
+  "kana": "きょうどうえーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "東京都世田谷区経堂2-14-3",
+  "founded": {
+    "year": 2017,
+    "what": "工場開設・経堂エール醸造開始（後藤醸造の略歴）"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "経堂エール（瓶ビール500ml）"
+  },
+  "summary": "東京都世田谷区経堂の後藤醸造が造る、定番ビール「経堂エール」。",
+  "history": "公式サイトの後藤醸造物語によると、2016年7月にビアバー後藤醸造を開店し、2017年7月に酒類製造免許を取得した。同年9月に自社工場で醸造した経堂エールの販売を始め、2018年に瓶ビールの販売を始めたという。",
+  "production": "公式サイトによると、後藤醸造のビールには生きた酵母が入っていて、瓶に詰めた後も発酵が進み味が変化するという。",
+  "taste": "公式サイトは、経堂エールを、モルトの甘味とコク、ホップの香り、ビールらしい苦みをバランス良く詰め込んだ、1杯目におすすめのビールと説明している。",
+  "specs": [],
+  "products": [
+    {
+      "name": "経堂エール",
+      "abv": "5.5%",
+      "note": "公式サイトが創業当初から造り続けている定番ビールとして紹介。瓶ビールは500ml"
+    }
+  ],
+  "sources": [
+    {
+      "title": "後藤醸造（トップページ）",
+      "publisher": "後藤醸造 公式サイト",
+      "url": "https://www.gotojozo.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "後藤醸造物語 History",
+      "publisher": "後藤醸造 公式サイト",
+      "url": "https://www.gotojozo.com/top/history/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "瓶ビール Bottled Beer",
+      "publisher": "後藤醸造 公式サイト",
+      "url": "https://www.gotojozo.com/top/bottled-beer/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "ビアバー＆アクセス",
+      "publisher": "後藤醸造 公式サイト",
+      "url": "https://www.gotojozo.com/beer-house-access/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "店名「後藤醸造」のみで会社名の記載は無いため maker は null。「世田谷区初のブルーパブ」「当店人気No.1」「世田谷みやげ認定」は使っていない。季節限定瓶ビールは通年の明記が無く載せていない。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "matsudo-beer",
+  "name": "松戸ビール",
+  "kana": "まつどびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "千葉県松戸市松戸1151-2",
+  "summary": "千葉県松戸市で、地元で採れた果物やお米などを使ったクラフトビールや発泡酒を造っている。",
+  "production": "公式サイトによると、地元で採れた果物やお米などを使い、季節限定の発泡酒には地元の旬の農産物を使っているという。",
+  "taste": "公式サイトは、定番の松戸ペールエールを、柑橘系の爽やかなホップの香りと麦芽のほどよいコクが特徴で、苦味を控えめに仕上げたビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカンペールエール",
+      "product": "松戸ペールエール"
+    },
+    {
+      "key": "style",
+      "value": "ウエストコーストスタイルのIPA",
+      "product": "松戸IPA"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジーIPA",
+      "product": "かみやぎりIPA"
+    },
+    {
+      "key": "style",
+      "value": "ベルジャンホワイト",
+      "product": "松戸ホワイト"
+    },
+    {
+      "key": "style",
+      "value": "セゾン",
+      "product": "松戸セゾン"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦麦芽、松戸で採れた夏みかんの皮、コリアンダー",
+      "product": "松戸ホワイト"
+    }
+  ],
+  "products": [
+    {
+      "name": "松戸ペールエール",
+      "note": "公式サイトが定番のアメリカンペールエールとして紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "松戸ビール（トップページ）",
+      "publisher": "松戸ビール 公式サイト",
+      "url": "https://matsudo.beer/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "ビール紹介",
+      "publisher": "松戸ビール 公式サイト",
+      "url": "https://matsudo.beer/staff",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "店舗情報",
+      "publisher": "松戸ビール 公式サイト",
+      "url": "https://matsudo.beer/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年・会社名・度数は出典に無いため founded / maker / abv は null。定番と明記されたのは松戸ペールエールのみ。ビール紹介ページ（/staff）は他の4種の定番表示なし。",
+  "updated": "2026-12-29"
+}

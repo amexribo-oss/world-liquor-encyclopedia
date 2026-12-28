@@ -1,0 +1,117 @@
+{
+  "id": "usami-brewery",
+  "name": "宇佐美麦酒製造",
+  "nameEn": "Usami Brewery",
+  "kana": "うさみばくしゅせいぞう",
+  "type": "beer",
+  "country": "jp",
+  "area": "静岡県伊東市宇佐美3504-1",
+  "maker": "宇佐美麦酒製造株式会社",
+  "founded": {
+    "year": 1998,
+    "what": "地ビール事業の創業（会社概要の「地ビール事業創業 1998年」）"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Usami Golden Ale"
+  },
+  "summary": "静岡県伊東市の宇佐美に拠点を置き、エールビールをメインに造るクラフトビール製造会社。",
+  "history": "公式サイトの会社概要によると、会社の設立は2014年12月で、地ビール事業の創業は1998年。紹介ページによると旧名は伊豆地ビール農園で、ハンガリーのブラウマイスターの直接指導のもと、ハンガリービールの醸造方法を学ぶところから始まったという。",
+  "production": "公式サイトによると、ヨーロッパのブラウマイスターより受け継いだ醸造法で、エールビールをメインに造っている。Usami Golden Ale、Usami SAISON、Curry Lover Aleは伊豆の海洋深層水を使うという。",
+  "taste": "公式サイトは、Usami Golden Aleを、伊豆の海洋深層水を使ったまろやかな仕上がりで、魚料理との相性が良いビールと説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "伊豆の海洋深層水",
+      "product": "Usami Golden Ale"
+    },
+    {
+      "key": "water",
+      "value": "伊豆の海洋深層水",
+      "product": "Usami SAISON"
+    },
+    {
+      "key": "water",
+      "value": "伊豆の海洋深層水",
+      "product": "Curry Lover Ale"
+    },
+    {
+      "key": "malt",
+      "value": "大麦麦芽100%",
+      "product": "Usami Golden Ale"
+    },
+    {
+      "key": "malt",
+      "value": "大麦麦芽100%",
+      "product": "Usami SAISON"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "宇佐美麦酒製造（トップページ）",
+      "publisher": "宇佐美麦酒製造 公式サイト",
+      "url": "https://usami-jibeer.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "宇佐美麦酒製造について",
+      "publisher": "宇佐美麦酒製造 公式サイト",
+      "url": "https://usami-jibeer.com/%e5%ae%87%e4%bd%90%e7%be%8e%e9%ba%a6%e9%85%92%e8%a3%bd%e9%80%a0%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "宇佐美麦酒製造 公式サイト",
+      "url": "https://usami-jibeer.com/%e4%bc%9a%e7%a4%be%e6%a6%82%e8%a6%81/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Usami Golden Ale",
+      "publisher": "宇佐美麦酒製造 公式サイト",
+      "url": "https://usami-jibeer.com/distinations/usami-ga/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "abv",
+        "spec.water",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Usami SAISON",
+      "publisher": "宇佐美麦酒製造 公式サイト",
+      "url": "https://usami-jibeer.com/distinations/usami-saison/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.water",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Curry Lover Ale",
+      "publisher": "宇佐美麦酒製造 公式サイト",
+      "url": "https://usami-jibeer.com/distinations/curry-lover-ale/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "紹介ページの「1998年に…設立」と会社概要の「2014年12月設立（地ビール事業創業1998年）」で『設立』の主語が違うため、founded は会社概要の「地ビール事業創業 1998年」を採用し、設立年は history に会社概要どおり書いた。商品は通年・定番の明記が無く products は空。受賞・「極上」「自慢」等は使っていない。公式サイト内に WordPress の別パス（wp3_...）への内部リンクがあったが開いていない。",
+  "updated": "2026-12-29"
+}

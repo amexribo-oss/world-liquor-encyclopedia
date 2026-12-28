@@ -1,0 +1,110 @@
+{
+  "id": "umenishiki-beer",
+  "name": "梅錦ビール",
+  "kana": "うめにしきびーる",
+  "type": "beer",
+  "country": "jp",
+  "area": "愛媛県四国中央市金田町金川14",
+  "maker": "梅錦山川株式会社",
+  "founded": {
+    "year": 1995,
+    "what": "梅錦ビールの醸造開始"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "梅錦ビール ピルスナー"
+  },
+  "summary": "愛媛県四国中央市の梅錦山川株式会社が造る、地ビールの梅錦ビール。",
+  "history": "公式サイトによると、1994年の酒税法改正で地方の小さな醸造所もビールを製造できるようになり、梅錦ビールはその翌年の1995年から醸造を開始したという。",
+  "production": "公式サイトによると、本場ドイツのビール製造を手本にしつつ、清酒造りの姿勢をビール製造にも取り入れているという。",
+  "taste": "公式サイトは、ピルスナーを、香りに優れたファインアロマホップを加えた香り溢れるビールで、オールモルトならではのコクがあると説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "麦芽使用率100%",
+      "product": "ピルスナー"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽使用率100%",
+      "product": "ボック"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽使用率70%",
+      "product": "ヴァイツェン"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽使用率100%",
+      "product": "アロマティックエール"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽使用率85%",
+      "product": "ブロンシュ"
+    },
+    {
+      "key": "hops",
+      "value": "ファインアロマホップ",
+      "product": "ピルスナー"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（カナダ製造・英国製造・ドイツ製造）、ホップ",
+      "product": "ピルスナー"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（ドイツ製造・カナダ製造・英国製造）、小麦（愛媛県産）、大麦（愛媛県産裸麦）、ホップ",
+      "product": "ヴァイツェン"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽（ドイツ製造・カナダ製造・英国製造）、小麦（愛媛県産）、大麦（愛媛県産裸麦）、伊予柑ピール、コリアンダー、ホップ",
+      "product": "ブロンシュ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "梅錦ビール",
+      "publisher": "梅錦山川株式会社 公式サイト",
+      "url": "http://www.umenishiki.com/products/promotions/beer/tokusyu.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "founded",
+        "abv",
+        "spec.malt",
+        "spec.hops",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "梅錦山川株式会社 公式サイト",
+      "url": "https://www.umenishiki.com/company",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "ビール・発泡酒（ラインアップ）",
+      "publisher": "梅錦山川株式会社 公式サイト",
+      "url": "https://www.umenishiki.com/lineup_tax/beer/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式ページの「アルコール分5.5度」を 5.5% と表記。「愛媛県で第1号」「高品質」「入賞」の記述は使っていない。ラインアップページには他に限定・季節品（マル・ザ・ホップ、檸檬ウィートラガー等）があるが通年の明記が無いため products は空。同社の清酒ブランド梅錦（umenishiki.json）とは別銘柄。",
+  "updated": "2026-12-29"
+}
