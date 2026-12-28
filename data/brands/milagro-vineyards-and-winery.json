@@ -1,0 +1,51 @@
+{
+  "id": "milagro-vineyards-and-winery",
+  "name": "ミラグロ・ヴィンヤーズ＆ワイナリー",
+  "nameEn": "Milagro Vineyards & Winery",
+  "kana": "みらぐろ ゔぃんやーず あんど わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ニューメキシコ州コラレス",
+  "summary": "ニューメキシコ州コラレスのワイナリー。コラレスの畑で育てたヴィニフェラ種のブドウでワインを造ると公式サイトは説明している。",
+  "history": "公式サイトのAbout Usによると、最初のブドウ畑は1985年に家族や友人によって植えられた。伝統的なヴィニフェラ種のブドウから、コラレスとニューメキシコで可能な限り良いワインを造りたいという思いからワイナリーが生まれたと説明している。",
+  "production": "公式サイトによると、コラレスの15以上の畑のブドウによるエステートワインを持続可能な方法で育て、旧世界風に手づくりする。フランス産オークとボトルで熟成させ、ワインは限られた量で造り、産地（テロワール）を映すことを目指すと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "生産するワインに含まれる品種（include）：シャルドネ、セミヨン、ドライ・リースリング、ルーサンヌ、ヴィオニエ、グリューナー・フェルトリーナー、ジンファンデル、シラー、メルロー、カベルネ・ソーヴィニヨン、カベルネ・フラン、ピノ・ノワール"
+    },
+    {
+      "key": "cask",
+      "value": "上質なフランス産オーク"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Milagro Vineyards & Winery（トップページ）",
+      "publisher": "Milagro Vineyards & Winery 公式サイト",
+      "url": "http://www.milagrowine.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Milagro Vineyards & Winery 公式サイト",
+      "url": "http://www.milagrowine.com/about_us.htm",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "summary",
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年として明示された記載が無く founded は null（1985年は植栽の年）。トップページの『Upcoming releases』『2023 Cabernet Franc』等は不使用。ロゼ・Corrales White/Red 等の商品は通年の明記が無く products は空。maker は null。",
+  "updated": "2026-12-28"
+}

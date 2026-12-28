@@ -1,0 +1,60 @@
+{
+  "id": "limoges-cellars",
+  "name": "リモージュ・セラーズ",
+  "nameEn": "Limoges Cellars",
+  "kana": "りもーじゅ せらーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ジョージア州クリーブランド",
+  "summary": "ジョージア州クリーブランドのワイナリー。ダロネガ高原AVAに隣接する北ジョージアの山地にある。",
+  "history": "公式サイトのAboutによると、ブドウ畑の起工は2021年春、テイスティングルームと製造施設「アトリエ・リモージュ」の建設は2022年1月に始まった。オーナー兼ワインメーカーはダニエル・リモージュ、オーナーはクリスティーナ・リモージュ。",
+  "production": "公式サイトによると、37エーカーの丘陵地のうち、ブドウは最初の2エーカーに続き、次の2.5エーカーを2022年春に植えた。栽培では被覆作物を使い、造りは低介入で、ブドウ自身に語らせる考え方だと説明している。ブドウは自社の土地か隣接する畑から調達し、バージニアやノースカロライナ産は最後の手段としている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "2021年植栽の区画（アボンデール・エステート）はヴィダル・ブラン、アルバリーニョ、プティ・ヴェルド、メルロー、ブラウフレンキッシュ。2022年植栽の区画（アトラス・エステート）はシャンブルサン、カベルネ・ソーヴィニヨン、カベルネ・フラン、サンジョヴェーゼ、グリューナー・フェルトリーナー"
+    },
+    {
+      "key": "ingredients",
+      "value": "自社の土地または隣接する畑のブドウ（バージニア・ノースカロライナ産は最後の手段）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Limoges Cellars（トップページ）",
+      "publisher": "Limoges Cellars 公式サイト",
+      "url": "https://limogescellars.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Limoges Cellars 公式サイト",
+      "url": "https://limogescellars.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Visit",
+      "publisher": "Limoges Cellars 公式サイト",
+      "url": "https://limogescellars.com/visit",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "Aboutに『began in 2018』と『est. 2020』が併記され食い違うため創業年は書かず。Wine menuページは中身が空。海外の比較（カリフォルニアより低アルコール）や顧客レビューは使わず。maker は会社名の記載が無く null。",
+  "updated": "2026-12-28"
+}

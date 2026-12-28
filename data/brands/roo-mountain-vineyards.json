@@ -1,0 +1,45 @@
+{
+  "id": "roo-mountain-vineyards",
+  "name": "ルー・マウンテン・ヴィンヤーズ",
+  "nameEn": "Roo Mountain Vineyards",
+  "kana": "るー まうんてん ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ジョージア州エリジェイ",
+  "summary": "ジョージア州エリジェイのワイナリー。ワインのほか、ハードサイダーも同じ場所で造ると公式サイトは説明している。",
+  "history": "公式サイトのOur Storyによると、2018年に創業者らが元農地の土地を購入してブドウ畑の計画を始め、2020年にプティ・ヴェルドとメルローの最初の区画を植え、2021年に最初の収穫があった。",
+  "production": "公式サイトによると、7エーカー以上に8,400本のブドウの木を植え、VSP（垂直シュート・ポジショニング）の仕立てにしている。赤・白・ロゼ・スパークリングのワインを現地で造り、ハードサイダーも現地で造る。ワインメーカーは低介入のワイン造りに力を入れていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "プティ・ヴェルド、シャンブルサン、メルロー、カベルネ・フラン、アラヴェル、プティ・マンサン"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Roo Mountain Vineyards（トップページ）",
+      "publisher": "Roo Mountain Vineyards 公式サイト",
+      "url": "https://roomountainvineyards.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Story & Our Team",
+      "publisher": "Roo Mountain Vineyards 公式サイト",
+      "url": "https://roomountainvineyards.com/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "創業年の記載が無く founded は null（2018年は土地の購入）。ワインメーカー・運営スタッフの人名や入社年、2026年の記述、約250エーカーの面積は不使用。ワイン名・サイダー名は商品として列挙されず products は空。type は wine（サイダーも造るが主はワイン）。maker は null。",
+  "updated": "2026-12-28"
+}

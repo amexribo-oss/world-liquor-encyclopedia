@@ -1,0 +1,52 @@
+{
+  "id": "eden-ciders",
+  "name": "エデン・サイダーズ",
+  "nameEn": "Eden Ciders",
+  "kana": "えでん さいだーず",
+  "type": "cider",
+  "country": "us",
+  "area": "バーモント州ニューポート",
+  "summary": "バーモント州ニューポートに事務所を置くサイダリー。公式サイトは、バーモント産のリンゴだけで造るアイスサイダーなどを紹介している。",
+  "production": "公式サイトによると、サイダーに使うリンゴはすべて、環境に配慮した方法をとる地元の果樹園のものという。サイダー用リンゴにはシャープ、ビターシャープ、スウィート、ビタースウィートの4分類があり、多く（many）のサイダーは4分類すべてからのブレンドだと説明している。ノーザン・スパイなど単一品種で造れるものもある。過度な加工や工業的なビール・ワインの製法は避けるとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "バーモントで育った、持続可能な方法で収穫したヘアルーム品種のサイダー用リンゴ100%",
+      "product": "アイスサイダー"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Eden Ciders（トップページ）",
+      "publisher": "Eden Ciders 公式サイト",
+      "url": "https://www.edenciders.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Discover Eden",
+      "publisher": "Eden Ciders 公式サイト",
+      "url": "https://www.edenciders.com/about/discover-eden/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Our Apples",
+      "publisher": "Eden Ciders 公式サイト",
+      "url": "https://www.edenciders.com/about/our-apples/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "トップページによると Eden Ciders・Shelburne Vineyard・Iapetus Wines は一つのグループとして運営される（Shelburne Vineyard は別ページで既掲載）。創業年は記載が無く founded は null。自社果樹園の品種数は『over 35』と『50 named』が食い違うため書かず。商品は区分（アイスサイダー、ハーヴェスト等）のみで products は空。maker は null。",
+  "updated": "2026-12-28"
+}

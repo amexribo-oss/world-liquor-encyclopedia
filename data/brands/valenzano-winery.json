@@ -1,0 +1,46 @@
+{
+  "id": "valenzano-winery",
+  "name": "ヴァレンザーノ・ワイナリー",
+  "nameEn": "Valenzano Winery",
+  "kana": "ゔぁれんざーの わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ニュージャージー州シャモング",
+  "summary": "ニュージャージー州シャモングのワイナリー。パイン・バレンズにある48エーカーの農地で畑を育てていると公式サイトは述べている。",
+  "history": "公式サイトのAbout Usによると、1996年に最初の商業用ワインを仕込み、そこから一家の情熱が生業へと育ったという。",
+  "production": "公式サイトによると、ワインはTraditions（伝統的なスタイル）、Shamong（北米系ブドウ品種を使った果実味のある甘めのワイン）、Harvest（果実風味のワイン）、Destinations（特定のワインで知られる産地のブドウを使用）などのラインに分かれる。果実は地元と全国から調達していると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "北米系のブドウ品種",
+      "product": "Shamong"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Valenzano Winery（トップページ）",
+      "publisher": "Valenzano Winery 公式サイト",
+      "url": "http://www.valenzanowine.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Valenzano Winery 公式サイト",
+      "url": "https://valenzanowine.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年として明示された記載が無く founded は null（1996年は最初の商業用ワインの年）。受賞・750店での販売の記述は不使用。ポート（Jersey Devil Ports）は限定リリースとあり不使用。ワインは通年の明記が無く products は空。maker は null。",
+  "updated": "2026-12-28"
+}

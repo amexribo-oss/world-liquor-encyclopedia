@@ -1,0 +1,73 @@
+{
+  "id": "sheehan-winery",
+  "name": "シーハン・ワイナリー",
+  "nameEn": "Sheehan Winery",
+  "kana": "しーはん わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ニューメキシコ州アルバカーキ",
+  "founded": {
+    "year": 2015,
+    "what": "ワイナリーの創業（公式サイトの「founded in 2015 by Sean Sheehan」）"
+  },
+  "summary": "ニューメキシコ州アルバカーキのワイナリー。ニューメキシコ産のブドウだけでワインを造ると公式サイトは説明している。",
+  "history": "公式サイトによると、ワイナリーは2015年にショーン・シーハンが創業した。それ以前、シーハンは10年以上にわたりニューメキシコの複数のワイナリーでリード・ワインメーカーを務めたという。",
+  "production": "公式サイトによると、ブドウはコラレス、ボスケ・ファームズ、アルバカーキのサウス・バレーの自社畑のほか、州内の小規模な栽培者から調達し、ニューメキシコ産だけを使う。適熟で収穫して除梗し、温度管理したステンレスタンクで発酵させ、フランス産オーク樽で品種に応じて1〜2年熟成してからブレンドする。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ニューメキシコ産のブドウのみ"
+    },
+    {
+      "key": "fermentation",
+      "value": "温度管理したステンレスタンクで発酵"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽で1〜2年（品種による）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Sheehan Winery（トップページ）",
+      "publisher": "Sheehan Winery 公式サイト",
+      "url": "http://www.sheehanwinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production",
+        "spec.ingredients",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Story",
+      "publisher": "Sheehan Winery 公式サイト",
+      "url": "http://www.sheehanwinery.com/story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Techniques",
+      "publisher": "Sheehan Winery 公式サイト",
+      "url": "http://www.sheehanwinery.com/our-techniques",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "products は通年・定番の明記が無く空。トップページのワイン名は Lobo Vineyard / Elyce Vineyard の区画名つきで列挙されるのみ。タスティングルームとワイナリーの営業時間の食い違いは不使用。maker は会社名の記載が無く null。",
+  "updated": "2026-12-28"
+}

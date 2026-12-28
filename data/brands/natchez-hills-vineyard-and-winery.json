@@ -1,0 +1,45 @@
+{
+  "id": "natchez-hills-vineyard-and-winery",
+  "name": "ナチェズ・ヒルズ・ヴィンヤード＆ワイナリー",
+  "nameEn": "Natchez Hills Vineyard & Winery",
+  "kana": "なちぇず ひるず ゔぃんやーど あんど わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "テネシー州ハンプシャー",
+  "summary": "テネシー州ハンプシャーのワイナリー。ナッシュビルの南、歴史あるナチェズ・トレイス沿いにあると公式サイトは紹介している。",
+  "history": "公式サイトのAbout Usによると、ナチェズ・ヒルズ・ヴィンヤード＆ワイナリーは、もともとジム・オドムとカレン・オドムが創業し、現在はマイク・ウェブスターとジル・ウェブスターが所有・運営している。",
+  "production": "公式サイトによると、少量生産の手づくりワインで、旧世界の職人技と現代的な発酵技術を組み合わせ、有機的で持続可能な方法をとり、化学物質の使用を減らして自然の養分に重きを置くと説明している。ブドウはテネシーの自社の畑のほか、オレゴンとカリフォルニアの畑からも調達する。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "テネシーの自社の畑のブドウのほか、オレゴンとカリフォルニアの畑から調達したブドウ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Natchez Hills Vineyard and Winery（トップページ）",
+      "publisher": "Natchez Hills 公式サイト",
+      "url": "https://www.natchezhills.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Natchez Hills 公式サイト",
+      "url": "https://www.natchezhills.com/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年・品種は出典に無く founded は null、grapes は書かず。『boutique, family-owned』の語は不使用。ワイン名・商品名は列挙されず products は空。maker は null。",
+  "updated": "2026-12-28"
+}

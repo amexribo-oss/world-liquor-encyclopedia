@@ -1,0 +1,57 @@
+{
+  "id": "mount-bethel-winery",
+  "name": "マウント・ベセル・ワイナリー",
+  "nameEn": "Mount Bethel Winery",
+  "kana": "まうんと べせる わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "アーカンソー州アルタス",
+  "summary": "アーカンソー州アルタスのワイナリー。オザーク山地の麓にあり、ブドウのワインのほかフルーツワインも造る。",
+  "history": "公式サイトの歴史ページによると、1935年にミセス・ジョセフ（キャサリン）・ポストが連邦の保税ワイナリー許可とアーカンソー州の免許を取得し、1956年にユージーン・ポスト・シニアが、その元の地下セラーでマウント・ベセル・ワイナリーを開いた。1984年にはマウント・ベセルのブドウ栽培地域がアルタス・ヴィティカルチュラル・エリアとして連邦に指定された。",
+  "production": "公式サイトによると、赤ワインはメルローまたはカベルネ、白ワインにヴィニョールがあり、マスカダイン（赤・白）、ポートワインのほか、ブラックベリー、エルダーベリー、プラム、ストロベリー、ブルーベリーのフルーツワインも造る。フルーツワインの果実は自社で育てて手摘みしたものとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "メルロー、カベルネ、ヴィニョール、マスカダイン"
+    },
+    {
+      "key": "appellation",
+      "value": "アルタス・ヴィティカルチュラル・エリア（1984年に連邦が指定）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Mount Bethel Winery（トップページ）",
+      "publisher": "Mount Bethel Winery 公式サイト",
+      "url": "https://www.mountbethel.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Family History",
+      "publisher": "Mount Bethel Winery 公式サイト",
+      "url": "https://www.mountbethel.com/History.htm",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Wines & Gift Shop",
+      "publisher": "Mount Bethel Winery 公式サイト",
+      "url": "https://www.mountbethel.com/wine_giftshop.htm",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "創業年として明示された記載が無く founded は null（1956年は『opened』）。トップページと歴史ページで所有者・運営者の記述が食い違う（歴史ページはユージーン・シニア逝去と記載）ため現在の所有者は書かず。ワインは通年の明記が無く products は空。maker は null。",
+  "updated": "2026-12-28"
+}

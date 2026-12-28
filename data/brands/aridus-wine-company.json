@@ -1,0 +1,52 @@
+{
+  "id": "aridus-wine-company",
+  "name": "アリダス・ワイン・カンパニー",
+  "nameEn": "Aridus Wine Company",
+  "kana": "ありだす わいん かんぱにー",
+  "type": "wine",
+  "country": "us",
+  "area": "アリゾナ州ウィルコックス（自社畑はピアース）",
+  "summary": "アリゾナ州南東部のワイナリー。ウィルコックスに醸造所があり、ピアースの自社畑でもブドウを育てている。",
+  "history": "公式サイトによると、醸造所はもとはリンゴの貯蔵・加工施設だった既存の建物の中にある。2016年にワインメーカーのリサ・ストリッドが加わり、2017年に自社畑のソーヴィニヨン・ブランを初めて破砕した。",
+  "production": "公式サイトによると、自社畑は40エーカーで標高は5,000フィート。収穫は真夜中に行い、ウィルコックスの醸造所までの道のりは45分（a 45-minute journey）としている。栽培は主に持続可能な方法で、可能な場合は有機的な代替手段を選び、点滴灌漑で水を節約する。醸造所は最終的に12品種を仕込んだ（ultimately crushing 12 distinct varieties）と記している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Aridus Wine Company（トップページ）",
+      "publisher": "Aridus Wine Company 公式サイト",
+      "url": "https://www.ariduswineco.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Estate Vineyard",
+      "publisher": "Aridus Wine Company 公式サイト",
+      "url": "https://www.ariduswineco.com/aridus-estate-vineyards",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "The Winery",
+      "publisher": "Aridus Wine Company 公式サイト",
+      "url": "https://www.ariduswineco.com/aridus-winery",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年の記載が無く founded は null。2012年の建物の受賞・『award-winning』は書かず。Our Story ページは本文が読めず不使用。自社畑のカベルネの植栽年はページ内で食い違うため植栽年は書かず。maker は null。",
+  "updated": "2026-12-28"
+}

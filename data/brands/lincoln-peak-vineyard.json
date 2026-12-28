@@ -1,0 +1,57 @@
+{
+  "id": "lincoln-peak-vineyard",
+  "name": "リンカーン・ピーク・ヴィンヤード",
+  "nameEn": "Lincoln Peak Vineyard",
+  "kana": "りんかーん ぴーく ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "バーモント州ニューヘイブン",
+  "summary": "バーモント州シャンプレーン・ヴァレーにあるワイナリー。公式サイトによると、ハイブリッド品種のワイン用ブドウを8エーカー育てている。",
+  "history": "公式サイトのAboutによると、創設者のクリス・グランストロムが20年以上にわたってブドウの木を手入れしてきた。2024年4月にニコールとケヴィンが引き継ぎ、二人がオーナー（owners）になった。",
+  "production": "公式サイトによると、丘の斜面に8エーカーのワイン用ブドウを植えている。寒いバーモントではハイブリッド品種のほうがヴィティス・ヴィニフェラより持続可能な栽培がしやすいと説明し、ワインは「場所と時間の本物の表現」であることを目指すとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ハイブリッド品種"
+    },
+    {
+      "key": "grapes",
+      "value": "マルケット",
+      "product": "NV Sparkling Marquette"
+    },
+    {
+      "key": "style",
+      "value": "瓶内二次発酵（伝統的方法）の赤のスパークリング、ブリュット・ナチュール",
+      "product": "NV Sparkling Marquette"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Lincoln Peak Vineyard（トップページ）",
+      "publisher": "Lincoln Peak Vineyard 公式サイト",
+      "url": "https://www.lincolnpeakvineyard.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.grapes",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Lincoln Peak Vineyard 公式サイト",
+      "url": "https://www.lincolnpeakvineyard.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "創業年の記載が無く founded は null。NV Sparkling Marquette はトップページで『latest release』として紹介される最新品で、通年・定番の明記が無く products は空。ニコール・ケヴィン・コーディの経歴は不使用。ハイブリッド品種の個別名は Our Story に無し。maker は null。",
+  "updated": "2026-12-28"
+}
