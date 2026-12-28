@@ -1,0 +1,63 @@
+{
+  "id": "wolf-willow-winery",
+  "name": "Wolf Willow Winery",
+  "nameEn": "Wolf Willow Winery",
+  "kana": "うるふ うぃろう わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "サスカチュワン州（Rudy No. 284）",
+  "summary": "サスカチュワン州のワイナリー。公式サイトによると、ワインは自社の果樹園で有機栽培した果実から造り、ほかにスプリッツァーやベルモットも扱う。",
+  "production": "公式サイトによると、ワインは自社の果樹園で有機栽培した果実から造る。ルバーブのワインは自社で育てたワイン用ルバーブ（German Wine Rhubarb）の風味を時間をかけて引き出し、サワーチェリーのワインは最適な熟度と色づきで収穫した果実を使うと説明している。",
+  "taste": "公式サイトは、ルバーブのワインを「軽くてすっきりとした、ほのかに甘い風味」、サワーチェリーのワインを「リコリスを思わせる濃厚なチェリーの風味にチョコレートの気配」と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社の果樹園で有機栽培した果実"
+    },
+    {
+      "key": "ingredients",
+      "value": "自社で育てたワイン用ルバーブ（German Wine Rhubarb）",
+      "product": "Rhubarb"
+    },
+    {
+      "key": "ingredients",
+      "value": "サワーチェリー",
+      "product": "Sour Cherry"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Wolf Willow Winery（トップページ）",
+      "publisher": "Wolf Willow Winery 公式サイト",
+      "url": "https://www.wolfwillowwinery.ca/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Contact",
+      "publisher": "Wolf Willow Winery 公式サイト",
+      "url": "https://www.wolfwillowwinery.ca/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Wine",
+      "publisher": "Wolf Willow Winery 公式サイト",
+      "url": "https://www.wolfwillowwinery.ca/wine",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。住所は農村自治体名（Rudy No. 284）のみで町名は出典に無し（観光局の掲載ページでは Outlook 近郊だが出典にしない）。創業年・ABV は出典に無し。商品の通年区分の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "chaberton-estate-winery",
+  "name": "Chaberton Estate Winery",
+  "nameEn": "Chaberton Estate Winery",
+  "kana": "しゃばーとん えすてーと わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州ラングレー（サウス・ラングレー、フレーザー・ヴァレー）",
+  "maker": "Chaberton Estate Winery",
+  "summary": "ブリティッシュコロンビア州ラングレーのワイナリー。自社畑と、オカナガン・シミルカミーン両ヴァレーのブドウでワインを造る。",
+  "history": "公式サイトの沿革ページによると、Claude と Inge の Violetはフランスのワイナリーと畑を売って新世界でやり直し、サウス・ラングレーに畑を構えた。1980年代半ばから本格的に植栽を始め、1991年にファームゲート・ワイナリーとなって3,000ケースを造った。その後、Anthony Cheng と Eugene Kwanが購入した。",
+  "production": "公式サイトによると、赤・白とも BC VQA のワインで、ブドウは自社畑のほか、オカナガン・ヴァレーとシミルカミーン・ヴァレーのものも使う。ラングレーの畑では9品種を育て、地元の馬の厩舎の堆肥を使い、農薬の使用を抑える再生型の農業をうたっている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ラングレーの畑で育てる9品種。白はバッカス、ジーガーレーベ、マドレーヌ・シルヴァーナー、マドレーヌ・アンジュヴィーヌ、オルテガ、ライヒェンシュタイナー、シェーンブルガー、赤はガメイ・ノワール、ツヴァイゲルト"
+    },
+    {
+      "key": "appellation",
+      "value": "BC VQA（ブリティッシュコロンビア州）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Chaberton Estate Winery（トップページ）",
+      "publisher": "Chaberton Estate Winery 公式サイト",
+      "url": "https://www.chabertonwinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Chaberton Estate Winery 公式サイト",
+      "url": "https://www.chabertonwinery.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "Chaberton Estate Winery 公式サイト",
+      "url": "https://www.chabertonwinery.com/vineyard/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "About Our Wines",
+      "publisher": "Chaberton Estate Winery 公式サイト",
+      "url": "https://www.chabertonwinery.com/about-our-wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。創業年は書かず（「history dates back to 1975」「opened in 1991」「Farm Gate winery 1991」は設立の明記ではない）。畑の面積はトップ55エーカーと畑ページ50エーカーで食い違うため書かず。「Fraser Valley's oldest」「100 awards」は書かず。商品の通年・定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

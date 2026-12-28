@@ -1,0 +1,82 @@
+{
+  "id": "riverdale-orchard-cidery",
+  "name": "Riverdale Orchard & Cidery",
+  "nameEn": "Riverdale Orchard & Cidery",
+  "kana": "りばーでーる おーちゃーど あんど さいだりー",
+  "type": "cider",
+  "country": "ca",
+  "area": "プリンスエドワードアイランド州Bonshaw",
+  "summary": "プリンスエドワードアイランド州のりんご園に併設されたサイダリー。公式サイトによると、りんごを育てて搾り、英国スタイルのハードサイダーを造っている。",
+  "production": "公式サイトによると、りんごは3品種を育て、搾って果汁にする。2 Scots Go Wild は果樹園の野生りんご100%で、りんごに付く天然の野生酵母と糖を使い、亜硫酸塩を加えない。2 Scots on the Trail は3品種のりんごのサイダーに、熟成後にブラックベリーとブラックカラントの果汁を加える。",
+  "taste": "公式サイトは、2 Scots 3 Apples を辛口で軽く発泡するサイダー、2 Scots on the Trail をやや辛口でほんのりピンク色で、ベリーの気配があるサイダーと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "辛口、軽く発泡",
+      "product": "2 Scots 3 Apples"
+    },
+    {
+      "key": "ingredients",
+      "value": "3種のりんごの果汁のみ（亜硫酸塩・酵母・砂糖・水・ホップを加えない）",
+      "product": "2 Scots 3 Apples"
+    },
+    {
+      "key": "ingredients",
+      "value": "果樹園の野生りんご100%",
+      "product": "2 Scots Go Wild"
+    },
+    {
+      "key": "yeast",
+      "value": "りんごに付く天然の野生酵母",
+      "product": "2 Scots Go Wild"
+    },
+    {
+      "key": "style",
+      "value": "やや辛口、軽く発泡、ほんのりピンク色",
+      "product": "2 Scots on the Trail"
+    },
+    {
+      "key": "ingredients",
+      "value": "3品種のりんご、熟成後にブラックベリーとブラックカラントの果汁を加える",
+      "product": "2 Scots on the Trail"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Riverdale Orchard & Cidery（トップページ）",
+      "publisher": "Riverdale Orchard 公式サイト",
+      "url": "https://riverdaleorchard.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Cidery",
+      "publisher": "Riverdale Orchard 公式サイト",
+      "url": "https://riverdaleorchard.com/about/our-cidery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Ciders",
+      "publisher": "Riverdale Orchard 公式サイト",
+      "url": "https://riverdaleorchard.com/ciders/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "spec.style",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年・所有者の経歴・住所の番地以外は書かず。社名（Riverdale Orchard Ltd）は観光局の掲載のみで maker は null。商品別のABV（Winter 5.7%、Tropical 4.7%）はあるが通年区分の明記が無く products は空。受賞（Gold Award）は書かず。",
+  "updated": "2026-12-29"
+}

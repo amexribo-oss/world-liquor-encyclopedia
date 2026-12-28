@@ -1,0 +1,55 @@
+{
+  "id": "microbrasserie-du-lac-saint-jean",
+  "name": "Microbrasserie du Lac Saint-Jean",
+  "nameEn": "Microbrasserie du Lac Saint-Jean",
+  "kana": "みくろぶらすり でゅ らく さんじゃん",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州Saint-Gédéon（Lac-Saint-Jean）",
+  "summary": "ケベック州Saint-Gédéonのブルワリー。公式サイトによると、2007年に開業し、ボレアルの植物やスパイス、地元の産物を使ったビールを造っている。",
+  "history": "公式サイトの沿革によると、2007年に開業し、2011年と2014年に施設を広げた。2016年にはビールを樽（barrique）で熟成させる貯蔵庫（chai）をつくり、2020年に店舗、2021年にテラスを拡張した。",
+  "production": "公式サイトによると、ベルギーで2度の研修を受けた maître-brasseur の Marc Gagnon が、ベルギーの醸造の伝統と地元の産物の風味を組み合わせている。ビールにはボレアルの植物とスパイスを使い、果実やハーブといった地元の産物も取り入れる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ボレアルの植物とスパイス、地元の産物（たとえば果実やハーブ）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Microbrasserie du Lac St-Jean（トップページ）",
+      "publisher": "Microbrasserie du Lac St-Jean 公式サイト",
+      "url": "https://microdulac.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Historique",
+      "publisher": "Microbrasserie du Lac St-Jean 公式サイト",
+      "url": "https://microdulac.com/historique",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "À propos",
+      "publisher": "Microbrasserie du Lac St-Jean 公式サイト",
+      "url": "https://microdulac.com/a-propos",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。「Depuis 2007」「Ouverture」は設立（fondée）の明記ではないため founded は null。「première microbrasserie」「受賞」は書かず。主力ビールのABV（トップページ）は通年の明記が無く products は空・abv は null。社名表記が出典内で揺れる（Lac St-Jean / Lac Saint-Jean）ため maker は null。",
+  "updated": "2026-12-29"
+}

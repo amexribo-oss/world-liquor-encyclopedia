@@ -1,0 +1,58 @@
+{
+  "id": "london-brewing-co-operative",
+  "name": "London Brewing Co-operative",
+  "nameEn": "London Brewing Co-operative",
+  "kana": "ろんどん ぶるーいんぐ こーおぺらてぃぶ",
+  "type": "beer",
+  "country": "ca",
+  "area": "オンタリオ州ロンドン",
+  "summary": "オンタリオ州ロンドンのブルワリー。公式サイトによると、労働者が所有する協同組合で、オーガニックのビールを造っている。",
+  "production": "公式サイトによると、地元産とオーガニックの麦芽・ホップを使い、認証オーガニックの醸造所として造る。麦芽の38%が地元のクラフト麦芽、ホップの58%がオンタリオ産で、醸造に使う水は業界平均より40%少ないと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "地元産とオーガニックの麦芽・ホップ（麦芽の38%が地元のクラフト麦芽、ホップの58%がオンタリオ産）"
+    },
+    {
+      "key": "owner",
+      "value": "労働者所有の協同組合"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "London Brewing（トップページ）",
+      "publisher": "London Brewing Co-operative 公式サイト",
+      "url": "https://www.londonbrewing.ca/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Brewery",
+      "publisher": "London Brewing Co-operative 公式サイト",
+      "url": "https://www.londonbrewing.ca/brewery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Contact Us",
+      "publisher": "London Brewing Co-operative 公式サイト",
+      "url": "https://www.londonbrewing.ca/contact-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。「London's Most Local Since 2014」「© 2014」は創業の明記ではないため founded は null。ABVは出典に無し。社名はフッターの記載のみで maker は null。「one of only 2 certified organic」等は書かず。「Everyday Favourites」の見出しをもとに通年・定番扱い。",
+  "updated": "2026-12-29"
+}

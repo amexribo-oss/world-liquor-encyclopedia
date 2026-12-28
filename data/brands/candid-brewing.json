@@ -1,0 +1,50 @@
+{
+  "id": "candid-brewing",
+  "name": "Candid Brewing",
+  "nameEn": "Candid Brewing",
+  "kana": "きゃんでぃっど ぶるーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "ノバスコシア州アンティゴニッシュ",
+  "summary": "ノバスコシア州アンティゴニッシュのブルワリー。公式サイトによると、独立系の家族経営で、町内で小ロットのビールを手作りしている。",
+  "history": "公式サイトによると、2021年5月に、アンティゴニッシュのカレッジ・ストリート88番地にある旧 Casket News の建物で開業した。Louise と Bryan が営み、Bryan が毎回の醸造を担当している。",
+  "production": "公式サイトによると、ビールは町内で小ロットで手作りする。醸造で出る固形の廃棄物は埋め立てず、地元の肉牛農家が飼料として使っている。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Candid Brewing（トップページ）",
+      "publisher": "Candid Brewing 公式サイト",
+      "url": "https://www.candidbrewing.ca",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Candid Brewing 公式サイト",
+      "url": "https://candidbrewing.ca/pages/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "People & Planet",
+      "publisher": "Candid Brewing 公式サイト",
+      "url": "https://candidbrewing.ca/pages/sustainability",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。開業年（2021年5月）は設立の明記ではないため founded は null。ABV・設備・原料は出典に無し。商品は通年の明記が無く products は空。",
+  "updated": "2026-12-29"
+}
