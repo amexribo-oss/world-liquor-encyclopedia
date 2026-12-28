@@ -1,0 +1,103 @@
+{
+  "id": "brasserie-melusine",
+  "name": "ブラスリー・メリュジーヌ",
+  "nameEn": "Brasserie Mélusine",
+  "kana": "ぶらすりー めりゅじーぬ",
+  "type": "beer",
+  "country": "fr",
+  "area": "ヴァンデのボカージュ地方（ZA La Barboire, Chambretaud, 85500 Chanverrie）",
+  "founded": {
+    "year": 2001,
+    "what": "公式サイトが「ブラスリー・メリュジーヌは2001年に生まれた（née en 2001）」と記す年"
+  },
+  "summary": "フランス西部ヴァンデのボカージュ地方にあるビール醸造所。公式サイトによると、独立系の家族経営で、有機ビールと通常のビールを瓶と樽で出している。",
+  "history": "公式サイトの紹介ページによると、醸造所は2001年に生まれ、2005年に引き継ぎ（reprise）があり、2009年に製造・瓶詰め設備へ大きく投資するとともにブラスリー・デュ・カナルドゥを引き継いだ。この時期に有機ビールの製品群を本格的に作り始めたと説明している。",
+  "production": "公式サイトの製造ページは、水・大麦麦芽・ホップ・酵母を主な原料とし、香草を加えることもあるとする。麦芽を砕いて糖化・ろ過し、98.5°Cで1時間煮沸したのち、約1週間発酵させ、3°Cで約15日間熟成させる工程を説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、酵母（香草（plantes aromatiques）を加えることもある）"
+    },
+    {
+      "key": "fermentation",
+      "value": "冷却後に酵母を加え、約1週間発酵させる"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mélusine",
+      "note": "ビールの一覧ページに掲載。度数・スタイルは一覧ページに記載なし"
+    },
+    {
+      "name": "Mandragore",
+      "note": "ビールの一覧ページに掲載"
+    },
+    {
+      "name": "Blanche Ecume",
+      "note": "ビールの一覧ページに掲載"
+    },
+    {
+      "name": "Barbe Bleue",
+      "note": "ビールの一覧ページに掲載"
+    },
+    {
+      "name": "La Dame Blanche",
+      "note": "ビールの一覧ページに掲載"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2005,
+      "what": "公式サイトは「2005年に引き継ぎ（Reprise en 2005）があった」と記す。誰が誰から引き継いだかは記載がない"
+    },
+    {
+      "year": 2009,
+      "what": "公式サイトによると、ブラスリー・デュ・カナルドゥ（brasserie du Canardou）を引き継いだ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Présentation",
+      "publisher": "Brasserie Mélusine 公式サイト",
+      "url": "https://www.brasserie-melusine.com/presentation/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners"
+      ]
+    },
+    {
+      "title": "Fabrication",
+      "publisher": "Brasserie Mélusine 公式サイト",
+      "url": "https://www.brasserie-melusine.com/fabrication/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Nos bières",
+      "publisher": "Brasserie Mélusine 公式サイト",
+      "url": "https://www.brasserie-melusine.com/nos-bieres/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Brasserie Mélusine（トップページ）",
+      "publisher": "Brasserie Mélusine 公式サイト",
+      "url": "http://www.brasserie-melusine.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "フランス語ページを取得ツール経由で読んだため、固有名・数値は翻訳経由。2005年の「reprise」の主語・相手は出典に無い。個別ビールのページ（度数・スタイル）は接続エラー／一覧ページに無く取得できず、度数は載せていない。季節品（Mélusine de noël）と他社との共同品は products に入れていない。法人名の記載は未確認で maker は null。製造ページの工程は醸造所全体の説明で、全商品共通かは明記されていない。",
+  "updated": "2026-12-28"
+}

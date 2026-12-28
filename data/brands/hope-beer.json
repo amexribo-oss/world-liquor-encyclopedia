@@ -1,0 +1,104 @@
+{
+  "id": "hope-beer",
+  "name": "ホープ・ビア",
+  "nameEn": "Hope Beer",
+  "kana": "ほーぷ びあ",
+  "type": "beer",
+  "country": "ie",
+  "area": "ダブリン（Howth Junction Business Park, Kilbarrack）",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトが「2015年に4人の友人によって醸造所が設立された（the brewery was founded by four friends）」と記す年"
+  },
+  "abv": {
+    "value": "4.3%",
+    "product": "Hop-On Session IPA"
+  },
+  "summary": "アイルランド・ダブリンのクラフトビール醸造所。公式サイトによると2015年に4人の友人が設立し、ダブリン北部の Howth Junction で醸造と缶・瓶・樽詰めを行っている。",
+  "history": "公式サイトによると、醸造所は2015年に4人の友人によって設立された。始まりは夜遅くの台所のテーブルでの話し合いだったと記している。",
+  "production": "公式サイトによると、ダブリン北部の Howth Junction で醸造と瓶詰め・缶詰め・樽詰めを行っている。醸造設備はドイツの家族経営企業 Caspary が供給したと記す。",
+  "taste": "公式サイトは Hop-On Session IPA を、アルコールと苦味が低く飲みやすいセッションIPAで、麦芽の甘みとフルーティーなホップの風味・香りのバランスが特徴と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "セッションIPA",
+      "product": "Hop-On Session IPA"
+    },
+    {
+      "key": "malt",
+      "value": "Vienna Malt、オートフレーク、酸味付与麦芽（Acidulated）",
+      "product": "Hop-On Session IPA"
+    },
+    {
+      "key": "hops",
+      "value": "Citra、El Dorado、Azacca",
+      "product": "Hop-On Session IPA"
+    },
+    {
+      "key": "style",
+      "value": "アメリカ西海岸スタイルのドライホップIPA",
+      "product": "Handsome Jack IPA"
+    },
+    {
+      "key": "malt",
+      "value": "Minch Hook Head Ale、Weyermann CaraMunich II、Weyermann CaraPils、Weyermann Acidulated",
+      "product": "Handsome Jack IPA"
+    },
+    {
+      "key": "hops",
+      "value": "Magnum、Cascade、Sorachi Ace、Simcoe、Citra",
+      "product": "Handsome Jack IPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Hope Beer",
+      "publisher": "Hope Beer 公式サイト",
+      "url": "https://hopebeer.ie/about-hope-beer/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Hop-On Session IPA",
+      "publisher": "Hope Beer 公式サイト",
+      "url": "https://hopebeer.ie/portfolio-item/hop-on-session-ipa/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Handsome Jack IPA",
+      "publisher": "Hope Beer 公式サイト",
+      "url": "https://hopebeer.ie/portfolio-item/handsome-jack-ipa/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Hope Beer Dublin（トップページ）",
+      "publisher": "Hope Beer 公式サイト",
+      "url": "http://www.hopebeer.ie/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "英語ページを取得ツール経由で読んだ。公式の商品一覧ページ（/our-beers/）は名称のみで度数・区分が無く、通年品（Core Range）かどうかは商品ページに表示が無いため確認できていない（一覧ページには「Core Range 6」の件数のみ）。限定品・季節品・コラボは載せていない。法人名の記載は無く（©表記のみ）maker は null。『最新鋭』等の宣伝語は載せていない。",
+  "updated": "2026-12-28"
+}

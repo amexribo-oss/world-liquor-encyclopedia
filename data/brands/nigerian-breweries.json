@@ -1,0 +1,120 @@
+{
+  "id": "nigerian-breweries",
+  "name": "ナイジェリア・ブリュワリーズ",
+  "nameEn": "Nigerian Breweries",
+  "kana": "ないじぇりあ ぶりゅわりーず",
+  "type": "beer",
+  "country": "ng",
+  "area": "ナイジェリア（ラゴス、アバ、カドゥナ、イバダン、エヌグなど各地に醸造所）",
+  "maker": "Nigerian Breweries Plc",
+  "founded": {
+    "year": 1946,
+    "what": "公式サイトが「1946年に Nigerian Brewery Limited として設立（incorporated）」と記す年"
+  },
+  "summary": "ナイジェリアのビール醸造会社 Nigerian Breweries Plc。公式サイトは、ラガーやスタウトなどのブランドを掲げ、各地の醸造所と麦芽工場で造っていると説明している。",
+  "history": "公式サイトによると、会社は1946年に Nigerian Brewery Limited として設立され、1949年6月に Lagos Brewery のボトリングラインから最初の STAR lager が出た。1990年に会社法の施行に伴って Nigerian Breweries Plc に改称した。",
+  "production": "公式サイトは、現在は稼働中の醸造所が9か所あり、アバとカドゥナに麦芽工場があると記している。Goldberg の原料は水・ソルガム・麦芽・ホップエキス、Legend の原料は水・麦芽・ソルガム・ショ糖・香料・カラメル・ホップエキスと表示されている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー（Lager）",
+      "product": "Goldberg"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、ソルガム、麦芽（malted barley）、ホップエキス",
+      "product": "Goldberg"
+    },
+    {
+      "key": "style",
+      "value": "スタウト（Stout）",
+      "product": "Legend"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、麦芽（malted barley）、ソルガム、ショ糖、香料（natural flavorings）、カラメル、ホップエキス",
+      "product": "Legend"
+    }
+  ],
+  "products": [
+    {
+      "name": "Goldberg",
+      "note": "公式サイトの分類はラガー。商品ページに度数の数値は入っていない"
+    },
+    {
+      "name": "Legend",
+      "note": "公式サイトの表記は Legend Extra Stout。分類はスタウト"
+    },
+    {
+      "name": "Williams",
+      "note": "公式サイトの分類はスタウト"
+    },
+    {
+      "name": "Star Radler",
+      "note": "公式サイトの分類はラガー"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2011,
+      "what": "Sona Systems の過半の持分を取得した（2012年に合併）"
+    },
+    {
+      "year": 2014,
+      "what": "Nigerian Breweries が Consolidated Breweries Plc と合併し、Imagbon・Awo-Omamma・Makurdi が加わった"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Company",
+      "publisher": "Nigerian Breweries Plc 公式サイト",
+      "url": "https://www.nbplc.com/our-company/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our Brands",
+      "publisher": "Nigerian Breweries Plc 公式サイト",
+      "url": "https://www.nbplc.com/our-brands/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Goldberg",
+      "publisher": "Nigerian Breweries Plc 公式サイト",
+      "url": "https://www.nbplc.com/our-brands/goldberg/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Legend",
+      "publisher": "Nigerian Breweries Plc 公式サイト",
+      "url": "https://www.nbplc.com/our-brands/legend/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "取得ツール経由で英語ページを読んだ。商品ページの ABV は「0 %」（未入力）のため書かず。Gulder・Star は既存の別銘柄ページがあるため products に入れていない。ページには award-winning 等の宣伝語があるが載せていない。",
+  "updated": "2026-12-28"
+}

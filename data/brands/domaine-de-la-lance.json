@@ -1,0 +1,122 @@
+{
+  "id": "domaine-de-la-lance",
+  "name": "ドメーヌ・ド・ラ・ランス",
+  "nameEn": "Domaine de La Lance",
+  "kana": "どめーぬ ど ら らんす",
+  "type": "wine",
+  "country": "ch",
+  "area": "コンシーズ（Concise）",
+  "founded": {
+    "year": 1317,
+    "what": "公式サイトの歴史ページが、オトン・ド・グランソンが La Lance（旧シャルトルーズ会修道院）を創設したとする年。ワイナリーの創業年ではない"
+  },
+  "summary": "スイスのコンシーズにあるドメーヌ。公式サイトによると、旧シャルトルーズ会修道院 La Lance の敷地でブドウを栽培し、ロゼ・白・赤のワインを造っている。",
+  "history": "公式サイトの歴史ページによると、La Lance は1317年にオトン・ド・グランソンがラ・ランシー渓谷に創設した。1538年にコンシーズが新教に改宗したため修道士は追放され、修道院はベルンとフリブールの城代ジャック・トリボレに売却された。",
+  "production": "公式サイトによると、現在のブドウ栽培面積は8ヘクタールで、ヴィニュロンの Stéphane Sandoz 氏が先祖と同じく3世代にわたりドメーヌを営んでいる。ロゼ・白・赤を造り、Le Chardonnay は樽（barriques）で醸造し、Le Pinot Noir は「châtaigniers」と呼ばれる区画で育てたと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャスラ",
+      "product": "Le Chauval（白）"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール",
+      "product": "l'Oeil-de-Perdrix（ロゼ）"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール",
+      "product": "Le Pinot Noir（赤）"
+    },
+    {
+      "key": "grapes",
+      "value": "ガマレとガラノワール",
+      "product": "L'assemblage rouge（赤）"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ",
+      "product": "Le Chardonnay（白）"
+    },
+    {
+      "key": "cask",
+      "value": "樽（barriques）で醸造",
+      "product": "Le Chardonnay"
+    }
+  ],
+  "products": [
+    {
+      "name": "Le Chauval",
+      "note": "白。品種はシャスラ"
+    },
+    {
+      "name": "l'Oeil-de-Perdrix",
+      "note": "ロゼ。品種はピノ・ノワール"
+    },
+    {
+      "name": "Le Pinot Noir",
+      "note": "赤。区画「châtaigniers」で育てたと説明"
+    },
+    {
+      "name": "L'assemblage rouge",
+      "note": "赤。ガマレとガラノワールのアッサンブラージュ"
+    },
+    {
+      "name": "Le Chardonnay",
+      "note": "白。樽（barriques）で醸造と説明"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1538,
+      "what": "修道士が追放されたのち、修道院はベルンとフリブールの城代ジャック・トリボレに売却され、同家が200年以上所有した"
+    },
+    {
+      "year": 1794,
+      "what": "ジャック＝ルイ・ド・プルタレス（Pourtalès）が取得した"
+    },
+    {
+      "year": 1927,
+      "what": "ユーグ・ジェキエが取得した"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Histoire",
+      "publisher": "Domaine de La Lance 公式サイト",
+      "url": "https://www.lalance.ch/histoire",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "owners"
+      ]
+    },
+    {
+      "title": "Vins, dégustations",
+      "publisher": "Domaine de La Lance 公式サイト",
+      "url": "https://www.lalance.ch/domaine-viticole",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "La Lance（トップページ）",
+      "publisher": "Domaine de La Lance 公式サイト",
+      "url": "https://www.lalance.ch/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "フランス語ページを取得ツール経由で読んだため、固有名・数値は翻訳経由。トップページは「中世末期に創設」と書き、歴史ページは1317年と書く（創設は修道院の話）。ワイン生産がいつ始まったかは出典に無い。法人名の記載なし（maker は null）。1318年築の回廊や建物の話は載せていない。度数の記載なし。",
+  "updated": "2026-12-28"
+}

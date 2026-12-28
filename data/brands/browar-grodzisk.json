@@ -1,0 +1,125 @@
+{
+  "id": "browar-grodzisk",
+  "name": "ブロヴァル・グロジスク",
+  "nameEn": "Browar Grodzisk",
+  "kana": "ぶろゔぁる ぐろじすく",
+  "type": "beer",
+  "country": "pl",
+  "area": "グロジスク・ヴィエルコポルスキ（ポズナン通り）",
+  "abv": {
+    "value": "5.2%",
+    "product": "Grodziska APA"
+  },
+  "summary": "ポーランドのグロジスク・ヴィエルコポルスキにある醸造所。公式サイトは、グロジスキ（Grodziskie）と呼ぶビールとして、オーク材の煙で乾燥させた小麦麦芽を使うものや APA、White IPA などを紹介している。",
+  "history": "公式サイトによると、ポズナン通りの醸造所は1880年に建てられ、1993年にこの最後に稼働していた醸造所からグロジスキ・ビールの最後の瓶が売られた。その後20年以上放置された醸造所が新しい所有者の手に渡り、ビールを復活させることを目指していると説明している。",
+  "production": "公式サイトの商品ページは、Piwo Grodziskie（oryginalne）を小麦麦芽100%（オーク材の煙で乾燥）、グロジスクの水、グロジスク酵母、トミシュ種ホップで造ると説明している。Grodziska APA はピルスナー麦芽・カラメル麦芽・オーク燻製の小麦麦芽に、グロジスク酵母と複数のポーランド産ホップを使う。",
+  "taste": "公式サイトは Grodziska APA について、ハーブ・柑橘・果実の香りとバランスのとれた苦味があると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカン・ペール・エール（American Pale Ale）",
+      "product": "Grodziska APA"
+    },
+    {
+      "key": "malt",
+      "value": "小麦麦芽100%（オーク材の煙で乾燥）",
+      "product": "Piwo Grodziskie（oryginalne）"
+    },
+    {
+      "key": "malt",
+      "value": "大麦麦芽（ピルスナー、淡色カラメル）、オーク材の煙で乾燥させた小麦麦芽",
+      "product": "Grodziska APA"
+    },
+    {
+      "key": "hops",
+      "value": "トミシュ種（chmiel Tomyski）",
+      "product": "Piwo Grodziskie（oryginalne）"
+    },
+    {
+      "key": "hops",
+      "value": "Cascade PL、Lubelski、Marynka、Magnum PL",
+      "product": "Grodziska APA"
+    },
+    {
+      "key": "yeast",
+      "value": "グロジスク酵母（drożdże grodziskie）",
+      "product": "Grodziska APA"
+    },
+    {
+      "key": "water",
+      "value": "グロジスクの水（woda grodziska）",
+      "product": "Piwo Grodziskie（oryginalne）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Piwo Grodziskie（oryginalne）",
+      "note": "公式サイトは小麦麦芽100%（オーク材の煙で乾燥）で造ると説明。度数の記載はページに無い"
+    },
+    {
+      "name": "Grodziska APA",
+      "abv": "5.2%",
+      "note": "公式サイトの表記は American Pale Ale。麦汁濃度は Ekstr. 12,5% wag."
+    },
+    {
+      "name": "Grodziska White IPA"
+    },
+    {
+      "name": "Grodziski Pils"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Browar",
+      "publisher": "Browar Grodzisk 公式サイト",
+      "url": "https://browargrodzisk.com/browar/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Nasze piwa",
+      "publisher": "Browar Grodzisk 公式サイト",
+      "url": "https://browargrodzisk.com/piwa/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "Piwo Grodziskie (oryginalne)",
+      "publisher": "Browar Grodzisk 公式サイト",
+      "url": "https://browargrodzisk.com/piwa/piwo-grodziskie-oryginalne/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Grodziska APA",
+      "publisher": "Browar Grodzisk 公式サイト",
+      "url": "https://browargrodzisk.com/piwa/grodziska-apa/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "ポーランド語ページを取得ツール経由で読んだため、固有名・数値は翻訳経由。創業年・社名・法人名は記載なし（maker は null）。技術ページ（/technologia-warzenia-grodzisza/）は醸造者向けのスタイル解説とみられ、一般論の製法を銘柄の製法にしないよう使っていない。限定のPiwobraniowe（2025/2026）・ノンアルコールは載せていない。「かつてビールのシャンパンと呼ばれた」等の言い伝えは載せていない。",
+  "updated": "2026-12-28"
+}

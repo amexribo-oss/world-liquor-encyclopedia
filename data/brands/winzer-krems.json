@@ -1,0 +1,110 @@
+{
+  "id": "winzer-krems",
+  "name": "ヴィンツァー・クレムス",
+  "nameEn": "Winzer Krems",
+  "kana": "ゔぃんつぁー くれむす",
+  "type": "wine",
+  "country": "at",
+  "area": "クレムス（Sandgrube 13）",
+  "maker": "WINZER KREMS eG",
+  "founded": {
+    "year": 1938,
+    "what": "公式サイトの沿革が「クレムスとシュタインのブドウ栽培者団体の生産者が WINZER KREMS を設立した」と記す年"
+  },
+  "summary": "オーストリアのクレムスにあるワイン生産者（WINZER KREMS eG）。公式サイトは、グリューナー・ヴェルトリーナーやリースリングなどの品種と、畑名を冠したワインを紹介している。",
+  "history": "公式サイトの沿革によると、1938年にクレムスとシュタインのブドウ栽培者団体の生産者が WINZER KREMS を設立した。1961年に KREMSER SCHMIDT のブランドを発表し、2005年に Weinerlebniswelt SANDGRUBE 13 wein.sinn を開設した。",
+  "production": "公式サイトによると、産地はドナウ谷のクレムス市を中心に「ヴァッハウの入口」にあり、畑には傾斜地や急な岩棚が多い。クレムザー・ゴルトベルクはレスの台地、クレムザー・ヴァハトベルクは深いレス土壌、クレムザー・クレムスライテンは急な結晶質の段丘で痩せた石の多い土壌と紹介されている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "公式サイトの品種紹介ページが挙げるのは、グリューナー・ヴェルトリーナー、リースリング、ブラウアー・ツヴァイゲルト、ゲルバー・ムスカテラー、シャルドネ、ヴァイスブルグンダー、ドナウリースリング、ノイブルガー、ミュラー・トゥルガウ（リヴァーナー）、フリュールローター・ヴェルトリーナー、ザンクト・ラウレント"
+    },
+    {
+      "key": "appellation",
+      "value": "クレムスタールDAC（商品名に「Kremstal DAC Reserve」などの表示あり）",
+      "product": "Ried Kremser Wachtberg Grüner Veltliner Kremstal DAC Reserve ほか"
+    }
+  ],
+  "products": [
+    {
+      "name": "Grüner Veltliner CLASSIC",
+      "note": "白ワイン。品種はグリューナー・ヴェルトリーナー"
+    },
+    {
+      "name": "Grüner Veltliner \"Von den Terrassen\"",
+      "note": "白ワイン。品種はグリューナー・ヴェルトリーナー"
+    },
+    {
+      "name": "Riesling \"Von den Terrassen\"",
+      "note": "白ワイン。品種はリースリング"
+    },
+    {
+      "name": "KREMSER SCHMIDT Grüner Veltliner",
+      "note": "白ワイン。公式サイトの沿革が1961年にブランドを発表したと記す KREMSER SCHMIDT の名を冠した商品"
+    },
+    {
+      "name": "Ried Kremser Wachtberg Grüner Veltliner Kremstal DAC Reserve",
+      "note": "白ワイン。品種はグリューナー・ヴェルトリーナー"
+    },
+    {
+      "name": "Edition Chremisa Grüner Veltliner",
+      "note": "白ワイン。品種はグリューナー・ヴェルトリーナー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Geschichte",
+      "publisher": "WINZER KREMS 公式サイト",
+      "url": "https://www.winzerkrems.at/ueber-uns/geschichte",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Unsere Lagen",
+      "publisher": "WINZER KREMS 公式サイト",
+      "url": "https://www.winzerkrems.at/ueber-uns/unsere-lagen",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Unsere Sorten",
+      "publisher": "WINZER KREMS 公式サイト",
+      "url": "https://www.winzerkrems.at/ueber-uns/unsere-sorten",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Weißweine",
+      "publisher": "WINZER KREMS 公式サイト",
+      "url": "https://www.winzerkrems.at/wein/weissweine",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "WINZER KREMS（トップページ）",
+      "publisher": "WINZER KREMS 公式サイト",
+      "url": "https://www.winzerkrems.at/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "ドイツ語ページを取得ツール経由で読んだため、固有名・数値は翻訳経由。協同組合（eG）であることは maker 表記と沿革に基づく。沿革ページには1939年の収用・1949年の返還和解の記述もあるが、概要には入れていない。『オーストリア最大』等の主張は載せていない。度数は白ワイン一覧に無し。",
+  "updated": "2026-12-28"
+}

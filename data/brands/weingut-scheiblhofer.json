@@ -1,0 +1,104 @@
+{
+  "id": "weingut-scheiblhofer",
+  "name": "ヴァイングート・シャイブルホーファー",
+  "nameEn": "Weingut Scheiblhofer",
+  "kana": "ゔぁいんぐーと しゃいぶるほーふぁー",
+  "type": "wine",
+  "country": "at",
+  "area": "アンダウ（Halbturnerstraße 1a）",
+  "maker": "Scheiblhofer THE WINE GmbH",
+  "abv": {
+    "value": "13.5%",
+    "product": "Big John（商品ページの表示は2024年産）"
+  },
+  "summary": "オーストリアのアンダウにあるワイナリー。公式サイトによると自社畑は約104ヘクタールで、赤ワインに力を入れており、Big John や The Legends などの商品がある。",
+  "history": "公式サイトの紹介ページは、ヨハン・シャイブルホーファー（Johann Scheiblhofer）を創業者（Gründer）で現在は Seniorchef とし、息子のエーリヒ・シャイブルホーファーが父への敬意から Big John を生み出したと記している。",
+  "production": "公式サイトは、アンダウは日照が長く気温が高い地域で、ミネラルを含む砂利質の土壌だと説明している。畑の紹介ページはブルゲンラントの畑名として Andau Prädium、Breitenbrunn Rosenberg、Halbturn Kaiserberg など13件を挙げている。",
+  "taste": "公式サイトの商品ページは、Big John（2024年産）を濃い紫色で果実味が強く、キャラメルの香りと力強いタンニン、ローストしたようなオーク香があるワインと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ツヴァイゲルト、カベルネ・ソーヴィニヨン、ピノ・ノワール",
+      "product": "Big John"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロ（トップページの説明はボルドー型のキュヴェをブルゲンラント様式で再解釈したワインとする）",
+      "product": "The Legends"
+    },
+    {
+      "key": "cask",
+      "value": "商品ページのワインタイプ欄に「Rotwein Barrique」と表示（樽の種類・期間の記載なし）",
+      "product": "The Legends"
+    }
+  ],
+  "products": [
+    {
+      "name": "Big John",
+      "abv": "13.5%",
+      "note": "赤ワイン。商品ページの表示は2024年産。ワインの種類はキュヴェ（ブレンド）"
+    },
+    {
+      "name": "The Legends",
+      "abv": "14%",
+      "note": "赤ワイン。商品ページの表示は2024年産。ワインの種類はキュヴェ（ブレンド）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weingut Scheiblhofer（トップページ）",
+      "publisher": "Scheiblhofer THE WINE 公式サイト",
+      "url": "https://www.scheiblhofer.at/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Scheiblhofer THE WINE 公式サイト",
+      "url": "https://www.scheiblhofer.at/de/weingut/about.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Lagen",
+      "publisher": "Scheiblhofer THE WINE 公式サイト",
+      "url": "https://www.scheiblhofer.at/de/weingut/lagen.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Big John",
+      "publisher": "Scheiblhofer THE WINE 公式サイト",
+      "url": "https://www.scheiblhofer.at/de/shop/detail/1047/big-john.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "The Legends",
+      "publisher": "Scheiblhofer THE WINE 公式サイト",
+      "url": "https://www.scheiblhofer.at/de/shop/detail/1060/the-legends.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "ドイツ語ページを取得ツール経由で読んだため、固有名・数値は翻訳経由。創業年は記載なし（「20年前」は時点が曖昧なので不使用）。約104ヘクタールは About ページの「Rund 104 ha Eigenfläche」。受賞歴・ホテル/レストラン関連は載せていない。商品ページの品種欄は「Cuvée」とだけで、品種は取得したトップページの説明による。",
+  "updated": "2026-12-28"
+}

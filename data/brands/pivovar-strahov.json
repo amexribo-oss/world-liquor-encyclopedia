@@ -1,0 +1,110 @@
+{
+  "id": "pivovar-strahov",
+  "name": "ストラホフ醸造所（ピヴォヴァル・ストラホフ）",
+  "nameEn": "Pivovar Strahov",
+  "kana": "すとらほふ じょうぞうじょ ぴゔぉゔぁる すとらほふ",
+  "type": "beer",
+  "country": "cz",
+  "area": "プラハ1区（ストラホフ修道院の敷地、Strahovské nádvoří 301）",
+  "abv": {
+    "value": "5.3%",
+    "product": "Polotmavé"
+  },
+  "summary": "プラハのストラホフ修道院の敷地にある醸造所。公式サイトによると、レストランの席から醸造釜が見え、ビールは無濾過・無殺菌で、Polotmavé や Tmavé、IPA などを紹介している。",
+  "history": "公式サイトによると、醸造所は1142年に創建されたストラホフ修道院の歴史的な敷地内にあり、六世紀以上続く醸造の伝統を引き継いでいると説明している。同サイトは「2000年から再びここに麦芽とホップが香る」とも記している。",
+  "production": "公式サイトによると、レストランのテーブルから醸造釜を見ることができ、ビールは無濾過・無殺菌（nefiltrované, nepasterizované）とされる。商品ページはチェコ産麦芽を使うと記し、ホップは商品ごとに示している。",
+  "taste": "公式サイトは、Polotmavé を麦芽の厚みが中程度で苦味も中程度、Tmavé をホップをより効かせた辛口で麦芽の甘みがしっかりしたビールと紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "Saaz Special",
+      "product": "Polotmavé"
+    },
+    {
+      "key": "ibu",
+      "value": "35",
+      "product": "Polotmavé"
+    },
+    {
+      "key": "hops",
+      "value": "Žatecký poloraný červeňák",
+      "product": "Tmavé"
+    },
+    {
+      "key": "ibu",
+      "value": "40",
+      "product": "Tmavé"
+    },
+    {
+      "key": "hops",
+      "value": "Cryo-Centennial、Mosaic、Cryo-Simcoe、Citra、Columbus",
+      "product": "IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "60",
+      "product": "IPA"
+    },
+    {
+      "key": "malt",
+      "value": "チェコ産麦芽（české slady）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Polotmavé",
+      "abv": "5.3%",
+      "note": "公式サイトは麦芽の風味もホップの苦味も中程度と説明"
+    },
+    {
+      "name": "Tmavé",
+      "abv": "5.5%",
+      "note": "公式サイトはホップをより効かせた辛口と説明"
+    },
+    {
+      "name": "IPA",
+      "abv": "6.3%",
+      "note": "公式サイトの表記は IPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovar Strahov（トップページ）",
+      "publisher": "Pivovar Strahov 公式サイト",
+      "url": "https://www.klasterni-pivovar.cz/cs",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Náš příběh",
+      "publisher": "Pivovar Strahov 公式サイト",
+      "url": "https://www.klasterni-pivovar.cz/cs/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Naše pivo",
+      "publisher": "Pivovar Strahov 公式サイト",
+      "url": "https://www.klasterni-pivovar.cz/cs/our-beer",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "production",
+        "spec.hops",
+        "spec.ibu",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "チェコ語ページを取得ツール経由で読んだため、固有名・数値は翻訳経由。創業年は記載なし（1142年は修道院の創建、2000年は「再び麦芽とホップが香る」とだけあり、醸造所の創業・再開年とは断定しない）。季節限定の Vánoční Doppelbock・Germknödel Bock・Session Hazy IPA は載せていない。法人名の記載なし（maker は null）。",
+  "updated": "2026-12-28"
+}

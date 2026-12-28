@@ -1,0 +1,147 @@
+{
+  "id": "accra-brewery",
+  "name": "アクラ・ブルワリー",
+  "nameEn": "Accra Brewery",
+  "kana": "あくら ぶるわりー",
+  "type": "beer",
+  "country": "gh",
+  "area": "アクラ（Graphic Road, South Industrial Area）",
+  "maker": "Accra Brewery PLC",
+  "abv": {
+    "value": "5%",
+    "product": "Club Beer"
+  },
+  "summary": "ガーナの首都アクラにある醸造所（Accra Brewery PLC）。公式サイトはブランドとして Club Beer、Eagle Lager、Eagle Extra Stout などを挙げている。",
+  "history": "公式サイトの沿革ページは「1931: Our Journey Begins」の見出しのもと、スイスの会社 Overseas Breweries Ltd. が土地を購入して醸造所の建設が始まり、当時のゴールドコースト総督サー・シェントン・トーマスが醸造所を開所したと記している。社名は1975年に Accra Brewery Limited になった。",
+  "production": "公式サイトの Club Beer のページは原料を大麦麦芽・トウモロコシ・ホップ・水と記し、Eagle Lager のページはキャッサバ・トウモロコシ・大麦麦芽・ホップ・水、Eagle Extra Stout のページは地元産のキャッサバとトウモロコシ・カラメル・ホップ・水と記している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "クラシック・ラガー（Classic Lager）",
+      "product": "Club Beer"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽、トウモロコシ、ホップ、水",
+      "product": "Club Beer"
+    },
+    {
+      "key": "style",
+      "value": "ペール・ラガー（Pale Lager）",
+      "product": "Eagle Lager"
+    },
+    {
+      "key": "ingredients",
+      "value": "キャッサバ、トウモロコシ、大麦麦芽、ホップ、水",
+      "product": "Eagle Lager"
+    },
+    {
+      "key": "style",
+      "value": "スタウト（Stout）",
+      "product": "Eagle Extra Stout"
+    },
+    {
+      "key": "ingredients",
+      "value": "地元産のキャッサバ、地元産のトウモロコシ、カラメル、ホップ、水",
+      "product": "Eagle Extra Stout"
+    },
+    {
+      "key": "owner",
+      "value": "AB InBev のグループ企業（公式サイトの沿革ページによる）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Club Beer",
+      "abv": "5%",
+      "note": "公式サイトの表記はクラシック・ラガー。ページに「1931年に最初に醸造」とある"
+    },
+    {
+      "name": "Eagle Lager",
+      "abv": "6.5%",
+      "note": "公式サイトの表記はペール・ラガー"
+    },
+    {
+      "name": "Eagle Extra Stout",
+      "abv": "7.5%",
+      "note": "公式サイトの表記はスタウト"
+    }
+  ],
+  "owners": [
+    {
+      "year": 1975,
+      "what": "投資法の施行に伴い所有構成が変わり、公式サイトによると Overseas Breweries Ltd. が45%、ガーナ政府が40%、残り15%がガーナの一般投資家向けに売り出された。社名は Accra Brewery Limited になった"
+    },
+    {
+      "year": 1997,
+      "what": "SABMiller PLC（当時 South African Breweries）が Overseas Breweries Ltd. の買収を通じて Accra Brewery Limited の支配株を取得した"
+    },
+    {
+      "year": 2016,
+      "what": "2016年10月に SABMiller PLC が AB InBev に買収されたことに伴い、Accra Brewery Limited は AB InBev のグループ企業になった"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Heritage",
+      "publisher": "Accra Brewery PLC 公式サイト",
+      "url": "https://accrabrewery.com.gh/our-heritage/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "owners",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Accra Brewery PLC（トップページ）",
+      "publisher": "Accra Brewery PLC 公式サイト",
+      "url": "https://accrabrewery.com.gh/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Club Beer",
+      "publisher": "Accra Brewery PLC 公式サイト",
+      "url": "https://accrabrewery.com.gh/our-brands/club-beer/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Eagle Lager",
+      "publisher": "Accra Brewery PLC 公式サイト",
+      "url": "https://accrabrewery.com.gh/our-brands/eagle-lager/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Eagle Extra Stout",
+      "publisher": "Accra Brewery PLC 公式サイト",
+      "url": "https://accrabrewery.com.gh/our-brands/eagle-extra-stout/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "founded は沿革ページの「1931」が見出しのみで本文に「創業・設立」の語が無く、年と出来事の結びつきが推測になるため null。沿革ページには年や金額が欠落した箇所がある。トップページのブランド一覧には Stella Artois・Budweiser・Corona も載るが載せていない。",
+  "updated": "2026-12-28"
+}
