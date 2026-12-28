@@ -1,0 +1,110 @@
+{
+  "id": "kame-no-umi",
+  "name": "亀の海",
+  "kana": "かめのうみ",
+  "type": "sake",
+  "country": "jp",
+  "area": "長野県佐久市",
+  "maker": "株式会社土屋酒造店",
+  "founded": {
+    "year": 1900,
+    "what": "公式サイトの会社概要が「創業 明治33年（1900年）」と記す土屋酒造店の創業（会社の設立は昭和24年と別に記載）"
+  },
+  "summary": "長野県佐久市の株式会社土屋酒造店が造る清酒。会社概要は代表銘柄に亀の海と茜さすを挙げる。",
+  "history": "公式サイトの沿革によると、酒蔵は明治33年に創業し、昭和24年に法人化して株式会社土屋酒造店を設立した。平成25年に山廃造りを、平成29年に生酛造りを復活させたと説明している。",
+  "production": "公式サイトによると、明治中期まで地域で活躍した越後屋・石山酒造場の仕込蔵を継承し、木造蔵の維持に努めている。亀の海 classic は速醸造りで、原則として火入れ酒だと説明している。",
+  "taste": "公式サイトは、亀の海 純米吟醸をフルーティーな香りと口の中で広がるふくらみ、キレの良い後味の酒と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "山田錦 兵庫県産",
+      "product": "亀の海 純米大吟醸 山田錦"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "亀の海 純米大吟醸 山田錦"
+    },
+    {
+      "key": "rice",
+      "value": "ひとごこち 長野県産",
+      "product": "亀の海 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "59%",
+      "product": "亀の海 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "一般米 長野県産",
+      "product": "亀の海 本醸造"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "亀の海 本醸造"
+    },
+    {
+      "key": "appellation",
+      "value": "長野県原産地呼称認定品",
+      "product": "亀の海 純米大吟醸"
+    }
+  ],
+  "products": [
+    {
+      "name": "亀の海 本醸造",
+      "note": "公式サイトが「定番酒」とする本醸造。長野県産の一般米、精米歩合70%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "土屋酒造店｜佐久を醸す 想いを醸す（トップページ）",
+      "publisher": "株式会社土屋酒造店 公式サイト",
+      "url": "https://kamenoumi.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "株式会社土屋酒造店 公式サイト",
+      "url": "https://kamenoumi.com/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "酒造り",
+      "publisher": "株式会社土屋酒造店 公式サイト",
+      "url": "https://kamenoumi.com/brewing/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品情報",
+      "publisher": "株式会社土屋酒造店 公式サイト",
+      "url": "https://kamenoumi.com/product-list/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。受賞歴・「先駆けて」等の評価の語、創業者や当主の人名は書かず。定番と明記されたのは本醸造のみのため products は1件。茜さすは別シリーズ（茜さす terroir）で今回は亀の海のみ。度数は商品ページに無く abv は null。",
+  "updated": "2026-12-29"
+}

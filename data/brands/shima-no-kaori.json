@@ -1,0 +1,94 @@
+{
+  "id": "shima-no-kaori",
+  "name": "島の香",
+  "kana": "しまのかおり",
+  "type": "sake",
+  "country": "jp",
+  "area": "広島県江田島市",
+  "maker": "津田酒造株式会社",
+  "founded": {
+    "year": 1893,
+    "what": "公式サイトの銘柄紹介が「創業明治26年」と記す津田酒造の創業"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "清酒上撰島の香"
+  },
+  "summary": "広島県江田島市の津田酒造株式会社が造る清酒。公式サイトは島の香を同社の代表銘柄としている。",
+  "history": "公式サイトによると、津田酒造は明治26年に広島市の南に浮かぶ江田島で酒造りを始めた。昭和には江田島の海軍兵学校や地域の人々にごひいきにされたと説明している。",
+  "taste": "公式サイトは、清酒上撰島の香を辛口ですっきりした中にもコクと旨みが感じられる酒と紹介している。",
+  "specs": [
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "純米酒月夜の宝島"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "純米吟醸氣"
+    }
+  ],
+  "products": [
+    {
+      "name": "清酒上撰島の香",
+      "abv": "15%",
+      "note": "公式サイトが通年販売とする辛口の酒"
+    },
+    {
+      "name": "純米酒月夜の宝島",
+      "abv": "15%",
+      "note": "公式サイトが通年販売とする辛口の純米酒。精米歩合65%"
+    },
+    {
+      "name": "純米吟醸氣",
+      "abv": "15%",
+      "note": "公式サイトが通年販売とするやや甘口の純米吟醸。精米歩合60%。読みはふうき"
+    },
+    {
+      "name": "広島の酒島の香",
+      "abv": "15%",
+      "note": "公式サイトが通年販売とするやや甘口の酒"
+    }
+  ],
+  "sources": [
+    {
+      "title": "津田酒造株式会社（トップページ）",
+      "publisher": "津田酒造株式会社 公式サイト",
+      "url": "https://tsudasyuzo.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "津田酒造/蔵元案内",
+      "publisher": "津田酒造株式会社 公式サイト",
+      "url": "https://tsudasyuzo.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "銘柄紹介",
+      "publisher": "津田酒造株式会社 公式サイト",
+      "url": "https://tsudasyuzo.com/brand/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "abv",
+        "taste",
+        "products",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。製法・原料米・水の記述が無く production は null。季節限定銘柄（発泡清酒花火玉など）は書かず。「飲む美容液」等の表現は書かず。",
+  "updated": "2026-12-29"
+}
