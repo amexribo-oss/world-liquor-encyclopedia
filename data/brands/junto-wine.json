@@ -1,0 +1,55 @@
+{
+  "id": "junto-wine",
+  "name": "ジュント・ワイン",
+  "nameEn": "Junto Wine",
+  "kana": "じゅんと わいん",
+  "type": "wine",
+  "country": "us",
+  "area": "ネブラスカ州スワード",
+  "summary": "ネブラスカ州スワードのワイナリー。寒冷地向けのハイブリッド品種を自社の畑で育てる。",
+  "history": "公式サイトによると、最初の1エーカーのブドウを2011年に植え、その後2012年と2016年に畑を広げた。",
+  "production": "公式サイトによると、畑は8エーカーで、9種の寒冷地向けハイブリッド品種を育てる。ブドウはすべて手摘みで、剪定も手作業で行う。ワインは敷地内で造って瓶詰めする。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "赤：Chambourcin、Frontenac、Marquette、Petite Pearl、St. Croix／白：Cayuga、Edelweiss、Frontenac Blanc、Vignoles（9種の寒冷地向けハイブリッド）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Junto Wine（トップページ）",
+      "publisher": "Junto Wine 公式サイト",
+      "url": "https://www.juntowine.com",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "Junto Wine 公式サイト",
+      "url": "https://www.juntowine.com/vineyard",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Wine",
+      "publisher": "Junto Wine 公式サイト",
+      "url": "https://www.juntowine.com/wine",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "トップページは『several acres』、Vineyard/Wine ページは8エーカーと表記（Wine ページの『eight acres』を採用）。founded は『最初のブドウを植えた年』のみで null。『first in Nebraska（クロスフロー濾過）』『world-class』等の自称は書かず。maker は本文に製造者としての会社名が無く null。個別ワインの名は無く products は空。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "heart-river-spirits",
+  "name": "ハート・リヴァー・スピリッツ",
+  "nameEn": "Heart River Spirits",
+  "kana": "はーと りゔぁー すぴりっつ",
+  "type": "rum",
+  "country": "us",
+  "area": "ノースダコタ州ビスマーク",
+  "maker": "Big Dog Distillery",
+  "founded": {
+    "year": 2020,
+    "what": "ビッグ・ドッグ・ディスティラリーの創業（公式サイトの「Founded in 2020」）"
+  },
+  "summary": "ノースダコタ州ビスマークの蒸溜所が造るブランド。ラム、バーボン、ウォッカなどを手がける。",
+  "history": "公式サイトによると、ビッグ・ドッグ・ディスティラリーは2020年にScott and Connie Beierleによって創業され、スコットがマスターディスティラーを務める。蒸溜所はビスマーク中心部のサウス・サード・ストリートにある小さな商業施設内にあり、見学は電話予約の場合のみと案内している。",
+  "production": "公式サイトによると、各ボトルは小バッチの銅製の蒸溜器で造る。ラベル・キャップ・シールは手作業で貼り、Heart River の製品は天然の香料と色素を使い、添加糖は使わないと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "小バッチの銅製の蒸溜器（公式サイトの説明）"
+    },
+    {
+      "key": "ingredients",
+      "value": "天然の香料・色素を使い、添加糖なし（Heart River の全製品について公式サイトが説明）"
+    },
+    {
+      "key": "cask",
+      "value": "新品のアメリカンオーク樽で熟成（樽は同社の基準でチャーするとされる）",
+      "product": "Silver Rum"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Heart River Spirits（トップページ）",
+      "publisher": "Heart River Spirits 公式サイト",
+      "url": "https://heartriverspirits.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.still",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Heart River Spirits 公式サイト",
+      "url": "https://heartriverspirits.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.still",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Rum",
+      "publisher": "Heart River Spirits 公式サイト",
+      "url": "https://heartriverspirits.com/rum/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "spec.cask",
+        "spec.still",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトは21歳以上の年齢確認オーバーレイが出たが回答せず、本文は取得できた。商品は通年・定番の明記が無く products は空。ABV は Painted Canyon Bourbon の45%のみで銘柄全体の値にならないため null。受賞歴・Forbes掲載は書かず。「小さな商業施設（small strip mall）」は About の記述。",
+  "updated": "2026-12-28"
+}

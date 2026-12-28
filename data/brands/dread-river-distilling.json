@@ -1,0 +1,83 @@
+{
+  "id": "dread-river-distilling",
+  "name": "ドレッド・リヴァー・ディスティリング",
+  "nameEn": "Dread River Distilling Co.",
+  "kana": "どれっど りゔぁー でぃすてぃりんぐ",
+  "type": "whisky",
+  "country": "us",
+  "area": "アラバマ州バーミンガム",
+  "maker": "Dread River Distilling Co.",
+  "summary": "アラバマ州バーミンガムの蒸溜所兼テイスティングルーム。旗艦はストレート・バーボン。",
+  "history": "公式サイトによると、Jeff Dugas と John Cubelic が2017年春にこの事業を始め、蒸溜所は2019年8月に開業した。当初は小さなクラフトウイスキー蒸溜所の構想で、のちにバー、テイスティングルーム、厨房、イベントスペースを備える施設へ広がった。",
+  "production": "公式サイトの商品説明によると、旗艦のストレート・バーボンの穀物の配合はトウモロコシ60%、小麦30%、麦芽大麦10%。ウォッカはイタリア産小麦100%、ジンは9種のボタニカル、ラムは糖蜜とダークブラウンシュガーを原料とする無熟成のものと説明している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "トウモロコシ60%・小麦30%・麦芽大麦10%",
+      "product": "Straight Bourbon"
+    },
+    {
+      "key": "mashbill",
+      "value": "ライ麦90%・麦芽大麦10%",
+      "product": "Sherry Finished Rye"
+    },
+    {
+      "key": "cask",
+      "value": "最後の6か月をシェリー樽で熟成",
+      "product": "Sherry Finished Rye"
+    },
+    {
+      "key": "ingredients",
+      "value": "イタリア産小麦100%",
+      "product": "Vodka"
+    },
+    {
+      "key": "botanicals",
+      "value": "9種のボタニカル",
+      "product": "Gin"
+    },
+    {
+      "key": "ingredients",
+      "value": "糖蜜とダークブラウンシュガー（無熟成）",
+      "product": "Rum"
+    }
+  ],
+  "products": [
+    {
+      "name": "Straight Bourbon",
+      "note": "公式サイトが「flagship」とするバーボン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dread River Distilling Co.（トップページ）",
+      "publisher": "Dread River Distilling Co. 公式サイト",
+      "url": "https://dreadriver.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "products",
+        "spec.mashbill",
+        "spec.cask",
+        "spec.ingredients",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Dread River Distilling Co. 公式サイト",
+      "url": "https://dreadriver.com/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトは21歳以上の確認表示が出たが回答せず、本文は取得できた。founded は『始めた（2017）』『開業（2019）』のみで『設立』の明記が無く null。メダル、『Birmingham で100年ぶり』等の自称は書かず。FAQ に商品名の食い違い（Blackstrap Rum 等）があり、ラムの詳細は書かず原料のみ。",
+  "updated": "2026-12-28"
+}

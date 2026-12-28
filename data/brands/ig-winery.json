@@ -1,0 +1,50 @@
+{
+  "id": "ig-winery",
+  "name": "I/G ワイナリー",
+  "nameEn": "I/G Winery",
+  "kana": "あいじー わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ユタ州シーダーシティ",
+  "maker": "I/G Winery",
+  "summary": "ユタ州シーダーシティのワイナリー。ワインは地元で造り、ブレンドしている。",
+  "history": "公式サイトによると、Doug McCombs が2012年にこの地域へ最初のワイナリー事業としてIron Gate Wineryを開き、I/G Winery は最初の店を Iron Gate Bed & Breakfast の裏の小さな改装した小屋に開いた。",
+  "production": "公式サイトによると、ワインはすべて地元で造り、ブレンドし、あるいは醸造する。使うブドウはユタ、ワシントン、オレゴン、カリフォルニア産で、ユタのロックビルにも畑があると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ユタ、ワシントン、オレゴン、カリフォルニア産のブドウ（公式サイトの説明）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "I/G Winery（トップページ）",
+      "publisher": "I/G Winery 公式サイト",
+      "url": "https://igwinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "I/G Winery 公式サイト",
+      "url": "https://igwinery.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトに21歳以上の確認ポップアップが出たが回答せず、本文は取得できた。founded は『開業（2012）』のみで null。『Utah's Premier Winery』『Utah's first professional woman winemaker』等の自称、『family owned and operated』は書かず。個別ワインに通年・定番の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

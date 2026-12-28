@@ -1,0 +1,70 @@
+{
+  "id": "union-hill-cider-co",
+  "name": "ユニオン・ヒル・サイダー",
+  "nameEn": "Union Hill Cider Co.",
+  "kana": "ゆにおん ひる さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "ワシントン州イーストウェナッチー",
+  "maker": "Union Hill Cider Co.",
+  "summary": "ワシントン州イーストウェナッチーのサイダー醸造所。中央ワシントンの自社果樹園のリンゴで造る。",
+  "history": "公式サイトの「Our Story」によると、一家は1968年にウィンサップ種の最初の果樹園を購入した。2016年にサイダー用リンゴの最初の果樹園を植え、2018年までにサイダー事業を始め、2019年に最初のサイダーを販売した。",
+  "production": "公式サイトによると、サイダーは中央ワシントンの自社の果樹園のリンゴで造る。「Our Cider」のページでは、Sur Lie は樽発酵して澱の上で熟成させ、Barrel Aged は使用済みの赤ワイン用オーク樽で少なくとも24か月熟成させると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "中央ワシントンの自社の果樹園のリンゴ（公式サイトの説明）"
+    },
+    {
+      "key": "fermentation",
+      "value": "樽発酵し、澱（リーズ）の上で熟成",
+      "product": "Sur Lie"
+    },
+    {
+      "key": "cask",
+      "value": "使用済みの赤ワイン用オーク樽で少なくとも24か月熟成",
+      "product": "Barrel Aged"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Union Hill Cider Co.（トップページ）",
+      "publisher": "Union Hill Cider Co. 公式サイト",
+      "url": "https://www.unionhillciderco.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Union Hill Cider Co. 公式サイト",
+      "url": "https://www.unionhillciderco.com/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Cider",
+      "publisher": "Union Hill Cider Co. 公式サイト",
+      "url": "https://www.unionhillciderco.com/our-cider",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "新規取得した公式サイトから書き直した（scratchpad の new-b4.json は使っていない）。公式の創業年は無く founded は null（2018年は『事業が始まった』、2019年は『最初の販売』）。通年・定番と明記された商品は無く products は空。「第4世代の農家」「家族経営」の自称は書かず。トップページに『Closed until march 4th』の古い告知あり。",
+  "updated": "2026-12-28"
+}

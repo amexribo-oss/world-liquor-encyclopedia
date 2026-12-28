@@ -1,0 +1,71 @@
+{
+  "id": "irons-one-distillery",
+  "name": "アイアンズ・ワン蒸溜所",
+  "nameEn": "Irons One Distillery",
+  "kana": "あいあんず わん じょうりゅうじょ",
+  "type": "whisky",
+  "country": "us",
+  "area": "アラバマ州ハンツビル",
+  "maker": "Irons One Distillery",
+  "summary": "アラバマ州ハンツビルの蒸溜所。バーボンやサワーマッシュ・ウイスキーを少量ずつ造る。",
+  "history": "公式サイトの「Our Story」によると、Irons One はハンツビルでJeff Ironsによって創業された。",
+  "production": "公式サイトの工程説明によると、トウモロコシ、ライ麦、大麦を計量し、地元でろ過した水で糖化する。発酵は1週間かけて、アルコール分およそ8〜10%の「distillers beer」を得て、ポットスチル、リフラックスカラム、ガラス製ダブラーを組み合わせた蒸溜器で蒸溜する。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "トウモロコシ・ライ麦・大麦（公式サイトの工程説明）"
+    },
+    {
+      "key": "water",
+      "value": "地元でろ過した水（locally filtered water）"
+    },
+    {
+      "key": "fermentation",
+      "value": "1週間かけて発酵。「distillers beer」はアルコール分約8〜10%"
+    },
+    {
+      "key": "still",
+      "value": "ポットスチル、リフラックスカラム、ガラス製ダブラーを組み合わせた蒸溜器（公式サイトが「新しい蒸溜器」と説明）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Irons One Distillery（トップページ）",
+      "publisher": "Irons One Distillery 公式サイト",
+      "url": "https://ironsone.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Irons One Distillery 公式サイト",
+      "url": "https://ironsone.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Irons One Distillery 公式サイト",
+      "url": "https://ironsone.com/process/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.fermentation",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "公式サイトは法定年齢確認の注記のみで本文は取得できた。「Alabama's first bourbon since Prohibition」の自称、のちの運営者の記述は書かず。Char 3/4/5 等の商品に通年・定番の明記が無く products は空。工程説明内に『on grain』と移送手順の食い違いの指摘あり、蒸溜方式の細部は書かず。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "shelburne-vineyard",
+  "name": "シェルバーン・ヴィンヤード",
+  "nameEn": "Shelburne Vineyard",
+  "kana": "しぇるばーん ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "ヴァーモント州シェルバーン",
+  "maker": "Shelburne Vineyard",
+  "summary": "ヴァーモント州シェルバーンのワイナリー。寒冷地向けのハイブリッド品種を中心に育てる。",
+  "history": "公式サイトによると、ヴァーモント州シェルバーンで1998年に最初のブドウを植えた。リースリングは翌1999年に、チャンプレーン湖に近いMeach Coveの畑に植えたと品種紹介のページが説明している。",
+  "production": "公式サイトの品種紹介ページによると、畑の大半は寒冷地向けのハイブリッド品種で、リースリングだけが非ハイブリッド。ワイン造りは「low intervention」と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "寒冷地向けのハイブリッド品種（La Crescent、Louise Swenson、Marquette、Petite Pearl）とリースリング"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Shelburne Vineyard（トップページ）",
+      "publisher": "Shelburne Vineyard 公式サイト",
+      "url": "https://www.shelburnevineyard.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Grapes",
+      "publisher": "Shelburne Vineyard 公式サイト",
+      "url": "https://www.shelburnevineyard.com/our-grapes",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "The Team",
+      "publisher": "Shelburne Vineyard 公式サイト",
+      "url": "https://www.shelburnevineyard.com/the-team",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "founded は『最初のブドウを植えた年』のみで創業の明記が無く null。AVA『in process』、『Vermont pioneering Vineyard』等は書かず。住所は トップページ（6308 Shelburne Road, Shelburne, VT）。商品名（個別のワイン）は公式本文に無く products は空。サイトに誤字・ナビの残骸あり。",
+  "updated": "2026-12-28"
+}

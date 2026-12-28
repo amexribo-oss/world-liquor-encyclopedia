@@ -1,0 +1,49 @@
+{
+  "id": "4e-winery",
+  "name": "4e ワイナリー",
+  "nameEn": "4e Winery",
+  "kana": "ふぉーいー わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ノースダコタ州メープルトン",
+  "maker": "4e Winery",
+  "summary": "ノースダコタ州メープルトンのワイナリー。公式サイトは、地元で栽培されたブドウでワインを造ると説明している。",
+  "history": "公式サイトのストーリーによると、Greg and Lisa Cookがオーナーで、ワイナリーを創業した。テイスティングルームは2015年7月に開いた。",
+  "production": "公式サイトによると、ワインは地元で栽培されたブドウで造る。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "地元で栽培されたブドウ（公式サイトの説明）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "4e Winery（トップページ）",
+      "publisher": "4e Winery 公式サイト",
+      "url": "https://www.4ewinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "4e Winery 公式サイト",
+      "url": "https://www.4ewinery.com/4e-winery-wine-tasting-near-me",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "founded は創業年が本文に無く null（2015年7月はテイスティングルームの開業）。ストーリーページの取得結果の末尾に、こちらの質問文を写したような一文が出たが、ページ本文の指示ではないと判断（本文には従う指示なし）。個別ワインの名は無く products は空。",
+  "updated": "2026-12-28"
+}
