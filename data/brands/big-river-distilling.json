@@ -1,0 +1,64 @@
+{
+  "id": "big-river-distilling",
+  "name": "ビッグ・リヴァー・ディスティリング",
+  "nameEn": "Big River Distilling Co.",
+  "kana": "びっぐ りヴぁー でぃすてぃりんぐ",
+  "type": "gin",
+  "country": "au",
+  "area": "キャンベラ（モロングロ川とバーリー・グリフィン湖の合流点の近く）",
+  "founded": {
+    "year": 2017,
+    "what": "公式サイトのトップページが「Established in 2017」とする年"
+  },
+  "summary": "キャンベラの蒸溜所。公式サイトによると、ジンのほか、焼酎（Shochu）やリキュールなどを販売している。",
+  "history": "公式サイトのAboutページは、クライド・モートン（Clyde Morton）を「Founder and Chief Beverage Engineer」として紹介している。トップページによると、蒸溜所の扉（distillery door）は2026年1月に閉じられ、販売はオンラインと一部のボトルショップで行っている。",
+  "production": "公式サイトのAboutページによると、ジンは容量420 Lのステンレス製ポットスチル（銅のボタニカルバスケット付き）で、小麦由来の原料から造った度数96.0%以上のニュートラルグレーンスピリットをベースにしている。ボタニカルは商品によって、浸漬（マセレーション）、蒸気による香り付け、またはその両方を行い、頭・尾の切り分けは香りで判断して中心部（hearts）だけを残し、仕上げの希釈にはブリンダベラ山地の水を使う。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ステンレス製ポットスチル（容量420 L、銅のボタニカルバスケット付き）",
+      "product": "ジン"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦由来の原料から造ったニュートラルグレーンスピリット（度数96.0%以上）をベースに、ボタニカルの香りを移す",
+      "product": "ジン"
+    },
+    {
+      "key": "water",
+      "value": "希釈にはブリンダベラ山地のろ過水を使う",
+      "product": "ジン"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Big River Distilling Co.（トップページ）",
+      "publisher": "Big River Distilling 公式サイト",
+      "url": "https://bigriverdistilling.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "founded",
+        "summary",
+        "publicNote",
+        "history"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Big River Distilling 公式サイト",
+      "url": "https://bigriverdistilling.com.au/pages/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.still",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "トップページの川名は取得ツールの要約では Molonglo。Aboutページにはシングルショット蒸溜・商品ごとの浸漬/蒸気の違いの記述あり。公式本文に会社名が製造者として書かれていないため maker は null。商品は価格のみで通年表記なし、products は空。年齢確認プロンプトは回答していない。",
+  "updated": "2026-12-28"
+}

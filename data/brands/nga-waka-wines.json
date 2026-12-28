@@ -1,0 +1,51 @@
+{
+  "id": "nga-waka-wines",
+  "name": "ンガ・ワカ・ワインズ",
+  "nameEn": "Nga Waka Wines",
+  "kana": "んが わか わいんず",
+  "type": "wine",
+  "country": "nz",
+  "area": "ワイララパ地方マーティンボロ（66 Kitchener Street）",
+  "summary": "ニュージーランドのワイララパ地方マーティンボロのワイナリー。公式サイトによると、マーティンボロのワインだけを、自社が所有または管理する畑から造っている。",
+  "history": "公式サイトのトップページによると、オーナーが1988年にホーム・ブロックの畑を購入し、30年あまり前にマーティンボロで設立された。現在もジェイ・ショート（Jay Short）とペグ・デュピー（Peg Dupey）が所有する家族経営と記す。",
+  "production": "公式サイトによると、畑はマーティンボロの町の周辺に点在し、ホーム・ブロック、オマレレ、リース、トップ、オールド・セメタリー、ピリノア、マイク・カーショウの各ブロックがある。樹のしつけはVertical Shoot PositioningとScott-Henryの方式で、収量を低く抑えて風味を凝縮させると説明している。Sustainable Winegrowing New Zealandの認定メンバーである。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "マーティンボロ（ワイララパ地方）"
+    },
+    {
+      "key": "grapes",
+      "value": "主にピノ・ノワールとシャルドネ。少量のソーヴィニヨン・ブラン、リースリング、シュナン・ブラン、ガメイ（トップページの説明）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Nga Waka Wines（トップページ）",
+      "publisher": "Nga Waka Wines 公式サイト",
+      "url": "https://ngawaka.co.nz/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary",
+        "history",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Nga Waka Wines 公式サイト",
+      "url": "https://ngawaka.co.nz/vineyards/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "創業年は『over three decades ago』のみで年なし（1988年は畑の購入）、founded は null。畑の総面積は本文の17ヘクタールとブロック合計（約18.55ヘクタール）が食い違うため載せず。商品名・度数の記載なし。法人名（Canoe Wines Limited Partnership, t.a.）は dba 表記のため maker は null。",
+  "updated": "2026-12-28"
+}

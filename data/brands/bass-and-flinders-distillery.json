@@ -1,0 +1,72 @@
+{
+  "id": "bass-and-flinders-distillery",
+  "name": "バス＆フリンダーズ蒸溜所",
+  "nameEn": "Bass & Flinders Distillery",
+  "kana": "ばす あんど ふりんだーず じょうりゅうしょ",
+  "type": "brandy",
+  "country": "au",
+  "area": "ビクトリア州ドロマナ（モーニントン半島、40 Collins Road）",
+  "founded": {
+    "year": 2009,
+    "what": "公式サイトのAboutページが「founded in 2009」とする年"
+  },
+  "summary": "ビクトリア州モーニントン半島の家族経営の蒸溜所。公式サイトによると、ブドウから自社でつくるオー・ド・ヴィをベースに、ブランデーやジンなどをつくる。",
+  "history": "公式サイトのAboutページによると、2009年にモーニントン半島で創業し、フランスの古典的なブランデーに着想を得た。2018年後半に最初の拠点のレッドヒルからドロマナのCollins Roadへ移った。創業者はウェイン（Wayne）で、その娘ホリー（Holly）が2016年にヘッド・ディスティラー兼マネージング・ディレクターになったと記す。",
+  "production": "公式サイトによると、中性のエタノールを買わず、ブドウ由来のオー・ド・ヴィを自社でつくって全商品のベースにしている。ジン、ブランデー、リキュールを含む全商品は、ビクトリア州の単一のブドウ園のワインから蒸溜し、蒸溜はシャラント（Charente）地方の方式（Charentais）に倣った二回蒸溜を小バッチで行う。蒸溜器はガス加熱の銅製アランビック・ポットスチルで、ジンには地元の在来ボタニカルを使うと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ガス加熱の銅製アランビック・ポットスチル（gas-fired copper Alembic pot still）"
+    },
+    {
+      "key": "distillation",
+      "value": "シャラント式の二回蒸溜（小バッチ）。自社でオー・ド・ヴィを蒸溜する"
+    },
+    {
+      "key": "ingredients",
+      "value": "ビクトリア州の単一のブドウ園のワイン（ジン、ブランデー、リキュールを含む全商品の原料）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bass & Flinders Distillery（トップページ）",
+      "publisher": "Bass & Flinders Distillery 公式サイト",
+      "url": "https://bassandflindersdistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Bass & Flinders Distillery 公式サイト",
+      "url": "https://bassandflindersdistillery.com/pages/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "spec.still",
+        "spec.distillation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Distillery Process",
+      "publisher": "Bass & Flinders Distillery 公式サイト",
+      "url": "https://bassandflindersdistillery.com/pages/our-distillery-process",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.distillation",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "トップページは商品カテゴリ名のみで商品名・度数なし。熟成・樽の記述なし。創業者・家族の記述は Aboutページ（Wayne は娘 Holly の父）。『初のモーニントン半島の蒸溜所』は会社自身の自称なので載せず。会社名が製造者として書かれていないため maker は null。",
+  "updated": "2026-12-28"
+}

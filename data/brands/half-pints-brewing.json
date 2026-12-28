@@ -1,0 +1,38 @@
+{
+  "id": "half-pints-brewing",
+  "name": "ハーフ・パインツ・ブリューイング",
+  "nameEn": "Half Pints Brewing Co.",
+  "kana": "はーふ ぱいんつ ぶりゅーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "マニトバ州ウィニペグ（550 Roseberry St）",
+  "summary": "マニトバ州ウィニペグのブルワリー。公式サイトによると、20年を経た今も独立系のクラフトブルワーとして営業している。",
+  "history": "公式サイトのAboutページによると、2006年の夏に「生まれ」、「小さく始め、ゆっくり育て、何より良いビールをつくる」という考えで始まった。20年を経た今も、ウィニペグの独立系クラフトブルワーとして営業していると記す。",
+  "production": "公式サイトのトップページによると、可能なときは地元産の原料を使い、ホップは手に入るとき、スペシャルティ麦芽は必要に応じて使うと説明している。ビールは水、麦芽、ホップ、酵母の組み合わせで、添加物や副原料を使うこともあるとも記す。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Half Pints Brewing Co.（トップページ）",
+      "publisher": "Half Pints Brewing 公式サイト",
+      "url": "https://halfpintsbrewing.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Half Pints Brewing 公式サイト",
+      "url": "https://halfpintsbrewing.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    }
+  ],
+  "note": "トップページは『started in 2006』、Aboutは『born in the summer of 2006』で founded/established の表現ではないため founded は null。ビールの一覧・度数はサイトに無く products は空。情報は薄い。Brewing Process ページは404。Wikipedia の外部リンク欄でURLだけ知った（事実の出典にはしていない）。",
+  "updated": "2026-12-28"
+}

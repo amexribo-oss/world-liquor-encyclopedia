@@ -1,0 +1,77 @@
+{
+  "id": "mt-uncle-distillery",
+  "name": "マウント・アンクル蒸溜所",
+  "nameEn": "Mt Uncle Distillery",
+  "kana": "まうんと あんくる じょうりゅうしょ",
+  "type": "rum",
+  "country": "au",
+  "area": "クイーンズランド州ウォーカミン（アサートン高原、1819 Chewko Road）",
+  "founded": {
+    "year": 2001,
+    "what": "公式サイトのOur Storyが「founded in 2001」とする年（トップページは「Family owned since 2001」）"
+  },
+  "summary": "クイーンズランド州北部のアサートン高原にある蒸溜所。公式サイトによると、ラム、ジン、アガベの蒸溜酒、ウイスキーを一つの敷地でつくる家族の蒸溜所。",
+  "history": "公式サイトのOur Storyによると、2001年にアサートン高原で創業し、現在はFNQ Rum Co.、Botanic Australis、Agave Australis、Watkins Whisky Co.、Sexycatの五つのブランド（spirit houses）を抱える。創業者でヘッドディスティラーのマーク・ワトキンス（Mark Watkins）は、ブルー・ウェーバー・アガベをオーストラリアに持ち込んだと同ページは記している。",
+  "production": "公式サイトによると、蒸溜は「Helga」と名づけた容量1500 Lの銅製ポットスチル（Arnold Holstein 製）で行う。原料にはノース・クイーンズランド産のサトウキビシロップ、自社で育てたアガベ、クイーンズランド産の大麦、在来種（native）も含むボタニカルを挙げている。アガベの蒸溜酒（Agave Australis）は、高地で自社栽培したブルーアガベの芯を火山岩のピットでゆっくり焙り、発酵させて銅のポットスチルで蒸溜する。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "「Helga」：容量1500 L の Arnold Holstein 製銅ポットスチル"
+    },
+    {
+      "key": "agave",
+      "value": "自社栽培のブルーアガベ（高地で栽培）",
+      "product": "Agave Australis"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオーク（Rested と Aged）。Silver は無熟成で瓶詰め",
+      "product": "Agave Australis"
+    },
+    {
+      "key": "ingredients",
+      "value": "ノース・クイーンズランド産サトウキビシロップ（糖蜜ではない）のポットスチル・ラム",
+      "product": "FNQ Rum Co."
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Mt Uncle Distillery（トップページ）",
+      "publisher": "Mt Uncle Distillery 公式サイト",
+      "url": "https://mtuncle.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "founded",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Mt Uncle Distillery 公式サイト",
+      "url": "https://www.mtuncle.com/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.still",
+        "spec.agave",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Brands",
+      "publisher": "Mt Uncle Distillery 公式サイト",
+      "url": "https://www.mtuncle.com/our-brands",
+      "accessed": "2026-12-28",
+      "supports": [
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "商品名は出ているが度数は Botanic Australis の Navy Strength（57%）だけで通年表記なし。products は空。受賞歴は載せず。トップページの『column 付き』は画像キャプション由来のため不使用。年齢確認は表示されず。",
+  "updated": "2026-12-28"
+}

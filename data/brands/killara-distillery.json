@@ -1,0 +1,44 @@
+{
+  "id": "killara-distillery",
+  "name": "キララ蒸溜所",
+  "nameEn": "Killara Distillery",
+  "kana": "きらら じょうりゅうしょ",
+  "type": "whisky",
+  "country": "au",
+  "area": "タスマニア州リッチモンド（32 Ogilvie Lane）",
+  "summary": "タスマニア州リッチモンドのブティック蒸溜所。公式サイトによると、シングルモルトウイスキー、ジン、リキュールをつくる。",
+  "history": "公式サイトのKillara Storyによると、名はビル＆リン・ラーク（Bill and Lyn Lark）の最初の現代的な蒸溜所が登録された通りの名にちなむ。二人の娘にあたるクリスティ・ラーク＝ブース（Kristy Lark-Booth）は、かつてLark Distilleryでヘッド・ディスティラー兼ゼネラルマネージャーを務め、その後Killaraを興したと記す。",
+  "production": "公式サイトのKillara Storyによると、蒸溜器は容量600 Lの銅製ポットスチルで、コンデンサーが側面ではなく上部にある（非伝統的な）設計で、ホバートのAircon Industriesが設計・製作した。原料はできるだけ地元産を使い、志を同じくする小さな事業者と組むとしている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "容量600 Lの銅製ポットスチル（コンデンサーが上部にある設計。ホバートの Aircon Industries が設計・製作）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Killara Distillery（トップページ）",
+      "publisher": "Killara Distillery 公式サイト",
+      "url": "https://killaradistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Killara Story",
+      "publisher": "Killara Distillery 公式サイト",
+      "url": "https://www.killaradistillery.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "創業年の記載なし。商品は大分類のみで個別商品・度数なし、products は空。『オーストラリアのウイスキー産業を始めた』『第二世代』といった自称は載せない。会社名が製造者として書かれていないため maker は null。",
+  "updated": "2026-12-28"
+}

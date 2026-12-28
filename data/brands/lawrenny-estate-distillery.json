@@ -1,0 +1,60 @@
+{
+  "id": "lawrenny-estate-distillery",
+  "name": "ローレニー・エステート蒸溜所",
+  "nameEn": "Lawrenny Estate Distillery",
+  "kana": "ろーれにー えすてーと じょうりゅうしょ",
+  "type": "whisky",
+  "country": "au",
+  "area": "タスマニア州ウーズ（6485 Lyell Highway）",
+  "summary": "タスマニア州ウーズにある蒸溜所。公式サイトによると、4種のシングルモルトウイスキーのほか、ジンやウォッカもつくる。",
+  "history": "公式サイトのトップページによると、Lawrennyは1800年代初め（early 1800s）からこの谷で農業を営んでおり、同じ土地で二世紀を重ねたと記す。",
+  "production": "公式サイトのDistilleryページによると、仕込みの水はレイク・セント・クレアの水で、糖化・発酵・加水に使う。蒸溜は、植民地時代のオランダ式納屋にある銅製の蒸溜器2基で、1回の蒸溜を12時間かけてゆっくり加熱して行う。熟成は川のそばの木造の保税倉庫で、南オーストラリア産の酒精強化ワイン樽、ケンタッキー産のバーボン樽、スペイン産のシェリー樽（地元の樽工房が整えたもの）を使い、瓶詰めの度数まで数週間かけてゆっくり加水し、チルフィルターはかけないと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製の蒸溜器2基（植民地時代のオランダ式納屋内。1回の蒸溜は12時間かけてゆっくり加熱）"
+    },
+    {
+      "key": "water",
+      "value": "レイク・セント・クレアの水（糖化・発酵・加水に使う）"
+    },
+    {
+      "key": "cask",
+      "value": "ケンタッキー産のバーボン樽、南オーストラリア産の酒精強化ワイン樽、スペイン産のシェリー樽（地元の樽工房が整える）"
+    },
+    {
+      "key": "filtration",
+      "value": "チルフィルターはかけない（not chill filtered）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Lawrenny Estate Distillery（トップページ）",
+      "publisher": "Lawrenny Estate Distillery 公式サイト",
+      "url": "https://lawrenny.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary",
+        "history",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Distillery",
+      "publisher": "Lawrenny Estate Distillery 公式サイト",
+      "url": "https://lawrenny.com/distillery",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.water",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "酵母の記述がトップページ（distiller's, saison and ale）とDistilleryページ（distiller's, saison and wheat beer）で食い違うため載せず。大麦の面積（トップページに160ヘクタール）も1ページのみのため載せず。度数つきの4本は『Four single malts』とあるだけで通年・定番の明記なし、products は空。年齢確認の表示があったが回答せず本文は読めた。法人名（Lawrenny Estate Distilling Pty Ltd）はフッターの表記のため maker は null。",
+  "updated": "2026-12-28"
+}

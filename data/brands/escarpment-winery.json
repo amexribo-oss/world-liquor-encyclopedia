@@ -1,0 +1,57 @@
+{
+  "id": "escarpment-winery",
+  "name": "エスカープメント・ワイナリー",
+  "nameEn": "Escarpment Winery",
+  "kana": "えすかーぷめんと わいなりー",
+  "type": "wine",
+  "country": "nz",
+  "area": "ワイララパ地方マーティンボロ（275 Te Muna Road）",
+  "summary": "ニュージーランドのワイララパ地方マーティンボロのワイナリー。公式サイトによると、ピノ・ノワールを中心に、畑の名を冠した単一畑のワインをつくる。",
+  "history": "公式サイトのOur Storyによると、これまでの35年間にわたりマーティンボロのワインをつくってきた。ワインメーカーはティム・ボーン（Tim Bourne）、ブドウ栽培責任者はロワン・ホスキンス（Rowan Hoskins）と記す。",
+  "production": "公式サイトによると、ブドウは自社の畑と、マーティンボロの町の周辺の栽培家から調達している。畑はテ・ムナ・ロードにあり、フアンガルア川沿いの段丘状の砂礫の土地24ヘクタールで、排水性が良いと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "マーティンボロ（ワイララパ地方）"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、シャルドネ、ピノ・ブラン、ピノ・グリ（Our Storyが挙げるマーティンボロのワインの品種）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kupe",
+      "note": "畑名のついた単一畑のピノ・ノワール。公式サイトのトップページが「OUR FLAGSHIP WINE」とする"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Escarpment Martinborough（トップページ）",
+      "publisher": "Escarpment Winery 公式サイト",
+      "url": "https://escarpment.co.nz/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary",
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Escarpment Winery 公式サイト",
+      "url": "https://escarpment.co.nz/pages/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "創業年・創業者の記載なし。度数の記載なし。Kupe は flagship の表記を根拠に products に載せた（ヴィンテージ違いあり）。会社名が製造者として書かれていないため maker は null。年齢確認は出ていない。",
+  "updated": "2026-12-28"
+}

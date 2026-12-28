@@ -1,0 +1,57 @@
+{
+  "id": "kalki-moon",
+  "name": "カルキ・ムーン",
+  "nameEn": "Kalki Moon Distilling & Brewing",
+  "kana": "かるき むーん",
+  "type": "gin",
+  "country": "au",
+  "area": "クイーンズランド州バンダバーグ（Svensson Heights、22 Commercial St）",
+  "summary": "クイーンズランド州バンダバーグの蒸溜所。公式サイトによると、ジン、ラム、ウォッカ、リキュールを販売している。",
+  "history": "公式サイトによると、リック・プロッサー（Rick Prosser）が創業者兼マスター・ディスティラーで、2017年3月に彼が「Bundaberg Gin」をつくると決めたときにKalki Moonが「生まれた」と記す。創業時は小さな蒸溜器二基で始め、2020年に容量1000 Lの蒸溜器へアップグレードしたという。",
+  "production": "公式サイトによると、創業時はジン用の100 L とラム用の200 Lの蒸溜器で、2020年にアップグレードした1000 Lの蒸溜器には、リックの亡き祖母にちなむ「Marie」の名がついている。原料はバンダバーグ地域産で、レモン、シナモン、ショウガ、地元産の糖蜜などを挙げる。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "創業時は容量100 Lの蒸溜器（ジン用）と容量200 Lの蒸溜器（ラム用）。2020年に容量1000 Lの蒸溜器「Marie」へアップグレード"
+    },
+    {
+      "key": "distillation",
+      "value": "ダブル・ポットスチル蒸溜（Double pot distilled）",
+      "product": "Classic Vodka"
+    },
+    {
+      "key": "age",
+      "value": "樽熟成のラム（2〜4年）を使う",
+      "product": "Spiced Rum"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Kalki Moon Distilling & Brewing（トップページ）",
+      "publisher": "Kalki Moon 公式サイト",
+      "url": "https://kalkimoon.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary",
+        "history",
+        "spec.distillation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Our Story（about-us）",
+      "publisher": "Kalki Moon 公式サイト",
+      "url": "https://kalkimoon.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "創業年は『born in March 2017』の表現で founded/established ではないため founded は null。商品は Classic Gin（『the everyday Gin』）などあるが通年・定番の明記なし、限定品も混在のため products は空。年齢確認は答えていない。会社名が製造者として書かれていないため maker は null。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "applewood-distillery",
+  "name": "アップルウッド蒸溜所",
+  "nameEn": "Applewood Distillery",
+  "kana": "あっぷるうっど じょうりゅうしょ",
+  "type": "gin",
+  "country": "au",
+  "area": "南オーストラリア州ガメラカ（アデレード・ヒルズ、24 Victoria Street）",
+  "summary": "南オーストラリア州アデレード・ヒルズのガメラカにある小バッチの蒸溜所。公式サイトによると、1920年代の建物だった旧冷蔵倉庫でジンなどをつくる。",
+  "history": "公式サイトのOur Storyによると、蒸溜所はかつて地区のリンゴを冷やしていた1920年代の建物（Old Gumeracha Cold Stores）にあり、創業者はいずれも訓練を受けたワインメーカーのブレンダン・カーターとローラ・カーター（Brendan and Laura Carter）。年表は、2011年に蒸溜器が届き、2012年に蒸溜を開始し、2015年に最初のジンをつくったと記す。",
+  "production": "公式サイトによると、小バッチで蒸溜し、オーストラリア産の固有種などの素材を使う。Our Storyは、1000リットルのジンにつき50kg、アマーロにつき400kgの固有種素材を使うとしている。Applewood Ginのボタニカルは25種で、ワトルシード、ストロベリーガム、デザートライムを挙げている。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "25種。うち3種としてワトルシード（Wattleseed）、ストロベリーガム（Strawberry Gum）、デザートライム（Desert Lime）を挙げる",
+      "product": "Applewood Gin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Coral",
+      "note": "公式サイトのトップページが「The Core Range」の見出しの下に並べるジンの一つ（副題 The Coastline）"
+    },
+    {
+      "name": "Alpine",
+      "note": "「The Core Range」の見出しの下に並ぶジンの一つ（副題 The High Country）"
+    },
+    {
+      "name": "Navy",
+      "note": "「The Core Range」の見出しの下に並ぶジンの一つ（副題 The Trade Winds）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Applewood Distillery（トップページ）",
+      "publisher": "Applewood Distillery 公式サイト",
+      "url": "https://applewooddistillery.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary",
+        "production",
+        "products",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Applewood Distillery 公式サイト",
+      "url": "https://applewooddistillery.com.au/pages/about-1",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "同じサイトの商品ページ取得で429（Retry-After 60）が出たため再試行せず、商品の度数は不明。取得は『トップ→Our Story』の2ページ。『オーストラリア初のB Corp』などの自称は載せない。創業年の記載はなく（年表は蒸溜器の到着・蒸溜開始・最初のジン）、founded は null。maker は null。注意: 429 は同サイトの2ページ（Our Story と商品ページ）を同時に取得したために出た可能性がある。",
+  "updated": "2026-12-28"
+}

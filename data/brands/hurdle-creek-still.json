@@ -1,0 +1,76 @@
+{
+  "id": "hurdle-creek-still",
+  "name": "ハードル・クリーク・スティル",
+  "nameEn": "Hurdle Creek Still",
+  "kana": "はーどる くりーく すてぃる",
+  "type": "gin",
+  "country": "au",
+  "area": "ビクトリア州ミラワ近郊（キング・ヴァレー、216 Whorouly-Bobinawarrah Rd）",
+  "founded": {
+    "year": 2016,
+    "what": "公式サイトのトップページが「est. 2016」とする年（同ページは2016年3月に家族の土地で始まったと記す）"
+  },
+  "summary": "ビクトリア州キング・ヴァレーの家族の土地にある小バッチのジン蒸溜所。公式サイトによると、穀物から自社でスピリッツを蒸溜している。",
+  "history": "公式サイトのトップページによると、2016年3月に家族の土地で始まった。",
+  "production": "公式サイトのProcessページによると、地元産の大麦、麦芽、ときにトリティケール（triticale）を原料に、マッシュタンで糖化して発酵させ、蒸溜は最低2回行う。ジンは、ボタニカルを「Carterhead」というバスケットに入れ、熱いアルコール蒸気を通して香りを移す。ジュニパーを主要なボタニカルとし、蒸溜後は敷地のろ過水で度数を整えて、敷地内で瓶詰めする。季節のチェリー・ジンなどやパスティス、ユズのリキュールは、一部または全部のボタニカルをスピリッツに漬けて香りと色を出すと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "「custom configured twelve-plate reflux still fired by 2 big gas burners」（最近延長）。トップページは「extended copper and glass column still」とも記す"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦、麦芽、ときにトリティケール（triticale）。糖化はマッシュタンで行う"
+    },
+    {
+      "key": "distillation",
+      "value": "最低2回（a minimum of two times）。2回目で中心部（ハーツ）を最大95% abv で採取する"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、柑橘、ピンクペッパー、ホップの花",
+      "product": "Yardarm Distilled Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "ユーカリ、オーストラリア産ジュニパー",
+      "product": "Powder Monkey Navy Strength Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "スターアニスとフェンネル",
+      "product": "Aniseed Gin"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Hurdle Creek Still（トップページ）",
+      "publisher": "Hurdle Creek Still 公式サイト",
+      "url": "https://hurdlecreekstill.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "founded",
+        "summary",
+        "history",
+        "spec.still",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "The Process",
+      "publisher": "Hurdle Creek Still 公式サイト",
+      "url": "https://hurdlecreekstill.com.au/pages/the-process",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.ingredients",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "商品の度数はトップページにあるが、通年・定番の明記なし（Cherry Gin・Yuzu は限定の季節品）。products は空。Processページは原料の産地（Selby Pastoral Co.）等も書くが載せず。会社名（Pty Ltd）が製造者として書かれているか不明確なため maker は null。",
+  "updated": "2026-12-28"
+}
