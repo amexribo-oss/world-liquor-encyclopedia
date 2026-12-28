@@ -1,0 +1,65 @@
+{
+  "id": "chateau-de-vullierens",
+  "name": "シャトー・ド・ヴュリエラン",
+  "nameEn": "Château de Vullierens",
+  "kana": "しゃとー ど ゔゅりえらん",
+  "type": "wine",
+  "country": "ch",
+  "area": "ヴュリエラン（ヴォー州）",
+  "maker": "Château de Vullierens",
+  "summary": "スイスのヴュリエラン城に付属するワイン領地。公式サイトによると、7ヘクタールの畑はデメテル（ビオディナミ）認証で、有機ワイン6種とビール1種を造る。",
+  "history": "公式サイトによると、領地は「7世紀にわたり同じ家族の所有」で、最初のブドウは16世紀に城のふもと、ヴォールト天井の貯蔵庫の近くに植えられた。当初は私的に飲むためで、のちに近代化・拡張され、2000年代に本格的なワイン領地になった。アルバーヌ（Arbane）は2020年に植えたと説明している。",
+  "production": "公式サイトによると、畑は7ヘクタールでデメテル認証、ワインにはバイオ・ブルジョン（Bio-Bourgeon）のラベルが付く。歴史的な貯蔵庫は16世紀のヴォールト天井で、1万リットルを超える大樽があるとサイトは説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "9品種。白はアルバーヌ、シャスラ、シャルドネ、プティ・ムリエ。赤はピノ・ムニエ、ピノ・ノワール、ガマレ、ガラノワール、ガロッタ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Château de Vullierens（トップページ）",
+      "publisher": "Château de Vullierens 公式サイト",
+      "url": "https://chateauvullierens.ch/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Domaine de Vullierens",
+      "publisher": "Château de Vullierens 公式サイト",
+      "url": "https://chateauvullierens.ch/domaine/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "Vignoble",
+      "publisher": "Château de Vullierens 公式サイト",
+      "url": "https://chateauvullierens.ch/vins-oenotourisme/vignoble/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Les caves",
+      "publisher": "Château de Vullierens 公式サイト",
+      "url": "https://chateauvullierens.ch/domaine/les-caves/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "フランス語のページを取得ツール経由で読んだ（固有名・数値は原文で再確認）。創業年は書かれておらず founded は null（『7世紀同じ家族の所有』『最初のブドウは16世紀』は沿革として記載）。領地は庭園・彫刻公園・イベント施設も兼ねる。ワインは個別名が出典に無く products は空。",
+  "updated": "2026-12-28"
+}

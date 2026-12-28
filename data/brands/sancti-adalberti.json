@@ -1,0 +1,62 @@
+{
+  "id": "sancti-adalberti",
+  "name": "サンクティ・アダルベルティ",
+  "nameEn": "Sancti Adalberti",
+  "kana": "さんくてぃ あだるべるてぃ",
+  "type": "beer",
+  "country": "nl",
+  "area": "エフモント・アーン・デン・ホーフ",
+  "maker": "Brouwerij Egmond",
+  "summary": "オランダ・エフモント・アーン・デン・ホーフのビールブランド。公式サイトによると、ブランドを造る Brouwerij Egmond が有機栽培の穀物とホップだけを使い、ベネディクト会修道院のライセンスのもとで醸造すると説明している。",
+  "history": "公式サイトは、Sint-Adelbertabdij（聖アダルベルト修道院）が10世紀に創建されたと書き、修道院が長く醸造の伝統を持っていたと説明している。醸造所自体の創業年は出典に書かれていない。",
+  "production": "公式サイトによると、有機栽培の穀物とホップだけを使い、ビールは無ろ過・無殺菌で、瓶内の自然な再発酵で熟成するという。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "有機栽培（biologisch）の穀物とホップのみ。特徴的な原料として菩提樹の花（lindebloesem）を使うとサイトが説明"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過・無殺菌（ungefilterd, ongepasteuriseerd）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Sancti Adalberti（トップページ）",
+      "publisher": "Sancti Adalberti 公式サイト",
+      "url": "https://sancti.nl/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Brouwerij",
+      "publisher": "Sancti Adalberti 公式サイト",
+      "url": "https://sancti.nl/brouwerij/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Brouwproces",
+      "publisher": "Sancti Adalberti 公式サイト",
+      "url": "https://sancti.nl/brouwproces/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.water",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "オランダ語のページを取得ツール経由で読んだ。泉の水の『癒やしの力』の伝承、『最も近代的な醸造所』等の自己評価は書かず。出典に度数・定番/限定の区分が無く products は空。サイトの『ベネディクト会修道院のライセンス』は商標ライセンスの意味で、修道院が醸造するという意味ではない（公式の文言は onder officiële licentie）。",
+  "updated": "2026-12-28"
+}

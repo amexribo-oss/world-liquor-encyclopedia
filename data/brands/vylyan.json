@@ -1,0 +1,68 @@
+{
+  "id": "vylyan",
+  "name": "ヴィリャン",
+  "nameEn": "Vylyan",
+  "nameLocal": "Vylyan Szőlőbirtok és Pincészet",
+  "kana": "ゔぃりゃん",
+  "type": "wine",
+  "country": "hu",
+  "area": "キシャルシャーニ（フェケテ山、ヴィラーニ産地）",
+  "maker": "Vylyan Szőlőbirtok és Pincészet",
+  "summary": "ハンガリー・キシャルシャーニのフェケテ山にあるワイナリー。公式サイトによると、100ヘクタールの畑を持ち、畑は5つの区画（ドゥルー）に分かれている。",
+  "history": "公式サイトによると、畑は1992年から2004年にかけて植えられた。",
+  "production": "公式サイトによると、畑は100ヘクタールで南・南東向き、1ヘクタールあたり7000株、平均の収量は1ヘクタールあたり40ヘクトリットル。赤ワインは225リットルのハンガリー産・フランス産オーク樽で品種と年によって12〜18か月熟成させ、その後さらに最低3〜4か月瓶で熟成させると説明している。",
+  "taste": "公式サイトは、Classicus 系を果実味があり軽やかで分かりやすいワイン、Prémium 系を小樽で熟成した凝縮感のあるエレガントなワインと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ヴィラーニ（Villány）ワイン産地"
+    },
+    {
+      "key": "grapes",
+      "value": "ドブゴー区画はカベルネ・ソーヴィニヨン、マンドラーシュ区画は主にカベルネ・フランとシラー、ピッランゴー区画は白品種・ポルトゥギーザー・ケークフランコシュと最も古いメルロー、ヴァーロシュヘジ区画はツヴァイゲルト・カダルカ・ポルトゥギーザー・ケークフランコシュとロゼ用のブドウ、ゴンバーシュ区画はピノ・ノワールの大部分"
+    },
+    {
+      "key": "cask",
+      "value": "225リットルのハンガリー産・フランス産のオーク樽、および15の大樽（ászokhordó）。赤は品種と年により12〜18か月樽で熟成"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Vylyan（トップページ）",
+      "publisher": "Vylyan 公式サイト",
+      "url": "https://www.vylyan.hu/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Dűlők（畑の区画）",
+      "publisher": "Vylyan 公式サイト",
+      "url": "https://www.vylyan.hu/birtok/dulok",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Boraink（ワイン）",
+      "publisher": "Vylyan 公式サイト",
+      "url": "https://www.vylyan.hu/birtok/boraink",
+      "accessed": "2026-12-28",
+      "supports": [
+        "taste"
+      ]
+    }
+  ],
+  "note": "ハンガリー語のページを取得ツール経由で読んだ（区画名・品種名は原文で再確認）。創業年は出典に無く書かず。ヴィラーニ産地を『最も有名』とする記述や、受賞の記述は書かず。Classicus 等はワインの区分名のため products は空。",
+  "updated": "2026-12-28"
+}

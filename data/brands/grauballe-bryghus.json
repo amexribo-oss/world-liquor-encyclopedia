@@ -1,0 +1,69 @@
+{
+  "id": "grauballe-bryghus",
+  "name": "グラウバレ・ブリュグス",
+  "nameEn": "Grauballe Bryghus",
+  "kana": "ぐらうばれ ぶりゅぐす",
+  "type": "beer",
+  "country": "dk",
+  "area": "シルケボー",
+  "maker": "Grauballe Bryghus A/S",
+  "founded": {
+    "year": 2002,
+    "what": "公式サイトが「Vi er etableret i 2002（2002年に設立）」とする年"
+  },
+  "summary": "デンマーク・シルケボーのマイクロブルワリー。公式サイトによると2002年に設立され、職人技・良質な原料・絹のように柔らかい水を、ビールの三つの主な要素に挙げている。",
+  "history": "公式サイトによると、夫婦のウィリアム・フランク（William Frank）とエルゼ・ビルク（Else Birk）が、使われなくなった小さな農場で始め、2002年秋に最初の樽（Mørk Mosebryg）を販売した。2013年からは現在の、より大きな建物で生産している。名前の Grauballe は、最初の場所がグラウバレ男の発見地の近くだったことに由来すると説明している。",
+  "production": "公式サイトによると、原料は麦芽、砂糖、ビール酵母、シルケボーの清らかな水、そして麦芽との釣り合いのために加えるホップ。哲学ページは、職人技・良質な原料・「silkeblødt vand（絹のように柔らかい水）」を三つの主な要素とし、納得できないビールは出さないという姿勢を示している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽、砂糖、ビール酵母、シルケボーの水、ホップ"
+    },
+    {
+      "key": "water",
+      "value": "シルケボーの清らかな水（公式サイトは「silkeblødt vand」と表現）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Grauballe Bryghus（トップページ）",
+      "publisher": "Grauballe Bryghus 公式サイト",
+      "url": "https://grauballe-bryghus.dk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Om Grauballe Bryghus",
+      "publisher": "Grauballe Bryghus 公式サイト",
+      "url": "https://grauballe-bryghus.dk/pages/om-grauballe-bryghus",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "area",
+        "maker",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Vores øl filosofi",
+      "publisher": "Grauballe Bryghus 公式サイト",
+      "url": "https://grauballe-bryghus.dk/pages/vores-ol-filosofi",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "founded",
+        "production",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "デンマーク語のページを取得ツール経由で読んだ（人名・年は原文で再確認）。『デンマークで最も古いマイクロブルワリーの一つ』は会社の自己評価のため書かず。ラインナップ（Økologisk Øl／Signaturøl／Sæson Øl）は区分名で、定番の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

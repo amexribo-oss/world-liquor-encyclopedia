@@ -1,0 +1,73 @@
+{
+  "id": "vrede-en-lust",
+  "name": "ヴレーデ・エン・ルスト",
+  "nameEn": "Vrede en Lust",
+  "kana": "ゔれーで えん るすと",
+  "type": "wine",
+  "country": "za",
+  "area": "西ケープ州シモンディウム（シモンスバーグ）",
+  "maker": "Vrede en Lust",
+  "founded": {
+    "year": 1688,
+    "what": "公式サイトの沿革が「Vrede en Lust was founded in 1688」とする、農場の創設年（現在のワイナリーの創業年ではない）"
+  },
+  "summary": "南アフリカ・西ケープ州シモンディウムのワイン・エステート。公式サイトによると、シモンスバーグ山の北側と、エルギンのケーシーズ・リッジの2か所にブドウ畑を持つ。",
+  "history": "公式サイトの沿革によると、農場は1688年にフランドル出身の商人ジャック・ド・サヴォワ（Jacques de Savoye）が創設した。1996年にバイス家が17代目の所有者となって刷新を始め、2005年にエルギンの農場ケーシーズ・リッジを取得した。現在は家族所有・家族経営のワイン事業だと説明している。",
+  "production": "公式サイトによると、シモンスバーグ北側の畑は標高150〜280mで、高い斜面は風化した花崗岩、低い区画はローム・沖積土壌、一部は川砂。エルギンのケーシーズ・リッジはボッケフェルト頁岩とテーブルマウンテン砂岩の土壌で、同じ品種を異なる土壌に植える方針だと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シモンスバーグ側は主に赤（シラー、カベルネ・ソーヴィニヨン、マルベック、プティ・ヴェルド、メルロー、ピノタージュ、グルナッシュ）で、ヴィオニエとシャルドネは少量。ケーシーズ・リッジは頁岩・砂岩の両方にソーヴィニヨン・ブラン、ピノ・ノワール、リースリング、シャルドネ、シラーを植える"
+    },
+    {
+      "key": "cask",
+      "value": "ワインメーカーはフランス産オークの樽を使うと公式サイトが説明"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1996,
+      "what": "バイス家が農場の17代目の所有者となる（公式サイトの沿革）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vrede en Lust（トップページ）",
+      "publisher": "Vrede en Lust 公式サイト",
+      "url": "https://www.vnl.co.za/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Vrede en Lust 公式サイト",
+      "url": "https://www.vnl.co.za/about/history/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Vrede en Lust 公式サイト",
+      "url": "https://www.vnl.co.za/about/our-vineyards/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "出典内でエステートの面積・植栽面積の数値が食い違う（沿革ページは56ha・うち48haが植栽、畑のページは70ha・うち30haがブドウ）ため、面積は書かず。受賞・得点の記述、レンジ名（Premium/Flagship/Artisan）の商品は区分名のため products は空。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "brouwerij-de-hemel",
+  "name": "ブラウウェライ・デ・ヘメル",
+  "nameEn": "Brouwerij de Hemel",
+  "kana": "ぶらううぇらい で へめる",
+  "type": "beer",
+  "country": "nl",
+  "area": "ナイメーヘン",
+  "maker": "Brouwerij de Hemel",
+  "summary": "オランダのナイメーヘンにある醸造所。公式サイトの沿革は1983年にナイメーヘン近郊のヘウメンで設立された醸造所から始まり、現在は独立した地元志向の醸造所だと説明している。",
+  "history": "公式サイトの沿革によると、1983年にヘルム・ヘッガー（Herm Hegger）がナイメーヘン近郊のヘウメンで設立（opgericht）した醸造所から始まる。1992〜1995年の項には Oranjeboom と Inbev による買収（Overname）が載り、1996年の項は「Brouwerij de Hemel の誕生」とある。2016年にヘルム・ヘッガーの息子ティーウ（Thieu）が醸造所を引き継いだ。",
+  "production": "公式サイトによると、それぞれのビールは自社の醸造チームが丁寧に試飲しながら醸造する。トップページは、ビールのほかにビール蒸留酒・ジン・ジェネヴァ・リキュールなどの蒸留酒も扱うと紹介している。",
+  "specs": [],
+  "products": [],
+  "owners": [
+    {
+      "year": 2016,
+      "what": "創業者ヘルム・ヘッガーの息子ティーウが醸造所を引き継ぐ（公式サイトの沿革の記述）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brouwerij de Hemel（トップページ）",
+      "publisher": "Brouwerij de Hemel 公式サイト",
+      "url": "https://www.brouwerijdehemel.nl/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Over ons",
+      "publisher": "Brouwerij de Hemel 公式サイト",
+      "url": "https://brouwerijdehemel.nl/over-ons/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Hemelse producten",
+      "publisher": "Brouwerij de Hemel 公式サイト",
+      "url": "https://brouwerijdehemel.nl/hemelse-producten/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "オランダ語のページを取得ツール経由で読んだ（固有名・年は原文で再確認）。founded は『established』等の語でなく沿革の項見出しのため null。『最古のスペシャルビール醸造所』等の評価は書かず。トップページに「vast assortiment」の語があるが個別の銘柄が特定できず products は空。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "chateau-de-glerolles",
+  "name": "シャトー・ド・グレロル",
+  "nameEn": "Château de Glérolles",
+  "kana": "しゃとー ど ぐれろる",
+  "type": "wine",
+  "country": "ch",
+  "area": "サン＝サフォラン・アン・ラヴォー（レマン湖畔）",
+  "maker": "Château de Glérolles",
+  "summary": "スイス・レマン湖畔のサン＝サフォラン・アン・ラヴォーにあるシャトーのワイナリー。公式サイトによると、石垣で支えた段々畑に5ヘクタール近くのブドウ畑を持つ。",
+  "history": "公式サイトの沿革によると、城の中心部分はローザンヌの司教たちが1300年以降に建て、1803年にリュションネ家が私有の城として買い取った。1977年にモーリス・コシー、1997年にその息子フランシスが継ぎ、2010年以降は地域の投資家グループが引き継いでいる。",
+  "production": "公式サイトによると、畑の土壌は古い氷河堆積（モレーン）の上の粘土石灰質で、栽培は環境に配慮した方法、スイスの Vinatura ラベルを定期的に取得している。醸造ページは、白ワインは16〜18℃で発酵させ、赤ワインの発酵槽はステンレス製と説明している。",
+  "publicNote": "沿革の所有の移り変わりは、公式サイトが「城」について書いたものです。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "サン＝サフォラン・アン・ラヴォー（Saint-Saphorin en Lavaux）の呼称区域"
+    },
+    {
+      "key": "grapes",
+      "value": "シャスラ、ピノ・ノワール、ユマーニュ・ルージュ、メルロー、カベルネ・フラン、シラー、ゲヴュルツトラミネール（ほか新しい品種も栽培）"
+    },
+    {
+      "key": "cask",
+      "value": "225リットルのフランス産オーク樽（中央山地産の木）を使用",
+      "product": "Réserve Noire・Humagne"
+    },
+    {
+      "key": "age",
+      "value": "樽で約1年の熟成",
+      "product": "Réserve Noire・Humagne"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1803,
+      "what": "ヴォー州の創設後、城が私有となり、リュションネ家が買い取る"
+    },
+    {
+      "year": 1977,
+      "what": "モーリス・コシー（リュションネ家の相続人の子）が財産を買い取る"
+    },
+    {
+      "year": 1997,
+      "what": "モーリス・コシーの息子フランシスが所有を引き継ぐ"
+    },
+    {
+      "year": 2010,
+      "what": "地域の投資家グループが城を引き継ぐ（2010年以降）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Château de Glérolles（トップページ）",
+      "publisher": "Château de Glérolles 公式サイト",
+      "url": "https://www.glerolles.ch/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Notre histoire",
+      "publisher": "Château de Glérolles 公式サイト",
+      "url": "https://www.glerolles.ch/notre-histoire/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "owners",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Le Domaine",
+      "publisher": "Château de Glérolles 公式サイト",
+      "url": "https://www.glerolles.ch/le-domaine/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vinification",
+      "publisher": "Château de Glérolles 公式サイト",
+      "url": "https://www.glerolles.ch/vinification/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "フランス語のページを取得ツール経由で読んだ（固有名・数値は原文で再確認）。創業年は書かれておらず founded は null。公式サイトには所有者・法人名の記載が無いため maker は城名のみ。城の所有の移り変わりは『城（château）』についての記述で、ワイナリー事業の所有とは限らない。",
+  "updated": "2026-12-28"
+}

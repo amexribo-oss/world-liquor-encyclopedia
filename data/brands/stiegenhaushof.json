@@ -1,0 +1,71 @@
+{
+  "id": "stiegenhaushof",
+  "name": "シュティーゲンハウスホーフ",
+  "nameEn": "Stiegenhaushof",
+  "kana": "しゅてぃーげんはうすほーふ",
+  "type": "brandy",
+  "country": "at",
+  "area": "シュヴェンダウ（ツィラータール、ティロル州）",
+  "maker": "STIEGENHAUSHOF KG",
+  "summary": "オーストリア・ティロル州ツィラータールのシュヴェンダウにある、ファンクハウザー家の農家蒸溜所。公式サイトによると、果実の蒸溜酒（Edelbrände）とリキュールを造り、見学できる蒸溜所（Schaubrennerei）を備える。",
+  "history": "公式サイトによると、農場にはマリア・テレジア時代の18世紀の果実の蒸溜権（Brennrecht）があり、300リットルのアルコールの製造とオーストリア産果実の購入が認められ、農場と一体でしか引き継げない。マルティン・ファンクハウザーは2005年に蒸溜講習を受けて最初のウィリアムス梨の蒸溜酒を造り、2006年に新しい蒸溜所を建てた（蒸溜権の記述は古い蒸溜所についてで、新しい蒸溜所は通常の蒸溜権で運営されると書かれている）。名前（Stiegenhaus）は、マルティンの曽祖父が息子と階段室（Stiegenhäuser）を造っていたことに由来すると説明している。",
+  "production": "公式サイトの蒸溜解説ページ「Brenngeheimnisse」は、蒸溜の一般的な説明として、健全で新鮮・清潔な果実を完熟で摘むか落果を拾い、砕いて仕込み、2回蒸溜（Rauhbrand と Feinbrand）すると述べる。1回目の「Lutter」は20〜30 Vol.-%、2回目で約60〜70 Vol.-%に高め、前留と後留を除いた中留を使うという。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "2回蒸溜（Rauhbrand と Feinbrand）。1回目は20〜30 Vol.-%、2回目で約60〜70 Vol.-%。前留・後留を除き中留を使う（公式サイトの一般的な解説）"
+    },
+    {
+      "key": "ingredients",
+      "value": "果実（健全で新鮮・清潔な果実を完熟で摘むか、落果を拾う。ツヴェッチュケ〔プラム〕は過熟でも収穫できると解説）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Stiegenhaushof（トップページ）",
+      "publisher": "Stiegenhaushof 公式サイト",
+      "url": "https://www.stiegenhaushof.at",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Martin & Kathrin",
+      "publisher": "Stiegenhaushof 公式サイト",
+      "url": "https://www.stiegenhaushof.at/ueber-uns/martin-kathrin.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Brenngeheimnisse",
+      "publisher": "Stiegenhaushof 公式サイト",
+      "url": "https://www.stiegenhaushof.at/wissenswertes/brenngeheimnisse.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.distillation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Rohstoffe",
+      "publisher": "Stiegenhaushof 公式サイト",
+      "url": "https://www.stiegenhaushof.at/wissenswertes/rohstoffe.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "ドイツ語のページを取得ツール経由で読んだ（固有名・数値は原文で再確認）。創業年は出典に無く書かず。受賞歴・メダルの記述は書かず。蒸溜解説ページは一般論として書かれているため、自社の製法と断定せず『一般的な解説』と明記。個別商品（Edelbrände & Liköre）は商品名・度数・定番の区分が出典に無く products は空。brandy は果実の蒸溜酒（Edelbrand）として分類。",
+  "updated": "2026-12-28"
+}

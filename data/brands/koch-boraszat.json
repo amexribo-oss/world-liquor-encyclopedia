@@ -1,0 +1,64 @@
+{
+  "id": "koch-boraszat",
+  "name": "コッホ・ボラーサト",
+  "nameEn": "Koch Borászat",
+  "kana": "こっほ ぼらーさと",
+  "type": "wine",
+  "country": "hu",
+  "area": "ボロタ（ハヨーシュ＝バヤ産地）、ディオーシュヴィスロー（ヴィラーニ産地）",
+  "maker": "Koch Borászat Kft.",
+  "summary": "ハンガリーのワイナリー。公式サイトによると、ボロタ周辺（ハヨーシュ＝バヤ産地）に40ヘクタールのまとまった畑を持ち、ヴィラーニ産地のディオーシュヴィスローにも40ヘクタールの畑を持つ。",
+  "history": "公式サイトによると、コッホ家は2007年にヴィラーニ産地で仕事を始め、最初のワインはナジャルシャーニの19世紀末の圧搾小屋で造った。2010年6月10日に貯蔵庫を落成し、2025年にはディオーシュヴィスローに新しい醸造・発酵・熟成用の貯蔵庫を建てた。",
+  "production": "公式サイトによると、ボロタの畑は褐色のチェルノーゼム（黒土）で、ブドウ畑では殺虫剤を使わず、殺菌剤の使用を最小限にする。醸造所はメンブレン式の圧搾機を使い、ヴィラーニ側の畑は南向きのイムレ渓谷にあり、土は深く粘り気が強いと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ハヨーシュ＝バヤ（Hajós-Bajai）産地とヴィラーニ（Villány）産地"
+    },
+    {
+      "key": "grapes",
+      "value": "ボロタ側は14品種（Kadarka、Pinot Noir、Cabernet Sauvignon、Cabernet Franc、Kékfrankos、Merlot、Chardonnay、Ottonel Muskotály、Rajnai Rizling、Cserszegi Fűszeres、Sauvignon blanc、Irsai Olivér、Ister、Castellum）。ヴィラーニ側は主にボルドー系の黒ブドウで、Cabernet Franc、Merlot、Syrah など"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Koch Borászat（トップページ）",
+      "publisher": "Koch Borászat 公式サイト",
+      "url": "https://kochboraszat.hu/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Hajós-Bajai Koch Birtok",
+      "publisher": "Koch Borászat 公式サイト",
+      "url": "https://kochboraszat.hu/hajos-bajai-koch-birtok/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Villányi Koch Birtok",
+      "publisher": "Koch Borászat 公式サイト",
+      "url": "https://kochboraszat.hu/villanyi-koch-birtok/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "ハンガリー語のページを取得ツール経由で読んだ（地名・品種名は原文で再確認）。創業年は出典に無く書かず（2007年はヴィラーニでの活動開始）。受賞歴・Hordóválogatás（限定ロット）の区分、品種の詳細な地区別比率は書かず。ワインは区分名（Classicus／Prémium）のため products は空。圧搾所の所在地『ナジャルシャーニ』はページの綴り Nagyharsány を日本語表記にしたもの。",
+  "updated": "2026-12-28"
+}

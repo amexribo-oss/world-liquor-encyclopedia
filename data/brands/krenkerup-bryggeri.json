@@ -1,0 +1,47 @@
+{
+  "id": "krenkerup-bryggeri",
+  "name": "クレンケルプ醸造所",
+  "nameEn": "Krenkerup Bryggeri",
+  "kana": "くれんけるぷ じょうぞうじょ",
+  "type": "beer",
+  "country": "dk",
+  "area": "サクスコビング（Krenkerup）",
+  "maker": "Krenkerup Bryggeri",
+  "summary": "デンマーク・サクスコビングの醸造所。公式サイトによると、1367年から代々受け継がれてきた領地 Krenkerup Gods の一部で、添加物を使わず純粋な原料でビールを造ると説明している。",
+  "history": "公式サイトによると、醸造所は Krenkerup Gods の一部で、この領地は1367年から代々受け継がれている。1367年は領地についての年で、醸造所自体の創業年は出典に書かれていない。",
+  "production": "公式サイトによると、麦芽はできる限り自社（Krenkerup）の畑で育てた大麦だけから造り、デンマークの Fuglsang Maltfabrik で製麦して戻す。水は銘柄ごとに調整し、ビールは仕上がるまで4〜12週間かかると説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "できる限り Krenkerup の自社畑で育てた大麦を、デンマークの Fuglsang Maltfabrik で製麦"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Krenkerup Bryggeri（トップページ）",
+      "publisher": "Krenkerup Bryggeri 公式サイト",
+      "url": "https://krenkerupbryggeri.dk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Om os（Krenkerup Bryggeri について）",
+      "publisher": "Krenkerup Bryggeri 公式サイト",
+      "url": "https://krenkerupbryggeri.dk/pages/om",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.malt",
+        "summary"
+      ]
+    }
+  ],
+  "note": "デンマーク語のページを取得ツール経由で読んだ（固有名・数値は原文で再確認）。創業年は出典に無く書かず（1367は領地）。公式サイトの商品一覧には度数・定番/限定の区別が無いため products は空。受賞歴の記述は書かず。",
+  "updated": "2026-12-28"
+}
