@@ -1,0 +1,83 @@
+{
+  "id": "soldera-case-basse",
+  "name": "Soldera Case Basse",
+  "nameEn": "Soldera Case Basse",
+  "kana": "そるでら かーざ ばっせ",
+  "type": "wine",
+  "country": "it",
+  "area": "モンタルチーノ（シエナ県）の Case Basse",
+  "summary": "イタリア・モンタルチーノのワイナリー。公式サイトによると、自社の畑のサンジョヴェーゼ100%で自然なワインを造る。",
+  "history": "公式サイトによると、ワイナリーの歴史は1970年代初めに始まり、Gianfranco と Graziella Soldera が、当時は放置されていた Case Basse の地所にワイナリーを置くことを決めて、1972年から1973年にかけて最初のブドウを植えた。2019年2月に Gianfranco Soldera が亡くなった後は、家族が事業を続けている。",
+  "production": "公式サイトによると、Case Basse の畑では除草剤やその他の化学製品を使わず、土壌には有機物だけを施し、畝の作業と収穫を手作業で行う。ブドウは畑とセラーで選別し、さらに一粒ずつ選ぶ。発酵は大きな縦型のスラヴォニアオーク槽で、自生の微生物により人工酵母を使わずに進め、熟成は大きなスラヴォニアオーク樽で長期間行う。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "サンジョヴェーゼ100%（自社の畑のブドウのみ）"
+    },
+    {
+      "key": "yeast",
+      "value": "人工酵母を使わず、自生の微生物で発酵"
+    },
+    {
+      "key": "fermentation",
+      "value": "大きな縦型のスラヴォニアオーク槽で自然に発酵"
+    },
+    {
+      "key": "cask",
+      "value": "大きなスラヴォニアオーク樽で長期間熟成"
+    },
+    {
+      "key": "appellation",
+      "value": "Toscana IGP",
+      "product": "Toscana IGP Soldera Case Basse"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Soldera Case Basse: The Winery",
+      "publisher": "Soldera Case Basse 公式サイト",
+      "url": "https://www.soldera.it/en/the-winery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Natural vinegrowing and winemaking",
+      "publisher": "Soldera Case Basse 公式サイト",
+      "url": "https://www.soldera.it/en/natural-vinegrowing-and-winemaking/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Soldera wine production",
+      "publisher": "Soldera Case Basse 公式サイト",
+      "url": "https://www.soldera.it/en/soldera-wine-production/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "The wine: Toscana IGP Soldera Case Basse",
+      "publisher": "Soldera Case Basse 公式サイト",
+      "url": "https://www.soldera.it/en/the-wine-toscana-sangiovese-ig-soldera-case-basse/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "創業年は「1970年代初めに始まった」のみで founded は null。maker は © と所在地欄の会社名のみで null。年産数・「最高」等の評価・ヴィンテージ別評価は書かず。畑面積（23ha と10ha の記載が併存）は書かず。",
+  "updated": "2026-12-29"
+}

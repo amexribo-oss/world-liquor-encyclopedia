@@ -1,0 +1,70 @@
+{
+  "id": "brasserie-saint-monon",
+  "name": "Brasserie Saint-Monon",
+  "nameEn": "Brasserie Saint-Monon",
+  "kana": "ぶらすりー さん ものん",
+  "type": "beer",
+  "country": "be",
+  "area": "アンブリー（Ambly、ナソーニュ）、ファメンヌ地方",
+  "summary": "ベルギー・ナソーニュのアンブリー村にある家族経営の醸造所。公式サイトによると、元は農場だった建物でビールを醸造している。",
+  "history": "公式サイトによると、ビール Saint-Monon は1996年にファメンヌ地方で生まれ、発案者は醸造家の Pierre Jacob。醸造所は元は農場だった建物にある。公式サイトは、このビールを、7世紀ごろにアルデンヌの森で殺されたと伝えられる隠修士 Monon de Nassogne の伝説と結びつけて紹介している。",
+  "production": "公式サイトによると、ビールには湧き水、地元の養蜂家の蜂蜜、Gerny 産の小麦など、地元の原料を使う。醸造所は電力を100%自給し、ろ過の残渣は村の動物の飼料に回し、有機ごみは堆肥にすると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "湧き水、地元の養蜂家の蜂蜜、Gerny 産の小麦など"
+    },
+    {
+      "key": "ingredients",
+      "value": "ファメンヌ産の蜂蜜（上面発酵）",
+      "product": "Triple au miel"
+    },
+    {
+      "key": "ingredients",
+      "value": "Gerny 産の小麦",
+      "product": "Belle Famenne"
+    },
+    {
+      "key": "hops",
+      "value": "5種のホップの組み合わせ",
+      "product": "Mix Hop"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brasserie Saint-Monon（トップページ）",
+      "publisher": "Brasserie Saint-Monon 公式サイト",
+      "url": "https://www.saintmonon.be/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Notre gamme de bières",
+      "publisher": "Brasserie Saint-Monon 公式サイト",
+      "url": "https://www.saintmonon.be/bieres",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Visites",
+      "publisher": "Brasserie Saint-Monon 公式サイト",
+      "url": "https://www.saintmonon.be/visites",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    }
+  ],
+  "note": "「Depuis 1996」「naquit ... en 1996」は設立の明記ではないため founded は null。受賞（World Beer Championships 等）、「最も若い醸造家」の記述は書かず。maker は © 表記のみで null。",
+  "updated": "2026-12-29"
+}

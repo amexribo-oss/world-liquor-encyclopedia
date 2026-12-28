@@ -1,0 +1,45 @@
+{
+  "id": "brasserie-artisanale-du-mont-ventoux",
+  "name": "Brasserie artisanale du Mont Ventoux",
+  "nameEn": "Brasserie artisanale du Mont Ventoux",
+  "kana": "ぶらすりー あるてぃざなる でゅ もん ゔぁんとぅー",
+  "type": "beer",
+  "country": "fr",
+  "area": "ヴォクリューズ県。製造所はカロンブ（Caromb）、店はカルパントラ（Carpentras）",
+  "summary": "フランス・ヴォクリューズ県の醸造所。公式サイトによると、有機認証のビールを造り、製造所はカロンブにある。",
+  "history": "公式サイトによると、Alexandre de Zordi がマザン（Mazan）でこの醸造所を作り、醸造と瓶詰めを現地で行う100%有機の生産で始めた。のちにカルパントラへ移り、多段階の仕込み設備、Isobar 発酵室、瓶詰めラインを導入し、さらに製造部門をカロンブに移した。店はカルパントラに残っている。",
+  "production": "公式サイトによると、ビールは有機認証で、白・ブロンド・アンバー・IPA・季節のビールを造る。各ビールの名前の数字（1912、1909、1850、1650、1575、1450、1050）は、Mont Ventoux の峠や山頂の標高に対応している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "有機（bio）認証"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brasserie artisanale du Mont Ventoux（トップページ）",
+      "publisher": "Brasserie artisanale du Mont Ventoux 公式サイト",
+      "url": "https://brasserie-ventoux.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "La brasserie",
+      "publisher": "Brasserie artisanale du Mont Ventoux 公式サイト",
+      "url": "https://brasserie-ventoux.com/la-brasserie/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年・設立年は出典に無く founded は null。受賞（「une brassée de récompenses」）、生産能力、人物の経歴（AOC Ventoux の20年）は書かず。maker は本文に会社名が無く null。ビールの一覧は通年定番の明記が無く products 空。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "brauerei-greifenklau",
+  "name": "Brauerei Greifenklau",
+  "nameEn": "Brauerei Greifenklau",
+  "kana": "ぶらうえらい ぐらいふぇんくらう",
+  "type": "beer",
+  "country": "de",
+  "area": "バンベルク（Bamberg）、旧市街の上にあるラウレンツィ広場（Laurenziplatz）",
+  "summary": "ドイツ・バンベルクの醸造所。公式サイトによると、1914年から家族の手にあり、醸造所のほかに飲食店とビアガーデンがある。",
+  "history": "公式サイトによると、1585年に初めて言及され、18世紀初めに参事会員の Franz Friedrich von Greifenklau が居酒屋兼醸造所を建てた。1914年に、現在の経営者の曽祖父にあたる醸造長 Sigmund Brockard が買い取ったが、建物が荒れていたため、1919年まで別の醸造所に醸造を任せていた。",
+  "production": "公式サイトによると、麦芽はバンベルクの Weyermann、水はバンベルク市営公社、ホップは Spalt の栽培地域のものを使い、酵母は友好関係にあるバンベルクと近郊の醸造所から入手する。発酵は9〜12℃で約7日、その後の熟成は通常のビールで6〜8週間、ボックは約10週間かける。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "Weyermann®（バンベルク）の麦芽"
+    },
+    {
+      "key": "water",
+      "value": "バンベルク市営公社（Stadtwerke Bamberg）の水"
+    },
+    {
+      "key": "hops",
+      "value": "Spalt の栽培地域のホップ"
+    },
+    {
+      "key": "yeast",
+      "value": "友好関係にあるバンベルクと近郊の醸造所から入手"
+    },
+    {
+      "key": "fermentation",
+      "value": "9〜12℃で約7日"
+    },
+    {
+      "key": "age",
+      "value": "通常のビールは6〜8週間、ボックは約10週間"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brauerei Greifenklau Bamberg（トップページ）",
+      "publisher": "Brauerei Greifenklau 公式サイト",
+      "url": "https://www.greifenklau.de/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Brauerei Greifenklau 公式サイト",
+      "url": "https://www.greifenklau.de/geschichte/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Brauerei Greifenklau 公式サイト",
+      "url": "https://www.greifenklau.de/brauerei/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.hops",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "創業年は出典内で食い違う（1719年に遡る／1914年に購入／1960年・1970年代に新醸造棟）ため founded は null。ビールの説明文は一般的なスタイル説明で taste は null。ラインナップは「通年・季節替わり」の混在で products 空。",
+  "updated": "2026-12-29"
+}

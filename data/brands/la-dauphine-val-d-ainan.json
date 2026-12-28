@@ -1,0 +1,87 @@
+{
+  "id": "la-dauphine-val-d-ainan",
+  "name": "La Dauphine（Brasserie Artisanale du Val d’Ainan）",
+  "nameEn": "La Dauphine (Brasserie Artisanale du Val d’Ainan)",
+  "kana": "ら どーふぃーぬ",
+  "type": "beer",
+  "country": "fr",
+  "area": "イゼール県サン＝ジョワール＝アン＝ヴァルデーヌ（Saint-Geoire-en-Valdaine）",
+  "maker": "Brasserie Artisanale du Val d’Ainan",
+  "summary": "フランス・イゼール県の醸造所。公式サイトによると、ビール La Dauphine を醸造している。",
+  "history": "公式サイトによると、ベルギー出身で農業食品エンジニアの Catherine Dereume が William Bown とともに2004年から醸造所の計画を進め、2005年に醸造所が誕生し、最初の La Dauphine は2006年に売られた。拠点は Saint-Geoire-en-Valdaine の旧織物工場の建物にある。",
+  "production": "公式サイトによると、レシピはすべて現地で作り、Valdaine の井戸水を使って醸造する。添加物や保存料は使わず、濾過も低温殺菌もせず、瓶内で二次発酵させる。どのビールも1種類の麦芽だけでは造らず、1つのレシピに最大8種の麦芽を組み合わせるという。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "どのビールも単一の麦芽では醸造せず、1つのレシピに最大8種の麦芽を組み合わせる"
+    },
+    {
+      "key": "ingredients",
+      "value": "米とトウモロコシは使わない"
+    },
+    {
+      "key": "water",
+      "value": "井戸水（分析・ろ過・紫外線処理をしたもの）"
+    },
+    {
+      "key": "fermentation",
+      "value": "円筒円錐タンクで約1週間、約20℃"
+    },
+    {
+      "key": "age",
+      "value": "2℃で3週間"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過・無低温殺菌で、瓶内二次発酵"
+    },
+    {
+      "key": "hops",
+      "value": "醸造所の周りで収穫したホップ",
+      "product": "Sauvageonne"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "La Dauphine, la bière artisanale du Val d’Ainan（トップページ）",
+      "publisher": "Brasserie Artisanale du Val d’Ainan 公式サイト",
+      "url": "https://www.la-dauphine.fr/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Notre histoire & l’équipe",
+      "publisher": "Brasserie Artisanale du Val d’Ainan 公式サイト",
+      "url": "https://www.la-dauphine.fr/la-brasserie/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Fabrication bière artisanale",
+      "publisher": "Brasserie Artisanale du Val d’Ainan 公式サイト",
+      "url": "https://www.la-dauphine.fr/fabrication-biere-artisanale/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.ingredients",
+        "spec.water",
+        "spec.fermentation",
+        "spec.age",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "「voit le jour en 2005」「Depuis 2006」は設立の明記ではないため founded は null。サイトにはビール蒸溜物・ウイスキーの項目もあるが、主体はビールのため type は beer。ビールの一覧・点数・「10 ans」等は書かず。",
+  "updated": "2026-12-29"
+}

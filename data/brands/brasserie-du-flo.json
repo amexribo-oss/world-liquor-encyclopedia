@@ -1,0 +1,78 @@
+{
+  "id": "brasserie-du-flo",
+  "name": "Brasserie du Flo",
+  "nameEn": "Brasserie du Flo",
+  "kana": "ぶらすりー でゅ ふろ",
+  "type": "beer",
+  "country": "be",
+  "area": "ブレン（Blehen）、ハンヌ（Hannut）地方",
+  "summary": "ベルギー・ハンヌ地方のブレン村にある醸造所。公式サイトによると、2004年に誕生し、2019年2月に新しいチームが事業を引き継いだ。",
+  "history": "公式サイトによると、醸造所は2004年にブレン村で誕生した。Saint Antoine 兄弟会の Louis Fraipont が、兄弟会のビール Saint Antoine を醸造するために立ち上げた。設備の老朽化で2017年末に生産が止まり、2019年2月に新しいチームが事業を引き継いだ。",
+  "production": "公式サイトによると、引き継いだ後は新しい生産ラインと充填ラインを導入し、発酵槽を増やして発酵能力を高めた。かつて成功したレシピをブレンの醸造所で再び造りつつ、新しいレシピも開発している。教育を兼ねた醸造所で、受託醸造（brassage à façon）や醸造の講座も提供する。",
+  "taste": "公式サイトは Saint-Antoine を、カラメルのような風味でわずかに甘く、後味は爽やかで苦い茶色のビールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ホワイトビール",
+      "product": "Gustante"
+    },
+    {
+      "key": "style",
+      "value": "ブロンドのIPA",
+      "product": "Triple Hop"
+    },
+    {
+      "key": "hops",
+      "value": "3種のホップの組み合わせ（ドライホッピングを行う）",
+      "product": "Triple Hop"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brasserie du Flo（トップページ）",
+      "publisher": "Brasserie du Flo 公式サイト",
+      "url": "https://www.brasserieduflo.be/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Histoire de la brasserie",
+      "publisher": "Brasserie du Flo 公式サイト",
+      "url": "https://www.brasserieduflo.be/histoire-de-la-brasserie/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Nos bières",
+      "publisher": "Brasserie du Flo 公式サイト",
+      "url": "https://www.brasserieduflo.be/nos-bieres/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Brasserie pédagogique",
+      "publisher": "Brasserie du Flo 公式サイト",
+      "url": "https://www.brasserieduflo.be/brasserie-pedagogique/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "「voit le jour en 2004」は設立の明記（founded/fondée）ではないため founded は null。maker は © 表記のみで null。2019年の引き継ぎは所有者の変更が明記されないため owners に入れず。受賞（Wallonia の「最優秀」）・投資額は書かず。ビールの一覧は通年定番の明記が無く products 空。",
+  "updated": "2026-12-29"
+}

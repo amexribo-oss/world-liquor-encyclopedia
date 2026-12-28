@@ -1,0 +1,93 @@
+{
+  "id": "privatbrauerei-egger",
+  "name": "Privatbrauerei Egger",
+  "nameEn": "Privatbrauerei Egger",
+  "kana": "ぷりゔぁーとぶらうえらい えっがー",
+  "type": "beer",
+  "country": "at",
+  "area": "ニーダーエスターライヒ州ザンクト・ペルテン・ウンターラードルベルク",
+  "abv": {
+    "value": "5.0%",
+    "product": "Egger Märzen"
+  },
+  "summary": "オーストリアのウンターラードルベルクにある民間醸造所。公式サイトによると、同地の醸造所は1978年に完成した。",
+  "history": "公式サイトによると、起源は1675年にクーフシュタインの近郊の醸造所が初めて文書に記されたことにさかのぼり、1866年からは醸造所と製材所がティロル州ザンクト・ヨハンでエッガー家の所有となっている。1976年にクーフシュタインの旧醸造所が仕込みを終え、1978年にウンターラードルベルクの醸造所が完成して同年6月に最初のビールを瓶詰めした。",
+  "production": "公式サイトによると、ウンターラードルベルクでは初日からドイツの純粋令に従って醸造している。仕込み水は自社の井戸から汲み、麦芽はEU産、ホップはオーストリアとドイツ産で、オーストリア産のほかハラタウ産のホップとアロマホップも使うと説明している。",
+  "taste": "公式サイトは Egger Märzen（5.0%）を、輝く黄色で、ほどよくホップが効き、コクがあって麦芽の風味が際立つビールと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "自社の井戸の水"
+    },
+    {
+      "key": "malt",
+      "value": "EU産の麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "オーストリアとドイツ産。オーストリア産のほか、ハラタウ産のホップとアロマホップも使う"
+    },
+    {
+      "key": "owner",
+      "value": "Egger Getränke"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Privatbrauerei Egger（トップページ）",
+      "publisher": "Privatbrauerei Egger 公式サイト",
+      "url": "https://egger-bier.at/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Firmengeschichte",
+      "publisher": "Privatbrauerei Egger 公式サイト",
+      "url": "https://egger-bier.at/privatbrauerei/firmengeschichte/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Rohstoffe",
+      "publisher": "Privatbrauerei Egger 公式サイト",
+      "url": "https://egger-bier.at/privatbrauerei/rohstoffe/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.malt",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Infos & Fakten",
+      "publisher": "Privatbrauerei Egger 公式サイト",
+      "url": "https://egger-bier.at/privatbrauerei/infos-fakten/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Egger Märzen",
+      "publisher": "Privatbrauerei Egger 公式サイト",
+      "url": "https://egger-bier.at/sortiment/egger-maerzen/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste"
+      ]
+    }
+  ],
+  "note": "既存の egger-bier（スイス・Egger Bräu）とは別会社。founded は「seit 1978」「erstmals urkundlich erwähnt 1675」のみで設立の明記が無く null。maker は住所欄の会社名表記のみで null。受賞・「最高」等の評価、従業員数、品目数（Stand 付き）は書かず。商品ラインは通年定番の明記が無く products 空。",
+  "updated": "2026-12-29"
+}

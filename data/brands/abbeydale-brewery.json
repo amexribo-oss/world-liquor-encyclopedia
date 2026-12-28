@@ -1,0 +1,57 @@
+{
+  "id": "abbeydale-brewery",
+  "name": "Abbeydale Brewery",
+  "nameEn": "Abbeydale Brewery",
+  "kana": "あべいでいる ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "シェフィールド（Abbeydale Road 地区）",
+  "founded": {
+    "year": 1996,
+    "what": "醸造所の創業"
+  },
+  "summary": "イギリス・シェフィールドの独立系醸造所。公式サイトによると、1996年に創業し、2024年から従業員が所有している。",
+  "history": "公式サイトによると、1996年に Patrick Morton が父の Hugh とともに自分たちの醸造所を作ることを決めた。Pat と妻の Sue が事業を育て、2024年に従業員へ引き継ぎ、同年10月に Sheffield Beerworks EOT Ltd の一部として従業員が100%所有する体制になった。名称は、Sheaf Valley に沿って Beauchief の旧修道院へ向かう地区の名に由来し、アーチ型のロゴは Beauchief Abbey の正面にヒントを得ている。",
+  "production": "公式サイトによると、ハウススタイルは一般にペールでホッピーだが、幅広いスタイルを手がけている。バレル熟成とサワー化を行う Funk Dungeon というプログラムもある。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールでホッピー（ハウススタイル）"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2024,
+      "what": "Employee Ownership Trust（Sheffield Beerworks EOT Ltd）の一部となり、従業員が100%所有する体制に移行"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Abbeydale Brewery 公式サイト",
+      "url": "https://www.abbeydalebrewery.co.uk/brewery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "production",
+        "spec.style",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Abbeydale Brewery 公式サイト",
+      "url": "https://www.abbeydalebrewery.co.uk/brewery/our-history/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area",
+        "owners"
+      ]
+    }
+  ],
+  "note": "maker は住所欄の Abbeydale Brewery Ltd のみで null。「国内初の100%従業員所有」「最も人気（Moonshine 4割）」「生産量」「受賞」「グルテンフリー」は書かず。ビールの一覧は通年定番の明記が無く products 空。",
+  "updated": "2026-12-29"
+}

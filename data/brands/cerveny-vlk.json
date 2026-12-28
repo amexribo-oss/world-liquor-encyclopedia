@@ -1,0 +1,87 @@
+{
+  "id": "cerveny-vlk",
+  "name": "Červený Vlk",
+  "nameEn": "Červený Vlk",
+  "kana": "ちぇるゔぇにー ゔるく",
+  "type": "beer",
+  "country": "cz",
+  "area": "ボジー・ダル（Boží Dar）",
+  "summary": "チェコのボジー・ダルにある小規模醸造所。公式サイト（ドイツ語版）によると、2020年5月に操業を始め、レストランを併設する。",
+  "history": "公式サイトによると、醸造所は二人の友人であり長年の同僚である人たちの共通の構想から生まれた。操業は2020年5月に始まったが、構想や建物の計画・立地は2016年から少しずつ形になった。地元の建築になじみつつ高い技術水準を備える建物を目指したという。",
+  "production": "公式サイトによると、主発酵は約8日で、発酵槽は10hl（1仕込み分）。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "主発酵は約8日（発酵槽は10hl・1仕込み分）"
+    },
+    {
+      "key": "style",
+      "value": "ヘレス・ラガー（下面発酵）",
+      "product": "Božídarský Jelen"
+    },
+    {
+      "key": "ibu",
+      "value": "38",
+      "product": "Božídarský Jelen"
+    },
+    {
+      "key": "style",
+      "value": "ウィーン・ラガー（下面発酵）",
+      "product": "Červený Vlk"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "Červený Vlk"
+    },
+    {
+      "key": "style",
+      "value": "IPA（強め・上面発酵）",
+      "product": "Nachmelený Jezevec"
+    },
+    {
+      "key": "ibu",
+      "value": "50",
+      "product": "Nachmelený Jezevec"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Home（Unsere Story）",
+      "publisher": "Červený Vlk 公式サイト",
+      "url": "https://cervenyvlk.cz/de",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Über die Brauerei",
+      "publisher": "Červený Vlk 公式サイト",
+      "url": "https://cervenyvlk.cz/de/brewery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Bier",
+      "publisher": "Červený Vlk 公式サイト",
+      "url": "https://cervenyvlk.cz/de/beers",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く（操業開始は2020年5月）founded は null。公式サイトのドイツ語版を使用。ビールの一覧は通年定番の明記が無く products 空。",
+  "updated": "2026-12-29"
+}

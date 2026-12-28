@@ -1,0 +1,78 @@
+{
+  "id": "weingut-krutzler",
+  "name": "Weingut Krutzler",
+  "nameEn": "Weingut Krutzler",
+  "kana": "ゔぁいんぐーと くるつらー",
+  "type": "wine",
+  "country": "at",
+  "area": "ブルゲンラント州 Deutsch Schützen-Eisenberg（Südburgenland）",
+  "summary": "オーストリア・ブルゲンラント州のワイナリー。公式サイトによると、ブラウフレンキッシュとヴェルシュリースリングを主な品種とする。",
+  "history": "公式サイトによると、1960年代に Hermann と Martha Krutzler が礎を築き、1990年代には Hermann が息子の Reinhold と Erich とともにワイナリーを営んだ。2000年代初めに Erich は離れてヴァッハウで自分のワインを造るようになり、現在は Reinhold が息子の Clemens とともに運営している。",
+  "production": "公式サイトによると、南ブルゲンラントの畑では鉄分を含む褐色土、片岩、ロームが出会い、パンノニア・イリュリア気候のもとで暖かく日当たりの良い日と涼しい夜がブドウをゆっくり均一に熟させる。畑は草花や昆虫、鳥が共存する生態系であることを意識して保ち、自然と協調して作業すると説明している。",
+  "taste": "公式サイトは Blaufränkisch Eisenberg DAC を、冷涼で精緻、ミネラル感に支えられ、暗い果実と繊細なハーブのニュアンス、引き締まった構造を持つワインと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "主な品種はブラウフレンキッシュ（Blaufränkisch）とヴェルシュリースリング（Welschriesling）"
+    },
+    {
+      "key": "appellation",
+      "value": "Eisenberg DAC",
+      "product": "Blaufränkisch Eisenberg DAC"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weingut Krutzler（トップページ）",
+      "publisher": "Weingut Krutzler 公式サイト",
+      "url": "https://krutzler.at/de/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Mensch（unsere Geschichte）",
+      "publisher": "Weingut Krutzler 公式サイト",
+      "url": "https://krutzler.at/de/mensch/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Natur",
+      "publisher": "Weingut Krutzler 公式サイト",
+      "url": "https://krutzler.at/de/natur/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Wein",
+      "publisher": "Weingut Krutzler 公式サイト",
+      "url": "https://krutzler.at/de/wein/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "taste",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Kontakt",
+      "publisher": "Weingut Krutzler 公式サイト",
+      "url": "https://krutzler.at/de/kontakt/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年は「1960年代にグランドを築いた」のみで設立の明記が無く founded は null。maker は住所欄の表記のみで null。各ワインは年産品のため products 空。「Pionier」等の評価語は書かず。",
+  "updated": "2026-12-29"
+}
