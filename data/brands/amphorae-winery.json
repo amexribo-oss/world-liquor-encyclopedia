@@ -1,0 +1,50 @@
+{
+  "id": "amphorae-winery",
+  "name": "アンフォラ・ワイナリー",
+  "nameEn": "Amphorae Winery",
+  "nameLocal": "יקב אמפורה",
+  "kana": "あんふぉら わいなりー",
+  "type": "wine",
+  "country": "il",
+  "area": "カルメル山西側の尾根のケレム・マハラル（マクラ農場）",
+  "maker": "Amphorae Winery",
+  "summary": "イスラエルのカルメル山のふもとにあるワイナリー。公式サイトのグループ紹介によると、ライトン、キュリクス、テロワール、マクラ、メドなどのシリーズを持つ。",
+  "history": "公式サイトのグループ紹介によると、アンフォラ・ワイナリーは1990年代に設立され、四半世紀を超えて上質なワインを造ってきた。同じグループには2025年に始まった「サミュエル」のワイナリー（ペキイン）もある。",
+  "production": "公式サイトは、シリーズごとに、ライトンはボルドーへのオマージュとしてのクラシックなブレンド、キュリクスは少量ずつの限定コレクション、テロワールは単一畑のワイン、メドは地元の気候に合う品種で造る地中海シリーズと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "シリーズ別: Rhyton（ボルドーへのオマージュ。クラシックなブレンドのイスラエル解釈）、Kylix（少量限定）、Terroir（単一畑・限定量）、Makura（同社がフラッグシップとするシリーズ）、Med（地中海のシリーズ）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Amphorae Group について（英語）",
+      "publisher": "Amphorae Winery 公式サイト",
+      "url": "https://amphoraewines.com/about-amphorae-group/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Amphorae Winery（トップページ・ヘブライ語／英語）",
+      "publisher": "Amphorae Winery 公式サイト",
+      "url": "http://www.amphoraewines.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "創業は『1990年代』とだけで年が特定できないため founded は null。グループのぶどう畑『250ドゥナム超』はグループ全体の値で自社畑の値にしないため書かず。ブドウ品種は商品名にしか出ないため grapes は書かず。商品一覧は年産付きで通年・定番の記載が無いため products は空。ホームページはヘブライ語で取得ツールの翻訳を経由。賞・評価は書かず。",
+  "updated": "2026-12-28"
+}

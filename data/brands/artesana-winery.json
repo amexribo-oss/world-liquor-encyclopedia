@@ -1,0 +1,47 @@
+{
+  "id": "artesana-winery",
+  "name": "アルテサナ",
+  "nameEn": "Artesana Winery",
+  "nameLocal": "Bodega Artesana",
+  "kana": "あるてさな",
+  "type": "wine",
+  "country": "uy",
+  "area": "モンテビデオの北35km、ラス・ブルハス地域",
+  "maker": "Bodega Artesana",
+  "summary": "ウルグアイのワイナリー。公式サイトによると、モンテビデオの北35kmのラス・ブルハス地域にぶどう畑があり、タナを軸に小規模で造る。",
+  "production": "公式サイトによると、畑は海洋の影響で風通しがよく、水はけのよい土壌で、生産は小規模で人の手をできるだけ加えず、区画ごとに別々に扱う。畑は平均約0.5ヘクタールの13区画に分かれ、灌漑はせず、収量を抑え、摘房と葉かきを行うと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "タナ（同社が中心に据える品種）、メルロ、カベルネ・フラン、ジンファンデル、シャルドネ、プティ・マンサン"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "La Bodega（ワイナリー紹介・スペイン語）",
+      "publisher": "Artesana Winery 公式サイト",
+      "url": "https://artesanawinery.com/uy/es/bodega/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Viñedo（畑・スペイン語）",
+      "publisher": "Artesana Winery 公式サイト",
+      "url": "https://artesanawinery.com/uy/es/vinedo/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "スペイン語ページは取得ツールの翻訳要約を経由（固有名は原文どおり）。畑の面積は『La Bodega』が8.5ヘクタール、『Viñedo』が13区画×平均½ヘクタール（約6.5ha）で食い違うため面積は書かず。創業年・創業者・ワインメーカー名は出典に無し。Reserva／Jugada等は区分名で、通年・定番の記載も無いため products は空。『ウルグアイで最初で唯一』の記述は書かず。トップページはロゴ・地域選択のみ。",
+  "updated": "2026-12-28"
+}

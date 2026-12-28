@@ -1,0 +1,44 @@
+{
+  "id": "mount-brewing-co",
+  "name": "マウント・ブルーイング・カンパニー",
+  "nameEn": "Mount Brewing Co",
+  "kana": "まうんと ぶるーいんぐ かんぱにー",
+  "type": "beer",
+  "country": "nz",
+  "area": "マウント・マウンガヌイ",
+  "maker": "Mount Brewing Co",
+  "summary": "ニュージーランドのマウント・マウンガヌイにある醸造所。公式サイトによると、1996年から同地でビールを造っており、タップルーム（The Rising Tide）を構える。",
+  "history": "公式サイトは「Since 1996」からマウント・マウンガヌイでビールを造ってきたと書き、30年を超えて醸造してきたと説明している。同社は地元所有の二代目の醸造所だという。",
+  "production": "公式サイトによると、ビールはマウント・マウンガヌイで醸造・包装される。コアレンジにはラガー、ペールエール、IPA、スタウトなどを含み、季節限定の銘柄は小ロットで出すと説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Mount Brewing Co 公式サイト",
+      "url": "https://www.mountbrewingco.com/pages/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Mount Brewing Co（トップページ）",
+      "publisher": "Mount Brewing Co 公式サイト",
+      "url": "https://www.mountbrewingco.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    }
+  ],
+  "note": "『Since 1996』のみで『founded／established』の語は無いため founded は null。コアレンジの個別名は About に無く、トップのビール一覧にも通年・定番の区分が付いていないため products は空。チャンピオン等の受賞は書かず。度数は出典に無し。",
+  "updated": "2026-12-28"
+}

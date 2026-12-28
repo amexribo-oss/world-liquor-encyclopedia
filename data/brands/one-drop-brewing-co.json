@@ -1,0 +1,52 @@
+{
+  "id": "one-drop-brewing-co",
+  "name": "ワン・ドロップ・ブルーイング",
+  "nameEn": "One Drop Brewing Co.",
+  "kana": "わん どろっぷ ぶるーいんぐ",
+  "type": "beer",
+  "country": "au",
+  "area": "ニューサウスウェールズ州シドニー、ボタニー",
+  "maker": "One Drop Brewing Co.",
+  "summary": "シドニーのボタニーにある醸造所。公式サイトによると、サワーやスタウトなどを2週間ごとに新作として出し、タップルームも併設している。",
+  "history": "公式サイトは、2019年に開業したことは偶然ではないと書き、「Droppin' since 2019」と表示している。ボタニーで醸造した「Australian Craft Beer」を掲げている。",
+  "production": "公式サイトのブルワリーのページは、一次発酵が終わった後、大量のドライホップを加える前に酵母などの粒子を取り除き、ドライホップ後にも再度分離してホップ由来の粗い成分を取り除く「Clean Fusion」という方式を紹介している（対象は同社の一部のビールで、サイトは「Clean Fusion」対象ビールと記す）。発酵の途中でもホップを加える。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brewery",
+      "publisher": "One Drop Brewing Co. 公式サイト",
+      "url": "https://www.onedropbrewingco.com.au/pages/brewery",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "One Drop Brewing Co. 公式サイト",
+      "url": "https://www.onedropbrewingco.com.au/pages/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "One Drop Brewing Co.（トップページ）",
+      "publisher": "One Drop Brewing Co. 公式サイト",
+      "url": "https://www.onedropbrewingco.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    }
+  ],
+  "note": "『opened in 2019』は開業で設立年ではないため founded は null。『CORE』はショップのナビ名のみで、商品は限定・季節のため products は空。Untappd／GABS の順位表記・方式の効果の主張は書かず。度数は出典に無し。『2週間ごとに新作』は About の文『new beers released every fortnight』。",
+  "updated": "2026-12-28"
+}

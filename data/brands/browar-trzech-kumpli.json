@@ -1,0 +1,55 @@
+{
+  "id": "browar-trzech-kumpli",
+  "name": "ブロワル・トシェフ・クンプリ",
+  "nameEn": "Browar Trzech Kumpli",
+  "nameLocal": "Trzech Kumpli",
+  "kana": "ぶろわる とっしぇふ くんぷり",
+  "type": "beer",
+  "country": "pl",
+  "area": "タルヌフ",
+  "maker": "Trzech Kumpli",
+  "summary": "ポーランドのタルヌフを拠点とするクラフトビールのブランド。公式サイトによると、小学校からの友人3人が自家醸造から始め、現在は Browar Zapanbrat で醸造している。",
+  "history": "公式サイトの沿革によると、2011年に友人3人がタルヌフで自家醸造を始め、2014年7月に近くのクラフトブルワリーで受託の形で初めて商業醸造を行った。その後4つの醸造所での醸造を経て、2017年から Browar Zapanbrat だけで醸造している。",
+  "production": "公式サイトによると、ビールは Browar Zapanbrat で醸造し、ホップは米国、ニュージーランド、オーストラリア、ドイツ、チェコ、ポーランド産を使う。「強い」区分のビール（Strong beers）は、アメリカンウイスキー、バーボン、ジャマイカ産ラムなどの蒸溜酒の樽で熟成することが多いと説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "米国、ニュージーランド、オーストラリア、ドイツ、チェコ、ポーランド産のホップを使うと公式サイトが説明"
+    },
+    {
+      "key": "cask",
+      "value": "強いビール（Strong beers）は、アメリカンウイスキー、バーボン、ジャマイカ産ラムなどの蒸溜酒の樽で熟成することが多い"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Trzech Kumpli（トップページ）",
+      "publisher": "Trzech Kumpli 公式サイト",
+      "url": "https://trzechkumpli.pl/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.hops",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Trzech Kumpli 公式サイト",
+      "url": "https://trzechkumpli.pl/o-nas/historia/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "ポーランド語ページは取得ツールの要約を経由。創業年は出典に無く founded は null。『水・麦芽・ホップ・酵母だけを使う』との要約はフルーツ・コーヒー等を使う銘柄の記載と食い違い得るため書かず。『Kraft Roku 2024 最優秀』は受賞のため書かず。クラシック等の区分は通年・定番の記載ではないため products は空。度数は出典に無し。",
+  "updated": "2026-12-28"
+}

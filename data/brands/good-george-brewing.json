@@ -1,0 +1,44 @@
+{
+  "id": "good-george-brewing",
+  "name": "グッド・ジョージ・ブルーイング",
+  "nameEn": "Good George Brewing",
+  "kana": "ぐっど じょーじ ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "ハミルトン（フランクトン）",
+  "maker": "Good George Brewing",
+  "summary": "ニュージーランドのハミルトン、フランクトンにある醸造所。公式サイトによると、ビールとサイダー、スピリッツの醸造・蒸溜から瓶詰め・缶詰までを敷地内で行う。",
+  "history": "公式サイトには「Brewed in the Tron since 2012」の表示があり、構想はフランクトンの建物が見つかった2011年に勢いづいたと説明している。醸造所は元聖ジョージ教会の建物でダイニングホール兼ブリューパブとして始まり、元聖ジョージ教会の建物が Good George という社名の由来になったと説明している。",
+  "production": "公式サイトによると、醸造・蒸溜・瓶詰め・缶詰・包装は敷地内で行い、ビールとサイダーは手造りで無殺菌（unpasteurised）。「タンクビール」方式では、醸造所のタンクのビールを1960年代の消防車に積んだタンクで運び、CO2ではなく空気圧で注ぐと説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Good George Brewing 公式サイト",
+      "url": "https://www.goodgeorge.kiwi.nz/pages/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Good George（トップページ）",
+      "publisher": "Good George Brewing 公式サイト",
+      "url": "http://www.goodgeorge.kiwi.nz/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    }
+  ],
+  "note": "『since 2012』の表記だけで設立年とは書かれていないため founded は null。B Corp 欄の法人名は Somerset Brewing Company Ltd. と出るが、ブランド名との関係の記述は無いので maker は書かず。コアレンジ（beers, ciders and gins）の名前は載っておらず products は空。受賞・レビュー数の記述は書かず。度数は出典に無し。",
+  "updated": "2026-12-28"
+}

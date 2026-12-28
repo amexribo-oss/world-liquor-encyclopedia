@@ -1,0 +1,50 @@
+{
+  "id": "twobays-brewing",
+  "name": "トゥーベイズ・ブルーイング",
+  "nameEn": "TWØBAYS Brewing Co",
+  "kana": "とぅーべいず ぶるーいんぐ",
+  "type": "beer",
+  "country": "au",
+  "area": "ビクトリア州モーニントン半島ドロマナ",
+  "maker": "TWØBAYS Brewing Co",
+  "summary": "ビクトリア州モーニントン半島のドロマナで、グルテンフリーのビールだけを造る醸造所。",
+  "history": "公式サイトの沿革によると、リチャード・ジェファレスは2015年にセリアック病と診断され、グルテンを避ける人も良いビールを飲めるようにすることを目指した。醸造所は2018年12月7日に開業し、缶入りはその11日後に発売された。",
+  "production": "公式サイトによると、ビールはグルテンフリーで、専用の醸造所で造る。サイトは、米国の Grouse Malt House と Eckert Malting の麦芽をオーストラリア・ニュージーランドに輸入する独占権を持つと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "グルテンフリーのビール専門（公式サイトは『naturally gluten free』と説明）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "TWØBAYS Brewing Co 公式サイト",
+      "url": "https://www.twobays.beer/pages/our-story-2",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "products",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "TWØBAYS Brewing Co（トップページ）",
+      "publisher": "TWØBAYS Brewing Co 公式サイト",
+      "url": "https://www.twobays.beer/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "開業日と設立は別なので founded は null。『オーストラリア初の専用グルテンフリー醸造所』『ワールド・ビア・カップ金賞』などの順位・受賞は書かず。度数は出典に無し。コアレンジの記述は沿革（過去の出来事）として書かれているため products は2件に絞り、note に明記。Pale Ale／IPA／Lager はスタイル名と区別できないため載せず。",
+  "updated": "2026-12-28"
+}
