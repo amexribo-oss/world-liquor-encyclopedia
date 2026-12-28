@@ -1,0 +1,80 @@
+{
+  "id": "varsanyi-pinceszet",
+  "name": "ヴァルシャーニ・ピンチェセット",
+  "nameEn": "Varsányi Pincészet",
+  "kana": "ゔぁるしゃーに ぴんちぇせっと",
+  "type": "wine",
+  "country": "hu",
+  "area": "ヴェルペレート（エゲル・ワイン産地）",
+  "maker": "Varsányi Pincészet",
+  "founded": {
+    "year": 1991,
+    "what": "公式サイトが書くヴァルシャーニ・ラヨシュによる醸造所の創業（alapította）"
+  },
+  "summary": "ハンガリーのエゲル・ワイン産地、ヴェルペレートにある家族経営のワイナリー。公式サイトによると、畑は75ヘクタールで9つの区画に分かれる。",
+  "history": "公式サイトによると、醸造所は1991年にヴァルシャーニ・ラヨシュが創業し、現在は第2世代が経営している。主任醸造家はパタイ・イシュトヴァーンと紹介されている。",
+  "production": "公式サイトによると、畑は75ヘクタールで、チネゲ、セント・ヤーノシュ渓谷、デブレー、ホッスー、ヴァリャシュ、アーチョク、ケレークケトー、キラーイ、ヴェレシュの9区画（原語名はそれぞれ Cinege-dűlő、Szent János-völgy、Debrő、Hosszú、Varjas、Ácsok、Kerékkötő、Királyi、Veres）。改装した19世紀の穀物倉庫がイベント会場になっている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "エゲル・ワイン産地（Egri borvidék）。所在地はヴェルペレート、会社紹介ページはデブレー地区にあると説明"
+    }
+  ],
+  "products": [
+    {
+      "name": "Debrői Hárslevelű",
+      "note": "会社紹介ページが主要なワインの一つとして挙げる"
+    },
+    {
+      "name": "Egri Bikavér",
+      "note": "会社紹介ページが主要なワインの一つとして挙げる"
+    },
+    {
+      "name": "Egri Csillag",
+      "note": "会社紹介ページが主要なワインの一つとして挙げる"
+    },
+    {
+      "name": "Kékfrankos",
+      "note": "会社紹介ページが主要なワインの一つとして挙げる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Varsányi Pincészet（トップページ）",
+      "publisher": "Varsányi Pincészet 公式サイト",
+      "url": "https://varsanyipinceszet.hu/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Varsányi（会社紹介）",
+      "publisher": "Varsányi Pincészet 公式サイト",
+      "url": "https://varsanyipinceszet.hu/varsanyi/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "products",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Boraink（ワイン一覧）",
+      "publisher": "Varsányi Pincészet 公式サイト",
+      "url": "https://varsanyipinceszet.hu/boraink/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "ハンガリー語ページを取得ツールで要約させた（翻訳経由）。固有名・数値は要約中の原文の語句で確認。ABVはページに無し。ワイン一覧は大半が年号付きで通年かどうか不明のため、会社紹介ページが主要ワインとして挙げた名前のみ products に載せた。年間生産量・受賞（2021年のエゲル年間生産者）は書かず。フッターの © 1991-2026 は創業年の根拠にしていない（本文に alapította の記載あり）。",
+  "updated": "2026-12-28"
+}

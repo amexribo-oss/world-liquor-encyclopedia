@@ -1,0 +1,49 @@
+{
+  "id": "gudule-winery",
+  "name": "グデュール・ワイナリー",
+  "nameEn": "Gudule Winery",
+  "kana": "ぐでゅーる わいなりー",
+  "type": "wine",
+  "country": "be",
+  "area": "ブリュッセル",
+  "maker": "CityVini s.a.",
+  "summary": "ブリュッセル市内にある都市型ワイナリー。公式サイトによると、自社畑は持たず、提携する有機栽培の生産者から調達したブドウを市内の醸造所で仕込む。",
+  "history": "公式サイトによると、創設者のティエリーは印刷業界を離れてワイン造りに入った。以前は約25年間、製造会社を経営していた。畑を買うには費用がかかり、植樹しても成果が出るまで時間がかかるため、畑を持たずにワインを造る方法としてブリュッセル市内で醸造する都市型ワイナリーの構想が生まれたと説明している。オエノログのパスカル・レンツィがティエリーとともにワインを手がけている。",
+  "production": "公式サイトによると、ブドウは手摘みで小さなケースに入れて運び、冷蔵トラックで4〜6℃に保って、発酵が始まる前にブリュッセルの都市型醸造所へ届ける。輸送は1回のみで最長約1,500km。醸造からボトリングまで市内で行い、軽量ボトルを使い、キャップシールは省いていると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "提携する有機栽培の生産者から調達したブドウ（国名・産地名の記載は無い）。品種は香りの相性、自然な酸味、歴史を基準に選ぶと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gudule Winery（トップページ）",
+      "publisher": "Gudule Winery 公式サイト",
+      "url": "https://gudule-winery.brussels/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Notre histoire",
+      "publisher": "Gudule Winery 公式サイト",
+      "url": "https://gudule-winery.brussels/pages/notre-histoire",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "フランス語ページを取得ツールで要約させた（翻訳経由）。固有名・数値は要約中の原文の語句で確認。創業年・開業年は記載なし（founded は null）。ワイン一覧は年号つきで、一覧ページが429で読めず、products は載せない。創設者の姓は出典に無い。",
+  "updated": "2026-12-28"
+}

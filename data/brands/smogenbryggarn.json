@@ -1,0 +1,76 @@
+{
+  "id": "smogenbryggarn",
+  "name": "スメーゲンブリュッガルン",
+  "nameEn": "SmögenBryggarn",
+  "kana": "すめーげんぶりゅっがるん",
+  "type": "beer",
+  "country": "se",
+  "area": "スメーゲン",
+  "maker": "Smögen Ale AB",
+  "founded": {
+    "year": 2019,
+    "what": "公式サイトが書く醸造所の設立（grundades）"
+  },
+  "summary": "スウェーデンのスメーゲンにある醸造所（運営会社は Smögen Ale AB）。公式サイトによると2019年に設立され、ビールに海藻・貝殻・海塩といった海の素材を使う。",
+  "history": "公式サイトによると、醸造所は2019年にスメーゲンで設立された。",
+  "production": "公式サイトによると、1,000リットルの仕込釜と23,000リットル分のタンク、自社の缶詰めラインを持ち、他社の委託醸造にも対応する。仕込み水はリッラ・ダーレ（Lilla Dale）の表流水源で、ビールの色・旨味・甘み・塩味・ミネラルを出すために海藻を使い、海藻はパートナーの Nordic Seafarm が栽培・納入するほか、季節により地元でも採取すると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "リッラ・ダーレ（Lilla Dale）の表流水源。花崗岩の地層に接し軟水になると説明"
+    },
+    {
+      "key": "ingredients",
+      "value": "海藻（Nordic Seafarm が栽培・納入、季節により地元で採取）。麦芽・オーツ麦・小麦は一部が地元農業産"
+    },
+    {
+      "key": "ingredients",
+      "value": "水の硬度を上げるpH調整剤としてムール貝などの貝殻を加える",
+      "product": "Svarta Malin"
+    },
+    {
+      "key": "filtration",
+      "value": "清澄に紅藻由来のカラギーナンを使用"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SmögenBryggarn（トップページ）",
+      "publisher": "SmögenBryggarn 公式サイト",
+      "url": "http://smogenbryggarn.se",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Om bryggeriet",
+      "publisher": "SmögenBryggarn 公式サイト",
+      "url": "https://smogenbryggarn.se/omoss/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "founded",
+        "maker",
+        "spec.water",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Våra ölsorter",
+      "publisher": "SmögenBryggarn 公式サイト",
+      "url": "https://smogenbryggarn.se/olsorter/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "スウェーデン語ページを取得ツールで要約させた（翻訳経由）。固有名・数値は要約中の原文の語句で確認。年齢確認（20歳以上）の画面があったが回答せず、本文は読めた。ビール一覧に度数・通年か季節かの区分が無く（Kommande の絞り込みのみ）、products は載せない。株主総会の告知は書かず。『全銘柄に海藻』という要約は断定を避けて書かず。",
+  "updated": "2026-12-28"
+}

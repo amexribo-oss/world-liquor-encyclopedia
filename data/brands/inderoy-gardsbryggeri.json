@@ -1,0 +1,72 @@
+{
+  "id": "inderoy-gardsbryggeri",
+  "name": "インデロイ・ゴールズブリッゲリ",
+  "nameEn": "Inderøy Gårdsbryggeri",
+  "kana": "いんでろい ごーるずぶりっげり",
+  "type": "beer",
+  "country": "no",
+  "area": "インデロイ（クヴァム・エストレ）",
+  "maker": "Inderøy Gårdsbryggeri",
+  "founded": {
+    "year": 2007,
+    "what": "公式サイトが書く、醸造担当の Steinar と農家の Per Morten による設立（stiftet）"
+  },
+  "summary": "ノルウェー、インデロイの農場醸造所。公式サイトによると、現在は25種類のビールのほか、ミードやシードルも少量造っている。",
+  "history": "公式サイトによると、Steinar は2004年に仕事を辞めてビール醸造に専念することを決め、2007年に Per Morten とともにクヴァム・エストレで設立した。創業当初は在庫スペースを含めて約20平方メートルの醸造所で、2016年に事業を広げて自前の飲食・イベント用スペース Bryggeriloftet を開いた。",
+  "production": "公式サイトによると、創業当初は400リットルの牛乳用タンクで醸造した。現在はタンクも部屋も大きくなったが、手作業を重んじる姿勢は保っていると説明している。25種類のビールのうち10種類が高アルコールの sterkøl。地元産の蜂蜜を使ったミードやブラゴット、地元産リンゴのシードルも手がける。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "有機栽培のモルトとホップを使った有機ビール（農場の有機農業に基づく）",
+      "product": "Gårdsøl"
+    },
+    {
+      "key": "ingredients",
+      "value": "農場産のモルトとホップを使ったラガー",
+      "product": "Gåppålur"
+    },
+    {
+      "key": "style",
+      "value": "ミュンヘナー・ヘレス",
+      "product": "Gårdsøl"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Inderøy Gårdsbryggeri（トップページ）",
+      "publisher": "Inderøy Gårdsbryggeri 公式サイト",
+      "url": "http://www.igb.no",
+      "accessed": "2026-12-28",
+      "supports": [
+        "maker"
+      ]
+    },
+    {
+      "title": "Bryggeriet",
+      "publisher": "Inderøy Gårdsbryggeri 公式サイト",
+      "url": "https://www.igb.no/bryggeriet",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Øltyper",
+      "publisher": "Inderøy Gårdsbryggeri 公式サイト",
+      "url": "https://www.igb.no/oltyper",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ノルウェー語ページを取得ツールで要約させた（翻訳経由）。固有名・年は要約中の原文の語句で確認。ビール一覧に通年・季節の区分が無い（juleøl のみ明記）ため、products は載せていない。度数は商品ごとに違い、銘柄全体の値にしない。Per Morten の続柄（bror og bonde）は解釈が割れるため書かず。",
+  "updated": "2026-12-28"
+}

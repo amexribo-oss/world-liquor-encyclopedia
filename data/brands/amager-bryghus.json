@@ -1,0 +1,62 @@
+{
+  "id": "amager-bryghus",
+  "name": "アマー・ブリュグフース",
+  "nameEn": "Amager Bryghus",
+  "kana": "あまー ぶりゅぐふーす",
+  "type": "beer",
+  "country": "dk",
+  "area": "デンマーク・カストロプ（コペンハーゲン近郊）",
+  "maker": "Amager Bryghus ApS",
+  "summary": "コペンハーゲン近郊カストロプにある醸造所。公式サイトによると、IPA、インペリアル・スタウト、ウイスキー樽熟成ビールで知られ、年に20〜30種の新しいビールを醸造する。",
+  "history": "公式サイトの沿革によると、2007年に、ホームブリュワーでもある同級生のモーテンとヤコブが、アマー島に自前の醸造所が必要だと考えた。借入資金でターンビューの元核シェルターを拠点に始め、現在の所在地はカストロプのキルスティネホイ（Kirstinehøj）にある。",
+  "production": "公式サイトによると、醸造所には発酵タンク30基と多数のオーク樽がある。常時在庫を切らさない定番は10〜15種で、年に一度醸造する季節ビールが数種あり、ウイスキー・ワイン・テキーラ・ポートワインなどの樽で熟成させたビールも造っていると説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "発酵タンク30基（gæringstanke）"
+    },
+    {
+      "key": "cask",
+      "value": "多数のオーク樽。ウイスキー、ワイン、テキーラ、ポートワインなどの樽で熟成させたビールも造る（Fadlagret øl の項）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amager Bryghus（トップページ）",
+      "publisher": "Amager Bryghus 公式サイト",
+      "url": "https://www.amagerbryghus.dk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Vores historie",
+      "publisher": "Amager Bryghus 公式サイト",
+      "url": "https://www.amagerbryghus.dk/vores-historie/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Vores øl",
+      "publisher": "Amager Bryghus 公式サイト",
+      "url": "https://www.amagerbryghus.dk/vores-oel/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "デンマーク語ページを取得ツールで要約させた（翻訳経由）。創業年は沿革に「2007年に必要だと考えた」とあるだけで開業年の明記が無く、founded は null。個別の定番ビール名・度数は公式ページに無く products は空。海外ランキング・受賞の記述は書かず。ショップページにはクリスマスセット等の季節品のみ載っていた。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "inavarde-wines",
+  "name": "イナヴァルデ・ワインズ",
+  "nameEn": "Inavarde Wines",
+  "kana": "いなばるで わいんず",
+  "type": "wine",
+  "country": "ge",
+  "area": "カヘティ地方（ジョージア東部）",
+  "maker": "Inavarde Wines",
+  "summary": "ジョージア東部カヘティ地方で、有機栽培の土着品種からクヴェヴリのオレンジワインと赤ワインを造る、低介入型のナチュラルワイナリー。",
+  "history": "公式サイトによると、オーナーのファビオ・ボロニェーゼは2019年末に Hotelcard の CEO を辞めてジョージアへ渡った。アラザニ渓谷のサナヴァルド村の近くで畑のある土地を見つけ、当初は収穫したブドウを売るつもりだったが、夏の終わりに一部をワインにする案が出たと説明している。",
+  "production": "公式サイトによると、畑は有機栽培で、点滴灌漑・耕起・除草剤を使わない。セラーには1950年代製の古いクヴェヴリ1基があり、毎年サペラヴィの赤を造っているほか、2022年に12基を増設してオレンジワイン用にしている。純粋培養酵母や清澄剤は使わず、亜硫酸塩も加えないと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "畑はサペラヴィ1.5ha、キシ0.7ha、ルカツィテリ0.7ha、ヒクヴィ0.5ha（いずれもジョージア原産の土着品種）"
+    },
+    {
+      "key": "cask",
+      "value": "クヴェヴリ（オレンジワインは増設の12基、サペラヴィの赤は1950年代の1基）。ステンレスタンクにも言及がある"
+    },
+    {
+      "key": "yeast",
+      "value": "純粋培養酵母は使わず、自然に存在する酵母で発酵（ワイナリー全体の方針として記載）"
+    },
+    {
+      "key": "ingredients",
+      "value": "自社畑の有機栽培ブドウ。亜硫酸塩を含むその他の添加物は加えないと記載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Inavarde Wines（トップページ）",
+      "publisher": "Inavarde Wines 公式サイト",
+      "url": "https://inavarde.wine/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.grapes",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Über uns",
+      "publisher": "Inavarde Wines 公式サイト",
+      "url": "https://inavarde.wine/pages/ueber-uns",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Rebberg",
+      "publisher": "Inavarde Wines 公式サイト",
+      "url": "https://inavarde.wine/pages/rebberg",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Keller",
+      "publisher": "Inavarde Wines 公式サイト",
+      "url": "https://inavarde.wine/pages/keller",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.yeast",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "ドイツ語ページを取得ツールで翻訳させたため、固有名・数値は原文の語句で照合済みの要約に基づく（翻訳経由）。創業年は出典に無く書かず。畑の植樹年・標高・土壌は記載なし。cask spec の product は null（ワイン別の対応は本文に明記あり）。販売ページは2024・2025年産の表示で売り切れ有り、価格は書かず。会社の登記住所はスイス（Fislisbach）。",
+  "updated": "2026-12-28"
+}

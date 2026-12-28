@@ -1,0 +1,70 @@
+{
+  "id": "hailuodon-panimo",
+  "name": "ハイルオト・パニモ",
+  "nameEn": "Hailuodon Panimo",
+  "kana": "はいるおと ぱにも",
+  "type": "beer",
+  "country": "fi",
+  "area": "ハイルオト島",
+  "summary": "フィンランドのハイルオト島にある有機ビールの醸造所。公式サイトによると、島の地下水と、島で育てた有機麦芽大麦を使って、ドイツ風のビールを造っている。",
+  "history": "公式サイトの沿革によると、寒い日のフェリーでの会話から、ハイルオト島に自前の有機ビール醸造所を作る夢が生まれた。友人の家庭用醸造所で実地を学び、家庭用の醸造道具で最初のビールとして、バイエルン発祥のレシピによるラガー Sendlinger Helles を造った。年は出典に書かれていない。",
+  "production": "公式サイトによると、醸造設備はドイツの Wachsmann Brautechnik 社製で規模は3000リットル、年間生産量は約10万リットル。改装した元倉庫の建物にあり、製造時の余熱を建物の暖房に使う。島の地下水を使い、100%有機栽培の原料で、保存料・添加物は使わないと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "100%有機栽培の原料。麦芽の66.6%はハイルオト島で栽培・製麦したもの、大麦は主に島産の有機麦芽大麦"
+    },
+    {
+      "key": "water",
+      "value": "ハイルオト島の清浄な地下水（水質分析の結果、ピルスナーの水質に近く下面発酵ラガーに適していると説明）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hailuodon Panimo（トップページ）",
+      "publisher": "Hailuodon Panimo 公式サイト",
+      "url": "https://hailuodonpanimo.fi/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Panimo",
+      "publisher": "Hailuodon Panimo 公式サイト",
+      "url": "https://hailuodonpanimo.fi/panimo/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Panimon tarina",
+      "publisher": "Hailuodon Panimo 公式サイト",
+      "url": "https://hailuodonpanimo.fi/panimon-tarina/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Tuotteet",
+      "publisher": "Hailuodon Panimo 公式サイト",
+      "url": "https://hailuodonpanimo.fi/tuotteet/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "フィンランド語ページを取得ツールで要約させた（翻訳経由）。固有名・数値は要約中の原文の語句で確認。沿革ページ・会社ページとも設立年の記載なし（founded は null）。商品一覧は度数・説明が無く、通年品の区分も無い（定番に加え季節品・特別醸造品があるとのみ）ので products は載せない。『フィンランド初の有機ビール醸造所』は最初を示す主張のため書かず。ろ過の有無は会社ページに記載なしで書かず。",
+  "updated": "2026-12-28"
+}

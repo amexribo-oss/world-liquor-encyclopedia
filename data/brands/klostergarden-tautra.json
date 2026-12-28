@@ -1,0 +1,100 @@
+{
+  "id": "klostergarden-tautra",
+  "name": "クロスターゴーデン・タウトラ",
+  "nameEn": "Klostergården Tautra",
+  "kana": "くろすたーごーでん たうとら",
+  "type": "beer",
+  "country": "no",
+  "area": "タウトラ島（フロスタ）",
+  "maker": "Klostergården Tautra",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトが書くブルワリーの開始（ble startet）"
+  },
+  "summary": "ノルウェーのトロンハイム・フィヨルドにあるタウトラ島の醸造所で、レストランや宿泊施設を併設する。公式サイトによると、ビールもウイスキーもノルウェー国内で栽培された穀物だけで造る。",
+  "history": "公式サイトによると、ブルワリーは2008年に始まり、トロンデラーグの醸造の伝統を守るため伝統麦芽（tradisjonsmalt）と農場のビール（gårdsøl）を造ってきた。その流れで、自前の麦芽工房とウイスキー製造にも発展したと説明している。",
+  "production": "公式サイトによると、ビールとウイスキーの両方にノルウェー国内で栽培された穀物のみを使い、麦芽は Bonsak gårdsmalteri との協業で調達している。麦芽は自家の乾燥工程を経て、職人的（håndverksmessige）な側面を重んじると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ノルウェー国内で栽培された穀物のみ（ビールとウイスキーの両方）"
+    },
+    {
+      "key": "malt",
+      "value": "伝統的なストルダール麦芽を使い、燻乾した麦芽による燻香がある（原文 røyktørket med or）",
+      "product": "Porter"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナー麦芽とストルダール麦芽（穏やかな燻香、原文 mildt røykpreg fra stjørdalsmalt）",
+      "product": "Stjørdahls"
+    },
+    {
+      "key": "style",
+      "value": "ベルギー風のダブル",
+      "product": "Dubbel"
+    }
+  ],
+  "products": [
+    {
+      "name": "Frosting",
+      "abv": "4.5%",
+      "note": "淡色のラガー。公式サイトのビール一覧で Butikkstyrke（店頭販売の度数帯）の区分に載る"
+    },
+    {
+      "name": "Wit",
+      "abv": "4.5%",
+      "note": "ベルギー式の小麦ビール。Butikkstyrke の区分に載る"
+    },
+    {
+      "name": "Porter",
+      "abv": "4.5%",
+      "note": "ストルダール麦芽を燻乾したポーター。Butikkstyrke の区分に載る"
+    },
+    {
+      "name": "Dubbel",
+      "abv": "7.5%",
+      "note": "ベルギー風のダブル。Sterkøl（高アルコール）の区分に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Klostergården Tautra（トップページ）",
+      "publisher": "Klostergården Tautra 公式サイト",
+      "url": "http://www.klostergardentautra.no/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Bryggeri",
+      "publisher": "Klostergården Tautra 公式サイト",
+      "url": "https://klostergardentautra.no/nb/bryggeri/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Våre øl",
+      "publisher": "Klostergården Tautra 公式サイト",
+      "url": "https://klostergardentautra.no/nb/vare-ol/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "spec.malt",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ノルウェー語ページを取得ツールで要約させた（翻訳経由）。固有名・数値は要約中の原文の語句で確認。ビール一覧は Butikkstyrke / Sterkøl / Sesongøl / Kun på fat の区分で、季節品（Sesongøl）と樽のみ（Kun på fat）は載せず、通年と明記された区分ではないが季節・樽限定でない区分の4件のみ products に載せた。Alstadberger の『Spesialitet 認証』は要約に出たがビール一覧に記載が無く書かず。修道院との関係は説明が無く書かず。ウイスキーの詳細も出典に無し。",
+  "updated": "2026-12-28"
+}

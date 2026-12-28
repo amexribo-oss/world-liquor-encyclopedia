@@ -1,0 +1,90 @@
+{
+  "id": "slottskallans-bryggeri",
+  "name": "スロットシェランス・ブリュゲリ",
+  "nameEn": "Slottskällans Bryggeri",
+  "kana": "すろっとしぇらんす ぶりゅげり",
+  "type": "beer",
+  "country": "se",
+  "area": "ヴェステロース",
+  "maker": "Slottskällans Bryggeri",
+  "founded": {
+    "year": 1997,
+    "what": "公式サイトが書くウプサラでの創業（grundades 1997 i Uppsala）"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "Svart"
+  },
+  "summary": "スウェーデンのクラフトビール醸造所。公式サイトによると1997年にウプサラで創業し、現在はヴェステロースで Coppersmith's のグループの一員として醸造している。",
+  "history": "公式サイトによると、創業者はハンス・フィネルとヨナス・H・アンデション。1998年に最初のビール Premiär と Svart を発売し、2003年に経営破綻したが、その後すぐに再建された。2017年に閉鎖の危機に直面したが、Coppersmith's がブランドを救い、生産はヴェステロースへ移った。",
+  "production": "公式サイトによると、麦芽の糖化から瓶詰めまでの各工程を大切にし、麦芽・ホップ・酵母・水は、地元産と海外産の原料を使い分けて選んでいると説明している。自社ブランドの Slottskällans と Coppersmith's の製品を同じ施設で醸造している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽・ホップ・酵母・水を慎重に選び、地元産の原料と海外の原料の両方を使い分ける"
+    },
+    {
+      "key": "style",
+      "value": "Svart はポーター（公式サイトのビール一覧の表記）",
+      "product": "Svart"
+    }
+  ],
+  "products": [
+    {
+      "name": "Svart",
+      "abv": "5.5%",
+      "note": "ポーター。公式サイトが定番商品として紹介する。ビール一覧では有機（Ekologisk）の表示がある。1998年に発売した最初のビールの一つ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slottskällans Bryggeri（トップページ）",
+      "publisher": "Slottskällans Bryggeri 公式サイト",
+      "url": "http://www.slottskallan.se/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Om oss",
+      "publisher": "Slottskällans Bryggeri 公式サイト",
+      "url": "https://www.slottskallan.se/om-oss",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Bryggeriet",
+      "publisher": "Slottskällans Bryggeri 公式サイト",
+      "url": "https://www.slottskallan.se/bryggeriet",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Våra ÖL",
+      "publisher": "Slottskällans Bryggeri 公式サイト",
+      "url": "https://www.slottskallan.se/vara-ol",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "スウェーデン語ページを取得ツールで要約させた（翻訳経由）。固有名・年は要約中の原文の語句で確認。年齢確認（20歳以上）の画面があったが回答せず、各ページ本文は読めた。ビール一覧に通年・季節の区分が無く、定番と明記された Svart のみ products に載せた。ABVはビール一覧の Svart の表示。『クラフトビールの先駆け』等の評価は書かず。2017年の引き継ぎは『商標を引き継いだ』という要約もあり、売り手・方向は出典に無いので書かず。",
+  "updated": "2026-12-28"
+}

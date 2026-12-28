@@ -1,0 +1,78 @@
+{
+  "id": "stadsbrouwerij-bonifatius",
+  "name": "ボニファティウス754",
+  "nameEn": "Stadsbrouwerij Bonifatius (Bonifatius 754)",
+  "kana": "ぼにふぁてぃうす ななひゃくごじゅうよん",
+  "type": "beer",
+  "country": "nl",
+  "area": "ドックム",
+  "maker": "Stichting Stadsbrouwerij Bonifatius",
+  "summary": "オランダのドックムにある醸造所（Stadsbrouwerij Bonifatius）。公式サイトによると、ドックムで約140年ぶりにボニファティウスビールの醸造と販売が再開された。",
+  "history": "公式サイトの歴史ページは、ドックムの醸造の歴史は754年にさかのぼるとし、約140年ぶりにドックムでボニファティウスビールが醸造・販売されるようになったと説明している。ドックム醸造ギルド財団（Stichting Dockumer Biergilde）の依頼で、北東フリースラント歴史協会の Warner B. Banga と Piet de Haan が古い文書館の資料から市の醸造史を調べた。",
+  "production": "公式サイトのビール一覧によると、ビールごとに原料が違い、Kloosterfruit にはクロミグワの実、Wadwit には海藻（原文 zeesla、ワッデン海のアオサ）を使うと書かれている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "海藻（zeesla、ワッデン海産）",
+      "product": "Wadwit"
+    },
+    {
+      "key": "ingredients",
+      "value": "クロミグワ（zwarte moerbei）の実",
+      "product": "Kloosterfruit"
+    },
+    {
+      "key": "style",
+      "value": "ラガー（原文 lager）",
+      "product": "Granaet"
+    },
+    {
+      "key": "style",
+      "value": "Quadrupel型のダーク・スペシャルビール",
+      "product": "Acht Guldens"
+    },
+    {
+      "key": "style",
+      "value": "上面発酵のスペシャルビール（speciaalbier van hoge gisting）",
+      "product": "Maerte Saison"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bonifatius 754（トップページ）",
+      "publisher": "Stadsbrouwerij Bonifatius 公式サイト",
+      "url": "http://www.bonifatius754.nl/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Geschiedenis",
+      "publisher": "Stadsbrouwerij Bonifatius 公式サイト",
+      "url": "https://www.bonifatius754.nl/geschiedenis/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Bieren",
+      "publisher": "Stadsbrouwerij Bonifatius 公式サイト",
+      "url": "https://www.bonifatius754.nl/bieren/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "オランダ語ページを取得ツールで要約させた（翻訳経由）。固有名・年は要約中の原文の語句で確認。トップページの要約には『1876年に最後の醸造所が閉鎖』とあるが、歴史ページには該当記述が無く出典内で食い違うため書かない。創業・設立年は記載なし。ビール一覧に通年・季節の区分が無く products は載せない。会社名は日本語表記が定まらないためブランド名を併記。",
+  "updated": "2026-12-28"
+}
