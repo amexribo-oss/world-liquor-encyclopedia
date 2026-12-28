@@ -1,0 +1,37 @@
+{
+  "id": "springfield-brewing-company",
+  "name": "Springfield Brewing Company",
+  "nameEn": "Springfield Brewing Company",
+  "kana": "すぷりんぐふぃーるど ぶるーいんぐ かんぱにー",
+  "type": "beer",
+  "country": "us",
+  "area": "ミズーリ州スプリングフィールド（ダウンタウン）",
+  "summary": "ミズーリ州スプリングフィールドのブルワリー。公式サイトによると、ダウンタウンで1997年に事業を始め、蒸溜所のTy Iechyd Da Distilleryも持つ。",
+  "history": "公式サイトによると、1997年にスプリングフィールドのダウンタウンで事業を始め、2020年にはTy Iechyd Da Distillery（TID）が少量生産のスピリッツの製造を始めた。自社を地元で家族が所有する独立系のブルワリーと説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Springfield Brewing Company（トップページ）",
+      "publisher": "Springfield Brewing Company 公式サイト",
+      "url": "http://www.springfieldbrewingco.com",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Springfield Brewing Company（ビール紹介）",
+      "publisher": "Springfield Brewing Company 公式サイト",
+      "url": "https://springfieldbrewingco.com/springfield-brewing-company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。『Since 1997』『started in 1997』は founded ではないため founded は null。ビール一覧は年間・季節の割り当てが無く products は空。受賞歴・『Original Brewery』等は書かず。サイダーも造るが主力はビールのため type は beer。maker は null。",
+  "updated": "2026-12-29"
+}

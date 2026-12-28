@@ -1,0 +1,43 @@
+{
+  "id": "drekker-brewing-company",
+  "name": "Drekker Brewing Company",
+  "nameEn": "Drekker Brewing Company",
+  "kana": "どれっかー ぶるーいんぐ かんぱにー",
+  "type": "beer",
+  "country": "us",
+  "area": "ノースダコタ州ファーゴ",
+  "summary": "ノースダコタ州ファーゴのブルワリー。公式サイトは、コアスタイルとしてIPA、フルーテッド・サワー、ラガーを挙げている。",
+  "history": "公式サイトの紹介ページによると、1880年にノーザン・パシフィック鉄道の機関車修理棟・鋳造所として建てられた建物があり、その後さまざまな用途と所有者を経て、数十年ほぼ空いたまま荒れた状態になったあと、よみがえらされた（resurrect）と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "コアスタイルはIPA、フルーテッド・サワー、ラガー"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Drekker Brewing Company（トップページ）",
+      "publisher": "Drekker Brewing Company 公式サイト",
+      "url": "https://drekkerbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "The Brewery",
+      "publisher": "Drekker Brewing Company 公式サイト",
+      "url": "https://drekkerbrewing.com/the-brewery-drekker/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "history"
+      ]
+    }
+  ],
+  "note": "年齢確認の操作は不要（21+は営業時間の注記）。創業年・開業年の記載なし。建物（1880年）と醸造所の関係は紹介ページの記述のみで、醸造所がその建物内にあるとは断定せず。ビール名は水曜ピッチャー告知のみで products は空。maker は null。",
+  "updated": "2026-12-29"
+}

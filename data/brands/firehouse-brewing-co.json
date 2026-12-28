@@ -1,0 +1,61 @@
+{
+  "id": "firehouse-brewing-co",
+  "name": "ファイアハウス・ブルーイング",
+  "nameEn": "Firehouse Brewing Co.",
+  "kana": "ふぁいあはうす ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "サウスダコタ州ラピッドシティ",
+  "summary": "サウスダコタ州ラピッドシティのブルワリー。公式サイトによると、1915年に市が建てた旧消防署の建物でビールを造っている。",
+  "history": "公式サイトによると、建物は1915年に市が建設し、もとはダウンタウンの消防署だった。1991年にこの歴史ある消防署の建物がファイアハウス・ブルーイングに改装され、消防署は1975年に別の場所へ移っている。",
+  "production": "公式サイトによると、ビールは現地で醸造している。一部のビールは缶入りでも販売し、タップからグラウラー（持ち帰り用容器）にも詰める。",
+  "specs": [],
+  "products": [
+    {
+      "name": "Firehouse Light",
+      "abv": "4.0%",
+      "note": "アメリカン・ライトのスタイル。公式サイトは2011年から通年で醸造していると説明している"
+    },
+    {
+      "name": "Slow Town",
+      "abv": "6.0%",
+      "note": "ヘイジーIPA。公式サイトは通年のラインナップに加わった最新の1本としている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Firehouse Brewing Co.（トップページ）",
+      "publisher": "Firehouse Brewing Co. 公式サイト",
+      "url": "https://www.firehousebrewing.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Firehouse Brewing Co. 公式サイト",
+      "url": "https://www.firehousebrewing.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Firehouse Brewing Co. 公式サイト",
+      "url": "https://www.firehousebrewing.com/beer/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文を取得できた。『南部ダコタ初のブリューパブ』『最古の醸造所』等の主張は書かず。創業年の明記は無く（1991年は建物の改装の年）、founded は null。maker は本文に製造者としての会社名が無く null。",
+  "updated": "2026-12-28"
+}
