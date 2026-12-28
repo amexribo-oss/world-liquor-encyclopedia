@@ -1,0 +1,74 @@
+{
+  "id": "brighton-gin",
+  "name": "ブライトン・ジン",
+  "nameEn": "Brighton Gin",
+  "kana": "ぶらいとん じん",
+  "type": "gin",
+  "country": "gb",
+  "area": "イギリス・ブライトン",
+  "maker": "Brighton Spirits Co. Ltd",
+  "abv": {
+    "value": "40%",
+    "product": "Pavilion Strength"
+  },
+  "summary": "英国ブライトンのクラフトジン。公式サイトは、小ロットの手作りで、有機小麦のベース・スピリットにジュニパーなどのボタニカルを使うと説明している。",
+  "history": "公式サイトの紹介ページによると、ブライトン・ジンは創業者たちが愛するジンと街への思いから生まれ、2012年に原料や組み合わせ、蒸溜法の試行を始めた。公式サイトは、創業者兼 MD として Kathy Caton の名を挙げている。",
+  "production": "公式サイトによると、ベースは有機小麦のスピリットで、ボタニカルを加えて浸漬してから再蒸溜する。再蒸溜では蒸気がライムとオレンジの皮を詰めたカラムを通る。1回の蒸溜で造るのは最大250本までで、瓶洗い・充填・ラベル貼り・ワックス封は手作業で、工場の生産ラインは無いと述べている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ロンドン・ドライ（Pavilion の表示）",
+      "product": "Pavilion Strength"
+    },
+    {
+      "key": "ingredients",
+      "value": "有機小麦100%のベース・スピリット（糖分は麦芽小麦由来）"
+    },
+    {
+      "key": "distillation",
+      "value": "ベース・スピリットにボタニカルを加えて浸漬し、再蒸溜する。蒸気はライムとオレンジの皮を詰めたカラムを通る"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brighton Gin（トップページ）",
+      "publisher": "Brighton Spirits Company 公式サイト",
+      "url": "https://brightongin.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Brighton Spirits Company 公式サイト",
+      "url": "https://brightongin.com/pages/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "How Brighton Gin Is Made",
+      "publisher": "Brighton Spirits Company 公式サイト",
+      "url": "https://brightongin.com/pages/how-brighton-gin-is-made",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "abv",
+        "spec.style",
+        "spec.botanicals",
+        "spec.ingredients",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "公式サイトの英文を取得ツールで要約して読んだ。2012年は試作開始の年で創業年ではなく founded は null。「初の100%ヴィーガン認証クラフトジン」「受賞歴」「価格」は書かず。Pavilion 40%・Seaside 57% は商品ページ・製法ページ双方で確認したが、定番の明記は無く products は空。area の町名はサイトの「Brighton」から（蒸溜所の所在町は住所の郵便番号のみで、市区は明記なし）。",
+  "updated": "2026-12-28"
+}

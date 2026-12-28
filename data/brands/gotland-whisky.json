@@ -1,0 +1,92 @@
+{
+  "id": "gotland-whisky",
+  "name": "ゴットランド・ウイスキー",
+  "nameEn": "Gotland Whisky",
+  "kana": "ごっとらんど ういすきー",
+  "type": "whisky",
+  "country": "se",
+  "area": "スウェーデン・ゴットランド島ロマ",
+  "maker": "Gotland Whisky AB",
+  "founded": {
+    "year": 2004,
+    "what": "Gotland Whisky Aktiebolag の設立"
+  },
+  "summary": "スウェーデンのゴットランド島、旧ロマ製糖工場にある蒸溜所。公式サイトは、島で育てた有機の大麦によるシングルモルトを造ると紹介している。",
+  "history": "公式サイトによると、Gotland Whisky Aktiebolag は2004年に設立された。旧ロマ製糖工場の建物に専用機器の蒸溜所を建て、2012年に最初の蒸溜を行い、同じ年のうちに樽詰めした。最初のウイスキー「Isle of Lime」の発売は2016年。",
+  "production": "公式サイトによると、ロマの旧製糖工場で糖化・発酵・蒸溜・熟成・瓶詰めを行い、麦芽の乾燥と燻煙は島南部のロネハムンで行う。大麦は有機で、ゴットランド島産だけを使う。蒸溜は手打ちの銅製ポットスチルで行い、熟成庫は地下と地上の2か所にあると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "有機の大麦（ゴットランド島産のみ）。全ボトルがKRAV認証だとサイトは説明"
+    },
+    {
+      "key": "still",
+      "value": "手打ちの大きな銅製ポットスチル"
+    },
+    {
+      "key": "cask",
+      "value": "ファーストフィルのバーボン樽とシェリー樽、より煙の強い仕込みの樽をブレンド",
+      "product": "Gotland"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gotland",
+      "age": "最も古い樽は7年強、最も若い樽は4.5年超",
+      "cask": "ファーストフィルのバーボン樽とシェリー樽（煙の強い仕込みの樽も含む）",
+      "note": "公式サイトが「初の標準版」と呼び、Systembolaget の定番（fasta sortiment）に入っていると説明。年数は2022年2月瓶詰めの回の記述"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gotland Whisky（トップページ）",
+      "publisher": "Gotland Whisky 公式サイト",
+      "url": "https://www.gotlandwhisky.se/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.ingredients",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Om oss",
+      "publisher": "Gotland Whisky 公式サイト",
+      "url": "https://www.gotlandwhisky.se/om-oss",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Vår historia",
+      "publisher": "Gotland Whisky 公式サイト",
+      "url": "https://www.gotlandwhisky.se/vår-historia",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Gotland",
+      "publisher": "Gotland Whisky 公式サイト",
+      "url": "https://www.gotlandwhisky.se/whisky/gotland",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトのスウェーデン語を取得ツールで翻訳して読んだ（翻訳経由）。商品は Gotland のみ「standardutgåva／fasta sortiment」と明記され定番として載せた。ほかは限定・株主向け・個別リリースなので載せず。Gotland の度数は商品ページに無く null。仕込み水はトップページ「近くの泉・水源」、歴史ページ「石灰岩の山から引く」、会社紹介「自社の泉」と表現が異なるため書かず。「初のゴットランドのウイスキー」等は書かず。",
+  "updated": "2026-12-28"
+}

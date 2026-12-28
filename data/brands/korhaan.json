@@ -1,0 +1,77 @@
+{
+  "id": "korhaan",
+  "name": "デ・コールハーン",
+  "nameEn": "De Korhaan",
+  "kana": "で こーるはーん",
+  "type": "genever",
+  "country": "be",
+  "area": "ベルギー・リンブルフ（ヘヒテル）",
+  "maker": "De Korhaan",
+  "summary": "ベルギー・リンブルフ州の蒸溜所。公式サイトは穀物やハーブのジュネヴァ、果実のジュネヴァ、リキュールを手がけると説明し、ジンも販売している。",
+  "history": "公式サイトの歴史ページは、1833年にタバコ商を営む一族から事業が始まり、のちに蒸溜所が加わったと説明している。1937年にスケーレン兄弟が蒸溜所を買い取って改称し、2014年からはボーレン家が引き継いで、元の名の De Korhaan に戻っている。",
+  "production": "公式サイトによると、穀物とハーブのジュネヴァは穀物を自社で蒸溜してからハーブで風味付けし、果実のジュネヴァは新鮮な果実を加工して蒸溜する。リキュールは蒸溜液・浸漬液・パーコレーションの液などを甘味と組み合わせて作り、人工の香料や着色料は使わないと述べている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "天然の原料のみを使い、人工香料・着色料は使わない（アルコール・砂糖・蜂蜜・水を除き、原料の大半は自社で蒸溜・浸漬・パーコレーションして作る）"
+    },
+    {
+      "key": "distillation",
+      "value": "穀物のジュネヴァは穀物を自社で蒸溜してハーブで風味付け、果実のジュネヴァは新鮮な果実を加工して蒸溜する"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1937,
+      "what": "スケーレン兄弟がヘヒテルの蒸溜所を買い取り、Likeurstokerij Gebroeders Scheelen と改称する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "De Korhaan（トップページ）",
+      "publisher": "De Korhaan 公式サイト",
+      "url": "https://www.korhaan.be/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Sinds 1833（歴史）",
+      "publisher": "De Korhaan 公式サイト",
+      "url": "https://www.korhaan.be/pages/historiek",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Vakmanschap（職人技）",
+      "publisher": "De Korhaan 公式サイト",
+      "url": "https://www.korhaan.be/pages/ambacht",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Sinds 2014",
+      "publisher": "De Korhaan 公式サイト",
+      "url": "https://www.korhaan.be/pages/sinds-2014",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトのオランダ語を取得ツールで翻訳して読んだ（翻訳経由）。創業者の姓が歴史ページ（Byvoet）と職人技ページ（Bijvoet）で綴りが異なるため人名は書かず、エリクシールの名も綴りが異なるため書かず。「ベルギー最古級」等の比較表現・通販価格は書かず。トップページにジン4種（Classic Gin 等）が載るが定番と明記されず商品は空。1833年はタバコ商の事業の始まりで蒸溜所の創業年とは書かれていないので founded は null。",
+  "updated": "2026-12-28"
+}

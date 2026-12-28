@@ -1,0 +1,56 @@
+{
+  "id": "tipsy-tribe",
+  "name": "ティプシー・トライブ",
+  "nameEn": "Tipsy Tribe",
+  "kana": "てぃぷしー とらいぶ",
+  "type": "vodka",
+  "country": "be",
+  "area": "ベルギー・ブリュッセル（コーケルベルク）",
+  "maker": "Tipsy Tribe SRL",
+  "summary": "ブリュッセルのコーケルベルクにあるビールと蒸溜酒の醸造所兼蒸溜所。公式サイトはクラフトのウォッカやジンのほか、自社でウイスキーも仕込んでいると紹介している。",
+  "history": "公式サイトによると、Tipsy Tribe は家族経営のクラフト醸造所兼蒸溜所で、醸造は2016年に始まり、蒸溜もほどなく加わった。2021年にコーケルベルクの1909年築の邸宅の裏手にある建物へ移り、大規模な改装をしたという。",
+  "production": "公式サイトは、製品はすべて自社の建物内で造ると述べている。ウイスキーは製粉・糖化・発酵・蒸溜・樽詰めまでを自社で行い、トウモロコシ・小麦・大麦を使った小ロットのブレンドで、最初のリリースはアメリカンスタイルのベルギー産ウイスキーとし、2026年から飲める見込みと書いている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "トウモロコシ・小麦・大麦（自社で仕込むウイスキーについての記述。小ロットのブレンド）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Tipsy Tribe（トップページ）",
+      "publisher": "Tipsy Tribe 公式サイト",
+      "url": "https://www.tipsytribe.be/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our history",
+      "publisher": "Tipsy Tribe 公式サイト",
+      "url": "https://www.tipsytribe.be/ourhistory",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Brussels first whisky",
+      "publisher": "Tipsy Tribe 公式サイト",
+      "url": "https://www.tipsytribe.be/brusselsfirstwhiskey",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトの英文を取得ツールで要約して読んだ。「ブリュッセル初のウイスキー」「市内唯一」「初のブルースティラリー」は初・唯一の主張なので書かず。ウイスキーは2026年から飲める見込みと書かれた予定で、発売済みか未確認（ABV・樽は出典に無い）。商品はウォッカ・ジン等が並ぶだけで定番の明記が無く products は空。type はサイトで価格つきで並ぶ Ma Biche（ウォッカ）に合わせて vodka。創業年は出典に無く founded は null。価格・イベント日程は書かず。",
+  "updated": "2026-12-28"
+}

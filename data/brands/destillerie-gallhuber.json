@@ -1,0 +1,92 @@
+{
+  "id": "destillerie-gallhuber",
+  "name": "デスティレリー・ガルフーバー",
+  "nameEn": "Destillerie Gallhuber",
+  "kana": "ですてぃれりー がるふーばー",
+  "type": "brandy",
+  "country": "at",
+  "area": "オーストリア・マリア・エンツァースドルフ",
+  "summary": "オーストリアのマリア・エンツァースドルフにある家族経営のメーカー。公式サイトは果実のオー・ド・ヴィ（Edelbrände）やリキュールなどを紹介している。",
+  "history": "公式サイトの歴史ページによると、1910年からこの歴史ある建物でリキュールと蒸溜酒（Brände）を造ってきた。1930年にヨーゼフ・ガルフーバーが義父から事業を引き継ぎ、以来ガルフーバー家が所有して現在は4代目と5代目が携わる。1964年に新しい蒸溜設備を導入し、2009年には最新技術を取り入れたカラム式（Kolonnenbrennerei）の設備に投資した。",
+  "production": "公式サイトの生産ページによると、健全に熟した果実だけを洗って砕き、培養酵母を加えて適温で発酵させ、発酵後のもろみを蒸溜する。蒸溜液は品種によってガラス・ステンレス・陶・木樽のいずれかで貯蔵し、熟成期間のあと水で約40〜48%に薄め、ろ過して瓶詰めする。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "健全に熟した果実（洗って砕き、培養酵母で発酵させる）"
+    },
+    {
+      "key": "fermentation",
+      "value": "培養酵母（Reinzuchthefe）を加え、適温で発酵させる"
+    },
+    {
+      "key": "distillation",
+      "value": "発酵後のもろみを蒸溜する。2009年にカラム式（Kolonnenbrennerei）の設備に投資したとサイトは述べている"
+    },
+    {
+      "key": "cask",
+      "value": "蒸溜液は品種によってガラス・ステンレス・陶・木樽のいずれかで貯蔵する"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1930,
+      "what": "ヨーゼフ・ガルフーバーが義父から事業を引き継ぎ、以後ガルフーバー家が所有する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gallhuber（トップページ）",
+      "publisher": "Gallhuber 公式サイト",
+      "url": "https://www.gallhuber.at/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Gallhuber 公式サイト",
+      "url": "https://www.gallhuber.at/index.php/geschichte/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Über uns",
+      "publisher": "Gallhuber 公式サイト",
+      "url": "https://www.gallhuber.at/index.php/ueber-uns/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Produktion",
+      "publisher": "Gallhuber 公式サイト",
+      "url": "https://www.gallhuber.at/index.php/produktion/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Impressum",
+      "publisher": "Gallhuber 公式サイト",
+      "url": "https://www.gallhuber.at/index.php/impressum/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトのドイツ語を取得ツールで翻訳して読んだ（翻訳経由）。会社名は出典に無い（Impressum の運営者名は Michael Gallhuber 個人名）ため maker は null。area は Impressum にある町名のみ（州名は出典に無いので書かず）。「1910年」は建物での製造開始であり創業年とは書かれていないので founded は null。商品名は一覧のみで定番の明記なし。2017年のサイト制作の記述等は書かず。",
+  "updated": "2026-12-28"
+}

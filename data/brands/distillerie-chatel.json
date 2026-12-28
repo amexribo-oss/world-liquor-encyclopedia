@@ -1,0 +1,63 @@
+{
+  "id": "distillerie-chatel",
+  "name": "ディスティルリー・シャテル",
+  "nameEn": "Distillerie Chatel",
+  "kana": "でぃすてぃりー しゃてる",
+  "type": "rum",
+  "country": "re",
+  "area": "レユニオン",
+  "maker": "Distillerie Chatel",
+  "founded": {
+    "year": 1907,
+    "what": "ジャン・シャテルによる蒸溜所の創設（公式サイトの歴史ページの記述）"
+  },
+  "summary": "レユニオン島のラム・パンチ・リキュールのメーカー。公式サイトは VSOP と XO のラムのほか、果実やスパイスのアランジェ（漬け込み酒）、パンチ、リキュールを紹介している。",
+  "history": "公式サイトの歴史ページによると、薬剤師だったジャン・シャテルが実家の薬局を継がず、家族の建物で蒸溜所を始めたのが1907年。1957年に娘のジャンヌが継いで瓶入りパンチなどを加え、1960年に初の瓶詰め機を導入した。1981年には孫のアランが継ぎ、2013年からはその子のジュリーとエリックも加わっている。",
+  "production": "公式サイトによると、アラン・シャテルは、サヴァンナ蒸溜所の白ラムにレユニオンの果実・花・スパイスを組み合わせる。初期は250リットルの木の大樽（バリック）で手作業で仕込み、ダム・ジャンヌ（大瓶）に詰めていたという。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "サヴァンナ蒸溜所の白ラムに、レユニオンの果実・花・スパイスを合わせる（アラン・シャテルの手法として歴史ページが説明）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Distillerie Chatel（トップページ）",
+      "publisher": "Distillerie Chatel 公式サイト",
+      "url": "http://distilleriechatel.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Notre histoire",
+      "publisher": "Distillerie Chatel 公式サイト",
+      "url": "http://distilleriechatel.com/pages/notre-histoire",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Notre savoir-faire",
+      "publisher": "Distillerie Chatel 公式サイト",
+      "url": "http://distilleriechatel.com/pages/notre-savoir-faire",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトのフランス語を取得ツールで翻訳して読んだ（翻訳経由）。トップページに年齢確認の表示が出たが回答せず本文は取得できた。歴史ページと savoir-faire ページは同じ本文。蒸溜所自身が蒸溜するかは出典に無く（白ラムはサヴァンナ蒸溜所のものと記載）、「蒸溜設備」は書かず。「100年以上」「国際的な賞」等・価格は書かず。商品名は一覧のみで定番の明記なしのため products は空。area はサイト上の「レユニオン」のみで、市町村は出典に無い。",
+  "updated": "2026-12-28"
+}

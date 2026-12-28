@@ -1,0 +1,75 @@
+{
+  "id": "brennerei-ziegler",
+  "name": "ブレネライ・ツィーグラー",
+  "nameEn": "Brennerei Ziegler",
+  "kana": "ぶれねらい つぃーぐらー",
+  "type": "brandy",
+  "country": "de",
+  "area": "ドイツ・フロイデンベルク・アム・マイン",
+  "maker": "Brennerei Ziegler",
+  "abv": {
+    "value": "41.5%",
+    "product": "Freud Whisky \"Distillers Cut\""
+  },
+  "summary": "ドイツのフロイデンベルク・アム・マインの蒸溜所。公式サイトは果実のオー・ド・ヴィのほか、ジンとモルトウイスキー（Freud）も造ると紹介している。",
+  "history": "公式サイトによると、同社はもともと蒸溜免許を持つ醸造所として始まり、1865年から蒸溜酒を造っていて、今も創業地のフロイデンベルク・アム・マインで生産している。蒸溜所の見学ツアーでは、歴史を振り返りながら岩盤のセラー（Felsenkeller）などを巡る。",
+  "production": "公式サイトによると、Freud Whisky はフロイデンベルク産のモルトウイスキーで、栗の樽とエクス・バーボン樽で最低5年熟成させたのち、果実のブランデー Alte Zwetschge の樽で仕上げる。蒸溜所のショップのすぐ隣に歴史ある蒸溜設備（historische Brennanlage）がある。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "モルトウイスキー",
+      "product": "Freud Whisky"
+    },
+    {
+      "key": "cask",
+      "value": "栗の樽とエクス・バーボン樽で最低5年熟成し、仕上げに Alte Zwetschge の樽を使う",
+      "product": "Freud Whisky \"Distillers Cut\""
+    },
+    {
+      "key": "age",
+      "value": "最低5年",
+      "product": "Freud Whisky \"Distillers Cut\""
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brennerei Ziegler（トップページ）",
+      "publisher": "Brennerei Ziegler 公式サイト",
+      "url": "https://brennerei-ziegler.de/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "Brennerei",
+      "publisher": "Brennerei Ziegler 公式サイト",
+      "url": "https://brennerei-ziegler.de/pages/brennerei",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Freud Whisky",
+      "publisher": "Brennerei Ziegler 公式サイト",
+      "url": "https://brennerei-ziegler.de/pages/freud-whisky",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "spec.style",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトのドイツ語を取得ツールで翻訳して読んだ（翻訳経由）。「1865年から蒸溜」は創業年とは明記されず（醸造所として始まったと説明）founded は null。Freud Distillers Decade（10年・43%・年間1,865本限定）は限定品なので載せず。価格・受賞・Lufthansa 関連は書かず。商品はどれも「定番」の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

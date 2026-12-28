@@ -1,0 +1,80 @@
+{
+  "id": "alfred-giraud",
+  "name": "アルフレッド・ジロー",
+  "nameEn": "Alfred Giraud",
+  "kana": "あるふれっど じろー",
+  "type": "whisky",
+  "country": "fr",
+  "area": "フランス（Distillerie de Saint-Palais で蒸溜・熟成）",
+  "maker": "Alfred Giraud",
+  "summary": "コニャックに携わってきたジロー家が手がけるフランスのモルトウイスキー。公式サイトは、ブレンドと熟成を重んじ、コニャックの古樽を多く使うと説明している。",
+  "history": "公式サイトによると、ジロー家は4世代にわたってコニャックの会社に勤め、5代目がフランスのウイスキーを造っている。ジャン＝ピエール・ジローが息子と共にウイスキー会社を共同で興し、2020年からガエタン・マリオルがウイスキーメーカーを務める。ブランド名は、1887〜1964年に生きた同家のアルフレッド・ジロー（コニャックのセラーマスターだった人物）にちなむ。",
+  "production": "公式サイトによると、使う大麦はフランス産の春大麦だけで、麦芽は共同所有する Malterie des Hautes Vosges で作る。蒸溜は、ジロー家とナウ家の合弁である Distillerie de Saint-Palais で、直火式の銅製蒸溜器を使い小ロットで2回蒸溜する。熟成も同蒸溜所で行い、コニャックの手法で水を少しずつ加えて度数を下げる。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "フランス産の春大麦のみを使い、麦芽は Malterie des Hautes Vosges（共同所有）で作る"
+    },
+    {
+      "key": "still",
+      "value": "直火式の銅製蒸溜器で小ロットの2回蒸溜（Distillerie de Saint-Palais）"
+    },
+    {
+      "key": "distillation",
+      "value": "もろみ（wash）を小ロットで2回蒸溜する"
+    },
+    {
+      "key": "cask",
+      "value": "超長期熟成コニャックの古樽が中心。新樽はフランス産とアメリカ産のオークを限られた量だけ使う"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Alfred Giraud（トップページ）",
+      "publisher": "Alfred Giraud 公式サイト",
+      "url": "https://www.alfredgiraudwhisky.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "maker",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Family Story",
+      "publisher": "Alfred Giraud 公式サイト",
+      "url": "https://www.alfredgiraudwhisky.com/our-family-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "The Giraud Way",
+      "publisher": "Alfred Giraud 公式サイト",
+      "url": "https://www.alfredgiraudwhisky.com/the-giraud-way/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.malt",
+        "spec.still",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Whiskies",
+      "publisher": "Alfred Giraud 公式サイト",
+      "url": "https://www.alfredgiraudwhisky.com/our-whiskies/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトの英文を取得ツールで読んだ。年齢確認（21歳以上）の表示があったが回答せず、本文は取得できた。ジロー家のコニャックの年数は、トップページ「ほぼ1世紀」と家族の歴史ページ「1世紀超」で食い違うため数字は書かず。商品は Horizon（シグネチャー）・Heritage・Harmonie・Voyage 等が載るが、定番（core/permanent）の明記は無く products は空。限定品（Intrigue・Éclat・Une Odyssée）も載せず。founded は出典に年が無く null。受賞・価格は書かず。",
+  "updated": "2026-12-28"
+}

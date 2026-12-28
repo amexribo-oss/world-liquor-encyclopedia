@@ -1,0 +1,78 @@
+{
+  "id": "brennerei-sammet",
+  "name": "ブレネライ・ザンメット",
+  "nameEn": "Brennerei Sammet",
+  "kana": "ぶれねらい ざんめっと",
+  "type": "brandy",
+  "country": "de",
+  "area": "ドイツ・レーヴェンシュタイン",
+  "maker": "Martin Sammet",
+  "summary": "ドイツ・レーヴェンシュタインの蒸溜所。蒸溜師マルティン・ザンメットが、オーク樽熟成の果実のオー・ド・ヴィなどを造る。ジンやラムも販売している。",
+  "history": "公式サイトによると、ザンメット家は何世代にもわたり、レーヴェンシュタインの丘のふもとの小さな村ヘースリンスュルツで、シュヴァーベンの伝統に沿って果実の蒸溜酒を造ってきた。1980年まで旧蒸溜所があった部屋には「1752」の刻まれた石があり、家の農業の伝統がそこまでさかのぼるという。",
+  "production": "公式サイトによると、果実の大部分は自家栽培で、ほとんどは手摘み。低速でやさしく潰し、培養酵母で発酵させたもろみを銅製のポットスチル（Kupferblase）でゆっくり蒸溜する。SPEZIAL シリーズは、アルコール60%の蒸溜液を赤ワイン・コニャック・シェリー・マデイラが入っていた古いオーク樽に詰め、数か月から数年熟成させる。その後、同じ収穫の自家乾燥果実を数週間加え、軟らかい湧き水で40%まで薄めてろ過し、手で瓶詰めする。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "果実（大部分は自家栽培で、ほとんど手摘み）。梨やリンゴは追熟させて使う"
+    },
+    {
+      "key": "yeast",
+      "value": "培養酵母（Reinzuchthefe）"
+    },
+    {
+      "key": "still",
+      "value": "銅製のポットスチル（Kupferblase）"
+    },
+    {
+      "key": "cask",
+      "value": "SPEZIAL シリーズ：赤ワイン・コニャック・シェリー・マデイラが入っていた古いオーク樽。60%で詰め、数か月から数年熟成",
+      "product": "SPEZIAL シリーズ"
+    },
+    {
+      "key": "water",
+      "value": "レーヴェンシュタインの丘の軟らかい湧き水で40%まで薄める（SPEZIAL シリーズの仕上げ）",
+      "product": "SPEZIAL シリーズ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brennerei Sammet（トップページ）",
+      "publisher": "Brennerei Sammet 公式サイト",
+      "url": "https://www.brennerei-sammet.de/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.still",
+        "spec.cask",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Impressum（Standort）",
+      "publisher": "Brennerei Sammet 公式サイト",
+      "url": "https://www.brennerei-sammet.de/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Rum",
+      "publisher": "Brennerei Sammet 公式サイト",
+      "url": "https://www.brennerei-sammet.de/shop/rum/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトのドイツ語を取得ツールで翻訳して読んだ（翻訳経由）。「1752年」は農業の伝統の起点で創業年ではないため founded は null。ショップのラム（Rum Pogo Spirit）は度数なし・定番の明記なしで products は空。価格・商品の宣伝語・スノーボード製造の話は書かず。maker は Impressum の運営者名。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "destilerias-arehucas",
+  "name": "デスティレリアス・アレウカス",
+  "nameEn": "Destilerías Arehucas",
+  "kana": "ですてぃれりあす あれうかす",
+  "type": "rum",
+  "country": "es",
+  "area": "スペイン・カナリア諸島グラン・カナリア島アルカス",
+  "maker": "Destilerías Arehucas S.A.",
+  "summary": "カナリア諸島グラン・カナリア島のアルカスにあるラム・リキュールの蒸溜所。公式サイトは見学ツアーも案内している。",
+  "history": "公式サイトの歴史ページによると、1884年8月9日にアルカスで「サン・ペドロ工場」が開業し、これが現在のアレウカスの前身にあたる。1909年にパリの Egrot et Grangé 社からギヨーム式の蒸溜器を購入し、1965年に Destilerías Arehucas となった。2006年には Fábrica de Licores Artemi を取得している。",
+  "production": "公式サイトの見学ページによると、ツアーでは製粉所、発酵室、蒸溜室、瓶詰め工場を巡り、熟成セラーにはアメリカンオークの樽が4,700本ある。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "1909年にギヨーム式（Guillaume system）の蒸溜器をパリの Egrot et Grangé 社から購入したと歴史ページが説明"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオーク（roble americano）の樽。熟成セラーに4,700本（見学ページの記述）"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2006,
+      "what": "Destilerías Arehucas が Fábrica de Licores Artemi を取得する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Destilerías Arehucas（トップページ）",
+      "publisher": "Destilerías Arehucas 公式サイト",
+      "url": "http://arehucas.es/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Nuestra historia",
+      "publisher": "Destilerías Arehucas 公式サイト",
+      "url": "https://arehucas.es/conocenos/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "owners",
+        "spec.still",
+        "area"
+      ]
+    },
+    {
+      "title": "Visita la destilería",
+      "publisher": "Destilerías Arehucas 公式サイト",
+      "url": "https://arehucas.es/visitanos/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "¿Quiénes somos?",
+      "publisher": "Destilerías Arehucas 公式サイト",
+      "url": "https://arehucas.es/quienes-somos/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトのスペイン語を取得ツールで翻訳して読んだ（翻訳経由）。創業年はトップページの案内文が1889年、「Quiénes somos」が1884年と食い違うため founded は書かず（歴史ページの1884年は前身の工場の開業）。「ヨーロッパ最古級のラム貯蔵庫」「大手グループ」等の主張・受賞・見学料金は書かず。商品一覧に ABV の載るリキュール2種以外は度数なし、定番の明記も無く products は空。トップページに年齢確認の表示が出たが回答せず本文は取得できた。",
+  "updated": "2026-12-28"
+}
