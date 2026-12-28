@@ -1,0 +1,85 @@
+{
+  "id": "balthasar-ress",
+  "name": "Weingut Balthasar Ress",
+  "nameEn": "Weingut Balthasar Ress",
+  "kana": "ゔぁいんぐーと ばるたざーる れす",
+  "type": "wine",
+  "country": "de",
+  "area": "ドイツ・ラインガウ（Rheingau）のHattenheim",
+  "founded": {
+    "year": 1870,
+    "what": "Balthasar Ressが自分の宿屋兼ワイン酒場を設立した年。公式サイトはこれをワイナリーの歴史の始まりとしている"
+  },
+  "summary": "ドイツ・ラインガウのHattenheimを拠点とするワイナリー。公式サイトによると、VDP.Weingutで、創業以来家族が所有し、認証を受けた有機栽培を行っている。",
+  "history": "公式サイトによると、ワイナリーの歴史は、Balthasar Ressが1870年に自分の宿屋兼ワイン酒場を設立したことに始まる。その後、Carl、Paul、Stefan、Christianが畑の構成を発展させてきたと説明している。",
+  "production": "公式サイトによると、畑は化学的な除草剤や農薬を使わない有機栽培で、VDP.GROSSE LAGEとVDP.ERSTE LAGEに分類された面積が約70%を占める。収穫は大部分を手摘みで行い、発酵は温度管理のもとで、ゆっくり均一に進むことを目指す。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "VDP.GROSSE LAGE、VDP.ERSTE LAGE、VDP.ORTSWEINの等級を用いる（GROSSE LAGEとERSTE LAGEの面積は約70%）"
+    },
+    {
+      "key": "appellation",
+      "value": "Rheingau（HattenheimからAssmannshausenまで）"
+    },
+    {
+      "key": "yeast",
+      "value": "Gutsweineは多くの場合は培養酵母を加える。Ortsweine以上は自然酵母で発酵させ、Große LageとErste Lageは常に自然発酵"
+    },
+    {
+      "key": "fermentation",
+      "value": "温度管理しながら、ゆっくり均一な発酵を目指す"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Geschichte seit 1870",
+      "publisher": "Weingut Balthasar Ress 公式サイト",
+      "url": "https://www.balthasar-ress.de/unsere-historie",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Zertifizierter Bio-Weinbau",
+      "publisher": "Weingut Balthasar Ress 公式サイト",
+      "url": "https://www.balthasar-ress.de/oeko-weinbau",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Weinkeller & Vinifikation",
+      "publisher": "Weingut Balthasar Ress 公式サイト",
+      "url": "https://www.balthasar-ress.de/keller",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Lagen & Gemarkungen",
+      "publisher": "Weingut Balthasar Ress 公式サイト",
+      "url": "https://www.balthasar-ress.de/lagen-gemarkungen",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary",
+        "production",
+        "spec.classification",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。ページ内の受賞（Gault Millau、Weinunternehmer des Jahres 等）・「innovativsten」等の評価は書かない。ニュース欄の共同所有者就任は日付が「Aug 2023」見出しと本文「10.8.2022」で食い違うため書かない。ジンやトレスター（ブランデー）も扱うが主体はワイン。maker は null。products は無し。",
+  "updated": "2026-12-29"
+}

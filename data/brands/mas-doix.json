@@ -1,0 +1,75 @@
+{
+  "id": "mas-doix",
+  "name": "Mas Doix",
+  "nameEn": "Mas Doix",
+  "kana": "ます どいしゅ",
+  "type": "wine",
+  "country": "es",
+  "area": "Poboleda（DOQ Priorat）",
+  "founded": {
+    "year": 1998,
+    "what": "ValentíとRamon LlagosteraによるMas Doixの創設"
+  },
+  "summary": "DOQ PrioratのPoboledaにある家族経営のワイナリー。公式サイトによると、llicorellaの斜面に1902年から植えられたガルナッチャとカリニェナの畑を持つ。",
+  "history": "公式サイトによると、Mas Doixは1998年にValentíとRamon Llagosteraが創設した。畑のブドウは、llicorellaの斜面に1902年から植えられたガルナッチャとカリニェナで、百年級の古木のある畑を持つ家族経営のワイナリーだと紹介している。",
+  "production": "公式サイトによると、栽培は厳密な有機栽培にバイオダイナミックの手法を取り入れ、畑仕事はすべて手作業で行う。収穫後はセラーで粒ごとに選別し、できるだけ介入を抑えて、ステンレスタンクのほか木製の大桶や開放型の木樽で品種と品質に応じて発酵させ、その後に樽で熟成してブレンドする。",
+  "taste": "公式サイトのトップページは、ワインの特徴をエレガンス、フレッシュさ、バランスと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "DOQ Priorat"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンク、木製の大桶、開放型の木樽（品種と品質による）"
+    },
+    {
+      "key": "cask",
+      "value": "発酵後に樽で熟成し、その後ブレンドする"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Mas Doix（トップページ）",
+      "publisher": "Mas Doix 公式サイト",
+      "url": "https://masdoix.com/ca/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "taste",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Mas Doix（Propòsit／Filosofia）",
+      "publisher": "Mas Doix 公式サイト",
+      "url": "https://masdoix.com/ca/masdoix/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Els nostres vins",
+      "publisher": "Mas Doix 公式サイト",
+      "url": "https://masdoix.com/ca/vins/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.appellation",
+        "production"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。カタルーニャ州の記載は本文に無いので area に書かない。商品（Les Crestes 等）は年産ページ・年産品の記述のため products は空、ブレンド比率や熟成月数も年産品のため書かない。EU補助金の告知文は書かない。maker は null。",
+  "updated": "2026-12-29"
+}

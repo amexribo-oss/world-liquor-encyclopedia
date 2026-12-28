@@ -1,0 +1,111 @@
+{
+  "id": "pivovar-trautenberk",
+  "name": "Pivovar Trautenberk",
+  "nameEn": "Trautenberk Brewery",
+  "kana": "ぴぼばる とらうてんべるく",
+  "type": "beer",
+  "country": "cz",
+  "area": "チェコ・クルコノシェ山地のMalá Úpa（Horní Malá Úpa、標高1045m）",
+  "summary": "チェコ・クルコノシェ山地のMalá Úpaにあるビール醸造所。公式サイトによると、2015年から標高1045mのこの地でビールを造り、無殺菌・無濾過で醸造している。",
+  "history": "公式サイトによると、醸造所はMalá Úpaのかつての山小屋Tippeltova bouda（のちのホテルDružba）の建物に造られ、クルコノシェの小規模醸造所の中では最も新しい仲間のひとつだという。立ち上げの際には、Hostivarの醸造家Jan TržilとFrantišek Poláčekが手伝った。",
+  "production": "公式サイトによると、ビールは無殺菌・無濾過で造る。定番のTrautenberk světlá 11°は下面発酵の無濾過ラガーで、3種の麦芽を使い、伝統的な二回煮出しの方法で仕込み、3回に分けてホップを加える。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "上面発酵のエール、下面発酵のラガー、アメリカン・ペール・エール"
+    },
+    {
+      "key": "malt",
+      "value": "3種の麦芽",
+      "product": "Trautenberk světlá 11°"
+    },
+    {
+      "key": "hops",
+      "value": "3回に分けて加える",
+      "product": "Trautenberk světlá 11°"
+    },
+    {
+      "key": "malt",
+      "value": "4種の麦芽（カラメル麦芽を含む）",
+      "product": "Trautenberk polotmavá 13°"
+    },
+    {
+      "key": "hops",
+      "value": "3種のチェコ産ホップ",
+      "product": "Trautenberk polotmavá 13°"
+    },
+    {
+      "key": "malt",
+      "value": "3種の麦芽",
+      "product": "Trautenberk APA 14°"
+    },
+    {
+      "key": "hops",
+      "value": "4種のアメリカ産ホップ",
+      "product": "Trautenberk APA 14°"
+    }
+  ],
+  "products": [
+    {
+      "name": "Trautenberk Ale 10°",
+      "abv": "4.1%",
+      "note": "公式サイトが定番とする上面発酵・無濾過のビール。大麦麦芽と3種のホップで造る"
+    },
+    {
+      "name": "Trautenberk světlá 11°",
+      "abv": "4.5%",
+      "note": "公式サイトが定番とする下面発酵・無濾過のラガー"
+    },
+    {
+      "name": "Trautenberk polotmavá 13°",
+      "abv": "5.2%",
+      "note": "公式サイトが定番とする下面発酵・無濾過のセミダークの強めのビール"
+    },
+    {
+      "name": "Trautenberk APA 14°",
+      "abv": "6.1%",
+      "note": "公式サイトが定番とする上面発酵・無濾過のアメリカン・ペール・エール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovar Trautenberk（トップページ）",
+      "publisher": "Pivovar Trautenberk 公式サイト",
+      "url": "https://www.pivovartrautenberk.cz/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Pivovar a restaurace Trautenberk",
+      "publisher": "Pivovar Trautenberk 公式サイト",
+      "url": "https://www.pivovartrautenberk.cz/pivovar-a-restaurace-trautenberk/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Naše piva",
+      "publisher": "Pivovar Trautenberk 公式サイト",
+      "url": "https://www.pivovartrautenberk.cz/nase-piva/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "products",
+        "spec.style",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。founded は「Od roku 2015 ... vaříme」のみで設立の明記が無く null。Trautenberk 12 / Gose / Zimní Ale 12 は限定・季節品で載せない。Trutnov の新レストランの記事・株主総会の告知は書かない。maker は「Pivovar Trautenberk, a.s.」が住所・告知欄のみで null。ホームの「Poznejte pivo horalů」等の標語から事実は作らない。",
+  "updated": "2026-12-29"
+}

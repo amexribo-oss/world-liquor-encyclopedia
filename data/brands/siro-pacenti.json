@@ -1,0 +1,76 @@
+{
+  "id": "siro-pacenti",
+  "name": "Siro Pacenti",
+  "nameEn": "Siro Pacenti",
+  "kana": "しろ ぱちぇんてぃ",
+  "type": "wine",
+  "country": "it",
+  "area": "Montalcino（Loc. Pelagrilli）",
+  "summary": "イタリア・Montalcinoのワイナリー。公式サイトによると、22ヘクタールの畑はすべてサンジョヴェーゼで、Pelagrilliに拠点を置く。",
+  "history": "公式サイトによると、1970年にSiroがMontalcino北部（Pelagrilli）の土地を購入したことに始まり、1988年にGiancarloが経営を引き継いだ。1988年の収穫でRossoとBrunello di Montalcino Siro Pacentiを初めて瓶詰めした。1990年代初めにMontalcino南部（Piancornello）の土地を加え、2001年から2004年にかけて新しいセラーを建てた。",
+  "production": "公式サイトによると、収穫は9月末に手摘みで行う。Pelagrilliの畑は標高350mの粘土と砂の土壌、Piancornelloの畑はミネラルに富む土壌で、より温暖だという。セラーでは各区画を別々に醸造し、熟成の最初の数か月に何度も澱引きと試飲を行って、2月に区画ごとのブレンドを決める。ただしPSは単一区画のワインで、別に熟成・瓶詰めする。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "サンジョヴェーゼ（畑22ヘクタールはすべてサンジョヴェーゼ）"
+    },
+    {
+      "key": "appellation",
+      "value": "Rosso di Montalcino DOC、Brunello di Montalcino DOCG（Pelagrilli、Vecchie Vigne、Riserva PS）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Proprietà",
+      "publisher": "Siro Pacenti 公式サイト",
+      "url": "https://www.siropacenti.it/it/proprieta/proprieta",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Terra",
+      "publisher": "Siro Pacenti 公式サイト",
+      "url": "https://www.siropacenti.it/it/terra/terra",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Sangiovese",
+      "publisher": "Siro Pacenti 公式サイト",
+      "url": "https://www.siropacenti.it/it/sangiovese/sangiovese",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Cantina",
+      "publisher": "Siro Pacenti 公式サイト",
+      "url": "https://www.siropacenti.it/it/cantina/cantina",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Vini",
+      "publisher": "Siro Pacenti 公式サイト",
+      "url": "https://www.siropacenti.it/it/vini/vini",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。「nata nel 1970」は born 相当のため founded は null。スコア（100/100 等）・ニュース欄は書かない。フッターの「credits」は設計者への mailto のみ（外部サイトリンクではない）。maker は住所欄のみで null。",
+  "updated": "2026-12-29"
+}

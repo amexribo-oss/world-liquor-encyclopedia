@@ -1,0 +1,100 @@
+{
+  "id": "orebro-brygghus",
+  "name": "Örebro Brygghus",
+  "nameEn": "Örebro Brygghus",
+  "kana": "おれぶろ ぶりぐほす",
+  "type": "beer",
+  "country": "se",
+  "area": "スウェーデン・Örebro（Aspholmen、Aspholmsvägen）",
+  "founded": {
+    "year": 2016,
+    "what": "Örebro Brygghusの設立"
+  },
+  "summary": "スウェーデンのÖrebroにある小さなクラフトブルワリー。公式サイトによると2016年に設立され、ラガーやIPAなどを造る。",
+  "history": "公式サイトによると、Örebro Brygghusは2016年に設立され、同年6月に開業した小さなクラフトブルワリーで、Aspholmenにある。品質を最重視し、伝統にも流行にも沿ったビールを造るという。",
+  "production": "公式サイトによると、Örebro Brygghus Lagerはピルスナーモルトとミュンヘンモルト、ホップのSpalter Selectを使い、低温でゆっくり発酵させ、最低8週間熟成貯蔵する。Örebro Brygghus IPAはピルスナーモルトとSimcoeで造るウェストコースト・スタイルのIPAで、Columbus/Tomahawkでドライホップを行う。",
+  "taste": "公式サイトによると、Lagerは麦芽の風味にビスケット、ハーブ、柑橘のニュアンスがあり、IPAは麦芽とホップの香りに少しの甘みと、柑橘、明るい色のパン、根菜、ハーブのニュアンスがあるという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー、IPA"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナーモルト、ミュンヘンモルト",
+      "product": "Örebro Brygghus Lager"
+    },
+    {
+      "key": "hops",
+      "value": "Spalter Select",
+      "product": "Örebro Brygghus Lager"
+    },
+    {
+      "key": "fermentation",
+      "value": "低温でゆっくり発酵し、最低8週間熟成貯蔵する",
+      "product": "Örebro Brygghus Lager"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナーモルト",
+      "product": "Örebro Brygghus IPA"
+    },
+    {
+      "key": "hops",
+      "value": "Simcoe（ドライホップはColumbus/Tomahawk）",
+      "product": "Örebro Brygghus IPA"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Örebro Brygghus（トップページ）",
+      "publisher": "Örebro Brygghus 公式サイト",
+      "url": "https://www.orebrobrygghus.se/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Om oss",
+      "publisher": "Örebro Brygghus 公式サイト",
+      "url": "https://www.orebrobrygghus.se/omoss/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Produkter",
+      "publisher": "Örebro Brygghus 公式サイト",
+      "url": "https://www.orebrobrygghus.se/produkter/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Örebro Brygghus Lager",
+      "publisher": "Örebro Brygghus 公式サイト",
+      "url": "https://www.orebrobrygghus.se/produkter/orebro-brygghus-lager/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。トップページの Facebook 埋め込みにエラー文が出ていたが出典にしない。maker は地図リンク名にのみ会社名があり null。products は通年・定番の明記が無く（Jul 系は季節品）空。「Våra alkoholfria drycker」あり。",
+  "updated": "2026-12-29"
+}

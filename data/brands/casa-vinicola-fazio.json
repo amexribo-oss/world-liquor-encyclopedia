@@ -1,0 +1,73 @@
+{
+  "id": "casa-vinicola-fazio",
+  "name": "Casa Vinicola Fazio",
+  "nameEn": "Casa Vinicola Fazio",
+  "kana": "かーざ ゔぃにこーら ふぁっつぃお",
+  "type": "wine",
+  "country": "it",
+  "area": "Fulgatore、Erice（TP）、シチリア",
+  "maker": "Casa Vinicola Fazio",
+  "summary": "シチリア西部のDOC Ericeにあるワイナリー。公式サイトによると、土着品種と国際品種の両方を育て、有機（BIO）のラインも持つ。",
+  "history": "公式サイトによると、Casa Vinicola FazioはTrapaniで、歴史ある家族の会社に新たな勢いを与える形で生まれ、家族は4世代にわたってシチリアのワインにかかわってきたと説明している。DOC Ericeの成立にも貢献したと述べている。",
+  "production": "公式サイトによると、畑の管理は「ワインは畑で造る」という原則にもとづく栽培のプロトコルで行う。収穫後の醸造、熟成、瓶詰めは自社のセラーで行い、生産の全体で環境保全の規範と再生可能エネルギーによる発電を重んじているという。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "DOC Erice"
+    },
+    {
+      "key": "grapes",
+      "value": "土着品種と国際品種の両方"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Home（English）",
+      "publisher": "Casa Vinicola Fazio 公式サイト",
+      "url": "https://www.casavinicolafazio.it/en/home-english/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Azienda",
+      "publisher": "Casa Vinicola Fazio 公式サイト",
+      "url": "https://www.casavinicolafazio.it/azienda/?lang=it",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "DOC Erice",
+      "publisher": "Casa Vinicola Fazio 公式サイト",
+      "url": "https://www.casavinicolafazio.it/doc-erice/?lang=it",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Vini",
+      "publisher": "Casa Vinicola Fazio 公式サイト",
+      "url": "https://www.casavinicolafazio.it/vini/?lang=it",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。「nasce」は創業の明記ではないので founded は null。「da sempre rivendicato」「all'avanguardia」等の評価語は書かない。商品（Grillo 等）の一覧は通年・定番の明記が無く products は空。蒸留酒（grappa）も扱うが主体はワイン。",
+  "updated": "2026-12-29"
+}

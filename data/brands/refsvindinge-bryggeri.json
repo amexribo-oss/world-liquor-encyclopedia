@@ -1,0 +1,76 @@
+{
+  "id": "refsvindinge-bryggeri",
+  "name": "Refsvindinge Bryggeri",
+  "nameEn": "Refsvindinge Bryggeri",
+  "kana": "れふすゔぃんげ ぶりげり",
+  "type": "beer",
+  "country": "dk",
+  "area": "デンマーク・フュン島（Fyn）のRefsvindinge（Nyborgvej）",
+  "founded": {
+    "year": 1885,
+    "what": "Hans Poul Rasmussenによる醸造所の創設"
+  },
+  "summary": "デンマーク・フュン島のRefsvindingeにある醸造所。公式サイトによると1885年に創設され、家族が所有している。",
+  "history": "公式サイトによると、醸造所は1885年4月15日にHans Poul Rasmussenが創設した。2001年1月1日にJohnとEllen Rasmussenが醸造所を引き継いだ。Johnは1995年にAle no. 16を醸造した。",
+  "production": "公式サイトによると、自社の麦芽工場で大麦を麦芽にしており、麦芽の取り扱いの大半は手作業だという。Ægte Fynsk Pilsnerは自社で麦芽にしたフュン産の大麦で醸造し、hvidtølのSkibsølは自社の燻製麦芽だけで醸造するとしている。",
+  "publicNote": "公式サイトによると、2024年にThisted Bryghusと協力関係を結び、同社が最も売れている銘柄を醸造し、流通の一部も担っている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "淡色・濃色のエール、ピルスナー、小麦ビール、ボック、guldøl、ポーター、スタウト、hvidtøl"
+    },
+    {
+      "key": "malt",
+      "value": "自社の麦芽工場で麦芽にした地元（フュン産）の大麦",
+      "product": "Ægte Fynsk Pilsner"
+    },
+    {
+      "key": "malt",
+      "value": "自社の燻製麦芽のみ",
+      "product": "Skibsøl"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Refsvindinge Bryggeri（トップページ）",
+      "publisher": "Refsvindinge Bryggeri 公式サイト",
+      "url": "https://www.bryggerietrefsvindinge.dk/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "founded",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Om bryghuset（醸造所について）",
+      "publisher": "Refsvindinge Bryggeri 公式サイト",
+      "url": "https://www.bryggerietrefsvindinge.dk/om-bryghuset",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.malt",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Øl（ビール一覧）",
+      "publisher": "Refsvindinge Bryggeri 公式サイト",
+      "url": "https://www.bryggerietrefsvindinge.dk/produkter/ol",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "spec.style",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。公式は「4 generationer」と別所の「5. generation, Peter」で世代数が食い違うため summary に世代数は書かない。ページ内に「Nr.1 Worldworthy」「Danmarks ældste」「3位」等の評価・順位があるが書かない。products は「通年・定番」の明記が無く空（Sæson 表示の季節品もあり）。maker は住所欄・問い合わせ欄の社名のみで null。2024年からThisted Bryghusが主力銘柄を「på patent」で醸造と公式に書かれているため publicNote に記載。",
+  "updated": "2026-12-29"
+}

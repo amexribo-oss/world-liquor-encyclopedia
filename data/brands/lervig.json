@@ -1,0 +1,85 @@
+{
+  "id": "lervig",
+  "name": "Lervig",
+  "nameEn": "Lervig Brewery",
+  "kana": "れるう゛ぃぐ",
+  "type": "beer",
+  "country": "no",
+  "area": "ノルウェー・スタヴァンゲル（Vierveien 1, Hillevåg）",
+  "abv": {
+    "value": "9.0%",
+    "product": "Everyday weekend（ダブルIPA）"
+  },
+  "summary": "ノルウェーのスタヴァンゲルにあるクラフトブルワリー。公式サイトによると独立所有・運営で、ピルスナーやペールエールからバレル熟成のスタウト、バーレーワイン、サワーまで造る。",
+  "history": "公式サイトによると、LERVIGはスタヴァンゲルにある独立所有・運営のクラフトブルワリーで、世界を旅して得た着想や、世界水準のブルワーとの共同醸造を大切にしている。現在は30か国以上に輸出していると説明している。",
+  "production": "公式サイトは、Rackhouseを木が与える影響に焦点を当てる取り組みと位置づけ、樽やフーダー（大樽）で発酵・熟成させたビールを少量ずつ出す方針だと説明している。Fableは、ポルトガル産のポートワインとケンタッキー産のバーボンの樽で熟成したインペリアルスタウトである。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナーやペールエールから、バレル熟成のスタウト、バーレーワイン、サワーまで幅広い"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、小麦、オーツ麦、ホップ、酵母",
+      "product": "Everyday weekend"
+    },
+    {
+      "key": "hops",
+      "value": "Nelson Sauvin、Mosaic、Simcoe、Nectaron",
+      "product": "Everyday weekend"
+    },
+    {
+      "key": "cask",
+      "value": "ポルトガル産ポートワインの樽とケンタッキー産バーボンの樽",
+      "product": "Fable"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brewery",
+      "publisher": "LERVIG 公式サイト",
+      "url": "https://lervig.no/brewery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Rackhouse",
+      "publisher": "LERVIG 公式サイト",
+      "url": "https://lervig.no/rackhouse/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Fable",
+      "publisher": "LERVIG 公式サイト",
+      "url": "https://lervig.no/product/fable/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Everyday weekend",
+      "publisher": "LERVIG 公式サイト",
+      "url": "https://lervig.no/product/everyday-weekend/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイトに年齢確認のモーダル（「Yes／No」）が出るが回答せず、本文は取得できた。founded は出典に無く null。「best beers in the world」「highest quality」等の自称は書かない。products は Core 区分はあるが商品ごとの通年表示が取れず空。maker は著作権表記・住所欄のみで null。Rackhouse の説明は将来形（will）が多いため方針として記述。",
+  "updated": "2026-12-29"
+}

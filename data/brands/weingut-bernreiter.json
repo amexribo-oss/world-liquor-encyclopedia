@@ -1,0 +1,71 @@
+{
+  "id": "weingut-bernreiter",
+  "name": "Weingut Bernreiter",
+  "nameEn": "Weingut Bernreiter",
+  "kana": "ゔぁいんぐーと べるんらいたー",
+  "type": "wine",
+  "country": "at",
+  "area": "ウィーン（1210）のJedlersdorf、Bisambergの麓",
+  "summary": "ウィーンのJedlersdorfにあるワイナリー（元ホイリゲ）。公式サイトによると5世代続き、ブルグンダー系のワインとGemischter Satzに重点を置く。",
+  "history": "公式サイトによると、一家は当初は農業と畜産を営み、1864年に食料品店を開いた。1919年からJohann Bernreiterと妻のMagdalenaがワイン造りに転じ、Peter Bernreiterが1995年に経営を引き継いだ。長男のTobias Bernreiterは2015年から働き、2026年に引き継いだと説明している。",
+  "production": "公式サイトによると、白ワインはブルグンダー系とウィーンのGemischter Satz（混植）に重点を置き、マスカットのオレンジワインも手がける。赤ワインではIl Trittico（カベルネ・ソーヴィニヨン、メルロー、シラー）、ピノ・ノワール、ツヴァイゲルトを紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Wiener Gemischter Satz DAC（Gabrissen DAC、Bisamberg DACを含む）"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン約50%、メルロー25%、シラー25%",
+      "product": "Il Trittico"
+    },
+    {
+      "key": "grapes",
+      "value": "グリューナー・フェルトリーナー40%、リースリング40%、ヴァイスブルグンダー15%、ほかにトラミーナーとグラウブルグンダーが少量",
+      "product": "Wiener Gemischter Satz Gabrissen DAC"
+    },
+    {
+      "key": "grapes",
+      "value": "グリューナー・フェルトリーナー、ヴァイスブルグンダー、シャルドネ、トラミーナー各25%",
+      "product": "Wiener Gemischter Satz Bisamberg DAC"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weingut Bernreiter（トップページ）",
+      "publisher": "Weingut Bernreiter 公式サイト",
+      "url": "https://www.bernreiter.at/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Weißweine（Gemischter Satz）",
+      "publisher": "Weingut Bernreiter 公式サイト",
+      "url": "https://www.bernreiter.at/weisswein-gemischter-satz/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Rotwein（Il Trittico）",
+      "publisher": "Weingut Bernreiter 公式サイト",
+      "url": "https://www.bernreiter.at/rotwein-il-trittico/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。ショップは別ドメイン（weingut-bernreiter.at）へのリンクだが出典には使わない。ヴィンテージ（2024年産）の記述・受賞は書かない。創業年は出典に無く null。maker は null。products は商品ページが年産のため空。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "bryggeriet-skands",
+  "name": "Bryggeriet Skands",
+  "nameEn": "Skands Bryggeri",
+  "kana": "ぶりげりえ すかんす",
+  "type": "beer",
+  "country": "dk",
+  "area": "デンマーク・Brøndby（コペンハーゲン都市圏 Storkøbenhavn）",
+  "founded": {
+    "year": 2003,
+    "what": "BirtheとMorten Skandsによるマイクロブルワリーの創設"
+  },
+  "summary": "デンマークのコペンハーゲン都市圏（Brøndby）にあるマイクロブルワリー。公式サイトによると2003年に創設され、すべてのビールを有機で造っている。",
+  "history": "公式サイトによると、2003年にBirtheとMorten Skandsが創設した。Birtheがカールスバーグで開発責任者を務めた経歴が出発点にあったという。2017年にErnst KristensenとSøren Leth Truelsenが運営を引き継いだ。国立博物館と協力し、墓の出土品や遺跡の醸造かすをもとに歴史的なビール4種を再現する「Smag på Danmarkshistorien」にも取り組んでいる。",
+  "production": "公式サイトによると、醸造を手仕事と位置づけ、すべてのビールが有機で、工程全体で持続可能性に配慮して造っているという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー（ピルスナー／ウィーン／ボック）、淡色エール、濃色エール、IPA、小麦ビール、ポーター／スタウト、ノンアルコール"
+    },
+    {
+      "key": "ingredients",
+      "value": "すべてのビールが有機"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2017,
+      "what": "Ernst KristensenとSøren Leth Truelsenが醸造所の運営を引き継いだ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Skands Bryggeri（トップページ）",
+      "publisher": "Bryggeriet Skands 公式サイト",
+      "url": "https://bryggeriet-skands.dk/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Vores historie og lidt om os（歴史）",
+      "publisher": "Bryggeriet Skands 公式サイト",
+      "url": "https://bryggeriet-skands.dk/om-os/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "production",
+        "owners",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。「Danmarks ældste mikrobryggerier」「toneangivende」「højeste kvalitet」等の最上級・評価は書かない。「Bedst sælgende」の商品は年・時点依存のため products 空。maker は住所欄の BRYGGERIET SKANDS のみで null。",
+  "updated": "2026-12-29"
+}
