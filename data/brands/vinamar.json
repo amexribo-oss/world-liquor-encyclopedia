@@ -1,0 +1,66 @@
+{
+  "id": "vinamar",
+  "name": "Viñamar",
+  "nameEn": "Viñamar",
+  "kana": "びにゃまる",
+  "type": "wine",
+  "country": "cl",
+  "area": "カサブランカ・ヴァレー",
+  "summary": "チリのカサブランカ・ヴァレーに拠点を置くスパークリングワインのブランド。",
+  "history": "公式サイトによると、スパークリングワインのラインを造るために設立され、カサブランカ・ヴァレーに拠点を置いた。2010年にブリュット、ドゥミ・セック、メトード・トラディショナルの3種を発売し、その後ロゼとエクストラ・ブリュット、2014年にブリュット・ユニーク、2017年にアイス、2019年にモスカート、2020年1月にノンアルコールのゼロを加えた。",
+  "production": "公式サイトによると、メトード・トラディショナルはシャンパーニュ方式（メトード・シャンプノワーズ）で造り、フランスのシャンパーニュ地方に由来する選ばれた酵母を使う。",
+  "taste": "公式サイトは、ブリュットを、グリーンアップルとチェリモヤの香りに酵母とビスケットの印象が重なる、爽やかで果実味のあるスパークリングと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "スパークリングワイン"
+    },
+    {
+      "key": "fermentation",
+      "value": "シャンパーニュ方式（メトード・シャンプノワーズ、伝統方式）",
+      "product": "Viñamar Método Tradicional"
+    },
+    {
+      "key": "yeast",
+      "value": "フランスのシャンパーニュ地方に由来する選ばれた酵母",
+      "product": "Viñamar Método Tradicional"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Nosotros",
+      "publisher": "Viñamar 公式サイト",
+      "url": "https://vinamar.cl/nosotros/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Extra Brut – Método Tradicional",
+      "publisher": "Viñamar 公式サイト",
+      "url": "https://vinamar.cl/nuestros-espumantes/extra-brut-metodo-tradicional/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Brut",
+      "publisher": "Viñamar 公式サイト",
+      "url": "https://vinamar.cl/nuestros-espumantes/brut/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste"
+      ]
+    }
+  ],
+  "note": "公式サイト（ページに年齢確認の表示があったが回答せず本文は取得できた）。fundada に年の記載が無く founded は null。会社名の記載が無く maker は null。Descorchados の点数等は書かず。商品は定番の明記が無く products は空。スパークリングのみ扱うため type は wine。",
+  "updated": "2026-12-29"
+}

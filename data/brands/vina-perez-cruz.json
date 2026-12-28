@@ -1,0 +1,58 @@
+{
+  "id": "vina-perez-cruz",
+  "name": "Viña Pérez Cruz",
+  "nameEn": "Viña Pérez Cruz",
+  "kana": "びーにゃ ぺれす くるす",
+  "type": "wine",
+  "country": "cl",
+  "area": "マイポ・ヴァレー南岸、アンデス山脈のふもと（Fundo Liguai）",
+  "summary": "チリ、マイポ・ヴァレー南岸のワイナリー。公式サイトによると、畑のすべてと醸造所が同じ農場にある。",
+  "history": "公式サイトの沿革ページによると、Pablo Pérez と Mariana Cruz がマイポ・ヴァレーの南岸、アンデス山脈のふもとにこの地を見つけたことがワイナリーの始まりで、醸造所はチリ人建築家 Jose Cruz Ovalle によって2001年に建てられ、最初の公式な収穫は2002年だった。Germán Lyon は2002年の最初の収穫からプロジェクトを率い、現在も主任醸造家を務めている。",
+  "production": "公式サイトによると、醸造所は畑のすべてがある Fundo Liguai の中にあり、収穫から出荷まで、発酵・熟成・瓶詰め・ラベル貼りの各工程を行う。栽培は区画ごとの精密な管理と持続可能な農法を基本とし、醸造は小区画ごとの選別と丁寧な醸造を行うと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、カルメネール、シラー、プティ・ヴェルド、Cot など"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Quienes Somos（歴史）",
+      "publisher": "Viña Pérez Cruz 公式サイト",
+      "url": "https://perezcruz.com/pages/quienes-somos",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Bodega",
+      "publisher": "Viña Pérez Cruz 公式サイト",
+      "url": "https://perezcruz.com/pages/nosotros-bodega",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Viticultura y Enología",
+      "publisher": "Viña Pérez Cruz 公式サイト",
+      "url": "https://perezcruz.com/pages/nosotros-enologo",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。会社名・創業年の記載は無く maker・founded は null（「hace 60 años」は時点依存のため書かず）。商品ページは通年・定番の明記が無く products は空。Descorchados 等の受賞は書かず。誤って /pages/nosotros（404）を1回開いた（推測パス）。",
+  "updated": "2026-12-29"
+}

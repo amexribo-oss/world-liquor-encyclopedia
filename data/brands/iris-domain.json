@@ -1,0 +1,58 @@
+{
+  "id": "iris-domain",
+  "name": "Iris Domain",
+  "nameEn": "Iris Domain",
+  "kana": "あいりす どめいん",
+  "type": "wine",
+  "country": "lb",
+  "area": "マウント・レバノン、Btalloun 村（畑は Btalloun と Bhamdoun の村の近く）",
+  "summary": "マウント・レバノンのワイナリー。公式サイトによると、自社畑のみで有機栽培する少量生産のワインを造る。",
+  "history": "公式サイトの沿革ページによると、ワインづくりは2003年に、Chateau BelleVue の Naji Boutros から数百本のブドウ樹を贈られたことで始まった。世代を超えて受け継がれた段々畑を復活させ、レバノンのテロワールを映すワインを目指したと説明している。名前はマウント・レバノン固有の希少な Iris Sofarana に由来し、1本売れるごとに一部をその生息地の再生に充てるという。",
+  "production": "公式サイトによると、畑は5ヘクタール弱で、標高1,000〜1,200メートルの粘土ローム質と石灰質の段々畑にある。化学肥料と農薬は使わず、牛ふんと緑肥で土を育て、どうしても必要な場合だけボルドー液を使う。ワインは主にフランス産オークのバリックで約12か月熟成し、さらに瓶で1年休ませてから出荷すると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社畑のブドウのみ。有機栽培"
+    },
+    {
+      "key": "cask",
+      "value": "主にフランス産オークのバリックで約12か月、その後さらに1年瓶熟成"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our History",
+      "publisher": "Iris Domain 公式サイト",
+      "url": "https://irisdomain.com/our-history",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Iris Domain 公式サイト",
+      "url": "https://irisdomain.com/about-us",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Iris Domain（トップページ）",
+      "publisher": "Iris Domain 公式サイト",
+      "url": "https://irisdomain.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（Squarespace）。2003年は「wine project saw the light of day」で設立の明記ではないため founded は null。会社名の記載が無く maker は null。商品（2009・2011・2012年産の赤）はヴィンテージ限定で products は空。品種名は出典に無し。events/wedding の将来計画は書かず。",
+  "updated": "2026-12-29"
+}

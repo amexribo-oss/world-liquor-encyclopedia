@@ -1,0 +1,95 @@
+{
+  "id": "hin-areni",
+  "name": "Hin Areni",
+  "nameEn": "Hin Areni",
+  "kana": "ひん あれに",
+  "type": "wine",
+  "country": "am",
+  "area": "ヴァヨツ・ゾル地方アレニ村",
+  "founded": {
+    "year": 2013,
+    "what": "公式サイトが「Founded in 2013」と記すワイナリーの設立（2023年に全面改装）"
+  },
+  "summary": "アルメニア、ヴァヨツ・ゾル地方アレニ村のワイナリー。公式サイトによると、自社畑のブドウだけでワインを造る。",
+  "history": "公式サイトによると、ワイナリーは歴史あるアレニ洞窟の近くに2013年に設立され、2023年に全面改装・近代化された。2023年にテイスティングルームを建て替え、2024年にはアレニ1洞窟の隣に2つ目のテイスティングルームを開いた。",
+  "production": "公式サイトによると、畑は標高1,250メートルに32ヘクタールあり、うち5ヘクタールは有機栽培。堆積性でミネラルに富む火山性の土壌で、主に丘の斜面に植えている。ワインはすべて、アレニ村の高地にある自社畑のブドウだけで造ると説明している。",
+  "taste": "公式サイトは、赤のレセルバ（Reserve red）を、ルビー色でビロードのようなタンニン、ベリーの強い香りを持ち、ブラックベリー、チェリー、ダークチョコレート、こしょうやスパイスの気配があると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "公式サイトが象徴的とする品種はAreni NoirとVoskehat"
+    },
+    {
+      "key": "grapes",
+      "value": "Areni Noir 100%",
+      "product": "HIN ARENI Reserve red dry wine"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で24か月",
+      "product": "HIN ARENI Reserve red dry wine"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で36か月",
+      "product": "Hin Areni \"La Divine\""
+    },
+    {
+      "key": "ingredients",
+      "value": "アレニ村の高地にある自社畑のブドウのみ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Hin Areni（トップページ）",
+      "publisher": "Hin Areni 公式サイト",
+      "url": "https://hinareniwine.am/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Hin Areni 公式サイト",
+      "url": "https://hinareniwine.am/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "Hin Areni 公式サイト",
+      "url": "https://hinareniwine.am/our-story/vineyard/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "HIN ARENI Reserve red dry wine",
+      "publisher": "Hin Areni 公式サイト",
+      "url": "https://hinareniwine.am/product/hin-areni-reserve-red-dry-wine/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト（トップ等に18歳以上の確認の表示が出たが回答せず、本文は取得できた）。会社名の記載が無く maker は null。「leading winery」「受賞」「Forbes Russia」等の主張は書かず。ワインは定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

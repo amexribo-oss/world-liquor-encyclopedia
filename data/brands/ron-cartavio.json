@@ -1,0 +1,78 @@
+{
+  "id": "ron-cartavio",
+  "name": "Ron Cartavio",
+  "nameEn": "Ron Cartavio",
+  "kana": "ろん かるたびお",
+  "type": "rum",
+  "country": "pe",
+  "maker": "Cartavio Rum Company",
+  "abv": {
+    "value": "37.5%",
+    "product": "Ron Cartavio Black"
+  },
+  "summary": "ペルーのラムのブランド。公式サイトに、オーク樽熟成のブラックや、熟成年数を示すセレクトなどが載る。",
+  "history": "公式サイトの歴史ページによると、1929年4月29日に同社の工場で操業が始まり、最初の1本が造られた。1968年にはペルー国家が工場の運営を担い、1978年に Sociedad Paramonga Ltda. が工場の運営を担当した。1994年に Empresa Industrial Cartavio S.A. が生まれ、2001年に Destilerías Unidas S.A.C.、2013年に Cartavio Rum Company となった。",
+  "production": "公式サイトによると、ブラック、セレクト、レセルバ、グラン・ソレラはオーク樽で熟成し、セレクトは5年、レセルバは8年、グラン・ソレラは15年（ソレラ方式）の熟成を表示している。",
+  "taste": "公式サイトは、ブラックを、ほのかに甘い香りに木の風味と果実の気配が加わり、ナッツ系の印象で穏やかに終わると説明している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "オーク樽（barricas de roble）",
+      "product": "Ron Cartavio Black"
+    },
+    {
+      "key": "age",
+      "value": "5年（オーク樽）",
+      "product": "Ron Cartavio Selecto"
+    },
+    {
+      "key": "age",
+      "value": "8年（オーク樽）",
+      "product": "Ron Cartavio Reserva"
+    },
+    {
+      "key": "age",
+      "value": "15年（オーク樽、ソレラ方式）",
+      "product": "Ron Cartavio Gran Solera"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Cartavio（トップページ）",
+      "publisher": "Ron Cartavio 公式サイト",
+      "url": "https://roncartavio.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "maker",
+        "production",
+        "spec.age",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Ron Cartavio 公式サイト",
+      "url": "https://roncartavio.com/historia/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "Ron Cartavio Black",
+      "publisher": "Ron Cartavio 公式サイト",
+      "url": "https://roncartavio.com/marcas/ron-cartavio/productos/ron-cartavio-black/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト（年齢確認の表示があったが回答せず本文は取得できた）。「nació Ron Cartavio」は創業の明記ではないため founded は null。工場の所在地は出典に無く area は null。1968年は「運営（gestión）」で所有の変化ではないため owners なし。商品一覧は通年・定番の明記が無く products は空。受賞の記述は書かず。maker は本文の Cartavio Rum Company（会社が自社の商品を語る箇所）から。",
+  "updated": "2026-12-29"
+}

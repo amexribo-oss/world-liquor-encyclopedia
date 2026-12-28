@@ -1,0 +1,84 @@
+{
+  "id": "bodega-kohlberg",
+  "name": "Bodega Kohlberg",
+  "nameEn": "Bodega Kohlberg",
+  "kana": "ぼでが こーるべるぐ",
+  "type": "wine",
+  "country": "bo",
+  "area": "タリハ近郊のサンタ・アナ・ラ・ビエハ（農園 La Cabaña）。タリハ市から15km",
+  "maker": "Bodegas Kohlberg",
+  "founded": {
+    "year": 1963,
+    "what": "公式サイトが「fundación」（設立）と記す年。同年に Julio Kohlberg が農園 La Cabaña を取得したと記す"
+  },
+  "summary": "ボリビア、タリハ近郊のワイナリー。公式サイトによると、1963年に設立され、現在も家族が所有している。",
+  "history": "公式サイトによると、1963年に Julio Kohlberg が、タリハ市から15kmのサンタ・アナ・ラ・ビエハにある農園 La Cabaña を取得してワイナリーが始まった。現在は有限責任会社だが、所有はいまも Kohlberg 家だと説明している。",
+  "production": "公式サイトによると、La Cabaña の畑は147ヘクタールで、フランスから導入した品種を植え、年間の生産能力は6,287,100リットル（または同等の本数）。醸造にはイタリアとフランスの技術を使うと説明している。沿革ページは、タリハの畑を標高1,900メートル超としている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン",
+      "product": "Cabernet Sauvignon Single Vineyard Block 63"
+    },
+    {
+      "key": "grapes",
+      "value": "マルベック",
+      "product": "Malbec Single Vineyard"
+    },
+    {
+      "key": "grapes",
+      "value": "シラー",
+      "product": "Syrah Single Vineyard"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Kohlberg（トップページ）",
+      "publisher": "Vinos Kohlberg 公式サイト",
+      "url": "https://kohlberg.com.bo/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Vinos Kohlberg 公式サイト",
+      "url": "https://kohlberg.com.bo/historia",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Bodegas y Viñedos",
+      "publisher": "Vinos Kohlberg 公式サイト",
+      "url": "https://kohlberg.com.bo/bodegas-y-vinedos",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Nuestra Colección",
+      "publisher": "Vinos Kohlberg 公式サイト",
+      "url": "https://kohlberg.com.bo/coleccion",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。トップに生まれ年入力の年齢確認が出たが入力せず、本文は取得できた。沿革ページの「健康に良い」趣旨の記述・受賞・「最も有名」等の主張は書かず。製品は定番の明記が無く products は空。maker は Bodegas Kohlberg（会社の説明箇所）から。",
+  "updated": "2026-12-29"
+}

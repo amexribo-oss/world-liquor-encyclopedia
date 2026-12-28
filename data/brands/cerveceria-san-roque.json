@@ -1,0 +1,89 @@
+{
+  "id": "cerveceria-san-roque",
+  "name": "セルベセリア・サン・ロケ",
+  "nameEn": "Cervecería San Roque",
+  "kana": "せるべせりあ さん ろけ",
+  "type": "beer",
+  "country": "cr",
+  "area": "アラフエラ州グレシア（サン・ロケ、フィンカ・ラ・ウエルタ）",
+  "maker": "Cervecería & Bebidas San Roque",
+  "summary": "コスタリカのグレシアにある醸造所。ポアス火山の高地で生まれた家族経営だと公式サイトは説明する。",
+  "history": "公式サイトの紹介ページによると、家族経営の事業で、その歩みは2017年に始まった。トップページは、ポアス火山の高地で生まれた醸造所だと説明している。",
+  "production": "公式サイトによると、希少な火山の湧き水を活用し、ビールなどの飲料を造っている。ビールのページには、IPA、ゴールデンエール、サマーエール、コーヒーポーター、ピルスナーが載っている。",
+  "publicNote": "公式サイトは、自社の銘柄のほか、他社向けのプライベートラベル製品の開発も案内している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "インディア・ペール・エール",
+      "product": "Matabuey"
+    },
+    {
+      "key": "style",
+      "value": "ゴールデンエール",
+      "product": "Terciopelo"
+    },
+    {
+      "key": "style",
+      "value": "サマーエール",
+      "product": "Cascabel"
+    },
+    {
+      "key": "style",
+      "value": "コーヒーポーター",
+      "product": "Toboba"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Becker"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Cervecería San Roque（トップページ）",
+      "publisher": "Cervecería San Roque 公式サイト",
+      "url": "https://www.cerveceriasanroquecr.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Cervecería San Roque 公式サイト",
+      "url": "https://www.cerveceriasanroquecr.com/about-3",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Alcoholic Beverages（Our Brews）",
+      "publisher": "Cervecería San Roque 公式サイト",
+      "url": "https://www.cerveceriasanroquecr.com/our-brews",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Private Label",
+      "publisher": "Cervecería San Roque 公式サイト",
+      "url": "https://www.cerveceriasanroquecr.com/private-label",
+      "accessed": "2026-12-29",
+      "supports": [
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（Wix）。創業年の記載は無く「journey began in 2017」のみのため founded は null。商品は通年・定番の明記が無く products は空。ビール名ごとのスタイルのみ記載し度数は出典に無し。ノンアルコール飲料・クラフトソーダ等も扱うが分類はビール。©2023 表記のページ。",
+  "updated": "2026-12-29"
+}
