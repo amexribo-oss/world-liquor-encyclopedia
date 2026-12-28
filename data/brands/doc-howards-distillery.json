@@ -1,0 +1,64 @@
+{
+  "id": "doc-howards-distillery",
+  "name": "ドック・ハワーズ・ディスティラリー",
+  "nameEn": "Doc Howard's Distillery",
+  "kana": "どっく はわーず でぃすてぃらりー",
+  "type": "whisky",
+  "country": "us",
+  "area": "オハイオ州ペリー",
+  "abv": {
+    "value": "40%",
+    "product": "Kilted Whiskey"
+  },
+  "summary": "オハイオ州ペリーで、ウイスキーとラムを造る蒸溜所。",
+  "history": "公式サイトによると、創業者はケネス・「ドク」・ハワード（Kenneth \"Doc\" Howard）と妻のシェリー（Sherri Howard）で、以前はワイン造りとビール造りを趣味程度に試していた（dabbled）。ドクは2015年にエンジニアの仕事を退職し、蒸溜所づくりの研究を始めた。現在のオーナーはロブ・ジョンストン（Rob Johnston）で、元のオーナーの伝統を続けると説明している。",
+  "production": "公式サイトは、ゆっくりした糖化と発酵、蒸溜、カスタムの精製と熟成を経て造ると説明している。Tribute Whiskey はコーン75%に、無麦芽のライ麦と麦芽大麦が残りを占める配合、Doc's Favorite Whiskey はライ麦52%と麦芽ライ麦48%と書かれている。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "コーン75%、残りは無麦芽のライ麦と麦芽大麦",
+      "product": "Tribute Whiskey"
+    },
+    {
+      "key": "mashbill",
+      "value": "ライ麦52%、麦芽ライ麦48%",
+      "product": "Doc's Favorite Whiskey"
+    },
+    {
+      "key": "malt",
+      "value": "スモークした麦芽大麦を使い、燻煙の風味の大部分は地元産のヒッコリー材から",
+      "product": "Kilted Whiskey"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Doc Howard's Distillery（トップページ）",
+      "publisher": "Doc Howard's Distillery 公式サイト",
+      "url": "https://dochowardsdistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "abv",
+        "production",
+        "spec.mashbill",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Doc Howard's Distillery 公式サイト",
+      "url": "https://dochowardsdistillery.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    }
+  ],
+  "note": "ホームページ上は同じ製品ブロックが重複表示。住所が2か所表記（5194 Lane Road が「New Location」）。Our Process ページは一般論の製法のため出典にしていない。新オーナーへの交代年は記載が無く owners には入れず。通年・定番の明記が無く products は空。ラム2種もあるがウイスキーが中心のため whisky とした。",
+  "updated": "2026-12-28"
+}

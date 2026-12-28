@@ -1,0 +1,88 @@
+{
+  "id": "judson-and-moore",
+  "name": "ジャドソン・アンド・ムーア",
+  "nameEn": "Judson & Moore",
+  "kana": "じゃどそん あんど むーあ",
+  "type": "whisky",
+  "country": "us",
+  "area": "イリノイ州シカゴ",
+  "summary": "シカゴ川沿いの旧皮なめし工場で、ウイスキーを蒸溜・樽詰め・瓶詰めする蒸溜所。",
+  "history": "公式サイトによると、最初のリリースは2022年春に瓶詰めされた。ミネソタ育ちのサイロ建設者・起業家と、テネシー育ちの蒸溜家・エンジニアの好奇心から生まれたと紹介され、いずれも3代目とされている。",
+  "production": "公式サイトによると、ウイスキーはシカゴで蒸溜・樽詰め・瓶詰めされる。中西部の穀物、ミシガン湖の水、ミネソタのホワイトオークを表すウイスキーだと説明している。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "ライ麦70%、イエローコーン20%、麦芽大麦10%（Batch 11）",
+      "product": "Rye Whiskey"
+    },
+    {
+      "key": "mashbill",
+      "value": "イエローコーン76%、ライ麦14%、麦芽大麦10%（Batch 13）",
+      "product": "Bourbon Whiskey"
+    },
+    {
+      "key": "mashbill",
+      "value": "レッドコーン75%、ライ麦15%、麦芽大麦10%（Batch 11）",
+      "product": "Red Corn Bourbon Whiskey"
+    },
+    {
+      "key": "mashbill",
+      "value": "スモークした麦芽大麦65%、麦芽大麦35%（Batch 8）",
+      "product": "Single Malt"
+    }
+  ],
+  "products": [
+    {
+      "name": "Rye Whiskey",
+      "note": "公式サイトが「flagship」とする4種のうちの1つ（掲載はBatch 11、表示は94 proof）"
+    },
+    {
+      "name": "Bourbon Whiskey",
+      "note": "公式サイトが「flagship」とする4種のうちの1つ（掲載はBatch 13、表示は94 proof）"
+    },
+    {
+      "name": "Red Corn Bourbon Whiskey",
+      "note": "公式サイトが「flagship」とする4種のうちの1つ（掲載はBatch 11、表示は94 proof）"
+    },
+    {
+      "name": "Single Malt",
+      "note": "公式サイトが「flagship」とする4種のうちの1つ（掲載はBatch 8、表示は94 proof）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Judson & Moore（トップページ）",
+      "publisher": "Judson & Moore 公式サイト",
+      "url": "https://judsonandmoore.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Story",
+      "publisher": "Judson & Moore 公式サイト",
+      "url": "https://judsonandmoore.com/pages/story-2",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Whiskeys",
+      "publisher": "Judson & Moore 公式サイト",
+      "url": "https://judsonandmoore.com/pages/our-whiskeys",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "spec.mashbill"
+      ]
+    }
+  ],
+  "note": "創業年の記載無し。年齢確認ゲートがあり回答せず本文のみ取得（『いいえ』の遷移先は本文から不明で開いていない）。度数は proof のみ（94）で ABV 表記が無いため abv は null。限定リリース・過去の限定品は載せず。マッシュビルはバッチ別の表示。",
+  "updated": "2026-12-28"
+}

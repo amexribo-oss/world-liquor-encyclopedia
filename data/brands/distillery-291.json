@@ -1,0 +1,72 @@
+{
+  "id": "distillery-291",
+  "name": "ディスティラリー291",
+  "nameEn": "Distillery 291",
+  "kana": "でぃすてぃらりー にひゃくきゅうじゅういち",
+  "type": "whisky",
+  "country": "us",
+  "area": "コロラド州コロラドスプリングス",
+  "summary": "コロラドスプリングスでウイスキーを蒸溜する蒸溜所。公式サイトは一から手作業で作ると説明する。",
+  "history": "公式サイトによると、オーナー兼蒸溜家のマイケル・マイヤーズ（Michael Myers）が最初のウイスキーを蒸溜器から取り出したのは2011年9月11日。元ニューヨークのファッション・ビューティー写真家とされる同氏は、最初の蒸溜器を、かつて写真の制作に使った銅の写真製版板（copper photogravure plates）から作ったと説明している。",
+  "production": "公式サイトによると、穀物はコロラドの平原産、水はパイクスピークの貯水池から集めたものを使う。もろみは開放式の発酵槽でサワー（酸味づけ）してから、地元で作ったカスタムのポットスチルで3回蒸溜する。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "カスタム製の地元製ポットスチル（もろみを3回蒸溜）"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放式の発酵槽でもろみをサワーにしてから蒸溜"
+    },
+    {
+      "key": "water",
+      "value": "パイクスピークの貯水池から集めた水"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンホワイトオークの強く焦がした樽で熟成し、ローストしたアスペン材のスタッフで仕上げる",
+      "product": "Colorado Rye Whiskey・Colorado Bourbon"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Distillery 291（トップページ）",
+      "publisher": "Distillery 291 公式サイト",
+      "url": "http://www.distillery291.com/home",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Distillery 291 公式サイト",
+      "url": "https://www.distillery291.com/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Process",
+      "publisher": "Distillery 291 公式サイト",
+      "url": "https://www.distillery291.com/process/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "創業年・設立年の記載は無く、2011年は最初の蒸溜の日として書いた。商品に通年・定番の明記が無いため products は空。トップは copper pot still、プロセス頁は custom locally-made pot stills と表記が異なるため後者（プロセス頁）を採用。American whiskey は使用済みバーボン樽とトップにあり、樽の spec は Rye・Bourbon に限定。受賞歴の自称は載せず。maker は本文に会社名が製造者として書かれていないため null。",
+  "updated": "2026-12-28"
+}

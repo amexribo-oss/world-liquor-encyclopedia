@@ -1,0 +1,69 @@
+{
+  "id": "true-standard-distilling",
+  "name": "トゥルー・スタンダード・ディスティリング",
+  "nameEn": "True Standard Distilling",
+  "kana": "とぅるー すたんだーど でぃすてぃりんぐ",
+  "type": "rum",
+  "country": "us",
+  "area": "メリーランド州フレデリック",
+  "summary": "メリーランド州フレデリックで、ラムを造る蒸溜所。",
+  "history": "公式サイトの沿革によると、2019年10月にケンタッキー州の Vendome Copper & Brass Works へカスタムの蒸溜器を発注し、2022年2月に蒸溜所の建設が始まった。2024年8月に最初の樽を詰め、テイスティングルームは2025年5月29日にグランドオープンしたと説明している。",
+  "production": "公式サイトによると、水・糖蜜・酵母で発酵させたもろみを、銅製の蒸溜器で蒸溜する。熟成させるラムは、バーボンやライ麦ウイスキーに使われたアメリカンホワイトオークの樽に入れ、温度が変わる樽の部屋で2〜10年寝かせるとしている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "100%銅製の蒸溜器（ケンタッキー州の Vendome Copper & Brass Works に発注したカスタム品）"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、糖蜜、酵母"
+    },
+    {
+      "key": "cask",
+      "value": "バーボンやライ麦ウイスキーに使われたアメリカンホワイトオークの樽（熟成させるラム）"
+    },
+    {
+      "key": "age",
+      "value": "熟成させるラムは2〜10年"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "True Standard Distilling（トップページ）",
+      "publisher": "True Standard Distilling 公式サイト",
+      "url": "https://truestandarddistilling.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "True Standard Distilling 公式サイト",
+      "url": "https://truestandarddistilling.com/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Distilling Process",
+      "publisher": "True Standard Distilling 公式サイト",
+      "url": "https://truestandarddistilling.com/distilling-process/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.ingredients",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "創業・設立年の記載無し。トップは『100% hybrid copper pot still』、プロセス頁は『copper Vendome still』と『copper pot still』と表記が揺れるため『100%銅製』のみ採用。商品はブランド Dangerous Summer のみで通年・定番の明記が無く products は空。創業者の肩書きは本文が曖昧なため書かず。トップページの電話番号表記が壊れている（取得時点）が内容に影響せず。",
+  "updated": "2026-12-28"
+}

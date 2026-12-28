@@ -1,0 +1,54 @@
+{
+  "id": "kindred-vineyards",
+  "name": "キンドレッド・ヴィンヤーズ",
+  "nameEn": "Kindred Vineyards",
+  "kana": "きんどれっど ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "アイダホ州コールドウェル（サニースロープ）",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトが「Founded in 2015」「Est. 2015」と示す年"
+  },
+  "summary": "アイダホ州サニースロープにある、家族経営のワイナリー。",
+  "history": "公式サイトは2015年の創業としている。サニースロープのワイナリー（The Winery）に加え、市街地にワインラウンジ兼キッチンの Kindred by the Creek があると紹介している。",
+  "production": "公式サイトによると、ワインメーカーのクレイグとジャック（Craig & Jack）は、よいブドウを探して収穫の時期を慎重に見極める。酵母とフランス産の樽を使い、セラーの樽はすべてフレンチオークだと説明している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "セラーの樽はすべてフレンチオーク"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Kindred Vineyards（トップページ）",
+      "publisher": "Kindred Vineyards 公式サイト",
+      "url": "https://www.kindredvineyards.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Kindred Vineyards 公式サイト",
+      "url": "https://www.kindredvineyards.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "品種・畑名の記載無し。商品の通年・定番の明記無く products は空。トップのフッターは SNS リンクが '#'、社内メモ（Hours maintained once in Team）が露出、画像が team. サブドメイン配信。21+表示あり（年齢確認の回答は不要の表示のみ）。",
+  "updated": "2026-12-28"
+}

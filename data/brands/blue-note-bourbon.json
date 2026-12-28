@@ -1,0 +1,62 @@
+{
+  "id": "blue-note-bourbon",
+  "name": "ブルーノート・バーボン",
+  "nameEn": "Blue Note Bourbon",
+  "kana": "ぶるーのーと ばーぼん",
+  "type": "whisky",
+  "country": "us",
+  "area": "テネシー州メンフィス",
+  "maker": "B.R. Distilling Co.",
+  "summary": "テネシー州メンフィスの B.R. Distilling Co. が手がけるウイスキーのブランド。",
+  "history": "公式サイトによると、B.R. Distilling Co. は2014年に最初に免許を取得したと述べ、2018年からは免許番号 DSP-TN-21021 を保有している。",
+  "production": "公式サイトによると、同社は製造・熟成・瓶詰め・流通のすべての工程を一つの目標に向けて進めるとしている。熟成庫はミシシッピ川のすぐ東にある自社の微気候の中にあり、湿度が高く気温が安定し、都市のヒートアイランドの外にあると説明している。ウイスキーは「ケンタッキー生まれ」とも紹介されている。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "ケンタッキー産ライ麦95%、麦芽大麦5%",
+      "product": "Single Barrel Rye"
+    },
+    {
+      "key": "cask",
+      "value": "ストレートバーボンをトーステッドしたフレンチオークのスタッフで仕上げる",
+      "product": "Toasted"
+    },
+    {
+      "key": "ingredients",
+      "value": "冬小麦（soft winter wheat）を使う",
+      "product": "Wheated Bourbon 101"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Blue Note Bourbon（トップページ）",
+      "publisher": "Blue Note Bourbon 公式サイト",
+      "url": "https://www.bluenotebourbon.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.mashbill",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Blue Note Bourbon 公式サイト",
+      "url": "https://www.bluenotebourbon.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "トップページに現行リリース一覧があるが通年・定番の明記が無いため products は空。創業年の記載は無く、2014年は免許取得年として history に書いた。免許が『市内で最も古い』という自称は載せず。蒸溜場所の詳細は出典に無い。アドレスは公式のトップ・About 両方にある。",
+  "updated": "2026-12-28"
+}

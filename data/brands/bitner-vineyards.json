@@ -1,0 +1,59 @@
+{
+  "id": "bitner-vineyards",
+  "name": "ビットナー・ヴィンヤーズ",
+  "nameEn": "Bitner Vineyards",
+  "kana": "びっとなー ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "アイダホ州コールドウェル（スネーク・リバー・ヴァレー）",
+  "founded": {
+    "year": 1981,
+    "what": "公式サイトが「Established in 1981」と示す年"
+  },
+  "summary": "アイダホ州コールドウェルのスネーク・リバー・ヴァレーにある、家族経営のワイナリー。",
+  "history": "公式サイトによると、ロンとメアリー・ビットナー（Ron and Mary Bitner）の家族経営。最初に植えたのはリースリングとシャルドネで、のちにカベルネ・ソーヴィニヨン、メルロー、プティ・ヴェルド、シラー、ヴィオニエも植えたと説明している。",
+  "production": "公式サイトによると、畑は15エーカーのヴィニフェラ種のブドウ畑で、収穫は手摘み。赤ワインは平均2年を樽で、さらに最長1年を瓶で熟成させる。生産量は年間1,200〜1,500ケースの小規模としている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "最初の植樹はリースリングとシャルドネ。のちにカベルネ・ソーヴィニヨン、メルロー、プティ・ヴェルド、シラー、ヴィオニエを植えた"
+    },
+    {
+      "key": "cask",
+      "value": "樽で平均2年、さらに最長1年を瓶で熟成",
+      "product": "赤ワイン"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bitner Vineyards（トップページ）",
+      "publisher": "Bitner Vineyards 公式サイト",
+      "url": "https://www.bitnervineyards.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Bitner Vineyards 公式サイト",
+      "url": "https://www.bitnervineyards.com/ourstory",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "『Established in 1981』は Our Story で何の年かは明示されず、創業の意味で採用。LIVE認証・『only』等の自称は載せず。商品の通年・定番の明記無く products は空。ナビゲーションにテンプレート的な重複あり。",
+  "updated": "2026-12-28"
+}

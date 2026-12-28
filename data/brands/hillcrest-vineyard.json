@@ -1,0 +1,60 @@
+{
+  "id": "hillcrest-vineyard",
+  "name": "ヒルクレスト・ヴィンヤード",
+  "nameEn": "HillCrest Vineyard",
+  "kana": "ひるくれすと ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州ローズバーグ（アンプクア・ヴァレー）",
+  "summary": "オレゴン州ローズバーグのアンプクア・ヴァレーにあるワイナリー。",
+  "history": "公式サイトによると、創業者はリチャード・ソマー（Richard Sommer）。ソマーは1959年にアンプクア・ヴァレーに来て、1961年にヴィティス・ヴィニフェラのブドウを植えた。2003年にダイソンとスーザン・デマラ（Dyson and Susan DeMara）がワイナリーを買い取り、2023年には子のハンナとタッカーが加わったと説明している。",
+  "production": "公式サイトによると、畑はドライファーミング（dry-farmed）の丘の斜面にある。発酵にはコンクリート製の槽、熟成には大きなヨーロッパ式のボッティ（botti）を使い、後者の長期熟成を掲げている。コンクリート槽とボッティは、デマラ夫妻が導入したと書かれている。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "コンクリート製の発酵槽"
+    },
+    {
+      "key": "cask",
+      "value": "大きなヨーロッパ式のボッティで長期熟成"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2003,
+      "what": "ダイソン・デマラとスーザン・デマラが、創業者リチャード・ソマーからワイナリーを買い取る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HillCrest Vineyard（トップページ）",
+      "publisher": "HillCrest Vineyard 公式サイト",
+      "url": "https://www.hillcrestvineyard.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "HillCrest Vineyard 公式サイト",
+      "url": "https://www.hillcrestvineyard.com/ourstory",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "owners",
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年の記載は無く（founded は null。1959/1961 は来訪・植樹の年）。Our Story の年表見出しは本文が空。『father of Oregon wine』『first』等の自称・900周年行事の記述は載せず。品種・商品の記載は薄く products は空。My Account/Wines リンクは hillcrestvineyard.shop（別ドメイン）で未読。",
+  "updated": "2026-12-28"
+}
