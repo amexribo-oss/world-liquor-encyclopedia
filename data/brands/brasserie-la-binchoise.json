@@ -1,0 +1,58 @@
+{
+  "id": "brasserie-la-binchoise",
+  "name": "La Binchoise",
+  "nameEn": "Brasserie La Binchoise",
+  "kana": "ら ばんしょわーず",
+  "type": "beer",
+  "country": "be",
+  "area": "Binche（Faubourg Saint Paul 38B, 7130 Binche）",
+  "abv": {
+    "value": "6.2%",
+    "product": "La Binchoise Blonde"
+  },
+  "summary": "ベルギーの Binche にある醸造所。公式サイトによると、Faubourg Saint Paul では1836年からビールが造られてきた。",
+  "history": "公式サイトの歴史ページによると、1836年に André Joseph Pourbaix が Faubourg Saint Paul に醸造所を設ける許可を願い出た。1871年に Jules Paternotte が醸造所を買い、1986年に André Graux が特別なビールを造ることを決め、1987年に最初のビール（Brune Tradition と Blonde Tradition）が発売された。2001年に Bruno Deghorain ら4人が S.A. La Binchoise を結成し、創業者の持ち分を買い取った。",
+  "production": "公式サイトのプロセスページによると、麦芽を粉砕して仕込み槽で温水と混ぜ、55〜72℃で1時間30分糖化し、濾過槽で麦汁と穀物かす（家畜の飼料に使う）に分け、麦汁を100℃で1時間30分煮沸してホップなどの香味料を加える。発酵は5日間で、その後約0℃まで冷やして酵母を沈め、2℃で平均10日間貯蔵する。瓶詰めでは砂糖と新しい酵母を加え、温かい部屋で10日間二次発酵させる。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "発酵5日間、約0℃まで冷やして酵母を沈降、2℃で平均10日間貯蔵。瓶は砂糖と新しい酵母を加え、温かい部屋で10日間の二次発酵"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brasserie La Binchoise（トップページ）",
+      "publisher": "Brasserie La Binchoise 公式サイト",
+      "url": "http://www.brasserielabinchoise.be/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "abv"
+      ]
+    },
+    {
+      "title": "Histoire",
+      "publisher": "Brasserie La Binchoise 公式サイト",
+      "url": "https://brasserielabinchoise.be/histoire",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Processus",
+      "publisher": "Brasserie La Binchoise 公式サイト",
+      "url": "https://brasserielabinchoise.be/processus",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（年齢確認の表示あり、回答せず本文は取得）。「Depuis 1836」は創業の明記ではなく founded は null（S.A. の結成は法人設立のため書かず）。ビール一覧ページに度数は無く、度数はトップページの表示。年産量・受賞は書かず。受託醸造の記述あり（歴史ページ）。products は通年・定番の明記が無く空。",
+  "updated": "2026-12-29"
+}

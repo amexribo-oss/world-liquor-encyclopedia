@@ -1,0 +1,106 @@
+{
+  "id": "villa-da-filicaja",
+  "name": "Villa da Filicaja",
+  "nameEn": "Villa da Filicaja",
+  "kana": "ゔぃっら だ ふぃりかいあ",
+  "type": "wine",
+  "country": "it",
+  "area": "トスカーナのモンタイオーネ（Montaione）にある集落フィリカイア（Filicaja）",
+  "founded": {
+    "year": 1452,
+    "what": "公式サイトのトップページが「La Tenuta da Filicaja è stata fondata nel 1452」と記す、領地（Tenuta）の創設の年"
+  },
+  "abv": {
+    "value": "12.5%",
+    "product": "Chianti DOCG"
+  },
+  "summary": "トスカーナの領地フィリカイア（Tenuta da Filicaja）のワイナリー。公式サイトは領地が1452年に創設されたと記し、複数州の原産地呼称ワインを並べる。",
+  "history": "公式サイトによると、領地は1452年にセル・ジョヴァンニ・ダ・フィリカイア（Ser Giovanni da Filicaja）がフィリネージ（Figlinesi）家から土地を買ったところから生まれ、現在もコンティ・ナルディ＝デイ・ダ・フィリカイア（Conti Nardi-Dei da Filicaja）家が所有している。ワイン造りはその後、イタリアの主要な原産地呼称へ広がったと説明している。",
+  "production": "公式サイトのワイン一覧によると、Chianti DOCG Riserva del Conte は温度管理したスチール槽で発酵させ、フランス産オークのバリックで1年熟成する。Brunello di Montalcino はスチール槽で発酵し、果皮浸漬を長く行ったあと、スラヴォニア産オークの大樽で長期熟成する。Bolgheri DOC はスチール槽で発酵し、セメントで7か月熟成して樽の影響を避ける。Barolo DOCG は14〜16日の発酵・浸漬のあと、38か月樽で熟成する。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Chianti DOCG、Rosso di Montalcino DOC、Brunello di Montalcino DOCG、Bolgheri DOC、Barolo DOCG、Amarone della Valpolicella DOCG、Montefalco Sagrantino DOCG、Montepulciano d'Abruzzo DOC、Primitivo di Manduria Riserva DOC"
+    },
+    {
+      "key": "grapes",
+      "value": "サンジョヴェーゼ、カナイオーロ",
+      "product": "Chianti DOCG"
+    },
+    {
+      "key": "grapes",
+      "value": "サンジョヴェーゼ",
+      "product": "Brunello di Montalcino DOCG"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・フラン、カベルネ・ソーヴィニヨン",
+      "product": "Bolgheri DOC"
+    },
+    {
+      "key": "grapes",
+      "value": "ネッビオーロ100%",
+      "product": "Barolo DOCG"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークのバリックで1年",
+      "product": "Chianti DOCG Riserva del Conte"
+    },
+    {
+      "key": "cask",
+      "value": "スラヴォニア産オークの大樽で長期熟成",
+      "product": "Brunello di Montalcino DOCG"
+    },
+    {
+      "key": "cask",
+      "value": "セメントで7か月（木の影響を避ける）",
+      "product": "Bolgheri DOC"
+    },
+    {
+      "key": "cask",
+      "value": "38か月樽で熟成",
+      "product": "Barolo DOCG"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Villa da Filicaja（トップページ）",
+      "publisher": "Villa da Filicaja 公式サイト",
+      "url": "https://www.filicaja.it/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded"
+      ]
+    },
+    {
+      "title": "Storia",
+      "publisher": "Villa da Filicaja 公式サイト",
+      "url": "https://www.filicaja.it/storia.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Vini",
+      "publisher": "Villa da Filicaja 公式サイト",
+      "url": "https://www.filicaja.it/vini.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "abv",
+        "production",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。founded は上記トップの記述（storia ページは土地購入の説明で「fondata」の語は無いと取得結果にあったため、トップの記述を採用）。ワイン一覧は通年・定番の明記が無く products は空。ブドウ畑の面積・畑名は書かれておらず書かず。一覧ページの同じ「Magnum」品は別掲せず。",
+  "updated": "2026-12-29"
+}

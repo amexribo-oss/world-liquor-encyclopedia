@@ -1,0 +1,75 @@
+{
+  "id": "borie-de-maurel",
+  "name": "Borie de Maurel",
+  "nameEn": "Borie de Maurel",
+  "kana": "ぼりー ど もーれる",
+  "type": "wine",
+  "country": "fr",
+  "area": "Félines-Minervois（2 rue de la Sallèle, 34210 Félines-Minervois）、AOP Minervois",
+  "summary": "ミネルヴォワ（AOP Minervois）の Félines-Minervois にあるワイナリー。公式サイトによると、2010年から認証有機農業で、どのキュヴェも樽を使わない。",
+  "history": "公式サイトは「Depuis 1989（1989年から）」と掲げ、ドメーヌは Félines-Minervois で認証を受けた有機農業を2010年から行っている（Bureau Veritas、コード FR-BIO-10）と説明している。Vignerons Indépendants の会員で、ワインは「vins de montagne（山のワイン）」の表示を付けている。",
+  "production": "公式サイトによると、畑は30ヘクタールで、モンターニュ・ノワールの山麓に広がり、標高300メートル超に及ぶ。単一区画のキュヴェは小さな容器で手摘みし、赤のいちばん骨格のあるものは醸しが最長45日、白は直接圧搾と低温の澱引きを行う。樫の樽は「どのキュヴェにも使わない」と明記し、すべてタンクで熟成させる。白は細かい澱とともに熟成し、「cuvées emblématiques（象徴的なキュヴェ）」は15〜18か月熟成する。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "AOP Minervois（本文は La Livinière も挙げている）"
+    },
+    {
+      "key": "grapes",
+      "value": "赤はシラー、ムールヴェードル、グルナッシュ、カリニャン。白はマルサンヌ、シャルドネ、ヴェルメンティーノ"
+    },
+    {
+      "key": "cask",
+      "value": "樫の樽は使わず、すべてタンクで熟成（公式サイトの表現は「Aucun élevage en fût de chêne, sur aucune cuvée」）"
+    },
+    {
+      "key": "ingredients",
+      "value": "認証有機農業（2010年から）のブドウ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Borie de Maurel（トップページ）",
+      "publisher": "Borie de Maurel 公式サイト",
+      "url": "https://www.boriedemaurel.fr/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Le domaine",
+      "publisher": "Borie de Maurel 公式サイト",
+      "url": "https://boriedemaurel.fr/pages/le-domaine",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Le credo",
+      "publisher": "Borie de Maurel 公式サイト",
+      "url": "https://boriedemaurel.fr/pages/le-credo",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認（18歳以上）が出たが回答せず本文は取得できた。「Depuis 1989」は創業の明記ではないため founded は null。ワインは年産品で通年・定番の明記が無く products は空。価格・送料の記載は書かず。",
+  "updated": "2026-12-29"
+}

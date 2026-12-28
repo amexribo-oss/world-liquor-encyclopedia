@@ -1,0 +1,59 @@
+{
+  "id": "barone-di-serramarrocco",
+  "name": "Barone di Serramarrocco",
+  "nameEn": "Barone di Serramarrocco",
+  "kana": "ばろーね でぃ せっらまろっこ",
+  "type": "wine",
+  "country": "it",
+  "area": "シチリア、Fulgatore（TP）",
+  "summary": "シチリアの Fulgatore（TP）にあるワイナリー。公式サイトによると、微気候の調査（ミクロゾーニング）のあとに植え替えた高密度の畑が22ヘクタールある。",
+  "history": "公式サイトによると、1624年にドン・フアン・アントニオ・マロッコ・イ・オリオレス（Don Juan Antonio Marrocco y Orioles）がスペイン・シチリア王フェリペ4世から初代セッラマロッコ男爵に叙され、ブドウ畑で知られシチリア王宮にワインを納めた王領を与えられた。2001年に Marco di Serramarrocco が土地の再編を始めるために戻った。",
+  "production": "公式サイトによると、収穫は8月末から9月後半に集中し、すべて手摘み。畑ごとに別々に醸造し、ステンレスのタンクで長期のマセラシオン中を26〜28℃に管理する。Vigna del Capitano、Sammarcello、Sammichele、Sakkara の赤ワインは、容量300リットルのアリエ産トロンセ（Tronçais）オークの1回目・2回目使用の樽で、タイプと年により6〜18か月熟成する。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Vigna di Serramarrocco（2013年のシチリア州令 D.D.G. N° 3198 で保護されたテロワール）"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスのタンクで長期のマセラシオン中を26〜28℃に管理"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Barone di Serramarrocco（トップページ）",
+      "publisher": "Barone di Serramarrocco 公式サイト",
+      "url": "https://www.baronediserramarrocco.it/en/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Heritage",
+      "publisher": "Barone di Serramarrocco 公式サイト",
+      "url": "https://www.baronediserramarrocco.it/en/heritage/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Harvest and vinification",
+      "publisher": "Barone di Serramarrocco 公式サイト",
+      "url": "https://www.baronediserramarrocco.it/en/harvest-vinification/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（英語）。創業年の明記なし（1624年は男爵位の叙爵）。トップの住所欄に社名「Azienda Agricola」のみのため maker は null。ワイン一覧は名称のみで品種・度数・熟成の記載が無く、products は空。畑ごとの面積・品種一覧はトップ掲載だが銘柄全体の記述か不明のため書かず。",
+  "updated": "2026-12-29"
+}

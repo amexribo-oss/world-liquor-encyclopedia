@@ -1,0 +1,81 @@
+{
+  "id": "domaine-jessiaume",
+  "name": "Domaine Jessiaume",
+  "nameEn": "Domaine Jessiaume",
+  "kana": "どめーぬ じぇしおーむ",
+  "type": "wine",
+  "country": "fr",
+  "area": "コート・ド・ボーヌのサントネ（10 rue de la Gare, 21590 Santenay）",
+  "founded": {
+    "year": 1850,
+    "what": "公式サイトが「Le Domaine a été créé en 1850 par la famille Jessiaume」と記す、ドメーヌ創設の年"
+  },
+  "summary": "コート・ド・ボーヌの Santenay にあるドメーヌ。公式サイトによると、15ヘクタールの畑がボーヌ、ポマール、ヴォルネイ、オーセ＝デュレス、サントネ、シャッシー・ル・カンに広がる。",
+  "history": "公式サイトによると、ドメーヌは1850年にジェシオーム家によって創設され、2006〜2020年はスコットランド人のサー・デイヴィッド・マレー（Sir David Murray）の所有だった。2014年に新しいチームが加わってワインが大きく変わり、2020年にマレーが売却し、ジャン＝フランソワ・ル・ビゴ博士（Dr Jean-François Le Bigot）が引き継いだ。",
+  "production": "公式サイトによると、畑とワインは現在オーガニックで、収穫と選別は手作業で箱を使う。セラーを改修して新しい設備を入れ、発酵は天然酵母（les levures naturelles）で行い、可能な限りシャプタリザシオンを避け、重力を使い、亜硫酸は低用量にとどめる。畑の区画表には区画ごとの面積・平均樹齢・収量・土壌が載り、収量は30〜45 hl/haの範囲である。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ボーヌ、ポマール、ヴォルネイ、オーセ＝デュレス、サントネ、ブルゴーニュの区画（プルミエ・クリュは Beaune Les Cents Vignes、Volnay Les Brouillards、Auxey-Duresses Les Ecussaux、Santenay La Comme、Santenay Les Gravières）"
+    },
+    {
+      "key": "yeast",
+      "value": "天然酵母（les levures naturelles）"
+    },
+    {
+      "key": "ingredients",
+      "value": "現在オーガニックのブドウ"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2006,
+      "what": "公式サイトによると、この年から2020年まで、ドメーヌはスコットランド人のサー・デイヴィッド・マレーの所有だった"
+    },
+    {
+      "year": 2020,
+      "what": "マレーがドメーヌを売却し、ジャン＝フランソワ・ル・ビゴ博士が引き継いだ（公式サイトの記述）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine Jessiaume（トップページ）",
+      "publisher": "Domaine Jessiaume 公式サイト",
+      "url": "https://www.jessiaume.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Domaine Jessiaume（ドメーヌの紹介）",
+      "publisher": "Domaine Jessiaume 公式サイト",
+      "url": "http://www.jessiaume.com/domaine-jessiaume",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners",
+        "production",
+        "spec.yeast",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Nos vignes",
+      "publisher": "Domaine Jessiaume 公式サイト",
+      "url": "http://www.jessiaume.com/nos-vignes",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認（法定年齢）の表示が出たが回答せず本文は取得できた。ページ内の「Quinze hectares」と区画表の合計（約12ha）は一致しないため、面積は総量のみ記載。ブドウ品種は区画表に無く書かず。ワインはすべて年産品（2022年）のため products は空。創設の語は「créé」（fondé ではない）。",
+  "updated": "2026-12-29"
+}

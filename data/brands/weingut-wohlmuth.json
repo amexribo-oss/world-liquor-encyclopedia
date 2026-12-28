@@ -1,0 +1,64 @@
+{
+  "id": "weingut-wohlmuth",
+  "name": "Weingut Wohlmuth",
+  "nameEn": "Weingut Wohlmuth",
+  "kana": "ゔぁいんぐーと ゔぉーるむーと",
+  "type": "wine",
+  "country": "at",
+  "area": "Kitzeck im Sausal（Fresing 24, 8441 Kitzeck im Sausal、Südsteiermark、Sausalgebirge）",
+  "summary": "Südsteiermark の Kitzeck im Sausal にあるワイナリー。公式サイトは57ヘクタールの畑と「Familienbetrieb seit 1803」を掲げる。",
+  "history": "公式サイトは「Familienbetrieb seit 1803（1803年からの家族経営）」「Weingut seit 1803」と掲げる。畑については、1322年から文書に記録されている単一畑（Einzellagen）があると説明している。",
+  "production": "公式サイトによると、畑は57ヘクタールで、Sausalgebirge の痩せたスレート（Schiefer）土壌に広がり、傾斜は最大110%に達する。殺虫剤と除草剤は使わず、収穫は100%手摘み、瓶詰めは100%自社（Gutsabfüllung）で、1ヘクタールあたり最大1,200時間の作業を要するとしている。ワインは Gebietsweine、Ortsweine、Riedenweine の3つの区分で構成する。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン、ムスカテラー（Muskateller）、グラウブルグンダー（Grauburgunder）、モリヨン（Morillon）、リースリングなど"
+    },
+    {
+      "key": "ingredients",
+      "value": "殺虫剤・除草剤を使わず、100%手摘みで収穫したブドウ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weingut Wohlmuth（トップページ）",
+      "publisher": "Weingut Wohlmuth 公式サイト",
+      "url": "https://www.wohlmuth.at/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Weingut",
+      "publisher": "Weingut Wohlmuth 公式サイト",
+      "url": "https://www.wohlmuth.at/weingut",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Herkunft",
+      "publisher": "Weingut Wohlmuth 公式サイト",
+      "url": "https://www.wohlmuth.at/herkunft",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。「seit 1803」は創業の明記ではなく founded は null。標高は原文が「6oo」と誤記のため書かず。「第8世代」はスローガンのため書かず。ワインの区分は名称のみで品種・度数・熟成の記載無し、products は空。ソーヴィニヨン・ブランは原文で「Sauvignon Blanes」と誤記（品種はソーヴィニヨン・ブランと判断）。",
+  "updated": "2026-12-29"
+}

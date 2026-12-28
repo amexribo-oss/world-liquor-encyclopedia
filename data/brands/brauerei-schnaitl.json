@@ -1,0 +1,108 @@
+{
+  "id": "brauerei-schnaitl",
+  "name": "Schnaitl",
+  "nameEn": "Brauerei Schnaitl",
+  "kana": "しゅないとる",
+  "type": "beer",
+  "country": "at",
+  "area": "Gundertshausen 9, 5142 Eggelsberg",
+  "abv": {
+    "value": "5.1%",
+    "product": "Schnaitl Original"
+  },
+  "summary": "オーストリアの Eggelsberg、Gundertshausen にある醸造所。公式サイトの歴史ページは、1842年に醸造所を設け、1843年に最初の仕込みを行ったと記す。",
+  "history": "公式サイトの歴史ページによると、この地では1492年から宿が営まれ、1841年の火災のあと、1842年に所有者が醸造所を建て、1843年に Gundertshausen で最初の仕込みを行った（フランツ・シュナイトル Franz Schnaitl の時代）。その後、1895年にマティアス・シュナイトル1世が全体を引き継ぎ、1925年に2世、1959年に3世、2002年に4世が経営を引き継いだと記している。",
+  "production": "公式サイトの醸造工程のページによると、1843年の最初の仕込みは36 Eimer（旧来の容量単位）で、現在は仕込み量が大きく設備も当時とは比べられないが、醸造の工程は原理的には同じまま（im Prinzip die gleichen geblieben）だと説明している。",
+  "taste": "公式サイトは Schnaitl Original を、澄んだ濃い麦わら色で、穀物の穏やかな香りがあり、麦芽とホップのバランスがよく、泡はきめ細かく安定すると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "麦わら色の下面発酵のメルツェンビール（strohgelbes, untergäriges Märzenbier）",
+      "product": "Schnaitl Original"
+    },
+    {
+      "key": "ibu",
+      "value": "19 IBU",
+      "product": "Schnaitl Original"
+    }
+  ],
+  "products": [
+    {
+      "name": "Schnaitl Original",
+      "abv": "5.1%",
+      "note": "公式サイトが「Unsere Klassiker」の1番目に載せる、麦わら色の下面発酵のメルツェン"
+    },
+    {
+      "name": "Schnaitl Dunkel",
+      "note": "「Unsere Klassiker」に掲載"
+    },
+    {
+      "name": "Schnaitl Naturtrüb",
+      "note": "「Unsere Klassiker」に掲載"
+    },
+    {
+      "name": "Schnaitl Pils de luxe",
+      "note": "「Unsere Klassiker」に掲載"
+    },
+    {
+      "name": "Schnaitl Böhmisches Lager",
+      "note": "「Unsere Klassiker」に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Schnaitl（トップページ）",
+      "publisher": "Brauerei Schnaitl 公式サイト",
+      "url": "http://www.schnaitl.at/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Historie",
+      "publisher": "Brauerei Schnaitl 公式サイト",
+      "url": "https://www.schnaitl.at/historie",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Brauprozess",
+      "publisher": "Brauerei Schnaitl 公式サイト",
+      "url": "https://www.schnaitl.at/brauprozess",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Die Biere",
+      "publisher": "Brauerei Schnaitl 公式サイト",
+      "url": "https://www.schnaitl.at/die-biere",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Schnaitl Original",
+      "publisher": "Brauerei Schnaitl 公式サイト",
+      "url": "https://www.schnaitl.at/die-biere/schnaitl-original",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ。トップに「16歳以上」の確認文があるが回答せず本文は取得できた。歴史ページに「gegründet」の語は無く founded は null。Bayern Weisse は別の醸造所で醸造（歴史ページに記載）のため products から除外。企業買収（1960年の J. Ober/Braunau など）は書かず。「Konsument」誌の評価や出荷量の記述は書かず。",
+  "updated": "2026-12-29"
+}

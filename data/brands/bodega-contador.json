@@ -1,0 +1,58 @@
+{
+  "id": "bodega-contador",
+  "name": "ボデガ・コンタドール",
+  "nameEn": "Bodega Contador",
+  "kana": "ぼでが こんたどーる",
+  "type": "wine",
+  "country": "es",
+  "area": "ラ・リオハのサン・ビセンテ・デ・ラ・ソンシエラ（San Vicente de la Sonsierra）",
+  "summary": "ラ・リオハのサン・ビセンテ・デ・ラ・ソンシエラにあるワイナリー。公式サイトは、1995年の洞窟の購入から歴史が始まると記す。",
+  "history": "公式サイトの歴史ページによると、1995年にBenjamín Romeoが洞窟を購入し、1996年に最初のヴィンテージ「La Cueva del Contador」を洞窟で造り、畑の購入を始めた。1999年に最初の「Contador」を造り、2001年に両親の家のガレージを醸造設備に改装した。2004〜2006年に現在の醸造所を設計し、2008年6月21日に新しい醸造所が落成した。",
+  "production": "公式サイトによると、畑は50を超える区画（parcelas）に分かれ、土壌・微気候・向き・標高・品種・クローンが異なる。収穫は手作業で、ブドウは14kgの箱で運び、房と除梗後の粒を手で選別する。アルコール発酵は容量10,000リットルのフランス産オーク製の円錐台形の発酵槽で温度管理しながら行い、マロラクティック発酵は新しいフランス産オークの樽で行う。熟成を行うワインは樽で18〜20か月過ごす。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "容量10,000リットルのフランス産オーク製の円錐台形の発酵槽で温度管理してアルコール発酵。マロラクティック発酵は新しいフランス産オークの樽"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークの樽。熟成を行うワインは18〜20か月"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bodega Contador（トップページ）",
+      "publisher": "Bodega Contador 公式サイト",
+      "url": "http://www.bodegacontador.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Nuestra historia",
+      "publisher": "Bodega Contador 公式サイト",
+      "url": "http://www.bodegacontador.com/es/nuestra-historia",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Nuestro trabajo",
+      "publisher": "Bodega Contador 公式サイト",
+      "url": "http://www.bodegacontador.com/es/nuestro-trabajo",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（スペイン語）。「comienza en 1995」は創業の明記ではないため founded は null。フッターの社名（Vinos de Benjamín Romeo S.L.）は maker にせず。ワイン一覧ページは「selección」で通年・定番の明記が無く products は空、品種・度数も無し。パーカー100点の記述は書かず。",
+  "updated": "2026-12-29"
+}

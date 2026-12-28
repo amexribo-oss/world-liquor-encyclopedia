@@ -1,0 +1,64 @@
+{
+  "id": "weingut-josef-spreitzer",
+  "name": "Weingut Josef Spreitzer",
+  "nameEn": "Weingut Josef Spreitzer",
+  "kana": "ゔぁいんぐーと よーぜふ しゅぷらいつぁー",
+  "type": "wine",
+  "country": "de",
+  "area": "ラインガウの Oestrich-Winkel（Rheingaustraße 86, 65375 Oestrich-Winkel）",
+  "summary": "ラインガウの Oestrich-Winkel にあるワイナリー。公式サイトは畑35ヘクタール、リースリング95%、シュペートブルグンダー5%と記す。",
+  "history": "公式サイトの歴史ページは「Die Wurzeln des Weinguts liegen im Jahr 1641」と記し、1743年に造られたヴォールト天井の地下貯蔵庫を今も使っていると説明している。1899年にハインリヒ・シュプライツァーが Weingut Heinrich Spreitzer を創設し、1929年にヨーゼフ・シュプライツァーが Weingut Hess を引き継いで自分の名で続けた。1997年にベルント・シュプライツァーとアンドレアス・シュプライツァーの兄弟が実務を引き継ぎ、1999年に VDP に加わった。",
+  "production": "公式サイトによると、「naturnahen Weinanbau（自然に近い栽培）」を掲げ、畑は1列おきに被覆植物を育て、剪定は軽く行って収量を抑える。収穫の大部分は選別しながら手摘みで行う。ブドウは全房のままプレスすることが多く、発酵のためドイツ産オークの樽かステンレスタンクに貯蔵する。暖房や冷却にガスや油は使わず、太陽光発電と地熱を使うと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "畑の栽培面積比で、リースリングがおよそ95%、シュペートブルグンダーがおよそ5%"
+    },
+    {
+      "key": "classification",
+      "value": "VDP（醸造所は VDP のプレディカーツヴァイングート）。品質段階は VDP.Gutswein から VDP.Großes Gewächs まで"
+    },
+    {
+      "key": "cask",
+      "value": "ドイツ産オークの樽（Eichenholzfässern）またはステンレスタンクに、発酵のために貯蔵"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weingut Josef Spreitzer（トップページ）",
+      "publisher": "Weingut Josef Spreitzer 公式サイト",
+      "url": "https://www.weingut-spreitzer.de/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Historie",
+      "publisher": "Weingut Josef Spreitzer 公式サイト",
+      "url": "https://www.weingut-spreitzer.de/weingut/historie/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "history",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Philosophie",
+      "publisher": "Weingut Josef Spreitzer 公式サイト",
+      "url": "https://www.weingut-spreitzer.de/weingut/philosophie/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。トップの「WEINGUT SEIT 1641」と歴史ページの「Wurzeln…1641」は創業の明記ではないため、1899年（Weingut Heinrich Spreitzer の創設）は現在の名称・1641年の由来との関係が一意でないため founded は null。ワイン名の一覧・度数は取得した範囲に無く products は空。「ブッキンガム宮殿に納めた」等の記述、記録的な糖度（303 Oechsle）の話、受賞は書かず。",
+  "updated": "2026-12-29"
+}

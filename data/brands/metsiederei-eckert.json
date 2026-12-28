@@ -1,0 +1,63 @@
+{
+  "id": "metsiederei-eckert",
+  "name": "メットジーデライ・エッケルト",
+  "nameEn": "Metsiederei Eckert",
+  "nameLocal": "Metsiederei Eckert",
+  "kana": "めっとじーでらい えっけると",
+  "type": "mead",
+  "country": "ch",
+  "area": "アールガウ州ツォーフィンゲン（Untere Brühlstrasse 11, CH-4800 Zofingen）",
+  "founded": {
+    "year": 2013,
+    "what": "公式サイトの会社沿革ページが「Gründung der Metsiederei Eckert」「Gründung in Innerberg, Kanton Bern」と記す年"
+  },
+  "summary": "スイス・ツォーフィンゲンのミード醸造所。公式サイトは水と蜂蜜を温めて混ぜ、発酵させて造る手作りで、無濾過・無清澄のミードと説明する。",
+  "history": "公式サイトの沿革によると、2013年にベルン州の Innerberg で創業し、2019年に Wabern bei Bern、2020年にアールガウ州ツォーフィンゲンへ移った。2019年まで自前の蜂を飼っていたと記している。",
+  "production": "公式サイトは製法を「Wasser und Honig werden erwärmt, vermischt und fermentiert/vinifiziert」と説明し、ミードを「handgefertigt, unfiltriert und ungeklärt」と記す。ミード造りのほか、養蜂家や個人が持ち込む蜂蜜からミードを造る委託醸造（Metsieden im Lohn）も案内している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "無濾過・無清澄（unfiltriert und ungeklärt）で手作り"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Metsiederei Eckert（トップページ）",
+      "publisher": "Metsiederei Eckert 公式サイト",
+      "url": "https://www.metsiederei.ch/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Metsiederei Eckert 公式サイト",
+      "url": "https://www.metsiederei.ch/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "founded",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "About our company",
+      "publisher": "Metsiederei Eckert 公式サイト",
+      "url": "https://www.metsiederei.ch/about-our-company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。度数・年間の定番銘柄の明記は取得範囲に無く abv・products は空。トップページの「seit 2013」ではなく沿革の「Gründung」表記で founded を採用。受賞歴（MeadMadnessCup 等）、所有者の経歴、シードル・コーヒーミード等の商品カテゴリは書かず。ショップ側のカテゴリ数は時期で変わるため非採用。",
+  "updated": "2026-12-29"
+}

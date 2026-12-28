@@ -1,0 +1,97 @@
+{
+  "id": "huppendorfer-bier",
+  "name": "Huppendorfer Bier",
+  "nameEn": "Huppendorfer Bier",
+  "kana": "ふっぺんどるふぁー びあ",
+  "type": "beer",
+  "country": "de",
+  "area": "Huppendorf, 96167 Königsfeld（Fränkische Schweiz）",
+  "abv": {
+    "value": "5.0%",
+    "product": "Vollbier"
+  },
+  "summary": "Fränkische Schweiz の Huppendorf にある醸造所。公式サイトは「Brauerei, Brennerei und Gasthaus Grasser」を名乗る。",
+  "history": "公式サイトによると、1750年からグラッサー（Grasser）家が醸造の指揮を執っている。沿革ページは1996年の Bräustübla-Umbau（醸造所付設の食堂の改築）から2015年の瓶詰めラインまでの節目を挙げ、2010年には Kaspar Schulz 製の新しい Sudhaus（仕込み設備）を節目としている。",
+  "production": "公式サイトによると、2007年から木材チップ暖房を使い、2011年から醸造所の屋根の太陽光発電設備で冷却の電力をまかない、これを「Solarbier」と呼んでいる。Hefeweizen は小麦麦芽60%と上面発酵酵母で造ると説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "小麦麦芽60%",
+      "product": "Hefeweizen"
+    },
+    {
+      "key": "yeast",
+      "value": "上面発酵酵母",
+      "product": "Hefeweizen"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vollbier",
+      "abv": "5.0%",
+      "note": "公式サイトの「ganzjährig（通年）」の一覧に載る"
+    },
+    {
+      "name": "Zwickel",
+      "abv": "4.9%",
+      "note": "通年。公式サイトは無濾過で軽い濁りのあるヘレス（Helles）と説明"
+    },
+    {
+      "name": "Pils",
+      "abv": "4.9%",
+      "note": "通年"
+    },
+    {
+      "name": "Hefeweizen",
+      "abv": "5.3%",
+      "note": "通年。小麦麦芽60%"
+    },
+    {
+      "name": "Radler",
+      "abv": "2.6%",
+      "note": "通年。Vollbier とレモン系ソーダを半々で割ると説明"
+    },
+    {
+      "name": "Urtyp Hell",
+      "abv": "5.2%",
+      "note": "通年"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Huppendorfer Bier（トップページ）",
+      "publisher": "Huppendorfer Bier 公式サイト",
+      "url": "http://www.huppendorfer-bier.de/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Huppendorfer Bier 公式サイト",
+      "url": "http://www.huppendorfer-bier.de/brauerei/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Biere",
+      "publisher": "Huppendorfer Bier 公式サイト",
+      "url": "http://www.huppendorfer-bier.de/biere/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "products",
+        "production",
+        "spec.malt",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（WordPress）。「Tradition seit 1750」は創業の明記ではないため founded は null。公式サイトの会社名表記は Huppendorfer Bier GmbH & Co. KG だが住所欄・フッター由来のため maker は null。季節ビール（Josefi Bock 等）は載せず。ホップ名・Stammwürze は一部ページ内で表記が重複（Bock の説明文が同一）のため書かず。",
+  "updated": "2026-12-29"
+}
