@@ -1,0 +1,86 @@
+{
+  "id": "oxbow-rum-distillery",
+  "name": "オックスボウ・ラム・ディスティラリー",
+  "nameEn": "Oxbow Rum Distillery",
+  "kana": "おっくすぼう らむ でぃすてぃらりー",
+  "type": "rum",
+  "country": "us",
+  "area": "ルイジアナ州バトンルージュ",
+  "maker": "Oxbow Rum Distillery",
+  "abv": {
+    "value": "90プルーフ（45%）",
+    "product": "Oxbow Estate Small Batch White Rum"
+  },
+  "summary": "ルイジアナ州バトンルージュのラム蒸溜所。公式サイトによると、一家が営むサトウキビ農場・製糖所・蒸溜所で、ルイジアナ産のサトウキビからラムを造る。",
+  "history": "公式サイトによると、サトウキビ農場と製糖所は「160年以上」続き、農園は5世代にわたって一家のものである。一家が農場、製糖所、蒸溜所を所有・運営し、Olivia Stewart が社長（President）を務める。",
+  "production": "公式サイトによると、農場は旧ミシシッピ川の蛇行（オックスボウ）沿いの沖積土にあり、サトウキビは9月から1月にかけての100日間で収穫する。ラムは搾りたてのケーンジュースやグレードAの糖蜜から造り、発酵させた「ウォッシュ」を銅製のハイブリッド・ポットスチル、続いてステンレス製の蒸留器で蒸留する。熟成酒はオーク樽で熟成し、無熟成酒は時間をかけて加水する。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製のハイブリッド・ポットスチル、続いてステンレス製の蒸留器"
+    },
+    {
+      "key": "ingredients",
+      "value": "100%高品位のサトウキビ糖蜜",
+      "product": "Oxbow Estate Small Batch White Rum"
+    },
+    {
+      "key": "ingredients",
+      "value": "自社の畑のサトウキビの搾り汁（収穫から数時間以内に発酵）",
+      "product": "Rhum Louisiane Cane Juice Agricole"
+    },
+    {
+      "key": "cask",
+      "value": "新品のアメリカンオーク樽で2年以上熟成",
+      "product": "Oxbow Estate Barrel Aged Straight Rum"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Oxbow Rum Distillery（トップページ）",
+      "publisher": "Oxbow Rum Distillery 公式サイト",
+      "url": "https://www.oxbowrumdistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Oxbow Rum Distillery 公式サイト",
+      "url": "https://www.oxbowrumdistillery.com/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Distillery",
+      "publisher": "Oxbow Rum Distillery 公式サイト",
+      "url": "https://www.oxbowrumdistillery.com/distillery/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Oxbow Estate Rum",
+      "publisher": "Oxbow Rum Distillery 公式サイト",
+      "url": "https://www.oxbowrumdistillery.com/oxbow-estate-rum/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "商品ページはプルーフ表記のみ（90 proof = 45%）。通年・定番の明記が無く products は空。創業年の記載なし。トップページの Press/Cocktails のカードはプレースホルダー様なので使わない。年齢確認なし。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "waldbusser-ciderworks",
+  "name": "ウォルドバッサー・サイダーワークス",
+  "nameEn": "Waldbusser Ciderworks",
+  "kana": "うぉるどばっさー さいだーわーくす",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州ウィラメット・ヴァレー",
+  "maker": "Waldbusser Ciderworks",
+  "summary": "オレゴン州ウィラメット・ヴァレーの小さなサイダリー。公式サイトによると、350平方フィートの製造スペースで、辛口のサイダーを少量ずつ造る。",
+  "history": "公式サイトの紹介ページは、筆者が沿岸の貝類やエビなどを扱う学術研究から、サイダー造りに転じたと記す。名称の Waldbusser は、おおまかに「森を愛する人、森に住む人」という意味で、土地や木とのつながりを表すと説明している。",
+  "production": "公式サイトによると、製造スペースは350平方フィートで、1バッチは7〜10バレル以下の小ロット。サイダーは「wicked dry」な辛口で、低温でゆっくり発酵させ、フランスのワイン造りの手法であるシュール・リー熟成とバトナージュを用いる。加糖はせず、果実はすべて共発酵させる。バルクで熟成させ、マロラクティック発酵がある程度起こる傾向があり、準備が整うまで瓶詰めしない。リンゴは近隣の生産者から買う伝統品種のサイダー用リンゴが中心で、敷地でもリンゴを育てている。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "低温でゆっくり発酵、シュール・リー熟成とバトナージュ、マロラクティック発酵がある程度起こる傾向（果実は共発酵）"
+    },
+    {
+      "key": "style",
+      "value": "辛口（公式サイトの表現は「wicked dry」）、加糖なし"
+    },
+    {
+      "key": "ingredients",
+      "value": "近隣の生産者の伝統品種（heritage）のサイダー用リンゴが中心"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Waldbusser Ciderworks（トップページ）",
+      "publisher": "Waldbusser Ciderworks 公式サイト",
+      "url": "https://waldbussercider.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "production",
+        "spec.fermentation",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Waldbusser Ciderworks 公式サイト",
+      "url": "https://waldbussercider.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.fermentation",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "商品名・ABV・通年の表記なし（products 空）。founded なし。オーナー名は出典に無く書かず（メールの署名は George）。年齢確認なし。",
+  "updated": "2026-12-28"
+}

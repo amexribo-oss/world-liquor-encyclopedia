@@ -1,0 +1,52 @@
+{
+  "id": "throwback-brewery",
+  "name": "スローバック・ブルワリー",
+  "nameEn": "Throwback Brewery",
+  "kana": "すろーばっく ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ニューハンプシャー州ノースハンプトン",
+  "maker": "Throwback Brewery",
+  "summary": "ニューハンプシャー州ノースハンプトンのブルワリー。公式サイトによると、働く農場の中にあり、1860年代の羊小屋を修復した建物で醸造している。",
+  "history": "公式サイトの紹介ページによると、Annette Lee と Nicole Carrier が創業し、地元の食材を重視して始まった。のちに「小さなナノブルワリーから、働く農場にレストランを持つ中規模のブルワリーへ」育ったと説明している。",
+  "production": "公式サイトのブリューハウスのページによると、醸造所は1860年代の羊小屋を修復した建物（柱と梁の構造）にあり、15バレル（15 BBL）のシステム、発酵槽8基、ブライトタンク4基、サービングタンク8基を備える。常時提供するビールのほか、季節限定や実験的なビールも通年で造ると説明している。",
+  "publicNote": "公式サイト内で創業の年が2010年とも2011年とも書かれているため、年は載せていない。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Throwback Brewery（トップページ）",
+      "publisher": "Throwback Brewery 公式サイト",
+      "url": "http://throwbackbrewery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Our Story（About）",
+      "publisher": "Throwback Brewery 公式サイト",
+      "url": "https://www.throwbackbrewery.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Brew House",
+      "publisher": "Throwback Brewery 公式サイト",
+      "url": "https://www.throwbackbrewery.com/about/brew-house/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年は紹介ページ内で2011年（Founded ... in 2011）と2010年（since we started the business in 2010）が食い違うため founded は null。ビール一覧ページは商品の大半が Limited Release で、通年と明記されたのはノンアルのスパークリングウォーターだけなので products は空。",
+  "updated": "2026-12-28"
+}

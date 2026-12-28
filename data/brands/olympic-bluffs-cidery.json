@@ -1,0 +1,81 @@
+{
+  "id": "olympic-bluffs-cidery",
+  "name": "オリンピック・ブラッフス・サイダリー・アンド・ラベンダー・ファーム",
+  "nameEn": "Olympic Bluffs Cidery & Lavender Farm",
+  "kana": "おりんぴっく ぶらっふす さいだりー あんど らべんだー ふぁーむ",
+  "type": "cider",
+  "country": "us",
+  "area": "ワシントン州ポート・エンジェルス",
+  "maker": "Olympic Bluffs Cidery & Lavender Farm",
+  "abv": {
+    "value": "6.5%",
+    "product": "Soundwave"
+  },
+  "summary": "ワシントン州ポート・エンジェルスのサイダリー兼ラベンダー農場。公式サイトによると、21エーカーの農場のリンゴで、敷地内でサイダーを造っている。",
+  "history": "公式サイトによると、空軍の退役軍人である Scott と Ginger は、2015年のラベンダー・フェスティバルでオリンピック半島を初めて訪れ、2020年にこの半島を通年の住まいにした。ハードサイダリーとラベンダー農場を始めることにし、2024年11月には B&B の Salt & Cedar Bed and Breakfast を加えた。",
+  "production": "公式サイトによると、農場は21エーカーで、サイダー用のリンゴの木を480本（半矮性）植えている。リンゴは10月に収穫して寝かせ、砕き、1週間以内に敷地内で搾る。小さなタンクで低温の長い発酵を行い、一部のバッチはバーボン樽で熟成する。ラベンダーやブラックカラントなどの農場の素材は、フレーバー・サイダーに使う。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "Kingston Black、Stoke Red、Ashmead's Kernel、Northern Spy などのサイダー用リンゴ（自家果樹園）"
+    },
+    {
+      "key": "fermentation",
+      "value": "小さなタンクでの低温の長い発酵"
+    },
+    {
+      "key": "cask",
+      "value": "一部のバッチはバーボン樽で熟成"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Olympic Bluffs Cidery & Lavender Farm（トップページ）",
+      "publisher": "Olympic Bluffs 公式サイト",
+      "url": "https://olympicbluffs.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "abv",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Olympic Bluffs 公式サイト",
+      "url": "https://olympicbluffs.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Farm",
+      "publisher": "Olympic Bluffs 公式サイト",
+      "url": "https://olympicbluffs.com/farm",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Cider",
+      "publisher": "Olympic Bluffs 公式サイト",
+      "url": "https://olympicbluffs.com/cider",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "サイダーは14種ほど載るが『通年・定番』の明記が無く products は空（Soundwave は『currently pouring』の表記のみ）。founded の表記なし。ABVはトップページの Soundwave と /cider の一覧が一致。ラベンダー製品・B&B は書かず。年齢確認なし（フッターに21+表記）。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "eaglemount-wine-cider",
+  "name": "イーグルマウント・ワイン・アンド・サイダー",
+  "nameEn": "Eaglemount Wine & Cider",
+  "kana": "いーぐるまうんと わいん あんど さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "ワシントン州ポート・タウンゼンド",
+  "maker": "Eaglemount Wine & Cider",
+  "summary": "ワシントン州ポート・タウンゼンドのサイダリー兼ワイナリー。公式サイトによると、自家の果樹園の在来品種のリンゴなどから、ハードサイダー、ワイン、ミードを造る。",
+  "history": "公式サイトによると、一家は1883年のホームステッド農場の果樹園を起点に、1996年にその在来品種のリンゴからハードサイダーとワインを造り始めた。ワイナリーとサイダリーは2006年に農場の離れで始まり、農場の建物と水の供給が足りなくなったため、2014年秋にポート・タウンゼンド郊外のアーカディアで理想の敷地を見つけたと書いている。",
+  "production": "公式サイトによると、2006年の創業時のサイダーは22種類のリンゴから造られ、現在は農場の在来品種のリンゴに、フランス・イングランド系のサイダー用リンゴ園のジュースを合わせてタンニンと酸を補う。ミードは、搾りたての果汁（リンゴ、マルメロ、ナシ、ルバーブ、クランベリーなど）をハチミツで発酵させ、瓶詰め前にハチミツで甘みを足す。ワイン用のブドウはワシントン州東部の小さな畑から調達していたと書いている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "農場の在来品種のリンゴと、フランス・イングランド系のサイダー用リンゴ園のジュース（創業時は22種類のリンゴ）",
+      "product": "サイダー"
+    },
+    {
+      "key": "ingredients",
+      "value": "果汁（リンゴ、マルメロ、ナシ、ルバーブ、クランベリーなど）とハチミツ",
+      "product": "ミード"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Eaglemount Wine & Cider（トップページ）",
+      "publisher": "Eaglemount Wine & Cider 公式サイト",
+      "url": "https://eaglemountwinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "How It Began",
+      "publisher": "Eaglemount Wine & Cider 公式サイト",
+      "url": "https://eaglemountwinery.com/about-us/how-it-began/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "The Farm",
+      "publisher": "Eaglemount Wine & Cider 公式サイト",
+      "url": "https://eaglemountwinery.com/about-us/the-farm/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Ciders & Meads",
+      "publisher": "Eaglemount Wine & Cider 公式サイト",
+      "url": "https://eaglemountwinery.com/wines-ciders-and-meads/ciders-and-meads/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは『started making hard cider and wine』（1996年）と『began in 2006』と書き、founded/established の表記は無いので founded は null。商品名・ABV・通年表記は無く products は空。type はサイダー（サイダー、ワイン、ミードの併売）。トップページの『over two decades』『international awards』類は書かず。年齢確認なし。",
+  "updated": "2026-12-28"
+}

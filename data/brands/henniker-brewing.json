@@ -1,0 +1,100 @@
+{
+  "id": "henniker-brewing",
+  "name": "ヘニカー・ブルーイング",
+  "nameEn": "Henniker Brewing Company",
+  "kana": "へにかー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ニューハンプシャー州ヘニカー",
+  "maker": "Henniker Brewing Company",
+  "summary": "ニューハンプシャー州ヘニカーのブルワリー。公式サイトによると、創業者の Dave Currier が空いた倉庫でビール造りを始め、2011年からビールを造っている。",
+  "history": "公式サイトの紹介ページによると、ブルワリーは創業者 Dave Currier が興した Bound Tree Medical の旧所在地に創業した。2010年に同社が売却されて倉庫が空いたため、Currier はその場所でビールを造ることにし、2011年からビールを造っている。",
+  "production": "公式サイトのコア・ビール紹介によると、ヘニカー・ケルシュは100%ピルスナーモルトにドイツ産マグナムとサーツのホップを使い、ダム・シュア DIPA は麦芽化したオーツ、未麦芽の小麦、ハウスのイングリッシュ・ペールモルト、アメリカ産ホップで造る。",
+  "taste": "公式サイトは、ヘニカー・ケルシュを「軽くてすっきり」、ワーキングマンズ・ポーターをチョコレートとブラックカラントの香りがすると紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "100%ピルスナーモルト",
+      "product": "Henniker Kolsch"
+    },
+    {
+      "key": "hops",
+      "value": "ドイツ産マグナム、サーツ",
+      "product": "Henniker Kolsch"
+    },
+    {
+      "key": "malt",
+      "value": "麦芽化したオーツ、未麦芽の小麦、ハウスのイングリッシュ・ペールモルト",
+      "product": "Damn Sure DIPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Henniker Kolsch",
+      "abv": "4.6%",
+      "note": "ケルシュ風エール。公式サイトの「Core Beers」の見出しの下に載る"
+    },
+    {
+      "name": "Working Man's Porter",
+      "abv": "5.2%",
+      "note": "イングリッシュ・ポーター。公式サイトの「Core Beers」の見出しの下に載る"
+    },
+    {
+      "name": "Hop Slinger IPA",
+      "abv": "7%",
+      "note": "ドライホップのIPA。公式サイトの「Core Beers」の見出しの下に載る"
+    },
+    {
+      "name": "Miles & Miles Pale Ale",
+      "abv": "4.9%",
+      "note": "ドライホップのペールエール。公式サイトの「Core Beers」の見出しの下に載る"
+    },
+    {
+      "name": "Damn Sure DIPA",
+      "abv": "8.5%",
+      "note": "ダブルIPA。公式サイトの「Core Beers」の見出しの下に載る"
+    },
+    {
+      "name": "Granite Trail NEIPA",
+      "abv": "6%",
+      "note": "ニューイングランド IPA。公式サイトの「Core Beers」の見出しの下に載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Henniker Brewing（トップページ）",
+      "publisher": "Henniker Brewing Company 公式サイト",
+      "url": "http://www.hennikerbrewing.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Henniker Brewing Company 公式サイト",
+      "url": "https://hennikerbrewing.com/about-copy",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Core Beers",
+      "publisher": "Henniker Brewing Company 公式サイト",
+      "url": "https://hennikerbrewing.com/core-beers-2",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "production",
+        "taste",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "「Core Beers」の見出しの下の8商品のうち、ビールでないハードセルツァー2種は除外。見出し以外に『通年』の明記は無い。創業年は出典に founded/established の表記が無く null。ブルワリーの設備・容量の記載は無し。年齢確認なし、AI向け指示文の報告なし。",
+  "updated": "2026-12-28"
+}
