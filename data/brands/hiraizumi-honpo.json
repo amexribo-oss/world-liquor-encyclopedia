@@ -1,0 +1,126 @@
+{
+  "id": "hiraizumi-honpo",
+  "name": "飛良泉（飛良泉本舗）",
+  "kana": "ひらいずみ",
+  "type": "sake",
+  "country": "jp",
+  "area": "秋田県にかほ市",
+  "founded": {
+    "year": 1487,
+    "what": "蔵の創業（蔵元紹介に「創業は1487年（長享元年）」と記載）"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "山廃純米酒（特別純米酒）"
+  },
+  "summary": "秋田県にかほ市の蔵が醸す日本酒で、酒母を山廃仕込みで造ることを特徴とする。",
+  "history": "公式サイトによると、蔵の創業は1487年（長享元年）で、現在の当主は二十六代目。斎藤家の屋号「泉屋」が示すとおり、斎藤家は関西の泉州から仁賀保（にかほ）へ移り住んだという。蔵はにかほ市北部の平沢にあり、明治15年築の土蔵がある。",
+  "production": "公式サイトによると、飛良泉の特徴は酒母を山廃仕込みで造ることで、山廃酒母は30日ほど必要とされる。商品の酵母には自社培養酵母のほか、蔵付き酵母の「はま矢酵母」やきょうかい77号があり、原料米は秋田県産の美山錦・秋田酒こまちや兵庫県産山田錦などを使い分ける。",
+  "taste": "公式サイトは、山廃純米酒（特別純米酒）をふくらみのある味わいで、快い酸味と、飲みあきせず味くずれしない腰の強さが特徴の食中酒と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "酒母は山廃仕込み（蔵の特徴）"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "山廃純米酒（特別純米酒）"
+    },
+    {
+      "key": "rice",
+      "value": "秋田県産美山錦74%・秋田県産秋田酒こまち26%",
+      "product": "山廃純米酒（特別純米酒）"
+    },
+    {
+      "key": "yeast",
+      "value": "自社培養酵母",
+      "product": "山廃純米酒（特別純米酒）"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+2.0",
+      "product": "山廃純米酒（特別純米酒）"
+    },
+    {
+      "key": "acidity",
+      "value": "1.9",
+      "product": "山廃純米酒（特別純米酒）"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "純米大吟醸 楪蔵"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦（兵庫県産）100%",
+      "product": "純米大吟醸 楪蔵"
+    },
+    {
+      "key": "yeast",
+      "value": "はま矢酵母（蔵付き酵母）",
+      "product": "純米大吟醸 楪蔵"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "純米大吟醸 欅蔵"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦（兵庫県産）100%",
+      "product": "純米大吟醸 欅蔵"
+    },
+    {
+      "key": "yeast",
+      "value": "きょうかい77号",
+      "product": "山廃純米酒 マル飛"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "-20.0",
+      "product": "山廃純米酒 マル飛"
+    },
+    {
+      "key": "acidity",
+      "value": "3.8",
+      "product": "山廃純米酒 マル飛"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "蔵元紹介",
+      "publisher": "飛良泉本舗 公式サイト",
+      "url": "https://www.hiraizumi.co.jp/kuramoto/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "founded",
+        "area",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "飛良泉本舗 公式サイト",
+      "url": "https://www.hiraizumi.co.jp/item/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "abv",
+        "spec.polishing",
+        "spec.rice",
+        "spec.yeast",
+        "spec.sakeMeter",
+        "spec.acidity"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ（トップページは商品・会社名の記載が薄く出典にせず）。商品一覧に通年・定番の明記が無いため products は空。maker は本文に会社名が製造者として書かれていないため null（「飛良泉本舗」はタイトル・著作権表示のみ）。「東北で最も歴史がある」「全国で3番目」「最高品質」等の評価、樹齢500年の欅、受賞は書かず。商品の酒質データは「変わることがある」と注記あり。",
+  "updated": "2026-12-29"
+}

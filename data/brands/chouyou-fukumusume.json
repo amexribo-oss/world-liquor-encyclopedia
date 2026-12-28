@@ -1,0 +1,102 @@
+{
+  "id": "chouyou-fukumusume",
+  "name": "長陽福娘（岩崎酒造）",
+  "nameEn": "Chouyou Fukumusume",
+  "kana": "ちょうようふくむすめ",
+  "type": "sake",
+  "country": "jp",
+  "area": "山口県萩市",
+  "maker": "岩崎酒造株式会社",
+  "founded": {
+    "year": 1901,
+    "what": "岩崎酒造の創業（会社概要に「明治34年（西暦1901年）に初代・岩崎小左衛門によって創業」と記載）"
+  },
+  "abv": {
+    "value": "16%",
+    "product": "山田錦純米大吟醸 木製化粧箱入り720ml"
+  },
+  "summary": "山口県萩市の岩崎酒造が醸す日本酒で、山田錦を中心とする地元萩産の酒米を使う。",
+  "history": "公式サイトによると、岩崎酒造は明治34年（西暦1901年）に初代・岩崎小左衛門によって創業された。創業の地は現在の蔵から北東へ少し離れた場所だったが、間もなく現在の蔵を引き継ぐ形で移り、以来萩市東田町で酒造りを続けているという。",
+  "production": "公式サイトによると、長陽福娘の元となるのは、山田錦を中心とする地元萩産の酒米と、蔵の敷地内に湧き出る地下水という。地元萩地域の6つの酒蔵と酒米生産者が組織した「萩酒米みがき協同組合」に参加して酒米の生産や精米に関わり、麹菌や酵母菌の力を引き出して理想的な発酵を促すとしている。",
+  "taste": "公式サイトは、味わいのコンセプトを「寄り添うお酒」とし、派手さはなくても体に染み込むようなやさしい味わいで、魚介類との相性がよい酒質と説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "山田錦を中心とする地元萩産の酒米"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "山田錦純米大吟醸 木製化粧箱入り720ml"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦（萩市）",
+      "product": "山田錦純米大吟醸 木製化粧箱入り720ml"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "0.5",
+      "product": "山田錦純米大吟醸 木製化粧箱入り720ml"
+    },
+    {
+      "key": "acidity",
+      "value": "1.5",
+      "product": "山田錦純米大吟醸 木製化粧箱入り720ml"
+    },
+    {
+      "key": "appellation",
+      "value": "地理的表示（GI）萩",
+      "product": "山田錦純米大吟醸 木製化粧箱入り720ml"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "山田錦大吟醸720ml"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "長陽福娘のご紹介",
+      "publisher": "岩崎酒造株式会社 公式サイト",
+      "url": "https://iwasakishuzou.com/page/fukumusume",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "abv",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter",
+        "spec.acidity",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "岩崎酒造株式会社 公式サイト",
+      "url": "https://iwasakishuzou.com/page/company",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "酒蔵紹介",
+      "publisher": "岩崎酒造株式会社 公式サイト",
+      "url": "https://iwasakishuzou.com/page/sakakura",
+      "accessed": "2026-12-29",
+      "supports": [
+        "founded",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。商品一覧は夏酒など季節品を含み、通年・定番の明記が無いため products は空。受賞（全国新酒鑑評会）、「秘伝の技」等は書かず。「蔵の敷地内の地下水」は「仕込み水」と明記されていないため spec.water にせず production のみ。",
+  "updated": "2026-12-29"
+}

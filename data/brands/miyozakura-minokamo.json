@@ -1,0 +1,70 @@
+{
+  "id": "miyozakura-minokamo",
+  "name": "御代櫻（御代桜醸造）",
+  "nameEn": "Miyozakura",
+  "kana": "みよざくら",
+  "type": "sake",
+  "country": "jp",
+  "area": "岐阜県美濃加茂市",
+  "maker": "御代桜醸造株式会社",
+  "summary": "岐阜県美濃加茂市の旧中山道太田宿にある御代桜醸造が造る日本酒の銘柄。",
+  "history": "公式サイトによると、創業家の先祖は愛知県津島市から岐阜へ移り、中山道太田宿で「津島屋」という団子茶屋を営んでいたが、1893年に渡辺酒造場として酒造りを始めたのが御代桜醸造のルーツという。現在の蔵元は六代目の渡邉博栄としている。",
+  "production": "公式サイトによると、御代桜醸造は地元美濃加茂市産の契約栽培米のほか、長野県産の美山錦、兵庫県産の山田錦、岡山県産の雄町等を取り寄せて使い、水は酒蔵敷地内の井戸から汲み上げる木曽川伏流水で仕込む。米は昔ながらの甑で蒸すとしている。",
+  "taste": "公式サイトは、仕込みに使う水はほんのりと甘味を感じる中軟水で、この水で仕込むことで口当たりが柔らかく優しい味わいの酒になると説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "御代桜醸造全体の原料米：地元美濃加茂市産の契約栽培米のほか、美山錦（長野県産）・山田錦（兵庫県産）・雄町（岡山県産）等"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "御代桜醸造（トップページ）",
+      "publisher": "御代桜醸造株式会社 公式サイト",
+      "url": "https://miyozakura.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "御代桜醸造のこだわり",
+      "publisher": "御代桜醸造株式会社 公式サイト",
+      "url": "https://miyozakura.co.jp/about/philosophy/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "maker",
+        "spec.water",
+        "spec.rice",
+        "spec.koji"
+      ]
+    },
+    {
+      "title": "御代桜と中山道太田宿",
+      "publisher": "御代桜醸造株式会社 公式サイト",
+      "url": "https://miyozakura.co.jp/about/history/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "御代櫻",
+      "publisher": "御代桜醸造株式会社 公式サイト",
+      "url": "https://miyozakura.co.jp/miyozakura/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（ページには英語併記があるが日本語部分のみ使用）。1893年は「渡辺酒造場として酒造りをスタート…ルーツ」で、創業と明記されていないため founded は null。商品は「こだわりの酒・普段着の酒・季節の酒」と分けられ通年・定番の明記が無く products は空。同社は別銘柄「津島屋」も持つが、書かず。受賞・SDGs の記述は書かず。水・米・麹は御代桜醸造全体の説明であり、spec の値にその旨を付した。",
+  "updated": "2026-12-29"
+}

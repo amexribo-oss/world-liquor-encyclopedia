@@ -1,0 +1,131 @@
+{
+  "id": "hiroki-shiwa-shuzoten",
+  "name": "廣喜（紫波酒造店）",
+  "nameEn": "HIROKI",
+  "kana": "ひろき",
+  "type": "sake",
+  "country": "jp",
+  "area": "岩手県紫波郡紫波町",
+  "maker": "株式会社紫波酒造店",
+  "founded": {
+    "year": 1903,
+    "what": "紫波酒造店の創業（公式サイトに「創業は明治36年12月」と記載）"
+  },
+  "abv": {
+    "value": "16%",
+    "product": "廣喜 純米大吟醸 磨き四割"
+  },
+  "summary": "岩手県紫波町の紫波酒造店を代表する銘柄で、酸基醴酛という製法で醸す日本酒。",
+  "history": "公式サイトによると、紫波酒造店の創業は明治36年12月で、初代廣田喜平治がこの地の造り酒屋を譲り受けて始め、令和4年10月に個人事業主から法人となって株式会社紫波酒造店に社名を変更した。「廣く多くの人々に喜ばれる酒」として生まれた廣喜は、今も当蔵を代表する銘柄という。",
+  "production": "公式サイトによると、岩手県産米を使い、蔵の裏の田んぼでは岩手の酒造好適米「結の香」を育てている。廣喜は、江戸時代から伝わる生酛系の一種「酸基醴酛」の製法で、高温の仕込み水で糖化した蒸米に、酒ごとに選んだ乳酸菌を添加して酒母を立てる。杜氏は小野裕美。",
+  "taste": "公式サイトは、廣喜の純米大吟醸 磨き四割を気品あふれる香りと透明感のある甘さ、特別純米 磨き六割を「燗で炊き立て、冷やでおにぎり」の味わいを目標に醸した、冷やから燗までどの温度帯でも楽しめる食中酒と紹介している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "酒母は「酸基醴酛」（生酛系の一種。高温の仕込み水で糖化した蒸米に乳酸菌を添加して酒母を立てる）"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "廣喜 純米大吟醸 磨き四割"
+    },
+    {
+      "key": "rice",
+      "value": "岩手県産結の香",
+      "product": "廣喜 純米大吟醸 磨き四割"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "-2",
+      "product": "廣喜 純米大吟醸 磨き四割"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "廣喜 純米大吟醸原酒 磨き三割五分"
+    },
+    {
+      "key": "rice",
+      "value": "岩手県産結の香",
+      "product": "廣喜 純米大吟醸原酒 磨き三割五分"
+    },
+    {
+      "key": "yeast",
+      "value": "岩手県の酵母「ゆうこの想い」",
+      "product": "廣喜 純米吟醸 磨き五割五分"
+    },
+    {
+      "key": "rice",
+      "value": "岩手県産ぎんおとめ",
+      "product": "廣喜 純米吟醸 磨き五割五分"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "廣喜 特別純米 磨き六割"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+3",
+      "product": "廣喜 特別純米 磨き六割"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "廣喜 純米 磨き七割"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+5",
+      "product": "廣喜 純米 磨き七割"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "紫波酒造店について",
+      "publisher": "株式会社紫波酒造店 公式サイト",
+      "url": "https://www.shiwa-shuzoten.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "area",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "会社紹介",
+      "publisher": "株式会社紫波酒造店 公式サイト",
+      "url": "https://www.shiwa-shuzoten.com/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "酸基醴酛 廣喜 HIROKI",
+      "publisher": "株式会社紫波酒造店 公式サイト",
+      "url": "https://www.shiwa-shuzoten.com/brand/hiroki/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "abv",
+        "spec.fermentation",
+        "spec.polishing",
+        "spec.rice",
+        "spec.sakeMeter",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。商品一覧は秋酒・夏酒・初しぼりなど季節酒を含み、通年・定番の明記が無いため products は空。水は「水分神社の水系」と「東根山の伏流水」の2通りの記述があり食い違うため書かず。「南部杜氏初の女性杜氏」「第一号」等の評価、受賞、紫宙（別ブランド）は書かず。創業の説明は about ページ（造り酒屋を譲り受け）と会社概要の沿革（「廣田酒造店」創業）で言い方が違うため、前者の言葉で書いた。",
+  "updated": "2026-12-29"
+}
