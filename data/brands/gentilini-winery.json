@@ -1,0 +1,97 @@
+{
+  "id": "gentilini-winery",
+  "name": "ジェンティリーニ",
+  "nameEn": "Gentilini Winery & Vineyards",
+  "kana": "じぇんてぃりーに",
+  "type": "wine",
+  "country": "gr",
+  "area": "ケファロニア島ミニエス（Minies）",
+  "summary": "ケファロニア島のワイナリー。公式サイトは「家族が所有・運営するブティックワイナリー」と自称し、ケファロニア島の品種に力を入れた少量のワインを造ると紹介している。",
+  "history": "公式サイトの沿革によると、スピロ・コスメタトスが1978年に地元の白ぶどうの最初の1エーカーを植え、1984年に最初のヴィンテージをアテネとロンドンで同時に発売した。2002年に娘のマリアンナと夫のペトロス・マルカントナトスが引き継いだと説明している。",
+  "production": "公式サイトによると、畑は10ヘクタール。生産量は品質を落とさないよう意図的に少なくし、ケファロニア島の地元品種の個性を引き出すことを目指すという。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ケファロニア島のロボラ",
+      "product": "Gentilini Robola"
+    },
+    {
+      "key": "grapes",
+      "value": "ロボラとアシルティコのブレンド",
+      "product": "Gentilini Rhombus Assyrtiko–Robola"
+    },
+    {
+      "key": "grapes",
+      "value": "モスコフィレロ",
+      "product": "Gentilini Rosé"
+    },
+    {
+      "key": "grapes",
+      "value": "ケファロニア島のマヴロダフニ",
+      "product": "Gentilini Eclipse"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産とアメリカ産の樽で12か月",
+      "product": "Gentilini Eclipse"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gentilini Robola",
+      "note": "ケファロニア島のロボラ。公式サイトのワイン一覧「Expressions of Robola」に掲載"
+    },
+    {
+      "name": "Gentilini Rhombus Assyrtiko–Robola",
+      "note": "ロボラとアシルティコのブレンドの白"
+    },
+    {
+      "name": "Gentilini Rosé",
+      "note": "モスコフィレロのロゼ"
+    },
+    {
+      "name": "Gentilini Eclipse",
+      "note": "マヴロダフニの赤。フランス産・アメリカ産の樽で12か月"
+    },
+    {
+      "name": "Iri's Vineyard",
+      "note": "ケファロニア島のマヴロダフニの赤"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gentilini Winery & Vineyards（トップページ）",
+      "publisher": "Gentilini 公式サイト",
+      "url": "http://www.gentilini.gr/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Gentilini 公式サイト",
+      "url": "https://gentilini.gr/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Gentilini 公式サイト",
+      "url": "https://gentilini.gr/wines/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "取得ツール経由で読んだ（英語ページ）。創業年は出典に「設立」の語で無く書かず（1978年は植樹、1984年は最初の発売）。創業者・ヘッドワインメーカー等の肩書きは書かず。2002年の交代は沿革の記述どおり。ワイン一覧は14本あるため、主要な5本だけ載せた。ABV は出典に無し。",
+  "updated": "2026-12-28"
+}

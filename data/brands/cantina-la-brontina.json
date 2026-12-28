@@ -1,0 +1,75 @@
+{
+  "id": "cantina-la-brontina",
+  "name": "カンティーナ・ラ・ブロンティーナ",
+  "nameEn": "Cantina La Brontina",
+  "kana": "かんてぃーな ら ぶろんてぃーな",
+  "type": "wine",
+  "country": "it",
+  "area": "ピエモンテ州アックイ・テルメ（アルト・モンフェッラート）",
+  "summary": "ピエモンテ州アックイ・テルメ近郊の小さなワイナリー。公式サイトによると、ドルチェット、バルベーラ、ボナルダなどの在来品種を育て、年産は約4,000本という。",
+  "history": "公式サイトによると、ぶどう栽培を学びスイスで働いたヴィニャイオーラ（ぶどう栽培者）のフリーデリケ（Friederike）が、自分のワイナリーを持つ時だと決めて始めた。",
+  "production": "公式サイトによると、畑は温泉地アックイ・テルメ周辺の粘土質でミネラルに富む土壌にあり、「偉大なワインは地下蔵ではなく畑で生まれる」という考えで、よいぶどうだけを蔵に入れて手作業と時間をかけて造る。介入は最小限とし、年産は約4,000本と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "在来の赤品種ドルチェット、バルベーラ、ボナルダと白のファヴォリータ。カベルネ・ソーヴィニヨンも小区画で栽培"
+    },
+    {
+      "key": "cask",
+      "value": "ステンレスタンクで9か月熟成（2025年産の紹介ページの記述）",
+      "product": "La Curiosa"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Curiosa",
+      "abv": "13%",
+      "note": "赤。ボナルダ。2025年産の紹介ページの表示"
+    },
+    {
+      "name": "L'Indomita",
+      "note": "赤"
+    },
+    {
+      "name": "L'Ardita",
+      "note": "白"
+    },
+    {
+      "name": "L'Intesa",
+      "note": "赤"
+    },
+    {
+      "name": "La Ballerina",
+      "note": "赤"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cantina La Brontina（トップページ）",
+      "publisher": "Cantina La Brontina 公式サイト",
+      "url": "https://labrontina.it",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "La Curiosa",
+      "publisher": "Cantina La Brontina 公式サイト",
+      "url": "https://labrontina.it/lacuriosa/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "products",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "イタリア語ページを取得ツール経由で読んだ（翻訳経由）。創業年は出典に無く書かず。トップページでは銘柄数が「5」と「6」で食い違うため数は書かず、商品名は5本のみ載せた。年産約4,000本・最小限の介入はトップページの記述（取得ツールの要約）。La Curiosa の度数・熟成は2025年産ページの値。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "torello-viticultors",
+  "name": "トレリョ",
+  "nameEn": "Torelló",
+  "nameLocal": "Torelló Viticultors",
+  "kana": "とれりょ",
+  "type": "wine",
+  "country": "es",
+  "area": "カタルーニャ州ジェリーダ（ペネデス）、フィンカ・カン・マルティ",
+  "summary": "ペネデスのジェリーダにあるワイナリー。公式サイトによると、長期熟成のスパークリングワイン（コルピナット）とDOペネデスの白・ロゼ・赤、エクストラバージンオリーブオイルを造っている。",
+  "history": "公式サイトの家族史のページは、一家が保管する最古の文書を1395年のものとし、現在のトレリョ姓は21・22代目にあたると説明している。1951年以降、父フランセスク・トレリョが家の農業を醸造業へ向け、カン・マルティの畑のぶどうでスパークリングワインとワインの瓶詰めを始めたという。",
+  "production": "公式サイトによると、畑は90ヘクタールで100％有機栽培、収穫は手摘みで、ワインはすべて自社の敷地で醸造する。5,500平方メートルの地下セラーに約200万本が眠り、コルピナットのスパークリングは2〜10年の熟成を経て、澱を寄せる動瓶（ルミアージュ）を手作業のピュピトルで行うと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "DOペネデス（スパークリングはコルピナット）"
+    },
+    {
+      "key": "grapes",
+      "value": "クリサリス、グラン・クリサリスにシャレッロ（Xarel·lo）。グラン・クリサリスはシャルドネも使う",
+      "product": "Crisalys / Gran Crisalys"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク（アリエ、リムーザン）とアメリカ産オークの樽。1998年から造る赤",
+      "product": "Raimonda"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークのバリック",
+      "product": "Crisalys"
+    },
+    {
+      "key": "age",
+      "value": "コルピナットのスパークリングは2〜10年の熟成"
+    }
+  ],
+  "products": [
+    {
+      "name": "Raimonda",
+      "note": "赤。公式サイトによると1998年から造る"
+    },
+    {
+      "name": "Crisalys",
+      "note": "白。シャレッロを使い、フランス産オークのバリックで熟成"
+    },
+    {
+      "name": "Gran Crisalys",
+      "note": "白。シャレッロとシャルドネを使い、フランス産バリックで熟成"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Torelló Viticultors（トップページ）",
+      "publisher": "Torelló 公式サイト",
+      "url": "http://www.torello.com",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.appellation",
+        "products"
+      ]
+    },
+    {
+      "title": "Història Familiar",
+      "publisher": "Torelló 公式サイト",
+      "url": "https://torello.com/historia-familiar/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "El Celler",
+      "publisher": "Torelló 公式サイト",
+      "url": "https://torello.com/celler/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "products",
+        "spec.grapes",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "カタルーニャ語ページを取得ツール経由で読んだ（翻訳経由、固有名は原文を確認）。トップページに『des de 1395』『des de 1951』とあるが『since』表記のため founded には書かず、家族史の記述として history に回した。マーク（Marc）の蒸溜酒やオリーブオイルは対象外。受賞記載は書かず。90ヘクタール・有機栽培はトップページの記載（取得ツールの要約）。",
+  "updated": "2026-12-28"
+}

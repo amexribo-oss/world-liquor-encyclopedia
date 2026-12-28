@@ -1,0 +1,70 @@
+{
+  "id": "adega-malapio",
+  "name": "アデガ・マラピオ",
+  "nameEn": "Adega Malápio",
+  "kana": "あでが まらぴお",
+  "type": "wine",
+  "country": "pt",
+  "area": "アヴェイロ県アゲダ（Aguada de Baixo）",
+  "summary": "アヴェイロ県アゲダにあるワイナリー。公式サイトは、素焼きの甕（タリャ）を使う伝統的な製法のワインを造ると紹介している。",
+  "history": "公式サイトによると、祖父アリスティデスが営んでいた廃墟同然の旧醸造所を、もとの日干しれんがの壁を生かして再建した。ロメウ・マルティンスがバイラーダに戻って始めたタリャワインの計画で、2024年の収穫に向けてタリャを準備したと説明している。",
+  "production": "公式サイトの沿革ページは、畑を約1ヘクタールで、樹齢100年近い古い株が混植されていると記している。最初の仕込みでは、ぶどうを手で破砕・除梗し、100年以上前のタリャに入れて自然発酵させたと説明している。タリャには蜜蝋を塗っている。",
+  "taste": "公式サイトの沿革ページは、このワインを「tinto clarinho」（淡い色の赤）と表現している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "白はマリア・ゴメス、ビカル、セルシアル、ラボ・デ・オヴェーリャ。赤はバスタルド、トリンカデイラなど（古木の混植）"
+    },
+    {
+      "key": "cask",
+      "value": "タリャ（素焼きの甕）。100年以上前のものを12基購入し、蜜蝋を塗って使うと説明"
+    },
+    {
+      "key": "fermentation",
+      "value": "最初の仕込みでは自然発酵（あらかじめ用意した天然の酵母種を使用）、果皮と漬け込む製法"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Adega Malápio（トップページ）",
+      "publisher": "Adega Malápio 公式サイト",
+      "url": "https://www.malapio.pt/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Adega Malápio",
+      "publisher": "Adega Malápio 公式サイト",
+      "url": "https://www.malapio.pt/adega-malapio/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Vinho de Talha Bairrada",
+      "publisher": "Adega Malápio 公式サイト",
+      "url": "https://www.malapio.pt/vinhos-de-talha-bairrada/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "ポルトガル語ページを取得ツール経由で読んだ（翻訳経由）。トップページの品種列挙（Baga、Touriga Nacional、Tinta Roriz など）と沿革ページの赤品種（Tinta Pinheira、Castelão など）が食い違うため、両方に共通する品種だけを grapes に書いた。設立年は出典に無く書かず。ワインは年産つきの販売ページのみで定番の根拠が無く products は空。ABV は出典に無し。",
+  "updated": "2026-12-28"
+}

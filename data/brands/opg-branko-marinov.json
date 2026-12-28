@@ -1,0 +1,86 @@
+{
+  "id": "opg-branko-marinov",
+  "name": "OPG ブランコ・マリノフ",
+  "nameEn": "OPG Branko Marinov",
+  "nameLocal": "Primoštenski OPG Branko Marinov",
+  "kana": "おーぴーじー ぶらんこ まりのふ",
+  "type": "wine",
+  "country": "hr",
+  "area": "プリモシュテン（Gornji Vezac）",
+  "summary": "クロアチアのプリモシュテンにある家族経営の農園（OPG）。公式サイトによると、バビッチ種を中心にワインを造り、オリーブオイルやラキヤも手がけている。",
+  "history": "公式サイトの紹介ページによると、事業は2018年から営んでいる。",
+  "production": "公式サイトによると、プリモシュテンの畑は「ヴラチツェ（vlačice）」と呼ぶ小さな段状の区画で、石垣で囲まれている。ぶどうの破砕は伝統的な圧搾機を使って手作業で行い、生産量は限られていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "バビッチ、マラシュティナ。ロゼはバビッチ、マラシュティナ、シラーのブレンド",
+      "product": "Rosé"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成（期間の記載なし）",
+      "product": "Babić Barrique"
+    }
+  ],
+  "products": [
+    {
+      "name": "Maraština",
+      "note": "白。辛口で、洋ナシと柑橘の皮の香りと公式サイトは説明。紹介ページでは度数の記載なし。紹介ページとは別のページでは白ワインは通常約11%と説明"
+    },
+    {
+      "name": "Rosé",
+      "note": "バビッチ、マラシュティナ、シラーのブレンド"
+    },
+    {
+      "name": "Kvalitetno vino Babić",
+      "note": "バビッチの赤。紹介ページでは度数の記載なし。別のページではバビッチは約12.8%と説明"
+    },
+    {
+      "name": "Babić Barrique",
+      "note": "バビッチの赤をオーク樽で熟成。別のページでは13%を超えることもあると説明"
+    },
+    {
+      "name": "Vrhunsko vino Babić",
+      "note": "最も古い株のぶどうを使うバビッチの赤"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OPG Branko Marinov（トップページ）",
+      "publisher": "OPG Branko Marinov 公式サイト",
+      "url": "https://opgbrankomarinov.com",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "O nama",
+      "publisher": "OPG Branko Marinov 公式サイト",
+      "url": "https://opgbrankomarinov.com/o-opg-branko-marinov/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes",
+        "products"
+      ]
+    },
+    {
+      "title": "Naša vina",
+      "publisher": "OPG Branko Marinov 公式サイト",
+      "url": "https://opgbrankomarinov.com/domace-vino-iz-dalmacije/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "クロアチア語ページを取得ツール経由で読んだ（翻訳経由、固有名は原文を確認）。「poslujemo od 2018」は営業開始の記述で founded には入れず。7世代はトップページの記述（取得ツールの要約）。度数は紹介ページ（別ページ）の「U našem slučaju」の一般的な値で、各商品ページには記載が無いため abv は product に入れず note にのみ記した。",
+  "updated": "2026-12-28"
+}

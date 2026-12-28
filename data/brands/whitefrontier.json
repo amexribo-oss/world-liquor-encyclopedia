@@ -1,0 +1,83 @@
+{
+  "id": "whitefrontier",
+  "name": "ホワイトフロンティア",
+  "nameEn": "WhiteFrontier",
+  "kana": "ほわいとふろんてぃあ",
+  "type": "beer",
+  "country": "ch",
+  "area": "ヴァレー州マルティニー",
+  "summary": "ヴァレー州マルティニーのクラフトブルワリー。公式サイトによると、通年の定番ビールに加えて四半期ごとに新しいレシピ4種を出している。",
+  "history": "公式サイトの紹介ページによると、2014年11月に、自分好みのビールが無かったため自分たちで造ることを思い立ち、2016年初めにマルティニーに醸造所ができた。同年6月に最初のレシピとして La Petite、Pillows、Log-out、Amor Fati を出し、2017年にはタップルームを開いたと説明している。",
+  "production": "公式サイトによると、醸造所はマルティニーの Caves Orsat 内にあり、水はアルプスの氷河から来るものだと説明している。限定レシピを四半期ごとに4種出す方針で、樽熟成のビールも手がける。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "アルプスの氷河から来る水（公式サイトの説明）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Martigny Vice",
+      "abv": "3.5%",
+      "note": "セッションIPA。公式サイトの定番（intemporelles）区分"
+    },
+    {
+      "name": "Single Crush",
+      "abv": "5.4%",
+      "note": "ヘイジー・ペールエール（ニューイングランド）。定番区分"
+    },
+    {
+      "name": "Amor Fati",
+      "abv": "6.5%",
+      "note": "IPA。定番区分"
+    },
+    {
+      "name": "Pillows",
+      "abv": "4%",
+      "note": "セッション・ウィート。定番区分"
+    },
+    {
+      "name": "Petite",
+      "abv": "4.3%",
+      "note": "ラガー。定番区分"
+    }
+  ],
+  "sources": [
+    {
+      "title": "WhiteFrontier（トップページ）",
+      "publisher": "WhiteFrontier 公式サイト",
+      "url": "https://whitefrontier.ch/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "La brasserie",
+      "publisher": "WhiteFrontier 公式サイト",
+      "url": "https://whitefrontier.ch/pages/notre-brasserie",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Nos bières",
+      "publisher": "WhiteFrontier 公式サイト",
+      "url": "https://whitefrontier.ch/pages/nos-bieres",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "フランス語ページを取得ツール経由で読んだ（翻訳経由）。創業年は出典に無く書かず。「intemporelles」区分を定番として扱った。人物の肩書きは出典に無く書かず。",
+  "updated": "2026-12-28"
+}

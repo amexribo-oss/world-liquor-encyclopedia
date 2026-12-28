@@ -1,0 +1,53 @@
+{
+  "id": "raspenava-distillery",
+  "name": "ラスペナヴァ・ディスティラリー",
+  "nameEn": "Raspenava Distillery",
+  "kana": "らすぺなう゛ぁ でぃすてぃらりー",
+  "type": "brandy",
+  "country": "cz",
+  "area": "チェコ北部ラスペナヴァ（Raspenava）",
+  "maker": "RASPENAVA DISTILLERY s.r.o.",
+  "summary": "チェコ北部ラスペナヴァの蒸溜所。公式サイトは、果実の蒸溜酒、ラム、ワインスピリット、リキュールの区分を掲げている。",
+  "history": "公式サイトによると、2021年にラスペナヴァで蒸溜所を始める構想が生まれた。2022年に蒸溜設備を据え付け、会社が稼働を始めたと説明している。",
+  "production": "公式サイトによると、設備はコヴォデル・ヤンチャ社製で、電気加熱の300リットルの釜（二重壁・撹拌機つき）と、設備全体の高さ約3,600mm、4段のカラムを組み合わせる。果実の蒸溜酒はチェコ国内の果実から、ラムはサトウキビから造り、香りづけの添加物を使わないことを目標に掲げている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "電気加熱の300リットル釜（二重壁・撹拌機つき）に、設備全体の高さ約3,600mm、4段のカラム（下2段はチェンバード型、上2段は還流器つきの通常段）"
+    },
+    {
+      "key": "ingredients",
+      "value": "果実の蒸溜酒はチェコ国内産の果実、ラムはサトウキビ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Raspenava Distillery（トップページ）",
+      "publisher": "Raspenava Distillery 公式サイト",
+      "url": "https://www.raspenavadistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "O destilérii",
+      "publisher": "Raspenava Distillery 公式サイト",
+      "url": "https://www.raspenavadistillery.com/o-destilerii",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "maker",
+        "spec.still",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "チェコ語ページを取得ツール経由で読んだ（翻訳経由）。設立年は出典に無く書かず。トップページは商品の区分名しか載せず、商品名・度数が無いため products は空。果実の蒸溜酒が主のため type は brandy。",
+  "updated": "2026-12-28"
+}

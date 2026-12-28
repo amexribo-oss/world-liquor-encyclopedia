@@ -1,0 +1,52 @@
+{
+  "id": "weingut-bihlmayer",
+  "name": "ヴァイングート・ビールマイヤー",
+  "nameEn": "Weingut Bihlmayer",
+  "kana": "ゔぁいんぐーと びーるまいやー",
+  "type": "wine",
+  "country": "de",
+  "area": "ヴュルテンベルク、ハイルブロン近郊のレーヴェンシュタイン（Löwenstein）",
+  "summary": "ハイルブロン近郊レーヴェンシュタインのワイナリー。公式サイトによると、16ヘクタールの畑を耕し、畑ごとに分けて仕込んでいる。",
+  "history": "公式サイトは「Seit 1969 widmen wir uns dem Weinbau in Löwenstein」（1969年からレーヴェンシュタインでぶどう栽培に取り組んでいる）と記している。",
+  "production": "公式サイトによると、畑はレーヴェンシュタイン山地の16ヘクタールで、約4ヘクタールは傾斜が最大50％に達する急斜面。単一畑ごとに別々に醸造し、畑名つきの赤ワイン、近年は白ワインも大きさや年代の異なる木樽で熟成させると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "クラシックはリースリング、レンベルガー、トロリンガー、ヴァイスブルグンダー、シャルドネ、シュペートブルグンダー、ゲヴュルツトラミネール。PIWI品種はカベルネ・ブラン、ムスカリス、ソヴィタージュ"
+    },
+    {
+      "key": "cask",
+      "value": "畑名つきの赤ワインと、増えつつある白ワインを、大きさ・年代の異なる木樽で熟成"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weingut Bihlmayer（トップページ）",
+      "publisher": "Weingut Bihlmayer 公式サイト",
+      "url": "https://www.bihlmayer.de",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Weingut",
+      "publisher": "Weingut Bihlmayer 公式サイト",
+      "url": "https://bihlmayer.de/weingut/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "取得ツール経由で読んだ（ドイツ語の固有名は原文を再確認）。世代数がトップページ（四世代）とFAQ（三世代以上）で食い違うため書かず。「Seit 1969」は since 表記のため founded には入れず。受賞・評価は書かず。商品はトップページに出るワインが年産つきの販売品中心のため products は空。",
+  "updated": "2026-12-28"
+}
