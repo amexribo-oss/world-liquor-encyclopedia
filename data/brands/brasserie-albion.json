@@ -1,0 +1,68 @@
+{
+  "id": "brasserie-albion",
+  "name": "Brasserie Albion",
+  "nameEn": "Brasserie Albion",
+  "kana": "ぶらすりー あるびおん",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州ジョリエット、サント＝メラニー",
+  "summary": "ケベック州ラノディエール地方のジョリエットにパブ、サント＝メラニーに工場を持つ醸造所。",
+  "history": "公式サイトの沿革ページによると、2009年に Steven Bussières がジョリエットの Interlude Café Bar を引き継いでマイクロブルワリーに変える計画を立て、2010年11月に Brasserie artisanale Albion が誕生した。その後サント＝メラニーに工場が開き、2023年秋には本格的なケベック州内での流通を始めた。",
+  "production": "公式サイトによると、昔のもの、現代のもの、忘れられたものを含むビールを造り、2010年からビールの醸造を続けている。ビールのレシピを数百作ってきたと説明しており、サント＝メラニーの試飲室からは施設を望める。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "クラシックなビター",
+      "product": "Albion"
+    },
+    {
+      "key": "style",
+      "value": "クラシックなマイルド・エール",
+      "product": "Chiniquy"
+    },
+    {
+      "key": "style",
+      "value": "スコティッシュ・エール",
+      "product": "60 Shilling"
+    },
+    {
+      "key": "style",
+      "value": "スコッチ・エール",
+      "product": "Dùn Éideann"
+    },
+    {
+      "key": "style",
+      "value": "イギリス風のセッションIPA",
+      "product": "Sir Gawain"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brasserie Albion（トップページ）",
+      "publisher": "Brasserie Albion 公式サイト",
+      "url": "https://www.brasseriealbion.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Notre histoire",
+      "publisher": "Brasserie Albion 公式サイト",
+      "url": "https://www.brasseriealbion.com/notre-histoire/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。『vient au monde』『depuis 2010』は設立の明記ではないため founded は null。商品一覧は全品が「NON DISPONIBLE」表示で通年・定番の明記もないため products は空。トップに英国伝統を専門とする旨の記述があったが沿革ページでは確認できず書かず。ABV・価格は書かず。maker は null。",
+  "updated": "2026-12-29"
+}

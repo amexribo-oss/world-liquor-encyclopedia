@@ -1,0 +1,107 @@
+{
+  "id": "la-boite-a-malt",
+  "name": "Boite à malt",
+  "nameEn": "La Boîte à Malt",
+  "kana": "ら ぼわと あ まると",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州レヴィ（サン＝ニコラ地区）",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトの紹介ページが、オーナーの Steve Castonguay が La Boîte à Malt を設立したとする年"
+  },
+  "summary": "ケベック州レヴィのサン＝ニコラ地区にある、レストランパブを併設したマイクロブルワリー。",
+  "history": "公式サイトの紹介ページによると、2014年にオーナーの Steve Castonguay が Boite à malt を設立した。2018年にサン＝フラヴィアンに生産工場を設けたが、2023年にその建物を売却し、生産を Issoudun の工業地区のより小さな場所に移した。",
+  "production": "公式サイトのビール一覧によると、Tribu には Malterie Caux-Laflamme の麦芽と Ferme Double LL のホップを使い、Java は焙煎したコーヒーを三つの段階で加えるスタウト、Manche courte には Citra、Mosaic、Amarillo のホップを使うと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ブロンド",
+      "product": "Tribu"
+    },
+    {
+      "key": "style",
+      "value": "コーヒーを加えたスタウト",
+      "product": "Java"
+    },
+    {
+      "key": "style",
+      "value": "スコッチ・エール",
+      "product": "Highlander"
+    },
+    {
+      "key": "style",
+      "value": "チェコ風のピルスナー",
+      "product": "Lager Notte"
+    },
+    {
+      "key": "style",
+      "value": "クヴェイク系のダブルIPA",
+      "product": "Norway to Heaven"
+    },
+    {
+      "key": "malt",
+      "value": "Malterie Caux-Laflamme の麦芽",
+      "product": "Tribu"
+    },
+    {
+      "key": "hops",
+      "value": "Ferme Double LL のホップ",
+      "product": "Tribu"
+    },
+    {
+      "key": "hops",
+      "value": "Citra、Mosaic、Amarillo",
+      "product": "Manche courte"
+    },
+    {
+      "key": "hops",
+      "value": "Ekuanot、Citra、Sabro",
+      "product": "C.R.E.A.M."
+    },
+    {
+      "key": "hops",
+      "value": "Huell Melon",
+      "product": "FPS 15"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "La Boîte à Malt（トップページ）",
+      "publisher": "La Boîte à Malt 公式サイト",
+      "url": "http://www.boiteamalt.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "À propos",
+      "publisher": "La Boîte à Malt 公式サイト",
+      "url": "https://www.boiteamalt.com/a-propos",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Bières",
+      "publisher": "La Boîte à Malt 公式サイト",
+      "url": "https://www.boiteamalt.com/bieres",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.style",
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。ビール一覧に通年・季節の区別がなく products は空（ABV は一覧にあるが銘柄全体の値にしない）。醸造設備・酵母の記載なし。『grande variété de styles』は一般的な表現のため書かず。メール表記とリンク先が食い違う点あり（情報の根拠には使わず）。maker は null。",
+  "updated": "2026-12-29"
+}

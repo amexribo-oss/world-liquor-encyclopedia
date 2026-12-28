@@ -1,0 +1,47 @@
+{
+  "id": "microbrasserie-lion-bleu",
+  "name": "Microbrasserie Lion Bleu",
+  "nameEn": "Microbrasserie Lion Bleu",
+  "kana": "まいくろぶらっせり りおん ぶるー",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州アルマ",
+  "summary": "ケベック州アルマにある、レストランを併設したマイクロブルワリー。",
+  "history": "公式サイトの紹介ページによると、2015年にLion Bleuが誕生し、現在は Kiriane Mailloux と David Otis が共同所有者になっている。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Le Lion Bleu（トップページ）",
+      "publisher": "Microbrasserie Lion Bleu 公式サイト",
+      "url": "https://www.microlionbleu.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "À propos",
+      "publisher": "Microbrasserie Lion Bleu 公式サイト",
+      "url": "https://www.microlionbleu.com/a-propos",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Nos bières",
+      "publisher": "Microbrasserie Lion Bleu 公式サイト",
+      "url": "https://www.microlionbleu.com/nos-bieres",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。『a vu le jour』は設立の明記ではないため founded は null。ビール一覧に ABV・原料・通年／季節の区別なし（導入文に「classiques majestueux」「créations saisonnières」とあるが各銘柄の割り当てなし）のため products・specs は空。世界ビール賞のバッジ等は書かず。© 表記のみのため maker は null。",
+  "updated": "2026-12-29"
+}

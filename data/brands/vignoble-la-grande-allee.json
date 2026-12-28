@@ -1,0 +1,103 @@
+{
+  "id": "vignoble-la-grande-allee",
+  "name": "Vignoble La Grande-Allée",
+  "nameEn": "Vignoble La Grande-Allée",
+  "kana": "ゔぃにょぶる ら ぐらんだれ",
+  "type": "wine",
+  "country": "ca",
+  "area": "ケベック州モン＝サン＝ティレール",
+  "founded": {
+    "year": 2004,
+    "what": "公式サイトのトップページが、Bernard Gravel がモン＝サン＝ティレールで設立したとする年"
+  },
+  "summary": "ケベック州モン＝サン＝ティレールにあるワイナリー。",
+  "history": "公式サイトのトップページによると、2004年に Bernard Gravel がモン＝サン＝ティレールで Vignoble La Grande-Allée を設立した。",
+  "production": "公式サイトの憲章は、ブドウとブルーベリーを手入れして収穫し、ワインを醸造・熟成して、その場で瓶詰めすると説明している。ショップの説明では、Les Bâtisseurs は3週間のマセラシオンを行う。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Frontenac blanc、Frontenac gris",
+      "product": "L'Envolée"
+    },
+    {
+      "key": "grapes",
+      "value": "Frontenac blanc、Frontenac gris、Marquette",
+      "product": "Six comtés"
+    },
+    {
+      "key": "grapes",
+      "value": "Marquette、Foch、Frontenac rouge",
+      "product": "1837"
+    },
+    {
+      "key": "grapes",
+      "value": "Frontenac rouge、Foch",
+      "product": "La Rébellion"
+    },
+    {
+      "key": "grapes",
+      "value": "Frontenac、Marquette",
+      "product": "Le Bastion"
+    },
+    {
+      "key": "grapes",
+      "value": "Éona",
+      "product": "Les Bâtisseurs"
+    },
+    {
+      "key": "style",
+      "value": "辛口の白",
+      "product": "L'Envolée"
+    },
+    {
+      "key": "style",
+      "value": "ロゼ",
+      "product": "Six comtés"
+    },
+    {
+      "key": "style",
+      "value": "酒精強化ワイン",
+      "product": "Le Bastion"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Vignoble La Grande-Allée（トップページ）",
+      "publisher": "Vignoble La Grande-Allée 公式サイト",
+      "url": "https://vignoblelagrandeallee.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Boutique en ligne",
+      "publisher": "Vignoble La Grande-Allée 公式サイト",
+      "url": "https://vignoblelagrandeallee.com/boutique/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "production",
+        "spec.grapes",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Dégustation de vins",
+      "publisher": "Vignoble La Grande-Allée 公式サイト",
+      "url": "https://vignoblelagrandeallee.com/degustation-de-vins/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。商品の通年・定番の明記がなく products は空（売り切れ表示の品もあり、価格は書かず）。ABV は未記載。受賞（Prix 欄）は書かず。ブドウ品種はショップの商品別表記。maker（会社名）は住所欄・フッターの屋号のみで製造者としての記載ではないため null。",
+  "updated": "2026-12-29"
+}

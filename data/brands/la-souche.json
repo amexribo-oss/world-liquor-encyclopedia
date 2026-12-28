@@ -1,0 +1,51 @@
+{
+  "id": "la-souche",
+  "name": "La Souche",
+  "nameEn": "La Souche",
+  "kana": "ら すーしゅ",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州ケベック市リモワルー、ストーンハム＝エ＝チューズベリー",
+  "summary": "ケベック市のリモワルーとストーンハム＝エ＝チューズベリーにパブを構えるマイクロブルワリー。",
+  "history": "公式サイトによると、2012年にリモワルーの現在のパブの場所で La Souche が始まり、2016年に Olivier Guigère が共同所有者として加わった。2017年にはストーンハムに新しい工場が開き、2024年にはその工場を拡張して、倉庫、冷蔵室、新しい熟成庫が加わった。",
+  "production": "公式サイトによると、リモワルーの施設は限定のユニークなバッチを造る実験的な場所で、設備は「100 % québécois」と説明している。ビールは地元の生産者と連携して造り、ときに菜園の野菜も使う。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "樽で熟成するビールの系統がある"
+    },
+    {
+      "key": "ingredients",
+      "value": "ケベック産の原料100%のビールの系統がある"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "La Souche（トップページ）",
+      "publisher": "La Souche 公式サイト",
+      "url": "https://www.lasouche.ca/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "La microbrasserie",
+      "publisher": "La Souche 公式サイト",
+      "url": "https://lasouche.ca/la-microbrasserie/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。『voit le jour』は設立の明記ではないため founded は null。トップの Classique 区分は「通年」と見出し程度で個別商品の通年明記がなく products は空。生産量・槽の数（ページ記載はあるが要約の精度に不安があり）、創業者名、ホップ畑の記述は書かず。maker は null。",
+  "updated": "2026-12-29"
+}

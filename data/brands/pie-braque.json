@@ -1,0 +1,131 @@
+{
+  "id": "pie-braque",
+  "name": "Pie Braque Microbrasserie",
+  "nameEn": "Pie Braque Microbrasserie",
+  "kana": "ぴえ ぶらっく まいくろぶらっせり",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州ジョンキエール",
+  "summary": "ケベック州ジョンキエールにある、労働者協同組合のマイクロブルワリー。",
+  "production": "公式サイトのクラシックの系統の説明によると、この系統のビールは、すでに開発の全過程を経た実績あるレシピで造られている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "修道院風の濃色ビール",
+      "product": "Quadrupel"
+    },
+    {
+      "key": "style",
+      "value": "イギリス風の褐色ビール",
+      "product": "Brown Ale Impériale"
+    },
+    {
+      "key": "style",
+      "value": "ベルギー風の強い金色ビール",
+      "product": "Tripel"
+    },
+    {
+      "key": "style",
+      "value": "インペリアル・スタウト",
+      "product": "Stout Impérial"
+    },
+    {
+      "key": "style",
+      "value": "ベルギー風のセゾン",
+      "product": "Saison"
+    },
+    {
+      "key": "style",
+      "value": "小麦のビール（ウィットビア）",
+      "product": "Blanche"
+    },
+    {
+      "key": "ibu",
+      "value": "26",
+      "product": "Quadrupel"
+    },
+    {
+      "key": "ibu",
+      "value": "24",
+      "product": "Brown Ale Impériale"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "Tripel"
+    },
+    {
+      "key": "ibu",
+      "value": "35",
+      "product": "Stout Impérial"
+    },
+    {
+      "key": "ibu",
+      "value": "45",
+      "product": "Saison"
+    },
+    {
+      "key": "ibu",
+      "value": "20",
+      "product": "Blanche"
+    },
+    {
+      "key": "yeast",
+      "value": "ベルギーの酵母",
+      "product": "Quadrupel"
+    },
+    {
+      "key": "yeast",
+      "value": "ベルギー系の酵母",
+      "product": "Saison"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦、ライ麦、生の小麦",
+      "product": "Saison"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦、オレンジの皮、コリアンダーの種",
+      "product": "Blanche"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Pie Braque Microbrasserie（トップページ）",
+      "publisher": "Pie Braque Microbrasserie 公式サイト",
+      "url": "https://piebraque.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "La coopérative",
+      "publisher": "Pie Braque Microbrasserie 公式サイト",
+      "url": "https://piebraque.com/notre-coop/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Classiques",
+      "publisher": "Pie Braque Microbrasserie 公式サイト",
+      "url": "https://piebraque.com/nos-bieres/classiques/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.style",
+        "spec.ibu",
+        "spec.yeast",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年・設立年の記載なし。クラシックの系統は「généralement disponibles en tout temps」と目標として書かれ、通年・定番とは明記されないため products は空。ABV は商品別で銘柄全体の値にならないため abv は null。トップの一覧にある缶・限定シリーズ、Tripel 画像の金メダル表示は書かず。© 表記のみのため maker は null。",
+  "updated": "2026-12-29"
+}

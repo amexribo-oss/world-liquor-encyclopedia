@@ -1,0 +1,91 @@
+{
+  "id": "microbrasserie-au-frontibus",
+  "name": "Microbrasserie Au Frontibus",
+  "nameEn": "Microbrasserie Au Frontibus",
+  "kana": "まいくろぶらっせり お ふろんてぃぶす",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州ガスペ（リヴィエール＝オー＝ルナール）",
+  "summary": "ケベック州ガスペ、リヴィエール＝オー＝ルナールのマイクロブルワリー。",
+  "history": "公式サイトの紹介ページによると、Patrick LeBlanc と Lydia Martin Bérubé の二人が、ガスペジーの自然の恵みに着想を得たユニークなビールを造っている。",
+  "production": "公式サイトの紹介ページによると、ビール造りで出る麦芽粕（ドレッシュ）は地元の農家に渡し、廃棄を減らしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ラズベリー",
+      "product": "Dubbel aux framboises"
+    },
+    {
+      "key": "ingredients",
+      "value": "クランベリーとノバラの実",
+      "product": "Blanche de Fox"
+    },
+    {
+      "key": "ingredients",
+      "value": "チャーガ、ラブラドールティー、砂丘の胡椒",
+      "product": "Tripel forestière"
+    },
+    {
+      "key": "ingredients",
+      "value": "アカツメクサの花",
+      "product": "Saison trèfle rouge"
+    },
+    {
+      "key": "hops",
+      "value": "Centennial、Nugget、Cascade、Citra、Mosaic",
+      "product": "IPA belge"
+    }
+  ],
+  "products": [
+    {
+      "name": "Double blanche de la cédrière",
+      "abv": "7%",
+      "note": "小麦のビール。公式サイトは、このビールに季節はないと説明している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microbrasserie Au Frontibus（トップページ）",
+      "publisher": "Microbrasserie Au Frontibus 公式サイト",
+      "url": "https://www.aufrontibus.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "À propos",
+      "publisher": "Microbrasserie Au Frontibus 公式サイト",
+      "url": "https://www.aufrontibus.com/apropos",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Série belge",
+      "publisher": "Microbrasserie Au Frontibus 公式サイト",
+      "url": "https://www.aufrontibus.com/belges",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Nous joindre",
+      "publisher": "Microbrasserie Au Frontibus 公式サイト",
+      "url": "https://www.aufrontibus.com/nousjoindre",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。創業年・設立の記載なし。『aventure familiale』は書かず。公式サイトで「季節がない」と明記された商品のみ products に入れた。Série Anglaise などは未取得。創業者という語は出典に無く書かず。maker は null。",
+  "updated": "2026-12-29"
+}
