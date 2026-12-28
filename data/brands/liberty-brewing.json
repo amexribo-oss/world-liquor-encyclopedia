@@ -1,0 +1,66 @@
+{
+  "id": "liberty-brewing",
+  "name": "リバティ・ブルーイング",
+  "nameEn": "Liberty Brewing Co.",
+  "kana": "りばてぃ ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "オークランド、ヘレンズビル（ミル・ロード64番地）",
+  "summary": "ニュージーランド・オークランドのヘレンズビルにある醸造所。公式サイトによると、醸造所とタップルームは同じ住所にある。",
+  "history": "公式サイトの紹介ページによると、2009年にジョーとクリスティーナ・ウッドが、自家醸造用品の事業でできることを示すため醸造を始めた。醸造所はニュープリマスの小屋で始まり、のちにヘレンズビルに戻ったという。",
+  "taste": "公式サイトは自社のビールを、抑えのない、スタイルを重視した、香りと風味にあふれるビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "NZ産のみのピルスナー（ホップは Nelson、麦芽は Gladfield がベース）",
+      "product": "Halo Pilsner"
+    },
+    {
+      "key": "style",
+      "value": "日本風ラガー（麦芽に米を使い、ノーブルホップを使う）",
+      "product": "Divine Wind Lager"
+    },
+    {
+      "key": "style",
+      "value": "ウエストコースト IPA",
+      "product": "Firestarter WCIPA"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Liberty Brewing Co.（トップページ）",
+      "publisher": "Liberty Brewing 公式サイト",
+      "url": "https://www.libertybrewing.co.nz/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "taste"
+      ]
+    },
+    {
+      "title": "Our story",
+      "publisher": "Liberty Brewing 公式サイト",
+      "url": "https://www.libertybrewing.co.nz/pages/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "taste"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Liberty Brewing 公式サイト",
+      "url": "https://www.libertybrewing.co.nz/pages/beers",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認が出たが回答せず本文は取得できた。『Since 2009』は創業の明記ではないため founded は null。商品は定番・限定の区別が無く products は空。受賞歴・ガレージ式の記述は書かず。会社名（Liberty Brewing Company Limited）は免許保有者としての記載なので maker は null。",
+  "updated": "2026-12-29"
+}

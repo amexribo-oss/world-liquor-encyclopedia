@@ -1,0 +1,54 @@
+{
+  "id": "sirromet-wines",
+  "name": "シロメット・ワインズ",
+  "nameEn": "Sirromet Wines",
+  "kana": "しろめっと わいんず",
+  "type": "wine",
+  "country": "au",
+  "area": "クイーンズランド州マウント・コットン（マウント・コットン・ロード850番地）",
+  "summary": "クイーンズランド州マウント・コットンにある家族経営のワイナリー。公式サイトによると、グラナイト・ベルトのワインに力を入れている。",
+  "history": "公式サイトによると、創業者は Terry Morris と Lurleen Morris で、2000年に一般公開を始めた。",
+  "production": "公式サイトによると、土地としてグラナイト・ベルトを選んだ。伝統的な手法に新しい技術を併用しており、ワンパス式のろ過やコンピューター制御の冷却設備を挙げている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "グラナイト・ベルト（クイーンズランド州）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About Sirromet",
+      "publisher": "Sirromet 公式サイト",
+      "url": "https://www.sirromet.com/pages/about-sirromet",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "The Sirromet Story",
+      "publisher": "Sirromet 公式サイト",
+      "url": "https://www.sirromet.com/pages/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Founders",
+      "publisher": "Sirromet 公式サイト",
+      "url": "https://www.sirromet.com/pages/our-founders",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認なし。開業（opened our doors）の年は founded/established ではないため founded は null。ページ間で所在の説明が食い違う記述（ブリスベン近郊／南西3時間）があり距離は書かず。『Best of Qld』等の受賞ロゴ・『award winning』は書かず。商品一覧は価格付きで定番の区別が無く products は空。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ferngrove-wines",
+  "name": "ファーングローヴ・ワインズ",
+  "nameEn": "Ferngrove Wines",
+  "kana": "ふぁーんぐろーう わいんず",
+  "type": "wine",
+  "country": "au",
+  "area": "西オーストラリア州フランクランド・リバー（ファーングローヴ・ロード276番地、グレート・サザン地域）",
+  "summary": "西オーストラリア州グレート・サザン地域のフランクランド・リバーにあるワイナリー。公式サイトによると、3つの自社畑を持つ。",
+  "history": "公式サイトによると、ファーングローヴの物語は1998年に始まり、マーレー・バートン、マーヴ・ラング、テッド・エイブリーの3人が土地を見つけた。最初のブドウは1998年に植えられた。",
+  "production": "公式サイトによると、畑はホーム・ブロック、ヴィンテージ・パーク、ファーンデールの3つで、いずれも自社栽培のブドウ100%を使う。ヴィンテージ・パーク（1999）は39ヘクタール、ファーンデール（2005）は50ヘクタールで、ファーンデールは赤品種のみを植えている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "グレート・サザン（フランクランド・リバー）"
+    },
+    {
+      "key": "grapes",
+      "value": "ヴィンテージ・パーク畑はシラーズ、メルロー、シャルドネ、ピノ・ノワール、カベルネ・ソーヴィニヨン。ファーンデール畑はメルロー、マルベック、カベルネ・ソーヴィニヨン、シラーズなど"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Ferngrove Wines（トップページ）",
+      "publisher": "Ferngrove 公式サイト",
+      "url": "https://www.ferngrove.com.au/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Ferngrove 公式サイト",
+      "url": "https://www.ferngrove.com.au/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Vineyard",
+      "publisher": "Ferngrove 公式サイト",
+      "url": "https://www.ferngrove.com.au/our-vineyard",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認なし。創業年は『begins in 1998』のみで founded/established の語が無く null。maker は本文に製造者としての記載が無く null。ワイン一覧はヴィンテージ付きで定番の区別が無く products は空。ホーム・ブロックの面積は出典に無し。",
+  "updated": "2026-12-29"
+}

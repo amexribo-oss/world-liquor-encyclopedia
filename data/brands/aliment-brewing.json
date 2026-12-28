@@ -1,0 +1,46 @@
+{
+  "id": "aliment-brewing",
+  "name": "アリメント・ブルーイング",
+  "nameEn": "Aliment Brewing",
+  "kana": "ありめんと ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "ネルソン・タスマン地方リワカ（メイン・ロード483番地）",
+  "summary": "ニュージーランド南島のネルソン・タスマン地方、リワカにある小規模なビール醸造所。公式サイトによると、ビールは同地で醸造し、缶詰めまで行う。",
+  "history": "公式サイトによると、ジェイソン・バスゲートとモニカ・ミードが所有・運営しており、醸造所は2025年8月9日に立ち上げられた。ジェイソンは以前、McLeod's Brewery のヘッドブルワーを9年務めた。",
+  "production": "公式サイトによると、ビールはリワカで醸造・樽詰め・缶詰めをする。ジェイソンが、主にニュージーランド産のホップと麦芽、選んだ酵母でエールとラガーを造る。低温殺菌はしないため、冷やしておくよう説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "主にニュージーランド産のホップ（麦芽も主にニュージーランド産）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Aliment Brewing（トップページ）",
+      "publisher": "Aliment Brewing 公式サイト",
+      "url": "https://alimentbrewing.co.nz/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Aliment Brewing 公式サイト",
+      "url": "https://alimentbrewing.co.nz/pages/about-us",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。トップに年齢確認（18歳以上かどうか）が出たが回答せず、本文は取得できた。立ち上げ日は launched の語で founded/established ではないため founded は null。ビール一覧は定番・限定の区別が無く（売り切れ表示あり）products は空。ABV は商品名から読めるが載せず。",
+  "updated": "2026-12-29"
+}

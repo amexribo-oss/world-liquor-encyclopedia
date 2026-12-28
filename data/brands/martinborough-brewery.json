@@ -1,0 +1,72 @@
+{
+  "id": "martinborough-brewery",
+  "name": "マーティンボロー・ブルワリー",
+  "nameEn": "Martinborough Brewery",
+  "kana": "まーてぃんぼろー ぶるわりー",
+  "type": "beer",
+  "country": "nz",
+  "area": "ワイララパ地方マーティンボロー（オハイオ・ストリート10番地）",
+  "summary": "ニュージーランドのマーティンボローにあるクラフトビールの醸造所。",
+  "history": "公式サイトによると、ヘッドブルワーのユージーンは2022年2月に加わった。最初に造ったビールはブラック・ネクター（オートミール・スタウト）だという。",
+  "production": "公式サイトの紹介ページによると、小さめの規模で醸造し、ユージーンがバッチごとに試験・記録して少しずつ調整する。缶詰めしないビールもある。ビールのページは、マーティンボローの水はダークビールに向くと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "オートミール・スタウト",
+      "product": "Black Nectar"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Ponatahi Pilsner"
+    },
+    {
+      "key": "style",
+      "value": "ゴールデンエール",
+      "product": "Vintage Gold"
+    },
+    {
+      "key": "style",
+      "value": "低アルコールのウエストコースト IPA",
+      "product": "Pocket IPA"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Martinborough Brewery（トップページ）",
+      "publisher": "Martinborough Brewery 公式サイト",
+      "url": "http://www.martinboroughbeer.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Martinborough Brewery 公式サイト",
+      "url": "http://www.martinboroughbeer.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Martinborough Brewery 公式サイト",
+      "url": "http://www.martinboroughbeer.com/beer/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認なし。創業年・創業者は出典に無し（免許番号の年は書かず）。『South Wairarapa's original and only craft brewery』は最初・唯一の主張なので書かず。受賞歴は書かず。ビール一覧は定番・限定の区別が無く（品切れ表示あり）products は空。",
+  "updated": "2026-12-29"
+}
