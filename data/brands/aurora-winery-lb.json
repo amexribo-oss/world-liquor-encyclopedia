@@ -1,0 +1,68 @@
+{
+  "id": "aurora-winery-lb",
+  "name": "オーロラ・ワイナリー",
+  "nameEn": "Aurora Winery",
+  "kana": "おーろら わいなりー",
+  "type": "wine",
+  "country": "lb",
+  "area": "Rachkiddeh, Batroun, North Lebanon（レバノン北部）",
+  "founded": {
+    "year": 2003,
+    "what": "公式サイトの Our story に「est. 2003」と表記"
+  },
+  "summary": "レバノン北部バトルーン（Batroun）のワイナリー。公式サイトは「est. 2003」と記し、手摘みで収穫するとしている。",
+  "history": "公式サイトの Our story には「est. 2003」とあり、創業者・ワインメーカーとして Dr. Fady Geara の名が挙がる。2004年の項には、父の Boutros Geara がアラックを蒸留していた石造りの部屋が、ワイナリーが最初に建てられた場所で、今も建物とつながっていると書かれている。",
+  "production": "公式サイトによると、収穫は手摘みで、収量は管理し、区画ごとに個別に扱うとしている。畑は標高およそ900メートル（around 900 meters）の山あいにあると説明している。酵母と安定剤には認証済みのオーガニック製品を使うとある。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "認証済みのオーガニック製品の酵母（安定剤も同様）を使う"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our story",
+      "publisher": "Aurora Winery 公式サイト",
+      "url": "https://aurorawinery.com/pages/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.yeast",
+        "area"
+      ]
+    },
+    {
+      "title": "Where the mountain meets the sea, the vineyards sit in between",
+      "publisher": "Aurora Winery 公式サイト（Insights）",
+      "url": "https://aurorawinery.com/blogs/news/where-the-mountain-meets-the-sea-the-vineyards-sit-in-between",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "The Garden",
+      "publisher": "Aurora Winery 公式サイト",
+      "url": "https://aurorawinery.com/pages/the-garden",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "AURORA（トップページ）",
+      "publisher": "Aurora Winery 公式サイト",
+      "url": "https://aurorawinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "WebFetch の要約で読んだ（原文の語は要約ツール経由）。商品（Cabernet Franc, Chateau Blend, Crystal, Cuvée N など）は通年・定番の明記が無いため products は空。ブログ記事は2003年に『祖父たちが植えた』、Our story は『Fady が最初の畑を植えた』とあり食い違うため植栽の記述は書かず。Our story の『first light in the sky』由来説は書かず。the-garden に『Under Napa Guidelines』という不自然な語あり。ブランドの Cooperativa Vinícola Aurora（ブラジル）とは別。創業年は『est. 2003』のみで founded に入れた。maker は著作権表記のみのため null。",
+  "updated": "2026-12-28"
+}
