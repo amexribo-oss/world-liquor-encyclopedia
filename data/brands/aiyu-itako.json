@@ -1,0 +1,71 @@
+{
+  "id": "aiyu-itako",
+  "name": "愛友（愛友酒造）",
+  "kana": "あいゆう",
+  "type": "sake",
+  "country": "jp",
+  "area": "茨城県潮来市",
+  "maker": "愛友酒造株式会社",
+  "founded": {
+    "year": 1804,
+    "what": "愛友酒造の創業（会社案内が「創業 1804年（文化元年）」と記し、設立は昭和33年5月1日と別に記載）"
+  },
+  "summary": "茨城県潮来市の愛友酒造が醸す清酒で、社是は「四海皆兄弟」。",
+  "history": "公式サイトによると、愛友酒造は文化元年（1804年）に、初代兼平常七が潮来で創業した。江戸時代から「糀友」の屋号で親しまれた糀屋で、糀づくりで培った技をもとにしたと説明している。",
+  "production": "公式サイトによると、水へのこだわりとして大生神社の神泉「思井戸」の水脈を挙げ、米は潮来市産をはじめ日本各地の厳選した米を使う。品種の特性を理解して最適な米を選ぶことと、温度管理や水加減に細心の注意を払うことを挙げている。",
+  "taste": "公式サイトの商品説明は、「純米吟醸辛口 愛友」を超辛口の純米吟醸と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "茨城県潮来市産の米をはじめ、日本各地の厳選した米"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "愛友酒造株式会社（トップページ）",
+      "publisher": "愛友酒造株式会社 公式サイト",
+      "url": "https://aiyu-sake.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "コンセプト",
+      "publisher": "愛友酒造株式会社 公式サイト",
+      "url": "https://aiyu-sake.jp/concept/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "愛友酒造株式会社 公式サイト",
+      "url": "https://aiyu-sake.jp/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "商品説明",
+      "publisher": "愛友酒造株式会社 公式サイト",
+      "url": "https://aiyu-sake.jp/commodity/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。水は「神泉」とあるが「仕込み水」の明記が無く spec.water は付けず。商品説明ページは定番・通年の明記が無いため products は空。受賞歴（IWC・鑑評会）は書かず。",
+  "updated": "2026-12-29"
+}

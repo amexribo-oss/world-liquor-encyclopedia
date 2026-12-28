@@ -1,0 +1,82 @@
+{
+  "id": "katsuragawa-yanagisawa",
+  "name": "桂川（栁澤酒造）",
+  "kana": "かつらがわ",
+  "type": "sake",
+  "country": "jp",
+  "area": "群馬県前橋市粕川町深津",
+  "maker": "栁澤酒造株式会社",
+  "founded": {
+    "year": 1877,
+    "what": "栁澤酒造の創業（会社概要が「創業 明治10年」と記載）"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "桂川 純米吟醸"
+  },
+  "summary": "群馬県前橋市の栁澤酒造が、甘口の酒づくりにこだわって醸す清酒。",
+  "history": "公式サイトによると、栁澤酒造は赤城山南麓にある前橋市粕川町深津の造り酒屋で、明治10年の創業以来、甘口の日本酒造りにこだわり続けていると説明している。",
+  "production": "公式サイトによると、絶滅地元系の甘口酒は、もち米を使う「もち米伝承仕込み」で、糖類は添加せず米本来の旨味を生かして醸す。次世代系はもち米伝承仕込みを行わず、近代化した設備で醸す食中酒と説明している。",
+  "taste": "公式サイトは、次世代系の桂川 純米吟醸を程よい香りと甘さの食中酒、純米大吟醸を香り高く甘味も多い酒と紹介している。",
+  "specs": [
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "桂川 純米大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "桂川 純米吟醸"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "栁澤酒造（トップページ）",
+      "publisher": "栁澤酒造 公式サイト",
+      "url": "https://www.katsuragawa-musubito.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "栁澤酒造 公式サイト",
+      "url": "https://www.katsuragawa-musubito.com/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "絶滅地元系",
+      "publisher": "栁澤酒造 公式サイト",
+      "url": "https://www.katsuragawa-musubito.com/goods_local/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "次世代系",
+      "publisher": "栁澤酒造 公式サイト",
+      "url": "https://www.katsuragawa-musubito.com/goods_generation/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "abv",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。会社は桂川と結人の2銘柄だが、商品ページが桂川を掲げるため桂川として登録。絶滅地元系の商品一覧は読んでおらず、次世代系の商品のみ値を採用。通年・定番の明記が無いため products は空。価格は書かず。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "kitajima-shuzo",
+  "name": "北島（北島酒造）",
+  "kana": "きたじま",
+  "type": "sake",
+  "country": "jp",
+  "area": "滋賀県湖南市",
+  "maker": "北島酒造株式会社",
+  "founded": {
+    "year": 1805,
+    "what": "北島酒造の創業（会社案内の会社概要が「創業 文化2年（1805年）」と記し、設立は昭和25年（1950年）と別に記載）"
+  },
+  "summary": "滋賀県湖南市の北島酒造が、平成14年から世に送り出した新ブランドの清酒。",
+  "history": "公式サイトの会社案内によると、北島酒造の創業は文化2年（1805年）で、昭和25年に北島酒造株式会社を設立した。歴代の「御代栄」に加え、平成14年から新たなブランド「北島」を始めたと説明している。",
+  "production": "公式サイトによると、北島はすべて純米酒で、酒づくりの原点とするきもと造りに力を入れている。蔵はほとんどの酒を泡あり酵母で仕込み、仕込み水は鈴鹿山系の伏流水、酒米はほぼ近江米を使うと説明している。",
+  "taste": "公式サイトは、北島を呑めば食べたくなる、食べたら呑みたくなる酒とし、燗向きの「きもと熟成」と、冷やして向く「生原酒」の2タイプに大きく分かれると紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "北島はすべて純米酒"
+    },
+    {
+      "key": "yeast",
+      "value": "蔵ではほとんどの酒を泡あり酵母で仕込む"
+    },
+    {
+      "key": "water",
+      "value": "蔵の仕込み水は鈴鹿山系の伏流水（まろやかな軟水）"
+    },
+    {
+      "key": "rice",
+      "value": "蔵で使用する酒米はほぼ近江米"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "北島酒造株式会社（トップページ）",
+      "publisher": "北島酒造株式会社 公式サイト",
+      "url": "https://www.kitajima-shuzo.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "北島酒造株式会社 公式サイト",
+      "url": "https://www.kitajima-shuzo.jp/about/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "きもと造り",
+      "publisher": "北島酒造株式会社 公式サイト",
+      "url": "https://www.kitajima-shuzo.jp/tech/kimoto.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "風土",
+      "publisher": "北島酒造株式会社 公式サイト",
+      "url": "https://www.kitajima-shuzo.jp/fudo/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "日本酒『北島』",
+      "publisher": "北島酒造株式会社 公式サイト",
+      "url": "https://www.kitajima-shuzo.jp/kitajima/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ。会社は御代栄と北島の2ブランドを持つため、本エントリーは北島ブランドとして書き、創業・仕込み水・酵母・酒米は蔵全体の記述と明記した。御代栄の専用ページはトップに内部リンクが無く読めていない。商品の通年・定番の明記が無いため products は空。受賞歴・杜氏・社長の経歴は書かず。トップで内部パス /miyosakae/ を一度推測して開き404だった（本文は使っていない）。",
+  "updated": "2026-12-29"
+}
