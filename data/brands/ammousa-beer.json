@@ -1,0 +1,64 @@
+{
+  "id": "ammousa-beer",
+  "name": "Ammousa",
+  "nameEn": "Ammousa",
+  "kana": "あむーさ",
+  "type": "beer",
+  "country": "gr",
+  "area": "パトラ（Patras、Parnassou 17）",
+  "founded": {
+    "year": 2016,
+    "what": "Ammousa の設立（公式サイトのヘッダーに「EST. 2016」）"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "English IPA"
+  },
+  "summary": "ギリシャのパトラ発のクラフト・プレミアムビール。公式サイトに「EST. 2016」とある。",
+  "history": "公式サイトによると、ジョルゴス・ダノス（Γιώργος Ντάνος）が2016年の初めに趣味として自宅で醸造を始め、最初の醸造は家の地下で行った。",
+  "production": "公式サイトが紹介する2種はどちらも低温殺菌をしていないと書いている。English IPA は生姜、Tropical Stout はバニラと Coffee Island のコーヒーで風味をつけている。",
+  "taste": "公式サイトは、English IPA を生姜・柑橘・メロン・スイカの香り、Tropical Stout をローストした麦芽・チョコレート・コーヒー・ドライフルーツの風味と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "English IPA（生姜入り）",
+      "product": "English IPA"
+    },
+    {
+      "key": "style",
+      "value": "Tropical Stout（バニラと Coffee Island のコーヒー入り）",
+      "product": "Tropical Stout"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "AMMOUSA（トップページ）",
+      "publisher": "Ammousa 公式サイト",
+      "url": "https://www.ammousabeer.gr/el",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "abv",
+        "production",
+        "taste",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Get to know me",
+      "publisher": "Ammousa 公式サイト",
+      "url": "https://www.ammousabeer.gr/el/get-to-know-me/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上）が出たが回答せず本文を取得。会社名は出典に無く maker は null。ISO 9001・受賞は書かず。2商品は『通年・定番』の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

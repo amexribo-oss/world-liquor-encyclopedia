@@ -1,0 +1,50 @@
+{
+  "id": "fattoria-paradiso",
+  "name": "Fattoria Paradiso",
+  "nameEn": "Fattoria Paradiso",
+  "kana": "ふぁっとりあ ぱらでぃーぞ",
+  "type": "wine",
+  "country": "it",
+  "area": "ロマーニャ地方ベルティノーロ（Bertinoro）の丘",
+  "summary": "イタリア・ロマーニャのベルティノーロにあるワイナリー。公式サイトは「cantina storica dal 1853」と書いている。",
+  "history": "公式サイトによると、1853年にコスタンティーノ・ペッツィ（Costantino Pezzi）がベルティノーロの丘にある邸宅を買い、1950年にマリオとリーナ・ペッツィ（Mario e Rina Pezzi）が家に Fattoria Paradiso の名を付けた。現在はグラツィエッラ・ペッツィ（Graziella Pezzi）と息子のヤコポ（Jacopo）が受け継いでいる。",
+  "production": "公式サイトによると、畑は53ヘクタールで、ベルティノーロの丘に名前と土壌がそれぞれ異なる10のクリュ（cru）があり、ブドウは別々に収穫する。醸造にはスチール、cocciopesto、大きなオークの botti を使うと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Sangiovese、Albana、Barbarossa、Cagnina、Bombino Bianco（Pagadebit）。サイトはロマーニャの在来5品種と説明"
+    },
+    {
+      "key": "cask",
+      "value": "スチール、cocciopesto、大きなオークの botti"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Fattoria Paradiso（トップページ）",
+      "publisher": "Fattoria Paradiso 公式サイト",
+      "url": "https://fattoriaparadiso.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Origine",
+      "publisher": "Fattoria Paradiso 公式サイト",
+      "url": "https://fattoriaparadiso.com/origine/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "1853年は邸宅の購入で、ワイナリーの設立の明記ではないため founded は null。会社名は本文に無く maker は null。商品は通年・定番の明記が無く products は空。ヴェロネッリとのクリュの話・受賞は書かず。",
+  "updated": "2026-12-28"
+}

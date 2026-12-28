@@ -1,0 +1,81 @@
+{
+  "id": "vigna-liponti",
+  "name": "Vigna Liponti",
+  "nameEn": "Vigna Liponti",
+  "kana": "ゔぃーにゃ りぽんてぃ",
+  "type": "wine",
+  "country": "it",
+  "area": "ジョイア・デル・コッレ（Gioia del Colle、BA）、リポンティ地区（contrada Liponti）",
+  "abv": {
+    "value": "14.5%",
+    "product": "Nascìddò（掲載の各ヴィンテージ）"
+  },
+  "summary": "イタリアのジョイア・デル・コッレのワイナリー。公式サイトによると、畑は1ヘクタールでワインは1種類。",
+  "history": "公式サイトの沿革は、1799年にドン・フランチェスコ・フィリッポ・インデッリカーティ（Indellicati）がリポンティ地区に最初の畑を植え、Primitivo の名を付けたと書いている。2010年にヴィンチェンツォ・ベナジャーノ（Vincenzo Benagiano）が同じ地区に Primitivo を戻し、2017年の最初の収穫で Nascìddò が生まれた。トップページには「2019 Nasce Vigna Liponti」とある。",
+  "production": "公式サイトによると、畑は1ヘクタールで2010年に植え、標高365mの平地にあり、土壌は中程度の土性の terra rossa（terra rossa di medio impasto）で、下は石灰岩の岩盤。仕立ては controspalliera の cordone speronato で、1ヘクタールあたり4,000株。この畑からはワインを1種類だけ造り、収穫は手摘みだと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Primitivo 100%（単一の畑）"
+    },
+    {
+      "key": "appellation",
+      "value": "Gioia del Colle DOC Primitivo",
+      "product": "Nascìddò"
+    },
+    {
+      "key": "fermentation",
+      "value": "容量70hlのスチールタンクで25℃、マセラシオン8〜9日、1日3回のルモンタージュ",
+      "product": "Nascìddò 2023"
+    },
+    {
+      "key": "age",
+      "value": "スチールで24か月、瓶で少なくとも6か月",
+      "product": "Nascìddò 2023"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Vigna Liponti（トップページ）",
+      "publisher": "Vigna Liponti 公式サイト",
+      "url": "https://vignaliponti.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "abv",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Storia",
+      "publisher": "Vigna Liponti 公式サイト",
+      "url": "https://vignaliponti.com/storia/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Nascìddò",
+      "publisher": "Vigna Liponti 公式サイト",
+      "url": "https://vignaliponti.com/nasciddo/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "spec.grapes",
+        "spec.appellation",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "『2019 Nasce Vigna Liponti』は設立の明記ではないため founded は null。トップページの会社表記（Vigna Liponti di Stefania Benagiano）は住所欄の記載のため maker は null。1799年の植樹は公式サイトの沿革の記述として書いた。ガイドの評点・値段・ヴィンテージの在庫は書かず。商品1種のみで通年・定番の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

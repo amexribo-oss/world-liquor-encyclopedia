@@ -1,0 +1,88 @@
+{
+  "id": "terra-ion",
+  "name": "Terra IóN",
+  "nameEn": "TERRA IóN",
+  "kana": "てら いおん",
+  "type": "wine",
+  "country": "es",
+  "area": "マヨルカ島アンドラッチ（Andratx、Ctra. des Capdellà, Km 4）、セラ・デ・トラムンターナ（Serra de Tramuntana）",
+  "founded": {
+    "year": 2022,
+    "what": "TERRA IóN の設立（公式サイトに「TERRA IóN was founded in 2022 in Andratx」）"
+  },
+  "abv": {
+    "value": "12.5%",
+    "product": "INSPIRACIóN（白）"
+  },
+  "summary": "スペイン・マヨルカ島のアンドラッチにあるワイナリー。公式サイトによると2022年に設立された。",
+  "history": "公式サイトによると、TERRA IóN は2022年にアンドラッチで設立され、当初から長期的なプロジェクトだったという。共同設立者はワインメーカーのドメニク・アマト・クレフト（Domenic Amat Kreft）とヤン＝ヘンドリック・ゴルトベック（Jan-Hendrik Goldbeck）。",
+  "production": "公式サイトは、有機的に（organically）働き、生物多様性を促し、土壌を立て直すと述べ、被覆作物と手作業を使い、より健全な樹のために収量が下がることを受け入れると説明している。土壌は石灰質で、栄養は乏しいが構造に富むという。",
+  "taste": "公式サイトは、自社のワインは重さよりも、爽やかさ・余韻・エネルギーを重んじていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Viognier、Prensal Blanc、Giró Ros、Moscatell",
+      "product": "INSPIRACIóN（白）"
+    },
+    {
+      "key": "grapes",
+      "value": "Manto Negro、Callet",
+      "product": "ADICCIóN（ロゼ）"
+    },
+    {
+      "key": "grapes",
+      "value": "Manto Negro、Callet、Syrah",
+      "product": "REBELIóN（赤）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽で18か月熟成",
+      "product": "DEDICACIóN Tinto"
+    },
+    {
+      "key": "cask",
+      "value": "ドイツ産オークで熟成",
+      "product": "DEDICACIóN Blanco"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "TERRA IóN（トップページ）",
+      "publisher": "TERRA IóN 公式サイト",
+      "url": "https://terra-ion.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "TERRA IóN 公式サイト",
+      "url": "https://terra-ion.com/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "TERRA IóN 公式サイト",
+      "url": "https://terra-ion.com/wines",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "会社名は出典に無く maker は null。Classic Line を『permanent range』とするのは取得ツールの要約で原文未確認のため products は空。有機認証（CBPAE、2026年収穫分から）は時点つきのため書かず。",
+  "updated": "2026-12-28"
+}

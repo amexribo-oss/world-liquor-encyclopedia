@@ -1,0 +1,54 @@
+{
+  "id": "vasilikon-winery",
+  "name": "Vasilikon Winery",
+  "nameEn": "Vasilikon Winery",
+  "kana": "ばしりこん わいなりー",
+  "type": "wine",
+  "country": "cy",
+  "area": "カティカス村（Kathikas）、アカマス・ラオナ地域（Akamas Laona）",
+  "founded": {
+    "year": 1993,
+    "what": "ワイナリーの設立（公式サイトに「Established in 1993 by the brothers Heracles, Georgios and Giannis Kyriakides」、トップページに「EST. 1993」）"
+  },
+  "summary": "キプロスのカティカス村にあるワイナリー。公式サイトによると、1993年にキリアキデス兄弟が設立した。",
+  "history": "公式サイトによると、ワイナリーは1993年にヘラクリス（Heracles）、ゲオルギオス（Georgios）、ジャンニス（Giannis）のキリアキデス（Kyriakides）兄弟が設立し、同年に最初のワインとして Vasilikon Xynisteri と Agios Onoufrios が市場に出た。",
+  "production": "公式サイトによると、ワイナリーはキプロス北西沿岸、アカマス・ラオナ地域のカティカス村にある。畑は標高650〜700mで、海から8kmにあり、50〜110年前にさかのぼる畑とブドウ品種を含む（dating back 50-110 years）。土壌の手入れは自然な方法を誇りとしていると説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Vasilikon Winery（トップページ）",
+      "publisher": "Vasilikon Winery 公式サイト",
+      "url": "https://vasilikon.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Vasilikon Winery 公式サイト",
+      "url": "https://vasilikon.com/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Winery",
+      "publisher": "Vasilikon Winery 公式サイト",
+      "url": "https://vasilikon.com/winery/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "トップページの要約にあった土壌・除草剤・降雨の記述は winery ページと食い違う（石灰質＋粘土15%まで／lime・loamy-gypsum）ため書かず。会社名は本文に無く maker は null。商品は通年・定番の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

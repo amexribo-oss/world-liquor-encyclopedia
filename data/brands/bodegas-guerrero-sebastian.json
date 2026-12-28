@@ -1,0 +1,56 @@
+{
+  "id": "bodegas-guerrero-sebastian",
+  "name": "Bodegas Guerrero Sebastián",
+  "nameEn": "Bodegas Guerrero Sebastián",
+  "kana": "ぼでがす げれーろ せばすてぃあん",
+  "type": "wine",
+  "country": "es",
+  "area": "サラゴサ県アセレド（Acered、Crta. Daroca 6）",
+  "summary": "スペインのアセレドにある家族経営のワイナリー。公式サイトは、畑の92%が地場品種のガルナッチャだと説明している。",
+  "history": "公式サイトによると、Guerrero Sebastián 家は2005年にソーセージ（embutido）づくりの事業をワイン造りへ広げ、最初のワインは Azerillo だった。アセレドはかつてガルナッチャの大産地の一つだったが、畑の多くが抜かれ、栽培者は少なくなったという。",
+  "production": "公式サイトは、畑はアセレド周辺の5か所にあり、土壌はスレート質（pizarra）とルビアル（rubial）だと説明している。アセレドは標高835mにあり、冷涼な気候で樹が長く休眠することが特徴だという。栽培は「una viticultura manual, sostenible y de calidad」（手作業で持続可能な質の高い栽培）を原則にしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "畑の92%がガルナッチャ（Garnacha、アセレドの地場品種）。ほかに Macabeo、Campillo の区画の Cabernet・Merlot・Syrah・Tempranillo"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bodegas Guerrero Sebastián（トップページ）",
+      "publisher": "Bodegas Guerrero Sebastián 公式サイト",
+      "url": "https://www.bodegasguerrerosebastian.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Bodegas Guerrero Sebastián 公式サイト",
+      "url": "https://bodegasguerrerosebastian.com/historia",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Nuestros viñedos",
+      "publisher": "Bodegas Guerrero Sebastián 公式サイト",
+      "url": "https://bodegasguerrerosebastian.com/nuestros-vinedos",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "2005 は『embutido 事業からワイン造りへ拡大』『Nace la bodega』の記載で、創業（founded/established）の明記ではないため founded は null。会社名は本文に無く maker は null。商品（Azerillo など）は通年・定番の明記が無く products は空。",
+  "updated": "2026-12-28"
+}
