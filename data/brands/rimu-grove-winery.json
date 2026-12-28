@@ -1,0 +1,59 @@
+{
+  "id": "rimu-grove-winery",
+  "name": "Rimu Grove",
+  "nameEn": "Rimu Grove",
+  "kana": "りむ ぐろーぶ",
+  "type": "wine",
+  "country": "nz",
+  "area": "ネルソン地方アッパー・モウテレ",
+  "summary": "ニュージーランド・ネルソン地方アッパー・モウテレのワイナリー。公式サイトによると、7ヘクタールの自社畑を持つ。",
+  "history": "公式サイトによると、自社畑は1995年に植えられた。",
+  "production": "公式サイトによると、畑はBronte Peninsulaの北向きのなだらかな斜面にあり、Waimea Inletを見下ろす。土壌はMoutere Claysの古い氷河性砂利で、2万本のブドウを手で管理する。発酵はハーフトン（0.5トン）の小さな「microvin」発酵槽で行い、手間をかける造りと、手を加えすぎない「non-interference」の姿勢を併せ持つと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、シャルドネ、ピノ・グリ"
+    },
+    {
+      "key": "fermentation",
+      "value": "ハーフトンの小型「microvin」発酵槽"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "The Wine Bar",
+      "publisher": "Rimu Grove 公式サイト",
+      "url": "https://www.rimugrove.co.nz/the-wine-bar/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Home Vineyard",
+      "publisher": "Rimu Grove 公式サイト",
+      "url": "https://www.rimugrove.co.nz/vineyard/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Winery",
+      "publisher": "Rimu Grove 公式サイト",
+      "url": "https://www.rimugrove.co.nz/winery/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "ワインバーのページに年齢確認（Are you over 18?）が出たが回答せず本文取得。創業年なし（植栽1995年のみ）。ABV・個別商品名なし。",
+  "updated": "2026-12-28"
+}

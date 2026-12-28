@@ -1,0 +1,49 @@
+{
+  "id": "malivoire-wine-company",
+  "name": "Malivoire Wine Company",
+  "nameEn": "Malivoire Wine Company",
+  "kana": "まりぼわーる わいん かんぱにー",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州ベアムズビル",
+  "summary": "オンタリオ州ベアムズビルのワイナリー。公式サイトによると、ベアムズビル・ベンチのエステート・ワイナリー。",
+  "history": "公式サイトによると、モイラ畑（植栽6ヘクタール）は1995年に購入され、Malivoireのオリジナルワインの発祥の地と紹介されている。サイトは「Growing Since 1995」と掲げている。",
+  "production": "公式サイトによると、畑のMoira（6ヘクタール）、Estate（13ヘクタール）、ワインメーカーShiraz Mottiarの所有するMottiar（3ヘクタール）に加え、提携する栽培家のブドウも使う。房は振動する選果台に通す。重力を利用する醸造（グラビティ・フロー）を採り、樽の貯蔵庫は半分が地中に埋まっている。オンタリオ州のサステナブル・ワインメイキング・プログラムの認証を受けている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "VQA Ontario（ナイアガラ・エスカープメント）"
+    },
+    {
+      "key": "grapes",
+      "value": "ガメイ、シャルドネ、ピノ・ノワール、カベルネ・フラン、ピノ・グリ、ゲヴュルツトラミネールなど"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Malivoire（トップページ）",
+      "publisher": "Malivoire Wine Company 公式サイト",
+      "url": "https://malivoire.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vineyards & Production",
+      "publisher": "Malivoire Wine Company 公式サイト",
+      "url": "https://malivoire.com/pages/vineyards-production",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "トップに年齢確認（19歳以上）が出たが回答せず本文取得。創業年の記載なし（Growing Since 1995 は創業の意味と明示されず founded は null）。『オンタリオ初の重力式』の主張は書かず。maker は会社名のみで null。",
+  "updated": "2026-12-28"
+}
