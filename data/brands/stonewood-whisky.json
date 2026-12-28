@@ -1,0 +1,87 @@
+{
+  "id": "stonewood-whisky",
+  "name": "ストーンウッド",
+  "nameEn": "Stonewood Whisky",
+  "kana": "すとーんうっど",
+  "type": "whisky",
+  "country": "de",
+  "area": "エルベンドルフ",
+  "founded": {
+    "year": 1818,
+    "what": "蒸溜所の創業（サイトに「Brennerei gegründet 1818」とある）"
+  },
+  "abv": {
+    "value": "45%",
+    "product": "Stonewood 1818"
+  },
+  "summary": "エルベンドルフの蒸溜所が造るウイスキー。公式サイトは Stonewood 1818、Woaz、Drà、Smokey Monk などを紹介している。",
+  "history": "公式サイトによると、創業者ヨハン・バプティスト・シュラムルがバイエルン王国の蒸溜免許を受け、1818年に穀物の加工を始めた。1950年代にアロイス・シュラムルが褐色の穀物蒸溜酒を「ウイスキー」と名付け、2004年にグレゴール・シュラムルが家業に入り、ウイスキー事業を再び動かした。",
+  "production": "公式サイトによると、穀物は地元の農家と麦芽業者が供給し、ビールのように仕込んでろ過する。酵母にはヴァイツェン酵母なども使い、蒸溜は複数回で、蒸溜所に隣接する自社の倉庫で熟成する。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "穀物と麦芽は地元の農家・麦芽業者が供給（バイエルン産麦芽を使う）"
+    },
+    {
+      "key": "yeast",
+      "value": "ヴァイツェン酵母を含むさまざまな酵母"
+    },
+    {
+      "key": "mashbill",
+      "value": "麦芽100%（大麦）",
+      "product": "Stonewood Drà"
+    },
+    {
+      "key": "age",
+      "value": "7年（アメリカンホワイトオークの樽）",
+      "product": "Stonewood Woaz"
+    },
+    {
+      "key": "age",
+      "value": "5年（ホワイトオークの樽）",
+      "product": "Stonewood Drà"
+    },
+    {
+      "key": "age",
+      "value": "3年",
+      "product": "Stonewood Smokey Monk"
+    },
+    {
+      "key": "malt",
+      "value": "ブナ材で燻した麦芽",
+      "product": "Stonewood Smokey Monk"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Stonewood Whisky（トップページ）",
+      "publisher": "Stonewood Whisky 公式サイト",
+      "url": "https://www.stonewood-whisky.de/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "abv"
+      ]
+    },
+    {
+      "title": "Wir",
+      "publisher": "Stonewood Whisky 公式サイト",
+      "url": "https://stonewood-whisky.de/wir/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.mashbill",
+        "spec.age",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "ドイツ語の公式ページを取得ツールで要約させて読んだ（翻訳経由）。「Deutschlands älteste Whisky Brennerei」「金賞」等の自称・受賞歴は書かず。トップページの商品一覧に定番の明記が無いため products は空。ABVはトップページの商品一覧の表示。Woaz・Drà・Smokey Monk の年数・麦芽は各商品の値として product を付けた。運営会社名は製造者としての記載を確認できず maker は null。",
+  "updated": "2026-12-28"
+}

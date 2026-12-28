@@ -1,0 +1,73 @@
+{
+  "id": "cooper-king-distillery",
+  "name": "クーパー・キング蒸溜所",
+  "nameEn": "Cooper King Distillery",
+  "kana": "くーぱー きんぐ じょうりゅうしょ",
+  "type": "gin",
+  "country": "gb",
+  "area": "ヨーク近郊サットン・オン・ザ・フォレスト",
+  "maker": "Cooper King Distillery Ltd",
+  "abv": {
+    "value": "42%",
+    "product": "Cooper King Dry Gin"
+  },
+  "summary": "ヨーク近郊のサットン・オン・ザ・フォレストにあるジンとシングルモルトウイスキーの蒸溜所。公式サイトはドライジンやベリー＋バジルのジンリキュールなどを紹介している。",
+  "history": "公式サイトによると、創業者のアビーとクリスは2014年にオーストラリアへ渡り、タスマニアの蒸溜所を巡ったあと、2016年に英国へ戻って独立系の蒸溜所の設立に取りかかった。ジンの蒸溜器は2018年、ウイスキーの蒸溜器は2019年に火を入れ、2023年10月にシングルモルトウイスキーを発売した。",
+  "production": "公式サイトによると、ジンとウォッカは真空蒸溜（vacuum distillation）で造り、ウイスキーは特注のタスマニア製銅ポットスチルで蒸溜する。ウイスキーには床で製麦した在来種の穀物を使い、手で仕込んで長く発酵させると説明している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "真空蒸溜（vacuum distillation）",
+      "product": "ジン（ウォッカも同じ方式）"
+    },
+    {
+      "key": "still",
+      "value": "特注のタスマニア製銅ポットスチル",
+      "product": "ウイスキー"
+    },
+    {
+      "key": "malt",
+      "value": "床で製麦した在来種の穀物（floor-malted heritage grains）。手で仕込み、長く発酵させる",
+      "product": "ウイスキー"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Cooper King Distillery（トップページ）",
+      "publisher": "Cooper King Distillery 公式サイト",
+      "url": "https://www.cooperkingdistillery.co.uk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "The Distillery",
+      "publisher": "Cooper King Distillery 公式サイト",
+      "url": "https://www.cooperkingdistillery.co.uk/the-distillery",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "area",
+        "spec.distillation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Cooper King Distillery 公式サイト",
+      "url": "https://www.cooperkingdistillery.co.uk/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトを取得ツールで要約して読んだ（英語。固有名・年は原文表記を要約から確認）。founded は出典が「establish」「journey began」としか書かず創業年の明記が無いため null。maker は会社名 Cooper King Distillery Ltd がページに記載。「England’s most exciting new distillery」等の自称・カーボンネガティブ等の環境表示は書かず。ABV はショップ商品の表示で、定番との明記は無く products は空。",
+  "updated": "2026-12-28"
+}

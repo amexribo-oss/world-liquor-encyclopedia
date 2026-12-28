@@ -1,0 +1,79 @@
+{
+  "id": "stork-club-whiskey",
+  "name": "ストーク・クラブ",
+  "nameEn": "Stork Club",
+  "kana": "すとーく くらぶ",
+  "type": "whisky",
+  "country": "de",
+  "area": "シュレプツィヒ（シュプレーヴァルト）",
+  "abv": {
+    "value": "55%",
+    "product": "STORK CLUB Full Proof Rye Whiskey"
+  },
+  "summary": "ドイツのシュプレーヴァルトにある蒸溜所のライ麦ウイスキー。公式ショップは、ライ麦のウイスキーやライ麦のジンなどを紹介している。",
+  "history": "公式ショップは、ウイスキー樽を探していたところ蒸溜所ごと持ち帰ることになった、という成り立ちを紹介している。蒸溜所はシュプレーヴァルト生物圏保護区にあり、ベルリンの南約60kmと説明している。",
+  "production": "公式サイトによると、原料は周辺の畑のドイツ産ライ麦で、蒸溜所で粉砕し、約5日発酵させる。銅製のハイブリッド式蒸溜器2基（1回目はポットスチル、2回目は銅のバブルプレート5枚のアロマター）で蒸溜し、樽で少なくとも4年熟成してからブレンドする。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ドイツ産ライ麦（周辺の畑のもの。地域の農業協同組合から購入し、蒸溜所で粉砕する）"
+    },
+    {
+      "key": "mashbill",
+      "value": "自社レシピは2種類。生のライ麦100%の「Bold & Spicy」と、ライ麦麦芽100%の「Sweet & Mellow」"
+    },
+    {
+      "key": "fermentation",
+      "value": "選んだ酵母で約5日発酵。できる約9%の発酵液を「Distillers Beer」と呼ぶ"
+    },
+    {
+      "key": "still",
+      "value": "銅製のハイブリッド式蒸溜器2基（1回目はポットスチル、2回目は銅のバブルプレート5枚を備えたアロマター）"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜。新酒は約75%vol.で出る"
+    },
+    {
+      "key": "cask",
+      "value": "主に特注のアメリカンオークとドイツ産ナポレオンオークの樽（焼き加減はさまざま）。ワイン・シェリー・他の酒に使った樽も使う"
+    },
+    {
+      "key": "age",
+      "value": "少なくとも4年熟成してからブレンドする"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "STORK CLUB Rye Whiskey Shop（トップページ）",
+      "publisher": "STORK CLUB 公式ショップ",
+      "url": "https://shop.stork-club-whiskey.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "abv"
+      ]
+    },
+    {
+      "title": "Unsere Herstellung",
+      "publisher": "STORK CLUB 公式ショップ",
+      "url": "https://shop.stork-club-whiskey.com/pages/unsere-herstellung",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.mashbill",
+        "spec.fermentation",
+        "spec.still",
+        "spec.distillation",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ドイツ語の公式ページを取得ツールで要約・翻訳して読んだ（翻訳経由、数値・名称は要約の表記を確認）。ショップが公式サイトの本体（stork-club-whiskey.com は shop サブドメインへ302転送）。創業年・会社名は出典に無く、運営会社名は発送元表記のみで製造者としての記載を確認できず maker は null。「ドイツ初のライ麦ウイスキー蒸溜所」は自称のため書かず。商品一覧に定番の明記が無いため products は空。ABVは商品一覧の表示（Full Proof 55%）で、通年品かは不明。",
+  "updated": "2026-12-28"
+}

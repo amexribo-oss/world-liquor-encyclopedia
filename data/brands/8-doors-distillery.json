@@ -1,0 +1,79 @@
+{
+  "id": "8-doors-distillery",
+  "name": "8ドアーズ蒸溜所",
+  "nameEn": "8 Doors Distillery",
+  "kana": "えいと どあーず じょうりゅうしょ",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド・ジョン・オ・グローツ",
+  "summary": "スコットランドのジョン・オ・グローツにあるシングルモルトのウイスキー蒸溜所。公式サイトは Seven Sons や Five Ways などを紹介している。",
+  "history": "公式サイトによると、ケリー・キャンベルとデレク・キャンベルが興し、蒸溜所は2022年9月に開いた。最初の樽は2022年9月5日に詰められた。この地では1826年にジェームズとジョージのサザーランドが合法の蒸溜所を設けたが、1838年に閉鎖したとも紹介している。",
+  "production": "公式サイトによると、蒸溜器はスペイサイド・コッパーワークス製の銅のポットスチルで、初留釜1,700L、再留釜1,300L。麦芽は主にノンピートのスコットランド産蒸溜用麦芽、仕込み水は敷地内の深さ60mの井戸から引く。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "伝統的なポットスチル（スペイサイド・コッパーワークス製）。初留釜1,700L、再留釜1,300L"
+    },
+    {
+      "key": "malt",
+      "value": "主にノンピートの伝統的なスコットランド産蒸溜用麦芽（敷地外で粉砕して納入）"
+    },
+    {
+      "key": "yeast",
+      "value": "基本のレシピは Fermentis M-1"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵槽に手作業で酵母を加え、発酵は平均100時間"
+    },
+    {
+      "key": "water",
+      "value": "敷地内のボーリング井戸（深さ60m）から引く"
+    },
+    {
+      "key": "cask",
+      "value": "ワイナリーで最長2年シーズニングしたファーストフィルのシェリー樽（アメリカン・ヨーロピアン・スパニッシュオーク）が中心で、バーボン樽は少数"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "8 Doors Distillery（トップページ）",
+      "publisher": "8 Doors Distillery 公式サイト",
+      "url": "https://www.8doorsdistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "8 Doors Distillery 公式サイト",
+      "url": "https://www.8doorsdistillery.com/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Our Whisky",
+      "publisher": "8 Doors Distillery 公式サイト",
+      "url": "https://www.8doorsdistillery.com/whisky",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.still",
+        "spec.malt",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.water",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "founded は出典が「opened（開業）」としか書かず、また Our Story の「2020年10月に始動」と「決定から約4年前」が食い違うため書かず。創業者名は Our Story の「Founded by Kerry and Derek Campbell」。シングルモルトは /whisky ページで「未発売（not yet released）」と書かれていたため products・abv は無し。「最北の本土ウイスキー蒸溜所」は自称のため書かず。maker（会社名）は出典に無く null。",
+  "updated": "2026-12-28"
+}

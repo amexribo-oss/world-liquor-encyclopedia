@@ -1,0 +1,66 @@
+{
+  "id": "obdo-gin",
+  "name": "オブド",
+  "nameEn": "ŌBDO",
+  "nameLocal": "ŌBDO",
+  "kana": "おぶど",
+  "type": "gin",
+  "country": "lv",
+  "area": "リガ",
+  "abv": {
+    "value": "43.7%",
+    "product": "ŌBDO SŌUL"
+  },
+  "summary": "ラトビアの首都リガで造るクラフトジン。公式サイトは SŌUL と ADŌRE のロンドン・ドライ・ジン、ボトル入りのネグローニなどを紹介している。",
+  "history": "公式サイトによると、リガの中心で2人の兄弟がクラフトジンづくりを始め、ラトビアの手つかずの自然に着想を得た。ŌBDO という名は古いリヴォニア語に由来し、「銀」を意味して、ラトビアの冬と北の自然を表すという。",
+  "production": "公式サイトによると、ラトビアの自然から選んだ葉・つぼみ・花・ベリーなどを使って少量ずつ造る。SŌUL は18種のボタニカルを使い、伝統的な銅の釜（vara katls）で、1バッチを1回の蒸溜で仕上げると説明している。",
+  "taste": "公式サイトは SŌUL について、ジュニパーで始まり、重なる植物の味わいと芳香のある葉、カルダモンを経て、やわらかく甘い草原の花の余韻で終わると説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "18種（葉・つぼみ・花・ベリーなど。大半はラトビアの草地や森で手摘み）",
+      "product": "ŌBDO SŌUL"
+    },
+    {
+      "key": "botanicals",
+      "value": "12種",
+      "product": "ŌBDO ADŌRE"
+    },
+    {
+      "key": "still",
+      "value": "伝統的な銅の釜（原文は vara katlā）。1バッチを1回の蒸溜で仕上げる",
+      "product": "ŌBDO SŌUL"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "ŌBDO（トップページ）",
+      "publisher": "ŌBDO 公式サイト",
+      "url": "https://www.obdogin.lv/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "ŌBDO SŌUL",
+      "publisher": "ŌBDO 公式サイト",
+      "url": "https://www.obdogin.lv/obdo-soul-latvian-craft-gin",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.botanicals",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "ラトビア語の公式ページを取得ツールで翻訳して読んだ（翻訳経由。綴りは要約の表記）。創業年・会社名（登記名は SIA OBDO Gin と表記があったがブランド名の同一視を避け maker は null）は書かず。ABV は商品ページの SŌUL の値。ADŌRE の12種はトップページの要約のみ。商品一覧に定番の明記が無く products は空。「Latvian craft gin」の premium 等の宣伝語は書かず。",
+  "updated": "2026-12-28"
+}
