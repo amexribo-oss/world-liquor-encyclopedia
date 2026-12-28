@@ -1,0 +1,60 @@
+{
+  "id": "vina-haras-de-pirque",
+  "name": "Viña Haras de Pirque",
+  "nameEn": "Viña Haras de Pirque",
+  "kana": "びにゃ はらす で ぴるけ",
+  "type": "wine",
+  "country": "cl",
+  "area": "マイポ・ヴァレー最東部（アンデス前山）",
+  "summary": "チリ・マイポ・ヴァレー最東部のワイナリー。公式サイトによると、馬蹄形の醸造所で重力を使って醸造する。",
+  "history": "公式サイトによると、この農園は有機ワインを造り、チリのブドウ栽培の可能性を探ってマイポ・ヴァレーのテロワールを表現する目的で生まれた。名前は1892年に創設されたサラブレッド牧場への敬意で、2000年代初めにピエロ・アンティノリ侯爵がこの農園に魅了され、2001年産で Albis が生まれた。",
+  "production": "公式サイトによると、畑はマイポ川の南、アンデス前山の最も低い斜面で標高550〜650m。低い所は粘土が多く、高い所は岩が多い。醸造所は斜面の下に建ち、ブドウとモストを重力で動かすことで、ポンプや動力機器への依存を抑えると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "マイポ・ヴァレー（1994年にチリの原産地呼称になった）"
+    },
+    {
+      "key": "fermentation",
+      "value": "重力式の醸造所（ブドウとモストを重力で動かし、ポンプや動力機器への依存を抑える）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Historia",
+      "publisher": "Viña Haras de Pirque 公式サイト",
+      "url": "https://haraswines.com/historia/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "La Bodega",
+      "publisher": "Viña Haras de Pirque 公式サイト",
+      "url": "https://haraswines.com/bodega/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "La Finca",
+      "publisher": "Viña Haras de Pirque 公式サイト",
+      "url": "https://haraswines.com/la-finca/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上）が出たが回答せず、本文は取得できた。創業年・購入年は出典に無く書かず（アンティノリ家が『魅了された』とあるだけで買収とは書かれていない）。『最も古い牧場』の最上級表現と有機認証は書かず。maker は Antinori Chile SpA がフッターの社名表記のみのため null。ワイン一覧は通年・定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

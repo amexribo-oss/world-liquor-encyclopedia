@@ -1,0 +1,69 @@
+{
+  "id": "muratie-wine-estate",
+  "name": "Muratie Wine Estate",
+  "nameEn": "Muratie Wine Estate",
+  "kana": "むらてぃ わいん えすてーと",
+  "type": "wine",
+  "country": "za",
+  "area": "ステレンボッシュ北方のクノーホーク渓谷（Knorhoek Valley）",
+  "summary": "南アフリカ・ステレンボッシュ北方のワイナリー。公式サイトによると、農場は1685年に遡り、現在はメルク家が管理している。",
+  "history": "公式サイトによると、ドイツ人兵士 Laurens Campher が1685年からこの土地を最初に耕作し、正式な所有は1699年2月だという。1763年にマルティン・メルクが農場を購入し、1987年にはロニー・メルクがアルベルタ・アンネマリー・カニッツから農場を買い、メルク家の所有に戻った。",
+  "production": "公式サイトによると、ブドウは手摘みし、選果台で房を選ぶ。搾汁は3トンの開放式の空気圧プレス（ゴム膜）で行い、発酵は昔ながらの開放式発酵槽とステンレスタンクを併用する。その後ワインはフランス産オーク樽で熟成させ、醸造家が瓶詰めの時期に達したと判断するまで置く。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "昔ながらの開放式発酵槽とステンレスタンクの併用"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1763,
+      "what": "マルティン・メルクが農場を購入"
+    },
+    {
+      "year": 1987,
+      "what": "ロニー・メルクがアルベルタ・アンネマリー・カニッツから農場を買い、メルク家の所有に戻った"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Muratie Wine Estate（トップページ）",
+      "publisher": "Muratie Wine Estate 公式サイト",
+      "url": "https://www.muratie.co.za/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Muratie Wine Estate 公式サイト",
+      "url": "https://www.muratie.co.za/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Vineyard, Philosophy & Sustainability",
+      "publisher": "Muratie Wine Estate 公式サイト",
+      "url": "https://www.muratie.co.za/vineyard-philosophy-sustainability/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトで『1685年に遡る』は設立ではなく土地付与の年のため founded は書かず。1908年・1909年の購入年が出典内で食い違うためスタンフォード氏の購入は書かず。『最古級』『受賞』は書かず。EV充電設備や観光は書かず。maker は本文に製造者としての会社名が無く null。ワインのレンジ（名前の由来）は通年・定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "bodegas-re",
+  "name": "Bodegas RE",
+  "nameEn": "Bodegas RE",
+  "kana": "ぼでがす れ",
+  "type": "wine",
+  "country": "cl",
+  "area": "バルパライソ州カサブランカ（Camino Lo Ovalle, km. 1）",
+  "summary": "チリ・カサブランカのワイナリー。公式サイトによると、粘土の甕（ティナハ）と巨大なアンフォラを、一部のワインの醸造に使う。",
+  "history": "公式サイトによると、2008年にパブロ・モランデ・ラビンと子どものPiedadとパブロによって形づくられたワイナリーで、家に伝わるマウレのティナハを受け継いでいる。2012年にカサブランカの醸造所を開き、2023年にはモランデ家が実業家ホセ・クリスピと手を組んだと説明している。",
+  "production": "公式サイトによると、家に伝わるマウレのティナハで一部のワインを醸し、その古い甕を作り直した巨大なアンフォラも使う。収穫したブドウは重力だけで動かし、発酵の冷却装置は使わない。球形の大型ティナハでは発酵ガスの対流でもろみが動くため、ポンプによる循環が要らないという。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "粘土のティナハ（一部のワイン）と、古い甕を作り直した大型のアンフォラ"
+    },
+    {
+      "key": "fermentation",
+      "value": "球形の大型ティナハで発酵ガスの対流によりもろみが動く自発的な発酵。ブドウは重力で移し、醸造に冷却装置を使わない"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Historia RE",
+      "publisher": "Bodegas RE 公式サイト",
+      "url": "https://bodegasre.cl/historia-re/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Familia RE",
+      "publisher": "Bodegas RE 公式サイト",
+      "url": "https://bodegasre.cl/familia-re/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Sustentabilidad",
+      "publisher": "Bodegas RE 公式サイト",
+      "url": "https://bodegasre.cl/sustentabilidad/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Vinos",
+      "publisher": "Bodegas RE 公式サイト",
+      "url": "https://bodegasre.cl/vinos/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文が読めた。創業年は『formada en el año 2008』の表現のため founded は書かず。2012年の開業・2023年の合流は history にのみ。製品一覧（Nuestros Vinos）は見出しだけで通年・定番の明記が無いため products は空。ティナハ内の使用範囲は『parcialmente』と書かれているため『一部』とした。受賞（Reconocimientos）は載せない。maker は本文に製造者としての記載が無く null。",
+  "updated": "2026-12-29"
+}
