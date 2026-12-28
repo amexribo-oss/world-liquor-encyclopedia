@@ -1,0 +1,83 @@
+{
+  "id": "nichinan-bakushu",
+  "name": "日南麦酒",
+  "nameEn": "Nichinan Bakusyu",
+  "kana": "にちなん ばくしゅ",
+  "type": "beer",
+  "country": "jp",
+  "area": "宮崎県日南市",
+  "maker": "日南麦酒株式会社",
+  "abv": {
+    "value": "5.5%",
+    "product": "ベルジャン・ホワイト"
+  },
+  "summary": "宮崎県日南市でクラフトビールを製造販売する日南麦酒株式会社のビール。",
+  "production": "公式サイトの製造行程ページは、麦芽破砕、加温糖化、スパージング、麦汁煮沸、冷却・移送、発酵、カーボネーション・熟成の順で工程を示している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽（ドイツ製造）、小麦麦芽、オーツ麦、小麦、オレンジマーマレード、ホップ、オレンジピール、コリアンダーシード",
+      "product": "ベルジャン・ホワイト"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽（ドイツ製造）、小麦麦芽、小麦、ゆずピール（南部九州産）、ホップ",
+      "product": "パネユズエール"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "日南麦酒株式会社（トップページ）",
+      "publisher": "日南麦酒株式会社 公式サイト",
+      "url": "https://nichinan-beer.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "日南麦酒株式会社 公式サイト",
+      "url": "https://nichinan-beer.com/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "製造行程",
+      "publisher": "日南麦酒株式会社 公式サイト",
+      "url": "https://nichinan-beer.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "ベルジャン・ホワイト",
+      "publisher": "日南麦酒株式会社 公式サイト",
+      "url": "https://nichinan-beer.com/products/bjh/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "パネユズエール",
+      "publisher": "日南麦酒株式会社 公式サイト",
+      "url": "https://nichinan-beer.com/products/pue/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "商品紹介ページは7種を並べるが通年・定番の明記が無く products は空。度数は商品ごとに異なり、abv はベルジャン・ホワイトの値（パネユズエール 5.0%、木崎浜ペールエール 5.0%、坂元棚田エール 5.5%）。",
+  "updated": "2026-12-29"
+}

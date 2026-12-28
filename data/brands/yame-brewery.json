@@ -1,0 +1,46 @@
+{
+  "id": "yame-brewery",
+  "name": "八女ブルワリー",
+  "nameEn": "Yame Brewery",
+  "kana": "やめ ぶるわりー",
+  "type": "beer",
+  "country": "jp",
+  "area": "福岡県八女市",
+  "summary": "福岡県八女市のクラフトビール醸造所。公式サイトによると、1998年よりクラフトビールの製造販売を行ってきた。",
+  "production": "公式サイトによると、八女茶やフルーツなどの地域の特産品をブレンドした風味豊かなクラフトビール造りを目指している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "【公式】八女ブルワリー（トップページ）",
+      "publisher": "八女ブルワリー 公式サイト",
+      "url": "https://yamebrewery.com",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "八女ブルワリー",
+      "publisher": "八女ブルワリー 公式サイト",
+      "url": "https://yamebrewery.com/custom.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "アクセス",
+      "publisher": "八女ブルワリー 公式サイト",
+      "url": "https://yamebrewery.com/access.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "「1998年より製造販売」は創業・設立の明記ではなく founded は null。会社名は出典に無く maker は null。商品一覧ページは本文が取得できず products は空。発酵タンク構成・最大製造能力は設備の記載だが数値のため書かず。",
+  "updated": "2026-12-29"
+}

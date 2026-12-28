@@ -1,0 +1,77 @@
+{
+  "id": "arch-brewery",
+  "name": "アーチブルワリー",
+  "nameEn": "Arch Brewery",
+  "kana": "あーち ぶるわりー",
+  "type": "beer",
+  "country": "jp",
+  "area": "山口県岩国市",
+  "maker": "株式会社 アーチブルワリー",
+  "summary": "山口県岩国市のクラフトビールの醸造所。公式サイトによると、岩国出身の兄弟が2017年11月に小さなビール工房として始めた。",
+  "history": "公式サイトによると、2017年11月に岩国出身の兄弟が「アーチブルワリー」という小さなビール工房を始めた。全国のブルワリーを見学し、島根県の「石見麦酒」で修行して、醸造免許も取得したと説明している。",
+  "production": "公式サイトによると、目指す味・苦み・香りを設計し、モルト、ホップ、水の分量、時間、温度などを計算してレシピを作る。現在も副原料として山口県周防大島のみかんやはちみつなどを使っている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "風味付けに周防大島産のスモウマンダリンピール及び数種のスパイス",
+      "product": "ARCH BELGIAN WHITE"
+    }
+  ],
+  "products": [
+    {
+      "name": "ARCH IPA",
+      "note": "商品紹介ページが「定番のラインナップ」として挙げる"
+    },
+    {
+      "name": "ARCH W-IPA",
+      "note": "商品紹介ページが「定番のラインナップ」として挙げる"
+    },
+    {
+      "name": "ARCH STOUT",
+      "note": "商品紹介ページが「定番のラインナップ」として挙げる"
+    },
+    {
+      "name": "ARCH PALE ALE",
+      "note": "商品紹介ページが「定番のラインナップ」として挙げる"
+    },
+    {
+      "name": "ARCH BELGIAN WHITE",
+      "note": "商品紹介ページが「定番のラインナップ」として挙げる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "アーチブルワリーについて",
+      "publisher": "株式会社アーチブルワリー 公式サイト",
+      "url": "https://arch-brewery.com/story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "株式会社アーチブルワリー 公式サイト",
+      "url": "https://arch-brewery.com/products",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "株式会社アーチブルワリー 公式サイト",
+      "url": "https://arch-brewery.com/company",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "創業年は「始めました」のみで founded は null。度数は出典に無し。商品紹介ページの文言は「現在5種類」。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "awa-mugishu",
+  "name": "阿波麦酒",
+  "nameEn": "Awa Mugishu",
+  "kana": "あわ むぎしゅ",
+  "type": "beer",
+  "country": "jp",
+  "area": "徳島県板野郡藍住町",
+  "maker": "株式会社 阿波麦酒",
+  "summary": "徳島県のクラフトビール醸造会社。公式サイトによると、本社とJR徳島駅地下の2拠点でクラフトビールを醸造している。",
+  "production": "公式サイトによると、メインは上面発酵で、ろ過も加熱もせず、酵母が作る自然な炭酸で発泡させている。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "メインは上面発酵"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過・非加熱"
+    }
+  ],
+  "products": [
+    {
+      "name": "ペールエール",
+      "note": "トップページが「定番ラインナップ」として挙げる"
+    },
+    {
+      "name": "すだちハニー",
+      "note": "トップページが「定番ラインナップ」として挙げる"
+    },
+    {
+      "name": "スタウト",
+      "note": "トップページが「定番ラインナップ」として挙げる"
+    },
+    {
+      "name": "IPA",
+      "note": "トップページが「定番ラインナップ」として挙げる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "阿波麦酒（トップページ）",
+      "publisher": "株式会社 阿波麦酒 公式サイト",
+      "url": "https://www.awa-mugishu.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "阿波麦酒｜クラフトビール｜こだわり",
+      "publisher": "株式会社 阿波麦酒 公式サイト",
+      "url": "https://www.awa-mugishu.com/commitment",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "アクセス",
+      "publisher": "株式会社 阿波麦酒 公式サイト",
+      "url": "https://www.awa-mugishu.com/access",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "創業・設立年は公式サイトに無く書かず。度数は出典に無し。ビール定番4種は名称のみ（度数・原料の記載なし）。メニューページの吉備土手下麦酒など季節・樽替わりは載せず。",
+  "updated": "2026-12-29"
+}

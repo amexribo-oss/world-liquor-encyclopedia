@@ -1,0 +1,65 @@
+{
+  "id": "koti-brewery",
+  "name": "コチブルワリー",
+  "nameEn": "koti brewery",
+  "kana": "こち ぶるわりー",
+  "type": "beer",
+  "country": "jp",
+  "area": "備前市",
+  "summary": "備前市の山奥にあるブルワリー。公式サイトによると、空気中から採取した自然酵母で発酵し、瓶内発酵・瓶内熟成を行う。",
+  "production": "公式サイトによると、純粋培養酵母は使わず、空気中や果実などから採取した酵母を使う。瓶の中で酵母が自然に泡を作り出し、無濾過で瓶詰後も変化・熟成し続けると説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "自然酵母（空気中より自家採取）"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶内発酵・瓶内熟成（自然由来の炭酸）"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過"
+    },
+    {
+      "key": "malt",
+      "value": "現時点で有機無農薬栽培（ドイツ産）"
+    },
+    {
+      "key": "ingredients",
+      "value": "現時点で、柑橘ピールは有機および自然栽培（瀬戸内産）、コリアンダーシードは有機栽培（オーストリア産）、エルダーフラワーは有機栽培（ハンガリー、ポーランド産）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Top",
+      "publisher": "koti brewery 公式サイト",
+      "url": "http://kotibeer.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Product",
+      "publisher": "koti brewery 公式サイト",
+      "url": "http://kotibeer.com/product/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.filtration",
+        "spec.malt",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "トップは「麦芽・ホップはドイツ産有機栽培」、原材料欄は「ホップ：有機栽培（アメリカ産）」で食い違うためホップの産地は書かず。会社名・創業年は出典に無く maker・founded は null。住所は出典に無く、所在は本文の「備前市」のみ。商品名・度数は出典に無し。",
+  "updated": "2026-12-29"
+}

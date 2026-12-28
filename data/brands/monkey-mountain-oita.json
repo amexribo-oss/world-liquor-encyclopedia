@@ -1,0 +1,81 @@
+{
+  "id": "monkey-mountain-oita",
+  "name": "モンキーマウンテン",
+  "nameEn": "Monkey Mountain",
+  "kana": "もんきー まうんてん",
+  "type": "beer",
+  "country": "jp",
+  "area": "大分県大分市府内町",
+  "maker": "株式会社MONKEY MOUNTAIN",
+  "abv": {
+    "value": "6%",
+    "product": "Pale Ale"
+  },
+  "summary": "大分県大分市府内町にあるクラフトビールの醸造所。公式サイトによると、15坪の小さな醸造所で、2019年2月にオープンした。",
+  "history": "公式サイトによると、アメリカノースウェストで醸造歴20年のダレン氏が、2019年2月に大分市府内町に醸造所をオープンした。",
+  "production": "公式サイトによると、ホットリカータンク、マッシュタン、ボイルケトルの3つのやかんで構成する醸造システムを使い、電気で加熱する。酵母は自分たちの手で培養し、22度一定で7-14日かけて発酵させる。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "酵母（イースト）を自分たちの手で培養"
+    },
+    {
+      "key": "fermentation",
+      "value": "22度一定で7-14日"
+    },
+    {
+      "key": "malt",
+      "value": "Pale麦芽",
+      "product": "Pale Ale"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Monkey Mountain Web Site（トップページ）",
+      "publisher": "株式会社MONKEY MOUNTAIN 公式サイト",
+      "url": "https://www.monkeybeer.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Brewery 醸造所",
+      "publisher": "株式会社MONKEY MOUNTAIN 公式サイト",
+      "url": "https://www.monkeybeer.co.jp/brewery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "area"
+      ]
+    },
+    {
+      "title": "Line up 商品ラインナップ",
+      "publisher": "株式会社MONKEY MOUNTAIN 公式サイト",
+      "url": "https://www.monkeybeer.co.jp/lineup",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Company 会社案内",
+      "publisher": "株式会社MONKEY MOUNTAIN 公式サイト",
+      "url": "https://www.monkeybeer.co.jp/company",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "founded",
+        "area"
+      ]
+    }
+  ],
+  "note": "ラインナップ（Pale Ale 6%、Barley Wine 12%、Porter 5%、India Pale Ale 8.5% ほか）は通年・定番の明記が無く products は空。受賞の記述は書かず。醸造所のオープンは2019年2月で設立（2018年6月）と別。",
+  "updated": "2026-12-29"
+}
