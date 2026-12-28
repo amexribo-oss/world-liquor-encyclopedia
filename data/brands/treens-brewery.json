@@ -1,0 +1,76 @@
+{
+  "id": "treens-brewery",
+  "name": "Treen's Brewery",
+  "nameEn": "Treen's Brewery",
+  "kana": "とりーんず ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "コーンウォール、Ponsanooth（Frog Hill）",
+  "abv": {
+    "value": "4.3%",
+    "product": "Treen's Classic"
+  },
+  "summary": "コーンウォールの Ponsanooth にある醸造所。公式サイトは、ビールをコーンウォール全域のパブへ直接供給すると説明している。",
+  "history": "公式サイトのトップページは、2016年に Treen's Brewery を始めたと書いている。",
+  "production": "公式サイトによると、Ponsanooth（Frog Hill）にある醸造所でビールを造り、コーンウォール全域のパブへ直接供給している。",
+  "taste": "公式サイトは Treen's Classic を、深い琥珀色で麦芽の風味があり、穏やかな度数を感じさせないほど味わいの強いビターと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ベストビター",
+      "product": "Treen's Classic"
+    },
+    {
+      "key": "style",
+      "value": "ゴールデン・セッションエール",
+      "product": "Treen's Essential"
+    },
+    {
+      "key": "style",
+      "value": "ゴールデンエール",
+      "product": "Treen's Sunbeam"
+    },
+    {
+      "key": "style",
+      "value": "プレミアムエール",
+      "product": "Treen's Resolve"
+    },
+    {
+      "key": "style",
+      "value": "スペシャルビター",
+      "product": "Treen's Krowsek"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Treen's Brewery（トップページ）",
+      "publisher": "Treen's Brewery 公式サイト",
+      "url": "https://www.treensbrewery.co.uk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "abv",
+        "taste",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Cornish Cask Ale",
+      "publisher": "Treen's Brewery 公式サイト",
+      "url": "https://www.treensbrewery.co.uk/cornish-cask-ale/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "taste",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "「We started Treen's Brewery in 2016」は設立・創業の明記ではないため founded は null。maker は会社名の記載が住所行のみで null。通年・定番の明記が無いため products は空（季節品 Regatta・Kelyn・Cloud Cuckoo・Mariner は載せず）。受賞歴は書かず。",
+  "updated": "2026-12-28"
+}

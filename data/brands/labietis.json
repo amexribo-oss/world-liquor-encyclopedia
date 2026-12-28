@@ -1,0 +1,52 @@
+{
+  "id": "labietis",
+  "name": "Labietis",
+  "nameEn": "Labietis",
+  "kana": "らびえてぃす",
+  "type": "beer",
+  "country": "lv",
+  "area": "Eimuri",
+  "summary": "ラトビアの小規模なクラフトブルワリー。公式サイトによると、ビールのほかミードやブラゴットも造り、ホップのほか20種以上の薬草を使う。",
+  "history": "公式サイトによると、野生酵母を捉えるための自前の容器 coolship を2019年から備えている。",
+  "production": "公式サイトによると、できるだけ地元の原料を使う方針で、限定版（limited-edition）のビールでは、ワイン造りのテロワールの考え方とベルギーのランビック式の醸造技術を組み合わせる。見学案内には、輸入ホップ、地元調達（locally sourced）の薬草20種以上、地元の蜂蜜、10種以上の野生採集のベリーや果実、主にラトビア産の大麦・小麦・ライ麦の麦芽を使うと書かれている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "輸入ホップ、地元調達の薬草20種以上、地元の蜂蜜、野生採集のベリー・果実10種以上、主にラトビア産の大麦・小麦・ライ麦の麦芽"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母を捉える自前の容器 coolship（2019年から）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Labietis（トップページ）",
+      "publisher": "Labietis 公式サイト",
+      "url": "https://labietis.lv/en/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.yeast",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Brewery tour",
+      "publisher": "Labietis 公式サイト",
+      "url": "https://labietis.lv/en/tasting/brewery-tour/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約。トップページのフッターは SIA ZLAUKTS（Riga の住所・登録番号）だが、製造者としての記載ではないため maker は null、area はブルワリーの所在とされる Eimuri のみ。創業年は出典に無し。『バルト地域で唯一』『ラトビア初』等の主張は書かず。ショップの商品（Watermelon Wildling など）は限定品の可能性があり products は空。味わいの記述は出典に無し。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "pillars-brewery",
+  "name": "Pillars Brewery",
+  "nameEn": "Pillars Brewery",
+  "kana": "ぴらーず ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "ロンドン東部、Walthamstow",
+  "founded": {
+    "year": 2016,
+    "what": "Pillars の設立（公式サイト「Established in 2016」）"
+  },
+  "abv": {
+    "value": "4.0%",
+    "product": "Pilsner"
+  },
+  "summary": "ロンドン東部 Walthamstow にあるラガー醸造所。公式サイトは、ラウタータンつきのバイエルン式醸造設備で造ると説明している。",
+  "history": "公式サイトによると、Pillars は2016年に設立され、家族経営として始まった。現在も家族と親しい友人のチーム（a team of family and close friends）のままだとしている。",
+  "production": "公式サイトによると、ビールはラウタータン（ろ過槽）を備えた伝統的なバイエルン式の醸造設備で造り、醸造所内の水処理設備で醸造ごとに水の特性を調整する。ラガーは最低4週間の低温熟成を経る。",
+  "taste": "公式サイトは Pilsner（4.0%）を、すっきりとして爽やかで、松と柑橘の風味があると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Pilsner"
+    },
+    {
+      "key": "style",
+      "value": "セッションラガー",
+      "product": "Haus"
+    },
+    {
+      "key": "style",
+      "value": "Helles（ミュンヘン式のヘレス）",
+      "product": "Helles"
+    },
+    {
+      "key": "water",
+      "value": "醸造所内の水処理設備で、醸造ごとに水の特性を調整する"
+    },
+    {
+      "key": "fermentation",
+      "value": "ラガーは最低4週間の低温熟成"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Pillars Brewery（トップページ）",
+      "publisher": "Pillars Brewery 公式サイト",
+      "url": "https://www.pillarsbrewery.com",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Pillars Brewery 公式サイト",
+      "url": "https://www.pillarsbrewery.com/pages/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.water",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Pillars Brewery 公式サイト",
+      "url": "https://www.pillarsbrewery.com/pages/beers",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "「ロンドン初の独立系ラガー醸造所」という会社自身の主張は書かず。Beers ページは core/seasonal の明示が無いため products は空。受賞歴・グルテンフリーなどの記述は書かず。住所はサイトに無い。",
+  "updated": "2026-12-28"
+}

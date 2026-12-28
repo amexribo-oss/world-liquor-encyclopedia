@@ -1,0 +1,53 @@
+{
+  "id": "mr-plume",
+  "name": "Mr. Plūme",
+  "nameEn": "Mr. Plūme",
+  "kana": "みすたー ぷるーめ",
+  "type": "cider",
+  "country": "lv",
+  "area": "Ogres novads、Jumpravas pagasts（'Zīles'）",
+  "summary": "ラトビア・Ogre 地方のシードル醸造所。公式サイトによると、シードルとペリーのほか、果実酒や蒸溜酒も造る。",
+  "history": "公式サイトによると、Māris と Dace Plūme はオーストリア（Mostviertel）とフランス（ノルマンディー）のシードル農家で働いた経験もあり、2010年にさまざまなシードルのスタイルを造るための発酵の実験を始めた。2015年からは自分たちの果樹園の収穫も使っている。",
+  "production": "公式サイトによると、果汁100%で、接ぎ木と植樹、果樹園の世話、収穫、搾汁、発酵までを自分たちで行う。発泡性（pet-nat）のシードルとヴィンテージのシードルは、主に（mostly）野生発酵だとしている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "果汁100%"
+    },
+    {
+      "key": "fermentation",
+      "value": "ペット・ナット（pet-nat）のシードルとヴィンテージのシードルは、主に野生発酵"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Mr. Plūme（トップページ）",
+      "publisher": "Mr. Plūme 公式サイト",
+      "url": "https://www.mrplume.lv/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Mr. Plūme 公式サイト",
+      "url": "https://www.mrplume.lv/aboutus/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約（原文はラトビア語・英語）。2010年は発酵実験を始めた年で創業年の明記ではないため founded は null。会社名の記載が無く maker は null。蒸溜酒（ĀBOLS 40%）などは『入手できないことがある』と書かれており products は空。受賞歴は書かず。",
+  "updated": "2026-12-28"
+}

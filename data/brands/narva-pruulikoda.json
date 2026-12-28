@@ -1,0 +1,92 @@
+{
+  "id": "narva-pruulikoda",
+  "name": "Narva Pruulikoda",
+  "nameEn": "Narva Pruulikoda",
+  "kana": "なるう゛ぁ ぷるーりこだ",
+  "type": "beer",
+  "country": "ee",
+  "area": "Ida-Viru maakond、Narva（Hariduse 5）",
+  "maker": "Narva Pruulikoda OÜ",
+  "founded": {
+    "year": 2014,
+    "what": "醸造所の設立（公式サイトの見出し「õlletehas asutatud」と2014）"
+  },
+  "abv": {
+    "value": "5.5%",
+    "product": "Narweinzbier"
+  },
+  "summary": "エストニア・Narva の醸造所。公式サイトの商品ページに、小麦ビールの Narweinzbier やバルティック・ポーターなどを載せている。",
+  "history": "公式サイトは、トップページや商品ページの見出しで、醸造所（õlletehas）の設立（asutatud）を2014年と示している。",
+  "production": "公式サイトの商品ページによると、Narweinzbier は水・小麦麦芽と大麦麦芽・ホップ・酵母で、Baltic Porter は水・大麦麦芽・ホップ・酵母で造り、どちらも Narva の Narva Pruulikoda で醸造したと記されている。",
+  "taste": "公式サイトは Narweinzbier を、穏やかでバランスのとれた味と心地よい麦芽の性格を持つ古典的な小麦ビールと説明し、Baltic Porter は麦芽の香りが心地よく、焙煎麦芽を含む複数の麦芽の使用がはっきりした香りの特徴を与える濃色のビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Nisu õlu（小麦ビール）",
+      "product": "Narweinzbier"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、小麦麦芽と大麦麦芽、ホップ、酵母",
+      "product": "Narweinzbier"
+    },
+    {
+      "key": "style",
+      "value": "Baltic Porter（濃色のビール）",
+      "product": "Baltic Porter"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、酵母",
+      "product": "Baltic Porter"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Narva Pruulikoda（トップページ）",
+      "publisher": "Narva Pruulikoda 公式サイト",
+      "url": "https://www.narvapruulikoda.ee/et/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Õlu Narweinzbier",
+      "publisher": "Narva Pruulikoda 公式サイト",
+      "url": "https://www.narvapruulikoda.ee/et/1/narweinzbier/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "taste",
+        "founded",
+        "history",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Õlu Baltic Porter",
+      "publisher": "Narva Pruulikoda 公式サイト",
+      "url": "https://www.narvapruulikoda.ee/et/2/baltic-porter/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "maker",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "設立年はトップページの見出し「2014」＋「ÕLLETEHAS ASUTATUD」（取得ツールの抽出）で、商品ページでも同じ見出しを確認。商品の通年・定番の明記は無く products は空。Baltic Porter は7.1%、1.0L。年産量などの数値は書かず。",
+  "updated": "2026-12-28"
+}

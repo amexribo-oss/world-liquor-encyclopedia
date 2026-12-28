@@ -1,0 +1,70 @@
+{
+  "id": "castrum-gin",
+  "name": "Castrum",
+  "nameEn": "Castrum",
+  "kana": "かすとるむ",
+  "type": "gin",
+  "country": "hr",
+  "area": "Kaptol（スラヴォニア地方、Malca 68）",
+  "maker": "Craft Spirits d.o.o.",
+  "summary": "クロアチア・スラヴォニア地方の Kaptol にある蒸溜所のジン。公式サイトによると、London dry と Barrel aged の2種のジンと、ハーブリキュール Planinkovac を造る。",
+  "history": "公式サイトによると、Craft spirits の蒸溜所は2020年11月に開かれ、2021年3月に最初のジンができた。着想は新型コロナの流行期に生まれ、デジタルマーケティングと法律の仕事を離れた人々が、生まれ故郷への思いも動機に始めた。",
+  "production": "公式サイトによると、ジンはスラヴォニアの森のジュニパーを基にして、黒桑・エルダーフラワー・ブドウの木などを使い、Papuk の天然の湧き水が独特の味を与える。Barrel aged のジンは、地元の人々から買い取ったスラヴォニア産オークの木樽を修復して熟成に使う。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、コリアンダー、ハイビスカス、ミント、ローズマリー、アンゼリカ、シナモン、胡椒（papar）、オレンジ、レモン、クローブ、月桂樹の葉、エルダー（bazga）、桑（dud）、ブドウの木",
+      "product": "Castrum Barrel Aged Gin"
+    },
+    {
+      "key": "cask",
+      "value": "スラヴォニア産のオーク樽で1年熟成",
+      "product": "Castrum Barrel Aged Gin"
+    },
+    {
+      "key": "water",
+      "value": "Papuk の天然の湧き水"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Castrum（トップページ）",
+      "publisher": "Craft Spirits d.o.o.（Castrum）公式サイト",
+      "url": "https://castrum.hr/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Naša priča",
+      "publisher": "Craft Spirits d.o.o.（Castrum）公式サイト",
+      "url": "https://castrum.hr/nasa-prica/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.water",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Castrum Barrel Aged Gin 0.5L u drvenoj kutiji",
+      "publisher": "Craft Spirits d.o.o.（Castrum）公式サイト",
+      "url": "https://castrum.hr/proizvod/castrum-barrel-aged-gin-0-5l-u-drvenoj-kutiji/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "spec.botanicals",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "蒸溜所は2020年11月『開かれた』で設立年の明記ではないため founded は null。ABV は公式ページに無し。通年・定番の明記が無く products は空（Planinkovac 等のみ言及）。『蒸溜工程は3か月』という記述は意味が曖昧なため書かず。受賞（nagrade）ページは見ていない。",
+  "updated": "2026-12-28"
+}

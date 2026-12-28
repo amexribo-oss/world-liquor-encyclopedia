@@ -1,0 +1,75 @@
+{
+  "id": "dugges-bryggeri",
+  "name": "Dugges Bryggeri",
+  "nameEn": "Dugges Bryggeri",
+  "kana": "だっげす ぶりゅげり",
+  "type": "beer",
+  "country": "se",
+  "area": "Landvetter（Östra Björrödsvägen 12）",
+  "abv": {
+    "value": "5.0%",
+    "product": "Perfa Pils"
+  },
+  "summary": "スウェーデン・Landvetter の醸造所。公式サイトには、ラガー、IPA、サワーなど多数のビールが載っている。",
+  "production": "公式サイトの Perfa Pils のページによると、このビールは Landvetter の水で仕込み、原料は水・麦芽（kornmalt）・ホップ・酵母。",
+  "taste": "公式サイトは Perfa Pils を、淡色のクラフトラガーで、軽いクネッケブレッドと蜂蜜、ハーブ、軽い柑橘の風味があると紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "クラフトラガー（hantverkslager）",
+      "product": "Perfa Pils"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、麦芽（kornmalt）、ホップ、酵母",
+      "product": "Perfa Pils"
+    },
+    {
+      "key": "water",
+      "value": "Landvetter の水",
+      "product": "Perfa Pils"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Dugges Bryggeri（ビール一覧）",
+      "publisher": "Dugges Bryggeri 公式サイト",
+      "url": "http://www.dugges.se/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Perfa Pils",
+      "publisher": "Dugges Bryggeri 公式サイト",
+      "url": "https://dugges.se/beers/perfa-pils/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "abv",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Burger Beer",
+      "publisher": "Dugges Bryggeri 公式サイト",
+      "url": "https://dugges.se/beers/burger-beer/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約。公式サイトは年齢確認（25歳以上）の表示があったが回答せず、本文は取得できた。創業年・沿革は出典に無く history は null。ビール一覧には限定品・一回限りの醸造（Burger Beer など）が多く、通年・定番の明記が無いため products は空。Perfa Pils のページの発売日や『Landvetter の水』は商品ページの記述。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "7-fjell-bryggeri",
+  "name": "7 Fjell Bryggeri",
+  "nameEn": "7 Fjell Bryggeri",
+  "kana": "7 Fjell Bryggeri",
+  "type": "beer",
+  "country": "no",
+  "area": "ベルゲン（Bønes、Fjellsdalen 5）",
+  "abv": {
+    "value": "4.7%",
+    "product": "7 Fjell Pils"
+  },
+  "summary": "ノルウェー・ベルゲンの Bønes にある醸造所。公式サイトによると、伝統的な英国の麦芽主体のビールへの敬意を土台に、現代アメリカの手法やベルギーのスタイルも組み合わせ、ベルゲンの雨水を基にしたビールを造る。",
+  "production": "公式サイトによると、醸造家たちはまず自分たちの好きなビールを造ることを大切にし、土台には伝統的な英国の麦芽主体のビールについて身につけた知識と敬意があり、それを現代アメリカの手法やベルギーのスタイルと組み合わせる。ベルゲンの雨水を基にした手造りのビールを世界に届けることを掲げている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ベルゲンの雨水（bergensk regnvann）"
+    },
+    {
+      "key": "style",
+      "value": "Pils",
+      "product": "7 Fjell Pils"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "7 Fjell Bryggeri（トップページ）",
+      "publisher": "7 Fjell Bryggeri 公式サイト",
+      "url": "https://www.7fjellbryggeri.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Om oss",
+      "publisher": "7 Fjell Bryggeri 公式サイト",
+      "url": "https://www.7fjellbryggeri.com/om/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Flaske（商品一覧）",
+      "publisher": "7 Fjell Bryggeri 公式サイト",
+      "url": "https://www.7fjellbryggeri.com/product-category/flaske/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "取得ツールの要約（ノルウェー語原文）。創業年・設備は出典に無し。商品一覧は季節品（クリスマス向け）を含み、通年・定番の明記が無いため products は空。ABV は商品一覧の表示による。",
+  "updated": "2026-12-28"
+}
