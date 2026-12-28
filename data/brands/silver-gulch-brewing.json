@@ -1,0 +1,87 @@
+{
+  "id": "silver-gulch-brewing",
+  "name": "シルバー・ガルチ・ブルーイング",
+  "nameEn": "Silver Gulch Brewing & Bottling Co.",
+  "kana": "しるばー がるち ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "アラスカ州フォックス（フェアバンクスの約11マイル北）",
+  "maker": "Silver Gulch Brewing & Bottling Co.",
+  "founded": {
+    "year": 1998,
+    "what": "Silver Gulch の創業（公式サイトに「Founded in 1998」とある）"
+  },
+  "summary": "アラスカ州フォックスにある家族経営のブルーパブ兼醸造所。公式サイトによるとシルバー・ガルチ・スプリングの水で仕込み、コールドフット・ピルスナーなどを造る。",
+  "history": "公式サイトによると1998年創業の家族経営で、所有者としてグレン・ブレイディとチルクート・ウォードの名を挙げている。フォックスの本店のほか、アンカレジのテッド・スティーブンス国際空港コンコースCにも店がある。",
+  "production": "公式サイトによると、フォックスで醸造し、仕込み水にはシルバー・ガルチ・スプリングの水を使うと説明している。",
+  "taste": "公式サイトはコールドフット・ピルスナーをホップと麦芽のバランスが取れた軽快なもの、40 Below をチョコレートやドライフルーツの風味のあるリッチでほろ苦いものと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "シルバー・ガルチ・スプリングの水"
+    },
+    {
+      "key": "style",
+      "value": "ピルスナー（ボヘミアンとジャーマンの融合）",
+      "product": "Coldfoot Pilsner"
+    },
+    {
+      "key": "style",
+      "value": "インペリアル・スタウト",
+      "product": "40 Below"
+    }
+  ],
+  "products": [
+    {
+      "name": "Coldfoot Pilsner",
+      "note": "ホップと麦芽のバランスが取れた軽快なピルスナー（公式サイトの説明）"
+    },
+    {
+      "name": "40 Below",
+      "note": "公式サイトがインペリアル・スタウトとして紹介。チョコレートやドライフルーツの風味、リッチでほろ苦いという説明"
+    },
+    {
+      "name": "Fairbanks Lager",
+      "note": "なめらかで飲みやすいラガーという説明"
+    },
+    {
+      "name": "Apple Tundra Ale",
+      "note": "地元産のリンゴを使ったエールという説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Silver Gulch Brewing & Bottling Co.（トップページ）",
+      "publisher": "Silver Gulch 公式サイト",
+      "url": "http://www.silvergulch.com",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "spec.water",
+        "products"
+      ]
+    },
+    {
+      "title": "Brewery",
+      "publisher": "Silver Gulch 公式サイト",
+      "url": "https://silvergulch.com/brewery/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "spec.water",
+        "spec.style",
+        "products"
+      ]
+    }
+  ],
+  "note": "ABVは出典に無く書かず。トップページは「40 Below Stout」、Breweryページは「40 Below Imperial Stout」と表記が違うため名称は「40 Below」とした。「America's most northern brewery」は宣伝語で書かず。Osculum Infame（ベルギー風クワッド）等は限定の可能性があり載せず。取得結果にAIへの指示文なし。",
+  "updated": "2026-12-28"
+}

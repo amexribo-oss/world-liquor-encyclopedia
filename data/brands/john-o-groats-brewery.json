@@ -1,0 +1,133 @@
+{
+  "id": "john-o-groats-brewery",
+  "name": "ジョン・オ・グローツ・ブルワリー",
+  "nameEn": "John O'Groats Brewery",
+  "kana": "じょん おー ぐろーつ ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "スコットランド、ジョン・オ・グローツ（ハイランド）",
+  "maker": "John O' Groats Brewery",
+  "founded": {
+    "year": 2015,
+    "what": "旧消防署（Old Fire Station）で4バレルの醸造所を立ち上げた年（公式サイトの表記は「set up a 4 barrel brewery」）"
+  },
+  "abv": {
+    "value": "4.4%",
+    "product": "First Footing"
+  },
+  "summary": "スコットランド北端のジョン・オ・グローツにある醸造所。公式サイトによると2015年に旧消防署で4バレル規模の醸造所を立ち上げ、地元の水でキャスクやボトルのビールを造っている。",
+  "history": "公式サイトによると、ホームブルーイングでキットから全粒（オールグレイン）へ進んだアラン、サイモン、ジョンの3人が地元のホテル経営者アンドリューと組み、2015年にジョン・オ・グローツの旧消防署で4バレルの醸造所を立ち上げた。2019年には村の中心にあるラスト・ハウスへ拡張し、新しい醸造所とバー、ビジターセンターを設けた。",
+  "production": "公式サイトによると、ビールはジョン・オ・グローツだけで醸造し、仕込みには地元の水（unspoilt local highland waters）を使う。商品ページには、ビールごとの麦芽とホップが書かれている。",
+  "taste": "公式サイトは、ゴールデン・グロートを新世界と旧世界のホップの風味がぶつかり合うもの、ディープ・グロートをダークチョコレートと軽いコーヒーの風味を持つなめらかなもの、ザ・ボアーズを松、グレープフルーツ、トロピカルフルーツの風味と説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "地元の水（unspoilt local highland waters）"
+    },
+    {
+      "key": "malt",
+      "value": "マリスオッター・ペールエール麦芽、アンバー麦芽、トレファイド・ウィート",
+      "product": "Golden Groat"
+    },
+    {
+      "key": "hops",
+      "value": "チャレンジャー、カスケード",
+      "product": "Golden Groat"
+    },
+    {
+      "key": "malt",
+      "value": "マリスオッター・ペールエール麦芽、ロースト大麦、モルテッド・オーツ、チョコレート麦芽",
+      "product": "Deep Groat"
+    },
+    {
+      "key": "hops",
+      "value": "ターゲット",
+      "product": "Deep Groat"
+    },
+    {
+      "key": "hops",
+      "value": "ターゲット、カスケード、シトラ",
+      "product": "The Boars"
+    },
+    {
+      "key": "style",
+      "value": "ミディアムボディのセッション向け伝統的ペールエール（公式サイトの表記は「medium-bodied session traditional Pale Ale」）",
+      "product": "Duncansby"
+    }
+  ],
+  "products": [
+    {
+      "name": "Golden Groat",
+      "abv": "4.0%",
+      "note": "公式サイトによるとボトルのみ"
+    },
+    {
+      "name": "Amber Groat",
+      "abv": "4.5%",
+      "note": "チャレンジャーとブラムリング・クロスのホップ、トフィーとベリーの風味という説明。ボトルのみ"
+    },
+    {
+      "name": "Deep Groat",
+      "abv": "4.8%",
+      "note": "ボトルまたはキャスク"
+    },
+    {
+      "name": "First Footing",
+      "abv": "4.4%",
+      "note": "醸造所の最初のビールと説明。キャスクのみ"
+    },
+    {
+      "name": "Duncansby",
+      "abv": "4.5%",
+      "note": "アンバー色でキャラメル様の麦芽感、トフィーの風味という説明。キャスクのみ"
+    },
+    {
+      "name": "The Boars",
+      "abv": "5.3%",
+      "note": "強い潮流にちなんだ名前。キャスクのみ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "John O' Groats Brewery（トップページ）",
+      "publisher": "John O' Groats Brewery 公式サイト",
+      "url": "https://www.johnogroatsbrewery.co.uk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "products"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "John O' Groats Brewery 公式サイト",
+      "url": "https://www.johnogroatsbrewery.co.uk/beer/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "John O' Groats Brewery 公式サイト",
+      "url": "https://www.johnogroatsbrewery.co.uk/story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "Merry Men は「Coming soon」、Liddel Eddy・Swelkie は定番かどうか不明のため載せず。トップページの画像altに仮ラベルらしき語があったが本文は問題なし。取得結果にAIへの指示文なし。Swelkie等はスタイル欄が無い。",
+  "updated": "2026-12-28"
+}

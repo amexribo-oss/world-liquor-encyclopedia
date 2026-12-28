@@ -1,0 +1,66 @@
+{
+  "id": "keint-he-winery",
+  "name": "ケイント・ヒー・ワイナリー",
+  "nameEn": "Keint-he Winery & Vineyards",
+  "kana": "けいんと ひー わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州プリンスエドワード・カウンティ（ウェリントン）",
+  "maker": "Keint-he Winery & Vineyards",
+  "summary": "オンタリオ州プリンスエドワード・カウンティのワイナリー。公式サイトによると、ブルゴーニュ式の栽培モデルを同地の微気候に当てはめ、ピノ・ノワールを中心とする複数の畑を持つ。",
+  "history": "公式サイトによると、リトル・クリーク・ヴィンヤードは1997年、フォックステール・ヴィンヤードは大半が1999年、ビッグ・レイク・ヴィンヤードは2007年に植えられた。創業・設立の年は公式サイトに書かれていない。",
+  "production": "公式サイトによると、ブドウの手入れはすべて手作業で行い、ブルゴーニュ式の栽培モデルを同地の微気候に適用している。35エーカーに高密度植栽を行い、収量は低めで、国際的な個性を持つ国産のピノ・ノワールを目指すと説明している。畑は土壌のタイプ、地形、日照を基準に選んだという。",
+  "taste": "公式サイトは、ヨーロッパ的なミネラル感と酸を示すワインを造ると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ビッグ・レイク・ヴィンヤード（2007年植樹）はピノ・ノワール、シャルドネ、ムロン・ド・ブルゴーニュ。土壌は「Brighton gravelly sand」"
+    },
+    {
+      "key": "grapes",
+      "value": "リトル・クリーク・ヴィンヤード（1997年植樹）はピノ・ノワール。土壌は「Hillier clay loam」"
+    },
+    {
+      "key": "grapes",
+      "value": "フォックステール・ヴィンヤード（大半が1999年植樹）はピノ・ノワール、ピノ・ムニエ、シャルドネ、サンローラン、ピノ・グリ。土壌は「Hillier clay loam」"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Keint-he Winery & Vineyards（トップページ）",
+      "publisher": "Keint-he Winery & Vineyards 公式サイト",
+      "url": "https://www.keint-he.ca/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "taste"
+      ]
+    },
+    {
+      "title": "The Vineyards",
+      "publisher": "Keint-he Winery & Vineyards 公式サイト",
+      "url": "https://www.keint-he.ca/the-vineyards/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "The Keint-he Approach",
+      "publisher": "Keint-he Winery & Vineyards 公式サイト",
+      "url": "https://www.keint-he.ca/the-keint-he-approach/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    }
+  ],
+  "note": "商品ページ・ラベルのページに具体的なワイン名が無く（画像のファイル名にだけ2012 Portage Chard）、products は空。創業年は出典に無く null。『County で2番目に古い植栽』の順位表現は書かず。ABV無し。取得結果にAIへの指示文なし。",
+  "updated": "2026-12-28"
+}

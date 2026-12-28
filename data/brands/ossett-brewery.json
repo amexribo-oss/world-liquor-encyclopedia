@@ -1,0 +1,99 @@
+{
+  "id": "ossett-brewery",
+  "name": "オセット・ブルワリー",
+  "nameEn": "Ossett Brewery",
+  "kana": "おせっと ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "ヨークシャー、オセット",
+  "founded": {
+    "year": 1998,
+    "what": "オセットで最初の小ロットのビールが醸造された年（公式サイトの年表による。「founded」の語は使われていない）"
+  },
+  "abv": {
+    "value": "4.0%",
+    "product": "White Rat Nitro"
+  },
+  "summary": "ヨークシャーのオセットの醸造所。公式サイトによると1998年にオセットで最初のビールを醸造し、ホッピーなペールの「ホワイト・ラット」などを造っている。",
+  "history": "公式サイトの年表によると、ボブ・ローソンとボブ・ハンターが現在のタップルームの場所でマイクロ・ブルーパブとして始め、1998年に最初の小ロットのビールを醸造した。2004年に隣の現在地へ移り、2011年にハダースフィールドの The Rat & Ratchet の地下で「ラット・ブルワリー」が（再び）始まった。2017年にはタンク容量の増加、新しい包装棟、既存醸造設備の全面改装を伴う拡張を行ったという。",
+  "production": "公式サイトによると、ホワイト・ラットはホップを組み合わせて造るが、品種は公表されていない。2011年にハダースフィールドで始まったホワイト・ラットは、2013年のオセットでの試験醸造を経て2020年まで両方の拠点で醸造され、同年にオセットの定番レンジに加わったと説明している。",
+  "taste": "公式サイトはホワイト・ラットを、切れ味が鋭く容赦なく苦い、ホップの効いたペールとして紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ホッピー・ペール（キャスク版は4%）",
+      "product": "White Rat"
+    },
+    {
+      "key": "hops",
+      "value": "ホップのブレンド（品種は非公表）",
+      "product": "White Rat"
+    }
+  ],
+  "products": [
+    {
+      "name": "White Rat Nitro",
+      "abv": "4.0%",
+      "note": "ホッピー・ペール"
+    },
+    {
+      "name": "Lab Rat",
+      "abv": "4.5%",
+      "note": "公式サイトは「Fizzy Cherry Cola Bottle Sour」と表記"
+    },
+    {
+      "name": "Dizzy Rat",
+      "abv": "4.8%",
+      "note": "XPA"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2001,
+      "what": "ボブ・ローソンが共同創業者ボブ・ハンターの持ち分を買い取り、単独の所有者となる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ossett Brewery（トップページ）",
+      "publisher": "Ossett Brewery 公式サイト",
+      "url": "https://www.ossett-brewery.co.uk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "abv",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Ossett Brewery 公式サイト",
+      "url": "https://ossett-brewery.co.uk/pages/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "The White Rat Story",
+      "publisher": "Ossett Brewery 公式サイト",
+      "url": "https://ossett-brewery.co.uk/pages/the-white-rat-story-1",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "taste",
+        "spec.style",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "取得は www.ossett-brewery.co.uk と ossett-brewery.co.uk（同一サイト）。about-us ページで一度429が出たため再試行せず別ページを1回だけ読んだ。白ネズミ（White Rat）は「one of the hoppiest」等の宣伝語と、SIBA 受賞歴は書かず。創業年は「founded」でなく初醸造年として記述。",
+  "updated": "2026-12-28"
+}

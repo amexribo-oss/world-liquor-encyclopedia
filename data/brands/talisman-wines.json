@@ -1,0 +1,62 @@
+{
+  "id": "talisman-wines",
+  "name": "タリスマン・ワインズ",
+  "nameEn": "Talisman Wines",
+  "kana": "たりすまん わいんず",
+  "type": "wine",
+  "country": "au",
+  "area": "西オーストラリア州ファーガソン・ヴァレー（ジオグラフ・ワイン地区）",
+  "maker": "Talisman Wines",
+  "founded": {
+    "year": 2009,
+    "what": "ロビンソン家がタリスマン・ラベルを立ち上げた年（公式サイトの表記は「establish the Talisman label」で、「founded」の語は使われていない）"
+  },
+  "summary": "西オーストラリア州ファーガソン・ヴァレーのワイナリー。公式サイトによると、1999年から他のワイナリーへ果実を供給する契約栽培を行い、2009年に自社のタリスマン・ラベルを立ち上げた。",
+  "history": "公式サイトによると、キムとジェニー・ロビンソンは1980年代後半に田舎の土地を探し始め、のちにファーガソン・ヴァレーの土地をブドウ畑の候補と見た。畑は1999年から契約栽培農家として他のワイナリーに果実を供給し、2009年に家族がタリスマン・ラベルを立ち上げた。娘のアニタ・ロビンソンが二代目のブドウ栽培家で、ピーター・スタンレイクは2009年に加わったヘッド・ワインメーカーとされる。",
+  "production": "公式サイトによると、畑は30エーカーで、地形が生む微気候があるという。シャルドネは全房圧搾し「自然なアプローチ」で発酵させ、赤は色とタンニンを穏やかに抽出するため熟度を重視し、ほとんどの品種で介入と樽で過ごす時間は最小限に抑えると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ジオグラフ・ワイン地区（ファーガソン・ヴァレー）"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ、リースリング、ジンファンデル、メルロー、シラーズ、カベルネ、マルベック、ソーヴィニヨン・ブラン（リースリングは2ヘクタール弱、シャルドネは2ヘクタール）"
+    },
+    {
+      "key": "fermentation",
+      "value": "シャルドネは全房圧搾し、「自然なアプローチ」で発酵",
+      "product": "Chardonnay"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Talisman Wines（トップページ）",
+      "publisher": "Talisman Wines 公式サイト",
+      "url": "https://talismanwines.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Talisman Wines 公式サイト",
+      "url": "https://talismanwines.com.au/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "商品ページはJS描画で商品名が取れず products は空。ABVは出典に無し。トップページには'much loved Zinfandel'の言及のみ。取得結果にAIへの指示文なし。畑の植樹年は出典に無く書かず（1999年は契約栽培の開始年）。",
+  "updated": "2026-12-28"
+}

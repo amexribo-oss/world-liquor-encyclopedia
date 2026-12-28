@@ -1,0 +1,87 @@
+{
+  "id": "montys-brewery",
+  "name": "モンティーズ・ブルワリー",
+  "nameEn": "Monty's Brewery",
+  "kana": "もんてぃーず ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "ウェールズ、モンゴメリー",
+  "maker": "Monty's Brewery",
+  "founded": {
+    "year": 2009,
+    "what": "ラッセルとパム・ハニーマン夫妻による醸造所の設立（公式サイトの表記は「founded in 2009」）"
+  },
+  "abv": {
+    "value": "4.2%",
+    "product": "Sunshine"
+  },
+  "summary": "ウェールズのモンゴメリーにある醸造所。公式サイトによると、ラッセルとパム・ハニーマン夫妻が2009年に設立し、ゴールデンエールやヘイジーIPAなどを造っている。",
+  "history": "公式サイトによると、醸造所は2009年にラッセルとパム・ハニーマン夫妻が設立した。2024年にはUbunto Business Holdingsから大きな投資を受け、設備の拡張を計画しているという。",
+  "production": "公式サイトによると、さまざまなスタイルのリアルエールを造っている。洗浄の工程で薬剤とすすぎ水を減らし、温水は洗浄や次の仕込みに再利用するほか、搾りかすは地元の乳牛の飼料にするという。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "カスケード",
+      "product": "Sunshine"
+    },
+    {
+      "key": "hops",
+      "value": "モザイク、シトラ",
+      "product": "Hazy IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sunshine",
+      "abv": "4.2%",
+      "note": "ゴールデンエール（公式サイトの商品表記）"
+    },
+    {
+      "name": "Hazy IPA",
+      "abv": "4.6%",
+      "note": "缶入りのヘイジーIPA"
+    },
+    {
+      "name": "Mischief",
+      "abv": "5%",
+      "note": "公式サイトの説明はストロング・ゴールデンエールまたは英国式IPAと2通りの表記"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2024,
+      "what": "Ubunto Business Holdings から大きな投資を受け、設備拡張を計画（公式サイトの説明）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Monty's Brewery（トップページ）",
+      "publisher": "Monty's Brewery 公式サイト",
+      "url": "https://www.montysbrewery.co.uk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "products",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Monty's Brewery 公式サイト",
+      "url": "https://www.montysbrewery.co.uk/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式ページに「gluten-free」の言及があるが、トップページの商品表記（大麦・小麦のアレルゲン表示）と食い違うため書かず。Mischiefはスタイル表記が2通りのため両方を注記。ビール一覧ページ（11銘柄）にはABV等が無く、他の銘柄は載せず。取得結果にAIへの指示文なし。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "dc-brau",
+  "name": "DCブラウ",
+  "nameEn": "DC Brau",
+  "kana": "でぃーしー ぶらう",
+  "type": "beer",
+  "country": "us",
+  "area": "ワシントンD.C.",
+  "founded": {
+    "year": 2011,
+    "what": "DC Brau の創業（公式サイトに「founded in 2011」とある）"
+  },
+  "summary": "ワシントンD.C.の醸造所。公式サイトによると2011年に創業し、アメリカンIPAやヘイジーIPA、ジャーマン・スタイルのピルスナーなどを「Flagship」として並べている。",
+  "history": "公式サイトによると、DC Brau は2011年に創業した。サイトにはタップルームの営業時間と契約醸造の案内がある。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカンIPA",
+      "product": "The Corruption"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジーIPA",
+      "product": "Joint Resolution"
+    },
+    {
+      "key": "style",
+      "value": "ジャーマン・スタイル・ピルスナー",
+      "product": "Brau Pils"
+    },
+    {
+      "key": "style",
+      "value": "ウィーン・ラガー",
+      "product": "Dueling Grounds"
+    }
+  ],
+  "products": [
+    {
+      "name": "The Corruption",
+      "note": "アメリカンIPA。公式サイトの「Flagship」欄に掲載"
+    },
+    {
+      "name": "Joint Resolution",
+      "note": "ヘイジーIPA。「Flagship」欄に掲載"
+    },
+    {
+      "name": "The Public",
+      "note": "アメリカン・ペールエール。「Flagship」欄に掲載"
+    },
+    {
+      "name": "Brau Pils",
+      "note": "ジャーマン・スタイル・ピルスナー。「Flagship」欄に掲載"
+    },
+    {
+      "name": "Old Time Lager",
+      "note": "アメリカン・ラガー。「Flagship」欄に掲載"
+    },
+    {
+      "name": "Dueling Grounds",
+      "note": "ウィーン・ラガー。「Flagship」欄に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "DC Brau（トップページ）",
+      "publisher": "DC Brau 公式サイト",
+      "url": "http://www.dcbrau.com",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "DC Brau 公式サイト",
+      "url": "https://www.dcbrau.com/beers",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ABV・原料・製法は出典に無く書かず。「首都初の…」「受賞100+」等の主張は書かず。maker は©表記のみで本文に製造者としての記載が無いため null。Special欄（限定・季節）と無アルコール・セルツァーは載せず。年齢確認（21+）が出たが回答せず、本文は取得できた。取得結果にAIへの指示文なし。",
+  "updated": "2026-12-28"
+}

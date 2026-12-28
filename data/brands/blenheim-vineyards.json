@@ -1,0 +1,70 @@
+{
+  "id": "blenheim-vineyards",
+  "name": "ブレンハイム・ヴィンヤーズ",
+  "nameEn": "Blenheim Vineyards",
+  "kana": "ぶれんはいむ ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "バージニア州シャーロッツビル（モンティチェロAVA）",
+  "maker": "Blenheim Vineyards",
+  "summary": "バージニア州シャーロッツビルのワイナリー。公式サイトによると、モンティチェロAVAでバージニア産ブドウ100%のワインを造り、白と赤のブレンド「ペインテッド」シリーズなどがある。",
+  "history": "公式サイトによると、ブレンハイムの農場は1730年にジョン・カーターが特許を得た土地にさかのぼる。シー・ビュー区画は元の所有者クルージ・エステートが2000年に植え、ブレンハイムがその土地を2011年に取得した。カースティ・ハーモンが2008年からワインを造り、現在はゼネラルマネージャー兼ワインメーカーを務める。",
+  "production": "公式サイトによると、オーク熟成は1年以内。白は全房圧搾しベントナイトで澱引きして約2週間発酵させ、ステンレス熟成は約4〜6か月、樽発酵の白は樽で4〜10か月熟成する。赤の多くは除梗してステンレスまたはマクロビンで発酵し、コールドソークや長いマセレーションは避け、1日2回のピジャージュを行い、多くは樽で6〜10か月熟成するという。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "モンティチェロAVA（バージニア産ブドウ100%）"
+    },
+    {
+      "key": "grapes",
+      "value": "シー・ビュー区画は2000年植樹でメルロー3エーカー・ピノ・ノワール3エーカー・プティ・ヴェルドを少し、のち15エーカーに拡大してアルバリーニョ、ソーヴィニヨン・ブラン、ルーサンヌ、シャルドネ、ガルガーネガ、カベルネ・フランなど。ブレンハイム・ファームは5エーカー（1999年植樹、2017年に植え替え）でシャルドネ、ヴィオニエ、グリューナー・ヴェルトリーナー、ピノ・ノワール1列"
+    },
+    {
+      "key": "cask",
+      "value": "オーク熟成は1年以内（赤の多くは6〜10か月、樽発酵の白は4〜10か月）"
+    },
+    {
+      "key": "fermentation",
+      "value": "赤の多くはステンレスまたはマクロビンで発酵（コールドソークなし、1日2回のピジャージュ）"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2011,
+      "what": "ブレンハイムが、元所有者クルージ・エステートが2000年に植えたシー・ビュー区画を含む土地を取得"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blenheim Vineyards（トップページ）",
+      "publisher": "Blenheim Vineyards 公式サイト",
+      "url": "http://www.BlenheimVineyards.com",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Blenheim Vineyards 公式サイト",
+      "url": "https://blenheimvineyards.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "owners",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "創業年は出典に founded/established 表記が無く null。所有者（現在）は出典に無く書かず。トップページの画像キャプションにだけ出る Farm Red 等は載せず。Painted Series のコレクションページは本文が取れず。取得結果にAIへの指示文なし。Dave Matthews 関連は所有の根拠が出典に無く書かず。",
+  "updated": "2026-12-28"
+}

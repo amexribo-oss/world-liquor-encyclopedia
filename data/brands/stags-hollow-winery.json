@@ -1,0 +1,63 @@
+{
+  "id": "stags-hollow-winery",
+  "name": "スタッグス・ホロウ・ワイナリー",
+  "nameEn": "Stag's Hollow Winery",
+  "kana": "すたっぐす ほろう わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "ブリティッシュ・コロンビア州オカナガン・フォールズ",
+  "maker": "Stag's Hollow Winery",
+  "summary": "ブリティッシュ・コロンビア州オカナガン・フォールズの家族経営のワイナリー。公式サイトによると、テンプラニーリョやアルバリーニョ、ドルチェット、テロルデゴなどの品種も手がけている。",
+  "history": "公式サイトによると、1992年に、当時すでにシャスラとヴィダルが植わっていた畑を購入し、1995年より前に品種や仕立てを大きく改め、1995年秋に初めてのヴィンテージを仕込んだ。2025年に30周年を迎えると説明している。2011年にシャトルワース・クリークの土地を購入し、メープル・ヴィンヤードは2023年に取得したとする。",
+  "production": "公式サイトによると、畑はスタッグス・ホロウ・エステート、シャトルワース・クリーク、メープルの3つで、ごく一部の果実は提携農家から購入している。ブドウはできるだけ手を加えず扱い、テロワールを表現したワインを目指すと説明し、持続可能な農業を続けているという。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "エステート畑はメルローとピノ・ノワールの区画。シャトルワース・クリークはアルバリーニョ、テンプラニーリョ、ドルチェット、テロルデゴ"
+    },
+    {
+      "key": "appellation",
+      "value": "オカナガン・フォールズ（サウス・オカナガンのサブGI）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Stag's Hollow Winery（トップページ）",
+      "publisher": "Stag's Hollow Winery 公式サイト",
+      "url": "https://www.stagshollowwinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Stag's Hollow Winery 公式サイト",
+      "url": "https://www.stagshollowwinery.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Stag's Hollow Winery 公式サイト",
+      "url": "https://www.stagshollowwinery.com/about-us/our-vineyards/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "ショップのページはJS描画で商品名が取れず、products は空。創業年は出典にfounded/established表記が無いため null（1992年は既存畑の購入、1995年は初ヴィンテージ）。「ワイナリー設立年」は書かず。取得結果にAIへの指示文なし。",
+  "updated": "2026-12-28"
+}

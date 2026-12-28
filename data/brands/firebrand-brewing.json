@@ -1,0 +1,100 @@
+{
+  "id": "firebrand-brewing",
+  "name": "ファイアブランド・ブルーイング",
+  "nameEn": "Firebrand Brewing",
+  "kana": "ふぁいあぶらんど ぶるーいんぐ",
+  "type": "beer",
+  "country": "gb",
+  "area": "コーンウォール州ローンセストン",
+  "maker": "Firebrand Brewing Limited",
+  "abv": {
+    "value": "4%",
+    "product": "Patchwork Rocket Pale"
+  },
+  "summary": "コーンウォール州ローンセストンの醸造所。公式サイトによると、コーンウォールの湧き水とアメリカ産ホップで醸造し、ペールやラガー、ノンアルコールのヘイジー・ペールなどを造っている。",
+  "history": "公式サイトの沿革によると、2008年にボドミン・ムーアの縁にある農場でペンポント・ブルワリーとして伝統的なカスクビールを造り始め、2012年にアメリカ式ビールのための別ブランドとしてファイアブランドが立ち上がった。2020年に全ビールをファイアブランドの名前に移し、2021年にローンセストンへ移転した。",
+  "production": "公式サイトによると、仕込み水はコーンウォールの湧き水で、「あらゆる醸造の土台」と説明している。ホップはアメリカ産を使い、2025年には容量7,500リットルのファーメンターを2基増設した。",
+  "publicNote": "公式サイトでは創業年の説明が2008年（ペンポント・ブルワリー）と2012年（ファイアブランド・ブルーイング）とで異なって読めるため、創業年は載せていません。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "コーンウォールの湧き水"
+    },
+    {
+      "key": "hops",
+      "value": "アメリカ産ホップ"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Patchwork Rocket Pale"
+    },
+    {
+      "key": "style",
+      "value": "コーニッシュ・ラガー",
+      "product": "Helles Beach Cornish Lager"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジー・ペール（アルコール0.5%のノンアルコール）",
+      "product": "Shorebreak Alcohol Free Hazy Pale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Patchwork Rocket Pale",
+      "abv": "4%",
+      "note": "ペールエール"
+    },
+    {
+      "name": "Helles Beach Cornish Lager",
+      "abv": "4.4%",
+      "note": "公式サイトは「Cornish lager」と表記"
+    },
+    {
+      "name": "Summerleaze Hazy Pale",
+      "abv": "4%",
+      "note": "ヘイジー・ペール"
+    },
+    {
+      "name": "Shorebreak Alcohol Free Hazy Pale",
+      "abv": "0.5%",
+      "note": "ノンアルコールのヘイジー・ペール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Firebrand Brewing（トップページ）",
+      "publisher": "Firebrand Brewing 公式サイト",
+      "url": "https://firebrandbrewing.co.uk/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv",
+        "products",
+        "publicNote",
+        "spec.water",
+        "spec.hops",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Firebrand Brewing 公式サイト",
+      "url": "https://firebrandbrewing.co.uk/pages/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "publicNote",
+        "spec.water",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "創業年は出典内で食い違うため null：トップページは「We forged Firebrand in 2008」、Our Story のトップは「We started Firebrand in 2008」だが年表では 2008年=Penpont Brewery 設立、2012年=Firebrand Brewing 設立。旗艦の表記（トップページが Patchwork Rocket をflagship）は旗艦と書かず。Silent Night（季節限定）は載せず。受賞（World Beer Awards）・グルテンフリー等の主張は書かず。取得結果にAIへの指示文なし。",
+  "updated": "2026-12-28"
+}

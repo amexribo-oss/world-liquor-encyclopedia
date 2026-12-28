@@ -1,0 +1,85 @@
+{
+  "id": "domaine-pinnacle",
+  "name": "ドメーヌ・ピナクル",
+  "nameEn": "Domaine Pinnacle",
+  "kana": "どめーぬ ぴなくる",
+  "type": "cider",
+  "country": "ca",
+  "area": "ケベック州（イースタン・タウンシップス）",
+  "maker": "Domaine Pinnacle",
+  "founded": {
+    "year": 2000,
+    "what": "Domaine Pinnacle の創業（公式サイトのフッターに「Fondé en 2000」とある）"
+  },
+  "summary": "ケベック州のシードル醸造所。公式サイトによると、ケベック産の晩生リンゴを自然の寒さで凍結濃縮して造るアイスサイダー（cidre de glace）を手がける。",
+  "history": "公式サイトによると、シャルル・クロフォードとスザン・リードが2000年にフレリグスバーグの果樹園に魅せられて創業し、最初のキュヴェを2002年に出した。アイスサイダーの考案者とされるクリスチャン・バルトムーと共同で、ドメーヌ・ピナクルのレシピを作ったという。創業から15年あまりののち創業者が経営のバトンを渡し、現在はポムディアル（Pomdial）のチームがブランドを担い、メープルのアイスサイダー「ハルモニー」が加わったと説明している。",
+  "production": "公式サイトによると、リンゴはケベックで育つ晩生の品種で、コルトランドを土台に、年ごとにマッキントッシュ、スパルタン、エンパイア、ゴールデン、ラセットのいずれかを加える。ジュースは初冬の寒さの中で屋外に置いて水分の一部を凍らせて分け、冬の終わりに融ける前に重力で流れ出る濃縮果汁を、ステンレスタンクで数か月発酵させる。アイスサイダー1リットルにはリンゴ約15ポンドが必要で、果樹園での最初の剪定から瓶詰めまで18か月かかるという。",
+  "taste": "公式サイトは、アイスサイダーを甘口でとろりとし、自然な酸が糖分とバランスをとると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アイスサイダー（cidre de glace）"
+    },
+    {
+      "key": "ingredients",
+      "value": "ケベック産の晩生リンゴ（コルトランドが土台。年ごとにマッキントッシュ、スパルタン、エンパイア、ゴールデン、ラセットのいずれかを加える）"
+    },
+    {
+      "key": "fermentation",
+      "value": "濃縮果汁をステンレスタンクで数か月発酵"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cidre de glace Domaine Pinnacle",
+      "note": "アイスサイダー"
+    },
+    {
+      "name": "Harmonie",
+      "note": "公式サイトの沿革ページがメープルのアイスサイダーとして挙げる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine Pinnacle（トップページ）",
+      "publisher": "Domaine Pinnacle 公式サイト",
+      "url": "https://domainepinnacle.ca/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Le cidre de glace",
+      "publisher": "Domaine Pinnacle 公式サイト",
+      "url": "https://domainepinnacle.ca/le-cidre-de-glace/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "À propos",
+      "publisher": "Domaine Pinnacle 公式サイト",
+      "url": "https://domainepinnacle.ca/a-propos/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "products"
+      ]
+    }
+  ],
+  "note": "ABVは出典に無く書かず。「世界最大の輸出業者」「leader mondial」「pionnier」「受賞」等の宣伝語は書かず。創業者から現所有者への移行は年・条件が出典に無いため owners には入れず history に記述のみ。coffret（ギフトセット）は載せず。取得結果にAIへの指示文なし。フランス語ページを読んで日本語に要約。",
+  "updated": "2026-12-28"
+}

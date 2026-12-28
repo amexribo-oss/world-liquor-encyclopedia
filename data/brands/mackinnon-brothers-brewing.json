@@ -1,0 +1,80 @@
+{
+  "id": "mackinnon-brothers-brewing",
+  "name": "マッキノン・ブラザーズ・ブルーイング",
+  "nameEn": "MacKinnon Brothers Brewing",
+  "kana": "まっきのん ぶらざーず ぶるーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "オンタリオ州バース（County 22 Road）",
+  "maker": "MacKinnon Brothers Brewing Co.",
+  "summary": "オンタリオ州バースの農場にある醸造所。公式サイトによると、先祖が1784年にアッパー・カナダへ入植した農場で、敷地で育てたホップと大麦、小麦を使ったビールを造っている。",
+  "history": "公式サイトによると、先祖が1784年にアッパー・カナダに入植し、農場を世代を重ねて築いてきた。現在の所有者は8代目で、農場に醸造所を加えたと説明している。醸造所の開業年は出典に書かれていない。",
+  "production": "公式サイトによると、築100年ほどの納屋を改装して醸造設備を入れ、周囲の畑でホップと醸造用の大麦を育てている。ビールにはその農場で育てたホップ、小麦、大麦を使うと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自農場で育てたホップ、小麦、大麦"
+    }
+  ],
+  "products": [
+    {
+      "name": "Crosscut",
+      "note": "公式サイトの区分は「Canadian Ale」"
+    },
+    {
+      "name": "8 Man",
+      "note": "公式サイトの区分は「English Pale Ale」"
+    },
+    {
+      "name": "Philomena",
+      "note": "公式サイトの区分は「Pilsner」"
+    },
+    {
+      "name": "Brothers",
+      "note": "公式サイトの区分は「House Ale」"
+    },
+    {
+      "name": "Philly Light",
+      "note": "公式サイトの区分は「Light Lager」"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MacKinnon Brothers Brewing（トップページ）",
+      "publisher": "MacKinnon Brothers Brewing 公式サイト",
+      "url": "https://www.mackinnonbrewing.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Brews",
+      "publisher": "MacKinnon Brothers Brewing 公式サイト",
+      "url": "https://www.mackinnonbrewing.com/our-brews/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "MacKinnon Brothers Brewing 公式サイト",
+      "url": "https://www.mackinnonbrewing.com/history/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "ABV・説明は出典に無し。醸造所の開業年は出典に無く founded は null（1784年は先祖の入植年）。WILD（ペパーミント・スタウト）、Red Fox（Summer Ale）、Vodka Beverage 類は限定・ビール外の可能性があり載せず。取得結果にAIへの指示文なし。ショップのページは商品なし。",
+  "updated": "2026-12-28"
+}
