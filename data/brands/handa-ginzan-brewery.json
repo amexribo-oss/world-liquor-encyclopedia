@@ -1,0 +1,61 @@
+{
+  "id": "handa-ginzan-brewery",
+  "name": "半田銀山ブルワリー",
+  "nameEn": "Handa Ginzan Brewery",
+  "kana": "はんだぎんざんぶるわりー",
+  "type": "beer",
+  "country": "jp",
+  "area": "福島県伊達郡桑折町字上町72-1",
+  "summary": "福島県伊達郡桑折町の醸造所で、地元の果物などを使ったクラフトビールを造る。",
+  "history": "公式サイトによると、福島県伊達郡桑折町で2020年に開業した。醸造所併設のレストラン「上町CHEERS」も同時にオープンしている。ブランド名「SOLDER CRAFT」は、桑折町にある半田銀山と「半田付け」の要素を組み合わせた名前と説明している。",
+  "production": "公式サイトによると、地元・福島の素材や特産品を使ったクラフトビールを1つ1つ手づくりで醸造している。「王林ペールエール」には桑折町発祥のりんご「王林」を、「暁」には桃の「あかつき」を使っている。",
+  "taste": "公式サイトは、「王林ペールエール」をリンゴの爽やかな香りとやさしい甘みが特徴、「暁」を桃の自然な甘みと酸味が調和したまろやかな口当たりと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "桑折町発祥のりんご「王林」",
+      "product": "王林ペールエール"
+    },
+    {
+      "key": "ingredients",
+      "value": "桃「あかつき」",
+      "product": "暁"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "王林ペールエール"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "福島・桑折町のクラフトビール醸造所とビアレストラン｜半田銀山ブルワリー＆上町CHEERS公式（トップページ）",
+      "publisher": "半田銀山ブルワリー＆上町CHEERS 公式サイト",
+      "url": "https://www.uwamachi-cheers.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "半田銀山ブルワリー",
+      "publisher": "半田銀山ブルワリー＆上町CHEERS 公式サイト",
+      "url": "https://www.uwamachi-cheers.com/%E5%8D%8A%E7%94%B0%E9%8A%80%E5%B1%B1%E3%83%96%E3%83%AB%E3%83%AF%E3%83%AA%E3%83%BC",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "「開業」であり創業・設立の明記は無いため founded は null。「代表的な」と書かれた商品は通年・定番の明記が無いため products は空。運営会社名は公式本文に無く maker は null。",
+  "updated": "2026-12-29"
+}

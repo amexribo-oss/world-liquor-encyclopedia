@@ -1,0 +1,49 @@
+{
+  "id": "omi-bakushu",
+  "name": "近江麦酒",
+  "kana": "おうみばくしゅ",
+  "type": "beer",
+  "country": "jp",
+  "area": "滋賀県大津市本堅田3-24-37",
+  "maker": "近江麦酒株式会社",
+  "summary": "滋賀県大津市の小さな醸造所で造られるクラフトビール。",
+  "history": "公式サイトの会社情報によると、近江麦酒株式会社は2017年9月に法人として設立され、本社と醸造所は滋賀県大津市本堅田にある。醸造所は「やってみたい」という思いからスタートしたと、代表のあいさつで説明している。",
+  "production": "公式サイトによると、小規模な醸造所で、小さな設備のため大量生産はできないが、季節の食材を使ったビールや限定醸造ができる。毎月第1日曜日に「今月のビール」（限定醸造）を発売し、リゾート施設や特定の飲食店向けのOEM醸造も行っている。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "公式ページ（トップページ）",
+      "publisher": "近江麦酒 公式サイト",
+      "url": "https://omibeer.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "近江麦酒 公式サイト",
+      "url": "https://omibeer.jp/company",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "近江麦酒のビール",
+      "publisher": "近江麦酒 公式サイト",
+      "url": "https://omibeer.jp/beer",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    }
+  ],
+  "note": "法人設立（2017年9月）は founded に書かず。ビールのページの6種は通年・定番の明記が無く（「人気No.1」等の評価もあり）products は空。「最小規模」「からあげグランプリ金賞」は書かず。",
+  "updated": "2026-12-29"
+}
