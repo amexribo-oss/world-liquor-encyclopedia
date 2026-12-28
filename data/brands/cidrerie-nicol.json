@@ -1,0 +1,61 @@
+{
+  "id": "cidrerie-nicol",
+  "name": "Cidrerie Nicol",
+  "nameEn": "Cidrerie Nicol",
+  "kana": "しどりー にこる",
+  "type": "cider",
+  "country": "fr",
+  "area": "ブルターニュ地方シュルズール",
+  "summary": "ブルターニュ地方のシードル醸造所。公式サイトは、シードル、りんごジュース、ビールを扱うと紹介している。",
+  "history": "公式サイトは、ニコル家が1928年からシードルとりんごジュースを造っていると説明している。沿革の紹介ページも「1928年から」の歴史として家族の歩みを伝えている。",
+  "production": "公式サイトによると、自社の14ヘクタールのりんご園はモルビアン湾の岸にあり、ほかに20ヘクタールを契約生産者から調達している。工程は収穫、手作業の選別、破砕で、搾った果汁を8℃で春までゆっくり自然発酵させ、販売前に数週間セラーで熟成させて泡を整える。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "りんご（Guillevic、Douce Moën、Peau de chien などブルターニュの品種を含む）"
+    },
+    {
+      "key": "fermentation",
+      "value": "搾った果汁を8℃で春までゆっくり自然発酵させる"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Cidrerie Nicol（トップページ）",
+      "publisher": "Cidrerie Nicol 公式サイト",
+      "url": "https://www.cidres-nicol.bzh/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Histoire de la Cidrerie Nicol depuis 1928（Nous connaître）",
+      "publisher": "Cidrerie Nicol 公式サイト",
+      "url": "https://www.cidres-nicol.bzh/nous-connaitre",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Mentions légales",
+      "publisher": "Cidrerie Nicol 公式サイト",
+      "url": "https://www.cidres-nicol.bzh/mentions-legales",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年は「depuis 1928」「Histoire … depuis 1928」とあるだけで founded/créé の語が無く、founded は null。マークとして「Label Rouge」「IGP Bretagne」「HVE」等は要約の確認が取れず書かず。社名 Établissements Nicol は法的告知の記載のみで maker は null。年産量・従業員数・ミツバチ・太陽光は書かず。商品（Brut/Fruité/Doux ほか）は通年・定番の明記が無く空。",
+  "updated": "2026-12-29"
+}
