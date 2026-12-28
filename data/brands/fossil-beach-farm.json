@@ -1,0 +1,54 @@
+{
+  "id": "fossil-beach-farm",
+  "name": "フォッシル・ビーチ・ファーム",
+  "nameEn": "Fossil Beach Farm",
+  "kana": "ふぉっしる びーち ふぁーむ",
+  "type": "cider",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州ホーンビー島",
+  "summary": "ブリティッシュコロンビア州ホーンビー島の農場で、シードルも造っている。公式サイトによると、農場の果樹園のリンゴとBC州産のリンゴを使う。",
+  "history": "公式サイトの農場紹介によると、農場は1918年から世代を超えて受け継がれ、約100年にわたり同じ家族が営んできた。従来はヘリテージ種の果実やナッツと放し飼いの牛を育てており、シードル造りや宿泊、イベントは新しく加わった取り組みだという。",
+  "production": "公式サイトによると、シードルは1921年に植えられた自社果樹園のリンゴとBC州産のリンゴから造り、ホーンビー島や太平洋岸北西部に由来する品種を使うと説明している。自社農場のリンゴは供給が限られるため、シードルはテイスティングルームと直接販売のみで扱うという。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "1921年に植えられた自社果樹園のリンゴとBC州産のリンゴ（ホーンビー島と太平洋岸北西部にゆかりのある品種）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Farm",
+      "publisher": "Fossil Beach Farm 公式サイト",
+      "url": "https://fossilbeachfarm.com/the-farm/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Cider",
+      "publisher": "Fossil Beach Farm 公式サイト",
+      "url": "https://fossilbeachfarm.com/cider/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Fossil Beach Farm（トップページ）",
+      "publisher": "Fossil Beach Farm 公式サイト",
+      "url": "https://fossilbeachfarm.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "シードルの商品ページは名称のみで ABV・スタイルの記載なし（通年かどうかも不明）。「since 1918」は農場の継承の記述で創業年ではないため founded は null。Carbouy は実験フレーバーのシリーズ名らしく除外。",
+  "updated": "2026-12-28"
+}

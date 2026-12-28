@@ -1,0 +1,84 @@
+{
+  "id": "sunshine-brewing-gisborne",
+  "name": "サンシャイン・ブルーイング",
+  "nameEn": "Sunshine Brewing",
+  "kana": "さんしゃいん ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "ニュージーランド・ギズボーン",
+  "abv": {
+    "value": "3.8%",
+    "product": "Gisborne Gold Lager"
+  },
+  "summary": "ニュージーランドのギズボーンにあるブルワリー。公式サイトによると、ラガーのGisborne Goldを看板とし、ピルスナーやヘイジーIPAなどのコアレンジも販売している。",
+  "history": "公式サイトの紹介ページによると、1989年に地元のサーファー2人が「完璧なビールを造ろう」と考えたことからGisborne Goldが生まれた。2013年8月に醸造所は別のグループに売却されたと書かれている。",
+  "taste": "公式サイトは、Gisborne Gold Lager を軽くホップを効かせ、しっかりした麦芽の土台がある味わいと説明している。",
+  "specs": [],
+  "products": [
+    {
+      "name": "Gisborne Gold Lager",
+      "abv": "3.8%",
+      "note": "公式サイトが看板として紹介するラガー"
+    },
+    {
+      "name": "Gisborne Green Pilsner",
+      "note": "公式ショップのコアレンジに載る"
+    },
+    {
+      "name": "Half Pipe Light Pilsner",
+      "abv": "2.4%",
+      "note": "公式ショップのコアレンジに載る"
+    },
+    {
+      "name": "Máhia Pale Ale",
+      "note": "公式ショップのコアレンジに載る"
+    },
+    {
+      "name": "Mexican Lager",
+      "note": "公式ショップのコアレンジに載る"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2013,
+      "what": "醸造所が別のグループ（公式サイトの表記は「a different set of legends」）に売却された（買い手の名前は出典に無い）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Sunshine Brewing 公式サイト",
+      "url": "https://sunshinebrewing.co.nz/story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Gisborne Gold Lager",
+      "publisher": "Sunshine Brewing 公式サイト",
+      "url": "https://sunshinebrewing.co.nz/online-shop/gisborne-gold/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Sunshine Brewing（トップページ）",
+      "publisher": "Sunshine Brewing 公式サイト",
+      "url": "https://sunshinebrewing.co.nz/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products",
+        "area"
+      ]
+    }
+  ],
+  "note": "Gisborne Gold の商品ページの「since 1989」は宣伝文で founded にせず null。「NZ's Oldest Independent Brewery」等の自称は書かず。コアレンジの区分はトップページの分類名（Heritage & Core Range）に基づく。Gisborne Black は名前のみでスタイルが URL スラッグのため除外。ABVは Gisborne Gold と Half Pipe のみ。",
+  "updated": "2026-12-28"
+}

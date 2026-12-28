@@ -1,0 +1,63 @@
+{
+  "id": "art-and-science-cider-wine",
+  "name": "アート・プラス・サイエンス",
+  "nameEn": "Art+Science",
+  "kana": "あーと ぷらす さいえんす",
+  "type": "cider",
+  "country": "us",
+  "area": "オレゴン州シェリダン（ヤムヒル郡）",
+  "summary": "オレゴン州ヤムヒル郡にあるサイダーとワインの造り手。公式サイトによると、野生採取・有機・バイオダイナミックの果実を天然酵母で発酵させる。",
+  "history": "公式サイトの紹介ページによると、楽しみで始めた小さなプロジェクトが会社に育った。ラベルは2011年のワインで始め、その後、自宅裏の40エーカーを購入してリンゴの木を植えることにした。2012年には野生採取の果実から最初のサイダーを造ったという。",
+  "production": "公式サイトによると、サイダー、ペリー、ワイン、コファーメント、果実酒を造り、すべて天然酵母（native yeast）で発酵させている。スタイルとしてペットナット、スティルワイン、アンフォラ発酵、カーボニックなどを挙げている。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "天然酵母（native yeast）。公式トップページは「indigenous yeast」と表記"
+    },
+    {
+      "key": "ingredients",
+      "value": "野生採取・有機またはバイオダイナミックの果実（公式トップページの表記は「foraged, organic, or biodynamic fruit」）"
+    },
+    {
+      "key": "style",
+      "value": "ペットナット、スティル、アンフォラ発酵、カーボニック、単一品種、コファーメントなどのスタイルがある"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Art+Science（トップページ）",
+      "publisher": "Art+Science 公式サイト",
+      "url": "https://artandsciencenw.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.yeast",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Art+Science 公式サイト",
+      "url": "https://www.artandsciencenw.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "The Drinks",
+      "publisher": "Art+Science 公式サイト",
+      "url": "https://www.artandsciencenw.com/products-2/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "個別商品の一覧はトップ・The Drinks ページに無く products は空（Purchase Products ページは未取得）。「We started our label with wine in 2011」は founded にせず null。畑の購入年と植樹年は区別して history に書いた。",
+  "updated": "2026-12-28"
+}

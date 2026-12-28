@@ -1,0 +1,81 @@
+{
+  "id": "glenorchy-brew-co",
+  "name": "グレノーキー・ブリュー・カンパニー",
+  "nameEn": "Glenorchy Brew Co",
+  "kana": "ぐれのーきー ぶりゅー かんぱにー",
+  "type": "beer",
+  "country": "nz",
+  "area": "ニュージーランド・グレノーキー",
+  "summary": "ニュージーランドのグレノーキーにある小さな醸造所。公式サイトによると、ニュージーランド産ホップと氷河由来の地下水で、ピルスナーやエールなど4種のビールを造る。",
+  "history": "公式サイトによると、地元の醸造クラブに刺激されて醸造への情熱を深めたスティーブ（Steve）が、地元で生計を立てたいと考えて醸造所を始めた。業界の友人との共同醸造で市場を試し、地元のパブで出した最初の8樽のうち3樽がオープンの夜に売れたという。",
+  "production": "公式サイトによると、麦芽はすべて南カンタベリーの家族経営のモルトスターGladfieldのもので、水は南アルプスの氷河が涵養する地下の帯水層から引き、ホップはニュージーランド産だけを使う。発酵槽で約2週間発酵させ、ソーラーパネルや発酵槽の断熱ブランケットなどで省エネに取り組んでいると説明している。タップルームはなく、一般には開放していない。",
+  "taste": "公式サイトは、Pure Pilsner を柑橘のホップ風味と明るい熱帯の香りのあるビール、Mountain Ale を軽くて果実味のある香りで後味が爽やかなビールと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大麦麦芽はすべて南カンタベリーのGladfield Maltのもの"
+    },
+    {
+      "key": "water",
+      "value": "南アルプスの氷河が涵養する地下の帯水層の水"
+    },
+    {
+      "key": "hops",
+      "value": "ニュージーランド産ホップのみ（Garston Hops など）"
+    },
+    {
+      "key": "hops",
+      "value": "タイヘケ（NZカスケード）の単一ホップ",
+      "product": "Mountain Ale"
+    },
+    {
+      "key": "hops",
+      "value": "モトゥエカとネクタロン（ダブルドライホップ）",
+      "product": "Snow Melt"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵槽で約2週間"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Glenorchy Brew Co 公式サイト",
+      "url": "https://glenorchybrewco.nz/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Glenorchy Brew Co 公式サイト",
+      "url": "https://glenorchybrewco.nz/our-beer/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products",
+        "taste",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Glenorchy Brew Co（トップページ）",
+      "publisher": "Glenorchy Brew Co 公式サイト",
+      "url": "http://www.glenorchybrewco.nz/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null。商品ページは通年/限定の区別が書かれていない（4種とも限定表記なし）。Hol Lager は画像ファイル名のみのため除外。Pure Pilsner の旧名・商標の話は書かず。",
+  "updated": "2026-12-28"
+}

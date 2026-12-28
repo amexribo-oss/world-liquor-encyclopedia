@@ -1,0 +1,65 @@
+{
+  "id": "amalthea-cellars",
+  "name": "アマルテア・セラーズ",
+  "nameEn": "Amalthea Cellars",
+  "kana": "あまるてあ せらーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ニュージャージー州アトコ",
+  "summary": "ニュージャージー州アトコのワイナリー。公式サイトは、辛口の赤・白、オフドライ、ボルドー型ブレンドのシリーズなどを紹介している。",
+  "history": "公式サイトの沿革ページによると、ルイ（Louis）が1972年にワイナリーのある農場を購入し、1976年に最初のブドウ畑を植えた。南ニュージャージーでどのヨーロッパ系ブドウが育ち、どんな造りが合うかを試す「experimental station」として始まったと説明している。",
+  "production": "公式サイトのワイン紹介ページによると、ブドウは南ニュージャージーのアウター・コースタル・プレーンAVAのもので、新樽で熟成し、ヴィンテージに合わせて別のヴィニフェラ種を加えてブレンドするという。沿革ページは、ボルドー型のメリタージュは通常は最大3品種（カベルネ・ソーヴィニヨン、メルロー、カベルネ・フラン）のブレンドと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "アウター・コースタル・プレーンAVA（南ニュージャージー）"
+    },
+    {
+      "key": "cask",
+      "value": "新樽のオーク"
+    },
+    {
+      "key": "grapes",
+      "value": "ボルドー型メリタージュはカベルネ・ソーヴィニヨン、メルロー、カベルネ・フランのうち通常は最大3品種のブレンド。単一品種のリザーブはカベルネ・ソーヴィニヨン、カベルネ・フラン、メルロー、シャルドネのいずれかの100%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amalthea Cellars（トップページ）",
+      "publisher": "Amalthea Cellars 公式サイト",
+      "url": "http://amaltheacellars.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Amalthea Cellars 公式サイト",
+      "url": "https://amaltheacellars.com/our-history/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Amalthea Cellars 公式サイト",
+      "url": "https://amaltheacellars.com/our-wines/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.appellation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "トップページの「since 1976」は founded にせず null。創業者の姓は綴りが Caracciola/Caracciolo と揺れるため書かず。受賞・点数は書かず。",
+  "updated": "2026-12-28"
+}

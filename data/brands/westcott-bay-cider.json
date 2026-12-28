@@ -1,0 +1,59 @@
+{
+  "id": "westcott-bay-cider",
+  "name": "ウェストコット・ベイ・サイダー",
+  "nameEn": "Westcott Bay Cider",
+  "kana": "うぇすとこっと べい さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "ワシントン州サンファン島",
+  "abv": {
+    "value": "6.8%",
+    "product": "Traditional Very Dry・Traditional Dry・Traditional Medium Sweet（3種とも）"
+  },
+  "summary": "ワシントン州サンファン島の果樹園で育てたシードル用リンゴから造るシードルの造り手。公式サイトは辛口から中甘口までの伝統的なシードル3種を紹介している。",
+  "history": "公式サイトの沿革ページによると、果樹園の歴史は1870年代にさかのぼり、1990年代半ばに植え替えられ、1999年に最初のシードルを出した。2010年には蒸留酒に関心のある新しいパートナーが加わり、ポットスチルを購入して設置したと書かれている。",
+  "production": "公式サイトによると、サンファン島の果樹園で育てた伝統的なシードル用リンゴを使い、「100% fresh pressed apple juice」から造る。キングストン・ブラック、ヤーリントン・ミル、ダビネット、スウィート・コッピンなどをブレンドし、辛口から中甘口までに仕上げると説明している。",
+  "taste": "公式サイトは、Very Dry を「bone dry」で軽い発泡のある爽やかなシードル、Dry を辛口でボディのある苦み甘味種のシードル、Medium Sweet をボディがあって少し甘いシードルと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "サンファン島の果樹園で育てた伝統的なシードル用リンゴ（キングストン・ブラック、ヤーリントン・ミル、ダビネット、スウィート・コッピン）。100%搾りたてのリンゴ果汁から造る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Westcott Bay Cider（トップページ）",
+      "publisher": "Westcott Bay Cider 公式サイト",
+      "url": "https://westcottbaycider.com/index.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Westcott Bay Cider 公式サイト",
+      "url": "https://westcottbaycider.com/products.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "products",
+        "taste"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Westcott Bay Cider 公式サイト",
+      "url": "https://westcottbaycider.com/about.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "沿革ページは誤字が多く創業者名・設立年が無いため founded は null。蒸留所との関係は出典に不明確なので書かず。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "easley-winery",
+  "name": "イーズリー・ワイナリー",
+  "nameEn": "Easley Winery",
+  "kana": "いーずりー わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "インディアナ州インディアナポリス",
+  "summary": "インディアナ州インディアナポリスのワイナリー。公式サイトによると、同市中心部で醸造・瓶詰めを行い、季節によって20種類以上のワインなどを造る。",
+  "history": "公式サイトの沿革によると、ジャックとジョーンのイーズリー夫妻が1960年代後半に抱いた夢から始まった。当時インディアナ州ではワイン造りと販売が違法だったため、まずミシガン州南部のブドウ畑に投資し、1974年の州法改正後に旧ファーティグ・アイスクリーム工場を買って、その秋に最初のブドウの圧搾（grape crush）を行ったと書かれている。",
+  "production": "公式サイトによると、ブドウはインディアナ州のケープ・サンディの畑のほか、同州ジェニングス郡、ミシガン州ベリエン郡、ニューヨーク州フィンガーレイクス地方の畑から調達し、インディアナポリス中心部で醸造と瓶詰めを行う。瓶詰めの能力は毎時約5,000本とされている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "インディアナ州のケープ・サンディとジェニングス郡、ミシガン州ベリエン郡、ニューヨーク州フィンガーレイクス地方の畑のブドウ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Easley Winery 公式サイト",
+      "url": "https://easleywinery.com/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Who We Are",
+      "publisher": "Easley Winery 公式サイト",
+      "url": "https://easleywinery.com/who-we-are",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "商品ページ(/wines)は本文が取得できず products は空。「Indiana Champagne」等の語や受賞は書かず。「since 1974」は founded にせず null。first crush は「first grape crush」を「最初の収穫」と訳したが、実際は「ブドウの圧搾」なので要確認→本文では「最初のブドウの圧搾」に直す。",
+  "updated": "2026-12-28"
+}

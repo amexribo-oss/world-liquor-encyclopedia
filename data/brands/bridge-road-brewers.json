@@ -1,0 +1,85 @@
+{
+  "id": "bridge-road-brewers",
+  "name": "ブリッジ・ロード・ブルワーズ",
+  "nameEn": "Bridge Road Brewers",
+  "kana": "ぶりっじ ろーど ぶるわーず",
+  "type": "beer",
+  "country": "au",
+  "area": "ビクトリア州ベチワース",
+  "summary": "ビクトリア州ベチワースのブルワリー。公式サイトによると、ブランズウィック・イーストとメルボルン空港にも拠点があり、ペールエールやIPAなどをフラッグシップビールとして販売している。",
+  "history": "公式サイトの沿革によると、ベン・クラウスは2000年にヨーロッパへ渡ってワイン醸造を学び、オーストリアのマイクロブルワリーで働くうちに醸造に転じた。2005年ごろ、夫妻でベチワースのブリッジ・ロードにある実家の小屋に最初のブルワリーを開き、2006年に現在のベチワースの建物に移った。その後ブランズウィック・イーストの醸造所兼ダイニングホールとメルボルン空港のバーを開いたと書かれている。",
+  "production": "公式サイトによると、最初の拠点は10HLの醸造設備で、現在のベチワース本社には25HLのブルーハウス、340席のタップルーム、ピッツェリアがあると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Beechworth Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Bling IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Beechworth Pale Ale",
+      "note": "公式ショップがフラッグシップビールに分類。缶と瓶がある"
+    },
+    {
+      "name": "Bling IPA",
+      "note": "公式ショップがフラッグシップビールに分類"
+    },
+    {
+      "name": "Little Hazy",
+      "note": "公式ショップがフラッグシップビールに分類"
+    },
+    {
+      "name": "Echo XPA",
+      "note": "公式ショップがフラッグシップビールに分類"
+    },
+    {
+      "name": "Robust Porter",
+      "note": "公式ショップがフラッグシップビールに分類"
+    },
+    {
+      "name": "Outsider Lager",
+      "note": "公式ショップがフラッグシップビールに分類"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Bridge Road Brewers 公式サイト",
+      "url": "https://bridgeroadbrewers.com.au/pages/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Beers + Shop",
+      "publisher": "Bridge Road Brewers 公式サイト",
+      "url": "https://bridgeroadbrewers.com.au/pages/beers-shop",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Bridge Road Brewers（トップページ）",
+      "publisher": "Bridge Road Brewers 公式サイト",
+      "url": "https://bridgeroadbrewers.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年は「opened」表記のみで founded は null。スタイル・ABV は商品ページに記載が無く、商品名と「flagship beers」区分のみ。Anniversary Edition（限定）、アルコールフリー商品は除外。「since the dawn of Australian craft」等の標語は使わず。",
+  "updated": "2026-12-28"
+}

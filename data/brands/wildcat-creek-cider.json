@@ -1,0 +1,82 @@
+{
+  "id": "wildcat-creek-cider",
+  "name": "ワイルドキャット・クリーク・サイダー",
+  "nameEn": "Wildcat Creek Cider",
+  "kana": "わいるどきゃっと くりーく さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "ワシントン州マクリアリー",
+  "summary": "ワシントン州マクリアリーの小さなサイダリー。公式サイトによると、ワイルドキャット・ツリー・ファームや近隣の木のリンゴを使い、甘口から辛口までを造る。",
+  "history": "公式サイトによると、造り手は2016年にサイダー造りを3つ目の仕事にしようと決め、ノースウエスト農業ビジネスセンターのサイダー＆ペリー・アカデミーで学んだ。2023年8月に免許を取得して正式に事業を始めた。2台用ガレージを改装してサイダリーにしている。",
+  "production": "公式サイトによると、リンゴはワイルドキャット・ツリー・ファームや郡内の近隣の木から集め、リンゴを拾わせて（glean）もらう場合もあり、ラベルに各リンゴの出どころを書いている。品種としてジョナサン、ムツ、グレーベンシュタインなどを紹介している。",
+  "taste": "公式サイトは、Cranky Apple をスパイシーな風味のある酸味の強い辛口、Bemused Banana を主にリンゴの風味でやさしい甘口と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "グラニースミス、野生のクラブアップル、Tommy's apple",
+      "product": "Cranky Apple"
+    },
+    {
+      "key": "ingredients",
+      "value": "Winter banana、ジョナゴールド",
+      "product": "Bemused Banana"
+    },
+    {
+      "key": "style",
+      "value": "辛口",
+      "product": "Cranky Apple"
+    },
+    {
+      "key": "style",
+      "value": "甘口",
+      "product": "Bemused Banana"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wildcat Creek Cider（トップページ）",
+      "publisher": "Wildcat Creek Cider 公式サイト",
+      "url": "https://wildcatcreekcider.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Wildcat Creek Cider 公式サイト",
+      "url": "https://wildcatcreekcider.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Apples",
+      "publisher": "Wildcat Creek Cider 公式サイト",
+      "url": "https://wildcatcreekcider.com/our-apples/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Ciders",
+      "publisher": "Wildcat Creek Cider 公式サイト",
+      "url": "https://wildcatcreekcider.com/ciders/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "products",
+        "taste",
+        "summary",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "「formally launched」は founded にせず null。Johnny Perry・Josie's Blackberry は Limited、Currently Vexed は夏限定、Wild Card はバッチごとに異なるため products から除外。Facebook は出典にせず。",
+  "updated": "2026-12-28"
+}

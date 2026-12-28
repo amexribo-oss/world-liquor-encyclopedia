@@ -1,0 +1,125 @@
+{
+  "id": "penn-brewery",
+  "name": "ペン・ブルワリー",
+  "nameEn": "Penn Brewery",
+  "kana": "ぺん ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ペンシルベニア州ピッツバーグ（ノースサイド）",
+  "summary": "ペンシルベニア州ピッツバーグのブルワリー。公式サイトは、ラガーを中心にIPAなど通年ビールを紹介している。",
+  "history": "公式サイトの沿革ページによると、ブルワリーのルーツは1848年にさかのぼり、1989年に自前の醸造を始めた。レストランは同年にAllegheny Brewery & Pubとして開業し、1994年にPenn Breweryへ改称した。現在は独立資本で運営されていると説明している。",
+  "production": "公式サイトによると、当初はクラシックなラガーやドイツ系のスタイルを、ラインハイツゲボート（純粋令）に従って醸造していたと書いている。醸造所にはラガー用の貯蔵洞窟（lagering caves）がある。",
+  "taste": "公式サイトは、Penn Gold を麦芽の香ばしさと甘みのある淡い金色のラガー、Penn Dark を赤みのある焦茶色でキャラメルやナッツの風味を持つラガーと説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "ハラタウ・ペルレとハラタウ・トラディション",
+      "product": "Penn Pilsner"
+    },
+    {
+      "key": "malt",
+      "value": "ツーロウ、キャラメル",
+      "product": "Penn Pilsner"
+    },
+    {
+      "key": "hops",
+      "value": "ペルレ",
+      "product": "Penn Gold"
+    },
+    {
+      "key": "malt",
+      "value": "ツーロウ",
+      "product": "Penn Gold"
+    },
+    {
+      "key": "hops",
+      "value": "ペルレ",
+      "product": "Penn Dark"
+    },
+    {
+      "key": "malt",
+      "value": "ツーロウ、ミュンヘン、カラファ",
+      "product": "Penn Dark"
+    },
+    {
+      "key": "ibu",
+      "value": "70",
+      "product": "Penn IPA"
+    },
+    {
+      "key": "hops",
+      "value": "シトラ、サミット、シムコー（仕様欄の表記）",
+      "product": "Penn IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Penn Pilsner",
+      "abv": "5.0%",
+      "note": "公式サイトのスタイル表記は Vienna Lager。IBU 30"
+    },
+    {
+      "name": "Penn Gold",
+      "abv": "5.0%",
+      "note": "ミュンヘナー・ヘレス。IBU 20"
+    },
+    {
+      "name": "Penn Dark",
+      "abv": "5.0%",
+      "note": "ミュンヘナー・ドゥンケル系の濃色ラガー。IBU 25"
+    },
+    {
+      "name": "Penn Kaiser Pils",
+      "abv": "4.5%",
+      "note": "北ドイツ・ピルス。IBU 45"
+    },
+    {
+      "name": "Refreshin' Session IPA",
+      "abv": "5.1%",
+      "note": "セッションIPA。IBU 50"
+    },
+    {
+      "name": "Penn IPA",
+      "abv": "7.0%",
+      "note": "アメリカンIPA。IBU 70"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Year-Round Beer",
+      "publisher": "Penn Brewery 公式サイト",
+      "url": "http://www.pennbrew.com/year-round-beer",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "products",
+        "taste",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Penn Brewery 公式サイト",
+      "url": "http://www.pennbrew.com/our-story-1",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Penn Brewery（トップページ）",
+      "publisher": "Penn Brewery 公式サイト",
+      "url": "http://www.pennbrew.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "年次表記が無いため founded は null（1848年は「ルーツ」、1986年は「craft beer を醸造し始めた」で創業年かどうか曖昧）。Penn Weizen は通年一覧に載るが提供時期が春夏と書かれ、載せず。フッターの © は Pennsylvania Brewing Company だが所有根拠にせず maker は null。受賞数（GABF等）は書かず。",
+  "updated": "2026-12-28"
+}
