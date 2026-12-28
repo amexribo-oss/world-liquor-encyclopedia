@@ -1,0 +1,73 @@
+{
+  "id": "gampert-braeu",
+  "name": "ガンペルト・ブロイ",
+  "nameEn": "Gampert-Bräu",
+  "kana": "がんぺると ぶろい",
+  "type": "beer",
+  "country": "de",
+  "area": "ヴァイセンブルン（Weißenbrunn、Braustraße 2-4）",
+  "maker": "Gebr. Gampert GmbH u. Co. KG",
+  "founded": {
+    "year": 1514,
+    "what": "公式サイトが「1514年に設立（gegründet）」と記す年（1514年10月13日付の証書を設立日とする）"
+  },
+  "summary": "バイエルン州ヴァイセンブルンの醸造所。公式サイトは1514年の設立、1619年から家族所有と記す。",
+  "history": "公式サイトによると、醸造所は1514年10月13日付の証書（バンベルク州立公文書館所蔵）を設立日とし、Gampert の名は1619年に初めて現れる。1896年に蒸気機関つきの近代的な仕込み場（Sudhaus）ができ、1900年の冷却庫で通年の生産が可能になった。現在は Christian Höfner と Anette Höfner が経営している。",
+  "production": "公式サイトによると、麦芽はオーバーフランケン（oberfränkisch）産の醸造用麦芽、ホップはシュパルト地方のフランケン産ホップで、別の箇所ではハラタウ産にも触れている。水は特に軟らかいとされるヴァイセンブルンの水で、自社の純粋培養酵母を開放式の発酵室で使う。バイエルンの純粋令に従って造るとしている。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "オーバーフランケン産の醸造用麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "シュパルト地方のフランケン産ホップ（別の箇所ではハラタウ産にも言及）"
+    },
+    {
+      "key": "water",
+      "value": "ヴァイセンブルンの水（特に軟らかいとされる）"
+    },
+    {
+      "key": "yeast",
+      "value": "自社の純粋培養酵母（brauereieigene Reinzuchthefe）"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放式の発酵室（offener Gärkeller）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Gampert-Bräu（トップページ）",
+      "publisher": "Gampert-Bräu 公式サイト",
+      "url": "http://www.gampertbraeu.de/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Brauerei",
+      "publisher": "Gampert-Bräu 公式サイト",
+      "url": "https://www.gampertbraeu.de/brauerei.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.water",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトは16歳以上の年齢確認が出たが回答せず（「いいえ」先の外部リンクは開かず）、本文は取得できた。ビールの度数は一覧に無く、通年・定番の記載も無いため products は空。『最も伝統ある』等の自称、受賞歴は書かず。",
+  "updated": "2026-12-28"
+}

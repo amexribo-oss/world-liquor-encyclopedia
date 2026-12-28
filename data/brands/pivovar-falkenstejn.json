@@ -1,0 +1,86 @@
+{
+  "id": "pivovar-falkenstejn",
+  "name": "ピヴォヴァル・ファルケンシュテイン",
+  "nameEn": "Pivovar Falkenštejn",
+  "kana": "ぴぼばる ふぁるけんしゅていん",
+  "type": "beer",
+  "country": "cz",
+  "area": "クラースナー・リーパ（Křinické náměstí 7）",
+  "maker": "Pivovar Falkenštejn s.r.o.",
+  "abv": {
+    "value": "4,5 %",
+    "product": "Světák"
+  },
+  "summary": "チェコ・クラースナー・リーパの醸造所。公式サイトはチェコ産の麦芽とホップだけで造るラガーを紹介する。",
+  "history": "公式サイトの歴史ページによると、2013年にクラースナー・リーパの広場で醸造所を開き、この地の以前の醸造の伝統に連なる。かつての Brauerei Schönlinde は19世紀後半に醸造家 Cornelius Häuser が創設し、第二次大戦後は醸造をやめて、1960年代に建物が取り壊された。新しい醸造所は旧市民家屋に入り、2017年に「Bílý dům」を加えて、ほぼすべての設備を移し、30人分の宿泊（30 míst）の醸造所ペンションを設けた。",
+  "production": "公式サイトによると、現代的な技術を使いながら、職人的な製造の伝統的な手法を守る。熟成後のビールは新鮮なまま客のもとへ出し、ろ過も低温殺菌もしないと説明している。Světák はチェコ産の麦芽とホップだけで造る下面発酵の淡色ビール。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "チェコ型の下面発酵の淡色ビール（Světlé spodně kvašené pivo českého typu）、11°",
+      "product": "Světák"
+    },
+    {
+      "key": "malt",
+      "value": "チェコ産の麦芽のみ（výhradně z českých sladů）",
+      "product": "Světák"
+    },
+    {
+      "key": "hops",
+      "value": "チェコ産のホップのみ（výhradně z českých chmelů）",
+      "product": "Světák"
+    },
+    {
+      "key": "ibu",
+      "value": "36 IBU",
+      "product": "Světák"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過も低温殺菌もしない（není upraveno filtrací ani pasterizací）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Pivovar Falkenštejn（トップページ）",
+      "publisher": "Pivovar Falkenštejn 公式サイト",
+      "url": "https://www.pivofalkenstejn.cz/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "abv"
+      ]
+    },
+    {
+      "title": "Historie",
+      "publisher": "Pivovar Falkenštejn 公式サイト",
+      "url": "https://www.pivofalkenstejn.cz/pivovar/historie.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Pivovar（醸造所）",
+      "publisher": "Pivovar Falkenštejn 公式サイト",
+      "url": "https://www.pivofalkenstejn.cz/pivovar/pivovar.html",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "abv",
+        "spec.style",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "創業年の記載は無く（2013年は現醸造所の開業の記述）founded は null。通年・定番の記載は無く products は空。ホームには「Nová edice Náhlá smrt」もあるが商品に含めず。",
+  "updated": "2026-12-28"
+}

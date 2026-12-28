@@ -1,0 +1,55 @@
+{
+  "id": "bodegas-langa",
+  "name": "ボデガス・ランガ",
+  "nameEn": "Bodegas Langa",
+  "kana": "ぼでがす らんが",
+  "type": "wine",
+  "country": "es",
+  "area": "サラゴサ県カラタユド（Ctra. Nacional II, Km. 241,7）",
+  "summary": "スペイン・サラゴサ県カラタユドのワイナリー。公式サイトは1867年に始まるランガ家の歴史を記している。",
+  "history": "公式サイトの沿革によると、1867年に Mariano Langa Gallego とともにランガ家が現れ。1940年に Juan と Sebastian Langa Langa が事業を引き継ぎ、現在は Juan と César Langa González が第5世代にあたると記している。",
+  "production": "公式サイトによると、畑は主に2か所で、Los Yermos はアルマンテス山脈とリボタ川の間のトラルバ・デ・リボタにあり標高は平均600メートル、石が多く転がりの少ない堆積物と粘土の土壌。El Coll はエル・フラスノ峠（puerto de El Frasno）のただ中で標高800メートル、石灰質の石と粘板岩の土壌とされる。このほか百年級（centenarios）の古木のブドウ畑がある。トップページは「70ヘクタール超の畑」と記している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "D.O. Calatayud（公式サイトがカラタユドの原産地呼称として記す）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bodegas Langa（トップページ）",
+      "publisher": "Bodegas Langa 公式サイト",
+      "url": "https://www.bodegas-langa.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "150 años de tradición familiar",
+      "publisher": "Bodegas Langa 公式サイト",
+      "url": "https://www.bodegas-langa.com/150-anos-de-tradicion-familiar/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Nuestros viñedos",
+      "publisher": "Bodegas Langa 公式サイト",
+      "url": "https://www.bodegas-langa.com/nuestros-vinedos/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "トップページの「70ヘクタール超」は畑のページに面積の記載が無く単独の出典のため『トップページは〜と記す』と限定して記述。創業年は『comenzó en 1867』の表現で founded は null。商品名は一覧にあるが通年・定番の記載が無く products は空。『唯一の家族経営』等の自称、受賞歴は書かず。",
+  "updated": "2026-12-28"
+}

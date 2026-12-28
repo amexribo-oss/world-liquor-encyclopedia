@@ -1,0 +1,97 @@
+{
+  "id": "presavalle",
+  "name": "プレサヴァッレ",
+  "nameEn": "Presavalle",
+  "kana": "ぷれさゔぁっれ",
+  "type": "wine",
+  "country": "it",
+  "area": "ブレシア県エドロ（ヴァッレ・カモニカ）。畑は標高973メートルのヴィーコ（Vico）",
+  "maker": "Presavalle Società Agricola S.S.",
+  "founded": {
+    "year": 2020,
+    "what": "公式サイトのフッターが「2020年にヴァッレ・カモニカのエドロ（BS）で、兄弟の Carlo と Federico により設立（fondata）」と記す年"
+  },
+  "summary": "ブレシア県エドロの山のワイナリー。公式サイトは標高973メートルの畑で白とスパークリングを造ると説明する。",
+  "history": "公式サイトによると、2020年にヴァッレ・カモニカの兄弟 Carlo と Federico が始めたプロジェクトで、ワインへの情熱と、家族の土地に命を吹き込みたいという思いから生まれた。ヴィーコに形づくられた畑「Presavalle」が名の由来で、そこから Lornicale（白）と Mavi（スパークリング）の2種のワインが生まれたと説明している。",
+  "production": "公式サイトによると、畑はヴァッレ・カモニカの山の日当たりのよい斜面にあるヴィーコ（標高973メートル）で、ヨハニターとソラリスを育てる。Lornicale は12か月熟成し、最初の6か月は鋼（acciaio）、次の6か月は焼いていないフランス産オークのバリックで過ごす。Mavi はヨハニター100%のスパークリングで、澱とともに24か月置く。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ヨハニター、ソラリス（畑に植える品種として公式サイトが挙げる）"
+    },
+    {
+      "key": "grapes",
+      "value": "ヴィンテージにより異なり、2023年は100%ヨハニター、2024年と2025年はヨハニター60%・ソラリス40%",
+      "product": "Lornicale"
+    },
+    {
+      "key": "cask",
+      "value": "12か月熟成。最初の6か月は鋼（acciaio）、次の6か月は焼いていないフランス産オーク（rovere francese non tostato）のバリック",
+      "product": "Lornicale"
+    },
+    {
+      "key": "grapes",
+      "value": "ヨハニター100%",
+      "product": "Mavi"
+    },
+    {
+      "key": "age",
+      "value": "澱とともに24か月",
+      "product": "Mavi"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Presavalle（トップページ）",
+      "publisher": "Presavalle 公式サイト",
+      "url": "https://www.presavalle.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "maker",
+        "founded",
+        "area",
+        "production",
+        "spec.grapes",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Il vigneto（畑）",
+      "publisher": "Presavalle 公式サイト",
+      "url": "https://www.presavalle.com/vigneto/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Storia（歴史）",
+      "publisher": "Presavalle 公式サイト",
+      "url": "https://www.presavalle.com/storia/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Lornicale",
+      "publisher": "Presavalle 公式サイト",
+      "url": "https://www.presavalle.com/vini/lornicale/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（イタリア語、18歳以上）が出たが回答せず、本文は取得できた。トップページの『ブドウ2200本』は畑のページのカウンターが0表示で整合しないため書かず。2つのワインはヴィンテージ・番号付きボトルで通年・定番の記載が無く products は空。度数は出典に無し。",
+  "updated": "2026-12-28"
+}

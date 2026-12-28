@@ -1,0 +1,96 @@
+{
+  "id": "pivovar-rohozec",
+  "name": "ピヴォヴァル・ロホゼツ",
+  "nameEn": "Pivovar Rohozec",
+  "kana": "ぴぼばる ろほぜつ",
+  "type": "beer",
+  "country": "cz",
+  "area": "マリー・ロホゼツ（トゥルノフ）",
+  "maker": "PIVOVAR ROHOZEC, a.s.",
+  "founded": {
+    "year": 1850,
+    "what": "歴史ページが、Ferdinand Unger による醸造所の創設の年として挙げる1850年"
+  },
+  "summary": "チェコ・トゥルノフ近郊マリー・ロホゼツの醸造所。公式サイトの歴史ページは1850年の創設としている。",
+  "history": "公式サイトの歴史ページによると、1850年に地主でガラス商人の Ferdinand Unger が創設したが、チフスの流行で開所式を見届けられなかった。1910年に宿屋業者の組合が醸造所を取得し、1924年に株式会社となり、1948年に国有化された。民営化後に破産し、現在の所有者が買い取って、2004年に PIVOVAR ROHOZEC, a.s. が設立された。",
+  "production": "公式サイトの製造ページによると、水はチェスキー・ラーイの砂岩の岩があるヴァゾヴェツキー谷（Vazovecké údolí）から引き、麦芽はニンブルクの製麦所がポラビー（Polabí）産の大麦から納め、ホップはジャテツ産の半早生赤ホップ（žatecký poloraný červeňák）を使う。発酵は開放式の発酵槽で7〜10日、温度は10°Cまで。貯蔵は貯蔵庫で約3°C、数週間から2か月置く。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "チェスキー・ラーイの砂岩の岩があるヴァゾヴェツキー谷（Vazovecké údolí）の水"
+    },
+    {
+      "key": "malt",
+      "value": "ニンブルクの製麦所が、ポラビー（Polabí）で栽培された大麦から納める麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "ジャテツ産の半早生赤ホップ（žatecký poloraný červeňák）"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放式の発酵槽で7〜10日、温度は10°Cまで"
+    },
+    {
+      "key": "age",
+      "value": "貯蔵庫で約3°C、数週間から2か月"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1910,
+      "what": "宿屋業者の組合（Společenstvo hostinských）が醸造所を取得し、19.4.1910の社会契約でSpolečenský pivovar hostinských v Malém Rohozci が成立"
+    },
+    {
+      "year": 1948,
+      "what": "醸造所が国有化された"
+    },
+    {
+      "year": 2004,
+      "what": "現在の所有者が破産した醸造所を買い取り、PIVOVAR ROHOZEC, a.s. が設立された"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivovar Rohozec（トップページ）",
+      "publisher": "Pivovar Rohozec 公式サイト",
+      "url": "https://www.pivorohozec.cz/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Historie",
+      "publisher": "Pivovar Rohozec 公式サイト",
+      "url": "https://www.pivorohozec.cz/historie",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners",
+        "maker"
+      ]
+    },
+    {
+      "title": "Výroba（製造）",
+      "publisher": "Pivovar Rohozec 公式サイト",
+      "url": "https://www.pivorohozec.cz/vyroba",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトは18歳以上の年齢確認が出たが回答せず、本文は取得できた。ビールは度（°）表記で % obj. が無く、通年・定番の記載も無いため abv・products は空。",
+  "updated": "2026-12-28"
+}

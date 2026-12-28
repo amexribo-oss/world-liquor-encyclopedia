@@ -1,0 +1,66 @@
+{
+  "id": "sonnenbraeu-rebstein",
+  "name": "ゾンネンブロイ（レープシュタイン）",
+  "nameEn": "Sonnenbräu",
+  "kana": "ぞんねんぶろい れーぷしゅたいん",
+  "type": "beer",
+  "country": "ch",
+  "area": "レープシュタイン（ライン谷）",
+  "maker": "Sonnenbräu AG",
+  "founded": {
+    "year": 1891,
+    "what": "歴史ページが「Eduard Graf がガストハウス『ゾンネ』でレープシュタイン醸造所（Brauerei Rebstein）を創設（gründet）」とする年"
+  },
+  "summary": "スイス・レープシュタインの私営醸造所。公式サイトはライン谷との結びつきを掲げる。",
+  "history": "公式サイトの沿革によると、1891年にEduard Grafがガストハウス「ゾンネ」でBrauerei Rebsteinを創設し、1933年に家族株式会社「Sonnenbräu AG」となった。1978年に最初のライトビールが生まれ、1991年にはRheintaler Maisbier（ライン谷のコーンビール）が登場した。",
+  "production": "公式サイトによると、水はレープシュタインの泉とライン川沿いの低地（Rheinvorland）に由来する。小麦ビールのWeizengoldには、大麦麦芽のほかに少なくとも50%の小麦麦芽を使う。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "レープシュタインの泉とライン川沿いの低地（Rheinvorland）に由来する水"
+    },
+    {
+      "key": "malt",
+      "value": "大麦麦芽のほかに、少なくとも50%の小麦麦芽",
+      "product": "Weizengold"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Sonnenbräu（トップページ）",
+      "publisher": "Sonnenbräu 公式サイト",
+      "url": "https://www.sonnenbraeu.ch/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Sonnenbräu 公式サイト",
+      "url": "https://www.sonnenbraeu.ch/brauerei/geschichte/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Rohstoffe",
+      "publisher": "Sonnenbräu 公式サイト",
+      "url": "https://www.sonnenbraeu.ch/brauerei/rohstoffe/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイトは18歳以上の年齢確認が出たが回答せず、本文は取得できた。ビールの度数は一覧に無く、通年・定番の記載も無いため products は空。受賞歴は書かず。",
+  "updated": "2026-12-28"
+}

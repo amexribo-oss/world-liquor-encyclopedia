@@ -1,0 +1,58 @@
+{
+  "id": "brouwerij-de-glazen-toren",
+  "name": "Brouwerij De Glazen Toren",
+  "nameEn": "Brouwerij De Glazen Toren",
+  "kana": "でぐらぜんとれん",
+  "type": "beer",
+  "country": "be",
+  "area": "エルペ＝メレ（Glazentorenweg 11, 9420）。生産ホールはアールスト（industriezone ZUID III）",
+  "abv": {
+    "value": "6.5%",
+    "product": "Saison d'Erpe-Mere"
+  },
+  "summary": "ベルギー・エルペ＝メレの醸造所。公式サイトにSaison d'Erpe-Mereなどのビールが並ぶ。",
+  "history": "公式サイトによると、醸造所のルーツは1988年にさかのぼり、2002年に最初の小さな会社が設立され、2004年に有限会社（Bvba）に改組された。当初は5ヘクトリットルの設備だったが、2007年に醸造家の設計によるドイツ製の新しい25ヘクトリットルの設備に替えた。醸造所の裏に65ヘクトリットルの発酵タンクを置く申請が認められなかったため、アールストの生産ホールを購入して改装し、6基の新しい発酵タンクと33cl瓶の充填ラインを整えた。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "サゾン（公式サイトが「type saison」と記す）",
+      "product": "Saison d'Erpe-Mere"
+    },
+    {
+      "key": "style",
+      "value": "トリペル",
+      "product": "Ondineke"
+    },
+    {
+      "key": "style",
+      "value": "ヴィットビア（ホワイトビール）",
+      "product": "Jan De Lichte"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "De brouwerij",
+      "publisher": "Brouwerij De Glazen Toren 公式サイト",
+      "url": "https://www.glazentoren.be/brouwerij",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Bieren",
+      "publisher": "Brouwerij De Glazen Toren 公式サイト",
+      "url": "https://www.glazentoren.be/bieren/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "abv",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "2002年の会社設立は法人設立のため founded に入れず。ビールページの Cuvée Angelique の説明に別ビールの度数が混入しており（誤記の疑い）その商品は使わず。通年・定番の記載は無く products は空。maker は会社名が製造者として明記されていないため null。",
+  "updated": "2026-12-28"
+}
