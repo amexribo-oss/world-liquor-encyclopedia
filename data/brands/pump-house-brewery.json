@@ -1,0 +1,76 @@
+{
+  "id": "pump-house-brewery",
+  "name": "Pump House Brewery",
+  "nameEn": "Pump House Brewery",
+  "kana": "ぽんぷ はうす ぶるわりー",
+  "type": "beer",
+  "country": "ca",
+  "area": "ニューブランズウィック州モンクトン（131 Mill Rd.）",
+  "abv": {
+    "value": "5.0%",
+    "product": "Portland Pale Lager"
+  },
+  "summary": "公式サイトが「1999年からニューブランズウィック州モンクトンで醸造している」と述べるビール醸造所。",
+  "history": "公式サイトによると、最初のビール Cadian Cream Ale は1999年9月3日午後4時に、5 Orange Lane のブルーパブで登場した。2002年に Mill Rd. に本格的な製造・包装施設（full-scale production and packaging facility）を開き、大西洋カナダへの流通が可能になった。",
+  "taste": "公式サイトは Portland Pale Lager を、爽やかで少し甘みがあり、ホップの苦味は控えめと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Pale Lager",
+      "product": "Portland Pale Lager"
+    },
+    {
+      "key": "style",
+      "value": "Kölsch",
+      "product": "Uncommon Kölsch"
+    },
+    {
+      "key": "style",
+      "value": "Cream Ale",
+      "product": "Cadian Cream Ale"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2020,
+      "what": "Pump House Brewery Ltd. の所有権を Brian Harriman、Brad Devarennes、Kolin Barley が引き継ぐ（2020年12月）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pump House Brewery（トップページ）",
+      "publisher": "Pump House Brewery 公式サイト",
+      "url": "http://www.pumphousebrewery.ca/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Pump House Brewery 公式サイト",
+      "url": "https://www.pumphousebrewery.ca/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Lineup",
+      "publisher": "Pump House Brewery 公式サイト",
+      "url": "https://www.pumphousebrewery.ca/our-products",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "『since 1999』は創業の語ではないため founded は null。商品ページに通年・季節の区別が無く products は空。Nio 9 Starköl は本文とデータ欄で度数が食い違うため不採用。ビール以外（ウォッカ飲料・セルツァー・スピリッツ）も作るがビール醸造所として記載。コピーライトだけでは maker を書かず。",
+  "updated": "2026-12-28"
+}

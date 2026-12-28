@@ -1,0 +1,54 @@
+{
+  "id": "la-voie-maltee",
+  "name": "La Voie Maltée",
+  "nameEn": "La Voie Maltée",
+  "kana": "ら ゔぉわ まるて",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州シクーティミ（Chicoutimi。生産工場は224 rue des Laurentides）",
+  "summary": "ケベック州シクーティミの醸造所兼レストラン。缶ビールを造り、「bières naturelles」を多様にそろえると紹介する。",
+  "history": "公式サイトの沿革によると、2002年にジョンキエール（Jonquière）で店を開いた。2014年に Carl がチームに加わった。容量30 000 hl の醸造所を設けることが目的だったと記している。",
+  "production": "公式サイトは、ローレンシャン公園（parc des Laurentides）由来の淡水（eau douce）を使うと説明し、缶入りで生産していると述べている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "eau douce provenant du parc des Laurentides"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "La Voie Maltée（トップページ）",
+      "publisher": "La Voie Maltée 公式サイト",
+      "url": "https://www.lavoiemaltee.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Notre histoire",
+      "publisher": "La Voie Maltée 公式サイト",
+      "url": "https://www.lavoiemaltee.com/notre-histoire/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Notre microbrasserie",
+      "publisher": "La Voie Maltée 公式サイト",
+      "url": "https://www.lavoiemaltee.com/notre-microbrasserie/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water",
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年は『ouvre ses portes』のため founded は null。『première microbrasserie au Québec』は主張のため不採用。ビール名・度数のページ（/nos-bieres）は404で products・abv は空。レストランも運営（4店）だが、本文は醸造所中心で記載。",
+  "updated": "2026-12-28"
+}

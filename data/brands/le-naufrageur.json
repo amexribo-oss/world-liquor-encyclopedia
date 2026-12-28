@@ -1,0 +1,68 @@
+{
+  "id": "le-naufrageur",
+  "name": "Le Naufrageur",
+  "nameEn": "Le Naufrageur",
+  "kana": "る のふらじゅーる",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州 Carleton-sur-Mer（586, boulevard Perron）",
+  "summary": "ケベック州 Carleton-sur-Mer の microbrasserie（醸造所）兼パブ。バーボン樽やテキーラ樽で熟成させる銘柄を載せる。",
+  "history": "公式サイトの沿革によると、2008年に microbrasserie Le Naufrageur が設立され、2010年に瓶詰め機を導入して500 mlの瓶入りビールを発売した。2015年には La Mie Véritable と microbrasserie Le Naufrageur が合併し、2021年に473 mlの缶へ切り替えた。",
+  "production": "公式サイトによると、大部分はアルミ缶で販売し、一部の特別な銘柄は瓶のまま残している。Mille Sabords（double stout）はバーボン樽、Pilsner Impériale はテキーラ樽で熟成させる。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "fût de bourbon（バーボン樽）",
+      "product": "Mille Sabords"
+    },
+    {
+      "key": "cask",
+      "value": "fût de téquila（テキーラ樽）",
+      "product": "Pilsner Impériale"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2015,
+      "what": "La Mie Véritable と microbrasserie Le Naufrageur が合併"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Le Naufrageur（トップページ）",
+      "publisher": "Le Naufrageur 公式サイト",
+      "url": "https://www.lenaufrageur.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "À propos",
+      "publisher": "Le Naufrageur 公式サイト",
+      "url": "https://www.lenaufrageur.com/a-propos",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "owners",
+        "spec.cask",
+        "spec.ingredients",
+        "area"
+      ]
+    },
+    {
+      "title": "Nos bières",
+      "publisher": "Le Naufrageur 公式サイト",
+      "url": "https://www.lenaufrageur.com/bieres-du-naufrageur",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "『設立（2008年）』は沿革の年表の項目で、founded（fondée等の明示）ではないため founded は null。ビールページはシリーズ名のみ（度数・説明なし）で products・abv は空。パン屋 La Mie Véritable も同じ敷地周辺にあるが、ビールの記述のみ採用。",
+  "updated": "2026-12-28"
+}

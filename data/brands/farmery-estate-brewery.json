@@ -1,0 +1,54 @@
+{
+  "id": "farmery-estate-brewery",
+  "name": "Farmery Estate Brewery",
+  "nameEn": "Farmery Estate Brewery",
+  "kana": "ふぁーめりー えすてーと ぶるわりー",
+  "type": "beer",
+  "country": "ca",
+  "area": "マニトバ州ニーパワ（Neepawa）",
+  "summary": "マニトバ州ニーパワの醸造所。公式サイトは、家族経営の農場でビールの原料を育てる「エステート・ブルワリー」と説明している。",
+  "history": "公式サイトの沿革によると、2015年8月にニーパワに醸造所を建設すると発表し、2016年4月に建設を始め、2016年9月25日にニーパワの醸造所が開業した。",
+  "production": "公式サイトによると、家族経営の農場で、ビールの原料として大麦やホップなどを栽培している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社の農場で栽培する大麦やホップなど"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Farmery Estate Brewery（トップページ）",
+      "publisher": "Farmery Estate Brewery 公式サイト",
+      "url": "http://farmery.ca/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Farmery Story",
+      "publisher": "Farmery Estate Brewery 公式サイト",
+      "url": "https://farmery.ca/pages/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Sustainability Practices",
+      "publisher": "Farmery Estate Brewery 公式サイト",
+      "url": "https://farmery.ca/pages/brewing-beer-sustainably",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "area"
+      ]
+    }
+  ],
+  "note": "『Canada's Original Estate Brewery』『初めてオンタリオ州市場に参入』等の主張は書かず。創業年は出典に無し（開業は founded に入れず）。ビール名・度数はトップにコレクション名のみで products・abv は空。ビール以外（アルコポップ、ティー、ノンアル飲料等）も扱うがビール醸造所として記載。",
+  "updated": "2026-12-28"
+}

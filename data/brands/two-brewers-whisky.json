@@ -1,0 +1,61 @@
+{
+  "id": "two-brewers-whisky",
+  "name": "Two Brewers",
+  "nameEn": "Two Brewers",
+  "kana": "つー ぶるわーず",
+  "type": "whisky",
+  "country": "ca",
+  "area": "ユーコン準州ホワイトホース（102 Copper Rd）",
+  "maker": "Two Brewers",
+  "summary": "ユーコン準州ホワイトホースの蒸溜所。公式サイトは「Yukon Single Malt Whisky」を紹介している。",
+  "history": "公式サイトによると、Bob Baxter と Al Hansen は1997年にホワイトホースでビール醸造を始めた。その12年後に蒸留器を購入してウイスキー造りを始め、そこで Two Brewers が生まれたと説明している。",
+  "production": "公式サイトの製法ページは、麦芽にした穀物（malted grains）の複数の品種を選ぶこと、小ロット（SMALL BATCH）での糖化、発酵での温度と酵母の試行、新樽やバーボン・シェリー・ラムなどの中古樽（such as bourbon, sherry or rum）での熟成を挙げている。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "malted grains（複数の穀物品種を選ぶ）"
+    },
+    {
+      "key": "cask",
+      "value": "virgin oak barrels（新樽）、およびバーボン・シェリー・ラムなどが入っていた中古樽。焦がしとトーストの度合いは樽ごとに異なる"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Two Brewers Whisky（トップページ）",
+      "publisher": "Two Brewers 公式サイト",
+      "url": "https://twobrewerswhisky.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Two Brewers 公式サイト",
+      "url": "https://twobrewerswhisky.com/process",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.still",
+        "spec.cask",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Two Brewers 公式サイト",
+      "url": "https://twobrewerswhisky.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "maker"
+      ]
+    }
+  ],
+  "note": "ウイスキー開始の年はページに書かれず（1997+12の計算値は書かず）。/releases にはリリース番号と在庫表示のみで度数・樽・熟成の記載無し、通年・定番の明記も無く products は空。",
+  "updated": "2026-12-28"
+}
