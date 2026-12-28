@@ -1,0 +1,55 @@
+{
+  "id": "wildbrumby-distillery",
+  "name": "Wildbrumby Distillery",
+  "nameEn": "Wildbrumby Distillery",
+  "kana": "わいるどぶらんびー でぃすてぃらりー",
+  "type": "liqueur",
+  "country": "au",
+  "area": "スノーウィー山脈地域（ジンダバインとスレドボの間）",
+  "summary": "スノーウィー山脈地域の蒸溜所。リキュールのシュナップスとジン、ウォッカを造る。",
+  "history": "公式サイトによると、モニカ・スポルディングとブラッド・スポルディングが、ドイツから輸入したUlrich Kothe製の蒸溜器を使い、2003年に蒸溜所の扉を開いた。モニカはオーストリア・コッセンの祖父ステファン・ハグライトナーからシュナップスの蒸溜を学んだ。",
+  "production": "公式サイトによると、シュナップスとジン、ウォッカを造る。有機の食材は可能な限り（whenever possible）地元で調達してきたと述べている。のちに蒸溜器の増強で、600リットルの「Joan」を据え付けた。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "600リットルの蒸溜器「Joan」"
+    },
+    {
+      "key": "ingredients",
+      "value": "可能な限り地元で調達した有機の食材"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Wildbrumby Distillery（トップページ）",
+      "publisher": "Wildbrumby Distillery 公式サイト",
+      "url": "https://www.wildbrumby.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.water",
+        "spec.ingredients",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Wildbrumby Distillery 公式サイト",
+      "url": "https://www.wildbrumby.com/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "production",
+        "spec.still",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年の記載なし（2003は『opened the doors』なので founded は null）。『オーストラリアで最も高い蒸溜所』『受賞』は書かず。トップに Butterscotch 18.2% 等の価格つき商品一覧があるが通年・定番の明記が無く products は空。type は our-story の『liqueur schnapps, gin, vodka』から liqueur（ジンも造る）。法人名 Thredbo Valley Distillery Pty Ltd はフッターのみで maker は null。distilling ページは日付つきブログ調のため出典にせず。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "chiefs-son-distillery",
+  "name": "Chief's Son Distillery",
+  "nameEn": "Chief's Son Distillery",
+  "kana": "ちーふず さん でぃすてぃらりー",
+  "type": "whisky",
+  "country": "au",
+  "area": "ビクトリア州モーニントン半島（Somerville、Guelph Street）",
+  "founded": {
+    "year": 2013,
+    "what": "蒸溜所の設立（established）"
+  },
+  "summary": "ビクトリア州モーニントン半島のソマービルにある蒸溜所。シングルモルトウイスキーを造る。",
+  "history": "公式サイトによると、蒸溜所は2013年にスチュアートとナオミ・マッキントッシュによって設立された。3年間の試験的な取り組みの後、現在のソマービルの場所で最初の商業用バッチを蒸溜したという。",
+  "production": "公式サイトは、シングルモルトウイスキーを中心に、シングルモルトのウォッカやコーヒー・ウイスキーリキュールを紹介している。ウイスキーの商品ページには、フレンチオークとアメリカンオークの樽が商品ごとに挙がっている。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "フレンチオーク、アメリカンオーク（商品により異なる）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Chief's Son Distillery（トップページ）",
+      "publisher": "Chief's Son Distillery 公式サイト",
+      "url": "https://chiefsson.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Chief's Son Distillery 公式サイト",
+      "url": "https://chiefsson.com.au/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Single Malt Whisky",
+      "publisher": "Chief's Son Distillery 公式サイト",
+      "url": "https://chiefsson.com.au/single-malt-whisky/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "蒸溜器・麦芽・発酵の記載は出典に無し。商品は年次リリース・シングルカスク等で通年・定番の明記が無く products は空（ABVは商品ごとに違うため銘柄全体の abv は null）。受賞の記述（award winning）は書かず。maker は © 表記のみで null。『totally manual system』等は書かず。",
+  "updated": "2026-12-28"
+}

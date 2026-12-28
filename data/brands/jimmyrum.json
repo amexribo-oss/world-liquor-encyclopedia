@@ -1,0 +1,50 @@
+{
+  "id": "jimmyrum",
+  "name": "JimmyRum",
+  "nameEn": "JimmyRum",
+  "kana": "じみーらむ",
+  "type": "rum",
+  "country": "au",
+  "area": "ビクトリア州ドロマナ",
+  "summary": "ビクトリア州ドロマナの蒸溜所。蒸溜器「Matilda」でラムやケーンスピリッツを造る。",
+  "history": "公式サイトのAboutによると、ジェームズ・マクファーソン（ジミー）は海で20年、船舶の機関士として働いた経歴を持つ。蒸溜所の構想は最初は冗談として口にしたもので、その後、北米・カリブ海・ヨーロッパを回ってクラフト蒸溜を調べたという。",
+  "production": "公式サイトによると、ドロマナの蒸溜所では、容量1,500リットルの銅製蒸溜器「Matilda」を、乗組員の中で最も重要で印象的な存在（most important and impressive crew member）と紹介している。ダーク、ライト、スパイスド、アグリコール、カシャッサのスタイルを造る計画だとも説明している。",
+  "publicNote": "公式サイトによると、同社の製品はオーストラリアではラムではなくケーンスピリッツに当たる。オーク樽で2年以上熟成するまでは「ラム」と名乗れないと説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製の蒸溜器「Matilda」（容量1,500リットル）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "JimmyRum（トップページ）",
+      "publisher": "JimmyRum 公式サイト",
+      "url": "https://jimmyrum.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.still",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "JimmyRum 公式サイト",
+      "url": "https://jimmyrum.com.au/pages/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area",
+        "production",
+        "spec.still",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く書かず（© 2026 のみ）。トップは蒸溜器を『hybrid copper still』、About は『copper still』と記載（hybrid は書かず）。『ビクトリア初の〜ラム蒸溜所』の主張は書かず。製品（Navy/Silver/Oaked/Spiced/RumRum）は通年・定番の明記が無く products は空。ABV は出典に無し。maker は © 表記・法人名のみで null。type は rum（同社は製品をラム／ケーンスピリッツとして紹介）。",
+  "updated": "2026-12-28"
+}

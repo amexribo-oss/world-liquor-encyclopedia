@@ -1,0 +1,61 @@
+{
+  "id": "prohibition-liquor-co",
+  "name": "Prohibition Liquor Co.",
+  "nameEn": "Prohibition Liquor Co.",
+  "kana": "ぷろひびしょん りきゅあー こー",
+  "type": "gin",
+  "country": "au",
+  "area": "南オーストラリア州アデレード（22 Gilbert Street）、バロッサのセッペルツフィールド",
+  "summary": "南オーストラリア州アデレードのジン蒸溜所。2か所の拠点を持つ。",
+  "history": "公式サイトのストーリーによると、2015年にアデレード出身の友人2人がジン蒸溜所を始める計画を思いつき、アデレード内側の郊外（inner-suburbs）の裏庭のガレージで始めた。アデレード中心部の Gilbert Street の蒸溜所は2017年に開いたと説明している。",
+  "production": "公式サイトによると、ジンはGilbert Streetの蒸溜所で蒸溜し、蒸溜器は900リットルの銅製ポットスチル「Mary」。風味づくりでは、世界各地の昔ながらの素材と、地元で調達するオーストラリア原産のボタニカルを組み合わせるという。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "900リットルの銅製ポットスチル「Mary」"
+    },
+    {
+      "key": "botanicals",
+      "value": "世界各地の昔ながらの素材と、地元で調達するオーストラリア原産のボタニカルを組み合わせる"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Prohibition Liquor Co.（トップページ）",
+      "publisher": "Prohibition Liquor Co. 公式サイト",
+      "url": "https://prohibitionliquor.co/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Prohibition Liquor Co. 公式サイト",
+      "url": "https://prohibitionliquor.co/pages/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "production",
+        "spec.still",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Distilling",
+      "publisher": "Prohibition Liquor Co. 公式サイト",
+      "url": "https://prohibitionliquor.co/pages/distilling",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.still"
+      ]
+    }
+  ],
+  "note": "『It all began in 2015』『opened in 2017』は創業・設立の語ではないため founded は null。ボトリングの場所は Our Story（Seppeltsfield）と Distilling（両拠点）で表現が違うため書かず。商品（Original Gin 等）は価格のみで ABV・定番の明記が無く products は空。受賞は書かず。",
+  "updated": "2026-12-28"
+}

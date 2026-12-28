@@ -1,0 +1,46 @@
+{
+  "id": "coolangatta-estate",
+  "name": "Coolangatta Estate",
+  "nameEn": "Coolangatta Estate",
+  "kana": "くーらんがった えすてーと",
+  "type": "wine",
+  "country": "au",
+  "area": "ニューサウスウェールズ州南海岸（マウント・クーランガッタの麓、Shoalhaven Heads）",
+  "summary": "ニューサウスウェールズ州南海岸のワイナリー。囚人が建てた村を復元した歴史的なワイナリー。",
+  "history": "公式サイトによると、この地は1822年にヨーロッパ人の入植地として開かれ、1947年にコリン・ビショップが購入して以来、ビショップ家が所有している。1987年にマウント・クーランガッタの東斜面の2エーカーにブドウを植え、1990年の収穫でヴィンテージを造った。",
+  "production": "公式サイトによると、畑は25エーカー。自社畑のブドウの醸造は、自社産ブドウの収穫を始めて以来、ハンター・ヴァレーの Tyrrell's Wines が担っている。ブドウの収穫は今も手摘み。",
+  "specs": [],
+  "products": [],
+  "owners": [
+    {
+      "year": 1947,
+      "what": "コリン・ビショップがこの地所を購入し、以来ビショップ家が所有している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coolangatta Estate（トップページ）",
+      "publisher": "Coolangatta Estate 公式サイト",
+      "url": "https://www.coolangattaestate.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Coolangatta Estate 公式サイト",
+      "url": "https://www.coolangattaestate.com.au/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "owners"
+      ]
+    }
+  ],
+  "note": "トップに『Established 1822』『family-owned since 1947』があるが主語が地所かワイナリーか曖昧なため founded は null。ソーヴィニヨン・ブラン（1987年植栽の唯一の言及品種）は過去の植栽の話なので spec にせず。復元開始年（1969/1971）は出典内で食い違うため書かず。『最も受賞の多いワイナリー』の主張、26室のモーテル、宿泊は書かず。ワイン名は Semillon のみ（画像キャプション）で products は空。",
+  "updated": "2026-12-28"
+}
