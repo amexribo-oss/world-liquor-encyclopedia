@@ -1,0 +1,52 @@
+{
+  "id": "messorem",
+  "name": "Messorem",
+  "nameEn": "Messorem",
+  "kana": "めっそれむ",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州モントリオール（rue Pitt）",
+  "summary": "モントリオールの Lachine 運河沿いのマイクロブルワリー。ホップを効かせたビールと sour が専門。",
+  "history": "公式サイトの紹介ページによると、最初は紙の上の計画で、Marc-André Filion、Sébastien Chaput、Vincent Ménard が立ち上げた。2015年から毎週金曜の夜に仲間とケベックでは手に入りにくい珍しいビールを味わう集まりを始め、その後、Christian Biron と François Gareau が予定の物件を見て、プロジェクトに加わると決めた。名前の Messorem はラテン語で「faucheur（刈り取る者）」を意味する。",
+  "production": "公式サイトによると、ホップを効かせたビールと sour（酸味のあるビール）が専門で、フランス産オークの樽やバーボンの樽を含む barriques（樽）の熟成プログラムが稼働している。ビールは樽詰めと、一部は缶で提供される。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ホップを効かせたビール（bières houblonnées）、酸味のあるビール（acidulées / sour）"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オークの樽、バーボンの樽（barriques）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Messorem（トップページ）",
+      "publisher": "Messorem 公式サイト",
+      "url": "https://messorem.co/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "À propos",
+      "publisher": "Messorem 公式サイト",
+      "url": "https://messorem.co/a-propos/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.style",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年の明記なし。トップページに載るビールは販売中の各バッチで通年・定番の表示が無く products は空。maker は会社名が製造者として明記されているか曖昧なため null。取得ツール経由の読み取り。",
+  "updated": "2026-12-28"
+}

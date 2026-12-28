@@ -1,0 +1,45 @@
+{
+  "id": "sugarbush-vineyards",
+  "name": "シュガーブッシュ・ヴィンヤーズ",
+  "nameEn": "Sugarbush Vineyards",
+  "kana": "しゅがーぶっしゅ ゔぃんやーず",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州プリンス・エドワード・カウンティ（ヒリアー）",
+  "summary": "プリンス・エドワード・カウンティのワイナリー。自社畑のブドウだけで手づくりすることを目標にすると公式サイトは説明する。",
+  "history": "公式サイトによると、畑は2002〜2003年に最初の8.5エーカーを植え、2012年、2015年、2017年に植え足した。最初の収穫は2006年秋、ワイナリーの小売店を開いたのは2007年9月と書かれている。",
+  "production": "公式サイトによると、畑は13エーカー（5ヘクタール強）で、収量は1エーカーあたり2〜2.5トンに抑える。自社畑のブドウだけを使い、小ロットで手づくりすることが目標（Our goal）だとしている。年間生産量は通常2,400〜3,000ケースとある。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Cabernet Franc、Gamay、Pinot Noir、Chardonnay、Riesling、Gewürztraminer、Viognier（すべてヴィニフェラ）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Sugarbush Vineyards（トップページ）",
+      "publisher": "Sugarbush Vineyards 公式サイト",
+      "url": "https://www.sugarbushvineyards.ca/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Contact Us",
+      "publisher": "Sugarbush Vineyards 公式サイト",
+      "url": "https://www.sugarbushvineyards.ca/contactus.htm",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "established の語は無く founded は null。ワイン一覧（wine.htm）は年産つきで通年・定番の表示が無いため products は空、出典にも使わず。所有者名は書かず。取得ツール経由の読み取り。",
+  "updated": "2026-12-28"
+}

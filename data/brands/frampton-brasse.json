@@ -1,0 +1,41 @@
+{
+  "id": "frampton-brasse",
+  "name": "フランプトン・ブラッス",
+  "nameEn": "Frampton Brasse",
+  "kana": "ふらんぷとん ぶらっす",
+  "type": "beer",
+  "country": "ca",
+  "area": "フランプトン（Nouvelle-Beauce）",
+  "summary": "ケベック州フランプトンにある「ferme brassicole（醸造農場）」。",
+  "history": "公式サイトの沿革ページによると、土地の取得は2002年、最初の穀物の収穫は2010年秋、醸造所の開業は2011年5月で、公式のお披露目は2011年8月15日に行われた。2017年8月には、同ブランドのレストラン・パブ DIX93 が開いた。",
+  "production": "公式サイトは、穀物を栽培するという発想から始まり、2010年秋に最初の収穫があったと説明している。レシピも自社で作り、醸造、発酵、ろ過、瓶詰め、ラベル貼り、梱包までを行う。トップページはビールを農場で瓶詰めしてケベック州内に流通させていると書く。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Frampton Brasse（トップページ）",
+      "publisher": "Frampton Brasse 公式サイト",
+      "url": "http://www.framptonbrasse.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Notre histoire",
+      "publisher": "Frampton Brasse 公式サイト",
+      "url": "https://framptonbrasse.com/notre-histoire",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年（fondée 等）の明記は無く founded は null。トップページに載る約20銘柄のビールは通年・定番の表示が無いため products は空。製造者の会社名の記載が曖昧なため maker は null。取得ツール経由の読み取り。",
+  "updated": "2026-12-28"
+}
