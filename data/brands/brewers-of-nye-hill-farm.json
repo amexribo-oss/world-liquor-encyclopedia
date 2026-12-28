@@ -1,0 +1,63 @@
+{
+  "id": "brewers-of-nye-hill-farm",
+  "name": "ブルーワーズ・オブ・ナイ・ヒル・ファーム",
+  "nameEn": "Brewers of Nye Hill Farm",
+  "kana": "ぶるーわーず おぶ ない ひる ふぁーむ",
+  "type": "beer",
+  "country": "us",
+  "area": "ニューハンプシャー州モナドノック地域",
+  "summary": "ニューハンプシャー州モナドノック地域の農場醸造所。公式サイトによると、農場の納屋でシングルバレルの小規模醸造を行う。",
+  "history": "公式サイトによると、建国のころの農場主たちの足跡をたどろうと始めた（follow in the footsteps of the founding farmers）。ジェファーソンの屋敷にも醸造所があったように、ビールは建国のころから農場の産物だったと説明している。",
+  "production": "公式サイトによると、納屋の中の単一バレルの電気式醸造システムで小規模に仕込む。エキストラクトは使わず、受託醸造もせず、提供するものはすべて農場内で醸造する。原料は地元産とアメリカ産を調達するよう努め、自家の農場の産物（our own farm produce）も使うという。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "エキストラクトは使わない。ビールにより、有機のブルーベリー・イチゴ・ラズベリー、ジンジャー、メープルシロップ、コーヒーなどを使う"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brewers of Nye Hill Farm（トップページ）",
+      "publisher": "Brewers of Nye Hill Farm 公式サイト",
+      "url": "https://nyehillbrewers.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "The Brewery",
+      "publisher": "Brewers of Nye Hill Farm 公式サイト",
+      "url": "https://nyehillbrewers.com/the-brewery/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Brewers of Nye Hill Farm 公式サイト",
+      "url": "https://nyehillbrewers.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Brewers of Nye Hill Farm 公式サイト",
+      "url": "https://nyehillbrewers.com/our-beer/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null（© 2018-2025 は著作権表記のみ）。住所は出典に無く、トップページのタイトルにある Roxbury NH は area に書かず地域名のみ。商品は通年・定番の明記が無く products は空（About の『flagship series Nye P.A.』は商品単位の明記ではなく載せず）。maker は会社名の製造者記載が無く null。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "mine-hill-distillery",
+  "name": "マイン・ヒル・ディスティラリー",
+  "nameEn": "Mine Hill Distillery",
+  "kana": "まいん ひる でぃすてぃらりー",
+  "type": "whisky",
+  "country": "us",
+  "area": "コネティカット州ロクスベリー（5 Mine Hill Rd）",
+  "abv": {
+    "value": "41%",
+    "product": "Mine Hill Gin"
+  },
+  "summary": "コネティカット州ロクスベリーの蒸溜所。公式サイトによると、ジン・アマーロ・ウォッカ・ライ・バーボンを手がける。",
+  "history": "公式サイトの歴史ページによると、蒸溜所は1860年の葉巻工場の建物にあり、イベント会場は1872年の駅舎である。製材小屋だった建物は現在バレルハウスで、ウイスキーを滝のそばで熟成させていると説明している。",
+  "production": "公式サイトによると、穀物・麦芽・ワインはすべて地元の農場とブドウ園から調達する。使い終えた穀物は、地域の家畜の飼料として寄付している。ジンのページでは、自社の中性スピリッツをボタニカルで蒸気浸出（ヴェイパー・インフュージョン）していると説明している。",
+  "taste": "公式サイトのジンのページによると、Mine Hill Gin は前面にほのかなジュニパーと松、中ほどに甘み、長い余韻があるという。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "穀物・麦芽・ワインはすべて地元の農場とブドウ園から調達"
+    },
+    {
+      "key": "botanicals",
+      "value": "8種（ブラックウォルナット、サンザシの実、ナツメグを含む）",
+      "product": "Mine Hill Gin"
+    },
+    {
+      "key": "distillation",
+      "value": "自社の中性スピリッツをボタニカルで蒸気浸出（ヴェイパー・インフュージョン）",
+      "product": "Mine Hill Gin"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Mine Hill Distillery（トップページ）",
+      "publisher": "Mine Hill Distillery 公式サイト",
+      "url": "https://minehilldistillery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Mine Hill Distillery 公式サイト",
+      "url": "https://minehilldistillery.com/history/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Farms",
+      "publisher": "Mine Hill Distillery 公式サイト",
+      "url": "https://minehilldistillery.com/distillery-tasting-room/farms/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Gin",
+      "publisher": "Mine Hill Distillery 公式サイト",
+      "url": "https://minehilldistillery.com/spirits/gin/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.botanicals",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "創業年・所有者は出典に無く書かず（歴史ページの1860・1872は建物の年、2017年の賞は載せない）。トップページに水の記述が『spring water』と『own well』で食い違うため Farms ページの『own spring water』のみ採用。type は本文でバーボン・ライを中心に名乗るため whisky としたが、ジン・ウォッカ・アマーロも造る。商品は通年・定番の明記が無いため products は空。ジンの度数41%は Mine Hill Gin ページの表示。",
+  "updated": "2026-12-28"
+}

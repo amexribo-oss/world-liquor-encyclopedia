@@ -1,0 +1,55 @@
+{
+  "id": "healthberry-farm",
+  "name": "ヘルスベリー・ファーム",
+  "nameEn": "Healthberry Farm",
+  "kana": "へるすべりー ふぁーむ",
+  "type": "mead",
+  "country": "us",
+  "area": "ウェストバージニア州ドライフォーク（モノンガヒラ国有林に囲まれている）",
+  "abv": {
+    "value": "ほとんどの品種で約14%",
+    "product": "Honey River Mead"
+  },
+  "summary": "ウェストバージニア州ドライフォークの農場。公式サイトによると、蜂蜜から亜硫酸塩無添加のミードを造り、生の蜂蜜も販売する。",
+  "production": "公式サイトによると、ミード（Honey River Mead）は亜硫酸塩や化学物質を加えずに瓶詰めする。甘みは蜂蜜によるもので精製糖は使わず、多くのミードは自然に発泡するという。品種は蜂蜜の種類で名づけられ、蜂蜜が違えば風味も変わると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "メロメル（蜂蜜に果実などを加えたもの）には、ブルーベリー、リンゴ、エルダーベリー、桃、洋梨、ブドウ、メープルシロップを使うものがある"
+    },
+    {
+      "key": "cask",
+      "value": "バーボン樽で熟成した版がある（Acerglyn は Still Hollow Distillery のバーボン樽で熟成）",
+      "product": "一部の品種"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Healthberry Farm（トップページ）",
+      "publisher": "Healthberry Farm 公式サイト",
+      "url": "https://www.healthberryfarm.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Honey River Meads",
+      "publisher": "Healthberry Farm 公式サイト",
+      "url": "https://www.healthberryfarm.com/honey-river-meads/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "abv",
+        "production",
+        "spec.ingredients",
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く null。商品は『typically available』のみで通年・定番の明記が無く products は空。トップページには『aged two years』、Meads ページには『two or more years』とあり、後者を採用。公式サイト内の『wines』はミードを指す。住所はフッターの Dryfork, WV のみ。",
+  "updated": "2026-12-28"
+}

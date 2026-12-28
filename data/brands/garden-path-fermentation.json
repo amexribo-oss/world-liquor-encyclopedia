@@ -1,0 +1,69 @@
+{
+  "id": "garden-path-fermentation",
+  "name": "ガーデン・パス・ファーメンテーション",
+  "nameEn": "Garden Path Fermentation",
+  "kana": "がーでん ぱす ふぁーめんてーしょん",
+  "type": "beer",
+  "country": "us",
+  "area": "ワシントン州バーリントン（スキット・バレー、11653 Higgins Airport Way）",
+  "summary": "ワシントン州バーリントンの醸造所。公式サイトによると、ビール・ワイン・サイダー・ミードをオーク発酵で造る。",
+  "history": "公式サイトによると、Ron Extract と Amber Watts が共同の創り手（Co-creators & Chiefs）である。Ron はテキサス州オースティンのジェスター・キング・ブルワリーでマネージング・パートナーを務めていた。2016年にワシントン州に来て、ガーデン・パス・ファーメンテーションを築いたと書かれている。",
+  "production": "公式サイトによると、すべての製品をオークで100%天然酵母により発酵させる。天然酵母は谷の空気から培養・単離したものという。原料はできるだけ近くで調達し、穀物・果実・蜂蜜はスキット・バレー産を使う。炭酸のあるすべての製品は、地元の蜂蜜で自然にコンディショニングする。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "100%天然酵母（谷の空気から培養・単離したもの。すべての製品）"
+    },
+    {
+      "key": "fermentation",
+      "value": "オークで発酵（すべての製品）"
+    },
+    {
+      "key": "cask",
+      "value": "大型のフードルや、2回目・3回目使用のオーク樽などを使う"
+    },
+    {
+      "key": "ingredients",
+      "value": "スキット・バレー産で地元で製麦した穀物、スキット・バレー産の果実、地元の蜂蜜、近隣の農場の有機ホップ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Garden Path Fermentation（トップページ）",
+      "publisher": "Garden Path Fermentation 公式サイト",
+      "url": "https://gardenpathwa.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Garden Path Fermentation 公式サイト",
+      "url": "https://gardenpathwa.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Garden Path Fermentation 公式サイト",
+      "url": "https://gardenpathwa.com/our-process/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "founded は出典に年の『創業』表記が無く null（2016年は『came to Washington』）。type は beer・wine・cider・mead を造るため先頭の beer。商品は通年・定番の明記が無く products は空。",
+  "updated": "2026-12-28"
+}
