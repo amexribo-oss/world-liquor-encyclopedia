@@ -1,0 +1,60 @@
+{
+  "id": "tsali-notch-vineyard",
+  "name": "Tsali Notch Vineyard",
+  "nameEn": "Tsali Notch Vineyard",
+  "kana": "つぁり のっち ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "テネシー州マディソンビル（モンロー郡）",
+  "summary": "テネシー州マディソンビルのブドウ園。公式サイトによると、6品種のマスカダインを育て、ワインとハードサイダーを紹介している。",
+  "history": "公式サイトの紹介ページによると、名前は歴史上のチェロキーの指導者ツァリにちなむ。ブドウ園はモンロー郡にあり、テネシー・オーバーヒル・ヘリテージ・エリア内、チェロキー・スカイウェイへ向かう道沿いにある。",
+  "production": "公式サイトの紹介ページによると、ブドウ園の広さは202エーカーで、6,000本を超えるブドウの木を21マイルのトレリスに仕立てている。育てるのは赤（濃色）のネスビットとノーブル、白（ブロンズ色）のカルロス、ドリーン、マグノリア、スターリングの6品種。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "マスカダイン6品種（赤：ネスビット、ノーブル／白：カルロス、ドリーン、マグノリア、スターリング）"
+    },
+    {
+      "key": "style",
+      "value": "マスカダインのワイン（辛口白、セミスイートの白・ロゼ・赤、スパークリング、デザートワイン）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Tsali Notch Vineyard（トップページ）",
+      "publisher": "Tsali Notch Vineyard 公式サイト",
+      "url": "https://tsalinotch.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Tsali Notch Vineyard 公式サイト",
+      "url": "https://tsalinotch.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Tsali Notch Vineyard 公式サイト",
+      "url": "https://tsalinotch.com/products/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "創業年は無し。ワインに度数の記載は無く、通年・定番の明記も無いので products は空。抗酸化に関する健康の記述は書かず。レビュー由来の情報は不使用。",
+  "updated": "2026-12-28"
+}

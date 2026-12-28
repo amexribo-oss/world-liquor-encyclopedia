@@ -1,0 +1,47 @@
+{
+  "id": "deterra-winery",
+  "name": "Deterra Vineyard & Wines of Somerville",
+  "nameEn": "Deterra Vineyard & Wines of Somerville",
+  "kana": "でてら ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "テネシー州サマービル",
+  "summary": "テネシー州サマービルのワイナリー。公式サイトによると、34エーカーの敷地にブドウ畑があり、2014年10月に開いた。",
+  "history": "公式サイトに載る2018年の雑誌記事（Cypress Magazine）によると、ジェリー・ペンツとテレサ・ペンツが2004年に34エーカーの土地を買ってブドウを植え、2007年にワイン造りを始めた。免許は2011年に申請して2014年8月に受け、同年10月に開いたという。",
+  "production": "公式サイトに載る2018年の雑誌記事によると、ブドウはコンコードを除きペンツ家の農場産で、コンコードだけはペンシルベニア州またはニューヨーク州北部から取り寄せる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "コンコードを除き自家農場産（2018年の雑誌記事）。コンコードはペンシルベニア州またはニューヨーク州北部産"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Deterra（トップページ）",
+      "publisher": "Deterra Vineyard & Wines of Somerville 公式サイト",
+      "url": "https://www.deterrawinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Deterra Vineyard & Wines of Somerville 公式サイト",
+      "url": "https://www.deterrawinery.com/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "area",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "開業（2014年10月）は founded の語ではないため founded は null。ワインのページには商品の記載が無く、products は Revival Red のみ。ベストセラーの記述・ワインの本数・損益の見込みは書かず。",
+  "updated": "2026-12-28"
+}

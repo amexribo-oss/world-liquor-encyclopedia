@@ -1,0 +1,68 @@
+{
+  "id": "maquam-barn-and-winery",
+  "name": "Maquam Barn & Winery",
+  "nameEn": "Maquam Barn & Winery",
+  "kana": "まくあむ ばーん あんど わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "バーモント州ミルトン",
+  "summary": "バーモント州ミルトンのワイナリー。公式サイトによると、ブラックカラントのワインを看板に、果実のワインやハードサイダーも造る。",
+  "history": "公式サイトの紹介ページによると、創業者ジョン・ブルックスはサスカチュワン州で穀物倉庫を営んでいた頃にメノナイトの農家と知り合ってワインに関心を持ち、バーモントに戻ってシャンプレーン湖岸のマクアム・ショア地域にブラックカラントを植えた。ジョンは2018年に亡くなり、現在はブルックス家が所有・運営していると説明している。",
+  "production": "公式サイトのワイナリーのページは、ブドウのワイン（カベルネ・ソーヴィニヨン、シャルドネ、ソーヴィニヨン・ブラン、ロゼ）、果実のワイン（ブラックカラント、ブルーベリー、カントリー・ロード・レッド、ペア、アプリコット）、ハードサイダー（ブラックカラント、ドライ）を挙げている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ブラックカラント、ブルーベリー、ペア、アプリコットなどの果実",
+      "product": "Signature Fruit Wines"
+    },
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、シャルドネ、ソーヴィニヨン・ブラン"
+    }
+  ],
+  "products": [
+    {
+      "name": "Black Currant Wine",
+      "note": "公式サイトが看板（シグネチャー）のワインとし、今も看板の一つだと説明している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maquam Barn & Winery（トップページ）",
+      "publisher": "Maquam Barn & Winery 公式サイト",
+      "url": "https://maquambarnandwinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Maquam Barn & Winery 公式サイト",
+      "url": "https://maquambarnandwinery.com/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "Winery",
+      "publisher": "Maquam Barn & Winery 公式サイト",
+      "url": "https://maquambarnandwinery.com/maquam-wine",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "創業年は樽写真の「EST. 2016」のみで本文に無く書かず。受賞（2019年の年間ワイナリー）は書かず。ブドウの原産地・畑面積は出典に無し。",
+  "updated": "2026-12-28"
+}

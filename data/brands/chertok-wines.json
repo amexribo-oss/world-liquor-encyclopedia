@@ -1,0 +1,71 @@
+{
+  "id": "chertok-wines",
+  "name": "Chertok Wines",
+  "nameEn": "Chertok Wines",
+  "kana": "ちぇるとく わいんず",
+  "type": "wine",
+  "country": "us",
+  "area": "バーモント州ショーラム",
+  "summary": "バーモント州ショーラムの農場ワイナリー。公式サイトによると、リンゴとブドウを併用し、ジョージア式のクヴェヴリで熟成させるワインも造る。",
+  "history": "公式サイトの農場ページによると、ローズ＝チェルトク家は2021年に、マサチューセッツ州のガレージワイナリーから、19世紀の果樹園があるこの農場へ移った。ブドウ畑はまだ整えている途中で、農場は一般には開放していないと説明している。",
+  "production": "公式サイトによると、ワインは長いマセラシオンや共発酵、ジョージア式クヴェヴリでの熟成といった手法で造る。ワインのページは、開放槽での発酵、自然に任せた発酵（ferment of its own accord）、清澄・ろ過をしないこと、ポリプロピレン製の卵形容器も熟成に使うことを挙げている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "リンゴとブドウを合わせた「デュアルクロップ」のコテージワイン、ハイブリッド品種のブドウによる粘土熟成ワイン"
+    },
+    {
+      "key": "ingredients",
+      "value": "農場のリンゴ（farmstead / antique apple varieties）とハイブリッド品種のブドウ"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放槽、長いマセラシオン、リンゴとブドウの共発酵、自然に任せた発酵"
+    },
+    {
+      "key": "cask",
+      "value": "ジョージア式のクヴェヴリ（粘土）とポリプロピレン製の卵形容器"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Chertok Wines（トップページ）",
+      "publisher": "Chertok Wines 公式サイト",
+      "url": "https://www.chertokwines.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.style",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.cask",
+        "production"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Chertok Wines 公式サイト",
+      "url": "https://www.chertokwines.com/wines",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Farm",
+      "publisher": "Chertok Wines 公式サイト",
+      "url": "https://www.chertokwines.com/farm",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年・畑面積・品種一覧は出典に無く書かず。個別のワインは年次物で通年・定番の明記が無いため products は空。",
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "four-sisters-winery",
+  "name": "Four Sisters Winery",
+  "nameEn": "Four Sisters Winery",
+  "kana": "ふぉー しすたーず わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ニュージャージー州ベルビディア",
+  "founded": {
+    "year": 1984,
+    "what": "公式サイトの紹介ページが、マティ・マタラッツォとローリー・マタラッツォがワイナリーを創業したとする年"
+  },
+  "summary": "ニュージャージー州ベルビディアのワイナリー。公式サイトによると、自社畑のブドウでワインを造り、1984年から家族で所有・営業している。",
+  "history": "公式サイトの紹介ページによると、1984年にマティ・マタラッツォとローリー・マタラッツォが、4人の娘の教育費を支えるために創業した。2021年にマティが引退したのち、ルオ氏の一家に所有が移り、その後は食事の提供も広げていると説明している。",
+  "production": "公式サイトの紹介ページによると、敷地は23エーカーで、そのうちブドウ畑は8エーカー、ワインは自社畑のブドウで造る。ワインのページが商品説明で挙げるブドウには、コンコード、デラウェア、ラ・クレセント、Seyval Blanc、シャンボーサン、バコ・ノワール、コロ・ノワール、レオン・ミヨ、フロンテナックがある。",
+  "taste": "公式サイトのワインのページは、シャンボーサンを、チェリーとブラックベリーの香りがあり余韻が辛口の、ミディアムボディの辛口赤と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "コンコード、デラウェア、ラ・クレセント、Seyval Blanc、シャンボーサン、バコ・ノワール、コロ・ノワール、レオン・ミヨ、フロンテナック"
+    },
+    {
+      "key": "grapes",
+      "value": "ラ・クレセントとSeyval Blanc",
+      "product": "Proprietor's White"
+    },
+    {
+      "key": "grapes",
+      "value": "自社畑のコロ・ノワールとレオン・ミヨ",
+      "product": "Proprietor's Red"
+    },
+    {
+      "key": "style",
+      "value": "フロンテナックのブドウにブランデーを合わせた、セミスイートの酒精強化の赤",
+      "product": "Frontenac"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2021,
+      "what": "マティの引退後、ワイナリーの所有がルオ氏の一家に移る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Four Sisters Winery（トップページ）",
+      "publisher": "Four Sisters Winery 公式サイト",
+      "url": "https://foursisterswinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Four Sisters Winery 公式サイト",
+      "url": "https://foursisterswinery.com/about/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "founded",
+        "summary",
+        "history",
+        "production",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Four Sisters Winery 公式サイト",
+      "url": "https://foursisterswinery.com/wines/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ワインに通年・定番の明記が無く products は空。商品ごとの度数（Tao Red 11.5%、Frontenac 19%）は書かず。受賞等は無し。",
+  "updated": "2026-12-28"
+}

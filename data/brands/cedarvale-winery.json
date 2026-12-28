@@ -1,0 +1,77 @@
+{
+  "id": "cedarvale-winery",
+  "name": "Cedarvale Winery",
+  "nameEn": "Cedarvale Winery",
+  "kana": "しだーゔぇいる わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ニュージャージー州ローガン・タウンシップ",
+  "summary": "ニュージャージー州ローガン・タウンシップのワイナリー。公式サイトによると、ブドウのワインはすべて自社畑産のブドウで造る。",
+  "history": "公式サイトによると、農地は1905年からGaventa家のもので、桃やイチゴ、スイートコーンなどを育てる農場だった。エド・Gaventaが2004年にブドウ栽培を始め、ワイナリーは「2008年10月8日から」家族所有・家族経営だと説明している。",
+  "production": "公式サイトの紹介ページによると、ブドウ畑は現在8エーカーで、ブドウのワインはすべて自社畑産、人工の香料・着色料・香りは加えないと説明している。ワインのページは、メルロー、カベルネ・フラン、シャンボーサンをアメリカンオークで2年熟成し、ピノ・グリージョとソーヴィニヨン・ブランはステンレスタンクで仕込むと書いている。",
+  "taste": "公式サイトのワインのページは、メルローを黒チェリー、ラズベリー、プラムの風味をもつ辛口の赤と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "メルロー、カベルネ・フラン、シャンボーサン、コンコード、ピノ・グリージョ、ソーヴィニヨン・ブラン、シャルドネ"
+    },
+    {
+      "key": "ingredients",
+      "value": "ブドウのワインはすべて自社畑産のブドウ、果実のワインは地元産の果実"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークで2年熟成",
+      "product": "Merlot"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークで2年熟成",
+      "product": "Cabernet Franc"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークで2年熟成",
+      "product": "Chambourcin"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Cedarvale Winery（トップページ）",
+      "publisher": "Cedarvale Winery 公式サイト",
+      "url": "https://cedarvalewinery.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Cedarvale Winery 公式サイト",
+      "url": "https://cedarvalewinery.com/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Cedarvale Winery 公式サイト",
+      "url": "https://cedarvalewinery.com/our-wines/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年は founded 等の明示が無く（since 2008 のみ）founded は null。世代数は紹介ページ内で食い違い（4代/5代）のため書かず。ワインは「季節と在庫で入手可否が変わる」とあり通年品の明記が無いので products は空。",
+  "updated": "2026-12-28"
+}
