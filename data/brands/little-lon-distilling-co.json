@@ -1,0 +1,61 @@
+{
+  "id": "little-lon-distilling-co",
+  "name": "Little Lon Distilling Co.",
+  "nameEn": "Little Lon Distilling Co.",
+  "kana": "りとる ろん でぃすてぃりんぐ",
+  "type": "gin",
+  "country": "au",
+  "area": "ビクトリア州メルボルン（17 Casselden Place）",
+  "summary": "メルボルン中心部（CBD）にある小さなジン蒸溜所。公式サイトによると、文化財に指定された赤れんがのコテージ（c1877）にある。",
+  "production": "公式サイトによると、「Yokohama」と名づけた銅のポットスチルで蒸溜し、土台となるスピリットも自分たちで造る。原料にはオーストラリア産の麦芽大麦を使い、メルボルンの水の純粋さを挙げている。どの瓶も2回蒸溜で、小ロットで瓶詰めすると説明している。",
+  "publicNote": "ジンのほか、公式サイトには Fook Shing の名で熟成ラムやケーン・スピリットも掲載されている。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅のポットスチル（名前は Yokohama）"
+    },
+    {
+      "key": "ingredients",
+      "value": "オーストラリア産の麦芽大麦"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜"
+    },
+    {
+      "key": "water",
+      "value": "メルボルンの水"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Little Lon Distilling Co.（トップページ）",
+      "publisher": "Little Lon Distilling Co. 公式サイト",
+      "url": "https://littlelondistillingco.com/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Little Lon Distilling Co. 公式サイト",
+      "url": "https://littlelondistillingco.com/pages/about",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.still",
+        "spec.ingredients",
+        "spec.distillation",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。トップは年齢確認オーバーレイがあったが回答せず本文は取得できた。『c1877』は建物の年で創業年ではなく founded は null。蒸溜所の運営者名・ABV・ボタニカルの種類は出典に無し。通年・定番の明記が無く products は空。",
+  "updated": "2026-12-28"
+}

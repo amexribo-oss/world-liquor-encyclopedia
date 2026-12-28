@@ -1,0 +1,62 @@
+{
+  "id": "fannys-bay-distillery",
+  "name": "Fannys Bay Distillery",
+  "nameEn": "Fannys Bay Distillery",
+  "kana": "ふぁにーず べい でぃすてぃらりー",
+  "type": "whisky",
+  "country": "au",
+  "area": "タスマニア州 Lulworth（Tam O'Shanter）",
+  "summary": "タスマニア州 Lulworth にあるファミリー経営のクラフト蒸溜所。公式サイトはシングルモルトとして紹介している。",
+  "history": "公式サイトの紹介ページによると、創業者は Mathew Cooper と Julie Cooper。「2014年に蒸溜を始め、その年の11月に最初の樽を寝かせた」と記す。蒸溜は Mathew、ラベルの手書きは Julie が担当する。",
+  "production": "公式サイトの紹介ページによると、蒸溜器は新品に手が届かなかったため Mathew が自分の小屋で作った。スコットランドの流儀に従い、天候に応じて温度を調整する。水は海のしぶきを含む澄んだ雨水と説明し、樽は手で焼いたもので、フレンチオークからエクス・バーボン樽まで使う。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "シングルモルト"
+    },
+    {
+      "key": "still",
+      "value": "Mathew が自分の小屋で作った蒸溜器"
+    },
+    {
+      "key": "water",
+      "value": "雨水（海のしぶきを含むと説明）"
+    },
+    {
+      "key": "cask",
+      "value": "手で焼いた樽。フレンチオークからエクス・バーボン樽まで"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Fannys Bay Distillery（トップページ）",
+      "publisher": "Fannys Bay Distillery 公式サイト",
+      "url": "https://fannysbaydistillery.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.style",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Fannys Bay Distillery 公式サイト",
+      "url": "https://fannysbaydistillery.com.au/about-us/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.still",
+        "spec.water",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。創業年は出典に無く（蒸溜開始の年のみ）founded は null。ABVは樽番号つきの限定ボトル（Shiraz 49%・Port 61%）だけなので abv・products は書かず。トップは水を『pure local water』と記し紹介ページは雨水と記すため、水は紹介ページの記述のみ採用。『Scottish tradition』は文脈のみ使い『伝統的』とは書かず。",
+  "updated": "2026-12-28"
+}

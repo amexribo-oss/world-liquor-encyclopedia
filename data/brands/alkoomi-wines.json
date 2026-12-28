@@ -1,0 +1,54 @@
+{
+  "id": "alkoomi-wines",
+  "name": "Alkoomi Wines",
+  "nameEn": "Alkoomi Wines",
+  "kana": "あるくーみ わいんず",
+  "type": "wine",
+  "country": "au",
+  "area": "西オーストラリア州フランクランド・リバー",
+  "summary": "西オーストラリア州フランクランド・リバーのワイナリー。公式サイトは「4世代にわたって土地を耕し、50年以上ブドウを育てている」と紹介している。",
+  "history": "公式サイトの歴史ページによると、農場は1946年に購入され、「Alkoomi」の名は購入者の一人 Netta が付けた。1971年にブドウの植樹を始め、「Alkoomi としての最初のヴィンテージ」は1976年。2025年には50回目のヴィンテージを祝った。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "フランクランド・リバー（西オーストラリア州）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Alkoomi Wines（トップページ）",
+      "publisher": "Alkoomi Wines 公式サイト",
+      "url": "http://alkoomiwines.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Alkoomi Wines 公式サイト",
+      "url": "http://alkoomiwines.com.au/pages/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "history",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "About Alkoomi",
+      "publisher": "Alkoomi Wines 公式サイト",
+      "url": "http://alkoomiwines.com.au/pages/about-alkoomi",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（http）。農場の面積は『1,220ヘクタール』（歴史ページ）と『1,200ヘクタール』（紹介ページ）で食い違うため書かず。ブドウ畑の面積・品種・醸造方法はページに無く production は null。コレクション名（Icon Range など）は通年・定番の明記ではないので products は空。最初の植樹の品種は過去の記述のため書かず。",
+  "updated": "2026-12-28"
+}

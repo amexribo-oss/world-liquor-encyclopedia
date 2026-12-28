@@ -1,0 +1,46 @@
+{
+  "id": "lakeman-brewing-co",
+  "name": "Lakeman Brewing Co",
+  "nameEn": "Lakeman Brewing Co",
+  "kana": "れいくまん ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "ワイカト地方タウポ（タウポ湖を望む農場）",
+  "summary": "タウポ湖を望む羊と牛の農場の小屋にあるブルワリー。公式サイトにはブルワー兼オーナーとして James Cooper の名がある。",
+  "history": "公式サイトによると、James と Elissa Cooper が農場の農機具小屋で醸造を始め、正式な発売（official launch）は2013年。最初の仕込みは1000リットルの槽で、瓶のラベルは自分たちで貼っていた。",
+  "production": "公式サイトによると、醸造所は羊と牛を飼う農場の元農機具小屋にあり、仕込みには醸造所の下にある淡水の井戸（bore）の水を使う。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "醸造所の下にある淡水の井戸の水"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Lakeman Brewing Co（トップページ）",
+      "publisher": "Lakeman Brewing Co 公式サイト",
+      "url": "https://www.lakemanbrewing.co.nz/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Lakeman Brewing Co 公式サイト",
+      "url": "https://www.lakemanbrewing.co.nz/our-story/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "area",
+        "history",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。トップは年齢確認があり『いいえ』が google.co.nz へ出るため回答せず、本文のみ使用（取得できた）。設立年は出典に無く（2013年は official launch）founded は null。ストーリーページは別に『Lake Taupo catchment の水』とも述べるが、トップの井戸の記述のみ採用。ABV・コアレンジの明記は無く products は空。受賞歴は書かず。",
+  "updated": "2026-12-28"
+}

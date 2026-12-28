@@ -1,0 +1,59 @@
+{
+  "id": "millbrook-winery",
+  "name": "Millbrook Winery",
+  "nameEn": "Millbrook Winery",
+  "kana": "みるぶるっく わいなりー",
+  "type": "wine",
+  "country": "au",
+  "area": "西オーストラリア州 Jarrahdale（Perth Hills）",
+  "summary": "パース・ヒルズの歴史的な町 Jarrahdale にあるワイナリー兼レストラン。公式サイトは自らを「ブティックワイナリー」と説明している。",
+  "production": "公式サイトによると、ワインは西オーストラリア州の産地（Perth Hills、Margaret River、Geographe、Great Southern、Swan Valley）の「代替品種」を使って手造りする。自社のエステートは20エーカーで、ローヌ系品種のシラーズとヴィオニエを中心に植えている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "パース・ヒルズ（西オーストラリア州）"
+    },
+    {
+      "key": "grapes",
+      "value": "ヴィオニエ、シラーズ・ヴィオニエ、プティ・ヴェルド",
+      "product": "Estate レンジ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Millbrook Winery（トップページ）",
+      "publisher": "Millbrook Winery 公式サイト",
+      "url": "https://www.millbrook.wine/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Millbrook Winery 公式サイト",
+      "url": "https://www.millbrook.wine/pages/our-story",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Millbrook Winery 公式サイト",
+      "url": "https://www.millbrook.wine/pages/our-wines",
+      "accessed": "2026-12-28",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。最初の植樹年が出典内で食い違う（トップは1996年、Our Story は1865年）ため history・創業年は書かず。所有者（Fogarty Hall 表記）は本文に所有者としての明記が無く owners なし。ABV・樽・醸造法は無し。『WA 最高のレストラン』等の評価は書かず。ワイン名は年次つき・限定の記載が混在するため products は空。",
+  "updated": "2026-12-28"
+}

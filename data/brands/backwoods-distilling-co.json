@@ -1,0 +1,66 @@
+{
+  "id": "backwoods-distilling-co",
+  "name": "Backwoods Distilling Co",
+  "nameEn": "Backwoods Distilling Co",
+  "kana": "ばっくうっず でぃすてぃりんぐ こー",
+  "type": "whisky",
+  "country": "au",
+  "area": "ビクトリア州 Yackandandah",
+  "summary": "ビクトリア州 Yackandandah にあるファミリー経営のクラフト蒸溜所。公式サイトによると、ウイスキーとジンを造る。",
+  "history": "公式サイトの紹介ページによると、創業者は Bree と Leigh で、自分たちの土地にある質素な小屋で小さく始めた。",
+  "production": "公式サイトによると、穀物はオーストラリア産100%で、近くのリヴェリナ（Riverina）で育ったライ麦、小麦、大麦といったヘリテージ穀物を使う。蒸溜器は銅製。ジンにはオールドマン・ソルトブッシュやネイティブ・ライムなどのネイティブ・ボタニカルを使い、樽は再利用の酒精強化ワイン樽、オーストラリア産シラーズ樽、バロッサで作られたレッドガム材の樽などを挙げている。",
+  "publicNote": "ウイスキーのほか、ジンも公式サイトに掲載されている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "オーストラリア産100%のヘリテージ穀物（ライ麦、小麦、大麦など）"
+    },
+    {
+      "key": "still",
+      "value": "銅製の蒸溜器"
+    },
+    {
+      "key": "botanicals",
+      "value": "オールドマン・ソルトブッシュ、ネイティブ・ライムなど（ジンに使うネイティブ・ボタニカル）"
+    },
+    {
+      "key": "cask",
+      "value": "再利用の酒精強化ワイン樽、オーストラリア産シラーズ樽、バロッサで作られたレッドガム材の樽など"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Backwoods Distilling Co（トップページ）",
+      "publisher": "Backwoods Distilling Co 公式サイト",
+      "url": "https://backwoodsdistilling.com.au/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "publicNote",
+        "spec.still",
+        "spec.botanicals",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Backwoods Distilling Co 公式サイト",
+      "url": "https://backwoodsdistilling.com.au/pages/about-us",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.botanicals",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。トップは年齢確認が出たが回答せず本文は取得できた。『Since 2017』のみで founded は書かず。ABV・価格は全品売り切れ表示のため products は空。蒸溜器の型式は出典に無し。",
+  "updated": "2026-12-28"
+}

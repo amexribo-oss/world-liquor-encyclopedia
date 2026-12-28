@@ -1,0 +1,49 @@
+{
+  "id": "eddyline-brewery",
+  "name": "Eddyline Brewery",
+  "nameEn": "Eddyline Brewery",
+  "kana": "えでぃらいん ぶるわりー",
+  "type": "beer",
+  "country": "nz",
+  "area": "ネルソン・ストーク（15 Elms Street）",
+  "summary": "ネルソンのストークにあるブルワリー。公式サイトは、Mic と Molley Heynekamp が100%所有・運営する独立系と説明している。",
+  "history": "公式サイトによると、Mic Heynekamp と Molley は2009年初めに米国コロラド州の Buena Vista で Eddyline Brewery を開き、2016年初めにネルソンの Champion Road（8番地）で開業した。2019年にストークの Elms Street（15番地）で醸造が始まった。",
+  "production": "公式サイトによると、ブルワリーは電気だけで稼働し、68kWの太陽光パネルを備える。発酵で出る二酸化炭素は100%回収して再利用し、水の使用量は10:1から4:1に減らした。",
+  "publicNote": "ビールのほか、公式サイトには Cranked Whisky の名でニュージーランド産シングルモルトウイスキーも掲載されている。",
+  "specs": [
+    {
+      "key": "owner",
+      "value": "Mic と Molley（ニュージーランドの事業を100%所有・運営）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Eddyline Brewery（トップページ）",
+      "publisher": "Eddyline Brewery 公式サイト",
+      "url": "https://eddylinebrewery.nz/",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Eddyline Brewery 公式サイト",
+      "url": "https://eddylinebrewery.nz/pages/our-story-mic-molley",
+      "accessed": "2026-12-28",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.owner"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。『established』の語は無いため founded は null。ビールは缶の商品一覧（From 価格）のみでABV・通年の明記が無く products は空。Cranked Whisky の蒸溜・熟成の記載はトップのみで限定バッチのため書かず（publicNote に存在のみ）。再生可能エネルギー量の動的ウィジェットは未描画。",
+  "updated": "2026-12-28"
+}
