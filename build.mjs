@@ -224,7 +224,9 @@ function brandCard(b, r) {
   const c = countryById.get(b.country);
   return `<li class="card"><a href="${r}brands/${b.id}/">${media(b, b.type)}<span class="card-body"><span class="card-title">${esc(b.name)}</span><span class="card-sub">${esc(b.nameLocal || b.nameEn || "")}</span><span class="card-meta">${esc(t?.name)}・${esc(c?.name)}${b.abv ? `・${esc(b.abv.value)}` : ""}</span></span></a></li>`;
 }
-const brandCards = (list, r) => (list.length ? `<ul class="cards">${list.map((b) => brandCard(b, r)).join("")}</ul>` : `<p class="empty">まだ登録された銘柄はありません。</p>`);
+// 写真のある銘柄を上に出す（同じ条件の中では元の並び順＝五十音順を保つ）
+const photoFirst = (list) => [...list].sort((a, b) => (b.image ? 1 : 0) - (a.image ? 1 : 0));
+const brandCards = (list, r) => (list.length ? `<ul class="cards">${photoFirst(list).map((b) => brandCard(b, r)).join("")}</ul>` :`<p class="empty">まだ登録された銘柄はありません。</p>`);
 
 function typeTile(t, r) {
   const n = brandsOfType(t.id).length;

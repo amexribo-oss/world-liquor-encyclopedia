@@ -120,7 +120,9 @@
       var an = normalize(a.n + a.e), bn = normalize(b.n + b.e);
       var ap = nwords.length && an.indexOf(nwords[0]) === 0 ? 0 : 1;
       var bp = nwords.length && bn.indexOf(nwords[0]) === 0 ? 0 : 1;
-      return ap - bp || a.n.localeCompare(b.n, "ja");
+      // 次に写真のある銘柄を上に
+      var ai = a.i ? 0 : 1, bi = b.i ? 0 : 1;
+      return ap - bp || ai - bi || a.n.localeCompare(b.n, "ja");
     });
 
     var p = new URLSearchParams();
