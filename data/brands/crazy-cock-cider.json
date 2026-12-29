@@ -1,0 +1,78 @@
+{
+  "id": "crazy-cock-cider",
+  "name": "クレイジー・コック・サイダー",
+  "nameEn": "Crazy Cock Cider",
+  "kana": "くれいじー こっく さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "コネチカット州スタッフォード・スプリングス",
+  "abv": {
+    "value": "6%",
+    "product": "全サイダー"
+  },
+  "summary": "コネチカット州スタッフォード・スプリングスのサイダリー。公式サイトによると、タップルームで自社で醸造したサイダーを提供する。",
+  "history": "公式サイトによると、夫妻のダンとジョディが、好きな飲み物の一つを造ろうとCrazy Cock Ciderを始めた。",
+  "production": "公式サイトによると、サイダーはすべて度数6%でグルテンフリー・ヴィーガン、缶でも出す。Sock Hop はシトラとモザイクのホップ、Hot Cock はカイエンペッパーを使うと説明している。",
+  "taste": "公式サイトは、Sanity を風味をほとんど足さない半甘口のリンゴのサイダー、Toast を辛口でキレのあるサイダーと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "半甘口",
+      "product": "Sanity"
+    },
+    {
+      "key": "style",
+      "value": "辛口",
+      "product": "Toast"
+    },
+    {
+      "key": "hops",
+      "value": "シトラ、モザイク",
+      "product": "Sock Hop"
+    },
+    {
+      "key": "hops",
+      "value": "レモンドロップ",
+      "product": "Gingerade"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Crazy Cock Cider（トップページ）",
+      "publisher": "Crazy Cock Cider 公式サイト",
+      "url": "http://www.crazycockcider.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Ciders",
+      "publisher": "Crazy Cock Cider 公式サイト",
+      "url": "http://www.crazycockcider.com/our-ciders.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "abv",
+        "spec.style",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Crazy Cock Cider 公式サイト",
+      "url": "http://www.crazycockcider.com/about-us.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "founded は年の明記なしで null。通年・定番の明記がなく products は空。「Hand-Crafted」等は書かず。OSM では Stafford Cidery 名義。",
+  "updated": "2026-12-29"
+}

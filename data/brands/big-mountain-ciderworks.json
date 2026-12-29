@@ -1,0 +1,72 @@
+{
+  "id": "big-mountain-ciderworks",
+  "name": "ビッグ・マウンテン・サイダーワークス",
+  "nameEn": "Big Mountain Ciderworks",
+  "kana": "びっぐ まうんてん さいだーわーくす",
+  "type": "cider",
+  "country": "us",
+  "area": "モンタナ州カリスペル",
+  "abv": {
+    "value": "7.4%",
+    "product": "Gunsight"
+  },
+  "summary": "モンタナ州カリスペルの家族経営の果樹園兼サイダリー。公式サイトによると、自社果樹園か世界各地の果実でサイダーを造る。",
+  "history": "公式サイトによると、2006年に最初の果樹園を植え、地元では珍しいリンゴの品種を育てることを目指した。収穫が増えると余ったリンゴをハードサイダーにするようになり、2012年以降は毎年、サイダー向けの果樹園を広げてきたという。",
+  "production": "公式サイトによると、果樹園はカリスペルとホワイトフィッシュの間にあり、サイダー用のリンゴとペリー（ナシの発酵酒）用のナシを植えている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ドライ",
+      "product": "Gunsight"
+    },
+    {
+      "key": "ingredients",
+      "value": "厳選したキングストン・ブラックとゴールデン・ラセットのリンゴ",
+      "product": "Gunsight"
+    }
+  ],
+  "products": [
+    {
+      "name": "Snow Devil",
+      "note": "公式サイトが「かつては季節限定で、現在は通年」と説明するサイダー。リンゴにシナモンの風味を添える"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Big Mountain Ciderworks（トップページ）",
+      "publisher": "Big Mountain Ciderworks 公式サイト",
+      "url": "https://www.bigmountaincider.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Orchard",
+      "publisher": "Big Mountain Ciderworks 公式サイト",
+      "url": "https://www.bigmountaincider.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Ciders",
+      "publisher": "Big Mountain Ciderworks 公式サイト",
+      "url": "https://www.bigmountaincider.com/cans",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "founded は2006年の果樹園植栽のため null。「手造り」「受賞」等は書かず。Snow Devil 以外は通年・定番の明記がなく products に入れず。",
+  "updated": "2026-12-29"
+}

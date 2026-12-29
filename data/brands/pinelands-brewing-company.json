@@ -1,0 +1,70 @@
+{
+  "id": "pinelands-brewing-company",
+  "name": "パインランズ・ブルーイング",
+  "nameEn": "Pinelands Brewing Company",
+  "kana": "ぱいんらんず ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ニュージャージー州リトル・エッグ・ハーバー",
+  "summary": "ニュージャージー州リトル・エッグ・ハーバーのブルワリー。公式サイトによると、保存料やフィルターを使わずにエールを造る。",
+  "history": "公式サイトによると、ブルワリーの建物と設備は創業者のジェイソン・チャップマンと仲間が設計・製作した。事業が広がるにつれ、自作の設備からアメリカ製の業務用設備に更新してきたという。",
+  "production": "公式サイトによると、保存料やフィルターを使わずに造る。仕込み水はカークウッド・コハンジー帯水層の水だと説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "カークウッド・コハンジー帯水層の水"
+    },
+    {
+      "key": "filtration",
+      "value": "フィルターを使わない"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Pinelands Brewing Company（トップページ）",
+      "publisher": "Pinelands Brewing Company 公式サイト",
+      "url": "https://www.pinelandsbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Pinelands Brewing Company 公式サイト",
+      "url": "https://www.pinelandsbrewing.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Pinelands Brewing Company 公式サイト",
+      "url": "https://www.pinelandsbrewing.com/beers/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Brewery Tours",
+      "publisher": "Pinelands Brewing Company 公式サイト",
+      "url": "https://www.pinelandsbrewing.com/brewerytours/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "founded の年は出典に無く null。トップは「7 barrel micro-brewery」、About は「nano-brewery」と表記が割れるため規模の区分は書かず7バレルのみ。メニューは「変更中」で通年・定番の明記が無く products は空。「hand-crafted」「世界最高の水」等は書かず。",
+  "updated": "2026-12-29"
+}

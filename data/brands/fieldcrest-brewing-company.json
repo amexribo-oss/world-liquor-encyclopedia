@@ -1,0 +1,75 @@
+{
+  "id": "fieldcrest-brewing-company",
+  "name": "フィールドクレスト・ブルーイング",
+  "nameEn": "Fieldcrest Brewing Company",
+  "kana": "ふぃーるどくれすと ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "マサチューセッツ州ウィルブラハム、ウェア",
+  "founded": {
+    "year": 2018,
+    "what": "ブルワリーの創業"
+  },
+  "summary": "マサチューセッツ州ウィルブラハムとウェアにタップルームを持つブルワリー。公式サイトによると、醸造するビールはすべてグルテン低減で、ハードセルツァーとハードサイダーも手がける。",
+  "history": "公式サイトによると、2018年にアダムとシャノンが創業した。グルテン低減でも味わい豊かなビールを友人に届けることから始まり、その後ビールのスタイル、ハードセルツァー、ハードサイダーへ広げた。",
+  "production": "公式サイトによると、醸造するビールはすべてグルテン低減で、ウィルブラハムのタップルームでは毎日、手動式のビアエンジンでカスクビールを出す。ハードサイダーはウェアのサイダリーで造り、ウェアでのみ提供する。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "シトラ、エルドラド",
+      "product": "F-Bomb"
+    },
+    {
+      "key": "style",
+      "value": "ヘレス",
+      "product": "Gabe's Lager"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Fieldcrest Brewing Company（トップページ）",
+      "publisher": "Fieldcrest Brewing Company 公式サイト",
+      "url": "https://www.fieldcrestbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Fieldcrest Brewing Company 公式サイト",
+      "url": "https://www.fieldcrestbrewing.com/beers",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.hops",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Team",
+      "publisher": "Fieldcrest Brewing Company 公式サイト",
+      "url": "https://www.fieldcrestbrewing.com/team",
+      "accessed": "2026-12-29",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Locations",
+      "publisher": "Fieldcrest Brewing Company 公式サイト",
+      "url": "https://www.fieldcrestbrewing.com/locations",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "通年・定番の明記が無く products は空。「ハンドクラフト」「高い基準」等は書かず。ウェアにはゴルフシミュレーター等の併設があるが出典にせず。ハードセルツァー・サイダーも造るが主はビール。",
+  "updated": "2026-12-29"
+}

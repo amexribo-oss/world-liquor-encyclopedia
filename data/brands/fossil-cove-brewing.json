@@ -1,0 +1,129 @@
+{
+  "id": "fossil-cove-brewing",
+  "name": "フォッシル・コーヴ・ブルーイング",
+  "nameEn": "Fossil Cove Brewing Company",
+  "kana": "ふぉっしる こーぶ ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "アーカンソー州フェイエットビル",
+  "founded": {
+    "year": 2012,
+    "what": "ブルワリーの設立"
+  },
+  "summary": "アーカンソー州フェイエットビルのブルワリー。公式サイトによると、アーカンソーとオザーク地方にクラフトビールを届けることを使命とする。",
+  "history": "公式サイトによると、2012年に設立された。ブルワリーの水源であるビーバー湖畔の、化石の多い入り江にちなんで名付けられた。",
+  "production": "公式サイトによると、水源はビーバー湖。通年商品としてIPA、ペールエール、オートミールスタウト、ベルジャン風のブラウンエール、ブロンドエール、セッションIPAを挙げている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ビーバー湖"
+    },
+    {
+      "key": "ingredients",
+      "value": "コリアンダーを加える",
+      "product": "La Brea Brown"
+    },
+    {
+      "key": "ibu",
+      "value": "75",
+      "product": "IPA #3"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "The Rat"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "Oatty Stout"
+    },
+    {
+      "key": "ibu",
+      "value": "18",
+      "product": "La Brea Brown"
+    },
+    {
+      "key": "ibu",
+      "value": "8",
+      "product": "Birch Ave Blonde"
+    },
+    {
+      "key": "ibu",
+      "value": "50",
+      "product": "Session IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "IPA #3",
+      "abv": "6.0%",
+      "note": "インディア・ペール・エール"
+    },
+    {
+      "name": "The Rat",
+      "abv": "5.6%",
+      "note": "アメリカン・ペール・エール"
+    },
+    {
+      "name": "Oatty Stout",
+      "abv": "6.9%",
+      "note": "オートミールスタウト"
+    },
+    {
+      "name": "La Brea Brown",
+      "abv": "6.0%",
+      "note": "ベルジャン風のブラウンエール。コリアンダーを加える"
+    },
+    {
+      "name": "Birch Ave Blonde",
+      "abv": "4.7%",
+      "note": "アメリカン・ブロンドエール"
+    },
+    {
+      "name": "Session IPA",
+      "abv": "4.9%",
+      "note": "セッション・インディア・ペール・エール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fossil Cove Brewing Company（トップページ）",
+      "publisher": "Fossil Cove Brewing 公式サイト",
+      "url": "https://www.fossilcovebrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "area",
+        "spec.water",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Fossil Cove Brewing 公式サイト",
+      "url": "https://www.fossilcovebrewing.com/beers",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "products",
+        "spec.ibu",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Visit Us",
+      "publisher": "Fossil Cove Brewing 公式サイト",
+      "url": "https://www.fossilcovebrewing.com/visit-us",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "「最も人気」(La Brea Brown)は書かず。秋限定の Noodlin' と季節品は書かず。Lager は年間リスト内の位置が Noodlin の「Available Fall」表記と並んで曖昧なため書かず。Frost Fest は出典にせず。",
+  "updated": "2026-12-29"
+}

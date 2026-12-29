@@ -1,0 +1,141 @@
+{
+  "id": "crafted-artisan-meadery",
+  "name": "クラフテッド・アーティザン・ミードリー",
+  "nameEn": "Crafted Artisan Meadery",
+  "kana": "くらふてっど あーてぃざん みーどりー",
+  "type": "mead",
+  "country": "us",
+  "area": "オハイオ州モガドール",
+  "abv": {
+    "value": "12%",
+    "product": "Wildflower Traditional"
+  },
+  "summary": "オハイオ州モガドールのミード醸造所。公式サイトによると、スティルミード、セッションミード、樽熟成のミードを手がける。",
+  "history": "公式サイトによると、オーナーのKent Waldeckは2009年から2012年にかけて自己資金で醸造所を計画・整備し、2012年6月に一般向けに開いた。のちにセッションミードを加えたと記している。",
+  "production": "公式サイトのMead 101ページは、セッションミードを7%未満の発泡性のミードと説明し、同社のものは通常6%で、10%のインペリアル・セッションミードを造ることもあるとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "スティルミード（ワイルドフラワーハニーのトラディショナルミード）",
+      "product": "Wildflower Traditional"
+    },
+    {
+      "key": "ingredients",
+      "value": "ワイルドフラワーハニー",
+      "product": "Wildflower Traditional"
+    },
+    {
+      "key": "style",
+      "value": "セッションミード（チェリーとラズベリーのサイザー＝リンゴ果汁を使ったミード）",
+      "product": "Dragon Heart"
+    },
+    {
+      "key": "style",
+      "value": "セッションミード（ドライホップ・ブラックベリー）",
+      "product": "Pollen-Nation"
+    },
+    {
+      "key": "hops",
+      "value": "カスケード（ホールリーフでドライホップ）",
+      "product": "Pollen-Nation"
+    }
+  ],
+  "products": [
+    {
+      "name": "Wildflower Traditional",
+      "abv": "12%",
+      "note": "ワイルドフラワーハニーのスティルミード。750ml"
+    },
+    {
+      "name": "Dragon Heart",
+      "note": "チェリーとラズベリーのサイザーのセッションミード。500mlと1/6バレル"
+    },
+    {
+      "name": "Pollen-Nation",
+      "note": "ブラックベリーにサイゴンシナモンを加え、ホールリーフのカスケードでドライホップしたセッションミード"
+    },
+    {
+      "name": "Bananas Foster Forever"
+    },
+    {
+      "name": "Vanilla Cinnamon"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crafted Artisan Meadery（トップページ）",
+      "publisher": "Crafted Artisan Meadery 公式サイト",
+      "url": "https://craftedmead.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Crafted Artisan Meadery 公式サイト",
+      "url": "https://craftedmead.com/culture/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Mead 101",
+      "publisher": "Crafted Artisan Meadery 公式サイト",
+      "url": "https://craftedmead.com/culture/mead-101/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Meads – Year Round",
+      "publisher": "Crafted Artisan Meadery 公式サイト",
+      "url": "https://craftedmead.com/meads-year-round/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Wildflower Traditional",
+      "publisher": "Crafted Artisan Meadery 公式サイト",
+      "url": "https://craftedmead.com/still-meads/wildflower-traditional/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Dragon Heart",
+      "publisher": "Crafted Artisan Meadery 公式サイト",
+      "url": "https://craftedmead.com/session-meads/dragon-heart/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Pollen-Nation",
+      "publisher": "Crafted Artisan Meadery 公式サイト",
+      "url": "https://craftedmead.com/session-meads/pollen-nation/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "founded は公式の founded 表記が無く（2012年6月は一般向けの開業）null。受賞歴・「世界最高」等は書かず。Dragon Heart のABV欄は空欄のため書かず。Bananas Foster Forever と Vanilla Cinnamon は年間リストの名前のみ確認。",
+  "updated": "2026-12-29"
+}

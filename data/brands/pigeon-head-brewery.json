@@ -1,0 +1,149 @@
+{
+  "id": "pigeon-head-brewery",
+  "name": "ピジョン・ヘッド・ブルワリー",
+  "nameEn": "Pigeon Head Brewery",
+  "kana": "ぴじょん へっど ぶるわりー",
+  "type": "beer",
+  "country": "us",
+  "area": "ネバダ州リノ",
+  "founded": {
+    "year": 2014,
+    "what": "ブルワリーの創業（2014年5月）"
+  },
+  "abv": {
+    "value": "4.9%",
+    "product": "Pilsner"
+  },
+  "summary": "ネバダ州リノのブルワリー。公式サイトによると、ドイツ式ラガーの醸造を志して始まり、他のスタイルにも広げてきた。",
+  "history": "公式サイトによると、2014年5月に創業。ブライアン・ケネス・ホロウェイは2014年11月にヘッドブルワーに就き、2017年12月にホロウェイとピーター・クルックスが醸造所を購入した。",
+  "production": "公式サイトのオンタップのページによると、通年商品は8種で、ピルスナーはドイツから輸入した麦芽とホップを使うと説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "GR Magnum、GR Perle、GR Saaz",
+      "product": "Pilsner"
+    },
+    {
+      "key": "hops",
+      "value": "German Saaz",
+      "product": "Black Lager"
+    },
+    {
+      "key": "hops",
+      "value": "German Saaz、Hallertauer、Perle",
+      "product": "Red Rye Lager"
+    },
+    {
+      "key": "hops",
+      "value": "Magnum、Centennial、Cascade、Simcoe",
+      "product": "Fly By Night IPA"
+    },
+    {
+      "key": "hops",
+      "value": "Magnum、Citra",
+      "product": "Silver Sage Pale Ale"
+    },
+    {
+      "key": "hops",
+      "value": "Magnum、Mittelfruh",
+      "product": "Kokanee Kolsch"
+    },
+    {
+      "key": "ibu",
+      "value": "28",
+      "product": "Pilsner"
+    },
+    {
+      "key": "ibu",
+      "value": "34",
+      "product": "Red Rye Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "37",
+      "product": "Fly By Night IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "Silver Sage Pale Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pilsner",
+      "abv": "4.9%",
+      "note": "通年。ドイツから輸入した麦芽とホップを使う"
+    },
+    {
+      "name": "Black Lager",
+      "abv": "5.5%",
+      "note": "通年。シュヴァルツビア（黒ビール）のスタイル"
+    },
+    {
+      "name": "Red Rye Lager",
+      "abv": "7.0%",
+      "note": "通年。ライ麦を使うドイツ系のハイブリッドなラガー"
+    },
+    {
+      "name": "Fly By Night IPA",
+      "abv": "6.3%",
+      "note": "通年。西海岸系のホップを使うIPA"
+    },
+    {
+      "name": "Silver Sage Pale Ale",
+      "abv": "4.8%",
+      "note": "通年。生のセージの葉を使うペールエール"
+    },
+    {
+      "name": "Kokanee Kolsch",
+      "abv": "4.9%",
+      "note": "通年。ドイツのノーブルホップを使うケルシュスタイル"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2017,
+      "what": "ブライアン・ホロウェイとピーター・クルックスが醸造所を購入（2017年12月）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pigeon Head Brewery（トップページ）",
+      "publisher": "Pigeon Head Brewery 公式サイト",
+      "url": "https://pigeonheadbrewery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Pigeon Head Brewery 公式サイト",
+      "url": "https://pigeonheadbrewery.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "founded",
+        "history",
+        "owners",
+        "summary"
+      ]
+    },
+    {
+      "title": "On Tap",
+      "publisher": "Pigeon Head Brewery 公式サイト",
+      "url": "https://pigeonheadbrewery.com/on-tap/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "abv",
+        "products",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "売り手は出典に無く書かず。季節品は書かず。ホップ名の「GR」は出典の表記のまま。トップページは住所（840 E 5th St, Reno）のみ使用。",
+  "updated": "2026-12-29"
+}

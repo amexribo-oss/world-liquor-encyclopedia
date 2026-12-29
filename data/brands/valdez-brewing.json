@@ -1,0 +1,56 @@
+{
+  "id": "valdez-brewing",
+  "name": "バルディーズ・ブルーイング",
+  "nameEn": "Valdez Brewing",
+  "kana": "ばるでぃーず ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "アラスカ州バルディーズ",
+  "summary": "アラスカ州バルディーズのブルワリー。公式サイトによると、7バレルの醸造設備を備え、タップルームを併設している。",
+  "history": "公式サイトによると、ブルワリーの建物はかつてアウトドア用品店だった場所にあり、醸造設備とタップルームに分かれている。",
+  "production": "公式サイトによると、7バレル（7bbl）のシステムに、7bblの発酵槽3基と14bblの発酵槽3基、ブライトタンク3基、サービングタンク5基を備える。氷河由来の湧き水で小規模な醸造をしていると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "氷河の水が供給する湧き水"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Valdez Brewing（トップページ）",
+      "publisher": "Valdez Brewing 公式サイト",
+      "url": "http://valdezbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "spec.water",
+        "production"
+      ]
+    },
+    {
+      "title": "The Brewery",
+      "publisher": "Valdez Brewing 公式サイト",
+      "url": "http://valdezbrewing.com/the-brewery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "The Taproom",
+      "publisher": "Valdez Brewing 公式サイト",
+      "url": "http://valdezbrewing.com/the-taproom/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "タップ本数は出典内で11本・12本と食い違うため書かず。「バルディーズ初のクラフトブルワリー」は自称のため書かず。受賞歴・ビール名はオンタップページが空で書かず（products は空）。founded は年の記載なしで null。",
+  "updated": "2026-12-29"
+}

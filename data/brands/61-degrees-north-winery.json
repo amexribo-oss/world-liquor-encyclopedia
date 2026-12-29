@@ -1,0 +1,83 @@
+{
+  "id": "61-degrees-north-winery",
+  "name": "61°Nワイナリー",
+  "nameEn": "61°N Winery",
+  "kana": "ろくじゅういちどえぬ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "アラスカ州アンカレッジ",
+  "summary": "アラスカ州アンカレッジのワイナリー。公式サイトによると、ブドウ畑は無く、世界各地から取り寄せた果汁などでワインを造る。",
+  "history": "公式サイトによると、自宅の台所でワイン造りを始め、果実のワインを経てワインのジュースキットに出会った。台所が手狭なため事業を起こし、2023年12月19日に開業したと記している。",
+  "production": "公式サイトのワインのページによると、アラスカにブドウ畑は無く、果汁とブドウの皮を世界各地のワイナリーから取り寄せ、アンカレッジの醸造所でワインを造って瓶詰めする。Our Storyは、ワインが世界各地のワインジュースキットから造られると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・フラン、カベルネ・ソーヴィニヨン、プティ・ヴェルド",
+      "product": "Hat Trick"
+    },
+    {
+      "key": "grapes",
+      "value": "マルベック、ボナルダ",
+      "product": "Twin Peaks"
+    },
+    {
+      "key": "ingredients",
+      "value": "南東アラスカ産のシトカスプルースの新芽とEklutna氷河の水（ブドウは使わない）",
+      "product": "Spruce Tip Wine"
+    },
+    {
+      "key": "style",
+      "value": "辛口",
+      "product": "Spruce Tip Wine"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "61° N Winery（トップページ）",
+      "publisher": "61°N Winery 公式サイト",
+      "url": "https://www.61degreesnorthwinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "61°N Winery 公式サイト",
+      "url": "https://www.61degreesnorthwinery.com/wines",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.grapes",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "61°N Winery 公式サイト",
+      "url": "https://www.61degreesnorthwinery.com/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Craft & Cork",
+      "publisher": "61°N Winery 公式サイト",
+      "url": "https://www.61degreesnorthwinery.com/craft-cork",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "founded は「opened December 19, 2023」で開業のため null。「Not all wines are available at all times」とあり products は空。Craft & Cork（客が自分で仕込む体験）は事業の一部で、ワイン生産者として扱う。AVA 等は無し。",
+  "updated": "2026-12-29"
+}
