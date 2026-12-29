@@ -1,0 +1,109 @@
+{
+  "id": "yumejou-miyamoto",
+  "name": "夢醸（宮本酒造店）",
+  "type": "sake",
+  "country": "jp",
+  "area": "石川県能美市",
+  "maker": "株式会社宮本酒造店",
+  "founded": {
+    "year": 1876,
+    "what": "宮本酒造店の創業（明治9年）"
+  },
+  "abv": {
+    "value": "15～16%",
+    "product": "夢醸 純米吟醸"
+  },
+  "summary": "石川県能美市の宮本酒造店が醸す日本酒の銘柄で、公式サイトは「名脇役の酒」を目指した酒と説明している。",
+  "history": "公式サイトによると、宮本酒造店は明治9年の創業で、昭和28年に株式会社に改組した。平成10年には限定流通酒として夢醸の販売を始めたと沿革に記している。",
+  "production": "公式サイトによると、夢醸の原料米は特A地区の山田錦を除き、すべて地元の田で契約栽培されたものを使う。蔵の井戸水は白山水系伏流水の軟水だと説明している。",
+  "taste": "公式サイトは、夢醸 純米吟醸を、五味の絶妙なバランスと控えめな吟醸香を持ち、味わいは辛口の酒と紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "夢醸 純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "五百万石",
+      "product": "夢醸 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "夢醸 純米吟醸"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+3.5前後",
+      "product": "夢醸 純米吟醸"
+    },
+    {
+      "key": "acidity",
+      "value": "1.6前後",
+      "product": "夢醸 純米吟醸"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "当蔵のご案内（宮本酒造店 概要）",
+      "publisher": "株式会社宮本酒造店 公式サイト",
+      "url": "http://www.mujou.co.jp/summary.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "こだわりの酒造り",
+      "publisher": "株式会社宮本酒造店 公式サイト",
+      "url": "http://www.mujou.co.jp/kamosu.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "宮本酒造店の日本酒仕込み工程",
+      "publisher": "株式会社宮本酒造店 公式サイト",
+      "url": "http://www.mujou.co.jp/sakesikomi.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "日本酒（商品のご紹介）",
+      "publisher": "株式会社宮本酒造店 公式サイト",
+      "url": "http://www.mujou.co.jp/sake.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "taste",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "夢醸 純米吟醸",
+      "publisher": "株式会社宮本酒造店 公式サイト",
+      "url": "http://www.mujou.co.jp/sake_jmgj.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "abv",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter",
+        "spec.acidity"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ。受賞歴・メダルは書かず。井戸水は「仕込み水」と明記が無いため water は spec にせず production の文中のみ。夢醸の読みは明記が無く kana は省略。通年・定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

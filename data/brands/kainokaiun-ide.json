@@ -1,0 +1,62 @@
+{
+  "id": "kainokaiun-ide",
+  "name": "甲斐の開運（井出醸造店）",
+  "type": "sake",
+  "country": "jp",
+  "area": "山梨県南都留郡富士河口湖町船津",
+  "maker": "井出醸造店",
+  "summary": "山梨県富士河口湖町の井出醸造店が、「甲斐の開運」をブランド名として造る日本酒。",
+  "history": "公式サイトによると、井出醸造店は江戸中期（1700年頃）に始めた醤油醸造が前身で、江戸末期（1850年頃）に16代の與五右衞門が清酒の製造も始めた。「開運」と命名し、「開運正宗」として親しまれた後、昭和60年から「甲斐の開運」を正式名称にしている。",
+  "production": "公式サイトによると、仕込み水は富士山の伏流水で、現在は標高1150ｍ付近でくみ上げた富士山湧水の水道水を使う。2003年には、富士北麓産の酒米を使った日本酒を造れるようになったと説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "蔵の仕込み水：富士山の伏流水（現在は標高1150ｍ付近でくみ上げた富士山湧水の水道水）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "井出醸造店 公式サイト",
+      "url": "https://www.kainokaiun.jp/company.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "会社方針（井出醸造店の歴史）",
+      "publisher": "井出醸造店 公式サイト",
+      "url": "https://www.kainokaiun.jp/concept.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "私たちの酒造り",
+      "publisher": "井出醸造店 公式サイト",
+      "url": "https://www.kainokaiun.jp/product.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品カテゴリー",
+      "publisher": "井出醸造店 公式サイト",
+      "url": "https://www.kainokaiun.jp/product-category.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。会社概要の「設立 1700年頃」は醤油醸造の始まりで清酒蔵の創業と明記が無いため founded は null。酒造りの信条は標語のため taste に使わず。商品の通年・定番の明記が無く products は空。読みの明記が無く kana は省略。",
+  "updated": "2026-12-29"
+}

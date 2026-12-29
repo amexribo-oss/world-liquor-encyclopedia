@@ -1,0 +1,135 @@
+{
+  "id": "kisho-nozaki",
+  "name": "喜正（野﨑酒造）",
+  "kana": "きしょう",
+  "type": "sake",
+  "country": "jp",
+  "area": "東京都あきる野市戸倉",
+  "maker": "野﨑酒造株式会社",
+  "founded": {
+    "year": 1884,
+    "what": "野﨑酒造の創業（明治17年）"
+  },
+  "abv": {
+    "value": "15～16%",
+    "product": "本醸造"
+  },
+  "summary": "東京都あきる野市の野﨑酒造が醸す日本酒の銘柄で、公式サイトは東京・秋川の地酒と紹介している。",
+  "history": "公式サイトによると、野﨑酒造は明治17年に初代の野﨑喜三郎があきる野市戸倉で創業した。屋号は「中村屋」で、酒銘は喜三郎の「喜」に「正しい」の字を合わせて「喜正」にしたと説明している。",
+  "production": "公式サイトによると、喜正の仕込み水は蔵正面の戸倉城山より湧く伏流水で、水質はやや軟水という。「こしき」を用い、杜氏が手間ひまかけて仕込むと説明している。",
+  "taste": "公式サイトは、「喜正」の定番商品とする本醸造を、やわらかな口当たりとすっきりとした喉越しの酒と紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "蔵正面の戸倉城山より湧く伏流水（水質はやや軟水）"
+    },
+    {
+      "key": "classification",
+      "value": "本醸造",
+      "product": "本醸造"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "本醸造"
+    },
+    {
+      "key": "classification",
+      "value": "特別純米",
+      "product": "特別純米"
+    },
+    {
+      "key": "rice",
+      "value": "五百万石",
+      "product": "特別純米"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "特別純米"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "五百万石",
+      "product": "純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米吟醸"
+    }
+  ],
+  "products": [
+    {
+      "name": "本醸造",
+      "abv": "15～16%",
+      "note": "公式サイトが「喜正」の定番商品とする"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Origin and history（野﨑酒造の歴史）",
+      "publisher": "野﨑酒造株式会社 公式サイト",
+      "url": "http://kisho-sake.jp/profile.htm",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Blessing of Mt. Shiroyama（城山の恵み）",
+      "publisher": "野﨑酒造株式会社 公式サイト",
+      "url": "http://kisho-sake.jp/resource.htm",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Process of brewing（酒造りについて）",
+      "publisher": "野﨑酒造株式会社 公式サイト",
+      "url": "http://kisho-sake.jp/process.htm",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "純米酒・本醸造（商品紹介）",
+      "publisher": "野﨑酒造株式会社 公式サイト",
+      "url": "http://kisho-sake.jp/item1.htm",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "大吟醸・純米吟醸・吟醸（商品紹介）",
+      "publisher": "野﨑酒造株式会社 公式サイト",
+      "url": "http://kisho-sake.jp/item2.htm",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ。定番と明記があるのは本醸造のみ（吟醸の一部は季節限定と明記）。「手づくり」「手造り」の語は書かず。item2 の「大吟醸」の読みが「じゅんまいだいぎんじょう」で種別表記が揺れるため spec には入れず。創業者の経歴・製造石数は書かず。",
+  "updated": "2026-12-29"
+}
