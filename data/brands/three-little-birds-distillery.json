@@ -1,0 +1,81 @@
+{
+  "id": "three-little-birds-distillery",
+  "name": "Three Little Birds Distillery",
+  "nameEn": "Three Little Birds Distillery",
+  "type": "gin",
+  "country": "au",
+  "area": "南オーストラリア州クレア・ヴァレー（セブンヒル）",
+  "abv": {
+    "value": "58.8%",
+    "product": "Navy Strength Gin"
+  },
+  "summary": "南オーストラリア州クレア・ヴァレーのセブンヒルにあるジン蒸溜所。残ったワイン用ブドウを発酵させて自前でベース・スピリッツを造ると、公式サイトは説明している。",
+  "history": "公式サイトによると、蒸溜はアデレードで始め、のちにクレア・ヴァレーのセブンヒルに拠点を定めた。名前はボブ・マーリーの曲名に由来するが、実際には先住民の歌手 Philly から来ていると説明している。",
+  "production": "公式サイトによると、ベース・スピリッツは残ったワイン用ブドウを発酵させて自分たちで造り、ボタニカルを入れる前の段階から自前で仕込む。使い終えたボタニカルは農家に渡し、台所の残りは畑の堆肥にするという循環を掲げている。",
+  "taste": "公式サイトは、Signature Gin を華やかな花の香りと絹のような余韻のジンと説明している。Navy Strength Gin については、カルダモン、カシア、スターアニス、ジンジャーの温かいスパイスが前に出て、柑橘とラベンダーが支えると説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、オリスルート、リコリスルート、ナツメグ、レモンミルト、ストロベリーガム、ペッパーベリー、ゲラルトン・ワックス、コリアンダー、ライムピール、バニラビーン",
+      "product": "Signature Gin"
+    },
+    {
+      "key": "botanicals",
+      "value": "ジュニパー、カルダモン、カシア、スターアニス、ラベンダー、ジンジャー、レモンミルト、ペッパーベリー、コリアンダー、ライムピール、オレンジピール",
+      "product": "Navy Strength Gin"
+    },
+    {
+      "key": "ingredients",
+      "value": "残ったワイン用ブドウを発酵させたベース・スピリッツ"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Three Little Birds Distillery（トップページ）",
+      "publisher": "Three Little Birds Distillery 公式サイト",
+      "url": "https://www.threelittlebirdsdistillery.com.au/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Three Little Birds Distillery 公式サイト",
+      "url": "https://www.threelittlebirdsdistillery.com.au/our-story",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Gins",
+      "publisher": "Three Little Birds Distillery 公式サイト",
+      "url": "https://www.threelittlebirdsdistillery.com.au/our-gins",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Our Promise",
+      "publisher": "Three Little Birds Distillery 公式サイト",
+      "url": "https://www.threelittlebirdsdistillery.com.au/our-promise",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト（英語）のみで確認。創業年・蒸溜器の記載なし。通年・定番と明記された商品が無く（限定品は別枠）、products は空。Navy Strength の度数はタグラインの『58.8% proof』と本文の蒸溜強度の記載による。トップHTMLの冒頭にYAML前付けが見える旨の報告があったが本文の事実には影響しない。",
+  "updated": "2026-12-30"
+}

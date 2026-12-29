@@ -1,0 +1,101 @@
+{
+  "id": "clydeside-distillery",
+  "name": "The Clydeside Distillery",
+  "nameEn": "The Clydeside Distillery",
+  "type": "whisky",
+  "country": "gb",
+  "area": "スコットランド・グラスゴー、クイーンズ・ドック",
+  "abv": {
+    "value": "46%",
+    "product": "Fortnight"
+  },
+  "summary": "スコットランド・グラスゴーのクライド川沿い、クイーンズ・ドック近くにあるシングルモルト・ウイスキーの蒸溜所。",
+  "history": "公式サイトによると、蒸溜所はクイーンズ・ドックの旧ポンプハウスの建物にある。2017年に Tim Morrison が蒸溜所を開き、2021年10月15日にシングルモルト・ウイスキーを発売した。Morrison 家の先祖 John Morrison は、1863年のクイーンズ・ドック建設に関わったと説明している。",
+  "production": "公式サイトによると、水はすべてウェスト・ハイランドのロッホ・ケトリンから40マイルを運んでくる。大麦はスコットランド低地地方の7つの農場から仕入れ、モルト製造は Simpsons Malt が仕様どおりに外部で行う。マッシングでは温度の異なる3回の湯を加え、ステンレスのウォッシュバックに乾燥酵母を入れて、自然発酵に72時間前後かかる。蒸溜には銅製の蒸溜器を使い、樽としては、ファーストフィルのバーボン、シェリー、STR、リフィルのバーボンのほか、ほかの特別な樽も挙げている。",
+  "taste": "公式サイトは Fortnight を、穏やかな煙、核果とバニラの香りで、柑橘とヘザー・ハニーの味わい、温かいスパイスとピートの余韻と説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "ウェスト・ハイランドのロッホ・ケトリンの水"
+    },
+    {
+      "key": "malt",
+      "value": "スコットランド低地地方の7つの農場の大麦。モルト製造は Simpsons Malt が外部で実施"
+    },
+    {
+      "key": "yeast",
+      "value": "乾燥酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスのウォッシュバックで自然発酵に72時間前後"
+    },
+    {
+      "key": "peat",
+      "value": "ピーテッド",
+      "product": "Fortnight"
+    },
+    {
+      "key": "age",
+      "value": "6年超",
+      "product": "Fortnight"
+    },
+    {
+      "key": "filtration",
+      "value": "ナチュラルカラー・ノンチルフィルター",
+      "product": "Fortnight"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "The Clydeside Distillery（トップページ）",
+      "publisher": "The Clydeside Distillery 公式サイト",
+      "url": "https://www.theclydeside.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "The Clydeside Distillery 公式サイト",
+      "url": "https://www.theclydeside.com/our-whisky/our-story/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "The Clydeside Distillery 公式サイト",
+      "url": "https://www.theclydeside.com/our-whisky/our-process/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.malt",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Whiskies",
+      "publisher": "The Clydeside Distillery 公式サイト",
+      "url": "https://www.theclydeside.com/our-whisky/our-whiskies/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.peat",
+        "spec.age",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイト（英語）のみで確認。トップの年齢確認オーバーレイは確認されなかった。蒸溜器の基数は本文に無く書いていない。Napier・Stobcross は購入可だがコアと明記が無く、限定・終売品は載せていない。『グラスゴー初』『受賞』等の主張は転記していない。founded は『opened 2017』のみで設立の明記が無いため null。",
+  "updated": "2026-12-30"
+}

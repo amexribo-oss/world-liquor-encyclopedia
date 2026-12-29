@@ -1,0 +1,61 @@
+{
+  "id": "crab-farm-winery",
+  "name": "Crab Farm Winery",
+  "nameEn": "Crab Farm Winery",
+  "type": "wine",
+  "country": "nz",
+  "area": "ホークス・ベイ、ネイピア近郊のベイ・ビュー",
+  "summary": "ニュージーランド・ホークス・ベイ、ネイピア近郊のベイ・ビューにある家族経営のワイナリー兼レストラン。公式サイトは、ホークス・ベイの3つの畑で育てたブドウでワインを造っていると説明している。",
+  "history": "公式サイトによると、この土地は100年以上ジャーディン家のもの。曽祖父が買った土地が一部水没していて、潮だまりやアシ、何百ものカニがいたことから、家族が冗談で「Crab Farm」と名づけたという。1931年のネイピア地震でワイナリーと畑のある土地は2メートル以上隆起し、2012年にはエスク・ヴァレーの Shingle Pit 区画を購入した。",
+  "production": "公式サイトによると、Hamish Jardine がオーナー兼ワインメーカーを務め、父の Jim Jardine とともにホーム・ブロックにブドウを植えた。",
+  "taste": "公式サイトのショップでは、2024 Riesling を青リンゴとライムの香りと活発な酸のワイン、2025 Tectonic Bubbles を青リンゴの香りと爽やかな酸を持つシャルドネ主体の泡と説明している。",
+  "publicNote": "公式サイトの設立の記載（1980年代初め／1987年の最初のヴィンテージ）が一致しないため、設立年は載せていない。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "収穫後すぐに搾り、低温でステンレスタンク発酵",
+      "product": "2024 Riesling"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン主体（ホーム・ブロックのブドウ）",
+      "product": "2025 Seismic Bubbles"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ主体",
+      "product": "2025 Tectonic Bubbles"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Crab Farm Winery（トップページ）",
+      "publisher": "Crab Farm Winery 公式サイト",
+      "url": "https://www.crabfarmwinery.co.nz/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "summary",
+        "taste",
+        "publicNote",
+        "spec.fermentation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Crab Farm Winery 公式サイト",
+      "url": "https://www.crabfarmwinery.co.nz/about",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイト（英語）で確認。About は『established in the early 1980's』、トップは『Established with our first vintage in 1987』で設立の記載が食い違うため founded は null。ワインはすべてヴィンテージ指定で通年・定番の明記が無く products は空。ショップの記述はトップHTMLに含まれていたものを使用。",
+  "updated": "2026-12-30"
+}
