@@ -1,0 +1,71 @@
+{
+  "id": "gakkogawa-distillery",
+  "name": "月光川蒸留所",
+  "nameEn": "GAKKOGAWA DISTILLERY",
+  "type": "whisky",
+  "country": "jp",
+  "area": "山形県飽海郡遊佐町",
+  "maker": "月光川蒸留所株式会社",
+  "founded": {
+    "year": 2021,
+    "what": "月光川蒸留所株式会社の創業"
+  },
+  "summary": "山形県遊佐町にある月光川蒸留所株式会社のウイスキー蒸留所で、鳥海山の伏流水を活かし、三宅製作所製のポットスチルを備える。",
+  "history": "公式サイトの会社概要によると、月光川蒸留所株式会社の創業は2021年12月で、主要株主には楯の川酒造株式会社、やまがた協創パートナーズ株式会社、株式会社フィデアキャピタル、Wine＆Whisky Pte Ltdが挙げられている。",
+  "production": "公式サイトによると、鳥海山の伏流水の特徴を活かして造る。蒸留所には三宅製作所製のポットスチルとマッシュタン、日本酒の発酵にも使うサーマルタンクを活用した発酵槽、ドイツから輸入した麦芽粉砕機がある。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "三宅製作所製のポットスチル"
+    },
+    {
+      "key": "water",
+      "value": "鳥海山の伏流水"
+    },
+    {
+      "key": "fermentation",
+      "value": "日本酒の発酵にも使用しているサーマルタンクを活用した発酵槽"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "【公式】月光川蒸留所（トップ）",
+      "publisher": "月光川蒸留所 公式サイト",
+      "url": "https://gakkogawa.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "月光川蒸留所 公式サイト",
+      "url": "https://gakkogawa.com/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "蒸留所見学",
+      "publisher": "月光川蒸留所 公式サイト",
+      "url": "https://gakkogawa.com/tour/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.still",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認の表示が重なるが本文はHTMLから取得でき、「はい／いいえ」は開いていない。NEWPOT/NEW BORN は年次エディションのため products・abv には入れず（NEWPOT 2025 は60%・モルト英国製造と記載）。「職人の手仕事」等の語は書かず。",
+  "updated": "2026-12-29"
+}

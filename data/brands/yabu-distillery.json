@@ -1,0 +1,74 @@
+{
+  "id": "yabu-distillery",
+  "name": "養父蒸溜所",
+  "nameEn": "Yabu Distillery",
+  "type": "whisky",
+  "country": "jp",
+  "area": "兵庫県養父市",
+  "summary": "兵庫県養父市にあるウイスキー蒸溜所で、藤無山の清流を仕込み水に使い、シングルモルトの「養父」を造っている。",
+  "history": "公式サイトによると、兵庫県養父市に2023年秋、蒸溜所を竣工した。",
+  "production": "公式サイトによると、仕込み水には氷ノ山に連なる藤無山（標高1139m）の清流を使い、木製の発酵槽で酵母菌と乳酸菌に加えて第三の微生物を応用する。蒸溜機はイタリアFrilli社のものを導入し、樽熟成の前に出光興産の特許技術を用いた濾過で雑味や未熟臭を除くと説明している。",
+  "taste": "公式サイトは、「養父」について、華やかさと爽やかさを併せ持つ風味に仕上げたと説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "氷ノ山に連なる藤無山（標高1139m）の清流"
+    },
+    {
+      "key": "still",
+      "value": "イタリアFrilli社の蒸溜機"
+    },
+    {
+      "key": "fermentation",
+      "value": "木製の発酵槽（従来の酵母菌と乳酸菌に加え、第三の微生物を応用）"
+    },
+    {
+      "key": "filtration",
+      "value": "出光興産の特許技術を用いた濾過技術（樽熟成の前から雑味や未熟臭を除去）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "養父蒸溜所（トップ）",
+      "publisher": "養父蒸溜所 公式サイト",
+      "url": "https://yabu-distillery.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "taste",
+        "area",
+        "history",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "蒸留所の紹介",
+      "publisher": "養父蒸溜所 公式サイト",
+      "url": "https://yabu-distillery.co.jp/pages/introduction",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.water",
+        "spec.still",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "養父とは",
+      "publisher": "養父蒸溜所 公式サイト",
+      "url": "https://yabu-distillery.co.jp/pages/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "運営会社名・創業年は出典に無く maker・founded は null（「創業しました」は年なし）。受賞（TWSC 等）や「独自」「唯一」等の宣伝語は書かず。ショップ・Yabu Distillery Restaurant 大阪は別事業で対象外。",
+  "updated": "2026-12-29"
+}

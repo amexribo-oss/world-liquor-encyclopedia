@@ -1,0 +1,70 @@
+{
+  "id": "tamano-ascend-distillery",
+  "name": "玉野アセンド蒸留所",
+  "nameEn": "Tamano Ascend Distillery",
+  "type": "whisky",
+  "country": "jp",
+  "area": "福島県相馬市玉野",
+  "maker": "株式会社CTIアセンド",
+  "summary": "福島県相馬市玉野にある、相馬市玉野産のトウモロコシを主原料にウイスキーを造る蒸留所。",
+  "history": "公式サイトによると、蒸留所は閉校した旧玉野小学校を使い、給食室をリノベーションした蒸留室がある。株式会社CTIアセンドは2023年1月6日の設立。",
+  "production": "公式サイトによると、主原料は相馬市玉野産のトウモロコシで、仕込みには霊山の湧水を使う。蒸留室ではトウモロコシの搬入、粉砕、発酵、蒸留などの工程を行い、蒸留後のトウモロコシは近隣の酪農家が飼料として再利用する。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "相馬市玉野産のトウモロコシ（主原料）"
+    },
+    {
+      "key": "water",
+      "value": "霊山の湧水"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "土から育てるウイスキー（コンセプト）",
+      "publisher": "玉野アセンド蒸留所 公式サイト",
+      "url": "https://tamano-ascend-distillery.jp/concept/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "つくる人・仲間たち",
+      "publisher": "玉野アセンド蒸留所 公式サイト",
+      "url": "https://tamano-ascend-distillery.jp/member/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "会社概要・アクセス",
+      "publisher": "玉野アセンド蒸留所 公式サイト",
+      "url": "https://tamano-ascend-distillery.jp/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "玉野アセンド蒸留所（トップ）",
+      "publisher": "玉野アセンド蒸留所 公式サイト",
+      "url": "https://tamano-ascend-distillery.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認のモーダルが重なるが本文はHTMLから取得でき、「YES/NO」は開いていない。2023年1月6日は運営会社の設立で蒸留所の創業年は出典に無く founded は null。商品「拓駈」はシーズン版・限定のため products に入れず。",
+  "updated": "2026-12-29"
+}

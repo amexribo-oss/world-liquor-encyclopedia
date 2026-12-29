@@ -1,0 +1,74 @@
+{
+  "id": "yoshida-denzai-distillery",
+  "name": "吉田電材蒸留所",
+  "type": "whisky",
+  "country": "jp",
+  "area": "新潟県村上市",
+  "maker": "吉田電材工業株式会社",
+  "summary": "新潟県村上市にあるグレーンウイスキー専業の蒸留所で、ドイツのKothe社製ハイブリッドスチルを備える。",
+  "history": "蒸留所の所有社は吉田電材工業株式会社で、公式サイトによると、同社は1940年の創業以来、産業機器や医療機器の設計・製造を行ってきたものづくりの会社という。",
+  "production": "公式サイトによると、粉砕機、容量5,000Lの仕込釜、容量5,800Lの発酵槽、容量5,000Lのハイブリッドスチル、脱水機を備える。仕込みでは濾過板を設置せず、穀皮や胚芽なども含めて発酵槽へ移し、蒸留後に脱水したマッシュは肥料や飼料として利用する。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ドイツKOTHE社製ハイブリッドスチル（蒸留器容量5000L）"
+    },
+    {
+      "key": "ingredients",
+      "value": "3種の原料穀物を自在にブレンドできる原料加工工程を持つ"
+    },
+    {
+      "key": "fermentation",
+      "value": "容量5,800Lの発酵槽（冷却用ジャケットと撹拌機を装備）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "吉田電材蒸留所 - 国産クラフトグレーンウイスキー蒸留所（トップ）",
+      "publisher": "吉田電材蒸留所 公式サイト",
+      "url": "https://yoshidadenzai-distillery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "蒸溜所について",
+      "publisher": "吉田電材蒸留所 公式サイト",
+      "url": "https://yoshidadenzai-distillery.com/distillery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.still",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "吉田電材蒸留所 公式サイト",
+      "url": "https://yoshidadenzai-distillery.com/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "summary",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "missions",
+      "publisher": "吉田電材蒸留所 公式サイト",
+      "url": "https://yoshidadenzai-distillery.com/mission/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "1940年は所有社・吉田電材工業の創業で、蒸留所自身の創業年は出典に無く founded は null。商品ラインナップの個別ページは確認できず products は空。「日本初」「パイオニア」等の主張は書かず。kana は読みの明記が無く null。",
+  "updated": "2026-12-29"
+}

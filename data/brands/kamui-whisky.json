@@ -1,0 +1,66 @@
+{
+  "id": "kamui-whisky",
+  "name": "カムイウイスキー",
+  "nameEn": "Kamui Whisky",
+  "kana": "かむいういすきー",
+  "type": "whisky",
+  "country": "jp",
+  "area": "北海道利尻島",
+  "maker": "カムイウイスキー株式会社",
+  "summary": "北海道の利尻島にあるカムイウイスキー株式会社の蒸溜所で、ケンタッキー州製の単式蒸留器を使う。",
+  "history": "公式サイトによると、蒸留所は2021年に建設され、その建設の途中で新しい泉が見つかった。",
+  "production": "公式サイトによると、ケンタッキー州のヴェンドーム・カッパー＆ブラス・ワークス社が造った、ネックが特に長い単式蒸留器で、純度と軽さを強調して蒸溜する。水は地元の泉から採取し、原酒は蒸留所にある貯蔵庫で保管される。",
+  "taste": "公式サイトは、神居原酒を熟成していないフレーバー重視の表現とし、清々しい口当たりとほのかな甘さ、海風のようなフィニッシュがあると説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ケンタッキー州のヴェンドーム・カッパー＆ブラス・ワークス社が造った単式蒸留器（ネックが特に長い）"
+    },
+    {
+      "key": "water",
+      "value": "地元の泉から採取した水"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Kamui Whisky K.K.（ホーム）",
+      "publisher": "Kamui Whisky K.K. 公式サイト",
+      "url": "https://kamuiwhisky.com/ja/home-ja/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Kamui Genshu",
+      "publisher": "Kamui Whisky K.K. 公式サイト",
+      "url": "https://kamuiwhisky.com/ja/kamui-genshu-jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.still",
+        "spec.water",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "蒸留所の見学",
+      "publisher": "Kamui Whisky K.K. 公式サイト",
+      "url": "https://kamuiwhisky.com/ja/visit-ja/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認なしで本文を取得できた。創業年は出典に無く null（2021年は建設の年）。神居原酒は「本数限定販売」のため products に入れず。「日本最北」「受賞」等の宣伝は書かず。",
+  "updated": "2026-12-29"
+}
