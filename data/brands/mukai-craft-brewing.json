@@ -1,0 +1,121 @@
+{
+  "id": "mukai-craft-brewing",
+  "name": "Mukai Craft Brewing",
+  "nameEn": "Mukai Craft Brewing",
+  "type": "beer",
+  "country": "jp",
+  "area": "高知県吾川郡仁淀川町",
+  "abv": {
+    "value": "5%",
+    "product": "2410 ニ・ヨ・ド"
+  },
+  "summary": "高知県仁淀川町の醸造所。公式サイトによると、仁淀川町の山の湧き水100％で、仁淀川町産の副原料を使った発泡酒も造る。",
+  "history": "公式サイトによると、Ken と Masako はカリフォルニアでの暮らしを経て2019年2月に仁淀川町へ移り、発泡酒の製造・販売免許を取得するための準備を進め、2020年11月に営業を始めた。Ken は2005年にホームブルーイングを始めたと紹介している。",
+  "production": "公式サイトによると、すべてのビールを仁淀川町の山の湧き水100％で造り、醸造所の隣の湧き水を消毒剤を使わずにそのまま引いている。免許は発泡酒の区分で、麦芽95kgに対し香辛料、果実、ピューレ、茶などの副原料を5kg以上加える決まりを、仁淀川町の産物を生かす機会にしていると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ベルギーホワイトエール",
+      "product": "2410 ニ・ヨ・ド"
+    },
+    {
+      "key": "ingredients",
+      "value": "仁淀川町産の山椒と生姜（副原料）、ビターオレンジの皮とコリアンダーシード",
+      "product": "2410 ニ・ヨ・ド"
+    },
+    {
+      "key": "style",
+      "value": "サツマイモスタウト",
+      "product": "17 じゅうなな"
+    },
+    {
+      "key": "ingredients",
+      "value": "仁淀川町産のさつまいも（副原料）",
+      "product": "17 じゅうなな"
+    },
+    {
+      "key": "style",
+      "value": "グリーンティIPA",
+      "product": "439 ヨ・サ・ク"
+    },
+    {
+      "key": "ingredients",
+      "value": "仁淀川町産の茶葉（副原料）",
+      "product": "439 ヨ・サ・ク"
+    },
+    {
+      "key": "style",
+      "value": "ESB",
+      "product": "89 はちじゅうきゅう"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Santa Monica サンタモニカ"
+    },
+    {
+      "key": "style",
+      "value": "ニューイングランドIPA",
+      "product": "Machu Picchu マチュピチュ"
+    },
+    {
+      "key": "style",
+      "value": "マーゼン（メルツェン）",
+      "product": "Mammoth Lakes マンモスレイクス"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Mukai Craft Brewing（トップページ）",
+      "publisher": "Mukai Craft Brewing 公式サイト",
+      "url": "https://mukaicraftbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Team",
+      "publisher": "Mukai Craft Brewing 公式サイト",
+      "url": "https://mukaicraftbrewing.com/pages/our_team",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "About our beers",
+      "publisher": "Mukai Craft Brewing 公式サイト",
+      "url": "https://mukaicraftbrewing.com/pages/our_beers",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Water",
+      "publisher": "Mukai Craft Brewing 公式サイト",
+      "url": "https://mukaicraftbrewing.com/pages/water",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Mukai Craft Brewing 公式サイト",
+      "url": "https://mukaicraftbrewing.com/pages/beers-2",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ。2020年11月は「opened for business」で創業ではないため founded は null。会社名は出典に無く maker null。ESB の ABV は英語 5% と日本語 5.5% で食い違うため書かず。「日本一」「世界一の水質」の主張は書かず。通年・定番の明記が無く products は空。仕込み水の語は無く spec.water は付けず production に記載。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,130 @@
+{
+  "id": "nuttari-beer",
+  "name": "沼垂ビール",
+  "type": "beer",
+  "country": "jp",
+  "area": "新潟県新潟市中央区沼垂東",
+  "maker": "沼垂ビール株式会社",
+  "abv": {
+    "value": "5.7%",
+    "product": "コシヒカリヴァイツェン"
+  },
+  "summary": "新潟市沼垂のマイクロブルワリー。公式サイトは、「発酵の町、沼垂」を打ち出し、小ロット生産のクラフトビールを造ると説明している。",
+  "history": "公式サイトによると、沼垂ビール株式会社は2015年2月に設立され、2016年3月に醸造を始めたと記している。",
+  "production": "公式サイトによると、ボトリング商品またはケグで扱い、定番商品のほか季節限定のクラフトビールも醸造する。ル・レクチェを使うフルーツエールは、新潟市内の生産農家から直接仕入れた果実を自社内で加工し、通年醸造を可能にしたと説明している。",
+  "taste": "公式サイトは、コシヒカリヴァイツェンを県内産コシヒカリを加えて口あたりが柔らかく洗練された風味と説明し、荒波IPAを4種類のホップの香りと深い苦みと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "県内産コシヒカリ",
+      "product": "コシヒカリヴァイツェン"
+    },
+    {
+      "key": "ibu",
+      "value": "8.5",
+      "product": "コシヒカリヴァイツェン"
+    },
+    {
+      "key": "ibu",
+      "value": "28.0",
+      "product": "天の川ペールエール"
+    },
+    {
+      "key": "ibu",
+      "value": "60.0",
+      "product": "荒波IPA"
+    },
+    {
+      "key": "hops",
+      "value": "4種類のビター/アロマホップ",
+      "product": "荒波IPA"
+    },
+    {
+      "key": "yeast",
+      "value": "北欧ノルウェー由来の酵母",
+      "product": "新潟オールドデイズ"
+    },
+    {
+      "key": "hops",
+      "value": "SABRO（シングルホップ）",
+      "product": "恋すてふ IPA"
+    },
+    {
+      "key": "ingredients",
+      "value": "新潟市で栽培されるル・レクチェ",
+      "product": "ルクチェエール"
+    },
+    {
+      "key": "ingredients",
+      "value": "佐渡番茶",
+      "product": "佐渡番茶エール"
+    },
+    {
+      "key": "ibu",
+      "value": "30.0",
+      "product": "日本海の夕日スタウト"
+    },
+    {
+      "key": "ingredients",
+      "value": "新潟市北区タカギ農場が栽培したトマトの果汁",
+      "product": "新潟トマトエール"
+    },
+    {
+      "key": "ibu",
+      "value": "30.0",
+      "product": "新潟トマトエール"
+    },
+    {
+      "key": "malt",
+      "value": "ピルスナーモルト",
+      "product": "ザーツラガー"
+    },
+    {
+      "key": "ibu",
+      "value": "30.0",
+      "product": "ザーツラガー"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "沼垂ビールがめざすもの",
+      "publisher": "沼垂ビール 公式サイト",
+      "url": "https://nuttaribeer.co.jp/pages/concept",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "沼垂ビール 公式サイト",
+      "url": "https://nuttaribeer.co.jp/pages/company",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "商品・店舗紹介",
+      "publisher": "沼垂ビール 公式サイト",
+      "url": "https://nuttaribeer.co.jp/pages/shop-product",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.ibu",
+        "spec.hops",
+        "spec.yeast",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（コンセプト・会社概要・商品紹介）。「設立」は会社の設立で創業ではないため founded は null。商品紹介の定番商品の区別が無いため products は通年醸造と明記されたルクチェエールのみ。ビアパブ併設・コンサル事業もあるが書かず。最初に〜等の主張は書かず。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,130 @@
+{
+  "id": "the-brewmaster-ks-brewing",
+  "name": "ブルーマスター",
+  "nameEn": "THE BREWMASTER",
+  "type": "beer",
+  "country": "jp",
+  "area": "福岡県福岡市城南区別府",
+  "maker": "有限会社ケイズブルーイングカンパニー",
+  "abv": {
+    "value": "5%",
+    "product": "ブルーマスター"
+  },
+  "summary": "福岡市城南区のクラフトビールブルワリー。公式サイトは、九州各地の果物を使ったフルーツビールを造ると説明している。",
+  "history": "公式サイトによると、2002年の開業時からフルーツビールを発売した。大分のかぼすを使った商品は、現在も定番商品としていると説明している。",
+  "production": "公式サイトによると、ブルーマスターは長年の経験で培ったエール酵母で、低い温度で時間をかけて発酵させ、1℃単位で温度を調整する。フルーツビールでは、産地やタイミングによる香りや酸味の違いを踏まえ、糖度・酸度・香気成分を分析し、果物を加える温度帯やタイミングを調整すると説明している。",
+  "taste": "公式サイトは、ブルーマスターをホップ・酵母由来のおしとやかでフルーティな香りと説明し、ヒーリングタイムを後味にコーヒーの香りがふわっと香る黒ビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ブロンドドライエール",
+      "product": "ブルーマスター"
+    },
+    {
+      "key": "yeast",
+      "value": "長年の経験で培ったエール酵母",
+      "product": "ブルーマスター"
+    },
+    {
+      "key": "fermentation",
+      "value": "低い温度で時間をかけて発酵させ、1℃単位で温度を調整",
+      "product": "ブルーマスター"
+    },
+    {
+      "key": "style",
+      "value": "エクストラスペシャルビター",
+      "product": "プレミアム アイス ブルーマスター"
+    },
+    {
+      "key": "ibu",
+      "value": "40",
+      "product": "プレミアム アイス ブルーマスター"
+    },
+    {
+      "key": "ingredients",
+      "value": "福岡県久留米市特産のはと麦",
+      "product": "プレミアム アイス ブルーマスター"
+    },
+    {
+      "key": "age",
+      "value": "凍る寸前の低い温度で熟成",
+      "product": "プレミアム アイス ブルーマスター"
+    },
+    {
+      "key": "ibu",
+      "value": "60",
+      "product": "エクスポート IPA"
+    },
+    {
+      "key": "style",
+      "value": "コーヒーポーター",
+      "product": "ヒーリングタイム"
+    },
+    {
+      "key": "ingredients",
+      "value": "大分名産のかぼすとはちみつ",
+      "product": "かぼす＆ハニー"
+    }
+  ],
+  "products": [
+    {
+      "name": "かぼす＆ハニー",
+      "abv": "5%",
+      "note": "フルーツエール。公式サイトは、かぼすを使った商品を現在も定番商品としている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ブルーマスター公式サイト（トップページ）",
+      "publisher": "ブルーマスター 公式サイト",
+      "url": "https://www.brewmaster2002.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "製品ラインナップ",
+      "publisher": "ブルーマスター 公式サイト",
+      "url": "https://www.brewmaster2002.com/products/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu",
+        "spec.ingredients",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Story Of Brewmaster",
+      "publisher": "ブルーマスター 公式サイト",
+      "url": "https://www.brewmaster2002.com/story-of-brewmaster/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.yeast",
+        "spec.fermentation",
+        "area"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "ブルーマスター 公式サイト",
+      "url": "https://www.brewmaster2002.com/company-profile/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。2002年は「開業時」で創業の明記ではないため founded は null。「国内で初めて」「初のアイスクラフトビール」「看板」「受賞」は書かず。あまおうノーブルスイートは製造販売休止と表示のため載せず。商品ページの品目のうち定番と読めるのは、かぼすを使った商品のみ。",
+  "updated": "2026-12-29"
+}

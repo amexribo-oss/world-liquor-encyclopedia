@@ -1,0 +1,113 @@
+{
+  "id": "zigzag-brewery",
+  "name": "丹波篠山ジグザグブルワリー",
+  "nameEn": "ZIGZAG BREWERY",
+  "type": "beer",
+  "country": "jp",
+  "area": "兵庫県丹波篠山市福住",
+  "abv": {
+    "value": "5.5%",
+    "product": "ペールエール"
+  },
+  "summary": "兵庫県丹波篠山市のマイクロブルワリー。公式サイトは、10種類以上の酵母を使い分け小ロットで醸造すると説明している。",
+  "history": "公式サイトによると、創業者の山取直樹は新聞販売店を営みながらクラフトビールに魅了され、国内外のブルワリーを巡り、文献やキットを集めて研究を重ねたすえにブルワリーの道を歩み始めた。移動販売車「幸せの一杯号」は、2019年に住吉神社の結婚披露宴に登場したと紹介している。",
+  "production": "公式サイトによると、10種類以上の酵母を使い分けて小ロットで多彩なビールを醸造し、IPA、トリペル、ヴァイツェンなどを造る。セゾンとヴァイツェン酵母のブレンドなど、実験的な取り組みもしていると説明している。",
+  "taste": "公式サイトは、ペールエールを柑橘系ホップを中心に使い、しっかりした苦味と華やかでフルーティな飲み口が特徴と説明し、ヴァイツェンを小麦由来のやわらかな口当たりとバナナのようなアロマが特徴と説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "10種類以上の酵母を使い分ける"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "ペールエール"
+    },
+    {
+      "key": "style",
+      "value": "ヴァイツェン",
+      "product": "ヴァイツェン"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵",
+      "product": "ペールエール"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵",
+      "product": "ヴァイツェン"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽・ホップ・ハーブ・酵母",
+      "product": "ペールエール"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽・ホップ・ハーブ・酵母",
+      "product": "ヴァイツェン"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "丹波篠山ジグザグブルワリー（トップページ）",
+      "publisher": "丹波篠山ジグザグブルワリー 公式サイト",
+      "url": "http://zigzag-brewery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "丹波篠山ジグザグブルワリー 公式サイト",
+      "url": "http://zigzag-brewery.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Lineup",
+      "publisher": "丹波篠山ジグザグブルワリー 公式サイト",
+      "url": "http://zigzag-brewery.com/lineup/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "ペールエール",
+      "publisher": "丹波篠山ジグザグブルワリー 公式サイト",
+      "url": "http://zigzag-brewery.com/2023/01/25/paleale/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.style",
+        "spec.fermentation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "ヴァイツェン",
+      "publisher": "丹波篠山ジグザグブルワリー 公式サイト",
+      "url": "http://zigzag-brewery.com/2023/01/25/weizen/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.style",
+        "spec.fermentation",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（トップ・About・Lineup・ペールエール・ヴァイツェン）。創業年・会社名は出典に無く founded と maker は null。ボトルのラインナップは載っているが通年・定番の明記が無く products は空。「手作業」「小さなタンク」等は書かず。年齢確認なし。",
+  "updated": "2026-12-29"
+}

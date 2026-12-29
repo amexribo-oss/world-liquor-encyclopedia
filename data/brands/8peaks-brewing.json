@@ -1,0 +1,98 @@
+{
+  "id": "8peaks-brewing",
+  "name": "エイトピークスブルーイング",
+  "nameEn": "8Peaks BREWING",
+  "type": "beer",
+  "country": "jp",
+  "area": "長野県茅野市北山",
+  "maker": "株式会社エイトピークス",
+  "summary": "長野県茅野市、八ヶ岳山麓のクラフトビールブランド。公式サイトは、諏訪地域の食や自然に合うビールにこだわると説明している。",
+  "history": "公式サイトによると、運営する株式会社エイトピークスの代表は上田市出身で、八ヶ岳山麓に移り住んでクラフトビールの製造を行っている。八ヶ岳西麓は、約80年前に大手ビールメーカーがホップの栽培を行った土地の一つだと紹介している。",
+  "production": "公式サイトによると、破砕した麦芽を50℃のお湯で溶いてプロテインレストを行い、68℃付近で糖化して麦汁を濾し、煮沸してホップを加える。発酵槽で酵母を入れ、約4週間熟成させる。ホップは八ヶ岳北杜市産を一部使用していると説明している。",
+  "taste": "公式サイトは、Yai Yai Pale Aleをモルトの甘さと香ばしさをホップの香りで調和させた一品、Meta Wheat Aleを小麦麦芽を約50%使いフルーティな香りと爽やかなキレを表現した一品と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Yai Yai Pale Ale"
+    },
+    {
+      "key": "malt",
+      "value": "小麦麦芽を約50%使用",
+      "product": "Meta Wheat Ale"
+    },
+    {
+      "key": "style",
+      "value": "スタウト（じっくり焙煎したモルトを使用）",
+      "product": "Samydé Stout"
+    },
+    {
+      "key": "ingredients",
+      "value": "国産柚子の皮（夏季限定）",
+      "product": "Acii la Saison"
+    },
+    {
+      "key": "style",
+      "value": "IPA（香りづけのホップを沢山使用）",
+      "product": "Matto Hop IPA"
+    },
+    {
+      "key": "hops",
+      "value": "八ヶ岳北杜市産のホップを一部使用"
+    },
+    {
+      "key": "age",
+      "value": "約4週間熟成"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "8Peaks BREWING（トップページ）",
+      "publisher": "8Peaks BREWING 公式サイト",
+      "url": "https://eightpeaks.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Hello",
+      "publisher": "8Peaks BREWING 公式サイト",
+      "url": "https://eightpeaks.co.jp/hello/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "8Peaks BREWING 公式サイト",
+      "url": "https://eightpeaks.co.jp/beers/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "taste",
+        "spec.style",
+        "spec.malt",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Brewing",
+      "publisher": "8Peaks BREWING 公式サイト",
+      "url": "https://eightpeaks.co.jp/brewing/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.hops",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。「設立 平成30年1月」は会社の設立で創業ではないため founded は null。ビールのページに通年・定番の明記が無く products は空。「日本で初めて」の記述、受賞、直営店オープンの告知は書かず。ホップの産地は製造工程ページの現在形の説明のため時点を付けた。",
+  "updated": "2026-12-29"
+}

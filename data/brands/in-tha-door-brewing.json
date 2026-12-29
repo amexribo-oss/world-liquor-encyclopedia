@@ -1,0 +1,133 @@
+{
+  "id": "in-tha-door-brewing",
+  "name": "IN THA DOOR BREWING",
+  "nameEn": "IN THA DOOR BREWING",
+  "type": "beer",
+  "country": "jp",
+  "area": "神戸市東灘区向洋町中（六甲アイランドのマリンパーク内）",
+  "abv": {
+    "value": "4.5%",
+    "product": "Funk Ale（ファンクエール）"
+  },
+  "summary": "神戸・六甲アイランドの醸造所。公式サイトは、神戸ウォーター 六甲布引の水を100％使ってすべてのビールを仕込むと説明している。",
+  "history": "公式サイトによると、神戸・六甲アイランドのマリンパーク内で醸造し、2015年に醸造を始めた。そのとき最初に完成したビールがファンクエールだと説明している。",
+  "production": "公式サイトによると、すべてのビールを神戸の天然水「神戸ウォーター 六甲布引の水」100％で仕込み、水のpH値は変えずに使う。ほかに、神戸近郊の農家が育てた季節のフルーツやハーブ、地元の素材を使った限定ビールも造ると説明している。",
+  "taste": "公式サイトは、ファンクエールを苦味が控えめで、モルトのほのかな甘みと香ばしい風味、酵母由来のベリー系のような香りが味わえるイングリッシュペールエールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "イングリッシュペールエール",
+      "product": "Funk Ale（ファンクエール）"
+    },
+    {
+      "key": "style",
+      "value": "ベルジャンホワイト",
+      "product": "しろいのん"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "THA☆ALE"
+    },
+    {
+      "key": "style",
+      "value": "スタウト",
+      "product": "黒汁"
+    },
+    {
+      "key": "style",
+      "value": "セッションIPA",
+      "product": "Session IPA"
+    },
+    {
+      "key": "style",
+      "value": "日本茶IPA",
+      "product": "煎茶IPA"
+    },
+    {
+      "key": "ingredients",
+      "value": "神戸市北区の農家が育てた小麦、香り付けに淡路島のなるとオレンジの皮とコリアンダーシード",
+      "product": "しろいのん"
+    },
+    {
+      "key": "malt",
+      "value": "モルトを5種類使用",
+      "product": "黒汁"
+    },
+    {
+      "key": "ingredients",
+      "value": "兵庫県神崎郡神河町の仙霊茶の茶葉",
+      "product": "煎茶IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Funk Ale（ファンクエール）",
+      "abv": "4.5%",
+      "note": "公式サイトがレギュラー商品として載せるイングリッシュペールエール"
+    },
+    {
+      "name": "しろいのん",
+      "note": "レギュラー商品。ベルジャンホワイト"
+    },
+    {
+      "name": "THA☆ALE（ザ エール）",
+      "note": "レギュラー商品。ペールエール"
+    },
+    {
+      "name": "黒汁（くろじる）",
+      "abv": "4%",
+      "note": "レギュラー商品。スタウト"
+    },
+    {
+      "name": "Session IPA",
+      "note": "レギュラー商品。セッションインディアペールエール"
+    },
+    {
+      "name": "煎茶 IPA（せんちゃアイピーエー）",
+      "abv": "5%",
+      "note": "レギュラー商品。日本茶IPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IN THA DOOR BREWING（トップページ）",
+      "publisher": "IN THA DOOR BREWING 公式サイト",
+      "url": "https://inthadoorbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "OUR BEER",
+      "publisher": "IN THA DOOR BREWING 公式サイト",
+      "url": "https://inthadoorbrewing.com/our-beer/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "history",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "ABOUT US",
+      "publisher": "IN THA DOOR BREWING 公式サイト",
+      "url": "https://inthadoorbrewing.com/brewing-life-not-just-beer/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（トップ・OUR BEER・ABOUT US）。年齢確認（20歳以上）が出たが回答せず本文は取得できた。創業年・会社名は出典に無く null。ブルワリー兼レストラン。仕込み水の語は「仕込んでいます」の表現のため spec.water にせず production に記載。受賞・「唯一」等の主張は書かず。",
+  "updated": "2026-12-29"
+}

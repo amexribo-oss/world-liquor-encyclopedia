@@ -1,0 +1,104 @@
+{
+  "id": "chita-beer-brewery",
+  "name": "知多麦酒",
+  "nameEn": "CHITA BEER BREWERY",
+  "type": "beer",
+  "country": "jp",
+  "area": "愛知県知多郡南知多町内海",
+  "maker": "知多麦酒株式会社",
+  "founded": {
+    "year": 1997,
+    "what": "知多麦酒の創業"
+  },
+  "abv": {
+    "value": "5%",
+    "product": "ピルスナー"
+  },
+  "summary": "愛知県南知多町の知多麦酒が醸造する「知多マリンビール」。公式サイトは、ビール純粋令に基づき麦芽100%で造ると説明している。",
+  "history": "公式サイトによると、知多麦酒株式会社は1997年に愛知県南知多町に誕生した醸造所で、創業当時、醸造担当者がキリンの鶴見工場で醸造研修を受けたと説明している。2005年には半田赤レンガ建物で明治時代に醸造されたカブトビールの復刻を市民団体から製造委託され、2016年には大正期のカブトビールも醸造している。",
+  "production": "公式サイトによると、副原料を一切添加せず、麦芽・ホップ・水・酵母のみを原料とし、3種類の珪藻土を通す濾過工程を行う。仕込み水は長良川から引く軟水を使い、麦芽の絞りカスは地元のオーガニック農園に提供していると説明している。",
+  "taste": "公式サイトは、ピルスナーを金色に輝き、ホップの苦味と豊かな香りが特徴で、クセを抑えたすっきりとしたキレの良い飲み心地と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガー（下面発酵）",
+      "product": "ピルスナー"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦芽・ホップ",
+      "product": "ピルスナー"
+    },
+    {
+      "key": "malt",
+      "value": "カナダ産、イギリス産、ドイツ産の麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "アメリカ産、チェコ産、ドイツ産のホップ"
+    },
+    {
+      "key": "water",
+      "value": "長良川から引く軟水"
+    },
+    {
+      "key": "filtration",
+      "value": "3種類の珪藻土を通す濾過"
+    },
+    {
+      "key": "age",
+      "value": "0℃で3か月熟成",
+      "product": "明治カブトビール"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "知多麦酒（トップページ）",
+      "publisher": "知多麦酒 公式サイト",
+      "url": "https://www.chitabeer.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "醸造所",
+      "publisher": "知多麦酒 公式サイト",
+      "url": "https://www.chitabeer.com/brewery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "maker",
+        "area",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "ビール",
+      "publisher": "知多麦酒 公式サイト",
+      "url": "https://www.chitabeer.com/beer",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "history",
+        "production",
+        "taste",
+        "founded",
+        "spec.style",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.hops",
+        "spec.water",
+        "spec.filtration",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。レストラン併設。ジャパン・グレートビア・アワーズの受賞、「プレミアム」「看板」等の評価語は書かず。セッションIPAは「現在醸造を行っていない」と表示のため商品として載せず。ピルスナーは「看板商品」とあるのみで通年・定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

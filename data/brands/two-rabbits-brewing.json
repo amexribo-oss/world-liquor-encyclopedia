@@ -1,0 +1,70 @@
+{
+  "id": "two-rabbits-brewing",
+  "name": "二兎醸造",
+  "nameEn": "TWO RABBITS BREWING COMPANY",
+  "type": "beer",
+  "country": "jp",
+  "area": "滋賀県近江八幡市",
+  "summary": "滋賀・近江八幡のクラフトビール醸造所。公式サイトによると、オーストラリアとニュージーランド産のホップを多く使う。",
+  "history": "公式サイトによると、創業者で醸造責任者のショーンはオーストラリア出身で、オーストラリアとニュージーランド両国にルーツを持つ。開業場所を探していたときに近江八幡に出会い、そこからTwo Rabbitsの歴史が始まったと説明している。",
+  "production": "公式サイトによると、麦芽は南オーストラリア州のクーパーズ社のベースモルトをメインとして使い、ホップの多くはオーストラリアとニュージーランド産。近江八幡産の小麦、地元コーヒーショップで焙煎したコーヒー、国産の山椒・柚子・金柑なども取り入れると説明している。",
+  "taste": "公式サイトは、AUSSIE PALE ALEを、オーストラリア産のモルトとホップによる花と果実のアロマと心地よい苦味のペールエールと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "南オーストラリア州のクーパーズ社のベースモルトをメインとして使用"
+    },
+    {
+      "key": "hops",
+      "value": "多くはオーストラリアとニュージーランド産"
+    },
+    {
+      "key": "ingredients",
+      "value": "近江八幡産の小麦、地元コーヒーショップで焙煎したコーヒー、国産の山椒・柚子・金柑など"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "AUSSIE PALE ALE"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "TWO RABBITS BREWING COMPANY（トップページ）",
+      "publisher": "TWO RABBITS BREWING COMPANY 公式サイト",
+      "url": "https://www.tworabbitsbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "TWO RABBITSについて",
+      "publisher": "TWO RABBITS BREWING COMPANY 公式サイト",
+      "url": "https://www.tworabbitsbrewing.com/pages/aboutus",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "AUSSIE PALE ALE",
+      "publisher": "TWO RABBITS BREWING COMPANY 公式サイト",
+      "url": "https://www.tworabbitsbrewing.com/collections/all/products/aussiepaleale",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。創業年・会社名は出典に無く founded と maker は null（© 表記のみ）。通年・定番の明記が無く products は空。「日本で最初にモベンバー運動に参加」などの主張や寄付活動は書かず。商品ページに ABV 無し。",
+  "updated": "2026-12-29"
+}
