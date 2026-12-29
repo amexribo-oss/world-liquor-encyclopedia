@@ -1,0 +1,115 @@
+{
+  "id": "tenjogawa-furukawa",
+  "name": "天井川（古川酒造）",
+  "kana": "てんじょうがわ",
+  "type": "sake",
+  "country": "jp",
+  "area": "滋賀県草津市矢倉",
+  "abv": {
+    "value": "17.0～17.9%",
+    "product": "天井川 純米大吟醸生原酒"
+  },
+  "summary": "滋賀県草津市の古川酒造が造る清酒。公式サイトは主力商品の「天井川」や、創業当初から使われてきた銘柄「宗花」などを紹介している。",
+  "history": "公式サイトによると、古川酒造には明治時代の製造帳が残るが、戦時中に資料が紛失して創業時期は不明。「宗花」は創業当初から使われてきた銘柄だという。",
+  "production": "公式サイトによると、醪を布袋に詰めて木製の槽に積み重ねる「佐瀬式木槽絞り」で搾る。契約農家が栽培した米を使い、湖南アルプスから琵琶湖に注ぐ伏流水を汲み上げて使う。",
+  "taste": "公式サイトは、天井川の純米酒を、上品な香りがあり、旨み濃厚で酸味が効いた中にもほのかに甘みが感じられるお酒と説明している。",
+  "publicNote": "公式サイトは、戦時中に資料が紛失したため創業時期は不明としている。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "天井川 純米大吟醸生原酒"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "天井川 純米大吟醸生原酒"
+    },
+    {
+      "key": "rice",
+      "value": "吟吹雪",
+      "product": "天井川 純米吟醸生原酒"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "天井川 純米吟醸生原酒"
+    },
+    {
+      "key": "rice",
+      "value": "みずかがみ",
+      "product": "天井川 特別純米生原酒"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "天井川 特別純米生原酒"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "天井川 本醸造原酒"
+    },
+    {
+      "key": "rice",
+      "value": "日本晴",
+      "product": "宗花　普通酒原酒"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "宗花　普通酒原酒"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "古川酒造（トップページ）",
+      "publisher": "古川酒造 公式サイト",
+      "url": "https://www.furukawashuzo.com/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "publicNote",
+        "production"
+      ]
+    },
+    {
+      "title": "蔵の紹介",
+      "publisher": "古川酒造 公式サイト",
+      "url": "https://www.furukawashuzo.com/brewery.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "酒造り",
+      "publisher": "古川酒造 公式サイト",
+      "url": "https://www.furukawashuzo.com/brewing.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "お酒の紹介",
+      "publisher": "古川酒造 公式サイト",
+      "url": "https://www.furukawashuzo.com/items.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "taste",
+        "abv",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "滋賀県酒造組合 shiga-sake.net の湖南ページの外部リンクから公式URLを知った（組合ページは出典にしていない）。住所は所在地欄 1-3-33 とフッター 1-33-3 で番地表記が違うため area は矢倉までとし maker も null。創業時期は公式が「不明」と明記。「手造り」「手作業」「唯一の酒蔵」「最小級」等の記述は書かず。価格は書かず。",
+  "updated": "2026-12-29"
+}

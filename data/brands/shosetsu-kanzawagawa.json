@@ -1,0 +1,112 @@
+{
+  "id": "shosetsu-kanzawagawa",
+  "name": "正雪（神沢川酒造場）",
+  "type": "sake",
+  "country": "jp",
+  "area": "静岡県静岡市清水区由比",
+  "maker": "株式会社神沢川酒造場",
+  "founded": {
+    "year": 1912,
+    "what": "神沢川酒造場の創業"
+  },
+  "summary": "静岡市清水区由比の神沢川酒造場が造る清酒「正雪」。大吟醸から上撰・金紋まで揃える。",
+  "history": "公式サイトによると、1912年（大正元年）に望月金蔵・由松親子が酒好きの熱意から酒造業を創業し、神沢川のそばに蔵を構えた。生まれた酒は、地元生まれの兵法家・由井正雪にあやかって「正雪」と命名された。",
+  "production": "公式サイトによると、神沢川の水は鉄・マンガン・マグネシウムなどをほとんど含まない軟水で、米は山田錦・吟ぎんが・雄町などから銘柄ごとに産地を決め、平成17年からは静岡県開発の酒造好適米「誉富士」も使う。蒸米は全量和釜で行い、生詰瓶燗や低温貯蔵も行うと説明している。",
+  "taste": "公式サイトは、甘・辛・苦・渋・酸の五つの味と上品で爽やかな香が調和した、盃の進む飲み飽きない酒を目指していると説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "大吟醸斗瓶取"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "大吟醸斗瓶取"
+    },
+    {
+      "key": "rice",
+      "value": "雄町",
+      "product": "純米大吟醸備前雄町"
+    },
+    {
+      "key": "polishing",
+      "value": "45%",
+      "product": "純米大吟醸備前雄町"
+    },
+    {
+      "key": "rice",
+      "value": "山田錦",
+      "product": "純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "誉富士",
+      "product": "辛口純米誉富士"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "辛口純米誉富士"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米吟醸",
+      "note": "公式サイトが「定番酒」と紹介する。山田錦を50%精米"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ブランドストーリー",
+      "publisher": "株式会社神沢川酒造場 公式サイト",
+      "url": "http://www.kanzawagawa.co.jp/brand-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "taste"
+      ]
+    },
+    {
+      "title": "酒造り",
+      "publisher": "株式会社神沢川酒造場 公式サイト",
+      "url": "http://www.kanzawagawa.co.jp/making/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "製品",
+      "publisher": "株式会社神沢川酒造場 公式サイト",
+      "url": "http://www.kanzawagawa.co.jp/product/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "会社案内・アクセス",
+      "publisher": "株式会社神沢川酒造場 公式サイト",
+      "url": "http://www.kanzawagawa.co.jp/com-access/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "founded"
+      ]
+    }
+  ],
+  "note": "静岡県酒造組合のリンク集 shizuoka-sake.jp/sakagura/ から公式URLを知った（組合ページは出典にしていない）。「手造り麹」の記述は書かず。創業と会社の他の年の食い違いなし。本醸造・上撰は「一年中楽しめます」で通年明記ではないため products に入れず。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "kaimei-motomiya",
+  "name": "開明（元見屋酒店）",
+  "type": "sake",
+  "country": "jp",
+  "area": "愛媛県西予市宇和町卯之町",
+  "maker": "株式会社元見屋酒店",
+  "abv": {
+    "value": "15.2%",
+    "product": "熟成純米酒 開明"
+  },
+  "summary": "愛媛県西予市の元見屋酒店が造る清酒。公式サイトは清酒「開明」「田力」「富士白菊」などを醸造・販売するとしている。",
+  "history": "公式サイトの沿革によると、寛政年間（1789〜1801年）に大火で蔵と資料が焼失して創業年は不明となり、現存する前蔵を新設した。安政年間（1854〜1860年）には現存する仕込蔵を新設した。1955年に株式会社元見屋酒店を設立し、1987年に清酒『純米酒 開明』を発売、2009年に仕込み蔵を新設して醸造設備を移転した。",
+  "production": "公式サイトによると、純米酒は1年以上の定温熟成でまろやかに仕上げる。熟成純米酒 開明は、五年以上熟成させた複数の純米原酒をブレンドし、合鴨純米酒 開明 自然派は、麹歩合3割で醸造する。",
+  "taste": "公式サイトは、熟成純米酒 開明について、口中にふくよかな味わいが広がり、甘味は強いが酸味とのバランスが取れていて爽やかで喉ごしが良いと説明している。",
+  "publicNote": "公式サイトの沿革は、寛政年間の大火で蔵と資料が焼失したため創業年は不明としている。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "自社栽培山田錦",
+      "product": "熟成純米酒 開明"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "熟成純米酒 開明"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+5",
+      "product": "熟成純米酒 開明"
+    },
+    {
+      "key": "rice",
+      "value": "合鴨米山田錦（100%・栽培期間中農薬無使用）",
+      "product": "合鴨純米酒 開明 自然派"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "合鴨純米酒 開明 自然派"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+7",
+      "product": "合鴨純米酒 開明 自然派"
+    },
+    {
+      "key": "rice",
+      "value": "自社栽培山田錦",
+      "product": "純米酒 開明 伊予のこいごころ さくらひめ"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "純米酒 開明 伊予のこいごころ さくらひめ"
+    },
+    {
+      "key": "yeast",
+      "value": "愛媛県産花酵母「さくらひめ」（type3）",
+      "product": "純米酒 開明 伊予のこいごころ さくらひめ"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+4",
+      "product": "純米酒 開明 伊予のこいごころ さくらひめ"
+    }
+  ],
+  "products": [
+    {
+      "name": "熟成純米酒 開明",
+      "abv": "15.2%",
+      "note": "公式サイトが「当蔵定番人気のお酒」と紹介する。自社栽培山田錦を60%まで精米"
+    }
+  ],
+  "sources": [
+    {
+      "title": "トップページ",
+      "publisher": "株式会社元見屋酒店 公式サイト",
+      "url": "http://www.motomiya.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "株式会社元見屋酒店 公式サイト",
+      "url": "http://www.motomiya.jp/company.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "製品一覧（純米酒）",
+      "publisher": "株式会社元見屋酒店 公式サイト",
+      "url": "http://www.motomiya.jp/item2.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "abv",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.sakeMeter",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "愛媛県酒造組合 ehime-syuzou.com/kuramoto/<番号>/ の各蔵ページから公式URLを知った（組合ページは出典にしていない）。創業年は公式が「不明」としているため founded は null（publicNote に記載）。受賞（金賞等）・価格は書かず。リキュール「誰そ彼」は書かず。item.html（一覧）・他の商品ページは未使用。",
+  "updated": "2026-12-29"
+}

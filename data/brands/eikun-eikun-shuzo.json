@@ -1,0 +1,116 @@
+{
+  "id": "eikun-eikun-shuzo",
+  "name": "英君（英君酒造）",
+  "type": "sake",
+  "country": "jp",
+  "area": "静岡県静岡市清水区由比入山",
+  "maker": "英君酒造株式会社",
+  "founded": {
+    "year": 1881,
+    "what": "英君酒造の創業"
+  },
+  "summary": "静岡市清水区由比の英君酒造が造る清酒。全ての製品を静岡酵母で醸し、大吟醸から本醸造まで揃える。",
+  "history": "公式サイトによると、英君酒造は明治14年（1881年）に望月酒造店として開業し、日英通商条約締結の年にちなみ、徳川の英いでた君主にあやかって酒銘を「英君」とした。入山地区を創業の地に選んだのは、「桜野沢」という良い水を見つけたからだという。",
+  "production": "公式サイトによると、全ての製品を静岡県内で開発育成された静岡酵母で醸し、上槽は平成27年から10℃以下の冷蔵庫内にある自動圧搾機で行っている。仕込み水には、桜野沢の水と、近年蔵内で見つかった古い井戸の水の2種類を使う。",
+  "taste": "公式サイトは、優しい味と香りで食中酒として飲み飽きしない酒を、静岡酵母で醸していると説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "静岡酵母（全ての製品）"
+    },
+    {
+      "key": "water",
+      "value": "桜野沢の水と、蔵内で発見された古い井戸の水（仕込み水として2種類）"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県産の山田錦（麹米・掛米とも100%）",
+      "product": "大吟醸 英君"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "大吟醸 英君"
+    },
+    {
+      "key": "yeast",
+      "value": "静岡酵母「HD-101」",
+      "product": "大吟醸 英君"
+    },
+    {
+      "key": "rice",
+      "value": "静岡県産の誉富士（麹米・掛米とも100%）",
+      "product": "特別純米酒誉富士"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "特別純米酒誉富士"
+    },
+    {
+      "key": "rice",
+      "value": "岡山県産の山田錦（麹米・掛米とも100%）",
+      "product": "紫の英君 純米吟醸 山田錦"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "紫の英君 純米吟醸 山田錦"
+    },
+    {
+      "key": "yeast",
+      "value": "静岡酵母「CA-50」",
+      "product": "橙の英君 純米吟醸 雄町"
+    }
+  ],
+  "products": [
+    {
+      "name": "特別純米酒誉富士",
+      "note": "公式サイトが「定番純米酒」と紹介する。静岡県産の誉富士を60%まで精米"
+    }
+  ],
+  "sources": [
+    {
+      "title": "蔵紹介",
+      "publisher": "英君酒造 公式サイト",
+      "url": "https://eikun.co.jp/brewery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "taste",
+        "production",
+        "spec.yeast",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "製造工程",
+      "publisher": "英君酒造 公式サイト",
+      "url": "https://eikun.co.jp/brewing/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "英君酒造 公式サイト",
+      "url": "https://eikun.co.jp/product/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "products",
+        "spec.rice",
+        "spec.polishing",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "jp110 で外した「英君（FC2）」は旧サイト。今回は組合リンク集の公式 eikun.co.jp（別ドメイン）。価格は書かず。辛口純米酒・辛口本醸造は「限定流通品」のため products に入れず。「手造り」「手作業」の記述は書かず。",
+  "updated": "2026-12-29"
+}

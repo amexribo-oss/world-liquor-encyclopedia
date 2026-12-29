@@ -1,0 +1,62 @@
+{
+  "id": "shoo-matsuo-shuzo",
+  "name": "松翁（松尾酒造）",
+  "type": "sake",
+  "country": "jp",
+  "area": "高知県香美市土佐山田町",
+  "maker": "松尾酒造",
+  "founded": {
+    "year": 1873,
+    "what": "松尾酒造の創業"
+  },
+  "summary": "高知県香美市土佐山田町の松尾酒造が造る清酒で、酒銘の一つに「松翁」がある。高知県産の酒造好適米と高知酵母を主に使う。",
+  "history": "公式サイトの沿革によると、1873年（明治6年）の創業時に、敷地内に掘った井戸にちなんで銘柄を「松の井」と命名し、1892年に「土陽正宗」へ改名した。戦後、酒銘に「松翁」を追加した。",
+  "production": "公式サイトによると、土佐山田の水と、高知県産の酒造好適米「吟の夢」「土佐麗」を主に使う。醸造に用いる水は主に香美市の白髪山を水源とする物部川水系の伏流水で、純米吟醸深海酒DEEPと蔵酒には室戸海洋深層水を使う。酵母は高知酵母のCEL-19・AA-41・AC-26を主に使い、宇宙酵母や深海酵母も用いる。",
+  "taste": "公式サイトは、高知の食文化に合った、しっかりとした酸とボディを持つ、飲み飽きしない味わいを目指していると説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "高知酵母（CEL-19・AA-41・AC-26を主に使用。宇宙酵母・深海酵母も使用）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "酒蔵",
+      "publisher": "松尾酒造 公式サイト",
+      "url": "https://matsuokina.com/sakagura/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "酒造り",
+      "publisher": "松尾酒造 公式サイト",
+      "url": "https://matsuokina.com/sakezukuri/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "商品",
+      "publisher": "松尾酒造 公式サイト",
+      "url": "https://matsuokina.com/product/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "高知県酒造組合 tosa-sake.jp/link/ から公式URLを知った。商品ページは商品名が画像のため商品名・商品別の値は書かず。公式内で「出来るだけ高知の素材」と「全て高知県産米」の表現が混在するため、使用米の範囲は書かず、spec.rice も入れず。「日本一早い」等の宣伝語・新酒の出荷時期は書かず。maker は本文に「松尾酒造は」とあるため会社形態を付けず。",
+  "updated": "2026-12-29"
+}
