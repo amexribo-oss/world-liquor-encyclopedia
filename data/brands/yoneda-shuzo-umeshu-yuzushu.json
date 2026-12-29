@@ -1,0 +1,104 @@
+{
+  "id": "yoneda-shuzo-umeshu-yuzushu",
+  "name": "雲州 梅酒・豊の秋 ゆず酒（米田酒造）",
+  "type": "liqueur",
+  "country": "jp",
+  "area": "島根県松江市",
+  "maker": "米田酒造株式会社",
+  "founded": {
+    "year": 1896,
+    "what": "米田酒造の創業（明治29年）"
+  },
+  "abv": {
+    "value": "10度",
+    "product": "雲州 梅酒"
+  },
+  "summary": "島根県松江市の米田酒造の梅酒とゆず酒。公式サイトによると、島根県産の梅やゆず果汁を、日本酒「豊の秋」と合わせて仕込む。",
+  "history": "公式サイトによると、米田酒造は1896年（明治29年）に松江で創業した。会社概要の製造品目にはリキュールも挙がっている。",
+  "production": "公式サイトによると、「雲州 梅酒」と「純米梅酒」は島根県産の青梅と地酒「豊の秋」で、昔ながらの方法で仕込む。「豊の秋 ゆず酒」は島根県益田市美都町産100％のゆず果汁と、島根県産米100％の豊の秋 純米酒をブレンドすると説明している。",
+  "taste": "公式サイトは、梅酒は日本酒ベースのソフトな口当たりでほどよい酸味、甘さは控えめと説明している。ゆず酒は甘さ控えめでさっぱりした飲み口とする。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "清酒（島根県製造）、梅（島根県産）、氷砂糖",
+      "product": "雲州 梅酒"
+    },
+    {
+      "key": "ingredients",
+      "value": "清酒（島根県製造）、梅（島根県産）、氷砂糖",
+      "product": "純米梅酒"
+    },
+    {
+      "key": "ingredients",
+      "value": "清酒（島根県製造）、ゆず果汁（島根県製造）、グラニュー糖",
+      "product": "豊の秋 ゆず酒"
+    },
+    {
+      "key": "classification",
+      "value": "アルコール分7%の低アルコールリキュール",
+      "product": "豊の秋 ゆず酒"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "商品一覧（梅酒・ゆず酒）",
+      "publisher": "米田酒造 公式サイト",
+      "url": "https://www.toyonoaki.com/product/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "雲州 梅酒",
+      "publisher": "米田酒造 公式サイト",
+      "url": "https://www.toyonoaki.com/product/219/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "純米梅酒",
+      "publisher": "米田酒造 公式サイト",
+      "url": "https://www.toyonoaki.com/product/619/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "豊の秋 ゆず酒",
+      "publisher": "米田酒造 公式サイト",
+      "url": "https://www.toyonoaki.com/product/620/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "米田酒造について",
+      "publisher": "米田酒造 公式サイト",
+      "url": "https://www.toyonoaki.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "同じ会社の日本酒「豊の秋」は既存ページ（toyonoaki）、本みりんは yoneda-shuzo-shippo-honmirin。梅酒（10度）とゆず酒（7度）で度数が違うため abv は『雲州 梅酒』の値に product を付けた。商品は通年・定番の明記が無いため products は空。商品一覧にある『女性に人気』は書かず。",
+  "updated": "2026-12-29"
+}

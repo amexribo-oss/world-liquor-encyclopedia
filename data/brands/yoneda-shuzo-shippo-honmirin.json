@@ -1,0 +1,122 @@
+{
+  "id": "yoneda-shuzo-shippo-honmirin",
+  "name": "本みりん 七宝（米田酒造）",
+  "type": "mirin",
+  "country": "jp",
+  "area": "島根県松江市",
+  "maker": "米田酒造株式会社",
+  "founded": {
+    "year": 1896,
+    "what": "米田酒造の創業（明治29年）"
+  },
+  "abv": {
+    "value": "12度",
+    "product": "本みりん 七宝"
+  },
+  "summary": "島根県松江市の米田酒造の本みりん。公式サイトによると、島根県産のもち米を使い、「七宝」の名で出している。",
+  "history": "公式サイトによると、米田酒造は1896年（明治29年）に松江で創業し、1909年（明治42年）にみりん製造免許を取得した。",
+  "production": "公式サイトによると、「本みりん 七宝」は島根県産もち米と、酒造好適米で作った米こうじで仕込む。もち米を約3か月間糖化させたもろみを酒槽で搾り、琥珀色になるまで熟成させ、加熱処理をせず生のまま詰めると説明している。",
+  "taste": "公式サイトは、「本みりん 七宝」について、上品な甘さと濃厚な味わいながらキレ良く、飲料としても楽しめると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "もち米（国産）、米こうじ（国産米）、醸造アルコール",
+      "product": "本みりん 七宝"
+    },
+    {
+      "key": "ingredients",
+      "value": "もち米（国産）、米こうじ（国産米）、単式蒸留焼酎（原料のアルコールに酒粕取焼酎を使用）",
+      "product": "本みりん 七宝（酒粕取焼酎仕込）"
+    },
+    {
+      "key": "rice",
+      "value": "島根県産もち米",
+      "product": "本みりん 七宝"
+    },
+    {
+      "key": "rice",
+      "value": "島根県産もち米",
+      "product": "本みりん 七宝（酒粕取焼酎仕込）"
+    },
+    {
+      "key": "koji",
+      "value": "酒造好適米で作った米こうじ",
+      "product": "本みりん 七宝"
+    },
+    {
+      "key": "fermentation",
+      "value": "もち米をじっくりと約3か月間糖化させたもろみ",
+      "product": "本みりん 七宝"
+    },
+    {
+      "key": "fermentation",
+      "value": "仕込んでから約4か月間糖化させる",
+      "product": "本みりん 七宝（酒粕取焼酎仕込）"
+    },
+    {
+      "key": "age",
+      "value": "搾った後、琥珀色になるまで熟成",
+      "product": "本みりん 七宝"
+    },
+    {
+      "key": "age",
+      "value": "搾ってから1年間以上熟成",
+      "product": "本みりん 七宝（酒粕取焼酎仕込）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "商品一覧（本みりん）",
+      "publisher": "米田酒造 公式サイト",
+      "url": "https://www.toyonoaki.com/product/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "本みりん 七宝",
+      "publisher": "米田酒造 公式サイト",
+      "url": "https://www.toyonoaki.com/product/623/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.rice",
+        "spec.koji",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "本みりん 七宝（酒粕取焼酎仕込）",
+      "publisher": "米田酒造 公式サイト",
+      "url": "https://www.toyonoaki.com/product/625/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.ingredients",
+        "spec.rice",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "米田酒造について",
+      "publisher": "米田酒造 公式サイト",
+      "url": "https://www.toyonoaki.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "同じ会社の日本酒「豊の秋」は既存ページ（toyonoaki）。このページは本みりんのみ。商品ページにある人の手による製造をうたう表現は書かず、「全国でも珍しい」（商品一覧）という評価も書かず。商品は通年・定番の明記が無いため products は空。商品ページの abv は2品とも12度。",
+  "updated": "2026-12-29"
+}

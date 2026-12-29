@@ -1,0 +1,112 @@
+{
+  "id": "kirishima-yokogawa-distillery",
+  "name": "霧島横川蒸留所",
+  "nameEn": "Kirishima Yokogawa Distillery",
+  "type": "whisky",
+  "country": "jp",
+  "area": "鹿児島県霧島市横川町",
+  "maker": "アットスター株式会社",
+  "abv": {
+    "value": "50%",
+    "product": "霧島"
+  },
+  "summary": "鹿児島県霧島市横川町のウイスキー蒸留所。公式サイトは、昭和20年代から芋焼酎を造ってきた蔵が2023年からウイスキーを造っていると説明している。",
+  "history": "公式サイトのあゆみによると、昭和20年代に霧島市横川町で焼酎造りを始めた。2023年にウイスキー製造免許を取得し、5月31日に蒸留が始まった。",
+  "production": "公式サイトによると、地下250メートルより深くから汲み上げた水を「蒼き水」と呼んで仕込みと割り水に使う。大麦麦芽を「一番搾り製法」「乳酸発酵法」「低温蒸留法」で仕込み、シェリー樽・ミズナラ樽・バーボン樽、国内ワイナリーの赤・白ワイン樽で熟成させると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "霧島の深層地下水「蒼き水」（地下250メートルより深くから汲み上げる。硬度はおよそ30の軟水）"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽"
+    },
+    {
+      "key": "fermentation",
+      "value": "乳酸発酵法"
+    },
+    {
+      "key": "distillation",
+      "value": "低温蒸留法"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽、ミズナラ樽、バーボン樽、国内ワイナリーの赤・白ワイン樽"
+    },
+    {
+      "key": "cask",
+      "value": "シェリー樽・ミズナラ樽",
+      "product": "霧島"
+    },
+    {
+      "key": "age",
+      "value": "3年",
+      "product": "霧島"
+    }
+  ],
+  "products": [
+    {
+      "name": "霧島",
+      "abv": "50%",
+      "age": "3年",
+      "cask": "シェリー樽・ミズナラ樽",
+      "note": "公式サイトが「定番」とするシングルモルトウイスキー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "霧島横川蒸留所（トップページ）",
+      "publisher": "霧島横川蒸留所 公式サイト",
+      "url": "https://www.yokogawa-distillery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "蒸留所について",
+      "publisher": "霧島横川蒸留所 公式サイト",
+      "url": "https://www.yokogawa-distillery.com/about.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.water",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask",
+        "products"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "霧島横川蒸留所 公式サイト",
+      "url": "https://www.yokogawa-distillery.com/products.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "products",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "会社概要・アクセス",
+      "publisher": "霧島横川蒸留所 公式サイト",
+      "url": "https://www.yokogawa-distillery.com/company.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "同じ蔵は本格焼酎（薩摩さくら・霧島さくら）も造り、会社概要に事業内容『ウイスキーの製造販売、単式蒸留焼酎の製造販売、化粧品販売』、パートナー募集に『OEMにも対応』とあるが、サイトの主役はウイスキー蒸留所。霧島の限定版（58%）、横浜・龍馬・聖光など限定・コラボ品、横川ニューボーンのオーナーズカスクは載せていない。founded は出典に創業年が無く null（ウイスキー製造免許取得・蒸留開始は創業とみなさない）。",
+  "updated": "2026-12-29"
+}
