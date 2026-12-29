@@ -1,0 +1,58 @@
+{
+  "id": "oldfields-cider",
+  "name": "Oldfields Cider",
+  "nameEn": "Oldfields Cider",
+  "type": "cider",
+  "country": "gb",
+  "area": "イングランド ウスターシャー州 ティーム・ヴァレー",
+  "maker": "トンプソン家",
+  "summary": "ウスターシャー州のティーム・ヴァレーにある農場で、新鮮に搾ったリンゴと果実だけを使って造るサイダー。公式サイトによると、栽培から瓶・樽詰めまでの全工程を農場内で行っている。",
+  "history": "公式サイトによると、トンプソン家は1960年にオールドフィールズ農場を引き継ぎ、それ以来毎年サイダーを造ってきた。長く使った古い搾り機は2013年に引退し、同年からオールドフィールズ・サイダーの商業生産を始めた。",
+  "production": "公式サイトによると、新鮮に搾ったリンゴと果実だけを使い、濃縮果汁は使わない。栽培から瓶・樽詰めまでを農場内で行う。現在の農場にはVoran のベルトプレスを備えた新しい搾汁・梱包設備がある。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "新鮮に搾ったリンゴと果実のみ。濃縮果汁は使わない"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Oldfields Cider（トップページ）",
+      "publisher": "Oldfields Cider 公式サイト",
+      "url": "https://www.oldfieldscider.co.uk/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Oldfields Cider 公式サイト",
+      "url": "https://www.oldfieldscider.co.uk/aboutus",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Tours",
+      "publisher": "Oldfields Cider 公式サイト",
+      "url": "https://www.oldfieldscider.co.uk/tours",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "ショップ一覧のABV表示（原型 4.5% と商品URL 4-8 の食い違い）があるため abv は書かず。商品は通年・定番の明記が無く products は空。© OLDFIELDS CIDER CO LTD のみなら maker null だが、本文に「produced by us, the Thompson family」とあるため家名で記載。受賞の語は書かず。Wix サイト。",
+  "updated": "2026-12-30"
+}

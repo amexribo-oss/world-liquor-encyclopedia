@@ -1,0 +1,86 @@
+{
+  "id": "domaine-hurst",
+  "name": "Domaine Hurst",
+  "nameEn": "Domaine Hurst",
+  "type": "wine",
+  "country": "fr",
+  "area": "アルザス地方 テュルクハイム（コルマールの西7km）",
+  "founded": {
+    "year": 1926,
+    "what": "Jean-Baptiste Hurst がテュルクハイムで最初のブドウ畑を取得してドメーヌを創設"
+  },
+  "summary": "アルザスのテュルクハイムにあるドメーヌ。公式サイトによると、ブドウ畑の一部が特級畑ブランにあり、全体をビオディナミで栽培している。",
+  "history": "公式サイトによると、1926年にJean-Baptiste Hurstがテュルクハイムで最初の畑を取得したのが起源。その後は父から子へ受け継がれ、1991年に新しい醸造所を建て、2016年にMarc Rinaldiが引き継いだ。同年に畑全体のビオディナミ転換も行ったとしている。",
+  "production": "公式サイトによると、畑はすべて斜面にあり、樹齢35〜75年の古木に支えられている。ビオディナミ（デメテル認証）で、醸造は添加物を最小限にして全房での長い圧搾、土着酵母による自然発酵、澱とともにした長い熟成を行うと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "アルザス・グラン・クリュの Brand と Hengst。Val Saint Grégoire はコミューン名AOC。Boland と Rotenberg は区画名"
+    },
+    {
+      "key": "yeast",
+      "value": "ブドウの皮に自然に付いた土着酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "土着酵母による自然発酵"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2016,
+      "what": "ドメーヌを Marc Rinaldi が引き継ぐ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Présentation",
+      "publisher": "Domaine Hurst 公式サイト",
+      "url": "https://domainehurst.fr/presentation/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "owners",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Histoire",
+      "publisher": "Domaine Hurst 公式サイト",
+      "url": "https://domainehurst.fr/histoire/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "founded",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Biodynamie",
+      "publisher": "Domaine Hurst 公式サイト",
+      "url": "https://domainehurst.fr/biodynamie/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "history",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Terroirs",
+      "publisher": "Domaine Hurst 公式サイト",
+      "url": "https://domainehurst.fr/terroirs/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "フランス語の出典。「créé en 1926」を founded に採用。1946年の継承・1956年の植樹・1993年の落成などは書かず。2016年の継承は presentation の記載（histoire は年なしの記述）。ブランの伝説（竜）や月のリズム等は一般的な説明・伝承のため書かず。商品は通年・定番の明記が無く products は空。",
+  "updated": "2026-12-30"
+}

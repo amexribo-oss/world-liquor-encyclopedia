@@ -1,0 +1,56 @@
+{
+  "id": "brays-cider",
+  "name": "Bray's Cider",
+  "nameEn": "Bray's Cider",
+  "type": "cider",
+  "country": "gb",
+  "area": "イングランド サマセット州",
+  "summary": "サマセット州の農場で、農場から5マイル以内で調達したリンゴを使い、できるだけ自然に造るサイダー。公式サイトによると、農場でリンゴの搾汁から瓶詰めまでを行っている。",
+  "history": "公式サイトによると、1918年にデヴォンの農夫エイブラハム・ブレイが自分の果樹園のリンゴでサイダーを造ったのが始まり。その後ブレイ家はデヴォンからサマセットへ移ってサイダー造りから離れたが、2005年にアダム・ブレイが祖父らの伝統に立ち返り、2012年には造った量が自分たちで飲みきれないほどになったため販売を始めた。",
+  "production": "公式サイトによると、サイダーは100%のリンゴ果汁で、できるだけ自然かつ伝統的に造る。昔ながらのラック・アンド・クロス法（搾りかすを布に包み、木枠を挟んで重ねて搾る）の原理や、貯蔵・発酵の工程は今も変えていないと説明している。",
+  "taste": "公式サイトは、併設の Old Barrel Room で試せるサイダーを、すっきりした辛口の定番から力強いフルーツブレンドまでと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "リンゴ果汁100%。リンゴは農場から5マイル以内で調達"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bray's Cider（トップページ）",
+      "publisher": "Bray's Cider 公式サイト",
+      "url": "https://www.brayscider.co.uk/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Bray's Cider 公式サイト",
+      "url": "https://www.brayscider.co.uk/our-story/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "The Old Barrel Room",
+      "publisher": "Bray's Cider 公式サイト",
+      "url": "https://www.brayscider.co.uk/the-old-barrel-room/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "area"
+      ]
+    }
+  ],
+  "note": "フッターの © Bray's Cider 2026 のみで製造者の明記は無いため maker は null。\"Since 2005\" は創業の明記ではないため founded は null。商品ページは通年・定番の明記が無く products は空。出典の19世紀の議員の発言（サイダーの是非）は書かず。",
+  "updated": "2026-12-30"
+}

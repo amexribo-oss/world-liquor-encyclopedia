@@ -1,0 +1,75 @@
+{
+  "id": "domaine-de-la-vieille-forge",
+  "name": "Domaine de La Vieille Forge",
+  "nameEn": "Domaine de La Vieille Forge",
+  "type": "wine",
+  "country": "fr",
+  "area": "アルザス地方 ベブレンハイム",
+  "summary": "アルザスのベブレンハイムにあるドメーヌ。公式サイトによると、畑は10ヘクタールで、ブドウ畑の三分の一がグラン・クリュの Sporen、Sonnenglanz、Mandelberg、Schoenenbourg にある。",
+  "history": "公式サイトによると、現在のヴィニュロンは、ブルゴーニュと南アフリカで働いたのち、1998年に祖父母 Ernest と Hélène Wiehlé のものだった Domaine Wiehlé を引き継いだ。",
+  "production": "公式サイトによると、収穫はすべて手摘みで、圧搾は長くやさしく行う。区画ごとに別々に醸造し、発酵はゆっくりで土着酵母を使う。温度管理をしたステンレスタンクが多く、一部のキュヴェ（主にピノ）はバリックを使う。細かい澱とともに熟成させ、瓶詰めはドメーヌで行う。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "アルザス・グラン・クリュ Sporen、Sonnenglanz、Mandelberg、Schoenenbourg"
+    },
+    {
+      "key": "grapes",
+      "value": "アルザス品種のすべての範囲。若い木から樹齢60年を超える木まで"
+    },
+    {
+      "key": "yeast",
+      "value": "土着酵母"
+    },
+    {
+      "key": "cask",
+      "value": "ステンレスタンクが大部分。一部のキュヴェ（主にピノ）はバリック"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Le vignoble",
+      "publisher": "Domaine de La Vieille Forge 公式サイト",
+      "url": "https://domainedelavieilleforge.com/le-vignoble/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Le vigneron",
+      "publisher": "Domaine de La Vieille Forge 公式サイト",
+      "url": "https://domainedelavieilleforge.com/le-vigneron/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "La philosophie",
+      "publisher": "Domaine de La Vieille Forge 公式サイト",
+      "url": "https://domainedelavieilleforge.com/la-philosophie/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "La cave",
+      "publisher": "Domaine de La Vieille Forge 公式サイト",
+      "url": "https://domainedelavieilleforge.com/la-cave/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "フランス語の出典。創業・設立の明記は無く founded は null（1998年は継承）。畑の10haと「三分の一がグラン・クリュ」は le-vignoble の記載。商品の明記は無く products は空。伝承（シャルルマーニュ）・野生チューリップの取り組みは書かず。",
+  "updated": "2026-12-30"
+}

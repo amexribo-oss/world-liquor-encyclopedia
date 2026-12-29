@@ -1,0 +1,67 @@
+{
+  "id": "five-farms-irish-cream",
+  "name": "Five Farms Irish Cream",
+  "nameEn": "Five Farms Irish Cream",
+  "type": "liqueur",
+  "country": "ie",
+  "area": "アイルランド コーク州",
+  "abv": {
+    "value": "17%",
+    "product": "Five Farms Irish Cream Liqueur"
+  },
+  "summary": "公式サイトによると、原料の調達も製造もコーク州で行うアイリッシュ・クリーム・リキュール。原料のクリームはコーク州の5つの農場から来ると説明している。",
+  "production": "公式サイトによると、1回分ずつのクリームを集めてから48時間以内にアイリッシュウイスキーと合わせ、アイリッシュ・クリーム・リキュールに仕上げる。公式サイトは、一般的なアイリッシュ・クリームより多くのアイリッシュウイスキーを含むと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "クリーム、アイリッシュウイスキー。甘味はビート糖のような天然の糖のみで、コーンシロップや果糖ぶどう糖液糖は使わない"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Five Farms Irish Cream（トップページ）",
+      "publisher": "Five Farms Irish Cream 公式サイト",
+      "url": "https://fivefarmsirishcream.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "abv"
+      ]
+    },
+    {
+      "title": "The Product",
+      "publisher": "Five Farms Irish Cream 公式サイト",
+      "url": "https://fivefarmsirishcream.com/five-farms-irish-cream-liqueur/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "The Farms",
+      "publisher": "Five Farms Irish Cream 公式サイト",
+      "url": "https://fivefarmsirishcream.com/the-farms/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "FAQs",
+      "publisher": "Five Farms Irish Cream 公式サイト",
+      "url": "https://fivefarmsirishcream.com/faqs/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.ingredients",
+        "abv"
+      ]
+    }
+  ],
+  "note": "ABVは全ページ共通のフッター表示（17% Alc./Vol.）。フッターに「Imported by Holladay Distillery, Weston, MO」とあるが輸入元で製造者ではないため maker は null、所有関係も書かず。受賞・世界初・批評家の味わい文は書かず。創業年・発売年は出典に無し。ウイスキーの量は「ten times ... typical Irish creams」と比較表現のため数値は書かず。/llms.txt 等のAI向けリンクは無し。",
+  "updated": "2026-12-30"
+}

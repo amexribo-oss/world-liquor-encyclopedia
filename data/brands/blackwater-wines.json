@@ -1,0 +1,59 @@
+{
+  "id": "blackwater-wines",
+  "name": "Blackwater Wines",
+  "nameEn": "Blackwater Wines",
+  "type": "wine",
+  "country": "za",
+  "area": "西ケープ州（スワートランド、ダーリング、ロバートソン、タルバグ、ステレンボッシュの提携畑）",
+  "summary": "自社の畑を持たず、西ケープ州各地の栽培家が世話する畑のブドウで、セラーでの介入を最小限にして造る南アフリカのワイン。",
+  "history": "公式サイトによると、2010〜2011年に友人のワインメーカーの協力で数樽を造ったのが始まり。2012年末にFrancois Haasbroekがウォーターフォードを離れ、これを事業にした。2013〜2019年はパールの共同醸造施設で生産を増やし、2022年以降は新しい醸造所に移った。",
+  "production": "公式サイトによると、岩の多い土壌の畑を選び、セラーでは介入を最小限にとどめる。発酵は成り行きに任せ、酵素や安定化の添加は行わない。ただし、ワインの健全性や安定に必要な場合は手を加えるとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "追求する品種としてシラー、シュナン・ブラン、サンソー"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵は成り行きに任せ、酵素や安定化の添加は行わないが、ワインに必要な場合は手を加える"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Blackwater（トップページ）",
+      "publisher": "Blackwater Wines 公式サイト",
+      "url": "https://blackwaterwine.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Who We Are",
+      "publisher": "Blackwater Wines 公式サイト",
+      "url": "https://blackwaterwine.com/who-we-are/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Blackwater Wines 公式サイト",
+      "url": "https://blackwaterwine.com/vineyards/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    }
+  ],
+  "note": "「that day came in 2012」は創業の明記ではないため founded は null。商品はコア品種のリストのみで通年・定番の明記が無く products は空。創業者・受賞（Platter 5つ星）は書かず。",
+  "updated": "2026-12-30"
+}
