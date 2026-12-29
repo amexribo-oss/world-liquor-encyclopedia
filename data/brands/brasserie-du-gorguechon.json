@@ -1,0 +1,107 @@
+{
+  "id": "brasserie-du-gorguechon",
+  "name": "Brasserie du Gorguechon",
+  "nameEn": "Brasserie du Gorguechon",
+  "kana": "Brasserie du Gorguechon",
+  "type": "beer",
+  "country": "fr",
+  "area": "Moncheaux, Pévèle Carembault",
+  "summary": "公式サイトによると、Pévèle Carembault の Moncheaux にあり、全ビールが有機認証を受ける醸造所。",
+  "history": "公式サイトによると、創業者の Jean-Philippe André は2014年に農業高校で醸造を学んで100リットルを造るピコブラスリーを個人で作り、2018年に醸造学校で学び、2019年に事業の立ち上げ支援を受けた。",
+  "production": "公式サイトによると、ビールはすべて2020年12月24日から有機認証を受け、電力は再生可能エネルギー100%のものを使う。麦汁の冷却に使った水を再利用できるよう醸造所を設計したとも説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "3種の麦芽と3種のホップ",
+      "product": "Gorguechon Triple"
+    },
+    {
+      "key": "ingredients",
+      "value": "オーツ麦とチコリを使う",
+      "product": "Gorguechon Stout"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦とエルダーフラワー",
+      "product": "Gorguechon Blanche"
+    }
+  ],
+  "products": [
+    {
+      "name": "Gorguechon Blonde",
+      "abv": "4.6%",
+      "note": "ホップによる繊細な苦味"
+    },
+    {
+      "name": "Gorguechon Ambrée",
+      "abv": "6.0%",
+      "note": "特殊麦芽によるトーストとキャラメルの香り"
+    },
+    {
+      "name": "Gorguechon Triple",
+      "abv": "8.5%"
+    },
+    {
+      "name": "Gorguechon IPA",
+      "abv": "6.8%",
+      "note": "英国スタイルのIPA"
+    },
+    {
+      "name": "Gorguechon Blanche",
+      "abv": "5.3%",
+      "note": "小麦のビールにエルダーフラワーを使う"
+    },
+    {
+      "name": "Gorguechon Stout",
+      "abv": "7.5%",
+      "note": "オーツ麦とチコリで苦味を和らげる"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie du Gorguechon トップページ",
+      "publisher": "Brasserie du Gorguechon 公式サイト",
+      "url": "https://brasseriedugorguechon.fr/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "La Brasserie Bio de Pévèle Carembault",
+      "publisher": "Brasserie du Gorguechon 公式サイト",
+      "url": "https://brasseriedugorguechon.fr/brasserie-pevele-carembault/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Nos Bières Artisanales Bio",
+      "publisher": "Brasserie du Gorguechon 公式サイト",
+      "url": "https://brasseriedugorguechon.fr/bieres-artisanales-bio/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Démarche éco-responsable",
+      "publisher": "Brasserie du Gorguechon 公式サイト",
+      "url": "https://brasseriedugorguechon.fr/demarche-eco-responsable/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（フランス語）を使用。創業年の明記は無く「2014年のピコブラスリー」は個人の試験醸造のため founded は null。定番9種のうち6種を載せた（Dorée・Fruitée と、定番欄の末尾にある記念ビール 1304 Mons-en-Pévèle は定番との明記が曖昧なため除外）。季節ビール（24H、de Noël）は書かない。Facebook/Instagram リンクは使わない。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}

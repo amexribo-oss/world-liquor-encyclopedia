@@ -1,0 +1,118 @@
+{
+  "id": "maso-thaler",
+  "name": "Maso Thaler",
+  "nameEn": "Maso Thaler",
+  "kana": "Maso Thaler",
+  "type": "wine",
+  "country": "it",
+  "area": "Gleno, Montagna",
+  "summary": "公式サイトによると、アルト・アディジェのグレーノにあり、自社畑のブドウだけでワインを造るワイナリー。",
+  "history": "公式サイトは、Maso Thaler は2004年に生まれた会社で、Motta 家がローマを離れてブドウ栽培を始めたことが家族の事業の出発点と説明している。パーゴラ仕立てをギヨ仕立てに替える改植を進め、所有する3.5haはすべてギヨ仕立てになっている。",
+  "production": "公式サイトによると、ワインはすべて自社畑のブドウだけで造る。除草剤は使わず、畑はすべて同じ区画に複数のクローンを植えるポリクローナル。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Pinot Nero Alto Adige DOC",
+      "product": "Maso Thaler Pinot Nero"
+    },
+    {
+      "key": "fermentation",
+      "value": "果皮ごと木桶に入れて3〜4日以上ルモンタージュを行い、その後に赤ワイン用の酵母を加えて発酵し、発酵後さらにもう1週間浸漬する",
+      "product": "Maso Thaler Pinot Nero"
+    },
+    {
+      "key": "age",
+      "value": "バリックで約1年（マロラクティック発酵も行う）、スチールタンクで6か月、瓶で約20か月ののち販売",
+      "product": "Maso Thaler Pinot Nero"
+    },
+    {
+      "key": "appellation",
+      "value": "Sauvignon Alto Adige DOC",
+      "product": "Maso Thaler Sauvignon"
+    },
+    {
+      "key": "yeast",
+      "value": "選抜酵母",
+      "product": "Maso Thaler Sauvignon"
+    },
+    {
+      "key": "appellation",
+      "value": "Chardonnay Alto Adige DOC",
+      "product": "Maso Thaler Chardonnay"
+    },
+    {
+      "key": "cask",
+      "value": "60%をスチール容器、40%をバリックで発酵・熟成し、瓶詰め前にスチール容器で合わせる",
+      "product": "Maso Thaler Chardonnay"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Maso Thaler トップページ",
+      "publisher": "Maso Thaler 公式サイト",
+      "url": "https://masothaler.it/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Maso Thaler — La passione di una famiglia",
+      "publisher": "Maso Thaler 公式サイト",
+      "url": "https://masothaler.it/masothaler",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Catalogo vini",
+      "publisher": "Maso Thaler 公式サイト",
+      "url": "https://masothaler.it/catalogo-vini",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Maso Thaler Pinot Nero",
+      "publisher": "Maso Thaler 公式サイト",
+      "url": "https://masothaler.it/maso-thaler-pinot-nero",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.appellation",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Maso Thaler Sauvignon",
+      "publisher": "Maso Thaler 公式サイト",
+      "url": "https://masothaler.it/maso-thaler-sauvignon",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.appellation",
+        "spec.yeast",
+        "production"
+      ]
+    },
+    {
+      "title": "Maso Thaler Chardonnay",
+      "publisher": "Maso Thaler 公式サイト",
+      "url": "https://masothaler.it/maso-thaler-chardonnay",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.appellation",
+        "spec.cask",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト6ページ（イタリア語）を使用。「Nata nel 2004」は創業の語ではないため founded は null。トップページは4品種・/masothaler は5品種と挙げる品種が食い違うため品種の一覧は書かない。標高630mの記載はトップの丘の説明のため area には入れず、畑の向きも Sud/Sud-Ovest と Sud-Sud Ovest で表記が違うため書かない。収穫の方法・宣伝語（手摘み・artigianalmente）は書かない。商品の通年・定番の明記が無いため products は空。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}

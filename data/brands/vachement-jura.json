@@ -1,0 +1,103 @@
+{
+  "id": "vachement-jura",
+  "name": "Vachement Jura",
+  "nameEn": "Vachement Jura",
+  "kana": "Vachement Jura",
+  "type": "beer",
+  "country": "fr",
+  "area": "Ivrey, Jura",
+  "summary": "公式サイトによると、ジュラ地方の Ivrey にある醸造所で、ビールのほかレモネードとコーラも造る。",
+  "history": "公式サイトによると、Julien Cêtre は10年近くアマチュア醸造家としてレシピを磨いたのち、2018年にジュラで醸造所を作ることを決めた。",
+  "production": "公式サイトによると、ビールはろ過も加熱殺菌もしておらず、醸造に使う水はジュラ地方のもの。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "ろ過も加熱殺菌もしない"
+    },
+    {
+      "key": "water",
+      "value": "ジュラ地方の水"
+    }
+  ],
+  "products": [
+    {
+      "name": "Vachement Festive",
+      "abv": "4.3%",
+      "note": "軽くフローラルなブロンド"
+    },
+    {
+      "name": "Vachement Miel",
+      "abv": "6.5%",
+      "note": "ジュラの山の蜂蜜の香りを生かすベルギー風ブロンド"
+    },
+    {
+      "name": "Vachement Brute",
+      "abv": "6.8%",
+      "note": "Brut IPA"
+    },
+    {
+      "name": "Vachement Rousse",
+      "abv": "6.0%",
+      "note": "Red IPA"
+    },
+    {
+      "name": "Vachement Blonde",
+      "abv": "5.4%",
+      "note": "American Pale Ale"
+    },
+    {
+      "name": "Vachement Blanche",
+      "abv": "4.6%",
+      "note": "ベルギー風ホワイトビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vachement Jura トップページ",
+      "publisher": "Vachement Jura 公式サイト",
+      "url": "https://www.vachement-jura.fr/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Bières artisanales Jura",
+      "publisher": "Vachement Jura 公式サイト",
+      "url": "https://www.vachement-jura.fr/bieres.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "area",
+        "spec.filtration",
+        "spec.water",
+        "products"
+      ]
+    },
+    {
+      "title": "Gamme fixe",
+      "publisher": "Vachement Jura 公式サイト",
+      "url": "https://www.vachement-jura.fr/gamme-permanente.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "products",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Limonade artisanale",
+      "publisher": "Vachement Jura 公式サイト",
+      "url": "https://www.vachement-jura.fr/produit-limonade-artisanale-30008.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（フランス語）を使用。「2018年に醸造所を作ることを決めた」は決意の年であり創業の語ではないため founded は null。定番6種の度数はトップページの表示（各商品ページは取得せず）。季節・限定・少量の各ビール（Noël、Fumée、Estiv'ale、Terrible など）は書かない。Terrible の熟成日数は top 56日／商品ページ46日で食い違う。コーラは名前がトップページの紹介にのみ出る。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}

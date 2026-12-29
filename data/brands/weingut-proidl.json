@@ -1,0 +1,103 @@
+{
+  "id": "weingut-proidl",
+  "name": "Weingut Proidl",
+  "nameEn": "Weingut Proidl",
+  "kana": "Weingut Proidl",
+  "type": "wine",
+  "country": "at",
+  "area": "Senftenberg, Kremstal",
+  "summary": "公式サイトによると、クレムスタールの入口 Senftenberg にあり、25haの畑でワインを造る家族経営のワイナリー。",
+  "history": "公式サイトによると、Proidl 家は1650年にブレーメン近郊から移り住み、1738年から現在の場所でワイン造りを続けている。現在は9代目の Franz と10代目の Patrick が営む。",
+  "production": "公式サイトによると、畑の半分に Grüner Veltliner、最も痩せた急斜面の3分の1に Riesling を植え、Gelber Muskateller、Traminer、Chardonnay、赤ワインを少量造る。長い自然発酵、重力による移し替え、一部のワインでは酵母を撹拌するバトナージュ、澱との長い接触を行い、不要な添加物、頻繁な移動、ポンプ送り、過剰なろ過は避ける。畑ごとのワインは3〜12か月、ときにはそれ以上かけて醸す。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Grüner Veltliner（畑の半分）、Riesling（急斜面の3分の1）、少量の Gelber Muskateller、Traminer、Chardonnay、赤ワイン用品種"
+    },
+    {
+      "key": "fermentation",
+      "value": "長い自然発酵、冷涼でゆっくりした発酵"
+    },
+    {
+      "key": "filtration",
+      "value": "不要な添加物、頻繁な移動、ポンプ送り、過剰なろ過を避ける"
+    },
+    {
+      "key": "cask",
+      "value": "500Lの樽（オーストリア産アカシアとフランス産オーク）",
+      "product": "Generation X"
+    },
+    {
+      "key": "yeast",
+      "value": "純粋培養酵母を使わず自然発酵（4〜14か月）",
+      "product": "Generation X"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Proidl トップページ",
+      "publisher": "Weingut Proidl 公式サイト",
+      "url": "https://www.proidl.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Weingut",
+      "publisher": "Weingut Proidl 公式サイト",
+      "url": "https://www.proidl.com/weingut",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Weine",
+      "publisher": "Weingut Proidl 公式サイト",
+      "url": "https://www.proidl.com/weine",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Über uns",
+      "publisher": "Weingut Proidl 公式サイト",
+      "url": "https://www.proidl.com/weingut/ueber-uns",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Herkunft",
+      "publisher": "Weingut Proidl 公式サイト",
+      "url": "https://www.proidl.com/weingut/herkunft",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Generation X",
+      "publisher": "Weingut Proidl 公式サイト",
+      "url": "https://www.proidl.com/weingut/generation-x",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.cask",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイト6ページ中5ページ（ドイツ語）を使用。「seit 1738」「[1738]」は創業の語（gegründet）ではないため founded は null。名前の初出（1650年）と家系の年表は書かない。受賞・評論家の評価（Stuart Pigott）は書かない。メニューにスパークリング・ノンアルコール・蒸留酒（Destillate）の項目があるが内容は取得していないため、種類の名前以上は書かない。Biologischer Weinbau の表示は認証の明記がないため書かない。畑の「Handlese」は「selektive Handlese」の語のため手摘み表現は避けた。maker は null。",
+  "updated": "2026-12-30"
+}

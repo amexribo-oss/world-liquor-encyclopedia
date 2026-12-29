@@ -1,0 +1,79 @@
+{
+  "id": "cieck",
+  "name": "Cieck",
+  "nameEn": "Cieck",
+  "kana": "Cieck",
+  "type": "wine",
+  "country": "it",
+  "area": "San Giorgio Canavese, Piemonte",
+  "summary": "公式サイトによると、ピエモンテ州の San Giorgio Canavese で13haの畑を持ち、ほとんどがエルバルーチェのワイナリー。",
+  "history": "公式サイトによると、1985年に Aglié で始まり、シャンパーニュで泡ワインの醸造を学んだ Remo Falconieri がエルバルーチェのメトード・クラシコ2,500本あまりを最初に醸造し、1987年に市場に出た。2013年に畑の中に新しい醸造所ができ、現在は San Giorgio Canavese にある。",
+  "production": "公式サイトによると、醸造所は温度調節できるステンレスタンクを備え、すべてのワインを温度管理のもとで発酵させる。Alladium 用のエルバルーチェは自然に乾燥させ、1房ずつ枠に吊るす。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "白・赤・パッシートの熟成にバリックとトノーを使う"
+    },
+    {
+      "key": "appellation",
+      "value": "Erbaluce di Caluso DOCG Spumante",
+      "product": "San Giorgio"
+    },
+    {
+      "key": "grapes",
+      "value": "Erbaluce",
+      "product": "San Giorgio"
+    },
+    {
+      "key": "style",
+      "value": "Brut",
+      "product": "San Giorgio"
+    },
+    {
+      "key": "fermentation",
+      "value": "全房を柔らかく圧搾し、温度管理のもとで発酵させたのち、瓶内で二次発酵させる",
+      "product": "San Giorgio"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Vini e spumanti Erbaluce DOCG",
+      "publisher": "Azienda Agricola Cieck 公式サイト",
+      "url": "https://www.cieck.it/it/vini-erbaluce-cieck/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Azienda vitivinicola Cieck",
+      "publisher": "Azienda Agricola Cieck 公式サイト",
+      "url": "https://www.cieck.it/it/azienda-vitivinicola-cieck/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "San Giorgio spumante Erbaluce di Caluso DOCG",
+      "publisher": "Azienda Agricola Cieck 公式サイト",
+      "url": "https://www.cieck.it/it/spumante-erbaluce-san-giorgio/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "spec.appellation",
+        "spec.grapes",
+        "spec.style",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（イタリア語。/it/azienda-vitivinicola-cieck/ は内部リンクで同一URLが2回出たため1回として扱う）。「L'azienda nasce nel 1985」は founded/fondata の語ではないため founded は null。San Giorgio の熟成は「36か月」と「少なくとも24か月＋6か月」で食い違うため書かない。畑の品種は「ほぼ Erbaluce、残りは Nebbiolo、Barbera、Neretto、Freisa」としつつ別の箇所に Pinot Grigio も出るため品種の一覧は書かない。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "draenek",
+  "name": "Draenek",
+  "nameEn": "Draenek",
+  "kana": "Draenek",
+  "type": "beer",
+  "country": "fr",
+  "area": "Bain-de-Bretagne",
+  "summary": "公式サイトによると、Bain-de-Bretagne にある有機認証の小規模醸造所で、併設のバーも営む。",
+  "history": "公式サイトによると、数年の試作を経て2022年に生産を始め、2025年に生産を新しい建物へ移してバーとテイスティングスペースを開いた。",
+  "production": "公式サイトによると、レシピの考案から醸造、発酵、瓶詰めまでをすべて醸造所内で行い、麦芽からホップまで有機認証を受けている。現在の年間生産能力は500〜1000ヘクトリットル。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "Pilsner、Carapils",
+      "product": "Pale Ale"
+    },
+    {
+      "key": "hops",
+      "value": "Challenger、Cascade",
+      "product": "Pale Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "28",
+      "product": "Pale Ale"
+    },
+    {
+      "key": "malt",
+      "value": "Pilsner、小麦麦芽、Carapils",
+      "product": "American Wheat Ale"
+    },
+    {
+      "key": "hops",
+      "value": "Simcoe、Citra",
+      "product": "American Wheat Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "16",
+      "product": "American Wheat Ale"
+    },
+    {
+      "key": "malt",
+      "value": "Pilsen、Carapils、Caramel Ambré",
+      "product": "Triple belge"
+    },
+    {
+      "key": "hops",
+      "value": "Challenger、Tettnang、Spalter Select、Fuggle",
+      "product": "Triple belge"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "Triple belge"
+    },
+    {
+      "key": "malt",
+      "value": "Pilsen、Carapils、Carafa",
+      "product": "Black IPA"
+    },
+    {
+      "key": "hops",
+      "value": "Chinook、Citra、Idaho 7",
+      "product": "Black IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "77",
+      "product": "Black IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pale Ale",
+      "abv": "5.5%",
+      "note": "ブロンドのビール"
+    },
+    {
+      "name": "American Wheat Ale",
+      "note": "柑橘と南国果実の香りのホップを使う白ビール",
+      "abv": "5.5%"
+    },
+    {
+      "name": "Triple belge",
+      "abv": "8%",
+      "note": "アビータイプ"
+    },
+    {
+      "name": "Black IPA",
+      "abv": "6.5%",
+      "note": "酵母は West coast タイプ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Draenek トップページ",
+      "publisher": "Brasserie Draenek 公式サイト",
+      "url": "https://www.draenek.bzh/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Les bières",
+      "publisher": "Brasserie Draenek 公式サイト",
+      "url": "https://www.draenek.bzh/les-bieres/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "products",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "La brasserie et le bar",
+      "publisher": "Brasserie Draenek 公式サイト",
+      "url": "https://www.draenek.bzh/la-brasserie-et-son-bar/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "La brasserie bouge et lance son bar!",
+      "publisher": "Brasserie Draenek 公式サイト",
+      "url": "https://www.draenek.bzh/la-brasserie-bouge-et-lance-son-bar/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（フランス語）を使用。創業年の明記は無く「2022年に生産を開始」は founded にしない。トップページは「定番5種（Pale Ale Concombre/Basilic を含む）」、ビールのページは「通年4種」で食い違うため数は書かず、通年と明記された4種だけを products にした（American Wheat Ale は度数の表示なし）。Facebook の埋め込み投稿・イベント告知は使わない。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "weingut-bruch",
+  "name": "Weingut Bruch",
+  "nameEn": "Weingut Bruch",
+  "kana": "Weingut Bruch",
+  "type": "wine",
+  "country": "at",
+  "area": "St. Michael in der Wachau",
+  "summary": "公式サイトによると、ヴァッハウの St. Michael にあり、白ブドウ品種だけを育て、杏のブランデーも造る家族経営のワイナリー。",
+  "history": "公式サイトによると、ワイナリーは1910年から家族の所有で、曽祖父 Leopold が1910年に購入し、2018年から Martin Bruch が4代目として営む。2019年には歴史あるワインセラーを改築・拡張し、ヴォールト天井の古い地下蔵を修復した。",
+  "production": "公式サイトによると、白ブドウ品種だけを育て、Vinea Wachau の会員として Steinfeder、Federspiel、Smaragd の区分でワインを分類する。古い杏の木の実は杏のブランデーだけに使うと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "例として Grüner Veltliner、Riesling、Chardonnay、Weißburgunder"
+    },
+    {
+      "key": "classification",
+      "value": "Vinea Wachau の Steinfeder（アルコール11.5% vol.以下）、Federspiel、Smaragd"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weingut Bruch トップページ",
+      "publisher": "Weingut Bruch 公式サイト",
+      "url": "https://www.weingut-bruch.at/de",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Martin Bruch",
+      "publisher": "Weingut Bruch 公式サイト",
+      "url": "https://www.weingut-bruch.at/de/weingut-winzer",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Weine",
+      "publisher": "Weingut Bruch 公式サイト",
+      "url": "https://www.weingut-bruch.at/de/weine",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Brände",
+      "publisher": "Weingut Bruch 公式サイト",
+      "url": "https://www.weingut-bruch.at/de/braende",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（ドイツ語）を使用。「seit 1910 im Familienbesitz」「Gekauft ... 1910」は購入・所有であり創業の語ではないため founded は null。Federspiel（11.5〜12.5%）と Smaragd の度数区分は取得した範囲で確認できなかったため Steinfeder のみ記載。「Handlese」「handwerkliche Weine」の語は書かない。ワイン一覧（Steinfeder など）は通年・定番の明記がないため products は空。maker は null。",
+  "updated": "2026-12-30"
+}
