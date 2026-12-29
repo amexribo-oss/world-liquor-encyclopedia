@@ -1,0 +1,78 @@
+{
+  "id": "breton-brewing",
+  "name": "Breton Brewing",
+  "nameEn": "Breton Brewing Co.",
+  "kana": "breton brewing",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケープ・ブレトン島シドニー（364 Keltic Drive）",
+  "summary": "ケープ・ブレトン島のシドニーにあるクラフトブルワリー。",
+  "history": "公式サイトによると、ホームブルーイング仲間のBryanとAndrewが準備を重ねて、2015年6月27日に開業した。最初は樽とグラウラー（持ち帰り容器）の販売から始め、2016年に缶ビールをNSLCで発売し、その後プリンスエドワード島とニューファンドランド・ラブラドールにも広げたと説明している。",
+  "production": "公式サイトによると、通年のビールの一部を醸造して缶詰にしている。Black Angus IPA は、チヌーク、センテニアル、カスケード、シトラの各ホップを使うと紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "チヌーク、センテニアル、カスケード、シトラ",
+      "product": "Black Angus IPA"
+    },
+    {
+      "key": "style",
+      "value": "ライトラガー",
+      "product": "Breton Light Lager"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Breton Brewing Co.（トップページ）",
+      "publisher": "Breton Brewing 公式サイト",
+      "url": "https://bretonbrewing.ca/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Breton Brewing 公式サイト",
+      "url": "https://bretonbrewing.ca/beers/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Breton Brewing 公式サイト",
+      "url": "https://bretonbrewing.ca/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Black Angus IPA",
+      "publisher": "Breton Brewing 公式サイト",
+      "url": "https://bretonbrewing.ca/beers/black-angus/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Breton Light Lager",
+      "publisher": "Breton Brewing 公式サイト",
+      "url": "https://bretonbrewing.ca/beers/breton-light/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "「opened its doors」は開業であり創業年の明記ではないため founded は null。受賞・順位（best seller）・タップルームのイベントは書かない。maker は null。",
+  "updated": "2026-12-29"
+}

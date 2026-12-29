@@ -1,0 +1,69 @@
+{
+  "id": "vina-ochotierras",
+  "name": "Viña Ochotierras",
+  "nameEn": "Viña Ochotierras",
+  "kana": "vina ochotierras",
+  "type": "wine",
+  "country": "cl",
+  "area": "コキンボ地方のリマリ・バレー（サンティアゴの北400km）",
+  "summary": "コキンボ地方のリマリ・バレーにある、生産量を限ったワイナリー。",
+  "history": "公式サイトによると、歴史は1993年に最初の上質ブドウ品種の畑を植えたところから始まり、2005年から自社のワインを造っている。",
+  "production": "公式サイトによると、畑はサンティアゴの北400kmにあり、リマリ谷は半乾燥地で、年間降水量は100mm未満、朝は太平洋から入る冷たい霧「カマンチャカ」の影響を受ける。醸造所は地下に造られ、工程の一部で重力を使ってポンプの使用を減らしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ、カベルネ・ソーヴィニヨン、カルメネール、シラー"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオーク樽で10〜12か月熟成（単一畑のブドウ）",
+      "product": "Reserva Privada"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Viña Ochotierras（トップページ）",
+      "publisher": "Viña Ochotierras 公式サイト",
+      "url": "https://www.ochotierras.cl/es",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Viña Ochotierras（英語版トップページ）",
+      "publisher": "Viña Ochotierras 公式サイト",
+      "url": "https://www.ochotierras.cl/en",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Nosotros",
+      "publisher": "Viña Ochotierras 公式サイト",
+      "url": "https://www.ochotierras.cl/es/nosotros",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Nuestros Vinos",
+      "publisher": "Viña Ochotierras 公式サイト",
+      "url": "https://www.ochotierras.cl/es/nuestros-vinos",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "「手」の語を含む記述（収穫・選別・仕上げ）と Gran Reserva（限定版）は書かない。創業年の明記が無く founded は null（1993年は植栽年）。maker は null。",
+  "updated": "2026-12-29"
+}

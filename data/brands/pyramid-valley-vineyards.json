@@ -1,0 +1,82 @@
+{
+  "id": "pyramid-valley-vineyards",
+  "name": "ピラミッド・バレー・ヴィンヤーズ",
+  "nameEn": "Pyramid Valley Vineyards",
+  "kana": "ぴらみっど ばれー ゔぃんやーず",
+  "type": "wine",
+  "country": "nz",
+  "area": "ノース・カンタベリーのワイカリ（Waikari）",
+  "summary": "ワイカリとセントラル・オタゴに自社畑を持つ、ノース・カンタベリーのワイナリー。",
+  "history": "公式サイトによると、Mike と Claudia Weersing が2000年にワイカリの畑を選んで植え、同社の最初のワインは2006年に造られた。2017年に Brian Sheth が Steve Smith MW を事業パートナーとして購入し、2018年にはセントラル・オタゴの畑（現在の Low Burn Estate）を購入した。",
+  "production": "公式サイトによると、ワイカリ（ノース・カンタベリー）と Low Burn（セントラル・オタゴ）の2つの自社畑でバイオダイナミックとオーガニックの考え方で栽培し、どちらもBioGroの有機認証を受けている。醸造所に商業酵母を持ち込んだことはなく、発酵は醸造所の環境にある酵母と乳酸菌だけで行うと説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "商業酵母は使わず、醸造所に存在する天然の酵母と乳酸菌のみで発酵"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過は選択肢だが、通常行うのは Sauvignon + と Kererū Road Chardonnay のみ"
+    },
+    {
+      "key": "fermentation",
+      "value": "温度管理されたコンクリートタンクとオークのキュヴ、樽での発酵・熟成も選べる"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2017,
+      "what": "Brian Sheth が Steve Smith MW を事業パートナーとして購入"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pyramid Valley Vineyards（トップページ）",
+      "publisher": "Pyramid Valley 公式サイト",
+      "url": "https://www.pyramidvalley.co.nz/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Story",
+      "publisher": "Pyramid Valley 公式サイト",
+      "url": "https://www.pyramidvalley.co.nz/pages/story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "owners",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our place",
+      "publisher": "Pyramid Valley 公式サイト",
+      "url": "https://www.pyramidvalley.co.nz/pages/our-place",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Winegrowing & Vinification",
+      "publisher": "Pyramid Valley 公式サイト",
+      "url": "https://www.pyramidvalley.co.nz/pages/winegrowing-vinification",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "history",
+        "spec.yeast",
+        "spec.filtration",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "founder Mike Weersing は記載があるが創業年の明記が無く founded は null。受賞・批評の記述は書かない。売り手は出典に無いため書かない。「Hand-picking」は書かない。",
+  "updated": "2026-12-29"
+}

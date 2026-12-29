@@ -1,0 +1,56 @@
+{
+  "id": "vinhedos-do-monte-agudo",
+  "name": "Vinhedos do Monte Agudo",
+  "nameEn": "Vinhedos do Monte Agudo",
+  "kana": "vinhedos do monte agudo",
+  "type": "wine",
+  "country": "br",
+  "area": "サン・ジョアキン（セラ・カタリネンセ）",
+  "summary": "サン・ジョアキンの標高1,280メートルの畑でワインを造る、家族経営のワイナリー。",
+  "history": "公式サイトによると、小児科医のLeônidas Ferrazと穀物生産者のAlceu Mullerが創設した家族のワイナリーで、2004年に夢が生まれたと記す。最初の畑は2005年1月6日に、フランスから運んだ苗で植えられた。現在はRojas Ferraz家が日々の運営を担う。",
+  "production": "公式サイトによると、畑は標高1,280メートルのFazenda Morro Agudoにあり、現在はカベルネ・ソーヴィニヨン、メルロ、シャルドネ、ソーヴィニヨン・ブラン、マルベックを植え、リースリングは試験段階。収量は1ヘクタールあたり5〜7トンで、軽い圧搾に空気圧式プレスを使う。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロ、シャルドネ、ソーヴィニヨン・ブラン、マルベック（リースリング・レナーノは試験栽培）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Vinhedos do Monte Agudo（トップページ）",
+      "publisher": "Vinhedos do Monte Agudo 公式サイト",
+      "url": "https://www.monteagudo.com.br/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Nossa História e Institucional",
+      "publisher": "Vinhedos do Monte Agudo 公式サイト",
+      "url": "https://www.monteagudo.com.br/institucional",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Receptivo e Enoturismo",
+      "publisher": "Vinhedos do Monte Agudo 公式サイト",
+      "url": "https://www.monteagudo.com.br/receptivo",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "「2004年に夢が生まれた」は創業年の明記ではないため founded は null。商品は「Rótulos em Destaque」（注目の銘柄）のみで定番の明記が無く products は空。受賞・口コミ・レストランの記述は使わず。maker は法人名の明記が無く null。",
+  "updated": "2026-12-29"
+}

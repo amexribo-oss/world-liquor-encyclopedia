@@ -1,0 +1,92 @@
+{
+  "id": "bodega-andalhue",
+  "name": "Bodega Andalhue",
+  "nameEn": "Bodega Andalhue",
+  "kana": "bodega andalhue",
+  "type": "wine",
+  "country": "ar",
+  "area": "メンドーサ州ルハン・デ・クージョのウガルテチェ",
+  "founded": {
+    "year": 2004,
+    "what": "ボデガ・アンダルウエの創業"
+  },
+  "summary": "ルハン・デ・クージョのウガルテチェで、有機ワインを造る家族経営のワイナリー。",
+  "history": "公式サイトによると、家族経営の会社で、2004年の創業からウガルテチェ（ルハン・デ・クージョ）で有機ワインを造っている。創業者のJosé Blancoは先祖と同じく土地を耕してきた人で、通常のワイン造りの後に有機ワインへ進んだと説明している。",
+  "production": "公式サイトによると、畑は34ヘクタールで標高920メートル、農薬などの農業化学品を使わずに栽培している。発酵は果実由来の天然酵母で行い、期間は7〜9日ほど。醸造所の総容量は56万9,000リットルで、ステンレスタンクとフレンチ・アメリカンオークの樽も備える。栽培は認証機関LETIS S.A.の検査を受けていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "マルベック、カベルネ・ソーヴィニヨン、シラー、シャルドネ"
+    },
+    {
+      "key": "yeast",
+      "value": "原料のブドウに由来する天然酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵は7〜9日ほど、温度25〜27℃、マロラクティック発酵は土着の細菌で行う"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオークとアメリカンオークの樽で熟成",
+      "product": "Malbec Reserva"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bodega Andalhue（トップページ）",
+      "publisher": "Bodega Andalhue 公式サイト",
+      "url": "http://www.bodegaandalhue.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Viñedos",
+      "publisher": "Bodega Andalhue 公式サイト",
+      "url": "http://www.bodegaandalhue.com/vinedos.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vinos",
+      "publisher": "Bodega Andalhue 公式サイト",
+      "url": "http://www.bodegaandalhue.com/vinos.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Producción",
+      "publisher": "Bodega Andalhue 公式サイト",
+      "url": "http://www.bodegaandalhue.com/produccion.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Certificación orgánica",
+      "publisher": "Bodega Andalhue 公式サイト",
+      "url": "http://www.bodegaandalhue.com/certificacion.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "受賞ページは使わず。maker は著作権表記が制作者のみのため null。ABV は出典に無し。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "invercargill-brewery",
+  "name": "インバーカーギル・ブルワリー",
+  "nameEn": "Invercargill Brewery",
+  "kana": "いんばーかーぎる ぶるわりー",
+  "type": "beer",
+  "country": "nz",
+  "area": "インバーカーギル（72 Leet Street）",
+  "founded": {
+    "year": 1999,
+    "what": "Invercargill Brewery の設立"
+  },
+  "summary": "インバーカーギルで、ビールとサイダーを仕込んでいるブルワリー。",
+  "history": "公式サイトによると、化学を学んだSteve Nallyが1999年に設立した。2005年に旧キウイベーコン工場（8 Wood Street）へ、2013年12月に現在の72 Leet Streetへ移った。",
+  "production": "公式サイトによると、ビールとサイダーは72 Leet Streetの醸造所でバッチ仕込みし、330mlボトルや樽に詰めて出荷している。サイダーは Nally's Cider が Darlings Orchard（Ettrick）のリンゴ果汁を使い、Heritage Cider はサウスランドの木から落ちたリンゴを使うと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "大半はカンタベリーにあるGladfield Malt、特殊麦芽はオークランドのCryer Malt"
+    },
+    {
+      "key": "hops",
+      "value": "主にニュージーランド・ホップ・ボードが栽培・加工したもの"
+    },
+    {
+      "key": "water",
+      "value": "Oreti River の水"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Invercargill Brewery（トップページ）",
+      "publisher": "Invercargill Brewery 公式サイト",
+      "url": "https://invercargillbrewery.co.nz/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Invercargill Brewery History",
+      "publisher": "Invercargill Brewery 公式サイト",
+      "url": "https://invercargillbrewery.co.nz/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Brews",
+      "publisher": "Invercargill Brewery 公式サイト",
+      "url": "https://invercargillbrewery.co.nz/brews/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.malt",
+        "spec.hops",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Seasonal Beers",
+      "publisher": "Invercargill Brewery 公式サイト",
+      "url": "https://invercargillbrewery.co.nz/seasonal-beers/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "設立場所は「ガレージ」（トップ）と「使われていない乳製品小屋」（沿革）で食い違うため書かない。受賞・批評家の評価・コントラクト醸造の記述は書かない。商品は通年の明記が無く products は空。maker は null。",
+  "updated": "2026-12-29"
+}

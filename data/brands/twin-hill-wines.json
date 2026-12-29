@@ -1,0 +1,72 @@
+{
+  "id": "twin-hill-wines",
+  "name": "Twin Hill Wines",
+  "nameEn": "Twin Hill Wines",
+  "kana": "twin hill wines",
+  "type": "wine",
+  "country": "au",
+  "area": "スワン・バレー",
+  "summary": "スワン・バレーで家族が営む、小ロットのワインを造るワイナリー。",
+  "history": "公式サイトによると、ワイン造りは1937年に始まった家族の伝統で、1926年にダルマチアから移住したSteve Kraljevichが妻のAnnieとワイナリーを設立した。息子のMarkとEddieが受け継ぎ、現在はDorothyが息子のStephenとAnthony、義理の娘のRobynとともに家業を続けていると説明している。",
+  "production": "公式サイトによると、スワン・バレーの自社の所有地から、白・赤・酒精強化ワインを小ロットで造っている。酒精強化ワインは遅摘みのブドウを使い、発酵中に蒸留したブドウのスピリッツ（ブランデー）を加え、オーク樽で熟成する。1969年に植えたブドウの古木のもので、Swan Valley Old Vine Charter の会員としている。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成",
+      "product": "Old Vine Fortified Wines"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Twin Hill Wines（トップページ）",
+      "publisher": "Twin Hill Wines 公式サイト",
+      "url": "https://twinhillwines.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Twin Hill Wines 公式サイト",
+      "url": "https://twinhillwines.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Twin Hill Wines 公式サイト",
+      "url": "https://twinhillwines.com/wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Old Vine Fortified Wines",
+      "publisher": "Twin Hill Wines 公式サイト",
+      "url": "https://twinhillwines.com/old-vine-fortified-wines-/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Wine Tasting Experience",
+      "publisher": "Twin Hill Wines 公式サイト",
+      "url": "https://twinhillwines.com/wine-tasting/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "「since 1937」「tradition began in 1937」は創業年の明記ではないため founded は null。Tawny 等は定番の明記が無く products は空。「handcrafted」は書かない。maker は null。",
+  "updated": "2026-12-29"
+}
