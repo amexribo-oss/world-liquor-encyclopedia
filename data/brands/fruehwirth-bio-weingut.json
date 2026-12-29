@@ -1,0 +1,55 @@
+{
+  "id": "fruehwirth-bio-weingut",
+  "name": "Bio-Weingut Frühwirth",
+  "nameEn": "Bio-Weingut Frühwirth",
+  "kana": "びお ゔぁいんぐーと ふりゅーゔぃると",
+  "type": "wine",
+  "country": "at",
+  "area": "テースドルフ（Teesdorf、Thermenregion）",
+  "summary": "テースドルフ（Thermenregion）のワイナリーで、畑は計25ヘクタールあり、2019年からBio Austriaの認証を受けている。",
+  "history": "公式サイトによると、同家は3世代にわたってテースドルフにワイナリーとホイリゲ（ワイン居酒屋）を営んでいる。ビオへの転換は2016年に署名され、2019年から認証を受けていると説明している。",
+  "production": "公式サイトによると、畑は合計25ヘクタールで、テースドルフ、レオバースドルフ、バーデン、タッテンドルフにまたがる8つのリートにある。醸造では純粋なジャガイモのタンパク質で清澄するため、ワインはヴィーガンだと説明している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "清澄に純粋なジャガイモのタンパク質を使う（ワインはヴィーガン）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bio-Weingut & Heuriger Frühwirth（トップページ）",
+      "publisher": "Bio-Weingut Frühwirth 公式サイト",
+      "url": "https://fruehwirth.bio/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Über uns",
+      "publisher": "Bio-Weingut Frühwirth 公式サイト",
+      "url": "https://fruehwirth.bio/ueber-uns/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.filtration",
+        "area"
+      ]
+    },
+    {
+      "title": "Für Händler und Presse",
+      "publisher": "Bio-Weingut Frühwirth 公式サイト",
+      "url": "https://fruehwirth.bio/weingut/presse/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    }
+  ],
+  "note": "ワイナリーとホイリゲ（飲食）を併営。ワインの記述を中心に採用。「Seit 1970」は創業の明記ではないため founded は null。受賞・賞（州ワイン賞など）は書かず。ワイン一覧はヴィンテージ別で通年・定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

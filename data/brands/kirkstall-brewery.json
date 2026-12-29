@@ -1,0 +1,79 @@
+{
+  "id": "kirkstall-brewery",
+  "name": "Kirkstall Brewery",
+  "nameEn": "Kirkstall Brewery",
+  "kana": "かーくすとーる ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "Kirkstall Road, Leeds",
+  "maker": "Kirkstall Brewery",
+  "summary": "Kirkstall Roadにあるビール醸造所で、公式サイトは修道士とかつての醸造会社が残した醸造の流れを受け継ぐと説明している。",
+  "history": "公式サイトによると、同社は2003年にSierra Nevadaなどの輸入を始め、2011年に自社の醸造を始めた。最初の拠点で5年間醸造したのち、2016年にKirkstall Road 100番地へ移ったと説明している。",
+  "production": "公式サイトによると、新しい設備は5槽式の50ヘクトリットルの醸造設備（SSV製）で、カスク向けのThree Swordsから缶・樽向けのJudiciousまでを造っている。元の8バレルの設備は、限定の特別ビールの多くに使い続けていると説明している。",
+  "taste": "公式サイトはPilsnerを、Loral・Hersbruckerホップを使い、レモンの皮と軽い花の香りをもつ、澄んでキレのある無ろ過のビールと説明している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "無ろ過",
+      "product": "Pilsner"
+    },
+    {
+      "key": "malt",
+      "value": "ペールモルト、オーツ、小麦、デキストリンモルト",
+      "product": "Jasper"
+    },
+    {
+      "key": "filtration",
+      "value": "無清澄・無ろ過",
+      "product": "Jasper"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Kirkstall Brewery（トップページ）",
+      "publisher": "Kirkstall Brewery 公式サイト",
+      "url": "https://www.kirkstallbrewery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Kirkstall Brewery 公式サイト",
+      "url": "https://www.kirkstallbrewery.com/our-history",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Pilsner",
+      "publisher": "Kirkstall Brewery 公式サイト",
+      "url": "https://www.kirkstallbrewery.com/our-beers/pilsner",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.hops",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Jasper",
+      "publisher": "Kirkstall Brewery 公式サイト",
+      "url": "https://www.kirkstallbrewery.com/our-beers/jasper",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.malt",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "旧Kirkstall Brewery Companyの年はトップ（1834-1983）と沿革ページ（1833）で食い違うため書かず。「our own brewery’s history begins … 2011」「starting our own brewery in 2011」は創業の明記ではないため founded は null。パブも運営するが醸造が主。「Sierra Nevadaを英国へ初めて輸入」等の最上級・初の主張は書かず。商品は通年・定番の個別明記が無く products は空。",
+  "updated": "2026-12-29"
+}

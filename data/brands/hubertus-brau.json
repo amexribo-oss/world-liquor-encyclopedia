@@ -1,0 +1,77 @@
+{
+  "id": "hubertus-brau",
+  "name": "Hubertus Bräu",
+  "nameEn": "Hubertus Bräu",
+  "kana": "ふーべるとぅす ぶろい",
+  "type": "beer",
+  "country": "at",
+  "area": "ニーダーエスターライヒ州ラー・アン・デア・ターヤ",
+  "maker": "Hubertus Bräu",
+  "summary": "ラー・アン・デア・ターヤのビール醸造所で、公式サイトはミネラルウォーターや清涼飲料も扱うと説明している。",
+  "history": "公式サイトの沿革ページは、ラー・アン・デア・ターヤの町が1454年に醸造権を与えられ、1847年までその権利を貸し出していたと説明している。同年にアントン・キュートライバーが醸造権と醸造所を買い取り、現在のHubertus Bräuの土台を築いたという。",
+  "production": "公式サイトによると、仕込み水は深さ238mの自社の井戸から、麦芽はニーダーエスターライヒ州とブルゲンラント州から調達している。ホップはHerrnpilsとPilsにザーツ産、Märzenにハラタウアー・ヘルスブルッカーを使い、低温で主発酵を行って十分な貯蔵期間をとる古典的な醸造法をとると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "深さ238mの自社の井戸水"
+    },
+    {
+      "key": "malt",
+      "value": "ニーダーエスターライヒ州とブルゲンラント州から調達した麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツ（チェコ）産ホップ",
+      "product": "Herrnpils・Pils"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウアー・ヘルスブルッカー",
+      "product": "Märzen"
+    },
+    {
+      "key": "fermentation",
+      "value": "低温で主発酵を行い、十分な貯蔵期間をとる"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Hubertus Bräu（トップページ）",
+      "publisher": "Hubertus Bräu 公式サイト",
+      "url": "https://www.hubertus.at/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "spec.water",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Unsere Geschichte",
+      "publisher": "Hubertus Bräu 公式サイト",
+      "url": "https://www.hubertus.at/brauerei/geschichte.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Unsere Produktion",
+      "publisher": "Hubertus Bräu 公式サイト",
+      "url": "https://www.hubertus.at/brauerei/produktion.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトに「Bist Du mindestens 16 Jahre alt? Ja/Nein」の表示があったが回答せず、本文は取得できた。トップは「seit 1454」、沿革ページは1847年が現在の土台とあり、創業年は書かず（null）。商品ページは各ビールの度数を載せるが通年・定番の明記が無く products は空。受賞歴・「世界一高価なホップ」等の評価は書かず。",
+  "updated": "2026-12-29"
+}

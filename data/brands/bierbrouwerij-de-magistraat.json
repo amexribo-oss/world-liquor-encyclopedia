@@ -1,0 +1,60 @@
+{
+  "id": "bierbrouwerij-de-magistraat",
+  "name": "Bierbrouwerij De Magistraat",
+  "nameEn": "Bierbrouwerij De Magistraat",
+  "kana": "びあぶろうえりい で まぎすとらーと",
+  "type": "beer",
+  "country": "nl",
+  "area": "Almkerk",
+  "maker": "De Magistraat",
+  "summary": "Almkerkのビール醸造所（ブリューパブ併設）で、公式サイトは自社のビールのほか他ブランド向けの委託醸造も行うと説明している。",
+  "production": "公式サイトによると、醸造所は15ヘクトリットルの仕込み設備を持ち、発酵容量は135ヘクトリットル、貯蔵（ラガリング）容量は60ヘクトリットルで、平均して週2回仕込める。水はAlmkerkの水道水を使い、スパイスはまれにしか使わず、小麦ビールのDe Heemraadにだけコリアンダーと乾燥オレンジピールを加えると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "Almkerkの水道水"
+    },
+    {
+      "key": "ingredients",
+      "value": "コリアンダーと乾燥オレンジピール",
+      "product": "De Heemraad"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bierbrouwerij De Magistraat",
+      "publisher": "Bierbrouwerij De Magistraat 公式サイト",
+      "url": "https://www.magistraat.beer/en",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "The Brewery",
+      "publisher": "Bierbrouwerij De Magistraat 公式サイト",
+      "url": "https://www.magistraat.beer/en/brouwerij",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.ingredients",
+        "summary"
+      ]
+    },
+    {
+      "title": "Contract Brewing",
+      "publisher": "Bierbrouwerij De Magistraat 公式サイト",
+      "url": "https://www.magistraat.beer/en/huurbrouwen",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "トップに「Our core range」として7銘柄と度数が並ぶが、総称のみで通年・定番の個別明記ではないと判断し products は空。Dutch Beer Challenge の金賞は書かず。ブリューパブ（飲食）も併設だが醸造が主。創業年は出典に無し。",
+  "updated": "2026-12-29"
+}

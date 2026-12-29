@@ -1,0 +1,94 @@
+{
+  "id": "brouwerij-kompel",
+  "name": "Brouwerij Kompel",
+  "nameEn": "Brouwerij Kompel",
+  "kana": "ぶろうえりい こんぺる",
+  "type": "beer",
+  "country": "be",
+  "area": "リンブルフ州マースメヘレン",
+  "maker": "Brouwerij Kompel",
+  "summary": "リンブルフ地方マースメヘレンのビール醸造所で、公式サイトは同地方の炭鉱の過去をビールで伝えていると説明している。",
+  "history": "公式サイトによると、Brouwerij Kompelは2015年から同地方の炭鉱の過去をビールで伝えており、2017年に商業的な再出発（doorstart）を迎え、坑夫の姿のロゴが生まれた。2020年10月にNostalgia Collection、2021年12月にスピリッツのシリーズMiner’s Finestを始めたという。",
+  "production": "公式サイトによると、基幹ビール（kernbieren）は一年を通して入手できる。Kompel L’Or Noirは4種類の穀物とベルギー産ホップ50%で醸造するゴールデンブロンドのベルギー風トリペルだと説明している。",
+  "taste": "公式サイトはKompel Kriekを、バランスのとれた甘酸っぱさとはっきりしたサクランボの風味をもつフルーティーなクリークビールと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "4種類の穀物とベルギー産ホップ50%",
+      "product": "Kompel L’Or Noir"
+    }
+  ],
+  "products": [
+    {
+      "name": "Kompel Pils",
+      "abv": "4.8%",
+      "note": "公式ページはピルスビールと説明"
+    },
+    {
+      "name": "Kompel Kriek",
+      "abv": "3.5%",
+      "note": "公式ページはクリークビールと説明"
+    },
+    {
+      "name": "Kompel L’Or Noir",
+      "abv": "8.2%",
+      "note": "ゴールデンブロンドのベルギー風トリペル"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kompel bier uit Limburg（トップページ）",
+      "publisher": "Brouwerij Kompel 公式サイト",
+      "url": "https://www.kompel-bier.be/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "Kompel speciaalbier en kernbieren",
+      "publisher": "Brouwerij Kompel 公式サイト",
+      "url": "https://www.kompel-bier.be/kompel-bieren/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Kompel Pils",
+      "publisher": "Brouwerij Kompel 公式サイト",
+      "url": "https://www.kompel-bier.be/kompel-bieren/kompel-pils/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Kompel Kriek",
+      "publisher": "Brouwerij Kompel 公式サイト",
+      "url": "https://www.kompel-bier.be/kompel-bieren/kompel-kriek/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    },
+    {
+      "title": "Kompel L’Or Noir",
+      "publisher": "Brouwerij Kompel 公式サイト",
+      "url": "https://www.kompel-bier.be/kompel-bieren/kompel-lor-noir/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトに18歳確認の表示（Nee/Ja）があったが回答せず、本文は取得できた。「Sinds 2015」は創業の明記ではないため founded は null。World Beer Awards などの受賞は書かず。Kriek 0.0（2026年2月発売）は書かず。",
+  "updated": "2026-12-29"
+}
