@@ -1,0 +1,90 @@
+{
+  "id": "kamikawa-shuzo-kanoya",
+  "name": "神川酒造の焼酎（照葉樹林・別撰神川）",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県鹿屋市永野田町",
+  "maker": "有限会社神川酒造",
+  "summary": "鹿児島県鹿屋市の焼酎蔵・神川酒造。公式サイトによると、大隅地方産のさつまいもを使う芋焼酎「照葉樹林」などを造る。",
+  "history": "公式サイトによると、神川酒造は1963年に肝属郡大根占町（現在の錦江町）の神ノ川沿いに設立され、創業家の山之口家から当時の小鹿酒造協業組合（現・小鹿酒造株式会社）の役員が引き継いだ。1990年に鹿屋市永野田町へ移転して現在に至る。",
+  "production": "公式サイトによると、さつまいもはグループ会社の（有）小鹿農業生産組合の管理下で、仕込み日に合わせて植え付け・栽培・収穫した大隅半島のデンプン価の高い新鮮なものだけを使う。一次もろみは5日間、二次もろみは8日間で、冬季の気温が低い日は焼酎の油脂成分が固まって浮くため取り除くと説明している。",
+  "taste": "公式サイトは、照葉樹林を「さつま芋の甘い香味とすっきりとした味わい」が特徴と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつまいも（鹿児島県産）、米麹（国産米）",
+      "product": "照葉樹林"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "照葉樹林"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "照葉樹林"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "瀞とろ"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "瀞とろ"
+    },
+    {
+      "key": "cask",
+      "value": "原酒を厳選して甕壺で熟成",
+      "product": "別撰神川"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧蒸留",
+      "product": "蟻（麦）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "神川酒造について",
+      "publisher": "神川酒造 公式サイト",
+      "url": "https://kamikawa-syuzo.com/company_profile/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "history"
+      ]
+    },
+    {
+      "title": "焼酎造り",
+      "publisher": "神川酒造 公式サイト",
+      "url": "https://kamikawa-syuzo.com/shochu_making/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "商品案内",
+      "publisher": "神川酒造 公式サイト",
+      "url": "https://kamikawa-syuzo.com/product_information/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "taste",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation",
+        "spec.cask",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "公式サイトはUTF-8で取得可。設立1963年は「設立」であり創業年の明記は無いため founded は null。小鹿酒造（既に登録済み）とはグループ会社の関係だが別会社・別ブランドとして扱う。商品ページに通年・定番の明記が無く products は空。梅酒（とけあう梅酒）は焼酎ではないため書かず。",
+  "updated": "2026-12-29"
+}

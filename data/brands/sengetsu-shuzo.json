@@ -1,0 +1,108 @@
+{
+  "id": "sengetsu-shuzo",
+  "name": "繊月（繊月酒造）",
+  "type": "shochu",
+  "country": "jp",
+  "area": "熊本県人吉市新町",
+  "maker": "繊月酒造株式会社",
+  "founded": {
+    "year": 1903,
+    "what": "公式サイトの会社案内が「創業 明治36年10月（1903年）」とする、初代堤治助による創業"
+  },
+  "summary": "熊本県人吉市の繊月酒造の代表銘柄。公式サイトによると、まろやかで旨みのある米焼酎。",
+  "history": "公式サイトによると、1903年（明治36年）に初代の堤治助が堤治助商店を興したのが始まり。1982年に三代目の堤正博が継承して代表銘柄の「繊月」を発売し。",
+  "production": "公式サイトによると、繊月酒造は創業当初から専属の杜氏を置いている。蒸留には、三代目の堤正博が設計した常圧・減圧両用の「堤式蒸留機」を使う。土甕貯蔵は昭和30年頃から、樫樽貯蔵は昭和30年代半ばから研究を始め、樽貯蔵は中古樽を使わず新樽から手がけるという。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "米"
+    },
+    {
+      "key": "still",
+      "value": "常圧・減圧両用の「堤式蒸留機」（三代目の堤正博が設計）"
+    },
+    {
+      "key": "cask",
+      "value": "ホワイトオークの新樽（樽貯蔵製品は中古樽を使わず新樽から手がける）"
+    },
+    {
+      "key": "age",
+      "value": "土甕で貯蔵した古酒（昭和30年頃から貯蔵を始め、60年を超えるものがある）"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹仕込み",
+      "product": "黒麹 峰の露"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "黒麹 峰の露"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "繊月酒造（トップページ）",
+      "publisher": "繊月酒造 公式サイト",
+      "url": "http://www.sengetsu.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "繊月酒造 公式サイト",
+      "url": "http://www.sengetsu.co.jp/kaisha/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "繊月酒造・焼酎蔵めぐり",
+      "publisher": "繊月酒造 公式サイト",
+      "url": "http://www.sengetsu.co.jp/sengetsu/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "products",
+        "spec.still",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "商品のご案内（レギュラー）",
+      "publisher": "繊月酒造 公式サイト",
+      "url": "http://www.sengetsu.co.jp/shohin/regular/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "products",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "蔵の宝物～繊月酒造に眠る古酒～",
+      "publisher": "繊月酒造 公式サイト",
+      "url": "http://www.sengetsu.co.jp/kuranotakaramono/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトはShift_JIS/UTF-8混在（正しくデコード）。創業120年の記述あり。クラフトジン「CRESCENT」・リキュール・米国向け「MUJEN」も造る会社だが、ブランド「繊月」は米焼酎と明記。公式サイトの「川辺の水質20年連続日本一」「現代の名工」の表彰・受賞等は書かず。「川辺」「たる繊月」はレギュラーブランドとして名前のみ（個別の商品ページは未読のため度数・説明は書かず）。商品ページ（regular）の舞せんげつ・黒麹 峰の露は通年・定番の明記が無く products に入れず（黒麹 峰の露はspecのみ）。",
+  "updated": "2026-12-29"
+}

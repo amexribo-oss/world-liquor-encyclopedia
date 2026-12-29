@@ -1,0 +1,97 @@
+{
+  "id": "amami-shurui",
+  "name": "奄美酒類の黒糖焼酎（奄美・黒奄美）",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県大島郡徳之島町",
+  "maker": "奄美酒類株式会社",
+  "summary": "鹿児島県徳之島町の奄美酒類が造る黒糖焼酎。公式サイトによると、四つの蔵元が力を合わせて造る。",
+  "history": "公式サイトによると、奄美酒類株式会社は昭和40年（1965年）に、奄美群島内の蔵元が「協業」の形を選び、共同出資して設立した。現在は天川酒造・亀澤酒造・高岡醸造・中村酒造の四つの蔵元が力を合わせている。",
+  "production": "公式サイトによると、黒糖焼酎は奄美群島でのみ製造が許されている。奄美酒類は黒麹仕込みにも力を入れ、常圧蒸留にこだわり、米麹の割合を抑えて黒糖の比率を高め、冷却濾過でキレの良いすっきりとした味わいを追求すると説明している。",
+  "taste": "公式サイトは、商品「奄美」（30度）を、常圧蒸留による黒糖焼酎独特の甘い香りとコクがあり、口当たりはすっきりしていると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "黒糖、米麹"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却濾過"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹仕込み",
+      "product": "黒奄美"
+    },
+    {
+      "key": "age",
+      "value": "1年以上",
+      "product": "奄美（30度）"
+    },
+    {
+      "key": "age",
+      "value": "3年以上",
+      "product": "ブラック奄美（40度）"
+    },
+    {
+      "key": "cask",
+      "value": "樫樽貯蔵",
+      "product": "ブラック奄美（40度）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "奄美酒類について",
+      "publisher": "奄美酒類 公式サイト",
+      "url": "https://amamishurui.co.jp/about.php",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "四つの蔵元",
+      "publisher": "奄美酒類 公式サイト",
+      "url": "https://amamishurui.co.jp/kuramoto.php",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "奄美酒類 公式サイト",
+      "url": "https://amamishurui.co.jp/item.php",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.age",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "奄美酒類 公式サイト",
+      "url": "https://amamishurui.co.jp/company.php",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.distillation",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイトは機能している（UTF-8）。商品ページに通年・定番の明記が無いため products は空。創業年は書かれておらず（設立のみ）founded は null。会社案内は「島内の6蔵が共同出資」、蔵元ページは現在の四蔵（天川・亀澤・高岡・中村）を紹介しており、蔵数は書かず。旧銘柄や蔵元ごとの創業年（昭和22年頃など）は奄美酒類の創業ではないため書かず。",
+  "updated": "2026-12-29"
+}

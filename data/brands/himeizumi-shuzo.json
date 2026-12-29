@@ -1,0 +1,150 @@
+{
+  "id": "himeizumi-shuzo",
+  "name": "姫泉酒造",
+  "nameEn": "Himeizumi Syuzo",
+  "kana": "ひめいずみしゅぞう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "宮崎県西臼杵郡日之影町",
+  "maker": "姫泉酒造合資会社",
+  "founded": {
+    "year": 1831,
+    "what": "公式サイトの会社案内が「創業 天保二年（1831年）」とする年"
+  },
+  "summary": "宮崎県日之影町の焼酎蔵。公式サイトによると、麦・芋・そば・もち米の本格焼酎を造っている。",
+  "history": "公式サイトの会社案内によると、創業は天保二年（1831年）で、昭和43年頃まで清酒の製造販売を行っていた。その伝統と技術が、現在の本格焼酎造りに生かされていると説明している。",
+  "production": "公式サイトによると、仕込みを行う蔵は約130年以上経っており、蔵付き酵母と麹菌が柱や壁を黒く染めている。仕込み水は、蔵の対岸から湧き出る水をホースで引いたもので、近隣住民の生活用水にも使われていると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "蔵の対岸から湧き出る水をホースで引いて使う"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹仕込み（一次・二次とも黒麹。二次仕込みを2回に分ける二段仕込み）",
+      "product": "全量黒麹仕込み 七代目姫野"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "全量黒麹仕込み 七代目姫野"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦麹（国産麦）、米麹（国産米）",
+      "product": "全量黒麹仕込み 七代目姫野"
+    },
+    {
+      "key": "koji",
+      "value": "白麹仕込み",
+      "product": "無濾過御幣"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "無濾過御幣"
+    },
+    {
+      "key": "ingredients",
+      "value": "さつまいも（黄金千貫・国産）、米麹（国産米）",
+      "product": "無濾過御幣"
+    },
+    {
+      "key": "yeast",
+      "value": "ワイン酵母",
+      "product": "Hoshadon -ワイン酵母仕込み-"
+    },
+    {
+      "key": "distillation",
+      "value": "減圧蒸留",
+      "product": "Hoshadon -ワイン酵母仕込み-"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹仕込み",
+      "product": "そば黒御幣"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "そば黒御幣"
+    },
+    {
+      "key": "ingredients",
+      "value": "国産のそば、米麹（国産米）。米麹以外はそばのみ",
+      "product": "そば黒御幣"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "会社案内",
+      "publisher": "姫泉酒造 公式サイト",
+      "url": "https://himeizumi.co.jp/company/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "こだわり",
+      "publisher": "姫泉酒造 公式サイト",
+      "url": "https://himeizumi.co.jp/quality/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "商品案内",
+      "publisher": "姫泉酒造 公式サイト",
+      "url": "https://himeizumi.co.jp/products/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "商品案内：本格麦焼酎",
+      "publisher": "姫泉酒造 公式サイト",
+      "url": "https://himeizumi.co.jp/products/shouchu01.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.koji",
+        "spec.distillation",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "商品案内：本格芋焼酎",
+      "publisher": "姫泉酒造 公式サイト",
+      "url": "https://himeizumi.co.jp/products/shouchu02.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.koji",
+        "spec.distillation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "商品案内：本格そば焼酎",
+      "publisher": "姫泉酒造 公式サイト",
+      "url": "https://himeizumi.co.jp/products/shouchu03.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "spec.koji",
+        "spec.distillation",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトはShift_JIS。会社案内の称号は「姫泉酒造合資会社」。商品ページには受賞歴・価格・限定品が並ぶが、通年・定番と明記された商品が無いため products は空。受賞の記述は書かず。公式ページには「新商品・リニューアル」「限定品」の区分あり。",
+  "updated": "2026-12-29"
+}

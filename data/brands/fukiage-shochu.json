@@ -1,0 +1,84 @@
+{
+  "id": "fukiage-shochu",
+  "name": "吹上焼酎（せごどん・小松帯刀）",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県南さつま市加世田宮原",
+  "maker": "吹上焼酎株式会社",
+  "founded": {
+    "year": 1896,
+    "what": "公式サイトの会社概要が「創業年月日 明治29年10月」とする年（会社の設立は昭和26年8月）"
+  },
+  "summary": "鹿児島県南さつま市の焼酎蔵。公式サイトによると、さつま芋を主として本格焼酎を造り、銘柄に「小松帯刀」「せごどん」などがある。",
+  "history": "公式サイトの沿革によると、明治29年10月に辻宗平が焼酎製造業を創め、昭和26年8月に吹上焼酎株式会社が設立されて乙類焼酎の酒類製造免許が下附された。昭和53年12月に県外出荷を始め、昭和59年8月に瓶詰工場が落成した。",
+  "production": "公式サイトによると、薩摩地方で古くから栽培されている黄金千貫をはじめ、いろいろな品種のさつま芋を主として本格焼酎を造っている。「せごどん」は、鹿児島産の黄金千貫と黒麹を使い、黒瀬杜氏伝承の技で造ったと説明している。",
+  "taste": "公式サイトは、せごどんを「さつまいも特有の芳香と甘味があり、ソフトな口当たり」が特長と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "鹿児島産の黄金千貫",
+      "product": "せごどん"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "せごどん"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "古薩摩甕仕込み"
+    },
+    {
+      "key": "fermentation",
+      "value": "地中に埋め込んだ甕の中で低温発酵",
+      "product": "古薩摩甕仕込み"
+    },
+    {
+      "key": "ingredients",
+      "value": "希少芋の「栗黄金」",
+      "product": "かいこうず"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "吹上焼酎（トップページ）",
+      "publisher": "吹上焼酎 公式サイト",
+      "url": "https://www.fukiage.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "吹上焼酎 公式サイト",
+      "url": "https://www.fukiage.co.jp/about/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "吹上焼酎 公式サイト",
+      "url": "https://www.fukiage.co.jp/product/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイトはUTF-8で取得可。鹿児島県は既に登録が多く、今回の分では奄美酒類・神川酒造に続く3件目（県別2件の上限を超えるため、採否は編集側で判断）。トップページの受賞（鑑評会・TWSC）や「日本三大砂丘」、焼酎効果のページ・歴史上の人物ページは使わず。商品ページに通年・定番の明記が無く products は空（安納芋・はまこ長期貯蔵・黙音は数量限定と明記）。",
+  "updated": "2026-12-29"
+}

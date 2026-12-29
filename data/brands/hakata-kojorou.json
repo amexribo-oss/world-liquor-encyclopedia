@@ -1,0 +1,69 @@
+{
+  "id": "hakata-kojorou",
+  "name": "博多小女郎",
+  "kana": "はかたこじょろう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "福岡県糟屋郡粕屋町長者原東",
+  "maker": "光酒造株式会社",
+  "summary": "福岡県粕屋町の光酒造の代表銘柄の本格焼酎。公式サイトによると、名は人形浄瑠璃「博多小女郎浪枕」にちなむ。",
+  "history": "公式サイトによると、光酒造株式会社は明治45年（1912年）創業の光安酒造株式会社から成り立ち、清酒造りが前身で、昭和34年に分社独立して本格焼酎の製造販売を始めた。",
+  "production": "公式サイトは光酒造の説明として、蒸留は2タイプの蒸留器で行い、単式蒸留器は上部の「わたり」の角度と「邪魔板」の構成を独自開発により設計したという。10年を超える長期貯蔵古酒も多く保有していると説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "2タイプの蒸留器。単式蒸留器の上部の「わたり」の角度と「邪魔板」の構成は独自開発により設計"
+    },
+    {
+      "key": "polishing",
+      "value": "50％以上まで精麦（麦の旨みの芯まで磨き上げる）",
+      "product": "吟醸磨き"
+    },
+    {
+      "key": "age",
+      "value": "10年を超える長期貯蔵古酒も多く保有（麦・米・樽貯蔵・甕貯蔵など）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "光酒造株式会社【福岡県】公式 長者原蒸溜所（トップページ）",
+      "publisher": "光酒造 公式サイト",
+      "url": "https://hakata-hikari.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "光酒造株式会社について（会社概要）",
+      "publisher": "光酒造 公式サイト",
+      "url": "https://hakata-hikari.co.jp/?mode=f1",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "造りのこだわり",
+      "publisher": "光酒造 公式サイト",
+      "url": "https://hakata-hikari.co.jp/?mode=f2",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.ingredients",
+        "spec.still",
+        "spec.polishing",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトはEUC-JP（カラーミーショップ）。清酒（西乃蔵）・梅酒・リキュールも造る会社だが、会社概要が「代表ブランド 本格焼酎 博多小女郎」と明記。ショップの商品に通年・定番と明記されたものが無く products は空。受賞歴・「糖質ゼロ」の記述は書かず。founded は前身（光安酒造）の創業年であることを what に明記。",
+  "updated": "2026-12-29"
+}

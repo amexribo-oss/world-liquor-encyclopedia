@@ -1,0 +1,135 @@
+{
+  "id": "asahi-mannen",
+  "name": "旭萬年",
+  "type": "shochu",
+  "country": "jp",
+  "area": "宮崎県宮崎市田野町",
+  "maker": "有限会社渡邊酒造場",
+  "summary": "宮崎県宮崎市田野町の焼酎蔵・渡邊酒造場の銘柄。公式サイトによると、原料芋の栽培から蒸留・瓶詰めまで蔵人だけで行う。",
+  "history": "公式サイトの会社案内によると、初代の渡邊壽賀市は愛媛県伊方村の生まれで、林業の技術を学ぶために渡米し、帰国後に宮崎県田野町へ移った。1914年に売りに出ていた焼酎蔵を購入して「渡邊醸造」を設立し、1975年に法人化して「有限会社渡邊酒造場」へ社名を変更した。",
+  "production": "公式サイトによると、原料の芋は「黄金千貫」と「ダイチノユメ」を自家栽培し、植え付けから収穫まで通常より長い180日間前後をかける。製麹には河内源一郎商店の河内菌白麹・黒麹を使い、仕込み水は蔵の井戸から汲み上げる鰐塚山系の伏流水。二次仕込みのもろみは10日間発酵させ、創業以来、常圧蒸留を守っていると説明している。",
+  "taste": "公式サイトは、通年商品の白麹の旭萬年を「ふくよかな甘みとコク」、黒麹の旭萬年を「骨太なボディ、深く香ばしい余韻」と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自家栽培のさつまいも「黄金千貫」と「ダイチノユメ」の2品種"
+    },
+    {
+      "key": "ingredients",
+      "value": "甘藷（宮崎県産「黄金千貫」）、米麹（国産米）",
+      "product": "旭萬年"
+    },
+    {
+      "key": "ingredients",
+      "value": "麦・麦麹（宮崎県産ニシノホシ全量使用）",
+      "product": "麦麦 旭万年"
+    },
+    {
+      "key": "koji",
+      "value": "河内源一郎商店の河内菌白麹・河内菌黒麹"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "旭萬年（白麹の通年商品）"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "旭萬年（黒麹の通年商品）"
+    },
+    {
+      "key": "water",
+      "value": "蔵の井戸から汲み上げる鰐塚山系の伏流水"
+    },
+    {
+      "key": "yeast",
+      "value": "蔵付き酵母（田野町に自生する酵母も取り込む）"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留（創業以来守っている）"
+    },
+    {
+      "key": "age",
+      "value": "常圧蒸留の麦焼酎を3年以上寝かせる",
+      "product": "麦麦 旭万年"
+    }
+  ],
+  "products": [
+    {
+      "name": "旭萬年（白麹）",
+      "abv": "25%",
+      "note": "公式サイトが芋焼酎の通年商品とし、当酒造場の定番品と説明"
+    },
+    {
+      "name": "旭萬年（黒麹）",
+      "abv": "25%",
+      "note": "公式サイトが芋焼酎の通年商品とする"
+    },
+    {
+      "name": "旭萬年 35度",
+      "abv": "35%",
+      "note": "公式サイトが芋焼酎の通年商品とする。容量は1,800ml"
+    },
+    {
+      "name": "麦麦 旭万年",
+      "abv": "25%",
+      "age": "3年以上",
+      "note": "公式サイトが麦焼酎の通年商品とし、定番と説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "会社案内",
+      "publisher": "渡邊酒造場 公式サイト",
+      "url": "http://asahi-mannen.com/company/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "原料栽培",
+      "publisher": "渡邊酒造場 公式サイト",
+      "url": "http://asahi-mannen.com/cultivation/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "summary",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "製造工程",
+      "publisher": "渡邊酒造場 公式サイト",
+      "url": "http://asahi-mannen.com/process/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.koji",
+        "spec.water",
+        "spec.yeast",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "商品案内",
+      "publisher": "渡邊酒造場 公式サイト",
+      "url": "http://asahi-mannen.com/product/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "taste",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイトは文字化けなし（UTF-8）。ページタイトルの会社名表記は「渡邊酒造場」「渡邉酒造場」が混在、本文の沿革どおり「有限会社渡邊酒造場」を採用。創業年は「創業百周年（2014年）」の記載のみで「創業 1914年」とは明記が無いため founded は null（1914年は沿革の「渡邊醸造を設立」の年として history に記載）。限定商品（無濾過旭萬年・雪のまんねん・夏のまんねん・旭万年星 等）は products に入れず。",
+  "updated": "2026-12-29"
+}
