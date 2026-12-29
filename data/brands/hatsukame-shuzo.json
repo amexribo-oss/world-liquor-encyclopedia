@@ -1,0 +1,106 @@
+{
+  "id": "hatsukame-shuzo",
+  "name": "初亀（初亀醸造）",
+  "nameEn": "Hatsukame",
+  "type": "sake",
+  "country": "jp",
+  "area": "静岡県藤枝市岡部町岡部",
+  "founded": {
+    "year": 1636,
+    "what": "初亀醸造の創業（寛永13年）"
+  },
+  "abv": {
+    "value": "16%",
+    "product": "秘蔵純米大吟醸 亀"
+  },
+  "summary": "静岡県藤枝市の初亀醸造が醸す清酒の銘柄で、公式サイトは1636年の創業と説明している。",
+  "history": "公式サイトによると、1636年（寛永13年）に屋号を「足名屋」とし、初代当主の橋本九郎右衛門が現在の静岡市葵区中町で酒造業を始めた。その後、藤枝市岡部町の造り酒屋を第2醸造所として操業し、のちに岡部町の蔵に一本化して現在に至る。",
+  "production": "公式サイトによると、原料米には静岡県の酒造好適米「誉富士」と兵庫県東条産の「山田錦」を主に使う。蔵内の地下約50mの井戸から汲み上げる南アルプスの伏流水を、洗米と浸漬、酒の仕込み、割水、用具の洗浄まで全ての醸造工程に使うという。",
+  "taste": "公式サイトは、甘さと酸味は控えめで、爽やかで品のある香りをまとい、口当たりが軽やかで酒米由来の程よい旨味が広がる「静岡型」のクラシックな日本酒を理想としていると説明している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "秘蔵純米大吟醸 亀"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県東条産山田錦100%",
+      "product": "秘蔵純米大吟醸 亀"
+    },
+    {
+      "key": "polishing",
+      "value": "麹米・掛米ともに40%",
+      "product": "秘蔵純米大吟醸 亀"
+    },
+    {
+      "key": "ingredients",
+      "value": "米（国産）、米麹（国産米）",
+      "product": "秘蔵純米大吟醸 亀"
+    },
+    {
+      "key": "age",
+      "value": "瓶詰め後に36ヶ月以上の氷温熟成",
+      "product": "秘蔵純米大吟醸 亀"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "初亀醸造株式会社（トップページ）",
+      "publisher": "初亀醸造 公式サイト",
+      "url": "https://hatsukame.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "静岡最古の酒蔵（歴史）",
+      "publisher": "初亀醸造 公式サイト",
+      "url": "https://hatsukame.jp/history",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "厳選した酒米と清冽な水（酒米と水）",
+      "publisher": "初亀醸造 公式サイト",
+      "url": "https://hatsukame.jp/ingredients",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "静岡の食文化との調和（想い）",
+      "publisher": "初亀醸造 公式サイト",
+      "url": "https://hatsukame.jp/thought",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste"
+      ]
+    },
+    {
+      "title": "秘蔵純米大吟醸 亀",
+      "publisher": "初亀醸造 公式サイト",
+      "url": "https://hatsukame.jp/product/kame",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing",
+        "spec.ingredients",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "jp115。静岡県。公式 hatsukame.jp は拡張子なしURLへの301後に取得。歴史ページの第2醸造所取得年が日本語（1876年）と英語（1868年）で食い違うため年は書かない。maker は会社名がフッターの住所欄のみのため null。限定品の「大吟醸 愛」・受賞歴・「静岡最古」「吟醸づくりのパイオニア」等の評価語は書かない。ラインナップに通年・定番の明記が無いため products は空。",
+  "updated": "2026-12-29"
+}
