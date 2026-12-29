@@ -1,0 +1,89 @@
+{
+  "id": "kuninkaantien-panimo",
+  "name": "Kuninkaantien Panimo",
+  "nameEn": "Kuninkaantien Panimo",
+  "type": "beer",
+  "country": "fi",
+  "area": "Piikkiö",
+  "founded": {
+    "year": 2016,
+    "what": "Kuninkaantien Panimo の設立"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Tuorlan PILS"
+  },
+  "summary": "フィンランドの Piikkiö にある醸造所。公式サイトは、地元で生産された、ホップだけで風味づけした新鮮なビールを造ると説明している。",
+  "history": "公式サイトによると、2016年に設立された。ニュース記事によると、Tuorlan KAURA は2022年夏の新商品として、Tuorlan SAVUKAURA は2023年3月末の発表で新商品として紹介された。",
+  "production": "公式サイトのニュース記事によると、Tuorlan KAURA と SAVUKAURA はろ過しない上面発酵のビールで、ホップで風味づけし添加物は使わず、ドイツの純粋令に従って造る。",
+  "taste": "公式サイトは Tuorlan PILS を、すっきりと軽いろ過しないチェコ風のピルスナーで、心地よいホップの後味が残ると説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "下面発酵・ろ過しない",
+      "product": "Tuorlan PILS"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵・ろ過しない",
+      "product": "Tuorlan VEHNÄ"
+    },
+    {
+      "key": "hops",
+      "value": "Saaz。仕上げのホップとして使う",
+      "product": "Tuorlan PILS"
+    },
+    {
+      "key": "hops",
+      "value": "Hallertau Tradition。アロマホップとして使う",
+      "product": "Tuorlan VEHNÄ"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、オーツ、えんどう、ホップ、酵母、塩",
+      "product": "Tuorlan SAVUKAURA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kuninkaantien Panimo（トップページ）",
+      "publisher": "Kuninkaantien Panimo 公式サイト",
+      "url": "https://kuninkaantienpanimo.fi/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "abv",
+        "taste",
+        "spec.fermentation",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Tuorlan SavuKaura – paikallinen perinteinen uutuus",
+      "publisher": "Kuninkaantien Panimo 公式サイト",
+      "url": "https://kuninkaantienpanimo.fi/tuorlan-savukaura-paikallinen-perinteinen-uutuus/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Tuorlan Kaura – kesän 2022 uutuusolut",
+      "publisher": "Kuninkaantien Panimo 公式サイト",
+      "url": "https://kuninkaantienpanimo.fi/tuorlan-kaura-kesan-2022-uutuusolut/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "年齢確認なし・制作会社フッターなし。通年・定番の明記が無く products は無し（Kaura・SavuKaura は『uutuus』）。2つの記事でオーツ由来原料の生産者表記が食い違うため、原料の出どころは書かず。ヘッドブルワーの氏名は書かず。",
+  "updated": "2026-12-30"
+}

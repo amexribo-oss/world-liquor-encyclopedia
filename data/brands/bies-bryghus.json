@@ -1,0 +1,60 @@
+{
+  "id": "bies-bryghus",
+  "name": "Bie's Bryghus",
+  "nameEn": "Bie's Bryghus",
+  "type": "beer",
+  "country": "dk",
+  "area": "Hobro",
+  "founded": {
+    "year": 1841,
+    "what": "Frederik Bie と Anton Bie の兄弟による Adelgade 26 の醸造所の創設"
+  },
+  "summary": "デンマークの Hobro にあるマイクロブルワリー。公式サイトは、1841年からの Hobro のビールの歴史を掲げ、ろ過せず低温殺菌もしないビールを造ると説明している。",
+  "history": "公式サイトの沿革ページによると、1841年に Frederik Bie と Anton Bie の兄弟が Adelgade 26 に醸造所を創設し、1846年に弟の Hans Jacob Bie が引き継いだ。1980年12月1日に大手ビール会社の圧力で閉鎖された後、2006年に保護建物でのマイクロブルワリー構想が生まれ、2010年に大規模な改修を経て Bies Bryghus が開業した。現在は地元の出資者が所有している。",
+  "production": "沿革ページによると、ビールはろ過せず低温殺菌もしない方式で、1,000リットルのバッチで仕込む。瓶入りのビールは Randers Bryghus と協力して、Hobro の醸造所で使うのと同じレシピで造っている。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "ろ過せず、低温殺菌もしない"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bies Bryghus Hobro（トップページ）",
+      "publisher": "Bie's Bryghus 公式サイト",
+      "url": "https://www.biesbryghus.dk",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Historien",
+      "publisher": "Bie's Bryghus 公式サイト",
+      "url": "https://www.biesbryghus.dk/historien",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "area",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "ØL",
+      "publisher": "Bie's Bryghus 公式サイト",
+      "url": "https://www.biesbryghus.dk/ol",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。トップページの『siden 1841』と沿革ページが一致。ビールの範囲（9種 vs 12名）は出典内で不一致のため数は書かず。個別ビールの度数・定番表示なしで products は空。『håndbrygget』の語は使わず。",
+  "updated": "2026-12-30"
+}

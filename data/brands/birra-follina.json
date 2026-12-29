@@ -1,0 +1,62 @@
+{
+  "id": "birra-follina",
+  "name": "Birra Follina",
+  "nameEn": "Birra Follina",
+  "type": "beer",
+  "country": "it",
+  "area": "Follina",
+  "summary": "イタリアの Follina にあるクラフトビール醸造所。公式サイトはビールのシリーズを紹介し、ビールをもとにした蒸留酒 Majoris も載せている。",
+  "history": "公式サイトによると、クラフトビールを造る構想は1992年に遡り、プロジェクトは2012年に実現した。トップページは、このマイクロブルワリーが2012年に生まれたと説明している。",
+  "production": "公式サイトの原料のページによると、酵母は Saccharomyces cerevisiae の系統。ホップは主にドイツ産のものを選んでいる。商品ページは、Birra Sanavalle の少量を湯せんで2回蒸留した麦芽の蒸留酒 Majoris を紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "主にドイツ産"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Birra Follina（トップページ）",
+      "publisher": "Birra Follina 公式サイト",
+      "url": "https://www.birrafollina.it/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Chi siamo",
+      "publisher": "Birra Follina 公式サイト",
+      "url": "https://www.birrafollina.it/birre-artigianali-birra-follina.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Elementi（水・麦芽・ホップ・酵母）",
+      "publisher": "Birra Follina 公式サイト",
+      "url": "https://www.birrafollina.it/birra-acqua-malto-lievito-luppolo-passione.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Prodotti（ビールと蒸留酒）",
+      "publisher": "Birra Follina 公式サイト",
+      "url": "https://www.birrafollina.it/birre-follina-artigianali-di-qualita-distillati.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。トップは『nasce nel 2012』、chi siamo は『progetto finalmente realizzato nel 2012』で、創業・設立の明記は無く founded は null。1992年は構想の年。Helles Pixxel は下面発酵（上面発酵の説明と例外）なので spec は酵母の系統と説明にとどめ、商品の度数・定番表示が無く products は空。関係者の人名は書かず。",
+  "updated": "2026-12-30"
+}

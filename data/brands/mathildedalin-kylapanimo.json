@@ -1,0 +1,74 @@
+{
+  "id": "mathildedalin-kylapanimo",
+  "name": "Mathildedalin Kyläpanimo",
+  "nameEn": "Mathildedalin Kyläpanimo",
+  "type": "beer",
+  "country": "fi",
+  "area": "Salo の Mathildedal",
+  "abv": {
+    "value": "6.9%",
+    "product": "Teijo"
+  },
+  "summary": "フィンランドの Mathildedal にある小規模な醸造所。公式サイトは、La Mer、Mathilda、Teijo などのビールを紹介している。",
+  "history": "公式サイトの醸造所のページは、村の住民が設立した小規模な醸造所で、Mathildedal の製鉄所村の中心にあると紹介している。",
+  "production": "公式サイトの醸造所のページによると、住民やビール好きと世界のビールのタイプのうち最良のものを研究し、それぞれに「村風のひねり」を加えた自分たちの版を造る。ビールには季節ごとに楽しむものがあるという考えも述べている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "インディア・ペール・エール",
+      "product": "Teijo"
+    },
+    {
+      "key": "style",
+      "value": "アメリカン・ペール・エール",
+      "product": "La Mer"
+    },
+    {
+      "key": "style",
+      "value": "小麦ビール",
+      "product": "Mathilda"
+    },
+    {
+      "key": "hops",
+      "value": "ウェストコースト系のホップ",
+      "product": "Loisto"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mathildedalin Kyläpanimo（トップページ）",
+      "publisher": "Mathildedalin Kyläpanimo 公式サイト",
+      "url": "https://kylapanimo.fi/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Panimo",
+      "publisher": "Mathildedalin Kyläpanimo 公式サイト",
+      "url": "https://kylapanimo.fi/panimo/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Oluet",
+      "publisher": "Mathildedalin Kyläpanimo 公式サイト",
+      "url": "https://kylapanimo.fi/oluet/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "spec.style",
+        "spec.hops",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "年齢確認なし・制作会社フッターなし。創業年は無く founded は null（『toistakymmentä vuotta』は書かず）。定番・通年の明記が無いため products は無し（ページには季節品・限定品も混在）。",
+  "updated": "2026-12-30"
+}

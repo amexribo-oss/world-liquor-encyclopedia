@@ -1,0 +1,76 @@
+{
+  "id": "brouwerij-noordt",
+  "name": "Brouwerij Noordt",
+  "nameEn": "Brouwerij Noordt",
+  "type": "beer",
+  "country": "nl",
+  "area": "Rotterdam",
+  "abv": {
+    "value": "7.5%",
+    "product": "Tripel"
+  },
+  "summary": "オランダのロッテルダムにある醸造所兼テイスティングルーム。公式サイトはビールを Core range・Low alcohol・Specials の見出しに分けて紹介している。",
+  "history": "公式サイトの醸造所のページによると、2015年から醸造しており、2015年9月にロッテルダムで完全に醸造した最初のビールがタンクから出た。公式サイトは、その場所を Oude Noorden 地区の旧消防署と説明している。",
+  "production": "公式サイトの醸造所のページは、タンクで醸造していることに触れ、ビールを引き締まった、なめらか、飲み進めやすいと表現している。ビールのページによると、Cold IPA と Bok は下面発酵で醸造している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "トリペル",
+      "product": "Tripel"
+    },
+    {
+      "key": "style",
+      "value": "セッション・ペールエール",
+      "product": "West Coast Session"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵",
+      "product": "Cold IPA"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵",
+      "product": "Bok"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brouwerij Noordt（トップページ）",
+      "publisher": "Brouwerij Noordt 公式サイト",
+      "url": "https://www.brouwerijnoordt.nl/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Brouwerij",
+      "publisher": "Brouwerij Noordt 公式サイト",
+      "url": "https://www.brouwerijnoordt.nl/brouwerij",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Bieren",
+      "publisher": "Brouwerij Noordt 公式サイト",
+      "url": "https://www.brouwerijnoordt.nl/bieren-1",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "abv",
+        "spec.style",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "年齢確認なし。『brouwt sinds 2015』は創業の明記ではないため founded は null。Core range 見出しのみで通年・定番の明記が無く products は無し。ビールの数や個別の度数はページに無いものは書かず。Squarespace 系で制作会社フッター・llms.txt は取得結果に無かった。情報は薄め（出典3ページ）。",
+  "updated": "2026-12-30"
+}
