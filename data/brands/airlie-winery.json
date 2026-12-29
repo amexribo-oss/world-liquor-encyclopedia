@@ -1,0 +1,70 @@
+{
+  "id": "airlie-winery",
+  "name": "エアリー・ワイナリー",
+  "nameEn": "Airlie Winery",
+  "kana": "えありー わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州モンマス（ウィラメット・ヴァレー）",
+  "founded": {
+    "year": 1986,
+    "what": "公式サイトの沿革が「当初の所有者がエアリー・ワイナリーを設立した」と記す年"
+  },
+  "summary": "オレゴン州モンマスにあるウィラメット・ヴァレーのワイナリー。公式サイトによると、30エーカーの自社畑で9品種のブドウを育てる。",
+  "history": "公式サイトの沿革によると、当初の所有者がダン・フォレスト・ヴィンヤードの植え付けを1983年に始め、1986年にエアリー・ワイナリーを設立した。メアリー・オルソンが1997年にワイナリーと自社畑を購入し、ワインメーカーのエリザベス・クラークは2005年に加わった。",
+  "production": "公式サイトによると、栽培する9品種はピノ・ノワール、ピノ・グリ、ピノ・ブラン、シャルドネ、リースリング、ミュラー・トゥルガウ、ゲヴュルツトラミネール、マレシャル・フォッシュ、マスカット・オットネル。品種ごとに収穫の判断から酵母の選択、発酵温度までを別々に決め、甘口は発酵を途中で止めてブドウ由来の糖を残して造る。赤には1.25トンの発酵槽を使う。",
+  "taste": "公式サイトは、ワインメーカーが最小限の扱いで、バランスがよく新鮮なワインを目指すと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、ピノ・グリ、ピノ・ブラン、シャルドネ、リースリング、ミュラー・トゥルガウ、ゲヴュルツトラミネール、マレシャル・フォッシュ、マスカット・オットネル（30エーカーで育てる9品種）"
+    },
+    {
+      "key": "appellation",
+      "value": "ウィラメット・ヴァレー"
+    },
+    {
+      "key": "fermentation",
+      "value": "赤は1.25トンの小型の発酵槽を使う。甘口は発酵を止めて天然の糖を残す"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Home",
+      "publisher": "Airlie Winery 公式サイト",
+      "url": "https://www.airliewinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "About Airlie Winery",
+      "publisher": "Airlie Winery 公式サイト",
+      "url": "https://www.airliewinery.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Meticulously Crafted Wines",
+      "publisher": "Airlie Winery 公式サイト",
+      "url": "https://www.airliewinery.com/meticulously-crafted-wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。年齢確認の画面は出ず本文取得可。商品ごとの度数・価格は出典に無く、定番と明記された商品が無いため products は空。「受賞歴」「Women Owned」等の記述は書かず。maker は本文に製造者としての記載が無く null。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "analemma-wines",
+  "name": "アナレマ・ワインズ",
+  "nameEn": "Analemma Wines",
+  "kana": "あなれま わいんず",
+  "type": "wine",
+  "country": "us",
+  "area": "コロンビア・ゴージ（Mosier Hills）",
+  "summary": "コロンビア・ゴージのバイオダイナミック生産者。公式サイトによると、ワインはコロンビア・ゴージ産のブドウ100%で、敷地内の醸造所で造る。",
+  "history": "公式サイトによると、2010年にコロンビア・ゴージで栽培を始め、2011年に Mosier Hills のサクランボ果樹園を拠点とし、2012年に自社畑の最初のブドウの木を植えた。2017年にデメターのバイオダイナミック認証を受け、2020年に最初のバイオダイナミック・ワインを発売した。",
+  "production": "公式サイトによると、自社でブドウ畑を営み、ワインはすべて敷地内の醸造所で造る。Mosier Hills の拠点は52エーカーで、再生型農業の実践を掲げる。ワインについては、ピュアで透明、添加物を使わないと説明している。",
+  "taste": "公式サイトは、自社のワインを「ピュアで透明、添加物を使わず、個性にあふれる」ものと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "コロンビア・ゴージ産のブドウ100%"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Analemma Wines（トップページ）",
+      "publisher": "Analemma Wines 公式サイト",
+      "url": "https://analemmawines.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "taste",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Analemma Wines 公式サイト",
+      "url": "https://analemmawines.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Estate Vineyard",
+      "publisher": "Analemma Wines 公式サイト",
+      "url": "https://analemmawines.com/our-vineyards/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Values",
+      "publisher": "Analemma Wines 公式サイト",
+      "url": "https://analemmawines.com/values/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "taste"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。創業年は「Since its inception in 2011」「2010年から栽培」と表現が揺れるため founded は null。州名（オレゴン）は出典本文に所在地として明記が無く area に書かず。複数の畑（Atavus・Oak Ridge）は現在の関係が本文内で矛盾するため書かず。ワイン名・度数・品種別の定番表示が無く products は空。「カルト的人気」等の評価は書かず。",
+  "updated": "2026-12-29"
+}

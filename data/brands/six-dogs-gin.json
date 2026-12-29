@@ -1,0 +1,86 @@
+{
+  "id": "six-dogs-gin",
+  "name": "Six Dogs Gin",
+  "nameEn": "Six Dogs Gin",
+  "kana": "しっくす どっぐす じん",
+  "type": "gin",
+  "country": "za",
+  "area": "西ケープ州の De Wet",
+  "summary": "南アフリカ西ケープ州の De Wet の蒸溜所が造るジン。公式サイトのジンはカルー、ブルー、ピノタージュ、ハニー・ライムの4種。",
+  "history": "公式サイトによると、始まりは犬6匹を飼う小屋と、古い銅の湯沸かし器を改造した蒸溜器で、蒸溜家チャールズ・ブライアントに、兄弟のグレンと友人の Luigi Marucchi が加わった。のちに二つ目の蒸溜所を開き、販売拠点をオランダに設けたと説明している。",
+  "production": "公式サイトによると、仕様に合わせて設計した銅製の蒸溜器を使い、繊細なボタニカルの一部は真空下で蒸溜してから、あとで合わせると説明している。使う水は蒸溜所のある谷の山の水で、カルーの野生の植物の一部や自社で育てたボタニカルをジンに使う。",
+  "taste": "公式サイトは、Six Dogs Karoo をジュニパーを中心にした「モダン・クラシック」のジンで、繊細でバランスがよいと説明している。",
+  "publicNote": "公式サイトは、このブランドでジンのほかにブランデーとワインも扱っている。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "仕様に合わせて設計した銅の蒸溜器。繊細なボタニカルの一部は真空下で蒸溜し、あとで合わせる"
+    },
+    {
+      "key": "water",
+      "value": "蒸溜所のある谷の山の水"
+    },
+    {
+      "key": "botanicals",
+      "value": "厳選した12種のボタニカル。特徴となるボタニカルは農場で育ち、Karoo thorn flower と野生のラベンダーを集める。ライム、マンダリン、レモン・ブッフ（lemon buchu）が柑橘の風味を加える",
+      "product": "Six Dogs Karoo"
+    },
+    {
+      "key": "botanicals",
+      "value": "バタフライピー（blue pea）の花で自然な青色をつける",
+      "product": "Six Dogs Blue"
+    },
+    {
+      "key": "ingredients",
+      "value": "蒸溜したジンに、全粒のピノタージュのブドウを数週間浸して色を移す",
+      "product": "Six Dogs Pinotage Stained"
+    },
+    {
+      "key": "ingredients",
+      "value": "ライムとはちみつ。はちみつは救出されたミツバチを農場に移して採れたもの",
+      "product": "Six Dogs Honey Lime"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Six Dogs Distillery（トップページ）",
+      "publisher": "Six Dogs 公式サイト",
+      "url": "https://sixdogs.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Six Dogs 公式サイト",
+      "url": "https://sixdogs.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "spec.distillation",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Six Dogs 公式サイト",
+      "url": "https://sixdogs.com/products/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "products",
+        "publicNote",
+        "spec.botanicals",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（experiences ページは結婚式向けのためこの項では使わず）。founded・abv は出典に無く null。maker は「Six Dogs Distillery」の表記はあるが会社名としての明記が無く null。同サイトは XO ブランデーと Red Chenin（ワイン）も扱うが、サイト自身が「predominantly a gin brand」と説明するため type は gin。「30カ国以上で販売」等の流通の主張は書かず。",
+  "updated": "2026-12-29"
+}

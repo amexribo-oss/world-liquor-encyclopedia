@@ -1,0 +1,73 @@
+{
+  "id": "butler-winery",
+  "name": "バトラー・ワイナリー",
+  "nameEn": "Butler Winery",
+  "kana": "ばとらー わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "インディアナ州ブルーミントン",
+  "summary": "インディアナ州ブルーミントンのワイナリー。公式サイトによると、インディアナ産のブドウでワインを造り、畑はインディアナ・アップランズAVAの北の境界の内側にある。",
+  "history": "公式サイトによると、ジム・バトラーは1977年にオリバー・ワイナリーのワインメーカーとなり、1982年に同社を離れた。公式サイトは、バトラー・ワイナリーが1983年からインディアナ産ブドウのワインを造っていると説明している。ジムは2006年にインディアナ・アップランズのAVA指定を申請し、2013年に承認された。",
+  "production": "公式サイトによると、畑は5エーカー超で、自社でシャンブルサンとノートン（赤）、シャルドネル、セイヴァル・ブラン、ヴィダル・ブラン、ヴィニョール（白）の6品種を栽培し、いずれもフランスとアメリカの交配品種。年間1万2,000ガロン超のワインを造り、フレンチオーク樽で熟成する辛口から果実味のある甘口まで取りそろえる。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャンブルサン、ノートン、シャルドネル、セイヴァル・ブラン、ヴィダル・ブラン、ヴィニョール（自社で育てる6品種）"
+    },
+    {
+      "key": "appellation",
+      "value": "インディアナ・アップランズAVA（畑は北の境界の内側）"
+    },
+    {
+      "key": "cask",
+      "value": "辛口ワインの一部はフレンチオーク樽で熟成"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Butler Winery（トップページ）",
+      "publisher": "Butler Winery 公式サイト",
+      "url": "https://butlerwinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Butler Winery 公式サイト",
+      "url": "https://butlerwinery.com/history/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "Butler Winery 公式サイト",
+      "url": "https://butlerwinery.com/vineyard/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes",
+        "spec.appellation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Indiana Uplands AVA",
+      "publisher": "Butler Winery 公式サイト",
+      "url": "https://butlerwinery.com/indiana-uplands-ava/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。ページ下部の「21歳以上」の注意書きは年齢ゲートではなく本文取得可。「Since 1983」は創業年の明記ではないため founded は null。隣人（Foggy Ridge）が育てる追加2エーカー（マルケット・トラミネット）は自社栽培の6品種に含めず。商品ページは州別発送の案内のみで products は空。「oldest wineries」「award winning」は書かず。",
+  "updated": "2026-12-29"
+}
