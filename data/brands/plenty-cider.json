@@ -1,0 +1,93 @@
+{
+  "id": "plenty-cider",
+  "name": "プレンティ・サイダー",
+  "nameEn": "Plenty Cider",
+  "kana": "ぷれんてぃ さいだー",
+  "type": "cider",
+  "country": "au",
+  "area": "タスマニア州プレンティ（ダーウェント・バレー）",
+  "summary": "タスマニア州ダーウェント・バレーのプレンティにあるサイダリー。公式サイトによると、果実の大部分はダーウェント・バレー、すべてが南タスマニア産。",
+  "history": "公式サイトのOur Storyによると、サイダーメーカーのアダム（Adam D'Arcy）は、19歳のときに Langhorne Creek のワイナリーで醸造シーズンを過ごし、のちに Winemaking Tasmania と Willie Smiths で働いた。そのうえで、自分の銘柄のサイダーを造っていると説明している。",
+  "production": "公式サイトによると、果実の大部分はダーウェント・バレー、すべてが南タスマニア産で、全商品にオーストラリア産果実100%を示す Cider Australia の「トラストマーク」が付く。Original は小ロットでブレンドし、オークで熟成させると説明している。",
+  "taste": "公式サイトは、Original を「新しい季節のリンゴをかじったよう」で、爽やかでなめらか、Apple + Quince を渋みのタンニン、鮮やかな酸、果実味のバランスが取れた酸味のあるサイダーと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "タスマニア産のリンゴ100%",
+      "product": "Plenty Original"
+    },
+    {
+      "key": "ingredients",
+      "value": "タスマニア産のリンゴとチェリー",
+      "product": "Apple + Cherry"
+    },
+    {
+      "key": "cask",
+      "value": "オークで熟成（小ロットでブレンド）",
+      "product": "Plenty Original"
+    }
+  ],
+  "products": [
+    {
+      "name": "Plenty Original",
+      "note": "公式サイトの Core Range。330ml。タスマニア産リンゴ100%、オークで熟成"
+    },
+    {
+      "name": "Apple + Cherry",
+      "note": "公式サイトの Core Range。330ml。リンゴとチェリーのサイダー"
+    },
+    {
+      "name": "Apple + Quince",
+      "note": "公式サイトの Core Range。330ml。酸味のあるサイダーと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Plenty Cider – Tasmanian Cider（トップページ）",
+      "publisher": "Plenty Cider 公式サイト",
+      "url": "https://www.plentycider.com.au/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Plenty Cider 公式サイト",
+      "url": "https://www.plentycider.com.au/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Core Range",
+      "publisher": "Plenty Cider 公式サイト",
+      "url": "https://www.plentycider.com.au/core-range/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "products",
+        "production",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Cidery",
+      "publisher": "Plenty Cider 公式サイト",
+      "url": "https://www.plentycider.com.au/our-cidery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。創業年・ABVは出典に無し。maker は住所欄・酒類免許表記のみで本文の製造者記載ではないため null。「handcrafted」「受賞」は書かず。トップページのカートン商品（Raspberry Punch など）は通年か不明のため載せず。「新築のサイダリー」「営業日・食事」は書かず。",
+  "updated": "2026-12-29"
+}

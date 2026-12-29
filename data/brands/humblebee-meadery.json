@@ -1,0 +1,106 @@
+{
+  "id": "humblebee-meadery",
+  "name": "ハンブルビー・ミードリー",
+  "nameEn": "Humblebee Meadery",
+  "kana": "はんぶるびー みーどりー",
+  "type": "mead",
+  "country": "ca",
+  "area": "BC州バンクーバー",
+  "maker": "Humblebee Meadery",
+  "abv": {
+    "value": "5.5%",
+    "product": "Core Four の各ミード"
+  },
+  "summary": "BC州バンクーバーのミード醸造所。公式サイトによると、Core Four のミードは芳香のある素材を加えて炭酸を含ませ、アルコール度数は5.5%。",
+  "history": "公式サイトによると、ジェフ・ギルハム（Jeff Gillham）とピエール・ヴァシュレス（Pierre Vacheresse）は2009年に飲食業界で出会った。2015年に事業計画を仕上げて製造場所を見つけ、社名を法人登記し、2016年に酒類販売の承認を得て The Bee's Knees と Champion of the Sun を発売したと年表で説明している。",
+  "production": "公式サイトによると、蜂蜜はカナダの養蜂場から購入し、材料は持続可能性に配慮する供給元から調達する。昔のミードを現代の好みに合わせ直すため、芳香のある素材を加えて炭酸を含ませ、Core Four のアルコール度数は5.5%にしたと説明している。",
+  "taste": "公式サイトは、Champion of the Sun を「セイボリーで花の香りがあり、わずかに苦い」、The Bee's Knees を「すっきりして土を思わせ、サイダーに少し似ている」と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "蜂蜜（カナダの養蜂場から購入）に、各商品ごとの素材を加える"
+    },
+    {
+      "key": "ingredients",
+      "value": "サフランとオレンジ",
+      "product": "Champion of the Sun"
+    },
+    {
+      "key": "ingredients",
+      "value": "緑茶とライムリーフ",
+      "product": "The Bee's Knees"
+    },
+    {
+      "key": "ingredients",
+      "value": "リンゴンベリーとエルダーベリー",
+      "product": "Monkberry Moon Delight"
+    },
+    {
+      "key": "ingredients",
+      "value": "ハイビスカスとラベンダー",
+      "product": "It's Business Time"
+    }
+  ],
+  "products": [
+    {
+      "name": "Champion of the Sun",
+      "abv": "5.5%",
+      "note": "サフランとオレンジ。公式サイトの「Core Four」の一つ"
+    },
+    {
+      "name": "The Bee's Knees",
+      "abv": "5.5%",
+      "note": "緑茶とライムリーフ。公式サイトの「Core Four」の一つ"
+    },
+    {
+      "name": "Monkberry Moon Delight",
+      "abv": "5.5%",
+      "note": "リンゴンベリーとエルダーベリー。公式サイトの「Core Four」の一つ"
+    },
+    {
+      "name": "It's Business Time",
+      "abv": "5.5%",
+      "note": "ハイビスカスとラベンダー。公式サイトの「Core Four」の一つ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Humblebee Mead（トップページ）",
+      "publisher": "Humblebee Meadery 公式サイト",
+      "url": "https://www.humblebeemead.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "products",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Humblebee Meadery 公式サイト",
+      "url": "https://www.humblebeemead.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Mead",
+      "publisher": "Humblebee Meadery 公式サイト",
+      "url": "https://www.humblebeemead.com/our-mead/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年は出典に「設立」の明記が無く null（2015年は事業計画・社名の法人登記）。「Core Four」は「(almost) always in stock」と表示。過去商品（Past Pours）・「handmade」の語は載せず。ページ内の SNS 埋め込みは使わず。",
+  "updated": "2026-12-29"
+}

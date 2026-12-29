@@ -1,0 +1,70 @@
+{
+  "id": "craftwork-brewery",
+  "name": "Craftwork Brewery",
+  "nameEn": "Craftwork Brewery",
+  "kana": "craftwork brewery",
+  "type": "beer",
+  "country": "nz",
+  "area": "オアマル（Victorian Precinct）",
+  "maker": "Craftwork Brewery",
+  "summary": "オアマルのナノブルワリー。公式サイトによると、ベルギー風のエールを小ロットで醸造し、瓶または樽の中でコンディショニングする。",
+  "history": "公式サイトによると、2014年に50リットルの規模で始め、のちに200リットルに増やした。2022年に新しい醸造所へ移ってからは、1回の仕込みで500リットルになった。Michael O'Brien と Lee-Ann Scotti が醸造していると説明している。",
+  "production": "公式サイトによると、ビールはすべて小ロットで伝統的な醸造技法を使って造る。早く仕上がるビールは少なくとも2か月、遅いものは3年以上かけて醸造・熟成する。瓶または樽の中でコンディショニングし、強制炭酸にはしないと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ベルギー風のスタイル。公式サイトの区分は、ファームハウス・エール、アビー・エール、ベルギアン・スペシャルティ・エール、バレル熟成のフランダース・サワー・エール、混合発酵のバレル熟成セゾン／ファームハウス・エール、自然発酵のクールシップ・エール"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵（クールシップ）のエールを造ると説明"
+    },
+    {
+      "key": "cask",
+      "value": "バレル熟成のフランダース・サワー・エールと、混合発酵のバレル熟成セゾン／ファームハウス・エールを造ると説明"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Craftwork Brewery Oamaru NZ（トップページ）",
+      "publisher": "Craftwork Brewery 公式サイト",
+      "url": "https://craftworkbrewery.co.nz/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "Craftwork Brewery 公式サイト",
+      "url": "https://craftworkbrewery.co.nz/pages/about-us",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Craftwork Brewery 公式サイト",
+      "url": "https://craftworkbrewery.co.nz/pages/beers",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "spec.style",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年は「We began in 2014」で設立の明記ではなく null。個別のビール名・ABVは取得ページに無く products は空。Rhyme and Reason Brewery の発酵槽の利用、テイスティングルーム・食事・ツアーは書かず。「handcrafted」は書かず。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "cruzat",
+  "name": "Cruzat",
+  "nameEn": "Cruzat",
+  "kana": "cruzat",
+  "type": "wine",
+  "country": "ar",
+  "area": "メンドーサ（ペルドリエル）",
+  "founded": {
+    "year": 2004,
+    "what": "ワイナリーの設立"
+  },
+  "abv": {
+    "value": "12.7%",
+    "product": "Millésime（Iconos）"
+  },
+  "summary": "アルゼンチン・メンドーサのペルドリエルにあるワイナリー。公式サイトによると、瓶内二次発酵の伝統方式でスパークリングワインを造る。",
+  "history": "公式サイトによると、ワイナリーは2004年に、チリの実業家のグループと、アルゼンチンの農業技師・醸造家ペドロ・フェデリコ・ロセル（Pedro Federico Rosell）によって設立された。設立当初から、高級なスパークリングワインを造ることを目標にしていると説明している。",
+  "production": "公式サイトによると、スパークリングワインは瓶内二次発酵の伝統方式で造る。醸造所の年間の生産能力は30万リットルで、地下のセラーは発酵と熟成に適した温度だと説明している。",
+  "taste": "公式サイトは、Nature を柑橘、トロピカルフルーツ、ジャスミン、エルダーとリンデンの花の香りがあるとし、Extra Brut を柑橘と花の香りに、ほのかなトロピカルフルーツの香りが加わると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "スパークリングワイン（瓶内二次発酵の伝統方式）"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶内二次発酵（伝統方式）"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール80%、シャルドネ20%",
+      "product": "Millésime"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール60%、シャルドネ40%",
+      "product": "Nature"
+    },
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール60%、シャルドネ40%（畑はルハン・デ・クージョのペルドリエル）",
+      "product": "Extra Brut"
+    },
+    {
+      "key": "age",
+      "value": "澱とともに10年熟成した香りがあると説明",
+      "product": "Millésime"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Home（英語）",
+      "publisher": "Cruzat 公式サイト",
+      "url": "https://bodegacruzat.com/en/home-en/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Winery",
+      "publisher": "Cruzat 公式サイト",
+      "url": "https://bodegacruzat.com/en/winery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "spec.style",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Iconos sparkling wines – Millésime",
+      "publisher": "Cruzat 公式サイト",
+      "url": "https://bodegacruzat.com/en/espumosos/iconos-sparkling-wines-millesime/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "products",
+        "spec.grapes",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Cuvée sparkling wines – Nature",
+      "publisher": "Cruzat 公式サイト",
+      "url": "https://bodegacruzat.com/en/espumosos/cuvee-sparkling-wines-nature/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Premier sparkling wines – Extra Brut",
+      "publisher": "Cruzat 公式サイト",
+      "url": "https://bodegacruzat.com/en/espumosos/premier-sparkling-wines-extra-brut/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "products",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイト（英語）5ページ。「トップライン」「最初のライン」等の位置づけは書かず。Special Editions（PetNat・Ice・Ratafia など）は限定品の扱いで載せず。日本語のカナ表記が不確かなため name は原綴り。maker は本文に製造者としての記載が無く null。",
+  "updated": "2026-12-29"
+}

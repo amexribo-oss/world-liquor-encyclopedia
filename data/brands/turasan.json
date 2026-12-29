@@ -1,0 +1,94 @@
+{
+  "id": "turasan",
+  "name": "Turasan",
+  "nameEn": "Turasan Winery",
+  "kana": "turasan",
+  "type": "wine",
+  "country": "tr",
+  "area": "カッパドキアのユルギュップ（ネヴシェヒル）",
+  "founded": {
+    "year": 1943,
+    "what": "ユルギュップでのTurasanの設立"
+  },
+  "summary": "カッパドキア・ユルギュップのワイナリー。公式サイトによると、凝灰岩を掘ったセラーでワインを熟成させる。",
+  "history": "公式サイトによると、退職した教師のハサン・トゥラサン（Hasan Turasan）が1943年にユルギュップで設立した。地域のブドウ生産者が育てた豊富なブドウに価値を与えたいという思いから始めたと説明している。",
+  "production": "公式サイトによると、ブドウは自社の畑と各地の契約畑から調達する。醸造家と食品技師の管理のもと、フランス産オーク樽と温度管理をするステンレスタンクを使い分け、樽熟成は6〜18か月（ワインによる）、出荷前に瓶内で少なくとも3か月寝かせると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カッパドキアの畑のブドウとして Emir、Riesling を挙げている"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽と、ステンレスタンクを使い分ける"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンクで発酵温度を継続的に管理する"
+    },
+    {
+      "key": "age",
+      "value": "樽熟成は6〜18か月（ワインによる）。瓶内熟成は出荷前に少なくとも3か月"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Turasan Winery — Ürgüp, Cappadocia（トップページ・英語）",
+      "publisher": "Turasan Winery 公式サイト",
+      "url": "https://www.turasan.com.tr/en/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Family heritage",
+      "publisher": "Turasan Winery 公式サイト",
+      "url": "https://www.turasan.com.tr/en/aile-mirasi",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Grapes and Regions",
+      "publisher": "Turasan Winery 公式サイト",
+      "url": "https://www.turasan.com.tr/en/uzumler-ve-bolgeler",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Production process",
+      "publisher": "Turasan Winery 公式サイト",
+      "url": "https://www.turasan.com.tr/en/uretim-sureci",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Cellar and ageing",
+      "publisher": "Turasan Winery 公式サイト",
+      "url": "https://www.turasan.com.tr/en/mahzen",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト（英語ページ）5ページ。年齢確認の表示があったが回答せず本文は取得できた。「カッパドキア初のワイン生産者」「第一世代…第四世代」「受賞歴」は書かず。製品（銘柄）一覧は出典に無く products は空。maker は本文に製造者としての記載が無く null。KVKKの法人名（Turasan Pazarlama Sanayi ve Ticaret Limited Şirketi）はデータ管理者の表示のため使わず。畑の面積・ABVは出典に無し。",
+  "updated": "2026-12-29"
+}

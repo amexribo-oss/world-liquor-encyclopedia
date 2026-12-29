@@ -1,0 +1,71 @@
+{
+  "id": "bergsig",
+  "name": "Bergsig",
+  "nameEn": "Bergsig Wine Estate",
+  "kana": "Bergsig",
+  "type": "wine",
+  "country": "za",
+  "area": "西ケープ州、ブリードリバー渓谷（Breede River Valley）の上部斜面",
+  "summary": "ブリードリバー渓谷上部の斜面にあるワイナリー。公式サイトによると、ブドウはすべて自社の畑で育てる。",
+  "history": "公式サイトによると、ラテガン（Lategan）家が1843年から所有・運営している。1978年にエステートに指定され、同じ年に最初のBergsig Estateワインを瓶詰めしたと説明している。",
+  "production": "公式サイトによると、エステートは標高240〜350メートルにあり、ブドウはすべて自社の畑で育て、ワインはすべて所有地で醸造・瓶詰めする。収穫は他のワイン産地より2〜3週間遅く始まるのが通例と説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Shiraz、Pinotage、Ruby Cabernet、Merlot",
+      "product": "The Family Friend"
+    },
+    {
+      "key": "cask",
+      "value": "小さなオーク樽で発酵",
+      "product": "Chardonnay"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Home - Bergsig Wine Estate",
+      "publisher": "Bergsig Wine Estate 公式サイト",
+      "url": "https://bergsig.co.za/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Bergsig Wine Estate 公式サイト",
+      "url": "https://bergsig.co.za/history/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Slow Ripening",
+      "publisher": "Bergsig Wine Estate 公式サイト",
+      "url": "https://bergsig.co.za/slow-ripening/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "The Bergsig Estate Wine Range",
+      "publisher": "Bergsig Wine Estate 公式サイト",
+      "url": "https://bergsig.co.za/bergsig-estate-wine-range/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。「EST. 1843」「Since」は家族の所有開始を指す表記のため founded は null（1978年はエステート指定）。Bistro・宿泊・イベントの記載は書かず。受賞歴の記載は書かず。Gewürztraminer NLH は区分が不明確のため products から除外。maker は本文に製造者としての記載が無く null。",
+  "updated": "2026-12-29"
+}
