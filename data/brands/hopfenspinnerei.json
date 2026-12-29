@@ -1,0 +1,80 @@
+{
+  "id": "hopfenspinnerei",
+  "name": "Hopfenspinnerei",
+  "nameEn": "Hopfenspinnerei",
+  "nameLocal": "Hopfenspinnerei",
+  "type": "beer",
+  "country": "at",
+  "area": "ヴァイトホーフェン・アン・デア・ターヤ",
+  "founded": {
+    "year": 2017,
+    "what": "Evelyn Bäck が一人の事業としてホップフェンシュピンネライを設立（2017年5月）"
+  },
+  "summary": "オーストリアのヴァイトホーフェン・アン・デア・ターヤにある有機認証のブルワリー。無濾過・非加熱殺菌のビールを造っている。",
+  "history": "公式サイトによると、2017年5月に Evelyn Bäck が一人の事業として設立した。2020年9月にヴァイトホーフェン・アン・デア・ターヤの古い製粉所を買い、公式サイトはこれを醸造所に改装すると説明している。2021年10月に最初の仕込みをし、同時に有機認証を受けた。",
+  "production": "公式サイトでは、ビールはすべて無濾過・非加熱殺菌で、炭酸も自然発酵由来のみ。冷蔵が必要な生鮮品とし、有機認証を受けているとしている。",
+  "taste": "公式サイトは、Schlederwamperl を淡色でほろ苦く、ホップの香りが立つ有機ヘレスと紹介している。",
+  "publicNote": "公式サイト（ドイツ語）に基づく。限定ビールは載せていない。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "無濾過・非加熱殺菌、炭酸は自然発酵由来のみ"
+    },
+    {
+      "key": "style",
+      "value": "有機ヘレス",
+      "product": "Schlederwamperl"
+    },
+    {
+      "key": "style",
+      "value": "有機ファームハウス・エール",
+      "product": "Urroggen Urgut"
+    },
+    {
+      "key": "ingredients",
+      "value": "古いライ麦品種「Waldstaudekorn」を使用。醸造所から数キロの場所で栽培されている",
+      "product": "Urroggen Urgut"
+    }
+  ],
+  "products": [
+    {
+      "name": "Schlederwamperl",
+      "note": "有機ヘレス"
+    },
+    {
+      "name": "Ziegengeist",
+      "note": "有機アルトビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About",
+      "publisher": "Hopfenspinnerei 公式サイト",
+      "url": "https://www.hopfenspinnerei.at/about/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "founded",
+        "area",
+        "history",
+        "summary",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Unsere Biere",
+      "publisher": "Hopfenspinnerei 公式サイト",
+      "url": "https://www.hopfenspinnerei.at/unsere-biere/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.filtration",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト（ドイツ語）で確認。サイトに載る大会・品評会の結果は転記していない。限定ビール（limited edition）は products から除外。Schlederwamperl は Standardsorten と明記された2種（Camillo、Wundermilde）とは別に、同じ製品一覧の筆頭に載る定番として記載。度数は一覧に見当たらず null。",
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "weingut-christ-wien",
+  "name": "Weingut Christ",
+  "nameEn": "Weingut Christ",
+  "nameLocal": "Weingut & Heuriger Christ",
+  "type": "wine",
+  "country": "at",
+  "area": "ウィーン、イェードラースドルフ",
+  "summary": "オーストリアの首都ウィーンの北にある、ビザンベルクのワイナリー。ホイリゲ（自家ワインの酒場）も営む有機ワイナリーで、ウィーン混植白ワイン（ウィーナー・ゲミシュター・ザッツ）や赤ワインを造っている。",
+  "history": "公式サイトによると、一家は約400年前から農業に携わってきたと記されている。かつては小さな混合農場だったが、1980年代にフランツとヨハンナ・クリストが専らワイン造りに特化することを決めた。現在はその息子のライナー・クリストが運営を担っている。",
+  "production": "公式サイトでは、ビザンベルクにある6つの区画（リート）で、黄土・石灰・段丘礫の土壌にブドウを栽培し、約4分の3が白ワインだとしている。2014年から畑はすべて有機栽培。地下には個別に管理された5つの気候帯のセラーがあり、ワインの熟成に使い分けている。",
+  "publicNote": "公式サイト（ドイツ語）に基づく。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "ウィーナー・ゲミシュター・ザッツ DAC",
+      "product": "Wiener Gemischter Satz DAC"
+    },
+    {
+      "key": "grapes",
+      "value": "白ワインが約4分の3、赤ワインはツヴァイゲルトなど"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weingut & Heuriger Christ（トップページ）",
+      "publisher": "Weingut Christ 公式サイト",
+      "url": "https://weingut-christ.at/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "summary",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Weingut（歴史）",
+      "publisher": "Weingut Christ 公式サイト",
+      "url": "https://weingut-christ.at/weingut/geschichte/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Vinifikation",
+      "publisher": "Weingut Christ 公式サイト",
+      "url": "https://weingut-christ.at/weingut/vinifikation/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Weine vom Bisamberg",
+      "publisher": "Weingut Christ 公式サイト",
+      "url": "https://weingut-christ.at/weine/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.classification",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Heuriger Christ",
+      "publisher": "Weingut Christ 公式サイト",
+      "url": "https://weingut-christ.at/heuriger/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト（ドイツ語）で確認。農場の創設は年の記載がなく founded は null。サイトの『Landessieger』『SALON』など受賞・選出の記述と、『renommiert』などの形容は転記していない。商品ごとの定番表示がないため products は空、味わいの記述も個別商品のものがなく taste は null。",
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "brasserie-la-franche",
+  "name": "Brasserie La Franche",
+  "nameEn": "Brasserie La Franche",
+  "nameLocal": "La Franche",
+  "type": "beer",
+  "country": "fr",
+  "area": "ジュラ県ラ・フェルテ",
+  "summary": "フランス・ジュラ県のラ・フェルテにあるブルワリー。有機農業認証のビールを造り、白・ブロンド・アンバー・ブラウンの4種を通年でほぼ常時揃えているほか、季節限定ビールや創作ビールも出している。",
+  "history": "公式サイトによると、2003年の秋、Jean-Yves と Régis が Moulin de Marnay を訪れた際にビールを造る着想を得た。最初の試作は Jean-Yves と Frank が行い、Régis は勉強に戻っている。ジュラの Régis の家の納屋で100リットル単位の仕込みを始め、2005年に協会（アソシエーション）を作ることにした。2007年にラ・フェルテの建物を見つけて有限会社（SARL）を設立。1000リットルの仕込みができる設備を整える1年間の工事を経て、2008年夏にラ・フェルテでの最初の仕込みが始まった。",
+  "production": "公式サイトでは、使う大麦麦芽はすべて有機農業由来で、泡立ち（二次発酵）に使う糖も有機。ホップは大部分が有機で、入手できる限り有機のものを使い、スパイスは加えない、と説明している。納品は自社で行う分が多いとも記されている。",
+  "taste": "公式サイトは、La Franche Galle をスパイスなしの白ビールで、軽く酸味があり穏やかと紹介している。La Franche d'en bas はフルーティーで、意外な苦味がある、と説明する。",
+  "publicNote": "公式サイト（フランス語）に基づく。住所はサイトの下部に記載のもの。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "有機農業由来の大麦麦芽のみを使用"
+    },
+    {
+      "key": "style",
+      "value": "白ビール（スパイス不使用）",
+      "product": "La Franche Galle"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Franche Galle",
+      "note": "白ビール"
+    },
+    {
+      "name": "La Franche d'en bas",
+      "note": "ブロンド"
+    },
+    {
+      "name": "La Franche de vie",
+      "note": "アンバー"
+    },
+    {
+      "name": "La Franche Ipane",
+      "note": "ブラウン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "La brasserie",
+      "publisher": "La Franche 公式サイト",
+      "url": "http://www.lafranche.net/la-brasserie/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "La philosophie",
+      "publisher": "La Franche 公式サイト",
+      "url": "http://www.lafranche.net/la-philosophie/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "production",
+        "spec.malt",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Les bières",
+      "publisher": "La Franche 公式サイト",
+      "url": "http://www.lafranche.net/les-bieres/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    },
+    {
+      "title": "LA FRANCHE GALLE – BIÈRE BLANCHE",
+      "publisher": "La Franche 公式サイト",
+      "url": "http://www.lafranche.net/la-franche-galle-biere-blanche/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "production"
+      ]
+    },
+    {
+      "title": "LA FRANCHE D'EN BAS – BIÈRE BLONDE",
+      "publisher": "La Franche 公式サイト",
+      "url": "http://www.lafranche.net/la-franche-en-bas-biere-blonde/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト（フランス語）で確認。SARL の『est créée』は設立の記述だが『創業』の明記ではないため founded は null（history に記載）。サイトにある『世界最優秀ビール』など受賞・順位に関する記述は転記していない。度数は確認できず null。季節限定・創作ビールは products から除外。",
+  "updated": "2026-12-30"
+}

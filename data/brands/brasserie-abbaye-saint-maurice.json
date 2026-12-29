@@ -1,0 +1,129 @@
+{
+  "id": "brasserie-abbaye-saint-maurice",
+  "name": "Brasserie de l'Abbaye de St-Maurice",
+  "nameEn": "Brasserie de l'Abbaye de St-Maurice",
+  "nameLocal": "Brasserie de l'Abbaye de St-Maurice",
+  "type": "beer",
+  "country": "ch",
+  "area": "サン＝モーリス",
+  "abv": {
+    "value": "8.5%vol",
+    "product": "DXV"
+  },
+  "summary": "スイスのサン＝モーリス修道院が自らのビールとして立ち上げた醸造所。アビー・トリプルの「DXV」、白ビールの「CANDIDE」、アンバーの「FEBRIS」の3種を揃えている。",
+  "history": "公式サイトによると、修道院は1500年以上の歴史を持ち、その修道院が自分たちのビールを出すことにしたのがこの醸造所。醸造所の建物が修道院の記録に初めて出てくるのは1244年で、かつては「ぶどう搾り場」と呼ばれ、醸造所にする前は修道院のワイン造りに使われていた。建物は醸造設備を入れるため全面的に改装されている。",
+  "production": "公式サイトでは、白ビールCANDIDEに修道院に残る1319年の羊皮紙から採った酵母を使うとしている（ローザンヌ大学のスタートアップが修道院内で酵母株を採取したと説明）。DXVとCANDIDEは無濾過・非加熱殺菌。",
+  "taste": "公式サイトは、DXVを麦芽とスパイスの香りが立つアビー・トリプルで、豊かでフルーティーと紹介している。CANDIDEは穀物の軽い香りと爽やかな酸味、繊細な苦味の白ビール、と説明している。",
+  "publicNote": "公式サイト（フランス語）に基づく。醸造所の創業年は公式サイトに明記がない。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アビー・トリプル",
+      "product": "DXV"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、酵母",
+      "product": "DXV"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵",
+      "product": "DXV"
+    },
+    {
+      "key": "style",
+      "value": "白ビール",
+      "product": "CANDIDE"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、小麦、オート麦、ホップ、酵母",
+      "product": "CANDIDE"
+    },
+    {
+      "key": "yeast",
+      "value": "修道院の1319年の羊皮紙から採取した酵母",
+      "product": "CANDIDE"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過・非加熱殺菌",
+      "product": "DXV"
+    }
+  ],
+  "products": [
+    {
+      "name": "DXV",
+      "abv": "8.5%vol",
+      "note": "アビー・トリプル"
+    },
+    {
+      "name": "CANDIDE",
+      "abv": "4.2%vol",
+      "note": "白ビール"
+    },
+    {
+      "name": "FEBRIS",
+      "note": "アンバーのビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "La genèse de la Brasserie",
+      "publisher": "Brasserie de l'Abbaye de St-Maurice 公式サイト",
+      "url": "https://www.biere-stmaurice.ch/la-genese-de-la-brasserie/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "summary",
+        "history",
+        "production",
+        "products",
+        "spec.yeast",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Les secrets de la brasserie",
+      "publisher": "Brasserie de l'Abbaye de St-Maurice 公式サイト",
+      "url": "https://www.biere-stmaurice.ch/les-secrets-de-la-brasserie/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "DXV",
+      "publisher": "Brasserie de l'Abbaye de St-Maurice 公式サイト",
+      "url": "https://www.biere-stmaurice.ch/biere/dxv/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "CANDIDE",
+      "publisher": "Brasserie de l'Abbaye de St-Maurice 公式サイト",
+      "url": "https://www.biere-stmaurice.ch/biere/candide/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイト（フランス語）のみで確認。醸造所自体の創業年は明記がなく founded は null（515年は修道院の創立年、1244年は建物の初出）。LUMEN（3.9%vol、ブロンド）には単独ページがあるが『gamme』の3種に入っていないため products には載せていない。DXVページの『スイス唯一』という趣旨の記述は転記していない。",
+  "updated": "2026-12-30"
+}

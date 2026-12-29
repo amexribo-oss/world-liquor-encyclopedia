@@ -1,0 +1,80 @@
+{
+  "id": "riedenburger-brauhaus",
+  "name": "Riedenburger Brauhaus",
+  "nameEn": "Riedenburger Brauhaus",
+  "nameLocal": "Riedenburger Brauhaus",
+  "type": "beer",
+  "country": "de",
+  "area": "バイエルン州リーデンブルク（アルトミュール谷）",
+  "summary": "ドイツ・バイエルンのリーデンブルクにある、有機原料だけで造る家族経営のブルワリー。ヘレスやヴァイツェンのほか、エンマー小麦・アインコルン小麦・スペルト小麦を使った古代穀物のビールも揃える。",
+  "history": "公式サイトによると、リーデンブルクでは1756年からビールを造り、現在は8代目が経営している。19世紀末から小麦ビールで地域に知られるようになり、1980年代末にミヒャエル・クリーガーが方針を転換して有機基準でのビール造りを始め、1994年に全面的に有機へ切り替えた。プランクシュテッテン修道院との協力や、スペルト小麦・エンマー小麦・アインコルン小麦を使った醸造を通じて、専門的なビールを手がける醸造所に育った。現在は醸造所の新築を進め、化石燃料を使わない醸造を目指している。",
+  "production": "公式サイトでは、穀物とホップは地元の有機農家から調達し、近くの製麦所で麦芽にしているとしている。仕込み水は自社の「氷河期の泉（Eiszeitquelle）」の水。EUオーガニックに加え、より厳しいビオランド（Bioland）の基準にも従うと説明している。",
+  "taste": "公式サイトは、Historisches Emmer-Bier を濃い栗色で、キャラメルやナッツのような麦芽の香りと、ドライフルーツのニュアンス、調和した苦味を持つ、と紹介している。",
+  "publicNote": "公式サイト（ドイツ語）に基づく。創業年は公式サイトに明記がなく、「1756年からビールを造る」という記述のみ。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "リーデンブルクにある自社の「氷河期の泉」の水"
+    },
+    {
+      "key": "style",
+      "value": "エンマー小麦を使った古代穀物ビール",
+      "product": "Historisches Emmer-Bier"
+    }
+  ],
+  "products": [
+    {
+      "name": "Historisches Emmer-Bier",
+      "note": "エンマー小麦を使った古代穀物ビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Über uns",
+      "publisher": "Riedenburger Brauhaus 公式サイト",
+      "url": "https://www.riedenburger.de/ueber-uns/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "summary",
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Riedenburger Brauhaus（トップページ）",
+      "publisher": "Riedenburger Brauhaus 公式サイト",
+      "url": "https://www.riedenburger.de/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Historisches Emmer-Bier",
+      "publisher": "Riedenburger Brauhaus 公式サイト",
+      "url": "https://www.riedenburger.de/produkt/historisches-emmer-bier/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Bio-Bier entdecken – Sortiment",
+      "publisher": "Riedenburger Brauhaus 公式サイト",
+      "url": "https://www.riedenburger.de/bio-bier-entdecken-sortiment-riedenburger-brauhaus/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト（ドイツ語）で確認。『Seit 1756』は創業の明記ではないため founded は null。『バイエルン初の有機醸造所』という趣旨の記述と、サイトにある受賞・表彰の記述は転記していない。度数は商品ページに見当たらず null。商品はエンマー小麦のビール1点のみ記載（30種超の一覧から定番かどうかが読み取れないため）。",
+  "updated": "2026-12-30"
+}

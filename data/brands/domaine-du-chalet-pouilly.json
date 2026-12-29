@@ -1,0 +1,103 @@
+{
+  "id": "domaine-du-chalet-pouilly",
+  "name": "Domaine du Chalet Pouilly",
+  "nameEn": "Domaine du Chalet Pouilly",
+  "nameLocal": "Domaine du Chalet Pouilly",
+  "type": "wine",
+  "country": "fr",
+  "area": "ブルゴーニュ地方ソリュトレ＝プイイ",
+  "founded": {
+    "year": 1850,
+    "what": "ワイナリーの創設"
+  },
+  "summary": "ブルゴーニュのプイイ＝フュイッセ地区にあるワイナリー。プイイ＝フュイッセ・プルミエ・クリュ、プイイ＝フュイッセ、サン＝ヴェラン、マコン＝ソリュトレの4つのシャルドネ100%のワインを造っている。",
+  "history": "公式サイトによると、1850年にプリュメ家が最初のブドウの木を植え、ワイン事業とブドウ栽培の知識が代々受け継がれてきた。1944年にアンリ・プリュメが引き継ぎ、1983年に娘のマリー＝アニェスと夫ベルナール・レジェが継いだ。",
+  "production": "公式サイトでは、畑はプイイ＝フュイッセ・プルミエ・クリュ、プイイ＝フュイッセ、サン＝ヴェラン、マコン＝ソリュトレの各アペラシオンにあり、石灰粘土質の土壌。プイイ＝フュイッセ系は400・500・900リットルの樽に果汁を入れ、介入せずにアルコール発酵と乳酸発酵を行う。サン＝ヴェランとマコン＝ソリュトレは槽で温度管理して発酵させる。ワインのアルコール度数は通常12〜13%で、補糖はしていないと説明している。",
+  "taste": "公式サイトは、プイイ＝フュイッセを黄金色に緑の輝きを帯びた辛口で、ミネラルと花の香りがあり、味わいはしばしばサンザシの花の調子になる、と紹介している。",
+  "publicNote": "公式サイト（英語版）に基づく。度数は醸造のページにある「通常12〜13%」という説明。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ100%"
+    },
+    {
+      "key": "yeast",
+      "value": "ワインの本来の性格を保つため、果汁への酵母添加を避けるよう努めている"
+    },
+    {
+      "key": "fermentation",
+      "value": "400・500・900リットルの樽で、アルコール発酵と乳酸発酵を無介入で行う",
+      "product": "Pouilly-Fuissé / Pouilly-Fuissé Premier Cru"
+    },
+    {
+      "key": "appellation",
+      "value": "プイイ＝フュイッセ",
+      "product": "Pouilly-Fuissé"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pouilly-Fuissé Premier Cru"
+    },
+    {
+      "name": "Pouilly-Fuissé"
+    },
+    {
+      "name": "Saint-Véran"
+    },
+    {
+      "name": "Mâcon-Solutré"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domaine du Chalet Pouilly（トップページ）",
+      "publisher": "Domaine du Chalet Pouilly 公式サイト",
+      "url": "https://www.chaletpouilly.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "founded",
+        "area",
+        "summary",
+        "production",
+        "products",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Domaine du Chalet Pouilly 公式サイト",
+      "url": "https://www.chaletpouilly.com/history/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Domaine du Chalet Pouilly 公式サイト",
+      "url": "https://www.chaletpouilly.com/winemaking/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Pouilly-Fuissé",
+      "publisher": "Domaine du Chalet Pouilly 公式サイト",
+      "url": "https://www.chaletpouilly.com/wines/wine-pouilly-fuisse/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "products",
+        "spec.cask",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイト（英語版）で確認。住所の Les Gerbeaux, 71960 Solutré Pouilly を根拠にソリュトレ＝プイイを area とした。度数12〜13%はワイン全般の説明のため abv ではなく production に記載。サイトに載る受賞の記述は転記していない。",
+  "updated": "2026-12-30"
+}

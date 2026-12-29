@@ -1,0 +1,60 @@
+{
+  "id": "weingut-hanke",
+  "name": "Weingut Hanke",
+  "nameEn": "Weingut Hanke",
+  "nameLocal": "Weingut Hanke",
+  "type": "wine",
+  "country": "de",
+  "area": "Jessen",
+  "founded": {
+    "year": 1994,
+    "what": "ワイナリーの創設"
+  },
+  "summary": "Jessen にあるハンケ兄弟のワイナリー。自社の畑でブドウを育ててワインを造り、瓶内二次発酵のゼクトも造っている。",
+  "history": "公式サイトによると、一家は数世代にわたってワインを栽培してきた。初めは自家用で、のちに販売用になった。1994年にワイナリーを創設し、ゴレンベルク（Gorrenberg）の畑の耕作を始め、1994〜99年に植栽を行った。公式サイトは、ゴレンベルクでの栽培が13世紀のアントニウス会修道士の時代にさかのぼるとも紹介している。",
+  "production": "公式サイトでは、自社でブドウを栽培し、搾汁して瓶詰めまで行う。ワインは白と赤の複数品種で、ケルナーやシュヴァルツリースリングを挙げている。ゼクトは伝統的な瓶内二次発酵で造る。イチゴは自家で栽培し、マルメロは加工用に使うと説明している。",
+  "publicNote": "公式サイト（ドイツ語）に基づく。栽培面積と品種数は、ページごとに数字が違うため載せていない。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "ゼクトは伝統的な瓶内二次発酵",
+      "product": "Sekt"
+    },
+    {
+      "key": "grapes",
+      "value": "例として、ケルナーとシュヴァルツリースリング"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weingut Hanke（トップページ）",
+      "publisher": "Weingut Hanke 公式サイト",
+      "url": "https://weingut-hanke.de/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "founded",
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Über uns",
+      "publisher": "Weingut Hanke 公式サイト",
+      "url": "https://weingut-hanke.de/ueber-uns/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "founded",
+        "area",
+        "summary",
+        "history",
+        "production",
+        "spec.fermentation",
+        "spec.grapes",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイト（ドイツ語）で確認。栽培面積（16/17ha）や品種数（7/8種の白）がページ間で食い違うため転記せず、所在の州名も『ザクセン』『ドイツ最北』の表記が揺れるため記載していない。『最北』などの形容と、EUの補償に関する記述は転記していない。商品は定番表示がないため products は空。",
+  "updated": "2026-12-30"
+}
