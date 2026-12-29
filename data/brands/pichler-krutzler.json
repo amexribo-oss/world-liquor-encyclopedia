@@ -1,0 +1,86 @@
+{
+  "id": "pichler-krutzler",
+  "name": "Pichler-Krutzler",
+  "nameEn": "Pichler-Krutzler",
+  "kana": "ぴひらー くるっつらー",
+  "type": "wine",
+  "country": "at",
+  "area": "Oberloiben bei Dürnstein（Wachau）",
+  "summary": "公式サイトによると、ヴァッハウのオーバーロイベン（デュルンシュタイン近郊）で約13haの畑からワインを造るワイナリー。",
+  "history": "公式サイトによると、Elisabeth Pichler-Krutzler はヴァッハウ、Erich Krutzler は南ブルゲンラントのワイン生産者の家で育ち、二人の結婚の後に自分たちのワイナリーが2007年に始まった。トップページは、3年かけて改装した中世の農家 Rothenhof がワインの新しい拠点になったと伝えている。",
+  "production": "公式サイトは、最良のブドウから造ったワインをそのまま瓶に入れるには情熱と敬意が必要で、手の込んだ技術は要らないと説明している。個別のワインのページには、Grüner Veltliner Dürnstein と Riesling Loiben を4〜5か月、Pinot blanc Ried Klostersatz を5か月、スチールタンクで発酵・熟成させると書かれている。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "スチールタンクで4〜5か月発酵・熟成",
+      "product": "Grüner Veltliner Dürnstein"
+    },
+    {
+      "key": "cask",
+      "value": "スチールタンクで4〜5か月発酵・熟成",
+      "product": "Riesling Loiben"
+    },
+    {
+      "key": "cask",
+      "value": "スチールタンクで5か月発酵・熟成",
+      "product": "Pinot blanc Ried Klostersatz"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Pichler-Krutzler トップページ",
+      "publisher": "Pichler-Krutzler 公式サイト",
+      "url": "https://www.pichler-krutzler.at/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Weingut",
+      "publisher": "Pichler-Krutzler 公式サイト",
+      "url": "https://www.pichler-krutzler.at/weingut/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Grüner Veltliner",
+      "publisher": "Pichler-Krutzler 公式サイト",
+      "url": "https://www.pichler-krutzler.at/weine/gruener-veltliner/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Riesling",
+      "publisher": "Pichler-Krutzler 公式サイト",
+      "url": "https://www.pichler-krutzler.at/weine/riesling/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Pinot blanc",
+      "publisher": "Pichler-Krutzler 公式サイト",
+      "url": "https://www.pichler-krutzler.at/weine/pinot-blanc/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（ドイツ語）。創業は「begonnen anno 2007」で founded 等の語ではないため founded は null。個別ワインのページは2018年産を表示しており、タンクの種類・期間はその掲載ページの値。ほかの単一畑ワインは樽併用などページごとに異なるため個別には書かない。品種は Grüner Veltliner と Riesling のほか Pinot blanc のページもあり、全体の品種一覧は書かない。評価・受賞の引用は書かない。maker は会社名の記載が本文に無く null。",
+  "updated": "2026-12-30"
+}

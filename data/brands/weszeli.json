@@ -1,0 +1,86 @@
+{
+  "id": "weszeli",
+  "name": "Weszeli",
+  "nameEn": "Weingut Weszeli",
+  "kana": "Weszeli",
+  "type": "wine",
+  "country": "at",
+  "area": "Langenlois（Kamptal）",
+  "summary": "公式サイトによると、カンプタールのランゲンロイス郊外でワインを造るワイナリー。",
+  "history": "公式サイトの「Meine kurze Geschichte」は、2011年にランゲンロイス郊外のワイナリーを引き継ぐ機会があったと述べている。ワイナリーの土台は1679年に築かれ、その後300年以上にわたって周辺では複合農業が営まれ、ブドウ栽培は脇役だったと説明している。",
+  "production": "公式サイトによると、2019年産からすべてのワインを畑や醸造所にいる野生酵母で自然発酵させ、Riedenweine は樽またはステンレスタンクで酵母とともに熟成させる。Grüner Veltliner Steingarten と Riesling Loiserberg、Riesling Belle Fleur は酵母との熟成が6〜10か月で、すべてステンレスタンクで行うと説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "畑や醸造所にいる野生酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵。2019年産からすべてのワインで行うと説明"
+    },
+    {
+      "key": "cask",
+      "value": "酵母との熟成は6〜10か月で、すべてステンレスタンク",
+      "product": "Grüner Veltliner Steingarten"
+    },
+    {
+      "key": "cask",
+      "value": "酵母との熟成は6〜10か月で、すべてステンレスタンク",
+      "product": "Riesling Loiserberg"
+    },
+    {
+      "key": "cask",
+      "value": "酵母との熟成は6〜10か月で、すべてステンレスタンク",
+      "product": "Riesling Belle Fleur"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weingut Weszeli トップページ",
+      "publisher": "Weingut Weszeli 公式サイト",
+      "url": "https://www.weszeli.at/de",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Meine kurze Geschichte",
+      "publisher": "Weingut Weszeli 公式サイト",
+      "url": "https://www.weszeli.at/de/meine-kurze-geschichte",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Wein",
+      "publisher": "Weingut Weszeli 公式サイト",
+      "url": "https://www.weszeli.at/de/wein",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Im Weinkeller",
+      "publisher": "Weingut Weszeli 公式サイト",
+      "url": "https://www.weszeli.at/de/im-weinkeller",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイト6ページ中4ページ（ドイツ語）を使用。引き継ぎ（2011年）は創業ではないため founded は null。ビオディナミは「Demeter の指針で栽培」（トップ）と「現在切り替え中」（Im Weinkeller）で記述が食い違うため書かない。熟成期間も「約2年」「少なくとも20か月」「最長3年」「最長5年」と記述が揺れるため、明記された Steingarten と Loiserberg・Belle Fleur の値だけを個別に書いた。受賞や評価の記述は書かない。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}

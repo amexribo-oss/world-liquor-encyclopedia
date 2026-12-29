@@ -1,0 +1,70 @@
+{
+  "id": "domaine-de-maison-blanche",
+  "name": "Domaine de Maison Blanche",
+  "nameEn": "Domaine de Maison Blanche",
+  "kana": "Domaine de Maison Blanche",
+  "type": "wine",
+  "country": "ch",
+  "area": "Mont-sur-Rolle（レマン湖を望む斜面）",
+  "summary": "公式サイトによると、レマン湖を望むモン＝シュル＝ロルの斜面にあり、主に Chasselas を栽培するワイナリー。",
+  "history": "公式サイトによると、13世紀に建てられた Maison Blanche は1528年に Jean が取得して以来、de Mestral 家の所有が続いている。1985年の秋に Yves de Mestral が当時4haの畑を引き継ぎ、おそらく家族で最初のブドウ栽培者になった。",
+  "production": "公式サイトによると、畑は10haで、主な品種は Chasselas。ワインの多くは使用済みの小樽（バリック）で熟成させ、すぐ飲める状態のワインを売る考えとしている。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "ワインの多くは使用済みのバリックで熟成"
+    },
+    {
+      "key": "appellation",
+      "value": "AOC Mont-sur-Rolle Grand Cru",
+      "product": "AOC Mont-sur-Rolle Grand Cru, Blanc de blancs Brut"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Domaine de Maison Blanche トップページ",
+      "publisher": "Domaine de Maison Blanche 公式サイト",
+      "url": "https://www.domainemaisonblanche.ch/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "history"
+      ]
+    },
+    {
+      "title": "Histoire Domaine de Maison Blanche",
+      "publisher": "Domaine de Maison Blanche 公式サイト",
+      "url": "https://www.domainemaisonblanche.ch/histoire-domaine-de-maison-blanche/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Pack Dégustation Le Tour du Domaine",
+      "publisher": "Domaine de Maison Blanche 公式サイト",
+      "url": "https://www.domainemaisonblanche.ch/degustation-tour-domaine/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "AOC Mont-sur-Rolle Grand Cru Blanc de blancs Brut",
+      "publisher": "Domaine de Maison Blanche 公式サイト",
+      "url": "https://www.domainemaisonblanche.ch/produit/aoc-mont-rolle-grand-cru-blanc-de-blancs-brut/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイト6ページ中4ページ（フランス語）を使用。1528年は取得・所有の年で創業ではないため founded は null。品種は Viognier・Savagnin Blanc・Gamay ほかが「など」の例示（comme）のため全体の品種一覧は書かない。Bio Suisse は、トップページが「規格に沿って栽培し移行を進める」、沿革ページが「認証済み」と書き方が異なるため書かない。トップページの下部に WooCommerce の「ページが見つかりません」の定型文が混じっているが、内容は本文として使っていない。受賞などは書かない。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}

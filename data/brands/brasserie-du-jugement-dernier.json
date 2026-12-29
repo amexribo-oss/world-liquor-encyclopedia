@@ -1,0 +1,78 @@
+{
+  "id": "brasserie-du-jugement-dernier",
+  "name": "Brasserie du Jugement Dernier",
+  "nameEn": "Brasserie du Jugement Dernier",
+  "kana": "Brasserie du Jugement Dernier",
+  "type": "beer",
+  "country": "fr",
+  "area": "Château de L'Anglard, Mazerier",
+  "summary": "公式サイトによると、Château de L'Anglard の旧付属棟に醸造室を置き、有機のビールを造る醸造所。",
+  "history": "公式サイトによると、醸造室は15世紀の建物である Château de L'Anglard の旧付属棟にある。建物には「最後の審判」を描いた中世の礼拝堂があり、これが醸造所の名前の由来になった。",
+  "production": "公式サイトによると、水・麦芽・ホップ・植物だけで造り、ステンレスの樽とガラス瓶で保存し、添加物や技術的な補助剤は使わないとしている。ビールはすべて Nature&Progrès と AB BIOLOGIQUE のラベルを受け、原料はすべて有機で、98%がオーヴェルニュ産と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、麦芽、ホップ、植物。原料はすべて有機で、98%がオーヴェルニュ産、99.7%がフランス産"
+    },
+    {
+      "key": "malt",
+      "value": "大麦麦芽（pale、vienna、cara 20EBC）と淡色小麦麦芽",
+      "product": "L'IMMOR'ALE"
+    },
+    {
+      "key": "hops",
+      "value": "Nuggets（苦味付け）、Cascade と Aramis（香り付け）",
+      "product": "L'IMMOR'ALE"
+    },
+    {
+      "key": "yeast",
+      "value": "White Lab（California Ale）",
+      "product": "L'IMMOR'ALE"
+    },
+    {
+      "key": "ibu",
+      "value": "25 IBU",
+      "product": "L'IMMOR'ALE"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "La Brasserie du Jugement Dernier トップページ",
+      "publisher": "La Brasserie du Jugement Dernier 公式サイト",
+      "url": "https://jugementdernier.beer/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Nos bières",
+      "publisher": "La Brasserie du Jugement Dernier 公式サイト",
+      "url": "https://jugementdernier.beer/nos-bieres/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.hops",
+        "spec.yeast",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Nos tireuses et fûts",
+      "publisher": "La Brasserie du Jugement Dernier 公式サイト",
+      "url": "https://jugementdernier.beer/nos-tireuses-et-futs/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト6ページ中3ページ（フランス語）を使用。創業年の記載が無く founded は null。定番の明記が無いため products は空。商品別の詳細は L'IMMOR'ALE（Pale Ale）のみ個別に書いた。樽熟成の Léviathan・コラボ品は限定の可能性があり書かない。「13000年の歴史」などの宣伝文言は書かない。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}

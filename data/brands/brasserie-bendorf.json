@@ -1,0 +1,82 @@
+{
+  "id": "brasserie-bendorf",
+  "name": "Brasserie Bendorf",
+  "nameEn": "Brasserie Bendorf",
+  "kana": "Brasserie Bendorf",
+  "type": "beer",
+  "country": "fr",
+  "area": "Neudorf, Strasbourg",
+  "abv": {
+    "value": "6.5%",
+    "product": "Queen of Langstross"
+  },
+  "summary": "公式サイトによると、ストラスブールのヌードルフにあり、全ビールが AB 認証を受ける醸造所。",
+  "history": "公式サイトは、2013年から愛情をこめてビールを醸造していると説明している。",
+  "production": "公式サイトによると、ビールはすべて AB 認証で、天然・人工の香料は使わず、麦芽・果実・野菜・スパイス・ホップはすべて有機。すべてのビールを Neudorf の醸造所で醸造し、瓶詰めしている。Projet B は混合発酵の野生ビールで、Brettanomyces、Pediococcus、乳酸菌を使い、樽で熟成させたものを混ぜ合わせる。",
+  "publicNote": "公式サイトは、75clの瓶には保証金（0.10ユーロ）があり、33clの瓶は任意で返却できると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "麦芽、果実、野菜、スパイス、ホップはすべて有機。天然・人工の香料は使わない"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brasserie Bendorf トップページ",
+      "publisher": "Brasserie Bendorf 公式サイト",
+      "url": "https://brasserie-bendorf.fr/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "abv"
+      ]
+    },
+    {
+      "title": "Nos bières",
+      "publisher": "Brasserie Bendorf 公式サイト",
+      "url": "https://brasserie-bendorf.fr/nos-bieres/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "production",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "La brasserie",
+      "publisher": "Brasserie Bendorf 公式サイト",
+      "url": "https://brasserie-bendorf.fr/la-brasserie/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "area"
+      ]
+    },
+    {
+      "title": "La consigne",
+      "publisher": "Brasserie Bendorf 公式サイト",
+      "url": "https://brasserie-bendorf.fr/la-consigne/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Projet B",
+      "publisher": "Brasserie Bendorf 公式サイト",
+      "url": "https://brasserie-bendorf.fr/le-projet-b/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（フランス語）。「2013年から」は創業の語ではないため founded は null。定番の数は「7」（トップ）と列挙8種（La brasserie）で食い違うため数は書かず、定番の対応する商品名も不明のため products は空。数値のカウンター（%など）は本文に数字が出ないため使わない。Queen of Langstross の度数はトップページの提供ビール欄の表示。限定・季節ビールは書かない。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}

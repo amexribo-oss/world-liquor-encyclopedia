@@ -1,0 +1,61 @@
+{
+  "id": "domaine-chervet",
+  "name": "Domaine Chervet",
+  "nameEn": "Domaine Chervet",
+  "kana": "Domaine Chervet",
+  "type": "wine",
+  "country": "ch",
+  "area": "Praz（Mont-Vully）",
+  "summary": "公式サイトによると、モン＝ヴュリーの斜面で15haのブドウ畑を営むワイナリー。",
+  "history": "公式サイトによると、ドメインの歴史は1820年ごろに始まり、畑の重作業の機械化は1930年、ヴュリーでの最初の特産品種の植え付けは1951年、1972年には Louis Chervet が醸造所を建て替えた。1990年代に Jean-Daniel と Franziska Chervet が家業を引き継いでいる。",
+  "production": "公式サイトによると、Chasselas の澱とともに熟成させるものと白の特産品種は温度調節つきのスチールタンクで醸造し、赤ワインは一部を木製の容器、残りを金属タンクで熟成させる。赤の浸漬は2週間から2か月で、ワインによって変える。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽（バリック）で醸造し、樽は3〜4年ごとに更新",
+      "product": "Arzille blanc、Arzille rouge、Gouttes d'or"
+    },
+    {
+      "key": "fermentation",
+      "value": "Chasselas を澱とともに熟成させるものと白の特産品種は、温度調節つきのスチールタンクで醸造"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Domaine Chervet トップページ",
+      "publisher": "Domaine Chervet 公式サイト",
+      "url": "https://www.domainechervet.ch/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "À propos",
+      "publisher": "Domaine Chervet 公式サイト",
+      "url": "https://www.domainechervet.ch/le-domaine/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Vinification",
+      "publisher": "Domaine Chervet 公式サイト",
+      "url": "https://www.domainechervet.ch/vinification/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイト6ページ中3ページ（フランス語）を使用。distinctions ページは受賞の列挙、le-pavillon ページは準備中表示のため使わない。「1820年ごろ」は歴史の始まりで founded の語ではないため founded は null。「5世代」と「5世代以上」で表記が揺れるため世代数は書かない。取得は「1990年」（紹介文）と「1990年代」（沿革）で表記が異なるため「1990年代」にした。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}

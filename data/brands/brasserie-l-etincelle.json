@@ -1,0 +1,93 @@
+{
+  "id": "brasserie-l-etincelle",
+  "name": "Brasserie l'Etincelle",
+  "nameEn": "Brasserie l'Etincelle",
+  "kana": "Brasserie l'Etincelle",
+  "type": "beer",
+  "country": "fr",
+  "area": "Nantua（Ain）",
+  "founded": {
+    "year": 2018,
+    "what": "醸造所の創業"
+  },
+  "summary": "公式サイトによると、アン県ナンテュアにあり、2018年に創業した有機ビールの醸造所。ノンアルコールのレモネードとコーラも樽で出している。",
+  "history": "公式サイトによると、Erwan が2018年に醸造所を創業し、当初はレトール高原の小さな村にあったが、2022年の夏にナンテュアへ移転した。ナンテュアでは旧工場の建物に100㎡の醸造スペースと販売室を備えている。",
+  "production": "公式サイトは、ビールは有機で、瓶（33cl・75cl）で提供し、樽（20L・30L）は Classiques のみと説明している。2024年からは樽のみでノンアルコールのレモネードとコーラも出している。「Classiques」と「Spéciales」の各ラインは通年で販売し、「Éphémères」は一度だけ醸造して数か月しか販売しないとしている。",
+  "specs": [],
+  "products": [
+    {
+      "name": "Micro Pale Ale",
+      "note": "Classiques。2%。軽い Pale Ale で柑橘系の香り"
+    },
+    {
+      "name": "Aurore",
+      "note": "Classiques。4.7%。穀物とフローラルな香りのブロンド"
+    },
+    {
+      "name": "Mosaïc",
+      "note": "Classiques。5%。柑橘系の香りと果実味のある苦味のブロンド"
+    },
+    {
+      "name": "Lumière Blanche",
+      "note": "Classiques。4.4%。ジンジャー入りのブランシュ"
+    },
+    {
+      "name": "Azimut",
+      "note": "Classiques。5%。トーストの香りの琥珀色のビール"
+    },
+    {
+      "name": "Contre-Jour",
+      "note": "Classiques。5.6%。チョコレート風味の軽い黒ビール"
+    },
+    {
+      "name": "Super Nova",
+      "note": "Spéciales。7%。ホップの効いた果実味のあるビール"
+    },
+    {
+      "name": "Ghapa",
+      "note": "Spéciales。6.3%。ティムール胡椒とピンクペッパーを使ったブロンド"
+    },
+    {
+      "name": "Verveine",
+      "note": "Spéciales。4.8%。地元産のヴェルヴェーヌを使ったブランシュ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie l'Etincelle トップページ",
+      "publisher": "Brasserie l'Etincelle 公式サイト",
+      "url": "https://www.brasserie-letincelle.fr/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "La brasserie",
+      "publisher": "Brasserie l'Etincelle 公式サイト",
+      "url": "https://www.brasserie-letincelle.fr/brasserie/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Nos bières",
+      "publisher": "Brasserie l'Etincelle 公式サイト",
+      "url": "https://www.brasserie-letincelle.fr/bieres/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト6ページ中3ページ（フランス語）を使用。製品の度数・説明は Nos bières ページの表記のまま。「Classiques」「Spéciales」はいずれも「disponibles toute l'année」と明記されているため products に載せた。「Éphémères」（IS Whisky など）は期間限定で除外。2024年から限定的に自家製のレモネードとコーラ（ノンアルコール、樽のみ）も扱う点は本文にあるが、ビールが中心であり書かない。France Beer Challenge の記述（受賞）は書かない。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}
