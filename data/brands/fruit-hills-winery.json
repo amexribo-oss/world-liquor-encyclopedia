@@ -1,0 +1,49 @@
+{
+  "id": "fruit-hills-winery",
+  "name": "フルーツ・ヒルズ・ワイナリー",
+  "nameEn": "Fruit Hills Winery and Orchard",
+  "kana": "ふるーつ ひるず わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "インディアナ州ブリストル",
+  "maker": "Fruit Hills Winery and Orchard",
+  "founded": {
+    "year": 2010,
+    "what": "公式サイトが「ワイナリーは2010年に創業（founded）」とする年"
+  },
+  "summary": "インディアナ州ブリストルにある農場ワイナリーで、公式サイトによるとジャドソン・フルーツ・ファームにある。",
+  "history": "公式サイトによると、David and Michele Muirは2010年に農場ワイナリーを開いた。農場は1852年からDavidの家族のもので、1898年ごろに果物の生産を始め、現在も果物を育てている。",
+  "production": "公式サイトによると、ブドウ畑は現在およそ4エーカーで、拡大を続けている。寒さに強い新しい品種を中心に育て、栽培に向かない品種はブドウや果汁を購入する。ブラックベリーのフルーツワイン Black Velvet と、自社のリンゴから造るハードサイダー Just Peachy、Triple Hop も造っている。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Fruit Hills Winery and Orchard（トップページ）",
+      "publisher": "Fruit Hills Winery and Orchard 公式サイト",
+      "url": "https://fruithillswinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Fruit Hills Winery and Orchard 公式サイト",
+      "url": "https://fruithillswinery.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes",
+        "founded"
+      ]
+    }
+  ],
+  "note": "Our Wines ページは商品名の一覧が取得できず（同じ見出しの繰り返し）、products は空。ホームは「農場は1850年代から」、Our Story は「1852年から」で矛盾なし（1852年を採用）。",
+  "updated": "2026-12-29"
+}

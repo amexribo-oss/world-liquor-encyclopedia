@@ -1,0 +1,82 @@
+{
+  "id": "mobb-mountain-distillers",
+  "name": "モブ・マウンテン・ディスティラーズ",
+  "nameEn": "Mobb Mountain Distillers",
+  "kana": "もぶ まうんてん でぃすてぃらーず",
+  "type": "whisky",
+  "country": "us",
+  "area": "コロラド州フォートコリンズ",
+  "maker": "Mobb Mountain Distillers",
+  "summary": "コロラド州フォートコリンズの蒸溜所で、公式サイトは100%モルトライ麦のライ・ウイスキーを造ると説明している。",
+  "history": "公式サイトによると、2016年にフォートコリンズで強いコミュニティをつくることを目標にMobb Mountain Distillersを始めた。創業者でオーナーはNoah KroenckeとDanny Sanscrainte。",
+  "production": "公式サイトはRye Whiskeyの工程として、ライ麦麦芽を糖化し、開放式で約1週間発酵させる。発酵させた醪を蒸留して「ローワイン」を得て、もう一度ゆっくり蒸留する。蒸溜者が残す部分を選び、樽詰めの強度である120プルーフに調整して樽に入れ、瓶詰めの際は90プルーフに調整する。",
+  "specs": [
+    {
+      "key": "mashbill",
+      "value": "100%モルトライ麦",
+      "product": "Rye Whiskey"
+    },
+    {
+      "key": "fermentation",
+      "value": "開放式で約1週間",
+      "product": "Rye Whiskey"
+    },
+    {
+      "key": "distillation",
+      "value": "発酵させた醪を蒸留してローワインを得て、もう一度蒸留する",
+      "product": "Rye Whiskey"
+    },
+    {
+      "key": "cask",
+      "value": "チャーしたアメリカン・ホワイトオークの新樽。容量は10ガロンまたは30ガロン",
+      "product": "Rye Whiskey"
+    },
+    {
+      "key": "age",
+      "value": "蒸溜者が飲み頃と判断するまで樽で熟成",
+      "product": "Rye Whiskey"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Mobb Mountain Distillers（トップページ）",
+      "publisher": "Mobb Mountain Distillers 公式サイト",
+      "url": "https://www.mobbmountain.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Distillery",
+      "publisher": "Mobb Mountain Distillers 公式サイト",
+      "url": "https://www.mobbmountain.com/distillery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.mashbill",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask",
+        "spec.age",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Mobb Mountain Distillers 公式サイト",
+      "url": "https://www.mobbmountain.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "maker"
+      ]
+    }
+  ],
+  "note": "創業年は「We started … in 2016」だけで founded/established の明記ではないため null。Spirits ページは本文が空（JS）で他の商品は不明。ホーム冒頭の「Handmade」は書かず。商品名・度数（商品ごとの表示）は取得ページに無く products は空。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "winterlong-brewing",
+  "name": "ウィンターロング・ブルーイング",
+  "nameEn": "Winterlong Brewing Co.",
+  "kana": "うぃんたーろんぐ ぶるーいんぐ",
+  "type": "beer",
+  "country": "ca",
+  "area": "ユーコン準州ホワイトホース",
+  "maker": "Winterlong Brewing Co.",
+  "summary": "ユーコン準州ホワイトホースにある小さなクラフト醸造所で、公式サイトはビールをろ過しないと説明している。",
+  "history": "公式サイトによると、醸造所の夢は2014年の夏に始まった。10年間ホームブルーイングを続けていたMarko and Meghan Marjanovicが醸造所を始める決断をし、2014年の秋から冬にかけて賃貸契約を結び、免許を申請し、醸造設備を発注したと説明している。",
+  "production": "公式サイトは、味わいと香りを最大限に引き出すためにビールをろ過しないと説明している。",
+  "taste": "公式サイトは、風味の力強いビールを造ることに力を入れていると説明している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "無ろ過"
+    }
+  ],
+  "products": [
+    {
+      "name": "Pingo Pale Ale"
+    },
+    {
+      "name": "Weekend Warrior IPA"
+    },
+    {
+      "name": "Sinister Rouge Red IPA"
+    },
+    {
+      "name": "Mountain Hero Saison"
+    },
+    {
+      "name": "Reckless Abandon Double IPA"
+    },
+    {
+      "name": "Sweater Weather Oatmeal Stout"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Winterlong Brewing Co.（トップページ）",
+      "publisher": "Winterlong Brewing Co. 公式サイト",
+      "url": "https://www.winterlongbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Winterlong Brewing Co. 公式サイト",
+      "url": "https://www.winterlongbrewing.com/our-beer",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Winterlong Brewing Co. 公式サイト",
+      "url": "https://www.winterlongbrewing.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "maker",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "創業年（founded）は「夢が始まった」「2014年の夏」とあるだけで founded/established の明記が無く null。年齢確認なし。トップ・Our Beer・About・Tasting Room を取得（Tasting Room は出典に使わず）。Our Beer は商品名のみで説明・度数は無し。Seasonal 欄の商品は書かず。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "perlick-distillery",
+  "name": "ペリック・ディスティラリー",
+  "nameEn": "Perlick Distillery",
+  "kana": "ぺりっく でぃすてぃらりー",
+  "type": "vodka",
+  "country": "us",
+  "area": "ウィスコンシン州ノースウッズ",
+  "maker": "Perlick Distillery",
+  "founded": {
+    "year": 2014,
+    "what": "公式サイトが「蒸溜所は2014年に設立された（established）」とする年"
+  },
+  "summary": "ウィスコンシン州ノースウッズの農場でウォッカなどを造る蒸溜所で、公式サイトは農場の穀物に付加価値をつけることを目標の一つに挙げている。",
+  "history": "公式サイトによると、ペリック家は1920年にウィスコンシン州ノースウッズの小さな農場を購入した。蒸溜所は2014年に設立され、農場の穀物に付加価値をつけることと、蒸留酒を造ることを目標に掲げたと説明している。",
+  "production": "公式サイトによると、農場ではトウモロコシ、小麦、大豆、大麦、ヒマワリ、ほかの作物を現在2,000エーカー以上で栽培している。ウォッカは農場で育てた小麦と大麦で造り、フレーバー版はこのウォッカにメープルシロップや生ハチミツを合わせる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "農場で育てた小麦と大麦",
+      "product": "American Yeoman Vodka"
+    },
+    {
+      "key": "ingredients",
+      "value": "ウォッカにCompass FarmsのグレードAメープルシロップを合わせる",
+      "product": "American Yeoman Maple Syrup Flavored Vodka"
+    },
+    {
+      "key": "ingredients",
+      "value": "ウォッカにウィスコンシン州コーネルのNohr Honey Ranchの生ハチミツを合わせる",
+      "product": "American Yeoman Honey Flavored Vodka"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Perlick Distillery（トップページ）",
+      "publisher": "Perlick Distillery 公式サイト",
+      "url": "https://perlickdistillery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Perlick Distillery 公式サイト",
+      "url": "https://perlickdistillery.com/products",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "主力はウォッカだが5年熟成のアメリカン・シングルモルト・ウイスキーも造ると出典にある。通年・定番と明記された商品が無く products は空。ウイスキーは「蒸溜所でのみ・数量限定」のため書かず。",
+  "updated": "2026-12-29"
+}

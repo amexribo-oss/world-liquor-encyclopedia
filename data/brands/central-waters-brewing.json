@@ -1,0 +1,128 @@
+{
+  "id": "central-waters-brewing",
+  "name": "セントラル・ウォーターズ・ブルーイング",
+  "nameEn": "Central Waters Brewing",
+  "kana": "せんとらる うぉーたーず ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "ウィスコンシン州エイムハースト",
+  "summary": "ウィスコンシン州エイムハーストの醸造所で、公式サイトは太陽熱や水の節約の手法でビールを造ると説明している。",
+  "history": "公式の商品ページによると、Shine On Ale は同社の太陽光発電への切り替えを記念して造られたビールで、売上の一部はMidwest Renewable Energy Associationに寄付される。",
+  "production": "公式サイトは、エールとラガーを、太陽熱と水の節約の手法を使って持続可能な形で造ると説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "Cascade、Northern Brewer",
+      "product": "Honey Blonde Ale"
+    },
+    {
+      "key": "malt",
+      "value": "Caramel、Locally Sourced Honey、Red Wheat",
+      "product": "Honey Blonde Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "16",
+      "product": "Honey Blonde Ale"
+    },
+    {
+      "key": "hops",
+      "value": "East Kent Goldings、Fuggle",
+      "product": "Shine On Ale"
+    },
+    {
+      "key": "malt",
+      "value": "Ashburne、Caramel、Locally Grown Organic Barley",
+      "product": "Shine On Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "20",
+      "product": "Shine On Ale"
+    },
+    {
+      "key": "hops",
+      "value": "Centennial、Willamette",
+      "product": "Ouisconsing Red Ale"
+    },
+    {
+      "key": "malt",
+      "value": "Caramel",
+      "product": "Ouisconsing Red Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "4",
+      "product": "Ouisconsing Red Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "Honey Blonde Ale",
+      "abv": "4.5%",
+      "note": "公式サイトが通年（Year Round）とするブロンドエール。ウィスコンシン産のハチミツを使うと説明"
+    },
+    {
+      "name": "Shine On Ale",
+      "abv": "4.5%",
+      "note": "公式サイトが通年（Year Round）とするレッドエール。ウィスコンシン産の大麦を使うと説明"
+    },
+    {
+      "name": "Ouisconsing Red Ale",
+      "abv": "5.0%",
+      "note": "公式サイトが通年（Year Round）とするレッドエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Central Waters Brewing（トップページ）",
+      "publisher": "Central Waters Brewing 公式サイト",
+      "url": "https://centralwaters.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Honey Blonde Ale",
+      "publisher": "Central Waters Brewing 公式サイト",
+      "url": "https://centralwaters.com/beer/honey-blonde-ale/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Shine On Ale",
+      "publisher": "Central Waters Brewing 公式サイト",
+      "url": "https://centralwaters.com/beer/shine-on-ale/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Ouisconsing Red Ale",
+      "publisher": "Central Waters Brewing 公式サイト",
+      "url": "https://centralwaters.com/beer/ouisconsing-red-ale/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "創業年は取得ページに無く null。maker は著作権・サイト名だけで製造者としての明記が無いため null。年齢確認なし。Ouisconsing Red の IBU は出典表記どおり 4。商品は Year Round 表記の3種のみ。",
+  "updated": "2026-12-29"
+}

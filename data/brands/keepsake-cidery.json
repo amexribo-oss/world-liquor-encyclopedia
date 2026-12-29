@@ -1,0 +1,71 @@
+{
+  "id": "keepsake-cidery",
+  "name": "キープセイク・サイダリー",
+  "nameEn": "Keepsake Cidery",
+  "kana": "きーぷせいく さいだりー",
+  "type": "cider",
+  "country": "us",
+  "area": "ミネソタ州ダンダス",
+  "maker": "Keepsake Cidery",
+  "summary": "ミネソタ州ダンダスの農場にある果樹園兼シードリーで、公式サイトは自然発酵のシードルを造ると説明している。",
+  "history": "公式サイトによると、Nate Wattersは農家でシードル職人。世界各地のシードルを楽しんだ後、果樹園と農場の醸造所を持つという夢を合わせ、ミネソタで農場シードリーを始めることにした。",
+  "production": "公式サイトによると、有機の農場でリンゴ、洋ナシ、プラム、ブドウ、ベリーを育て、特にリンゴに力を入れている。果樹園はシードル用に設計され、シードル向けのリンゴ品種は合計50を超える。ユニークなリンゴや、ワイン用のブドウなどの果実は、アッパー・ミシシッピ川流域とその支流の提携する果樹園やブドウ園から調達している。",
+  "publicNote": "公式サイトは、シードルのほかにワインとノンアルコール飲料も造っていると説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "ネイティブ酵母による自然発酵"
+    },
+    {
+      "key": "style",
+      "value": "中甘口から極辛口まで、スパークリングとスティルの両方"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Keepsake Cidery（トップページ）",
+      "publisher": "Keepsake Cidery 公式サイト",
+      "url": "https://www.mncider.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "publicNote",
+        "spec.yeast",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Keepsake Cidery 公式サイト",
+      "url": "https://www.mncider.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Ciders",
+      "publisher": "Keepsake Cidery 公式サイト",
+      "url": "https://www.mncider.com/our-ciders-3/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Visit Us",
+      "publisher": "Keepsake Cidery 公式サイト",
+      "url": "https://www.mncider.com/visit-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "同じ農場でワインも造る。商品は「通年・定番」の明記が無く products は空（限定・少量の記述あり）。創業年は取得ページに無く null。",
+  "updated": "2026-12-29"
+}

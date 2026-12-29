@@ -1,0 +1,55 @@
+{
+  "id": "south-hill-cider",
+  "name": "サウス・ヒル・サイダー",
+  "nameEn": "South Hill Cider",
+  "kana": "さうす ひる さいだー",
+  "type": "cider",
+  "country": "us",
+  "area": "ニューヨーク州イサカ（フィンガー・レイクス）",
+  "maker": "South Hill Cider",
+  "summary": "ニューヨーク州イサカの醸造所で、公式サイトは野生のリンゴや放棄された果樹園、伝統品種からシードルを造ると説明している。",
+  "history": "公式サイトによると、シードル職人のSteve Selinは2003年から自分のシードルを瓶詰めしてきた。自社の果樹園は、隣接地の所有者が休耕地を耕してリンゴを植えることを認めた協力から始まり、現在は保全地役権で開発から守られていると説明している。",
+  "production": "公式サイトによると、野生のリンゴは生け垣や森で、主にイサカ周辺で集め、放棄された果樹園の再生にも近隣の人々と協力している。農場で合成化学物質を使ったことはなく、有機認証の資材だけを使うと説明している。一部の品種は仕上げ方が異なり、Golden RussetやGeneva Bitterは早めに瓶詰めし、Siberian crabappleは1年間ブルゴーニュ樽で熟成させる。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "リンゴの品種（一部）：Dabinett、Golden Russet、Redfield、Tremletts Bitter、Bramleys Seedling、Zabergau Reinette、Kingston Black、Major、Michelin、Medaille d'Or、Chisel Jersey、Harry Masters Jersey、Sam Young、Brown Snout、Esopus Spitzenburg、Calville Blanc、Cox's Orange Pippin、Sheepnose"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "South Hill Cider（トップページ）",
+      "publisher": "South Hill Cider 公式サイト",
+      "url": "https://www.southhillcider.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "South Hill Cider 公式サイト",
+      "url": "https://www.southhillcider.com/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Cider Making",
+      "publisher": "South Hill Cider 公式サイト",
+      "url": "https://www.southhillcider.com/cider-making",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年は「bottling his own cider since 2003」だけで founded/established の明記が無く null。Core 欄の商品は「通年・定番」の明記が無いため products は空。価格・限定品は書かず。",
+  "updated": "2026-12-29"
+}
