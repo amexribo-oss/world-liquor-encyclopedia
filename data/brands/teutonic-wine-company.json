@@ -1,0 +1,63 @@
+{
+  "id": "teutonic-wine-company",
+  "name": "トイトニック・ワイン・カンパニー",
+  "nameEn": "Teutonic Wine Company",
+  "kana": "とぅーとにっく わいん かんぱにー",
+  "type": "wine",
+  "country": "us",
+  "area": "オレゴン州ポートランド（南東部）",
+  "summary": "オレゴン州ポートランドの都市型ワイナリー。公式サイトは、モーゼルとアルザスに影響を受けたワインを、冷涼な畑のブドウで造ると説明している。",
+  "history": "公式サイトの紹介ページによると、経営者のバーナビーとオルガは、2002年にドイツのリースリング14種類を試したことをきっかけに、2005年にオレゴン州アルシーの農場へブドウ2,000本を植え、2008年秋の収穫でワインを数樽造った。2016年にポートランド南東部の都市型ワイナリーを建てた。",
+  "production": "公式サイトの紹介ページによると、醸造では各畑から採った野生酵母だけを使い、ピエ・ド・キュヴという酵母の元種を作って発酵させる。灌漑をしない乾式栽培の畑とだけ組み、できれば樹齢20年以上で標高が高く涼しい区画を選ぶ。使う品種にはリースリング、ピノ・ノワール、ピノ・ムニエ、ピノ・グリ、ピノ・ブラン、ゲヴュルツトラミネール、ヴィオニエ、グリューナー・ヴェルトリーナーが含まれる。",
+  "taste": "公式サイトのトップページは、ハウススタイルを、きりっと明るく、バランスのよい酸を持ち、多くの料理に合わせやすいワインと説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "各畑から採った野生酵母だけを使う"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵容器には、中立のオーク樽、粘土のアンフォラ、赤用の発酵槽などが含まれる。赤は発酵槽では一次発酵のみを行い、その後に樽へ移す"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Teutonic Wines（トップページ）",
+      "publisher": "Teutonic Wines 公式サイト",
+      "url": "https://teutonicwines.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "maker",
+        "taste"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Teutonic Wines 公式サイト",
+      "url": "https://teutonicwines.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.yeast",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Visit Us",
+      "publisher": "Teutonic Wines 公式サイト",
+      "url": "https://teutonicwines.com/visit-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "history",
+        "summary"
+      ]
+    }
+  ],
+  "note": "保存済みの2026-12-29取得本文を使用。founded は会社設立年の明記が無く null（2009年に会社を作ったとの趣旨のみ）。TUTTLEという別ブランドの試飲もあるが本文に使わず。品種はアルシー畑と他畑からの購入果実が混在するため spec.grapes は立てず production に『含まれる』と書いた。『traditional』『natural』のレトリックは最小限。",
+  "updated": "2026-12-29"
+}

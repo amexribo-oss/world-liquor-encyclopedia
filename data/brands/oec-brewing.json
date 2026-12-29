@@ -1,0 +1,73 @@
+{
+  "id": "oec-brewing",
+  "name": "OECブルーイング",
+  "nameEn": "OEC Brewing",
+  "kana": "おーいーしー ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "コネチカット州オックスフォード",
+  "summary": "コネチカット州オックスフォードのブルワリー。公式サイトは、全てのビールがクールシップを通り、開放発酵で造られると説明している。",
+  "history": "公式サイトの紹介ページによると、名称の Ordinem Ecentrici Coctores は Order of the Eccentric Boilers（風変わりな煮沸人の会）のこと。北ドイツからベルギーにかけての失われた醸造の伝統に影響を受け、現代の醸造技術と組み合わせていると説明し、2014年6月に開いたと記している。",
+  "production": "公式サイトのブルワリーのページによると、バンベルクのカスパー・シュルツ社が設計・製造したドイツ製の醸造設備を使い、直火式の銅底の釜でデコクションやターバイド・マッシュを行う。全てのビールはクールシップを通り、開放発酵（エールは通常4〜5日、ラガーは7〜9日）のあと、密閉発酵に7〜9日移し、ろ過も低温殺菌もしない。熟成期間はエールが平均3週間、ラガーは合計で平均2カ月ほどと記されている。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "全てのビールがクールシップを通り、開放発酵（エールは通常4〜5日、ラガーは7〜9日）のあと、密閉発酵に7〜9日移す"
+    },
+    {
+      "key": "filtration",
+      "value": "全てのビールが無ろ過・無殺菌"
+    },
+    {
+      "key": "cask",
+      "value": "サワービールの熟成には、世界各地から集めたオーク樽やフォーダー（大樽）、石の容器を使い、現在はオーストリア産の花崗岩タンク2基とイタリア産のアンフォラ2基がある"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "OEC Brewing（トップページ）",
+      "publisher": "OEC Brewing 公式サイト",
+      "url": "https://oecbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "The Brewery",
+      "publisher": "OEC Brewing 公式サイト",
+      "url": "https://oecbrewing.com/brewery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.filtration",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "OEC Brewing 公式サイト",
+      "url": "https://oecbrewing.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "OEC Brewing 公式サイト",
+      "url": "https://oecbrewing.com/beers/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "保存済みの2026-12-29取得本文を使用。『Opened in June 2014』は開業であり founded は null。LLC名は著作権表示のみのため maker は null。ビールのほかワイン・サイダー・ミード・コーヒー・パンも出すタップルームだが、ビールが中心。Cask conditioned・季節・特別醸造ビールは載せず。受賞等は無し。",
+  "updated": "2026-12-29"
+}

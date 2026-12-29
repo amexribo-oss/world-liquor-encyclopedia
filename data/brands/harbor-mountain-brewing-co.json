@@ -1,0 +1,94 @@
+{
+  "id": "harbor-mountain-brewing-co",
+  "name": "ハーバー・マウンテン・ブルーイング",
+  "nameEn": "Harbor Mountain Brewing Co",
+  "kana": "はーばー まうんてん ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "アラスカ州シトカ（ジュノーにも店がある）",
+  "summary": "アラスカ州シトカのブルワリー。公式サイトは、少量仕込みのビールとそのほかの飲み物を、ろ過せずに造ると説明している。",
+  "history": "公式サイトの紹介ページによると、ザックがジュノーからシトカに移り、地域に根ざした場を作ろうと2020年にハーバー・マウンテン・ブルーイングを始めた。",
+  "production": "公式サイトのビールのページは、伝統の技法と地元の風味を用い、シンプルさとバランスを目指して少量仕込みで造り、完全に無ろ過だと説明している。シトカの店のページによると、ビールのほかにサイダーも造っている。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "完全に無ろ過"
+    }
+  ],
+  "products": [
+    {
+      "name": "Totally Pitted",
+      "abv": "6.5%",
+      "note": "ヘイジーIPA。通年（Year-round）として載る"
+    },
+    {
+      "name": "Kruz Lite",
+      "abv": "5.0%",
+      "note": "アメリカン・ライト・ラガー。通年（Year-round）として載る"
+    },
+    {
+      "name": "Island Weaver",
+      "abv": "5%",
+      "note": "ウエストコースト・ピルスナー。通年（Year-round）として載る"
+    },
+    {
+      "name": "Tender Luvin'",
+      "abv": "6%",
+      "note": "ウエストコーストIPA。通年（Year-round）として載る"
+    },
+    {
+      "name": "Old Man Stout",
+      "abv": "5.5%",
+      "note": "スタウト。通年（Year-round）として載る"
+    },
+    {
+      "name": "High & Dry",
+      "abv": "6%",
+      "note": "ドライサイダー。通年（Year-round）として載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Beer",
+      "publisher": "Harbor Mountain Brewing Co 公式サイト",
+      "url": "https://www.harbormountainbrewing.com/beer",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Harbor Mountain Brewing Co 公式サイト",
+      "url": "https://www.harbormountainbrewing.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Sitka Location",
+      "publisher": "Harbor Mountain Brewing Co 公式サイト",
+      "url": "https://www.harbormountainbrewing.com/sitka-location-1",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Harbor Mountain Brewing Co（トップページ）",
+      "publisher": "Harbor Mountain Brewing Co 公式サイト",
+      "url": "https://www.harbormountainbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "保存済みの2026-12-29取得本文を使用。『started ... in 2020』『first opened its doors in 2020』のため founded は null。サイダー・ミード・ノンアルも扱うが、ビールが中心のため type は beer。Limited Brews（単発）は載せず。『traditional』は『伝統の技法』と書いた。",
+  "updated": "2026-12-29"
+}

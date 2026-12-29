@@ -1,0 +1,130 @@
+{
+  "id": "zwei-brewing",
+  "name": "ツヴァイ・ブルーイング",
+  "nameEn": "Zwei Brewing",
+  "kana": "つゔぁい ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "コロラド州フォートコリンズ",
+  "abv": {
+    "value": "5.1%",
+    "product": "Zwei Pils"
+  },
+  "summary": "コロラド州フォートコリンズのブルワリー。公式サイトは、ドイツ・スタイルのラガー、ヴァイスビア、ニュー・ワールドのクラフトビールを造ると紹介している。",
+  "history": "公式サイトの紹介ページによると、ブランドに使う動物は、バイエルン州の紋章にある金のライオンと青いパンサーに由来する。タップルームのページは、北コロラドの地域に2014年から関わってきたと説明している。",
+  "production": "公式サイトの紹介ページは、ドイツ・スタイルのラガーとヴァイスビアを、スタイルに忠実に造ることを使命の一つに挙げている。ビールのページには一部のビールの酵母とホップが載り、Zwei Pilsはラガー酵母とハラタウ・ミッテルフリューを使う。",
+  "taste": "公式サイトのビールのページは、Zwei Pilsについて、花や草のようなホップの香りとわずかな甘みがあり、ホップのきいた切れのよい後味と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "バイエルン式ピルスナー",
+      "product": "Zwei Pils"
+    },
+    {
+      "key": "yeast",
+      "value": "ラガー酵母",
+      "product": "Zwei Pils"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウ・ミッテルフリュー",
+      "product": "Zwei Pils"
+    },
+    {
+      "key": "ibu",
+      "value": "36",
+      "product": "Zwei Pils"
+    },
+    {
+      "key": "style",
+      "value": "バイエルン式ヴァイツェン",
+      "product": "Weiss"
+    },
+    {
+      "key": "yeast",
+      "value": "ヴァイス酵母",
+      "product": "Weiss"
+    },
+    {
+      "key": "hops",
+      "value": "ハラタウ・マグナム",
+      "product": "Weiss"
+    },
+    {
+      "key": "ibu",
+      "value": "12",
+      "product": "Weiss"
+    },
+    {
+      "key": "style",
+      "value": "アメリカンIPA",
+      "product": "Willy Nelson"
+    },
+    {
+      "key": "yeast",
+      "value": "イングリッシュ・エール酵母",
+      "product": "Willy Nelson"
+    },
+    {
+      "key": "hops",
+      "value": "エルドラド、チヌーク、センテニアル、カスケード、アマリロ、ギャラクシー（ドライホップはギャラクシーとアマリロ）",
+      "product": "Willy Nelson"
+    },
+    {
+      "key": "ibu",
+      "value": "70",
+      "product": "Willy Nelson"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Zwei Brewing（トップページ）",
+      "publisher": "Zwei Brewing 公式サイト",
+      "url": "https://www.zweibrewing.com/default.aspx",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our German-Style and Specialty Beers",
+      "publisher": "Zwei Brewing 公式サイト",
+      "url": "https://www.zweibrewing.com/beers.aspx",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.yeast",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Zwei Brewing 公式サイト",
+      "url": "https://www.zweibrewing.com/about.aspx",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Tap Room",
+      "publisher": "Zwei Brewing 公式サイト",
+      "url": "https://www.zweibrewing.com/taproom.aspx",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "保存済みの2026-12-29取得本文を使用（再取得なし）。年齢確認・AI向けリンクなし。『since 2014』は創業年ではないため founded は null。ビールのページの Flagship は定番の明示ではないため products は空。Rotating Seasonal は載せず。ドイツ式以外にIPA・サワー等も造るが、サイト冒頭がドイツ式ラガー中心。『traditional』『premium』は不採用。",
+  "updated": "2026-12-29"
+}

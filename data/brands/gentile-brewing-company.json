@@ -1,0 +1,63 @@
+{
+  "id": "gentile-brewing-company",
+  "name": "ジェンティリー・ブルーイング・カンパニー",
+  "nameEn": "Gentile Brewing Company",
+  "kana": "じぇんてぃりー ぶるーいんぐ かんぱにー",
+  "type": "beer",
+  "country": "us",
+  "area": "マサチューセッツ州ビバリー",
+  "summary": "マサチューセッツ州ビバリーの家族経営のナノ・クラフトブルワリー。公式サイトは、地元の農場のホップを多くのビールに使うと説明している。",
+  "history": "公式サイトの訪問ページによると、拠点であるパーク・ストリート59番地の建物は1884年に建てられ、もとはクリーシー靴工場が入っていた。ビールのページは2015年からビールを造っていると書き、訪問ページは2016年に開業したと記している。",
+  "production": "公式サイトの訪問ページによると、2018年からマサチューセッツ州ノースフィールドのフォー・スター・ファームズと組み、そのホップを多くのビールに使い、通年のIPAにはカスケードを使う。麦芽はほぼ全量をプロキシミティ・モルトに切り替え、その大麦は大半が中部大西洋岸と北東部で栽培・製麦されると説明している。",
+  "publicNote": "公式サイトの記述が、ビール造りは2015年から、開業は2016年と食い違うため、創業年は載せていない。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "マサチューセッツ州ノースフィールドのフォー・スター・ファームズ産のホップを多くのビールに使う（通年のIPAにはカスケード）"
+    },
+    {
+      "key": "malt",
+      "value": "ほぼ全量をプロキシミティ・モルトに切り替え、その大麦は大半が中部大西洋岸と北東部で栽培・製麦される"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Gentile Brewing Company（トップページ）",
+      "publisher": "Gentile Brewing Company 公式サイト",
+      "url": "https://gentilebrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Drink",
+      "publisher": "Gentile Brewing Company 公式サイト",
+      "url": "https://gentilebrewing.com/drink",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "spec.hops",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Visit",
+      "publisher": "Gentile Brewing Company 公式サイト",
+      "url": "https://gentilebrewing.com/visit",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.hops",
+        "spec.malt",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "保存済みの2026-12-29取得本文を使用。開業年が2015年（Drink）と2016年（Visit）で食い違うため founded は null。トップの Year-Round 表示は列の対応が不明なため products は空。ブルワリー・タップルームだがクイズ・ランクラブ・貸し会場の記述は不採用。グルテン低減の記述は不採用。",
+  "updated": "2026-12-29"
+}
