@@ -1,0 +1,69 @@
+{
+  "id": "osa-winery",
+  "name": "OSA WINERY（オサワイナリー）",
+  "nameEn": "OSA WINERY",
+  "kana": "おさわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "北海道小樽市",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトが「2015年創業」とする年"
+  },
+  "summary": "北海道小樽市のワイナリー。公式サイトによると、小樽と余市町にある計2haほどの自社畑でぶどうを栽培している。",
+  "history": "公式サイトによると、2015年に創業し、設立一年目は農家から購入したぶどうで醸造した。自社畑は2016年から拓いている。",
+  "production": "公式サイトによると、自社畑では除草剤や化学肥料を使わずにぶどうを栽培する。仕込みでは品種別に加え、同じ品種でも畑や収穫期、酵母ごとにタンクを分けて原酒を仕込み、瓶詰前にブレンドする。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノグリ、ゲヴェルツトラミネール、シャルドネを軸に、ケルナー等の原酒をブレンド",
+      "product": "OTARUVALLEY2022"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "私たちについて",
+      "publisher": "OSA WINERY 公式サイト",
+      "url": "https://osawinery.com/aboutus/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "香りを求めて",
+      "publisher": "OSA WINERY 公式サイト",
+      "url": "https://osawinery.com/aroma/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "食とワイン",
+      "publisher": "OSA WINERY 公式サイト",
+      "url": "https://osawinery.com/food/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "ワインリスト OTARUVALLEY2022",
+      "publisher": "OSA WINERY 公式サイト",
+      "url": "https://osawinery.com/product/otaruvalley-2022/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "maker は社名が製造者として書かれていないため null。小樽市塩谷の畑の農業法人設立年は2015年秋（私たちについて）と2016年（商品ページ）で食い違うため書かず。「小樽初」「フラッグシップ」「J.Suckling」等は書かず。ワインは年次違いの商品が中心で通年・定番の明記が無く products 空。手作業の記述は書かず。",
+  "updated": "2026-12-29"
+}

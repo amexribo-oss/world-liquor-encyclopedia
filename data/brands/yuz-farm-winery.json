@@ -1,0 +1,55 @@
+{
+  "id": "yuz-farm-winery",
+  "name": "ユズファームワイナリー",
+  "nameEn": "Yuz farm winery",
+  "kana": "ゆずふぁーむわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "宮城県七ヶ宿町",
+  "maker": "株式会社ユズファームワイナリー",
+  "summary": "宮城県七ヶ宿町のワイナリー。ワイン用ぶどうを滑津と関の2地区で栽培していると公式サイトは説明している。",
+  "history": "公式サイトによると、独立を決心してワイン用ぶどうを植え始めてから7年後に、建設・設備導入が完了し、果実酒製造免許も交付されて、ワイナリーとして稼働し始めた。",
+  "production": "公式サイトによると、七ヶ宿町の滑津（標高約390m）と関（標高約320m）の畑で、垣根式栽培を行っている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "滑津の原谷地際ヴィンヤード＝シャルドネ、ピノ・ノワール、リースリング、シラー、マスカット・ベーリーA／滑津の堤東森ヴィンヤード＝シャルドネ、ピノ・ノワール、カベルネ・フラン、ピノ・グリ、ビジュ・ノワール／関ヴィンヤード＝ソーヴィニヨン・ブラン、メルロー、シャルドネ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "成り立ち",
+      "publisher": "Yuz farm winery 公式サイト",
+      "url": "https://www.yuzfarm.com/成り立ち/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Vineyard（ぶどう畑）",
+      "publisher": "Yuz farm winery 公式サイト",
+      "url": "https://www.yuzfarm.com/vineyard%ef%bc%88%e3%81%b6%e3%81%a9%e3%81%86%e7%95%91%ef%bc%89/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "【News Release】念願のワイナリー完成、ついに稼動！！",
+      "publisher": "Yuz farm winery 公式サイト",
+      "url": "https://www.yuzfarm.com/newsrelease-wineryrunning/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "maker"
+      ]
+    }
+  ],
+  "note": "ワイナリー稼働のお知らせは2026年12月10日付。商品（初ワインの通信販売ページ等）は個別ページ未取得のため products 空。サイトは「ワインぶどう・シードルりんご」を栽培とするが、醸造は果実酒製造免許でワインとして扱う。maker はお知らせの署名（株式会社ユズファームワイナリー）による。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "iwaki-winery",
+  "name": "いわきワイナリー",
+  "kana": "いわきわいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "福島県いわき市好間町",
+  "summary": "福島県いわき市のワイナリー。公式サイトによると、ハンディキャップを背負った人たちが自立した生活を送れるよう、ワイン造りに取り組んでいる。",
+  "history": "公式サイトの物語によると、2013年秋に収穫したぶどうで、山梨県勝沼の東夢ワイナリーの協力のもと「いわき夢ワイン２０１３」を仕込み、2014年2月に披露した。2015年3月に「いわきワイナリー」の名称で果実酒製造免許を取得し、2018年7月にガーデンテラス＆ショップを開いた。",
+  "production": "公式サイトによると、ぶどうの栽培から瓶詰めまで一貫して生産し、酸化防止剤の使用を極力抑えてつくっていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "マスカットベリーA（単一品種）",
+      "product": "いわき夢ワイン２０１３"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "いわきワイナリーとは",
+      "publisher": "いわきワイナリー 公式サイト",
+      "url": "https://iwakiwinery.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "いわきワイナリーの物語",
+      "publisher": "いわきワイナリー 公式サイト",
+      "url": "https://iwakiwinery.com/about/story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "ワインリスト",
+      "publisher": "いわきワイナリー 公式サイト",
+      "url": "https://iwakiwinery.com/winelist",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "設置主体",
+      "publisher": "いわきワイナリー 公式サイト",
+      "url": "https://iwakiwinery.com/unei",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "maker は設置主体（NPO みどりの杜福祉会）が「運営」とあるのみで製造者の明記が無いため null。「いわき初」「最高の品質」等の宣伝語・受賞歴は書かず。公式サイトの「手作業」は書かず。ワインリスト個別ページは未取得のため products 空。",
+  "updated": "2026-12-29"
+}

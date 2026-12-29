@@ -1,0 +1,73 @@
+{
+  "id": "aizawa-winery",
+  "name": "相澤ワイナリー（あいざわ農園）",
+  "type": "wine",
+  "country": "jp",
+  "area": "北海道帯広市",
+  "maker": "あいざわ農園合同会社",
+  "abv": {
+    "value": "10.5%",
+    "product": "龍之介2025"
+  },
+  "summary": "北海道帯広市のあいざわ農園のワイナリー。公式サイトの栽培品種の欄には、ヤマブドウ、山幸、清舞、清見が挙がっている。",
+  "history": "公式サイトの沿革によると、1998年に十勝芽室町でぶどう栽培を始め、2004年に帯広市以平町へ移って栽培を始めた。2015年にワインの委託醸造を始め、2019年に相澤ワイナリーが竣工して果実酒製造免許を取得し、2020年から自社醸造ワインの販売を始めている。",
+  "production": "公式サイトによると、自社圃場は帯広市3カ所、幕別町、大樹町にあり、自園畑の面積は5.5ha。完全無農薬、無化学肥料で栽培していると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "山幸（100％）",
+      "product": "龍之介2025"
+    },
+    {
+      "key": "fermentation",
+      "value": "無農薬栽培の山幸を40日間全房でマセラシオン・カルボニックし、プレス後ステンレスタンクで野生酵母により発酵",
+      "product": "龍之介2025"
+    },
+    {
+      "key": "cask",
+      "value": "古樽で5カ月間熟成",
+      "product": "龍之介2025"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "あいざわ農園について",
+      "publisher": "あいざわ農園 公式サイト",
+      "url": "https://aizawanouen.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "ご挨拶",
+      "publisher": "あいざわ農園 公式サイト",
+      "url": "https://aizawanouen.com/greeting/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "ワイン",
+      "publisher": "あいざわ農園 公式サイト",
+      "url": "https://aizawanouen.com/wine/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "production",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "founded は null（1998年はぶどう栽培開始、2016年は法人設立）。商品は2025年ヴィンテージ中心で通年・定番の明記が無く products 空。「手作業」「無ろ過無清澄」等の商品説明は書かず。kana は出典に読みの明記が無く null。",
+  "updated": "2026-12-29"
+}
