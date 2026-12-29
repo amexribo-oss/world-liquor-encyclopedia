@@ -1,0 +1,67 @@
+{
+  "id": "urbanaut-brewing",
+  "name": "Urbanaut Brewing Co.",
+  "nameEn": "Urbanaut Brewing Co.",
+  "kana": "あーばなうと ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "オークランド（キングスランド）",
+  "summary": "ニュージーランド・オークランドのキングスランドにあるブルワリー。公式サイトは、ビールをすべて同地で醸造・樽詰め・缶詰めしていると説明している。",
+  "history": "公式サイトの紹介ページは、2017年から、オークランドの自社の醸造所で穀物からグラスまで造ってきたと説明している。",
+  "production": "公式サイトによると、すべてのビールはキングスランドの施設で醸造・樽詰め・缶詰めされる。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Urbanaut Brewing Co.（トップページ）",
+      "publisher": "Urbanaut Brewing Co. 公式サイト",
+      "url": "https://www.urbanautbeer.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Urbanaut Brewing Co. 公式サイト",
+      "url": "https://www.urbanautbeer.com/pages/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Core Range",
+      "publisher": "Urbanaut Brewing Co. 公式サイト",
+      "url": "https://www.urbanautbeer.com/collections/core-range-beers",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Brewery + Taproom Kingsland",
+      "publisher": "Urbanaut Brewing Co. 公式サイト",
+      "url": "https://www.urbanautbeer.com/pages/brewery-taproom-kingsland",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Brewery Tours",
+      "publisher": "Urbanaut Brewing Co. 公式サイト",
+      "url": "https://www.urbanautbeer.com/pages/brewery-tours",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（18歳以上）のオーバーレイが出たが回答せず、本文は取得できた。Since 2017 は創業の明記ではないため founded は null。タップリストは頻繁に変わると書かれているため度数・銘柄は products に入れていない。Burgernaut（飲食店）が併設。maker は本文に製造者としての会社名が無く null（© は制作会社名）。",
+  "updated": "2026-12-29"
+}

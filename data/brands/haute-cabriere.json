@@ -1,0 +1,49 @@
+{
+  "id": "haute-cabriere",
+  "name": "Haute Cabrière",
+  "nameEn": "Haute Cabrière",
+  "kana": "おーと かぶりえーる",
+  "type": "wine",
+  "country": "za",
+  "area": "フランシュフーク渓谷",
+  "summary": "南アフリカ、フランシュフーク渓谷のワイナリー。公式サイトは、フォン・アーニム家のワイナリーで、ピノ・ノワールとシャルドネを探究してきたと説明している。",
+  "history": "公式サイトによると、土地が購入されたのは1982年。農場は1694年にフランスのユグノーのピエール・ジュルダンが設立し、創設者アヒム・フォン・アーニムは、最初のCap Classiqueの群を元の地主にちなんでピエール・ジュルダンと名づけた。",
+  "production": "公式サイトによると、畑は30ヘクタールで、フランシュフーク渓谷の東斜面と西斜面にある。ワインは過度に手を加えず、穏やかなセラー作業で土地の特徴を示すと説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Haute Cabrière（トップページ）",
+      "publisher": "Haute Cabrière 公式サイト",
+      "url": "https://cabriere.co.za/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Haute Cabrière 公式サイト",
+      "url": "https://cabriere.co.za/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Wine Philosophy",
+      "publisher": "Haute Cabrière 公式サイト",
+      "url": "https://cabriere.co.za/wine-philosophy/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "『1694 SINCE』『1982年購入』はいずれも創業の明記ではないため founded は null。レンジ名（Tranquille 等）は商品名ではなく群で、通年・定番の明記が無いため products は空。品種の全体一覧が無いため spec.grapes は無し。Cellar Master の記載が About と Philosophy で食い違うため人名は書かず。maker は会社名の明記が無く null。レストランも併設。",
+  "updated": "2026-12-29"
+}

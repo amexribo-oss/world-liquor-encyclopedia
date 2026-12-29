@@ -1,0 +1,51 @@
+{
+  "id": "carlsberg-malaysia",
+  "name": "カールスバーグ・マレーシア",
+  "nameEn": "Carlsberg Malaysia",
+  "kana": "かーるすばーぐ まれーしあ",
+  "type": "beer",
+  "country": "my",
+  "area": "セランゴール州シャー・アラム",
+  "maker": "Carlsberg Brewery Malaysia Berhad",
+  "summary": "マレーシアのビール会社。公式サイトによると、マレーシアとシンガポールで事業を行い、カールスバーグ・グループの一員である。",
+  "history": "公式サイトによると、同社は1969年12月に法人として設立され、カールスバーグ・グループの一員になっている。",
+  "production": "公式サイトは、醸造所がシャー・アラムにあり、製品群にはメインストリームとプレミアムのビール、サイダー、スタウト、シャンディ、アルコールフリーが含まれると説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Carlsberg Malaysia（トップページ）",
+      "publisher": "Carlsberg Malaysia 公式サイト",
+      "url": "https://www.carlsbergmalaysia.com.my/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Carlsberg Malaysia（会社紹介）",
+      "publisher": "Carlsberg Malaysia 公式サイト",
+      "url": "https://www.carlsbergmalaysia.com.my/who-we-are/carlsberg-malaysia/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Carlsberg Malaysia 公式サイト",
+      "url": "https://www.carlsbergmalaysia.com.my/beers-you-love/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "会社そのもののエントリー（Carlsberg Azerbaijan 等と同様）。商品一覧ページは通年・定番の明記が無いため products は空。設立年は法人設立（Established in 1969 / incorporated Dec 1969）なので founded は null。『アジア初の醸造所』『純利益』等は書かず。",
+  "updated": "2026-12-29"
+}

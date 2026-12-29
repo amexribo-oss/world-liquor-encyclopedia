@@ -1,0 +1,63 @@
+{
+  "id": "heineken-malaysia",
+  "name": "ハイネケン・マレーシア",
+  "nameEn": "Heineken Malaysia",
+  "kana": "はいねけん まれーしあ",
+  "type": "beer",
+  "country": "my",
+  "area": "セランゴール州ペタリンジャヤ",
+  "maker": "Heineken Malaysia Berhad",
+  "summary": "マレーシアのビール会社。公式サイトによると、ペタリンジャヤに本社と醸造所があり、ハイネケン、タイガー、ギネスを含む銘柄を醸造・販売・流通している。",
+  "history": "公式サイトの年表によると、1931年にシンガポールでハイネケンとフレイザー・アンド・ニーヴの合弁としてマラヤン・ブルワリーズ社が設立され、1932年にタイガービールの生産が始まった。1964年にギネス・マレーシア・ベルハッドが設立され、1965年にスンゲイ・ウェイ醸造所が稼働を始めてギネススタウトの生産が始まった。2016年4月21日にハイネケン・マレーシア・ベルハッドへ社名を改めた。",
+  "production": "公式サイトによると、同社が醸造・販売・流通するのは、ハイネケン、ハイネケン0.0、タイガー、ギネス、エーデルワイス、アップル・フォックス（サイダー）、アンカー、キルケニー、アングリア（シャンディ）、マルタ（ノンアルコール）で、醸造所はペタリンジャヤのスンゲイ・ウェイ醸造所。",
+  "specs": [
+    {
+      "key": "owner",
+      "value": "公式サイトの説明では、GAPL Pte Ltd が51%、一般株主が49%を保有し、GAPL はハイネケン N.V. の完全子会社"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2015,
+      "what": "ハイネケン N.V. が、同社の主要株主 GAPL Pte Ltd におけるディアジオの残りの持ち分を2015年10月7日に取得し、GAPL の100%を保有、GAPL が同社の51%を保有する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Company Profile",
+      "publisher": "Heineken Malaysia 公式サイト",
+      "url": "https://www.heinekenmalaysia.com/corporate-profile",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "owners",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Achievements & Milestones",
+      "publisher": "Heineken Malaysia 公式サイト",
+      "url": "https://www.heinekenmalaysia.com/achievements-milestones/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "About HEINEKEN Malaysia",
+      "publisher": "Heineken Malaysia 公式サイト",
+      "url": "https://www.heinekenmalaysia.com/about-heineken-malaysia/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認（21歳以上・非ムスリム）が出たが回答せず、本文は取得できた。『Established in 1964』は法人の設立なので founded は null。受賞・順位・『世界No.1』等は書かず。商品の通年・定番の明記が無いため products は空。Shareholding Structure ページは本文が空。",
+  "updated": "2026-12-29"
+}
