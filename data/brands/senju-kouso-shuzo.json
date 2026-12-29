@@ -1,0 +1,91 @@
+{
+  "id": "senju-kouso-shuzo",
+  "name": "千寿（髙祖酒造）",
+  "type": "sake",
+  "country": "jp",
+  "area": "岡山県瀬戸内市牛窓町牛窓4943-1",
+  "maker": "髙祖酒造株式会社",
+  "founded": {
+    "year": 1830,
+    "what": "公式サイトが「天保元年（1830年）創業」と記す、髙祖酒造の創業"
+  },
+  "summary": "岡山県瀬戸内市牛窓の髙祖酒造が醸す清酒で、公式サイトは天保元年の創業以来「うまくち」の酒を醸すと紹介している。",
+  "history": "公式サイトによると、髙祖酒造は天保元年（1830年）の創業以来、一貫して「旨い酒づくり」をモットーにしてきた。発祥蔵・本宅は国登録有形文化財で、蔵の建築は天保年間、主屋は明治25年頃に改築されたと説明している。",
+  "production": "公式サイトの醸造過程の紹介によると、原料米は岡山県産の朝日米やアケボノを主に使用し、精米は専門の業者に委託している。仕込水は水道水（吉井川の伏流水）を濾過して使うと説明している。",
+  "taste": "公式サイトは、自社の酒を「うまくち」の酒と紹介し、特選辛口（特別本醸造）は冷やしても燗にしても良い辛口の酒としている。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "岡山県産の朝日米・アケボノ（主に使用）"
+    },
+    {
+      "key": "water",
+      "value": "水道水（吉井川の伏流水）を濾過して使用"
+    },
+    {
+      "key": "rice",
+      "value": "岡山県産朝日米",
+      "product": "純米吟醸酒"
+    },
+    {
+      "key": "polishing",
+      "value": "55％",
+      "product": "純米吟醸酒"
+    },
+    {
+      "key": "rice",
+      "value": "岡山県産朝日米だけ",
+      "product": "純米酒"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "清酒千寿／高祖酒造（トップページ）",
+      "publisher": "髙祖酒造 公式サイト",
+      "url": "https://www.kouso-senju.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "千寿の蔵元",
+      "publisher": "髙祖酒造 公式サイト",
+      "url": "https://www.kouso-senju.co.jp/about.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "千寿の酒蔵／醸造過程",
+      "publisher": "髙祖酒造 公式サイト",
+      "url": "https://www.kouso-senju.co.jp/brewery.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "千寿製品のご案内",
+      "publisher": "髙祖酒造 公式サイト",
+      "url": "https://www.kouso-senju.co.jp/product.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "醸造過程ページの一般的な工程説明（三段仕込み・酒母・アルコール添加など）は自社の工程と断定できないため書かず。製品ページの鑑評会受賞の記載は書かず。通年・定番の明記が無いため products は空。静岡の「千寿（千寿酒造）」（senju-shirabyoshi）とは別の蔵。",
+  "updated": "2026-12-29"
+}

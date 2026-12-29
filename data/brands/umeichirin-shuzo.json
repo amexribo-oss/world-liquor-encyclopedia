@@ -1,0 +1,129 @@
+{
+  "id": "umeichirin-shuzo",
+  "name": "梅一輪（梅一輪酒造）",
+  "type": "sake",
+  "country": "jp",
+  "area": "千葉県山武市松ヶ谷イ2902",
+  "maker": "梅一輪酒造株式会社",
+  "summary": "千葉県山武市の梅一輪酒造が醸す日本酒で、公式サイトは地元の千葉県産米を使う酒造りを方針に挙げている。",
+  "history": "公式サイトの会社案内によると、有限会社若林酒造店と合資会社中田商店が昭和59年に合併して株式会社山武酒造店を設立し、酒銘「梅一輪」を発売した。平成5年10月1日に社名を梅一輪酒造株式会社へ変更して現在に至ると説明している。",
+  "production": "公式サイトによると、原料米の千葉県産米化を進め、2010年頃には全国新酒鑑評会に出品する酒と一部の大吟醸酒に使う山田錦を除いて切り替えを終えた。令和2酒造年度以降に使う山田錦は、地元の山武市の農家が栽培した米の全量にしたと説明している。",
+  "taste": "公式サイトは、目指す酒を、繊細な香りとふくよかな味わいで料理を引き立てる、控えめで奥ゆかしい酒と説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "ふさこがね（九十九里産）",
+      "product": "純米酒 梅一輪"
+    },
+    {
+      "key": "polishing",
+      "value": "70％（掛米）／50％（麹米）",
+      "product": "純米酒 梅一輪"
+    },
+    {
+      "key": "yeast",
+      "value": "協会901号",
+      "product": "純米酒 梅一輪"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "＋5.0",
+      "product": "純米酒 梅一輪"
+    },
+    {
+      "key": "acidity",
+      "value": "1.5",
+      "product": "純米酒 梅一輪"
+    },
+    {
+      "key": "rice",
+      "value": "千葉の酒米 総の舞",
+      "product": "純米大吟醸 冬の月と梅の花"
+    },
+    {
+      "key": "polishing",
+      "value": "40％（掛米）／40％（麹米）",
+      "product": "純米大吟醸 冬の月と梅の花"
+    },
+    {
+      "key": "rice",
+      "value": "コシヒカリ（千葉県産）",
+      "product": "特別純米酒 梅一輪"
+    },
+    {
+      "key": "polishing",
+      "value": "60％（掛米）／60％（麹米）",
+      "product": "特別純米酒 梅一輪"
+    },
+    {
+      "key": "rice",
+      "value": "千葉の酒米 総の舞",
+      "product": "純米吟醸 稲魂一滴"
+    },
+    {
+      "key": "polishing",
+      "value": "60％（掛米）／50％（麹米）",
+      "product": "純米吟醸 稲魂一滴"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "梅一輪酒造（トップページ）",
+      "publisher": "梅一輪酒造 公式サイト",
+      "url": "https://www.umeichirin.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "梅一輪酒造 公式サイト",
+      "url": "https://www.umeichirin.com/about.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "酒造りに取り組む姿勢",
+      "publisher": "梅一輪酒造 公式サイト",
+      "url": "https://www.umeichirin.com/attitude.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "商品案内（純米酒）",
+      "publisher": "梅一輪酒造 公式サイト",
+      "url": "https://www.umeichirin.com/item_jyunmai_sake.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.rice",
+        "spec.polishing",
+        "spec.yeast",
+        "spec.sakeMeter",
+        "spec.acidity"
+      ]
+    },
+    {
+      "title": "商品案内（大吟醸・吟醸）",
+      "publisher": "梅一輪酒造 公式サイト",
+      "url": "https://www.umeichirin.com/item_daiginjyo_ginjyo.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "会社案内の概要欄に「創業 明治元年」とあるが、同ページの挨拶文は合併前の2社（若林酒造店・中田商店）の創業年を述べており、梅一輪酒造自身の創業年か判別できないため founded は null。商品ページの大吟醸 梅一輪（原料米「国産米」）など、原料米の記載が商品ごとに異なるため全量千葉県産米とは書かず。products は通年・定番の明記が無いため空。蔵見学は不可と公式にある。",
+  "updated": "2026-12-29"
+}
