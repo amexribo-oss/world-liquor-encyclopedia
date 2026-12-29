@@ -1,0 +1,71 @@
+{
+  "id": "brauerei-neunspringe",
+  "name": "ブラウエライ・ノインシュプリンゲ",
+  "nameEn": "Brauerei Neunspringe",
+  "kana": "ぶらうえらい のいんしゅぷりんげ",
+  "type": "beer",
+  "country": "de",
+  "area": "ヴォルビス",
+  "abv": {
+    "value": "5.0%",
+    "product": "Neunspringer Premium Pilsner"
+  },
+  "summary": "ヴォルビスのビール醸造所。公式サイトによると、1867年に醸造を始め、のちに現在の名称に改めた。",
+  "history": "公式サイトによると、1867年9月11日にカール・クンツェの蒸気醸造所（Dampfbrauerei Carl Kuntze）がヴォルビスのデューダーシュテッター・ラントシュトラーセで醸造を始めた。のちに「Brauerei Neunspringe」へ改称し、名は古い字名に由来する。公式サイトは、九つの泉が湧くという言い伝えと、「新しい泉」に由来するという別の解釈を紹介している。1953年12月1日には、テューリンゲンの私営醸造所が国営の VEB Brauerei Neunspringe に移された。",
+  "taste": "公式サイトは、Helles について、ピルスナーよりホップを穏やかに効かせ、バランスがよく、すっきりして麦芽の香りがすると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ",
+      "product": "Neunspringer Helles"
+    },
+    {
+      "key": "hops",
+      "value": "Magnum、Tradition",
+      "product": "Neunspringer Premium Pilsner"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1953,
+      "what": "テューリンゲンの私営醸造所が国営の VEB Brauerei Neunspringe に移された（12月1日）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Geschichte",
+      "publisher": "Brauerei Neunspringe 公式サイト",
+      "url": "https://www.brauerei-neunspringe.de/brauerei/geschichte/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "owners"
+      ]
+    },
+    {
+      "title": "Helles",
+      "publisher": "Brauerei Neunspringe 公式サイト",
+      "url": "https://www.brauerei-neunspringe.de/bier/helles/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Premium Pilsner",
+      "publisher": "Brauerei Neunspringe 公式サイト",
+      "url": "https://www.brauerei-neunspringe.de/bier/premium-pilsner/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "founded は「Braubetrieb aufnehmen」（醸造開始）で設立の明記が無く null。製法の説明が少なく production は null。商品は通年・定番の明記が無く（Maibock 等の季節品あり）products は空。「Seit über 150 Jahren … Qualität」等の自己評価は書かず。",
+  "updated": "2026-12-29"
+}

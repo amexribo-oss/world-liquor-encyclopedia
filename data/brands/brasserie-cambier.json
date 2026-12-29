@@ -1,0 +1,135 @@
+{
+  "id": "brasserie-cambier",
+  "name": "ブラスリー・カンビエ",
+  "nameEn": "Brasserie Cambier",
+  "kana": "ぶらすりー かんびえ",
+  "type": "beer",
+  "country": "fr",
+  "area": "クロワ（リール近郊、ノール）",
+  "maker": "Brasserie CAMBIER",
+  "abv": {
+    "value": "6.2%",
+    "product": "MONGY Blonde"
+  },
+  "summary": "リール近郊のクロワにある都市型のクラフトブルワリー。公式サイトは、MONGYとCAMBIERの二つの銘柄を醸造すると説明している。",
+  "history": "公式サイトによると、消費者の近くでビールの醸造を復活させることを目的とする都市型のブルワリーで、一般に開放し、受付スペースとバーを備える。銘柄名のMONGYは、リール都市圏の路面電車に名を残すアルフレッド・モンジーへの敬意から付けたと説明している。",
+  "production": "公式サイトによると、19世紀のノールの醸造所のように、ビールの醸造を都市の中に戻す方針。見学では醸造所の機械を見下ろす通路から、原料から試飲までの工程を案内するという。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ウエストコースト・スタイル",
+      "product": "MONGY IPA"
+    },
+    {
+      "key": "hops",
+      "value": "Northern Brewer、Saaz、Tettnang",
+      "product": "MONGY Blonde"
+    },
+    {
+      "key": "hops",
+      "value": "Northern Brewer、Strisselspalt",
+      "product": "MONGY Ambrée"
+    },
+    {
+      "key": "hops",
+      "value": "Northern Brewer、Hallertau",
+      "product": "MONGY Triple"
+    },
+    {
+      "key": "hops",
+      "value": "Chinook、Cascade、Simcoe",
+      "product": "MONGY IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "MONGY Blonde"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "MONGY Ambrée"
+    },
+    {
+      "key": "ibu",
+      "value": "35",
+      "product": "MONGY Triple"
+    },
+    {
+      "key": "ibu",
+      "value": "55",
+      "product": "MONGY IPA"
+    }
+  ],
+  "products": [
+    {
+      "name": "MONGY Blonde",
+      "abv": "6.2%",
+      "note": "公式サイトは通年販売と記載。金色で、バランスのよい苦味と説明"
+    },
+    {
+      "name": "MONGY Ambrée",
+      "abv": "6.5%",
+      "note": "公式サイトは通年販売と記載。銅色で、麦芽や焙煎の風味も感じられると説明"
+    },
+    {
+      "name": "MONGY Triple",
+      "abv": "8%",
+      "note": "公式サイトは通年販売と記載。やや銅色がかった金色で、力強く香り高いと説明"
+    },
+    {
+      "name": "MONGY IPA",
+      "abv": "6.8%",
+      "note": "公式サイトは通年販売と記載。ウエストコーストスタイルで、苦味が強く香り高いと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brasserie CAMBIER（トップページ）",
+      "publisher": "Brasserie CAMBIER 公式サイト",
+      "url": "https://www.brasserie-cambier.fr/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Présentation de la brasserie",
+      "publisher": "Brasserie CAMBIER 公式サイト",
+      "url": "https://www.brasserie-cambier.fr/brasserie-artisanale-lille-nord-fabrication-biere",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Présentation de nos bières artisanales",
+      "publisher": "Brasserie CAMBIER 公式サイト",
+      "url": "https://www.brasserie-cambier.fr/brasserie-artisanale-lille-nord-biere-mongy-cambier",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Visite de la brasserie",
+      "publisher": "Brasserie CAMBIER 公式サイト",
+      "url": "https://www.brasserie-cambier.fr/visite-brasserie-artisanale-lille-nord-mongy-cambier",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "CAMBIER ブランドの扱いは出典内で食い違う（brasserie ページは「限定版のみ」、bières ページは「定番2種＋月2種の限定」）ため書かず。MONGY Session IPA は季節限定（3月〜9月）、Noël は期間限定のため載せず。founded は創業年の記載が無く null。タップルームの飲食・イベントは書かず。",
+  "updated": "2026-12-29"
+}

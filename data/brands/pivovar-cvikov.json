@@ -1,0 +1,99 @@
+{
+  "id": "pivovar-cvikov",
+  "name": "ピヴォヴァル・ツヴィコフ",
+  "nameEn": "Pivovar Cvikov",
+  "kana": "ぴゔぉゔぁる つゔぃこふ",
+  "type": "beer",
+  "country": "cz",
+  "area": "ツヴィコフ",
+  "summary": "ツヴィコフの醸造所。公式サイトによると、醸造の起源は1560年で、2024年初めにクトナー・ホラ市営醸造所と統合した。",
+  "history": "公式サイトによると、ツヴィコフでの醸造の起源は1560年、地方の貴族が町民72人に小麦ビールと麦芽を造る特権を正式に認めたことにある。1948年に国有化され、1968年1月1日に閉鎖された。2013年に新しい所有者が復興に着手し、2014年11月29日に正式にオープンした。2024年初めにはクトナー・ホラ市営醸造所と統合したと説明している。",
+  "production": "公式サイトによると、麦芽はチェコの麦芽工場から、ホップは Žatecký poloraný červeňák と Premiant、酵母は自家の醸造酵母を使う。水はルサチア山地のふもとの井戸の軟水。Klíč、Luž、Sklář は元からある石の貯蔵庫で熟成させる。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "Žatecký poloraný červeňák、Premiant"
+    },
+    {
+      "key": "malt",
+      "value": "チェコの麦芽工場の麦芽"
+    },
+    {
+      "key": "yeast",
+      "value": "自家の醸造酵母"
+    },
+    {
+      "key": "water",
+      "value": "ルサチア山地のふもとの井戸の軟水"
+    }
+  ],
+  "products": [
+    {
+      "name": "Klíč 12°",
+      "note": "公式サイトは基本ラインナップとし、麦芽エキス12%の下面発酵の淡色ラガーと説明"
+    },
+    {
+      "name": "Luž 10°",
+      "note": "公式サイトは基本ラインナップとし、麦芽エキス10%の下面発酵ビールと説明"
+    },
+    {
+      "name": "Sklář 8°",
+      "note": "公式サイトは基本ラインナップとし、麦芽エキス8%の下面発酵ビールで、名はかつて地元のガラス工場の暑い環境で飲まれたことにちなむと説明"
+    },
+    {
+      "name": "Hvozd 11°",
+      "note": "公式サイトは基本ラインナップに加わったとし、非殺菌だがろ過する淡色ラガーで、麦芽エキス11%と説明"
+    }
+  ],
+  "owners": [
+    {
+      "year": 2013,
+      "what": "跡地が新しい所有者（実業家のJiří JakoubekとViktor Tkadlec）の手に渡り、復興に着手"
+    },
+    {
+      "year": 2024,
+      "what": "クトナー・ホラ市営醸造所と統合"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our story",
+      "publisher": "Pivovar Cvikov 公式サイト",
+      "url": "https://pivovarcvikov.cz/en/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "products",
+        "owners"
+      ]
+    },
+    {
+      "title": "Technology / Brewery tour",
+      "publisher": "Pivovar Cvikov 公式サイト",
+      "url": "https://pivovarcvikov.cz/en/technology-tour",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.yeast",
+        "spec.water",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Kutná Hora Municipal Brewery",
+      "publisher": "Pivovar Cvikov 公式サイト",
+      "url": "https://pivovarcvikov.cz/en/kutna-hora",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "founded は醸造の起源（1560年）・再開（2013/2014年）はあるが設立の明記が無く null。ビール個別ページには「alert を閉じよ」という定型の画面文言があったため出典にせず、トップページも使わず。ビール名の数値は出典の「malt extract」の表記どおり。",
+  "updated": "2026-12-29"
+}

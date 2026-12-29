@@ -1,0 +1,89 @@
+{
+  "id": "brasserie-la-saint-pierre",
+  "name": "ブラスリー・ラ・サン＝ピエール",
+  "nameEn": "Brasserie La Saint-Pierre",
+  "kana": "ぶらすりー ら さんぴえーる",
+  "type": "beer",
+  "country": "fr",
+  "area": "アルザス地方サン＝ピエール",
+  "abv": {
+    "value": "5.5%",
+    "product": "Saint-Pierre Blonde"
+  },
+  "summary": "アルザスのサン＝ピエールにあるクラフトブルワリー。公式サイトによると、アルザス産ホップ、純麦芽、サン＝ピエールの水で醸造する。",
+  "history": "公式サイトは、同ブルワリーが2001年からアルザスの中心でビールを醸造していると説明している。木造の建物には昔の醸造所を思わせる丸い銅製のアーチがあり、麦芽かす（ドレッシュ）は村の農場が引き取って牛の飼料にするという。",
+  "production": "公式サイトによると、アルザス産のホップのみ、純麦芽、サン＝ピエールの水を使い、ビールは無ろ過・非殺菌で、瓶内で再発酵させる。醸造から瓶詰めまで敷地内で行っているという。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "アルザス産のみ"
+    },
+    {
+      "key": "malt",
+      "value": "純麦芽"
+    },
+    {
+      "key": "water",
+      "value": "サン＝ピエールの水（非処理）"
+    },
+    {
+      "key": "filtration",
+      "value": "無ろ過・非殺菌"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶内での再発酵"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Notre histoire",
+      "publisher": "Brasserie La Saint-Pierre 公式サイト",
+      "url": "https://www.lasaintpierre.com/notre-histoire/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.hops",
+        "spec.malt",
+        "spec.water",
+        "spec.filtration",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "La brasserie",
+      "publisher": "Brasserie La Saint-Pierre 公式サイト",
+      "url": "https://www.lasaintpierre.com/la-brasserie",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.hops",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Les bières traditionnelles",
+      "publisher": "Brasserie La Saint-Pierre 公式サイト",
+      "url": "https://www.lasaintpierre.com/product-category/traditionnelles/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Saint-Pierre Blonde（商品ページ）",
+      "publisher": "Brasserie La Saint-Pierre 公式サイト",
+      "url": "https://www.lasaintpierre.com/nos-produits/saint-pierre-blonde/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv"
+      ]
+    }
+  ],
+  "note": "founded は「Depuis 2001」だけなので null。受賞（Médaille de Bronze 等）は書かず。la-brasserie に「orge et de blé」とあり notre-histoire は「purs malts d'orge」なので原料穀物の内訳は書かず。商品は通年・定番の明記が無く products は空。カテゴリページ・商品ページには「18歳以上」の注意書きがあるが本文は読め、年齢確認には回答していない。",
+  "updated": "2026-12-29"
+}

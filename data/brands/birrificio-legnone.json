@@ -1,0 +1,80 @@
+{
+  "id": "birrificio-legnone",
+  "name": "ビッリフィーチョ・レニョーネ",
+  "nameEn": "Birrificio Legnone",
+  "kana": "びっりふぃーちょ れにょーね",
+  "type": "beer",
+  "country": "it",
+  "area": "ドゥビーノ（ヴァルキアヴェンナ・ヴァルテッリーナ・コモ湖の間）",
+  "abv": {
+    "value": "5%",
+    "product": "Testa di Malto"
+  },
+  "summary": "ドゥビーノにある独立系のクラフトブルワリー。公式サイトは、ヴァルキアヴェンナ、ヴァルテッリーナ、コモ湖の間に位置すると説明している。",
+  "history": "公式サイトによると、2012年から活動する独立系のクラフトブルワリー。オーナー兼ヘッドブルワーのDavidが若いころに小規模な自家醸造を始め、2010年には地下室と大鍋2つで試作していたと説明している。名称は目の前にそびえるレニョーネ山に由来し、2022年にはブルワリーの屋上に「星空の下のタップルーム」が加わったという。",
+  "production": "公式サイトによると、年間の生産量は約120000リットルで、上面発酵と下面発酵の両方のビールを、完全にアイソバリックの工程で造っている。水はCostiera dei Cechから流れ下る軽く硬度の低い水だと説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "上面発酵と下面発酵の両方。工程は完全にアイソバリック"
+    },
+    {
+      "key": "water",
+      "value": "Costiera dei Cech から流れ下る、軽く硬度の低い水"
+    },
+    {
+      "key": "style",
+      "value": "Italian Pils",
+      "product": "Testa di Malto"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Home（トップページ）",
+      "publisher": "Birrificio Legnone 公式サイト",
+      "url": "https://www.birrificiolegnone.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Mondo Legnone",
+      "publisher": "Birrificio Legnone 公式サイト",
+      "url": "https://www.birrificiolegnone.com/mondo-legnone/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Il birrificio",
+      "publisher": "Birrificio Legnone 公式サイト",
+      "url": "https://www.birrificiolegnone.com/il-birrificio/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "area",
+        "spec.fermentation",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Testa di Malto（商品ページ）",
+      "publisher": "Birrificio Legnone 公式サイト",
+      "url": "https://www.birrificiolegnone.com/scheda_prodotto.php?id=5",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "創業年は「attivo dal 2012」「Correva l'anno 2010」とあるだけで founded とは明記されず null。maker は会社名がフッター・個人情報欄にしか無く null。商品は通年・定番の明記が無く products は空（le-nostre-birre に「一部は常に入手できるとは限らない」とある）。受賞歴は書かず。le-nostre-birre のページは受賞の列挙が中心のため出典にせず。",
+  "updated": "2026-12-29"
+}

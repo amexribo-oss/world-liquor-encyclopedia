@@ -1,0 +1,103 @@
+{
+  "id": "three-tuns-brewery",
+  "name": "スリー・タンズ醸造所",
+  "nameEn": "Three Tuns Brewery",
+  "kana": "すりー たんず じょうぞうしょ",
+  "type": "beer",
+  "country": "gb",
+  "area": "シュロップシャーのビショップス・キャッスル",
+  "summary": "シュロップシャーのビショップス・キャッスルにあるリアルエールの醸造所。公式サイトは、17世紀の醸造所と説明している。",
+  "history": "公式サイトによると、ビショップス・キャッスルの小さな市場町にある17世紀の醸造所で、リアルエールを伝統的な方法で造っている。クラシックで小ぶりなヴィクトリア様式の塔の中でビールを重力で移し、元の第2級指定建造物の醸造棟は現在、発酵室になっている。酵母は過去125年にわたって培ってきたものだと説明している。",
+  "production": "公式サイトによると、リアルエールを伝統的な方法で造り、ヴィクトリア様式の塔の中でビールを重力で移す。元の醸造棟を発酵室に使い、そこで酵母を加える。商品はカスク、瓶、缶で提供している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ペールエール（ストロー色のビター）",
+      "product": "XXX"
+    },
+    {
+      "key": "style",
+      "value": "インディア・ペールエール",
+      "product": "Cleric's Cure"
+    },
+    {
+      "key": "style",
+      "value": "スタウト",
+      "product": "Stout"
+    },
+    {
+      "key": "style",
+      "value": "ブラウンエール",
+      "product": "Best"
+    }
+  ],
+  "products": [
+    {
+      "name": "XXX",
+      "note": "公式サイトは通年のラインナップとし、17世紀の同醸造所のレシピに基づくペールエールと説明。軽い麦芽の甘みと繊細な花の風味があるという"
+    },
+    {
+      "name": "Cleric's Cure",
+      "note": "公式サイトは通年のラインナップとし、穏やかな麦芽の甘みとスパイス、花の風味のあるインディア・ペールエールと説明"
+    },
+    {
+      "name": "Solstice",
+      "note": "公式サイトは通年のラインナップとし、軽くさわやかですっきりした、麦芽の風味のあるストロー色のエールで、真夏を表すと説明"
+    },
+    {
+      "name": "Stout",
+      "note": "公式サイトは通年のラインナップとし、昔ながらのダークスタウトで、なめらかでクリーミー、苦味のある余韻と説明"
+    },
+    {
+      "name": "Best",
+      "note": "公式サイトは通年のラインナップとし、とても伝統的なブラウンエールで、ホップがよく効き全体になめらかと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Three Tuns Brewery（トップページ）",
+      "publisher": "Three Tuns Brewery 公式サイト",
+      "url": "https://www.threetunsbrewery.co.uk/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Three Tuns Brewery 公式サイト",
+      "url": "https://www.threetunsbrewery.co.uk/pages/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Our beers",
+      "publisher": "Three Tuns Brewery 公式サイト",
+      "url": "https://www.threetunsbrewery.co.uk/pages/our-beers",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "XXX Case of 12 Bottles（商品ページ）",
+      "publisher": "Three Tuns Brewery 公式サイト",
+      "url": "https://www.threetunsbrewery.co.uk/products/xxx-case-of-12-bottles",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.style",
+        "area"
+      ]
+    }
+  ],
+  "note": "founded は「17th-century brewery」だけで創業年の明記が無く null。受賞（Great Taste・European Beer Challenge）と「renowned」「premium」「legendary」等の評価語は書かず。XXX の度数は商品ページに無く abv は null。",
+  "updated": "2026-12-29"
+}

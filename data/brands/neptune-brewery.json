@@ -1,0 +1,71 @@
+{
+  "id": "neptune-brewery",
+  "name": "ネプチューン・ブルワリー",
+  "nameEn": "Neptune Brewery",
+  "kana": "ねぷちゅーん ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "リヴァプール",
+  "founded": {
+    "year": 2015,
+    "what": "公式サイトが、LesとJulieの夫妻が同ブルワリーを設立したとする年"
+  },
+  "summary": "リヴァプールのブルワリー。公式サイトによると、2015年に夫妻が設立し、家族経営で完全に独立し、外部の投資家はいないという。",
+  "history": "公式サイトによると、2015年にLesとJulieの夫妻が設立した。Lesの自家醸造から始まり、Julieが加わって事業を築いた。10年たった今も家族経営で完全に独立し、外部の投資家はいないと説明している。",
+  "production": "公式サイトによると、コアレンジと、入れ替わる季節限定品・希少品・コラボ品を、カスク、ケグ、缶で提供している。すべてのビールは動物由来の清澄剤を使わない無清澄で、レシピに動物由来の原料も使わない。ケグと缶を含め、CO2での炭酸化はせず、酵母による自然な炭酸化にしているという。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "無清澄（動物由来の清澄剤を使わない）"
+    },
+    {
+      "key": "ingredients",
+      "value": "レシピに動物由来の原料を使わない"
+    },
+    {
+      "key": "fermentation",
+      "value": "ケグ・缶を含め、CO2を使わず酵母で自然に炭酸化する（ナチュラルコンディショニング）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Neptune Brewery 公式サイト",
+      "url": "https://neptunebrewery.com/pages/about-neptune-brewery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "area",
+        "spec.filtration",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Beerhouse",
+      "publisher": "Neptune Brewery 公式サイト",
+      "url": "https://neptunebrewery.com/pages/beerhouse",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Olympus（商品ページ）",
+      "publisher": "Neptune Brewery 公式サイト",
+      "url": "https://neptunebrewery.com/products/olympus",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.hops",
+        "area"
+      ]
+    }
+  ],
+  "note": "コアレンジの銘柄名が出典に無く products は空。公式サイトには直営のビアハウス（マギャル）の案内もあるが、ブルワリー本体の説明に絞った。通販・割引の案内は書かず。",
+  "updated": "2026-12-29"
+}
