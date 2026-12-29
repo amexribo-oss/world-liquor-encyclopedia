@@ -1,0 +1,65 @@
+{
+  "id": "rustenberg-wines",
+  "name": "ラステンベルグ",
+  "nameEn": "Rustenberg Wines",
+  "kana": "らすてんべるぐ",
+  "type": "wine",
+  "country": "za",
+  "area": "ステレンボッシュ",
+  "summary": "ステレンボッシュのワイナリーで、公式サイトによると、シモンスバーグの斜面の畑のブドウを区画ごとに別々に醸造してブレンドする。",
+  "history": "公式サイトの沿革は、1682年にロエロフ・パスマンに農場が与えられたところから始まり、1892年以降はワインを途切れなく造っていると説明している。1941年にバーロウ家が農場を購入し、以後所有していると記す。",
+  "production": "公式サイトによると、畑はシモンスバーグの豊かな赤い斜面にあり、ブドウは早朝に収穫して畑の区画ごとに別々に醸造し、あとでブレンドする。オーク樽で熟成するワインの樽は大半がフランス産で、オークを使わないものはステンレスタンクを使う。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "オーク樽。大半はフランス産で、アメリカ産やほかの欧州産オークの小ロットや試験もある"
+    },
+    {
+      "key": "fermentation",
+      "value": "オークを使わないワインはステンレスタンクを発酵と貯蔵に使う"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1941,
+      "what": "バーロウ家が Rustenberg の農場を購入"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our History",
+      "publisher": "Rustenberg Wines 公式サイト",
+      "url": "https://www.rustenberg.co.za/our-story/our-history/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Rustenberg Wines 公式サイト",
+      "url": "https://www.rustenberg.co.za/our-story/vineyards/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Rustenberg Wines 公式サイト",
+      "url": "https://www.rustenberg.co.za/our-story/winemaking/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。創業年は出典に無し（1682年は農場が与えられた年、1724年は最初の販売記録）。沿革内で人名表記（Sir Jacob Barry／John Barry）が揺れるため書かず。1941年の購入主体はページ本文とタイムラインで ‘Peter and Pamela’ ／ ‘Peter’ と差があるが本文の表記を採用。所有期間は ‘over 80 years’ と ‘80 years’ で差があるため年数は書かず。maker は住所欄のみで null。受賞（Trophy Wine Awards 等）・『最も長く一家が所有』の主張は書かず。商品は定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

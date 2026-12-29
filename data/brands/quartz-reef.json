@@ -1,0 +1,78 @@
+{
+  "id": "quartz-reef",
+  "name": "クォーツ・リーフ",
+  "nameEn": "Quartz Reef",
+  "kana": "くぉーつ りーふ",
+  "type": "wine",
+  "country": "nz",
+  "area": "セントラル・オタゴ、ベンディゴ（ワイナリーはクロムウェル）",
+  "founded": {
+    "year": 1996,
+    "what": "Quartz Reef の設立"
+  },
+  "summary": "セントラル・オタゴのワイナリーで、公式サイトによると、ビオディナミの畑のブドウからメトード・トラディショネルの発泡ワインを造る。",
+  "history": "公式サイトによると、オーストリア出身のルディ・バウアーが1985年にニュージーランドへ来て、1998年にベンディゴの斜面へ最初のブドウを植えた。初収穫は2001年で、2007年にビオディナミ農法への転換を始め、2011年にデメター認証を得た。",
+  "production": "公式サイトによると、ブドウは自社のベンディゴの畑（15ヘクタールの区画が2つ、合計30ヘクタール）で育てる。発泡ワインは、ベースワイン造り、二次発酵、澱とともにの熟成、動瓶、澱抜きまでをクロムウェルのワイナリーで行う。",
+  "taste": "公式サイトは、自社の発泡ワインのスタイルを、きりっとして辛口で、きめ細かい泡と自然な緊張感、明るい果実味、澱とともに過ごした時間による質感を備えたものと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ベンディゴの自社畑で育てたブドウ（畑はデメター認証のビオディナミ）"
+    },
+    {
+      "key": "style",
+      "value": "メトード・トラディショネル（瓶の中で二次発酵させる製法）。公式サイトは自社のスタイルをきりっとして辛口と説明"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Quartz Reef Wines（トップページ）",
+      "publisher": "Quartz Reef 公式サイト",
+      "url": "https://www.quartzreef.co.nz/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Quartz Reef 公式サイト",
+      "url": "https://www.quartzreef.co.nz/pages/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "The Vineyard",
+      "publisher": "Quartz Reef 公式サイト",
+      "url": "https://www.quartzreef.co.nz/pages/vineyard",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.appellation",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Quartz Reef Sparkling House",
+      "publisher": "Quartz Reef 公式サイト",
+      "url": "https://www.quartzreef.co.nz/pages/quartz-reef-sparkling-house-central-otago-new-zealand",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "area",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。年齢確認（18歳以上）の表示が出たが回答せず、本文は取得できた。ストーリーページは /pages/our-story で取得（サイト内のリンクは /pages/our-central-otago-wine-story）。maker はフッターの会社名のみで null。『セントラル・オタゴ初の発泡ベースワイン』などの『初』の主張、受賞は書かず。商品は定番の明記が無く products は空。ヴィンテージ・ロゼ2021（5年の澱熟成）は限定的な表示のため書かず。",
+  "updated": "2026-12-29"
+}

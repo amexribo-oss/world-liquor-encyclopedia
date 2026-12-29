@@ -1,0 +1,77 @@
+{
+  "id": "silversmith-brewing",
+  "name": "Silversmith Brewing Company",
+  "nameEn": "Silversmith Brewing Company",
+  "kana": "silversmith brewing company",
+  "type": "beer",
+  "country": "ca",
+  "area": "オンタリオ州ヴァージル（ナイアガラ・オン・ザ・レイクの端）",
+  "maker": "Silversmith Brewing Company",
+  "abv": {
+    "value": "5.0%",
+    "product": "The Black Lager"
+  },
+  "summary": "オンタリオ州ヴァージルの旧教会にブルーパブを置くブルワリーで、公式サイトは The Black Lager を最もよく知られるビールとする。",
+  "history": "公式サイトによると、2011年にナイアガラ・オン・ザ・レイクの友人2人が、地域にワイナリーが38あるのに醸造所が無いことに気づき、ヴァージルの教会を買って醸造所を始めた。2022年にはブラック・オーク・ブルーイングを買収した。",
+  "production": "公式サイトによると、元のブルーパブは今もヴァージルの旧教会の中にある。2022年に取得したブラック・オークのエトビコの醸造所（タップルームと売店つき）も稼働を続け、他社のための受託醸造も引き受けている。",
+  "taste": "公式サイトは The Black Lager を、不透明な濃い茶色で、焦がした麦芽、チョコレート、コーヒーの風味がバランスよく感じられるビールと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "シュヴァルツビア",
+      "product": "The Black Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "28",
+      "product": "The Black Lager"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2022,
+      "what": "Silversmith Brewing Company が Black Oak Brewing Company を買収"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Homepage - Silversmith Brewing Company",
+      "publisher": "Silversmith Brewing Company 公式サイト",
+      "url": "https://silversmithbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Silversmith Brewing Company 公式サイト",
+      "url": "https://silversmithbrewing.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "owners",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "The Black Lager",
+      "publisher": "Silversmith Brewing Company 公式サイト",
+      "url": "https://silversmithbrewing.com/beer/the-black-lager/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.style",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（ほかに Beers 一覧も読んだが書く事実なし）。創業年は ‘Our story began way back in 2011’ のみで founded の明記が無く null。‘Canada’s most award-winning’ 等の受賞・最上級の主張は書かず。キッチン・ブランチ併設だがビール製造が中心の記述。限定のシリーズ（Ecclesia Series／Black Coffee Lager）と季節品は書かず。商品は定番の明記が無く products は空。教会の築年数がトップ（135 Years Old）とストーリー（130-year-old）で食い違うため築年は書かず。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "emeve-wines",
+  "name": "Emevé Wines",
+  "nameEn": "Emevé Wines",
+  "kana": "emeve wines",
+  "type": "wine",
+  "country": "mx",
+  "area": "バハ・カリフォルニア州グアダルーペ・ヴァレー（San José de la Zorra）",
+  "maker": "Emevé Wines",
+  "abv": {
+    "value": "13.9%",
+    "product": "Los Nietos"
+  },
+  "summary": "グアダルーペ・ヴァレーのワイナリーで、公式サイトは赤の Los Nietos と白の Isabella を象徴的なワインとして挙げている。",
+  "history": "公式サイトによると、2003年にグアダルーペ・ヴァレーの土地が購入され、2004年に5ヘクタールのブドウが植えられた。最初のワインは2006年に造り、家族や友人と楽しんだのち、2008年に販売することにした。",
+  "production": "公式サイトによると、畑は18ヘクタールで、カベルネ・ソーヴィニヨン、ソーヴィニヨン・ブラン、カベルネ・フラン、テンプラニーリョ、シラーズ、マルベック、メルロー、ヴィオニエ、シャルドネなどの品種を育てる。ワインはハンガリー産、フランス産、アメリカ産のオーク樽で保管するとしている。",
+  "taste": "公式サイトは、Los Nietos を赤い果実、タバコ、コーヒーの香りを持つ濃い赤のワイン、Isabella を青リンゴやグアバのような柑橘の香りを持つ、若く澄んだ白ワインと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "カベルネ・ソーヴィニヨン、メルロー、カベルネ・フラン（ボルドー・ブレンド）",
+      "product": "Los Nietos"
+    },
+    {
+      "key": "cask",
+      "value": "樽を使わない（若い白ワイン）",
+      "product": "Isabella"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Emevé Wines（トップページ）",
+      "publisher": "Emevé Wines 公式サイト",
+      "url": "https://vinicolaemeve.com/en/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Emevé",
+      "publisher": "Emevé Wines 公式サイト",
+      "url": "https://vinicolaemeve.com/en/about-emeve",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "maker",
+        "history",
+        "production",
+        "taste",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Los Nietos",
+      "publisher": "Emevé Wines 公式サイト",
+      "url": "https://vinicolaemeve.com/en/emeve-wines/los-nietos",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Vineyard",
+      "publisher": "Emevé Wines 公式サイト",
+      "url": "https://vinicolaemeve.com/en/guadalupe-valley/vineyards",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Emevé's Cellar",
+      "publisher": "Emevé Wines 公式サイト",
+      "url": "https://vinicolaemeve.com/en/guadalupe-valley/cellar",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（英語版）。創業年の明記なし（2004年は植樹、2008年は販売開始の決定）。経営者の姓の綴りが Villarreal／Villareal で揺れるため人名は書かず。ロス・ニエトスの樽熟成は ‘18 months in new French Oak’ と ‘French and American oak barrels’ が同ページ内で食い違うため書かず。樽数（180／more than 180）・年産量（60,000本）は ‘approximately’ と ‘more than’ が混在するため書かず。『6年連続金賞』『最も評価されたワイン』等は書かず。商品は定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}
