@@ -1,0 +1,70 @@
+{
+  "id": "perennial-artisan-ales",
+  "name": "Perennial Artisan Ales",
+  "nameEn": "Perennial Artisan Ales",
+  "kana": "perennial artisan ales",
+  "type": "beer",
+  "country": "us",
+  "area": "ミズーリ州セントルイス",
+  "summary": "ミズーリ州セントルイスの醸造所。公式サイトは、伝統的なものから冒険的なものまでのスタイルを手がけると説明している。",
+  "production": "公式サイトは、ビールの品質と味への好奇心を原動力に、自分たちが飲みたいものを造ると説明している。ビール一覧には、ドイツ風ラガーの Pils、ベルギー風ヴィットビアの Daydreaming、ベルギー風サゾンの Saison de Lis が含まれる。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "Hallertau Mittelfrüh（ドライホップ）",
+      "product": "Pils"
+    },
+    {
+      "key": "style",
+      "value": "ドイツ風ラガー",
+      "product": "Pils"
+    },
+    {
+      "key": "ingredients",
+      "value": "コリアンダー、ピンクペッパー、オレンジピール",
+      "product": "Daydreaming"
+    },
+    {
+      "key": "ingredients",
+      "value": "カモミール",
+      "product": "Saison de Lis"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Perennial Artisan Ales 公式サイト",
+      "url": "https://www.perennialbeer.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Perennial Artisan Ales 公式サイト",
+      "url": "https://www.perennialbeer.com/beers/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.hops",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Visit Us",
+      "publisher": "Perennial Artisan Ales 公式サイト",
+      "url": "https://www.perennialbeer.com/visit-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無し。ビール一覧は季節・不定期の表示が個別に付くのみで「通年・定番」の明記が無いため products は空。ブルーパブ（Webster Groves）は別サイトのため未使用。maker は©表記のみで null。",
+  "updated": "2026-12-29"
+}

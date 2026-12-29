@@ -1,0 +1,67 @@
+{
+  "id": "stonewall-creek-vineyards",
+  "name": "Stonewall Creek Vineyards",
+  "nameEn": "Stonewall Creek Vineyards",
+  "kana": "stonewall creek vineyards",
+  "type": "wine",
+  "country": "us",
+  "area": "ジョージア州タイガー（ラバン郡）",
+  "summary": "ジョージア州タイガーのワイナリー。公式サイトは、20エーカーの農地のうち7エーカーがブドウ畑だと説明している。",
+  "history": "公式サイトの沿革によると、2004年にキャビン、納屋と5.8エーカーの旧果樹園の土地を購入して始まった。2005年にマルベックを植え、2008年に最初のマルベックを収穫した。2018年にDiehl家が土地と過半数の持分をFackler家から買ったと説明している。",
+  "production": "公式サイトによると、最初に植えた品種はマルベックで、カベルネ・ソーヴィニヨン、プティ・ヴェルド、タナは列が少ないため、通常はロゼやブレンドに使うと説明している。ワインは自社畑産の Stonewall Creek Vineyards ラベルと、近隣の Stack Farm から買ったブドウによる Standing Deer Cellar ラベルに分かれる。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンク",
+      "product": "2019 Traminette"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽で24か月熟成",
+      "product": "2018 Petit Verdot"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽で12か月熟成",
+      "product": "2018 Cabernet Franc"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Stonewall Creek Vineyards 公式サイト",
+      "url": "https://www.stonewallcreek.com/story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Vineyards",
+      "publisher": "Stonewall Creek Vineyards 公式サイト",
+      "url": "https://www.stonewallcreek.com/our-vineyards",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Stonewall Creek Vineyards 公式サイト",
+      "url": "https://www.stonewallcreek.com/winemaking",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "「began in 2004」は創業の明記ではないため founded は null。ワイン一覧は2018・2019年産の個別商品のため products は空（spec は product 付き）。ページ内の2013・2017年の写真説明などは使わず。",
+  "updated": "2026-12-29"
+}

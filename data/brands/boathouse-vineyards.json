@@ -1,0 +1,49 @@
+{
+  "id": "boathouse-vineyards",
+  "name": "Boathouse Vineyards",
+  "nameEn": "Boathouse Vineyards",
+  "kana": "boathouse vineyards",
+  "type": "wine",
+  "country": "us",
+  "area": "リーラナウ郡レイク・リーラナウ",
+  "summary": "リーラナウ郡のワイナリー。公式サイトは、60エーカーの区画に自社畑があると説明している。",
+  "history": "公式サイトによると、2009年に自社畑の西斜面から始めて15エーカーを植えた。テイスティングルームは2012年4月12日に開いた。畑では2022年から有機栽培の方法を実践していると説明している。",
+  "production": "公式サイトは、人工の着色料・タンニン・酵素・清澄剤は加えず、亜硫酸は最小限にとどめて通常は瓶詰め直前に使う「最小限の介入」の醸造だと説明している。醸造所は8000平方フィート超で、樽の部屋は2つあり、1つ目はマロラクティック発酵と最初の12か月の熟成、2つ目は12か月を超える熟成に使う。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Boathouse Vineyards 公式サイト",
+      "url": "https://www.boathousevineyards.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Vineyard",
+      "publisher": "Boathouse Vineyards 公式サイト",
+      "url": "https://www.boathousevineyards.com/vineyards/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Boathouse Vineyards 公式サイト",
+      "url": "https://www.boathousevineyards.com/wine-making/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年の明記は無く null。畑の品種別面積は「西斜面」「東斜面」の記述で全体の一覧と明記が無く spec.grapes にしない。2028年の有機認証は将来の予定のため書かず。maker は©表記のみで null。",
+  "updated": "2026-12-29"
+}

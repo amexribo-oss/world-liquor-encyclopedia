@@ -1,0 +1,56 @@
+{
+  "id": "zorvino-vineyards",
+  "name": "Zorvino Vineyards",
+  "nameEn": "Zorvino Vineyards",
+  "kana": "zorvino vineyards",
+  "type": "wine",
+  "country": "us",
+  "area": "ニューハンプシャー州サンダウン",
+  "summary": "ニューハンプシャー州サンダウンのワイナリー。公式サイトは、年間7,000ケース超を生産し、60種を超えるワインを造ると説明している。",
+  "history": "公式サイトによると、Jim Zanello と Cheryl Zanello は2000年にサンダウンの80エーカーの土地を購入し、4年後に Zorvino Vineyards が生まれた。最初のブドウは2002年に植え、最後の植栽は2019年だと説明している。",
+  "production": "公式サイトによると、毎年18〜20トンのブドウと約4,000ガロンのブドウ果汁を、カリフォルニア、イタリア、南アフリカ、チリを含む世界の産地から調達している。自社の2エーカーの畑では寒さに強い品種を育てる。醸造にはステンレスタンクとオーク樽を組み合わせていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "自社の2エーカーの畑で育てる9品種：Itasca、La Crescent、Niagara、Frontenac Gris、Frontenac、Marquette、Petite Pearl、St. Croix、Valiant"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our History",
+      "publisher": "Zorvino Vineyards 公式サイト",
+      "url": "https://zorvino.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "The Winery",
+      "publisher": "Zorvino Vineyards 公式サイト",
+      "url": "https://zorvino.com/about/our-winery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "The Vineyard",
+      "publisher": "Zorvino Vineyards 公式サイト",
+      "url": "https://zorvino.com/about/our-vineyard/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "「Zorvino Vineyards was born」は founded/established の明記ではないため founded は null。結婚式・イベント会場とビストロも運営するが、ワイン生産の記述が中心のため wine。ハードセルツァー（Good Boy）も扱うがワイナリーが主。©は Zorvino Vineyards のみで maker は null。",
+  "updated": "2026-12-29"
+}

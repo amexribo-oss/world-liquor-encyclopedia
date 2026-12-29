@@ -1,0 +1,63 @@
+{
+  "id": "karbach-brewing-company",
+  "name": "Karbach Brewing Company",
+  "nameEn": "Karbach Brewing Company",
+  "kana": "karbach brewing company",
+  "type": "beer",
+  "country": "us",
+  "area": "テキサス州ヒューストン",
+  "founded": {
+    "year": 2011,
+    "what": "Karbach の設立（公式サイトに「Founded in 2011」）"
+  },
+  "summary": "テキサス州ヒューストンの醸造所。公式サイトは、古典的なドイツの醸造技術を土台にビールを造ると説明している。",
+  "history": "公式サイトは、2011年の設立時に Ken Goodman と Chuck Robertson、設立時の醸造責任者 Eric Warner が、テキサスの人たちが自分たちのものと呼べるビールを造ることを目標にしたと説明している。",
+  "production": "公式サイトによると、古典的なドイツの醸造技術を土台に、テキサスらしさを加えたビールを造る。ビール一覧は Texas Originals、Craft Classics、Hard Seltzers、F.U.N. Series に分かれ、F.U.N. Series は醸造所の生樽だけで出す実験的な少量仕込みの入れ替わる品揃えだと説明している。",
+  "specs": [],
+  "products": [
+    {
+      "name": "ZiegenBock",
+      "note": "Texas Bock。公式サイトが Texas Originals（「Classic Texas staples」）の区分に載せている"
+    },
+    {
+      "name": "Karbach Lager",
+      "note": "Texas Lager。公式サイトが Texas Originals（「Classic Texas staples」）の区分に載せている"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About",
+      "publisher": "Karbach Brewing 公式サイト",
+      "url": "https://www.karbachbrewing.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Karbach Brewing 公式サイト",
+      "url": "https://www.karbachbrewing.com/products",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "products"
+      ]
+    },
+    {
+      "title": "Brewery",
+      "publisher": "Karbach Brewing 公式サイト",
+      "url": "https://www.karbachbrewing.com/brewery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトに生年月日の年齢確認フォームが出るが入力せず、本文は取得できた。ハードセルツァー（ranch water）も扱うが主力はビールとして type は beer。親会社の記述は本文に無く owners は無し。maker は©表記のみで null。",
+  "updated": "2026-12-29"
+}

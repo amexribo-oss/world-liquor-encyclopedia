@@ -1,0 +1,48 @@
+{
+  "id": "crane-creek-vineyards",
+  "name": "Crane Creek Vineyards",
+  "nameEn": "Crane Creek Vineyards",
+  "kana": "crane creek vineyards",
+  "type": "wine",
+  "country": "us",
+  "area": "ジョージア州ヤングハリス",
+  "summary": "ジョージア州ヤングハリスのワイナリー。公式サイトは、20エーカー超の畑に欧州系・交配・アメリカン・ヘリテージの品種を植えていると説明している。",
+  "history": "公式サイトによると、1995年にノースジョージアの山間部へ移り、Seyval Blanc の50フィートの畝2本からブドウ栽培を始めた。最初の収穫は1997年で、2001年9月に最初のテイスティングルームを開き、2003年に醸造施設を建てた。2008年には面積を2倍以上に広げたと説明している。",
+  "production": "公式サイトによると、畑は標高1800〜2000フィートの傾斜地にあり、土壌は主にクレイロームで、冬の剪定から生育期の摘葉や摘房まで手をかけて管理している。育てている品種には、欧州系の Gruner Veltliner や Cabernet Franc、交配品種の Chambourcin や Vidal Blanc、アメリカン・ヘリテージ品種の Norton や Catawba がある。同社は Upper Hiwassee Highlands の AVA にあると説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "About Our Family",
+      "publisher": "Crane Creek Vineyards 公式サイト",
+      "url": "https://cranecreekvineyards.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Crane Creek Vineyards 公式サイト",
+      "url": "https://cranecreekvineyards.com/vineyards/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Crane Creek Vineyards（トップページ）",
+      "publisher": "Crane Creek Vineyards 公式サイト",
+      "url": "https://cranecreekvineyards.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "founded の明記は無く null。畑ページの品種は「including」の例示のため spec.grapes にはせず本文で例として記載。AVA は所在地の記述で、ワインの原産地呼称としては書かず。maker は©表記のみで null。",
+  "updated": "2026-12-29"
+}

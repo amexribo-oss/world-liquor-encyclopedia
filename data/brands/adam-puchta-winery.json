@@ -1,0 +1,48 @@
+{
+  "id": "adam-puchta-winery",
+  "name": "Adam Puchta Winery",
+  "nameEn": "Adam Puchta Winery",
+  "kana": "adam puchta winery",
+  "type": "wine",
+  "country": "us",
+  "area": "ミズーリ州ハーマン",
+  "summary": "ミズーリ州ハーマンのワイナリー。公式サイトは、1855年から同じ家族の手にあると説明している。",
+  "history": "公式サイトによると、一家は1839年にバイエルンから米国へ渡り、ハーマン近郊の Frene Creek Valley に定住してブドウ栽培用の土地を買った。ハーマンに戻った Adam Puchta は父から土地を買い、石のアーチ造りのワイン貯蔵庫と圧搾所を建てて、1855年に最初のヴィンテージを造ったと説明している。禁酒法で1919年にワイナリーは閉鎖され、一家は農業に転じたが、小さなノートン（Norton）の畑は森に隠れて残ったという。",
+  "taste": "公式サイトは、バランスがよく、いつも楽しめて、人と分け合いやすいワインを造ることが目標だと説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Adam Puchta Winery 公式サイト",
+      "url": "https://adampuchtawine.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "History Timeline",
+      "publisher": "Adam Puchta Winery 公式サイト",
+      "url": "https://adampuchtawine.com/history-timeline/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "About Our Wines",
+      "publisher": "Adam Puchta Winery 公式サイト",
+      "url": "https://adampuchtawine.com/about-our-wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste"
+      ]
+    }
+  ],
+  "note": "史上の「oldest」等の自称は書かず。歴史ページのイントロ（JSON内）に founded in 1855 の語があるが、本文の「Since 1855」と表現が異なり創業の明記として扱わず founded は null。ワイン名は画像キャプションのみで products は空。同サイト内に「1855 Cellar Bistro」あり（ワイナリーが主）。",
+  "updated": "2026-12-29"
+}
