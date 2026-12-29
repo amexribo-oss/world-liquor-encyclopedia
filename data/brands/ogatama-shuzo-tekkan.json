@@ -1,0 +1,102 @@
+{
+  "id": "ogatama-shuzo-tekkan",
+  "name": "鉄幹（オガタマ酒造）",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県薩摩川内市永利町",
+  "maker": "オガタマ酒造株式会社",
+  "abv": {
+    "value": "25度",
+    "product": "鉄幹 1,800ml"
+  },
+  "summary": "鹿児島県薩摩川内市のオガタマ酒造の芋焼酎。公式サイトによると、鉄幹は一次仕込・二次仕込ともに昔ながらの甕壺で仕込む。",
+  "history": "公式サイトの会社概要によると、オガタマ酒造株式会社は1993年（平成5年）10月に寿酒造株式会社から酒造権を譲り受けた。",
+  "production": "公式サイトによると、鉄幹は厳選されたさつま芋だけを使用し、一次仕込・二次仕込ともに昔ながらの甕壺で仕込む古式甕仕込みの焼酎で、原材料はさつま芋と米麹（白麹）。",
+  "taste": "公式サイトは、鉄幹を香り、柔らかさ、飲みごたえの充実感を楽しめる焼酎と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつま芋・米麹（白麹）",
+      "product": "鉄幹 1,800ml"
+    },
+    {
+      "key": "koji",
+      "value": "米麹（白麹）",
+      "product": "鉄幹 1,800ml"
+    },
+    {
+      "key": "fermentation",
+      "value": "古式甕仕込み（一次仕込・二次仕込ともに甕壺）",
+      "product": "鉄幹 1,800ml"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "オガタマ酒造（トップページ）",
+      "publisher": "オガタマ酒造 公式サイト",
+      "url": "https://www.ogatama.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "蔵のこだわり",
+      "publisher": "オガタマ酒造 公式サイト",
+      "url": "https://www.ogatama.co.jp/kodawari/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "オガタマ酒造 公式サイト",
+      "url": "https://www.ogatama.co.jp/item_list/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "オガタマ酒造 公式サイト",
+      "url": "https://www.ogatama.co.jp/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "鉄幹 1,800ml",
+      "publisher": "オガタマ酒造 公式サイト",
+      "url": "https://www.ogatama.co.jp/item/002013000001-2/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "薩摩郷中 1,800ml",
+      "publisher": "オガタマ酒造 公式サイト",
+      "url": "https://www.ogatama.co.jp/item/10000036-2/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.koji",
+        "spec.distillation",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "会社概要の「設立 平成5年10月」は酒造権の譲受の時点で創業年ではないため founded は null。商品一覧の説明で鉄幹を「代表作」とするが、通年・定番の明記ではないため products は空。受賞歴は書かない。かなは出典に明記がないため null。",
+  "updated": "2026-12-29"
+}

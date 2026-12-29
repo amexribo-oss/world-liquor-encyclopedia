@@ -1,0 +1,75 @@
+{
+  "id": "uminokuni-okinawa-shuzo-kyodo",
+  "name": "海乃邦（沖縄県酒造協同組合）",
+  "type": "awamori",
+  "country": "jp",
+  "area": "沖縄県那覇市",
+  "maker": "沖縄県酒造協同組合",
+  "abv": {
+    "value": "43度",
+    "product": "海乃邦15年 43度 720ml"
+  },
+  "summary": "沖縄県酒造協同組合の泡盛古酒の銘柄。公式サイトによると、1987年4月に海邦国体を記念した10年貯蔵酒として発売した。",
+  "history": "公式サイトの組合案内によると、沖縄県酒造協同組合は1976年9月に設立され、組合員の生産する泡盛を仕入れて長期貯蔵により古酒として県外へ移出している。1987年4月に海邦国体を記念して10年貯蔵酒「海乃邦」（720ml・43度）を発売した。",
+  "production": "公式サイトによると、組合員（泡盛メーカー）の原酒を、大学教授など専門家で構成する酒質審査委員会が毎年確認し、良質な原酒を調合して長期保存・熟成する。「海乃邦」は選びぬかれた原酒のみからつくられると説明している。",
+  "taste": "公式サイトは、「海乃邦」を丹念に磨きあげられた芳醇な香りと深いコクを醸しだす古酒泡盛と説明している。",
+  "specs": [
+    {
+      "key": "age",
+      "value": "10年貯蔵（1987年4月発売時）",
+      "product": "海乃邦（10年貯蔵酒）"
+    },
+    {
+      "key": "classification",
+      "value": "古酒（クース）泡盛",
+      "product": "海乃邦15年 43度 720ml"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "沖縄県酒造協同組合（トップページ）",
+      "publisher": "沖縄県酒造協同組合 公式サイト",
+      "url": "https://www.awamori.or.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.classification",
+        "production"
+      ]
+    },
+    {
+      "title": "組合案内",
+      "publisher": "沖縄県酒造協同組合 公式サイト",
+      "url": "https://www.awamori.or.jp/help/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "maker",
+        "area",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "沖酒協の古酒（クース）",
+      "publisher": "沖縄県酒造協同組合 公式サイト",
+      "url": "https://www.awamori.or.jp/user_data/message",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "海乃邦15年 43度 720ml",
+      "publisher": "沖縄県酒造協同組合 公式サイト",
+      "url": "https://www.awamori.or.jp/products/detail/97",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv"
+      ]
+    }
+  ],
+  "note": "組合の設立年（1976年）は創業ではないため founded は null。組合員数は同じサイト内で数字が食い違う（49名／44名）ため書かない。受賞歴は書かない。海乃邦10年・15年・KOHAKU12年の各商品は通年・定番の明記がないため products は空。かな・英字表記は出典に明記がないため null。",
+  "updated": "2026-12-29"
+}

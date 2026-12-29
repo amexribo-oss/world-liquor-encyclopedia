@@ -1,0 +1,107 @@
+{
+  "id": "kedoin-distillery-nokaido",
+  "name": "野海棠（祁答院蒸溜所）",
+  "nameEn": "Nokaido",
+  "kana": "のかいどう",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県薩摩川内市祁答院町",
+  "maker": "株式会社祁答院蒸溜所",
+  "abv": {
+    "value": "25度",
+    "product": "芋焼酎「野海棠」"
+  },
+  "summary": "鹿児島県薩摩川内市の祁答院蒸溜所の焼酎。公式サイトによると、芋焼酎「野海棠」は木桶仕込み、木樽蒸溜、洞窟貯蔵で造られる。",
+  "history": "公式サイトのヒストリーによると、焼酎粕処理や原材料確保の問題から、2007年4月に甑島から薩摩川内市祁答院町へ免許を移転し、株式会社祁答院蒸溜所として法人化した。里山の焼酎「野海棠」は、祁答院への移転後に誕生したと説明している。",
+  "production": "公式サイトによると、芋焼酎「野海棠」の原材料はさつまいもと米麹で、木桶仕込み、木樽蒸溜、洞窟貯蔵で造られる。蔵は木樽蒸溜機とステンレス製単式蒸溜機を使い、貯蔵洞窟「落羽松」は高さ3m×横幅4m×奥行30mの横穴洞窟と説明している。",
+  "taste": "公式サイトは、芋焼酎「野海棠」を、ほのぼのとした芋の香りとかすかな木の香り、やさしくすっきりとした甘味と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつまいも、米麹",
+      "product": "芋焼酎「野海棠」"
+    },
+    {
+      "key": "fermentation",
+      "value": "木桶仕込み（厚さ7センチの杉の木を丸く組み合わせた木桶）",
+      "product": "芋焼酎「野海棠」"
+    },
+    {
+      "key": "still",
+      "value": "木樽蒸溜",
+      "product": "芋焼酎「野海棠」"
+    },
+    {
+      "key": "age",
+      "value": "洞窟貯蔵",
+      "product": "芋焼酎「野海棠」"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸溜",
+      "product": "麦焼酎「野海棠」"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "祁答院蒸溜所（トップページ）",
+      "publisher": "祁答院蒸溜所 公式サイト",
+      "url": "https://www.imoshochu.com/imuta/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "祁答院のこだわり",
+      "publisher": "祁答院蒸溜所 公式サイト",
+      "url": "https://www.imoshochu.com/imuta/kodawari/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.still",
+        "spec.age",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "祁答院ヒストリー",
+      "publisher": "祁答院蒸溜所 公式サイト",
+      "url": "https://www.imoshochu.com/imuta/history/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "祁答院蒸溜所 公式サイト",
+      "url": "https://www.imoshochu.com/imuta/products/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "芋焼酎「野海棠」",
+      "publisher": "祁答院蒸溜所 公式サイト",
+      "url": "https://www.imoshochu.com/imuta/products/nokaido/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.still",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ヒストリーのタイムラインに「1902 創業」の記載があるが、移転・法人化（2007年）前の蔵の年で前身の可能性があるため founded は null。「日本で唯一」「最高峰」「日本で初めて」、受賞歴、「手造り」は書かない。商品に通年・定番の明記がないため products は空。",
+  "updated": "2026-12-29"
+}

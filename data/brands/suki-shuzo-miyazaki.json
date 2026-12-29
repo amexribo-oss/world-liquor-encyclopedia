@@ -1,0 +1,93 @@
+{
+  "id": "suki-shuzo-miyazaki",
+  "name": "すき酒造（伝須木）",
+  "type": "shochu",
+  "country": "jp",
+  "area": "宮崎県小林市須木",
+  "maker": "すき酒造株式会社",
+  "abv": {
+    "value": "25度",
+    "product": "伝須木 白麹仕込み"
+  },
+  "summary": "宮崎県小林市須木のすき酒造の焼酎。公式サイトによると、2010年に総木造の焼酎蔵を新築して完全移転した。",
+  "history": "公式サイトは、須木で焼酎造りを百年続けてきたとし、2010年に総木造の焼酎蔵を新築して完全移転したと説明している。",
+  "production": "公式サイトによると、伝須木は「地元産ヒノヒカリ米」の麹を百年の時を超えた和甕で醸し、芋は「南九州産の黄金千貫」、仕込み水は「九州山脈の伏流水」を使う。",
+  "taste": "公式サイトは、伝須木 白麹仕込みを、白麹の良さである「甘く・優しく・きれい」を引き出した芋焼酎と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつまいも・米麹(国産米)",
+      "product": "伝須木 白麹仕込み"
+    },
+    {
+      "key": "koji",
+      "value": "白麹",
+      "product": "伝須木 白麹仕込み"
+    },
+    {
+      "key": "rice",
+      "value": "地元産ヒノヒカリ米（麹）",
+      "product": "伝須木 白麹仕込み"
+    },
+    {
+      "key": "water",
+      "value": "九州山脈の伏流水",
+      "product": "伝須木 白麹仕込み"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "伝須木 黒麴仕込み"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "すき酒造（トップページ）",
+      "publisher": "すき酒造 公式サイト",
+      "url": "http://suki-syuzo.jp",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "焼酎一覧",
+      "publisher": "すき酒造 公式サイト",
+      "url": "http://suki-syuzo.jp/menu",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.rice",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "蔵見学",
+      "publisher": "すき酒造 公式サイト",
+      "url": "http://suki-syuzo.jp/free/kurakengaku",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "アクセス",
+      "publisher": "すき酒造 公式サイト",
+      "url": "http://suki-syuzo.jp/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "「焼酎造りを百年」は年の記載ではないため founded は null。「手造り麹」の語、受賞歴は書かない。限定商品（山猪・赤山猪・そげんわけもん など）は書かず、通年・定番の明記もないため products は空。かな・英字表記は出典に明記がないため null。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "satoh-shuzo-kirishima",
+  "name": "佐藤酒造（佐藤・さつま・黒さつま）",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県霧島市牧園町宿窪田",
+  "maker": "佐藤酒造有限会社",
+  "founded": {
+    "year": 1906,
+    "what": "佐藤酒造の創業"
+  },
+  "abv": {
+    "value": "25度",
+    "product": "白麹仕込 佐藤"
+  },
+  "summary": "鹿児島県霧島市牧園町の佐藤酒造の焼酎。公式サイトの略歴によると、1906年に姶良郡加治木町で創業した。",
+  "history": "公式サイトの略歴によると、1906年に姶良郡加治木町で創業し、1952年に牧園町へ移転して佐藤酒造有限会社を設立した。1970年に加治木酒造協業組合へ加盟して蔵は休業となり、1984年に組合を脱退して佐藤酒造有限会社として復活した。",
+  "production": "公式サイトの製品案内によると、「佐藤」「佐藤 黒麹仕込」「さつま」「黒さつま」はコガネセンガンと米麹（国産米）を原料に常圧蒸留で造られ、白麹仕込みと黒麹仕込みがある。",
+  "taste": "公式サイトは、麦焼酎「佐藤 麦」で麦の素材感、やわらかさ、素直な甘さを表現したと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "コガネセンガン、米麹（国産米）",
+      "product": "白麹仕込 佐藤"
+    },
+    {
+      "key": "koji",
+      "value": "白麹仕込",
+      "product": "白麹仕込 佐藤"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "白麹仕込 佐藤"
+    },
+    {
+      "key": "ingredients",
+      "value": "コガネセンガン、米麹（国産米）",
+      "product": "黒さつま"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹仕込",
+      "product": "黒さつま"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "黒さつま"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "佐藤酒造（トップページ）",
+      "publisher": "佐藤酒造 公式サイト",
+      "url": "http://satohshuzo.co.jp/index_j.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "About 会社概要",
+      "publisher": "佐藤酒造 公式サイト",
+      "url": "http://satohshuzo.co.jp/about.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Products 製品案内",
+      "publisher": "佐藤酒造 公式サイト",
+      "url": "http://satohshuzo.co.jp/products.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation"
+      ]
+    }
+  ],
+  "note": "トップページ・製品案内は古い形式のサイトで更新時期は不明（コラム・近況ページは取得時に文字化け・テストページのため不使用）。限定の原酒・ビンテージ品は書かない。商品の通年・定番の明記がないため products は空。かな・英字表記は出典に明記がないため null。",
+  "updated": "2026-12-29"
+}
