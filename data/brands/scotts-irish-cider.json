@@ -1,0 +1,83 @@
+{
+  "id": "scotts-irish-cider",
+  "name": "Scotts Irish Cider",
+  "nameEn": "Scotts Irish Cider",
+  "type": "cider",
+  "country": "ie",
+  "area": "カヴァン県",
+  "abv": {
+    "value": "5%",
+    "product": "Medium Dry Cider"
+  },
+  "summary": "アイルランドのカヴァン県でスコット家が造るサイダー。公式サイトによると、アイルランド産のリンゴを100%調達し、ヴィーガンに対応し、グルテンフリーとしている。",
+  "history": "公式サイトによると、Jonathan Scott がグロスターのサイダー・アカデミーでサイダー造りを学んだあと、職人技の製品で本物のサイダーの味をもつものを造るため、独立したサイダリーを立ち上げることにした。",
+  "production": "公式サイトによると、リンゴはアイルランド産を100%調達し、搾りたてを用いる。人工の着色料・香料は使わないとしている。エルダーフラワー・サイダーには摘みたてのエルダーフラワー、ウィンター・スパイスド・サイダーには甘いスパイスとしてシナモンとクローブを使う。",
+  "taste": "公式サイトは、ミディアム・ドライを苦みのあるリンゴの味、ドライをサイダー用リンゴの風味とやわらかな酸味の余韻、エルダーフラワーを軽やかな花の香りとミディアムボディと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ミディアム",
+      "product": "Summer Medium Cider"
+    },
+    {
+      "key": "style",
+      "value": "ミディアムドライ",
+      "product": "Medium Dry Cider"
+    },
+    {
+      "key": "style",
+      "value": "ドライ",
+      "product": "Dry Cider"
+    },
+    {
+      "key": "ingredients",
+      "value": "摘みたてのエルダーフラワー",
+      "product": "Elderflower Cider"
+    },
+    {
+      "key": "ingredients",
+      "value": "甘いスパイスとしてシナモンとクローブ",
+      "product": "Winter Spiced Cider"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Irish Craft Cider - Scotts Irish Cider（トップページ）",
+      "publisher": "Scotts Irish Cider 公式サイト",
+      "url": "https://scottsirishcider.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Scotts Irish Cider 公式サイト",
+      "url": "https://scottsirishcider.com/about/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Scotts Irish Cider 公式サイト",
+      "url": "https://scottsirishcider.com/products/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年は本文に無く null。Summer / Winter など季節名の商品があり通年の明記が無いため products は付けず。ABVは Products ページの Medium Dry Cider の表示（他の商品も5%）。受賞・「最高品質」等の宣伝語は書かず。",
+  "updated": "2026-12-30"
+}

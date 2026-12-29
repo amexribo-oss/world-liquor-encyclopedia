@@ -1,0 +1,110 @@
+{
+  "id": "orkney-gin-company",
+  "name": "Orkney Gin Company",
+  "nameEn": "Orkney Gin Company",
+  "type": "gin",
+  "country": "gb",
+  "area": "スコットランド、オークニー諸島 Burray 島",
+  "maker": "Orkney Gin Company",
+  "summary": "スコットランドのオークニー諸島にある蒸溜所。公式サイトによると、家族の小さなチームが、オークニーの歴史的な素材と伝統的な方法でスピリッツを造っており、ジンのほかアクアビットとウォッカも造る。",
+  "history": "公式サイトによると、同社は Orkney Gin Company の名で知られ、Orkney Spirits Limited の名でも事業を行う。最近ジンからスピリッツ造りへ広げ、アクアビットの Orkney Akvavit とウォッカの Orkney Vodka を造った。Aatta ジンは2021年9月に発売された。",
+  "production": "公式サイトによると、Johnsmas・Mikkelmas・Rhubarb Old Tom の3種のジンは7回蒸留した酒に、ボタニカルを段階的に加えていく方法で造り、1バッチに最長1か月かかることもある。Aatta・Sule Skerry・Orkney Akvavit は、ボタニカルを漬けた酒を専用の250リットルの蒸留器でもう一度蒸留し、8回蒸留の酒にする。",
+  "taste": "公式サイトは Aatta を、クロアチア産ジュニパーの松のような緑の爽やかさ、シチリア産オレンジの明るい風味、ローズヒップ、シナモン、マダガスカル産バニラの長くなめらかな余韻をもつロンドン・ドライ・ジンと説明している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "7回蒸留した酒にボタニカルを段階的に加える",
+      "product": "Johnsmas, Mikkelmas, Rhubarb Old Tom"
+    },
+    {
+      "key": "distillation",
+      "value": "ボタニカルを漬けた酒を再度蒸留し、8回蒸留の酒にする",
+      "product": "Aatta, Sule Skerry, Orkney Akvavit"
+    },
+    {
+      "key": "distillation",
+      "value": "8回蒸留",
+      "product": "Orkney Vodka"
+    },
+    {
+      "key": "still",
+      "value": "専用に作った容量250リットルの蒸留器",
+      "product": "Aatta, Sule Skerry, Orkney Akvavit"
+    },
+    {
+      "key": "style",
+      "value": "ロンドン・ドライ・ジン",
+      "product": "Aatta"
+    },
+    {
+      "key": "botanicals",
+      "value": "クロアチア産ジュニパー、シチリア産オレンジ、ローズヒップ、シナモン、マダガスカル産バニラ",
+      "product": "Aatta"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Orkney Gin Company（トップページ）",
+      "publisher": "Orkney Gin Company 公式サイト",
+      "url": "https://www.orkneygincompany.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Orkney Gin Company 公式サイト",
+      "url": "https://www.orkneygincompany.com/about",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.distillation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Aatta",
+      "publisher": "Orkney Gin Company 公式サイト",
+      "url": "https://www.orkneygincompany.com/aatta",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "taste",
+        "spec.style",
+        "spec.botanicals",
+        "abv"
+      ]
+    },
+    {
+      "title": "Orkney Vodka",
+      "publisher": "Orkney Gin Company 公式サイト",
+      "url": "https://www.orkneygincompany.com/orkney-vodka",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Our Gins",
+      "publisher": "Orkney Gin Company 公式サイト",
+      "url": "https://www.orkneygincompany.com/our-gin",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "創業年は本文に無く null。ABVは確認できた商品ページに無く null。受賞・「スコットランド初のアクアビット」等の評価は書かず。商品の通年・定番の明記が無いため products は付けず。Aatta の「8種のボタニカル」と挙げられているのは5種のみのため、列挙は公式ページが挙げるものとして記載。",
+  "updated": "2026-12-30",
+  "abv": {
+    "value": "44%",
+    "product": "Aatta"
+  }
+}

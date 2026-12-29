@@ -1,0 +1,65 @@
+{
+  "id": "goodieson-brewery",
+  "name": "Goodieson Brewery",
+  "nameEn": "Goodieson Brewery",
+  "type": "beer",
+  "country": "au",
+  "area": "南オーストラリア州マクラーレン・ヴェイル",
+  "summary": "南オーストラリア州マクラーレン・ヴェイルにある家族経営のクラフトブルワリー。公式サイトによると、ビールは保存料や添加物を使わず、天然の原料で醸造所内で造っており、サイダーも扱う。",
+  "history": "公式サイトによると、Jeff Goodiesonは1999年に食品技術の学位（麦芽・醸造の優等課程）を修め、Lion Nathanに勤めた。Jeff と妻の MaryはSydney での暮らしをやめてマクラーレン・ヴェイルへ移り、数エーカーの土地と醸造設備、小屋を買って醸造所を立ち上げた。公式サイトは醸造所の「デビュー」を2010年としている。",
+  "production": "公式サイトによると、ビールはすべて醸造所内で、天然の原料を使い、保存料や添加物なしで造る。Jeff Goodiesonは伝統的な醸造技術を重んじ、味に突出した部分がないことを重視している。",
+  "taste": "公式サイトは、Jeff Goodiesonの造るビールを、しっかりした風味とフルボディで、すっきりした後味をもつと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "天然の原料（保存料・添加物なし）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Goodieson Brewery（トップページ）",
+      "publisher": "Goodieson Brewery 公式サイト",
+      "url": "https://www.goodiesonbrewery.com.au/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Goodieson Brewery 公式サイト",
+      "url": "https://www.goodiesonbrewery.com.au/our-story/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Meet Jeff Goodieson",
+      "publisher": "Goodieson Brewery 公式サイト",
+      "url": "https://www.goodiesonbrewery.com.au/meet-jeff-goodieson/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Cellar Door",
+      "publisher": "Goodieson Brewery 公式サイト",
+      "url": "https://www.goodiesonbrewery.com.au/cellar-door/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    }
+  ],
+  "note": "「10年」「16年」「27種」「30種超」など出典内で食い違う年数・数は書かず。founded は「デビュー」のみで null。ABV・通年商品の明記が無く products なし。受賞・「最高」等の評価、契約醸造は書かず。",
+  "updated": "2026-12-30"
+}

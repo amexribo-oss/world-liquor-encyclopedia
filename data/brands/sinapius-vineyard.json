@@ -1,0 +1,68 @@
+{
+  "id": "sinapius-vineyard",
+  "name": "Sinapius Vineyard",
+  "nameEn": "Sinapius Vineyard",
+  "type": "wine",
+  "country": "au",
+  "area": "タスマニア州北部パイパーズブルック",
+  "summary": "タスマニア州北部のパイパーズブルック地区、タマー・ヴァレー沿いにある家族経営のワイナリー。公式サイトによると、畑での作業に重きを置き、醸造での介入を少なくすることを方針としている。",
+  "history": "公式サイトによると、Sinapius の名は Linda の祖先 Isabella Sinapius に由来する。最初の2ヘクタールの畑は2005年に Linda と、のちに亡くなった夫 Vaughn Dell が購入し、現在は Linda Morice が家族で経営している。",
+  "production": "公式サイトによると、すべてのワインは畑と醸造所に由来する天然酵母で発酵させ、ジュースにもワインにも酵素やタンニンは加えず、亜硫酸は最小限に抑える。白ワインは小型の空気圧式プレスで搾り、タンクで12〜24時間静置してから、ワインのスタイルに応じた大きさと樹齢のオーク樽に移して天然酵母で発酵させる。ガメイは全房のカーボニック・マセレーションを最長18日行う。瓶詰めは自社の瓶詰めラインで敷地内で行う。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノ・ノワール、シャルドネ、ピノ・グリ、グリューナー・ヴェルトリーナー、ゲヴュルツトラミネール、リースリング、ガメイ、ピノ・ブラン、リボッラ・ジャッラ"
+    },
+    {
+      "key": "yeast",
+      "value": "畑と醸造所に由来する天然酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "ガメイは全房のカーボニック・マセレーションを最長18日行い、プレス後にタンクまたは樽で一次発酵を終える",
+      "product": "ガメイ"
+    },
+    {
+      "key": "cask",
+      "value": "白ワインはワインのスタイルに応じた大きさと樹齢のオーク樽で発酵・熟成する"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boutique winery in the heart of the Tamar Valley",
+      "publisher": "Sinapius Vineyard 公式サイト",
+      "url": "https://sinapius.com.au/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our vineyard in the Tamar",
+      "publisher": "Sinapius Vineyard 公式サイト",
+      "url": "https://sinapius.com.au/about-us/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Explore the Sinapius Vineyard",
+      "publisher": "Sinapius Vineyard 公式サイト",
+      "url": "https://sinapius.com.au/the-vineyard/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "ワイン枠（上限2のうち1）。創業年は本文に無く（2005年は畑の購入）null。受賞・「finest」等は書かず。ガメイの工程はガメイのみに付与。商品の通年・定番表記が無く products 無し。ホームの「タマー・ヴァレー」は見出しの記述。",
+  "updated": "2026-12-30"
+}

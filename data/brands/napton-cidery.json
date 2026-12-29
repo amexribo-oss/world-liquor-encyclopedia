@@ -1,0 +1,76 @@
+{
+  "id": "napton-cidery",
+  "name": "Napton Cidery",
+  "nameEn": "Napton Cidery",
+  "type": "cider",
+  "country": "gb",
+  "area": "ウォリックシャー州",
+  "abv": {
+    "value": "4.6%",
+    "product": "Peacemaker"
+  },
+  "summary": "イングランドのウォリックシャー州にあるサイダー醸造所。公式サイトによると、ヘレフォードシャーの伝統的で無農薬の果樹園から集めたリンゴを搾り、現在は年間16万リットル超を搾っている。",
+  "history": "公式サイトによると、最初の1バッチは庭のリンゴの木から造った。村や周辺の果樹園で使われないリンゴを集めて何かを造ることを目標に、ナプトン・サイダリーを始めた。",
+  "production": "公式サイトによると、ヘレフォードシャーの伝統的で生物多様性のある果樹園のリンゴを搾ってジュースにし、濃縮果汁は使わない。人工の香料・着色料は入れないとしている。",
+  "taste": "公式サイトは、Major を複雑なビタースウィートの個性とリンゴの香りがあるドライなサイダー、Peacemaker を新鮮なリンゴの味がする軽くすっきりしたセッション向けのサイダーと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ミディアムドライ",
+      "product": "Peacemaker"
+    },
+    {
+      "key": "style",
+      "value": "ドライで、微発泡",
+      "product": "Major"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Napton Cidery（トップページ）",
+      "publisher": "Napton Cidery 公式サイト",
+      "url": "https://www.naptoncidery.co.uk/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Napton Cidery 公式サイト",
+      "url": "https://www.naptoncidery.co.uk/story",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Major Smooth Dry Cider（商品ページ）",
+      "publisher": "Napton Cidery 公式サイト",
+      "url": "https://www.naptoncidery.co.uk/shop/p/major-500ml",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "production",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Tours & Tastings",
+      "publisher": "Napton Cidery 公式サイト",
+      "url": "https://www.naptoncidery.co.uk/tour-tastings",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "2016という年は本文に書かれておらず（「the very next year」）founded は null。ABVは Peacemaker の商品表示（トップページ）。通年・定番の明記が無いため products は付けず。商品ページの Ingredients（Cider, sugar）と「甘味料なし」の記述が並ぶため、甘味料についての記述は書かず。Awards・B-Corp・投資募集の記述は書かず。",
+  "updated": "2026-12-30"
+}

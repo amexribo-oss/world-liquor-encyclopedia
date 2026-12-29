@@ -1,0 +1,56 @@
+{
+  "id": "cons-cider-apple-farm",
+  "name": "Con's Cider",
+  "nameEn": "Con's Cider",
+  "type": "cider",
+  "country": "ie",
+  "area": "ティペラリー県カヒル",
+  "maker": "The Apple Farm",
+  "summary": "ティペラリー県カヒル近郊の果樹農園 The Apple Farm が造るサイダー。公式サイトは、アイルランド産りんごの果汁を使い、水や砂糖を日常的には加えない「Real Irish Cider」を掲げている。",
+  "history": "公式サイトによると、The Apple Farm はオランダの一家が1960年代後半にアイルランドへ移って始めた果樹農園で、現在はカヒルとクロンメルの間の40エーカーでりんご、梨、すもも、さくらんぼ、いちご、ラズベリーを育てている。1995年には農園で果汁の製造を始めた。",
+  "production": "公式サイトは、Con's のサイダーを「アイルランド国内で、アイルランド産りんごの果汁を使い、水も砂糖も日常的には加えずに、製造から瓶詰めまで行ったもの」と定義している。農園では60品種のりんごを育てている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "アイルランド産りんごの果汁。水や砂糖は日常的には加えない"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Real Irish Cider",
+      "publisher": "The Apple Farm 公式サイト",
+      "url": "https://theapplefarm.com/cider.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "maker",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "The Apple Farm 公式サイト",
+      "url": "https://theapplefarm.com/about.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Online Shop",
+      "publisher": "The Apple Farm 公式サイト",
+      "url": "https://theapplefarm.com/onlineshop.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年は本文に無く（1960年代後半は移住、1995年は果汁の製造開始）null。受賞（Blas na hÉireann）・「small run of just 2000 bottles」（年次不明）は書かず。ABV記載なし。Con's Cider は年次不明の小ロット表記のため products 無し。果汁・ジュースなど他商品は対象外。",
+  "updated": "2026-12-30"
+}
