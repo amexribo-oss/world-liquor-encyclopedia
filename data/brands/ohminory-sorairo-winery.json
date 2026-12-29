@@ -1,0 +1,84 @@
+{
+  "id": "ohminory-sorairo-winery",
+  "name": "Ohminory（空色ワイナリー）",
+  "nameEn": "Ohminory",
+  "kana": "おうみのりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "滋賀県近江八幡市野村町",
+  "summary": "滋賀県近江八幡市のワイナリー。食用ぶどうの栽培を経て2025年にワインづくりを始め、「農作物としてのワイン」を目指す。",
+  "history": "公式サイトによると、近江八幡には地酒が長く存在しなかったため、かつて田んぼだった土地をぶどう畑にし、一からつくるドメーヌワインに挑戦した。2025年に長年の夢だったワインづくりを始めた。",
+  "production": "公式サイトによると、水はけを良くし土壌のバランスをコントロールしてぶどうを育てている。醸造・熟成・保管の全工程でオフフレーバーを出さないよう、成熟した健康なぶどうのみを使い、衛生管理と温度管理で発酵中の微生物汚染を防ぐとしている。",
+  "taste": "公式サイトは、Ohminoryのワインを飲んだ人からも「やさしい味」という声が聞かれると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "サンジョベーゼ70%、シラー30%",
+      "product": "Ohminory ROUGE（2025）"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ100%",
+      "product": "Ohminory blanc（2026）"
+    },
+    {
+      "key": "grapes",
+      "value": "シラー100%",
+      "product": "Ohminory rouge（2026）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Ohminory : SORAIRO WINERY 公式サイト（トップページ）",
+      "publisher": "合同会社空色ワイナリー 公式サイト",
+      "url": "https://www.sorairo-winery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "ワイン・リスト",
+      "publisher": "合同会社空色ワイナリー 公式サイト",
+      "url": "https://www.sorairo-winery.com/ja/wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "ストーリー 土地のこと",
+      "publisher": "合同会社空色ワイナリー 公式サイト",
+      "url": "https://www.sorairo-winery.com/ja/stories/p.php?id=6",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "ストーリー 農すこと",
+      "publisher": "合同会社空色ワイナリー 公式サイト",
+      "url": "https://www.sorairo-winery.com/ja/stories/p.php?id=5",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "ストーリー ワインのこと",
+      "publisher": "合同会社空色ワイナリー 公式サイト",
+      "url": "https://www.sorairo-winery.com/ja/stories/p.php?id=3",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste"
+      ]
+    }
+  ],
+  "note": "maker は本文に製造者として会社名の記載が無く（フッターの合同会社空色ワイナリーのみ）null。founded は『2025年からワイン造り』のため null。食用ぶどう栽培の年数は『10年におよぶ』『10年以上』と出典内で表現が異なり書かず。ワイン一覧は年次ごとの新ヴィンテージで通年・定番の明記が無く products 空。",
+  "updated": "2026-12-29"
+}

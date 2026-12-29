@@ -1,0 +1,58 @@
+{
+  "id": "224-winery-shodoshima",
+  "name": "224ワイナリー",
+  "nameEn": "224winery",
+  "type": "wine",
+  "country": "jp",
+  "area": "香川県小豆郡土庄町",
+  "summary": "香川県小豆島・土庄町のワイナリー。丘の上の畑を一から開拓し、2022年夏にワイナリーが完成した。",
+  "history": "公式サイトによると、小豆島・土庄町の木々が生い茂る未開拓の地を一から葡萄畑へ開拓し、2022年夏にワイナリーが完成した。",
+  "production": "公式サイトによると、畑は瀬戸内の島々を見渡す丘の上にあり、遮るものがないため台風が来ると強風が吹き荒れる。ワインのひとつ「島シャン」は、デラウェアとシャルドネをブレンドし、瓶内二次発酵で造るスパークリングワインである。",
+  "taste": "公式サイトは、「島シャン」について、丘の上で潮風と太陽を浴びて育つ葡萄からできたワインで、ほのかな塩気をまとい、瀬戸内の海を思わせる味わいと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "デラウェア、シャルドネ",
+      "product": "島シャン"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶内二次発酵",
+      "product": "島シャン"
+    },
+    {
+      "key": "grapes",
+      "value": "シャインマスカット（小豆島産）100%",
+      "product": "ジェイドペティヤン2026"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "224winery（トップページ）",
+      "publisher": "224ワイナリー 公式サイト",
+      "url": "https://224winery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Wines ワインのご紹介",
+      "publisher": "224ワイナリー 公式サイト",
+      "url": "https://224winery.com/wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "出典は実質トップページと一覧ページの2ページ（Story/Terroir/Message はトップ内）。founded は『完成』『開業』のため null。『小豆島で初めて』『フラグシップ』は書かず。maker は本文に製造者の記載が無く null。ワインは新ヴィンテージ・限定が中心で products 空。",
+  "updated": "2026-12-29"
+}

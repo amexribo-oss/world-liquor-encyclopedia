@@ -1,0 +1,75 @@
+{
+  "id": "hakusan-winery-fukui",
+  "name": "白山ワイナリー",
+  "type": "wine",
+  "country": "jp",
+  "area": "福井県大野市落合",
+  "maker": "株式会社白山やまぶどうワイン",
+  "summary": "福井県大野市のワイナリー。山ぶどうから造られたワインをこだわりに掲げ、売店で無料の試飲ができる。",
+  "history": "公式サイトの会社概要によると、1996年（平成8年）に5アールの畑でブドウ栽培を始め、2000年（平成12年）秋に酒類製造免許を取得して白山ワイナリーが誕生した。",
+  "production": "公式サイトの「山ぶどうの紹介」は、山ぶどう（自生種）のほか、改良種として小公子、ヤマ・ソーヴィニョン、ヤマ・ブランを挙げている。施設案内では、ワインの醗酵室をガラス越しに見学できるとしている。",
+  "taste": "公式サイトは、山ぶどうから造られるワインについて、凝縮された果実味と色、野趣あふれる峻厳な酸があると紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "山ぶどう（自生種）、小公子、ヤマ・ソーヴィニョン、ヤマ・ブラン"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "白山ワイナリー（トップページ）",
+      "publisher": "白山ワイナリー（株式会社白山やまぶどうワイン）公式サイト",
+      "url": "https://www.yamabudou.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "taste",
+        "maker"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "白山ワイナリー（株式会社白山やまぶどうワイン）公式サイト",
+      "url": "https://www.yamabudou.co.jp/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "山ぶどうの紹介",
+      "publisher": "白山ワイナリー（株式会社白山やまぶどうワイン）公式サイト",
+      "url": "https://www.yamabudou.co.jp/grape/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "ワイナリー施設案内",
+      "publisher": "白山ワイナリー（株式会社白山やまぶどうワイン）公式サイト",
+      "url": "https://www.yamabudou.co.jp/winery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "こだわりのワイン",
+      "publisher": "白山ワイナリー（株式会社白山やまぶどうワイン）公式サイト",
+      "url": "https://www.yamabudou.co.jp/feature/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "founded は『誕生』（免許取得）の年のため null。『福井県初』は書かず。山ぶどうの疲労回復などの効能記述・受賞歴は書かず。年表・商品は通年・定番の明記が無いので products は空。取得は Node fetch（EUC-JP）で原文確認。",
+  "updated": "2026-12-29"
+}

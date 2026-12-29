@@ -1,0 +1,68 @@
+{
+  "id": "goto-winery-nagasaki",
+  "name": "五島ワイナリー",
+  "type": "wine",
+  "country": "jp",
+  "area": "長崎県五島市上大津町",
+  "abv": {
+    "value": "12.0%",
+    "product": "ナイアガラ 2025（白）"
+  },
+  "summary": "長崎県五島列島の福江島にあるワイナリー。五島産の葡萄をはじめ、長崎県産など国産の葡萄を使ったワインを造る。",
+  "production": "公式サイトによると、限定醸造のナイアガラ 2025（白）は、五島列島福江島産の葡萄「ナイアガラ」とつばき酵母で作られている。",
+  "taste": "公式サイトは、ナイアガラ 2025（白）について、ライム、グレープフルーツなどのような爽やかな香りと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ナイアガラ（五島列島福江島産）",
+      "product": "ナイアガラ 2025（白）"
+    },
+    {
+      "key": "yeast",
+      "value": "つばき酵母",
+      "product": "ナイアガラ 2025（白）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "五島ワイナリー（トップページ）",
+      "publisher": "五島ワイナリー 公式サイト",
+      "url": "https://www.goto-winery.net/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.grapes",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "五島ワイナリーの想い",
+      "publisher": "五島ワイナリー 公式サイト",
+      "url": "https://www.goto-winery.net/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "ナイアガラ 2025（白）",
+      "publisher": "五島ワイナリー 公式サイト",
+      "url": "https://www.goto-winery.net/items/126857977",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.grapes",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "maker は特商法表記に『株式会社五島ワイナリー』（販売事業者）とあるが製造者としての記載ではないため null。founded 無し。ナイアガラ 2025（白）は『限定醸造ワイン』なので products には載せず spec・abv の product 指定のみ。同じ商品ページに『辛口』と『セミドライ』が併記され食い違うため、味わいは香りのみ書いた。サイトは BASE のオンラインショップで会社概要ページが無く出典は実質3ページ（トップ・想い・商品）。",
+  "updated": "2026-12-29"
+}

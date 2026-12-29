@@ -1,0 +1,61 @@
+{
+  "id": "natan-winery-tokushima",
+  "name": "Natan葡萄酒醸造所",
+  "type": "wine",
+  "country": "jp",
+  "area": "徳島県三好市池田町",
+  "summary": "徳島県三好市の葡萄酒醸造所。複数の圃場でさまざまな品種を育て、濾過を行わないワインを造っている。",
+  "history": "公式サイトによると、徳島県三好市はもともと葡萄畑が皆無で、そこでゼロから始めたワイン用葡萄の栽培は「先人のいない手探り状態」だったという。",
+  "production": "公式サイトによると、栽培は「ともに自然に生きること」を大切にし、「無農薬」は目指さないが、要らない処置はせず環境整備に徹する考えである。醸造は無添加・無清澄・無濾過で、酸化防止剤は極少、もしくは無添加としている。",
+  "taste": "公式サイトは、食と構えずに味わえる「日本人の味蕾が心地よい味わい」を目指すと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "モンドブリエ、シラー、甲州、ピノノワール、ヤマソーヴィニヨン、巨峰、キャンベルアーリー、マスカットベーリーA、デラウエア、ネオマスカット"
+    },
+    {
+      "key": "filtration",
+      "value": "無清澄・無濾過"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Natan葡萄酒醸造所（トップページ）",
+      "publisher": "Natan葡萄酒醸造所 公式サイト",
+      "url": "https://natan.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Natanについて",
+      "publisher": "Natan葡萄酒醸造所 公式サイト",
+      "url": "https://natan.jp/?mode=f1",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "葡萄酒醸造所・葡萄畑",
+      "publisher": "Natan葡萄酒醸造所 公式サイト",
+      "url": "https://natan.jp/?mode=f2",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "maker は © の有限会社WORLD COLLECTION のみで本文に製造者の記載が無く null。圃場数は本文で『6ヶ所』と記されるが一覧は7か所以上あり食い違うため数は書かず。商品は通年・定番の明記が無く products 空。自社名の英字表記は『ワイナリー表記ではなく葡萄酒醸造所』とあるため nameEn は null。",
+  "updated": "2026-12-29"
+}
