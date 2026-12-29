@@ -1,0 +1,80 @@
+{
+  "id": "spreyton-cider-co",
+  "name": "Spreyton Cider Co",
+  "nameEn": "Spreyton Cider Co",
+  "kana": "すぷれいとん さいだー こー",
+  "type": "cider",
+  "country": "au",
+  "area": "Spreyton（タスマニア北西部）",
+  "summary": "タスマニア北西部 Spreyton の谷で、5世代続くリンゴ栽培の家が自家果樹園のリンゴからサイダーを造る。",
+  "history": "公式サイトによると、一家は1908年からこの谷でリンゴを育ててきた。1998年に生ジュースの Spreyton Fresh を始め、2011年にサイダーを自社で造ると決め、2012年に専用のサイダリーとセラードア、専任のサイダー職人が整った。",
+  "production": "公式サイトによると、サイダー用のリンゴ品種も自分たちで育て、搾汁、発酵、瓶詰めを Spreyton の現地ですべて行っている。",
+  "taste": "公式サイトは、Classic Dry を、きれいで爽やかな味わいと控えめな甘さで、辛口の余韻が続くサイダーと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "Gravenstein、Britchell、Bulmers Norman などのサイダー用リンゴ（自社の Spreyton の果樹園産）",
+      "product": "Classic Dry"
+    },
+    {
+      "key": "style",
+      "value": "辛口",
+      "product": "Classic Dry"
+    },
+    {
+      "key": "ingredients",
+      "value": "Bulmers Norman、Kingston Black、Dabinett などのサイダー用リンゴと、Fuji、Gala、Pink Ladies などの生食用リンゴ（自家果樹園産）",
+      "product": "Apple Cider"
+    }
+  ],
+  "products": [
+    {
+      "name": "Classic Dry",
+      "abv": "6.5%",
+      "note": "公式サイトのコアレンジ（Core Range）に載る辛口のサイダー"
+    },
+    {
+      "name": "Apple Cider",
+      "abv": "5.0%",
+      "note": "公式サイトのコアレンジ（Core Range）に載るサイダー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Spreyton Cider Co 公式サイト",
+      "url": "https://spreytonciderco.com.au/spreyton-cider-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Classic Dry Cider",
+      "publisher": "Spreyton Cider Co 公式サイト",
+      "url": "https://spreytonciderco.com.au/product/classic-dry-cider/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Apple Cider",
+      "publisher": "Spreyton Cider Co 公式サイト",
+      "url": "https://spreytonciderco.com.au/product/apple-cider/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。1908年は一家のリンゴ栽培の年、2012年はサイダリー整備の年で、設立年の明記ではないため founded は null。会社名の記載が無く maker は null。Kingston Black などコアレンジと明記のない商品、季節品は載せず。ゴールドメダル等の受賞は書かず。サイト全体に cookie 同意用の外部連携設定の語（openai など）が html にあるが本文ではなく無害と判断。",
+  "updated": "2026-12-29"
+}

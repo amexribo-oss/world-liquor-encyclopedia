@@ -1,0 +1,60 @@
+{
+  "id": "cherry-point-estate-wines",
+  "name": "Cherry Point Estate Wines",
+  "nameEn": "Cherry Point Estate Wines",
+  "kana": "ちぇりー ぽいんと えすてーと わいんず",
+  "type": "wine",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州 Cobble Hill",
+  "founded": {
+    "year": 1990,
+    "what": "公式サイトが、Cherry Point のブドウ畑が established された（創設者らが旧ミンク牧場の土地を購入した）と記す年"
+  },
+  "summary": "バンクーバー島の Cobble Hill にあるワイナリー。公式サイトによると、白・赤のワインのほか、ブラックベリーのデザートワインを造っている。",
+  "history": "公式サイトによると、1990年に創設者らがCowichan Bayの数マイル南にあるかつてのミンク牧場の土地を購入し、ブドウ畑を設立した。当時、バンクーバー島でのブドウ栽培は新しいものだったと説明している。",
+  "production": "公式サイトによると、畑は氷河の堆積物（モレーン）の砂利質の丘にあり、南向きの斜面で水はけと日当たりがよい。冬の雨水は池にためて畑にかん水し、35エーカーの敷地のうち22エーカーに14品種を植えている。",
+  "taste": "公式サイトは、白ワインを「きりっとして果実味が前に出る」タイプと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "白は Gewürztraminer、Pinot Gris、Pinot Blanc、Ortega、Siegerrebe、Epicure など。赤は Pinot Noir、Zweigelt、Cabernet Libre、Agria、Castel"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About",
+      "publisher": "Cherry Point Estate Wines 公式サイト",
+      "url": "https://www.cherrypointestatewines.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "Cherry Point Estate Wines 公式サイト",
+      "url": "https://www.cherrypointestatewines.com/vineyard",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "Winery",
+      "publisher": "Cherry Point Estate Wines 公式サイト",
+      "url": "https://www.cherrypointestatewines.com/winery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（/about /vineyard /winery）。about に「購入した34エーカー」、vineyard に「35エーカーの敷地」とあり面積が食い違うため history では面積を書かず、production は vineyard ページの35/22/14のみ。赤ワインの口当たりは about が full bodied、vineyard が medium bodied で食い違うため書かず。会社名の記載が無く maker は null。商品名・ABV は出典で確認できず products は空。「最大級」「受賞」の主張は書かず。",
+  "updated": "2026-12-29"
+}

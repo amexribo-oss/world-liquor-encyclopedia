@@ -1,0 +1,58 @@
+{
+  "id": "magnotta-winery",
+  "name": "Magnotta Winery",
+  "nameEn": "Magnotta Winery",
+  "kana": "まぐのった わいなりー",
+  "type": "wine",
+  "country": "ca",
+  "area": "オンタリオ州 Vaughan・Beamsville（醸造施設）",
+  "maker": "Magnotta Winery",
+  "summary": "オンタリオ州の家族経営のワイナリー。公式サイトによると、ナイアガラ半島に180エーカーの自社畑を持つ。",
+  "history": "公式サイトによると、1990年に LCBO が売り場の棚が無いと直前に伝えたため、共同創業者の Gabe と Rossana Magnotta は消費者に直接売る方針に切り替えた。10年後に LCBO と和解し、アイスワインの一部が LCBO の店頭に並ぶようになった。",
+  "production": "公式サイトによると、収穫、破砕、発酵、ヴィニフィケーション、瓶詰めの全工程を、Vaughan と Beamsville の施設で自社のワインメーカーと生産チームが管理する。自社畑に加え、地元の独立系栽培農家のブドウも使う。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ナイアガラ半島（自社畑）。VQA のワインを含む"
+    },
+    {
+      "key": "ingredients",
+      "value": "100%オンタリオ産のヴィンテージ（自社畑のブドウに、提携する地元の独立系栽培農家のブドウを加える）"
+    },
+    {
+      "key": "style",
+      "value": "アイスワインのほか、アマローネ風のワインやパッシート風のデザートワインなどを手がける"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Magnotta Winery 公式サイト",
+      "url": "https://www.magnotta.com/Page/Our-Story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production",
+        "spec.appellation",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Magnotta Winery 公式サイト",
+      "url": "https://www.magnotta.com/Page/Vineyards",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。創業年の明記（established 等）が無く founded は null（1990年は LCBO とのできごとの年）。「オンタリオで3番目に大きい」「5,000以上の受賞」等の主張、LCBO との係争の評価は書かず。ビール・スピリッツ等も扱うが公式サイト上の自己紹介はワイナリーのため type は wine。ABV・ワイン名は読んだページで通年品と確認できず。",
+  "updated": "2026-12-29"
+}

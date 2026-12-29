@@ -1,0 +1,103 @@
+{
+  "id": "legacy-irish-cider",
+  "name": "Legacy Irish Cider",
+  "nameEn": "Legacy Irish Cider",
+  "kana": "れがしー あいりっしゅ さいだー",
+  "type": "cider",
+  "country": "ie",
+  "area": "ウォーターフォード州ダンガーヴァン（Carrigroe）",
+  "summary": "ウォーターフォード州ダンガーヴァンの、3世代続くリンゴ栽培の家族が造るクラフトサイダー。定番は Dry、Medium、Barrel Aged。",
+  "history": "公式サイトによると、Liam McDonnell が2015年に、ダンガーヴァン近郊の Brickey 谷にある家族のリンゴ苗木園でサイダー造りを始めた。父の Pat は苗木を育て、祖父はウォーターフォード西部の Tallow にリンゴの果樹園を植えて売っていた。",
+  "production": "公式サイトによると、Dry は2015年に初めて搾ったときから変わらない Bramley、Elstar、Dabinette、Michellin の4種のリンゴのブレンド。Barrel Aged は Dabinette 単一品種の搾り汁をバーボンウイスキーの樽で12〜18か月熟成させ、砂糖を加えない。",
+  "taste": "公式サイトは、Dry を「酸が明るく切れがあり、やわらかなタンニンとほのかなバニラ」、Medium を「熟した赤リンゴの豊かな風味と自然な酸」と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "Bramley、Elstar、Dabinette、Michellin の4種のブレンド",
+      "product": "Dry"
+    },
+    {
+      "key": "ingredients",
+      "value": "Dabinette と Michellin が中心で、Elstar と Bramley が少し入る",
+      "product": "Medium"
+    },
+    {
+      "key": "ingredients",
+      "value": "Dabinette 単一品種",
+      "product": "Barrel Aged"
+    },
+    {
+      "key": "cask",
+      "value": "バーボンウイスキーの樽",
+      "product": "Barrel Aged"
+    },
+    {
+      "key": "age",
+      "value": "12〜18か月",
+      "product": "Barrel Aged"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dry",
+      "abv": "5.0%",
+      "note": "公式サイトの定番（permanent）の一つ"
+    },
+    {
+      "name": "Medium",
+      "abv": "5.0%",
+      "note": "公式サイトの定番（permanent）の一つ"
+    },
+    {
+      "name": "Barrel Aged",
+      "abv": "5.9%",
+      "age": "12〜18か月",
+      "cask": "バーボンウイスキーの樽",
+      "note": "公式サイトの定番（permanent）の一つ。Dabinette 単一品種"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Legacy Irish Cider（トップページ）",
+      "publisher": "Legacy Irish Cider 公式サイト",
+      "url": "https://legacyirishcider.ie/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "taste",
+        "products",
+        "spec.ingredients",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Shop",
+      "publisher": "Legacy Irish Cider 公式サイト",
+      "url": "https://legacyirishcider.ie/shop/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Our Family History",
+      "publisher": "Legacy Irish Cider 公式サイト",
+      "url": "https://legacyirishcider.ie/our-family-history/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "products"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（トップページは年齢確認の文が出たが回答せず本文は取得）。2015年は「始めた」年で founded は null。会社名の記載が無く maker は null。La Petite Clem（スパークリング）と季節限定品は定番でないため載せず。ABV はトップページの「Mixed Case」内訳の表示。受賞歴は書かず。",
+  "updated": "2026-12-29"
+}

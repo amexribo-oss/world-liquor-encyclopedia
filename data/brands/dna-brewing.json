@@ -1,0 +1,79 @@
+{
+  "id": "dna-brewing",
+  "name": "DNA Brewing",
+  "nameEn": "DNA Brewing",
+  "kana": "でぃーえぬえー ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "Blenheim（Marlborough、309 Rapaura Road）",
+  "summary": "マールボロ地方 Blenheim のビール醸造所。公式サイトによると、Dave と Ant の2人が運営している。",
+  "history": "公式サイトによると、運営する Dave は1985年から商業醸造に携わっており、Ant はワインメーカーだと説明している。",
+  "production": "公式サイトによると、Antsy Adam は Chinook、Bravo、Lotus を後半とドライホップに、Left-eye Lucy は Tettnang と Lemondrop を後半に、Humble Harry は El Dorado と Azacca（米国）を使う。",
+  "taste": "公式サイトは、Antsy Adam を「オレンジ、グレープフルーツ、タンジェロの風味」、Precious Pete を「ビスケットのような麦芽の甘みを、すっきりした辛口の苦味が整える」と説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ホップを前面に出したAPA",
+      "product": "Antsy Adam"
+    },
+    {
+      "key": "hops",
+      "value": "Chinook、Bravo、Lotus（後半とドライホップ）",
+      "product": "Antsy Adam"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Left-eye Lucy"
+    },
+    {
+      "key": "hops",
+      "value": "Tettnang、Lemondrop（後半）",
+      "product": "Left-eye Lucy"
+    },
+    {
+      "key": "style",
+      "value": "ヘイジー（トロピカル）",
+      "product": "Humble Harry"
+    },
+    {
+      "key": "hops",
+      "value": "El Dorado、Azacca（米国）",
+      "product": "Humble Harry"
+    },
+    {
+      "key": "style",
+      "value": "欧州スタイルのピルス",
+      "product": "Precious Pete"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "DNA Brewing（トップページ）",
+      "publisher": "DNA Brewing 公式サイト",
+      "url": "https://www.dnabrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "DNA Brewing 公式サイト",
+      "url": "https://www.dnabrewing.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。トップページに年齢確認の文が出たが回答せず本文は取得できた。コアレンジの商品ページは本文が読めず通年・定番の明記が確認できないため products は空。ABV・設立年は出典に無し。会社名の記載が無く maker は null。",
+  "updated": "2026-12-29"
+}

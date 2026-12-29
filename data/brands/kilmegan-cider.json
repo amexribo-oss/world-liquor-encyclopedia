@@ -1,0 +1,52 @@
+{
+  "id": "kilmegan-cider",
+  "name": "Kilmegan Cider",
+  "nameEn": "Kilmegan Cider",
+  "kana": "きるめがん さいだー",
+  "type": "cider",
+  "country": "gb",
+  "area": "ダウン州（Dundrum 村の近く）",
+  "summary": "ダウン州 Dundrum 村の近くの農場で始まったサイダー。公式サイトによると、100%の搾り汁で発酵させる。",
+  "history": "公式サイトによると、1967年に筆者の父 Maurice Boyd が、Dundrum 村の近くで買った農家の敷地に古い果樹園を見つけた。2009年に筆者が妻の Karen とともに最初のサイダーを仕込み、その味に魅せられて本格的な造りが始まったと説明している。",
+  "production": "公式サイトによると、ダウン、アーマー、ティペラリー各州のリンゴ品種を選んで、ラック・アンド・クロス式のプレスで搾り、100%の搾り汁で発酵させる。化学的な添加物や甘味料は使わないと説明している。",
+  "taste": "公式サイトは、完全な辛口のタイプを「クリーンで切れのある後味」と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ダウン、アーマー、ティペラリー各州のリンゴ品種（100%の搾り汁）"
+    },
+    {
+      "key": "style",
+      "value": "中辛口、辛口、中甘口のタイプがある"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Kilmegan Cider 公式サイト",
+      "url": "https://kilmegancider.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "A Brief History of Traditional Irish Cider Production",
+      "publisher": "Kilmegan Cider 公式サイト",
+      "url": "https://kilmegancider.com/a-brief-history-of-our-traditional-cider-making-process/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。熟成期間は about-us が「6〜8か月」、brief history が「最長12か月」で食い違うため書かず。個別のサイダーの商品名・ABV は出典で確認できず products は空。2009年は最初の仕込みの年で founded は null。会社名の記載が無く maker は null。McKenna's Guide・Great Taste などの受賞は書かず。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "renaissance-brewing",
+  "name": "Renaissance Brewing",
+  "nameEn": "Renaissance Brewing",
+  "kana": "るねさんす ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "summary": "ニュージーランド、マールボロ発のクラフトビール醸造所。公式サイトによると、2005年9月からクラフトビールを造っている。",
+  "history": "公式サイトによると、2005年にマールボロで醸造を始め、2025年に20周年を迎えた。",
+  "production": "公式サイトによると、地元の原料を使うことに取り組み、ニュージーランド産のホップと麦芽を生かして、英国、米国、欧州のスタイルのビールを造っている。",
+  "taste": "公式サイトの商品ページは、Stonecutter Scotch Ale を、麦芽の風味が豊かで濃厚なフルボディ、キャラメル、トフィー、リコリス、チョコレート、ローストの風味があり、最後は辛口の余韻が残ると説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "英国、米国、欧州のスタイルのビール"
+    },
+    {
+      "key": "malt",
+      "value": "9種の麦芽をブレンド",
+      "product": "Stonecutter Scotch Ale"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Renaissance Brewing 公式サイト",
+      "url": "https://www.renaissancebrewing.co.nz/pages/about-us",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "20 years of Renaissance Brewing",
+      "publisher": "Renaissance Brewing 公式サイト",
+      "url": "https://www.renaissancebrewing.co.nz/blogs/news/20-year-of-renaissance-brewing",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Renaissance Stonecutter Scotch Ale 440ml",
+      "publisher": "Renaissance Brewing 公式サイト",
+      "url": "https://www.renaissancebrewing.co.nz/products/renaissance-stonecutter-scotch-ale-12-x-440ml",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.malt"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（本文は短い）。「producing craft beer since September 2005」は設立の明記ではないため founded は null。「パイオニア」「受賞」「チャンピオン」の主張は書かず。商品はコアレンジ等の明記が無く products は空。ABV は読んだページに無し。会社名の記載が無く maker は null。",
+  "updated": "2026-12-29"
+}

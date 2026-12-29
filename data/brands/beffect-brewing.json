@@ -1,0 +1,51 @@
+{
+  "id": "beffect-brewing",
+  "name": "b.effect",
+  "nameEn": "b.effect",
+  "kana": "びー えふぇくと ぶるーいんぐ",
+  "type": "beer",
+  "country": "nz",
+  "area": "Wānaka（Anderson Heights）",
+  "summary": "Wānaka の醸造所。公式サイトによると、ビールのほかジンジャービアとコンブチャも同じ醸造所で造っている。",
+  "history": "公式サイトによると、James Hay が2015年に飲みやすいクラフトビールを造る考えで始め、2019年に元は自動車整備工場だった建物を改装して、自前の醸造所とテイスティングルームの建設を始めた。ブランド名は Edward Lorenz の「バタフライ効果」に由来する。",
+  "production": "公式サイトによると、コアレンジのビールは Wānaka の地元の原料で造る。隣のタップルーム b.social から醸造の様子を見られる。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "コアレンジはラガー、ピルスナー、ペールエール、IPA、ヘイジーIPA"
+    },
+    {
+      "key": "ingredients",
+      "value": "Wānaka の地元の原料",
+      "product": "コアレンジ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story（Brewery）",
+      "publisher": "b.effect 公式サイト",
+      "url": "https://beffect.nz/pages/brewery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Core Range",
+      "publisher": "b.effect 公式サイト",
+      "url": "https://beffect.nz/collections/core-range",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。2015年は「started」で founded は null。コアレンジの個別商品名・ABV が読んだページに無く products は空（トップページの商品名がコアレンジかは未確認）。会社名の記載が無く maker は null。ドネーション・コミュニティ活動は書かず。",
+  "updated": "2026-12-29"
+}

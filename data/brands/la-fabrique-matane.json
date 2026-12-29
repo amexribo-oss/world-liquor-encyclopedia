@@ -1,0 +1,89 @@
+{
+  "id": "la-fabrique-matane",
+  "name": "La Fabrique（マタン）",
+  "nameEn": "La Fabrique (Matane)",
+  "kana": "ら ふぁぶりっく",
+  "type": "beer",
+  "country": "ca",
+  "area": "ケベック州 Matane",
+  "summary": "ケベック州 Matane の醸造所併設パブ。公式サイトによると、通常12〜18種の自家醸造ビールを出し、瓶詰めも始めた。",
+  "history": "公式サイトによると、労働者協同組合 Le Cabestan は2008年に設立され、2010年7月からパブ La Fabrique を運営している。",
+  "production": "公式サイトによると、ビールは現地で醸造する。Gros Chars は Dogfish Head の醸造所に着想を得た連続ホッピングの手法で造り、Whisky Jane はバーボン樽で熟成する。",
+  "taste": "公式サイトは、Matane（ピルスナー）を「パンと酵母の香りがあり、最後にホップがきりっと効く」と説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "Fuller's の醸造所に由来する酵母を2010年から自家酵母として使用"
+    },
+    {
+      "key": "yeast",
+      "value": "プラハの酵母",
+      "product": "Matane"
+    },
+    {
+      "key": "water",
+      "value": "Matane の水はミュンヘンに近いミネラル組成と説明",
+      "product": "Matane"
+    },
+    {
+      "key": "hops",
+      "value": "Hallertau Hersbrucker",
+      "product": "Matane"
+    },
+    {
+      "key": "hops",
+      "value": "Saaz",
+      "product": "Rivière Blanche"
+    },
+    {
+      "key": "hops",
+      "value": "Fuggles、Northern Brewer、Centennial、Mt-Hood、Citra",
+      "product": "Gros Chars"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンのバーボン樽",
+      "product": "Whisky Jane"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "La Fabrique（トップページ）",
+      "publisher": "La Fabrique 公式サイト",
+      "url": "https://publafabrique.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Les bières",
+      "publisher": "La Fabrique 公式サイト",
+      "url": "https://publafabrique.com/les-bieres/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "spec.yeast",
+        "spec.water",
+        "spec.hops",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "La coopérative",
+      "publisher": "La Fabrique 公式サイト",
+      "url": "https://publafabrique.com/la-cooperative/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（フランス語）。ビール一覧ページ内で ABV が表と本文で食い違う銘柄があるため abv・products は書かず。製造者として協同組合名がビール製造者と明記されていないため maker は null。founded は運営組合の設立年（パブの運営は2010年7月から）。限定・季節品は載せず。",
+  "updated": "2026-12-29"
+}

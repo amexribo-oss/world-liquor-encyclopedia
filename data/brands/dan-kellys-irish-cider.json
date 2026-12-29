@@ -1,0 +1,63 @@
+{
+  "id": "dan-kellys-irish-cider",
+  "name": "Dan Kelly's Irish Cider",
+  "nameEn": "Dan Kelly's Irish Cider",
+  "kana": "だん けりーず あいりっしゅ さいだー",
+  "type": "cider",
+  "country": "ie",
+  "area": "ドロヘダ（ボイン・ヴァレーの Boyne Grove Fruit Farm）",
+  "summary": "ボイン・ヴァレーのドロヘダにある家族の農園、Boyne Grove Fruit Farm で収穫したリンゴから造るアイルランドのサイダー。",
+  "history": "公式サイトによると、農園は1962年にダン・ケリーの孫の Gerry McNeece がケアンズ家から買い取った。ダンの曽孫の Olan が2013年にサイダーを市場に出すことを決め、名前はグレート・ノーザン鉄道で列車を運転していたダン・ケリーにちなむ。",
+  "production": "公式サイトによると、果樹園は80エーカーで20種のリンゴを育て、自分たちで手摘みする。亜硫酸塩も培養酵母も使わず、酸、人工着色料、甘味料などを加えず、リンゴを搾って野生酵母に任せて発酵させる。",
+  "taste": "公式サイトは、Original Cider をサイダー用リンゴにBramley と生食用リンゴを合わせて辛口に仕上げ、軽い炭酸でリンゴの風味を生かすと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自家農園のリンゴ（20種）"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母（培養酵母は使わない）"
+    },
+    {
+      "key": "fermentation",
+      "value": "バーボン樽で6か月発酵",
+      "product": "Whiskey Cask Cider"
+    },
+    {
+      "key": "age",
+      "value": "12か月熟成",
+      "product": "Whiskey Cask Cider"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Dan Kelly's Cider 公式サイト",
+      "url": "https://dankellyscider.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "The Cider",
+      "publisher": "Dan Kelly's Cider 公式サイト",
+      "url": "https://dankellyscider.com/the-cider/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。2013年は「市場に出すと決めた」年で設立年ではないため founded は null。会社名の記載が無く maker は null。4種のブレンドが載るが通年・定番の明記が無く products は空。受賞の主張は書かず。",
+  "updated": "2026-12-29"
+}

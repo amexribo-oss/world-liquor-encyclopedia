@@ -1,0 +1,58 @@
+{
+  "id": "elgin-vintners",
+  "name": "Elgin Vintners",
+  "nameEn": "Elgin Vintners",
+  "kana": "えるぎん ゔぃんとなーず",
+  "type": "wine",
+  "country": "za",
+  "area": "エルギン・ヴァレー",
+  "summary": "南アフリカ、エルギン・ヴァレーのワイナリー。公式サイトによると、1890年にさかのぼる Elgin Orchards 農場にある。",
+  "history": "公式サイトによると、創業パートナーの一人であるDr Max Hahnが2001年に農場を買い、Elgin Orchards のリンゴとナシの事業を取得した。ブドウに手を広げたのは、リンゴ産業の不振や温暖化の兆しを受けた経営判断で、冷涼な気候と土壌がよいワインに向くという専門家の見方もあったと説明している。",
+  "production": "公式サイトによると、畑は標高300メートル前後にあり、周囲の山がつくる円形の地形のなかで涼しく、日較差が大きく、雲が多いため熟期が長くなる。土壌は主にテーブルマウンテン砂岩とボッケフェルト頁岩で、水はけがよいと説明している。",
+  "taste": "公式サイトは、Chardonnay を、冷涼で奥まった山あいの谷に由来し、ブドウがゆっくり熟して濃縮した風味になると説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Elgin Vintners（トップページ）",
+      "publisher": "Elgin Vintners 公式サイト",
+      "url": "https://elginvintners.co.za/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "taste"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Elgin Vintners 公式サイト",
+      "url": "https://elginvintners.co.za/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "Elgin Vintners 公式サイト",
+      "url": "https://elginvintners.co.za/our-story/vineyard/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Elgin Vintners 公式サイト",
+      "url": "https://elginvintners.co.za/wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。農場の年（1890年）は農場の来歴でワイナリーの設立年ではないため founded は null。トップページの個別ワインの説明はどのワインか明示されず、ヴィンテージ商品も定番と確認できないため specs と products は空。会社名の記載が無く maker は null。賞・順位の記載は書かず。",
+  "updated": "2026-12-29"
+}

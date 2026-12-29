@@ -1,0 +1,55 @@
+{
+  "id": "albury-vineyard",
+  "name": "Albury Vineyard",
+  "nameEn": "Albury Vineyard",
+  "kana": "おーるばりー ゔぃんやーど",
+  "type": "wine",
+  "country": "gb",
+  "area": "サリー・ヒルズ（Guildford の近郊）",
+  "summary": "サリー・ヒルズにある、有機とバイオダイナミックで栽培する家族経営のワイン生産者。公式サイトによると、スパークリングワイン用の品種に力を入れている。",
+  "history": "公式サイトによると、ブドウ園は Nick Wenman が設立し、2009年に最初の木を植えた。現在は Nick と娘の Lucy が営む家族経営と説明している。",
+  "production": "公式サイトによると、除草剤や農薬を使わない有機栽培に加え、バイオダイナミックの原則に従う。毎冬、肥料を詰めた牛の角を畑に埋めて春に掘り出し、その中身を畑にまき、コンポストティーなども使う。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "伝統的なスパークリングワイン向けの品種（Chardonnay、Pinot Noir、Pinot Meunier）に重点を置く"
+    },
+    {
+      "key": "ingredients",
+      "value": "有機・バイオダイナミック栽培のブドウ（除草剤・農薬を使わない）"
+    },
+    {
+      "key": "style",
+      "value": "スパークリングワインとスティルのロゼ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Albury Vineyard 公式サイト",
+      "url": "https://www.alburyvineyard.com/pages/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "spec.grapes",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Organic Viticulture & Biodynamics",
+      "publisher": "Albury Vineyard 公式サイト",
+      "url": "https://www.alburyvineyard.com/pages/organic-viticulture-biodynamics",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト2ページ。「established by Nick Wenman」は設立者の記載のみで設立年が無く founded は null（2009年は植樹）。会社名の記載が無く maker は null。ワイン名・ABV は読んだページに無く products は空。受賞・「イングランドの主要生産者」等の評価は書かず。EU の助成金表示は書かず。",
+  "updated": "2026-12-29"
+}
