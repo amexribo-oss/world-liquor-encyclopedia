@@ -1,0 +1,61 @@
+{
+  "id": "bodegas-lopez",
+  "name": "ボデガス・ロペス",
+  "nameEn": "Bodegas López",
+  "kana": "ぼでがす ろぺす",
+  "type": "wine",
+  "country": "ar",
+  "area": "メンドーサ州マイプー",
+  "maker": "Bodegas López",
+  "founded": {
+    "year": 1898,
+    "what": "ワイナリーの創業"
+  },
+  "summary": "アルゼンチン、メンドーサ州マイプーのワイナリー。1898年創業で、創業家が4世代にわたり経営している。",
+  "history": "公式サイトによると、スペイン・マラガ県アルガロボ出身のホセ・グレゴリオ・ロペス・リバスがフィロキセラを避けてアルゼンチンに渡り、兄弟とメンドーサのマイプー（ヘネラル・グティエレス）で小さな土地を借りて、自家のブドウでワイン造りを始めた。1898年3月に最初のワインを造り、創業時のブランドは「エル・バスキート」だった。",
+  "production": "公式サイトによると、マイプーの屋根付き2万6千平方メートル超の施設ですべてのワインを造る。自社畑はメンドーサ川上流域（マイプー、ルハン・デ・クージョ）とトゥプンガートの12の畑に計1,100ヘクタール。赤ワインはナンシー産のフレンチオークの大樽・大桶で熟成させ、白ワインはタンクで最長1年保管して木を使わない果実味のあるワインを目指す。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "赤ワインはフレンチオーク（ナンシー産）の5,000〜35,000リットルの大樽・大桶で熟成。白ワインは木を使わずタンクで最長1年保管"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bodegas López（トップページ）",
+      "publisher": "Bodegas López 公式サイト",
+      "url": "https://bodegaslopez.com.ar/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Historia",
+      "publisher": "Bodegas López 公式サイト",
+      "url": "https://bodegaslopez.com.ar/historia/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Infraestructura y Elaboración",
+      "publisher": "Bodegas López 公式サイト",
+      "url": "https://bodegaslopez.com.ar/infraestructura-y-elaboracion/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "area",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "歴史ページの区分が1886年（渡航）から始まるが、公式の創業年表記は1898年。受賞歴、「最良の品質」等の表現、各ブランド（限定の特別収穫年）は書かない。products は通年表記が無く空。",
+  "updated": "2026-12-29"
+}

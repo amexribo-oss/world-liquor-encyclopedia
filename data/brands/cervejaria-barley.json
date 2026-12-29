@@ -1,0 +1,73 @@
+{
+  "id": "cervejaria-barley",
+  "name": "Cervejaria Barley",
+  "nameEn": "Barley Cervejaria",
+  "kana": "barley cervejaria",
+  "type": "beer",
+  "country": "br",
+  "area": "リオグランデ・ド・スル州カペラ・デ・サンタナ",
+  "summary": "ブラジル、リオグランデ・ド・スル州カペラ・デ・サンタナのブルワリー。Pilsen型のビールを造る。",
+  "history": "公式サイトによると、1992年に友人や家族のためにビールを造る趣味として始まり、2002年にマイクロ・セルヴェジャリア・バーレイが正式に誕生した。",
+  "production": "公式サイトによると、1516年のビール純粋令に従って造り、添加物は使わないと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Pilsen（下面発酵のラガー）",
+      "product": "Natural"
+    },
+    {
+      "key": "ibu",
+      "value": "15",
+      "product": "Natural"
+    },
+    {
+      "key": "style",
+      "value": "ろ過したPilsen（下面発酵）",
+      "product": "Cristal"
+    },
+    {
+      "key": "ibu",
+      "value": "15",
+      "product": "Cristal"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Inicio - Barley Cervejaria",
+      "publisher": "Barley 公式サイト",
+      "url": "https://barley.com.br/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.ingredients",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Sobre nós",
+      "publisher": "Barley 公式サイト",
+      "url": "https://barley.com.br/sobre-nos/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Chopp artesanal",
+      "publisher": "Barley 公式サイト",
+      "url": "https://barley.com.br/chopp-artesanal/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "「Desde 1992」は趣味として始まった年で、公式の創業表記ではないため founded は null。新発売の銘柄、併設のイベント会場（Barley Haus）は書かない。products は通年表記が無く空。",
+  "updated": "2026-12-29"
+}

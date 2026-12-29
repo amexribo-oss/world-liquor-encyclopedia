@@ -1,0 +1,67 @@
+{
+  "id": "southern-right",
+  "name": "サザン・ライト",
+  "nameEn": "Southern Right",
+  "kana": "さざん らいと",
+  "type": "wine",
+  "country": "za",
+  "area": "ヘルマナス近郊のヘメル・アン・アルデ・ヴァレー",
+  "founded": {
+    "year": 1994,
+    "what": "ワイナリーの創業"
+  },
+  "summary": "南アフリカ、ヘメル・アン・アルデ・ヴァレーのワイナリー。1994年創業で、ワインはピノタージュとソーヴィニヨン・ブランに絞る。",
+  "history": "公式サイトによると、1994年にアンソニー・ハミルトン・ラッセルが創業した。ハミルトン・ラッセル・ヴィンヤーズの西側に接する448ヘクタールの土地を購入し、2009年の収穫に間に合うよう、350トン規模の「オーバーバーグ」式セラーが敷地内に完成した。",
+  "production": "公式サイトによると、すべてのワインを農場内で仕込み・熟成・瓶詰め・ラベル貼りまで同社のチームが行う。ワイン名は近海に来るミナミセミクジラに由来し、1本売るごとに保護活動へ拠出するとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ピノタージュ",
+      "product": "Pinotage"
+    },
+    {
+      "key": "grapes",
+      "value": "ソーヴィニヨン・ブラン",
+      "product": "Sauvignon blanc"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Southern Right（トップページ）",
+      "publisher": "Southern Right 公式サイト",
+      "url": "https://southernright.co.za/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Southern Right 公式サイト",
+      "url": "https://southernright.co.za/history/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Southern Right 公式サイト",
+      "url": "https://southernright.co.za/home/our-wines/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "Tim Atkin の評点などの評価、ハチミツ（副産物）、ヴィンテージ別の数値は書かない。products は通年表記が無く空。maker は会社名が確認できず null。",
+  "updated": "2026-12-30"
+}

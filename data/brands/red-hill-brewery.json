@@ -1,0 +1,82 @@
+{
+  "id": "red-hill-brewery",
+  "name": "レッドヒル・ブルワリー",
+  "nameEn": "Red Hill Brewery",
+  "kana": "れっどひる ぶるわりー",
+  "type": "beer",
+  "country": "au",
+  "area": "ビクトリア州モーニントン半島レッドヒル",
+  "founded": {
+    "year": 2005,
+    "what": "ブルワリーの設立"
+  },
+  "summary": "オーストラリア、ビクトリア州モーニントン半島のブルワリー。2005年設立で、少量ずつ仕込む。",
+  "history": "公式サイトによると、カレンとデビッド・ゴールディングが2005年にブルワリーを設立した。",
+  "production": "公式サイトによると、2004年に購入しニューヨークから運んだ銅張りの蒸気焚き醸造設備を、自家のホップ畑のホップを毬花のまま使えるよう改造して使い、1回800リットルの小ロットで仕込む。地元のワイナリーや蒸溜所から入手したオーク樽での熟成も行う。",
+  "specs": [],
+  "products": [
+    {
+      "name": "Kolsch/Golden Ale",
+      "note": "通年販売のビール"
+    },
+    {
+      "name": "Pilsner",
+      "note": "通年販売のビール"
+    },
+    {
+      "name": "Wheat Beer",
+      "note": "通年販売のビール"
+    },
+    {
+      "name": "Scotch Ale",
+      "note": "通年販売のビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Red Hill Brewery（トップページ）",
+      "publisher": "Red Hill Brewery 公式サイト",
+      "url": "https://www.redhillbrewery.com.au/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Red Hill Brewery 公式サイト",
+      "url": "https://www.redhillbrewery.com.au/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "products",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Red Hill Brewery 公式サイト",
+      "url": "https://www.redhillbrewery.com.au/our-beers/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "Brewhouse",
+      "publisher": "Red Hill Brewery 公式サイト",
+      "url": "https://www.redhillbrewery.com.au/brewhouse/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "「Original/award winning」等の表現、併設のコテージ宿泊、季節ビールは書かない。通年ビールのうち缶入りの2種は名称表記がページ間で一致せず書かない。founded.what の根拠は our-story。maker は会社名が確認できず null。",
+  "updated": "2026-12-29"
+}
