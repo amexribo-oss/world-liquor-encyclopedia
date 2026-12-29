@@ -1,0 +1,109 @@
+{
+  "id": "yokozeki-shuzoten",
+  "name": "天仁（横関酒造店）",
+  "kana": "てんじん",
+  "type": "sake",
+  "country": "jp",
+  "area": "埼玉県児玉郡美里町猪俣3214-1",
+  "maker": "株式会社横関酒造店",
+  "founded": {
+    "year": 1880,
+    "what": "横関酒造店の創業（公式サイトに「1880年（明治13年）に創業」とある）"
+  },
+  "abv": {
+    "value": "16度",
+    "product": "大吟醸"
+  },
+  "summary": "埼玉県美里町の横関酒造店が醸す日本酒で、代表銘柄の「天仁」は脇を流れる天神川から名づけたと公式サイトは説明している。",
+  "history": "公式サイトによると、鎌倉街道（現・国道254号）に面した現在の美里町で1880年（明治13年）に創業した。1969年（昭和44年）に酒蔵から母屋までを焼き尽くす火災が起き、全焼で酒造りができなくなったと記している。",
+  "production": "公式サイトによると、清酒の約半数が生酒で、特別純米酒は米・米こうじ・水だけで造る。にごり酒は酒を搾る前の工程で瓶詰めするため、もろみが残って乳白色に濁ると説明している。",
+  "taste": "公式サイトは、原酒をとろとろの甘口、上撰を辛口、金印をやや甘口と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "米・米こうじ・水",
+      "product": "特別純米酒"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+4",
+      "product": "大吟醸"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+1",
+      "product": "特別純米酒"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+2",
+      "product": "原酒"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "-3",
+      "product": "にごり酒"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+7",
+      "product": "上撰"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "+2",
+      "product": "金印"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "横関酒造店（トップページ）",
+      "publisher": "横関酒造店 公式サイト",
+      "url": "https://www.yokozeki-syuzo.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "横関酒造店 公式サイト",
+      "url": "https://www.yokozeki-syuzo.jp/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "maker",
+        "area",
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "酒蔵紹介",
+      "publisher": "横関酒造店 公式サイト",
+      "url": "https://www.yokozeki-syuzo.jp/syuzo/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "founded"
+      ]
+    },
+    {
+      "title": "横関酒造店のお酒",
+      "publisher": "横関酒造店 公式サイト",
+      "url": "https://www.yokozeki-syuzo.jp/products/gennsyu/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.sakeMeter"
+      ]
+    }
+  ],
+  "note": "『埼玉県でいちばん小さな酒蔵』の自称は書かず。奈良漬など酒以外の商品は書かず。products は通年・定番の明記が無く空（あらばしりは限定発売）。nameEn は出典に無く null。",
+  "updated": "2026-12-29"
+}

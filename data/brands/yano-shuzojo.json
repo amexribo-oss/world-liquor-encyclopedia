@@ -1,0 +1,86 @@
+{
+  "id": "yano-shuzojo",
+  "name": "松乃露（矢野酒造場）",
+  "type": "sake",
+  "country": "jp",
+  "area": "大分県国東市安岐町成久11",
+  "maker": "有限会社 矢野酒造場",
+  "founded": {
+    "year": 1883,
+    "what": "矢野酒造場の創業（公式サイトに「創業明治十六年」とある）"
+  },
+  "abv": {
+    "value": "15度",
+    "product": "松乃露 上撰"
+  },
+  "summary": "大分県国東市の矢野酒造場が醸す日本酒で、公式サイトは醸造銘柄として「松乃露」と「森羅万象」などを紹介している。",
+  "history": "公式サイトによると、明治16年（1883年）に創業した。屋号「松島屋」と酒銘「松乃露」は、初代の勝次郎が東北・松島の絶景に心酔して命名したという。",
+  "production": "公式サイトによると、原料米は大分県産のひのひかりを使い、搾りは木製圧搾機（槽）でゆっくり時間をかけて行う。醸造銘柄は糖類を一切添加していないと説明している。",
+  "taste": "公式サイトは、松乃露を軽快な飲み口と旨味のある酒、森羅万象を7号酵母の華やかな香りとスッキリとした後味の酒と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "大分県産ひのひかり"
+    },
+    {
+      "key": "classification",
+      "value": "上撰",
+      "product": "松乃露"
+    },
+    {
+      "key": "classification",
+      "value": "純米",
+      "product": "森羅万象"
+    },
+    {
+      "key": "yeast",
+      "value": "7号酵母",
+      "product": "森羅万象"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "矢野酒造場（トップページ）",
+      "publisher": "矢野酒造場 公式サイト",
+      "url": "https://www.yano-shuzoujou.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "矢野酒造場について",
+      "publisher": "矢野酒造場 公式サイト",
+      "url": "https://www.yano-shuzoujou.jp/aboutus/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area",
+        "production",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "醸造銘柄",
+      "publisher": "矢野酒造場 公式サイト",
+      "url": "https://www.yano-shuzoujou.jp/products/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "taste",
+        "abv",
+        "production",
+        "spec.rice",
+        "spec.classification",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイトは3ページ構成。お知らせの最新が2019年と古い。『手仕事』『小さな蔵』の自称は書かず。限定酒（しぼりたて生原酒）は products に入れず。products は通年・定番の明記が無く空。",
+  "updated": "2026-12-29"
+}

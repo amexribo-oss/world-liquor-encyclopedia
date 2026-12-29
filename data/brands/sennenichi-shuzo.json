@@ -1,0 +1,112 @@
+{
+  "id": "sennenichi-shuzo",
+  "name": "千年一酒造",
+  "type": "sake",
+  "country": "jp",
+  "area": "兵庫県淡路市久留麻2485番地の1",
+  "maker": "千年一酒造株式会社",
+  "founded": {
+    "year": 1875,
+    "what": "千年一酒造の創業（公式の会社概要の沿革に「創業」とある）"
+  },
+  "summary": "兵庫県淡路市の千年一酒造が醸す日本酒で、公式サイトは淡路島産の酒米を使った酒造りに取り組むと紹介している。",
+  "history": "公式サイトの会社概要によると、1875年2月に創業し、1950年7月に株式会社を設立した。1995年の阪神淡路大震災で蔵が大きな被害を受けたが、淡路酒探偵団など地元の有志の助けを借りて蔵を再建したと説明している。",
+  "production": "公式サイトは、淡路島産の酒米を使った酒造りに取り組んでいると説明している。純米酒「穂」は淡路島産の山田錦、純米吟醸「郁」は淡路島産の五百万石を使うという。",
+  "taste": "公式サイトは、純米酒「穂」を上質な口当たりとキレのある味わい、純米吟醸「郁」を吟醸らしい華やかな香りと淡麗な味わいと紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "淡路島産の山田錦",
+      "product": "純米酒「穂」"
+    },
+    {
+      "key": "rice",
+      "value": "淡路島産の五百万石",
+      "product": "純米吟醸「郁」"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県産「山田錦」",
+      "product": "純米大吟醸"
+    }
+  ],
+  "products": [
+    {
+      "name": "特別純米酒（冷酒）",
+      "abv": "14〜15度"
+    },
+    {
+      "name": "特別純米原酒",
+      "abv": "18〜19度"
+    },
+    {
+      "name": "純米大吟醸",
+      "abv": "16〜17度"
+    },
+    {
+      "name": "原酒 淡路",
+      "abv": "19〜20度"
+    },
+    {
+      "name": "杯千酒",
+      "abv": "15〜16度"
+    }
+  ],
+  "sources": [
+    {
+      "title": "千年一酒造（トップページ）",
+      "publisher": "千年一酒造 公式サイト",
+      "url": "https://sennenichi.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "千年一酒造について",
+      "publisher": "千年一酒造 公式サイト",
+      "url": "https://sennenichi.co.jp/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "千年一酒造 公式サイト",
+      "url": "https://sennenichi.co.jp/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "千年一酒造の取り組み",
+      "publisher": "千年一酒造 公式サイト",
+      "url": "https://sennenichi.co.jp/challenge/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "定番商品",
+      "publisher": "千年一酒造 公式サイト",
+      "url": "https://sennenichi.co.jp/product_category/popular/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.rice"
+      ]
+    }
+  ],
+  "note": "products は公式の「定番商品」カテゴリページに載っている商品のみ（梅酒・佳撰・上撰などは載せず）。千年一酒造の年は会社概要の沿革に基づく。トップの『創業一四七年』は書かず。受賞歴は書かず。",
+  "updated": "2026-12-29"
+}

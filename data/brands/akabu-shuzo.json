@@ -1,0 +1,85 @@
+{
+  "id": "akabu-shuzo",
+  "name": "AKABU（赤武酒造）",
+  "nameEn": "AKABU",
+  "type": "sake",
+  "country": "jp",
+  "area": "岩手県盛岡市北飯岡1-8-60",
+  "maker": "赤武酒造株式会社",
+  "founded": {
+    "year": 1896,
+    "what": "赤武酒造の創業（公式の会社概要に「創業 明治29年（1896年）」とある）"
+  },
+  "summary": "岩手県盛岡市の赤武酒造が醸す日本酒で、公式サイトは若き杜氏を中心に酒造りを行っていると説明している。",
+  "history": "公式サイトの会社概要は、創業を明治29年（1896年）と記している。",
+  "production": "公式サイトは、新しい時代に受け継がれる日本酒を目指し、若き杜氏を中心に日々進化する酒造りをおこなっていると説明している。",
+  "taste": "公式サイトは、AKABU 純米酒を米のふわふわとした旨味と柑橘類を想わせるシャープな酸味が全体を締める酒、AKABU 純米吟醸をフレッシュな果実香と吟醸特有のフルーティーな香りの酒と紹介している。",
+  "specs": [
+    {
+      "key": "polishing",
+      "value": "60％",
+      "product": "AKABU 純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "50％",
+      "product": "AKABU 純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "60％",
+      "product": "AKABU F"
+    }
+  ],
+  "products": [
+    {
+      "name": "AKABU 純米酒",
+      "note": "公式サイトの商品ページが「AKABU 定番酒」として載せる。公式サイトはスタンダード純米酒と説明している"
+    },
+    {
+      "name": "AKABU 純米吟醸",
+      "note": "公式サイトの商品ページが「AKABU 定番酒」として載せる"
+    },
+    {
+      "name": "AKABU F",
+      "note": "公式サイトの商品ページが「AKABU 定番酒」として載せる。F は For you の略と説明している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "赤武酒造（トップページ）",
+      "publisher": "赤武酒造 公式サイト",
+      "url": "https://www.akabu1.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "赤武酒造 公式サイト",
+      "url": "https://www.akabu1.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "商品",
+      "publisher": "赤武酒造 公式サイト",
+      "url": "https://www.akabu1.com/%E5%95%86%E5%93%81/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "products",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "公式サイトは3ページ（トップ・会社概要・商品）のみで情報は少なめ。浜娘は『岩手県 限定蔵出し』の記載があるため products に入れず。震災・受賞・杜氏の個人名などは書かず。",
+  "updated": "2026-12-29"
+}
