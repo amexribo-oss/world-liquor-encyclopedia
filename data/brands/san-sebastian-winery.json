@@ -1,0 +1,84 @@
+{
+  "id": "san-sebastian-winery",
+  "name": "San Sebastian Winery",
+  "nameEn": "San Sebastian Winery",
+  "kana": "さん せばすちゃん わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "フロリダ州セントオーガスティン",
+  "founded": {
+    "year": 1996,
+    "what": "公式サイトが「founded in 1996」とする年"
+  },
+  "summary": "フロリダ州セントオーガスティンのワイナリー。公式サイトによると、1996年創業で、マスカダイン種とヴィニフェラ種のワインを造る。",
+  "history": "公式サイトによると、ワイナリーは1996年にセントオーガスティンのキング・ストリート157で創業した。建物は1923年にヘンリー・フラグラーが建てたもので、会社自体は1983年にコックス家が設立したと説明している。",
+  "production": "公式サイトによると、現在の収穫と破砕は別施設のレイクリッジ・ワイナリーで行う。白ブドウは華氏55〜60度で2〜8週間、赤ブドウは華氏75度で2〜3週間かけて発酵させ、果実味と繊細な香りを保つという。不足分のブドウは契約栽培者から調達する。",
+  "publicNote": "公式サイトの記述はページ間で数値（畑の面積など）が食い違うため、面積や受賞数は載せていません。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "使用するマスカダイン種はNoble（赤）、Carlos、Welder（白）"
+    },
+    {
+      "key": "fermentation",
+      "value": "白は華氏55〜60度で2〜8週間、赤は華氏75度で2〜3週間"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "San Sebastian Winery（トップページ）",
+      "publisher": "San Sebastian Winery 公式サイト",
+      "url": "http://www.sansebastianwinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "San Sebastian Winery 公式サイト",
+      "url": "http://www.sansebastianwinery.com/history.php",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "San Sebastian Winery 公式サイト",
+      "url": "http://www.sansebastianwinery.com/vineyards.php",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "The Art of Making Wine",
+      "publisher": "San Sebastian Winery 公式サイト",
+      "url": "http://www.sansebastianwinery.com/wine-making.php",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "San Sebastian Winery 公式サイト",
+      "url": "http://www.sansebastianwinery.com/wines.php",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded"
+      ]
+    }
+  ],
+  "note": "公式サイトのトップ・History・Vineyards・Wine making・Wines を読んだ。ページ間で食い違う数値（畑の面積 127 エーカー／75 エーカー、受賞数 957／650）は書かず。Wines ページの商品名は見出しが取得できず、商品は書かず。健康効果のページ・受賞・順位の主張は使わず。maker は null。",
+  "updated": "2026-12-29"
+}

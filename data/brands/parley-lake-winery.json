@@ -1,0 +1,75 @@
+{
+  "id": "parley-lake-winery",
+  "name": "Parley Lake Winery",
+  "nameEn": "Parley Lake Winery",
+  "kana": "ぱーれい れいく わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ミネソタ州Waconia（ミネアポリス／セントポールの西）",
+  "founded": {
+    "year": 2008,
+    "what": "公式サイトが「Parley Lake Winery was established in 2008」とする年"
+  },
+  "summary": "ミネソタ州Waconiaのワイナリー。公式サイトによると、2008年に設立され、ミネソタ産の耐寒性ブドウでワインを造る。",
+  "history": "公式サイトによると、ワイナリーは2008年にDeardorff Orchards & Vineyardsで設立され、2009年が最初の商業シーズンだった。ミネソタ大学が耐寒性ブドウを開発する中、2005年に耐寒性ブドウの植栽を始め、3年後にワイナリーのワインになったと説明している。名前は敷地に隣接する湖にちなむ。",
+  "production": "公式サイトによると、ミネソタの耐寒性ブドウを使い、Frontenac Blanc、Frontenac Gris、Marquette、La Crescentなどを敷地で10年以上栽培していると説明している。",
+  "taste": "公式サイトは、Marquetteをミディアムボディで、黒サクランボとバニラの香りにバランスのよい果実味があり、やわらかな余韻に燻したようなニュアンスが少しあると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Marquette 100%",
+      "product": "Marquette"
+    },
+    {
+      "key": "cask",
+      "value": "7か月のオーク熟成",
+      "product": "Marquette"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Parley Lake Winery（トップページ）",
+      "publisher": "Parley Lake Winery 公式サイト",
+      "url": "https://www.parleylakewinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Parley Lake Winery 公式サイト",
+      "url": "https://www.parleylakewinery.com/ourstory",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Local Minnesota Wines",
+      "publisher": "Parley Lake Winery 公式サイト",
+      "url": "https://www.parleylakewinery.com/wines",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Marquette",
+      "publisher": "Parley Lake Winery 公式サイト",
+      "url": "https://www.parleylakewinery.com/wines/red/marquette",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページを読んだ。Our Story の「7エーカーの畑」はトップページの「125 acre vineyard and orchard」と食い違い、Itasca の記述も古いため、面積・現在の品種構成は書かず。地名 Waconia は読みが不確かで原綴り。受賞数・メダルは書かず。商品は通年・定番の明記が無く products は空。maker は null。",
+  "updated": "2026-12-29"
+}

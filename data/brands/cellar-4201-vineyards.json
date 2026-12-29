@@ -1,0 +1,77 @@
+{
+  "id": "cellar-4201-vineyards",
+  "name": "Cellar 4201 Vineyards",
+  "nameEn": "Cellar 4201 Vineyards",
+  "kana": "せらー ふぉーつーぜろわん ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ノースカロライナ州イースト・ベンド（ヤドキン・バレー）",
+  "summary": "ノースカロライナ州イースト・ベンドのブドウ園。公式サイトによると、5エーカーのブドウで手造りのワインを少量ずつ造る。",
+  "history": "公式サイトによると、2003年春にシャルドネ1エーカーとメルロー1エーカーを植えてブドウ畑を設立し、翌年にカベルネ・ソーヴィニヨン、サンジョヴェーゼ、シャルドネを含む3エーカーを加えた。サンジョヴェーゼについて、現在のシグネチャーワインだと説明している。",
+  "production": "公式サイトによると、剪定を徹底して良質な果実を作ることに重点を置き、5エーカーのブドウで手造りのワインを少量ずつ仕込む。限定ケース数の生産を続ける方針で、販売の大半はテイスティングルームだとしている。",
+  "taste": "公式サイトは、ステンレスのシャルドネをリンゴ、ナシ、柑橘の風味、サンジョヴェーゼをイチゴ、サクランボ、スパイスの風味でキャンティ風と説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ヤドキン・バレー（所在地として記載）"
+    },
+    {
+      "key": "cask",
+      "value": "ステンレス100%で製造し、樽に触れない",
+      "product": "Stainless Chardonnay"
+    },
+    {
+      "key": "cask",
+      "value": "アメリカンオークで9か月発酵・熟成",
+      "product": "Barrel Chardonnay"
+    },
+    {
+      "key": "cask",
+      "value": "フレンチオークで12か月熟成",
+      "product": "Cherokee Red"
+    },
+    {
+      "key": "cask",
+      "value": "クラシックスタイルのフレンチオークで熟成",
+      "product": "Cabernet Sauvignon"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Cellar 4201 Vineyards（トップページ）",
+      "publisher": "Cellar 4201 Vineyards 公式サイト",
+      "url": "http://cellar4201.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Cellar 4201 Vineyards 公式サイト",
+      "url": "http://cellar4201.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Cellar 4201 Vineyards 公式サイト",
+      "url": "http://cellar4201.com/our-wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページを読んだ（イベント・写真ページは未使用）。founded は「ワイナリー」ではなく「ブドウ畑を設立」と書かれた年なので what に明記。現行商品の一覧は「限定ケース」で通年・定番の明記が無く products は空。受賞・会員資格の記述は使わず。maker は null。",
+  "updated": "2026-12-29"
+}

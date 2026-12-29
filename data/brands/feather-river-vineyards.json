@@ -1,0 +1,58 @@
+{
+  "id": "feather-river-vineyards",
+  "name": "Feather River Vineyards",
+  "nameEn": "Feather River Vineyards",
+  "kana": "ふぇざー りばー ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ネブラスカ州ノースプラット",
+  "summary": "ネブラスカ州ノースプラットのワイナリー。公式サイトによると、サザン・プラット・バレーの丘陵に畑がある。",
+  "history": "公式サイトによると、ブドウの木は2001年に最初に植えられ、その後にワイナリーが続いて2006年に建てられた。この場所での最初のワインの提供は2007年9月だったと記している。",
+  "production": "公式サイトによると、畑は37エーカーで、エーデルワイス、セイヴァル、リースリング、ラ・クロス、セント・ペパン、マレシャル・フォッシュ、フロンテナック、セント・クロワ、マルケットなどの品種を含む。川と風が運んだ堆積物がミネラル分の多い土壌をつくり、ブドウの木を育てると説明している。ワイナリーにはテイスティングルーム、生産エリア、ラボ、事務所がある。",
+  "taste": "公式サイトは、マレシャル・フォッシュ（赤）をクランベリーとカラントの風味でやわらかな口当たり、ラ・クレセント（白）をアプリコットとタンジェリンで始まり引き締まった余韻で終わる白と説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Feather River Vineyards（トップページ）",
+      "publisher": "Feather River Vineyards 公式サイト",
+      "url": "https://www.feather-river.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "About Our Vineyard",
+      "publisher": "Feather River Vineyards 公式サイト",
+      "url": "https://www.feather-river.com/about-the-vineyard/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Feather River Vineyards 公式サイト",
+      "url": "https://www.feather-river.com/wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste"
+      ]
+    },
+    {
+      "title": "Contact Feather River",
+      "publisher": "Feather River Vineyards 公式サイト",
+      "url": "https://www.feather-river.com/contact-feather-river-vineyards/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページを読んだ。トップページの「Making Wine Since 2001」は畑の最初の植栽年で創業の明記ではないため founded は null。品種名の綴りは出典の誤記（Edelwiess など）を標準表記に直してカナにした。ワイン一覧は通年・定番の明記が無いため products は空。受賞歴・口コミ・所有者名は書かず。maker は出典に製造者としての会社名の記載が無く null。",
+  "updated": "2026-12-29"
+}

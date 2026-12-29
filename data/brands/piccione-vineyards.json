@@ -1,0 +1,82 @@
+{
+  "id": "piccione-vineyards",
+  "name": "Piccione Vineyards",
+  "nameEn": "Piccione Vineyards",
+  "kana": "ぴっちょーね ゔぃんやーず",
+  "type": "wine",
+  "country": "us",
+  "area": "ノースカロライナ州スワン・クリーク",
+  "founded": {
+    "year": 2010,
+    "what": "公式サイトが「Founded in 2010」とする年"
+  },
+  "summary": "ノースカロライナ州スワン・クリークのワイナリー。公式サイトによると、2010年に創業し、シチリアのマルサラにルーツを持つ一家のワイナリー。",
+  "history": "公式サイトによると、一家はシチリアのマルサラの出身で、1921年にジュゼッペ・ピッチョーネが船でアメリカへ渡った。孫のウィリアム・ピッチョーネが、祖父のワイン造りの思い出とイタリアの伝統への思いから、2010年に息子2人とともにスワン・クリークAVAでピッチョーネ・ヴィンヤーズを創業した。",
+  "production": "公式サイトによると、どのワインも自社の畑で育てたエステートの果実から始まる。シャルドネの木はディジョン・クローン96で、ピノ・グリージョはステンレスタンクで造ると説明している。",
+  "taste": "公式サイトは、ヴェルメンティーノを酸が低く、風味がしっかりした白と説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "スワン・クリークAVA（ワイナリーの所在地として記載）"
+    },
+    {
+      "key": "grapes",
+      "value": "ディジョン・クローン96のシャルドネ",
+      "product": "Chardonnay"
+    },
+    {
+      "key": "cask",
+      "value": "ステンレスタンクで製造",
+      "product": "Pinot Grigio"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Piccione Vineyards（トップページ）",
+      "publisher": "Piccione Vineyards 公式サイト",
+      "url": "https://www.piccionevineyards.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Piccione Vineyards 公式サイト",
+      "url": "https://www.piccionevineyards.com/history",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "In the Vineyard",
+      "publisher": "Piccione Vineyards 公式サイト",
+      "url": "https://www.piccionevineyards.com/in-the-vineyard",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Piccione Vineyards 公式サイト",
+      "url": "https://www.piccionevineyards.com/wines",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページを読んだ（イタリア語ページは未使用）。受賞・メディア掲載・「人気」「ベストセラー」の主張は書かず。商品は通年・定番の明記が無く products は空。maker は null。",
+  "updated": "2026-12-29"
+}

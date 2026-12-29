@@ -1,0 +1,167 @@
+{
+  "id": "taxman-brewing",
+  "name": "Taxman Brewing Company",
+  "nameEn": "Taxman Brewing Co.",
+  "kana": "たっくすまん ぶるーいんぐ",
+  "type": "beer",
+  "country": "us",
+  "area": "インディアナ州Bargersville",
+  "founded": {
+    "year": 2013,
+    "what": "公式サイトの沿革が「Taxman Brewing Co. was founded」とする2013年"
+  },
+  "summary": "インディアナ州Bargersvilleのブルワリー。公式サイトによると、2013年創業で、ベルギーに着想を得たビールを造る。",
+  "history": "公式サイトの沿革によると、創業メンバーのうち3人がベルギーで出会い、ベルギー酵母の風味に魅了され、帰国後にブルワリーを開くことにした。2013年に創業してBargersvilleを拠点に選び、最初のビールは別の地元ブルワリーとの提携で造って2013年12月に販売した。2014年9月にBargersvilleのレストランが開業し、2014年11月5日にBargersvilleで最初に醸造したビール「Declaration」で醸造の独立を宣言したと説明している。",
+  "production": "公式サイトによると、Bargersvilleに20バレルの醸造設備があり、年間生産量は6,000バレルを上限とする。季節限定や限定発売を含む幅広い品目を造り、年間100万缶超を製造し、年間30種以上を醸造すると説明している。",
+  "taste": "公式サイトは、Gold Standard を、フルーティーでスパイシーなベルギーのエステルに蜂蜜とビスケットの麦芽の風味が合わさり、ホップはわずかな香りにとどまるすっきりしたベルギー風シングルと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "アメリカンファームハウススタイルのエール（クローバー蜂蜜入り）",
+      "product": "La Maison"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "La Maison"
+    },
+    {
+      "key": "style",
+      "value": "ベルギー風ブロンドエール",
+      "product": "Gold Standard"
+    },
+    {
+      "key": "ibu",
+      "value": "20",
+      "product": "Gold Standard"
+    },
+    {
+      "key": "style",
+      "value": "ベルギー風デュベルエール",
+      "product": "Deduction"
+    },
+    {
+      "key": "ibu",
+      "value": "20",
+      "product": "Deduction"
+    },
+    {
+      "key": "style",
+      "value": "ベルギー風トリペルエール（スパイス入り）",
+      "product": "Exemption"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "Exemption"
+    },
+    {
+      "key": "style",
+      "value": "ベルギー風クアドルペルエール",
+      "product": "Qualified"
+    },
+    {
+      "key": "ibu",
+      "value": "28",
+      "product": "Qualified"
+    },
+    {
+      "key": "style",
+      "value": "ヨーロピアンスタイルのピルスナーラガー",
+      "product": "1040EZ"
+    },
+    {
+      "key": "ibu",
+      "value": "34",
+      "product": "1040EZ"
+    }
+  ],
+  "products": [
+    {
+      "name": "La Maison",
+      "abv": "7.0%",
+      "note": "通年販売。クローバー蜂蜜入りのファームハウススタイルのエール"
+    },
+    {
+      "name": "Gold Standard",
+      "abv": "5.2%",
+      "note": "通年販売。ベルギー風ブロンドエール"
+    },
+    {
+      "name": "Deduction",
+      "abv": "7.2%",
+      "note": "通年販売。ベルギー風デュベルエール"
+    },
+    {
+      "name": "Exemption",
+      "abv": "8.5%",
+      "note": "通年販売。スパイス入りのベルギー風トリペルエール"
+    },
+    {
+      "name": "Qualified",
+      "abv": "10%",
+      "note": "通年販売。ベルギー風クアドルペルエール"
+    },
+    {
+      "name": "1040EZ",
+      "abv": "4.2%",
+      "note": "通年販売。ヨーロピアンスタイルのピルスナーラガー"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Taxman Brewing Co.（トップページ）",
+      "publisher": "Taxman Brewing Co. 公式サイト",
+      "url": "https://www.taxmanbrewing.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Taxman Brewing Co. 公式サイト",
+      "url": "https://www.taxmanbrewing.com/our-story",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Our Brewery",
+      "publisher": "Taxman Brewing Co. 公式サイト",
+      "url": "https://www.taxmanbrewing.com/our-brewery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Taxman Brewing Co. 公式サイト",
+      "url": "https://www.taxmanbrewing.com/our-beer",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Restaurants",
+      "publisher": "Taxman Brewing Co. 公式サイト",
+      "url": "https://www.taxmanbrewing.com/restaurants",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページを読んだ。products は「HOUSE BEERS: Year-round」で各商品に「Available Year Round」と明記されたものだけ（Wit-Held など他の通年品は省略）。受賞歴・「最大の自社流通ブルワリー」等の主張、ガストロパブの記述は使わず。Bargersville の読みが不確かで原綴り。maker は null。",
+  "updated": "2026-12-29"
+}
