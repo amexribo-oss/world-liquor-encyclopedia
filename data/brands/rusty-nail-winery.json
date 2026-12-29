@@ -1,0 +1,55 @@
+{
+  "id": "rusty-nail-winery",
+  "name": "The Rusty Nail Winery",
+  "nameEn": "The Rusty Nail Winery",
+  "kana": "the rusty nail winery",
+  "type": "wine",
+  "country": "us",
+  "area": "オクラホマ州サルファー",
+  "summary": "オクラホマ州サルファーのワイナリー。公式サイトは、ブドウではなく果汁から醸造を始める方法を取っていると説明している。",
+  "history": "公式サイトによると、Debbie Alexander が家族や友人のために自宅でワインを造り始めたのがきっかけで、2010年9月25日にサルファーの歴史的なダウンタウンで正式に開業した。2024年4月の竜巻で元の建物が被害を受け、公式サイトは、再建を進めながら仮の場所で営業していると説明している。",
+  "production": "公式サイトによると、ブドウではなく果汁から醸造を始める方法を取っており、立地・気候・土壌の制約があるなかでも、ブドウを育てる場合より幅広い種類のワインを出せると説明している。ホリデーシーズンのグローワイン（温かい香辛料入りワイン）や夏のフローズンワインドリンクといった季節の飲み物も用意している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ブドウではなく果汁から醸造を始める"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "The Rusty Nail Winery（トップページ）",
+      "publisher": "The Rusty Nail Winery 公式サイト",
+      "url": "https://www.rustynailwinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "The Rusty Nail Winery 公式サイト",
+      "url": "https://www.rustynailwinery.com/ourstory",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "The Rusty Nail Winery 公式サイト",
+      "url": "https://www.rustynailwinery.com/ourwines",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "「opened its doors」のみで founded は null。「Founded by …」は人物の話で年の明記なし。products は個別の通年・定番の明記なしで空。/wholesale は404（ナビ名から推測して開いたため使わず）。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "azure-hill-winery",
+  "name": "Azure Hill Winery",
+  "nameEn": "Azure Hill Winery",
+  "kana": "azure hill winery",
+  "type": "wine",
+  "country": "us",
+  "area": "ニューヨーク州ハモンズポート（Keuka Lakeの西側）",
+  "founded": {
+    "year": 2006,
+    "what": "Azure Hill Winery の設立（公式サイトに「established in 2006」）"
+  },
+  "summary": "ニューヨーク州ハモンズポートのファームワイナリー。公式サイトは、リースリングや赤、スパークリングを造ると説明している。",
+  "history": "公式サイトによると、2004年に空き地を購入し、2005年に自宅兼ワイナリーを建てた。最初のリースリングのヴィンテージは2012年に発売された。2021年に建物を増築し、より大きな醸造室とテイスティングルームを備えたという。",
+  "production": "公式サイトによると、リースリングの辛口・甘口・スパークリングのブリュットの3スタイルを毎年造っている。スパークリングは伝統的なメトード・シャンプノワーズで自社内で造る。公式サイトは「現時点ではオークは使わない」と説明し、畑には5エーカーのヴィニフェラ種のブドウがあるという。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "現時点ではオークを使わない"
+    },
+    {
+      "key": "fermentation",
+      "product": "Sparkling Riesling Brut",
+      "value": "伝統的なメトード・シャンプノワーズ（瓶内二次発酵）。自社内で造る"
+    },
+    {
+      "key": "grapes",
+      "product": "Synthesis 2023",
+      "value": "Cabernet Franc 25%、Noiret 25%、Léon Millot 25%、Chambourcin 25%"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About us",
+      "publisher": "Azure Hill Winery 公式サイト",
+      "url": "https://www.azurehillwinery.com/aboutus",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "The Vineyards",
+      "publisher": "Azure Hill Winery 公式サイト",
+      "url": "https://www.azurehillwinery.com/copy-of-about-us",
+      "accessed": "2026-12-29",
+      "supports": [
+        "founded",
+        "area",
+        "summary",
+        "production",
+        "products",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Azure Hill Winery 公式サイト",
+      "url": "https://www.azurehillwinery.com/menu/wine",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "手摘み・手作りの表現、受賞・BEST SELLER 表記、価格は書かず。ビールやチーズの提供は書かず（主体はワイン）。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "plymouth-valley-cellars",
+  "name": "Plymouth Valley Cellars",
+  "nameEn": "Plymouth Valley Cellars",
+  "kana": "plymouth valley cellars",
+  "type": "wine",
+  "country": "us",
+  "area": "オクラホマ州フェアビュー",
+  "summary": "オクラホマ州フェアビューのワイナリー。公式サイトは、自社の畑のブドウを醸造・瓶詰めしていると説明している。",
+  "history": "公式サイトによると、2000年に4.5エーカーのブドウ畑の植え付けを始め、2006年に Plymouth Valley Winery を開いた。2009年にはテイスティングルーム、ギフトショップ、業務用キッチンを備えたイベントセンターを増設した。",
+  "production": "公式サイトによると、4.5エーカーの畑の自社のブドウを、Plymouth Valley Cellars で醸造・瓶詰めしている。ワイナリーとギフトショップのページでは、アイスワインの特製品 Flaming Ice についても触れている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社の4.5エーカーの畑で収穫したブドウ"
+    },
+    {
+      "key": "style",
+      "product": "Flaming Ice",
+      "value": "アイスワインの特製品"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Plymouth Valley Cellars（トップページ）",
+      "publisher": "Plymouth Valley Cellars 公式サイト",
+      "url": "https://www.plymouthvalleycellars.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Plymouth Valley Cellars 公式サイト",
+      "url": "https://www.plymouthvalleycellars.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Winery & Gift Shop",
+      "publisher": "Plymouth Valley Cellars 公式サイト",
+      "url": "https://www.plymouthvalleycellars.com/winery-and-gift-shop/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Contact Us",
+      "publisher": "Plymouth Valley Cellars 公式サイト",
+      "url": "https://www.plymouthvalleycellars.com/contact-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "「opened Plymouth Valley Winery in 2006」「植え付け2000年」は founded にせず null。ワイン名の列挙（reputation 付き）は products にせず。イベント・宿泊（Country Stay）は書かず。",
+  "updated": "2026-12-29"
+}

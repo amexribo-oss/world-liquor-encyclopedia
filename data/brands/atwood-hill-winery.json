@@ -1,0 +1,70 @@
+{
+  "id": "atwood-hill-winery",
+  "name": "Atwood Hill Winery",
+  "nameEn": "Atwood Hill Winery",
+  "kana": "atwood hill winery",
+  "type": "wine",
+  "country": "us",
+  "area": "ケンタッキー州モーニングビュー",
+  "summary": "ケンタッキー州モーニングビューのワイナリー。公式サイトは、1918年に始まった家族の農場でワインを造っていると説明している。",
+  "history": "公式サイトの沿革によると、Atwood Hill の農場は1918年にケンタッキー州ケントン郡モーニングビューの家族経営の農場として始まり、長くタバコが作られていた。2000年代にタバコ産業が衰えるなかでワイナリーの構想が生まれ、2005年に丘の斜面へ最初のブドウが植えられたという。",
+  "production": "公式サイトは、ワインはすべて敷地内で造っていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "product": "Harvest White",
+      "value": "Cayuga"
+    },
+    {
+      "key": "grapes",
+      "product": "Atwood Reserve",
+      "value": "Vidal（ピノ・グリージョ風の辛口白）"
+    },
+    {
+      "key": "grapes",
+      "product": "Chambourcin",
+      "value": "Chambourcin（ライトにオーク使用の辛口赤）"
+    },
+    {
+      "key": "cask",
+      "product": "Kentucky Barrel Red",
+      "value": "Chambourcin をバーボン樽で熟成"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Atwood Hill Winery（トップページ）",
+      "publisher": "Atwood Hill Winery 公式サイト",
+      "url": "https://www.atwoodhillwinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Atwood Hill Winery 公式サイト",
+      "url": "https://www.atwoodhillwinery.com/history",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Atwood Hill Winery 公式サイト",
+      "url": "https://www.atwoodhillwinery.com/wines",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "ワイナリーの開業年がトップ「since 2006」・Wines「since 2009」・沿革「2009 opens」で食い違うため書かず。founded は null。コミュニティ表彰は書かない。一覧は在庫変動ありのため products は空。",
+  "updated": "2026-12-29"
+}

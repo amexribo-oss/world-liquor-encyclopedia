@@ -1,0 +1,69 @@
+{
+  "id": "chill-switch-wines",
+  "name": "Chill Switch Wines",
+  "nameEn": "Chill Switch Wines",
+  "kana": "chill switch wines",
+  "type": "wine",
+  "country": "us",
+  "area": "コロラド州シダレッジ",
+  "founded": {
+    "year": 2012,
+    "what": "Chill Switch Wines の設立（公式サイトに「Founded in 2012」）"
+  },
+  "summary": "コロラド州シダレッジのワイナリー。公式サイトは、ナチュラルな造りのワイナリーで、ワインはコロラド産のブドウだけから造ると説明している。",
+  "history": "公式サイトによると、2012年に Dave Aschwanden が設立した。Dave はスイス系の祖先から受け継がれたワイン造りの知識を生かしていると説明している。",
+  "production": "公式サイトによると、ワインはコロラド産のブドウだけから造り、天然酵母で発酵させ、化学薬品は加えず、亜硫酸塩は最小限にとどめる。清澄やろ過も行わないと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "コロラド産のブドウのみ"
+    },
+    {
+      "key": "yeast",
+      "value": "天然酵母（野生酵母）による発酵"
+    },
+    {
+      "key": "filtration",
+      "value": "清澄もろ過も行わない"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Chill Switch Wines（トップページ）",
+      "publisher": "Chill Switch Wines 公式サイト",
+      "url": "https://www.chillswitchwines.com",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Chill Switch Wines 公式サイト",
+      "url": "https://www.chillswitchwines.com/about-us",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Process",
+      "publisher": "Chill Switch Wines 公式サイト",
+      "url": "https://www.chillswitchwines.com/our-process",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.yeast",
+        "spec.filtration",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "Our Wines（/our-wines-1）は商品一覧（ヴィンテージ・価格つき）なので products は空。Wine Club・Events 等は使わず。",
+  "updated": "2026-12-29"
+}

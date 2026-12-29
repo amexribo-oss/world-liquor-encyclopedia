@@ -1,0 +1,96 @@
+{
+  "id": "island-winery-hilton-head",
+  "name": "Island Winery",
+  "nameEn": "Island Winery",
+  "kana": "island winery",
+  "type": "wine",
+  "country": "us",
+  "area": "サウスカロライナ州ヒルトンヘッド島",
+  "summary": "サウスカロライナ州ヒルトンヘッド島のワイナリー。公式サイトは、果実やはちみつのワイン、沿岸風のブレンド、クラシックな赤・白を造ると説明している。",
+  "history": "公式サイトの沿革によると、ワイナリーは2005年にヒルトンヘッド島で開業し、最初は現在地の向かいにある借り物件で営業した。その後、土地を購入して赤い納屋の建物を2020年に完成させ、同じ場所で発酵・熟成・仕上げができるようになったという。",
+  "production": "公式サイトによると、ワインはすべて小ロットで、自社内で発酵・熟成・仕上げをしている。ヒルトンヘッドで開発したオリジナルのレシピによる果実のワインやはちみつのワインに加え、各地のブドウ産地から調達したブドウで赤・白のワインも造る。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "果実のワイン、はちみつのワイン、地域の素材によるブレンド（Lowcountry の特製ワイン）と、赤・白のワイン"
+    },
+    {
+      "key": "fermentation",
+      "value": "すべてのワインを小ロットで、自社内で発酵・熟成・仕上げ"
+    },
+    {
+      "key": "grapes",
+      "product": "Vintner's Reserve",
+      "value": "フランス系スタイルのブドウ"
+    },
+    {
+      "key": "grapes",
+      "product": "Joe's Reserve",
+      "value": "イタリア系のブドウ品種"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sea Island White",
+      "note": "公式サイトが定番の白とする、辛口でバランスのよいブレンド"
+    },
+    {
+      "name": "Peach on the Beach",
+      "note": "公式サイトが島の定番として挙げる、ヒルトンヘッド発のレシピのワイン"
+    },
+    {
+      "name": "Blueberry Wine",
+      "note": "公式サイトが島の定番として挙げる、ヒルトンヘッド発のレシピのワイン"
+    },
+    {
+      "name": "Southern Passion",
+      "note": "公式サイトが島の定番として挙げる、サングリアにあたるワイン"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Island Winery（トップページ）",
+      "publisher": "Island Winery 公式サイト",
+      "url": "https://islandwinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Island Winery 公式サイト",
+      "url": "https://islandwinery.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Unique Wines & Labels",
+      "publisher": "Island Winery 公式サイト",
+      "url": "https://islandwinery.com/unique-wines-custom-labels/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "products",
+        "spec.style",
+        "spec.fermentation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Visit Us",
+      "publisher": "Island Winery 公式サイト",
+      "url": "https://islandwinery.com/visit-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年は「opened in 2005」のみで founded は null。製造者名は©等のみなので maker は null。果実・はちみつ・ブドウの混在だがすべてワインとして type=wine。姉妹の NJ Westfall は別ブランドで開かず。",
+  "updated": "2026-12-29"
+}
