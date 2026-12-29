@@ -1,0 +1,69 @@
+{
+  "id": "brasserie-artisanale-de-rulles",
+  "name": "ブラスリー・アルティザナル・ド・リュル",
+  "nameEn": "Brasserie Artisanale de Rulles",
+  "kana": "ぶらすりー あるてぃざなる ど りゅる",
+  "type": "beer",
+  "country": "be",
+  "area": "リュル（アバ）",
+  "summary": "ベルギー南部ガウメ地方、リュル村のビール醸造所。公式サイトによると、開放式の発酵槽で、ほとんどのビールを上面発酵させて造っている。",
+  "history": "公式サイトによると、醸造家Verhelstが2000年から味の探求を続けていると説明している。農業技師の学位（醸造・製麦を専攻）を取ったあと、醸造所を置ける農場を探したと説明している。25周年を記念したビール「Rulles des 25 ans」も造られた。",
+  "production": "公式サイトによると、ピルスを除いて上面発酵で、開放式の発酵槽で行い、瓶・樽内で二次発酵させ、ろ過しない。年間の生産量は現在およそ2,500ヘクトリットルと説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "ピルスを除き上面発酵。開放式の発酵槽で行い、瓶・樽内で二次発酵させる"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過しない"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Accueil",
+      "publisher": "Brasserie Artisanale de Rulles 公式サイト",
+      "url": "http://brasseriederulles.be/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Historique",
+      "publisher": "Brasserie Artisanale de Rulles 公式サイト",
+      "url": "http://brasseriederulles.be/historique/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Le brasseur",
+      "publisher": "Brasserie Artisanale de Rulles 公式サイト",
+      "url": "http://brasseriederulles.be/le-brasseur/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Les bières",
+      "publisher": "Brasserie Artisanale de Rulles 公式サイト",
+      "url": "http://brasseriederulles.be/les-bieres/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "公式サイト（フランス語）。「depuis 2000」は創業の明記ではないため founded は null。定番商品の明示がないため products は空。ベルギー内の評論家への言及は書かない。生産量は現在の記述として「説明」。",
+  "updated": "2026-12-30"
+}

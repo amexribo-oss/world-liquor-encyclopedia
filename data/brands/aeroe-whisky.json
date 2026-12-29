@@ -1,0 +1,86 @@
+{
+  "id": "aeroe-whisky",
+  "name": "エーロー・ウイスキー",
+  "nameEn": "Ærø Whisky",
+  "kana": "えーろー ういすきー",
+  "type": "whisky",
+  "country": "dk",
+  "area": "Ærøskøbing（Ærø島）",
+  "maker": "Ærø Whisky A/S",
+  "summary": "デンマーク・Ærø島の Ærøskøbing にあるウイスキー蒸溜所。公式サイトによると、自家で作った麦汁をポットスチルとカラムを組み合わせて蒸溜する。",
+  "history": "公式サイトによると、創設者の Michael Nielsen が2013年に自宅のガレージでウイスキー造りを始めた。2016年に Ærøskøbing の古い洗濯小屋で蒸溜所を建て、2019年にその向かいに醸造所（麦汁づくりの設備）を設けた。同じ2019年に株式会社となり、公式サイトは約475人の所有者がいると説明している。",
+  "production": "公式サイトによると、自社のモルト床での製麦は約6日かかり、麦汁は醸造所で4段階に分けて煮て、発酵槽で約4日発酵させる。蒸溜はポットスチルとカラムを一つの工程で使う「二重の閉じた回路」で行い、ニューメイクは約85%。熟成には主にオロロソまたはPXのシェリー樽を使い、Ærø 産オークの樽もあると説明している。",
+  "publicNote": "公式サイトは、ウイスキーのほかにラムも造り、蒸溜所で販売していると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "オーガニックの穀物。公式サイトは Ærøskøbing の西約4kmにある Kammerrådgården 産と説明している。シングルモルトは畑ごとに遡れるとしている"
+    },
+    {
+      "key": "malt",
+      "value": "自社のモルト床で約6日かけて製麦。全量は賄えないため、認証を受けたオーガニックの自社の大麦をユトランドの製麦所でも製麦する"
+    },
+    {
+      "key": "fermentation",
+      "value": "発酵槽で約4日"
+    },
+    {
+      "key": "distillation",
+      "value": "ポットスチルとカラムを一つの工程で使う「二重の閉じた回路」。ニューメイクは約85%"
+    },
+    {
+      "key": "cask",
+      "value": "主にオロロソまたはPXのシェリー樽。ほかに Ærø 産オークの樽、輸入したアメリカンオーク樽、スペインの樽（主に元オロロソ樽）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Main Home",
+      "publisher": "Ærø Whisky 公式サイト",
+      "url": "https://aeroewhisky.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Produktionen",
+      "publisher": "Ærø Whisky 公式サイト",
+      "url": "https://aeroewhisky.com/produktionen/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.malt",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Historien om Ærø Whisky",
+      "publisher": "Ærø Whisky 公式サイト",
+      "url": "https://aeroewhisky.com/our-estates/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "maker",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Smagning",
+      "publisher": "Ærø Whisky 公式サイト",
+      "url": "https://aeroewhisky.com/smagning/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（デンマーク語）。創業年は「2013年に自宅ガレージで始めた」で founded/established の語ではないため founded は null。法人化（2019年に株式会社）も創業年にしない。ABV・商品名の定番表示は出典に無く products は空（Local Oak は「ごく少数の年間瓶詰め」と書かれた希少品のため載せない）。ウイスキー用語のマニフェスト（目標）の記述と製造ページ（自社製麦＋ユトランド委託）で表現が異なる点は製造ページに合わせた。受賞・「世界最高」等の主張は書かず。",
+  "updated": "2026-12-30"
+}

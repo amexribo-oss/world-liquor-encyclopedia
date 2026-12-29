@@ -1,0 +1,82 @@
+{
+  "id": "ahlafors-bryggerier",
+  "name": "アーラフォルス・ブリッゲリエル",
+  "nameEn": "Ahlafors Bryggerier",
+  "kana": "あーらふぉるす ぶりっげりえる",
+  "type": "beer",
+  "country": "se",
+  "area": "アラフォルス（アーレ市）",
+  "founded": {
+    "year": 1996,
+    "what": "醸造所の設立"
+  },
+  "summary": "スウェーデン・アラフォルスの旧紡績工場にあるビール醸造所。公式サイトによると、1996年にサウナ好きのビール愛好家の仲間が始めた。",
+  "history": "公式サイトによると、醸造所は1996年に、サウナ好きのビール愛好家の仲間によってアラフォルス（ヨーテボリの北約2.5スウェーデンマイル）で始まった。建物は1850年代の古い紡績工場で、2026年には創業30周年を迎えるとしている。",
+  "production": "公式サイトによると、ビールは古い伝統に従い、大麦麦芽、ホップの毬花、水、酵母で造る。ドイツのビール純粋令に基づく手法と小規模な製法を特徴に挙げる。ビールのほか、サイダーの性格を持つ飲料も造っている。",
+  "publicNote": "公式サイトは、ビールのほかに、サイダーの性格を持つ飲料（ジンジャー、エルダーフラワー、ピーチパッション、リンゴンベリーの各風味と、アルコール0.5%のリンゴンベリー）も造っていると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ビールは大麦麦芽、ホップの毬花、水、酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵の全麦芽ビール",
+      "product": "Ahlafors Ljusa"
+    },
+    {
+      "key": "filtration",
+      "value": "穏やかにろ過し、低温殺菌はしない",
+      "product": "Ahlafors Ljusa"
+    },
+    {
+      "key": "hops",
+      "value": "南ドイツ産のペルレを3回に分けて投入",
+      "product": "Ahlafors Ljusa"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Ahlafors Bryggerier（トップ）",
+      "publisher": "Ahlafors Bryggerier 公式サイト",
+      "url": "https://www.ahlaforsbryggerier.se/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Om oss",
+      "publisher": "Ahlafors Bryggerier 公式サイト",
+      "url": "https://www.ahlaforsbryggerier.se/om-oss",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Produkter",
+      "publisher": "Ahlafors Bryggerier 公式サイト",
+      "url": "https://www.ahlaforsbryggerier.se/produkter",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "publicNote",
+        "spec.fermentation",
+        "spec.filtration",
+        "spec.hops",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイトは3ページ確認（スウェーデン語）。トップに「Ett av Sveriges äldsta mikrobryggerier」とあるが自称のため書かない。商品ページの文章は長いため要点のみ。定番の明記がなく products は空。",
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "tesselaar-familiebrouwerij",
+  "name": "テッセラール・ファミリーブラウワライ",
+  "nameEn": "Tesselaar Familiebrouwerij",
+  "kana": "てっせらーる ふぁみりーぶらうわらい",
+  "type": "beer",
+  "country": "nl",
+  "area": "テセル島（デン・ブルフ）",
+  "abv": {
+    "value": "5%",
+    "product": "Tesselaar Eiland Pilsener"
+  },
+  "summary": "オランダ・テセル島のデン・ブルフにあるファミリー経営のビール醸造所。公式サイトによると、上面発酵と下面発酵の両方のビールを造る。",
+  "history": "公式サイトによると、ディクス家は1992年にテセル島へ移り、旧乳製品工場に住み始めた。現在地の Meyertebos 7 は2022年に利用可能になった土地で、申請から2年後に醸造所が移転した。2025年6月15日には両親から子ども世代への株式譲渡があり、第2世代が全面的に運営するようになった。",
+  "production": "公式サイトによると、自前の銅製の醸造釜を持つ独立系の醸造所で、上面発酵と下面発酵のビールを多様な味わいで造る。発酵タンクは温度制御され電子的に監視されており、屋根の太陽光パネル400枚で電力をまかなう。Tesselaar Eiland Pilsener は下面発酵で、タンクで最低4週間の熟成（ラガリング）を経るとしている。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "上面発酵と下面発酵の両方のビールを造る。発酵タンクは温度制御され電子的に監視"
+    },
+    {
+      "key": "fermentation",
+      "value": "下面発酵のピルスナー",
+      "product": "Tesselaar Eiland Pilsener"
+    },
+    {
+      "key": "age",
+      "value": "タンクで最低4週間の熟成（ラガリング）",
+      "product": "Tesselaar Eiland Pilsener"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Bier van Texel（トップ）",
+      "publisher": "Tesselaar Familiebrouwerij 公式サイト",
+      "url": "https://www.biervantexel.nl/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Brouwerij",
+      "publisher": "Tesselaar Familiebrouwerij 公式サイト",
+      "url": "https://www.biervantexel.nl/brouwerij",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Onze bieren",
+      "publisher": "Tesselaar Familiebrouwerij 公式サイト",
+      "url": "https://www.biervantexel.nl/onze-bieren",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Tesselaar Eiland Pilsener",
+      "publisher": "Tesselaar Familiebrouwerij 公式サイト",
+      "url": "https://www.biervantexel.nl/onze-bieren/tesselaar-eiland-pilsener",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "production",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Tesselaar Scuma Di Mare",
+      "publisher": "Tesselaar Familiebrouwerij 公式サイト",
+      "url": "https://www.biervantexel.nl/onze-bieren/tesselaar-scuma-di-mare",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページ（オランダ語）。サイト内に「2017年から」と「Texelで25年のビール造り」など創業時期の記述が食い違うため創業年・醸造年数は書かない。釜のサイズ（5000リットル／仕込み約3000リットル）も触れない。Texelse Bierbrouwerij（既存）とは別の醸造所。商品は15種で通年の明記はなく products は空。受賞は書かず。",
+  "updated": "2026-12-30"
+}

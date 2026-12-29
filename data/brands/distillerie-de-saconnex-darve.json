@@ -1,0 +1,96 @@
+{
+  "id": "distillerie-de-saconnex-darve",
+  "name": "ディスティルリー・ド・サコネ・ダルヴ",
+  "nameEn": "Distillerie de Saconnex-d’Arve",
+  "kana": "でぃすてぃるりー ど さこね だるう",
+  "type": "brandy",
+  "country": "ch",
+  "area": "プラン＝レ＝ワット（ジュネーヴ州）",
+  "summary": "スイス・ジュネーヴ州のプラン＝レ＝ワットにある蒸溜所。公式サイトによると、自家産と近隣の果実のオー・ド・ヴィを造り、持ち込み果実の委託蒸溜も行う。",
+  "history": "公式サイトによると、蒸溜所は1895年ごろに初めて記録に現れ、当時の所有者はジョゼフ・フォンテーヌ。のちのアルフォンス・サクソー（1962年まで所有）は、洋ナシのウィリアム種のオー・ド・ヴィ「ウィリアミーヌ」を生んだ人物で、その名称は1950年代にヴァレー州の蒸溜所に譲ったと説明している。1963年にズンバッハ家が引き継ぎ、2014年に閉鎖の危機に陥ったがプラン＝レ＝ワット市が買い取った。2015年からはニコラが、2020年からはアナベルも加わって蒸溜を担っている。",
+  "production": "公式サイトによると、銅製のアランビック2基（1923年製のものと、2018年に新品で購入したもの）で蒸溜する。果実は自家の果樹園のほか、蒸溜所近隣の果樹園や庭での自社採取、またはスイス国内の果樹農家（可能なら有機栽培、可能なら高幹樹）から調達する。協会とともに高幹の果樹園3ヘクタールを引き継ぎ、伝統品種55本を植えたと説明している。",
+  "publicNote": "公式サイトは、毎年数百の顧客から持ち込まれた果実を蒸溜する委託蒸溜を提供すると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自家の果樹園と近隣の果樹園・庭で自ら摘んだ果実、またはスイスの果樹農家の果実（可能なら有機栽培、可能なら高幹樹）"
+    },
+    {
+      "key": "fermentation",
+      "value": "化学製品を加えず、可能なら選抜酵母も使わずに果実を発酵させる"
+    },
+    {
+      "key": "still",
+      "value": "銅製アランビック2基（1923年製と、2018年に新品で購入）"
+    },
+    {
+      "key": "age",
+      "value": "主に無色のオー・ド・ヴィだが、バリックで熟成させた蒸溜酒もある"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Distillerie de Saconnex-d’Arve（トップ）",
+      "publisher": "Distillerie de Saconnex-d’Arve 公式サイト",
+      "url": "https://www.eaudevie.ch/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Présentation",
+      "publisher": "Distillerie de Saconnex-d’Arve 公式サイト",
+      "url": "https://www.eaudevie.ch/presentation/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Savoir faire",
+      "publisher": "Distillerie de Saconnex-d’Arve 公式サイト",
+      "url": "https://www.eaudevie.ch/savoir-faire/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Notre verger",
+      "publisher": "Distillerie de Saconnex-d’Arve 公式サイト",
+      "url": "https://www.eaudevie.ch/notre-verger/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Les noyaux（商品）",
+      "publisher": "Distillerie de Saconnex-d’Arve 公式サイト",
+      "url": "https://www.eaudevie.ch/produits/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "products",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Distillation à façon",
+      "publisher": "Distillerie de Saconnex-d’Arve 公式サイト",
+      "url": "https://www.eaudevie.ch/distillation-a-facon/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "公式サイト6ページ（フランス語）。創業年は「1895年ごろに初めて言及」のため founded は null。ABVは商品別の表示なし（委託蒸溜の料金ページの41〜42%は顧客向けの蒸溜条件のため使わない）。受賞等は書かず。",
+  "updated": "2026-12-30"
+}

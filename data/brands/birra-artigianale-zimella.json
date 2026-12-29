@@ -1,0 +1,113 @@
+{
+  "id": "birra-artigianale-zimella",
+  "name": "ビッラ・アルティジャナーレ・ズィメッラ",
+  "nameEn": "Birra artigianale Zimella",
+  "kana": "びっら あるてぃじゃなーれ ずぃめっら",
+  "type": "beer",
+  "country": "it",
+  "area": "Bagno（RE）",
+  "abv": {
+    "value": "5%",
+    "product": "Zimella Ruggine"
+  },
+  "summary": "公式サイトによると、有機認証の農場に併設された醸造所で、自家栽培の大麦とホップを使うビール。",
+  "history": "公式サイトによると、農場は有機認証を受けて長く、麦類とホップを育てており、醸造所は2009年に始まった。醸造所は18世紀末ごろと思われる古い農家の建物の一角にあり、屋根の27枚の太陽光パネルで運転に必要な電力をまかなうと説明している。",
+  "production": "公式サイトによると、有機大麦の栽培は2009年に始まり、2011年にフランス原産の二条大麦「Belgrano」をまいた。その後は収穫のたびに種を残し、自家種の「Orzo Zimella」になった。大麦はオーストリアの製麦所に出して専用ロットで製麦し、有機認証つきで戻してもらう。ホップは2009年の試験栽培から始め、2012年に設備を整え、英国・ドイツ・米国の品種を350株超育てている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、有機大麦麦芽、有機小麦麦芽、有機ホップ、有機酵母",
+      "product": "Zimella Ruggine"
+    },
+    {
+      "key": "malt",
+      "value": "自家栽培の有機大麦（自家種「Orzo Zimella」）。オーストリアの製麦所で専用ロットとして製麦し、有機認証つきで返送される"
+    },
+    {
+      "key": "hops",
+      "value": "自家のホップ園（350株超。英国・ドイツ・米国の品種）"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵、瓶内再発酵",
+      "product": "Zimella Ruggine"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過・低温殺菌をしない",
+      "product": "Zimella Ruggine"
+    },
+    {
+      "key": "style",
+      "value": "淡色〜琥珀色の有機ビール",
+      "product": "Zimella Ruggine"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Birra artigianale Zimella（トップ）",
+      "publisher": "Birra artigianale Zimella 公式サイト",
+      "url": "https://www.birrazimella.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Azienda agricola",
+      "publisher": "Birra artigianale Zimella 公式サイト",
+      "url": "https://www.birrazimella.com/Azienda-agricola",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Il birrificio",
+      "publisher": "Birra artigianale Zimella 公式サイト",
+      "url": "https://www.birrazimella.com/Il-birrificio",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Malto Zimella Biologico",
+      "publisher": "Birra artigianale Zimella 公式サイト",
+      "url": "https://www.birrazimella.com/Malto-Zimella-Biologico",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Luppoleto biologico",
+      "publisher": "Birra artigianale Zimella 公式サイト",
+      "url": "https://www.birrazimella.com/Luppoleto-biologico",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Zimella Ruggine",
+      "publisher": "Birra artigianale Zimella 公式サイト",
+      "url": "https://www.birrazimella.com/Zimella-Ruggine",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.filtration",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "公式サイト6ページ（イタリア語）。「nasce nel 2009」は founded/fondata の語ではないため founded は null。会社名は出典に無く maker は null。商品ページは Ruggine のみ取得（ナビにはほかに5種の名称あり）。定番・通年の明記は無く products は空。",
+  "updated": "2026-12-30"
+}
