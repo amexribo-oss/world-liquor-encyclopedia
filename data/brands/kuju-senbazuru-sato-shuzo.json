@@ -1,0 +1,93 @@
+{
+  "id": "kuju-senbazuru-sato-shuzo",
+  "name": "久住千羽鶴（佐藤酒造）",
+  "type": "sake",
+  "country": "jp",
+  "area": "大分県竹田市久住町久住",
+  "maker": "佐藤酒造株式会社",
+  "founded": {
+    "year": 1917,
+    "what": "公式サイトの会社概要に「創業年：1917年」「大正6年（1917）創業」とある年（佐藤酒造の創業）"
+  },
+  "summary": "大分県竹田市久住町の佐藤酒造が造る清酒の銘柄。公式サイトは、標高700mの寒冷な高原で久住山の伏流水に支えられて造ると説明している。",
+  "history": "公式サイトの会社概要によると、佐藤酒造は1917年（大正6年）に久住町で創業し、当初の銘柄は「日の出」だった。1952年（昭和27年）に作家の川端康成が久住を訪れたことをきっかけに銘柄を「千羽鶴」に変更し、1954年に佐藤酒造株式会社を設立したと記している。",
+  "production": "公式サイトは、標高700mの高原の寒冷な気候と久住山の伏流水に支えられた酒造りと説明している。「生もと造り」「山廃造り」の純米酒も造り、吟醸酒・純米酒・本醸造酒等の特定名称酒は槽搾り（ふなしぼり）で搾る。酒母は普通速醸と生酛造りの二種類で行うという。",
+  "publicNote": "公式サイトの会社概要は、業務内容として清酒のほか焼酎とリキュールの製造も挙げている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "「生もと造り」「山廃造り」の純米酒もあると公式サイトが説明"
+    },
+    {
+      "key": "style",
+      "value": "酒母は普通速醸と生酛造りの二種類（蔵の酒造りの工程の説明）"
+    },
+    {
+      "key": "koji",
+      "value": "蒸米に種麹を振り、3日間かけて麹を造る（蔵の酒造りの工程の説明）"
+    },
+    {
+      "key": "fermentation",
+      "value": "「添、仲、留」の三段仕込み（蔵の酒造りの工程の説明）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "久住千羽鶴 佐藤酒造株式会社（トップページ）",
+      "publisher": "佐藤酒造 公式サイト",
+      "url": "https://www.kuju-senbazuru.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "佐藤酒造 公式サイト",
+      "url": "https://www.kuju-senbazuru.co.jp/company.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "maker",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "清酒",
+      "publisher": "佐藤酒造 公式サイト",
+      "url": "https://www.kuju-senbazuru.co.jp/sake.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "久住千羽鶴の酒造り",
+      "publisher": "佐藤酒造 公式サイト",
+      "url": "https://www.kuju-senbazuru.co.jp/tsukuri.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.style",
+        "spec.koji",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "久住と千羽鶴、そして川端康成",
+      "publisher": "佐藤酒造 公式サイト",
+      "url": "https://www.kuju-senbazuru.co.jp/kuju.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "サイトは Shift_JIS。商品ページは無く products は空。受賞歴（金賞）は書かず。仕込み水の明記は無く（伏流水の記述のみ）spec.water は書かず。",
+  "updated": "2026-12-29"
+}

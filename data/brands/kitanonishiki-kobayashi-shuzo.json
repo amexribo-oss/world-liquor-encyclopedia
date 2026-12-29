@@ -1,0 +1,107 @@
+{
+  "id": "kitanonishiki-kobayashi-shuzo",
+  "name": "北の錦（小林酒造）",
+  "type": "sake",
+  "country": "jp",
+  "area": "北海道栗山町",
+  "maker": "小林酒造株式会社",
+  "abv": {
+    "value": "16%",
+    "product": "純米吟醸 北斗随想"
+  },
+  "summary": "北海道栗山町の小林酒造が醸す清酒の銘柄。公式サイトは、北海道産米使用率100％で、特定名称酒100％を前提に造ると説明している。",
+  "history": "公式サイトの沿革によると、明治11年（1878年）に札幌で酒造業を開始し、明治33年（1900年）に栗山町へ酒造を移転した。昭和60年（1985年）に道産米キタヒカリを100％使用した清酒を販売し、平成21年（2009年）に原料米を北海道産100％に切り替えたと記している。",
+  "production": "公式サイトは、蔵人の大部分が地元の農家の後継者で、夏は農業、冬は酒造りをしていると説明している。特定名称酒100％を大前提に、各地の農家の米の個性に合わせた酒造りが基本という。",
+  "taste": "公式サイトは、飲み手にとって心地よく、杯のすすむ米の甘さを意識した酒質を目指していると説明している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "北海道産米使用率100％"
+    },
+    {
+      "key": "classification",
+      "value": "特定名称酒100％を大前提に造ると公式サイトが説明"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "純米吟醸 北斗随想"
+    },
+    {
+      "key": "rice",
+      "value": "吟風",
+      "product": "純米吟醸 北斗随想"
+    },
+    {
+      "key": "polishing",
+      "value": "45%",
+      "product": "純米吟醸 北斗随想"
+    },
+    {
+      "key": "classification",
+      "value": "純米大吟醸",
+      "product": "純米大吟醸 冬花火"
+    },
+    {
+      "key": "rice",
+      "value": "吟風",
+      "product": "純米大吟醸 冬花火"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米大吟醸 冬花火"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "小林酒造の酒づくり",
+      "publisher": "小林酒造 公式サイト",
+      "url": "http://www.kitanonishiki.com/?page_id=29",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "area",
+        "spec.rice",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "小林酒造の歴史",
+      "publisher": "小林酒造 公式サイト",
+      "url": "http://www.kitanonishiki.com/?page_id=27",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "小林酒造の酒蔵",
+      "publisher": "小林酒造 公式サイト",
+      "url": "http://www.kitanonishiki.com/?page_id=31",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "「北斗随想」「冬花火」について",
+      "publisher": "小林酒造 公式サイト",
+      "url": "http://www.kitanonishiki.com/?page_id=405",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.classification",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "沿革は「酒造業を開始」「創業100周年」「創業140周年」の記載のみで、「創業」年の明記が無いため founded は null。北斗随想・冬花火は通年・定番の明記が無く products は空。受賞歴（Kura Master 金賞など）、「先駆け」は書かず。kana は出典に読みの明記なし。",
+  "updated": "2026-12-29"
+}
