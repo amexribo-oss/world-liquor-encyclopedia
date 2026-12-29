@@ -1,0 +1,58 @@
+{
+  "id": "sapporo-wine",
+  "name": "さっぽろワイン",
+  "nameEn": "SAPPORO WINE",
+  "kana": "さっぽろわいん",
+  "type": "wine",
+  "country": "jp",
+  "area": "北海道札幌市手稲区新発寒",
+  "maker": "さっぽろワイン株式会社",
+  "summary": "札幌市手稲区の住宅街にある街中ワイナリー。公式サイトは、自社ブドウ100%による原料生産と醸造を行っていると説明している。",
+  "history": "公式サイトによると、創業者が2016年にぶどうの苗を育て始め、2020年に醸造免許を取得してさっぽろワインを開業した。",
+  "production": "公式サイトによると、札幌市と石狩市に合計4か所の自社畑があり、石狩の畑は海に近い。土壌は水はけの良い砂質土に、千歳市協和地区の火山礫と椎茸の使用済み菌床をすき込んだものと説明している。醸造所は札幌市手稲区新発寒にあり、直売ショップを併設している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社ブドウ100%"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "HOME",
+      "publisher": "さっぽろワイン 公式サイト",
+      "url": "https://www.sapporo-wine.com/home",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "さっぽろワインとは",
+      "publisher": "さっぽろワイン 公式サイト",
+      "url": "https://www.sapporo-wine.com/%E8%A4%87%E8%A3%BD-%E3%81%B6%E3%81%A9%E3%81%86%E7%95%91%E3%81%A8%E9%86%B8%E9%80%A0%E6%89%80",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "アクセス",
+      "publisher": "さっぽろワイン 公式サイト",
+      "url": "https://www.sapporo-wine.com/access",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "production"
+      ]
+    }
+  ],
+  "note": "開業・醸造免許取得・苗の育成開始の年は創業年の明記ではないため founded は null。ワイン購入ページは通販の商品一覧で、通年・定番の明記が無く products は空。受賞歴ページは使わず。",
+  "updated": "2026-12-29"
+}

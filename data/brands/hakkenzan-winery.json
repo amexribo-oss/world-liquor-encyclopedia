@@ -1,0 +1,60 @@
+{
+  "id": "hakkenzan-winery",
+  "name": "八剣山ワイナリー",
+  "nameEn": "Hakkenzan Winery",
+  "kana": "はっけんざん わいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "北海道札幌市南区砥山",
+  "maker": "株式会社八剣山さっぽろ地ワイン研究所",
+  "summary": "札幌市南区のワイナリー。公式サイトは、自社のブドウ畑や近隣の農家が生産したブドウやリンゴから地ワインを造ると説明している。",
+  "history": "公式サイトの会社概要は、2008年に試験ブドウ園等の整備を開始し、2011年8月に醸造所の建築が完了して9月に醸造免許等が交付され、2012年3月に初仕込みのワインを初出荷したと記している。",
+  "production": "公式サイトによると、場内の井戸からくみ上げた地下水を発酵タンクや保管庫室内の冷却に使っている。畑から採集したサンプルから醸造に適した地酵母を選別する共同研究が進行中で、一部は北海学園赤ワインとして商品化したと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社のブドウ畑や近隣の農家が生産したブドウやリンゴ"
+    },
+    {
+      "key": "yeast",
+      "value": "畑から採集したサンプルから地酵母を選別する共同研究が進行中"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "八剣山ワイナリー / Hakkenzan Winery（トップページ）",
+      "publisher": "八剣山ワイナリー 公式サイト",
+      "url": "https://hakkenzanwine.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "八剣山ワイナリーのこと",
+      "publisher": "八剣山ワイナリー 公式サイト",
+      "url": "https://hakkenzanwine.com/winery",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "八剣山ワイナリー 公式サイト",
+      "url": "https://hakkenzanwine.com/company",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "会社の設立（平成23年4月4日）と『2011年、八剣山ワイナリーの活動をはじめ』は創業・創立の明記ではないため founded は null。製品ページは名称一覧のみで、通年・定番の明記がある商品を確認できず products は空。『第一圃場で25種類を超える品種を試験栽培中』は試験圃場の記述のため grapes には入れず。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ohizumi-wine",
+  "name": "大泉葡萄酒",
+  "nameEn": "ohizumi winery",
+  "kana": "おおいずみ ぶどうしゅ",
+  "type": "wine",
+  "country": "jp",
+  "area": "山梨県甲州市勝沼町下岩崎",
+  "maker": "大泉葡萄酒株式会社",
+  "summary": "山梨県甲州市勝沼町のワイナリー。公式サイトは、岩崎地区のぶどう栽培農家103軒が共同出資して経営する地域密着型のワイナリーと説明している。",
+  "history": "公式サイトのヒストリーによると、達磨葡萄酒合資会社として明治38年12月に発足し、昭和16年に祝第三区共同醸造組合として再発足した。昭和38年3月18日に大泉葡萄酒株式会社となった。",
+  "production": "公式サイトによると、オリジナルの勝沼の地ざけワインは、岩崎地区で育てられた原料ぶどうの甲州種を100%使っている。",
+  "publicNote": "公式サイトの記述の中で創業年が複数あるため、創業年は載せていない。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "甲州種100%（山梨県甲州市勝沼町岩崎地区で育てられた原料ぶどう）",
+      "product": "勝沼の地ざけワイン"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "大泉葡萄酒株式会社（公式ホームページ）",
+      "publisher": "大泉葡萄酒 公式サイト",
+      "url": "https://ohizumi-wine.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "ヒストリー",
+      "publisher": "大泉葡萄酒 公式サイト",
+      "url": "https://ohizumi-wine.co.jp/pages/28/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "大泉葡萄酒 公式サイト",
+      "url": "https://ohizumi-wine.co.jp/pages/19/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "商品紹介",
+      "publisher": "大泉葡萄酒 公式サイト",
+      "url": "https://ohizumi-wine.co.jp/pages/27/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "創業年はトップページ（前身が明治38年に創業）・ヒストリー見出し（創業明治35年）・沿革（明治38年12月発足）で食い違うため founded は null。会社の設立年（昭和38年）は創業ではないため不使用。商品紹介ページは年号つきの商品名と価格で、通年・定番の明記が無く products は空。受賞表記は書かず。",
+  "updated": "2026-12-29"
+}

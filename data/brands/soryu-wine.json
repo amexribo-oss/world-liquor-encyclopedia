@@ -1,0 +1,65 @@
+{
+  "id": "soryu-wine",
+  "name": "蒼龍葡萄酒",
+  "nameEn": "Soryu Winery",
+  "kana": "そうりゅう ぶどうしゅ",
+  "type": "wine",
+  "country": "jp",
+  "area": "山梨県甲州市勝沼町下岩崎",
+  "maker": "蒼龍葡萄酒株式会社",
+  "founded": {
+    "year": 1899,
+    "what": "蒼龍葡萄酒の創業（農家の共同醸造会社としてワイン造りを始める）"
+  },
+  "summary": "山梨県甲州市勝沼町のワイナリー。公式サイトは、1899年に創業し、日川沿いに自社畑を所有していると説明している。",
+  "history": "公式サイトの沿革によると、1899年に農家の共同醸造会社としてワイン造りを始め、1943年に鈴木重富が全ての株を取得して個人免許として出発した。2000年に株式会社に改組している。",
+  "production": "公式サイトによると、勝沼町を東西に流れる日川の左岸と右岸沿いに自社畑を所有している。圃場は標高350メートルの砂礫質土壌からなる水はけの良い平地で、甲州、甲斐ノワール、シャルドネ、メルロ、プチ・ヴェルドを棚仕立てで栽培していると説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "会社概要",
+      "publisher": "蒼龍葡萄酒 公式サイト",
+      "url": "http://www.soryu-wine.co.jp/company.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "会社概要（沿革）",
+      "publisher": "蒼龍葡萄酒 公式サイト",
+      "url": "http://www.soryu-wine.co.jp/history.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "会社概要（ワイナリー）",
+      "publisher": "蒼龍葡萄酒 公式サイト",
+      "url": "http://www.soryu-wine.co.jp/winery.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "会社概要（蒼龍のワイン）",
+      "publisher": "蒼龍葡萄酒 公式サイト",
+      "url": "http://www.soryu-wine.co.jp/ourwine.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    }
+  ],
+  "note": "商品一覧ページ（product.html）は商品名と容量のみで、通年・定番の明記が無く products は空。『無添加ワインを全国で始めて発売』『パイオニア』『受賞歴』は書かず。年間800klの規模は醸造量の記述のため採用せず。品種は自社畑の栽培品種のため spec.grapes には入れず。",
+  "updated": "2026-12-29"
+}
