@@ -1,0 +1,115 @@
+{
+  "id": "kapistoni-wines",
+  "name": "Kapistoni Wines",
+  "nameEn": "Kapistoni Wines",
+  "kana": "かぴすとに わいんず",
+  "type": "wine",
+  "country": "ge",
+  "area": "ムツヘタ地方 Saguramo 村",
+  "summary": "ジョージア・ムツヘタ地方のワイナリー。公式サイトは、クヴェヴリ製法を守り、カルトリ地方の畑のブドウだけを使うと説明している。",
+  "history": "公式サイトによると、家族は代々ワイン造りに携わり、祖父が自分の最も優れたワインに「Kapistoni」という言葉を当てたことで、その伝統に新たな意味が生まれた。",
+  "production": "公式サイトは、地中に埋めた粘土の容器クヴェヴリで造る伝統的な製法を守り、ブドウはカルトリ地方のエコロジカルに栽培された畑のものだけを使うと説明している。発酵と熟成では介入を最小限にするとし、ジョージア独自の伝統に忠実に造ると述べている。",
+  "taste": "公式サイトは Kapistoni Goruli Mtsvane について、淡い琥珀色で、黄リンゴ、黄肉種の杏、オレンジの皮の香りがあり、渋みは辛口でナッツのようだと説明している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "地中に埋めた粘土の容器クヴェヴリ"
+    },
+    {
+      "key": "grapes",
+      "value": "Goruli Mtsvane 100%",
+      "product": "Kapistoni Goruli Mtsvane"
+    },
+    {
+      "key": "grapes",
+      "value": "Chinebuli 100%",
+      "product": "Kapistoni Chinebuli"
+    },
+    {
+      "key": "grapes",
+      "value": "Mukhamtsvane 100%",
+      "product": "Kapistoni Mukhamtsvane"
+    },
+    {
+      "key": "grapes",
+      "value": "Rkatsiteli 100%",
+      "product": "Kapistoni Rkatsiteli"
+    },
+    {
+      "key": "grapes",
+      "value": "Kundza 100%",
+      "product": "Kapistoni Kundza"
+    },
+    {
+      "key": "grapes",
+      "value": "Danakharuli 100%",
+      "product": "Kapistoni Danakharuli"
+    },
+    {
+      "key": "grapes",
+      "value": "Shavkapito 100%",
+      "product": "Kapistoni Shavkapito"
+    },
+    {
+      "key": "grapes",
+      "value": "Tavkveri 100%",
+      "product": "Kapistoni Tavkveri"
+    },
+    {
+      "key": "grapes",
+      "value": "Asuretuli Shavi 100%",
+      "product": "Kapistoni Asuretuli Shavi"
+    },
+    {
+      "key": "grapes",
+      "value": "Budeshuri Saperavi 100%",
+      "product": "Kapistoni Budeshuri Saperavi"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Georgian Unfiltered Wine（トップページ）",
+      "publisher": "Kapistoni Wines 公式サイト",
+      "url": "https://www.kapistoniwines.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Kapistoni Wines 公式サイト",
+      "url": "https://www.kapistoniwines.com/ourwines",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Kapistoni Wines 公式サイト",
+      "url": "https://www.kapistoniwines.com/aboutus",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Georgian Winemaking Tradition",
+      "publisher": "Kapistoni Wines 公式サイト",
+      "url": "https://www.kapistoniwines.com/tradition",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年は出典に無く書かず。maker は「Trademarked by Kapistoni Wines」のみで製造者の会社名の記載が無いため null。ワイン一覧に通年・定番の明記が無いため products は空。ワイン一覧の記述は10品種で全て。受賞・評価語、UNESCO の記述は書かず。Georgian Winemaking Tradition ページの製法の説明は一般論でありブランドの工程としては書かず。",
+  "updated": "2026-12-30"
+}

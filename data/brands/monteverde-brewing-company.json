@@ -1,0 +1,99 @@
+{
+  "id": "monteverde-brewing-company",
+  "name": "Monteverde Brewing Company",
+  "nameEn": "Monteverde Brewing Company",
+  "kana": "もんてべるで ぶるーいんぐ かんぱにー",
+  "type": "beer",
+  "country": "cr",
+  "area": "プンタレナス県モンテベルデ",
+  "abv": {
+    "value": "4.7%",
+    "product": "Sirena Dorada"
+  },
+  "summary": "コスタリカ・モンテベルデのブルワリー。公式サイトは、雲霧林の中で、添加物と保存料を使わずに造ると説明している。",
+  "history": "公式サイトによると、2017年初めにモンテベルデのレストランへ最初の1箱を売ったことが歴史の始まりで、当時はエレディア県で造られていた。2019年11月1日に、醸造をモンテベルデへ移した。",
+  "production": "公式サイトによると、モンテベルデの110平方メートルの醸造所で、ブリューパブと地元の顧客向けのビールを造り、生産能力は月に約2,649リットル。水はモンテベルデの雲霧林のミネラルが豊富な水を使い、大麦とホップはコスタリカで生産されないため輸入していると説明している。",
+  "taste": "公式サイトは Mi Tata について、ホップの存在感が高く、果実の香りがあるIPAと説明している。Red Tapir は7種類の麦芽の組み合わせによる赤みのある色合いのビールとしている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "モンテベルデの雲霧林のミネラルが豊富な水"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦とホップは輸入品"
+    },
+    {
+      "key": "style",
+      "value": "ゴールデンエール",
+      "product": "Sirena Dorada"
+    },
+    {
+      "key": "style",
+      "value": "アメリカン・ペールエール",
+      "product": "El Rayado"
+    },
+    {
+      "key": "style",
+      "value": "レッドエール",
+      "product": "Red Tapir"
+    },
+    {
+      "key": "style",
+      "value": "インディア・ペールエール",
+      "product": "Mi Tata"
+    },
+    {
+      "key": "style",
+      "value": "コーヒースタウト",
+      "product": "Salsipuedes"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Monteverde Brewing Co / Craft Beer & Restaurant / Cerveza（トップページ）",
+      "publisher": "Monteverde Brewing Company 公式サイト",
+      "url": "https://www.monteverdebrewingco.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Cervezas | Monteverde Brewing Company",
+      "publisher": "Monteverde Brewing Company 公式サイト",
+      "url": "https://www.monteverdebrewingco.com/cervezasartesanales",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Cervecería | Monteverde Brewing Company",
+      "publisher": "Monteverde Brewing Company 公式サイト",
+      "url": "https://www.monteverdebrewingco.com/cerveceria",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "area",
+        "spec.water",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "SOBRE NOSOTROS",
+      "publisher": "Monteverde Brewing Company 公式サイト",
+      "url": "https://www.monteverdebrewingco.com/sobre-nosotros",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "トップのタイトルは「Craft Beer & Restaurant」でブリューパブを併設するが、醸造所・ビール・沿革のページを使用。founded は「歴史は2017年初めにさかのぼる」のみで創業の明記が無く null。人名（醸造者・流通業者・加わった人）は書かず。ビール一覧に通年・定番の明記が無いため products は空、abv は商品名つきで Sirena Dorada のみ。Salsipuedes の由来の記述は書かず。「最高の品質・鮮度」等の評価語は書かず。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}

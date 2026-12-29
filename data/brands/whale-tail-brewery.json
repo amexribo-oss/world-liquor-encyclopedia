@@ -1,0 +1,87 @@
+{
+  "id": "whale-tail-brewery",
+  "name": "Whale Tail Brewery",
+  "nameEn": "Whale Tail Brewery",
+  "kana": "うぇーる てーる ぶるわりー",
+  "type": "beer",
+  "country": "cr",
+  "area": "ウビタ",
+  "summary": "コスタリカ・ウビタのブルワリー。公式サイトは、ヨーロッパ式のビールにコスタリカの風味を組み合わせて造ると説明している。",
+  "history": "公式サイトによると、イタリア・アブルッツォ出身のブリューマスターがウビタを訪れ、ジャングルのマイクロブルワリーを思い描いた。イタリアに戻ったのち、醸造設備を6,000マイル以上離れたウビタへ送り、ブルワリーが始まった。",
+  "production": "公式サイトによると、麦芽はブリューマスターがドイツの供給元から直接調達し、ヨーロッパ式のビールにコスタリカの風味を組み合わせる。ウビタのブリューパブは、生産の拠点と社交の場を兼ねるとしている。",
+  "taste": "公式サイトは APEX Predator について、カラメル、木、はちみつ、赤い果実、柑橘、レモングラスの香りがあり、苦味と滑らかさを併せ持つと説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "ドイツの供給元から直接調達"
+    },
+    {
+      "key": "style",
+      "value": "アンバー・ダブルIPA",
+      "product": "APEX Predator"
+    },
+    {
+      "key": "style",
+      "value": "ポーター",
+      "product": "BLACK FIN PORTER"
+    },
+    {
+      "key": "style",
+      "value": "アンバー・インディア・ペールエールのビターIPA",
+      "product": "Mala Fama"
+    },
+    {
+      "key": "style",
+      "value": "スコティッシュエール",
+      "product": "Wild Mico"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Whale Tail Pale Ale"
+    },
+    {
+      "key": "style",
+      "value": "ベルギー・ブロンド・スタイルのゴールデンエール",
+      "product": "Summer Blonde"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Whale Tail Brewery - Whale Tail Costa Rica（トップページ）",
+      "publisher": "Whale Tail 公式サイト",
+      "url": "https://whaletailcr.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Whale Tail Beer Selection",
+      "publisher": "Whale Tail 公式サイト",
+      "url": "https://whaletailcr.com/beer-selection/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Whale Tail Brewpub",
+      "publisher": "Whale Tail 公式サイト",
+      "url": "https://whaletailcr.com/brewpub/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "ブルワリー併設のホテル・ツアー・イベント・サーフクラブの記載があるが書かず、ブルワリーの紹介（トップ・Beer Selection・Brewpub）だけを使用。創業年は出典に無く null。受賞の記述（award-winning）・「Superior」等の評価語は書かず。ビールの一覧に通年・定番の明記が無いため products は空。ブリューマスターの人名は書かず。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}

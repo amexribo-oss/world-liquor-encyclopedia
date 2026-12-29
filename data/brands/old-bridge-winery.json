@@ -1,0 +1,50 @@
+{
+  "id": "old-bridge-winery",
+  "name": "Old Bridge Winery",
+  "nameEn": "Old Bridge Winery",
+  "kana": "おーるど ぶりっじ わいなりー",
+  "type": "wine",
+  "country": "am",
+  "area": "ヴァヨツ・ゾル地方イェゲグナゾル",
+  "summary": "アルメニア・イェゲグナゾルのワイナリー。公式サイトは、アレニ種と白ワイン用の Voskehat 種のほか、カヘティ種の畑4種類も挙げている。",
+  "history": "公式サイトによると、それまで一度も耕作されたことのない山岳地のイェゲグナゾルに畑を作ることを決め、1998年に家族経営として始めた。",
+  "production": "公式サイトは、アルメニア（特にヴァヨツ・ゾル地方）の伝統的な技術と現代の醸造技術・設備を組み合わせて造ると説明している。赤ワインの工程として、酵母にはデンマーク産のワイン酵母を使い、ろ過のあと350リットルのオーク樽へ移し、樽での熟成は少なくとも1.5〜2年かけるとしている。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "Old Bridge Winery offers reserve Areni wine in Armenia | Oldbridgewinery（トップページ）",
+      "publisher": "Old Bridge Winery 公式サイト",
+      "url": "https://www.oldbridgewinery.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "About us | Oldbridgewinery",
+      "publisher": "Old Bridge Winery 公式サイト",
+      "url": "https://www.oldbridgewinery.com/about-us",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Old Bridge wines | Oldbridgewinery",
+      "publisher": "Old Bridge Winery 公式サイト",
+      "url": "https://www.oldbridgewinery.com/wines",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "同じサイトの別ページで畑の標高（1250-1300m と 1200-1250m）、樹齢、発酵容器（ステンレスと樽）の記述が食い違うため、標高・樹齢・発酵容器は書かず。1998年は「We started as a family business」で創業の明記ではないため founded は null。レストラン・B&B・グラッパの記載があるがワイナリーの紹介（About・Wines）だけを使用。ヴィンテージごとの商品・度数は通年の明記が無く書かず（products は空、abv は null）。maker は会社名の記載が無く null。",
+  "updated": "2026-12-30"
+}
