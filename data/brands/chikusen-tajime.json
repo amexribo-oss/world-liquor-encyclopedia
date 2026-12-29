@@ -1,0 +1,106 @@
+{
+  "id": "chikusen-tajime",
+  "name": "竹泉",
+  "type": "sake",
+  "country": "jp",
+  "area": "兵庫県朝来市",
+  "maker": "田治米合名会社",
+  "founded": {
+    "year": 1702,
+    "what": "田治米合名会社の創業（元禄15年）"
+  },
+  "summary": "兵庫県朝来市の田治米合名会社が造る日本酒で、「肴とうまい、純米酒」を掲げ、料理と共に味わう純米酒を届けるとしている。",
+  "history": "公式サイトによると、田治米合名会社は元禄15年（西暦1702年）の創業。竹泉の創業者は故郷の泉州・和泉国から、酒造りに適した水を求めて今の但馬・朝来市へやってきたと説明している。",
+  "production": "公式サイトによると、竹泉は昔ながらの三段仕込みで、添・仲・留と仕込み、もろみは低温でじっくり発酵させる但馬流厳寒仕込みで行う。お酒の大半は2年以上貯蔵し、熟成で生まれた旨味や酸味を損なわないよう活性炭素を使ったろ過を抑えていると説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "三段仕込み（添・仲・留）。低温でじっくり発酵させる但馬流厳寒仕込み"
+    },
+    {
+      "key": "age",
+      "value": "お酒の大半は2年以上貯蔵"
+    },
+    {
+      "key": "filtration",
+      "value": "活性炭素を使ったろ過を抑えている"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "純米大吟醸 幸の鳥"
+    }
+  ],
+  "products": [
+    {
+      "name": "純米大吟醸 幸の鳥",
+      "note": "公式サイトの「竹泉定番商品」のページに載る。こうのとり育む農法で農薬を一切使わずに育てた山田錦を、精米歩合40%まで磨いて醸す"
+    },
+    {
+      "name": "純米大吟醸 一魂の宴",
+      "note": "同ページに載る。兵庫県産山田錦を使った純米大吟醸酒"
+    },
+    {
+      "name": "純米大吟醸 田治米",
+      "note": "同ページに載る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "銘酒「竹泉」（トップページ）",
+      "publisher": "田治米合名会社 公式サイト",
+      "url": "https://chikusen-1702.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "田治米合名会社 公式サイト",
+      "url": "https://chikusen-1702.com/company.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "竹泉定番商品",
+      "publisher": "田治米合名会社 公式サイト",
+      "url": "https://chikusen-1702.com/products_ohter.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "酒造りの工程",
+      "publisher": "田治米合名会社 公式サイト",
+      "url": "https://chikusen-1702.com/step.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "taste",
+        "spec.fermentation",
+        "spec.age",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "但馬とともに造る酒",
+      "publisher": "田治米合名会社 公式サイト",
+      "url": "https://chikusen-1702.com/nature.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    }
+  ],
+  "note": "ステップのページは「兵庫県産米を全量使用」とするが、商品ページには徳島県阿波産山田錦の商品があり食い違うため、使用米は spec にせず、阿波山田錦の商品も載せず。限定品は商品に入れず。梅酒も造るが日本酒が主。",
+  "updated": "2026-12-29"
+}

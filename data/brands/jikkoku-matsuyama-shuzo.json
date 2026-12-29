@@ -1,0 +1,93 @@
+{
+  "id": "jikkoku-matsuyama-shuzo",
+  "name": "十石",
+  "kana": "じっこく",
+  "type": "sake",
+  "country": "jp",
+  "area": "京都府京都市伏見区",
+  "maker": "松山酒造株式会社",
+  "founded": {
+    "year": 1923,
+    "what": "松山酒造の創業"
+  },
+  "abv": {
+    "value": "16%",
+    "product": "純米吟醸 祝"
+  },
+  "summary": "京都市伏見区の松山酒造が出す日本酒で、水・米・麹・酵母を京の素材でそろえたと公式サイトは説明している。",
+  "history": "公式サイトによると、松山酒造は1923年（大正12年）に創業し、1967年（昭和42年）から京都の伏見で酒造りを行ってきたが、2021酒造年度は生産を休止した。その後、明治期建造の酒蔵で再び酒造りを始め、2022年11月に新ブランド「十石」（じっこく）を立ち上げたと、お知らせ欄に記されている。",
+  "production": "公式サイトによると、「十石」は京都の水、京都のお米、京都の種もやし、京都の酵母で造る。種もやしは京都にある「菱六もやし」のものを使い、酵母は京都市産業技術研究所がつくった京都酵母（現在5種類）から素材に適したものを選ぶと説明している。",
+  "taste": "公式サイトは「十石」を、やわらかな口当たりとふくらみのある味わいで、どんな料理にも寄り添う食中酒と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "祝（京都府）",
+      "product": "純米吟醸 祝"
+    },
+    {
+      "key": "classification",
+      "value": "純米吟醸",
+      "product": "純米吟醸 祝"
+    },
+    {
+      "key": "koji",
+      "value": "京都にある「菱六もやし」の種もやし"
+    },
+    {
+      "key": "yeast",
+      "value": "京都酵母（京都市産業技術研究所がつくった現在5種類から、素材に適したものを使う）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "十石 じっこく｜松山酒造株式会社（トップページ）",
+      "publisher": "松山酒造 公式サイト",
+      "url": "https://www.matsuyamasake-kyoto.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "taste",
+        "history"
+      ]
+    },
+    {
+      "title": "About us",
+      "publisher": "松山酒造 公式サイト",
+      "url": "https://www.matsuyamasake-kyoto.com/aboutus/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Product",
+      "publisher": "松山酒造 公式サイト",
+      "url": "https://www.matsuyamasake-kyoto.com/product/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.rice",
+        "spec.classification",
+        "spec.koji",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Company",
+      "publisher": "松山酒造 公式サイト",
+      "url": "https://www.matsuyamasake-kyoto.com/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "founded"
+      ]
+    }
+  ],
+  "note": "創業・設立とも1923年で一致。精米歩合は60%と48%が併記され商品との対応が曖昧なため載せず。季節限定酒は商品に入れず。伏見の湧き水は仕込み水の明記が無いため spec.water にせず。",
+  "updated": "2026-12-29"
+}
