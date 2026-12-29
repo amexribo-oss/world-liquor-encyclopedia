@@ -1,0 +1,83 @@
+{
+  "id": "pivovar-broumov",
+  "name": "Pivovar Broumov",
+  "nameEn": "Pivovar Broumov",
+  "kana": "Pivovar Broumov",
+  "type": "beer",
+  "country": "cz",
+  "area": "ブロウモフ・オリヴェチーン（Broumov-Olivětín）",
+  "summary": "ブロウモフ・オリヴェチーンのビール醸造所で、OPAT のブランドで知られ、自社の麦芽工場と井戸を持つ。",
+  "history": "公式サイトの沿革ページは、1889年にオリヴェチーンに新しい大型麦芽工場が建ち、1948年から10度のビールが定期的に造られるようになったと記し、トップページは、どのビール企業グループにも属さない独立した家族経営だとしている。",
+  "production": "公式サイトによると、自社の昔ながらの床式麦芽工場で大麦麦芽を造り、醸造所内の深さ38メートル超の井戸の水を使い、ホップはザーツ産を購入している。淡色の10・11・12・13・14度、半黒の17度、黒の13度のビールを造り、無濾過のものや、黒いチェリービール、ペッパービール、ヘンプビールなどの特別なビールもあると説明している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "自社の昔ながらの床式麦芽工場で造る大麦麦芽"
+    },
+    {
+      "key": "hops",
+      "value": "ザーツ（Žatec）産ホップ（購入）"
+    },
+    {
+      "key": "water",
+      "value": "醸造所内の深さ38メートル超の井戸の水"
+    },
+    {
+      "key": "style",
+      "value": "チェコ型のビール（淡色10〜14度、半黒17度、黒13度）"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Pivovar Broumov klášterní pivo OPAT s tradicí - Úvod（トップページ）",
+      "publisher": "Pivovar Broumov 公式サイト",
+      "url": "https://www.pivovarbroumov.cz/cs/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.water",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Historie pivovaru",
+      "publisher": "Pivovar Broumov 公式サイト",
+      "url": "https://www.pivovarbroumov.cz/cs/o-pivovaru/historie-pivovaru",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Technologie výroby piva",
+      "publisher": "Pivovar Broumov 公式サイト",
+      "url": "https://www.pivovarbroumov.cz/cs/o-pivovaru/technologie-vyroby-piva",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Prohlídky pivovaru a muzeum",
+      "publisher": "Pivovar Broumov 公式サイト",
+      "url": "https://www.pivovarbroumov.cz/cs/o-pivovaru/prohlidka-pivovaru-a-muzea",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.hops",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "トップページに18歳以上の確認表示があったが回答せず、本文は取得できた。会社名「Pivovar Broumov s.r.o.」は©表示のみのため maker は null。1348年は創業年としては書かず founded は null。受賞・「最古」等の評価は書かず。",
+  "updated": "2026-12-29"
+}

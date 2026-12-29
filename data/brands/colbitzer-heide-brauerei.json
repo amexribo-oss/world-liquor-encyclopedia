@@ -1,0 +1,86 @@
+{
+  "id": "colbitzer-heide-brauerei",
+  "name": "コルビッツァー・ハイデ・ブラウライ",
+  "nameEn": "Colbitzer Heide-Brauerei",
+  "kana": "こるびっつぁー はいで ぶらうらい",
+  "type": "beer",
+  "country": "de",
+  "area": "ザクセン＝アンハルト州コルビッツ",
+  "summary": "ザクセン＝アンハルト州コルビッツのビール醸造所で、公式サイトのメニューにはピルス、ボック、エーデルと季節のボックが並ぶ。",
+  "history": "公式サイトの沿革ページは、コルビッツの醸造所が1872年にFriedrich-Christoph Ritterにより設立され、1959年まで家族企業だったと説明する一方、同氏が少なくとも1816年から存在した醸造所で職を得たとも記している。同ページによると、1972年に国有化され、1991年から1992年に元の所有者の孫 Klaus Niemer が買い戻し、2013年8月1日に Hofbrauhaus Wolters GmbH（ブラウンシュヴァイク）が債権者集会で落札し、同年12月に新しい仕込み棟の建設が始まった。",
+  "production": "公式サイトによると、仕込み棟は2014年5月に本格稼働し、コルビッツのハイデ（荒野）の水（Heidewasser）で仕込む。糖化槽、ろ過槽、煮沸釜、ワールプールで麦汁を造り、若ビールは円筒円錐形の発酵・熟成タンク12基（各530ヘクトリットル）で発酵・貯蔵し、銘柄により4〜6週間かけ、完成したビールはろ過して充填に回すと説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "コルビッツのハイデ（荒野）の水（Heidewasser）"
+    },
+    {
+      "key": "ingredients",
+      "value": "遺伝子組み換えでない原料のみ"
+    },
+    {
+      "key": "fermentation",
+      "value": "円筒円錐形タンク12基（各530ヘクトリットル）で、銘柄により4〜6週間"
+    },
+    {
+      "key": "filtration",
+      "value": "発酵・貯蔵後にろ過"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Colbitzer Heide-Brauerei（トップページ）",
+      "publisher": "Colbitzer Heide-Brauerei 公式サイト",
+      "url": "https://www.colbitzer-heidebrauerei.de/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Colbitzer Heide-Brauerei 公式サイト",
+      "url": "https://www.colbitzer-heidebrauerei.de/die-brauerei/geschichte/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Brauvorgang",
+      "publisher": "Colbitzer Heide-Brauerei 公式サイト",
+      "url": "https://www.colbitzer-heidebrauerei.de/die-brauerei/brauvorgang/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Philosophie",
+      "publisher": "Colbitzer Heide-Brauerei 公式サイト",
+      "url": "https://www.colbitzer-heidebrauerei.de/ueber-uns/philosophie/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Rundgang",
+      "publisher": "Colbitzer Heide-Brauerei 公式サイト",
+      "url": "https://www.colbitzer-heidebrauerei.de/die-brauerei/rundgang/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年は同じ沿革ページで1872年設立と「少なくとも1816年から存在した醸造所」が併記されるため null。会社名（Colbitzer Heide-Brauerei GmbH）はフッターと理念ページの文中で、製造者としての明記が弱いため maker は null。ピルスなどの銘柄名はメニューに並ぶのみで通年・定番の明記が無く products は空。受賞や「最大・最良」の水に関する表現は書かず。",
+  "updated": "2026-12-29"
+}

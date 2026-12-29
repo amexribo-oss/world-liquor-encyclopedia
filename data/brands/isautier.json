@@ -1,0 +1,120 @@
+{
+  "id": "isautier",
+  "name": "Isautier",
+  "nameEn": "Isautier",
+  "kana": "isautier",
+  "type": "rum",
+  "country": "fr",
+  "area": "ラ・レユニオン島サン＝ピエール",
+  "maker": "Maison Isautier",
+  "founded": {
+    "year": 1845,
+    "what": "Louis と Charles Isautier による家族企業の設立"
+  },
+  "abv": {
+    "value": "40%",
+    "product": "Barrik"
+  },
+  "summary": "ラ・レユニオン島サン＝ピエールのラム蔵元で、ラムのほかラム入りリキュールやアランジェ（ラム漬け）を手がける。",
+  "history": "公式サイトの沿革ページによると、Louis と Charles の Isautier 兄弟がフランス本土から渡り、1845年に家族企業を設立した。同ページは、1910年に Alfred Isautier が三角形のボトルを出し、1970年にアランジェ（Gingerlick）の販売を始め、2008年にラムの博物館 La Saga du Rhum を開いたと説明している。",
+  "production": "公式サイトによると、ラム・ヴュー（熟成ラム）は柱状蒸留で造り、同社の熟成庫で、同社のために特別に作られたフランス産オーク樽に最低3年入れたあと冷却ろ過をかける。アランジェは、ラムに浸漬・蒸留・果汁・果肉ピューレといった技法による風味付けの調合物とサトウキビ糖のシロップを加えて造り、ラム入りリキュールの Arhumatik は果実だけの調合物とサトウキビ糖のシロップを使うと説明している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "柱状蒸留",
+      "product": "ラム・ヴュー（Rhums Vieux）"
+    },
+    {
+      "key": "cask",
+      "value": "同社のために特別に作られたフランス産オーク樽（細かい木目）で最低3年",
+      "product": "ラム・ヴュー（Rhums Vieux）"
+    },
+    {
+      "key": "filtration",
+      "value": "冷却ろ過",
+      "product": "ラム・ヴュー（Rhums Vieux）"
+    },
+    {
+      "key": "cask",
+      "value": "新樽で6〜12か月",
+      "product": "Barrik"
+    },
+    {
+      "key": "ingredients",
+      "value": "糖蜜から造る伝統的なラムのアサンブラージュ",
+      "product": "Barrik"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Rhums de La Réunion depuis 1845 | Maison Isautier（トップページ）",
+      "publisher": "Maison Isautier 公式サイト",
+      "url": "https://www.isautier.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Notre histoire",
+      "publisher": "Maison Isautier 公式サイト",
+      "url": "https://www.isautier.com/notre-histoire/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Nos rhums et liqueurs de La Réunion",
+      "publisher": "Maison Isautier 公式サイト",
+      "url": "https://www.isautier.com/nos-rhums/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.distillation",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Barrik : rhum ambré traditionnel de La Réunion",
+      "publisher": "Maison Isautier 公式サイト",
+      "url": "https://www.isautier.com/nos-rhums/barrik/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.cask",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Rhums arrangés de La Réunion",
+      "publisher": "Maison Isautier 公式サイト",
+      "url": "https://www.isautier.com/nos-rhums/arranges/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Arhumatiks : liqueurs au rhum et fruits",
+      "publisher": "Maison Isautier 公式サイト",
+      "url": "https://www.isautier.com/nos-rhums/arhumatiks/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    }
+  ],
+  "note": "ラ・レユニオンはフランスの海外県のため country は fr。「六世代」「七世代」の記述がページ間で食い違うため世代数は書かず。「最古の蒸留所」「受賞」等の評価は書かず。トップページのFacebook埋め込み投稿は出典にしない。商品ページに通年・定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

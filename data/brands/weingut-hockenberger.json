@@ -1,0 +1,83 @@
+{
+  "id": "weingut-hockenberger",
+  "name": "ヴァイングート・ホッケンベルガー",
+  "nameEn": "Weingut Thomas Hockenberger",
+  "kana": "う゛ぁいんぐーと ほっけんべるがー",
+  "type": "wine",
+  "country": "de",
+  "area": "バーデン地方クライヒガウ、エッピンゲン＝エルゼンツ（Elsenzer Spiegelberg）",
+  "summary": "バーデン地方クライヒガウのワイナリーで、4.5ヘクタールの畑から白・ロゼ・赤ワインとヴィンツァーゼクトを造る。",
+  "history": "公式サイトの「Unsere Geschichte」ページは、Ewald Hockenberger が1965年にエルゼンツァー・シュピーゲルベルクに畑を造成したことが、1993年の Weingut Thomas Hockenberger 設立につながったと記している。同ページの年表では1993年に親の事業を引き継いで最初の直売所を開き、1999年に現在地の建物を取得、2010年に醸造所とワイン貯蔵庫が完成したと説明している。",
+  "production": "公式サイトによると、Elsenzer Spiegelberg の4.5ヘクタールを自社で耕作し、Keuper と Muschelkalk の層から成る土壌でブドウが育つ。年間2万〜2.5万リットルのワインを自社のブドウから造り、発酵蔵とバリック貯蔵庫で寝かせる。シャンパーニュ方式のヴィンツァーゼクトと、ブドウ・マール・リンゴの蒸留酒も扱うと説明している。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "バリック（樽）",
+      "product": "Barrique Weine"
+    },
+    {
+      "key": "style",
+      "value": "シャンパーニュ方式（瓶内発酵）のゼクト",
+      "product": "Gutseigener Jahrgangs Sekt"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成",
+      "product": "Riesling Traubenbrand"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成",
+      "product": "Apfelbrand"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Weingut Hockenberger Eppingen Elsenz, Baden（トップページ）",
+      "publisher": "Weingut Hockenberger 公式サイト",
+      "url": "http://www.weingut-hockenberger.de/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.cask",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Weingut Hockenberger Eppingen Elsenz, Kraichgau",
+      "publisher": "Weingut Hockenberger 公式サイト",
+      "url": "http://www.weingut-hockenberger.de/weingut-nordbaden-eppingen-elsenz.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Unsere Geschichte",
+      "publisher": "Weingut Hockenberger 公式サイト",
+      "url": "http://www.weingut-hockenberger.de/unsere-geschichte-weingut-hockenberger.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Destillate",
+      "publisher": "Weingut Hockenberger 公式サイト",
+      "url": "http://www.weingut-hockenberger.de/destillate-traubenbrand-apfelbrand-schnaps.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "創業年は「Gründung … im Jahr 1993」と同じ年表の「1993 Übernahme des elterlichen Betrieb」、1969/70年の小規模醸造が併記され一意に決められないため founded は null。屋号はフッター・©のみで maker は null。ワイン各品種の一覧ページは取得せず（トップの概要に基づく）。受賞等の評価は書かず。",
+  "updated": "2026-12-29"
+}

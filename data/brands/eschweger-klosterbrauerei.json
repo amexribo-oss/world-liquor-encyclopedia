@@ -1,0 +1,84 @@
+{
+  "id": "eschweger-klosterbrauerei",
+  "name": "エシュヴェーガー・クロスターブラウライ",
+  "nameEn": "Eschweger Klosterbrauerei",
+  "kana": "えしゅう゛ぇーがー くろすたーぶらうらい",
+  "type": "beer",
+  "country": "de",
+  "area": "ヘッセン州エシュヴェーゲ（Werra-Meißner-Land）",
+  "summary": "ヘッセン州エシュヴェーゲの旧修道院で醸造する私営のビール醸造所。",
+  "history": "公式サイトの沿革ページによると、現在の醸造所の場所ではアウグスティノ会の修道士が醸造していたことが記録で確かめられ、1839年にアンドレアス家が礎を築き、2018年に5世代を経てクレスパー家へ引き継がれた。同ページは1875年にヤコブ・アンドレアスが旧アウグスティノ会修道院（Klosterstraße 1）を取得したと記し、公式サイトは匿名の醸造コンツェルンに属さない私営の家族経営だと説明している。",
+  "production": "公式サイトによると、醸造棟はエシュヴェーゲ中心部の Klosterstraße にあり、ドイツの純粋令（1516年）に従って醸造する。麦芽は一部をヴェラ＝マイスナー地方産の大麦から造り、1999年からは農家が同社向けに栽培する同地方の大麦を使う。ホップはハラタウ産とテットナング産で、水は可能なら地域の水を用いると説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "ハラタウ産とテットナング産"
+    },
+    {
+      "key": "malt",
+      "value": "一部はヴェラ＝マイスナー地方産の大麦から（1999年から同地方の農家が同社向けに栽培した大麦）"
+    },
+    {
+      "key": "water",
+      "value": "可能なら地域の水"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Eschweger Klosterbrauerei（トップページ）",
+      "publisher": "Eschweger Klosterbrauerei 公式サイト",
+      "url": "https://www.eschweger-klosterbrauerei.de/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Brauhandwerk",
+      "publisher": "Eschweger Klosterbrauerei 公式サイト",
+      "url": "https://www.eschweger-klosterbrauerei.de/brauhandwerk",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Unsere Biere",
+      "publisher": "Eschweger Klosterbrauerei 公式サイト",
+      "url": "https://www.eschweger-klosterbrauerei.de/unsere-biere",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.hops",
+        "spec.malt",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Historie als Privat- u. Klosterbrauerei",
+      "publisher": "Eschweger Klosterbrauerei 公式サイト",
+      "url": "https://www.eschweger-klosterbrauerei.de/brauerei/historie",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Historie（修道院時代）",
+      "publisher": "Eschweger Klosterbrauerei 公式サイト",
+      "url": "https://www.eschweger-klosterbrauerei.de/brauerei/historie-2",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "トップページにも年齢確認（16歳以上か）の表示があったが回答せず、本文は取得できた。創業年は沿革ページで1839年（Andreas Brauerei の設立）と1817〜1822年のAndreas Bier の記述が併存し、トップの「180年以上」「185年」とも揃わないため null。会社名（Eschweger Klosterbrauerei GmbH）はフッターの住所のみで maker は null。Eschweger Klosterbräu、Jacobinus Klosterbiere は銘柄ラインとして挙げられるが定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

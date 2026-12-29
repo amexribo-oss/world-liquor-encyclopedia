@@ -1,0 +1,96 @@
+{
+  "id": "tring-brewery",
+  "name": "トリング・ブルワリー",
+  "nameEn": "Tring Brewery",
+  "kana": "とりんぐ ぶるわりー",
+  "type": "beer",
+  "country": "gb",
+  "area": "イングランド、ハートフォードシャー州トリング",
+  "maker": "The Tring Brewery Company",
+  "founded": {
+    "year": 1992,
+    "what": "The Tring Brewery Company の設立"
+  },
+  "abv": {
+    "value": "4.0%",
+    "product": "Ridgeway Bitter"
+  },
+  "summary": "ハートフォードシャー州トリングのビール醸造所で、伝統的なビターからスモークビール、スタウトまで醸造している。",
+  "history": "公式サイトによると、同社は1992年に設立され、50年以上醸造所が無かった西ハートフォードシャーの町トリングで醸造を復活させた。最初の銘柄 Ridgeway Bitter は Richard Shardlow が1992年に醸造し、その後は土地の伝説や民話をテーマにコア・レンジを育ててきたと説明している。",
+  "production": "公式サイトによると、醸造所内にタップルームの The Piggeries を構える。ラインアップはコア・レンジのエール、キーグ、季節限定品で、伝統的なイングリッシュ・ビターからヘイジーなペールエール、スモークビール、スタウトまでの幅広いスタイルを造ると説明している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "Styrian Goldings",
+      "product": "Ridgeway Bitter"
+    },
+    {
+      "key": "malt",
+      "value": "英国産の麦芽",
+      "product": "Ridgeway Bitter"
+    },
+    {
+      "key": "style",
+      "value": "伝統的なイングリッシュ・ビターからヘイジーなペールエール、スモークビール、スタウトまで"
+    }
+  ],
+  "products": [
+    {
+      "name": "Ridgeway Bitter",
+      "abv": "4.0%",
+      "note": "公式サイトが最初の銘柄とし、コア・レンジの一つに挙げる"
+    }
+  ],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Tring Brewery - Award winning beers brewed in Hertfordshire（トップページ）",
+      "publisher": "Tring Brewery 公式サイト",
+      "url": "https://tringbrewery.co.uk/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "products"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Tring Brewery 公式サイト",
+      "url": "https://tringbrewery.co.uk/our-beers/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "abv",
+        "spec.hops",
+        "spec.malt",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Tring brewery tours",
+      "publisher": "Tring Brewery 公式サイト",
+      "url": "https://tringbrewery.co.uk/tring-brewery-tours/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Tring Brewery named Official Beer of the Ridgeway National Trail",
+      "publisher": "Tring Brewery 公式サイト",
+      "url": "https://tringbrewery.co.uk/official-beer-of-the-ridgeway-national-trail/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "products"
+      ]
+    }
+  ],
+  "note": "トップページに「Are you over 18 years of age?」の年齢確認表示があったが回答せず、本文は取得できた。Our Beers ページはビール名が本文に出ず ABV と説明のみで、Ridgeway の記述がある 4.0% の区画を Ridgeway Bitter の値とした（要照合）。タップルームの「cider, spirits and mead」は販売品であり製造とは書かず。受賞歴は書かず。",
+  "updated": "2026-12-29"
+}
