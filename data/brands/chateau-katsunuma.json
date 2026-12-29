@@ -1,0 +1,70 @@
+{
+  "id": "chateau-katsunuma",
+  "name": "シャトー勝沼",
+  "nameEn": "Chateau Katsunuma",
+  "kana": "しゃとーかつぬま",
+  "type": "wine",
+  "country": "jp",
+  "area": "山梨県甲州市勝沼町菱山",
+  "maker": "株式会社シャトー勝沼",
+  "summary": "山梨県甲州市勝沼町のワイナリー。自社畑のほか、直売店やレストランがある。",
+  "history": "公式サイトによると、1877年（明治10年）にブドウ栽培を行っていた創業者の今村與三郎がワイン醸造を行ったことが、シャトー勝沼のはじまりだと説明している。",
+  "production": "公式サイトは、ぶどうの栽培から醸造、販売までを一貫して行い、人任せにしないことがワインづくりのポリシーだと説明している。鳥居平に自社畑を持つとしている。",
+  "publicNote": "公式サイトは年数を「創業150年」「140余年」「130余年」の複数の言い方で紹介しているため、創業年は載せていない。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "シャトー勝沼（トップページ）",
+      "publisher": "シャトー勝沼 公式サイト",
+      "url": "https://www.chateauk.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "BRAND（シャトー勝沼のワイン作り）",
+      "publisher": "シャトー勝沼 公式サイト",
+      "url": "https://www.chateauk.co.jp/brand/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "シャトー勝沼 公式サイト",
+      "url": "https://www.chateauk.co.jp/corporation/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "WINERY",
+      "publisher": "シャトー勝沼 公式サイト",
+      "url": "https://www.chateauk.co.jp/winery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "FARM",
+      "publisher": "シャトー勝沼 公式サイト",
+      "url": "https://www.chateauk.co.jp/farm/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "summary"
+      ]
+    }
+  ],
+  "note": "年数の表現が「創業150年」（トップのタイトル）「140余年」「130余年」（BRAND）で食い違い、1877年も「創業」の年と直接は書かれていないため founded は null。出典の「全て一貫した手作り」は「手作り」を避けて言い換えた。商品は通販サイト（chateauk.jp）側にあり読んでいないため products は空。レストランと宝飾店も併設。",
+  "updated": "2026-12-29"
+}

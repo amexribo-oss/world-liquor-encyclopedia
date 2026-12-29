@@ -1,0 +1,63 @@
+{
+  "id": "due-punti-vineyards",
+  "name": "Due Punti Vineyards",
+  "nameEn": "Due Punti Vineyards",
+  "kana": "どぅえ ぷんてぃ",
+  "type": "wine",
+  "country": "jp",
+  "area": "北海道北斗市文月",
+  "summary": "北海道北斗市文月の畑でぶどうを育て、ワインを造る生産者。",
+  "history": "公式サイトによると、ワイン生産者の井坂真介は、輸入ワインの営業やニュージーランド・ロンドン・イタリアでの経験を経て、北海道余市町のキャメルファームで3ヴィンテージの醸造に携わった。2020年2月にDUE PUNTI株式会社を設立したと説明している。",
+  "production": "公式サイトによると、畑は北斗市にあり、粘土質の下層土の上に黒ボク土壌の表土がある。2025年現在の植栽面積は2haで、植えている品種はピノ・ノワール、ピノ・ブラン、シャルドネ、ツヴァイゲルト、メルロー、ピノ・グリ、ソーヴィニヨン（ブラン、グリ）、サヴァニャン、リースリング、カベルネ・フラン、Sauvitage。ヴィンテージごとの気候データと、ワインごとのテクニカルシート（PDF）も公開している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "2025年現在、植栽面積2haの畑の品種：ピノ・ノワール、ピノ・ブラン、シャルドネ、ツヴァイゲルト、メルロー、ピノ・グリ、ソーヴィニヨン（ブラン、グリ）、サヴァニャン、リースリング、カベルネ・フラン、Sauvitage"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About（The Story / The Land / The Wine-grower）",
+      "publisher": "Due Punti Vineyards 公式サイト",
+      "url": "https://www.due-punti-vineyards.com/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Due Punti Vineyards 公式サイト",
+      "url": "https://www.due-punti-vineyards.com/vineyards",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vintage",
+      "publisher": "Due Punti Vineyards 公式サイト",
+      "url": "https://www.due-punti-vineyards.com/vintage",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Our Wines（Technical sheet）",
+      "publisher": "Due Punti Vineyards 公式サイト",
+      "url": "https://www.due-punti-vineyards.com/technical",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "会社の設立（2020年2月）は創業扱いにせず founded は null。maker は設立の記述のみで製造者としての記載が弱いため null。ワインは年産ごとのリリースで通年・定番の明記が無く products は空。kana は「ドゥエ プンティ」の読みのみ出典にある。ヴィンヤードの品種一覧は自社畑のもので、ワインには他の畑（Aki・Hirose など）のぶどうも使われるため銘柄全体の原料とはしていない。サイトは Wix 製。",
+  "updated": "2026-12-29"
+}

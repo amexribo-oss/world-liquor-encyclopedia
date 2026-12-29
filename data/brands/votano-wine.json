@@ -1,0 +1,50 @@
+{
+  "id": "votano-wine",
+  "name": "VOTANO WINE",
+  "nameEn": "VOTANO WINE",
+  "type": "wine",
+  "country": "jp",
+  "area": "長野県塩尻市洗馬",
+  "maker": "農業生産法人 株式会社VOTANO WINE",
+  "summary": "長野県塩尻市洗馬の奈良井川沿いの畑でワイン用ぶどうを栽培するワイナリー。",
+  "history": "公式サイトの会社概要によると、2007年当初は自ブランド（VOTANO VINEYARD）のワインを委託醸造で販売し、2012年秋に自社ワイナリー（VOTANO WINE）でワイン醸造を開始した。",
+  "production": "公式サイトによると、洗馬の奈良井川沿いにあるゴロゴロとした石だらけの畑でワイン用ぶどうを栽培している。ジュラ紀地層の木曽・飛騨山系から流れ出た奈良井川のミネラルを含む畑で、テロワールとしての「洗馬」の確立を目指すと説明している。",
+  "taste": "公式サイトは、洗馬ワインの共通点はミネラル感だと説明している。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "VOTANO WINE（トップページ）",
+      "publisher": "VOTANO WINE 公式サイト",
+      "url": "https://votanowine.info/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "VOTANO WINE 公式サイト",
+      "url": "https://votanowine.info/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "'24VT販売のご案内",
+      "publisher": "VOTANO WINE 公式サイト",
+      "url": "https://votanowine.info/23wine-2/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste"
+      ]
+    }
+  ],
+  "note": "会社の設立（2010年2月25日）は創業ではないため founded は null。年産ごとの販売案内が中心で通年・定番の明記が無く products と specs は空（一部の年産は近隣のぶどうを使うため原料の一般化も避けた）。年産ページ「’24VT販売のご案内」の記述（洗馬ワインの共通点）を taste に使用。kana は読みの明記が無く null。",
+  "updated": "2026-12-29"
+}

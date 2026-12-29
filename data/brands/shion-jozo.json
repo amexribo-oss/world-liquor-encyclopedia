@@ -1,0 +1,82 @@
+{
+  "id": "shion-jozo",
+  "name": "四恩醸造",
+  "kana": "しおんじょうぞう",
+  "type": "wine",
+  "country": "jp",
+  "area": "山梨県山梨市牧丘町",
+  "abv": {
+    "value": "12%",
+    "product": "マーガレット"
+  },
+  "summary": "山梨県山梨市牧丘町のワイナリー。料理と合わせやすい辛口ワインを得意とする。",
+  "history": "公式サイトによると、牧丘町で育った巨峰に感動し、1986年から学校法人四恩学園の自然教育拠点として牧丘町でぶどう畑の栽培に取り組み、2007年にワイナリーを開業した。",
+  "production": "公式サイトによると、辛口ワインを得意としている。白ワイン「マーガレット」は、山梨県笛吹市および甲州市産の甲州を5カ月間、タンクの中で澱の上で熟成させるシュール・リー製法で造ると説明している。",
+  "taste": "公式サイトは、辛口ワインを得意とし、料理との相性が良いワインだと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "山梨県産甲州ぶどう（笛吹市および甲州市産）",
+      "product": "マーガレット"
+    },
+    {
+      "key": "style",
+      "value": "シュール・リー製法（5カ月熟成）の極辛口",
+      "product": "マーガレット"
+    },
+    {
+      "key": "classification",
+      "value": "日本ワイン、白ワイン",
+      "product": "マーガレット"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "四恩醸造（トップページ）",
+      "publisher": "四恩醸造 公式サイト",
+      "url": "https://shion-winery.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "四恩醸造のご紹介",
+      "publisher": "四恩醸造 公式サイト",
+      "url": "https://shion-winery.co.jp/sion-dis/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "ワイン（商品紹介）",
+      "publisher": "四恩醸造 公式サイト",
+      "url": "https://shion-winery.co.jp/wine/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "マーガレット",
+      "publisher": "四恩醸造 公式サイト",
+      "url": "https://shion-winery.co.jp/wine/margaret/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "abv",
+        "spec.grapes",
+        "spec.style",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "創業年は「1986年から」「2007年に開業」「2007年に誕生」と表現が分かれるため founded は null。ワインの種類数はトップ・紹介ページ（6種）と一覧（名称7件）で食い違うため書かず。商品に通年・定番の明記が無く products は空。商品ページ（マーガレット）は2019年7月30日付のため abv は商品名つきで記録。maker はフッターの住所欄にしか社名が無いため null。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "gakufarm",
+  "name": "ガクファーム",
+  "nameEn": "GAKUFARM & WINERY",
+  "kana": "がくふぁーむ",
+  "type": "wine",
+  "country": "jp",
+  "area": "長野県松本市笹賀",
+  "summary": "長野県松本市のワイナリー。松本平南西部の複合扇状地にぶどう畑がある。",
+  "history": "公式サイトによると、2020年9月2日に酒造免許を取得し、ガクファーム&ワイナリーとしてスタートした。信州松本平ワインシードル特区を利用したワイナリーと説明している。",
+  "production": "公式サイトによると、畑は松本平南西部の複合扇状地にあり、冷涼な空気と強い陽射し、昼夜と年間の気温差が大きい内陸性気候の土地だという。ワイン用ぶどうを栽培し、苗木は台木と既存の葡萄樹から選抜した穂木を組み合わせて自家生産している。醸造では、ぶどうの野生酵母による発酵を取り入れながら、無理をしない醸造を心がけていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "ワイン用ぶどうの栽培品種：メルロ、ピノ・グリ、シャルドネ、ピノ・ノワール、カベルネ・フラン、シュナン・ブラン、シラー、ヴィオニエ、その他少量のさまざまな品種"
+    },
+    {
+      "key": "yeast",
+      "value": "ぶどうの野生酵母による発酵を取り入れる"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "GAKUFARM & WINERY（トップページ）",
+      "publisher": "ガクファーム 公式サイト",
+      "url": "https://gakufarm.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "土壌と気候",
+      "publisher": "ガクファーム 公式サイト",
+      "url": "https://gakufarm.jp/terroir",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "栽培と醸造",
+      "publisher": "ガクファーム 公式サイト",
+      "url": "https://gakufarm.jp/cultivation-brewing",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.grapes",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "アクセス",
+      "publisher": "ガクファーム 公式サイト",
+      "url": "https://gakufarm.jp/access",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "酒造免許の取得日は「創業」ではないため founded は null。maker はアクセスページの住所欄にしか会社名が無いため null。ワインは年産ごとのリリース案内で通年・定番の明記が無く products は空。栽培品種の一覧は購入ぶどうの有無が出典に無いため「栽培品種」と限定。生食用ぶどうも栽培している旨が出典にある。",
+  "updated": "2026-12-29"
+}
