@@ -1,0 +1,98 @@
+{
+  "id": "memuro-winery",
+  "name": "めむろワイナリー",
+  "nameEn": "MEMURO WINERY",
+  "kana": "めむろ わいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "北海道河西郡芽室町中美生",
+  "maker": "めむろワイナリー株式会社",
+  "founded": {
+    "year": 2019,
+    "what": "めむろワイナリー株式会社の設立（設立年月日は2019年2月1日）"
+  },
+  "abv": {
+    "value": "12.0度",
+    "product": "ひろがる 2025"
+  },
+  "summary": "北海道十勝の芽室町にあり、農業者と醸造家が共に同じ未来を見ると公式サイトが説明するワイナリー。",
+  "history": "公式サイトによると、畑作農家として培った土づくりの視点から、2016年にぶどうづくりの挑戦が始まった。めむろワイナリー株式会社の設立は2019年2月1日で、酒類（果実酒）醸造免許は2020年10月1日に取得したとしている。",
+  "production": "公式サイトは、「ブドウの品質を超えるワインを造ることはできない」との考えのもと、それぞれの農業人が育てたぶどうを個別に醸造する「畑ごとのワインづくり」を行うと説明している。醸造タンクは11種類・42本を取り揃えているとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "北海道十勝芽室町産。シャルドネ66％、ケルナー18％、ソーヴィニヨン・ブラン16％",
+      "product": "ひろがる 2025"
+    },
+    {
+      "key": "grapes",
+      "value": "北海道芽室町産の山幸、清見",
+      "product": "あわせる"
+    },
+    {
+      "key": "grapes",
+      "value": "北海道十勝芽室町産の清見",
+      "product": "たのしむ 清見ロゼ2025"
+    },
+    {
+      "key": "cask",
+      "value": "木樽の総容量は3.6kℓ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "めむろワイナリー（トップページ）",
+      "publisher": "めむろワイナリー 公式サイト",
+      "url": "https://memurowinery.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "ブドウ畑",
+      "publisher": "めむろワイナリー 公式サイト",
+      "url": "https://memurowinery.jp/vineyard/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "ワイナリー",
+      "publisher": "めむろワイナリー 公式サイト",
+      "url": "https://memurowinery.jp/winery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "めむろワイナリー 公式サイト",
+      "url": "https://memurowinery.jp/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "リリースワイン",
+      "publisher": "めむろワイナリー 公式サイト",
+      "url": "https://memurowinery.jp/winelist/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "リリースワインは年産つきの一覧で通年・定番の明記が無いので products は空。「アジア初」「日高山脈以東では初めて」などの初の主張、サポーターズクラブは書かず。取得は Node fetch で原文確認。",
+  "updated": "2026-12-29"
+}

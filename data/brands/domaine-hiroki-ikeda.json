@@ -1,0 +1,70 @@
+{
+  "id": "domaine-hiroki-ikeda",
+  "name": "ドメーヌ・ヒロキ",
+  "kana": "どめーぬ ひろき",
+  "type": "wine",
+  "country": "jp",
+  "area": "長野県北安曇郡池田町大字会染",
+  "maker": "株式会社ヴィニョブル安曇野",
+  "summary": "長野県北安曇郡池田町のワイナリー。公式サイトは、池田をワイン用ぶどう作りの条件が揃った大地と紹介している。",
+  "history": "公式サイトによると、運営会社のヴィニョブル安曇野は池田の地で2009年にぶどう作りに着手し、2020年3月にワイナリーが完成した。2020年7月に売店を開いて委託醸造のワインを販売し、2021年4月に自社醸造のワインの販売を始めた。",
+  "production": "公式サイトの概要は、醸造量を750ml換算で13,500本〜15,000本としている。挨拶のページでは、「ブドウの想い」を引き出すような、語りかけるような味わいのワインを創りたいと述べている。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "野生酵母で発酵",
+      "product": "ソーヴィニヨン・ブラン・ルヴュール・ソヴァージュ 2025"
+    },
+    {
+      "key": "grapes",
+      "value": "安曇野市で収穫された長野県土着品種の龍眼",
+      "product": "龍眼 2025"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "ワイナリー概要",
+      "publisher": "ドメーヌ・ヒロキ（株式会社ヴィニョブル安曇野）公式サイト",
+      "url": "https://domaine-hiroki.wine/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "maker",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "ご挨拶",
+      "publisher": "ドメーヌ・ヒロキ（株式会社ヴィニョブル安曇野）公式サイト",
+      "url": "https://domaine-hiroki.wine/greetings/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "商品（取扱いワイン）",
+      "publisher": "ドメーヌ・ヒロキ（株式会社ヴィニョブル安曇野）公式サイト",
+      "url": "https://domaine-hiroki.wine/product/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "ソーヴィニヨン・ブラン・ルヴュール・ソヴァージュ 2025",
+      "publisher": "ドメーヌ・ヒロキ（株式会社ヴィニョブル安曇野）公式サイト",
+      "url": "https://domaine-hiroki.wine/product/sauvignon_blanc_levure_sauvage/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "運営会社の設立（2008年4月、ぶどう栽培が先）はワイナリー創業ではないため founded は null。ワインは年産つきで通年・定番の明記が無いので products は空。コンクール受賞は書かず。取得は Node fetch で原文確認。",
+  "updated": "2026-12-29"
+}

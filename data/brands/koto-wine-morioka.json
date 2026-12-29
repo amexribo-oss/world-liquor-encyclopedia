@@ -1,0 +1,84 @@
+{
+  "id": "koto-wine-morioka",
+  "name": "KOTOワイン盛岡",
+  "nameEn": "KOTO WINE MORIOKA",
+  "kana": "ことわいん もりおか",
+  "type": "wine",
+  "country": "jp",
+  "area": "岩手県盛岡市乙部",
+  "maker": "株式会社KOTOワイン盛岡",
+  "founded": {
+    "year": 2021,
+    "what": "株式会社KOTOワイン盛岡の設立"
+  },
+  "summary": "岩手県盛岡市内の4地域の住民の力で誕生し、5つの農園と醸造所を有するワイナリー。",
+  "history": "公式サイトによると、5つの農園はもともとりんご園や牧草地だった土地で、地元企業ネットワークの活動により繋がりが生まれ、ぶどう園になった。最初の苗木が植えられたのは2018年で、200本の苗を植え、翌年にはさらに2000本を植えたとしている。",
+  "production": "公式サイトによると、自社ぶどう園は約2.4haで5つの区画に分かれ、マスカット・ベリーAを主軸としたさまざまな品種を育てている。房ごとタンクに入れて二酸化炭素と共に密閉する「マセラシオン・カルボニック製法」と、発酵途中のワインを瓶の中で発酵させる「ビン内一次発酵」の2つを採用している。",
+  "taste": "公式サイトは、発酵途中の味わいを瓶に詰めた甘口微炭酸ワインや、房ごとタンクで寝かせて渋みの抽出を抑えたワインを造っていて、自社で栽培したぶどうは発酵が進むとりんごやいちごの香りのするフルーティなワインに変化すると紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "自社ぶどう園ではマスカット・ベリーAを主軸に、さまざまな品種を育てている"
+    },
+    {
+      "key": "fermentation",
+      "value": "房ごとタンクに入れ二酸化炭素と共に密閉するマセラシオン・カルボニック製法と、発酵途中のワインを瓶の中で発酵させるビン内一次発酵"
+    },
+    {
+      "key": "style",
+      "value": "微炭酸の甘口ワイン",
+      "product": "KOTOペティアン"
+    },
+    {
+      "key": "style",
+      "value": "甘口のスティルワイン",
+      "product": "KOTOドルチェ"
+    },
+    {
+      "key": "style",
+      "value": "辛口のスティルワイン",
+      "product": "KOTOワイン"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "KOTOワイン盛岡（トップページ）",
+      "publisher": "KOTOワイン盛岡 公式サイト",
+      "url": "https://koto-wine.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "taste",
+        "area"
+      ]
+    },
+    {
+      "title": "KOTOワイン盛岡について",
+      "publisher": "KOTOワイン盛岡 公式サイト",
+      "url": "https://koto-wine.com/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "founded",
+        "area",
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "ワインリスト",
+      "publisher": "KOTOワイン盛岡 公式サイト",
+      "url": "https://koto-wine.com/products/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "ワインリストは年産・通年の明記が無いので products は空にし、種類の説明は product つきの spec.style に。ペティアンは毎年12月発売。ラベルの物語は書かず。取得は Node fetch で原文確認。",
+  "updated": "2026-12-29"
+}

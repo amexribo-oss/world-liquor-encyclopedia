@@ -1,0 +1,80 @@
+{
+  "id": "bookroad-winery-tokyo",
+  "name": "葡蔵人（BookRoad）",
+  "nameEn": "BookRoad",
+  "type": "wine",
+  "country": "jp",
+  "area": "東京都台東区台東",
+  "abv": {
+    "value": "11%",
+    "product": "2025 醸し甲州"
+  },
+  "summary": "東京都台東区にある、国産ぶどう100％の日本ワインを醸造する都市型ワイナリー。",
+  "history": "公式サイトによると、ワインをより身近に感じてもらい、ワインが繋ぐ縁を大切にしたいとの想いから、2017年に台東区の現在地でワイン造りを始めた。",
+  "production": "公式サイトによると、長野県・山梨県と茨城県の契約農家のぶどうを使い、東京で国産ぶどう100％の日本ワインとして醸造している。醸造にはステンレスタンクを使い、年間生産本数はフルボトルで24,000本としている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "100％国産ぶどう。長野県・山梨県と茨城県の契約農家のぶどうを使用"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスタンクを使用。1階と2階の醸造スペースに1000L×4、500L×4、200L×1、20L×20のタンクがある"
+    },
+    {
+      "key": "grapes",
+      "value": "長野県安曇野産シャルドネ100％",
+      "product": "2025シャルドネ"
+    },
+    {
+      "key": "grapes",
+      "value": "山梨県勝沼町産の甲州",
+      "product": "2025 醸し甲州"
+    }
+  ],
+  "products": [
+    {
+      "name": "醸し甲州",
+      "abv": "11%",
+      "note": "公式サイトが定番と紹介する、山梨県勝沼町産の甲州。2025年産のページに基づく"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BookRoad（トップページ）",
+      "publisher": "葡蔵人（BookRoad）公式サイト",
+      "url": "https://www.bookroad.tokyo/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "2025シャルドネ",
+      "publisher": "葡蔵人（BookRoad）公式サイト",
+      "url": "https://www.bookroad.tokyo/items/127924321",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "2025　醸し甲州",
+      "publisher": "葡蔵人（BookRoad）公式サイト",
+      "url": "https://www.bookroad.tokyo/items/143121063",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "products",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "運営は有限会社K’sプロジェクト（特商法表記）だが、本文に製造者としての記載が無いので maker は null。2017年は「ワイン造りをスタート」のため founded は null。「日本ワイナリーアワード」の記述は書かず。価格・ネットショップの会員制度は書かず。出典はトップと商品ページ（独自ドメインのショップ）。取得は Node fetch で原文確認。",
+  "updated": "2026-12-29"
+}

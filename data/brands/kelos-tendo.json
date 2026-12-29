@@ -1,0 +1,93 @@
+{
+  "id": "kelos-tendo",
+  "name": "ドメーヌ ケロス",
+  "nameEn": "KELOS",
+  "kana": "どめーぬ けろす",
+  "type": "wine",
+  "country": "jp",
+  "area": "山形県天童市荒谷",
+  "maker": "株式会社KELOS",
+  "founded": {
+    "year": 2022,
+    "what": "株式会社KELOSの設立"
+  },
+  "summary": "山形県天童市荒谷の自社畑で栽培したぶどうのみを原料に、ワインを醸造するワイナリー。",
+  "history": "公式サイトのワインリストのページによると、新規就農した2018年ヴィンテージから自社ぶどうを他のワイナリーに持ち込む委託醸造を始め、ワイナリーを開設した2022年からは自社醸造だという。企業概要では、株式会社KELOSの設立を2022年1月11日としている。",
+  "production": "公式サイトによると、畑は10か所あり、ヴィニフェラ種は主に垣根仕立て、マスカット・ベーリーAなど在来品種は棚仕立てで育てている。醸造では補糖や酸化防止剤の添加を極力減らし、極端な清澄や濾過、加熱処理はしないと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "赤ワイン用はメルロー、カベルネ・ソーヴィニヨン、プティ・ヴェルド、カベルネ・フラン、マスカット・ベーリーA、キャンベル・アーリー、スチューベン、小公子。白ワイン用はシャルドネ、プティ・マンサン、ソーヴィニヨン・ブラン、セミヨン、アルバリーニョ、甲州"
+    },
+    {
+      "key": "filtration",
+      "value": "極端な清澄や濾過、加熱処理はしない"
+    },
+    {
+      "key": "cask",
+      "value": "2023年にフランスから輸入したトロンセの木樽。カベルネ・ソーヴィニヨン、メルローほかをアッサンブラージュした「ルージュ」と「マスカット・ベーリーA」で樽熟成のワインを造っている"
+    },
+    {
+      "key": "fermentation",
+      "value": "アルコール発酵や貯酒は、ステンレスタンクの1000ℓと500ℓ、および小型容器の60ℓ〜120ℓでおこなう"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "kelos.co.jp（トップページ）",
+      "publisher": "ドメーヌ ケロス（株式会社KELOS）公式サイト",
+      "url": "https://www.kelos.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "畑とワイナリー（企業概要）",
+      "publisher": "ドメーヌ ケロス（株式会社KELOS）公式サイト",
+      "url": "https://www.kelos.co.jp/about",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "founded",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "ぶどう畑",
+      "publisher": "ドメーヌ ケロス（株式会社KELOS）公式サイト",
+      "url": "https://www.kelos.co.jp/%E8%A4%87%E8%A3%BD-%E3%81%B6%E3%81%A9%E3%81%86%E7%95%91",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "ワイナリー",
+      "publisher": "ドメーヌ ケロス（株式会社KELOS）公式サイト",
+      "url": "https://www.kelos.co.jp/%E8%A4%87%E8%A3%BD-%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.filtration",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "ワインリスト",
+      "publisher": "ドメーヌ ケロス（株式会社KELOS）公式サイト",
+      "url": "https://www.kelos.co.jp/%E3%83%AF%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "創業年は会社の設立日（2022-01-11）のみ。農薬の記述は畑ページ（化学農薬は使いません／最小の使用）とヴィンテージページ（殺菌剤を使用）で表現が揺れるため書かず。ヴィンテージ別のワイン情報は通年・定番の明記が無いので products は空。受賞等は書かず。取得は Node fetch で原文確認。",
+  "updated": "2026-12-29"
+}

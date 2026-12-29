@@ -1,0 +1,75 @@
+{
+  "id": "gio-hills-winery",
+  "name": "ジオヒルズワイナリー",
+  "nameEn": "GioHills Winery",
+  "kana": "じおひるず わいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "長野県小諸市山浦",
+  "maker": "ジオヒルズワイナリー",
+  "summary": "長野県小諸市の御牧ケ原にあるワイナリー。自社畑のぶどうで醸造するドメーヌシリーズを掲げる。",
+  "history": "公式サイトの沿革によると、2002年に御牧ケ原でマンズワインの契約農家としてワイン用ぶどうの栽培に着手し、シャルドネを888本定植した。2018年にジオヒルズワイナリーが完成して初醸造を行い、2019年にスパークリングワインの製造を始めた。",
+  "production": "公式サイトによると、御牧ケ原は標高700mから800mほどの準高冷地で、土壌は黄赤色の粘土を多く含むローム層が広がる強粘土質。年間降水量は985mmと非常に少ないと説明している。",
+  "publicNote": "設立の年は、公式サイトの沿革（2016年に株式会社ジオヒルズ設立）と会社概要（設立年月日2018年11月1日）で記載が異なるため載せていません。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネ、ピノ・ノワール。2023vinからはムニエも加える",
+      "product": "ÁNH SÁNG SPARKLING"
+    },
+    {
+      "key": "age",
+      "value": "シャンパーニュ製法で3年以上熟成",
+      "product": "ÁNH SÁNG SPARKLING"
+    },
+    {
+      "key": "style",
+      "value": "アンセストラル製法のスパークリングワイン",
+      "product": "BÌNH MINH Mimakigahara"
+    },
+    {
+      "key": "age",
+      "value": "自社畑の葡萄で醸造し、1年熟成させたドメーヌシリーズ",
+      "product": "Mimakigahara"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "私たちについて",
+      "publisher": "ジオヒルズワイナリー 公式サイト",
+      "url": "https://giohills.jp/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "ジオヒルズワイナリー 公式サイト",
+      "url": "https://giohills.jp/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "ワイン",
+      "publisher": "ジオヒルズワイナリー 公式サイト",
+      "url": "https://giohills.jp/wine/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "spec.grapes",
+        "spec.age",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "設立年は沿革（2016年 株式会社ジオヒルズ設立）と会社概要（2018年11月1日）で食い違うため founded は null。会社概要の事業内容にワイン・シードル醸造とあるが、ワイナリー名・商品の中心がワインのため type は wine。商品は価格つきの一覧のみで通年・定番の明記が無いので products は空。著名人のメッセージは書かず。取得は Node fetch で原文確認。",
+  "updated": "2026-12-29"
+}
