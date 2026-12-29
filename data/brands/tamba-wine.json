@@ -1,0 +1,99 @@
+{
+  "id": "tamba-wine",
+  "name": "丹波ワイン",
+  "nameEn": "Tamba Wine",
+  "type": "wine",
+  "country": "jp",
+  "area": "京都府船井郡京丹波町",
+  "maker": "丹波ワイン株式会社",
+  "founded": {
+    "year": 1979,
+    "what": "創業"
+  },
+  "summary": "京都府京丹波町のワイナリー。自社農園のぶどうで京都丹波シリーズを造る。",
+  "history": "公式サイトによると、黒井哲夫が1979年に京都丹波で創業し、丹波ワイン株式会社を1979年4月17日に設立した。最初の醸造所は日本酒蔵を借りて始めた。",
+  "production": "公式サイトによると、畑は草生栽培で除草剤を使わず、垣根仕立てでぶどうを育てる。白ワインは半年程度、赤ワインは12〜24か月程度の樽熟成を行う。",
+  "taste": "公式サイトは、和食に合うできる限り雑味の少ないワインを目指すと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "公式サイトが丹波で栽培している品種の一部として紹介するのは、ピノ・ノワール、ピノ・ブラン、タナ、シャルドネ、カベルネ・ソーヴィニヨン、セミヨン、サンジョヴェーゼ、ソーヴィニヨン・ブラン"
+    },
+    {
+      "key": "cask",
+      "value": "白ワインは半年程度、赤ワインは12〜24か月程度の樽熟成"
+    },
+    {
+      "key": "fermentation",
+      "value": "シャルドネは樽発酵・樽熟成",
+      "product": "シャルドネ"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "丹波ワインについて",
+      "publisher": "丹波ワイン 公式サイト",
+      "url": "https://www.tambawine.co.jp/about/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "founded",
+        "history",
+        "maker",
+        "area"
+      ]
+    },
+    {
+      "title": "あゆみ",
+      "publisher": "丹波ワイン 公式サイト",
+      "url": "https://www.tambawine.co.jp/history/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "ぶどう畑",
+      "publisher": "丹波ワイン 公式サイト",
+      "url": "https://www.tambawine.co.jp/vineyards/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "ぶどう品種",
+      "publisher": "丹波ワイン 公式サイト",
+      "url": "https://www.tambawine.co.jp/grape/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.grapes",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "醸造",
+      "publisher": "丹波ワイン 公式サイト",
+      "url": "https://www.tambawine.co.jp/winery/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "taste",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "ワイン一覧",
+      "publisher": "丹波ワイン 公式サイト",
+      "url": "https://www.tambawine.co.jp/wine-liset/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "products",
+        "summary"
+      ]
+    }
+  ],
+  "note": "ぶどうの栽培品種数は公式ページ間で食い違う（48種・50種）ため書かず。評価・賞の記述や最上級の表現も書かず。商品はシリーズ単位の紹介で、アルコール度数は出典に無し。",
+  "updated": "2026-12-30"
+}
