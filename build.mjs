@@ -942,14 +942,27 @@ ${ad ? `<p class="small">参考：<a href="${esc(ad.url)}" rel="noopener" target
   const path = "";
   const r = "";
   const recent = [...brands].sort((a, b) => latestDate(b).localeCompare(latestDate(a)) || jaSort(a, b)).slice(0, 12);
-  const body = `<section class="hero">
-  <h1>${esc(SITE)}</h1>
-  <p>日本酒からテキーラ、白酒、マッコリまで。世界のお酒を<strong>出典つき</strong>で調べられる百科事典です。</p>
+  // バナーに使う写真（種類ページの写真。利用条件を確認できたものだけ）
+  const bannerIds = ["sake", "wine", "whisky", "tequila", "beer", "awamori"];
+  const bannerTypes = bannerIds.map((id) => types.find((t) => t.id === id)).filter((t) => t && t.image);
+  const lead = `日本酒からテキーラ、白酒、マッコリまで。世界のお酒を<strong>出典つき</strong>で調べられる百科事典です。`;
+  const bannerHtml = bannerTypes.length >= 3
+    ? `<div class="hero-band">${bannerTypes.map((t) => `<img src="${esc(sized(t.image.thumb, 500))}" alt="" loading="eager" decoding="async">`).join("")}<div class="hero-over"><h1>${esc(SITE)}</h1><p>${lead}</p></div></div>`
+    : "";
+  const bannerCredit = bannerHtml
+    ? `<p class="hero-credit">バナーの写真：${bannerTypes.map((t) => `<a href="${esc(t.image.page)}" rel="noopener" target="_blank">${esc(t.name.replace(/（.*$/, ""))}</a>（${esc(t.image.author)}／${esc(t.image.license)}）`).join("、")}。いずれも Wikimedia Commons。</p>`
+    : "";
+  const body = `<section class="hero${bannerHtml ? " hero-photo" : ""}">
+  ${bannerHtml || `<h1>${esc(SITE)}</h1>
+  <p>${lead}</p>`}
+  <div class="hero-main">
   <form class="big-search" action="search/" method="get" role="search">
     <input type="search" name="q" placeholder="銘柄・種類・国を入力（例：獺祭、ウイスキー、メキシコ）" aria-label="サイト内検索">
     <button type="submit">検索</button>
   </form>
   <ul class="stats"><li><strong>${types.length}</strong>種類</li><li><strong>${liveCountries.length}</strong>か国</li><li><strong>${brands.length}</strong>銘柄</li><li><strong>${sourceCount}</strong>件の出典</li></ul>
+  ${bannerCredit}
+  </div>
 </section>
 <nav class="deep-links" aria-label="くわしく調べる">${brands.some((b) => b.specs?.length) ? `<a href="specs/">スペックから引く</a><a href="search/?spec=1">スペックのある銘柄</a>` : ""}<a href="japan/">都道府県から探す</a>${existsSync(join(ROOT, "data", "directory", "jp-sake.json")) ? `<a href="makers/">蔵元名鑑</a>` : ""}<a href="compare/">銘柄を比べる</a>${glossary.length ? `<a href="glossary/">用語集</a>` : ""}<a href="timeline/">年表</a><a href="stats/">統計</a><a href="corrections/">訂正の記録</a><a href="sources/">出典一覧</a></nav>
 <section><h2>種類から探す</h2>

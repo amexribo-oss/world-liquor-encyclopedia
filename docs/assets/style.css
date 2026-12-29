@@ -60,6 +60,16 @@ h2 a { text-decoration: none; color: inherit; }
 /* トップ */
 .hero { text-align: center; padding: 28px 16px 24px; background: linear-gradient(180deg, #fff 0%, var(--soft) 100%); border: 1px solid var(--line); border-radius: var(--radius); }
 .hero h1 { margin-top: 0; letter-spacing: .08em; }
+.hero-photo { padding: 0; overflow: hidden; }
+.hero-band { position: relative; display: grid; grid-template-columns: repeat(6, 1fr); height: 230px; background: #2a1016; }
+.hero-band > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero-over { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 16px; color: #fff; background: linear-gradient(180deg, rgba(42, 16, 22, .50) 0%, rgba(42, 16, 22, .72) 100%); }
+.hero-over h1 { margin: 0 0 8px; color: #fff; font-size: clamp(1.8rem, 5vw, 2.8rem); text-shadow: 0 2px 12px rgba(0, 0, 0, .5); }
+.hero-over p { margin: 0; font-size: 1.02rem; text-shadow: 0 1px 8px rgba(0, 0, 0, .5); }
+.hero-over strong { color: #ffd9a0; }
+.hero-main { padding: 6px 16px 20px; }
+.hero-credit { margin: 14px auto 0; max-width: 860px; font-size: .72rem; line-height: 1.6; color: var(--muted); }
+.hero-credit a { color: var(--muted); }
 .big-search { display: flex; max-width: 640px; margin: 16px auto 8px; }
 .big-search input { flex: 1; font-size: 1.05rem; padding: 12px 14px; border-radius: 10px 0 0 10px; }
 .big-search button { padding: 12px 22px; border-radius: 0 10px 10px 0; font-size: 1.05rem; }
@@ -171,6 +181,9 @@ mark { background: #ffe9a8; color: inherit; padding: 0 1px; border-radius: 2px; 
 
 /* スマートフォン */
 @media (max-width: 720px) {
+  .hero-band { grid-template-columns: repeat(3, 1fr); height: 200px; }
+  .hero-band > img:nth-of-type(n+4) { display: none; }
+  .hero-over p { font-size: .92rem; }
   body { font-size: 15px; }
   .wrap { padding: 0 14px; }
   .head-row { gap: 8px; }
