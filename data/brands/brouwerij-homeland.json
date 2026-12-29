@@ -1,0 +1,107 @@
+{
+  "id": "brouwerij-homeland",
+  "name": "Brouwerij Homeland",
+  "nameEn": "Brouwerij Homeland",
+  "type": "beer",
+  "country": "nl",
+  "area": "アムステルダム（旧海軍造船所の敷地）",
+  "abv": {
+    "value": "6.4%",
+    "product": "Homeland Blond"
+  },
+  "summary": "アムステルダムの旧海軍造船所にある醸造所で、公式サイトによると年に25〜30種ほどのビールを造り、ノンアルコールもある。",
+  "history": "公式サイトによると、2015年にKoen Vollaers と Joost Carlierがアムステルダムの旧海軍造船所で醸造所を始め、2017年末に醸造家の息子Bart Maesが加わって3人体制になった。",
+  "production": "公式サイトによると、醸造所は電気式の蒸気発生器で動き、屋根の太陽光パネルで電力をまかなう。高性能のマッシュフィルターを使い、麦芽の搾りかすは農場の豚へ送る。ホップは敷地の試験畑でも育て、オーツ麦は風車の製粉所から仕入れ、ビールは缶かステンレス樽に詰める。",
+  "taste": "公式サイトは、Homeland Tripelを、スパイシーでボリュームがあり、わずかな神秘性を持つビールと紹介している。Puur Pilsは、純粋で爽やかな飲み口の、いくらでも飲めるピルスと説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "上面発酵",
+      "product": "Homeland Wit"
+    },
+    {
+      "key": "malt",
+      "value": "オーツ麦と小麦を多めにしたモルト配合",
+      "product": "Zeebonk NEIPA"
+    },
+    {
+      "key": "ibu",
+      "value": "18",
+      "product": "Zeebonk NEIPA"
+    },
+    {
+      "key": "ibu",
+      "value": "16",
+      "product": "Puur Pils"
+    }
+  ],
+  "products": [
+    {
+      "name": "Homeland Blond",
+      "abv": "6.4%",
+      "note": "公式サイトが「一年を通して楽しめる」と説明するブロンドビール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brouwerij Homeland Amsterdam（トップページ）",
+      "publisher": "Brouwerij Homeland 公式サイト",
+      "url": "https://brouwerijhomeland.nl/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "taste"
+      ]
+    },
+    {
+      "title": "Onze bieren",
+      "publisher": "Brouwerij Homeland 公式サイト",
+      "url": "https://brouwerijhomeland.nl/onze-bieren/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "abv",
+        "products",
+        "spec.fermentation",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Onze brouwerij",
+      "publisher": "Brouwerij Homeland 公式サイト",
+      "url": "https://brouwerijhomeland.nl/onze-brouwerij/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Duurzaam brouwen",
+      "publisher": "Brouwerij Homeland 公式サイト",
+      "url": "https://brouwerijhomeland.nl/duurzaam-brouwen/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Webshop",
+      "publisher": "Brouwerij Homeland 公式サイト",
+      "url": "https://brouwerijhomeland.nl/winkel/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "products",
+        "taste",
+        "spec.fermentation",
+        "spec.malt",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "founded は「in 2015 ... een brouwerij begonnen」で設立の明記ではないため null。会社名の明記が無く maker は null。受賞メダルは書かず。商品の説明文は商品名の見出しが取れず、名前はWebshopページの表示で対応づけた。",
+  "updated": "2026-12-30"
+}

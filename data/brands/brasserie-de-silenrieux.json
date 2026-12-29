@@ -1,0 +1,78 @@
+{
+  "id": "brasserie-de-silenrieux",
+  "name": "Brasserie de Silenrieux",
+  "nameEn": "Brasserie de Silenrieux",
+  "type": "beer",
+  "country": "be",
+  "area": "ボーモンとフィリップヴィルの間（ベルギー南部）",
+  "abv": {
+    "value": "5.4%",
+    "product": "La Joseph"
+  },
+  "summary": "ベルギー南部の醸造所で、公式サイトによるとスペルト小麦のビール「ジョゼフ」とそばのビール「サラ」を上面発酵で造る。",
+  "history": "公式サイトによると、1991年にルーヴァン・ラ・ヌーヴの醸造研究所と協力して多くの研究を重ね、上面発酵のビール2種、スペルト小麦の「ジョゼフ」とそばの「サラ」を造った。のちに、原料がすべて有機で、認証機関Certisysの認証を受けたスペルト小麦とそばのビールも出している。",
+  "production": "公式サイトによると、ジョゼフとサラは二重の上面発酵で、瓶内でも酵母とともに再発酵させ、保存料も人工着色料も使わない。ジョゼフはおもにスペルト小麦、サラはそば粉を基本の原料とし、有機版は粉・麦芽・ホップ・香辛料まで有機農産物だけを使うと説明している。",
+  "taste": "公式サイトは、ジョゼフを意図的に濁らせたスペルト小麦の白ビールで、繊細な果実味と穏やかな香りがあると説明し、サラを茶色い色合いのビールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "おもにスペルト小麦",
+      "product": "La Joseph"
+    },
+    {
+      "key": "ingredients",
+      "value": "そば粉を基本の原料にする",
+      "product": "La Sara"
+    },
+    {
+      "key": "fermentation",
+      "value": "二重の上面発酵で、瓶内で酵母とともに再発酵",
+      "product": "La Joseph"
+    },
+    {
+      "key": "classification",
+      "value": "通常版とは別に、原料がすべて有機で5%の版があり、Certisysの認証を受けている",
+      "product": "La Joseph"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brasserie de Silenrieux（トップページ）",
+      "publisher": "Brasserie de Silenrieux 公式サイト",
+      "url": "https://www.brasseriedesilenrieux.be/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Nos Bières",
+      "publisher": "Brasserie de Silenrieux 公式サイト",
+      "url": "https://www.brasseriedesilenrieux.be/Nos_Bieres.B.htm",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Les Grains",
+      "publisher": "Brasserie de Silenrieux 公式サイト",
+      "url": "https://www.brasseriedesilenrieux.be/Les_Grains.C.htm",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "運営は無料サイト作成サービス（SiteW）で、ページは簡素（実質4ページ）。『brassins à façon』（受託醸造）や併設のタヴェルヌ・産品店の記述もあるが主体は自社ビール。創業年の明記が無く founded は null（1991年は最初の2種の誕生）。輸出先・受賞は書かず。クリスマスビール等は季節品で products は空。",
+  "updated": "2026-12-30"
+}

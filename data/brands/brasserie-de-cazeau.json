@@ -1,0 +1,91 @@
+{
+  "id": "brasserie-de-cazeau",
+  "name": "Brasserie de Cazeau",
+  "nameEn": "Brasserie de Cazeau",
+  "type": "beer",
+  "country": "be",
+  "area": "テンプルーヴ（グラン・トゥルネー）",
+  "founded": {
+    "year": 1753,
+    "what": "醸造所の創業"
+  },
+  "summary": "テンプルーヴの家族経営の醸造所で、公式サイトによるとろ過も低温殺菌もせず、瓶内で再発酵させる5種のビールを造る。",
+  "history": "公式サイトによると、カゾーの醸造所を示す最古の文書は1753年10月17日付で、以後8世代が受け継いだ。1969年にグラン・トゥルネー最後の稼働醸造所として製造をやめ、他社のビールを扱う商いに転じたが、2004年にLaurent Agache と Quentin Mariageが再開し、同年5月1日に最初の仕込みを行った。",
+  "production": "公式サイトによると、ビールは大麦とホップだけを原料にし、ろ過も低温殺菌もせず、瓶内で再発酵させる。煮沸では4種類のホップを時期を分けて加え、麦汁を23℃に冷やして酵母で発酵させたのち、約2℃で貯蔵する。瓶詰めのときに糖を加え、瓶内で再発酵させると説明している。",
+  "taste": "公式サイトは、酵母が自然に生む果実の香りの調和が特徴で、産地の違う新しいホップを試して個性的で洗練された香りを目指していると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "大麦とホップだけを使う（5種のビール共通の特徴として公式サイトが説明）"
+    },
+    {
+      "key": "hops",
+      "value": "苦味と香りの4種類のホップを、煮沸の時期を分けて加える"
+    },
+    {
+      "key": "yeast",
+      "value": "サッカロミセス・セレビシエ"
+    },
+    {
+      "key": "fermentation",
+      "value": "麦汁を23℃に冷やして発酵させ、約2℃で貯蔵したのち、瓶詰め時に糖を加えて瓶内で再発酵させる"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過も低温殺菌もしない"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brasserie de Cazeau | Brasserie artisanale à Tournai（トップページ）",
+      "publisher": "Brasserie de Cazeau 公式サイト",
+      "url": "https://brasseriedecazeau.be/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "founded",
+        "area",
+        "production",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "La brasserie et son histoire",
+      "publisher": "Brasserie de Cazeau 公式サイト",
+      "url": "https://brasseriedecazeau.be/brasserie/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Bières artisanales",
+      "publisher": "Brasserie de Cazeau 公式サイト",
+      "url": "https://brasseriedecazeau.be/bieres/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Fabrication de nos bières",
+      "publisher": "Brasserie de Cazeau 公式サイト",
+      "url": "https://brasseriedecazeau.be/fabrication/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "taste",
+        "spec.hops",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "founded は「créée en 1753」を採用（歴史ページは最古の文書が1753年と説明し矛盾しない）。5種の商品名（Tournay Blonde/de Noël/Noire/Triple、Saison Cazeau）は公式サイトにあるが年間定番の明記が無く products は空。アガシュ家の人物は history に最小限のみ。受賞・評価は書かず。",
+  "updated": "2026-12-30"
+}

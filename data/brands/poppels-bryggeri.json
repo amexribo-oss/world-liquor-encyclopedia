@@ -1,0 +1,97 @@
+{
+  "id": "poppels-bryggeri",
+  "name": "Poppels Bryggeri",
+  "nameEn": "Poppels Bryggeri",
+  "type": "beer",
+  "country": "se",
+  "area": "ヨンセレード",
+  "founded": {
+    "year": 2012,
+    "what": "醸造所の設立（15人のビール好きによる）"
+  },
+  "abv": {
+    "value": "0.3%",
+    "product": "Hoppy Alcohol Free Pale Ale"
+  },
+  "summary": "ヨンセレードのクラフトビール醸造所。公式サイトによると一部のビールは有機認証を受け、ノンアルコールの商品もある。",
+  "history": "公式サイトによると、2012年に15人のビール好きが設立し、同年12月にシステムボラゲットでの最初のビール「Brown Ale」を発売した。2015年にヨンセレードの新しい醸造所へ移り、2020年に併設のレストラン、2022年にイェーテボリ中心部のシティブリッゲリを開いた。",
+  "production": "公式サイトによると、ヨンセレードへの移転後は有機で醸造しており、2016年秋に認証の手続きも終えて、一部のビールが有機認証を受けている。製品ページはPoppelino、Core、Selection、Experimentalといったシリーズを紹介し、樽熟成のビールも造っている。",
+  "taste": "公式サイトは、ノンアルコールのHoppy Alcohol Free Pale Aleを、ホップが前に出て爽やかさと穏やかな南国風味があり、料理に合わせやすいと醸造責任者のコメントとして紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、酵母、天然グリコリピッド",
+      "product": "Hoppy Alcohol Free Pale Ale"
+    },
+    {
+      "key": "fermentation",
+      "value": "0.3%で発酵が止まる特別な酵母を使用",
+      "product": "Hoppy Alcohol Free Pale Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "Hoppy Alcohol Free Pale Ale"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Start - Poppels Bryggeri（トップページ）",
+      "publisher": "Poppels Bryggeri 公式サイト",
+      "url": "https://www.poppels.se/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Historia - Poppels Bryggeri",
+      "publisher": "Poppels Bryggeri 公式サイト",
+      "url": "https://www.poppels.se/community/poppels-historia/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Hoppy Alcohol Free Pale Ale - Poppels Bryggeri",
+      "publisher": "Poppels Bryggeri 公式サイト",
+      "url": "https://www.poppels.se/produkt/hoppy-alcohol-free-pale-ale/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "abv",
+        "taste",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Dryck - Poppels Bryggeri",
+      "publisher": "Poppels Bryggeri 公式サイト",
+      "url": "https://www.poppels.se/dryck/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Poppels Citybryggeri Göteborg - Poppels Bryggeri",
+      "publisher": "Poppels Bryggeri 公式サイト",
+      "url": "https://www.poppels.se/citybryggeriet/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "レストラン・シティブリッゲリも運営するが本体は醸造所。「Sveriges största ekobryggeri」等の最上級表現・受賞は書かず。シリーズは年間定番の明記が無いので products は空。abv は唯一商品ページで確認したノンアルコール商品の値。シティブリッゲリの開業年（2022）は歴史ページの見出し「2022: Poppels Citybryggeri」による。",
+  "updated": "2026-12-30"
+}

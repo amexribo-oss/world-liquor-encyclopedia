@@ -1,0 +1,77 @@
+{
+  "id": "hogberga-vinfabrik",
+  "name": "Högberga Vinfabrik",
+  "nameEn": "Högberga Vinfabrik",
+  "type": "wine",
+  "country": "se",
+  "area": "ストックホルム、リディンゲ",
+  "summary": "ストックホルムのリディンゲにあるワイナリーで、公式サイトによるとトスカーナのブドウを運んで醸造し、スピリッツも出す。",
+  "history": "公式サイトによると、トスカーナのブドウをスウェーデンへ運んでワインを造る案が2004年に生まれ、2009年まではティレソのガレージで造っていた。2010年からは自前のワイナリーで造っている。",
+  "production": "公式サイトによると、トスカーナ西海岸のマレンマの有機の2農園でブドウを摘み、冷却して約3日かけてリディンゲへ運ぶ。低温の状態で着くため低温浸漬になり、果実味の強いワインになるという。ステンレスのタンクで発酵させ、ブルゴーニュ産フランスオークのバリックで12〜15か月熟成する。エーランド北部のブドウも使う。",
+  "taste": "公式サイトは、冷却輸送による低温浸漬で果実味の強いワインになると説明し、いずれも時間とともに良くなる熟成向きのワインだとしている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "トスカーナ産はカベルネ・ソーヴィニヨン、メルロー、プティ・ヴェルド、サンジョヴェーゼ。エーランド北部のHorns Vingårdのブドウはピノ・ノワール、ボレロ、オーセロワ"
+    },
+    {
+      "key": "fermentation",
+      "value": "ステンレスのタンクで7〜10日発酵し、その後3〜7日の浸漬を延ばす。ナチュラルワインはブドウの天然酵母で発酵"
+    },
+    {
+      "key": "cask",
+      "value": "ブルゴーニュ産フランスオークの228リットルのバリックで12〜15か月"
+    },
+    {
+      "key": "filtration",
+      "value": "セルロースのフィルターでろ過してから瓶詰め。ナチュラルワインはろ過しない"
+    },
+    {
+      "key": "age",
+      "value": "出荷前に最低12か月の瓶熟成"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Vinfabrik（トップページ）",
+      "publisher": "Högberga Vinfabrik 公式サイト",
+      "url": "https://vinfabrik.se/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Om oss – Vinfabrik",
+      "publisher": "Högberga Vinfabrik 公式サイト",
+      "url": "https://vinfabrik.se/om-oss/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "spec.fermentation",
+        "spec.cask",
+        "spec.filtration",
+        "spec.age",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Våra viner – Vinfabrik",
+      "publisher": "Högberga Vinfabrik 公式サイト",
+      "url": "https://vinfabrik.se/category/vara-viner/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "体験イベント（Vinmakare för en dag）やギフトカードのページが多いが、主体はワイン醸造。founded は設立年の明記が無く null（2010年は自前の醸造所での製造開始）。オエノロジストの経歴・100点評価は書かず。「handskördar」（手摘み）は表現を避けて書かず。商品はヴィンテージ別で年間定番の明記が無く products は空。",
+  "updated": "2026-12-30"
+}

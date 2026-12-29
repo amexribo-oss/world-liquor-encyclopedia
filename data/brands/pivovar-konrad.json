@@ -1,0 +1,92 @@
+{
+  "id": "pivovar-konrad",
+  "name": "Pivovar Konrad",
+  "nameEn": "Pivovar Konrad",
+  "type": "beer",
+  "country": "cz",
+  "area": "ヴラチスラヴィツェ",
+  "summary": "ヴラチスラヴィツェの醸造所で、公式サイトによるとチェコのラガーを基本に、濃色・フレーバー付き・ノンアルコールのビールも出す。",
+  "history": "公式サイトによると、ヴラチスラヴィツェの醸造所は1998年5月25日に閉鎖が伝えられたが、1999年に会社HOLSを率いる人物がビール工場の建物を買い、2000年5月25日にコンラドの名で製造を再開した。2023年にはロゴや缶などのデザインを一新したと説明している。",
+  "production": "公式サイトによると、ヴラチスラヴィツェで自社の井戸の湧き水と選んだ原料を使い、昔からの製法を重んじてビールを造る。エール11°は淡色の大麦麦芽と小麦麦芽、アメリカ産ホップを使う上面発酵のビールと紹介している。",
+  "taste": "公式サイトは、エール11°を、しっかりした苦味に軽い果実味が重なる、爽やかで飲みやすいビールと説明している。",
+  "publicNote": "公式サイトの中で醸造所の開業年（1872年・1874年）の記載が食い違うため、創業年は載せていません。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "自社の井戸の湧き水"
+    },
+    {
+      "key": "malt",
+      "value": "淡色の大麦麦芽と小麦麦芽",
+      "product": "Svrchně kvašené ALE 11°"
+    },
+    {
+      "key": "hops",
+      "value": "選んだアメリカ産ホップ",
+      "product": "Svrchně kvašené ALE 11°"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵",
+      "product": "Svrchně kvašené ALE 11°"
+    },
+    {
+      "key": "style",
+      "value": "APA（アメリカン・ペールエール）に分類される",
+      "product": "Svrchně kvašené ALE 11°"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Konrad（トップページ）",
+      "publisher": "Pivovar Konrad 公式サイト",
+      "url": "https://www.pivo-konrad.cz/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Naše piva",
+      "publisher": "Pivovar Konrad 公式サイト",
+      "url": "https://www.pivo-konrad.cz/nase-piva",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Svrchně Kvašené ALE 11°",
+      "publisher": "Pivovar Konrad 公式サイト",
+      "url": "https://www.pivo-konrad.cz/svrchne-kvasene-ale-11deg",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "taste",
+        "spec.malt",
+        "spec.hops",
+        "spec.fermentation",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "O pivovaru Vratislavice",
+      "publisher": "Pivovar Konrad 公式サイト",
+      "url": "https://www.pivo-konrad.cz/nas-pivovar",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "area",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "サイト内で開業年が1872年（トップページ・採用ページ）と1874年（歴史ページ）に食い違うため founded は null で、history にも創業年は書かず。受賞歴は書かず。ビールの全商品一覧ページは本文が取得できず、年間定番の明記も無いので products は空。maker は本文に会社名の明記が無く null（HOLS は建物を買った会社として history にのみ記載）。",
+  "updated": "2026-12-30"
+}

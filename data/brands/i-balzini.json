@@ -1,0 +1,104 @@
+{
+  "id": "i-balzini",
+  "name": "I Balzini",
+  "nameEn": "I Balzini",
+  "type": "wine",
+  "country": "it",
+  "area": "トスカーナ、バルベリーノ・ヴァル・デルサ",
+  "summary": "トスカーナのバルベリーノ・ヴァル・デルサにあるワイナリーで、公式サイトによると自社のブドウだけでワインを造る。",
+  "history": "公式サイトによると、フィレンツェの会計士 Vincenzo D'Isanto が最初のブドウ畑を植えたのが始まりで、2017年からは娘の Diana が運営している。有機栽培を続けてきた畑のワインとして、「バルツェ」シリーズが登場した。",
+  "production": "公式サイトによると、敷地は10ヘクタールで、そのうち7ヘクタールにブドウを植え、有機の資材だけを使って畑を管理している。発酵は酵母を加えない自然発酵で、ブドウは小さな箱で醸造所へ運び、ワインの種類に応じて一部をバリックへ、残りをステンレスタンクへ移すと説明している。",
+  "taste": "公式サイトは、バルツェ・ロッセを赤い実や黒い実の果実にシナモンや甘草の香りが重なり、タンニンがきめ細かく余韻の長いワインと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "サンジョヴェーゼ、メルロー、カベルネ・ソーヴィニヨン",
+      "product": "I Balzini Balze Rosse"
+    },
+    {
+      "key": "grapes",
+      "value": "サンジョヴェーゼとメルロー",
+      "product": "I Balzini Balze Rosa"
+    },
+    {
+      "key": "appellation",
+      "value": "IGP Colli della Toscana Centrale",
+      "product": "I Balzini Balze Rosa"
+    },
+    {
+      "key": "fermentation",
+      "value": "酵母を加えない自然発酵"
+    },
+    {
+      "key": "fermentation",
+      "value": "土着酵母でステンレスタンクにて15日間",
+      "product": "I Balzini Balze Rosse"
+    },
+    {
+      "key": "cask",
+      "value": "使用済みのフランス産オーク樽（バリック）で約6か月",
+      "product": "I Balzini Balze Rosse"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "I Balzini（トップページ）",
+      "publisher": "I Balzini 公式サイト",
+      "url": "https://www.ibalzini.it/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Storia e Filosofia - I Balzini",
+      "publisher": "I Balzini 公式サイト",
+      "url": "https://www.ibalzini.it/storia-e-filosofia/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "La Tenuta - I Balzini",
+      "publisher": "I Balzini 公式サイト",
+      "url": "https://www.ibalzini.it/tenuta/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "history",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Balze Rosse - I Balzini",
+      "publisher": "I Balzini 公式サイト",
+      "url": "https://www.ibalzini.it/i-balzini-red-label/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "spec.grapes",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Balze Rosa - I Balzini",
+      "publisher": "I Balzini 公式サイト",
+      "url": "https://www.ibalzini.it/i-balzini-pink-label/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "founded は「nasce nel 1980 con l'impianto del primo vigneto」で創業・設立と明記されないため null。受賞（pluripremiati）・評価は書かず。「vendemmia a mano」は手作業表現を避けて書かず。製品ラインは年間定番と明記が無いので products は空。トップページは年齢確認なし。",
+  "updated": "2026-12-30"
+}
