@@ -1,0 +1,76 @@
+{
+  "id": "klet-krsko",
+  "name": "Klet Krško",
+  "nameEn": "Klet Krško",
+  "kana": "klet krško",
+  "type": "wine",
+  "country": "si",
+  "area": "Leskovec pri Krškem",
+  "summary": "Leskovec pri Krškemの協同組合のワイナリー。公式サイトによると、Cvičekを1972年から毎年瓶詰めしている。",
+  "history": "公式サイトの沿革ページは、1928年にVinarsko-vinogradniška zadruga Kostanjevica na Krkiが設立され、1972年にCvičekの瓶詰めを始めて以降毎年瓶詰めしていること、1981年にLeskovec pri Krškemへ移ったこと、1993年に現在のKmečka zadruga Krškoが設立されたこと、2020年にTurnのラインを設けたことを説明している。",
+  "production": "公式サイトによると、ブドウは協同組合の自社畑と協力生産者の畑から集め、協力生産者がワインの大部分のブドウを栽培する。醸造所は空気圧式のプレス機を使い、Cvičekは大型タンクで瓶詰めを待ち、品種別のワインとスパークリングの原酒は2,000〜10,000リットルのタンクで熟成させ、modra frankinjaは古い城の貯蔵庫の1,000〜3,000リットルのオーク樽で熟成させると説明している。",
+  "taste": "公式サイトはCvičekについて、ラズベリーやイチゴを思わせる果実の香りがあり、軽くて飲みやすく爽やかで、やや紫がかった淡いルビー色と説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "PTP Dolenjska",
+      "product": "Cviček"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽（1,000〜3,000リットル、古い城の貯蔵庫）",
+      "product": "modra frankinja"
+    },
+    {
+      "key": "fermentation",
+      "value": "醸造所のマセラシオンは木製またはステンレス（inox）の発酵槽で、数時間から数日"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "O nas（会社の歩み）",
+      "publisher": "Klet Krško 公式サイト",
+      "url": "https://www.klet-krsko.si/o-nas/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Vinarstvo（ワイン造り）",
+      "publisher": "Klet Krško 公式サイト",
+      "url": "https://www.klet-krsko.si/vinarstvo/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Vinogradništvo（ブドウ栽培）",
+      "publisher": "Klet Krško 公式サイト",
+      "url": "https://www.klet-krsko.si/vinogradnistvo/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Cviček",
+      "publisher": "Klet Krško 公式サイト",
+      "url": "https://www.klet-krsko.si/cvicek/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "maker",
+        "taste",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイトは年齢確認が出たが回答せず、本文は取得できた。法人の設立（1928・1993年）は founded にしない。Cviček Original／Premium は見本としてあるだけで通年・定番の明記が無く products は空。品種リストは全体の一覧ではないため spec.grapes は無し。ビジネスギフトの宣伝帯と受賞告知は書かず。",
+  "updated": "2026-12-29"
+}

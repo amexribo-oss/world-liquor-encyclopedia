@@ -1,0 +1,54 @@
+{
+  "id": "weingut-franz-wieselthaler",
+  "name": "Weingut Franz Wieselthaler",
+  "nameEn": "Weingut Franz Wieselthaler",
+  "kana": "weingut franz wieselthaler",
+  "type": "wine",
+  "country": "at",
+  "area": "ウィーン・オーバーラー",
+  "summary": "ウィーン南部オーバーラーのワイナリー。公式サイトによると、現在は8ヘクタールのブドウ畑でブドウ栽培に取り組む。",
+  "history": "公式サイトは、Wieselthalerの名が1628年に文書に記録されていること、一家が1817年からOberlaaerstraße 71にあること、1950年に祖父がブドウを植え始めたこと、4代にわたってワインを造っていることを説明している。",
+  "production": "公式サイトによると、畑はLaaerberg大区画のRied Goldberg、Weichseltal、Johannespointenにあり、Goldbergは一部が石灰質のレス、WeichseltalとJohannespointenは黒色土のレスという土壌に植えている。摘んだブドウはなるべく早く醸造所へ運んで穏やかに搾り、発酵後は鋼のタンクまたは一部は木樽で瓶詰めまで熟成させる。特別なワインは一部をバリックや大樽で仕立てる。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "一部の特別なワインはバリックまたは大樽で熟成。通常のワインは鋼のタンクまたは一部が木樽"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weingut, Buschenschank, Ab-Hof-Verkauf（トップページ）",
+      "publisher": "Weingut Franz Wieselthaler 公式サイト",
+      "url": "https://weingut-wieselthaler.at/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Weingut in Oberlaa",
+      "publisher": "Weingut Franz Wieselthaler 公式サイト",
+      "url": "https://weingut-wieselthaler.at/weingut/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Wein",
+      "publisher": "Weingut Franz Wieselthaler 公式サイト",
+      "url": "https://weingut-wieselthaler.at/weine/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "products"
+      ]
+    }
+  ],
+  "note": "Buschenschank（ホイリゲ）併設だがワイン造りが主。1628年・1817年・1950年・世代数は founded にしない。『この地区で第一のワイン』『多数のメダル』などの順位・受賞は書かず。Wiener Gemischter Satz DAC と品種は『よく育つ』という記述で全体の一覧でないため spec には入れず。ワインは並ぶが通年・定番の明記が無く products は空。『8ヘクタール』は『Zur Zeit』の記述なので summary と history を現在の説明とした。",
+  "updated": "2026-12-29"
+}

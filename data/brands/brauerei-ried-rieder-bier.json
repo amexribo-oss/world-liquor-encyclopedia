@@ -1,0 +1,52 @@
+{
+  "id": "brauerei-ried-rieder-bier",
+  "name": "Brauerei Ried",
+  "nameEn": "Brauerei Ried",
+  "kana": "brauerei ried rieder bier",
+  "type": "beer",
+  "country": "at",
+  "area": "リート・イム・インクライス",
+  "summary": "リート・イム・インクライスのビール醸造所。公式サイトの沿革は、1910年に瓶ビールの詰めが始まったと説明している。",
+  "history": "公式サイトの沿革ページは、1908年に自分たちの醸造会社を持つ考えが出て、1910年に瓶ビールの詰めが始まり、1949年に再び通常の12パーセントのビールを出せるようになり、1952年から1953年に全自動の瓶詰め設備を設け、2005年により省エネルギーなSchonkochverfahrenへ切り替えたと説明している。",
+  "production": "公式サイトの沿革ページは、2005年に省エネルギーなSchonkochverfahrenへ切り替えたこと、1980年に白ビール用の発酵室を設けたことを記している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "3種類の麦芽",
+      "product": "Bayrisch Märzen"
+    },
+    {
+      "key": "hops",
+      "value": "Mühlviertel産のホップ",
+      "product": "Bayrisch Märzen"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Die Geschichte der Brauerei Ried（沿革）",
+      "publisher": "Brauerei Ried Getränke GmbH 公式サイト",
+      "url": "https://rieder-bier.at/brauerei/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Produkte（商品）",
+      "publisher": "Brauerei Ried Getränke GmbH 公式サイト",
+      "url": "https://rieder-bier.at/produkte/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.malt",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "『Braukunst』ページは一般的な醸造理論で自社の工程ではないため使わず。商品は33点で清涼飲料やアイスティーも並ぶが、通年・定番の明記が無く products は空。1908年は設立の発想で founded は null。受賞（Testsieger）は書かず。",
+  "updated": "2026-12-29"
+}

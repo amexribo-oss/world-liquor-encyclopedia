@@ -1,0 +1,63 @@
+{
+  "id": "fortuna-vlieland",
+  "name": "Fortuna Vlieland",
+  "nameEn": "Fortuna Vlieland",
+  "kana": "fortuna vlieland",
+  "type": "beer",
+  "country": "nl",
+  "area": "Vlieland島",
+  "summary": "Vlieland島のブルワリー。公式サイトによると、島の自前の水源の水を使い、ビールを造る。",
+  "history": "公式サイトは、Fortuna VlielandはBojan BajicとGosse Beerdaの発起によるもので、島にそれまでなかったものを加えたいと説明している。",
+  "production": "公式サイトによると、水は島の自前の水源から取り、穀物、ホップ、酵母は輸入し、味を左右する主な原料は島のものを使う。醸造設備はKaspar Schulz製で、醸造には大部分で太陽のエネルギーを使い、熟成中は音楽を流す。ゲストブルワーと協力して醸造する。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "Vlieland島の砂丘で濾過された、深さ14〜26メートルの自前の水源の水"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Fortuna Vlieland（トップページ）",
+      "publisher": "Fortuna Vlieland 公式サイト",
+      "url": "https://fortunavlieland.nl/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Over（会社について）",
+      "publisher": "Fortuna Vlieland 公式サイト",
+      "url": "https://fortunavlieland.nl/over/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Bier（ビール）",
+      "publisher": "Fortuna Vlieland 公式サイト",
+      "url": "https://fortunavlieland.nl/bier/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Water（発泡水）",
+      "publisher": "Fortuna Vlieland 公式サイト",
+      "url": "https://fortunavlieland.nl/water/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "年齢確認（18歳以上）の表示が出たが回答せず、本文は取得できた。『世界最高の水の一つ』『最高品質のみ』などの評価、スローガン、喩えは書かず。ビール名とアルコール表示は並ぶが通年・定番の明記が無く products は空。発泡水も造るが主はビールとして type は beer。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "brasserie-de-l-abbaye-du-val-dieu",
+  "name": "Val-Dieu修道院ブルワリー",
+  "nameEn": "Val-Dieu Abbey Brewery",
+  "nameLocal": "Brasserie de l'Abbaye du Val-Dieu",
+  "kana": "val-dieu abbey brewery",
+  "type": "beer",
+  "country": "be",
+  "area": "オーブル",
+  "maker": "Brasserie de l'Abbaye du Val-Dieu",
+  "summary": "オーブルにあるVal-Dieu修道院のブルワリー。公式サイトによると、瓶内で再発酵させるビールを造る。",
+  "history": "公式サイトは、シトー会のNotre-Dame du Val-Dieu修道院が1216年にマーストリヒト近郊のHochtの修道士によって設立されたと説明している。修道士が現在のブルワリーで造るビールのもとの醸造者であり、今のビールは修道士のもとのレシピに着想を得ていると説明している。",
+  "production": "公式サイトによると、水はGileppeダムの天然の水源から取り、酵母は修道院で保存している。香料やスパイスを加えず、インフュージョン法で醸造し、瓶内で再発酵させる。醸造には6〜8週間かかり、醸造、瓶詰め、ウォームルームでの再発酵の設備は2021年から最新の技術を備えている。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "Gileppeダムの天然の水源の水"
+    },
+    {
+      "key": "yeast",
+      "value": "修道院で保存している酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶内で再発酵させる"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽、ホップ、水、酵母",
+      "product": "Val-Dieu Blonde"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Val-Dieu Abbey Brewery（トップページ）",
+      "publisher": "Brasserie de l'Abbaye du Val-Dieu 公式サイト",
+      "url": "https://www.val-dieu.com/en/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "History of Val-Dieu Abbey",
+      "publisher": "Brasserie de l'Abbaye du Val-Dieu 公式サイト",
+      "url": "https://www.val-dieu.com/en/history-of-val-dieu-abbey/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.water",
+        "spec.yeast",
+        "spec.fermentation",
+        "area"
+      ]
+    },
+    {
+      "title": "Val-Dieu Beers",
+      "publisher": "Brasserie de l'Abbaye du Val-Dieu 公式サイト",
+      "url": "https://www.val-dieu.com/en/our-beers/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Val-Dieu Blonde",
+      "publisher": "Brasserie de l'Abbaye du Val-Dieu 公式サイト",
+      "url": "https://www.val-dieu.com/en/our-beers/val-dieu-blonde/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "『ベルギーで唯一の修道院内醸造』『唯一フランス革命を生き延びた』などの唯一表現、『エクセレンス・グランヴァン』シリーズ（ビールとワインの組み合わせの商品）は書かず。サイト内にはりんごジュースやチーズ、レストランの記述もあるが主はビール。1216年は修道院の設立で醸造所の founded は null。通年・定番の明記が無く products は空。",
+  "updated": "2026-12-29"
+}

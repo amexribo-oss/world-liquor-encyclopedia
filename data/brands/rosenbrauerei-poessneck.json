@@ -1,0 +1,79 @@
+{
+  "id": "rosenbrauerei-poessneck",
+  "name": "Rosenbrauerei Pößneck",
+  "nameEn": "Rosenbrauerei Pößneck",
+  "kana": "rosenbrauerei pößneck",
+  "type": "beer",
+  "country": "de",
+  "area": "テューリンゲン州 Pößneck",
+  "summary": "テューリンゲン州 Pößneck のビール醸造所。公式サイトによると、自前のミネラル井戸の水でビールとレモネードを造る。",
+  "history": "公式サイトは、1863年の営業の自由化を受けてRosenmühleのところに醸造所と製麦所が設けられ、1883年にEduard SchaarとRichard Wagnerが借り受け、1895年にRichard Wagnerの単独の所有になったと説明している。名前Rosenbrauereiは1896年の新聞広告に見える。公式サイトは、現在はAndré Panseの所有で、同氏はGreizer Vereinsbrauereiの所有者でもあると説明している。",
+  "production": "公式サイトによると、自前のミネラル井戸の水でビールを造り、レモネードにも自前の井戸のミネラルウォーターを使う。醸造所の見学では仕込みから瓶詰めまでを見られ、博物館もある。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "自前のミネラル井戸の水（Thüringer Heideの深井戸）"
+    },
+    {
+      "key": "malt",
+      "value": "ウィーン麦芽",
+      "product": "Margareten-Bier"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1883,
+      "what": "Eduard SchaarとRichard Wagnerが醸造所を借り受けた"
+    },
+    {
+      "year": 1895,
+      "what": "Richard Wagnerの単独の所有になった"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rosenbrauerei Pößneck（トップページ）",
+      "publisher": "Rosenbrauerei Pößneck 公式サイト",
+      "url": "https://rosenbrauerei.de/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Thüringer Biere（ビール）",
+      "publisher": "Rosenbrauerei Pößneck 公式サイト",
+      "url": "https://rosenbrauerei.de/biere/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Heide-Limonade",
+      "publisher": "Rosenbrauerei Pößneck 公式サイト",
+      "url": "https://rosenbrauerei.de/brauerei-limonade/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Brauereiführung",
+      "publisher": "Rosenbrauerei Pößneck 公式サイト",
+      "url": "https://rosenbrauerei.de/brauereifuehrung/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "『seit 1866』は founded にしない（1863年の『Gründung der Brauerei』と食い違うため年も確定させず null）。André Panse の取得年は出典に無く owners に入れず、history の現在形の説明にとどめた。受賞、『Mittelstandsbrauerei』等の自己評価は書かず。ビール名は並ぶが通年・定番の明記が無く products は空。maker は法人格が本文に無く null。『Unter 16』の年齢確認ページへのリンクがあるが回答せず、本文は取得できた。",
+  "updated": "2026-12-29"
+}
