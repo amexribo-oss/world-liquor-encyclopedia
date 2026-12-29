@@ -1,0 +1,67 @@
+{
+  "id": "pillsbury-wine-company",
+  "name": "ピルズベリー・ワイン・カンパニー",
+  "nameEn": "Pillsbury Wine Company",
+  "kana": "ぴるずべりー わいん かんぱにー",
+  "type": "wine",
+  "country": "us",
+  "area": "アリゾナ州ウィルコックス",
+  "summary": "アリゾナ州ウィルコックスのワイナリー。公式サイトによると、自社の畑で育てたブドウだけを使い、野生酵母で発酵させる。",
+  "production": "公式サイトのテロワールのページによると、ワインは自社の畑で育てたブドウだけから造り、果実に付いてくる野生酵母で発酵させる。土には有機のジプサムとたい肥を与え、散布の代わりに除草をし、ブドウの木には有機の散布剤だけを使い、畝の間は耕さずに草を刈ると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社の畑で育てたブドウのみ"
+    },
+    {
+      "key": "yeast",
+      "value": "果実に付いてくる野生酵母"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Pillsbury Wine Company（トップページ）",
+      "publisher": "Pillsbury Wine Company 公式サイト",
+      "url": "https://www.pillsburywine.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Terroir",
+      "publisher": "Pillsbury Wine Company 公式サイト",
+      "url": "https://www.pillsburywine.com/terroir.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Willcox Tasting Room",
+      "publisher": "Pillsbury Wine Company 公式サイト",
+      "url": "https://www.pillsburywine.com/willcoxwinetasting.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Buy Pillsbury Wine",
+      "publisher": "Pillsbury Wine Company 公式サイト",
+      "url": "https://www.pillsburywine.com/buypillsburywine.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（購入ページは area 確認のみで商品・価格は書かず）。創業年・沿革は出典内の新聞記事引用のため書かず（history は null）。maker は会社名が製造者として書かれた箇所が無く null。受賞・「伝説」等の主張、ヴィーガン・自然派の呼称は書かず。商品は定番の明記なしのため products は空。",
+  "updated": "2026-12-29"
+}

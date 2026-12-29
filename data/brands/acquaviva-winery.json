@@ -1,0 +1,56 @@
+{
+  "id": "acquaviva-winery",
+  "name": "アクアヴィヴァ・ワイナリー",
+  "nameEn": "Acquaviva Winery",
+  "kana": "あくあゔぃゔぁ わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "イリノイ州メイプル・パーク",
+  "summary": "イリノイ州メイプル・パークのワイナリー。公式サイトによると、家族が所有する85エーカーのエステートの畑でワインを造る。",
+  "history": "公式サイトによると、19世紀後半にヴィト・ブランドニージオの祖父がイタリア・バーリのアクアヴィーヴァ・デッレ・フォンティで小さなブドウ園を始めた。ヴィトは米国に移ってからも家族のワイン造りを続け、メイプル・パークの40エーカーの土地を購入して自宅とブドウ畑を造り、故郷バーリに敬意を表して Acquaviva Estate と名づけたと説明している。",
+  "production": "公式サイトによると、85エーカーの畑ではプレーリー・スター、ブリアナ、シャルドネル、マレシャル・フォッシュ、フロンテナックなどを育てる。施設には、醸造を見られる生産スペース、テイスティング・バー、ピザ店、イベントスペースがある。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "85エーカーのエステートの畑で育てたブドウ（プレーリー・スター、ブリアナ、シャルドネル、マレシャル・フォッシュ、フロンテナックなどを含む）。リンゴのワインやサングリアも造る"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Acquaviva（トップページ）",
+      "publisher": "Acquaviva Winery 公式サイト",
+      "url": "https://acquavivawinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Acquaviva Winery 公式サイト",
+      "url": "https://acquavivawinery.com/our-story/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Acquaviva Winery 公式サイト",
+      "url": "https://acquavivawinery.com/wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年・開業年の明記なし。maker は著作権表示等のみで null。受賞・「世界的に有名な芸術家」等の主張、ヴィトの「手植え」は書かず。ワインは一覧のみで定番の明記なしのため products は空。レストラン・結婚式場を併設。",
+  "updated": "2026-12-29"
+}

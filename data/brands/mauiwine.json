@@ -1,0 +1,82 @@
+{
+  "id": "mauiwine",
+  "name": "マウイワイン",
+  "nameEn": "MauiWine",
+  "kana": "まうい わいん",
+  "type": "wine",
+  "country": "us",
+  "area": "ハワイ州マウイ島クーラ（畑はウルパラクア）",
+  "maker": "MauiWine",
+  "summary": "ハワイ州マウイ島クーラのワイナリー。公式サイトによると、ウルパラクアの畑のブドウとマウイ産のパイナップルでワインを造る。",
+  "history": "公式サイトのパイナップルワインのページによると、ブドウ畑が本格的な生産に入る前に、スパークリングのパイナップルワインの試みから始めたという。エステートワインのページは、2018年にウルパラクアが米国のブドウ栽培地域（AVA）に公式に認められたと説明している。",
+  "production": "公式サイトによると、畑は23エーカーで標高1,700〜1,900フィート、自社畑のシラー、マルベック、シュナン・ブラン、ヴィオニエ、ゲヴュルツトラミネールとマウイ産パイナップルからワインを造る。スパークリングはすべてメトード・トラディショネルで造り、パイナップルワインは、ワイナリーの近くで育つマウイ・ゴールドのパイナップルを搾り、果汁を低温でゆっくり発酵させると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ウルパラクアAVA（2018年に公式に認められた）",
+      "product": "エステートワイン"
+    },
+    {
+      "key": "style",
+      "value": "メトード・トラディショネル（スパークリングはすべて）",
+      "product": "スパークリングワイン"
+    },
+    {
+      "key": "fermentation",
+      "value": "搾った果汁を低温でゆっくり発酵",
+      "product": "パイナップルワイン"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "MauiWine（トップページ）",
+      "publisher": "MauiWine 公式サイト",
+      "url": "https://mauiwine.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Estate Wines",
+      "publisher": "MauiWine 公式サイト",
+      "url": "https://mauiwine.com/wines/estate/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Pineapple Wines",
+      "publisher": "MauiWine 公式サイト",
+      "url": "https://mauiwine.com/wines/pineapple/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Meet MauiWine",
+      "publisher": "MauiWine 公式サイト",
+      "url": "https://mauiwine.com/our-team/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "spec.style",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（沿革ページ heritage-history は敷地・牧場の歴史でワイナリーの沿革ではないため出典に使わず）。創業年の明記なし。「ハワイ初のスパークリング事業」「Farm Family of the Year」「受賞」等の主張は書かず。商品は区分名のみで通年・定番の明記なしのため products は空。収穫の「手」表現は書かず。",
+  "updated": "2026-12-29"
+}

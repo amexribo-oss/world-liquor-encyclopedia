@@ -1,0 +1,76 @@
+{
+  "id": "alcantara-vineyard",
+  "name": "アルカンタラ・ヴィンヤード",
+  "nameEn": "Alcantara Vineyard",
+  "kana": "あるかんたら ゔぃんやーど",
+  "type": "wine",
+  "country": "us",
+  "area": "アリゾナ州ヴェルデ・ヴァレー（ヤバパイ郡）",
+  "summary": "アリゾナ州ヴェルデ・ヴァレーのワイナリー。公式サイトによると、ヴェルデ川とオーク・クリークの合流点にある家族所有のブドウ畑。",
+  "history": "公式サイトによると、Alcantara は家族所有の地元企業。オーナーのバーバラ・プレッドモアはアリゾナでブドウを育てたいと考え、3年かけて土壌や気候を調べ、ヴェルデ川とオーク・クリークの合流点の土地を見つけたと説明している。",
+  "production": "公式サイトによると、ワインメーカーのロン・ブラムリーは、ヴェルデ・ヴァレーの岩の多い石灰質・沖積土・粘土質の土壌、寒暖差が大きいこと、日照の多い気候がフランスやイタリアのワイン産地に似ていると述べ、再生型のブドウ栽培と低介入・自然派のワイン造りに重点を置くという。",
+  "specs": [
+    {
+      "key": "cask",
+      "value": "コンクリートで熟成",
+      "product": "2022 Malbec"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過なし",
+      "product": "2022 Malbec"
+    },
+    {
+      "key": "yeast",
+      "value": "エステート酵母。亜硫酸の添加なし",
+      "product": "2022 Malbec"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Alcantara Vineyard（トップページ）",
+      "publisher": "Alcantara Vineyard 公式サイト",
+      "url": "https://alcantaravineyard.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Family",
+      "publisher": "Alcantara Vineyard 公式サイト",
+      "url": "https://alcantaravineyard.com/our-family/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Alcantara Vineyard 公式サイト",
+      "url": "https://alcantaravineyard.com/our-wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.cask",
+        "spec.filtration",
+        "spec.yeast"
+      ]
+    },
+    {
+      "title": "Verde Valley AVA",
+      "publisher": "Alcantara Vineyard 公式サイト",
+      "url": "https://alcantaravineyard.com/verde-valley-ava/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ。住所はトップページ（Camp Verde 86322）と Our Family（Cottonwood 86326）で食い違うため市名は書かず。創業年は「began in 2004」「LLC established 2002」で founded は null。受賞・「先駆者」等の主張は書かず。商品は定番の明記なしのため products は空。レストラン・結婚式場も併設。",
+  "updated": "2026-12-29"
+}

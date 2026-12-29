@@ -1,0 +1,81 @@
+{
+  "id": "jackson-hole-winery",
+  "name": "ジャクソンホール・ワイナリー",
+  "nameEn": "Jackson Hole Winery",
+  "kana": "じゃくそんほーる わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "ワイオミング州ジャクソン",
+  "maker": "Jackson Hole Winery",
+  "founded": {
+    "year": 2009,
+    "what": "ワイナリーの創業"
+  },
+  "summary": "ワイオミング州ジャクソンのワイナリー。公式サイトによると、グランド・ティトン山脈のふもとでワインを造る。",
+  "history": "公式サイトによると、2009年に創業し、シャルドネと看板のブレンド「Rendezvous Red」の最初のヴィンテージは2011年に瓶詰めされた。ワイナリーの建物は1940年代後半ごろのスプリング・クリーク・デイリーだったと説明している。",
+  "production": "公式サイトによると、ジャクソンは霜と短い生育期間のためブドウを育てられず、ブドウは主にカリフォルニア州ソノマ地域で育て、収穫後すぐにドライアイスのペレットと一緒に容器に入れ、17〜20時間かけてジャクソンへ運ぶ。到着後すぐに除梗・破砕し、数日安定させてから酵母を加えて発酵させる。標高が高く酸素が少ないため発酵がゆっくり進み、カリフォルニアでは2〜3週間のところワイオミングでは3〜4週間かかることがあるとし、圧搾には木製のバスケットプレスを使う。ワインは通常3〜12か月寝かせてから出荷する。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ソノマ地域にある自社の7つの畑のブドウと、ソノマ、ナパ、ワシントン州ウォラウォラのAVAから調達したブドウ"
+    },
+    {
+      "key": "fermentation",
+      "value": "高地は酸素が少なく発酵がゆっくり進み、カリフォルニアでは2〜3週間、ワイオミングでは3〜4週間かかることがある"
+    },
+    {
+      "key": "age",
+      "value": "リリースまで通常3〜12か月"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Tasting Room",
+      "publisher": "Jackson Hole Winery 公式サイト",
+      "url": "https://jacksonholewinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Jackson Hole Winery 公式サイト",
+      "url": "https://jacksonholewinery.com/about-us-2/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Jackson Hole Winery 公式サイト",
+      "url": "https://jacksonholewinery.com/winemaking-2-2/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Marketplace",
+      "publisher": "Jackson Hole Winery 公式サイト",
+      "url": "https://jacksonholewinery.com/jh-winery-market-place/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページ（マーケットプレイスは商品名のみ確認、定番の明記なしのため products は空）。「10 years old」等の時点表現、約4,000ケース、「世界で最も標高の高い」等の主張、受賞は書かず。圧搾・瓶詰めの「手」の表現は書かず。ブドウはワイオミングでは育てられず他州産。",
+  "updated": "2026-12-29"
+}

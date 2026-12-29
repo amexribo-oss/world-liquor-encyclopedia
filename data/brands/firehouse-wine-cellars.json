@@ -1,0 +1,56 @@
+{
+  "id": "firehouse-wine-cellars",
+  "name": "ファイアハウス・ワイン・セラーズ",
+  "nameEn": "Firehouse Wine Cellars",
+  "kana": "ふぁいあはうす わいん せらーず",
+  "type": "wine",
+  "country": "us",
+  "area": "サウスダコタ州ラピッドシティ",
+  "summary": "サウスダコタ州ラピッドシティのワイナリー。公式サイトによると、ヴィティス・ヴィニフェラ種と寒冷地向けのブドウの両方でワインを造る。",
+  "history": "公式サイトによると、ファイアハウスの物語は30年以上前に友人たちが集まったことに始まり、ブリューパブ Firehouse Brewing Co. を開く夢が実現した。2014年に、ラピッドシティのダウンタウンにある長年の醸造所に、ワイナリーとして Firehouse Wine Cellars を加えたと説明している。",
+  "production": "公式サイトによると、ワインは持続可能な手法で造り、ブドウは西部と中西部の栽培者から調達する。自社の畑であるオールド・フォルサム・ヴィンヤードのブドウも使うと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ヴィティス・ヴィニフェラ種と寒冷地向けのブドウ（西部・中西部の栽培者と自社畑 Old Folsom Vineyard から調達）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Firehouse Wine Cellars（トップページ）",
+      "publisher": "Firehouse Wine Cellars 公式サイト",
+      "url": "https://www.firehousewinecellars.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Firehouse Wine Cellars 公式サイト",
+      "url": "https://www.firehousewinecellars.com/about-firehouse-wine-cellars/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Firehouse Wine Cellars 公式サイト",
+      "url": "https://www.firehousewinecellars.com/wine/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。2014年は「added（加えた）」で founded には使わず。ブリューパブ・ピザ店を併設。「サウスダコタ初のブリューパブ」「75以上のメダル」等の主張は書かず。商品は価格付きの販売一覧で定番の明記なしのため products は空。maker は会社名が製造者として書かれた箇所が無く null。",
+  "updated": "2026-12-29"
+}

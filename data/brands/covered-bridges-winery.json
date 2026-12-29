@@ -1,0 +1,66 @@
+{
+  "id": "covered-bridges-winery",
+  "name": "カバード・ブリッジズ・ワイナリー",
+  "nameEn": "Covered Bridges Winery",
+  "kana": "かばーど ぶりっじず わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "アイオワ州マディソン郡",
+  "summary": "アイオワ州マディソン郡の家族のワイナリー。公式サイトによると、アイオワ産のブドウ100%のワインを掲げる。",
+  "history": "公式サイトによると、Kevin & Jean Fifo と Kevin & Rose Boyle が所有し運営している。Kevin Fifo がクリスマスにワイン造りキットを求めて自宅の地下室で試し、アイオワ産のブドウだけで良いワインを造ることを二人のケヴィンが夢見て、ボイル夫妻と相談のうえで土地を購入し、翌春の2004年にブドウを植え始めたと説明している。",
+  "production": "公式サイトによると、ノース・リバー流域の肥沃な土壌で育てた在来種とフランス系の交配品種のブドウを使う。自社産のブドウを補うため、他の地元の栽培者のブドウも買っていると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "アイオワ産のブドウ100%を掲げる（在来種とフランス系の交配品種。自社産のほか他の地元の栽培者から補う）"
+    },
+    {
+      "key": "style",
+      "value": "ポート・スタイルのデザートワイン（フロンテナックとノートンの酒精強化ブレンド）",
+      "product": "Imes Bridge"
+    },
+    {
+      "key": "grapes",
+      "value": "ノートン",
+      "product": "Norton"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Covered Bridges Winery（トップページ）",
+      "publisher": "Covered Bridges Winery 公式サイト",
+      "url": "https://coveredbridgeswinery.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Covered Bridges Winery 公式サイト",
+      "url": "https://coveredbridgeswinery.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Our Wines",
+      "publisher": "Covered Bridges Winery 公式サイト",
+      "url": "https://coveredbridgeswinery.com/our-wines/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "spec.style",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年の明記なし（2004年は植樹開始で founded には使わず）。maker は著作権表示のみで null。受賞（アイオワ州品評会等）は書かず。商品は一覧のみで定番の明記なしのため products は空。「伝統的な醸造法」の語は書かず。",
+  "updated": "2026-12-29"
+}

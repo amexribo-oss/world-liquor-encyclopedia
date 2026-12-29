@@ -1,0 +1,57 @@
+{
+  "id": "rowe-ridge-vineyard-winery",
+  "name": "ロウ・リッジ・ヴィンヤード＆ワイナリー",
+  "nameEn": "Rowe Ridge Vineyard & Winery",
+  "kana": "ろう りっじ ゔぃんやーど あんど わいなりー",
+  "type": "wine",
+  "country": "us",
+  "area": "カンザス州ワイアンドット郡（カンザスシティ）",
+  "summary": "カンザス州ワイアンドット郡のワイナリー。公式サイトによると、5エーカーの畑でハイブリッド種とアメリカ原産のブドウを育てる。",
+  "history": "公式サイトによると、オーナーのマーク・ロウとパメラ・ロウが2005年に最初のブドウの木を植え、テイスティングルームは2012年に建てられたと説明している。",
+  "production": "公式サイトによると、畑は約3,000本の木がある5エーカーで、ハイブリッド種とアメリカ原産の9品種を育て、赤、白、フルーツのワインを造る。ワインはその場で造り、販売はワイナリーだけで行うと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社畑で育てたブドウ（ハイブリッド種とアメリカ原産の9品種）。フルーツワインも造る"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Rowe Ridge Vineyard & Winery（トップページ）",
+      "publisher": "Rowe Ridge 公式サイト",
+      "url": "https://roweridge.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Rowe Ridge 公式サイト",
+      "url": "https://roweridge.com/about-us",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Wines",
+      "publisher": "Rowe Ridge 公式サイト",
+      "url": "https://roweridge.com/wines",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ。創業年の明記なし（2005年は植樹、2012年はテイスティングルーム建設）。「ワイアンドット郡初のワイナリー」は書かず。「約3,000本」は出典の approximately に沿う。maker は著作権表示のみで null。ワインは一覧のみで定番の明記なしのため products は空。",
+  "updated": "2026-12-29"
+}
