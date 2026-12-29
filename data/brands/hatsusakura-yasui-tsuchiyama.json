@@ -1,0 +1,66 @@
+{
+  "id": "hatsusakura-yasui-tsuchiyama",
+  "name": "初桜（安井酒造場）",
+  "type": "sake",
+  "country": "jp",
+  "area": "滋賀県甲賀市土山町徳原",
+  "maker": "安井酒造場",
+  "founded": {
+    "year": 1884,
+    "what": "安井酒造場の創業（明治17年）"
+  },
+  "summary": "滋賀県甲賀市土山町の安井酒造場が醸す清酒「初桜」。鈴鹿山系の伏流水を仕込みに使う。",
+  "history": "公式サイトによると、安井酒造場は明治17年に創業した。五代目は平成9年（1997年）に蔵元杜氏となった。",
+  "production": "公式サイトによると、鈴鹿山系の伏流水を濾過せず仕込みのすべてに使い、搾りには佐瀬式木槽を使っている。",
+  "taste": "公式サイトは、まろやかですっきりとした味わいの飲み飽きしない酒を目指していると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "鈴鹿山系の伏流水"
+    },
+    {
+      "key": "rice",
+      "value": "玉栄・吟吹雪・山田錦（滋賀県産）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "安井酒造場（トップページ）",
+      "publisher": "安井酒造場 公式サイト",
+      "url": "https://hatsusakura.jp/yasuisyuzoujyou1/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "酒造りへの想い",
+      "publisher": "安井酒造場 公式サイト",
+      "url": "https://hatsusakura.jp/policy/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "history",
+        "taste",
+        "spec.water",
+        "spec.rice",
+        "production"
+      ]
+    },
+    {
+      "title": "アクセス",
+      "publisher": "安井酒造場 公式サイト",
+      "url": "https://hatsusakura.jp/access/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "同名銘柄の初桜（和歌山・初桜酒造）は別蔵のため id・name で区別。季節限定商品ページは products に含めず。『手造り』『手作業』の記述は転記せず。法人格は表記が無いため maker は『安井酒造場』。",
+  "updated": "2026-12-29"
+}

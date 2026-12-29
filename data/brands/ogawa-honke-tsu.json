@@ -1,0 +1,87 @@
+{
+  "id": "ogawa-honke-tsu",
+  "name": "小川本家（伝・八千代）",
+  "type": "sake",
+  "country": "jp",
+  "area": "三重県津市河芸町一色",
+  "maker": "株式会社小川本家",
+  "founded": {
+    "year": 1868,
+    "what": "小川本家の創業"
+  },
+  "abv": {
+    "value": "16度",
+    "product": "純米吟醸“伝”"
+  },
+  "summary": "三重県津市の酒蔵、小川本家の清酒。公式サイトは「伝」「八千代」「豊津郷なま」を代表銘柄に挙げている。",
+  "history": "公式サイトのトップページは、株式会社小川本家を創業1868年の酒蔵と紹介している。会社概要の「事業開始」も1868年と記している。",
+  "production": "公式サイトは、米を洗う工程から瓶詰めまでの酒造りの全工程を行い、三重県の米と鈴鹿山系の伏流水を使うと説明している。",
+  "taste": "公式サイトは、三重県の米と鈴鹿山系の伏流水で造る酒を、濃醇な飲み口で若干酸を感じさせる爽やかな味わいと紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "三重県の米"
+    },
+    {
+      "key": "sakeMeter",
+      "value": "3.0",
+      "product": "純米吟醸“伝”"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "まごころ込めた酒造り｜小川本家（トップページ）",
+      "publisher": "株式会社小川本家 公式サイト",
+      "url": "http://ogawahonke.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "spec.rice"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "株式会社小川本家 公式サイト",
+      "url": "http://ogawahonke.com/about/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "founded",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "日本酒",
+      "publisher": "株式会社小川本家 公式サイト",
+      "url": "http://ogawahonke.com/nihonshu/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "taste",
+        "spec.rice",
+        "spec.sakeMeter"
+      ]
+    },
+    {
+      "title": "アクセス",
+      "publisher": "株式会社小川本家 公式サイト",
+      "url": "http://ogawahonke.com/info/index.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "トップの工程の作業方法に関する記述は書かず。八千代は大吟醸（トップ）と純米（会社概要）の両表記があり分類は書かず。商品ごとの日本酒度は各3.0で個別には spec にしない。商品は通年・定番の明記が無いため products は空。奈良漬も製造しているが type は sake。冬の白は生産終了表示あり。",
+  "updated": "2026-12-29"
+}

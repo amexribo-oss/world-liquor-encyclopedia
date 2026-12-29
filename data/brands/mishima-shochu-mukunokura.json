@@ -1,0 +1,86 @@
+{
+  "id": "mishima-shochu-mukunokura",
+  "name": "焼酎みしま村・メンドン（みしま焼酎 無垢の蔵）",
+  "type": "shochu",
+  "country": "jp",
+  "area": "鹿児島県鹿児島郡三島村黒島",
+  "maker": "みしま焼酎 無垢の蔵",
+  "abv": {
+    "value": "25度",
+    "product": "本格焼酎みしま村（720ml）"
+  },
+  "summary": "鹿児島県三島村黒島の公設公営の蔵「みしま焼酎 無垢の蔵」が、三島村産のさつまいもで造る本格芋焼酎。",
+  "history": "公式サイトの年表によると、2005年4月に初代「焼酎みしま村」が発売され、2019年5月1日には、村内で造った「焼酎みしま村」が販売された。",
+  "production": "公式サイトによると、さつま芋（ベニオトメ）と米麹（国産米）を原料に、製麹から原料処理、一次仕込み、二次仕込み、蒸留、ろ過・貯蔵、ボトリングの順で造る。一次もろみは6〜8日間、二次もろみは8〜10日間発酵させ、貯蔵には主に甕を使うと説明している。",
+  "taste": "公式サイトは、焼酎みしま村をフレッシュなさつま芋の香り、焼酎メンドンをさっぱりとした優しい甘みと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "さつまいも（鹿児島県三島村産）、米麹（国産米）",
+      "product": "焼酎みしま村/焼酎メンドン"
+    },
+    {
+      "key": "cask",
+      "value": "貯蔵は主に甕を使用"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "ホームページ - みしま村焼酎プロジェクト【公式】（トップページ）",
+      "publisher": "みしま村焼酎プロジェクト 公式サイト",
+      "url": "https://mishima-shochu.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "taste"
+      ]
+    },
+    {
+      "title": "焼酎紹介",
+      "publisher": "みしま村焼酎プロジェクト 公式サイト",
+      "url": "https://mishima-shochu.jp/intro/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "蔵の概要/特定商取引法に基づく表記",
+      "publisher": "みしま村焼酎プロジェクト 公式サイト",
+      "url": "https://mishima-shochu.jp/summary/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "焼酎プロジェクトとは",
+      "publisher": "みしま村焼酎プロジェクト 公式サイト",
+      "url": "https://mishima-shochu.jp/about-2/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "みしま焼酎 無垢の蔵商品購入について",
+      "publisher": "みしま村焼酎プロジェクト 公式サイト",
+      "url": "https://mishima-shochu.jp/shochu-buy/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "abv",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "founded は「操業開始」「焼酎プロジェクトチーム発足」等のみで創業・設立の明記が無いため null。同サイトで稼働開始が2018年9月・操業開始が2018年10月と食い違うため月は書かず。限定品（3年貯蔵原酒・飲み比べセット）・終売品は載せず、通年・定番の明記が無いため products は空。作業方法に関する記述は書かず。maker は蔵の概要の「会社名」。",
+  "updated": "2026-12-29"
+}

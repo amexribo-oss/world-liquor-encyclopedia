@@ -1,0 +1,87 @@
+{
+  "id": "kouzou-shuzo-kushima",
+  "name": "幸蔵酒造",
+  "type": "shochu",
+  "country": "jp",
+  "area": "宮崎県串間市大字串間",
+  "maker": "幸蔵酒造株式会社",
+  "founded": {
+    "year": 1919,
+    "what": "幸蔵酒造の創業（大正8年）"
+  },
+  "summary": "宮崎県串間市の幸蔵酒造が造る本格焼酎。素焼きのかめ壺で仕込む。",
+  "history": "公式サイトによると、幸蔵酒造は大正8年に創業した。",
+  "production": "公式サイトによると、素焼きのかめ壷での仕込みと蔵付きの酵母を用いている。かめ壺仕込みは創業当初から変わらず守っている製法と説明している。",
+  "taste": "公式サイトは、素焼きのかめ壷での仕込み、蔵付きの酵母、シラス台地が育む風土が織りなす、まろやかでコクのある一杯と説明している。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "蔵付きの酵母"
+    },
+    {
+      "key": "cask",
+      "value": "素焼きのかめ壷（和かめ壷）"
+    },
+    {
+      "key": "ingredients",
+      "value": "米",
+      "product": "昔気質"
+    },
+    {
+      "key": "koji",
+      "value": "黒麹",
+      "product": "昔気質"
+    },
+    {
+      "key": "distillation",
+      "value": "常圧蒸留",
+      "product": "昔気質"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "幸蔵酒造 - 伝承かめ壺造り 本格焼酎（トップページ）",
+      "publisher": "幸蔵酒造株式会社 公式サイト",
+      "url": "https://www.kouzou-shuzou.co.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "伝承かめ壺造りについて",
+      "publisher": "幸蔵酒造株式会社 公式サイト",
+      "url": "https://www.kouzou-shuzou.co.jp/about/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "founded",
+        "history",
+        "production",
+        "maker",
+        "area",
+        "spec.cask",
+        "spec.ingredients",
+        "spec.koji",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "商品のご紹介",
+      "publisher": "幸蔵酒造株式会社 公式サイト",
+      "url": "https://www.kouzou-shuzou.co.jp/products/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "麻雀ラベル等の限定ラベル・ふるさと納税・哺乳瓶ボトルは不記載。通年・定番の明記が無く products は空。昔気質の熟成年数は本文が不明瞭のため age は書かず。『手仕事』『大量生産はできません』等は転記せず。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "fukugokoro-shiina-shuzoten",
+  "name": "富久心（椎名酒造店）",
+  "type": "sake",
+  "country": "jp",
+  "area": "茨城県日立市十王町高原",
+  "maker": "合資会社椎名酒造店",
+  "founded": {
+    "year": 1877,
+    "what": "椎名酒造店の創業（明治10年）"
+  },
+  "summary": "茨城県日立市の椎名酒造店が醸す清酒。公式サイトは大吟醸から本醸造生原酒までを定番品として載せている。",
+  "history": "公式サイトの蔵元あいさつは、椎名酒造店の創業を明治10年と説明している。",
+  "production": "公式サイトの記事によると、純米吟醸は美山錦を50%まで精米し、茨城県の吟醸酵母M-310で醸している。",
+  "taste": "公式サイトは、大吟醸を華やかな香りとふくらみのある甘みが特徴の酒、特別純米酒を甘味と酸味の調和を楽しめる酒、純米をコクのある辛口の酒と紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "兵庫県産山田錦",
+      "product": "大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "40%",
+      "product": "大吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "長野県産美山錦、その他米",
+      "product": "純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米吟醸"
+    },
+    {
+      "key": "yeast",
+      "value": "吟醸酵母M-310",
+      "product": "純米吟醸"
+    },
+    {
+      "key": "rice",
+      "value": "茨城県産ひたち錦",
+      "product": "特別純米酒"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "特別純米酒"
+    },
+    {
+      "key": "rice",
+      "value": "茨城県産米",
+      "product": "純米"
+    },
+    {
+      "key": "polishing",
+      "value": "65%",
+      "product": "純米"
+    }
+  ],
+  "products": [
+    {
+      "name": "大吟醸",
+      "note": "公式サイトが定番品として掲載。兵庫県産山田錦を使用し、精米歩合は40%。"
+    },
+    {
+      "name": "純米吟醸",
+      "note": "公式サイトが定番品として掲載。長野県産美山錦とその他米を使用し、精米歩合は50%。"
+    },
+    {
+      "name": "特別純米酒",
+      "note": "公式サイトが定番品として掲載。茨城県産ひたち錦を使用し、精米歩合は55%。"
+    },
+    {
+      "name": "特別純米酒 蔵なま",
+      "note": "公式サイトが定番品として掲載。特別純米の特徴をより際立たせた無濾過の生酒と説明している。"
+    },
+    {
+      "name": "純米",
+      "note": "公式サイトが定番品として掲載。茨城県産米を使用し、精米歩合は65%。"
+    },
+    {
+      "name": "本醸造",
+      "note": "公式サイトが定番品として掲載。茨城県産米を使用し、精米歩合は65%。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "富久心｜椎名酒造店（トップページ）",
+      "publisher": "合資会社椎名酒造店 公式サイト",
+      "url": "https://fukugokoro.com/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "maker",
+        "area",
+        "taste",
+        "products",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "新商品「富久心 鳳凰」について",
+      "publisher": "合資会社椎名酒造店 公式サイト",
+      "url": "https://fukugokoro.com/houou.html",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.rice",
+        "spec.polishing",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "数量限定品・期間限定品（鳳凰ほか）は products・summary に入れず。焼酎「ふくしん」も製造するが清酒を主として type は sake。評価語・受賞は書かず。鳳凰は数量限定のため history からも除外。敷地内の湧水は理念の記述で仕込み水と明記されていないため water は書かず。出典は実質2ページ（トップが一覧・蔵元あいさつを兼ねる）。ABV は商品ごとの表示が無く null。",
+  "updated": "2026-12-29"
+}
