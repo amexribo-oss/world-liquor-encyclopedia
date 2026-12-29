@@ -1,0 +1,90 @@
+{
+  "id": "mgvs-winery",
+  "name": "MGVsワイナリー",
+  "nameEn": "MGVs Winery",
+  "kana": "まぐゔぃす わいなりー",
+  "type": "wine",
+  "country": "jp",
+  "area": "山梨県甲州市勝沼町",
+  "maker": "株式会社塩山製作所",
+  "founded": {
+    "year": 2015,
+    "what": "ワイン製造部門としてのMGVsワイナリーの設立"
+  },
+  "summary": "塩山製作所のワイン製造部門として設立された、山梨県甲州市勝沼町のワイナリー。公式サイトは、甲州とマスカット・ベーリーAに特化すると説明している。",
+  "history": "会社概要によると、株式会社塩山製作所は1984年に設立されて半導体事業を始め、2015年にワイン製造部門としてMGVsワイナリーを設立した。公式サイトは、半導体加工工場をリノベーションし、現在はぶどう畑に囲まれたリバーサイドのワイナリーになっていると説明している。",
+  "production": "公式サイトによると、畑ごとにワインを醸造し、酸の損失を防ぐためにすべての房に緑の傘をかぶせている。かつて半導体加工で使った窒素ガスと二酸化炭素のガスを、ぶどう果液の酸化による劣化を防ぐために使い、クリーンルームをワイン発酵、瓶詰め、保管に使っている。ワイン名はアルファベットと3桁の数字で表し、数字は収穫地、仕込みと原料処理方法、製造方法を示す。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "甲州、マスカット・ベーリーA"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "MGVs（マグヴィス）ワイナリー（トップページ）",
+      "publisher": "MGVs ワイナリー 公式サイト",
+      "url": "https://mgvs.jp/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Company 会社概要",
+      "publisher": "MGVs ワイナリー 公式サイト",
+      "url": "https://mgvs.jp/company/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "maker",
+        "founded",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Winery",
+      "publisher": "MGVs ワイナリー 公式サイト",
+      "url": "https://mgvs.jp/winery/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Brand",
+      "publisher": "MGVs ワイナリー 公式サイト",
+      "url": "https://mgvs.jp/brand/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Vineyard",
+      "publisher": "MGVs ワイナリー 公式サイト",
+      "url": "https://mgvs.jp/vineyard/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Product",
+      "publisher": "MGVs ワイナリー 公式サイト",
+      "url": "https://mgvs.jp/product/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "founded の 2015 は会社概要の「ワイン製造部門としてMGVsワイナリーを設立」。1984 年は親会社（塩山製作所）の設立なので founded には使わず history のみ。製品ページの「ぶどう品種」の項は甲州とマスカット・ベーリーAのみ。DWWA・IWC の受賞ニュースは書かない。2桁目・3桁目の区分一覧は一部しか確認していないので列挙しない。商品は通年・定番の明記が無いので products は空。",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "cave-an",
+  "name": "Cave an（カーヴ アン）",
+  "nameEn": "Cave an",
+  "kana": "かーゔ あん",
+  "type": "wine",
+  "country": "jp",
+  "area": "山梨県山梨市万力",
+  "founded": {
+    "year": 2022,
+    "what": "ワイナリーの設立"
+  },
+  "abv": {
+    "value": "12.0%",
+    "product": "Ā Table（白）"
+  },
+  "summary": "山梨県山梨市万力にある、2022年設立のワイナリー。公式サイトは、日本の食に合うバランスの良いワインを目指すと説明している。",
+  "history": "公式サイトによると、1999年に山梨市万力地区の山地で日当たりのよい斜面の小さな畑を借り、翌年にメルローを植えてぶどう栽培を始めた。2022年にワイナリーを設立した。",
+  "production": "公式サイトによると、山梨市万力地区の山地、標高約400m付近の6つの圃場（約1ha）でぶどうを栽培している。畑はすべて日当たりの良い南向きの斜面にあり、畑のすぐそばのワイナリーで、収穫したぶどうをワインに仕上げる。ワイン造りで大切にしていることとして、適熟を見極めて収穫し、できる限り補糖と補酸をせずにワインに仕上げることを挙げている。",
+  "taste": "公式サイトは、Ā Table 白を甲州種を使用したフレッシュでフルーティなワイン、万力ブランを蜂蜜やトロピカルな香りとボリューム感が特徴のワイン、万力ルージュを柔らかくもしっかりとした骨格を持つ赤ワインと紹介している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "畑の栽培品種（2022年時点）は、白が甲州、プティ・マンサン、アルバリーニョ、赤がタナ、プティ・ヴェルド、メルロー、マルスラン"
+    },
+    {
+      "key": "grapes",
+      "value": "甲州",
+      "product": "Ā Table（白）"
+    },
+    {
+      "key": "grapes",
+      "value": "甲州",
+      "product": "Ā Table（醸し）"
+    },
+    {
+      "key": "grapes",
+      "value": "プティ・マンサン",
+      "product": "万力ブラン"
+    },
+    {
+      "key": "grapes",
+      "value": "タナ、プティ・ヴェルド、メルローほか",
+      "product": "万力ルージュ"
+    },
+    {
+      "key": "style",
+      "value": "オレンジワインタイプ（甲州を果皮と種子と一緒に発酵させる）",
+      "product": "Ā Table（醸し）"
+    },
+    {
+      "key": "yeast",
+      "value": "野生酵母、途中から市販酵母",
+      "product": "Ā Table（白）"
+    },
+    {
+      "key": "fermentation",
+      "value": "20℃前後で発酵し、発酵後はシュールリー状態で約6か月ステンレスタンクで貯蔵",
+      "product": "Ā Table（白）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About Cave an について",
+      "publisher": "Cave an 公式サイト",
+      "url": "https://cave-an.com/about-us/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Philosophy フィロソフィー",
+      "publisher": "Cave an 公式サイト",
+      "url": "https://cave-an.com/philosophy/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Vineyards ぶどう畑",
+      "publisher": "Cave an 公式サイト",
+      "url": "https://cave-an.com/vineyards/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Profile プロフィール",
+      "publisher": "Cave an 公式サイト",
+      "url": "https://cave-an.com/profile/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Wines ワインリスト",
+      "publisher": "Cave an 公式サイト",
+      "url": "https://cave-an.com/wine-list/",
+      "accessed": "2026-12-29",
+      "supports": [
+        "taste",
+        "abv",
+        "spec.grapes",
+        "spec.style",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "founded は about-us と profile に「2022 年に設立」の明記があるので採用。philosophy ページの「since 1999」はぶどう栽培を始めた年（畑を借りた年）なので founded には使わず history にだけ書いた。maker は会社名の記載が無いので null（©表記だけ）。wine-list の Ā Table（白）の栽培地は「山梨市（契約栽培農家）」なので、ワイン全体を自社畑産とは書いていない。商品は通年・定番の明記が無いので products は空。生産本数は書かない。",
+  "updated": "2026-12-29"
+}
