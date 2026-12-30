@@ -1,0 +1,112 @@
+{
+  "id": "coast-mountain-brewing",
+  "name": "Coast Mountain Brewing",
+  "nameEn": "Coast Mountain Brewing",
+  "type": "beer",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州ウィスラー、Function Junction",
+  "maker": "Coast Mountain Brewing",
+  "abv": {
+    "value": "5.0%",
+    "product": "Crystal Chair Lager"
+  },
+  "summary": "ブリティッシュコロンビア州ウィスラーのヴィレッジのすぐ南、Function Junction にあるブルワリー兼タップハウス。ホップを効かせたエールとすっきりしたラガーを造る。",
+  "production": "公式サイトは、Coast Mountain Light Lager にカナダ産の大麦とノーブルホップを使うと紹介している。",
+  "taste": "公式サイトは、Coast Mountain Light Lager を「クリーンでクリスプ、爽やか」、Valley Trail Pale Ale を「バランスがよく風味豊か」、Hope You’re Happy IPA を柑橘と穏やかなトロピカルな香りをもつジューシーなIPAと紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "カナダ産の大麦",
+      "product": "Coast Mountain Light Lager"
+    },
+    {
+      "key": "hops",
+      "value": "ノーブルホップのブレンド",
+      "product": "Coast Mountain Light Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "10",
+      "product": "Coast Mountain Light Lager"
+    },
+    {
+      "key": "hops",
+      "value": "ノーブルホップ",
+      "product": "Crystal Chair Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "20",
+      "product": "Crystal Chair Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "35",
+      "product": "Valley Trail Pale Ale"
+    },
+    {
+      "key": "hops",
+      "value": "Citra",
+      "product": "Hope You’re Happy IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "Hope You’re Happy IPA"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Coast Mountain Brewing（トップページ）",
+      "publisher": "Coast Mountain Brewing 公式サイト",
+      "url": "https://www.coastmountainbrewing.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "taste",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Coast Mountain Light Lager",
+      "publisher": "Coast Mountain Brewing 公式サイト",
+      "url": "https://www.coastmountainbrewing.com/beers/coast-mountain-light-lager/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "taste",
+        "spec.malt",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Crystal Chair Lager",
+      "publisher": "Coast Mountain Brewing 公式サイト",
+      "url": "https://www.coastmountainbrewing.com/beers/crystal-chair-lager/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "production",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Valley Trail Pale Ale",
+      "publisher": "Coast Mountain Brewing 公式サイト",
+      "url": "https://www.coastmountainbrewing.com/beers/valley-trail-pale-ale/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "2026-12-30 取得。トップの『since 2016』は創業の明記ではないため founded は null。受賞表現・限定品（Root and Stone、Pulp Friction 等）・『sold out』は書かず。『Available Now』の一覧は通年・定番の明記が無く products は付けず。履歴の説明が無く history は null。",
+  "updated": "2026-12-30"
+}

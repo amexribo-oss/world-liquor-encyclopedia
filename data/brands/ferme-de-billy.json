@@ -1,0 +1,102 @@
+{
+  "id": "ferme-de-billy",
+  "name": "La Ferme de Billy",
+  "nameEn": "La Ferme de Billy",
+  "type": "cider",
+  "country": "fr",
+  "area": "ノルマンディー地方 Rots",
+  "maker": "La Ferme de Billy",
+  "summary": "ノルマンディー地方の Rots にある農場で、シードル、リンゴ果汁、ポモー・ド・ノルマンディー、カルヴァドスを造る生産者。",
+  "history": "公式サイトの沿革は、史料や歴史愛好家がさかのぼれる範囲の日付として、館の石に刻まれた1651年を挙げており、当時の持ち主は Jacques de Billy の一族だった。家は5世代続き、1930年代に René Vauvrecy が農場の建物と隣接する土地を取得して、現在の規模になった。1980年代に息子の Henri が穀物栽培に加えて新しくリンゴの木を植え、シードル生産を家の歴史に正式に加えたと説明している。",
+  "production": "公式サイトによると、14品種のリンゴを9月から12月初めにかけて収穫し、選別・洗浄・破砕したのち帯状のプレス機で搾り、番号付きのタンクでリンゴ果汁を管理する。シードルはタンクで自然発酵させ、春先に瓶詰めする100%果汁で低温殺菌をしないもので、カルヴァドスはシードルを6か月寝かせてからコラム式で蒸留し、オーク樽で熟成させる。",
+  "taste": "公式サイトは、sauvage をやや琥珀色でエクストラ・セックの、糖分が少なく苦みが少し加わる味わい、fraîcheur を淡い黄色で糖分が少なく、穏やかな酸味と花のような香りのある味わいと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "14品種のリンゴ"
+    },
+    {
+      "key": "fermentation",
+      "value": "タンクでの自然発酵（シードル）。春先に瓶詰め"
+    },
+    {
+      "key": "distillation",
+      "value": "コラム式蒸留。蒸留器から出る蒸留液は71%",
+      "product": "Calvados"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽（若い樽と古い樽を組み合わせる）",
+      "product": "Calvados"
+    },
+    {
+      "key": "age",
+      "value": "オーク樽で2年",
+      "product": "Calvados fine"
+    },
+    {
+      "key": "age",
+      "value": "オーク樽で4年",
+      "product": "Calvados VSOP"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "La Ferme de Billy（トップページ）",
+      "publisher": "La Ferme de Billy 公式サイト",
+      "url": "https://www.ferme-de-billy.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Notre histoire",
+      "publisher": "La Ferme de Billy 公式サイト",
+      "url": "https://www.ferme-de-billy.com/notre-histoire/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "Notre savoir-faire",
+      "publisher": "La Ferme de Billy 公式サイト",
+      "url": "https://www.ferme-de-billy.com/notre-savoir-faire/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Nos cidres normands",
+      "publisher": "La Ferme de Billy 公式サイト",
+      "url": "https://www.ferme-de-billy.com/nos-cidres-normands/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Nos calvados",
+      "publisher": "La Ferme de Billy 公式サイト",
+      "url": "https://www.ferme-de-billy.com/nos-calvados/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.age",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "2026-12-30 取得。1651年は館の日付であり酒造事業の創業年ではないため founded は null。商品は通年・定番の明記が無く products は付けず。受賞歴・「最高のシードル」等の評価、ブランチ（飲食）、カルヴァドスの熟成年数の一般論は書かず。「手作業」の語は使わず（選別と表記）。",
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "le-lieu-cheri",
+  "name": "Domaine Le Lieu Chéri",
+  "nameEn": "Domaine Le Lieu Chéri",
+  "type": "brandy",
+  "country": "fr",
+  "area": "ノルマンディー地方 Ouilly le Vicomte",
+  "maker": "Domaine Le Lieu Chéri",
+  "summary": "ノルマンディー地方の Ouilly le Vicomte にある Desfrièches 家のドメーヌで、カルヴァドス AOC ペイ・ドージュ、ポモー・ド・ノルマンディー、シードル、ポワレを造る。",
+  "history": "公式サイトの沿革によると、1935年から Alfred Desfrièches がシードルを造り、ばら売りでカフェに卸していた。1946年に在庫のシードルをカルヴァドス AOC ペイ・ドージュに変えて瓶詰めで売ることを思いつき、息子の Serge が加わって「事業が生まれた」と説明している。1971年に Serge の息子の Fabrice が加わってポモー・ド・ノルマンディーの生産と農場の直売所を始め、2005年に Alexandre が参加して新商品を加え、2018年から Alexandre が経営を引き継いだ。",
+  "production": "公式サイトによると、シードルは果実に自然に存在する土着酵母で自然発酵させ、ガスを加えずに泡立てる。カルヴァドス ペイ・ドージュはシャラント式のアランビックによる二回蒸留で、シードルの蒸留酒 Blanche de Thérèse をオーク樽で熟成させたものがカルヴァドスになる。ポモー・ド・ノルマンディーはリンゴ果汁に若いカルヴァドスを加える（ミュタージュ）ことで造り、オーク樽で3〜4年以上熟成させる。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Calvados A.O.C. Pays d'Auge",
+      "product": "Calvados AOC Pays d'Auge"
+    },
+    {
+      "key": "distillation",
+      "value": "二回蒸留（シャラント式のアランビック）",
+      "product": "Calvados AOC Pays d'Auge"
+    },
+    {
+      "key": "yeast",
+      "value": "土着酵母（果実に自然に存在する酵母）",
+      "product": "Cidre fermier"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵。ガスを加えずに泡立てる",
+      "product": "Cidre fermier"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で3〜4年以上熟成",
+      "product": "Pommeau de Normandie"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Le Lieu Chéri（トップページ）",
+      "publisher": "Domaine Le Lieu Chéri 公式サイト",
+      "url": "https://www.lelieucheri.fr/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Notre Domaine",
+      "publisher": "Domaine Le Lieu Chéri 公式サイト",
+      "url": "https://www.lelieucheri.fr/notre-domaine-3/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Nos produits",
+      "publisher": "Domaine Le Lieu Chéri 公式サイト",
+      "url": "https://www.lelieucheri.fr/nos-produits/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.appellation",
+        "spec.distillation",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Visites",
+      "publisher": "Domaine Le Lieu Chéri 公式サイト",
+      "url": "https://www.lelieucheri.fr/nous-rencontrer/visites/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "2026-12-30 取得。1946年の「l'entreprise vit le jour」は酒造事業の創業の明記とは言い切れないため founded は null。「HVE認証を取得した最初の生産者」の主張・訪問料金・ビネガー等は書かず。商品の通年・定番の明記なしのため products は付けず。味わいの記述がなく taste は null。WordPress テーマ表記のみ（制作会社フッターなし、Réalisation は本人名義）。",
+  "updated": "2026-12-30"
+}

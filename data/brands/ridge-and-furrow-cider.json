@@ -1,0 +1,83 @@
+{
+  "id": "ridge-and-furrow-cider",
+  "name": "Ridge & Furrow Cider",
+  "nameEn": "Ridge & Furrow Cider",
+  "kana": "りっじ あんど ふぁろー さいだー",
+  "type": "cider",
+  "country": "gb",
+  "area": "デヴォン州 Mutterton の Weekes Farm",
+  "maker": "Ridge & Furrow Cider",
+  "summary": "デヴォン州で、自家のリッジ・アンド・ファロー（尾根と溝）果樹園のリンゴから、ナチュラリー・スウィートのシードルを少量ずつ造る生産者。",
+  "history": "公式サイトによると、果樹園は1890年代にさかのぼると考えられており、木は尾根に植えられ、溝が排水路の役目をしている。1970年代から修復が進められ、Kingston Black、Dabinett、Sweet Coppin、Yarlington Mill を含む、30を超える西部地方のシードル用リンゴ品種が植わっている。",
+  "production": "公式サイトによると、シードルは「アレステッド・ファーメンテーション」と呼ぶ方式で、複数回の澱引きによって発酵を止めて造り、無肥料・無農薬の自家の成熟した果樹園のリンゴを使う。発酵は通常6か月前後かかる。原料は100%の新鮮なシードル用リンゴ果汁と天然酵母で、酢酸系の望ましくない風味を防ぐために亜硫酸塩を少量加えるほかは、水・砂糖・甘味料・その他のものを加えないと説明している。",
+  "taste": "公式サイトは、ゆるやかな発酵の結果、選んだリンゴに由来するタンニン・酸味・未発酵の糖のバランスがとれた、すっきりとして新鮮な味わいのシードルになると説明している。",
+  "publicNote": "公式サイトによると、無加水・無加糖のため、アルコール度数は収穫したリンゴの糖度によりバッチごとに変わる。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ナチュラリー・スウィートのデヴォン・クラフトシードル"
+    },
+    {
+      "key": "ingredients",
+      "value": "100%の新鮮なシードル用リンゴ果汁（自家果樹園のリンゴ）。水・砂糖・甘味料・その他のものは加えない（亜硫酸塩を少量使用）"
+    },
+    {
+      "key": "yeast",
+      "value": "天然酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "アレステッド・ファーメンテーション（複数回の澱引きで発酵を止める）。発酵は通常6か月前後"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Ridge & Furrow Cider（トップページ）",
+      "publisher": "Ridge & Furrow Cider 公式サイト",
+      "url": "https://ridgeandfurrowcider.co.uk/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "maker",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Ridge & Furrow Cider 公式サイト",
+      "url": "https://ridgeandfurrowcider.co.uk/about-us/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Our Ciders",
+      "publisher": "Ridge & Furrow Cider 公式サイト",
+      "url": "https://ridgeandfurrowcider.co.uk/our-ciders/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "publicNote"
+      ]
+    },
+    {
+      "title": "Contact",
+      "publisher": "Ridge & Furrow Cider 公式サイト",
+      "url": "https://ridgeandfurrowcider.co.uk/contact/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    }
+  ],
+  "note": "2026-12-30 取得。ABV は出典に収穫ごとに異なるとあるため null。商品の通年・定番の明記が無いため products は付けず。創業年の記載なし。手作業系の語（handcrafted）は使わず。受賞歴は書かず。WordPress.com 製（プラットフォーム表記のみ）。",
+  "updated": "2026-12-30"
+}

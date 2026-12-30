@@ -1,0 +1,77 @@
+{
+  "id": "hardanger-saft-og-siderfabrikk",
+  "name": "Hardanger Saft og Siderfabrikk",
+  "nameEn": "Hardanger Saft og Siderfabrikk",
+  "type": "cider",
+  "country": "no",
+  "area": "ハルダンゲルフィヨルド奥の Ulvik にある Lekve Gard",
+  "maker": "Hardanger Saft og Siderfabrikk",
+  "summary": "ハルダンゲルフィヨルド奥の Ulvik にある果樹園 Lekve Gard で、自然発酵のシードルとリンゴ果汁、リンゴの蒸留酒を造る生産者。",
+  "history": "公式サイトによると、Lekve Gard では何世代にもわたって果樹栽培が行われてきた。2004年に Nils J. Lekve が商業用のシードルを仕込み、2006年に Vinmonopolet でボトルの販売を始めた。蒸溜所は2009年秋に完成し、リンゴの蒸留酒づくりが製品開発の一部になった。現在は Eirik Lekve Eide（6代目）と Anna Oppedal Tokheim が受け継いでいる。",
+  "production": "公式サイトによると、同社のシードルは自然発酵で、時間と低温と知識が必要なため、急がせずに造る。2004年からリンゴ果汁とシードルの生産が農園の事業の大事な一部で、Gravenstein、Summerred、Discovery、Aroma が最も重要な品種とされる。蒸溜所はフランス製の設備とノルウェー産の原料で、蒸留酒をオーク樽で1年から16年まで貯蔵していると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "最も重要な品種として Gravenstein、Summerred、Discovery、Aroma"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発酵。時間をかけ、低温で"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で1年から16年まで貯蔵",
+      "product": "Brennevin（蒸留酒）"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Hardanger Saft og Siderfabrikk（トップページ）",
+      "publisher": "Hardanger Saft og Siderfabrikk 公式サイト",
+      "url": "https://hardangersider.no/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Om oss",
+      "publisher": "Hardanger Saft og Siderfabrikk 公式サイト",
+      "url": "https://hardangersider.no/om-oss/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Eplesider",
+      "publisher": "Hardanger Saft og Siderfabrikk 公式サイト",
+      "url": "https://hardangersider.no/produkta-vare/eplesider/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Brennevin",
+      "publisher": "Hardanger Saft og Siderfabrikk 公式サイト",
+      "url": "https://hardangersider.no/produkta-vare/brennevin/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "2026-12-30 取得。2004年は最初の商業用シードルの年で、会社・事業の設立の明記ではないため founded は null。『先駆者』『ノルウェー唯一の保護地理的呼称』等の主張、レストラン・ケータリング、商品の列挙（通年の明記なし）は書かず。味わいは地域一般論のみで taste は null。",
+  "updated": "2026-12-30"
+}

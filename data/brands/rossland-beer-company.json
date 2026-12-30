@@ -1,0 +1,114 @@
+{
+  "id": "rossland-beer-company",
+  "name": "Rossland Beer Company",
+  "nameEn": "Rossland Beer Company",
+  "type": "beer",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州ロスランド",
+  "maker": "Rossland Beer Company",
+  "abv": {
+    "value": "6.5%",
+    "product": "Four on The Floor IPA"
+  },
+  "summary": "ブリティッシュコロンビア州の山あいの町ロスランドにあるブルワリー。テイスティングルームから醸造設備を見渡せる。",
+  "history": "公式サイトによると、友人どうしの Petri Raito と Ryan Arnaud が所有・運営している。2012年にユーブリュー形式のマイクロブルワリー Trail Brewing を開き、その後まもなく現在の場所で Rossland Beer Company を始めたと説明している。",
+  "production": "公式サイトによると、Rossland の山の水をろ過したもの、酵母、新鮮な麦芽とホップを使い、保存料・添加物は加えないとしている。",
+  "taste": "公式サイトは、7 Summits Milk Stout をコーヒーやミルクチョコレートの風味から麦芽の厚みへ移るスタウト、Paydirt Pale Ale を Citra と Cascade ホップの柑橘の香りが大きく、甘い麦芽がバランスをとるペールエールと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "Rossland の山の水をろ過したもの"
+    },
+    {
+      "key": "style",
+      "value": "スタウト",
+      "product": "7 Summits Milk Stout"
+    },
+    {
+      "key": "ibu",
+      "value": "20",
+      "product": "7 Summits Milk Stout"
+    },
+    {
+      "key": "style",
+      "value": "インディア・ペール・エール",
+      "product": "Four on The Floor IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "55",
+      "product": "Four on The Floor IPA"
+    },
+    {
+      "key": "hops",
+      "value": "Citra と Cascade",
+      "product": "Paydirt Pale Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "37",
+      "product": "Paydirt Pale Ale"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "About Rossland Beer Company",
+      "publisher": "Rossland Beer Company 公式サイト",
+      "url": "https://rosslandbeer.com/About.aspx",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Beer",
+      "publisher": "Rossland Beer Company 公式サイト",
+      "url": "https://rosslandbeer.com/Beer.aspx",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "7 Summits Milk Stout",
+      "publisher": "Rossland Beer Company 公式サイト",
+      "url": "https://rosslandbeer.com/Beer/7SummitsMilkStout.aspx",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Four on The Floor IPA",
+      "publisher": "Rossland Beer Company 公式サイト",
+      "url": "https://rosslandbeer.com/Beer/FouronTheFloorIPA.aspx",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Paydirt Pale Ale",
+      "publisher": "Rossland Beer Company 公式サイト",
+      "url": "https://rosslandbeer.com/Beer/PaydirtPaleAle.aspx",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "2026-12-30 取得。2012年は前身の Trail Brewing（ユーブリュー）の開業であり酒造会社 Rossland Beer Company の創業年ではないため founded は null。受賞表記・価格・手作り表現（hand crafted）は書かず。商品は通年・定番の明記が無く products は付けず。ASP.NET系の自社サイト、制作会社フッターなし（login.aspx は自サイト内リンク）。",
+  "updated": "2026-12-30"
+}
