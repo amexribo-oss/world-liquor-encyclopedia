@@ -1,0 +1,97 @@
+{
+  "id": "jumangame-kameda",
+  "name": "寿萬亀（亀田酒造）",
+  "nameEn": "Jumangame",
+  "type": "sake",
+  "country": "jp",
+  "area": "千葉県鴨川市仲",
+  "maker": "亀田酒造株式会社",
+  "abv": {
+    "value": "17%",
+    "product": "大吟醸 寿萬亀 寿"
+  },
+  "summary": "千葉県鴨川市の亀田酒造が造る清酒の銘柄。公式サイトによると、一年を通して日本酒を醸造できる「四季醸造」が可能な蔵で、大吟醸は専用冷房蔵の中で小さなタンクで仕込む。",
+  "history": "公式サイトによると、亀田酒造は、明治神宮の新嘗祭に、主基斎田で収穫した新穀とその米で造った白酒を昭和56年から奉納している。",
+  "production": "公式サイトの酒蔵見学のページによると、一年を通して日本酒を醸造できる「四季醸造」が可能な蔵で、大吟醸は専用冷房蔵の中で小さなタンクで仕込む。貯蔵タンクには水冷式ジャケットが巻かれ、真夏でも貯蔵酒の温度は8℃に保たれるという。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "兵庫県三木市吉川町産山田錦（100％）",
+      "product": "大吟醸 寿萬亀 寿"
+    },
+    {
+      "key": "polishing",
+      "value": "35%",
+      "product": "大吟醸 寿萬亀 寿"
+    },
+    {
+      "key": "rice",
+      "value": "兵庫県産愛山米（100％）",
+      "product": "純米大吟醸 寿萬亀 愛山"
+    },
+    {
+      "key": "polishing",
+      "value": "50%",
+      "product": "純米大吟醸 寿萬亀 愛山"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "日本酒 | 亀田酒造株式会社 | 寿萬亀（トップページ）",
+      "publisher": "亀田酒造株式会社 公式サイト",
+      "url": "https://jumangame.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "会社概要",
+      "publisher": "亀田酒造株式会社 公式サイト",
+      "url": "https://jumangame.com/company",
+      "accessed": "2026-12-30",
+      "supports": [
+        "maker",
+        "area",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "酒蔵見学",
+      "publisher": "亀田酒造株式会社 公式サイト",
+      "url": "https://jumangame.com/brewery",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "寿萬亀 寿",
+      "publisher": "亀田酒造株式会社 公式サイト",
+      "url": "https://jumangame.com/kotobuki",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "spec.rice",
+        "spec.polishing"
+      ]
+    },
+    {
+      "title": "寿萬亀 愛山",
+      "publisher": "亀田酒造株式会社 公式サイト",
+      "url": "https://jumangame.com/aiyama",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.rice",
+        "spec.polishing"
+      ]
+    }
+  ],
+  "note": "公式サイト7ページ中5ページを出典に作成。「宝暦年間創業」とあるが年が特定できないため founded は null（設立は昭和29年6月1日）。受賞（モンドセレクション・IWC等）、「究極」「幻」「千葉県では唯一」の語は書かず。商品は通年・定番の明記が無く products は空。「手」の語を含む無圧搾りの説明は不使用。",
+  "updated": "2026-12-30"
+}

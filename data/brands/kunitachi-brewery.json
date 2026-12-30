@@ -1,0 +1,83 @@
+{
+  "id": "kunitachi-brewery",
+  "name": "KUNITACHI BREWERY（くにぶる）",
+  "nameEn": "KUNITACHI BREWERY",
+  "kana": "くにぶる",
+  "type": "beer",
+  "country": "jp",
+  "area": "東京都国立市東",
+  "abv": {
+    "value": "4.5%",
+    "product": "1926"
+  },
+  "summary": "東京都国立市のビールの醸造所。公式サイトによると、「古いは新しい」を醸造哲学に掲げ、伝統的なビアスタイルに敬意を表しながら、日本独自のビアスタイルの創造にも取り組んでいる。",
+  "production": "公式サイトによると、一度に1,000Lのビールを醸造できる設備と、200Lを醸造できる設備を備える。麦汁を煮沸せずに発酵させる「Raw Ale」の醸造に取り組み、ビールは街の風景に着想を得た「CITY SCAPE」と、醸造士の自由な発想でつくる「IMPROMPTU」の二つのシリーズで紹介している。",
+  "taste": "公式サイトは、「1926」について、レモンやほのかな白ぶどう、青りんごのような柔らかな果実味があり、軽やかで優しいビールだと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "Kölsch Style",
+      "product": "1926"
+    },
+    {
+      "key": "style",
+      "value": "ESB",
+      "product": "All Blues"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "KUNITACHI BREWERY -くにぶる-（トップページ）",
+      "publisher": "KUNITACHI BREWERY 公式サイト",
+      "url": "https://kunitachibrewery.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "BEER LIST",
+      "publisher": "KUNITACHI BREWERY 公式サイト",
+      "url": "https://kunitachibrewery.com/kuniburu-beer/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "1926",
+      "publisher": "KUNITACHI BREWERY 公式サイト",
+      "url": "https://kunitachibrewery.com/kuniburu-beer/1926/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.style",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "All Blues",
+      "publisher": "KUNITACHI BREWERY 公式サイト",
+      "url": "https://kunitachibrewery.com/kuniburu-beer/all-blues/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.style"
+      ]
+    },
+    {
+      "title": "個人情報保護方針",
+      "publisher": "KUNITACHI BREWERY 公式サイト",
+      "url": "https://kunitachibrewery.com/privacy-policy",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページを読んで作成。創業・会社名の記載が無く founded・maker・history は null。「日本で初めて」の語、国際ビアカップの受賞は書かず。ビールは新作・限定が中心で通年・定番の明記が無く products は空。1926 は「代表的ビール」とあるが通年の明記ではないため products にしていない。",
+  "updated": "2026-12-30"
+}

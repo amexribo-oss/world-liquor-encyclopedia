@@ -1,0 +1,66 @@
+{
+  "id": "okunota-winery",
+  "name": "奥野田ワイナリー",
+  "nameEn": "Okunota Winery",
+  "type": "wine",
+  "country": "jp",
+  "area": "山梨県甲州市塩山牛奥",
+  "summary": "山梨県甲州市塩山にあるワイナリー。公式サイトによると、とても小さなワイナリーで、1.5ヘクタールの自社農園でワイン用ブドウを栽培し、醸造に取り組んでいる。",
+  "history": "公式サイトによると、数件の農家が栽培したブドウを持ち寄って葡萄酒を造る醸造場として奥野田葡萄酒醸造が発足した。その後、醸造所を引き継ぐ方法を探していたところ、当時勝沼の老舗ワイナリーで働いていた中村に話が届き、26歳の時に奥野田葡萄酒を取得し、平成元年に新しいスタートを切ったという。",
+  "production": "公式サイトによると、自社農園は甲州市内の4つの圃場で、ワイン用品種は全て平垣根栽培、デラウェアは棚栽培である。ワインセラーには樽で熟成中のワインがあり、秋から年明けくらいまでは樽発酵中のシャルドネを見ることができる。",
+  "specs": [],
+  "products": [],
+  "sources": [
+    {
+      "title": "奥野田ワイナリー - Okunota Winery（トップページ）",
+      "publisher": "奥野田ワイナリー 公式サイト",
+      "url": "https://web.okunota.com",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "ワイナリー",
+      "publisher": "奥野田ワイナリー 公式サイト",
+      "url": "https://web.okunota.com/winery/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "葡萄畑",
+      "publisher": "奥野田ワイナリー 公式サイト",
+      "url": "https://web.okunota.com/vineyard/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "アクセス",
+      "publisher": "奥野田ワイナリー 公式サイト",
+      "url": "https://web.okunota.com/access/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "ワイナリー訪問",
+      "publisher": "奥野田ワイナリー 公式サイト",
+      "url": "https://web.okunota.com/winery/tour/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページを読んで作成。栽培品種の記載がページ間で異なる（ワイナリーのページはシャルドネ・メルロ・カベルネ、葡萄畑のページはデラウェアを含む）ため grapes は書かず。1989年は「醸造を始めた」の表現で創業・設立の明記が無いため founded は null。maker は会社名の明記が無く null。ワインリストはヴィンテージ別で通年・定番の明記が無く products は空。「自然農法」「高品質」の語は書かず。",
+  "updated": "2026-12-30"
+}

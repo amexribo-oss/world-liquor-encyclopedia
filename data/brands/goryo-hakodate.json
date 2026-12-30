@@ -1,0 +1,106 @@
+{
+  "id": "goryo-hakodate",
+  "name": "五稜（函館五稜乃蔵）",
+  "nameEn": "Goryo",
+  "type": "sake",
+  "country": "jp",
+  "area": "北海道函館市亀尾町",
+  "maker": "函館五稜乃蔵株式会社",
+  "abv": {
+    "value": "15%",
+    "product": "「五稜」純米吟醸"
+  },
+  "summary": "北海道函館市亀尾町の函館五稜乃蔵が造る清酒の銘柄。公式サイトによると、北海道産の酒造好適米と地元の水を使い、商品一覧には「五稜」の純米、純米吟醸、純米大吟醸などが並ぶ。",
+  "history": "公式サイトによると、令和6年10月1日に北海道内15社目の酒蔵として「函館五稜乃蔵」で製造が開始された。酒名の「五稜」は、五稜郭と、明治時代の函館の酒「五稜正宗」を挙げたうえで、先人の夢を引き継ぎたいとして命名したと説明している。",
+  "production": "公式サイトによると、仕込み水は地元の超軟水で、酒米は酒蔵のある亀尾町産をはじめ、北海道産の酒造好適米「彗星」「吟風」「きたしずく」の3種を使う。大きな仕込タンクは使わず、一本一本のもろみを仕込む小仕込みの酒造りを行うとしている。",
+  "taste": "公式サイトは、「五稜」純米吟醸について、爽やかで気品のある香りとスッキリしたキレの良い後味があり、その奥に上品な甘味を感じると紹介している。",
+  "publicNote": "創業の時期は公式サイト内で記載が分かれているため、載せていません。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "地元の超軟水"
+    },
+    {
+      "key": "rice",
+      "value": "北海道産の酒造好適米「彗星」「吟風」「きたしずく」の3種"
+    },
+    {
+      "key": "polishing",
+      "value": "55%",
+      "product": "「五稜」純米吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "45%",
+      "product": "「五稜」純米大吟醸"
+    },
+    {
+      "key": "polishing",
+      "value": "70%",
+      "product": "「五稜」純米"
+    },
+    {
+      "key": "rice",
+      "value": "函館市亀尾町産吟風（100％使用）",
+      "product": "「五稜」特別純米 辛口"
+    },
+    {
+      "key": "polishing",
+      "value": "60%",
+      "product": "「五稜」特別純米 辛口"
+    }
+  ],
+  "products": [
+    {
+      "name": "「五稜」純米",
+      "abv": "15%",
+      "note": "公式サイトが「定番酒」と紹介。精米歩合70%、北海道産の米と米麹を使用"
+    }
+  ],
+  "sources": [
+    {
+      "title": "五稜乃蔵 公式ウェブサイト（トップページ）",
+      "publisher": "函館五稜乃蔵株式会社 公式サイト",
+      "url": "https://hakodate-goryo.co.jp/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.water",
+        "spec.rice",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "会社情報",
+      "publisher": "函館五稜乃蔵株式会社 公式サイト",
+      "url": "https://hakodate-goryo.co.jp/company/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "maker",
+        "area",
+        "history",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "函館五稜乃蔵株式会社 公式サイト",
+      "url": "https://hakodate-goryo.co.jp/catalog/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "summary",
+        "spec.polishing",
+        "spec.rice"
+      ]
+    }
+  ],
+  "note": "公式サイト3ページ（トップ・会社情報・商品一覧）を読んで作成。創業はトップページが「令和3年12月」、会社情報が「令和2年9月16日」と食い違うため founded は null。受賞・人気・「高品質」「手造り」の語、期間限定の新選組ラベルは書かず。定番・通年の明記があるのは純米のみ（「定番酒」）。",
+  "updated": "2026-12-30"
+}
