@@ -1,0 +1,75 @@
+{
+  "id": "brasserie-de-la-lesse",
+  "name": "Brasserie de la Lesse",
+  "nameEn": "Brasserie de la Lesse",
+  "type": "beer",
+  "country": "be",
+  "area": "Éprave",
+  "maker": "Brasserie de la Lesse",
+  "founded": {
+    "year": 2011,
+    "what": "協同組合としての醸造所の設立（公式サイトに2011年に創設とある）"
+  },
+  "abv": {
+    "value": "4.2%",
+    "product": "La Top Lesse"
+  },
+  "summary": "ベルギーの Éprave にある醸造所。公式サイトによると、社会的目的を持つ協同組合で、ベルギー産で100%有機の原料を使い、古典的なベルギービールを造っている。",
+  "history": "公式サイトによると、Buissonville の青年運動出身の仲間が Confrérie du Busson を結成し、2011年にその会員が、かつて La Rochefortoise を醸造していた旧 Brasserie Rezette を再稼働させて Brasserie de la Lesse と改称した。2017年末には改装した旧農場に移転し、低エネルギーの醸造所にした。",
+  "production": "公式サイトによると、保存料・着色料・添加物は使わず、遠心分離、強制的な CO2 の飽和、低温殺菌も行わない。原料はベルギー産で100%有機とし、醸造には地元の薪も使っている。",
+  "taste": "公式サイトは、La Top Lesse を軽く爽やかでほのかに苦いピルス、La Chinette を柑橘の風味とドライホップ由来の花の香りのあるブロンド、La Cambrée をキャラメルの繊細な風味のあるアンバーのビールと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ベルギー産で100%有機の原料"
+    },
+    {
+      "key": "filtration",
+      "value": "着色料と清澄剤を使わず、遠心分離も低温殺菌も行わない"
+    },
+    {
+      "key": "hops",
+      "value": "ドライホップ",
+      "product": "La Chinette"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brasserie de la Lesse（公式サイト）",
+      "publisher": "Brasserie de la Lesse 公式サイト",
+      "url": "https://www.brasseriedelalesse.be/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded",
+        "history",
+        "production",
+        "taste",
+        "abv",
+        "spec.ingredients",
+        "spec.filtration",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Brasserie de la Lesse（英語版）",
+      "publisher": "Brasserie de la Lesse 公式サイト",
+      "url": "https://www.brasseriedelalesse.be/en.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "abv",
+        "spec.ingredients",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。公式サイトは1ページ構成（FR）で、EN 版は生産量の数字が FR 版と食い違う（2023年: EN 2150 / FR 2016）ため生産量は書かない。レストラン・バー・見学・協同組合の出資募集も併設するが醸造所が主体。通年の明記が無く products は空（La Bière du Brasseur は醸造所限定の一時的なビール）。",
+  "updated": "2026-12-30"
+}

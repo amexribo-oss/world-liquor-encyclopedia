@@ -1,0 +1,118 @@
+{
+  "id": "destillatscheune-weiss",
+  "name": "Destillatscheune Weiss",
+  "nameEn": "Destillatscheune Weiss",
+  "type": "brandy",
+  "country": "de",
+  "area": "Wüstenrot-Neulautern",
+  "founded": {
+    "year": 2016,
+    "what": "蒸溜所の設立（公式サイトの Über uns に2016年に設立とある）"
+  },
+  "abv": {
+    "value": "25%",
+    "product": "Apfellikör"
+  },
+  "summary": "ドイツの Wüstenrot-Neulautern にある蒸溜所。公式サイトによると、果実の蒸溜酒である Obstbrand のほか、Gin や Likör も扱っている。",
+  "history": "公式サイトによると、蒸溜所は2016年に設立された。1830年築の納屋を大がかりに改装し、ドイツの Müller 社が個別に製作した蒸溜設備を据えている。",
+  "production": "公式サイトによると、果実は自分たちで醪にして数週間熟成させ、果糖の発酵でアルコールを得る。蒸溜設備は通常の棚段ではなく、上昇する銅のコイルである特許取得の aRoMat を備え、地域の薪で加熱している。Obstbrand には砂糖、香料、着色料、保存料を加えないとしている。",
+  "taste": "公式サイトは、Zwetschgenbrand を果実味に加えて種に由来する軽いアーモンドの風味があると説明し、Birnenbrand を果実味にあふれて丸みのある味と紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "果実で、基になる品種は多くが古い品種"
+    },
+    {
+      "key": "ingredients",
+      "value": "12種の古いリンゴ品種。リンゴは自家の Streuobst の果樹園産",
+      "product": "Apfelbrand"
+    },
+    {
+      "key": "fermentation",
+      "value": "醪を数週間熟成させ、果糖の発酵でアルコールを得る"
+    },
+    {
+      "key": "still",
+      "value": "Müller 社の蒸溜設備。棚段ではなく上昇する銅のコイル aRoMat を備え、地域の薪で加熱"
+    },
+    {
+      "key": "botanicals",
+      "value": "22種類の材料。基本となるのは柑橘類とジュニパー",
+      "product": "N-Gin"
+    },
+    {
+      "key": "distillation",
+      "value": "マセレーション、蒸溜、パーコレーションを組み合わせる",
+      "product": "N-Gin"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Start",
+      "publisher": "Destillatscheune Weiss 公式サイト",
+      "url": "https://www.destillatscheune.de/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Über uns",
+      "publisher": "Destillatscheune Weiss 公式サイト",
+      "url": "https://www.destillatscheune.de/ueber-uns/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Obstbrände",
+      "publisher": "Destillatscheune Weiss 公式サイト",
+      "url": "https://www.destillatscheune.de/obstbraende/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "taste",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Gin",
+      "publisher": "Destillatscheune Weiss 公式サイト",
+      "url": "https://www.destillatscheune.de/gin/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "spec.botanicals",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Liköre",
+      "publisher": "Destillatscheune Weiss 公式サイト",
+      "url": "https://www.destillatscheune.de/likoere/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "abv"
+      ]
+    },
+    {
+      "title": "Impressum",
+      "publisher": "Destillatscheune Weiss 公式サイト",
+      "url": "https://www.destillatscheune.de/impressum/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。Start ページには「Seit 2017 bieten wir … an」（提供開始）とあり、Über uns の「2016 gegründet」は別事象として founded に採用。maker は Impressum の運営者表記（Monika & Joachim Weiss GbR）のみで本文が製造者と明記していないため null。Brennerei の受託蒸溜（Stoffbesitzerbrennen）は書かず。通年の明記が無く products は空。",
+  "updated": "2026-12-30"
+}

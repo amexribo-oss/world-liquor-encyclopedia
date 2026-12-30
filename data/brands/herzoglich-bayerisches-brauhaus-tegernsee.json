@@ -1,0 +1,119 @@
+{
+  "id": "herzoglich-bayerisches-brauhaus-tegernsee",
+  "name": "Herzoglich Bayerisches Brauhaus Tegernsee",
+  "nameEn": "Herzoglich Bayerisches Brauhaus Tegernsee",
+  "type": "beer",
+  "country": "de",
+  "area": "Tegernsee",
+  "maker": "Herzoglich Bayerisches Brauhaus Tegernsee",
+  "abv": {
+    "value": "4.8%",
+    "product": "Tegernseer Hell"
+  },
+  "summary": "ドイツの Tegernsee にある醸造所。公式サイトは、コンツェルンに属さない私営醸造所として自らを紹介し、Hell、Spezial、Dunkel Export、Pils を含む Tegernseer Biere を造っている。",
+  "history": "公式サイトの沿革によると、Tegernsee のベネディクト会修道院の醸造に由来し、1675年には Holzkirchen にあった醸造・販売の権利が Tegernsee に移された。1803年の世俗化で修道院醸造所の歴史は終わり、1817年に初代バイエルン国王 Max I. Joseph が残っていた修道院の建物を取得して、醸造所は Königliches Braunes Brauhaus Tegernsee になった。",
+  "production": "公式サイトによると、仕込み水は修道院時代の醸造所と同じ水源の Neureuth の山の湧き水で、酵母は独自の菌株の下面発酵酵母。伝わるレシピで仕込み、旧修道院の地下蔵にある小型の横置きタンクで0度で貯蔵するという。",
+  "taste": "公式サイトは、Tegernseer Hell を典型的なバイエルンの淡色の Vollbier、Tegernseer Spezial を穏やかにスパイシーで丸みのある味と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ",
+      "product": "Tegernseer Hell"
+    },
+    {
+      "key": "water",
+      "value": "Neureuth の山の湧き水"
+    },
+    {
+      "key": "hops",
+      "value": "Tettnanger の香りホップ",
+      "product": "Tegernseer Pils"
+    },
+    {
+      "key": "yeast",
+      "value": "独自の菌株の下面発酵酵母"
+    },
+    {
+      "key": "owner",
+      "value": "ヴィッテルスバッハ家の所有"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1805,
+      "what": "Karl Joseph von Drechsel が修道院の建物全体を購入し、醸造所もその一部だった"
+    },
+    {
+      "year": 1817,
+      "what": "初代バイエルン国王 Max I. Joseph が残っていた修道院の建物を取得し、醸造所は Königliches Braunes Brauhaus Tegernsee になる"
+    },
+    {
+      "year": 1875,
+      "what": "醸造所がバイエルン王家の公爵系統に移る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Herzoglich Bayerisches Brauhaus Tegernsee（トップページ）",
+      "publisher": "Herzoglich Bayerisches Brauhaus Tegernsee 公式サイト",
+      "url": "https://www.brauhaus-tegernsee.de/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Historie",
+      "publisher": "Herzoglich Bayerisches Brauhaus Tegernsee 公式サイト",
+      "url": "https://www.brauhaus-tegernsee.de/das-brauhaus/historie/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "owners",
+        "production",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Das Brauhaus",
+      "publisher": "Herzoglich Bayerisches Brauhaus Tegernsee 公式サイト",
+      "url": "https://www.brauhaus-tegernsee.de/das-brauhaus/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "history",
+        "owners",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Biersorten",
+      "publisher": "Herzoglich Bayerisches Brauhaus Tegernsee 公式サイト",
+      "url": "https://www.brauhaus-tegernsee.de/tegernseer-biere/biersorten/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.ingredients",
+        "spec.hops",
+        "summary"
+      ]
+    },
+    {
+      "title": "Brauprozess",
+      "publisher": "Herzoglich Bayerisches Brauhaus Tegernsee 公式サイト",
+      "url": "https://www.brauhaus-tegernsee.de/tegernseer-biere/brauprozess/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.water",
+        "spec.hops",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。創業年: 修道院の創建（746）はあるが醸造所の設立年は書かれていないため null。通年の明記が無く products は空（Biersorten ページは各商品の ABV を掲載、2種は季節限定）。ホップ: Pils のみ Tettnanger と書かれているため product 付き。",
+  "updated": "2026-12-30"
+}

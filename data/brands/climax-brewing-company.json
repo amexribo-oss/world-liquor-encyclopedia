@@ -1,0 +1,110 @@
+{
+  "id": "climax-brewing-company",
+  "name": "Climax Brewing Company",
+  "nameEn": "Climax Brewing Company",
+  "type": "beer",
+  "country": "us",
+  "area": "Roselle Park, New Jersey",
+  "maker": "Climax Brewing Company",
+  "abv": {
+    "value": "6%",
+    "product": "India Pale Ale"
+  },
+  "summary": "米国 New Jersey の Roselle Park にある醸造所。公式サイトによると、クラシックなスタイルの新鮮なビールを造る地元の醸造所が必要だという考えから生まれた。",
+  "history": "公式サイトによると、ホームブルーイング愛好家の Dave Hoffmann が父の Kurt Hoffmann とともに実現させた醸造所で、1996年2月27日に最初のビールとして Extra Special Bitter を醸造した。2番目のビールは Porter、続いて India Pale Ale が登場した。",
+  "production": "公式サイトによると、各ビールのレシピはビアスタイルのガイドラインに厳密に沿って開発している。醸造設備は New Jersey の地元のステンレス加工業者が Dave Hoffmann の設計で製作し、ビールは自社で配送している。",
+  "taste": "公式サイトは、India Pale Ale を柑橘の風味とキャラメルの層、ホップの効いた後味、Extra Special Bitter Ale をハチミツ・トフィー・キャラメルの風味と温かみのあるスパイシーな苦味、Nut Brown Ale をチョコレートとモラセスの風味と説明している。",
+  "specs": [
+    {
+      "key": "ibu",
+      "value": "42",
+      "product": "India Pale Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "32",
+      "product": "Extra Special Bitter Ale"
+    },
+    {
+      "key": "ibu",
+      "value": "25",
+      "product": "Nut Brown Ale"
+    },
+    {
+      "key": "style",
+      "value": "English Mild をもとにしたスタイル",
+      "product": "Nut Brown Ale"
+    }
+  ],
+  "products": [
+    {
+      "name": "India Pale Ale",
+      "abv": "6%",
+      "note": "柑橘の風味とキャラメルの層、ホップの効いた後味"
+    },
+    {
+      "name": "Extra Special Bitter Ale",
+      "abv": "5.5%",
+      "note": "ハチミツ・トフィー・キャラメルの風味"
+    },
+    {
+      "name": "Nut Brown Ale",
+      "abv": "5.2%",
+      "note": "チョコレートとモラセスの風味"
+    },
+    {
+      "name": "Cream Ale",
+      "note": "ホップの香りと柑橘の風味のある軽い黄色のエール"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Climax Brewing Company（トップページ）",
+      "publisher": "Climax Brewing Company 公式サイト",
+      "url": "https://climaxbrewing.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Climax Brewing Company 公式サイト",
+      "url": "https://climaxbrewing.com/history/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Beers",
+      "publisher": "Climax Brewing Company 公式サイト",
+      "url": "https://climaxbrewing.com/beers/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.ibu",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Visit Us",
+      "publisher": "Climax Brewing Company 公式サイト",
+      "url": "https://climaxbrewing.com/visit-us/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。創業年: 「first beer brewed on February 27, 1996」は最初の醸造日であり設立の明記ではないため founded は null。トップの「oldest micro brewery」「30 Years」や受賞・批評家の言及は書かず。products は Our Beers ページが「Staple beers: Brewed year-round」と明記した4種のみ（Seasonal・Limited edition は除外）。Cream Ale は ABV 記載なし。",
+  "updated": "2026-12-30"
+}

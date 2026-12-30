@@ -1,0 +1,103 @@
+{
+  "id": "mayacamas-vineyards",
+  "name": "Mayacamas Vineyards",
+  "nameEn": "Mayacamas Vineyards",
+  "type": "wine",
+  "country": "us",
+  "area": "Mt. Veeder, Napa Valley",
+  "maker": "Mayacamas Vineyards",
+  "summary": "米国 Napa Valley の Mt. Veeder にあるワイナリー。公式サイトによると、1889年に建てられた醸造所を今も使い、Cabernet Sauvignon、Chardonnay、Red Wine、Merlot、Grenache Rosé、Sauvignon Blanc、Special Bottling、Kosher Wines を扱っている。",
+  "history": "公式サイトの沿革によると、John Henry Fisher が1889年にこの山間の土地を購入して醸造所を建て、Zinfandel を植えて Fisher & Sons と名付けた。1941年に Jack と Mary Taylor が購入して Mayacamas Vineyards と改称し、1968年には Bob と Elinor Travers に、2013年には Schottenstein 家に所有が移った。",
+  "production": "公式サイトによると、畑は Mt. Veeder 南面の475エーカーのエステートのうち50エーカーで、標高は1,800 ft から2,200 ft。酸を保つため早めに収穫し、小樽から大型の foudre までの中性のオーク容器で長く熟成させ、瓶でも時間を置いてから出荷する。2013年に有機栽培を導入し、2014年にビオディナミの要素を取り入れた。",
+  "taste": "公式サイトは、酸を保って明るく生き生きとした風味を引き出すために早めに収穫することが、Mayacamas のスタイルの始まりだと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Mt. Veeder, Napa Valley",
+      "product": "Mayacamas Cabernet Sauvignon"
+    },
+    {
+      "key": "cask",
+      "value": "小樽から大型の foudre までの中性のオーク容器。一部は1920年代から使われている"
+    },
+    {
+      "key": "owner",
+      "value": "Schottenstein 家"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1941,
+      "what": "Jack と Mary Taylor が地所を購入し、Mayacamas Vineyards と改称する"
+    },
+    {
+      "year": 1968,
+      "what": "所有が Bob と Elinor Travers に移る"
+    },
+    {
+      "year": 2013,
+      "what": "所有が Schottenstein 家に移る"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mayacamas Vineyards（トップページ）",
+      "publisher": "Mayacamas Vineyards 公式サイト",
+      "url": "https://www.mayacamas.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Mayacamas Vineyards 公式サイト",
+      "url": "https://www.mayacamas.com/explore/history/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "owners",
+        "maker"
+      ]
+    },
+    {
+      "title": "Craft",
+      "publisher": "Mayacamas Vineyards 公式サイト",
+      "url": "https://www.mayacamas.com/explore/craft/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "area",
+        "maker",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Future",
+      "publisher": "Mayacamas Vineyards 公式サイト",
+      "url": "https://www.mayacamas.com/explore/future/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "owners",
+        "production",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Mayacamas Cabernet Sauvignon",
+      "publisher": "Mayacamas Vineyards 公式サイト",
+      "url": "https://www.mayacamas.com/wines/mayacamas-cabernet-sauvignon/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。トップに「Founded in 1889」とあるが History では1889年は Fisher & Sons で1941年に Mayacamas へ改称のため founded は null。maker は Craft ページの「Mayacamas Vineyards has a rich history of grapegrowing and winemaking」から。受賞・評点（Judgment of Paris の言及を含む）は書かず。ワインの種類一覧は Craft ページの Our Wines。通年の明記が無く products は空。",
+  "updated": "2026-12-30"
+}

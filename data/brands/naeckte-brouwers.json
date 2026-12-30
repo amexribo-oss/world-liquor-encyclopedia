@@ -1,0 +1,93 @@
+{
+  "id": "naeckte-brouwers",
+  "name": "Naeckte Brouwers",
+  "nameEn": "Naeckte Brouwers",
+  "type": "beer",
+  "country": "nl",
+  "area": "Amstelveen",
+  "maker": "Naeckte Brouwers",
+  "founded": {
+    "year": 2011,
+    "what": "醸造所の設立（公式サイトの over ons に2011年に設立とある）"
+  },
+  "abv": {
+    "value": "5.0%",
+    "product": "Lieve"
+  },
+  "summary": "オランダの Amstelveen にある醸造所。公式サイトによると、2022年初め以降ほぼ全てのビールが有機認証を受けており、古典的で現代的な工夫を加えたビールを造っている。",
+  "history": "公式サイトによると、2011年に Michel Lagrand と Ab van der Veen が醸造所を設立し、2013年に Amstelveen で最初の醸造所を開いた。2018年には旧 Annakerk に2つ目のより大きな醸造所と、試飲室 ANNA を開いた。",
+  "production": "公式サイトによると、2022年初め以降ほぼ全てのビールが有機認証を受け、有機の原料を使っている。認証を受けていない一部のビールも、できる限り有機の原料で醸造している。ビールは旧教会の中の醸造所でも造られている。",
+  "taste": "公式サイトは、Lieve を軽い甘みと麦芽感にカラメルのかすかな風味があり洗練された苦味で終わると、Dirndl をバナナ・柑橘・クローブのわずかな風味のある Hefeweizen と説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "有機の原料。ほぼ全てのビールが有機認証を受けている"
+    },
+    {
+      "key": "style",
+      "value": "Speciale Belge",
+      "product": "Lieve"
+    },
+    {
+      "key": "style",
+      "value": "Hefeweizen",
+      "product": "Dirndl"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵",
+      "product": "Lieve"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Naeckte Brouwers（トップページ）",
+      "publisher": "Naeckte Brouwers 公式サイト",
+      "url": "https://naecktebrouwers.nl/index.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Over ons",
+      "publisher": "Naeckte Brouwers 公式サイト",
+      "url": "https://naecktebrouwers.nl/overons.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "maker",
+        "summary"
+      ]
+    },
+    {
+      "title": "Bieren",
+      "publisher": "Naeckte Brouwers 公式サイト",
+      "url": "https://naecktebrouwers.nl/bieren.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.style",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Proeflokaal",
+      "publisher": "Naeckte Brouwers 公式サイト",
+      "url": "https://naecktebrouwers.nl/proeflokaal.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。2019年の Pontus Brewing への資本参加（aandeel）、Dutch Beer Challenge の受賞は書かず。page4.html（フッターに Mobirise のビルダー表示）は出典にしていない。bieren ページは多数のビールを ABV 付きで掲載するが通年の明記が無く products は空。",
+  "updated": "2026-12-30"
+}

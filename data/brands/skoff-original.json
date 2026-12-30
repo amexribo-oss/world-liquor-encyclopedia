@@ -1,0 +1,103 @@
+{
+  "id": "skoff-original",
+  "name": "Weingut Skoff Original",
+  "nameEn": "Skoff Original",
+  "type": "wine",
+  "country": "at",
+  "area": "Gamlitz, Südsteiermark",
+  "summary": "オーストリア Südsteiermark の Gamlitz にあるワイナリー。公式サイトは、Walter Skoff を Sauvignon Blanc に特別な思い入れのある醸造家として紹介し、13の Rieden を持つと説明している。",
+  "history": "公式サイトによると、ワイナリーは Walter Skoff が Eva Skoff-Liebau と共同で第4世代として運営している。ワインセラーは1995年に伝統的なヴォールト構造で増築され、歴史的なレンガが使われた。",
+  "production": "公式サイトによると、収穫したブドウはすぐにワイナリーへ運んで冷却し、10 ℃で酸素を遮断して処理する。果皮との接触時間はブドウごとに調整して4〜24時間とし、熟成にはステンレスタンク、3,000リットルの大樽、バリックを使う。",
+  "taste": "公式サイトは、Gebietswein を辛口で香りがあり果実味のあるワイン、Riedenwein を果実味に加えて深いミネラル感のあるワインと説明している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "Gebietswein、Ortswein、Riedenwein"
+    },
+    {
+      "key": "grapes",
+      "value": "Sauvignon Blanc",
+      "product": "Riede Kranachberg"
+    },
+    {
+      "key": "grapes",
+      "value": "上部は Sauvignon Blanc、下部は Weißburgunder と Morillon",
+      "product": "Riede Grassnitzberg"
+    },
+    {
+      "key": "cask",
+      "value": "大樽90％、バリック10％",
+      "product": "Riede Obegg の Sauvignon Blanc"
+    },
+    {
+      "key": "cask",
+      "value": "Granitsteinfass で熟成",
+      "product": "Sauvignon Blanc Stoan"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weingut SKOFF ORIGINAL（トップページ）",
+      "publisher": "SKOFF ORIGINAL 公式サイト",
+      "url": "https://www.skofforiginal.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Weingut",
+      "publisher": "SKOFF ORIGINAL 公式サイト",
+      "url": "https://www.skofforiginal.com/weingut/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Weinphilosophie",
+      "publisher": "SKOFF ORIGINAL 公式サイト",
+      "url": "https://www.skofforiginal.com/weingut/weinphilosophie/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Rieden",
+      "publisher": "SKOFF ORIGINAL 公式サイト",
+      "url": "https://www.skofforiginal.com/weingut/rieden/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.grapes",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Weinkeller",
+      "publisher": "SKOFF ORIGINAL 公式サイト",
+      "url": "https://www.skofforiginal.com/weingut/weinkeller/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Sortiment",
+      "publisher": "SKOFF ORIGINAL 公式サイト",
+      "url": "https://www.skofforiginal.com/weingut/sortiment/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "spec.classification",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。創業年・maker は出典に無く null（フッターは © Walter Skoff のみ）。栽培面積は Rieden ページに「rund 60 ha」とあるが他ページに出ず、受賞・「Weltmeister」表現は書かず。通年の明記が無く products は空。Gebietswein の「ausschließlich im Edelstahltank」は Sortiment ページ（区分ごとの説明）。",
+  "updated": "2026-12-30"
+}
