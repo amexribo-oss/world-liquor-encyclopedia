@@ -1,0 +1,90 @@
+{
+  "id": "iron-horse-vineyards",
+  "name": "Iron Horse Vineyards",
+  "nameEn": "Iron Horse Vineyards",
+  "type": "wine",
+  "country": "us",
+  "area": "ソノマ郡のグリーン・ヴァレー",
+  "summary": "カリフォルニア州ソノマ郡グリーン・ヴァレーのワイナリー。公式サイトによると、自社畑のブドウでスパークリングワインを造り、そのほかにシャルドネ6種とシングルヴィンヤードのピノ・ノワール8種を手がけると説明している。",
+  "history": "公式サイトによると、オードリー・スターリングとバリー・スターリングが1976年2月に現在の土地を初めて見て、わずか2週間で購入した。畑とワイナリーの名は、かつて土地を横切っていた19世紀の鉄道の停車場にちなむと説明している。現在は家族の第2世代が運営を率いている。",
+  "production": "公式サイトによると、グリーン・ヴァレーは太平洋から13マイルの位置にあり、約160エーカーのブドウ畑にシャルドネとピノ・ノワールに絞って植えている。畑は39のブロックに分け、ブロックごとに栽培・収穫し、それぞれを「シングルヴィンヤード」として醸造する。土壌は主に「Gold Ridge」と呼ぶ砂壌土。スパークリングワインはメトード・シャンパノワーズ（シャンパーニュ方式）の指針に沿って動瓶と澱抜きを行う。シャルドネは果実を丸ごと圧搾し、澱の攪拌を行う。ピノ・ノワールは1週間から10日、ドライアイスを使って低温で浸漬し、フランス産オークの樽に移して樽内で発酵を終え、バトナージュを行う。環境面では、ソノマ郡のワイングロワーズ団体から持続可能かつ再生型の認証を受けていると説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "畑はシャルドネとピノ・ノワールに絞って植えている"
+    },
+    {
+      "key": "style",
+      "value": "スパークリングワインはシャンパーニュ方式で、動瓶と澱抜きを行う"
+    },
+    {
+      "key": "age",
+      "value": "最低3年",
+      "product": "Wedding Cuvée"
+    },
+    {
+      "key": "age",
+      "value": "7〜8年",
+      "product": "LD (Late Disgorged)"
+    },
+    {
+      "key": "age",
+      "value": "12〜15年",
+      "product": "Joy!"
+    },
+    {
+      "key": "cask",
+      "value": "フランス産オーク樽（樽内で発酵を終える）",
+      "product": "Pinot Noir"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "About",
+      "publisher": "Iron Horse Vineyards 公式サイト",
+      "url": "https://ironhorsevineyards.com/about/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Iron Horse Vineyards 公式サイト",
+      "url": "https://ironhorsevineyards.com/vineyards/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "area",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Winemaking",
+      "publisher": "Iron Horse Vineyards 公式サイト",
+      "url": "https://ironhorsevineyards.com/winemaking/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.style",
+        "spec.age",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Sustainability",
+      "publisher": "Iron Horse Vineyards 公式サイト",
+      "url": "https://ironhorsevineyards.com/sustainability/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年は、設立時のパートナーが1976年に土地を購入したとあるが、事業の創業・設立年と明記した文が見つからないため founded は null。『ホワイトハウスで供された』『アイコン』『Wine Spectator』などの評価・受賞に関する記述、グリーン・ヴァレーを『最も涼しい』とする表現は書かず。スパークリングワインの熟成年数は商品ごとの説明のため product を付けた。ブドウ畑の面積はサステナビリティ等の他ページとの数値の整合を確認していないため『約160エーカー』のみ。販売・試飲・ワインクラブ中心のページは根拠に使っていない。公式サイトに年齢確認の表示は出なかった。",
+  "updated": "2026-12-30"
+}

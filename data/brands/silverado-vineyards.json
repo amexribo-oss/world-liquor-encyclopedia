@@ -1,0 +1,86 @@
+{
+  "id": "silverado-vineyards",
+  "name": "Silverado Vineyards",
+  "nameEn": "Silverado Vineyards",
+  "type": "wine",
+  "country": "us",
+  "area": "ナパ・ヴァレーのスタッグス・リープ・ディストリクト",
+  "founded": {
+    "year": 1981,
+    "what": "公式サイトが「1981年にSilverado Vineyardsを設立した」と記す年"
+  },
+  "summary": "カリフォルニア州ナパ・ヴァレー、スタッグス・リープ・ディストリクトのワイナリー。公式サイトによると、複数のAVAに自社畑を持ち、自社畑とワイナリーはカリフォルニア・サステイナブル・ワイングローイング・アライアンスの認証を受けている。",
+  "history": "公式サイトの沿革によると、1981年にロン・ミラーとダイアン・ミラー、ダイアンの母リリアン・ディズニーがSilverado Vineyardsを設立した。それまでは収穫した果実を近隣のワイナリーに売っていたが、自分たちのワインを造ることにしたと説明している。1976年にミラー家がヨントヴィルの土地を、1978年にスタッグス・リープ・ディストリクトの土地を購入し、ワイナリーは1981年に完成した。2022年にFoley Family Winesが購入し、現在はBill and Carol FoleyのもとでCourtney Foleyが運営を率いている。",
+  "production": "公式サイトによると、自社畑は、スタッグス・リープ・ディストリクトのSilverado Vineyard、ヨントヴィルのMiller Ranch、クームズヴィルのMt George Vineyard、カーネロスのSunset Ranch、ナパ・ヴァレーのBorreo Ranchで、ワイナリーはSilverado Vineyardの丘の上にある。環境面では、ワイナリーの電力の36%を太陽光発電でまかなうと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "スタッグス・リープ・ディストリクト、ヨントヴィル、クームズヴィル、カーネロス、ナパ・ヴァレーの各AVAに自社畑がある"
+    },
+    {
+      "key": "grapes",
+      "value": "畑ごとの栽培品種は、Silverado Vineyardがカベルネ・ソーヴィニヨンとメルロー、Miller Ranchがソーヴィニヨン・ブラン、Mt George Vineyardがカベルネ・ソーヴィニヨン・メルロー・カベルネ・フラン・マルベック・プティ・ヴェルド、Sunset Ranchがシャルドネ、Borreo Ranchがジンファンデル・サンジョヴェーゼ・ケルナー"
+    },
+    {
+      "key": "classification",
+      "value": "自社畑とワイナリーがカリフォルニア・サステイナブル・ワイングローイング・アライアンスの認証を受けている"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2022,
+      "what": "Foley Family Winesが購入した"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our Story",
+      "publisher": "Silverado Vineyards 公式サイト",
+      "url": "https://www.silveradovineyards.com/our-story/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Estate Vineyards",
+      "publisher": "Silverado Vineyards 公式サイト",
+      "url": "https://www.silveradovineyards.com/the-estate/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Sustainability",
+      "publisher": "Silverado Vineyards 公式サイト",
+      "url": "https://www.silveradovineyards.com/sustainability/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "People",
+      "publisher": "Silverado Vineyards 公式サイト",
+      "url": "https://www.silveradovineyards.com/people/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "owners"
+      ]
+    }
+  ],
+  "note": "公式サイトの商品ページは価格と年別の一覧が中心で、通年の定番と明記した銘柄が無いため products は空。味わいの説明も本文に無く taste は null。Foley Family Winesの購入は、沿革ページが2022年6月、人物ページが2022年7月と書き分けているため年のみ書いた。所有畑の面積は300エーカー超・335・583など表記が揺れるため書かず、『5つ』『4つ』の数も一部のページで揺れるため畑名の列挙にとどめた。受賞歴・評価・『最良』といった表現は採らず。トップの『Stay at Silverado Vineyards』などの宿泊・イベント案内は使っていない。公式サイトに年齢確認の表示は出なかった。",
+  "updated": "2026-12-30"
+}
