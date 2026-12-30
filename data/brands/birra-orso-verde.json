@@ -1,0 +1,140 @@
+{
+  "id": "birra-orso-verde",
+  "name": "Birra Orso Verde",
+  "nameEn": "Birra Orso Verde",
+  "type": "beer",
+  "country": "it",
+  "area": "Busto Arsizio",
+  "abv": {
+    "value": "5%",
+    "product": "Backdoor"
+  },
+  "summary": "Busto Arsizio を拠点とするビール醸造所。公式サイトによると、ビールは非ろ過・非殺菌で保存料を含まず、古いコカ・コーラの生産用の建物を醸造所にしている。",
+  "history": "公式サイトによると、醸造所はかつてコカ・コーラの工場だった建物にあり、設備は最近、最新の技術に更新され、以前はレンチで手動調整していた箇所が電子制御になった。Cesare Gualdoni は、ドイツの歴史ある醸造所を訪ねた経験から最初はドイツの様式のビールを造り、その後ホップを効かせた様式へ幅を広げたと語っている。",
+  "production": "公式サイトによると、ビールはいずれも非ろ過・非殺菌で、保存料を含まない。冷暗所での保存が望ましく、瓶底に自然な沈殿が残るよう立てて置くのがよいとしている。",
+  "taste": "公式サイトは Backdoor を、ピンクペッパー、シダー材、グレープフルーツの香りで、キャラメルのあとにゲンチアナとジェネピの風味が出ると説明している。Wabi は、スロベニア産ホップによる野の花と刈りたての干し草の香りがあり、甘みのあとに苦味が来て、辛口ですっきりした後味だと紹介している。",
+  "specs": [
+    {
+      "key": "filtration",
+      "value": "非ろ過・非殺菌で、保存料を含まない"
+    },
+    {
+      "key": "style",
+      "value": "Extra Special Bitter",
+      "product": "Backdoor"
+    },
+    {
+      "key": "ingredients",
+      "value": "水、大麦麦芽、ホップ、砂糖、酵母",
+      "product": "Backdoor"
+    },
+    {
+      "key": "ibu",
+      "value": "40",
+      "product": "Backdoor"
+    },
+    {
+      "key": "style",
+      "value": "Pacific Ale。グルテンを含まないビール",
+      "product": "DNA"
+    },
+    {
+      "key": "hops",
+      "value": "オーストラリア産の Galaxy のみ",
+      "product": "DNA"
+    },
+    {
+      "key": "ibu",
+      "value": "31",
+      "product": "DNA"
+    },
+    {
+      "key": "style",
+      "value": "Golden Ale",
+      "product": "Wabi"
+    },
+    {
+      "key": "hops",
+      "value": "スロベニア産の Styrian Dana、Styrian Golding、Aurora を含む",
+      "product": "Wabi"
+    },
+    {
+      "key": "ibu",
+      "value": "40",
+      "product": "Wabi"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Birra Orso Verde（トップページ）",
+      "publisher": "Birrificio L'Orso Verde 公式サイト",
+      "url": "https://birraov.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Il Birrificio",
+      "publisher": "Birrificio L'Orso Verde 公式サイト",
+      "url": "https://birraov.com/il-birrificio-orso-verde/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Birre",
+      "publisher": "Birrificio L'Orso Verde 公式サイト",
+      "url": "https://birraov.com/birre/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "summary",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Backdoor",
+      "publisher": "Birrificio L'Orso Verde 公式サイト",
+      "url": "https://birraov.com/birre/backdoor/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "abv",
+        "spec.style",
+        "spec.ingredients",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Dna",
+      "publisher": "Birrificio L'Orso Verde 公式サイト",
+      "url": "https://birraov.com/birre/dna/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Wabi",
+      "publisher": "Birrificio L'Orso Verde 公式サイト",
+      "url": "https://birraov.com/birre/wabi/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "spec.style",
+        "spec.hops",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "「INDOMITA DAL 2004」「Dopo più di 20 anni」は創業の明記ではないため founded は null。maker は © 2024 BIRRIFICIO L'ORSO VERDE SRL のみのため null。products は通年・定番の明記が無いため付けず（各ビールの値は product つき spec と abv に記載）。多数の受賞表記は書かず。年齢確認は出ず。コカ・コーラ旧工場の所在地は本文に明記が無く、area は登記上の所在地（Sede legale）の Busto Arsizio。",
+  "updated": "2026-12-30"
+}
