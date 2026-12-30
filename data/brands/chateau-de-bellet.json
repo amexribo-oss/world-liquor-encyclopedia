@@ -1,0 +1,59 @@
+{
+  "id": "chateau-de-bellet",
+  "name": "Château de Bellet",
+  "nameEn": "Château de Bellet",
+  "type": "wine",
+  "country": "fr",
+  "area": "ニース",
+  "summary": "ニースの丘陵にあるワイナリー。公式サイトによると、アペラシオン Bellet のワインを、Rolle・Braquet・Folle Noire の3品種で造っている。",
+  "production": "公式サイトによると、畑は段々畑で、海と山からの風がブドウの成熟をゆるやかにする。土壌は Poundingue と呼ばれる、鮮新世の礫とごく明るい色の砂に粘土の筋が混じるもの。白ワインには Rolle、赤とロゼには Braquet と Folle Noire を使う。",
+  "taste": "公式サイトは、風の影響でワインにほとんど北国のような性格があると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Bellet"
+    },
+    {
+      "key": "grapes",
+      "value": "Rolle、Braquet、Folle Noire。白ワインは Rolle、赤とロゼは Braquet と Folle Noire"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Château de Bellet（トップページ）",
+      "publisher": "Château de Bellet 公式サイト",
+      "url": "https://www.chateaudebellet.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Un lieu d'exception",
+      "publisher": "Château de Bellet 公式サイト",
+      "url": "https://www.chateaudebellet.com/un-lieu-dexception/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "taste",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Nos vins",
+      "publisher": "Château de Bellet 公式サイト",
+      "url": "https://www.chateaudebellet.com/nos-vins/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。創業年・歴史・面積・ABV は公式サイトに無く history は null。ワインは通年の明記が無く products は空。『ほとんど北国のような』は取得ツールの要約に基づくため、原文は未確認。",
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "obstbrennerei-heffner",
+  "name": "Obstbrennerei Heffner",
+  "nameEn": "Obstbrennerei Heffner",
+  "type": "brandy",
+  "country": "de",
+  "area": "Höpfingen Waldstetten",
+  "summary": "ドイツの Höpfingen Waldstettenにある果実蒸溜所。公式サイトによると、自家の Streuobst の果実から蒸溜酒を造り、リキュールやバリックのシュナップス、木樽で熟成したワインブランデーも扱っている。",
+  "history": "公式サイトの沿革によると、1878年に当時の村長が自分の屋敷に蒸溜釜を設ける許可を得たのが始まり。",
+  "production": "公式サイトによると、果実は自家栽培で、初夏から晩夏に収穫して醪にし、純粋培養酵母で発酵させる。蒸溜は主に11月から3月で、発酵した醪を銅の釜で蒸溜する。蒸溜した原酒は貯蔵して熟成を進め、軟水で飲用の度数に調整してから瓶詰めする。",
+  "taste": "公式サイトは、リキュールを口当たりが豊かで果実味があると紹介し、スパークリングワインで割ったり氷にかけたりする飲み方を勧めている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自家の Streuobst の果実"
+    },
+    {
+      "key": "fermentation",
+      "value": "醪を純粋培養酵母で発酵"
+    },
+    {
+      "key": "still",
+      "value": "水浴式の蒸溜器 JC Super 300、容量148リットル、段数3の精留塔つき、薪で加熱"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Obstbrennerei Heffner（トップページ）",
+      "publisher": "Obstbrennerei Heffner 公式サイト",
+      "url": "https://obstbrennerei-heffner.de/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Tradition",
+      "publisher": "Obstbrennerei Heffner 公式サイト",
+      "url": "https://obstbrennerei-heffner.de/kopie-tradition",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "Obstbrennerei",
+      "publisher": "Obstbrennerei Heffner 公式サイト",
+      "url": "https://obstbrennerei-heffner.de/galerie",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Schnapslädle",
+      "publisher": "Obstbrennerei Heffner 公式サイト",
+      "url": "https://obstbrennerei-heffner.de/schnapsl%C3%A4dle",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "taste"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。ABV・個別商品名は公式サイトに無く products は空。Lohnbrand（受託蒸溜）も行うが本文には書かず。top の「Gründung」は村長が許可を得た年として tradition ページと一致。",
+  "updated": "2026-12-30"
+}

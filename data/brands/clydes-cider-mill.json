@@ -1,0 +1,84 @@
+{
+  "id": "clydes-cider-mill",
+  "name": "B.F. Clyde's Cider Mill",
+  "nameEn": "B.F. Clyde's Cider Mill",
+  "type": "cider",
+  "country": "us",
+  "area": "コネチカット州ミスティック",
+  "maker": "B.F. Clyde's Cider Mill",
+  "abv": {
+    "value": "12〜14%",
+    "product": "ハードサイダーとアップルワイン"
+  },
+  "summary": "コネチカット州ミスティックにある、蒸気動力の搾汁機を使うサイダーミル。公式サイトによると、スイートサイダーとハードサイダー、リンゴのワインを造っている。",
+  "history": "公式サイトによると、創業当初から家族経営で、現在は第4・第5・第6世代の家族が運営している。テイスティングルームは、かつてジョニーケーキ用の粉を挽いていた製粉所を改装したもの。",
+  "production": "公式サイトによると、サイダーは歴史ある蒸気動力の圧搾機で、必要に応じて搾る。ハードサイダーとワインはウイスキーのオーク樽で熟成し、ハードサイダーは最小限のろ過で、ワインは念入りにろ過して仕上げる。リンゴは自家栽培ではなく、すべて小規模な果樹園から購入している。",
+  "taste": "公式サイトは、The Original をドライで、樽のオーク香がはっきり分かると説明している。",
+  "publicNote": "公式サイトは季節営業で、2026年12月30日の時点では2027年9月1日の営業再開まで休業中と告知している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "小規模な果樹園から購入したリンゴ"
+    },
+    {
+      "key": "cask",
+      "value": "ハードサイダーとワインはウイスキーのオーク樽で熟成"
+    },
+    {
+      "key": "filtration",
+      "value": "ハードサイダーは最小限のろ過、ワインは念入りなろ過"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "B.F. Clyde's Cider Mill（トップページ）",
+      "publisher": "B.F. Clyde's Cider Mill 公式サイト",
+      "url": "https://www.clydescidermill.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "publicNote"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "B.F. Clyde's Cider Mill 公式サイト",
+      "url": "https://www.clydescidermill.com/about-us",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Wine and Hard Ciders",
+      "publisher": "B.F. Clyde's Cider Mill 公式サイト",
+      "url": "https://www.clydescidermill.com/wine",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.cask",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "FAQ",
+      "publisher": "B.F. Clyde's Cider Mill 公式サイト",
+      "url": "https://clydescidermill.com/faq",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "publicNote"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。トップページの要約に「1881年」の記載があったが about-us に創業年が無く出典内で確認できないため founded は null。商品は季節営業のため通年の明記が無く products は空。",
+  "updated": "2026-12-30"
+}

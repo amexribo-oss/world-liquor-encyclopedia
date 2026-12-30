@@ -1,0 +1,72 @@
+{
+  "id": "amwell-springs-brew-co",
+  "name": "Amwell Springs Brew Co",
+  "nameEn": "Amwell Springs Brew Co",
+  "type": "beer",
+  "country": "gb",
+  "abv": {
+    "value": "5.2%",
+    "product": "Mad Gaz"
+  },
+  "summary": "家族の農場にある18世紀の木骨造の納屋で醸造するブルワリー。公式サイトによると、湧き水とイングランド産の麦芽、世界のホップ（旧来のものも新しいものも）でビールを造っている。",
+  "production": "公式サイトによると、仕込み水は湧き水で、バークシャーとオックスフォードシャーのダウンズの白亜の丘でろ過されたもの。塩素やフッ素などの化学処理はせず、泉の源は石を投げれば届く距離にある。ヘッドブルワーの Andrew Gibbons がバランスと一貫性を重視してレシピを設計し、酵母は自ら回収して使う。",
+  "taste": "公式サイトは、Mad Gaz をグレープフルーツと樹脂の風味、花の香り、すっきりした苦味の余韻があると説明している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "湧き水。化学処理はせず、泉の源は石を投げれば届く距離にある"
+    },
+    {
+      "key": "hops",
+      "value": "Centennial と US Cascade",
+      "product": "Mad Gaz"
+    },
+    {
+      "key": "malt",
+      "value": "Marris Otter と Munich",
+      "product": "Mad Gaz"
+    },
+    {
+      "key": "hops",
+      "value": "Gelana と East Kent Goldings",
+      "product": "Eazy Geez"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Amwell Springs Brew Co（トップページ）",
+      "publisher": "Amwell Springs Brew Co 公式サイト",
+      "url": "https://www.asbco.co.uk/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "Mad Gaz",
+      "publisher": "Amwell Springs Brew Co 公式サイト",
+      "url": "https://www.asbco.co.uk/product/mad-gaz",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.hops",
+        "spec.malt"
+      ]
+    },
+    {
+      "title": "Eazy Geez",
+      "publisher": "Amwell Springs Brew Co 公式サイト",
+      "url": "https://www.asbco.co.uk/product/eazy-geez",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。トップページの創業時期の表記（2017年夏）は原文未確認のため founded は null。所在地の町は本文に無く area は null。商品の通年表記が無く products は空。FAQ ページは製法の記載が無く不使用。",
+  "updated": "2026-12-30"
+}

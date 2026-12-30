@@ -1,0 +1,63 @@
+{
+  "id": "brasserie-du-grandmir",
+  "name": "Brasserie du GrandMir",
+  "nameEn": "Brasserie du GrandMir",
+  "type": "beer",
+  "country": "be",
+  "area": "Lesdain",
+  "abv": {
+    "value": "5.7%",
+    "product": "Blonde"
+  },
+  "summary": "ベルギーの Lesdain にある小規模な醸造所。公式サイトによると、旧農場の離れを改装した建物で、有機認証を受けたビールを瓶内再発酵で造っている。",
+  "history": "公式サイトによると、醸造所は旧農場の離れを改装した建物にあり、苗木畑やバラ・イチゴの畑に囲まれている。醸造は Pascale と Philippe が担当している。",
+  "production": "公式サイトによると、ビールはすべて有機で、瓶内で再発酵させている。有機認証は Certisys のもので、ワロン地域で醸造した地ビールを示す Local Beer の考え方にも参加している。",
+  "taste": "公式サイトは、Rubis にはビートによる鉱物的でやや土のような風味、Festive にはビターオレンジとコリアンダー、Noire にはカンゾウ・コーヒー・アニスの風味があると説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "瓶内再発酵"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brasserie du GrandMir（トップページ）",
+      "publisher": "Brasserie du GrandMir 公式サイト",
+      "url": "https://grandmir.be/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Déguster nos bières",
+      "publisher": "Brasserie du GrandMir 公式サイト",
+      "url": "https://grandmir.be/bieres",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Mentions légales",
+      "publisher": "Brasserie du GrandMir 公式サイト",
+      "url": "https://grandmir.be/mentions-legales",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "production"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。創業年・maker は出典に無い。通年の明記が無く products は空（公式は6種の ABV を掲載）。",
+  "updated": "2026-12-30"
+}

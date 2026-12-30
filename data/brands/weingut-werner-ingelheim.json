@@ -1,0 +1,90 @@
+{
+  "id": "weingut-werner-ingelheim",
+  "name": "Weingut Werner",
+  "nameEn": "Weingut Werner",
+  "type": "wine",
+  "country": "de",
+  "area": "ラインヘッセン インゲルハイム・アム・ライン",
+  "founded": {
+    "year": 1819,
+    "what": "家業の設立（公式サイトが「1819年に設立された」とする年）"
+  },
+  "summary": "ラインヘッセンのインゲルハイム・アム・ラインにあるワイナリー。公式サイトによると、1983年から有機栽培に取り組み、シュペートブルグンダーやフリューブルグンダーなどブルグンダー系の品種を中心にワインを造っている。",
+  "history": "公式サイトによると、1819年に Johann Baptist Werner が礎を築いた。1988年に Arndt と Birgit Werner が Arndt の父 Ferdinand から引き継ぎ、2024年からは Thomas Werner が運営している。",
+  "production": "公式サイトによると、畑はインゲルハイムの周辺にあり、栽培面積はおよそ12ヘクタール。土壌は石灰質の風成砂とヒドロビア石灰岩で、畑は区画整理を受けていない。1983年から有機栽培を続け、Bioland と ECOVIN の管理を受けている。多くのワインは自然酵母で発酵させたあと、酵母とともに長く熟成させる。",
+  "taste": "公式サイトは、Gutswein をフレッシュさと生き生きした感じ、はっきりしたスタイルが特徴だと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ラインヘッセン"
+    },
+    {
+      "key": "classification",
+      "value": "Gutswein、Ortswein、Lagenwein の3段階"
+    },
+    {
+      "key": "grapes",
+      "value": "ブルグンダー系（シュペートブルグンダー、フリューブルグンダー、ヴァイスブルグンダー、グラウブルグンダー、シャルドネ）が中心。ほかにリースリング、ジルヴァーナー、カベルネ・ソーヴィニヨン、シラー、PIWI のカベルネ・ブラン、カベルネ・コルティスなど"
+    },
+    {
+      "key": "yeast",
+      "value": "多くのワインは自然酵母で自然発酵"
+    },
+    {
+      "key": "cask",
+      "value": "Gutswein と Ortswein の赤は大きな Stückfass と Doppelstückfass で熟成し、選んだ Ortswein と Lagenwein は Barrique で熟成する"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Weingut Werner（トップページ）",
+      "publisher": "Weingut Werner 公式サイト",
+      "url": "https://weingutwerner.de/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Weingut",
+      "publisher": "Weingut Werner 公式サイト",
+      "url": "https://www.weingutwerner.de/weingut",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "founded",
+        "production"
+      ]
+    },
+    {
+      "title": "Herkunft & Weinberge",
+      "publisher": "Weingut Werner 公式サイト",
+      "url": "https://www.weingutwerner.de/weinberge",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Unsere Weine",
+      "publisher": "Weingut Werner 公式サイト",
+      "url": "https://www.weingutwerner.de/weine",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "production",
+        "spec.classification",
+        "spec.grapes",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。weine ページの雑誌評は第三者の評価のため不使用。商品は通年の明記が無く products は空。収穫の記述（手摘み等）は書かず。",
+  "updated": "2026-12-30"
+}

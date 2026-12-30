@@ -1,0 +1,105 @@
+{
+  "id": "geigenseer",
+  "name": "Geigenseer",
+  "nameEn": "Geigenseer",
+  "type": "beer",
+  "country": "at",
+  "area": "東チロール Hopfgarten im Defereggental",
+  "abv": {
+    "value": "4.9%",
+    "product": "Edelsud Hell"
+  },
+  "summary": "オーストリア・東チロールのデファレッゲン谷にある私営醸造所のビール。公式サイトによると、下面発酵のヘレス Edelsud Hell とツヴィックル Ursprung Zwickl の2種を紹介している。",
+  "history": "公式サイトによると、東チロールで自分たちのビールを造りたいという願いが長い年月をかけて育ったことが始まり。醸造所は、大規模な投資家のいない、地域の私営醸造所だと自らを説明している。",
+  "production": "公式サイトによると、仕込み水は Defereggental の Romisquelle の水で、人工的な処理をせずにそのまま仕込みに使う。ホップは苦味用ではなくアロマホップで、どちらも下面発酵。Ursprung Zwickl は、ろ過をせずに貯蔵タンクからそのまま瓶や樽に詰める。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ヘレス。下面発酵の Vollbier",
+      "product": "Edelsud Hell"
+    },
+    {
+      "key": "style",
+      "value": "ツヴィックル。下面発酵の Vollbier",
+      "product": "Ursprung Zwickl"
+    },
+    {
+      "key": "water",
+      "value": "Defereggental の Romisquelle の水を、人工的な処理をせずに仕込みに使う"
+    },
+    {
+      "key": "hops",
+      "value": "アロマホップ。苦味用のホップではない"
+    },
+    {
+      "key": "yeast",
+      "value": "特別なビール酵母"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過をせず、貯蔵タンクからそのまま瓶と樽に詰める",
+      "product": "Ursprung Zwickl"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Geigenseer（トップページ）",
+      "publisher": "Geigenseer Privatbrauerei 公式サイト",
+      "url": "https://geigenseer.at/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Unser Bier",
+      "publisher": "Geigenseer Privatbrauerei 公式サイト",
+      "url": "https://www.geigenseer.at/unser-bier",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "spec.style",
+        "spec.water",
+        "spec.hops",
+        "spec.yeast",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Seit immer",
+      "publisher": "Geigenseer Privatbrauerei 公式サイト",
+      "url": "https://www.geigenseer.at/seit-immer",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Von hier",
+      "publisher": "Geigenseer Privatbrauerei 公式サイト",
+      "url": "https://www.geigenseer.at/von-hier",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Wir",
+      "publisher": "Geigenseer Privatbrauerei 公式サイト",
+      "url": "https://www.geigenseer.at/wir",
+      "accessed": "2026-12-30",
+      "supports": [
+        "maker",
+        "history"
+      ]
+    }
+  ],
+  "note": "Wikidata P856 経由で発見（URLのみ）。トップに「SEIT 2020」、von-hier に「seit 2020 ...」の記載があるが創業の明記ではないため founded は null。両ビールとも通年かどうかの記載が無く products は空。",
+  "updated": "2026-12-30"
+}
