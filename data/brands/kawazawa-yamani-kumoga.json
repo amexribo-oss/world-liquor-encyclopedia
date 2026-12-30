@@ -1,0 +1,58 @@
+{
+  "id": "kawazawa-yamani-kumoga",
+  "name": "山に雲が（川澤酒造）",
+  "nameEn": "Kawazawa Sake Brewing",
+  "type": "sake",
+  "country": "jp",
+  "area": "高知県吾川郡いの町桑瀬",
+  "maker": "川澤酒造株式会社",
+  "summary": "高知県いの町、寒風山のふもとにある川澤酒造の日本酒。公式サイトによると、2024年に高知県で19番目の酒蔵として新設された。",
+  "history": "公式サイトによると、川澤酒造は2024年に高知県で19番目の酒蔵として新設された。蔵元杜氏の川澤亨が、豊富な知識と経験を生かし、「日本酒特有の味が残らない」新しい日本酒造りに取り組んでいるという。",
+  "production": "公式サイトによると、標高700mの寒風山の森が育んだ谷水を独自の方法で処理して仕込み水に用い、原料は可能な限り高知県産を生かしている。少人数で対応できる設備を特注し、従来に比べて小さいタンクで仕込み、およそ40日単位で繰り返し新酒を生み出す。",
+  "taste": "公式サイトは、ブランド「山に雲が」を、日本酒にして高い酸度を誇り、華やかでありながら余韻は軽やかな味わいと紹介している。",
+  "specs": [
+    {
+      "key": "water",
+      "value": "標高700mの寒風山の森が育んだ谷水を独自の方法で処理したもの"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "川澤酒造（トップページ）",
+      "publisher": "川澤酒造株式会社 公式サイト",
+      "url": "https://kawazawasake.jp/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "ABOUT",
+      "publisher": "川澤酒造株式会社 公式サイト",
+      "url": "https://kawazawasake.jp/about/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "maker",
+        "spec.water"
+      ]
+    },
+    {
+      "title": "PRODUCT",
+      "publisher": "川澤酒造株式会社 公式サイト",
+      "url": "https://kawazawasake.jp/product/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "summary"
+      ]
+    }
+  ],
+  "note": "公式サイトの3ページ（トップ・ABOUT・PRODUCT）を読んで作成。「新設」は創業・設立の明記ではないため founded は null。商品（ゴオウゴオウ・ザアアザアア・カララカララ・ザアグザアグ・ヒュロヒュロ等）は通年・定番の明記が無く、度数・精米歩合の記載も無いため products は空。ブランド名「山に雲が」の読みは本文に無く kana は null。nameEn は公式サイトの英語表記。",
+  "updated": "2026-12-30"
+}

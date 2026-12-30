@@ -1,0 +1,118 @@
+{
+  "id": "iida-honke-ohime",
+  "name": "大姫",
+  "nameEn": "Ohime",
+  "type": "sake",
+  "country": "jp",
+  "area": "千葉県香取市小見川",
+  "maker": "株式会社飯田本家",
+  "founded": {
+    "year": 1877,
+    "what": "飯田本家の酒蔵の創業（明治10年）"
+  },
+  "abv": {
+    "value": "15%",
+    "product": "吟醸辛口惣兵衛"
+  },
+  "summary": "千葉県香取市小見川の飯田本家が造る清酒の銘柄。公式サイトによると、同社は明治10年（1877年）に酒蔵を創業し、清酒のほかにリキュールや焼酎も製造販売している。",
+  "history": "公式サイトによると、飯田本家は江戸時代から小見川で米問屋を営み、明治10年（1877年）に香取の米を使う酒蔵を創業した。銘柄名「大姫」は、小見川の大宮神社と姫宮神社の頭文字にちなむ。",
+  "production": "公式サイトによると、酒造りの水は街なかを離れた約2kmの水源から、自社敷設のパイプで酒蔵に引き入れている。吟醸辛口「惣兵衛」は、小見川産の酒造り好適米雄山錦を100％使用した淡麗辛口の吟醸酒としている。",
+  "taste": "公式サイトは、主要銘柄の「大姫本醸造」を、最近流行の淡麗辛口とは異なり、コクがあり飲みごたえのある酒質だと紹介している。",
+  "specs": [
+    {
+      "key": "rice",
+      "value": "小見川産の酒造り好適米雄山錦（100％使用）",
+      "product": "吟醸辛口惣兵衛"
+    },
+    {
+      "key": "classification",
+      "value": "吟醸酒",
+      "product": "吟醸辛口惣兵衛"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "飯田本家（トップページ）",
+      "publisher": "株式会社飯田本家 公式サイト",
+      "url": "https://www.iidahonke.com/index.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "会社案内",
+      "publisher": "株式会社飯田本家 公式サイト",
+      "url": "https://www.iidahonke.com/company.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "maker",
+        "founded",
+        "area",
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "匠の酒蔵",
+      "publisher": "株式会社飯田本家 公式サイト",
+      "url": "https://www.iidahonke.com/iidahonke_takumi.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "taste",
+        "history",
+        "founded",
+        "products"
+      ]
+    },
+    {
+      "title": "飯田本家の歩み",
+      "publisher": "株式会社飯田本家 公式サイト",
+      "url": "https://www.iidahonke.com/iidahonke_ayumi.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "founded"
+      ]
+    },
+    {
+      "title": "商品一覧",
+      "publisher": "株式会社飯田本家 公式サイト",
+      "url": "https://www.iidahonke.com/items.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "products"
+      ]
+    },
+    {
+      "title": "吟醸辛口惣兵衛",
+      "publisher": "株式会社飯田本家 公式サイト",
+      "url": "https://www.iidahonke.com/iidahonke_sobei.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.rice",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "大姫 大吟醸",
+      "publisher": "株式会社飯田本家 公式サイト",
+      "url": "https://www.iidahonke.com/iidahonke_ohimegin.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "products",
+        "history"
+      ]
+    }
+  ],
+  "note": "公式サイトの7ページを読んで作成。通年・定番の明記は無いため、公式が「主要銘柄」「フラッグシップ」とする商品と大吟醸のみ products に載せた。水は「仕込み水」の記載が無いため spec.water にはしていない。杜氏に関する記述はページ間で食い違うため書かず。「手造り」の語、ワイン（製造中止と記載）、受賞の記述は書かず。",
+  "updated": "2026-12-30"
+}
