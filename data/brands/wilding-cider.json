@@ -1,0 +1,63 @@
+{
+  "id": "wilding-cider",
+  "name": "Wilding Cider",
+  "nameEn": "Wilding Cider",
+  "type": "cider",
+  "country": "gb",
+  "area": "Chew Magna, North Somerset",
+  "summary": "イングランド、North Somerset の Chew Magna にあるサイダーの生産者。公式サイトによると、有機認証の自社果樹園と近隣の果樹園の果実から、野生酵母で発酵させ、亜硫酸塩を使わないサイダーを造っている。",
+  "history": "公式サイトの果樹園のページによると、自社所有の果樹園2か所はいずれも有機認証を受け、ほかに管理を請け負う果樹園が4か所ある。Chew Magna の Home Orchard は2019年2月から有機認証を受けている。",
+  "production": "公式サイトによると、果実は地面から拾い、搾りは油圧式のラック・アンド・クロス式プレスで行う。発酵は主にステンレス槽で野生酵母を使い、亜硫酸塩は使わない。低温殺菌、清澄、ろ過はせず、甘みは、冷温でオリを引く Rural Method で残す。通常は瓶内で1年を置いてから出荷する。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "野生酵母"
+    },
+    {
+      "key": "fermentation",
+      "value": "主にステンレス槽。亜硫酸塩は使わない"
+    },
+    {
+      "key": "filtration",
+      "value": "低温殺菌、清澄、ろ過はしない"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Wilding Cider（トップページ）",
+      "publisher": "Wilding Cider 公式サイト",
+      "url": "https://www.wildingcider.co.uk/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Orchards",
+      "publisher": "Wilding Cider 公式サイト",
+      "url": "https://www.wildingcider.co.uk/orchards",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "Ciders",
+      "publisher": "Wilding Cider 公式サイト",
+      "url": "https://www.wildingcider.co.uk/2018",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    }
+  ],
+  "note": "sweca.org.uk/members（SWECA 会員名簿）で公式URLを知った（出典にはしていない）。設立年・商品のABVは公式サイトに無いため null／空。shop ページには Christmas Case のみで商品情報なし。",
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "omcider",
+  "name": "OmCider",
+  "nameEn": "OmCider",
+  "type": "cider",
+  "country": "no",
+  "area": "Hjelmeland, Ryfylke",
+  "abv": {
+    "value": "8%",
+    "product": "Huldra"
+  },
+  "summary": "ノルウェー、Ryfylke の Hjelmeland にあるサイダー（シードル）の生産者。公式サイトによると、Fevoll gard の果樹園でリンゴとモレロ（サワーチェリー）を育て、Svala、Flørt、Huldra をはじめ複数のサイダーを造っている。",
+  "history": "公式サイトの紹介ページによると、筆者は妻とともに2001年に Fevoll gard を引き継ぎ、最初から OmCider に大きな志を持っていたという。",
+  "production": "公式サイトによると、Fevoll gard ではモレロとリンゴを育て、主に酸味と甘みの強いノルウェーのリンゴ品種に、バランスを取るための苦みの強いリンゴを合わせる。Svala は瓶内二次発酵の伝統的方式で造る辛口のサイダーで、氷のサイダー Issider は赤ワインに使ったオーク樽で熟成させる。",
+  "taste": "公式サイトは、Flørt を熟したリンゴと甘いサクランボ、アーモンドや生のイチジクのヒントをもつ深いロゼの半辛口の発泡タイプ、Huldra を酸のあるリンゴ、白い花、ハーブの香りをもつ辛口で苦みのある発泡タイプと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "Yarlington Mill、Dabinett、Harry Masters Jersey",
+      "product": "Svala"
+    },
+    {
+      "key": "style",
+      "value": "辛口。瓶内二次発酵の伝統的方式",
+      "product": "Svala"
+    },
+    {
+      "key": "ingredients",
+      "value": "Rubinstep と、全体の10%のモレロ",
+      "product": "Flørt"
+    },
+    {
+      "key": "ingredients",
+      "value": "Aroma、Karin Schneider、苦みの強いサイダー用リンゴ",
+      "product": "Huldra"
+    },
+    {
+      "key": "ingredients",
+      "value": "Aroma、Rubinstep、Gravenstein、Bramley Seedling",
+      "product": "Skoiar"
+    },
+    {
+      "key": "cask",
+      "value": "赤ワインに使ったオーク樽で熟成",
+      "product": "Issider"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "OmCider（トップページ）",
+      "publisher": "OmCider 公式サイト",
+      "url": "https://omcider.no/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Om oss",
+      "publisher": "OmCider 公式サイト",
+      "url": "https://omcider.no/om-oss",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Cider",
+      "publisher": "OmCider 公式サイト",
+      "url": "https://omcider.no/cider",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "summary",
+        "spec.ingredients",
+        "spec.style",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Smak og utsal",
+      "publisher": "OmCider 公式サイト",
+      "url": "https://omcider.no/smak-og-utsal",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "hanen.no の会員ページ（OmCider AS）で公式URLを知った（出典にはしていない）。設立年の記載なし。通年・定番の明記が無いため products は空。maker は著作権表記のみのため null。",
+  "updated": "2026-12-30"
+}

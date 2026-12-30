@@ -1,0 +1,81 @@
+{
+  "id": "pilton-cider",
+  "name": "Pilton Cider",
+  "nameEn": "Pilton Cider",
+  "type": "cider",
+  "country": "gb",
+  "area": "Pilton, Somerset",
+  "abv": {
+    "value": "5%",
+    "product": "Pilton"
+  },
+  "summary": "イングランド、サマセットの Pilton で造られるサイダーの銘柄。公式サイトによると、同社の商品はすべて、キーヴィングという製法で自然な甘みを残したサイダーを基にしている。",
+  "production": "公式サイトによると、キーヴィングは、搾りたての果汁に浮かぶペクチンのゲルを取り除き、野生酵母の発酵を早い段階で止めて、リンゴの天然の糖分を残す製法で、使うのはサイダー用リンゴだけで、砂糖も水も加えない。キーヴィングしたサイダーに辛口のサイダーを合わせたり、野生の果実を組み合わせたり、ブドウの果皮に浸したりした商品もあるとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ミディアムドライのキーヴィング・サイダー",
+      "product": "Pilton"
+    },
+    {
+      "key": "ingredients",
+      "value": "苦味系のサイダー用リンゴ",
+      "product": "Pilton"
+    },
+    {
+      "key": "fermentation",
+      "value": "キーヴィングで発酵を早い段階で止め、リンゴの天然の糖分を残す"
+    },
+    {
+      "key": "yeast",
+      "value": "Metschnikowia pulcherrima",
+      "product": "Road Trip"
+    },
+    {
+      "key": "cask",
+      "value": "一部をブルゴーニュ樽とラム樽で発酵",
+      "product": "Road Trip"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Pilton Cider（トップページ）",
+      "publisher": "Pilton Cider 公式サイト",
+      "url": "http://www.piltoncider.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Products",
+      "publisher": "Pilton Cider 公式サイト",
+      "url": "http://www.piltoncider.com/products",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "spec.style",
+        "spec.ingredients",
+        "spec.yeast",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Keeving",
+      "publisher": "Pilton Cider 公式サイト",
+      "url": "http://www.piltoncider.com/keeving",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.yeast",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "sweca.org.uk/members（SWECA 会員名簿）で公式URLを知った（出典にはしていない）。フッターの 2010-2026 は著作権年のため設立年は null。商品ページに通年・定番の明記が無いため products は空。Road Trip の酵母・樽は spec の product としてのみ記載。",
+  "updated": "2026-12-30"
+}

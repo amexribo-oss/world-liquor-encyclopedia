@@ -1,0 +1,84 @@
+{
+  "id": "sidra-buznego",
+  "name": "Sidra Buznego",
+  "nameEn": "Sidra Buznego",
+  "type": "cider",
+  "country": "es",
+  "area": "Arroes, Villaviciosa, Asturias",
+  "founded": {
+    "year": 1932,
+    "what": "Abelardo Buznego による Sidra Buznego の設立"
+  },
+  "abv": {
+    "value": "6.3%",
+    "product": "Sidra Natural Buznego"
+  },
+  "summary": "アストゥリアス、Villaviciosa の Arroes にあるシードラ（リンゴ酒）の生産者。公式サイトによると、Sidra Natural Buznego と、DOP の Sidra Natural Zapica を造っている。",
+  "history": "公式サイトによると、Sidra Buznego は1932年に Abelardo Buznego によって設立された。公式サイトは、3世代にわたる家族のシードラとして紹介している。",
+  "production": "公式サイトの製造のページによると、秋に果実をリンゴ園の地面から拾い、圧力洗浄と選別の後、mayaora で砕く。プレスで搾った最初の果汁を樽に送り、冬は温度管理のもとで酵母が発酵させ、1〜2月に澱引きをした後、数か月熟成させる。瓶詰めとコルク詰めは春から行う。",
+  "taste": "公式サイトは、Sidra Natural Buznego を、きれいなリンゴの香りと爽やかな果実味、穏やかな酸、長く心地よい余韻と説明し、Zapica を、花の香りを帯びた強い香りとバランス、より厚みのある味わいと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "DOP Sidra de Asturias",
+      "product": "Sidra Natural Zapica"
+    },
+    {
+      "key": "ingredients",
+      "value": "主に Villaviciosa のリンゴ",
+      "product": "Sidra Natural Zapica"
+    },
+    {
+      "key": "fermentation",
+      "value": "冬に温度管理のもとで酵母が発酵させる"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Sidra Buznego（トップページ）",
+      "publisher": "Sidra Buznego 公式サイト",
+      "url": "https://sidrabuznego.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "El llagar",
+      "publisher": "Sidra Buznego 公式サイト",
+      "url": "https://sidrabuznego.com/llagar-de-sidra-en-asturias/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Elaboración",
+      "publisher": "Sidra Buznego 公式サイト",
+      "url": "https://sidrabuznego.com/elaboracion/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Sidras",
+      "publisher": "Sidra Buznego 公式サイト",
+      "url": "https://sidrabuznego.com/sidras/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "sidradeasturias.es（DOP 認証生産者一覧）で公式URLを知った（出典にはしていない）。製造ページは DOP に言及しないが、sidras ページに Zapica が DOP と明記。通年・定番の明記が無いため products は空。",
+  "updated": "2026-12-30"
+}

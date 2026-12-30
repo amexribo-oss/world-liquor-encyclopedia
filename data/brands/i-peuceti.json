@@ -1,0 +1,102 @@
+{
+  "id": "i-peuceti",
+  "name": "I Peuceti",
+  "nameEn": "I Peuceti",
+  "type": "beer",
+  "country": "it",
+  "area": "Bitonto, Puglia",
+  "abv": {
+    "value": "4.2%",
+    "product": "Cattedrale"
+  },
+  "summary": "プーリア州の Bitonto にある、Birrificio Indipendente I Peuceti というビール醸造所。公式サイトでは、Cattedrale、Levante、Murgiana、Roccaforte、Puglia のビールを紹介している。",
+  "history": "公式サイトは、同醸造所が Bitonto で生まれたと紹介している。Murgiana の名は、プーリアのカルスト台地に由来すると説明している。",
+  "production": "公式サイトによると、Cattedrale と Murgiana はどちらも上面発酵のビール。Cattedrale にはアメリカ産ホップの Citra と Mosaic など、Murgiana には主にプーリア産の麦芽を使い、スパイスと地元の柑橘も合わせると説明している。",
+  "taste": "公式サイトは、Cattedrale を黄金色で、柑橘の香りとすっきりした麦芽の味わい、強めだが過度ではない苦みと説明し、Murgiana を、スパイスに柑橘・果実・花の香りが重なる黄金色のビールで、ボディは中程度、爽やかな辛口の後味と紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "セッションIPA",
+      "product": "Cattedrale"
+    },
+    {
+      "key": "hops",
+      "value": "Citra、Mosaic など",
+      "product": "Cattedrale"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵",
+      "product": "Cattedrale"
+    },
+    {
+      "key": "style",
+      "value": "トリペル",
+      "product": "Murgiana"
+    },
+    {
+      "key": "malt",
+      "value": "主にプーリア産の大麦麦芽",
+      "product": "Murgiana"
+    },
+    {
+      "key": "fermentation",
+      "value": "上面発酵",
+      "product": "Murgiana"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "I Peuceti（トップページ）",
+      "publisher": "Birrificio Indipendente I Peuceti 公式サイト",
+      "url": "https://www.ipeuceti.it/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Le Birre",
+      "publisher": "Birrificio Indipendente I Peuceti 公式サイト",
+      "url": "https://www.ipeuceti.it/le-birre/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Cattedrale",
+      "publisher": "Birrificio Indipendente I Peuceti 公式サイト",
+      "url": "https://www.ipeuceti.it/le-birre/cattedrale/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.hops",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Murgiana",
+      "publisher": "Birrificio Indipendente I Peuceti 公式サイト",
+      "url": "https://www.ipeuceti.it/le-birre/murgiana/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.malt",
+        "spec.fermentation"
+      ]
+    }
+  ],
+  "note": "unionbirrai.it/it/soci/（Unionbirrai 会員名簿 2ページ目）で公式URLを知った（出典にはしていない）。© 2013 は著作権年のため設立年は null。maker は著作権表記のみのため null。Puglia の記載は『Vivi la Puglia』『malti pugliesi』に基づく。通年・定番の明記が無いため products は空。『Birre stagionali』は別枠。",
+  "updated": "2026-12-30"
+}

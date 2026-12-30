@@ -1,0 +1,103 @@
+{
+  "id": "domaine-de-rugueville",
+  "name": "Domaine de Rugueville",
+  "nameEn": "Domaine de Rugueville",
+  "type": "cider",
+  "country": "fr",
+  "area": "Portbail, Cotentin, Manche",
+  "abv": {
+    "value": "5.5%",
+    "product": "Cidre Cotentin AOC Bio Brut"
+  },
+  "summary": "ノルマンディー地方コタンタンの Portbail にあるシードルの生産者。公式サイトによると、コタンタン AOC のシードルとポモー・ド・ノルマンディーを扱い、農場は有機認証を受けている。",
+  "history": "公式サイトの紹介ページによると、果樹園の中に家を建てた Christian Flambard が家族のためにシードルを造り始め、1990年代に5ヘクタールの農場を取得して、果樹を植え、シードル、ポモー、カルヴァドスの生産を始めた。2009年に有機農業へ転換し、2017年に息子の Nicolas Flambard が引き継いだ。",
+  "production": "公式サイトによると、コタンタン AOC のシードルは100%果汁で、炭酸ガスの添加も低温殺菌もしない自然発泡で、仕様書に沿って造る。公式サイトは、Cidre Cotentin は主に gros amer、binet rouge、peau de chien、petit amer の品種を使い、年によって変わりうると説明している。ポモー・ド・ノルマンディーは、りんご果汁と同園で造るカルヴァドスから造り、オーク樽で熟成させるとされる。",
+  "taste": "公式の商品ページは、Cidre Cotentin AOC Bio Brut を、とても果実味があり、コタンタンのシードルらしいわずかな苦みと渋みを持ち、泡は軽く自然なものと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Cidre Cotentin AOC",
+      "product": "Cidre Cotentin AOC Bio Brut"
+    },
+    {
+      "key": "style",
+      "value": "ブリュット",
+      "product": "Cidre Cotentin AOC Bio Brut"
+    },
+    {
+      "key": "ingredients",
+      "value": "自家の果樹園のリンゴ100%",
+      "product": "Cidre Cotentin AOC Bio Brut"
+    },
+    {
+      "key": "ingredients",
+      "value": "主に gros amer、binet rouge、peau de chien、petit amer の品種を使用",
+      "product": "Cidre Cotentin AOC"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成",
+      "product": "Pommeau de Normandie"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Domaine de Rugueville（トップページ）",
+      "publisher": "Domaine de Rugueville 公式サイト",
+      "url": "https://www.domainederugueville.fr/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Qui sommes-nous",
+      "publisher": "Domaine de Rugueville 公式サイト",
+      "url": "https://domainederugueville.fr/qui-sommes-nous/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Cidre du Cotentin AOC",
+      "publisher": "Domaine de Rugueville 公式サイト",
+      "url": "https://domainederugueville.fr/cidre-du-cotentin-aoc/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Cidre Cotentin AOC Bio Brut",
+      "publisher": "Domaine de Rugueville 公式サイト",
+      "url": "https://domainederugueville.fr/produit/cidre-cotentin-aoc-bio-brut/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.appellation",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Pommeau de Normandie",
+      "publisher": "Domaine de Rugueville 公式サイト",
+      "url": "https://domainederugueville.fr/produit/pommeau-de-normandie/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    }
+  ],
+  "note": "founded は『1990年代に農場を取得』のみで設立の明記なし→null。maker は本文に製造者としての明記が薄いため null。products は通年・定番の明記が無いため空。drinkcalvados.com（IDAC）の生産者紹介ページで公式URLを知った（出典にはしていない）。ポモーの原料表記（果汁）は出典の語が曖昧なため書かない。",
+  "updated": "2026-12-30"
+}

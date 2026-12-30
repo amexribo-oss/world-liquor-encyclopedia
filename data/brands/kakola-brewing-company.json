@@ -1,0 +1,98 @@
+{
+  "id": "kakola-brewing-company",
+  "name": "Kakola Brewing Company",
+  "nameEn": "Kakola Brewing Company",
+  "type": "beer",
+  "country": "fi",
+  "area": "Turku, Kakolanmäki",
+  "maker": "Kakola Brewing Company",
+  "founded": {
+    "year": 2018,
+    "what": "Kakola Brewing Company の設立"
+  },
+  "abv": {
+    "value": "6.5%",
+    "product": "Riviera India Pale Ale"
+  },
+  "summary": "Turku の Kakolanmäki にあるクラフトビールの醸造所。公式サイトによると、ラズベリーのサワーエール、ラガー、IPA、ペールエールを Everyday の区分で出している。",
+  "history": "公式サイトによると、Kakolanmäki に2018年に設立された近隣型の醸造所で、背後には友人3人がいる。",
+  "production": "公式サイトによると、ビールは少量ずつ仕込んでいる。Everyday の区分では、ラガーの Original とインディア・ペールエールの Riviera に、グルテンフリーの表記がある。",
+  "taste": "公式の商品説明は、Vautsi を本物のラズベリーを使った酸味のあるサワーエール、Riviera を柔らかくトロピカルな IPA、Nice を淡く明るい色で爽やかな柑橘感のあるペールエールと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラズベリーのサワーエール",
+      "product": "Vautsi"
+    },
+    {
+      "key": "ingredients",
+      "value": "ラズベリー",
+      "product": "Vautsi"
+    },
+    {
+      "key": "style",
+      "value": "ラガー",
+      "product": "Original"
+    },
+    {
+      "key": "style",
+      "value": "インディア・ペールエール",
+      "product": "Riviera"
+    },
+    {
+      "key": "style",
+      "value": "ペールエール",
+      "product": "Nice"
+    },
+    {
+      "key": "hops",
+      "value": "Tango",
+      "product": "Nice"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Kakola Brewing Company（トップページ）",
+      "publisher": "Kakola Brewing Company 公式サイト",
+      "url": "https://www.kakolabrewing.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "founded"
+      ]
+    },
+    {
+      "title": "Meistä",
+      "publisher": "Kakola Brewing Company 公式サイト",
+      "url": "https://www.kakolabrewing.com/meista/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "founded",
+        "production",
+        "maker"
+      ]
+    },
+    {
+      "title": "Oluet",
+      "publisher": "Kakola Brewing Company 公式サイト",
+      "url": "https://www.kakolabrewing.com/oluet/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "pienpanimoliitto.fi の会員一覧→会員ページで公式URLを知った（出典にはしていない）。products は公式サイトの『Everyday』の区分の商品（Funi は休止中のため除外）。トップに別ドメイン（joulubaari.fi）への予約ボタンがあるが姉妹店舗と思われ、本文は使っていない。",
+  "updated": "2026-12-30"
+}

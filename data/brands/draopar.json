@@ -1,0 +1,92 @@
+{
+  "id": "draopar",
+  "name": "Draopar",
+  "nameEn": "Draopar",
+  "type": "cider",
+  "country": "no",
+  "area": "Eidfjord, Hardanger",
+  "maker": "Draopar AS",
+  "founded": {
+    "year": 2022,
+    "what": "会社の設立"
+  },
+  "abv": {
+    "value": "10%",
+    "product": "Vaseprat"
+  },
+  "summary": "ノルウェーのハルダンゲル地方 Eidfjord にあるサイダー（シードル）の生産者。公式サイトによると、Tråe の農場直売所でサイダーを販売し、無発泡と発泡のタイプを造っている。",
+  "history": "公式サイトによると、会社は2022年に設立された。それ以前から Jan Hauso が地下室でサイダーを造っており、2025年に Kari Lægreid が共同オーナーに加わり、生産を Tråavegen 11 に移して、旧モストハウスに直売所を開いた。",
+  "production": "公式サイトによると、リンゴの果汁は秋に搾り、サイダーは通常、春に販売できる状態になる。生産は少量のため、年によって品ぞろえが変わる。酸の強いリンゴ Bramley Seedling を加えると、サイダーが澄んで風味も良くなると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "Aroma と Gravenstein のリンゴ",
+      "product": "Vaseprat"
+    },
+    {
+      "key": "style",
+      "value": "無発泡",
+      "product": "Vaseprat"
+    },
+    {
+      "key": "ingredients",
+      "value": "Red Aroma のみ",
+      "product": "Aovelto"
+    },
+    {
+      "key": "style",
+      "value": "甘口の発泡",
+      "product": "Aovelto"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Draopar（トップページ）",
+      "publisher": "Draopar 公式サイト",
+      "url": "https://draopar.no/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "founded",
+        "maker"
+      ]
+    },
+    {
+      "title": "Sidersortar",
+      "publisher": "Draopar 公式サイト",
+      "url": "https://draopar.no/page/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "abv",
+        "production",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Salg og sidersmaking",
+      "publisher": "Draopar 公式サイト",
+      "url": "https://draopar.no/page-2/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "maker"
+      ]
+    },
+    {
+      "title": "Om sider",
+      "publisher": "Draopar 公式サイト",
+      "url": "https://draopar.no/page-3/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "siderlandet.no（HANEN の Siderlandet プロジェクト）の生産者一覧で公式URLを知った（出典にはしていない）。商品は『品ぞろえは年により変わる』ため products は空。Vaseprat/Aovelto は spec の product としてのみ記載。",
+  "updated": "2026-12-30"
+}

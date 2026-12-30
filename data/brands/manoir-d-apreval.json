@@ -1,0 +1,112 @@
+{
+  "id": "manoir-d-apreval",
+  "name": "Manoir d'Apreval",
+  "nameEn": "Manoir d'Apreval",
+  "type": "cider",
+  "country": "fr",
+  "area": "Pennedepie, Honfleur",
+  "founded": {
+    "year": 1998,
+    "what": "Manoir d'Apreval の設立"
+  },
+  "summary": "ノルマンディーの Honfleur 近郊、Pennedepie にあるシードルとカルヴァドスの生産者。公式サイトによると、高幹の果樹園を有機農業で営み、シードル、ポモー・ド・ノルマンディー、AOC カルヴァドス・ペイ・ドージュを造っている。",
+  "history": "公式サイトの沿革によると、19世紀末に Victor Révillon がこの地に移り住み、40ヘクタールで複合農業を始めた。1998年に複合農業が終わり、第3・第4世代の発意でシードルを中心とする Manoir d'Apreval が設立された。",
+  "production": "公式サイトによると、17品種のリンゴを、熟して落ちた順に9月の早生種から12月の Noël des Champs まで拾い、品種ごとに保管して選別、洗浄、破砕、酸化を経て搾る。自然発泡のシードルはステンレスタンクで数か月発酵させ、瓶詰め後にCO2を加えずに2か月以上の二次発酵をさせる。蒸溜用のシードルは、タンクで澱とともに6〜9か月置く。",
+  "taste": "公式サイトは、Côte de Grâce L'Incontournable を、果実味があり、辛すぎも甘すぎもない自然発泡のシードルと説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "リンゴの木の100%が高幹"
+    },
+    {
+      "key": "fermentation",
+      "value": "自然発泡のシードルはステンレスタンクで数か月発酵し、瓶内で2か月以上の二次発酵"
+    },
+    {
+      "key": "distillation",
+      "value": "二回蒸溜",
+      "product": "AOC Calvados Pays d'Auge"
+    },
+    {
+      "key": "cask",
+      "value": "カルヴァドスは、産地、樽の年齢、来歴、木材の質で選んだオーク樽で熟成"
+    },
+    {
+      "key": "appellation",
+      "value": "AOC Calvados Pays d'Auge"
+    },
+    {
+      "key": "appellation",
+      "value": "AOP Pays d'Auge",
+      "product": "Cuvée Saint Georges"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Manoir d'Apreval（トップページ）",
+      "publisher": "Manoir d'Apreval 公式サイト",
+      "url": "http://www.apreval.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "L'histoire",
+      "publisher": "Manoir d'Apreval 公式サイト",
+      "url": "http://www.apreval.com/histoire",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "founded",
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "Vergers biologiques",
+      "publisher": "Manoir d'Apreval 公式サイト",
+      "url": "http://www.apreval.com/vergers-biologiques-cidre-calvados-normandie",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Production",
+      "publisher": "Manoir d'Apreval 公式サイト",
+      "url": "http://www.apreval.com/production-cidre-calvados-normandie",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Distillation & Vieillissement",
+      "publisher": "Manoir d'Apreval 公式サイト",
+      "url": "http://www.apreval.com/distillation-vieillissement-calvaldos-cidre-normandie",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Les cidres",
+      "publisher": "Manoir d'Apreval 公式サイト",
+      "url": "http://www.apreval.com/cidres",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "drinkcalvados.com（IDAC）の生産者紹介ページで公式URLを知った（出典にはしていない）。ABVはどのページにも無い。通年・定番の明記が無く、Millésimé は在庫限りのため products は空。パスに綴りの誤り（calvaldos）があるが公式サイト内の実在リンク。Squarespace 製だが rel=ucp 等のAI向けリンクの報告は無し。蒸溜の回数はディスティレーションのページの『double distillation』に基づく。",
+  "updated": "2026-12-30"
+}
