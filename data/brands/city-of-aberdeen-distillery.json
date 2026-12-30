@@ -1,0 +1,79 @@
+{
+  "id": "city-of-aberdeen-distillery",
+  "name": "City of Aberdeen Distillery",
+  "nameEn": "City of Aberdeen Distillery",
+  "type": "gin",
+  "country": "gb",
+  "area": "スコットランド、アバディーン",
+  "abv": {
+    "value": "42%",
+    "product": "Aberdeen Signature Gin"
+  },
+  "summary": "スコットランドのアバディーンで、鉄道のアーチの中にあるジン蒸溜所。ジン・スクールと店を併設し、蒸溜、ボトリング、デザイン、ラベル貼りといった工程は、いずれもアバディーンの中心部で行われると公式サイトは説明している。",
+  "history": "公式サイトによると、2019年12月14日にアバディーンでの蒸溜の伝統を復活させた。運営するのは Aberdeen University Wine Society で出会った友人の Dan と Alan で、Dan はビール造り、Alan は手に入る果実からのワイン造りの経験があるという。公式ブログによると、同市で最後に閉じた蒸溜所は1941年に閉じた Strathdee Distillery だった。",
+  "production": "公式サイトによると、ジン・スクールでは1回に最大20人が参加し、銅のアランビック型ミニスチルを使って、100を超えるボタニカルから選び、3時間のコースで自分のジンを造る。公式サイトは、ジンの蒸溜には有機のアルコールを使い、ボタニカルは地元産のものと世界各地で採れるものを用いると説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅のアランビック型ミニスチル",
+      "product": "ジン・スクール体験"
+    },
+    {
+      "key": "ingredients",
+      "value": "蒸溜に使うのは有機のアルコール"
+    },
+    {
+      "key": "botanicals",
+      "value": "地元産のボタニカルと、世界各地で採れるボタニカル"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "The distillery",
+      "publisher": "City of Aberdeen Distillery 公式サイト",
+      "url": "https://cityofaberdeendistillery.co.uk/pages/the-distillery",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "area",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Our current range",
+      "publisher": "City of Aberdeen Distillery 公式サイト",
+      "url": "https://cityofaberdeendistillery.co.uk/expressions",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "abv",
+        "spec.ingredients",
+        "spec.botanicals"
+      ]
+    },
+    {
+      "title": "Hello Aberdeen",
+      "publisher": "City of Aberdeen Distillery 公式サイト",
+      "url": "https://cityofaberdeendistillery.co.uk/blogs/distillery/hello-aberdeen",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Distilling in Aberdeen",
+      "publisher": "City of Aberdeen Distillery 公式サイト",
+      "url": "https://cityofaberdeendistillery.co.uk/blogs/good-read/distilling-in-aberdeen",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "2026-12-30 取得。2019年12月14日は『蒸溜の伝統を復活させた』日で創業・設立の明記ではないため founded は null。ブランド名・会社名の maker は © 表記のみで null。『first distillery』『almost 80 years / 79-year / just over 75 years』は年数が食い違うため書かず。Award Winning・Great Taste・ultra premium は書かず。『current range』は通年・定番の明記が無く products は付けず（Mince Pie 等は季節）。",
+  "updated": "2026-12-30"
+}

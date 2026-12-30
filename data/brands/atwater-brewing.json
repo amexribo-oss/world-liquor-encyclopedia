@@ -1,0 +1,113 @@
+{
+  "id": "atwater-brewing",
+  "name": "Atwater Brewing",
+  "nameEn": "Atwater Brewing",
+  "type": "beer",
+  "country": "us",
+  "area": "ミシガン州デトロイト",
+  "abv": {
+    "value": "4.5%",
+    "product": "Dirty Blonde"
+  },
+  "summary": "ミシガン州デトロイトのブルワリー。公式サイトは、デトロイトの精神に敬意を表すビールを造るとし、デトロイトのリバータウン地区、Grosse Pointe Park、Grand Rapids のタップルームで提供していると説明している。",
+  "history": "公式サイトは、1997年にデトロイトで生まれ、リバータウン地区に設立されたと説明している。当時のリバータウンは穴だらけの通りと廃倉庫が並ぶ地区で、街の復活とともに歩んできたという。",
+  "production": "公式サイトによると、Dirty Blonde は小麦を加えたエールで、仕込みの熱い側の最終段階に砕いたオレンジピールとコリアンダーを加える。",
+  "taste": "公式サイトは Vanilla Java Porter を、甘いバニラのコーヒーハウス風ジャバとスモーキーなイングリッシュスタイルのポーターの両方の要素をもつ、飲みやすい黒ビールと紹介している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "小麦、オレンジピール、コリアンダー",
+      "product": "Dirty Blonde"
+    },
+    {
+      "key": "style",
+      "value": "小麦エール",
+      "product": "Dirty Blonde"
+    },
+    {
+      "key": "style",
+      "value": "ライトボディのクラフトラガー",
+      "product": "Atwater Light"
+    },
+    {
+      "key": "style",
+      "value": "スモーキーなイングリッシュスタイルのポーター",
+      "product": "Vanilla Java Porter"
+    }
+  ],
+  "products": [
+    {
+      "name": "Dirty Blonde",
+      "abv": "4.5%",
+      "note": "通年販売。小麦エール"
+    },
+    {
+      "name": "Atwater Light",
+      "abv": "4.2%",
+      "note": "通年販売。ライトボディのクラフトラガー"
+    },
+    {
+      "name": "Vanilla Java Porter",
+      "abv": "5%",
+      "note": "通年販売。ポーター"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Us",
+      "publisher": "Atwater Brewing 公式サイト",
+      "url": "https://atwaterbeer.com/about-us/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Atwater Brewing 公式サイト",
+      "url": "https://atwaterbeer.com/beers/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Dirty Blonde",
+      "publisher": "Atwater Brewing 公式サイト",
+      "url": "https://atwaterbeer.com/dirty-blonde/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "production",
+        "products",
+        "spec.ingredients",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Atwater Light",
+      "publisher": "Atwater Brewing 公式サイト",
+      "url": "https://atwaterbeer.com/atwater-light/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "products",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Vanilla Java Porter",
+      "publisher": "Atwater Brewing 公式サイト",
+      "url": "https://atwaterbeer.com/vanilla-java-porter/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "products",
+        "spec.style"
+      ]
+    }
+  ],
+  "note": "2026-12-30 取得。『born here in 1997』と『founded in the Rivertown neighborhood』は別の文で、創業・設立の年の明記とは言い切れないため founded は null（history は公式の言い回しのまま）。maker は © 表記のみで null。award-winning・pioneer・95 calories は書かず。Whango・Christmas Ale は Seasonal のため products から除外。",
+  "updated": "2026-12-30"
+}

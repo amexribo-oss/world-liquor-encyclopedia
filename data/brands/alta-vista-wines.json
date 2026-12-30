@@ -1,0 +1,75 @@
+{
+  "id": "alta-vista-wines",
+  "name": "Alta Vista",
+  "nameEn": "Alta Vista",
+  "type": "wine",
+  "country": "ar",
+  "area": "メンドーサ州チャカラス・デ・コリア",
+  "maker": "Alta Vista",
+  "summary": "アルゼンチン・メンドーサ州のチャカラス・デ・コリアにあるワイナリー。公式サイトは、メンドーサとサルタの標高の高い畑のテロワールと、フランス由来のノウハウを組み合わせてワインを造ると説明している。",
+  "history": "公式サイトによると、Alta Vista は Patrick d'Aulan 伯爵が設立した。醸造所の建物は1890年に建てられた州の歴史的遺産で、1998年に d'Aulan 伯爵と家族が計画を始め、建物の修復に着手した。",
+  "production": "公式サイトによると、醸造にはコンクリート槽とステンレスタンクを使い、上位のワイン向けに球形のガリレオ槽も導入している。熟成は地下の貯蔵庫で、フランス産オーク100%の1,000を超える樽で行う。畑はメンドーサとサルタの標高1,000メートルを超える土地にあり、栽培面積の70%がマルベック、半数を超える樹は樹齢80年を超える。収穫は手摘みで、選果台も使うと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Malbec が栽培面積の70%"
+    },
+    {
+      "key": "cask",
+      "value": "地下の貯蔵庫にあるフランス産オーク100%の樽で熟成"
+    },
+    {
+      "key": "fermentation",
+      "value": "コンクリート槽、ステンレスタンク、上位のワイン向けの球形のガリレオ槽"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Home",
+      "publisher": "Alta Vista 公式サイト",
+      "url": "https://altavistawines.com/en/home/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Nosotros",
+      "publisher": "Alta Vista 公式サイト",
+      "url": "https://altavistawines.com/en/nosotros/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "maker"
+      ]
+    },
+    {
+      "title": "Bodega",
+      "publisher": "Alta Vista 公式サイト",
+      "url": "https://altavistawines.com/bodega/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "area",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Terroirs",
+      "publisher": "Alta Vista 公式サイト",
+      "url": "https://altavistawines.com/terroirs/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "2026-12-30 取得。『fundada por』と1998年の『プロジェクト開始』は同じ文ではなく創業年の明記ではないため founded は null。Piper Heidsieck の元所有者という記述は所有変化ではないため owners は付けず。『one of the best in Mendoza』『world-renowned』『first Galileo vats』は書かず。商品ページに通年・定番の明記が無く products は付けず。レストラン併設だが主題はワイナリーとして採用。",
+  "updated": "2026-12-30"
+}
