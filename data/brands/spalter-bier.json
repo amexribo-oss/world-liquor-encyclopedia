@@ -1,0 +1,97 @@
+{
+  "id": "spalter-bier",
+  "name": "Spalter Bier",
+  "nameEn": "Spalter Bier",
+  "type": "beer",
+  "country": "de",
+  "area": "Spalt",
+  "maker": "Stadtbrauerei Spalt",
+  "summary": "Spalt の Stadtbrauerei Spalt が造るビール。公式サイトによると、Spalt の市民5000人が醸造所の所有者で、地域産の麦芽と Spalter Aromahopfen を使ってビールを造っている。",
+  "history": "公式サイトの歴史ページによると、Spalter ホップについての最初の手がかりは1376年に見つかる。1540年創業と記された旧 Lammsbrauerei から、1879年に Stadtbrauerei Spalt が生まれたと説明している。",
+  "production": "公式サイトによると、麦芽は地域産を100%使い、仕込みには自社の井戸の水を用いる。Spalter Aromahopfen は麦汁の煮沸で加え、発酵後は銘柄により5〜10週間かけて熟成させる。ビールは殺菌（パスツール処理）をしないと説明している。",
+  "taste": "公式サイトの商品一覧は、Spalter Vollbier Hell を繊細にほろ苦いホップの風味と輝く金色、Spalter Pils を力強いホップの風味と澄んだ金色、Spalter Dunkel を焙煎麦芽の風味と栗色と紹介している。",
+  "specs": [
+    {
+      "key": "malt",
+      "value": "地域産の麦芽を100%使う"
+    },
+    {
+      "key": "water",
+      "value": "自社の井戸の水"
+    },
+    {
+      "key": "hops",
+      "value": "Spalter Aromahopfen"
+    },
+    {
+      "key": "age",
+      "value": "銘柄により5〜10週間、貯蔵タンクで熟成"
+    },
+    {
+      "key": "filtration",
+      "value": "濁りを残す銘柄はそのまま瓶詰めでき、澄んだ銘柄は濾過する。殺菌はしない"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Startseite",
+      "publisher": "Spalter Bier 公式サイト",
+      "url": "https://spalter-bier.de/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Stadtbrauerei Spalt",
+      "publisher": "Spalter Bier 公式サイト",
+      "url": "https://spalter-bier.de/brauerei/stadtbrauerei/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.hops",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Biergeschichte und Hopfentradition in Spalt",
+      "publisher": "Spalter Bier 公式サイト",
+      "url": "https://spalter-bier.de/brauerei/biergeschichte/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Der Spalter Brauprozess",
+      "publisher": "Spalter Bier 公式サイト",
+      "url": "https://spalter-bier.de/brauerei/brauprozess/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.malt",
+        "spec.water",
+        "spec.hops",
+        "spec.age",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Unser Bier",
+      "publisher": "Spalter Bier 公式サイト",
+      "url": "https://spalter-bier.de/produkte/unser-bier/unser-bier/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste"
+      ]
+    }
+  ],
+  "note": "年齢ゲート・制作会社フッター・AI向けリンクなし（HTML生データで確認）。founded は『entstand 1879』のみで創業の明記が無いため null。『einzige kommunale Brauerei』等の最上級表現・Slow Brewing の認定・『doppelte Menge Hopfen』の主張は書かず。商品一覧に通年の明記が無いので products は空。maker は本文『Die Stadtbrauerei Spalt ... gebraut』より。",
+  "updated": "2026-12-30"
+}

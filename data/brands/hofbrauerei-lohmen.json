@@ -1,0 +1,88 @@
+{
+  "id": "hofbrauerei-lohmen",
+  "name": "Hofbrauerei Lohmen",
+  "nameEn": "Hofbrauerei Lohmen",
+  "type": "beer",
+  "country": "de",
+  "area": "Sächsische Schweiz の Lohmen",
+  "abv": {
+    "value": "5.0%",
+    "product": "Lohmener Zwickel"
+  },
+  "summary": "Sächsische Schweiz の Lohmen にある有機認証の醸造所。公式サイトによると、有機栽培の麦芽とホップを使い、Lohmener Zwickel、Helles、Sandstein Weizen、Hopfensprung、Dunkel、Schwarz、Keller のビールを造っている。",
+  "history": "公式サイトの歴史ページによると、醸造者は2014年5月に購入した麦芽で醸造を再開し、2017年に1830年の旧農場へ、750リットルの仕込み設備を備えた醸造所を設けた。同ページは、Lohmen には昔から別の醸造所もあったと伝えている。",
+  "production": "公式サイトによると、ホップは Franken の Bioland 経営のホップ畑産で、麦芽は Demeter 農家が一部の大麦を納める有機麦芽工場から買う。発酵は開放式の浅い発酵槽で約1週間行い、貯蔵タンクで低温のまま少なくとも4週間貯蔵してから瓶詰めする。ビールは無濾過で、殺菌せず、瓶や樽の中で熟成させると説明している。",
+  "taste": "公式サイトの商品一覧は、Lohmener Hopfensprung を Kalthopfung による非常に力強いホップの風味、Lohmener Sandstein Weizen を典型的な小麦ビールの心地よいバナナの香り、Lohmener Schwarz を力強い焙煎香と残糖感があるものと紹介している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "Öko-Kontrollstelle DE-ÖKO-039 による有機認証（醸造過程とビール）"
+    },
+    {
+      "key": "hops",
+      "value": "Franken の Bioland 経営のホップ畑産。ホップペレットを使う"
+    },
+    {
+      "key": "malt",
+      "value": "有機麦芽。大麦の一部は Sächsische Schweiz の Demeter 農家産"
+    },
+    {
+      "key": "fermentation",
+      "value": "Lohmener Keller は下面発酵、他の銘柄は上面発酵。開放式の浅い発酵槽で約1週間発酵"
+    },
+    {
+      "key": "filtration",
+      "value": "無濾過、非殺菌。瓶・樽内で熟成"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Start",
+      "publisher": "Hofbrauerei Lohmen 公式サイト",
+      "url": "https://www.hofbrauerei-lohmen.de/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.classification",
+        "spec.hops",
+        "spec.malt",
+        "spec.fermentation",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Hofbrauerei Lohmen 公式サイト",
+      "url": "https://www.hofbrauerei-lohmen.de/geschichte-2/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Die Brauerei",
+      "publisher": "Hofbrauerei Lohmen 公式サイト",
+      "url": "https://www.hofbrauerei-lohmen.de/die-brauerei/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Biersorten",
+      "publisher": "Hofbrauerei Lohmen 公式サイト",
+      "url": "https://www.hofbrauerei-lohmen.de/biersorten/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "abv",
+        "taste"
+      ]
+    }
+  ],
+  "note": "年齢ゲート・制作会社フッターなし。founded は『seit 2018』のみで null（Since 不可）。maker は name と同名のため null。『Mit Liebe handgebraut』『handwerkliche Herstellung』は書かず。人名（醸造者）は書かず。商品一覧に通年の明記が無いので products は空。歴史ページの Lohmen の旧醸造所の沿革（1581年〜）は別の醸造所の話で、本ブランドの history には使わず『別の醸造所もあった』とだけ記述。",
+  "updated": "2026-12-30"
+}

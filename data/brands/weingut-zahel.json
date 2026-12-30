@@ -1,0 +1,86 @@
+{
+  "id": "weingut-zahel",
+  "name": "Zahel",
+  "nameEn": "Zahel",
+  "type": "wine",
+  "country": "at",
+  "area": "Wien",
+  "summary": "ウィーンのワイナリー。公式サイトによると、ウィーンの主要な産地にまたがる35ヘクタールの畑を Demeter のビオディナミ基準で栽培し、Wiener Gemischter Satz をはじめ白・赤ワインと Sekt を造る。Heuriger（ワイン酒場）も営む。",
+  "history": "公式サイトによると、1989年に Richard Zahel が家業を引き継ぎ、同じ年から Wiener Gemischter Satz が Zahel のラベルに載るようになった。現在は35ヘクタールの畑を手がけていると説明している。",
+  "production": "公式サイトによると、畑は Demeter のビオディナミ基準で栽培し、除草剤と農薬はずっと一貫して使っていない。多くの株が40年以上経ち、Orangetraube、Neuburger、Rotgipfler、Zierfandler などの土着品種が育つ。畑は Mauer、Oberlaa の Laaerberg、Nussberg など、市内の主要な産地にある。",
+  "taste": "公式サイトは、飲みやすく、エレガントで、ミネラル感のあるワインを造っていると説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Wiener Gemischter Satz DAC",
+      "product": "Wiener Gemischter Satz DAC"
+    },
+    {
+      "key": "grapes",
+      "value": "Orangetraube、Neuburger、Rotgipfler、Zierfandler などの土着品種が植わり、多くの株は40年以上の古い株"
+    },
+    {
+      "key": "style",
+      "value": "同じ畑の少なくとも3品種を一緒に植え、収穫し、醸造する白ワイン",
+      "product": "Wiener Gemischter Satz"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Zahel – Wein aus Wien",
+      "publisher": "Zahel 公式サイト",
+      "url": "https://www.zahel.at/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Über uns",
+      "publisher": "Zahel 公式サイト",
+      "url": "https://www.zahel.at/ueber-uns/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "summary"
+      ]
+    },
+    {
+      "title": "Weingut",
+      "publisher": "Zahel 公式サイト",
+      "url": "https://www.zahel.at/weingut/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Unsere Weine",
+      "publisher": "Zahel 公式サイト",
+      "url": "https://www.zahel.at/weingut/unsere-weine/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.style",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Unsere Lagen",
+      "publisher": "Zahel 公式サイト",
+      "url": "https://www.zahel.at/weingut/unsere-lagen/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "area"
+      ]
+    }
+  ],
+  "note": "年齢ゲートなし・制作会社フッターなし・AI向けリンクなし。Weingut と Heuriger の併営（Heuriger は別ページ）。ワイナリー側の本文のみ使用。『preisgekrönte』『besten Lagen』『Wien ist die einzige Hauptstadt』等の評価・最上級表現は書かず。1.5ha/8席（Über uns 内）と『ganz vier Heurigentische/nicht ganz ein Hektar』（同ページ）が食い違うため当時の規模は書かず。『von Hand』の収穫の記述は書かず。founded は 1989 が家業の引き継ぎで創業の明記ではないため null。products は通年の明記なしで空。",
+  "updated": "2026-12-30"
+}

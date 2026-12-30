@@ -1,0 +1,102 @@
+{
+  "id": "oekonomierat-rebholz",
+  "name": "Ökonomierat Rebholz",
+  "nameEn": "Ökonomierat Rebholz",
+  "type": "wine",
+  "country": "de",
+  "area": "Siebeldingen・Birkweiler周辺",
+  "summary": "Siebeldingen と Birkweiler の周辺にあるワイナリー。公式サイトによると、26ヘクタールの畑を手入れし、ビオディナミ農法を採り、Naturwein の考えと辛口に仕上げたワインを重んじ、VDP に加わっている。",
+  "history": "公式サイトによると、Eduard Rebholz（1889〜1966）は第二次世界大戦後に、樽売りから瓶詰め販売へと経営を変え、Ökonomierat の称号もこの代から家業に入った。1990年代半ばからは Hansjörg と Birgit が運営し、次の世代の Hans と Valentin もその考えの側に立っている。",
+  "production": "公式サイトによると、畑は有機栽培を経てビオディナミで管理し、ワインは EU の有機規則に沿った EU-Bio-Siegel を表示している。2015年産は Respekt-BIODYN の基準でも造られ、La Renaissance des Appellations にも加わっている。R のラベルを付けたワインは以前から Barrique で熟成させ、Sekt もこの R 系列に入る。",
+  "taste": "公式サイトは土壌ごとに Riesling の特徴を説明している。Rotliegendes は スパイシーなハーブの香りとミネラル感、Muschelkalk は柑橘・パイナップル・マンゴーの果実の香りが特徴と説明している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "VDP の分類に沿い、Gutswein・Ortswein・Erste Lage・Großes Gewächs の各段階がある"
+    },
+    {
+      "key": "grapes",
+      "value": "Riesling、Weißer Burgunder、Grauer Burgunder、Muskateller、Sauvignon Blanc、Spätburgunder",
+      "product": "Gutsweine"
+    },
+    {
+      "key": "cask",
+      "value": "Barrique で熟成",
+      "product": "R-Weine"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Das Weingut Ökonomierat Rebholz",
+      "publisher": "Ökonomierat Rebholz 公式サイト",
+      "url": "https://www.oekonomierat-rebholz.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Ökonomierat Rebholz 公式サイト",
+      "url": "https://www.oekonomierat-rebholz.com/weingut/geschichte",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Weinberg - Terroir",
+      "publisher": "Ökonomierat Rebholz 公式サイト",
+      "url": "https://www.oekonomierat-rebholz.com/weinberg/terroir",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "taste"
+      ]
+    },
+    {
+      "title": "Weinberg - Biodynamie",
+      "publisher": "Ökonomierat Rebholz 公式サイト",
+      "url": "https://www.oekonomierat-rebholz.com/weinberg/biodynamie",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Herkunft",
+      "publisher": "Ökonomierat Rebholz 公式サイト",
+      "url": "https://www.oekonomierat-rebholz.com/weine/herkunft",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.classification",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "R-Weine",
+      "publisher": "Ökonomierat Rebholz 公式サイト",
+      "url": "https://www.oekonomierat-rebholz.com/weine/r-weine",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Sekt",
+      "publisher": "Ökonomierat Rebholz 公式サイト",
+      "url": "https://www.oekonomierat-rebholz.com/weine/sekt",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "年齢ゲート・制作会社フッターなし（TYPO3 の生成コメントのみ）。founded は『seit Generationen』『über 50 Jahren』のみで null。有機・ビオディナミ切替年は home（2006）と Biodynamie ページ（2005）で食い違うため書かず。受賞・批評・『höchstes Lob』は書かず。maker は name と同名のため null。Unterkünfte ページはあるが本体はワイナリー。products は通年の明記なしで空。",
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "brauerei-rittmayer",
+  "name": "Brauerei Rittmayer",
+  "nameEn": "Brauerei Rittmayer",
+  "type": "beer",
+  "country": "de",
+  "area": "Hallerndorf",
+  "abv": {
+    "value": "4.9%",
+    "product": "Landbier"
+  },
+  "summary": "Hallerndorf の醸造所。公式サイトによると、1422年にさかのぼる家族経営で、Bayerisches Reinheitsgebot（1516年）を厳守し、Landbier や Kellerbier、Hefeweizen、Rauchbier、Pils などを造っている。",
+  "history": "公式サイトによると、1422年に Rittmayer 家は Markgraf Friedrich IV. von Kulmbach-Ansbach からビール醸造の権利を与えられた。一族は Aisch や Willersdorf を経て、1849年に Hallerndorf の Rauh 家の醸造所出身の Barbara Rauh と結婚し、以後 Hallerndorf に定着したとされる。現在の醸造所は Hallerndorf の町外れ、充填センターの隣にある。",
+  "production": "公式サイトは、Bayerisches Reinheitsgebot（1516年）を厳守することを成功の秘訣として挙げている。Landbier、Kellerbier、Hefeweizen は Tettnanger Aromahopfen を使い、Rauchbier には Gerstenrauchmalz を使う。熱源は Holzhackschnitzel の暖房に切り替え、電力は水力発電由来に切り替えたと説明している。",
+  "taste": "公式サイトは Landbier について、繊細にスパイシーな麦芽の風味と際立つホップの香りが合わさった、金色に輝くビールと紹介している。",
+  "specs": [
+    {
+      "key": "hops",
+      "value": "Tettnanger Aromahopfen",
+      "product": "Landbier"
+    },
+    {
+      "key": "malt",
+      "value": "大麦麦芽",
+      "product": "Landbier"
+    },
+    {
+      "key": "style",
+      "value": "淡色のフォルビール、ラガー、下面発酵",
+      "product": "Landbier"
+    },
+    {
+      "key": "malt",
+      "value": "淡色と濃色の大麦麦芽、焙煎麦芽",
+      "product": "Kellerbier"
+    },
+    {
+      "key": "malt",
+      "value": "大麦麦芽、大麦のスモーク麦芽",
+      "product": "Rauchbier"
+    },
+    {
+      "key": "hops",
+      "value": "Tettnanger Aromahopfen と、特別なレシピによる他の品種",
+      "product": "Rittmayer Pils"
+    }
+  ],
+  "products": [
+    {
+      "name": "Landbier",
+      "abv": "4.9%"
+    },
+    {
+      "name": "Kellerbier",
+      "abv": "5.0%"
+    },
+    {
+      "name": "Hefeweizen",
+      "abv": "5.0%"
+    },
+    {
+      "name": "Hausbrauerbier",
+      "abv": "5.0%"
+    },
+    {
+      "name": "Rauchbier",
+      "abv": "5.0%"
+    },
+    {
+      "name": "Rittmayer Pils",
+      "abv": "5.5%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brauerei",
+      "publisher": "Brauerei Rittmayer 公式サイト",
+      "url": "https://rittmayer.de/brauerei-23",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Tradition",
+      "publisher": "Brauerei Rittmayer 公式サイト",
+      "url": "https://rittmayer.de/tradition",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Sortiment",
+      "publisher": "Brauerei Rittmayer 公式サイト",
+      "url": "https://rittmayer.de/sortiment",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.hops",
+        "spec.malt",
+        "spec.style",
+        "production",
+        "summary"
+      ]
+    },
+    {
+      "title": "Nachhaltigkeit",
+      "publisher": "Brauerei Rittmayer 公式サイト",
+      "url": "https://rittmayer.de/nachhaltigkeit",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "年齢ゲートなし（Cookie 通知のみ）。maker は © 表記のみ（name と同名）で null。founded は『Brautradition seit 1422』『geht bis auf 1422 zurück』のみで null。新醸造所の稼働年は『Seit Frühjahr 2012』と沿革表の『2013 Neue Brauerei』で食い違うため書かず。『eine der ältesten Familien-Brauereien』『Awards』『Handwerklich gebraut』は書かず。products は Verfügbarkeit が Ganzjährig の6商品のみ（季節品・Ab Mitte Mai 等は除外）。商品名 Landbier/Kellerbier/Hefeweizen/Rauchbier/Hausbrauerbier はページの見出し。",
+  "updated": "2026-12-30"
+}
