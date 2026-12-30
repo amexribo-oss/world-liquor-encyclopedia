@@ -1,0 +1,90 @@
+{
+  "id": "1-csepp-palinka",
+  "name": "1 Csepp Pálinka",
+  "nameEn": "1 Csepp Pálinka",
+  "type": "palinka",
+  "country": "hu",
+  "area": "Hegykő",
+  "abv": {
+    "value": "40%",
+    "product": "Penyigei szilva"
+  },
+  "summary": "ハンガリーのHegykőにあるパーリンカの蒸溜所。公式サイトによると、1913年に建てられた建物を改装した蒸溜所で、Müller社製の蒸留器を使っている。",
+  "history": "公式サイトによると、共通の趣味から集まった仲間がパーリンカ造りを始め、事業は趣味の範囲を大きく超えた。蒸溜所には、Fertő-Hanság 国立公園の区域にあるHegykőの、1913年に建てられた「Masinaház」を改装して使っている。",
+  "production": "公式サイトの設備のページによると、洗浄機、破砕機、種抜き・果肉化の機械と、加熱・冷却できるステンレス製の発酵タンクで果実を処理する。蒸留は Müller GmbH 製の、アロマ塔式と呼ばれる一回通し式の蒸留器で、蒸気で加熱すると説明している。",
+  "taste": "公式サイトは Penyigei szilva を、やや甘く、スパイスを感じる果実味で、シナモンを少し効かせたような風味と説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "Müller GmbH 製の、アロマ塔式と呼ばれる一回通し式の蒸留器。蒸気加熱"
+    },
+    {
+      "key": "fermentation",
+      "value": "加熱・冷却できるステンレス製の発酵タンク"
+    },
+    {
+      "key": "ingredients",
+      "value": "プラム",
+      "product": "Penyigei szilva"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "1 Csepp Pálinka（トップページ）",
+      "publisher": "1 Csepp Pálinka 公式サイト",
+      "url": "https://1csepppalinka.hu/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Rólunk（私たちについて）",
+      "publisher": "1 Csepp Pálinka 公式サイト",
+      "url": "https://1csepppalinka.hu/rolunk/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history"
+      ]
+    },
+    {
+      "title": "Berendezéseink（設備）",
+      "publisher": "1 Csepp Pálinka 公式サイト",
+      "url": "https://1csepppalinka.hu/berendezeseink/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.still",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "A pálinkakészítés folyamata（パーリンカ造りの工程）",
+      "publisher": "1 Csepp Pálinka 公式サイト",
+      "url": "https://1csepppalinka.hu/a-palinkakeszites-folyamata/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Penyigei szilva",
+      "publisher": "1 Csepp Pálinka 公式サイト",
+      "url": "https://1csepppalinka.hu/webshop/gyumolcspalinkak/penyigei-szilva/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "創業年は出典に明記が無く null（フッターの『2013-2026』は創業の記載ではない）。maker はフッター・著作権表示以外に製造者として明記された箇所が無く null。受賞（2014年の表彰・金メダル）は書かず。products は通年・定番の明記が無いため空。工程ページは一般的な説明を含むため、銘柄固有の事実は設備ページとトップ・紹介ページから採用。",
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "chulele",
+  "name": "Chulele",
+  "nameEn": "Chulele",
+  "type": "mezcal",
+  "country": "mx",
+  "area": "オアハカ州サンティアゴ・マタトラン",
+  "summary": "メキシコ、オアハカ州のメスカル銘柄。公式サイトは「Chulele Artisanal Mezcal」の名でメスカルを紹介し、瓶詰めはサンティアゴ・マタトランで行うと説明している。",
+  "production": "公式サイトの工程のページによると、アガベの芯は川石で囲った地下の窯で、硬木の薪と火山岩を使って3〜5日かけて加熱し、馬またはラバが回す石の車輪「Tahona」で砕く。発酵は松材の槽で、アガベと蒸溜所の環境にいる天然酵母だけを使って3〜6日、蒸溜は煉瓦の土台に据えた銅製のスチルで2回行うと説明している。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "Artisanal Mezcal"
+    },
+    {
+      "key": "cooking",
+      "value": "川石で囲った地下の窯。硬木の薪と火山岩で熱し、3〜5日"
+    },
+    {
+      "key": "yeast",
+      "value": "アガベと蒸溜所の環境にいる天然酵母のみ。人工酵母は使わない"
+    },
+    {
+      "key": "fermentation",
+      "value": "松材の槽で3〜6日。天候によって変わる"
+    },
+    {
+      "key": "still",
+      "value": "煉瓦の土台に据えた銅製のスチル"
+    },
+    {
+      "key": "distillation",
+      "value": "2回蒸溜"
+    },
+    {
+      "key": "age",
+      "value": "5年",
+      "product": "Chulele Añejo"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Chulele Artisanal Mezcal（トップページ）",
+      "publisher": "Chulele 公式サイト",
+      "url": "https://www.mezcalchulele.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "spec.classification",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Artisanal Process",
+      "publisher": "Chulele 公式サイト",
+      "url": "https://www.mezcalchulele.com/process/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.cooking",
+        "spec.yeast",
+        "spec.fermentation",
+        "spec.still",
+        "spec.distillation"
+      ]
+    },
+    {
+      "title": "Types of Agave",
+      "publisher": "Chulele 公式サイト",
+      "url": "https://www.mezcalchulele.com/agaves/",
+      "accessed": "2026-12-30",
+      "supports": []
+    }
+  ],
+  "note": "『Est. 2022』は『Held in Reserve』リンクの横にあるだけで創業の記載か不明のため founded は null。maker・歴史は本文に無く null。ABV は限定のシングルバッチ品（Día de los Muertos 51.3%・Guelaguetza 50.4%）にしか無く書かず。products は通年・定番の明記が無いため空。アガベのページの『エスパディンは生産量の80〜90%』などは一般論のため不使用。",
+  "updated": "2026-12-30"
+}

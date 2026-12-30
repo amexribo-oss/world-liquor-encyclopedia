@@ -1,0 +1,121 @@
+{
+  "id": "seleta",
+  "name": "Seleta",
+  "nameEn": "Seleta",
+  "type": "cachaca",
+  "country": "br",
+  "area": "ミナスジェライス州 Salinas",
+  "founded": {
+    "year": 1980,
+    "what": "Seletaの創業"
+  },
+  "abv": {
+    "value": "42%",
+    "product": "Seleta Ouro"
+  },
+  "summary": "ブラジル、ミナスジェライス州 Salinas のカシャッサ銘柄。公式サイトは、ミナスジェライス産のカシャッサを40年以上届けていると紹介している。",
+  "history": "公式サイトによると、Salinas 出身の Antonio Rodrigues が1980年に Seleta を創業し、銅製ポットスチルによるカシャッサの生産工程を専門的なものにした。公式サイトは、40年以上にわたりミナスジェライス産のカシャッサを届けていると説明している。",
+  "production": "公式サイトは、Seleta Ouro を厳選したサトウキビから造りUmburana材の樽で貯蔵する、Boazinha を bálsamo 材の樽で貯蔵する、Saliboa を ipê-amarelo 材の樽で貯蔵する、と商品ごとに説明している。",
+  "taste": "公式サイトは Seleta Ouro を、わずかに黄金色で澄んだ液色で、木や果実、甘さを感じる強い香りとバニラのニュアンスがあり、味わいは甘く、終盤にバニラ、アーモンド、シナモンの風味が出ると説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "銅製のポットスチル"
+    },
+    {
+      "key": "cask",
+      "value": "Umburana 材の樽",
+      "product": "Seleta Ouro"
+    },
+    {
+      "key": "age",
+      "value": "2.5年",
+      "product": "Seleta Ouro"
+    },
+    {
+      "key": "cask",
+      "value": "bálsamo 材の樽",
+      "product": "Boazinha"
+    },
+    {
+      "key": "age",
+      "value": "2.5年",
+      "product": "Boazinha"
+    },
+    {
+      "key": "cask",
+      "value": "ipê-amarelo 材の樽",
+      "product": "Saliboa"
+    },
+    {
+      "key": "age",
+      "value": "3年",
+      "product": "Saliboa"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Cachaças Seleta（トップページ・ポルトガル語）",
+      "publisher": "Cachaças Seleta 公式サイト",
+      "url": "https://cachacaseleta.com.br/home/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "founded",
+        "history"
+      ]
+    },
+    {
+      "title": "Home（英語版）",
+      "publisher": "Cachaças Seleta 公式サイト",
+      "url": "https://cachacaseleta.com.br/en/pagina-home/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "founded",
+        "history",
+        "production",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Seleta Ouro",
+      "publisher": "Cachaças Seleta 公式サイト",
+      "url": "https://cachacaseleta.com.br/seleta-ouro/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Boazinha",
+      "publisher": "Cachaças Seleta 公式サイト",
+      "url": "https://cachacaseleta.com.br/boazinha/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Saliboa",
+      "publisher": "Cachaças Seleta 公式サイト",
+      "url": "https://cachacaseleta.com.br/saliboa-2/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.cask",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "maker は本文が製造者と明記する記述が見当たらず null。products は通年・定番と明記された商品がないため空（Seleta Times・Antonio Rodrigues は限定・シリーズ品）。ポルトガル語ページの historias-seleta は404で読めず、歴史はトップページ（ポルトガル語・英語版）のみ。受賞の記述は書かず。",
+  "updated": "2026-12-30"
+}
