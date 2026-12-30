@@ -1,0 +1,108 @@
+{
+  "id": "chios-beer",
+  "name": "Chios Beer",
+  "nameEn": "Chios Beer",
+  "nameLocal": "Μπύρα Χίου",
+  "type": "beer",
+  "country": "gr",
+  "area": "Chios島 Vavyloi",
+  "abv": {
+    "value": "6.3%",
+    "product": "Chios Beer IPA"
+  },
+  "summary": "ギリシャの Chios 島にあるマイクロブルワリーのビール。公式サイトによると、2011年に Chios の Kampos で醸造を始め、2012年に最初のビール Fresh Chios Beer を地元市場に出した。",
+  "history": "公式サイトによると、2009年に友人2人が Chios で事業を始めることにし、のちにビール造りを思いつき、手続き上の壁を越えて2011年に Kampos の小さな1階の作業場で醸造所を始めた。のちに Smoked Robust Porter、BBQ、マスティック入りの Wheat、IPA を加え、2019年には生産拠点を Vavyloi 近くのより広い場所へ移したという。",
+  "production": "公式サイトの個別ページによると、IPA は選んだ麦芽とホールホップで造り、少量のロットで発酵・熟成させ、保存料や添加物は使わない。BBQ は伝統的な方法で焙煎した麦芽をブナ材で燻し、ろ過も低温殺菌もせず小さなロットで瓶詰めする。",
+  "taste": "公式サイトは IPA を、バランスのよいIPAで香りが豊かで苦味は控えめと紹介している。BBQ は苦味が控えめで木の香りが強い燻製ビール、Wheat は、ベルベットのような口当たりにパンのような香りとマスティックのほのかな風味があるビールとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "インディア・ペール・エール",
+      "product": "Chios Beer IPA"
+    },
+    {
+      "key": "hops",
+      "value": "ホールホップ",
+      "product": "Chios Beer IPA"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過も低温殺菌もしない",
+      "product": "Chios Beer Barbeque"
+    },
+    {
+      "key": "ingredients",
+      "value": "小麦麦芽、Chios のマスティック",
+      "product": "Chios Beer Wheat"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ποιοι είμαστε – Μπύρα Χίου",
+      "publisher": "Μικροζυθοποιία Χίου",
+      "url": "https://chiosbeer.gr/cb/poioi-eimaste/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history"
+      ]
+    },
+    {
+      "title": "Το Ζυθοποιείο – Μπύρα Χίου",
+      "publisher": "Μικροζυθοποιία Χίου",
+      "url": "https://chiosbeer.gr/cb/microbrewery/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Chios Beer IPA | (India Pale Ale) – Μπύρα Χίου",
+      "publisher": "Μικροζυθοποιία Χίου",
+      "url": "https://chiosbeer.gr/cb/shop/chios-ipa-india-pale-ale/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "production",
+        "taste",
+        "spec.style",
+        "spec.hops"
+      ]
+    },
+    {
+      "title": "Chios Beer Barbeque | (Καπνιστή Μπύρα Χίου) – Μπύρα Χίου",
+      "publisher": "Μικροζυθοποιία Χίου",
+      "url": "https://chiosbeer.gr/cb/shop/chios-beer-bbq-barbeque/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "taste",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Chios Beer Wheat | (Μπύρα με Μαστίχα) – Μπύρα Χίου",
+      "publisher": "Μικροζυθοποιία Χίου",
+      "url": "https://chiosbeer.gr/cb/shop/chios-beer-wheat-%ce%bc%cf%80%cf%8d%cf%81%ce%b1-%ce%bc%ce%b5-%ce%bc%ce%b1%cf%83%cf%84%ce%af%cf%87%ce%b1/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Μπύρα Χίου（トップページ）",
+      "publisher": "Μικροζυθοποιία Χίου",
+      "url": "https://chiosbeer.gr/cb/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "maker",
+        "area"
+      ]
+    }
+  ],
+  "note": "ζυθοποιείο ξεκίνησε τη λειτουργία του το 2011 は『開業』であり設立の明記ではないため founded は null。『ένα από τα πρώτα μικροζυθοποιία』『μοναδική στον κόσμο』は書いていない。定番・通年の明記がないため products は null。制作会社フッター・年齢確認・AI向けリンクなし。",
+  "updated": "2026-12-30"
+}

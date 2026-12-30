@@ -1,0 +1,131 @@
+{
+  "id": "brlog",
+  "name": "Brlog",
+  "nameEn": "Brlog",
+  "type": "beer",
+  "country": "hr",
+  "area": "ザダル",
+  "maker": "Brlog zadružna pivovara",
+  "summary": "クロアチアのザダルにあるクラフトビールの醸造所。公式サイトによると、ビール協同組合として運営され、Zadranka、Plavuša、Neposlušna、Špurija、Divljakuša を定番のビールとして挙げている。",
+  "history": "公式サイトによると、Ana Teskera と Maja Šepetavec が仕事と故郷の町を離れてザダルに移り、クラフトビールの醸造所を設立した。最初のビールは借りていたアパートのバルコニーで造り、2016年にスタートして、その後の出資を経て、組合員が共同で所有する協同組合として運営されているという。",
+  "production": "公式サイトは、ビールはすべて自然な造りで、ろ過も低温殺菌もせず、保存料も使わず、ザダルで協同組合として毎週仕込んでいると説明している。仕込み設備の容量は1回あたり1000リットルとしている。",
+  "taste": "公式サイトは、Zadranka を、パンのような香ばしさのあるとても飲みやすいピルスナー、Plavuša を、ホップの香りに柑橘とニワトコのほのかな風味があるビール、Špurija を、コーヒーとチョコレートの風味とシルクのような口当たりをもつオートミール・スタウトと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Zadranka"
+    },
+    {
+      "key": "style",
+      "value": "アメリカン・ブロンド・エール",
+      "product": "Plavuša"
+    },
+    {
+      "key": "style",
+      "value": "ドライホップのレッドエール",
+      "product": "Neposlušna"
+    },
+    {
+      "key": "style",
+      "value": "オートミール・スタウト",
+      "product": "Špurija"
+    },
+    {
+      "key": "style",
+      "value": "IPA",
+      "product": "Divljakuša"
+    },
+    {
+      "key": "hops",
+      "value": "Amarillo、Cascade、Falconers、Mosaic（ドライホップ）",
+      "product": "Divljakuša"
+    },
+    {
+      "key": "filtration",
+      "value": "ろ過せず、低温殺菌もしない"
+    },
+    {
+      "key": "owner",
+      "value": "ビール協同組合（組合員が共同で所有）"
+    }
+  ],
+  "products": [
+    {
+      "name": "Zadranka",
+      "abv": "4.8%",
+      "note": "ピルスナー"
+    },
+    {
+      "name": "Plavuša",
+      "abv": "5%",
+      "note": "アメリカン・ブロンド・エール"
+    },
+    {
+      "name": "Neposlušna",
+      "abv": "5%",
+      "note": "ドライホップのレッドエール"
+    },
+    {
+      "name": "Špurija",
+      "abv": "6.5%",
+      "note": "オートミール・スタウト"
+    },
+    {
+      "name": "Divljakuša",
+      "abv": "6.2%",
+      "note": "IPA"
+    }
+  ],
+  "sources": [
+    {
+      "title": "O nama - Brlog pivovara",
+      "publisher": "Brlog zadružna pivovara",
+      "url": "https://brlog.hr/o-nama/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "maker",
+        "area",
+        "spec.owner"
+      ]
+    },
+    {
+      "title": "Craft pivo - Brlog pivovara（Naše pivo）",
+      "publisher": "Brlog zadružna pivovara",
+      "url": "https://brlog.hr/pivo/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "products",
+        "spec.style",
+        "spec.hops",
+        "spec.filtration"
+      ]
+    },
+    {
+      "title": "Gdje kupiti? - Brlog pivovara",
+      "publisher": "Brlog zadružna pivovara",
+      "url": "https://brlog.hr/gdje-kupiti/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Craft beer from Zadar - Brlog pivovara",
+      "publisher": "Brlog zadružna pivovara",
+      "url": "https://brlog.hr/en/craft-beer-from-zadar/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary"
+      ]
+    }
+  ],
+  "note": "founded は『Krenuli smo 2016.』（始動）だけで設立の明記ではないため null。『jedina pivska zadruga』『Prva piva』などの唯一・最初系は書いていない。EN トップは『Four core beers』、O nama は『5 stalnih piva』と数が食い違うため数は書かず、/pivo/ の Stalna ponuda に並ぶ5銘柄を載せた。フッターは『Crafted by Stubbornness.』のみで制作会社表記なし。年齢確認なし。",
+  "updated": "2026-12-30"
+}

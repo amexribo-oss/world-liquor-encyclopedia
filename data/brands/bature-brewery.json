@@ -1,0 +1,103 @@
+{
+  "id": "bature-brewery",
+  "name": "Bature Brewery",
+  "nameEn": "Bature Brewery",
+  "type": "beer",
+  "country": "ng",
+  "area": "ラゴス Victoria Island",
+  "maker": "Bature Brewery",
+  "founded": {
+    "year": 2017,
+    "what": "Bature Brewery の創業（公式の沿革に Founding in 2017 とある）"
+  },
+  "abv": {
+    "value": "4.5%",
+    "product": "Lagos Lager"
+  },
+  "summary": "ナイジェリアのラゴスにあるクラフトブルワリー。公式サイトによると、Victoria Island に醸造所とタップルームがあり、Lagos Lager や Black Gold Stout などを造っている。",
+  "history": "公式サイトの沿革によると、2017年に創業し、最初のビールはアブジャのタップ向けに醸造した。2020年にラゴスの Victoria Island に新しい拠点を設計・建設し、2021年にそこのタップルームを開いたという。",
+  "production": "公式サイトは、地元の原料を使ったユニークなビールを造っていると説明している。Lagos Lager の原料としてソルガム、大麦、ホップを、Black Gold Stout の原料としてナイジェリア産のコーヒーと麦芽、ナイジェリアの南部と西部のソルガムを挙げている。",
+  "taste": "公式サイトは Lagos Lager を、すっきりして麦芽の風味があり、みかんのようなホップの香りがあると紹介している。Black Gold Stout は力強く、チョコレートとエスプレッソの風味があるとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ピルスナー",
+      "product": "Lagos Lager"
+    },
+    {
+      "key": "ingredients",
+      "value": "ソルガム、大麦、ホップ",
+      "product": "Lagos Lager"
+    },
+    {
+      "key": "style",
+      "value": "インペリアル・コーヒー・スタウト",
+      "product": "Black Gold Stout"
+    },
+    {
+      "key": "ingredients",
+      "value": "ナイジェリア産のコーヒーと麦芽、ナイジェリアの南部と西部のソルガム",
+      "product": "Black Gold Stout"
+    },
+    {
+      "key": "hops",
+      "value": "Galena、Willamette",
+      "product": "Black Gold Stout"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bature Brewery（トップページ）",
+      "publisher": "Bature Brewery",
+      "url": "https://www.baturebrewery.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "About us | Bature Brewery",
+      "publisher": "Bature Brewery",
+      "url": "https://www.baturebrewery.com/about-us/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "founded",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Lagos Lager | Bature Brewery",
+      "publisher": "Bature Brewery",
+      "url": "https://www.baturebrewery.com/our-range/lagos-lager/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Black Gold Stout | Bature Brewery",
+      "publisher": "Bature Brewery",
+      "url": "https://www.baturebrewery.com/our-range/black-gold-stout/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "production",
+        "spec.style",
+        "spec.ingredients",
+        "spec.hops"
+      ]
+    }
+  ],
+  "note": "『first craft brewery』『pioneers』『part-employee-owned』および受賞歴は書いていない。Our Core Range としか書かれず定番・通年の明記がないため products は null。フッターは『Made with uSkinned』（CMS表記、制作会社の宣伝リンクではない）。年齢確認・AI向けリンクなし。",
+  "updated": "2026-12-30"
+}
