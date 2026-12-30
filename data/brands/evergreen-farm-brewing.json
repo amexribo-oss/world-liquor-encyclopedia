@@ -1,0 +1,76 @@
+{
+  "id": "evergreen-farm-brewing",
+  "name": "Evergreen Farm Brewing",
+  "nameEn": "Evergreen Farm Brewing",
+  "type": "beer",
+  "country": "us",
+  "area": "イリノイ州メタモラ",
+  "abv": {
+    "value": "5.6%",
+    "product": "Heritage Ale"
+  },
+  "summary": "イリノイ州メタモラの家族農場にあるファームハウス・ブルワリー。公式サイトによると、農場で育てた原料を使ったビールが多い。",
+  "history": "公式サイトによると、農場は19世紀半ばまでさかのぼる土地の権利証書を持つ家族農場で、1994年に畑の大部分を売った。2017年に農場へ戻った人物が、農場の伝統を続ける方法としてファームハウス・ブルワリーを思いつき、洗濯小屋だった建物でブルワリー兼タップルームを始めた。",
+  "production": "公式サイトによると、ビールの多くに農場で育てた原料が含まれ、ビールに使う特産作物も加え続けている。醸造所の建物は洗濯機を置くために建てられた洗濯小屋で、その地下室にはかつてビールが貯蔵されていた。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "農場で育てたBloody Butcherコーン",
+      "product": "Heritage Ale"
+    },
+    {
+      "key": "hops",
+      "value": "農場で育てたWillametteホップ",
+      "product": "Heritage Ale"
+    },
+    {
+      "key": "malt",
+      "value": "チェリーウッドで燻したモルト",
+      "product": "Sommerfest"
+    },
+    {
+      "key": "age",
+      "value": "ラガリングウェルで3か月",
+      "product": "Sommerfest"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Farmhouse Brewery | Evergreen Farm Brewing（トップページ）",
+      "publisher": "Evergreen Farm Brewing 公式サイト",
+      "url": "https://www.evergreenfarmbrewing.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "OUR STORY",
+      "publisher": "Evergreen Farm Brewing 公式サイト",
+      "url": "https://www.evergreenfarmbrewing.com/our-story",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "BEERS",
+      "publisher": "Evergreen Farm Brewing 公式サイト",
+      "url": "https://www.evergreenfarmbrewing.com/beers",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "spec.ingredients",
+        "spec.hops",
+        "spec.malt",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "Wix製。トップのタイトルに Metamora、住所は構造化データのみ（1179 Douglas Rd）で本文に無いため area は市まで。founded は無し（2017年に農場へ戻った記述のみ）。通年の明記が無く products は空。Dusty Sunset は『more than just a seasonal』だが通年の明記が無く除外。Tap List・The Brewery ページは本文が空。",
+  "updated": "2026-12-30"
+}

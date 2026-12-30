@@ -1,0 +1,110 @@
+{
+  "id": "goldfinger-brewing",
+  "name": "Goldfinger Brewing Company",
+  "nameEn": "Goldfinger Brewing Company",
+  "type": "beer",
+  "country": "us",
+  "area": "イリノイ州ダウナーズ・グローブ",
+  "maker": "Goldfinger Brewing Company",
+  "abv": {
+    "value": "5.2%",
+    "product": "Original Lager"
+  },
+  "summary": "イリノイ州ダウナーズ・グローブのブルワリー。公式サイトによると、ラガーだけを醸造し、醸造所のそばのタップルームでビールを提供している。",
+  "history": "公式サイトによると、19世紀にポーランドのクラクフでMarkus Goldfingerが醸造所と醸造設備の製造会社を始め、事業はポーランドとチェコにまたがってビール醸造、ホップの取引、醸造設備の製造に及んだ。現在はその子孫にあたる醸造家Thomas Beckmannがラガーの醸造に取り組んでいると紹介している。",
+  "production": "公式サイトによると、Thomas Beckmannはラガーを造るために醸造所を設計し、デコクション方式の仕込み設備、麦汁の特別な通気工程、自然炭酸化、横置きのラガリングタンクを備えた。ビールはすべて、発酵中に酵母が出す二酸化炭素で自然に炭酸化していると説明している。",
+  "taste": "公式サイトはOriginal Lagerを、複雑な麦芽の風味とノーブルホップの風味のバランスが取れたドイツ式のヘレスと、Pilsを、ドライで花の香りがあり、蜂蜜のような麦芽感とハーブを思わせるしっかりした苦味を持つピルスナーと説明している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "ラガーだけを醸造"
+    },
+    {
+      "key": "style",
+      "value": "ドイツ式のヘレス（シングルデコクション）",
+      "product": "Original Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "18",
+      "product": "Original Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "30",
+      "product": "Pils"
+    },
+    {
+      "key": "ibu",
+      "value": "28",
+      "product": "Vienna"
+    }
+  ],
+  "products": [
+    {
+      "name": "Original Lager",
+      "abv": "5.2%",
+      "note": "シングルデコクション。公式サイトがコアラインアップとして年間を通じて造ると挙げる3種のひとつ"
+    },
+    {
+      "name": "Pils",
+      "abv": "4.9%",
+      "note": "ステップマッシュ。公式サイトがコアラインアップとして年間を通じて造ると挙げる3種のひとつ"
+    },
+    {
+      "name": "Vienna",
+      "abv": "5.5%",
+      "note": "ダブルデコクション。公式サイトがコアラインアップとして年間を通じて造ると挙げる3種のひとつ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Goldfinger Brewing Company（トップページ）",
+      "publisher": "Goldfinger Brewing Company 公式サイト",
+      "url": "https://goldfingerbrewing.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "Goldfinger Brewing Company 公式サイト",
+      "url": "https://goldfingerbrewing.com/about/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "products",
+        "maker"
+      ]
+    },
+    {
+      "title": "Our Beer",
+      "publisher": "Goldfinger Brewing Company 公式サイト",
+      "url": "https://goldfingerbrewing.com/our-beer/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "production",
+        "products",
+        "spec.style",
+        "spec.ibu"
+      ]
+    },
+    {
+      "title": "Taproom Hours",
+      "publisher": "Goldfinger Brewing Company 公式サイト",
+      "url": "https://goldfingerbrewing.com/taproom-hours/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "founded は『Goldfinger family brewery started in the 1800s』が旧家の醸造所の話で、現ブルワリーの設立年の記載が無いため null。トップページは Facebook 埋め込みの投稿を含むが出典にしていない。Chela Clara などは通年の明記が無く products に入れず。受賞・誌面の評価は書かず。拠点はダウナーズ・グローブのタップルーム併設。",
+  "updated": "2026-12-30"
+}

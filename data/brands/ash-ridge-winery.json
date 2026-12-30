@@ -1,0 +1,76 @@
+{
+  "id": "ash-ridge-winery",
+  "name": "Ash Ridge Winery",
+  "nameEn": "Ash Ridge Winery",
+  "type": "wine",
+  "country": "nz",
+  "area": "ホークスベイ（ブリッジ・パ・トライアングル）",
+  "maker": "Ash Ridge Winery",
+  "summary": "ニュージーランド、ホークスベイのブリッジ・パ・トライアングルにあるワイナリー。公式サイトによると、有機のブドウ畑にセラードアとキッチンを併せ持つ。",
+  "history": "公式サイトによると、LeithとTracy Ashworthが2021年11月にAsh Ridgeを購入し、自分たちのワイナリーに全力を注ぐことにした。Leithは自らワインメーカーを務め、リンカーン大学で醸造学と栽培学の学位を取り、オレゴンとボルドーでの収穫を経験していると紹介している。",
+  "production": "公式サイトによると、畑はブリッジ・パ・トライアングルにあり、水はけのよいレッドメタル土壌の上に沖積層由来のロエス、火山灰、グレイワッケが重なる。2022年の収穫から認証を受けた有機の畑となり、羊と牛を畑に入れて草と樹冠の管理に使っている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "ブリッジ・パ・トライアングル（ホークスベイ）"
+    },
+    {
+      "key": "classification",
+      "value": "認証を受けた有機の畑（2022年の収穫から）"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2021,
+      "what": "LeithとTracy AshworthがAsh Ridgeを購入した（2021年11月）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ash Ridge（トップページ）",
+      "publisher": "Ash Ridge Winery 公式サイト",
+      "url": "https://www.ashridgewines.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us - Ash Ridge Winery",
+      "publisher": "Ash Ridge Winery 公式サイト",
+      "url": "https://www.ashridgewines.com/about/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our Vineyard - Ash Ridge Winery",
+      "publisher": "Ash Ridge Winery 公式サイト",
+      "url": "https://www.ashridgewines.com/about/our-vineyards/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.appellation",
+        "spec.classification"
+      ]
+    },
+    {
+      "title": "Our Wines - Ash Ridge Winery",
+      "publisher": "Ash Ridge Winery 公式サイト",
+      "url": "https://www.ashridgewines.com/our-wines/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "maker"
+      ]
+    }
+  ],
+  "note": "セラードア併設でキッチンもあるが、畑・醸造の記述が中心のため採用。founded は購入年のみで設立年の明記が無く null。ワインは毎年のヴィンテージ入れ替えで通年の明記が無く products は空。『handcrafted』『highly acclaimed』は書かず。売り手は出典に無し。",
+  "updated": "2026-12-30"
+}
