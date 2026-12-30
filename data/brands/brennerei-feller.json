@@ -1,0 +1,91 @@
+{
+  "id": "brennerei-feller",
+  "name": "Brennerei Feller",
+  "nameEn": "Brennerei Feller",
+  "type": "brandy",
+  "country": "de",
+  "area": "Regglisweiler",
+  "founded": {
+    "year": 1903,
+    "what": "Brennerei Feller の設立"
+  },
+  "summary": "公式サイトによると、Regglisweiler の蒸溜所で、Whisky、Rum、Gin のほか、果実やナッツの Brände とリキュールを扱っている。Rum は Schwäbischer Rum として紹介されている。",
+  "history": "公式サイトによると、Feller 家は1820年にはすでに Brennrecht を持っており、当時は Nürtingen 近郊の Balzholz に住んでいた。Regglisweiler の Brennerei Feller は1903年に August Feller が設立し、現在は Roland Feller が5代目として営んでいる。",
+  "production": "公式サイトによると、果実は主に自然のままの Streuobstwiese から得ており、自社の Streuobstwiese は3ヘクタール超で、約200本の Hochstamm の木がある。Brände は主に、6回蒸溜して中心部だけを瓶詰めする方法で造る。Whisky は6回蒸溜し、Bourbon 樽と Portwein 樽で熟成させる。Rum も6回蒸溜し、Remy Martin のコニャック樽で熟成させる。",
+  "taste": "公式サイトは Schwäbischer Rum について、タバコとフェンネルの香りが際立ち、軽いバニラ香があると説明している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "6回蒸溜",
+      "product": "ラム"
+    },
+    {
+      "key": "cask",
+      "value": "Remy Martin のコニャック樽",
+      "product": "ラム"
+    },
+    {
+      "key": "cask",
+      "value": "Bourbon 樽と Portwein 樽",
+      "product": "ウイスキー"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Brennerei Feller（トップページ）",
+      "publisher": "Brennerei Feller 公式サイト",
+      "url": "https://www.brennerei-feller.de/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Über uns",
+      "publisher": "Brennerei Feller 公式サイト",
+      "url": "https://www.brennerei-feller.de/ueber-uns/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "founded",
+        "area"
+      ]
+    },
+    {
+      "title": "Whisky · Rum · Gin",
+      "publisher": "Brennerei Feller 公式サイト",
+      "url": "https://www.brennerei-feller.de/whisky/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.distillation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Brände",
+      "publisher": "Brennerei Feller 公式サイト",
+      "url": "https://www.brennerei-feller.de/braende/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Qualität",
+      "publisher": "Brennerei Feller 公式サイト",
+      "url": "https://www.brennerei-feller.de/qualitaet/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト5ページを取得。年齢確認なし。外部リンクは同家系の Reitanlage Feller のみ、デザイン会社クレジットなし。founded=1903 は『1903 von August Feller gegründet』に基づく。トップのタイトルに『Brennereikultur seit 1820』があるが、1820年は家が Brennrecht を持っていた年（Balzholz）として history に限定して記載。Whisky が先頭に並ぶが Brände・Liköre・Rum を含む総合蒸溜所のため type は brandy。受賞（Valerie Madeira Cask 等）、『Echt Rum』等のキャッチ、『handverlesen』は不採用。maker は本文に明記なく null。通年表記なしで products は空。",
+  "updated": "2026-12-30"
+}

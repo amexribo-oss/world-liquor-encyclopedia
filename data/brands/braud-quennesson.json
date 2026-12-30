@@ -1,0 +1,121 @@
+{
+  "id": "braud-quennesson",
+  "name": "Braud & Quennesson",
+  "nameEn": "Braud & Quennesson",
+  "type": "rum",
+  "country": "mq",
+  "area": "Le Marin, Martinique の Habitation Grand-Fonds",
+  "summary": "マルティニーク島南部の Le Marin にある Habitation Grand-Fonds を拠点とするラムの造り手。公式サイトによると、自社で栽培・収穫したサトウキビを使い、Collection では AOC Martinique のアグリコールラムを造っている。",
+  "history": "公式サイトによると、1866年に Quennesson, Braud et Cie 社が Usine du Marin の起源となり、その農業とラムの流れを受け継ぐ形で Braud & Quennesson がある。現在は Habitation Grand-Fonds を拠点にしている。",
+  "production": "公式サイトによると、自社のサトウキビを栽培・収穫し、搾り汁は自社のサトウキビのものだけを選ぶ。そのうえで樽の選択とブレンドを重ね、ラムに仕上げるという。",
+  "taste": "公式サイトは、Cap 50° を洗練されてエレガントな味わいと紹介し、VO 3 ans を繊細さと複雑さの均衡がある味わいと説明している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "AOC Martinique",
+      "product": "Collection の各ラム"
+    },
+    {
+      "key": "ingredients",
+      "value": "自社で栽培・収穫したサトウキビの搾り汁"
+    },
+    {
+      "key": "age",
+      "value": "3年",
+      "product": "VO 3 ans"
+    },
+    {
+      "key": "cask",
+      "value": "ex-bourbon 樽、フランス産オーク樽、ex-cognac 樽",
+      "product": "VO 3 ans"
+    },
+    {
+      "key": "cask",
+      "value": "新品のフランス産オーク樽と ex-bourbon 樽",
+      "product": "Signature du Chai 47°"
+    }
+  ],
+  "products": [
+    {
+      "name": "VO 3 ans",
+      "age": "3年",
+      "cask": "ex-bourbon 樽、フランス産オーク樽、ex-cognac 樽",
+      "note": "公式サイトは、3年熟成の AOC ラム・ヴュー・アグリコールと説明"
+    },
+    {
+      "name": "Signature du Chai 47°",
+      "abv": "47%",
+      "cask": "新品のフランス産オーク樽と ex-bourbon 樽",
+      "note": "公式サイトは丸みのある味わいとし、カクテルにも向くと説明"
+    },
+    {
+      "name": "Fond-Poterie 52°",
+      "abv": "52%",
+      "note": "粘土質の区画 Fond-Poterie のサトウキビを使う"
+    },
+    {
+      "name": "Lyon 52°",
+      "abv": "52%",
+      "note": "石灰質が優勢な区画 Lyon のサトウキビを使う"
+    },
+    {
+      "name": "Cap 50°",
+      "abv": "50%",
+      "note": "公式サイトは、洗練されてエレガントなスタイルと説明"
+    },
+    {
+      "name": "Cap 55°",
+      "abv": "55%",
+      "note": "公式サイトはティ・パンチ向きと説明"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Braud & Quennesson（トップページ）",
+      "publisher": "Braud & Quennesson 公式サイト",
+      "url": "https://braud-quennesson.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "La Maison",
+      "publisher": "Braud & Quennesson 公式サイト",
+      "url": "https://braud-quennesson.com/la-maison/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Les Rhums",
+      "publisher": "Braud & Quennesson 公式サイト",
+      "url": "https://braud-quennesson.com/les-rhums/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "taste",
+        "products",
+        "spec.appellation",
+        "spec.age",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Visiter l’Habitation",
+      "publisher": "Braud & Quennesson 公式サイト",
+      "url": "https://braud-quennesson.com/visiter-lhabitation/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    }
+  ],
+  "note": "公式サイトの4ページ（トップ・La Maison・Les Rhums・Visiter）を取得。年齢確認なし。1866年は Usine du Marin 側の出来事で自社の創業年は書かれていないため founded は null。maker は mentions légales を未取得のため null。Explorations/Capsules・コラボ・限定版は products に入れていない。『le plus au Sud』の最上級表現は書かず。",
+  "updated": "2026-12-30"
+}

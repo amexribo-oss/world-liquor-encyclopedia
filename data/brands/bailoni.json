@@ -1,0 +1,67 @@
+{
+  "id": "bailoni",
+  "name": "Bailoni",
+  "nameEn": "Bailoni",
+  "type": "brandy",
+  "country": "at",
+  "area": "Krems-Stein, Wachau",
+  "summary": "Wachau のクレムス＝シュタインにある、アプリコットの蒸溜所。公式サイトによると、Wachau のアプリコットを蒸溜・加工し、リキュールとシュナップスには地域産の素材だけを使っている。",
+  "history": "公式サイトによると、本拠のあるクレムス＝シュタインでは1872年から Wachau のアプリコットが蒸溜・加工されてきた。トレンティーノの Vigolo Vattaro 出身でグラッパ蒸溜所の出の Eugenio Bailoni が、Wachau 出身の Rosa Amon と出会って Wachau に惹かれて、アプリコットから蒸溜酒を造るようになった。20世紀の初めには Boxbeutel 型のボトルが考案された。",
+  "production": "公式サイトによると、収穫後に緑色の果実や傷んだ果実を取り除き、健全な果実を洗浄し、種を除いて破砕する。酵母を加えるとマッシュの発酵が始まり、発酵が終わったマッシュを蒸溜に回す。果樹園は Wachau にあり、昼夜の寒暖差と レス土壌がアプリコットの栽培条件になっているという。接ぎ木の台木には伝統的にさまざまな Prunus の種を使う。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "Wachau のアプリコット"
+    },
+    {
+      "key": "fermentation",
+      "value": "マッシュに酵母を加えて発酵させる"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Das Unternehmen",
+      "publisher": "Bailoni 公式サイト",
+      "url": "https://www.bailoni.at/das-unternehmen",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Bailoni 公式サイト",
+      "url": "https://www.bailoni.at/das-unternehmen/familie",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Kunst des Brennens",
+      "publisher": "Bailoni 公式サイト",
+      "url": "https://www.bailoni.at/das-unternehmen/kunst-des-brennens",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.ingredients",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Unsere Gärten",
+      "publisher": "Bailoni 公式サイト",
+      "url": "https://www.bailoni.at/das-unternehmen/unsere-gaerten",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "公式サイト4ページを取得。年齢確認なし、外部リンクなし、デザイン会社クレジットなし。ショップ・化粧品・ジャムも扱う多角的な会社だが、トップとページ見出しで蒸溜（Marillen-Destillerie）が中心なので type は brandy。『Tradition seit 1872』は Since 表記のため founded は null。『1.（最初の）Wachauer Marillen-Destillerie』『Staatswappen』『IFS認証』『最大級の生産者』等の優位性・認証は不採用。maker は本文に明記なく null。製品は通年表記なしで products は空。約1500本は『rund 1500 Marillenbäume』だが本文には使っていない。",
+  "updated": "2026-12-30"
+}
