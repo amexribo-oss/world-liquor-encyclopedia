@@ -1,0 +1,86 @@
+{
+  "id": "pilavas",
+  "name": "Pilavas",
+  "nameEn": "Pilavas",
+  "nameLocal": "Ποτοποιία Πιλαβάς",
+  "type": "ouzo",
+  "country": "gr",
+  "area": "パトラ",
+  "abv": {
+    "value": "43.5%",
+    "product": "Ούζο Gold"
+  },
+  "summary": "ギリシャのパトラにあるウーゾ、ツィプーロ、ブランデー、リキュールの蒸留会社。公式サイトは、ウーゾを自社の主な製品と位置づけている。",
+  "history": "公式サイトの沿革によると、1940年にΝίκος Πιλαβάςがヒオス島からパトラに移り、1950年にパトラで最初の家族経営の蒸留所を設けた。",
+  "production": "公式サイトによると、ウーゾは製造後に2〜3か月休ませる。Ούζο Gold は例えばスターアニス、ウイキョウ、アニス、カルダモン、コリアンダー、ヒオス産のマスティックを蒸留に使い、タンクで4か月置く。",
+  "taste": "公式サイトは、ウーゾをいつも同じ穏やかで特徴的な本来の味わいと説明している。",
+  "specs": [
+    {
+      "key": "botanicals",
+      "value": "例えばスターアニス、ウイキョウ、アニス、カルダモン、コリアンダー、ヒオス産のマスティック",
+      "product": "Ούζο Gold"
+    },
+    {
+      "key": "age",
+      "value": "製造後に2〜3か月休ませる",
+      "product": "Ούζο"
+    },
+    {
+      "key": "age",
+      "value": "タンクで4か月置く",
+      "product": "Ούζο Gold"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Pilavas（トップページ）",
+      "publisher": "Ποτοποιία Πιλαβάς 公式サイト",
+      "url": "https://pilavas.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "Ιστορία",
+      "publisher": "Ποτοποιία Πιλαβάς 公式サイト",
+      "url": "https://pilavas.com/history/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "area",
+        "maker"
+      ]
+    },
+    {
+      "title": "Ούζο",
+      "publisher": "Ποτοποιία Πιλαβάς 公式サイト",
+      "url": "https://pilavas.com/katalogos-proionton/oyzo/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "taste",
+        "maker",
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Ούζο Gold",
+      "publisher": "Ποτοποιία Πιλαβάς 公式サイト",
+      "url": "https://pilavas.com/katalogos-proionton/oyzo-gold/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "production",
+        "spec.botanicals",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "ホームのニュースレター欄に生年月日の選択肢があるが年齢確認ゲートではない（入力せず）。トップに「Aπό το 1940 η οικογένεια Πιλαβά παράγει」とあり、沿革では1940年は移住、1950年が最初の蒸留所設置と読めるため founded は null。HTML 中の「slot」は CSS クラス名の誤検出。沿革ページ以降の賞の列挙は書かず。",
+  "updated": "2026-12-30"
+}

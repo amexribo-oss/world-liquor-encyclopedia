@@ -1,0 +1,79 @@
+{
+  "id": "stookkot",
+  "name": "'t Stookkot",
+  "nameEn": "'t Stookkot",
+  "type": "genever",
+  "country": "be",
+  "area": "Stevoort、ハッセルト",
+  "maker": "'t Stookkot",
+  "abv": {
+    "value": "38%",
+    "product": "Oude Hasseltse jenever"
+  },
+  "summary": "ベルギーのハッセルトの Stevoort にある蒸留所。公式サイトによると、ハッセルト風のレシピで蒸留したジュネヴァのほか、オー・ド・ヴィとリキュールを造っている。",
+  "production": "公式サイトによると、本物のハッセルトのジュネヴァは大麦とライ麦から造るモルトウインが基になる。可能な場合は周囲の畑で育った地元産の穀物を選び、自社でアロマも作ると説明している。",
+  "taste": "公式サイトは、自社のアロマ作りによって、味わいの充実感で際立つ製品になると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ハーブの蒸留液、砂糖、穀物アルコール、カラメル",
+      "product": "Oude Hasseltse jenever"
+    },
+    {
+      "key": "ingredients",
+      "value": "大麦麦芽とスペルト小麦から造るモルトウイン、ハーブの蒸留液、砂糖、穀物アルコール、カラメル",
+      "product": "Spelt jenever"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "'t Stookkot Stevoort（トップページ）",
+      "publisher": "'t Stookkot 公式サイト",
+      "url": "https://www.stookkot.be/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "'t Stookkot Stevoort | Ambachtelijke distillerie",
+      "publisher": "'t Stookkot 公式サイト",
+      "url": "https://www.stookkot.be/distillerie",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "maker",
+        "abv",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "'t Stookkot Stevoort | Bezoek ons",
+      "publisher": "'t Stookkot 公式サイト",
+      "url": "https://www.stookkot.be/bezoek-ons",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "'t Stookkot Stevoort | Café",
+      "publisher": "'t Stookkot 公式サイト",
+      "url": "https://www.stookkot.be/cafe",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    }
+  ],
+  "note": "ホームは年末休業の告知あり。トップに「Sinds 2009」とあるが設立の明記ではないため founded は null。カフェ・マーケット・展示スペースも併設する蒸留所だが、蒸留所紹介が主。商品は通年・定番の明記がないため products は空。制作会社の表記なし。",
+  "updated": "2026-12-30"
+}

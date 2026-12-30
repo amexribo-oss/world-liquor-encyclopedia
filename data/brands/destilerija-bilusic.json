@@ -1,0 +1,76 @@
+{
+  "id": "destilerija-bilusic",
+  "name": "Destilerija Bilušić",
+  "nameEn": "Destilerija Bilušić",
+  "type": "rakija",
+  "country": "hr",
+  "area": "ザグレブ",
+  "abv": {
+    "value": "43%",
+    "product": "Kruška"
+  },
+  "summary": "クロアチアのザグレブに拠点を置く蒸留所。公式サイトによると、果実のラキヤとリキュールを合わせて10種類造り、人工の香料・着色料・甘味料・風味改良剤や精製したエチルアルコールは使わないと説明している。",
+  "history": "公式サイトによると、最良の果実の品種と芳香植物を見つけ出すことに、昔からの家族のレシピで果実のラキヤとリキュールを作る技が結びつき、蒸留所の設立に至ったという。",
+  "production": "公式サイトによると、Lozovačaは農薬を散布していない品種のブドウから造り、果柄を外して潰し、管理した発酵と二重蒸留を経る。Šljivaはラキヤ用の最良の李の品種から、種を除き、発酵と二重蒸留を経て造る。Smokvaは乾燥イチジクをブドウの蒸留液に漬けて造る。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "二重蒸留",
+      "product": "Lozovača"
+    },
+    {
+      "key": "distillation",
+      "value": "二重蒸留",
+      "product": "Šljiva"
+    },
+    {
+      "key": "ingredients",
+      "value": "乾燥イチジクをブドウの蒸留液に漬けて造る",
+      "product": "Smokva"
+    },
+    {
+      "key": "botanicals",
+      "value": "ダルマチア在来の植物16種類の浸漬液をブドウの蒸留液に加える",
+      "product": "Travarica"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Destilerija Bilušić | Rakije & Likeri（トップページ）",
+      "publisher": "Destilerija Bilušić 公式サイト",
+      "url": "https://rakije-bilusic.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "O nama",
+      "publisher": "Destilerija Bilušić 公式サイト",
+      "url": "https://rakije-bilusic.com/index.php/o-nama/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area"
+      ]
+    },
+    {
+      "title": "Rakije",
+      "publisher": "Destilerija Bilušić 公式サイト",
+      "url": "https://rakije-bilusic.com/index.php/rakije/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "production",
+        "spec.distillation",
+        "spec.ingredients",
+        "spec.botanicals"
+      ]
+    }
+  ],
+  "note": "maker は © と OPG の住所表記のみのため null。リキュール頁は健康効果の記述があるため出典にせず。「Proizvodnja」頁は一般的な蒸留説明で自社固有の記述ではないため使わず。商品は通年・定番の明記がないため products は空。founded は設立年の記載なし。サイトは © 2017 表記。",
+  "updated": "2026-12-30"
+}
