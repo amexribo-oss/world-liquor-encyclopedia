@@ -1,0 +1,61 @@
+{
+  "id": "demo-brewing",
+  "name": "Demo Brewing Company",
+  "nameEn": "Demo Brewing Company",
+  "type": "beer",
+  "country": "us",
+  "area": "イリノイ州シカゴの Malt Row",
+  "summary": "イリノイ州シカゴの Malt Row にあるナノ醸造所。公式サイトによると、小仕込みで頻繁に入れ替わるビールとハードセルツァーを店内で醸造し、タップルームで出している。",
+  "history": "公式サイトによると、2013年に自宅でホームブルーイングを始め、2017年に醸造所の構想が形になり始めた。数百回の試験醸造を経て、2024年3月にタップルームを一般に開いたという。",
+  "production": "公式サイトによると、ビールは店内で醸造している。ラガー、ジューシーなIPA、スムースなスタウト、自家醸造のハードセルツァーを取り揃え、小仕込みで入れ替えを続けるとしている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "例として、ラガー、ジューシーなIPA、スムースなスタウト、ハードセルツァー。小仕込みで頻繁に入れ替える"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Demo Brewing Company（トップページ）",
+      "publisher": "Demo Brewing Company 公式サイト",
+      "url": "https://www.demobrewery.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Demo Brewing Company",
+      "publisher": "Demo Brewing Company 公式サイト",
+      "url": "https://www.demobrewery.com/about",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.style"
+      ]
+    },
+    {
+      "title": "Visit Us",
+      "publisher": "Demo Brewing Company 公式サイト",
+      "url": "https://www.demobrewery.com/visit",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Beer Archive",
+      "publisher": "Demo Brewing Company 公式サイト",
+      "url": "https://www.demobrewery.com/beer",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history"
+      ]
+    }
+  ],
+  "note": "founded は \"opened\"（開業）のみで創業の明記なしのため null。maker は本文に製造者としての明記なし。経営者の続柄・人名は未使用。ビールアーカイブの銘柄数は未使用。定番の明記が無く products は載せない。イリノイ・ブルワーズ・ギルドの会員一覧から公式URLを知り、事実は公式本文のみ。年齢ゲート・AI向けリンクなし。",
+  "updated": "2026-12-30"
+}

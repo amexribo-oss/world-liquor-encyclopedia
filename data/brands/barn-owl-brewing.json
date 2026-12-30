@@ -1,0 +1,107 @@
+{
+  "id": "barn-owl-brewing",
+  "name": "Barn Owl Brewing",
+  "nameEn": "Barn Owl Brewing",
+  "type": "beer",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州ケロウナ",
+  "abv": {
+    "value": "5.3%",
+    "product": "Lakeshore Lager"
+  },
+  "summary": "ブリティッシュコロンビア州ケロウナの醸造所。公式サイトによると、1920年代の Surtees 家の酪農用の納屋を使い、小仕込みのビールをフードトラックと並べて出している。",
+  "history": "公式サイトによると、歴史ある Surtees 納屋を見学した3人が2018年秋に醸造会社を設けることにし、2019年2月1日に内装工事を始め、2019年7月6日に一般向けに開いた。",
+  "production": "公式サイトによると、BREWHA システムの醸造設備を使い、狭い醸造スペースで多様なビールを造りつつ、水・薬剤・エネルギーの使用量を抑えている。使い終えた穀物は、地元の牛の牧場に飼料として渡している。",
+  "taste": "公式サイトは Lakeshore Lager を「ドイツ風のシンプルなラガー」、Headturner Hazy IPA を「ドライホップを重ね、穏やかだが鋭い苦味」のヘイジーIPAと紹介している。",
+  "specs": [
+    {
+      "key": "ibu",
+      "value": "11",
+      "product": "Lakeshore Lager"
+    },
+    {
+      "key": "ibu",
+      "value": "60",
+      "product": "Headturner Hazy IPA"
+    },
+    {
+      "key": "ibu",
+      "value": "42",
+      "product": "Wise Owl Nitro Stout"
+    },
+    {
+      "key": "ibu",
+      "value": "34",
+      "product": "Night Owl Porter"
+    }
+  ],
+  "products": [
+    {
+      "name": "Lakeshore Lager",
+      "abv": "5.3%",
+      "note": "ドイツ風のラガー。公式サイトが通年のコアビールとして紹介"
+    },
+    {
+      "name": "Headturner Hazy IPA",
+      "abv": "5.5%",
+      "note": "ヘイジーIPA。公式サイトが通年のコアビールとして紹介"
+    },
+    {
+      "name": "Wise Owl Nitro Stout",
+      "abv": "4.0%",
+      "note": "アイリッシュ・ドライスタウトを窒素で注ぐ。公式サイトが通年のコアビールとして紹介"
+    },
+    {
+      "name": "Night Owl Porter",
+      "abv": "6.0%",
+      "note": "ポーター。公式サイトが通年のコアビールとして紹介"
+    },
+    {
+      "name": "Don't Give A Hoot Pale Ale",
+      "abv": "5.5%",
+      "note": "ペールエール。公式サイトが通年のコアビールとして紹介"
+    },
+    {
+      "name": "Roundabout Radler",
+      "abv": "3.0%",
+      "note": "グレープフルーツソーダをブレンドしたラドラー。公式サイトが通年のコアビールとして紹介"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Barn Owl Brewing（トップページ）",
+      "publisher": "Barn Owl Brewing 公式サイト",
+      "url": "https://www.barnowlbrewing.ca/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Barn Owl Brewing 公式サイト",
+      "url": "https://www.barnowlbrewing.ca/about-us/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Barn Brews",
+      "publisher": "Barn Owl Brewing 公式サイト",
+      "url": "https://www.barnowlbrewing.ca/barn-brews/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "products",
+        "spec.ibu"
+      ]
+    }
+  ],
+  "note": "founded は \"decided to form\"（結成を決めた）のみで創業の明記なしのため null。maker は本文に製造者としての明記なし。BC Green Business 認証・受賞表現は未使用。20種以上という商品数は載せない。BC Ale Trail の醸造所一覧から公式URLを知り、事実は公式本文のみ。年齢ゲート・AI向けリンクなし。",
+  "updated": "2026-12-30"
+}

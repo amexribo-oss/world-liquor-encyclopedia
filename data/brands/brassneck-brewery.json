@@ -1,0 +1,54 @@
+{
+  "id": "brassneck-brewery",
+  "name": "Brassneck Brewery",
+  "nameEn": "Brassneck Brewery",
+  "type": "beer",
+  "country": "ca",
+  "area": "ブリティッシュコロンビア州バンクーバー",
+  "summary": "ブリティッシュコロンビア州バンクーバーの醸造所。公式サイトによると、グラウラー（持ち帰り用容器）にビールを詰めるショップとテイスティングルームを併設している。",
+  "history": "公式サイトによると、2013年10月2日にオープンした。ここで醸造したビールと、姉妹レストラン The Magnet のスナックだけを出すというやり方を保っていると説明している。",
+  "production": "公式サイトによると、10 Hec のシステムと、4 Hec 前後の仕込みに使うとても小さな Nano システムを持つ。発酵槽は計14基で、1基はフードルと呼ぶオーク製の発酵槽である。",
+  "taste": "公式サイトは、実績のある「危険なほど飲みやすい」ビールから、ナノサイズの試験醸造、欧州や北米のあまり知られていないスタイルまでが黒板のメニューに並ぶと説明している。",
+  "specs": [
+    {
+      "key": "fermentation",
+      "value": "発酵槽は計14基（オーク製のフードル1基を含む）"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brassneck Brewery（トップページ）",
+      "publisher": "Brassneck Brewery 公式サイト",
+      "url": "https://brassneck.ca/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "The Story",
+      "publisher": "Brassneck Brewery 公式サイト",
+      "url": "https://brassneck.ca/the-story/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "taste"
+      ]
+    },
+    {
+      "title": "The Brewery",
+      "publisher": "Brassneck Brewery 公式サイト",
+      "url": "https://brassneck.ca/the-brewery/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.fermentation",
+        "area"
+      ]
+    }
+  ],
+  "note": "maker は本文に製造者としての明記なし（フッターは Brassneck Brewery の住所表記のみ）。founded は \"opened\"（開業）のみで創業の明記なし。公式ホームページのタップリストは日替わりで定番と明記された商品が無く products は載せない。「Since 2013 over 120 beers」は時点つきのため未使用。BC州の醸造所一覧（BC Ale Trail / BC Craft Brewers）から公式URLを知り、事実は公式本文のみ。年齢ゲート・AI向けリンクなし。",
+  "updated": "2026-12-30"
+}

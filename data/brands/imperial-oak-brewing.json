@@ -1,0 +1,58 @@
+{
+  "id": "imperial-oak-brewing",
+  "name": "Imperial Oak Brewing",
+  "nameEn": "Imperial Oak Brewing",
+  "type": "beer",
+  "country": "us",
+  "area": "イリノイ州の Willow Springs と Brookfield",
+  "summary": "イリノイ州の Willow Springs と Brookfield にタップルームを持つ醸造所。公式サイトによると、7バレル規模の小規模な醸造所で、インペリアル級の強いビールと樽熟成のビールに力を入れている。",
+  "history": "公式サイトによると、ホームブルワー2人とクラフトビールバーのオーナー1人の構想から生まれた醸造所で、Willow Springs と Brookfield の2か所に店を構えている。",
+  "production": "公式サイトによると、タップルーム中心の小規模な醸造所であるため幅広いスタイルを醸造し、小仕込みの試験醸造も多い。全国および地元の蒸溜所の樽、ウイスキー以外の蒸溜酒を入れた樽、果実やスパイスを使い、ワイルド系・サワー系のビールは Savage Oak の名で造っている。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "インペリアル級の強いビールと樽熟成のビールが中心。ワイルド系・サワー系は Savage Oak の名で展開"
+    },
+    {
+      "key": "cask",
+      "value": "全国および地元の蒸溜所の樽、ウイスキー以外の蒸溜酒を入れた樽"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Imperial Oak Brewing（トップページ）",
+      "publisher": "Imperial Oak Brewing 公式サイト",
+      "url": "https://imperialoakbrewing.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Imperial Oak",
+      "publisher": "Imperial Oak Brewing 公式サイト",
+      "url": "https://imperialoakbrewing.com/about-imperial-oak/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.style",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Locations, Hours & Parking",
+      "publisher": "Imperial Oak Brewing 公式サイト",
+      "url": "https://imperialoakbrewing.com/location-hours/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "history"
+      ]
+    }
+  ],
+  "note": "founded・abv・products は出典に無く null。maker は本文に製造者としての明記なし。タップリストは週替わりで定番の明記なし。「Powered by Tempera & WordPress」はテーマ表記のみで制作会社フッターではない。イリノイ・ブルワーズ・ギルドの会員一覧から公式URLを知り、事実は公式本文のみ。年齢ゲート・AI向けリンクなし。",
+  "updated": "2026-12-30"
+}

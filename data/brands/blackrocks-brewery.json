@@ -1,0 +1,74 @@
+{
+  "id": "blackrocks-brewery",
+  "name": "Blackrocks Brewery",
+  "nameEn": "Blackrocks Brewery",
+  "type": "beer",
+  "country": "us",
+  "area": "ミシガン州 Marquette",
+  "summary": "ミシガン州 Marquette の醸造所。公式サイトによると、パブを構え、ビールはミシガン州全域とウィスコンシン州の半分程度（中部・東部）に流通させている。",
+  "history": "公式サイトによると、2010年に経済的な縮小に直面した2人が、地下室での趣味を商業醸造所へ広げようと決め、1バレルのナノ醸造所から始めた。",
+  "production": "公式サイトによると、3rd St の最初のパブで今も醸造しており、Marquette には20 BBL の生産設備もある。ワインやセルツァーは扱わず、ビールの醸造に専念していると説明している。",
+  "specs": [],
+  "products": [
+    {
+      "name": "51K IPA",
+      "note": "American IPA。公式サイトの Year-Round Beers に掲載"
+    },
+    {
+      "name": "Mykiss IPA",
+      "note": "American IPA。公式サイトの Year-Round Beers に掲載"
+    },
+    {
+      "name": "Grand Rabbits",
+      "note": "クリームエール。公式サイトの Year-Round Beers に掲載"
+    },
+    {
+      "name": "Sauna Lager",
+      "note": "American Light Lager。公式サイトの Year-Round Beers に掲載"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blackrocks Brewery（トップページ）",
+      "publisher": "Blackrocks Brewery 公式サイト",
+      "url": "https://www.blackrocksbrewery.com/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Blackrocks Brewery 公式サイト",
+      "url": "https://www.blackrocksbrewery.com/about-us",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "area"
+      ]
+    },
+    {
+      "title": "Beers",
+      "publisher": "Blackrocks Brewery 公式サイト",
+      "url": "https://www.blackrocksbrewery.com/beers",
+      "accessed": "2026-12-30",
+      "supports": [
+        "products"
+      ]
+    },
+    {
+      "title": "FAQs",
+      "publisher": "Blackrocks Brewery 公式サイト",
+      "url": "https://www.blackrocksbrewery.com/faqs",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production"
+      ]
+    }
+  ],
+  "note": "founded は \"In 2010 ... set out\"（創業の明記なし）のため null。maker は本文に製造者としての明記なし。ABVは一覧ページに無く未記載。限定・季節ビールと NA の Day Groover は products から除外。ミシガン・ブルワーズ・ギルド（mibeer.com）の会員一覧から公式URLを知り、事実は公式本文のみ。年齢ゲート・AI向けリンクなし。",
+  "updated": "2026-12-30"
+}

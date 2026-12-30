@@ -1,0 +1,82 @@
+{
+  "id": "lone-pine-distilling",
+  "name": "Lone Pine Distilling",
+  "nameEn": "Lone Pine Distilling",
+  "type": "gin",
+  "country": "ca",
+  "area": "アルバータ州エドモントン",
+  "abv": {
+    "value": "42%",
+    "product": "Gateway Dry Gin"
+  },
+  "summary": "アルバータ州エドモントンにある蒸溜所。公式サイトによると、ジンとウォッカを造り、樽熟成の製品としてウイスキーも用意している。",
+  "history": "公式サイトによると、アルバータ州で禁酒法後の法律が2013年末に改められ、小規模蒸溜所の存在が認められたことで、独立した地元の蒸溜所を持つ夢を抑えきれなくなったという。",
+  "production": "公式サイトによると、地元で栽培された穀物を使い、蒸溜設備には高さ18フィートのツインカラムの蒸溜塔がある。使う水はできるだけ繰り返し再利用し、使い終えた穀物は地元の農家に家畜の補助飼料として渡していると説明している。",
+  "taste": "公式サイトは Gateway Dry Gin について、ジュニパーとコリアンダーのすっきりした香りに、柑橘のなめらかな調子が合わさると説明している。",
+  "specs": [
+    {
+      "key": "still",
+      "value": "ツインカラム式（蒸溜塔の高さは18フィート）"
+    },
+    {
+      "key": "ingredients",
+      "value": "地元で栽培された穀物"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lone Pine Distilling（トップページ）",
+      "publisher": "Lone Pine Distilling 公式サイト",
+      "url": "https://lonepinedistilling.ca/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "About Us",
+      "publisher": "Lone Pine Distilling 公式サイト",
+      "url": "https://lonepinedistilling.ca/about",
+      "accessed": "2026-12-30",
+      "supports": [
+        "area",
+        "history",
+        "production",
+        "spec.still",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Sustainability",
+      "publisher": "Lone Pine Distilling 公式サイト",
+      "url": "https://lonepinedistilling.ca/about/sustainability",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "The Tasting Room",
+      "publisher": "Lone Pine Distilling 公式サイト",
+      "url": "https://lonepinedistilling.ca/tasting-room",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Gateway Dry Gin",
+      "publisher": "Lone Pine Distilling 公式サイト",
+      "url": "https://lonepinedistilling.ca/shop/gateway-dry-gin",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste"
+      ]
+    }
+  ],
+  "note": "蒸溜酒の種類はジン・ウォッカ・ウイスキーにまたがる（商品ページはジンが最も多い）ため type=gin とした。maker は本文に製造者としての記載が無く null（住所表記は LONE PINE DISTILLING INC. だが契約蒸溜ページは ltd. と表記が揺れる）。founded は創業の明記なし。products は「six core spirits / 6 mainstay products」とあるが一覧が無く載せない。業界団体（Alberta Craft Distillers Association 会員名簿）経由で公式URLを知り、事実は公式本文のみから取った。AI向けリンク・年齢ゲート・テンプレ残骸なし。",
+  "updated": "2026-12-30"
+}

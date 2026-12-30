@@ -1,0 +1,60 @@
+{
+  "id": "friend-spirits",
+  "name": "Friend Spirits",
+  "nameEn": "Friend Spirits",
+  "type": "vodka",
+  "country": "us",
+  "area": "オレゴン州 Friend",
+  "summary": "オレゴン州 Friend にあるウォッカの蒸溜所。公式サイトによると、有機の軟質白小麦と、Mount Hood のホワイト・リバー氷河に由来する水でウォッカを造っている。",
+  "history": "公式サイトによると、酒類業界でキャリアを重ねた Lisa が、友人に氷河の水があると話したところ、ウォッカを造るよう勧められたことをきっかけに構想が形になり始めた。地元で栽培される穀物として最も身近な小麦のウォッカを選んだという。",
+  "production": "公式サイトによると、Friend Vodka は有機の軟質白小麦100%で造る。水は Mount Hood のホワイト・リバー氷河に由来し、蒸溜所は Mount Hood 国有林の北東入口から3マイル足らずの場所にある。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "有機の軟質白小麦100%",
+      "product": "Friend Vodka"
+    },
+    {
+      "key": "water",
+      "value": "Mount Hood のホワイト・リバー氷河に由来する水"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Welcome to Friend",
+      "publisher": "Friend Spirits 公式サイト",
+      "url": "https://www.friendspirits.com/about",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "The Story",
+      "publisher": "Friend Spirits 公式サイト",
+      "url": "https://www.friendspirits.com/thestory",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "The Source",
+      "publisher": "Friend Spirits 公式サイト",
+      "url": "https://www.friendspirits.com/thesource",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "production",
+        "spec.water"
+      ]
+    }
+  ],
+  "note": "度数・商品一覧・創業年は出典に無く null。maker は本文に製造者としての明記なし。about ページの「hand crafted」表現は未使用。オレゴン蒸溜酒ギルド（oregondistillersguild.org）の一覧から公式URLを知り、事実は公式本文のみ。情報量は少なめ（4ページ）。年齢ゲート・AI向けリンクなし。",
+  "updated": "2026-12-30"
+}
