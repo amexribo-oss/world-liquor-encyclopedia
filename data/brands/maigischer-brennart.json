@@ -1,0 +1,118 @@
+{
+  "id": "maigischer-brennart",
+  "name": "maigischer-brennArt",
+  "nameEn": "maigischer-brennArt",
+  "type": "brandy",
+  "country": "de",
+  "area": "クンロイトのヴァインガルツ",
+  "summary": "Fränkische Schweiz の南の入口にあるクンロイトの一地区、ヴァインガルツの蒸溜所。公式サイトによると、古いリンゴとナシの品種や、種から増やした核果から作る単一品種のブランデーに、現在は重点を置いている。",
+  "history": "公式サイトによると、蒸溜所はヴァインガルツで何世代も続いている。ヴァインガルツは1243年に Meingers の名で初めて文書に記録され、時代によっては Maigisch とも呼ばれ、この名は今も固有名として使われている。",
+  "production": "公式サイトによると、ブランデーには、傷みのない完熟した果実だけを使う。蒸溜では時間をかけて果実の香りをできるだけ多く蒸溜液に移し、適切で十分に長い貯蔵によって、蒸溜液がまろやかさに達して自然な香りの広がりが出ると説明している。",
+  "taste": "公式サイトは、自家の草地果樹園のナシから作るブランデーについて、オレンジと花の蜂蜜の香りがあり、口に含むと果実の甘みとナシらしい温かみがあって、余韻は中くらいと紹介している。",
+  "specs": [
+    {
+      "key": "style",
+      "value": "古いリンゴとナシの品種や、種から増やした核果から作る単一品種のブランデーに重点を置く"
+    },
+    {
+      "key": "ingredients",
+      "value": "自家の草地果樹園のリンゴ。Boskoop、Gravensteiner、Landsberger Renette、Winterrambur、Welschisner、Goldparmäne、Gewürzluiken などが含まれる",
+      "product": "Apfelbrand"
+    },
+    {
+      "key": "ingredients",
+      "value": "自家の草地果樹園のナシ。Mollebusch、Alexander、Gute Graue、Köstliche von Charneux、Bosc's Flaschenbirne、Gute Luise、Gelbmöstler などが含まれる",
+      "product": "Birnenbrand"
+    },
+    {
+      "key": "ingredients",
+      "value": "Sommerach 産の Gewürztraminer と Riesling のブドウの搾りかす",
+      "product": "Traubentresterbrand"
+    },
+    {
+      "key": "ingredients",
+      "value": "自家のリンゴジュース製造で出るリンゴの搾りかす",
+      "product": "Apfeltresterbrand"
+    },
+    {
+      "key": "ingredients",
+      "value": "自家のトピナンブールの塊茎",
+      "product": "Topinamburbrand"
+    },
+    {
+      "key": "cask",
+      "value": "元コニャック樽で熟成し、樽出しの度数のまま瓶詰めする",
+      "product": "Apfelbrand、Birnenbrand、Zwetschgenbrand の各 Ex-Cognacfaß 熟成品"
+    },
+    {
+      "key": "cask",
+      "value": "オーク樽で熟成",
+      "product": "Traubentresterbrand im Holzfass"
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "title": "Home（トップページ）",
+      "publisher": "maigischer-brennArt 公式サイト",
+      "url": "https://maigischer-brennart.de/",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "history",
+        "area",
+        "production",
+        "spec.style",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Apfelbrände",
+      "publisher": "maigischer-brennArt 公式サイト",
+      "url": "https://maigischer-brennart.de/310.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Birnenbrände",
+      "publisher": "maigischer-brennArt 公式サイト",
+      "url": "https://maigischer-brennart.de/340.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "taste",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Tresterbrände",
+      "publisher": "maigischer-brennArt 公式サイト",
+      "url": "https://maigischer-brennart.de/440.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Holzfaßgelagertes",
+      "publisher": "maigischer-brennArt 公式サイト",
+      "url": "https://maigischer-brennart.de/470.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "Topinamburbrände",
+      "publisher": "maigischer-brennArt 公式サイト",
+      "url": "https://maigischer-brennart.de/510.html",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.ingredients"
+      ]
+    }
+  ],
+  "note": "年齢確認・年齢ゲートなし（HTML生データで class 名と語を確認）。フッターは © のみで制作会社表記なし。maker は © 表記・Impressum（個人名）だけなので null。founded は「何世代も続く」とあるだけで null。各商品ページの価格・受賞は書かず、通年・定番の明記が無いので products は空。Home は https://maigischer-brennart.de/（300.html〜は商品ページ）。",
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "pfau-brennerei",
+  "name": "Pfau Brennerei",
+  "nameEn": "Pfau Brennerei",
+  "type": "brandy",
+  "country": "at",
+  "area": "クラーゲンフルト",
+  "abv": {
+    "value": "43%",
+    "product": "Apfelbrand"
+  },
+  "summary": "クラーゲンフルトにある蒸溜所。公式サイトの商品一覧には、リンゴ、アンズ、マルメロ、スモモなどのブランデーとビールのブランデーが並び、シングルモルトのウイスキーも載っている。",
+  "history": "公式サイトの沿革によると、1987年に始まり、Valentin Latschen の下で、ケルンテンのヤウンタールにある自家の宿 Pfau の小さな地下蒸溜所から出発した。2012年8月からは Schlumberger Wein- und Sektkellerei が Pfau Brennerei に出資している。",
+  "production": "公式サイトによると、収穫期に自分でも食べたいと思う新鮮で完熟した果実だけを使い、砂糖は使わない。蒸溜は粗留と精留の二段階の方式で、銅製の蒸溜釜だけで行う。前留と後留は分け、香料や外部のアルコールは加えず、各ブランデーにはヴィンテージの表記がある。オーストリアの蒸溜家の自由な団体 Quinta Essentia のパートナーでもある。",
+  "taste": "公式サイトの商品ページは、Apfelbrand の特徴として、リンゴと蜂蜜の古典的な香り、繊細な構造、冷涼で明快な印象、凝縮した味わいを挙げ、力強いが主張しすぎず、スパイシーで余韻もよいと紹介している。",
+  "specs": [
+    {
+      "key": "distillation",
+      "value": "粗留と精留の二段階の方式。前留と後留を分ける"
+    },
+    {
+      "key": "still",
+      "value": "銅製の蒸溜釜だけを使う"
+    },
+    {
+      "key": "ingredients",
+      "value": "ケルンテン各地の草地果樹園の古い高幹の木のリンゴ。Kronprinz Rudolf、Boskoop、Brünnerling、Bohnapfel、Lavanttaler Bananenapfel",
+      "product": "Apfelbrand"
+    },
+    {
+      "key": "age",
+      "value": "約5年、オーク樽で熟成",
+      "product": "Apfelbrand vom Fass"
+    },
+    {
+      "key": "ingredients",
+      "value": "クラーゲンフルト・アム・ヴェルターゼーにある Schleppe Brauerei のビール",
+      "product": "Biobierbrand"
+    },
+    {
+      "key": "malt",
+      "value": "バンベルク産の麦芽",
+      "product": "Whisky Single Malt"
+    },
+    {
+      "key": "age",
+      "value": "約7年、オーク樽で熟成",
+      "product": "Whisky Single Malt"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2012,
+      "what": "8月から Schlumberger Wein- und Sektkellerei が Pfau Brennerei に出資している"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pfau Brennerei（トップページ）",
+      "publisher": "Pfau Brennerei 公式サイト",
+      "url": "https://pfau.at/de",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Pfau Brennerei 公式サイト",
+      "url": "https://pfau.at/de/pfau/geschichte",
+      "accessed": "2026-12-30",
+      "supports": [
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Qualität",
+      "publisher": "Pfau Brennerei 公式サイト",
+      "url": "https://pfau.at/de/pfau/qualitaet",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production",
+        "spec.distillation",
+        "spec.still"
+      ]
+    },
+    {
+      "title": "Quinta Essentia",
+      "publisher": "Pfau Brennerei 公式サイト",
+      "url": "https://pfau.at/de/partner/quintaessentia",
+      "accessed": "2026-12-30",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Klare Brände: Apfelbrand",
+      "publisher": "Pfau Brennerei 公式サイト",
+      "url": "https://pfau.at/de/sortiment/klarebraende",
+      "accessed": "2026-12-30",
+      "supports": [
+        "abv",
+        "taste",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Vom Fass: Apfelbrand",
+      "publisher": "Pfau Brennerei 公式サイト",
+      "url": "https://pfau.at/de/sortiment/vomfass",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.age"
+      ]
+    },
+    {
+      "title": "Bierbrände: Biobierbrand",
+      "publisher": "Pfau Brennerei 公式サイト",
+      "url": "https://pfau.at/de/sortiment/bierbrande",
+      "accessed": "2026-12-30",
+      "supports": [
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Whisky Single Malt",
+      "publisher": "Pfau Brennerei 公式サイト",
+      "url": "https://pfau.at/de/produkt/16",
+      "accessed": "2026-12-30",
+      "supports": [
+        "summary",
+        "spec.malt",
+        "spec.age"
+      ]
+    }
+  ],
+  "note": "年齢確認なし（HTML生データ確認）。フッターは住所・Impressum・AGB のみで制作会社表記なし。founded は「Start im Jahr 1987」が見出しだけで創業の明記が無く null。商品一覧にウイスキー（シングルモルト）もあるが、クラーレ・ブレンデ（果実のブランデー）とビールのブランデーが中心。通年・定番の明記が無く products は空。受賞・「europaweit bekannt」等の主張は書かず。maker は GmbH 名がフッター・タイトルだけなので null。「Quinta Essentia」の原則文は Grimm の品質ページと同じ文面。",
+  "updated": "2026-12-30"
+}
