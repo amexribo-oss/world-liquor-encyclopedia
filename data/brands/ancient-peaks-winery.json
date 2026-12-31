@@ -1,0 +1,71 @@
+{
+  "id": "ancient-peaks-winery",
+  "name": "Ancient Peaks Winery",
+  "nameEn": "Ancient Peaks Winery",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州サンタ・マルガリータ",
+  "summary": "カリフォルニア州サンタ・マルガリータのワイナリー。公式サイトによると、自社畑 Margarita Vineyard はサンタ・マルガリータ・ランチ AVA にあり、自社畑（estate）で育てたワインを紹介している。",
+  "history": "公式サイトによると、サンタ・マルガリータ・ランチは現在、地元のブドウ栽培と牧場経営に携わる3つの家族が所有している。ランチには1774年にフランシスコ会の宣教師が牛を持ち込み、Margarita Vineyard は1999年に植樹された。",
+  "production": "公式サイトによると、Margarita Vineyard は古代の海底・頁岩・火山性・岩の多い沖積土・花崗岩質の5種類の土壌にまたがり、太平洋から14マイルの距離にある。パソ・ロブレス地域でも涼しい栽培環境の一つで、畑は SIP（Sustainability in Practice）認証を受けている。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "サンタ・マルガリータ・ランチ AVA（自社畑 Margarita Vineyard の所在地）"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Welcome to Ancient Peaks Winery",
+      "publisher": "Ancient Peaks Winery 公式サイト",
+      "url": "https://ancientpeaks.com/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "Our Family",
+      "publisher": "Ancient Peaks Winery 公式サイト",
+      "url": "https://ancientpeaks.com/family/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Our Land",
+      "publisher": "Ancient Peaks Winery 公式サイト",
+      "url": "https://ancientpeaks.com/land/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Wine",
+      "publisher": "Ancient Peaks Winery 公式サイト",
+      "url": "https://ancientpeaks.com/collection/wines/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary"
+      ]
+    },
+    {
+      "title": "Sustainability at Ancient Peaks Winery: SIP Certified Vineyard",
+      "publisher": "Ancient Peaks Winery 公式サイト",
+      "url": "https://ancientpeaks.com/earth_day/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "founded は書かない（Margarita Vineyard の植樹年1999年のみ。ワイナリー創業の明記なし）。人名・肩書き・受賞（Wine Advocate 等の引用）は書かない。商品一覧はJS描画で読めず products は空。畑の植樹年・面積・標高の表はJS描画で読めない。年齢確認は出ない（トップのHTMLに age 系の語なし）。",
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "chalone-vineyard",
+  "name": "Chalone Vineyard",
+  "nameEn": "Chalone Vineyard",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州モントレー郡のガビラン山脈（Chalone AVA）",
+  "summary": "カリフォルニア州モントレー郡、ガビラン山脈の標高1,800フィートにあるワイナリー。公式サイトによると、Chalone AVA にあり、シャルドネとピノ・ノワールを中心に造っている。",
+  "history": "公式サイトの沿革によると、1919年に Charles Tamm が現在のシャローン・ヴィンヤードの土地でシュナン・ブランを植え、1946年には William Silvear が「ロワー・ヴィンヤード」と呼ばれる畑を植えた。1964年に Dick Graff がこの地に関心を持ち、1965年にカリフォルニア大学デイヴィス校で醸造を学んで、母とともに破産寸前だった土地を救ったと書かれている。",
+  "production": "公式サイトによると、畑は標高1,800フィートのガビラン山脈にあり、石灰岩を含む土壌には分解した花崗岩と粘土が混じる。年平均の降水量は15インチ未満で、灌漑も行う。エステートのワインは敷地で栽培・瓶詰めし、ブドウから瓶までを自社で管理するという。害虫には総合的病害虫管理（IPM）の考え方で対応している。",
+  "taste": "公式サイトは、畑の土壌全体の構成が、ワインに独特のミネラル感とブリオッシュのような風味を生むと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "シャルドネとピノ・ノワールが中心。ピノ・ブラン、シュナン・ブラン、シラーは限られた量を造る"
+    },
+    {
+      "key": "appellation",
+      "value": "Chalone AVA（連邦政府が指定したブドウ栽培地域）"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "About Chalone Vineyard",
+      "publisher": "Chalone Vineyard 公式サイト",
+      "url": "https://www.chalonevineyard.com/about/about-chalone/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Our History",
+      "publisher": "Chalone Vineyard 公式サイト",
+      "url": "https://www.chalonevineyard.com/about/our-history/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "history",
+        "area",
+        "summary",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Vineyard",
+      "publisher": "Chalone Vineyard 公式サイト",
+      "url": "https://www.chalonevineyard.com/about/our-vineyard/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "production",
+        "taste",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Sustainable Farming",
+      "publisher": "Chalone Vineyard 公式サイト",
+      "url": "https://www.chalonevineyard.com/about/sustainable-farming/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "歴史ページ内で「Chalone ラベルの最初のワイン」が1960年（Philip Togni）と1966年（Dick Graff の最初の商業ヴィンテージ）と書かれ食い違うため、どちらの年も書かず founded は null。「最古」「ブラインド試飲での順位（Judgement of Paris）」等の評価は書かない。フッターに「Member of Foley Family Wines」とあるが所有変化の記述ではなく owners は空。ニュースレター登録フォームに「21歳以上」の確認文があるが、サイト入口の年齢確認ではない（ゲート・オーバーレイなし）。商品は通年・定番の明記なしで products は空。",
+  "updated": "2026-12-31"
+}

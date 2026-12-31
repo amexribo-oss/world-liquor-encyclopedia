@@ -1,0 +1,67 @@
+{
+  "id": "st-francis-winery-and-vineyards",
+  "name": "St. Francis Winery & Vineyards",
+  "nameEn": "St. Francis Winery & Vineyards",
+  "type": "wine",
+  "country": "us",
+  "area": "ソノマ・ヴァレー（カリフォルニア州サンタローザ）",
+  "summary": "ソノマ郡のワイナリー。公式サイトによると、ソノマ・ヴァレーとロシアン・リヴァー・ヴァレーに「Certified Sustainable」とする400エーカー超の自社畑を持ち、ソノマ郡のブドウでワインを造っている。",
+  "history": "公式サイトによると、Joe Martin がソノマ・ヴァレーに St. Francis Vineyard を設けてシャルドネ22エーカーと最初のメルロー60エーカーを植え、栽培者として成功したのち、1979年に事業パートナーの Lloyd Canton とともに自身のワイナリーを開いた。1983年に最初の醸造家 Tom Mackey が加わり、1988年には Kopf 家と提携している。",
+  "production": "公式サイトによると、自社畑はBehler、Wild Oak、Lagomarsino、Río Este の4つで、ソノマ・ヴァレーとロシアン・リヴァー・ヴァレーにあり、土壌はロームや粘土、火山性土壌が畑ごとに異なる。1999年に建てたワイナリーには457キロワットの太陽光発電設備がある。",
+  "taste": "公式サイトは、ソノマ郡のブドウから造る、豊潤でエレガントな果実味主体のワインという長い伝統を続けていると説明している。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "ソノマ郡産のブドウ（自社の4つの畑と、長期の関係を築く栽培農家の畑）"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "St. Francis Winery & Vineyards（トップページ）",
+      "publisher": "St. Francis Winery & Vineyards 公式サイト",
+      "url": "https://www.stfranciswinery.com/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "area"
+      ]
+    },
+    {
+      "title": "About",
+      "publisher": "St. Francis Winery & Vineyards 公式サイト",
+      "url": "https://www.stfranciswinery.com/about/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "history",
+        "production",
+        "taste",
+        "area",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Estate Vineyards",
+      "publisher": "St. Francis Winery & Vineyards 公式サイト",
+      "url": "https://www.stfranciswinery.com/estate-vineyards/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "production",
+        "spec.ingredients"
+      ]
+    },
+    {
+      "title": "Sustainability",
+      "publisher": "St. Francis Winery & Vineyards 公式サイト",
+      "url": "https://www.stfranciswinery.com/sustainability/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "創業年は About に「established St. Francis Vineyard in 1971」とあるが、同じサイトの Estate Vineyards では Behler の ESTABLISHED が1971と1972で食い違うため founded は null。products は通年・定番の明記が無く、ヴィンテージ別の技術情報ページのみのため空。maker は著作権表記のみのため null。",
+  "updated": "2026-12-31"
+}

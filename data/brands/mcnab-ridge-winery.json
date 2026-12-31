@@ -1,0 +1,65 @@
+{
+  "id": "mcnab-ridge-winery",
+  "name": "McNab Ridge Winery",
+  "nameEn": "McNab Ridge Winery",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州メンドシーノ郡（テイスティングルームはホップランド、製造施設はユカイア）",
+  "summary": "カリフォルニア州メンドシーノ郡のワイナリー。公式サイトによると、メンドシーノ郡産のブドウでワインを造り、ホップランドにテイスティングルームがある。",
+  "history": "公式サイトによると、Rich Parducci の曽祖父 Adolph Parducci は1912年に米国へ渡り、禁酒法時代に家庭の醸造者へブドウを売っていた。その息子 John は1980年代後半までワインを造り、1999年に McNab Ridge Winery を購入した。Rich は1999年の収穫後に John のもとに加わり、2014年に John が亡くなるまで共に働いたとある。",
+  "production": "公式サイトによると、ブドウはメンドシーノ郡の複数のブドウ園（Vineyard Partners）から調達する。Largo Ridge Vineyard は Family Reserve の「Largo」ラベル向け、Tollini Vineyard はプティ・シラー、White Oak Ranch Vineyard はソーヴィニヨン・ブランとシャルドネの供給元として紹介されている。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "Largo Ridge Vineyard の上部区画はカベルネ・ソーヴィニヨン100%、Tollini Vineyard はプティ・シラー、White Oak Ranch Vineyard はソーヴィニヨン・ブランとシャルドネ"
+    },
+    {
+      "key": "appellation",
+      "value": "メンドシーノ郡産のブドウ"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 1999,
+      "what": "John（Adolph Parducci の息子）が McNab Ridge Winery を購入した"
+    }
+  ],
+  "sources": [
+    {
+      "title": "McNab Ridge Winery | Hopland, Mendocino County",
+      "publisher": "McNab Ridge Winery 公式サイト",
+      "url": "https://mcnabridge.com/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "area",
+        "summary"
+      ]
+    },
+    {
+      "title": "About McNab Ridge",
+      "publisher": "McNab Ridge Winery 公式サイト",
+      "url": "https://mcnabridge.com/about/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "area",
+        "summary",
+        "history",
+        "owners"
+      ]
+    },
+    {
+      "title": "Our Vineyard Partners",
+      "publisher": "McNab Ridge Winery 公式サイト",
+      "url": "https://mcnabridge.com/vineyard-partners/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "production",
+        "spec.grapes",
+        "spec.appellation"
+      ]
+    }
+  ],
+  "note": "founded は書かない（Parducci Winery 1932 年は別の会社の話）。「handcrafting」「finest」「arguably the best」「award-winning」は書かない。商品ページ（collection）はJS描画で読めず products は空。年齢確認は出ない（ニュースレターの案内のみ）。",
+  "updated": "2026-12-31"
+}

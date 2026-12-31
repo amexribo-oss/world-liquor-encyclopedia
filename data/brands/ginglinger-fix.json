@@ -1,0 +1,77 @@
+{
+  "id": "ginglinger-fix",
+  "name": "Ginglinger-Fix",
+  "nameEn": "Ginglinger-Fix",
+  "type": "wine",
+  "country": "fr",
+  "area": "アルザス地方のVoegtlinshoffen村",
+  "summary": "アルザス地方Voegtlinshoffen村のワイナリー。公式サイトによると、自分たちで収穫したぶどうからワインとクレマン・ダルザスを造り、グラン・クリュのGoldertとHatschbourgのワインも手がけている。",
+  "history": "公式サイトによると、ぶどう栽培者の系譜は1610年にさかのぼり、当時の一家はEguisheim、のちGueberschwihrでぶどうを栽培していた。1957年にLéon GinglingerがJeanne Fixと結婚してVoegtlinshoffenに居を構え、「Ginglinger-Fix」の名が生まれたと書かれている。",
+  "production": "公式サイトは、ワインとクレマン・ダルザスは自らの収穫のうち手摘みで選別したぶどうから造り、畑は斜面にあると説明している。畑は農園の周囲1km以内に約10haあり、土壌を活性化させるためにコンポスト、酸素を含ませたコンポスト茶、または「バイオダイナミック」な方法を使うという。",
+  "taste": "公式サイトはRiesling Grand Cru Goldertを、花と果実の香りにスイカズラの印象と蜜のような感覚があり、余韻がとてもミネラルなワインと紹介している。",
+  "specs": [
+    {
+      "key": "appellation",
+      "value": "Grand Cru（Goldert、Hatschbourg）"
+    },
+    {
+      "key": "grapes",
+      "value": "シャルドネ、オーセロワ・ピノ・ブラン、ピノ・グリ、リースリング",
+      "product": "Crémant d'Alsace"
+    },
+    {
+      "key": "appellation",
+      "value": "Grand Cru Hatschbourgのぶどうだけから造る",
+      "product": "Gewurztraminer Grand Cru Hatschbourg"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Ginglinger-Fix – Vins & Crémants d’Alsace（トップページ）",
+      "publisher": "Ginglinger-Fix 公式サイト",
+      "url": "https://ginglinger-fix.fr/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production"
+      ]
+    },
+    {
+      "title": "Histoire & savoir-faire",
+      "publisher": "Ginglinger-Fix 公式サイト",
+      "url": "https://ginglinger-fix.fr/histoire/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "history",
+        "production"
+      ]
+    },
+    {
+      "title": "Terroirs d’altitude",
+      "publisher": "Ginglinger-Fix 公式サイト",
+      "url": "https://ginglinger-fix.fr/terroirs/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "spec.appellation"
+      ]
+    },
+    {
+      "title": "Nos vins",
+      "publisher": "Ginglinger-Fix 公式サイト",
+      "url": "https://ginglinger-fix.fr/vins/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "taste",
+        "spec.appellation",
+        "spec.grapes"
+      ]
+    }
+  ],
+  "note": "「1610年」は系譜（lignée）の起点で、創業とは明記されていないため founded は null。商品ページの cuvée 一覧は年号なしだが通年・定番とは書かれていないため products は空。abv の記載なし。サイトは翻訳プラグイン付きWordPress。",
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "shafer-vineyards",
+  "name": "Shafer Vineyards",
+  "nameEn": "Shafer Vineyards",
+  "type": "wine",
+  "country": "us",
+  "area": "ナパ・ヴァレー（スタッグス・リープ・ディストリクト）",
+  "summary": "ナパ・ヴァレーのスタッグス・リープ・ディストリクトに拠点を置くワイナリー。公式サイトは、ブドウの大部分を自社が所有する8つの畑で栽培していると説明している。",
+  "history": "公式サイトによると、この土地には1880年代にナパの開拓者がブドウを植え、イタリア移民の Batista と Marie Scansi が禁酒法の時代を通じて植え替えた。1972年に John Shafer がシカゴの出版の仕事を離れてこの丘陵地に移り、最初のヴィンテージは1978年。",
+  "production": "公式サイトによると、収穫は手で区画ごとに行い、各区画を小さな別ロットとして保ち、果実を1粒ずつ選別して別々に発酵させたあと、冬にかけて樽に移す。ブレンドは春まで行わず、熟成にはアリエとトロンセの森のフレンチオークを使うと説明している。",
+  "taste": "公式サイトは、醸造責任者の Elias Fernández がつくった持ち味として、エレガンス・豊かさ・バランスを挙げ、ワインの持ち味としている。",
+  "specs": [
+    {
+      "key": "ingredients",
+      "value": "自社が所有する8つの畑で栽培したブドウが大部分"
+    },
+    {
+      "key": "fermentation",
+      "value": "区画ごとに別ロットのまま発酵し、ブレンドは春まで行わない"
+    },
+    {
+      "key": "cask",
+      "value": "アリエとトロンセのフレンチオーク"
+    },
+    {
+      "key": "cask",
+      "value": "全て新樽、最長28か月",
+      "product": "Hillside Select"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Shafer Vineyards（トップページ）",
+      "publisher": "Shafer Vineyards 公式サイト",
+      "url": "https://shafervineyards.com/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "area"
+      ]
+    },
+    {
+      "title": "The Story",
+      "publisher": "Shafer Vineyards 公式サイト",
+      "url": "https://shafervineyards.com/estate/story",
+      "accessed": "2026-12-31",
+      "supports": [
+        "history",
+        "taste",
+        "area"
+      ]
+    },
+    {
+      "title": "Vineyards & Winemaking",
+      "publisher": "Shafer Vineyards 公式サイト",
+      "url": "https://shafervineyards.com/estate/vineyards-winemaking",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "production",
+        "area",
+        "spec.ingredients",
+        "spec.fermentation",
+        "spec.cask"
+      ]
+    },
+    {
+      "title": "The Winemaker",
+      "publisher": "Shafer Vineyards 公式サイト",
+      "url": "https://shafervineyards.com/estate/winemaker",
+      "accessed": "2026-12-31",
+      "supports": [
+        "taste"
+      ]
+    }
+  ],
+  "note": "創業年は沿革に1972年（John Shafer が移った年）、TD-9 の説明に「1973年…founding the winery」とあり、設立年として明記された値が一貫しないため founded は null。各ワインは年ごとのページで通年・定番の明記が無く、スコアや新発売品も混在するため products は空。maker は著作権表記のみのため null。サイトの全ページ下部にメール登録の「21歳以上」同意文があるが、年齢確認ゲートではない（原文HTMLにゲートの class なし）。",
+  "updated": "2026-12-31"
+}

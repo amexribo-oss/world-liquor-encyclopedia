@@ -1,0 +1,71 @@
+{
+  "id": "robert-hall-winery",
+  "name": "Robert Hall Winery",
+  "nameEn": "Robert Hall Winery",
+  "type": "wine",
+  "country": "us",
+  "area": "カリフォルニア州パソ・ロブレス",
+  "summary": "カリフォルニア州パソ・ロブレスのワイナリー。公式サイトによると、Hall Ranch のブドウを使い、ブドウ畑から瓶詰めまでの工程を自社で管理している。",
+  "history": "公式サイトの Our Story によると、1990年代初めに Robert Hall がパソ・ロブレスの土地を見て、アメリカの次の大きなワイン産地になる素質があると考えた。樽を収める19,000平方フィートの洞窟（カーヴ）と敷地・ブドウ畑を構想し、1999年に扉を開いたと書かれている。",
+  "production": "公式サイトによると、ブドウ畑から瓶詰めまでの工程を自社で管理している。自社の敷地（estate）には幅広い土壌と微気候があり、12品種をそれぞれに適した場所で栽培している。Certified California Sustainable Winemakers の認証を受けているほか、自社の畑がリジェネラティブ・オーガニック認証（ROC）を取得したと説明している。",
+  "specs": [
+    {
+      "key": "grapes",
+      "value": "自社の敷地で12品種を栽培"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Home - Robert Hall Winery",
+      "publisher": "Robert Hall Winery 公式サイト",
+      "url": "https://www.roberthallwinery.com/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "area",
+        "production"
+      ]
+    },
+    {
+      "title": "Our Story",
+      "publisher": "Robert Hall Winery 公式サイト",
+      "url": "https://www.roberthallwinery.com/about/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Our Home",
+      "publisher": "Robert Hall Winery 公式サイト",
+      "url": "https://www.roberthallwinery.com/our-home/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "production",
+        "spec.grapes"
+      ]
+    },
+    {
+      "title": "Sustainability",
+      "publisher": "Robert Hall Winery 公式サイト",
+      "url": "https://www.roberthallwinery.com/sustainability/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "production"
+      ]
+    },
+    {
+      "title": "Regenerative Organic Viticulture",
+      "publisher": "Robert Hall Winery 公式サイト",
+      "url": "https://www.roberthallwinery.com/regenerative-organic-viticulture/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "production"
+      ]
+    }
+  ],
+  "note": "founded は「opened the doors in 1999」で創業・設立の明記ではないため null。敷地の広さは Our Story と Our Home が173エーカー、Winemaking のページが170エーカーで食い違うため書かない。受賞・評価の表現、商品（通年・定番の明記なし。ショップはJS描画）、Amanda Gorter 以外の人名は書かない。公式サイト下部に oneillwine.com へのリンクがあるが所有関係の記述は無く owners は空。年齢確認は出ない。",
+  "updated": "2026-12-31"
+}

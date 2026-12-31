@@ -1,0 +1,83 @@
+{
+  "id": "weingut-graf-von-bentzel-sturmfeder",
+  "name": "Weingut Graf von Bentzel-Sturmfeder",
+  "nameEn": "Weingut Graf von Bentzel-Sturmfeder",
+  "type": "wine",
+  "country": "de",
+  "area": "ヴュルテンベルク地方のIlsfeld",
+  "summary": "ヴュルテンベルク地方のワイナリー。公式サイトによると、ぶどう畑は15haで、70%が赤ワイン用、30%が白ワイン用。VDP.Prädikatsweingutとして紹介している。",
+  "history": "公式サイトの沿革によると、1396年にヴュルテンベルクのEberhard伯が騎士Friedrich Sturmfederに「Schozacher Holz」の耕地を封土として与えたことが、Schozachのぶどう栽培の始まりとされる。19世紀にはSchozacher Roter Bergの15haが、Bentzel-Sturmfeder伯爵家の所有になった。",
+  "production": "公式サイトによると、赤ワインは木樽で熟成させてワイナリーで瓶詰めし、飲み頃になったものを小さなロットで詰める。スパークリングはシャンパーニュ方式で、ぶどうを丸ごと搾り、瓶内で発酵させると説明している。",
+  "taste": "公式サイトは、白ワインの中心にリースリング、重い土壌が赤のブルグンダー系（シュペートブルグンダー、ザムトロート、ザンクト・ラウレント）に適すると説明し、赤ワインはいずれも保存に向くとしている。",
+  "specs": [
+    {
+      "key": "classification",
+      "value": "VDP.Prädikatsweingut。Dachreiter・Gutswein・Ortswein・Erste Lage・Große Lage の段階で分けている"
+    },
+    {
+      "key": "grapes",
+      "value": "公式サイトの品種表が挙げる品種。赤：シュペートブルグンダー、ザムトロート、ザンクト・ラウレント、レンベルガー、メルロー、カベルネ・ソーヴィニヨン、アコロン、カベルネ・ドルサ／白：リースリング、グラウブルグンダー、ヴァイスブルグンダー、ゲヴュルツトラミナー、ソーヴィニヨン・ブラン"
+    },
+    {
+      "key": "cask",
+      "value": "木樽で熟成",
+      "product": "赤ワイン"
+    },
+    {
+      "key": "fermentation",
+      "value": "瓶内発酵（シャンパーニュ方式）。ぶどうは丸ごと搾る",
+      "product": "Sekt"
+    }
+  ],
+  "products": [],
+  "owners": [],
+  "sources": [
+    {
+      "title": "Weingut in Württemberg",
+      "publisher": "Weingut Graf von Bentzel-Sturmfeder 公式サイト",
+      "url": "https://www.sturmfeder.de/weingut/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "area",
+        "maker",
+        "production",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Geschichte",
+      "publisher": "Weingut Graf von Bentzel-Sturmfeder 公式サイト",
+      "url": "https://www.sturmfeder.de/weingut/geschichte/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "history"
+      ]
+    },
+    {
+      "title": "Rebsortenspiegel",
+      "publisher": "Weingut Graf von Bentzel-Sturmfeder 公式サイト",
+      "url": "https://www.sturmfeder.de/weingut/rebsortenspiegel/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "production",
+        "taste",
+        "spec.grapes",
+        "spec.cask",
+        "spec.fermentation"
+      ]
+    },
+    {
+      "title": "Wein Klassifizierung",
+      "publisher": "Weingut Graf von Bentzel-Sturmfeder 公式サイト",
+      "url": "https://www.sturmfeder.de/weingut/wein-klassifizierung/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "spec.classification"
+      ]
+    }
+  ],
+  "note": "「Weingut seit 1396」「Tradition seit 1396」は創業・設立とは明記されず founded は null。同じ weingut ページの「zwölf Sorten」と品種表の数が合わないため品種数は書かず、品種一覧のみ記載。Hotel Landhaus・イベント会場・Destillate も併設・販売しているが、主体はワイン。商品は年号つきの出品で通年・定番の明記なく products は空。受賞（Gault&Millau 等）は書かない。",
+  "updated": "2026-12-31"
+}

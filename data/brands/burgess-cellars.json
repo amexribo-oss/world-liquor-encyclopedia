@@ -1,0 +1,68 @@
+{
+  "id": "burgess-cellars",
+  "name": "Burgess Cellars",
+  "nameEn": "Burgess Cellars",
+  "type": "wine",
+  "country": "us",
+  "area": "ナパ・ヴァレー",
+  "founded": {
+    "year": 1972,
+    "what": "Burgess Cellars の設立（沿革ページに「Burgess Cellars is founded」とある年）"
+  },
+  "summary": "ナパ・ヴァレーのワイナリー。公式サイトは1972年からの家族経営の生産者と紹介し、ナパ・ヴァレー産のカベルネ・ソーヴィニヨンやスパークリングワインを扱っている。",
+  "history": "公式サイトの沿革によると、のちに Burgess の牧場となる丘陵地は1871年に George Clinton Fountain の手に渡った。1943年に Lee Stewart が Poncetta のワイナリーを買って Souverain と名付け、1972年に Tom Burgess が Souverain のワイナリーを買って Burgess Cellars が設立された。2020年に Lawrence Family が Burgess を取得し、2021年にシルバラード・トレイル沿いの新しい拠点へ移っている。",
+  "production": "公式サイトのトップページは、Sorenson、Quartz Creek、St. Andrews の畑を、リジェネラティブで最小限の農法という考え方を実践する場として挙げている。ぶどう畑のページでは、有機・ビオディナミ・リジェネラティブ農法の手法を教条的にならずに取り入れ、醸造でも最小限の介入を続け、発酵には ネイティブ酵母のみを使うと説明している。",
+  "taste": "公式サイトは、最小限の介入で造る、古典的な均整をもつ優美なワインを提供していると説明している。目標としては、古典的で長命なワインを挙げている。",
+  "specs": [
+    {
+      "key": "yeast",
+      "value": "ネイティブ酵母のみ（発酵に使う酵母）"
+    }
+  ],
+  "products": [],
+  "owners": [
+    {
+      "year": 2020,
+      "what": "Lawrence Family が Burgess を取得"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Burgess（トップページ）",
+      "publisher": "Burgess Cellars 公式サイト",
+      "url": "https://www.burgesscellars.com/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "summary",
+        "area",
+        "production",
+        "taste"
+      ]
+    },
+    {
+      "title": "History",
+      "publisher": "Burgess Cellars 公式サイト",
+      "url": "https://www.burgesscellars.com/about/history/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "history",
+        "founded",
+        "owners",
+        "area"
+      ]
+    },
+    {
+      "title": "Vineyards",
+      "publisher": "Burgess Cellars 公式サイト",
+      "url": "https://www.burgesscellars.com/vineyards/",
+      "accessed": "2026-12-31",
+      "supports": [
+        "production",
+        "taste",
+        "spec.yeast"
+      ]
+    }
+  ],
+  "note": "公式サイトの購入ページ（/acquire/）は商品一覧が空で、通年・定番と明記された商品を確認できないため products は空。maker は著作権表記のみのため null。トップページの「since 1972」と沿革の founded は同じ年。",
+  "updated": "2026-12-31"
+}
